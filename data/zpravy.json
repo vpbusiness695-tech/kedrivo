@@ -7957,7 +7957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "71bf29111f31397a": {
    "title": "Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying. - The Globe and Mail",
@@ -9339,7 +9339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39c9de2f4532cd63": {
    "title": "Strategy purchases 1,195 Bitcoin, extending its long-running buying streak - Crypto Briefing",
@@ -10101,7 +10101,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6d00290ae4e2dc7b": {
    "title": "Tom Lee Says 2027 Has The ‘Best Odds Of A Double-Digit Gain’ For S&P 500 Since 2023, Sees 20% Rally Next Year - TradingView",
@@ -13357,6 +13357,240 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "6ef728f80e1690e6": {
+   "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+   "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+   "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
+   "published": 1796053802,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "6ef728f80e1690e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23003a746973899b": {
+   "title": "CME Targets Dec. 15 Launch for NBA Team Index Futures",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/cme-targets-dec-15-launch-for-nba-team-index-futures",
+   "summary": "The cash-settled contracts would track play-by-play performance for all 30 teams. The launch is pending regulatory review.",
+   "published": 1796053797,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "23003a746973899b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b0f427fae17e978": {
+   "title": "Before buying cheap tech stocks, consider this warning sign",
+   "link": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+   "summary": "Tech stocks might look cheap, because analysts haven’t gotten around to cutting their estimates yet as stock prices have fallen.",
+   "published": 1796053140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796053848,
+   "id": "7b0f427fae17e978",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bd40f0ad3f847fc": {
+   "title": "Bitcoin put/call ratio climbs to highest levels since May 2021 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazJIbDBGM3VUcE1YNEtEc0dtZDRyZkp6cDhsbWcyVk1EZTE0eXFFZjFUZFE4dVJCQmxjSmRPbE1KN1BmUW1JQWdqQ1lpOTdxVEY3SFBwSFhlX1pqbVB4eG51aXN1Q0QwUk1FdjhjcnA5SDYxcjBRYlNjU1BKX0VTM05MdVJVUUZkM2FZUGcwYkFaYmM?oc=5",
+   "summary": "Bitcoin put/call ratio climbs to highest levels since May 2021 PrimeXBT",
+   "published": 1796047346,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "4bd40f0ad3f847fc",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0412f5e3f6dca5c9": {
+   "title": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1k2d25JYlhyeVFVRk15TkMwcWoyOV9JOU0wUU1uZzRhT3lfRExzTF8tbGItcmpTWXdpU1h5dEN5M1RyNWdBaDBlTUtEUVVoQUNWY3NJMUh0N3A5VzdnZ3RiUmpNUFJfSTQ3eGQ1R0NiV21Hd2t0SXFfOWg1TThockNwTk5YSTFmSS1taE1NLV92Wm1hQ1diZFU0dlQ4dzVncUcyQ1owTFhKMWxGUHdlZm5FeTRLQQ?oc=5",
+   "summary": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay TradingView",
+   "published": 1796047703,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "0412f5e3f6dca5c9",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f5ac5c482512753": {
+   "title": "Ethereum Price Prediction for December 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUE1janJzTXFiQVRZX2hhNzJxM21DQTRCMGFhbkFqWVU3cWhtdVcxamlnMVNnWm92X05xX3hHOWllT0JYNmE0VnQxMzdxOFVUSHJCS0UtOEZFcllRU0tRTjJpZXVkTW5pWUgzblN5cEUwcVVtLS14bm5DWFdfYUZfSlRtaWlINzNfS0pMSFNNd2JMNVhwbWoyTEhmVTNURHE5Vm1qdA?oc=5",
+   "summary": "Ethereum Price Prediction for December 2026 24/7 Wall St.",
+   "published": 1796053380,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "4f5ac5c482512753",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6380cdcc48dbbbc9": {
+   "title": "Ether falls 27% in November amid $592.7M withdr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFVmeF8tUDNKSzNzRkI5MEZWcFJVbndWYlpGdlVCRmRDTE1ORmZBeFJ6ZDZwbHJ2R0V1OHpMVlJJdHctTE5LaTh5R1dSa3J4cUpSWU9kTkpTMUg4b1h1Z3pKeHNmSk1PTVUzeUhYQll6QXJiTnFWRmptMFRvQmUxQWlqa2RLbHI4THN6c2FoZw?oc=5",
+   "summary": "Ether falls 27% in November amid $592.7M withdr... Pluang",
+   "published": 1796053700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796053848,
+   "id": "6380cdcc48dbbbc9",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e72aef7dc2a786c9": {
+   "title": "New Regulations for Bitcoin (BTC) and Cryptocurrencies from China! Starting January 1, 2027! - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXpHQzg0dC0wM0hkdXVlRVVQcm50OVhsTXJPbzBpQmVZc1NCQlU5V2tTazZ0WE0yT1ZDdHlOYnpOVVJwN01PajNWQWxGTTNBcUNYa1NXR05WNTJUYzBmaEVfRFpfNU0zUV8xcDdqQUYzbFNGUHFOZmYzdTBzWEl3RGNnb2g5YnhmRmhZNkNVczJtSS1MNUVDRUFjc0NtdzhuakJWc2ZRdnd2aEdwT09qYlJGRHY4akRtc1E?oc=5",
+   "summary": "New Regulations for Bitcoin (BTC) and Cryptocurrencies from China! Starting January 1, 2027! Bitcoin Sistemi",
+   "published": 1796053493,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796053848,
+   "id": "e72aef7dc2a786c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5fe2d66a9dbd0efb": {
+   "title": "CLARITY Act Faces 2027 Delay as SEC & CFTC Advance Digital Asset Rules - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkgzWFktNjVGZV9PZGFHZnJqaXBLWUxwanRkRG5YaTRENXN5djlON0xFYi1scGVLOHVtalF0SC1HLTJ1OU5hS2xMT080RzBnLTZxdDVKWF9Cbnk5bXFTQ0huYm9jU2FXQkJPcFpneTJ6TW05YTJlSGtCWGVFMVRYYlVVUWwxRGtSQmZSdk5haTV0TWJPVE1Vb2FIRktBUnp4MkN2eWF1S1k5d9IBtwFBVV95cUxPYUQ2dElZdTc4TnBVMTZjckl4emE2dU1nTVgwS2doNi1udXAxRnQzREdvVm1yemJuXy1EUkpOWWcxRjhYS2tkN2FxSG1DZE94T0N3MXJXb0lwY0pIdVZmLUQtSkk5Q0lzTV9IdGtkVkZVdHFFT183YTJsV1hUSDVsZzlpdW53TDAzWFp5R1VYMmFDQVlZWk1QSlpHVlpETk9TbmZ2RzJUMDVXb3h3THJMc1ZGenh4SDA?oc=5",
+   "summary": "CLARITY Act Faces 2027 Delay as SEC & CFTC Advance Digital Asset Rules Analytics Insight",
+   "published": 1796051700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796053848,
+   "id": "5fe2d66a9dbd0efb",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ce15a346d1d1d492": {
+   "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
+   "summary": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang ABC News - Breaking News, Latest News and Videos",
+   "published": 1796037671,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796053848,
+   "id": "ce15a346d1d1d492",
+   "score": -0.751,
+   "words": [
+    "lower",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9454f56f102d56d4": {
+   "title": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjZBVE44djFDekNmS19oWHBBRjAtUGsxWXMxQmwzT0swZlRPSDV2N3VFR3lvdGFuT0Nka3FEci1jM25ESEhzRUZGblJqa3BQLWJBYk9VUy1sUDQxcm9tbWRQLXhaVzNPazFNUThCMEZQSjA4MjlnbnFCQmdjOXZDMDRCUC1nbXp2MWFHTVZLY2JqRjk5N1YyX0NWc2xKYTk1MXowMDl0WEY3N01sdm0zVTNFaUtISHA5MEw5NW9YN2FVeDFvZU0wSg?oc=5",
+   "summary": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? The Motley Fool",
+   "published": 1796053082,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796053848,
+   "id": "9454f56f102d56d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dda66d7c9060f157": {
+   "title": "AI Rebound Lifts US Stocks as Fed Rate Hike Expectations Support Dollar and Treasury Yields - kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGMyNkl3cDhHY25zQlFHOTdlYWY2VVRwWlcwWEIxZUFzeEZNQks5bVdlRlR3VkFjX051cGtNclZhbXR3TkNlMzczSzYxM1FJUVNreWd5VGllT2dlbWM0Z1NKX19jdTBSMkszaDJUS0h1SF96NllrcEZNa0NwaHN2aWQtaTVDWnlEV0U5ZC1JbmxxbHZCVU9kX3l2V3JUY20xRmdVcUUxaUh5bzFXLTRFQUk3QXRLYW9XOU51OW5KWkFrWTYtVEE?oc=5",
+   "summary": "AI Rebound Lifts US Stocks as Fed Rate Hike Expectations Support Dollar and Treasury Yields kalkine.com",
+   "published": 1796020800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796053848,
+   "id": "dda66d7c9060f157",
+   "score": -0.422,
+   "words": [
+    "rate hike",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }

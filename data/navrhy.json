@@ -1,5 +1,5 @@
 {
- "next_id": 7,
+ "next_id": 8,
  "items": {
   "1": {
    "coin": "SOL",
@@ -241,7 +241,7 @@
    "sma50": 0.9374688999999999,
    "rsi": 46.81241724331135,
    "id": "4",
-   "status": "novy",
+   "status": "vyprsel",
    "auto": true,
    "messages": [
     26
@@ -380,6 +380,71 @@
    ],
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>75</b>/100\nProč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>58 820 $</b>\nStop-loss: <b>59 441 $</b> (1,5 × ATR)\nCíl 1: <b>57 889 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>57 579 $</b> (2R)\nVelikost: 0,03223 BTC ≈ 1 895,72 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Bitcoin ETFs near $6B in outflows before November’s final session</a> (Cointelegraph, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtVbTlCWDhNTFVuazJwNEx1MUQ3VzFzaGRXZlhYTURKN2RUbTZ6MXExNHpYczZLdmR1SGlEbDZyR0g2QkFiSkNKaDdPSGoyN3M4cEJzVzZsajRhQTE0QmhLWHRpcWhFWTR6ZHlIY0JXMGFLYmROamxHUlF2eHNJX19nbS1INjNPMFkzY3VZUE5CQQ?oc=5\">Bitcoin ETF Outflows, USDC Seizure, WLFI Crash &amp; Monero Delisting - StealthEX</a> (Google News: ethereum, −1,00)\n• sentiment BTC −0,01 (91 zpráv za 24 h)\n• trend: cena 58 820 $ pod 50h průměrem 59 542 $ (−1,21 %)\n• RSI 14: 37\n• ATR 14 h: 413,70 $ (0,70 %)\n• riziko trhu: 🟢 Nízké (22/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59 441 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 542 $.\n⏳ Platí do 18:11 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>",
    "trade_id": 2
+  },
+  "7": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 75,
+   "components": {
+    "shoda zpráv a trendu": 25.5,
+    "síla sentimentu": 14.8,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 26, síla sentimentu 15",
+   "entry": 0.928549,
+   "sl": 0.9391595686004406,
+   "tp1": 0.912633147099339,
+   "tp2": 0.9073278627991186,
+   "tp": 0.9073278627991186,
+   "sl_dist": 0.010610568600440668,
+   "qty": 1884.9131232391617,
+   "notional": 1750.2341956706002,
+   "risk_usd": 20.0,
+   "profit_tp1": 15.0,
+   "profit_full": 35.0,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP −0,08 (7 zpráv za 24 h)",
+    "trend: cena 0,9285 $ pod 50h průměrem 0,9368 $ (−0,88 %)",
+    "RSI 14: 41",
+    "ATR 14 h: 0,0071 $ (0,76 %)",
+    "riziko trhu: 🟢 Nízké (23/100)"
+   ],
+   "reason_short": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
+   "news": [
+    {
+     "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.891,
+     "count": 1
+    },
+    {
+     "title": "Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdRQVBxMEZCRmlJSExGQWpwX291MUo4VU9PdVdNajd0Ml93bm90anpDRzNHRzRjYTZLR21GbC1SNUlyanVsTzh2VndNUGdNMzNGeXBHVVRoMFloZy1ib1Rha2x4VzFUTk5iVWdINHo3em84RWhneTBRRWRkZkQ2NmtXMkhKaXkzaGJ5UQ?oc=5",
+     "source": "Google News: Fed rate",
+     "score": -0.834,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9392 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9368 $.",
+   "ts": 1796053848,
+   "valid_until": 1796061048,
+   "paper": false,
+   "trend_ok": true,
+   "sma50": 0.93677706,
+   "rsi": 40.79985560892696,
+   "id": "7",
+   "status": "novy",
+   "auto": true,
+   "messages": [
+    51
+   ],
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>75</b>/100\nProč vyhrál: shoda zpráv a trendu 26, síla sentimentu 15\n\nVstup: <b>0,9285 $</b>\nStop-loss: <b>0,9392 $</b> (1,5 × ATR)\nCíl 1: <b>0,9126 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,9073 $</b> (2R)\nVelikost: 1 884,91312 XRP ≈ 1 750,23 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5\">Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com</a> (Google News: ethereum, −0,89)\n📰 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdRQVBxMEZCRmlJSExGQWpwX291MUo4VU9PdVdNajd0Ml93bm90anpDRzNHRzRjYTZLR21GbC1SNUlyanVsTzh2VndNUGdNMzNGeXBHVVRoMFloZy1ib1Rha2x4VzFUTk5iVWdINHo3em84RWhneTBRRWRkZkQ2NmtXMkhKaXkzaGJ5UQ?oc=5\">Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. - Pluang</a> (Google News: Fed rate, −0,83)\n• sentiment XRP −0,08 (7 zpráv za 24 h)\n• trend: cena 0,9285 $ pod 50h průměrem 0,9368 $ (−0,88 %)\n• RSI 14: 41\n• ATR 14 h: 0,0071 $ (0,76 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,9392 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9368 $.\n⏳ Platí do 18:50 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

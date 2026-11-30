@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796052670,
-   "checked": 1796053248,
+   "checked": 1796053848,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "5",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.28,
-   "last_price": 1630.81,
+   "unrealized": 5.26,
+   "last_price": 1635.32,
    "sign": -1,
    "kind": "moje",
    "late": false,
@@ -45,15 +45,15 @@
    "risk_usd": 20.0,
    "notional": 1895.72,
    "entry_ts": 1796052670,
-   "checked": 1796053248,
+   "checked": 1796053848,
    "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,01 (91 zpráv za 24 h); trend: cena 58 820 $ pod 50h průměrem 59 542 $; RSI 14: 37",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "6",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.03,
-   "last_price": 58726.0,
+   "unrealized": -2.45,
+   "last_price": 58896.0,
    "sign": -1,
    "kind": "moje",
    "late": false,
@@ -72,14 +72,14 @@
   ],
   [
    1796051489,
-   2013.31
+   2002.81
   ]
  ],
  "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796053248,
-  2013.31
+  1796053848,
+  2002.81
  ]
 }
