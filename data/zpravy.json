@@ -995,7 +995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "718b3017b2a68df6": {
    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
@@ -4551,7 +4551,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1ddff681547003b2": {
    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
@@ -5362,7 +5362,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d997c388cccda506": {
    "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030 - The Motley Fool",
@@ -7920,7 +7920,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "530b506bc464358a": {
    "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
@@ -8536,7 +8536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b9e3e5c3b242dc3d": {
    "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
@@ -8591,7 +8591,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f967bf349742e56f": {
    "title": "Bitcoin’s Weak November Leaves December Exposed - Bitfinex",
@@ -9076,7 +9076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c291f38f152081ea": {
    "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions - The Block",
@@ -9158,7 +9158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b50625df28db8b2a": {
    "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC - CoinDesk",
@@ -10044,7 +10044,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5b63190765465aa5": {
    "title": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron. - Yahoo Finance",
@@ -12483,7 +12483,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6bdc800eb90c6072": {
    "title": "Binance's Emergency Fund Is Reportedly Out Of Bitcoin - Yahoo Finance",
@@ -18884,7 +18884,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "343e3a4506bdc39b": {
    "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Motley Fool",
@@ -20249,6 +20249,344 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "3fd47d47470a72a1": {
+   "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+   "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+   "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
+   "published": 1796056587,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "3fd47d47470a72a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55056944a3023afc": {
+   "title": "Russia Sets Crypto Curbs for 'Unfriendly' Nonresidents",
+   "link": "https://thedefiant.io/converge/regulation/russia-sets-crypto-curbs-for-unfriendly-nonresidents",
+   "summary": "The six-month curbs start Dec. 1, when Moscow Exchange plans to begin crypto trading. The central bank made an exception for purchases up to the amount of wages earned in Russia and deposited in qualifying accounts.",
+   "published": 1796056844,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "55056944a3023afc",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e440112ca3d4f7a": {
+   "title": "Ghana Cuts Bank and Wallet Limits After Cyberattacks",
+   "link": "https://thedefiant.io/frontier/ai/ghana-cuts-bank-and-wallet-limits-after-cyberattacks",
+   "summary": "Ghana’s central bank said branches would stay open longer for larger transactions. The governor cited a rise in what he called 'agent swarm' attacks.",
+   "published": 1796056824,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "4e440112ca3d4f7a",
+   "score": 0.149,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd16b9a0cea38a83": {
+   "title": "LayerZero Sets 10 Trading Venues for Zero’s Debut",
+   "link": "https://thedefiant.io/news/blockchains/layerzero-sets-10-trading-venues-for-zero-s-debut",
+   "summary": "The first ATLAS venues are due around 6 p.m. ET on Nov. 30. Based says access will start by invitation, and Tether says USDT is available on Zero from day one.",
+   "published": 1796056555,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "bd16b9a0cea38a83",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c464dafe05c7ad4c": {
+   "title": "Dolomite’s $105 Million USD1 Pool Remains Nearly Dry",
+   "link": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry",
+   "summary": "Even if the largest loan and both World Liberty debts were repaid with fresh tokens, the pool would still be about 15 million USD1 short of covering its two largest lenders’ balances.",
+   "published": 1796056513,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "c464dafe05c7ad4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a79f71fbaf5eaad": {
+   "title": "India Names Aspora, Dodo Payments in Stablecoin Probe",
+   "link": "https://thedefiant.io/converge/regulation/india-names-aspora-dodo-payments-in-stablecoin-probe",
+   "summary": "India’s Enforcement Directorate alleges that about ₹4,000 crore in Aspora remittances bypassed authorized channels. It separately alleges that Dodo Payments handled overseas payments without authorization.",
+   "published": 1796056321,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "2a79f71fbaf5eaad",
+   "score": -0.462,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3efd3791c466189d": {
+   "title": "UK AI Advisers Warn AI Could Outrun Human Oversight",
+   "link": "https://thedefiant.io/frontier/ai/uk-ai-advisers-warn-ai-could-outrun-human-oversight",
+   "summary": "The AI Security Institute briefed Andy Burnham on AI being used to build AI. The prime minister wants a G20 agreement that keeps humans in control.",
+   "published": 1796056317,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "3efd3791c466189d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fa11bcdb0f6194f": {
+   "title": "Michael Saylor's Strategy buys $71.5M in bitcoin this week - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUF9XQ0MxSFQwanZSUGZ6dExVeWp5ZS1QNVc2b0tvYjREa3VvcmZTcXZVM3ZzT0hfYjBjUXhBdU9jMk1KaldlR1FRbnh6R3U5dl9HRzBYeUVmVDBFVEJ1Y194Sy1ObjFiY2lRcWs3QkRsY05ZaVMzTHBfNkdTamdBOUlYN0FlcmVheXExM0VSOHZBREdVQ0ZTU3d6cndKcjNidjZYOWI0djg?oc=5",
+   "summary": "Michael Saylor's Strategy buys $71.5M in bitcoin this week Yahoo Finance UK",
+   "published": 1796056295,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "6fa11bcdb0f6194f",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "932ecb40335a16f9": {
+   "title": "Bitcoin is on track for its worst month since June 2022 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXpFU3NBbzI4R3FhZl9wdU96dk0ySFdUNFNZUk1SZ2FSekExMWItQkhoNHpCWG5GTzJjYmdoSVpsQno4WmViX2FnOEpPdkhTd1VDYkRrR0M1dFNYeHc0RmF2Z0VkYm1od29NbU9KeUwyVXZBaXRCZWQ3dnNnU2JkMHRPdGdOak01dmwyby11bGxseEpuWG9xN2NBakZ1QW16YjdMXw?oc=5",
+   "summary": "Bitcoin is on track for its worst month since June 2022 Yahoo Finance",
+   "published": 1796055923,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "932ecb40335a16f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "d6bd4dd787cb83e0": {
+   "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGprNlpwWDE2R3EwTjJPVDlEUlJBam9kMVVtSWNET1prenRRY0tCVHNWV1NTV1N3N21McmFBald3YXczTk5zRmF6Skc1VHRkZzB0WTZGdkZUanczM0lKd096d1Q4eDNaNElPX21mUmFRVWpfS2hZam1aR181d3RKT0ViQ1JEbEctSEd4SEZXYXRMOThTTnVJRnQzdzVvNFJESUF5djU5WUFXSzNwYnpPMnh3Q0V5elV1ZUZORldGQ1U0RkY1YTRiVDlvYw?oc=5",
+   "summary": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant Benzinga",
+   "published": 1796056207,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "d6bd4dd787cb83e0",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "547faa7901d34f22": {
+   "title": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTRyX0ZIQmhXTUZzZ0pRX1BMa0t1S0pJTXVkazNmTWVOVTJBQmRfVmJjeU9PdXRoRzM3UWxWM2twTkFVbTZzMVZLanBUaHdMQ2FtRnRJSTRIODlYUWc1MVJDOGlNV21fY1JZYjZhTmVrUjBzZzRKUEE5ZnZqMzBfb0J0UExubXhxNUxETnJHWWI0OVZ1UTlTZFdRVzRsSDR3QzhVZTVGcw?oc=5",
+   "summary": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says unchainedcrypto.com",
+   "published": 1796055360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "547faa7901d34f22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30fbf11d966df970": {
+   "title": "WhiteArmor claims Foxconn data theft, demands $15M in Bitcoin - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CYWozb3FoMEV4a3E2cHpJdW5wUWlkcWJvSTdrYnlSalpsbm0yWG5seVQ2LTQ0NWU5aGNsQU1YcERFcHNuY2dTSzU2cVZHSmdsWEdvOXdCTmJVYzQyQXNuVV9vWG0?oc=5",
+   "summary": "WhiteArmor claims Foxconn data theft, demands $15M in Bitcoin Crypto News",
+   "published": 1796054798,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "30fbf11d966df970",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebd75ac8901001b4": {
+   "title": "Claude's New Breakthrough Could Cost Ethereum Years of Development - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXU3SHh1cTN1b1ZKVVVvS2Fya05nb196VVhKV0JOSkNFN2pkY1Vrem9YdVdwQU55VWttQUMxb2o2dkZXRkl4TzlEU2o2cG94UzVMcXNpUU1FbWZGeGY4R1F1cHJLUmtTNHVQX0tKWkF1eDJMVVJJa0JBd2gtQXIwT1hQT19oXzZ6?oc=5",
+   "summary": "Claude's New Breakthrough Could Cost Ethereum Years of Development BeInCrypto",
+   "published": 1795974976,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "ebd75ac8901001b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "906c29b6ac12c4a5": {
+   "title": "BitMine buys 7,640 ETH, nearing 5% Ethereum sup... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT192MkxLLXdWUEVzWlFMUG1aWklGeWwxaFp2d2FsWnA2OVZqcW5BbnBJaS05MGRFSFJrWWlwZlpIamlMNjgwaFdhNjZ3Ul9RbldaYi03ODZOY0FsaU52bmEwMkpOYVVzS3hBaXRIcHRtOUxHTU9BeHI0TDJwSWY2Wk9uby1ScFA4c19yRUJNV0JZV0otYjFLNFd2cVdIX2F4aWEwd2ZBQ3NDdDQ?oc=5",
+   "summary": "BitMine buys 7,640 ETH, nearing 5% Ethereum sup... Pluang",
+   "published": 1796054752,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "906c29b6ac12c4a5",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5a784b9257b8c68": {
+   "title": "BlackRock sells $325M in Bitcoin and $57M in Et... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEpUSTFNbEU0UFo0Yng1WXREemk2VlpRLW9hWHlRTmU1YncySFJva0NiWGZqOXlUbWFlUGlWS2NrYy1XTWU3UEkwQmFfdW5zc2VVdV9OS0xSdlExUjJZMS1kajRKTFBtRm1fWGh0YkxNYnZreFkxc3d0Um5reFJETQ?oc=5",
+   "summary": "BlackRock sells $325M in Bitcoin and $57M in Et... Pluang",
+   "published": 1796055958,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796056854,
+   "id": "d5a784b9257b8c68",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ca70cfb71206bd5": {
+   "title": "Morgan Stanley adjusts its investment strategy for the semiconductor sector, replacing NVIDIA (NVDA.US) with Broadcom (AVGO.US) as its top pick. The $505 price target implies an upside potential of over 61%. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRm9sZVJRenhCN3lubnJPUE14UDZsNERIaTNrX1Q5ZDRxNUdnUlVUUTdxamY1NGx3ek5aaTJVLTZOMENObF95NS16ZnhVM0hwUDVzOEVoS19PMnZta3dIaVFBS1BqVkNkcVVVLXpOeWkzb2xUOE54UkxXV2JfaUlxR1hwS01jMWNYaV9zVVdMTnZuNEw4RFpOenRMSnJxalZXcEZoT2xQT3BNalFwcjdfNG5zcGgwUVc2TUtN?oc=5",
+   "summary": "Morgan Stanley adjusts its investment strategy for the semiconductor sector, replacing NVIDIA (NVDA.US) with Broadcom (AVGO.US) as its top pick. The $505 price target implies an upside potential of over 61%. Moomoo",
+   "published": 1796054977,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796056854,
+   "id": "4ca70cfb71206bd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2b85a996634c3a4": {
+   "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOGNwVDNKYW41REVVczBLUExHVm5mT1AtXzlKN1pHd19NZGQwNXgzdVpyT0I5T01TeTJlR2JLRmxxQ0M0c1dwY0kzdU14aDJrNkpLRkxzZXpVY2tjRW5oSFduM01ZcUhkNDA4ME9QcHR3R1dLS1JpazJXVl8wc1JaNzJJUzN1R1M4V3Q3VWVaLTR2YUY5V1oxcl8zZnVjN2VnNjdJYUI1dDd6ejg5ZnktN1lXR2ZIcXdndFE0Wm9UVE5FQmlYd2s1S2JTcmVwUkJfdkMydVYwTGNtczZsWEE?oc=5",
+   "summary": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think The Globe and Mail",
+   "published": 1796056147,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796056854,
+   "id": "d2b85a996634c3a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f192638275ee4f1c": {
+   "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMXNtYXMzREV3Z1FRbE9iVElZcUp2QWJ4dklkZFZXN1RzRW5pMGZmQkFMdG1FWlFxU3VUdWpRem51elotM3UwM1lSQlZGSlpZdFBSb01DYktYSTZaX25tNHh1THEzZ1pBalZXRVJSUG1ubWxUZjlQREpGUGh1c1dPTEF6WDZBLWZCcU04S0RLMDVfeGZnNmR1U29sV1l0Y0Y2OFJLdVdBckJJOUd2SW1zNE1ZWG5BUFJsLUd5eUR2b1B2c2R0RTlSeDZ5RVNfc1NmenphYThicmoybVE4R3R1ZHVOVWExQmVoZ2c?oc=5",
+   "summary": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months. The Globe and Mail",
+   "published": 1796047760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796056854,
+   "id": "f192638275ee4f1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }

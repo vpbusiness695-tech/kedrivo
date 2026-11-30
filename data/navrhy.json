@@ -677,7 +677,7 @@
     "notional_after": 4632.21
    },
    "id": "10",
-   "status": "neplatny",
+   "status": "beru",
    "auto": false,
    "messages": [
     69
@@ -686,8 +686,9 @@
    "text": "🥈 <b>XRP SHORT</b> · skóre 68\nVstup 0,9299 $ · SL 0,9401 $ · cíl 1 0,9146 $ · cíl 2 0,9095 $\nRiziko 10,00 $ · celý návrh na webu v sekci Návrhy",
    "invalid_reason": "po snížení kvůli korelaci a limitům by byl obchod příliš malý",
    "closed_ts": 1796056268,
-   "tracked": true,
-   "trade_id": 3
+   "tracked": false,
+   "trade_id": 4,
+   "decided_ts": 1796056854
   }
  }
 }
