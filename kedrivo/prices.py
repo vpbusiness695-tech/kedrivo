@@ -223,3 +223,18 @@ def analyze(market, now_s):
             r["stale"] = rec.get("stale", False)
         res[sym] = r
     return res
+
+
+def okx_hourly(sym, limit=30):
+    """Uzavřené hodinové svíčky SYM-USDT z OKX i s objemem (verze 6 / A4):
+    [(ts_začátku, open, high, low, close, objem), ...] seřazené podle času."""
+    r = requests.get(OKX_BASE + "/api/v5/market/candles",
+                     params={"instId": f"{sym}-USDT", "bar": "1H", "limit": limit},
+                     headers={"User-Agent": HTTP_USER_AGENT}, timeout=15)
+    r.raise_for_status()
+    j = r.json()
+    if j.get("code") not in ("0", 0):
+        raise RuntimeError(f"OKX {sym}: {j.get('msg')}")
+    out = [(int(x[0]) // 1000, float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[5]))
+           for x in j.get("data", []) if len(x) < 9 or x[8] == "1"]
+    return sorted(out)

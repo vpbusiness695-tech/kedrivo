@@ -110,6 +110,14 @@ def book_results(b, now_s=None):
         "time_exits": {"n": len(time_exits),
                        "avg_r": round(sum(t["r"] for t in time_exits) / len(time_exits), 2) if time_exits else None},
         "by_config": by(lambda t: t.get("config_version", "v3")),
+        # verze 6 / B5: deník rozhodnutí
+        "by_confidence": by(lambda t: f"{t['confidence']}/5" if t.get("confidence") else None,
+                            [f"{n}/5" for n in range(1, 6)]),
+        "by_plan": by(lambda t: t.get("plan") or None),
+        # verze 6 / A2–A4: jak dopadly obchody, které by pravidlo zablokovalo / pustilo (stín)
+        "shadow": {k: {"block": _group([t for t in closed if (t.get("shadow_rules") or {}).get(k, {}).get("ok") is False]),
+                       "allow": _group([t for t in closed if (t.get("shadow_rules") or {}).get(k, {}).get("ok") is True])}
+                   for k in ("A2", "A3", "A4")},
         "start": start, "equity": round(equity_now, 2), "realized": round(realized, 2),
         "unrealized": round(unreal, 2), "pnl_total": round(equity_now - start, 2),
         "pnl_pct": round((equity_now - start) / start * 100, 2) if start else None,

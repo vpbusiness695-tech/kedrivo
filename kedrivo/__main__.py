@@ -3,8 +3,8 @@ import os
 import sys
 import traceback
 
-from . import (alarms, bot, dashboard, emails, health, macro, market_extra, news, news_reuse, notify, prices,
-               reports, results, risk, sentiment, signals, sizing, storage, trades)
+from . import (alarms, bot, dashboard, emails, health, insights, journal, macro, market_extra, news, news_reuse,
+               notify, prices, reports, results, risk, rules, sentiment, signals, sizing, storage, trades)
 from . import config as cfg
 from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
                      PAPER_COINS, WEEKLY_HOUR, WEEKLY_WEEKDAY)
@@ -48,7 +48,9 @@ def run(now=None):
         traceback.print_exc()
         errors.append(f"Zprávy: {exc}")
         store, sources = storage.load(news.FILE, {"articles": {}}), []
-    sent = sentiment.analyze(store, now)
+    # verze 6 / B1: váhy zdrojů zpráv podle výsledků papírového účtu (přepočet 1× denně, viz konec běhu)
+    src_store = storage.load("vahy_zdroju.json", {})
+    sent = sentiment.analyze(store, now, insights.weights_map(src_store) if cfg.SOURCE_WEIGHTING_ENABLED else None)
     storage.save(news.FILE, store)
     print(f"Zprávy: {sum(s['ok'] for s in sources)}/{len(sources)} zdrojů OK, {len(sent['articles'])} článků, "
           f"sentiment {sent['overall']:+.2f}")
@@ -87,11 +89,20 @@ def run(now=None):
     calib, calib_events = sizing.calibrate(
         {"closed": books["papir"]["closed"] + books["papir_graf"]["closed"]}, calib_state)
     guard = sizing.guard_active(books["papir"], limits["papir"])
+    # verze 6 / A2, A3: data pro pravidla (denní trend z hodinové řady, pohyb BTC) – vypnutá = jen stín
+    rctx = {"h1": {s: market["coins"][s]["h1"] for s in market["coins"]},
+            "btc": {"price": ind.get("BTC", {}).get("price"), "atr": ind.get("BTC", {}).get("atr_h")}}
     ev = signals.evaluate(ind, sent, mrisk, now, limits["moje"]["capital"], books["papir"],
-                          limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"], table=calib, guard=guard)
+                          limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"], table=calib, guard=guard,
+                          rctx=rctx)
     used = news_reuse.load()
     # verze 5: návrhy „jen z grafu“ obchoduje jen papírový účet „Papír – jen graf“, mně se nenavrhují
     graf_valid, news_valid = signals.split_chart_only(ev, cfg.CHART_ONLY_FOR_ME)
+    # verze 6 / A4: potvrzení reakce ceny na zprávu (vypnuté = jen stín: zapíše se, jestli by se potvrdilo)
+    conf = storage.load("potvrzeni.json", {"pending": {}})
+    a4_dropped = _a4(conf, books, news_valid, ev, now, warnings)
+    if a4_dropped:
+        news_valid = [s for s in news_valid if (s["coin"], s["direction"]) not in a4_dropped]
     # verze 3: korelace a celkové riziko mého účtu (každý návrh zvlášť vůči otevřeným obchodům)
     mine, dropped = [], []
     for s in ev["suggestions"]:
@@ -104,6 +115,13 @@ def run(now=None):
             mine.append(adj)
         else:
             dropped.append((s, why))
+    for s, why in a4_dropped.values():
+        dropped.append((s, why))
+    # verze 6 / B2: ztrátové hodiny blokují jen můj účet (papír obchoduje dál, aby se statistika mohla zlepšit)
+    hours_blocked = insights.blocked_hours(books["papir"]) if cfg.HOUR_FILTER_ENABLED else set()
+    if insights.hour_key(now) in hours_blocked:
+        dropped += [(s, f"ztrátové hodiny ({insights.hour_key(now)})") for s in mine]
+        mine = []
     ev["suggestions"], ev["portfolio_dropped"] = mine, dropped
     for x in mine:
         if ev["per_coin"].get(x["coin"], {}).get("suggestion"):
@@ -130,6 +148,13 @@ def run(now=None):
                 t_new = trades.new_trade(books[kind], ps, now, kind)
                 if kind == "papir":
                     news_reuse.register(used, "papir", ps, t_new["id"], now)
+                    p = conf["pending"].get(rules.a4_key(ps))
+                    if p is not None:
+                        p.setdefault("trades", []).append([kind, t_new["id"]])
+                if not cfg.TRAILING_ENABLED:
+                    # verze 6 / A1 ve stínu: stejný obchod s posuvným stop-lossem v knize „stin_posuvny“
+                    sh = trades.new_trade(books["stin_posuvny"], ps, now, "stin")
+                    sh["trailing"], sh["orig"] = True, f"{kind}:{t_new['id']}"
                 opened.append(t_new)
     limits = _limits(books, now)
 
@@ -145,7 +170,11 @@ def run(now=None):
            "events": trade_events, "sources": sources, "errors": errors, "url": dashboard_url(),
            "suggestions": sugs, "alarms": al, "bot_state": bst, "state": state, "warnings": warnings, "health": hl,
            "calibration": calib, "calibration_events": calib_events, "sizing_guard": guard, "news_used": used,
-           "night_change": _night_change(market, now)}
+           "night_change": _night_change(market, now), "journal": journal.load(),
+           "hour_stats": insights.hour_stats(books["papir"]), "hours_blocked": sorted(hours_blocked),
+           "source_weights": src_store,
+           "btc_hold": {k: insights.btc_hold(books[k], _btc_series(market), now, ind.get("BTC", {}).get("price"))
+                        for k in ("papir", "moje", "papir_graf")}}
     sent_reg = notify.Sent(now)
 
     # 7) odpovědi bota
@@ -166,6 +195,9 @@ def run(now=None):
 
     # 10) uložit a dashboard
     storage.save("kalibrace.json", calib_state)
+    storage.save("potvrzeni.json", conf)
+    journal.save(ctx["journal"])
+    _daily_v6(ctx, src_store, books, now)
     news_reuse.save(used, now)
     for k, b in books.items():
         trades.save(k, b)
@@ -195,6 +227,64 @@ def run(now=None):
         print("Varování:", *warnings, sep="\n  ")
     print("Hotovo.")
     return 0
+
+
+def _btc_series(market):
+    rec = market["coins"].get("BTC") or {}
+    h1 = rec.get("h1", [])
+    first_h1 = h1[0][0] if h1 else float("inf")
+    return [p for p in rec.get("d1", []) if p[0] < first_h1] + h1
+
+
+def _a4(conf, books, news_valid, ev, now, warnings):
+    """Verze 6 / A4. Vrací {(mince, směr): (návrh, důvod)} návrhů, které ZAPNUTÉ pravidlo zadrží.
+
+    Vypnuté pravidlo jen zakládá čekání a po rozhodnutí zapíše výsledek do shadow_rules obchodů (stín).
+    """
+    coins = {p["coin"] for p in conf.get("pending", {}).values() if p["status"] is None}
+    candles = {}
+    for sym in coins:
+        try:
+            candles[sym] = prices.okx_hourly(sym, 30)
+        except Exception as exc:
+            warnings.append(f"OKX hodinové svíčky {sym} (A4): {str(exc)[:60]}")
+    for p in rules.a4_update(conf, candles, now):
+        res = {"ok": p["status"], "why": "potvrzeno" if p["status"] else
+               ("bez dat" if p.get("no_data") else "trh na zprávu nereagoval")}
+        for kind, tid in p.get("trades", []):
+            b = books.get(kind) or {"open": [], "closed": []}
+            t = next((x for x in b["open"] + b["closed"] if x["id"] == tid), None)
+            if t is not None:
+                t.setdefault("shadow_rules", {})["A4"] = res
+    held = {}
+    mine = {(s["coin"], s["direction"]) for s in ev["suggestions"]}
+    for s in news_valid:
+        state, why = rules.a4_gate(conf, s, now)
+        s.setdefault("shadow_rules", {})["A4"] = {"ok": {"allow": True, "reject": False}.get(state), "why": why}
+        if cfg.PRICE_CONFIRM_ENABLED and state != "allow":
+            held[(s["coin"], s["direction"])] = (s, why)
+    if held:
+        ev["suggestions"] = [x for x in ev["suggestions"] if (x["coin"], x["direction"]) not in held]
+    return held
+
+
+def _daily_v6(ctx, src_store, books, now):
+    """Jednou denně: váhy zdrojů (B1), riziko krachu (B3); při každém běhu hlášení změn ztrátových hodin (B2)."""
+    st = ctx["state"]
+    day = local(now).strftime("%Y-%m-%d")
+    if cfg.SOURCE_WEIGHTING_ENABLED:
+        storage.save("vahy_zdroju.json", insights.update_source_weights(src_store, books["papir"], day))
+    if st.get("mc_day") != day:
+        storage.save("riziko_krachu.json", {"day": day, **insights.risk_of_ruin(books["papir"])})
+        st["mc_day"] = day
+    prev = set(st.get("hours_blocked", []))
+    cur = set(ctx.get("hours_blocked", []))
+    for k in sorted(cur - prev):
+        notify.send(f"⏰ Hodiny <b>{e(k)}</b> jsou ztrátové (papír: průměr pod {num(cfg.HOUR_FILTER_MAX_R, 1)} R) – "
+                    "v tomto čase ti nebudu navrhovat obchody. Papírový účet obchoduje dál.")
+    for k in sorted(prev - cur):
+        notify.send(f"⏰ Hodiny <b>{e(k)}</b> už nejsou ztrátové – návrhy v tomto čase zase chodí.")
+    st["hours_blocked"] = sorted(cur)
 
 
 def _limits(books, now):
@@ -312,6 +402,9 @@ def alerts(ctx, sent, gap, hl):
                 notify.important(sent, f"moje-close-{t['id']}",
                                  f"{icon} <b>Můj obchod č. {t['id']}: {t['exit_reason']}</b> ({t['coin']} {t['direction'].upper()})\n"
                                  f"Výstup {price(px)} · výsledek <b>{usd(t['pnl'], True)}</b> ({num(t['r'], 2, True)}R)", url=url)
+                if not sent.done(f"plan-{t['id']}"):
+                    journal.ask_plan(ctx, t)  # verze 6 / B5: dodržel jsem plán?
+                    sent.mark(f"plan-{t['id']}")
 
     # velké zprávy z médií (sloučené do jedné zprávy za běh)
     fresh = []

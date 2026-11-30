@@ -195,7 +195,7 @@ def build(c, i, sent, mrisk, capital, now_s, paper_book, table=None, guard=None)
     }
 
 
-def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), table=None, guard=None):
+def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), table=None, guard=None, rctx=None):
     """Vyhodnotí všechny kandidáty.
 
     valid       = návrhy splňující pravidla a skóre (bez ohledu na blokace),
@@ -221,6 +221,15 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), tabl
         if not (c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)):
             continue
         s = build(c, ind[c["coin"]], sent, mrisk, capital, now_s, paper_book, table, guard)
+        if rctx is not None:
+            # verze 6 / A2, A3: jak by pravidla rozhodla (ve stínu); zapnuté pravidlo návrh zablokuje
+            from . import rules
+            s["shadow_rules"] = rules.check(s, rctx, now_s)
+            blocked = rules.blocking(s["shadow_rules"])
+            if blocked:
+                c["failed"].extend(blocked)
+                c["rules_ok"] = False
+                continue
         if s["quality_factor"] <= 0 and mrisk["level"] != "red":
             # verze 4: kalibrované pásmo dlouhodobě prodělává → návrh se nedá
             c["failed"].append(s["sizing"]["why"])

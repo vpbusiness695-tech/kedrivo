@@ -390,6 +390,7 @@ def pomoc():
         "/zavri 3 61000 – ručně uzavřít můj obchod č. 3 za danou cenu",
         "/rano – ranní přehled · /tyden – týdenní report",
         "/kalibrace – dávkování podle šance (pásma skóre)",
+        "/denik – deník rozhodnutí · /preskocit – přeskočit otázku deníku",
         "/pomoc – tento seznam",
         "",
         "Odpověď přijde do ~10 minut (Kedrivo běží každých 10 min).",

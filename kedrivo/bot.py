@@ -8,7 +8,7 @@ import json
 import re
 
 from . import alarms as alarms_mod
-from . import news_reuse, notify, reports, sizing, storage, trades
+from . import journal, news_reuse, notify, reports, sizing, storage, trades
 from .config import COINS, INVALID_HYSTERESIS, MAX_ENTRY_DRIFT_R, REPRICE_ATR, SUGGESTION_VALID_H
 from .notify import e, inline
 from .util import fmt_time, num, price, usd
@@ -35,6 +35,8 @@ COMMANDS = [
     ("rano", "Ranní přehled"),
     ("tyden", "Týdenní report"),
     ("kalibrace", "Dávkování podle šance: pásma skóre"),
+    ("denik", "Deník rozhodnutí (posledních 10)"),
+    ("preskocit", "Přeskočit otázku deníku"),
     ("pomoc", "Seznam příkazů"),
 ]
 BUTTONS = {"🔍 Najdi obchod": "/navrh", "📊 Stav": "/stav", "📈 Obchody": "/obchody"}
@@ -276,6 +278,8 @@ def _message(ctx, msg):
     if not text:
         return
     text = BUTTONS.get(text, text)
+    if not text.startswith("/") and journal.on_text(ctx, text):
+        return  # verze 6: odpověď na „Proč?“ do deníku
     if not text.startswith("/"):
         notify.send("Nerozumím. Napiš /pomoc nebo použij tlačítka dole.", markup=notify.MAIN_KEYBOARD)
         return
@@ -409,6 +413,8 @@ COMMAND_FN = {
     "rano": _simple(reports.rano),
     "tyden": lambda ctx, a: notify.send(reports.tyden(ctx, ctx["now"] - 7 * 86400)),
     "kalibrace": lambda ctx, a: notify.send(reports.kalibrace(ctx)),
+    "denik": lambda ctx, a: notify.send(journal.last(ctx.setdefault("journal", journal.load()))),
+    "preskocit": lambda ctx, a: journal.skip(ctx),
 }
 
 
@@ -443,6 +449,12 @@ def _callback(ctx, cb):
         notify.answer_callback(cb["id"], "Stop-loss je na vstupu.")
         notify.edit(mid, text=e(old) + f"\n\n✅ Posunuto ({fmt_time(now)}) – stop-loss na vstupu {price(t['entry'])}.",
                     markup={"inline_keyboard": []})
+    elif kind == "j":
+        sid, _, n = ref.partition(":")
+        journal.on_confidence(ctx, sid, n, cb["id"], mid)
+    elif kind == "d":
+        sid, _, code = ref.partition(":")
+        journal.on_plan(ctx, sid, code, cb["id"], mid)
     elif kind == "a":
         al = alarms_mod.remove(ctx["alarms"], int(ref)) if ref.isdigit() else None
         notify.answer_callback(cb["id"], "Alarm smazán." if al else "Alarm už neexistuje.")
@@ -568,4 +580,5 @@ def decide(ctx, kind, ref, cb_id=None, mid=None, old=""):
         notify.send("Proč ne? (nepovinné – pomůže to vyhodnotit tvoje rozhodnutí)",
                     markup=inline([[(v, f"r:{it['id']}:{k}") for k, v in list(REJECT_REASONS.items())[:2]],
                                    [(v, f"r:{it['id']}:{k}") for k, v in list(REJECT_REASONS.items())[2:]]]))
+    journal.record_decision(ctx, it, "beru" if kind == "b" else "neberu")
     return it

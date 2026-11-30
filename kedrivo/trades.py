@@ -17,7 +17,8 @@ import csv
 
 from . import storage
 from .config import (APPLY_FUNDING, CONFIG_VERSION, DATA_DIR, FEE_RATE, FUNDING_HOURS_UTC, MAX_HOLD_H,
-                     SLIPPAGE_RATE, START_CAPITAL, TP1_EXIT_SHARE, TP1_R, TP2_R)
+                     SLIPPAGE_RATE, START_CAPITAL, TP1_EXIT_SHARE, TP1_R, TP2_R, TRAILING_ATR_MULT,
+                     TRAILING_ENABLED)
 from .util import local
 
 BOOKS = {
@@ -26,6 +27,9 @@ BOOKS = {
     "odmitnute": {"file": "odmitnute.json", "journal": "denik_odmitnute.csv", "nazev": "Odmítnuté návrhy"},
     # verze 5: samostatný papírový účet jen pro návrhy „jen z grafu“ (živý protějšek zpětného testu)
     "papir_graf": {"file": "papir_graf.json", "journal": "denik_papir_graf.csv", "nazev": "Papír – jen graf"},
+    # verze 6 / A1 ve stínu: kopie papírových obchodů s posuvným stop-lossem (jen pro porovnání)
+    "stin_posuvny": {"file": "stin_posuvny.json", "journal": "denik_stin_posuvny.csv", "nazev": "Stín – posuvný stop",
+                     "hidden": True},
 }
 EQUITY_KEEP_S = 400 * 24 * 3600
 
@@ -89,6 +93,8 @@ def new_trade(b, sug, entry_ts, kind):
         "quality_factor": sug.get("quality_factor", 1.0), "sizing_phase": sug.get("sizing_phase", "A"),
         "news_source": sug.get("news_source"), "news_title": sug.get("news_title"),
         "fees": 0.0, "slippage": 0.0, "funding": 0.0, "funding_ts": entry_ts,
+        # verze 6
+        "trailing": TRAILING_ENABLED, "atr": sug.get("atr"), "shadow_rules": sug.get("shadow_rules") or {},
     }
     qf = t["quality_factor"] or 0.0
     t["base_risk_usd"] = round(t["risk_usd"] / qf, 2) if qf > 0 else t["risk_usd"]
@@ -194,6 +200,8 @@ def advance(t, pts, manual_be=False, now_s=None):
         last_close = close
         if sign * (adverse - t["sl"]) <= 0:
             why = "break-even" if t["tp1_hit"] and abs(t["sl"] - t["entry"]) < 1e-12 else "stop-loss"
+            if t.get("trailing") and t["tp1_hit"] and sign * (t["sl"] - t["entry"]) > 1e-12:
+                why = "posuvný stop"
             _close(t, t["sl"], ts_, why)
             events.append(("close", ts_, t["sl"]))
             break
@@ -212,6 +220,15 @@ def advance(t, pts, manual_be=False, now_s=None):
                     _close(t, t["sl"], ts_, "break-even")
                     events.append(("close", ts_, t["sl"]))
                     break
+        if t["tp1_hit"] and t.get("trailing") and t.get("atr"):
+            # verze 6 / A1: posuvný stop – za nejlepší cenou o TRAILING_ATR_MULT × ATR, nikdy zpět, nikdy pod vstup
+            best = t.get("trail_best", t["tp1"])
+            best = max(best, favor) if sign > 0 else min(best, favor)
+            t["trail_best"] = best
+            new_sl = best - sign * t.get("trail_mult", TRAILING_ATR_MULT) * t["atr"]
+            if sign * (new_sl - t["sl"]) > 0 and not manual_be:
+                t["sl"] = new_sl if sign * (new_sl - t["entry"]) > 0 else t["entry"]
+            continue  # zbytek pozice se neuzavírá na cíli 2
         if t["tp1_hit"] and sign * (favor - t["tp2"]) >= 0:
             _close(t, t["tp2"], ts_, "cíl 2")
             events.append(("close", ts_, t["tp2"]))
@@ -325,6 +342,7 @@ def record_equity(b, now_s, equity, every_s=3600):
 JOURNAL_COLS = ["Č.", "Datum", "Čas vstupu", "Mince", "Směr", "Vstup", "Stop-loss", "Cíl 1", "Cíl 2",
                 "Velikost (ks)", "Hodnota pozice ($)", "Riziko ($)", "Cíl 1 dosažen", "Datum výstupu",
                 "Čas výstupu", "Výstup", "Důvod výstupu", "Zisk/Ztráta ($)", "R", "Skóre návrhu", "Důvod vstupu"]
+JOURNAL_V6 = ["Jistota (1–5)", "Proč", "Dodržel plán"]  # verze 6 / B5 – jen moje a odmítnuté
 
 
 def _c(x, dec=2):
@@ -347,8 +365,9 @@ def write_journal(kind, b, path=None):
             x.strftime("%d.%m.%Y") if x else "", x.strftime("%H:%M") if x else "",
             _c(t.get("exit")) if x else "", t.get("exit_reason", "otevřený"),
             _c(t.get("pnl")) if x else "", _c(t.get("r")) if x else "", t.get("quality") or "", t["reason"],
-        ])
+        ] + ([t.get("confidence") or "", t.get("decision_why") or "", t.get("plan") or ""]
+             if kind in ("moje", "odmitnute") else []))
     with open(path or DATA_DIR / BOOKS[kind]["journal"], "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(JOURNAL_COLS)
+        w.writerow(JOURNAL_COLS + (JOURNAL_V6 if kind in ("moje", "odmitnute") else []))
         w.writerows(rows)

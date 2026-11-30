@@ -8,6 +8,9 @@ from pathlib import Path
 
 # Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
 CONFIG_CHANGES = [
+    ("30. 11. 2026", "v6.0", "pravidla A1–A4 přidána VYPNUTÁ (jen ve stínu a ve zpětném testu); bezpečná vylepšení: "
+                             "váhy zdrojů zpráv, ztrátové hodiny (jen můj účet), riziko krachu, srovnání s BTC, deník "
+                             "rozhodnutí", "kedrivo-v6.md"),
     ("30. 11. 2026", "v5.0", "návrh „jen z grafu“ má vlastní skóre 0–100 z grafových složek (trend 40, RSI 20, "
                              "volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 beze změny; obchoduje ho jen "
                              "samostatný papírový účet „Papír – jen graf“, mně se nenavrhuje",
@@ -19,7 +22,7 @@ CONFIG_CHANGES = [
      "moje rozhodnutí"),
     ("30. 11. 2026", "v3.0", "10 mincí, korelace, celkové riziko, přísnější zprávy", "kedrivo-v3.md"),
 ]
-CONFIG_VERSION = "v5.0"
+CONFIG_VERSION = "v6.0"
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -172,6 +175,36 @@ OKX_CANDLES = True             # stop-loss a cíle podle 1min svíček OKX (nejv
 HTTP_USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) Kedrivo/1.0 (osobni projekt)"
 
 
+# --- Verze 6 / A: pravidla obchodování – VYPNUTÁ, dokud je neověří zpětný test ------------------
+# Zapnout jen když na ověřovacích datech zlepší průměrné R a nezhorší max. propad o víc než 20 %;
+# zapnutí = nová CONFIG_VERSION, vždy jen jedno pravidlo. Vypnutá pravidla se počítají „ve stínu“.
+TRAILING_ENABLED = False       # A1 posuvný stop-loss po cíli 1 (lze změnit)
+TRAILING_ATR_MULT = 1.5        # vzdálenost posuvného stopu v ATR (lze změnit)
+HTF_FILTER_ENABLED = False     # A2 filtr vyššího (denního) trendu (lze změnit)
+HTF_SMA_DAYS = 20              # denní průměr (lze změnit)
+BTC_LEADER_ENABLED = False     # A3 bitcoin jako vůdce – jen altcoiny (lze změnit)
+BTC_LEADER_MOVE_ATR = 1.0      # (lze změnit)
+BTC_LEADER_HOURS = 4
+PRICE_CONFIRM_ENABLED = False  # A4 potvrzení reakce ceny na zprávu (lze změnit)
+PRICE_CONFIRM_VOL_MULT = 1.5   # objem svíčky vs. průměr 20 svíček (lze změnit)
+PRICE_CONFIRM_WAIT_H = 2       # jak dlouho čekat na potvrzení (lze změnit)
+RULE_MAX_DD_WORSE = 0.20       # pravidlo nesmí zhoršit max. propad o víc než 20 % (zpětný test)
+
+# --- Verze 6 / B: bezpečná vylepšení (zapnutá) --------------------------------------------------
+SOURCE_WEIGHTING_ENABLED = True  # B1 váha zdrojů zpráv podle výsledků (lze změnit)
+SOURCE_MIN_N = 15              # (lze změnit)
+SOURCE_WEIGHT_MIN = 0.5        # (lze změnit)
+SOURCE_WEIGHT_MAX = 1.5        # (lze změnit)
+SOURCE_WEIGHT_STEP = 0.1       # váha se mění nejvýš o 0,1 za den
+HOUR_FILTER_ENABLED = True     # B2 obchodní hodiny podle dat – blokuje jen můj účet (lze změnit)
+HOUR_FILTER_MIN_N = 20         # (lze změnit)
+HOUR_FILTER_MAX_R = -0.2       # pásmo s průměrným R pod −0,2 se blokuje
+MC_RUNS = 5000                 # B3 riziko krachu: počet simulací
+MC_TRADES = 200                # … obchodů v jedné simulaci
+MC_MIN_N = 30                  # … minimum uzavřených papírových obchodů
+MC_SEED = 42
+JOURNAL_ANSWER_H = 6           # B5 na otázky deníku se čeká nejvýš 6 h
+
 # --- Parametry obchodování hlídané kvůli CONFIG_VERSION (verze 4) ------------------
 TRADING_PARAMS = [
     "RISK_PER_TRADE", "MAX_RISK_PER_TRADE", "MIN_REWARD_RISK", "MAX_OPEN_TRADES", "DAILY_LOSS_LIMIT",
@@ -182,6 +215,10 @@ TRADING_PARAMS = [
     "QUALITY_BUCKETS", "QUALITY_SIZE_TABLE", "CALIBRATION_MIN_N", "KELLY_FRACTION", "QUALITY_FACTOR_MIN",
     "QUALITY_FACTOR_MAX", "CALIBRATION_WINDOW", "DRAWDOWN_NO_UPSIZE", "FEE_RATE", "SLIPPAGE_RATE",
     "APPLY_FUNDING", "MAX_HOLD_H", "MAX_ENTRY_DRIFT_R", "NEWS_REUSE_H",
+    "TRAILING_ENABLED", "TRAILING_ATR_MULT", "HTF_FILTER_ENABLED", "HTF_SMA_DAYS", "BTC_LEADER_ENABLED",
+    "BTC_LEADER_MOVE_ATR", "PRICE_CONFIRM_ENABLED", "PRICE_CONFIRM_VOL_MULT", "PRICE_CONFIRM_WAIT_H",
+    "SOURCE_WEIGHTING_ENABLED", "SOURCE_MIN_N", "SOURCE_WEIGHT_MIN", "SOURCE_WEIGHT_MAX",
+    "HOUR_FILTER_ENABLED", "HOUR_FILTER_MIN_N", "HOUR_FILTER_MAX_R",
 ]
 
 
