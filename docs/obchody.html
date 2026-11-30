@@ -28,9 +28,10 @@
   const D = K.D;
   if (!D.books) return;
   const B = D.books, S = D.stats;
-  const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy" };
+  const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf" };
   const NOTES = {
     moje: "Návrhy, které jsi přijal tlačítkem ✅ Beru. Kedrivo hlídá stop-loss a cíle a po cíli 1 připomene posun SL na vstup.",
+    papir_graf: "Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv) – tobě se nenavrhují, tady se ověřuje, jestli naživo dopadají jako ve zpětném testu.",
     papir: "Automatické obchody na všech sledovaných mincích podle stejných pravidel jako návrhy (s limitem korelace a celkového rizika). Po cíli 1 se polovina zavře a SL jde na vstup.",
     odmitnute: "Návrhy, které jsi odmítl (❌ Neberu), nechal vypršet nebo které přestaly platit dřív, než jsi rozhodl. Kedrivo dopočítává, jak by dopadly.",
   };
@@ -52,10 +53,10 @@
   const eq = D.equity || [];
   document.getElementById("main").innerHTML = `
     <h1>Obchody</h1>
-    <div class="grid cols-3">${card("moje")}${card("papir")}${card("odmitnute")}</div>
+    <div class="grid cols-4">${card("moje")}${card("papir")}${card("papir_graf")}${card("odmitnute")}</div>
     <div class="card" style="margin-top:16px"><div class="label">Křivka papírového účtu</div>
       <div style="margin-top:8px">${K.sparkline(eq, { color: "var(--accent)", minRange: 40, hlines: [[2000, "#2e3744"]] })}</div></div>
-    ${sec("moje")}${sec("papir")}${sec("odmitnute")}
+    ${sec("moje")}${sec("papir")}${sec("papir_graf")}${sec("odmitnute")}
     <p class="foot-note">Deníky ke stažení v repozitáři: data/denik_moje.csv, data/denik_papir.csv, data/denik_odmitnute.csv (otevře Excel).</p>`;
 })();
 </script>

@@ -29,9 +29,9 @@
   const D = K.D, R = D.results;
   const main = document.getElementById("main");
   if (!R) { main.innerHTML = '<div class="empty">Data zatím nejsou k dispozici.</div>'; return; }
-  const NAMES = { papir: "Papírový účet", moje: "Můj účet", odmitnute: "Odmítnuté návrhy" };
+  const NAMES = { papir: "Papírový účet", moje: "Můj účet", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf" };
   let tab = (location.hash || "#papir").slice(1);
-  if (!["papir", "moje", "porovnani", "davkovani"].includes(tab)) tab = "papir";
+  if (!["papir", "moje", "papir_graf", "porovnani", "davkovani"].includes(tab)) tab = "papir";
 
   const few = (r) => r.reliable ? "" : ' <span class="gray-note">málo dat</span>';
   const pf = (x) => x === null || x === undefined ? "–" : x === "∞" ? "∞" : K.num(x, 2);
@@ -142,7 +142,7 @@
       svg += `<text x="${cx}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#b3bcc8">${K.esc(x.key)} (${x.n})</text>`;
     });
     svg += "</svg>";
-    const cmp = ["papir", "moje"].map((k) => { const c = (R[k] || {}).sizing_compare || {}; return `<div class="kv"><span>${NAMES[k]}</span><b class="num">S dávkováním: <span class="${K.cls(c.with)}">${K.usd(c.with || 0, true)}</span> / Bez dávkování: <span class="${K.cls(c.without)}">${K.usd(c.without || 0, true)}</span></b></div>`; }).join("");
+    const cmp = ["papir", "papir_graf", "moje"].filter((k) => R[k]).map((k) => { const c = (R[k] || {}).sizing_compare || {}; return `<div class="kv"><span>${NAMES[k]}</span><b class="num">S dávkováním: <span class="${K.cls(c.with)}">${K.usd(c.with || 0, true)}</span> / Bez dávkování: <span class="${K.cls(c.without)}">${K.usd(c.without || 0, true)}</span></b></div>`; }).join("");
     return `<div class="card"><div class="label">Dávkování podle šance</div>
         <p class="hint" style="margin:6px 0 10px">Fáze A (méně než ${(rows[0] || {}).min_n || 50} obchodů v pásmu): velikost se smí jen zmenšovat. Fáze B: čtvrtinový Kelly z dolní hranice úspěšnosti, 50–150 % normální velikosti. Kalibrace jen z papírového účtu.
         ${D.sizing_guard ? "<br><b>Pojistka aktivní:</b> " + K.esc(D.sizing_guard) + " → faktor max 100 %." : ""}</p>${tableHtml}</div>
@@ -156,7 +156,7 @@
     const body = document.getElementById("body");
     if (tab === "davkovani") { body.innerHTML = sizingTab(); return; }
     if (tab === "porovnani") {
-      const rows = ["papir", "moje", "odmitnute"].map((k) => ({ k, r: R[k] }));
+      const rows = ["papir", "papir_graf", "moje", "odmitnute"].filter((k) => R[k]).map((k) => ({ k, r: R[k] }));
       body.innerHTML = `<div class="card"><div class="label">Křivka kapitálu – papír vs. můj účet</div><div class="chartbox" id="eq"></div>
           <div class="legend" style="margin-top:8px"><span><b style="color:#4c8dff">━</b> papírový</span><span><b style="color:#23a979">━</b> můj</span><span><b class="muted">┄</b> start</span></div></div>
         <div class="card flush tablewrap" style="margin-top:16px"><table><thead><tr><th>Účet</th><th class="r">Kapitál</th><th class="r">Od startu</th><th class="r">Obchodů</th><th class="r">Úspěšnost</th><th class="r">Průměr R</th><th class="r">Profit factor</th><th class="r">Max. pokles</th></tr></thead><tbody>
@@ -169,7 +169,9 @@
       return;
     }
     const r = R[tab];
-    body.innerHTML = `<div class="grid cols-2">${headCard(r, tab)}${statsCard(r)}</div>
+    if (!r) { body.innerHTML = '<div class="card"><div class="empty">Účet zatím nemá data.</div></div>'; return; }
+    const grafNote = tab === "papir_graf" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv). Tobě se tyto návrhy neposílají – zpětný test na ověřovacích datech ukázal ztrátu. Tady se ověřuje, jestli naživo dopadají stejně jako ve <a href="backtest.html">zpětném testu</a>.</div>' : "";
+    body.innerHTML = `${grafNote}<div class="grid cols-2">${headCard(r, tab)}${statsCard(r)}</div>
       <div class="card" style="margin-top:16px"><div class="label">Křivka kapitálu</div><div class="chartbox" id="eq"></div>
         <div class="label" style="margin-top:14px">Pokles od maxima (%)</div><div class="chartbox sm" id="dd"></div></div>
       ${breakdowns(r)}
@@ -201,7 +203,7 @@
     ch.timeScale().fitContent();
   }
   main.innerHTML = `<h1>Výsledky</h1>
-    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button><button data-t="davkovani">Dávkování</button></div>
+    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="papir_graf">Papír – jen graf</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button><button data-t="davkovani">Dávkování</button></div>
     <div id="body"></div>
     <p class="foot-note">Jen čísla z uzavřených obchodů. Do 30 obchodů je to šum – „pár výher vypadá jako talent“.</p>`;
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => { tab = b.dataset.t; history.replaceState(null, "", "#" + tab); render(); }));

@@ -1554,7 +1554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3498812895e90d0e": {
    "title": "Bitcoin Bottom Still Not Confirmed as Loss Supply Hits 56%: $47.5K Key Level - Coinpedia",
@@ -21928,7 +21928,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09aade0949b88290": {
    "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
@@ -22481,6 +22481,200 @@
    "coins": [
     "LINK"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93dab54c188b8c85": {
+   "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+   "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
+   "summary": "The roughly $10 million buy added 3.7 million shares, and the voting estimate uses Bitdeer’s September 30 share counts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796059819,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "93dab54c188b8c85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c971fca8111292e": {
+   "title": "CryptoQuant data shows Bitcoin whales buying into a 29.5% drawdown - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUTl3VVBfd29ZSDc4ckVYUTNsR1VhZjEzVlpIOXJyVjNnR0dQSlJfb2xOa0hIRDhUQWtOZFdtd2VaN3RyZV93U1hoV1VQNTlmcFE2MTdMRzVLOFFKNEk1dkE2NFExb3JtdjZlbEpCa2U3Rnhld2sxSFoxdDdnZFV2MA?oc=5",
+   "summary": "CryptoQuant data shows Bitcoin whales buying into a 29.5% drawdown Crypto Briefing",
+   "published": 1796057856,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "8c971fca8111292e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4870dc3cd1ba4578": {
+   "title": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjRYbnM2a29CUlc5Z2VnY2RnNjJ0X05aMXd3WWRjX1hhdWlYOHJKOFJYM2tjc1F0TUtPQWpoUFVlR3pybkI1QXk0N05hbnU1VHRJbWRaSHJUTW9NTGtHVEVLbENFUmU0dE1LZTJxdE5pdWtzX1I0Y19iTzFTaVBWajFzalRJMUExanpCRXkwdTdjVkZjRjVz?oc=5",
+   "summary": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 Yahoo Finance",
+   "published": 1796031947,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "4870dc3cd1ba4578",
+   "score": -0.834,
+   "words": [
+    "drop",
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77761df9318f044e": {
+   "title": "Bitcoin misses tech rally as Anthropic reclaims $100 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmZ2UXNub1BvZHVxaGhiVkxQS2VMTHI3eThwUXl0djhuT05JLXFPVTByVjh4VkR2Yzl3NTUwdHhqdkVPcTV5UDJoUHk1OENiVlFWcFUzbE8xMkpZS1E2UUJQekJXVTFlYzVHQnJ0MlFaa3h6N3NrYk1ENlRpYzFHN0hfSGhFYVp4ODVIWEp0cmE3QzBuaXNWQTk0V2Q1TGVjUXZMY01kNmJLOWdVczREckU3STBMZw?oc=5",
+   "summary": "Bitcoin misses tech rally as Anthropic reclaims $100 TradingView",
+   "published": 1796058752,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "77761df9318f044e",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "496ad5d701fd882a": {
+   "title": "Bitcoin may have bottomed at $55K ahead of December Fed meeting, Moon Pursuit Capital founder says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JZEhHQ1p0NGhQXy1OV25RVHpnbkNTQjM5RGwxc0VZU3oyQVk4bDdoUUkyMU9aYjRreEhCakFNUU9Dc2pVUG1ZVlpWVXBZdjFuVGNJMlpyRFRfLTBhQTdPZFRUSzhSSXNJWGFSMlhB?oc=5",
+   "summary": "Bitcoin may have bottomed at $55K ahead of December Fed meeting, Moon Pursuit Capital founder says Crypto Briefing",
+   "published": 1796060082,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "496ad5d701fd882a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d63d21961e03f7b": {
+   "title": "Jupiter’s DEX (decentralized exchange) aggregator volume share rebounds to 71% - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pZmhRdEJ6TE1ZT2VJcHM5SFczWV9MYTZsUk56Q3ZfSFFtZHR4akRwWkRZalhuUHdwbDdFOEY1R3VtamYtNGY2eHdmM1J1dWdfNVFXSDBGOExFbGlCRU9QamRnQ3Vya2I2RlZrZlY5MWlROGs4eXV3?oc=5",
+   "summary": "Jupiter’s DEX (decentralized exchange) aggregator volume share rebounds to 71% The Cryptonomist",
+   "published": 1796040850,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "6d63d21961e03f7b",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e0d1dfafe596a6c": {
+   "title": "Three Solana tokens, including HumidiFi's WET, ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHFEVTQ1VHF0NHNxUEN1OHFuQk01Z3Q3NzJuMUR3c1c2cTVRQXRobGFFdHFkd1JZampoRWF5TnlzY19uQzJtUUdtWVQ5dTloOHMtNU41UU15Rm5yRlZ5cmdyOXJiTEd2ZE1POWxnaEY1WS1kSkE3NE9UdjN5SHpvOGZPYjRJdGRo?oc=5",
+   "summary": "Three Solana tokens, including HumidiFi's WET, ... Pluang",
+   "published": 1796060055,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "7e0d1dfafe596a6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cdbce85b1fc0f03": {
+   "title": "Crypto Market Cap Rises 1.95% as Zcash Jumps 9.39% - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVZfN1pvMElkYW5wWTBZcVNYbVVpdEluUGVFZklLN2lfSFVHMXVmYWRSekYtTzdzY0FpRTMyVDNLZHNTM2NtVzlqRVpMWFpQUHZ3RE9tb1VDNWF1ZEdUeXVYM1FMRUxCQm5iLU41MGtQTUd2TGRjQzQyQWVQWU5vSQ?oc=5",
+   "summary": "Crypto Market Cap Rises 1.95% as Zcash Jumps 9.39% Altcoin Buzz",
+   "published": 1796036416,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "9cdbce85b1fc0f03",
+   "score": 0.855,
+   "words": [
+    "jumps",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50c23efa2b1af3aa": {
+   "title": "Pump.fun app surpasses FOMO in Solana spot volu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDQ3LW14U05zOHVBeXU3RXN5aHA5SlNxeUlUTDJWaDEwVWwtM0MzbzN5RV9Cb2JFR2hGTFVOR3RqU2VVY0NBRWs1Y09EcEpYSW9hYmxTUFNDWkR0bkZjTG9wUnFTeGVrdlJBRmNoZWpZbE5XVWluN19YWGdKVGFjdXlxOTl1WklyOWNkdUFFNl9LYWtXeW1ZOE5OdjlUZlFaVmxBWGJuQjVjcGhsQUM0?oc=5",
+   "summary": "Pump.fun app surpasses FOMO in Solana spot volu... Pluang",
+   "published": 1796060186,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796060450,
+   "id": "50c23efa2b1af3aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db7fcd0d399db9c6": {
+   "title": "Nevis debates its crypto zone with 250 million unguaranteed - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0tRSE5PdzlDblVXcjYzOHJVSUJtdTJPcG9kdlF4X3NCWDhqNWRhdm5TSzF4aXNteDF3MFBkT3FVaTBOYXQ5NEZVbDgyb0ZrSHVxWTNGQWcxWXdlNk9vVEg3Sl8zdUhWbFdNbmdNazJiOXZueVV6dzdUOW1QLU9OY25yczRhWjNwaUcw?oc=5",
+   "summary": "Nevis debates its crypto zone with 250 million unguaranteed Observatorio Blockchain",
+   "published": 1796025600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796060450,
+   "id": "db7fcd0d399db9c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
