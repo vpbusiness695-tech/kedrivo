@@ -6967,7 +6967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ec97995f5450de12": {
    "title": "South Korea Tax Panel Advances Crypto Tax Delay Bill to 2029 - www.tokenpost.com",
@@ -21793,7 +21793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5fd59eb0a5e64e4d": {
    "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - Yahoo Finance",
@@ -23040,7 +23040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -23609,7 +23609,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7efcd727c4b89689": {
    "title": "Why Nvidia's credibility problem could linger for another year - Yahoo Finance",
@@ -25718,7 +25718,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "34362882232728b3": {
    "title": "Cardano's fork now has a Q1 2027 target. ADA is LOADING! | Cardano Feed - Howl.Link",
@@ -25828,6 +25828,220 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "69af5ed5123d9d14": {
+   "title": "Mercado Bitcoin Restores Order-Book Trading After Hack",
+   "link": "https://thedefiant.io/news/hacks/mercado-bitcoin-restores-order-book-trading-after-hack",
+   "summary": "Crypto deposits and withdrawals remain suspended even as the Brazilian exchange prepares to reopen more markets by Dec. 4.",
+   "published": 1796067616,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "69af5ed5123d9d14",
+   "score": -0.848,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f1f48da3687f21ea": {
+   "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
+   "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+   "summary": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
+   "published": 1796068020,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796068260,
+   "id": "f1f48da3687f21ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72f56460afb8eb16": {
+   "title": "Ethereum (ETH) Price Prediction: $1,650 Support Holds as Oversold RSI Signals Recovery Toward $1,850 - Brave New Coin",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakpaMEVVZU14U2JvRndHTGlnQk1aRmRZZjR1VERHT0dPdWx3SDNZR0JyYkh2bXJkNlZZV2E0VWVRc1laaXEtNi00TlBDZUU4VVJBYkp6MjZqWU11SHl1Zzh3anY3Nm96VXBmZ3BfZXBFaV8xRy1ZUGEyblJ2WkdCTzIxSjNSNHc0Q2tRSjhGUUQ4RlUzTG9XT3REQmZWaW00ZXl6Nk5VcGpBbldTTVRvODdIcGg1STQ4VTljWW5oTWg4WElzbEE?oc=5",
+   "summary": "Ethereum (ETH) Price Prediction: $1,650 Support Holds as Oversold RSI Signals Recovery Toward $1,850 Brave New Coin",
+   "published": 1796067967,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "72f56460afb8eb16",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02a70905db00accb": {
+   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFB5aG9EVGtsWjkzaEpVbHhJOUt6eUFkancyb2UwdWRGNUs4Z3I1MDZibXZ1cDZMT3hwTGgyVGtBcWg4TVNOZXRFNXczNTZQblI4M0ZhZm5iSlJ3RGVJNTJVM1NITm11Zk42Mzh1U09JN0RPUGtIdVBXdndjUzNqOWJTQ3VBM0Vab1VicjY3SzVidmtMOExfREo2RXBnUHR4UHZ0dzV0ZUtrZmI5N0JTMkdCWXBIV0hZcWpjTVJjUGNzSlVzeE1Oak02YjZwSXM0ZUdJWGIyT0hPQQ?oc=5",
+   "summary": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds TradingView",
+   "published": 1796066805,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "02a70905db00accb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "22559ec5692d7f1d": {
+   "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlUtemo3UlN3VlJWS2xlODNyQTh1eW1EbjNGTXk1TlV4aXFFLVQyWUdvdHdhTjloVFdiMjBMSGpFQnpyaUlyNllHajdQdWZudzdjbkprWXhUOWxrTGs1alBuLVBSTm4ySU1YN093ZUJZLVdKN0psV2VkNHpsR2xXSlhVU2ktSlc4NnBGX2pabXJZSXNraUw3eUd4VXozNkVucG1vOTlsdmZFaUVLSC1DWHVLR21lajRKeUFyOG1Gdjg3Yi1QVERlN2ZpQ3NYTk1aYjlYanFWU2JLalJZdU9qQVpqSzJSZnAtYWd1Tw?oc=5",
+   "summary": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? 24/7 Wall St.",
+   "published": 1796068020,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "22559ec5692d7f1d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5863f489c433e10e": {
+   "title": "Cardano Foundation Releases Free MiCA Whitepaper Editor for Crypto Projects - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Vxbi1id1k0Slh3azNRN0JRMndLdDBPVHNfTEQ0RUd0T2E4c01ER2FQRTByUWR6MjlNSjBEcGpjNVJwV0xSNGRUX2I4Y0xlWEk2OW1Oa1lodGlodktJek9FZE16bDVja2VDeU41OEM4bWgwZG1rcERZMkRSOERSUjBxM3VaTC1FTEFIZm9sR3ktZU9QZHVkdDBxSlBZUQ?oc=5",
+   "summary": "Cardano Foundation Releases Free MiCA Whitepaper Editor for Crypto Projects CoinGape",
+   "published": 1796067595,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "5863f489c433e10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1014c04ffb9861fc": {
+   "title": "Strategy Speeds Up Bitcoin Buying, This Time Using Cash on Hand - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk16RXRWb3BiS0FtdnBJemZud3g2Y2NrNDYxeGpOQUhXN0pKSHRVV3Y4RVhwUkhUdE56NlhLX3lxZTc5MXdXUFljNHg3dnp6OWN1aFlmeTNlekRkcER0WVVYa3B6UzkwVFNscTBNVVRkVjl2VzJkMktNb2xBNkVUenQ5ODRhV1RCY0pFdXJCTUdZUkduSWt6Wm9INzdDZEhvS2Jv?oc=5",
+   "summary": "Strategy Speeds Up Bitcoin Buying, This Time Using Cash on Hand Koin Bülteni",
+   "published": 1796044533,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "1014c04ffb9861fc",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8214f80afdaf1a45": {
+   "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVd3a3FlWmo5OTkzd1FDRXBIeE5RM3MwOFRVN1NGelZfWGpEb29OMTg3eTRyZmFLaGk4Y1ZYZFpObVZDbHBzZHVGeVUxaXFWMU8zVEZ1VkpyNjdJSXU1MlQ5dlBmMm5BY2JEN1JpRXFlTjB0eDVrWFJVeHA5N0RiVXFNMS1NUEJCOGJzNUh0LUo4V0tNQnVuMEJZYXVOcUFTLXVYdzdQSlpVME94cnA5UDQwV3dxbnZlMUZtWUpB?oc=5",
+   "summary": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? 24/7 Wall St.",
+   "published": 1796068020,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796068260,
+   "id": "8214f80afdaf1a45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f94129253d20162a": {
+   "title": "TD Cowen Analyst Sees Democratic Probe After WLFI Token Crash - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GQzIwQi1IWUR4QnlEMkxhNFNacVZ3VWY5eGVnV05KQXp2X0RIc1U3aFVfU3pBVlRPbWhvZGFNTmNDSmQ2YmsyQlJmZHNUQjdMbEg2ZXZhQUROWVU?oc=5",
+   "summary": "TD Cowen Analyst Sees Democratic Probe After WLFI Token Crash www.tokenpost.com",
+   "published": 1796062167,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796068260,
+   "id": "f94129253d20162a",
+   "score": -0.984,
+   "words": [
+    "crash",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "32f730e20a92787e": {
+   "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVFwQV9icnFDWDJlTGQ2YU1XT2VzUGtLM1NCVXh5WXRneVhGa3JVSEdLaE50U01oR0VFeUdEckxRNWVoY2JIUUhqNXBuSkhFR2pjM1ZwQUVvVk45OFdCZG1ybEIyZHJ3LUtlOXVXWTZIbzRwdlhaeE12aW8ycUU0WTJEaWZHUW5tbTkxZHpIZzJxNTlWdHVUUy16bHd1LU40alE?oc=5",
+   "summary": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? The Motley Fool",
+   "published": 1796067433,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796068260,
+   "id": "32f730e20a92787e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8574df5e885070b7": {
+   "title": "Why Broadcom Stock Popped Today - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVRvcE5XeG9UUmt0QjJ4dWlubEJGdmVvZGFFUE0yQUxQZlR4ZHl0TTIwbFZtd1lhdlRCR2NhQlJTTk9ISEVxZTBnZ3lhUEpXSmJDV0VybXNlMXA3aUwxMHloZzhqSFpaWWRucE5xUGpubHRRYmhSYzNYUk9mRWFnRkpIcFBBZ0Yya0IyRDFMZXBaTENDdHdvT0tlNk0?oc=5",
+   "summary": "Why Broadcom Stock Popped Today Yahoo Finance",
+   "published": 1796062307,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796068260,
+   "id": "8574df5e885070b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
