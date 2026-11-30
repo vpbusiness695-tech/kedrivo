@@ -7,7 +7,7 @@ import json
 import shutil
 
 from . import health, results, storage
-from .config import (COIN_NAMES, COINS, DOCS_DIR, MAP_COINS, MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_QUALITY,
+from .config import (DAILY_LOSS_LIMIT, WEEKLY_LOSS_LIMIT, COIN_NAMES, COINS, DOCS_DIR, MAP_COINS, MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_QUALITY,
                      MIN_QUALITY_CHART_ONLY, PAPER_COINS, RISK_PER_TRADE, SL_ATR_MULT, TP1_R, TP2_R,
                      WATCH_MIN_QUALITY, WEB_DIR, YELLOW_SIZE_FACTOR)
 from .util import fmt_dt
@@ -114,7 +114,8 @@ def build(ctx):
         "markers": markers, "live": live,
         "rules": {"risk_per_trade": RISK_PER_TRADE, "sl_atr": SL_ATR_MULT, "tp1_r": TP1_R, "tp2_r": TP2_R,
                   "min_quality": MIN_QUALITY, "min_quality_chart": MIN_QUALITY_CHART_ONLY,
-                  "max_total_risk": MAX_TOTAL_RISK, "max_notional": MAX_NOTIONAL_MULT},
+                  "max_total_risk": MAX_TOTAL_RISK, "max_notional": MAX_NOTIONAL_MULT,
+                  "daily_limit": DAILY_LOSS_LIMIT, "weekly_limit": WEEKLY_LOSS_LIMIT},
         "map_coins": MAP_COINS,
         "warnings": ctx.get("warnings", []),
         # verze 3: stránky Výsledky a Návrhy

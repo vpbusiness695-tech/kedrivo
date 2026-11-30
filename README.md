@@ -9,7 +9,7 @@ hlídá mé skutečné obchody, odpovídá v Telegramu, posílá e-maily a gener
 - **Zprávy:** 29 zdrojů + 2 záložní (Google News dotaz pro každou minci), slovníkový sentiment −1 až +1, sloučené duplicity, 🚨 u silných zpráv. Zpráva o hacku jednoho protokolu/mostu/peněženky váží pro minci jen 30 %.
 - **Ceny:** CoinGecko (BTC, ETH, SOL, XRP, BNB, DOGE, ADA, AVAX, LINK, LTC) – hromadný dotaz každých 10 min, historie postupně (4 mince za běh, každá zhruba jednou za hodinu); RSI, 50h průměr, ATR.
 - **Stop-loss a cíle:** podle 1min svíček OKX (nejvyšší a nejnižší cena mezi běhy), konzervativně – když v jedné svíčce padl SL i cíl, počítá se SL.
-- **Korelace a celkové riziko:** další obchod stejným směrem má poloviční velikost, součet rizika max 2 % kapitálu, hodnota pozic max 1,5 × kapitál.
+- **Korelace a celkové riziko:** další obchod stejným směrem má poloviční velikost, součet rizika max 4 % kapitálu, hodnota pozic max 3 × kapitál (riziko na obchod 2 %).
 - **Riziko 0–100:** volatilita, sentiment, náhlé pohyby, makro události, Fear & Greed, likvidace a funding (OKX).
 - **Návrhy:** každý běh se projdou všechny mince v obou směrech; skóre kvality 0–100 (min. 60, návrh „jen graf“ 70; sentiment se plně počítá až od 5 zpráv, pod |0,10| je mrtvá zóna), stop-loss 1,5 × ATR, cíl 1 (1,5R, polovina) a cíl 2 (2R). Platnost se prodlužuje, dokud podmínky trvají; při pohybu ceny o víc než 0,5 × ATR se návrh přepočítá. Do Telegramu chodí jen nejlepší nový návrh, všechny jsou na stránce Návrhy.
 - **Obchody:** papírové (automaticky), moje (✅ Beru, hlídání SL a cílů, připomínka posunu SL na vstup), odmítnuté, propadlé a neplatné návrhy (dopočítá, jak by dopadly; u ❌ Neberu se bot zeptá na důvod). Deníky v `data/denik_*.csv`.
