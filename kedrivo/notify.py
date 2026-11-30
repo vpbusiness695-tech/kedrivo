@@ -124,8 +124,46 @@ MAIN_KEYBOARD = {
 
 # ---------------------------------------------------------------- E-mail
 
+def _smtp_creds():
+    """Hodnoty secrets očištěné o mezery a nové řádky (časté při kopírování).
+    Heslo aplikace Google se zobrazuje se mezerami („abcd efgh …“) – ty se odstraní."""
+    user = os.environ.get("SMTP_USER", "").strip()
+    pwd = "".join(os.environ.get("SMTP_PASSWORD", "").split())
+    to = [a.strip() for a in os.environ.get("EMAIL_TO", "").replace(";", ",").split(",") if a.strip()]
+    return user, pwd, to
+
+
 def email_enabled():
-    return bool(os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD") and os.environ.get("EMAIL_TO"))
+    user, pwd, to = _smtp_creds()
+    return bool(user and pwd and to)
+
+
+def _smtp_send(msg, user, pwd):
+    """Gmail: nejdřív port 465 (SSL), při chybě 587 (STARTTLS). Vrací None nebo popis chyby."""
+    errors = []
+    for port in (465, 587):
+        stage = "spojení"
+        try:
+            ctx = ssl.create_default_context()
+            if port == 465:
+                s = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ctx, timeout=30)
+            else:
+                s = smtplib.SMTP("smtp.gmail.com", 587, timeout=30)
+                s.ehlo()
+                s.starttls(context=ctx)
+                s.ehlo()
+            with s:
+                stage = "přihlášení"
+                s.login(user, pwd)
+                stage = "odeslání"
+                s.send_message(msg)
+            return None
+        except smtplib.SMTPAuthenticationError as exc:
+            return (f"Gmail odmítl přihlášení ({exc.smtp_code}). Zkontroluj SMTP_USER (celá Gmail adresa) a "
+                    "SMTP_PASSWORD (heslo aplikace, ne běžné heslo; dvoufázové ověření musí být zapnuté).")
+        except (smtplib.SMTPException, OSError) as exc:
+            errors.append(f"port {port}, krok {stage}: {type(exc).__name__}: {exc}")
+    return "; ".join(errors)
 
 
 def send_email(subject, html_body, images=None, text_body=None):
@@ -136,11 +174,11 @@ def send_email(subject, html_body, images=None, text_body=None):
     if not email_enabled():
         print(f"[e-mail] není nastaven (SMTP_USER/SMTP_PASSWORD/EMAIL_TO) – „{subject}“ neodesláno")
         return False
-    user, pwd, to = os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"], os.environ["EMAIL_TO"]
+    user, pwd, to = _smtp_creds()
     msg = EmailMessage()
     msg["Subject"] = subject
     msg["From"] = f"Kedrivo <{user}>"
-    msg["To"] = to
+    msg["To"] = ", ".join(to)
     cids = {name: make_msgid(domain="kedrivo")[1:-1] for name in (images or {})}
     for name, cid in cids.items():
         html_body = html_body.replace(f"cid:{name}", f"cid:{cid}")
@@ -149,15 +187,12 @@ def send_email(subject, html_body, images=None, text_body=None):
     related = msg.get_payload()[1]
     for name, png in (images or {}).items():
         related.add_related(png, maintype="image", subtype="png", cid=f"<{cids[name]}>", filename=f"{name}.png")
-    try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as s:
-            s.login(user, pwd)
-            s.send_message(msg)
-        print(f"[e-mail] odesláno: {subject}")
-        return True
-    except (smtplib.SMTPException, OSError) as exc:
-        print(f"[e-mail] chyba při odesílání „{subject}“: {exc}")
+    err = _smtp_send(msg, user, pwd)
+    if err:
+        print(f"[e-mail] chyba při odesílání „{subject}“: {err}")
         return False
+    print(f"[e-mail] odesláno: {subject}")
+    return True
 
 
 def tg_to_html(text):
