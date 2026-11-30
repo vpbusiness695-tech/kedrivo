@@ -14319,7 +14319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "be08812b1680f3c0": {
    "title": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed - Crypto Briefing",
@@ -15625,7 +15625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "abbc7f7d7db668c8": {
    "title": "Which Big Banks Actually Use XRP Right Now? - 24/7 Wall St.",
@@ -16061,7 +16061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16114,7 +16114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -21163,7 +21163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "02b66f23a7243f27": {
    "title": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC - TradingView",
@@ -23462,7 +23462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23479,7 +23479,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -24125,7 +24125,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -24965,7 +24965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cc2a2bd52a288402": {
    "title": "Chainlink CCIP to Stop Serving 11 Blockchains on Nov. 30 - KuCoin",
@@ -25994,7 +25994,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8574df5e885070b7": {
    "title": "Why Broadcom Stock Popped Today - Yahoo Finance",
@@ -26373,7 +26373,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27525,7 +27525,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "464fff1c160f943f": {
    "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
@@ -27973,7 +27973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -29213,6 +29213,277 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "ec67177fcc1016b9": {
+   "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
+   "link": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
+   "summary": "Three funds held about 20.1 million shares of the Nasdaq-listed HYPE treasury company, a position worth about $156 million at Monday’s close.",
+   "published": 1796078291,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "ec67177fcc1016b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "445917e40bc1c924": {
+   "title": "Valve Cancels February Steam Next Fest Over Review Delays",
+   "link": "https://thedefiant.io/frontier/ai/valve-cancels-february-steam-next-fest-over-review-delays",
+   "summary": "Valve said more games and demos on Steam had slowed reviews and a bigger Next Fest lineup called for changes to the showcase. It did not cite AI as a reason for the cancellation.",
+   "published": 1796078020,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "445917e40bc1c924",
+   "score": -0.291,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e923366c86ad5b14": {
+   "title": "Belfort’s Encrypted AI Demo Comes With a Shared Key",
+   "link": "https://thedefiant.io/frontier/ai/belfort-s-encrypted-ai-demo-comes-with-a-shared-key",
+   "summary": "The browser preview runs Meta’s Llama model on encrypted prompts, but Belfort warns users not to submit sensitive data.",
+   "published": 1796077954,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "e923366c86ad5b14",
+   "score": -0.173,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "117d937968de9113": {
+   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+   "published": 1796077740,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796078458,
+   "id": "117d937968de9113",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b93f951a502f2ac3": {
+   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM1Vma3MzdjR5NEI0MHJLZkE4bVhpYWNzbWx2bE5lMThEeHNza3k1OHkyY2o4MGZrRDExYkgwcENHZV82UmJ6eVREM2xQaFhtMmg2NzA4ZldkdmlVQlBrWlBzdk8weUktX0MxcE1RT01fTXRlYzR3RGl2MGlDY0NOQTlpeUhpT0hhUUNncmZaYUlJSFFZQWFla0U1V1lQZHByTlUwTFRTNTA0LVZlUC1IanZWWHkzMWpoazEtU29KVjRmcjFGa1djMEM5MEViZWxsSHRKNGFHaEFva2hTaDlDUnVEdVVIVWZ5SXF5UFZqRjRwaGxVeUFXNEVvSU1ZY2w0dFhrd3FKR19qTHBFQlU4eVRmN2VCbW52dFNYOGNUajVoZDBVMkE?oc=5",
+   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Motley Fool",
+   "published": 1796077053,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "b93f951a502f2ac3",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9092ba5a64488e22": {
+   "title": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRqU213dmE0VWxHWXpZQTZxY005SHdjZy1GdTdtemtVMkxWOGJUam93VjdUUm1qRGdZa3FScmRxMG9yeGNyWk9YeHM0REprTGFoMUtEMUdQazhDY01FR1ktZjlXVHJwUkxxWXlDN1NHbUtyVnI2SmRBMnNGOUtNTXpUN2cwLTlfQm92NWFQLXhMbmtwTjNuLWpn0gGfAUFVX3lxTE42eElRdG0wUnRmRFVzLUN5S2NKZFVnb3cxSEotdUVfcXlTdHBhcW1oWk5UMnFTcy1CY3hlQ3VjT21YOGxpUVZISGZaQVhkNG00X3d0eGEzQVduWkN2a1pfd3UtbXhkU1doUzdVOTk0dm05bEZLc0NrQTRHUnRac2FFNDZ2SkpHQmY5ZWhwbjU3YnctblFfZWI0b3FSZXFkTQ?oc=5",
+   "summary": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop Coinpedia",
+   "published": 1796077366,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "9092ba5a64488e22",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78939f86f07836cb": {
+   "title": "Bitcoin faces worst month since 2022 as sell-off deepens - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDkxeVlEZ01NX1JvSm0xODRDT3pXR24tT3IzelNmMk00NTlRWmlQQ240N1hHUWpFQzd1U3A4UkRkSk1JTUV4R0pHcVI4dzEyeXk0RkhiVk11S1VPVmlWNkxfTW1YeldYSFJFRXRydUQxYlJGcHJGSFRCdG5pOE55QzgxWlg5VVB4MXZmMWFEdDV2dVNYOUd4SUJRRl9leWRJTndjQnZOYWRvZHIyYzdueXB6N2RtSDBnT0h5M2xR?oc=5",
+   "summary": "Bitcoin faces worst month since 2022 as sell-off deepens TradingView",
+   "published": 1796077307,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "78939f86f07836cb",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "007cc1f91d599030": {
+   "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMi1ZNzBlR2UtYzdSamEtV2FOQ1Jzdl9IZklndzNjLTFlXy1KeV95S0VzQW83VjZpeTNwTERabWVRX3ZYY2JPZ3Bja2FORXpTV2NfR2hadHVBUQ?oc=5",
+   "summary": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call Cryptonews.net",
+   "published": 1796077689,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "007cc1f91d599030",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e1a2948c7f09b47a": {
+   "title": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVhpYVo4eldOZUJwbklFWG5yeEMycmNsS05iZkcxQTg3MVlFNDd0R0dxdmFGT1dldXptWDdiSmlRb1pEVEVLYS1HWE5EVU5nQkdnS2dPWDI4ZjYyOUg1N1h0MjJ2ZmN1cGtwQ1BiSHdrNmVzUDBTSnBiQ0xrUXRiYlJSWWZ4WG5jQ09ES3E3ZVZkRjJnM2p5eDZ4MA?oc=5",
+   "summary": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days Bitcoin News",
+   "published": 1796078187,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "e1a2948c7f09b47a",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1f94ebd31747e98": {
+   "title": "Validators Back Ripple’s Lending System, Bringing Interest Payments to the XRP Ledger - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTX0kxYWUwcHVLVTZHWHhaNEF1bHhzYVRDUVE2T2lGeURWY284LU1TM0JhaGlLdjVyT1F0di14R3pvSFNrUjJ4eGMtZzllWE5GLWhDRGtpM1pKUlRJRkM0OWJiTk14QkJsNVduSW5GRXVmZUZXdGc?oc=5",
+   "summary": "Validators Back Ripple’s Lending System, Bringing Interest Payments to the XRP Ledger Cryptopolitan",
+   "published": 1796027113,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "c1f94ebd31747e98",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39e115ef47ebe3df": {
+   "title": "COTI to end Cardano's DJED and SHEN stablecoins by Dec 31, 2026, with redemptions open now. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXNxYnRVSFpzcV82dFdfSGN1U1JHMko2UGh2SUVocTVrdVBiZEM4TGpkbEFDSWVmMzN4RUY1M1Y4VWdzVlByOWpFQzNaVHF4bjBlOG9uczJvTXhFZUZ4M2RXQ0JZdGRZNVBPR3d4WG1lX3FRRi15dDdGRC11c19Uc2VzZw?oc=5",
+   "summary": "COTI to end Cardano's DJED and SHEN stablecoins by Dec 31, 2026, with redemptions open now. Pluang",
+   "published": 1796071499,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "39e115ef47ebe3df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00dc4021281130b3": {
+   "title": "Convert 0.001 LTC (Litecoin) to ZAR (South African Rand) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00VkkwOElEN2V4ZjY2SHBDVUxkdFJlQkdNaXpIZ1IzS1pjeWUxcDR5Nkk5R2dXaVYwWDNCOUxmVDJVc2FaelRXTDFqbXFtSHFsdENUbE9LNjlMcF9xVzcw?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to ZAR (South African Rand) Bybit",
+   "published": 1795996800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796078458,
+   "id": "00dc4021281130b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3127e1034ee208d": {
+   "title": "Wait for $125–$135 to Buy Nvidia If Margins Slide to 68% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUI3bHNSRS1RRldrTHc5OW1VcEwweGFncnpaYVozWUdKUzcxTXhOVG9ROTkwWGtTTVZTLTNfV2ROaUNCdTVaYzZhdVN4TFlkQXRmMGtpZzNFRy1NSG9ERlpSNWNGMHhMakpyQzVTdmY3UHZsU0xCWDlRNHNvMmdBOXZvYms1cVdvcUd6Y2N4ZC1lUQ?oc=5",
+   "summary": "Wait for $125–$135 to Buy Nvidia If Margins Slide to 68% Yahoo Finance",
+   "published": 1796053542,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796078458,
+   "id": "e3127e1034ee208d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fa752473d66ae2b": {
+   "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbkRESWp4ak9wbm9kb1l3dHZodm91M3RlN2UwcUFjQUNGVFNOUE9fTnZNZFlacXZLaG9qR3JwcXRCdzg1ckRGcjdkc0tfN1hhN1RCVTVUc3l3R1o5M0RNOWZRMHpzeXFXQ1dJZ2pXSXFhQWVQWU1RUnVBTHg5X1ZHcnU3dlJDTGhGYXF0VjdkUUEwR0ZTanplZzd5cFRndFg4eGF1Wm5Ea0tXc05mSGt0TS14N19tR1ZTeGF1eTNzekF1anhaTlB1QWRqTWM0d3JGczU0dm9TRTFtcFk?oc=5",
+   "summary": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? The Globe and Mail",
+   "published": 1796069569,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796078458,
+   "id": "2fa752473d66ae2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
