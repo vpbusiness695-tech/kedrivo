@@ -9484,7 +9484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "affc504711272e77": {
    "title": "Major Whale Move on Ethereum: $50 Million Long Position - Kriptofoni",
@@ -15183,7 +15183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -15379,7 +15379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "835f5dd12749231a": {
    "title": "XRP price at Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
@@ -15398,7 +15398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "9a96c7dde1fa4a29": {
    "title": "$9B drop in November futures trading: Ripple Price Forecast as XRP stalls - www.tmgm.com",
@@ -15693,7 +15693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -16495,7 +16495,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d3862ee6bd214935": {
    "title": "Decoding the death of Dogecoin: Will DOGE survive its 90% crash? - FXStreet",
@@ -16516,7 +16516,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0416b4af95886b7e": {
    "title": "Dogecoin price on Nov 29, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -16535,7 +16535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "6985463499b296b5": {
    "title": "Gemini AI Predicts Dogecoin Bull Run and $1.15 DOGE Peak - Cryptonews",
@@ -19575,7 +19575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -20859,7 +20859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "bf501dc96061d121": {
    "title": "Dogecoin Hits Four-Year Low Near $0.05 - Wisevoter",
@@ -21694,7 +21694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -22123,7 +22123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "454c55717cb46977": {
    "title": "Threat actor reportedly pitches Telegram bot that drains Kraken accounts via stolen email sessions - PrimeXBT",
@@ -23925,7 +23925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "6d0785873168fa94": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
@@ -24098,7 +24098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25367,6 +25367,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5bc8482ec4f8a4d9": {
+   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+   "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+   "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
+   "published": 1796067011,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "5bc8482ec4f8a4d9",
+   "score": 0.782,
+   "words": [
+    "jump",
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89a556e74360035d": {
+   "title": "Bitcoin Drops 2% to $58K as Anthropic Leads Tech Stock Rebound - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55R2JhTlpZMlI5OU11T09VS3EyNWYweGJYTVhpTTI1Rmo2SXBKRFM0OXp2T0QtQnB4UG4xRkl1TzFiRHBCUWdsejNWbUg1VVZJbkFvVEJZWGdGRy1PM1E?oc=5",
+   "summary": "Bitcoin Drops 2% to $58K as Anthropic Leads Tech Stock Rebound Bitbo",
+   "published": 1796064600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "89a556e74360035d",
+   "score": 0.149,
+   "words": [
+    "drops",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "416da4c14c9a3147": {
+   "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXNqa0JuMXJrVVBMQkFISkNIUmNja1hUTzJlWDY5MU5OOWxGZUNTLVQzamdGX2FJYWEzTWZzT0lDX1ZBVmRndVh1MmJjalplLVI3a093QTJSWkhmOUNpbmdPcl85YjY3Wkh1bUx6SS1yNHBSRVJXQl9TT2hGNzZVa2wxdjI4UENidXh2cF9HcFRVQzI4Y01Kby1xakNRbDREbkQtNHUtSlhRNlotZEN0WUNPOGFNaDA3RlYxLTV0ZjV6THR0MjRJV0UxS3BjNjJM?oc=5",
+   "summary": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave 24/7 Wall St.",
+   "published": 1796066580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "416da4c14c9a3147",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d816874373159c69": {
+   "title": "XRP’s Striking $100 Scenario: Analyst Reveals Three Price Targets - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uRm44RGFQU2RzOE04YkxleTZNVTRmRllmQ0tOelA5b1gxbzdPbmhlUVdfWHAxOG80VEJ2bTJyMkR1aHo0MXJKX19Md0V6andoalJQTzVXSjItd1cwWVJmZHJ3U2VVMEhfX0E?oc=5",
+   "summary": "XRP’s Striking $100 Scenario: Analyst Reveals Three Price Targets Kriptofoni",
+   "published": 1796062860,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "d816874373159c69",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d588e0f1c0f4d52e": {
+   "title": "Dogecoin price on Nov 30, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNHY5emRIdVR3LXFCM1pFZUpzblY4MUJQajRpX3ExWFkxYURQLVlHUlY2cUdXOWp1SXdael9nZHd3VVFGVGp4WFFmWHFkWGQ2MEMtQ002TUJTUmd3OHRCdHFRVWdmQ0hiVGZqUlBBRGY1djMwdDRKbVU5R0lyZzZibl91Yk5SZl9GTW9zSEE5eGhUQVE4aDFnNFFhQzBiSjFFOGp5Y0pmaTJqV3ZLbDF0RXVmb28?oc=5",
+   "summary": "Dogecoin price on Nov 30, 2026 at 1pm EST Crypto Prediction Market Robinhood",
+   "published": 1796058152,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "d588e0f1c0f4d52e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 13
+  },
+  "ec4ee9bac182498e": {
+   "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWFPSnRmb2pzeExyQXJEVEJvczFBQ3dOd0lHWXg3aE8wWTFXRmtjTnVBbjM1eXAyUGEtSHdUNnZQazRLenhNV25rTElBT1RqVnUxY1pOQ1pRSFVOR0ZhODd4TnZ5ZUNNRnZRbDRTY3Q4Z1gyTWVqRlNMNHhjbTNEMklxb0g0aEJmRlNobzNicTU4VGlOSkREZVdQTGFOa2FRRGNxaWtZX0lpNFhvN2dJWGk2TmowZ2ZHVVctcl9KR0FqYkp5RGNF?oc=5",
+   "summary": "90% crash: Can Dogecoin (DOGE) survive its collapse? www.tmgm.com",
+   "published": 1796059929,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "ec4ee9bac182498e",
+   "score": -0.997,
+   "words": [
+    "collapse",
+    "crash"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "59d58ff0461ae453": {
+   "title": "How Is Crypto TVL Really Built? Crypto News - Zippy Robot Project - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SQzByNzJfdDJHMHNncDNVYldTTDRocmZhbEhvalVrU3EySl82elFTZXBJVjVNZTdPOUU4?oc=5",
+   "summary": "How Is Crypto TVL Really Built? Crypto News - Zippy Robot Project Howl.Link",
+   "published": 1796062313,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796067084,
+   "id": "59d58ff0461ae453",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17e0f009542938ef": {
+   "title": "Not Anthropic. Not Nvidia. The $1,100 Industrial Stock That Builds the Data Centers Both of Them Can’t Live Without. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSU9iNUszQlNCekxBckNpcFVGUHFuT3R0ZmlQWVFHYW9HNzhMbGQtY3ZWekFIamFvZ0Jva3ZaSlJCNXhXVjdPT3NJUEVNUnZxY2RlNzkwNU5tcFNhejhVb25NaUVYZmRkR0VMMjBqZ3hLcmF2WENlb1VEQTRDOTZqZ2lBQXlMVFN5b1AwS3hxNXJOYTFYc2JCdTRVMmJkNVRKUm05RzRySzIxZnp2VmlqWEN5dkZsRFJMaVE1Q1NIc0k1S2lLSm1YeHNhTnF2Wi1Hd19UMEJxSHNGX3pSU3djejJWMDJLX0tTYVZyZmVDQQ?oc=5",
+   "summary": "Not Anthropic. Not Nvidia. The $1,100 Industrial Stock That Builds the Data Centers Both of Them Can’t Live Without. The Motley Fool",
+   "published": 1796064301,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796067084,
+   "id": "17e0f009542938ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8566572ac32cb42": {
+   "title": "Bill Ackman Says the Stock Market Is \"Positioned for a Bull Run\" to Finish 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEI5bExDZHdPQzh5Q3llV3BFd3ZjWnIyU0p1OG9fWUhNYVp1VjRsN3BsSGg2UThHZ3ZUWG51MHhudjB1N0hWUzRhemtoWnJoRHJTWW1VV0tIUEhOMTdhRzd4bkFJVWgwOFpMeUZud2JHbmtyUFVlUENxczVqRmJwbmFyb2NNNjBBYldQMXRQWTJzT0JHeGFwQVZqVERLckZrenpfUDhWOEFPSkk1U09CVjh1WVA2V29PN0JYeFpR?oc=5",
+   "summary": "Bill Ackman Says the Stock Market Is \"Positioned for a Bull Run\" to Finish 2026 24/7 Wall St.",
+   "published": 1796044920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796067084,
+   "id": "d8566572ac32cb42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7162cdba1772d139": {
+   "title": "TFLO: Strong, Simple Cash ETF, Outstanding Track-Record, Favorable Conditions (TFLO) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE42TFE3VjNadE1CNU9KWkZHSlJvRjcyNzYtVjB4YlFuTUk3ZlQxdnZCQktseUJ2eXkwTk1sdUN0U2ZQd1pQNTBucms2WGs2WVhzbFlZcWVURnhhb29lYjkyYXRDTlEwVzlvNGFkcllLRmt1MG1seEZ0MkcxQm9EMzhTbEFiR1c5YzVpc3pZRlA2QlVjaFNwcHFWUmpHM09KenZ4UXAwempLSUZMTi03U3AwNkM?oc=5",
+   "summary": "TFLO: Strong, Simple Cash ETF, Outstanding Track-Record, Favorable Conditions (TFLO) Seeking Alpha",
+   "published": 1796044914,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796067084,
+   "id": "7162cdba1772d139",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
