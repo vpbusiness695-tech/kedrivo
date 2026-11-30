@@ -16061,7 +16061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16114,7 +16114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -16338,7 +16338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19172,7 +19172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -22989,7 +22989,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -23462,7 +23462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23479,7 +23479,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -24125,7 +24125,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -26373,7 +26373,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27973,7 +27973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -29307,7 +29307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9092ba5a64488e22": {
    "title": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia",
@@ -29693,7 +29693,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -29860,7 +29860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a9d0a443baaf1449": {
    "title": "1D NetFlow: -7,558 $Bitcoin (BTC.CC)$ (-$450.22M)🔴 7D NetFlow: -28,906 $Bitcoin (BTC.CC)$ (-$1.72B)🔴 - Moomoo",
@@ -30018,6 +30018,142 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "4b99b962f4a9a028": {
+   "title": "Sky Halts New stUSDS Borrowing to Preserve Withdrawals",
+   "link": "https://thedefiant.io/news/defi/sky-halts-new-stusds-borrowing-to-preserve-withdrawals",
+   "summary": "Sky cut the pool’s debt ceiling to zero after a Galaxy Digital-led deal funded about $69.4 million in repayments. Existing borrowers can still repay and manage their positions.",
+   "published": 1796080198,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796080259,
+   "id": "4b99b962f4a9a028",
+   "score": -0.604,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2c55ae2982e61c2": {
+   "title": "Cosmos Hub Validators Halt Chain to Patch Security Flaw",
+   "link": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
+   "summary": "The Hub says the flaw was not exploited and that validators representing 67% of voting power must apply the patch before blocks resume.",
+   "published": 1796079968,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796080259,
+   "id": "f2c55ae2982e61c2",
+   "score": -0.257,
+   "words": [
+    "exploited",
+    "halt"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "463ab7f13d4c6260": {
+   "title": "What's behind Bitcoin's worst month in four years? - www.marketplace.org",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGNBeVVYRVptV0xiaGlUUlRldTNlWW9feU5rUmNuMlVzWXNoTzlDb3V2aDNETDlYNmVZWS0xQ3NPY2NldXpvcGhwSlVtUFUwc0NzRkJiX1N4WHFPMWg1bjh1TWNWM242RC14Y0lOZkdPd2piNVJTX3NRTEFkbGRCYVd3ZEhpVjNHeml5ZkR0aw?oc=5",
+   "summary": "What's behind Bitcoin's worst month in four years? www.marketplace.org",
+   "published": 1796078400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080259,
+   "id": "463ab7f13d4c6260",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0cfcf83c906c1a7": {
+   "title": "U.S. Spot Bitcoin ETFs Shed $1.64 Billion in Thanksgiving Week as November Becomes the Worst Month on Record for the Funds - HedgeCo.Net",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONnlnXzAyaGZ1UGtOejdCVWdtQTEzZEwzYXlHU01hSS1tV21XbnVyZDJFaTN0blNGSXhRZlZEdTkyWUc1REdKUURDTFBhSHdnQ05oVmpaQVNXNFh4NC1VTlZKTGQ1MVAwV2k4WGxSMWsyVTQ1cnVkN2Jnc3FHR1JpTklBWG8wTE1LcnpDYVJ2Ti0zbHNuVy1WMnctNVNIa09SZk9mYy13UHRrT0dfVzk4Q0lpVkNDWkFPczFyb05qVmpnaUFORU1CNEZRWTF4R3ZxNXRlYVJsQnFVMUNCaHYxVXh3V3d6X1hQRUZDbDRScw?oc=5",
+   "summary": "U.S. Spot Bitcoin ETFs Shed $1.64 Billion in Thanksgiving Week as November Becomes the Worst Month on Record for the Funds HedgeCo.Net",
+   "published": 1796075100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080259,
+   "id": "f0cfcf83c906c1a7",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3379db3d5a525479": {
+   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSjE2ZFV1eWlDOXZsRkFYSEFfRjNkbUl1aWFFb1BWX29ia240QUlQU0c4LXdQTXhtbUNBZENHcXVnU0dIcWVBZVJaaDV0U2k4Z1hLU0dwTEx1YlFCTVlkRFBfT1J5anpuMlppYXQyTWZkc1lITVRnSVJoTTMzU1YtemRmbnRCX2plZWhGWXdqczhUUnZIVWtyZERKT2k3UGU4RFlnMXBZWGFFZUpROXdKMUljNlB5eEFwaVJMVkJyU0pzSzBvbDFzN09WbDZCZVh2djRtSnNPN3VQMlJXMFhXaDJxY1pLYngyNGRpdHRUcEFSa0N6MmRBekhoRlNsc1pXRldGSE5iY0dkbnJTVjZGWkEtM3hOQWNlS2l2aXlYSjlfTlQwZV80bDU4R0ZlLVIyX3JucGd6Mm43WUZla2hmbE9BZUM?oc=5",
+   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
+   "published": 1796078650,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796080259,
+   "id": "3379db3d5a525479",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "074705a30af361e8": {
+   "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5",
+   "summary": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook www.equiti.com",
+   "published": 1796076516,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796080259,
+   "id": "074705a30af361e8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2524d1bdd7f45299": {
+   "title": "Franklin Templeton says that fiscal spending will outrun any AI slowdown - Investor Strategy News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSE5jdWNYN0lkZHFab0FvZFA4ZzNNZlRwaGFzaUV1ZDQ5WmNXMU9IbGNVZ2pUQ2ZMNG5fVWozV2wzbUk3SVBXU0VKc0YzSnNSV2FXejhMdHJ4WTZ5cWNxQjEwaGllYm4wd2dvZFhqc3NCTkpxR1o4aWZCS21DenBkd0dNa2NlREJGX1gtbnFfNnVvSzZzLVRR?oc=5",
+   "summary": "Franklin Templeton says that fiscal spending will outrun any AI slowdown Investor Strategy News",
+   "published": 1796079849,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796080259,
+   "id": "2524d1bdd7f45299",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

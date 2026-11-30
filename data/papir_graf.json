@@ -16,15 +16,15 @@
    "risk_usd": 40.0,
    "notional": 2904.17,
    "entry_ts": 1796062862,
-   "checked": 1796079685,
+   "checked": 1796080259,
    "reason": "„Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar“; sentiment DOGE +0,04 (10 zpráv za 24 h); trend: cena 0,0580 $ nad 50h průměrem 0,0572 $; RSI 14: 55",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 26.97,
-   "unrealized": 48.04,
-   "last_price": 0.05895,
+   "unrealized": 52.3,
+   "last_price": 0.05912,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -114,14 +114,14 @@
   ],
   [
    1796079685,
-   2008.04
+   2012.3
   ]
  ],
  "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796079058,
-  2006.54
+  1796080259,
+  2012.3
  ]
 }

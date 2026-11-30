@@ -6,25 +6,25 @@
    "coin": "AVAX",
    "direction": "long",
    "entry": 6.46,
-   "sl": 6.385576202250986,
+   "sl": 6.46,
    "sl_initial": 6.385576202250986,
    "tp1": 6.571635696623521,
    "tp2": 6.608847595498028,
    "tp": 6.608847595498028,
    "qty": 240.03754375036786,
-   "qty_open": 240.03754375036786,
+   "qty_open": 120.01877187518393,
    "risk_usd": 20.02,
    "notional": 1550.64,
    "entry_ts": 1796076086,
-   "checked": 1796079685,
+   "checked": 1796080259,
    "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 15.96,
-   "last_price": 6.531,
+   "tp1_hit": true,
+   "partial_pnl": 13.4,
+   "unrealized": 25.68,
+   "last_price": 6.576,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: avalanche",
    "news_title": "Avalanche targets institutional finance with to... - Pluang",
-   "fees": 0.775321,
-   "slippage": 0.310129,
+   "fees": 1.169681,
+   "slippage": 0.467873,
    "funding": 0.0,
    "funding_ts": 1796076086,
    "trailing": false,
@@ -55,63 +55,8 @@
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 40.04
-  },
-  {
-   "id": 8,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 58983,
-   "sl": 59603.2340114772,
-   "sl_initial": 59603.2340114772,
-   "tp1": 58052.648982784194,
-   "tp2": 57742.5319770456,
-   "tp": 57742.5319770456,
-   "qty": 0.014236089689219855,
-   "qty_open": 0.014236089689219855,
-   "risk_usd": 10.01,
-   "notional": 839.69,
-   "entry_ts": 1796076666,
-   "checked": 1796079685,
-   "reason": "„Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto“; sentiment BTC −0,04 (131 zpráv za 24 h); trend: cena 58 983 $ pod 50h průměrem 59 347 $; RSI 14: 51",
-   "quality": 65,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -5.43,
-   "last_price": 59322.8,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
-   "fees": 0.419844,
-   "slippage": 0.167937,
-   "funding": 0.0,
-   "funding_ts": 1796076666,
-   "trailing": false,
-   "atr": 413.48934098480106,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 20.02
+   "base_risk_usd": 40.04,
+   "tp1_ts": 1796079900
   },
   {
    "id": 9,
@@ -128,15 +73,15 @@
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796079685,
+   "checked": 1796080259,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.11,
-   "last_price": 0.9407,
+   "unrealized": -0.14,
+   "last_price": 0.943,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -444,6 +389,68 @@
    "gross_pnl": -20.0,
    "pnl": -20.0,
    "r": -1.0
+  },
+  {
+   "id": 8,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58983,
+   "sl": 59603.2340114772,
+   "sl_initial": 59603.2340114772,
+   "tp1": 58052.648982784194,
+   "tp2": 57742.5319770456,
+   "tp": 57742.5319770456,
+   "qty": 0.014236089689219855,
+   "qty_open": 0.0,
+   "risk_usd": 10.01,
+   "notional": 839.69,
+   "entry_ts": 1796076666,
+   "checked": 1796079685,
+   "reason": "„Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto“; sentiment BTC −0,04 (131 zpráv za 24 h); trend: cena 58 983 $ pod 50h průměrem 59 347 $; RSI 14: 51",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 59322.8,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+   "fees": 0.844102,
+   "slippage": 0.33764,
+   "funding": 0.0,
+   "funding_ts": 1796076666,
+   "trailing": false,
+   "atr": 413.48934098480106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.02,
+   "exit": 59603.2340114772,
+   "exit_ts": 1796079900,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.83,
+   "pnl": -10.01,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -493,14 +500,14 @@
   ],
   [
    1796079058,
-   1990.71
+   1997.82
   ]
  ],
  "next_id": 10,
- "streak_reset": 0,
- "pause_until": 0,
+ "streak_reset": 1796079900,
+ "pause_until": 1796166300,
  "equity_last": [
-  1796079685,
-  1990.71
+  1796080259,
+  1997.82
  ]
 }
