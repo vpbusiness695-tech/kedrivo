@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796076086,
+   "checked": 1796076666,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.43,
-   "last_price": 1647.61,
+   "unrealized": -14.38,
+   "last_price": 1652.95,
    "sign": -1,
    "kind": "papir",
    "quality_factor": 1.0,
@@ -49,15 +49,15 @@
    "risk_usd": 20.02,
    "notional": 1550.64,
    "entry_ts": 1796076086,
-   "checked": 1796076086,
+   "checked": 1796076666,
    "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.09,
-   "last_price": 6.46,
+   "unrealized": 10.68,
+   "last_price": 6.509,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -89,6 +89,62 @@
     }
    },
    "base_risk_usd": 40.04
+  },
+  {
+   "id": 8,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58983,
+   "sl": 59603.2340114772,
+   "sl_initial": 59603.2340114772,
+   "tp1": 58052.648982784194,
+   "tp2": 57742.5319770456,
+   "tp": 57742.5319770456,
+   "qty": 0.014236089689219855,
+   "qty_open": 0.014236089689219855,
+   "risk_usd": 10.01,
+   "notional": 839.69,
+   "entry_ts": 1796076666,
+   "checked": 1796076666,
+   "reason": "„Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto“; sentiment BTC −0,04 (131 zpráv za 24 h); trend: cena 58 983 $ pod 50h průměrem 59 347 $; RSI 14: 51",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.59,
+   "last_price": 58983,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+   "fees": 0.419844,
+   "slippage": 0.167937,
+   "funding": 0.0,
+   "funding_ts": 1796076666,
+   "trailing": false,
+   "atr": 413.48934098480106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.02
   }
  ],
  "closed": [
@@ -371,14 +427,14 @@
   ],
   [
    1796074870,
-   1992.77
+   1998.0
   ]
  ],
- "next_id": 8,
+ "next_id": 9,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796076086,
-  1992.77
+  1796076666,
+  1998.0
  ]
 }

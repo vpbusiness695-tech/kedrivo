@@ -12,6 +12,19 @@
    "confidence": 4,
    "why": null,
    "plan": null
+  },
+  "10": {
+   "sid": "10",
+   "coin": "XRP",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796056854,
+   "trade_id": 4,
+   "book": "moje",
+   "confidence": null,
+   "why": null,
+   "plan": null,
+   "plan_asked": 1796076666
   }
  }
 }

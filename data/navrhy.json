@@ -1427,13 +1427,17 @@
     "notional_after": 5910.0
    },
    "id": "17",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     168
    ],
    "checked_ts": 1796076086,
-   "text": "🎯 <b>Nejlepší obchod teď: SOL LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 19, shoda zpráv a trendu 12\n\nVstup: <b>71,16 $</b>\nStop-loss: <b>70,36 $</b> (1,5 × ATR)\nCíl 1: <b>72,36 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>72,76 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 21,93248 SOL ≈ 1 560,71 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5\">Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing</a> (Google News: solana, +0,83)\n📰 <a href=\"https://bitcoinist.com/solana-stablecoin-senders-growth-supply/\">Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%</a> (Bitcoinist, +0,79)\n• sentiment SOL +0,33 (17 zpráv za 24 h)\n• trend: cena 71,16 $ nad 50h průměrem 71,10 $ (+0,08 %)\n• RSI 14: 54\n• ATR 14 h: 0,5328 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.\n⏳ Platí do 00:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nejlepší obchod teď: SOL LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 19, shoda zpráv a trendu 12\n\nVstup: <b>71,16 $</b>\nStop-loss: <b>70,36 $</b> (1,5 × ATR)\nCíl 1: <b>72,36 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>72,76 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 21,93248 SOL ≈ 1 560,71 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5\">Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing</a> (Google News: solana, +0,83)\n📰 <a href=\"https://bitcoinist.com/solana-stablecoin-senders-growth-supply/\">Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%</a> (Bitcoinist, +0,79)\n• sentiment SOL +0,33 (17 zpráv za 24 h)\n• trend: cena 71,16 $ nad 50h průměrem 71,10 $ (+0,08 %)\n• RSI 14: 54\n• ATR 14 h: 0,5328 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.\n⏳ Platí do 00:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "moje: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1796076666,
+   "tracked": true,
+   "trade_id": 9
   },
   "18": {
    "coin": "AVAX",
@@ -1531,13 +1535,17 @@
     "notional_after": 5035.77
    },
    "id": "18",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     172
    ],
    "checked_ts": 1796076086,
-   "text": "🎯 <b>Nový návrh: AVAX LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 24, RSI 10\n\nVstup: <b>6,460 $</b>\nStop-loss: <b>6,386 $</b> (1,5 × ATR)\nCíl 1: <b>6,572 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>6,609 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 236,16657 AVAX ≈ 1 525,64 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0x4bjZ3V1FtVDVQcnBjN0R6N1BXSzdKLW5jcXNZNTM2ODNOblVfM2hvNWtYcWNfY01MRzQ1VUh3ZlRnYjQ0Zzd0RTR5QlpCbW1tTndQMGduaW93MGtiMXNvSDFvZG1pYkZrR283QUVHM0J6bU9BZG8xTWJLV2dkcnRJUDlNOS0xNkNEdm40X0twdGxv?oc=5\">Avalanche targets institutional finance with to... - Pluang</a> (Google News: avalanche, +0,36)\n• sentiment AVAX +0,36 (1 zpráv za 24 h)\n• trend: cena 6,460 $ nad 50h průměrem 6,407 $ (+0,82 %)\n• RSI 14: 57\n• ATR 14 h: 0,0496 $ (0,77 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 6,386 $ nebo se hodinová svíčka uzavře pod 50h průměrem 6,407 $.\n⏳ Platí do 01:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: AVAX LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 24, RSI 10\n\nVstup: <b>6,460 $</b>\nStop-loss: <b>6,386 $</b> (1,5 × ATR)\nCíl 1: <b>6,572 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>6,609 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 236,16657 AVAX ≈ 1 525,64 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0x4bjZ3V1FtVDVQcnBjN0R6N1BXSzdKLW5jcXNZNTM2ODNOblVfM2hvNWtYcWNfY01MRzQ1VUh3ZlRnYjQ0Zzd0RTR5QlpCbW1tTndQMGduaW93MGtiMXNvSDFvZG1pYkZrR283QUVHM0J6bU9BZG8xTWJLV2dkcnRJUDlNOS0xNkNEdm40X0twdGxv?oc=5\">Avalanche targets institutional finance with to... - Pluang</a> (Google News: avalanche, +0,36)\n• sentiment AVAX +0,36 (1 zpráv za 24 h)\n• trend: cena 6,460 $ nad 50h průměrem 6,407 $ (+0,82 %)\n• RSI 14: 57\n• ATR 14 h: 0,0496 $ (0,77 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 6,386 $ nebo se hodinová svíčka uzavře pod 50h průměrem 6,407 $.\n⏳ Platí do 01:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "moje: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1796076666,
+   "tracked": true,
+   "trade_id": 10
   }
  }
 }

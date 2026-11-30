@@ -16,15 +16,15 @@
    "risk_usd": 40.0,
    "notional": 2904.17,
    "entry_ts": 1796062862,
-   "checked": 1796076086,
+   "checked": 1796076666,
    "reason": "„Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar“; sentiment DOGE +0,04 (10 zpráv za 24 h); trend: cena 0,0580 $ nad 50h průměrem 0,0572 $; RSI 14: 55",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 15.2,
-   "last_price": 0.05833,
+   "unrealized": 26.72,
+   "last_price": 0.05856,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -40,7 +40,9 @@
    "funding": 0.0,
    "funding_ts": 1796062862,
    "base_risk_usd": 40.0
-  },
+  }
+ ],
+ "closed": [
   {
    "id": 2,
    "coin": "LINK",
@@ -52,7 +54,7 @@
    "tp2": 8.870754236812434,
    "tp": 8.870754236812434,
    "qty": 326.72900313340284,
-   "qty_open": 326.72900313340284,
+   "qty_open": 0.0,
    "risk_usd": 40.0,
    "notional": 2969.97,
    "entry_ts": 1796062862,
@@ -63,7 +65,7 @@
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -18.74,
+   "unrealized": 0.0,
    "last_price": 9.141,
    "sign": -1,
    "kind": "papir_graf",
@@ -75,14 +77,19 @@
    "sizing_phase": "A",
    "news_source": "Google News: chainlink",
    "news_title": "Chainlink to drop CCIP support for 11 blockchains as LINK price falls below $9 - Crypto News",
-   "fees": 1.484983,
-   "slippage": 0.593993,
+   "fees": 2.987875,
+   "slippage": 1.19515,
    "funding": 0.0,
    "funding_ts": 1796062862,
-   "base_risk_usd": 40.0
+   "base_risk_usd": 40.0,
+   "exit": 9.199622881593783,
+   "exit_ts": 1796076660,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -35.82,
+   "pnl": -40.0,
+   "r": -1.0
   }
  ],
- "closed": [],
  "equity": [
   [
    1796060450,
@@ -102,14 +109,14 @@
   ],
   [
    1796075460,
-   1996.46
+   1986.72
   ]
  ],
  "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796076086,
-  1996.46
+  1796076666,
+  1986.72
  ]
 }

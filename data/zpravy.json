@@ -406,16 +406,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8adadee4146720b1": {
-   "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
-   "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-   "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
-   "published": 1795903755,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "8adadee4146720b1"
-  },
   "1134560857db5cb3": {
    "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
    "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
@@ -534,7 +524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "36b14647584411a1": {
    "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
@@ -8101,7 +8091,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2d3d93cc75d5e6b": {
    "title": "Ethereum Mainnet Revenue Drops 88% From Four Weeks Earlier to $1.51M - www.tokenpost.com",
@@ -11897,7 +11887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "27dda25fa006eb0c": {
    "title": "Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - TradingView",
@@ -20346,7 +20336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d6bd4dd787cb83e0": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
@@ -23436,7 +23426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c3be6f6d33efed89": {
    "title": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -27269,7 +27259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6685137a073e69cb": {
    "title": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares - TradingView",
@@ -28400,6 +28390,261 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "20417f6289218e0b": {
+   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+   "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+   "summary": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
+   "published": 1796076148,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "20417f6289218e0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d1709eabb68c6574": {
+   "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
+   "link": "https://cryptoslate.com/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment/",
+   "summary": "Later transfers matched 11 groups of failed attempts by destination and amount, leaving the original mint orders unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796076601,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "d1709eabb68c6574",
+   "score": -0.848,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8360df771ae29071": {
+   "title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5",
+   "summary": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash Forbes",
+   "published": 1796075487,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "8360df771ae29071",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "02b38c4bbdbcfbd6": {
+   "title": "Did SpaceX and Anthropic IPOs Drive Bitcoin’s Selloff? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOGJ6ZDV2MHkzQzB1QjJvMjRMM1R4VGU4TDQzeTdCM3YtTHVibjk1V0RhUGdITWc2Y3B5MVdnSWVLdGhiNThBSkhNTHdzbndHZkhESmlFY0dUemZfelBjWjFzWEladDdueTQ4S2haSy1nc09HdnI1QVhsWi1HcHFIcldrTHo?oc=5",
+   "summary": "Did SpaceX and Anthropic IPOs Drive Bitcoin’s Selloff? Yahoo Finance",
+   "published": 1796069820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "02b38c4bbdbcfbd6",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a59e3325b48c1ed": {
+   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQk1YY0tYd3VyNUdnTkVjSl9mTmFBb2JybnJPWENXNGw2dENWUUZYcEVXRTVmN3JrRFpha1RhdXFSVDJoM3F4QmZlQkpPNzFQOFF5UFlMOHpQX184MlFKUzkwbThtelY5X1V3bDdXSklMa2M3TTlUNDhQZjBMc1dXRWh6dzFjWDlWUlIzUHM1ZDhRWHJack5VcGJOZFMzOFJmV0V2YnZSNFBRTnpmZXF0X196a0VzM2xxYUNjeG5naVM4cHJ6TkNySkZ5djRvcElTOVNsd2NPdnBpMG1tR3pJa2NuYw?oc=5",
+   "summary": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide The Block",
+   "published": 1796076120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "2a59e3325b48c1ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3cb36b130dbd99e4": {
+   "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0hMT1NxcHlKRzNzNDRZNnFZMFVNUHpjeVYyVmxqWTJOS01mVTB3ZXdYd2xmNzNXN01CVXNKNFdsblR6dnpnN1NkS3JSUThBTFp5ZFk5RW9FaE1veDZTd0RlcWxhYjdTcDBSTGZHdTgwWTJaZS12MU5OY0hBWGgwaGZ4TXNLaUwzV0V4ZVhMNGR4OHUyakZpbGxRNGpaR0RHY2F4TGdKckNHUzJGYTVr?oc=5",
+   "summary": "Bitcoin closes its worst month since 2022 as Trump's token sinks Yahoo Finance",
+   "published": 1796058000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "3cb36b130dbd99e4",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8dd217a535f5ea10": {
+   "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUF9TSnl1dENwNU5lY01jNjZidm1mNll3eVRDQzBPUjdpMEE2c1lzYzI1dmQ4Y1dsQl9tYVdKSEc5RHAzbUtteTlacjRnZjFDc1BSYXpzWFZ1TTdCaWR6SzlRWER0OTdXZXlyYU96bGc3ZFdEVTNfeVpCZjM0UVNlVm1pdzRIY0FmcWhmVXY2NVNnZ1BWWDhJTmhzLTB2bXRYcFNrU01PZF9PMzBPUlN1RHFjOFdCN1JtTVQ1MWh1cE5sNDNUbTVQRHh1bXY5cTI5OFFGNzhPbC1HUVhpVE8xZDRDcTJXR3NkYklLNlBGWGoyTEtSLWVNM0RCb1BxV3J5eXRjTzNjTUtRd0hMcE1USkpn?oc=5",
+   "summary": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows The Motley Fool",
+   "published": 1796076183,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "8dd217a535f5ea10",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1daceea5792364f8": {
+   "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZE5Tc1lDTmFDMnMyYTRMemdOM3NjdWREMFJnZGR0VURNZVlNeVVncXhLLVNMUjZEQVRjWkpjbnlLSC05OU1sYlJEdHBkd2NIZUszSmRPMlQ?oc=5",
+   "summary": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell Cryptonews.net",
+   "published": 1796074952,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "1daceea5792364f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3ad17492aedf19b3": {
+   "title": "Solana’s rent reduction could go live on mainnet soon - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nRTZ3R0x6RTR1dkRTWERXVnRKZXUwbGIyOXpmT0kweDdVdWJiRnFFSTE2dzNkZUdWa3RNOUJYTXJRdURGU1VrN0M3ODNybWU0bno1MjFXLUM4T3BrLUJSSzNHcy1PSU5kejMxZ3Q3TQ?oc=5",
+   "summary": "Solana’s rent reduction could go live on mainnet soon Crypto Briefing",
+   "published": 1796076225,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "3ad17492aedf19b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12716ee6ba866915": {
+   "title": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWUxOGtZRmFvaFlVeHZJeGZIalFnU3ptWDMzN1IwdnVwZUJxS1hMSGVtY0c1cEZvc0xrRFIwLWd5X3gtc0hzdHZjNFZSaVpBaXRmazdRbnpYQmk5RENFUFlxeWlkYTZKSHoyNmY4eEp0SUx1enpBVURld2p6M0l5VkhyLTV6aXUwcmFqWC11UVFfcDRxSWZycndn?oc=5",
+   "summary": "Best Crypto to Buy in December 2026 24/7 Wall St.",
+   "published": 1796076060,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "12716ee6ba866915",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9997df053f8e862a": {
+   "title": "DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXYU9CUkZNNG9GNnBhcnVVQ1BVbzJhZDBRQ1dtZHhFYVUtUW1fTTdkSDhDaDZnZHBUdlJ5aUVMTkZiLTJmZmhEUXhCMUdDUnFBVmxhRQ?oc=5",
+   "summary": "DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks bloomingbit",
+   "published": 1796076499,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796076666,
+   "id": "9997df053f8e862a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "590af5fe7a5e63fd": {
+   "title": "PwC and AWS launch Intelligent Cloud Group aimed at regulated industries - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rZVFLWUx4bW9KQ1FFcjhsVmpub2VkZlRmd3VXeld0Ym5JTWl1aGh6cEMxbXhVbkJSc0hDdjVQdUE3LTJiS2R5dFpqc1Qtb0Qwc3piN3oyek9hRUk2U3F1RTZfLXBzRzQwVUNkblpzazZJQzh1?oc=5",
+   "summary": "PwC and AWS launch Intelligent Cloud Group aimed at regulated industries Crypto Briefing",
+   "published": 1796056734,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796076666,
+   "id": "590af5fe7a5e63fd",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01097dec5876c7f4": {
+   "title": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics - IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVBGMy1GdnJMY0R1VFRUcUhaMUs2aXhEU1Y0QURWSjZ3RHVzTXREaWp5czhBZDl6dlVCMjdnOXJSekgzbzJtT2p5WDJRVDNLdEp4UGVMUU1KaXRNYkxrRGg0SEJiSUloTjdHYmZ1d00xQ0JDSGdoMGJXb2h0TDg1anZTaUFXaUduSWdvZUJNa1RFcVJ5UUtF?oc=5",
+   "summary": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics IndexBox",
+   "published": 1796074934,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796076666,
+   "id": "01097dec5876c7f4",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
