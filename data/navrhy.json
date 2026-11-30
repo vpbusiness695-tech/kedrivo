@@ -1,5 +1,5 @@
 {
- "next_id": 11,
+ "next_id": 14,
  "items": {
   "1": {
    "coin": "SOL",
@@ -689,6 +689,296 @@
    "tracked": false,
    "trade_id": 4,
    "decided_ts": 1796056854
+  },
+  "11": {
+   "coin": "LTC",
+   "direction": "short",
+   "quality": 71,
+   "components": {
+    "shoda zpráv a trendu": 19.0,
+    "síla sentimentu": 16.6,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 19, síla sentimentu 17",
+   "entry": 43.34,
+   "sl": 43.82466691125434,
+   "tp1": 42.6129996331185,
+   "tp2": 42.37066617749133,
+   "tp": 42.37066617749133,
+   "sl_dist": 0.4846669112543349,
+   "qty": 18.05080025599709,
+   "notional": 782.3216830949139,
+   "risk_usd": 9.85,
+   "profit_tp1": 7.387499999999999,
+   "profit_full": 17.237499999999997,
+   "rr": 2.0,
+   "size_factor": 0.25,
+   "reasons": [
+    "sentiment LTC −0,47 (3 zpráv za 24 h)",
+    "trend: cena 43,34 $ pod 50h průměrem 43,56 $ (−0,50 %)",
+    "RSI 14: 49",
+    "ATR 14 h: 0,3231 $ (0,75 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 43,34 $ pod 50h průměrem 43,56 $; RSI 14: 49",
+   "news": [
+    {
+     "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzN1eXFlbFV1YkNUUVJNYU41TjFXQ3dQRjAwbV9yN09XQnFWRGRDSncwZ09Wb1JhVzFVQ29iMUZRNHRfa0xxSmxDbjRKQXJ5WGZWZUJYNlZrbGpqY1hDMnA2ZXBPMG96ZE5TcjBrOXlWNWpkTklBdzhiVjJxdVVGOWVqV0l6Y285SFAxX0NkMlhlNlpJaVNwR25yLTRWci1paWk5Rk5NMmtnZ0RGdy0xSUgtWHI4OEN3RHBsTDgwalpWTjFOX1E?oc=5",
+     "source": "Google News: litecoin",
+     "score": -0.716,
+     "count": 1
+    },
+    {
+     "title": "Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEVpeDNkS3FmTEJLX3VsckR3Z0NwZ1JLSTJZVWNGc0d0eVNkVnpZdmdnU3VvNmVoMlNhWUhMRFVIT2o5OUd0YTNCRWtjbUxrLWJzVmV3clo1TXljU1E1cVpfSDJPQ3UxWE9GZll0TEJ3QkxfWm1LN3VSdlhvbEtYVjNyUjRwNS1NR2c?oc=5",
+     "source": "Google News: litecoin",
+     "score": -0.422,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,82 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,56 $.",
+   "ts": 1796059250,
+   "valid_until": 1796066450,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 43.558648000000005,
+   "rsi": 49.14572368580351,
+   "signal_type": "zpravy",
+   "atr": 0.3231112741695566,
+   "base_risk_usd": 39.4,
+   "normal_risk_usd": 39.4,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 1,
+    "winrate": 0.0,
+    "winrate_low": 0.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 1/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v4.0",
+   "news_source": "Google News: litecoin",
+   "news_title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
+   "portfolio": {
+    "same_dir": [
+     "ETH short",
+     "XRP short"
+    ],
+    "factor": 0.25,
+    "notes": [
+     "Už máš otevřeno: ETH short, XRP short. Velikost snížena na 25 % kvůli korelaci."
+    ],
+    "risk_after_pct": 2.02,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3518.81
+   },
+   "id": "11",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    97
+   ],
+   "checked_ts": 1796059250,
+   "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, síla sentimentu 17\n\nVstup: <b>43,34 $</b>\nStop-loss: <b>43,82 $</b> (1,5 × ATR)\nCíl 1: <b>42,61 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42,37 $</b> (2R)\nVelikost: <b>25 % (skóre 70–79, zatím neověřeno – 1/50 obchodů; korelace s ETH short, XRP short)</b>\nPozice: 18,05080 LTC ≈ 782,32 $\nRiziko: <b>9,85 $</b> · zisk při cíli 1: 7,39 $ · při cíli 2 celkem: <b>17,24 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzN1eXFlbFV1YkNUUVJNYU41TjFXQ3dQRjAwbV9yN09XQnFWRGRDSncwZ09Wb1JhVzFVQ29iMUZRNHRfa0xxSmxDbjRKQXJ5WGZWZUJYNlZrbGpqY1hDMnA2ZXBPMG96ZE5TcjBrOXlWNWpkTklBdzhiVjJxdVVGOWVqV0l6Y285SFAxX0NkMlhlNlpJaVNwR25yLTRWci1paWk5Rk5NMmtnZ0RGdy0xSUgtWHI4OEN3RHBsTDgwalpWTjFOX1E?oc=5\">Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이</a> (Google News: litecoin, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEVpeDNkS3FmTEJLX3VsckR3Z0NwZ1JLSTJZVWNGc0d0eVNkVnpZdmdnU3VvNmVoMlNhWUhMRFVIT2o5OUd0YTNCRWtjbUxrLWJzVmV3clo1TXljU1E1cVpfSDJPQ3UxWE9GZll0TEJ3QkxfWm1LN3VSdlhvbEtYVjNyUjRwNS1NR2c?oc=5\">Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. - Pluang</a> (Google News: litecoin, −0,42)\n• sentiment LTC −0,47 (3 zpráv za 24 h)\n• trend: cena 43,34 $ pod 50h průměrem 43,56 $ (−0,50 %)\n• RSI 14: 49\n• ATR 14 h: 0,3231 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 43,82 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,56 $.\n⏳ Platí do 20:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 69\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "12": {
+   "coin": "SOL",
+   "direction": "long",
+   "quality": 67,
+   "components": {
+    "shoda zpráv a trendu": 13.9,
+    "síla sentimentu": 18.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 18, shoda zpráv a trendu 14",
+   "entry": 71.24,
+   "sl": 70.36757182076653,
+   "tp1": 72.5486422688502,
+   "tp2": 72.98485635846693,
+   "tp": 72.98485635846693,
+   "sl_dist": 0.8724281792334688,
+   "qty": 20.27680453573809,
+   "notional": 1444.5195551259815,
+   "risk_usd": 19.7,
+   "profit_tp1": 14.774999999999999,
+   "profit_full": 34.474999999999994,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment SOL +0,31 (20 zpráv za 24 h)",
+    "trend: cena 71,24 $ nad 50h průměrem 71,07 $ (+0,24 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 0,5816 $ (0,82 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,31 (20 zpráv za 24 h); trend: cena 71,24 $ nad 50h průměrem 71,07 $; RSI 14: 52",
+   "news": [
+    {
+     "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5",
+     "source": "Google News: solana",
+     "score": 0.834,
+     "count": 1
+    },
+    {
+     "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
+     "link": "https://bitcoinist.com/solana-stablecoin-senders-growth-supply/",
+     "source": "Bitcoinist",
+     "score": 0.791,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 70,37 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,07 $.",
+   "ts": 1796059250,
+   "valid_until": 1796066450,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 71.06998800000001,
+   "rsi": 51.583887652490056,
+   "signal_type": "zpravy",
+   "atr": 0.5816187861556459,
+   "base_risk_usd": 39.4,
+   "normal_risk_usd": 39.4,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 0,
+    "winrate": null,
+    "winrate_low": null,
+    "kelly": null,
+    "why": "zatím neověřeno – 0/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v4.0",
+   "news_source": "Google News: solana",
+   "news_title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 2.52,
+    "risk_limit_pct": 4.0,
+    "notional_after": 4181.01
+   },
+   "id": "12",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796059250
+  },
+  "13": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 65,
+   "components": {
+    "shoda zpráv a trendu": 16.2,
+    "síla sentimentu": 13.5,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 16, síla sentimentu 14",
+   "entry": 553.62,
+   "sl": 548.6233154544473,
+   "tp1": 561.115026818329,
+   "tp2": 563.6133690911054,
+   "tp": 563.6133690911054,
+   "sl_dist": 4.996684545552684,
+   "qty": 3.4152443774375776,
+   "notional": 1890.7475922369917,
+   "risk_usd": 19.7,
+   "profit_tp1": 14.774999999999999,
+   "profit_full": 34.474999999999994,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BNB +0,58 (2 zpráv za 24 h)",
+    "trend: cena 553,62 $ nad 50h průměrem 552,08 $ (+0,28 %)",
+    "RSI 14: 54",
+    "ATR 14 h: 3,331 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„USDC and USD1 lead crypto inflows; BNB sees not... - Pluang“; sentiment BNB +0,58 (2 zpráv za 24 h); trend: cena 553,62 $ nad 50h průměrem 552,08 $; RSI 14: 54",
+   "news": [
+    {
+     "title": "USDC and USD1 lead crypto inflows; BNB sees not... - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "Team Up, Go Solo or Go Live — Split Up to $2,400,000 in USDC and BNB Token Vouchers! - Binance",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1F3UTE4cTBfX195bzVHSXA0MGd5STRWNU1zXzF6UUhONmVNRGVpdWZqMU53NWJ5bFdKUGx2NU1Oa09naGp0eFM1VjdIdkJVZF9lX2l2aEJCdXBkcU1PdnJkS0hydjVLcGZoUk1LQU90TWJlbFhscTFucXhnczBPeGF0QkJXb2hmRWxrODljZ00?oc=5",
+     "source": "Google News: BNB",
+     "score": 0.422,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 548,62 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,08 $.",
+   "ts": 1796059250,
+   "valid_until": 1796066450,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 552.0822800000001,
+   "rsi": 53.59958221294528,
+   "signal_type": "zpravy",
+   "atr": 3.331123030368456,
+   "base_risk_usd": 39.4,
+   "normal_risk_usd": 39.4,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 0,
+    "winrate": null,
+    "winrate_low": null,
+    "kelly": null,
+    "why": "zatím neověřeno – 0/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v4.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "USDC and USD1 lead crypto inflows; BNB sees not... - Pluang",
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 2.52,
+    "risk_limit_pct": 4.0,
+    "notional_after": 4627.24
+   },
+   "id": "13",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796059250
   }
  }
 }

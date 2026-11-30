@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1750.23,
    "entry_ts": 1796053848,
-   "checked": 1796058569,
+   "checked": 1796059250,
    "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "7",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.85,
-   "last_price": 0.929,
+   "unrealized": -5.75,
+   "last_price": 0.9316,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -36,7 +36,9 @@
    "fees": 0.0,
    "slippage": 0.0,
    "funding": 0.0
-  },
+  }
+ ],
+ "closed": [
   {
    "id": 2,
    "coin": "ETH",
@@ -48,7 +50,7 @@
    "tp2": 1597.5605559026892,
    "tp": 1597.5605559026892,
    "qty": 1.1025527263513155,
-   "qty_open": 1.1025527263513155,
+   "qty_open": 0.0,
    "risk_usd": 20.0,
    "notional": 1801.39,
    "entry_ts": 1796054482,
@@ -59,7 +61,7 @@
    "suggestion_id": "8",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.77,
+   "unrealized": 0.0,
    "last_price": 1639.07,
    "sign": -1,
    "kind": "odmitnute",
@@ -71,10 +73,15 @@
    "config_version": "v3",
    "fees": 0.0,
    "slippage": 0.0,
-   "funding": 0.0
+   "funding": 0.0,
+   "exit": 1651.9797220486553,
+   "exit_ts": 1796059080,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -20.0,
+   "pnl": -20.0,
+   "r": -1.0
   }
  ],
- "closed": [],
  "equity": [
   [
    1796041672,
@@ -90,14 +97,14 @@
   ],
   [
    1796055869,
-   1993.38
+   1974.25
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796058569,
-  1993.38
+  1796059250,
+  1974.25
  ]
 }
