@@ -1,77 +1,247 @@
-"""Upozornění přes Telegram (hodinový souhrn a okamžité alerty s grafem).
+"""Odesílání: Telegram (bot Kedrivo) a e-mail (Gmail SMTP).
 
-Token a chat ID se čtou z proměnných prostředí TELEGRAM_BOT_TOKEN a TELEGRAM_CHAT_ID
-(v GitHubu: Settings → Secrets and variables → Actions). Nikdy je nepiš do kódu.
-E-mailový souhrn je ve verzi 1 volitelný a zatím vypnutý.
+Tajné údaje se čtou jen z proměnných prostředí (GitHub Secrets):
+TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, SMTP_USER, SMTP_PASSWORD, EMAIL_TO.
 """
 import html
 import io
+import json
 import os
+import smtplib
+import ssl
+from email.message import EmailMessage
+from email.utils import make_msgid
 
 import requests
 
-from .config import COIN_NAMES, COINS
-from .util import fmt_dt, fmt_time, num, pct, price, usd
+from . import storage
+from .config import COIN_NAMES
+from .util import price
 
 API = "https://api.telegram.org/bot{token}/{method}"
+SENT_FILE = "odeslane.json"
+IMPORTANT = "🚨 DŮLEŽITÉ"
 
-
-def _creds():
-    return os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-
-
-def enabled():
-    t, c = _creds()
-    return bool(t and c)
-
-
-def _post(method, data, files=None):
-    token, chat = _creds()
-    if not (token and chat):
-        print(f"[telegram] není nastaven (chybí TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID) – {method} jen vypsáno:")
-        print(data.get("text") or data.get("caption"))
-        return False
-    data = {**data, "chat_id": chat, "parse_mode": "HTML"}
-    for attempt in range(3):
-        try:
-            r = requests.post(API.format(token=token, method=method), data=data, files=files, timeout=30)
-            if r.ok:
-                return True
-            print(f"[telegram] {method} selhalo: HTTP {r.status_code} {r.text[:200]}")
-            if r.status_code < 500 and r.status_code != 429:
-                return False
-        except requests.RequestException as exc:
-            print(f"[telegram] {method} chyba: {exc}")
-    return False
-
-
-def send_text(text):
-    # Telegram má limit 4096 znaků
-    return _post("sendMessage", {"text": text[:4000], "disable_web_page_preview": "true"})
-
-
-def send_photo(png, caption):
-    return _post("sendPhoto", {"caption": caption[:1000]}, files={"photo": ("graf.png", png, "image/png")})
+# při lokálním testu se sem místo odeslání zapisují zprávy
+TEST_OUTBOX = None
 
 
 def e(s):
     return html.escape(str(s), quote=False)
 
 
-def chart_png(sym, market, sig=None, trades=()):
-    """Graf posledních 48 h s 50h průměrem a úrovněmi vstupu, stop-lossu a cíle."""
+# ---------------------------------------------------------------- Telegram
+
+def chat_id():
+    return os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+
+
+def tg_enabled():
+    return bool(os.environ.get("TELEGRAM_BOT_TOKEN") and chat_id())
+
+
+def tg(method, data=None, files=None, quiet_errors=False):
+    """Zavolá Telegram Bot API, vrátí pole „result“ nebo None."""
+    data = dict(data or {})
+    if TEST_OUTBOX is not None:
+        TEST_OUTBOX.append(("tg", method, data, bool(files)))
+        if method == "getUpdates":
+            return []
+        return {"message_id": len(TEST_OUTBOX)}
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    if not token or not chat_id():
+        if method in ("sendMessage", "sendPhoto"):
+            print(f"[telegram] není nastaven – {method} jen vypsáno:\n{data.get('text') or data.get('caption')}\n")
+        return None
+    for k, v in list(data.items()):
+        if isinstance(v, (dict, list)):
+            data[k] = json.dumps(v, ensure_ascii=False)
+    for attempt in range(3):
+        try:
+            r = requests.post(API.format(token=token, method=method), data=data, files=files, timeout=30)
+            j = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+            if r.ok and j.get("ok"):
+                return j.get("result")
+            if not quiet_errors:
+                print(f"[telegram] {method} selhalo: HTTP {r.status_code} {str(j)[:200]}")
+            if r.status_code == 429:
+                import time
+                time.sleep(min(30, j.get("parameters", {}).get("retry_after", 5)))
+                continue
+            if r.status_code < 500:
+                return None
+        except (requests.RequestException, ValueError) as exc:
+            print(f"[telegram] {method} chyba: {exc}")
+    return None
+
+
+def send(text, silent=False, markup=None, chat=None):
+    data = {"chat_id": chat or chat_id(), "text": text[:4000], "parse_mode": "HTML",
+            "disable_web_page_preview": "true", "disable_notification": "true" if silent else "false"}
+    if markup:
+        data["reply_markup"] = markup
+    res = tg("sendMessage", data)
+    return res.get("message_id") if isinstance(res, dict) else None
+
+
+def send_photo(png, caption, silent=False, markup=None):
+    data = {"chat_id": chat_id(), "caption": caption[:1020], "parse_mode": "HTML",
+            "disable_notification": "true" if silent else "false"}
+    if markup:
+        data["reply_markup"] = markup
+    res = tg("sendPhoto", data, files={"photo": ("graf.png", png, "image/png")})
+    return res.get("message_id") if isinstance(res, dict) else None
+
+
+def edit(message_id, text=None, caption=None, markup=None):
+    data = {"chat_id": chat_id(), "message_id": message_id, "parse_mode": "HTML"}
+    if markup is not None:
+        data["reply_markup"] = markup
+    if caption is not None:
+        data["caption"] = caption[:1020]
+        return tg("editMessageCaption", data, quiet_errors=True)
+    if text is not None:
+        data["text"] = text[:4000]
+        data["disable_web_page_preview"] = "true"
+        return tg("editMessageText", data, quiet_errors=True)
+    return tg("editMessageReplyMarkup", data, quiet_errors=True)
+
+
+def answer_callback(cb_id, text=""):
+    tg("answerCallbackQuery", {"callback_query_id": cb_id, "text": text[:190]}, quiet_errors=True)
+
+
+def inline(rows):
+    """[[(text, data), ...], ...] → inline klávesnice."""
+    return {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in row] for row in rows]}
+
+
+MAIN_KEYBOARD = {
+    "keyboard": [[{"text": "🔍 Najdi obchod"}, {"text": "📊 Stav"}, {"text": "📈 Obchody"}]],
+    "resize_keyboard": True, "is_persistent": True,
+}
+
+
+# ---------------------------------------------------------------- E-mail
+
+def email_enabled():
+    return bool(os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD") and os.environ.get("EMAIL_TO"))
+
+
+def send_email(subject, html_body, images=None, text_body=None):
+    """Gmail SMTP (smtp.gmail.com:465, SSL). images = {název: png_bytes} → <img src="cid:název">."""
+    if TEST_OUTBOX is not None:
+        TEST_OUTBOX.append(("email", subject, html_body, list((images or {}).keys())))
+        return True
+    if not email_enabled():
+        print(f"[e-mail] není nastaven (SMTP_USER/SMTP_PASSWORD/EMAIL_TO) – „{subject}“ neodesláno")
+        return False
+    user, pwd, to = os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"], os.environ["EMAIL_TO"]
+    msg = EmailMessage()
+    msg["Subject"] = subject
+    msg["From"] = f"Kedrivo <{user}>"
+    msg["To"] = to
+    cids = {name: make_msgid(domain="kedrivo")[1:-1] for name in (images or {})}
+    for name, cid in cids.items():
+        html_body = html_body.replace(f"cid:{name}", f"cid:{cid}")
+    msg.set_content(text_body or "Tento e-mail je ve formátu HTML.")
+    msg.add_alternative(html_body, subtype="html")
+    related = msg.get_payload()[1]
+    for name, png in (images or {}).items():
+        related.add_related(png, maintype="image", subtype="png", cid=f"<{cids[name]}>", filename=f"{name}.png")
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as s:
+            s.login(user, pwd)
+            s.send_message(msg)
+        print(f"[e-mail] odesláno: {subject}")
+        return True
+    except (smtplib.SMTPException, OSError) as exc:
+        print(f"[e-mail] chyba při odesílání „{subject}“: {exc}")
+        return False
+
+
+def tg_to_html(text):
+    """Telegram HTML → jednoduché HTML pro e-mail (odřádkování)."""
+    return text.replace("\n", "<br>\n")
+
+
+EMAIL_CSS = ("body{background:#0f1419;color:#e6ebf1;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;"
+             "font-size:15px;line-height:1.5;padding:16px}a{color:#5fb3f9}"
+             ".box{background:#171d25;border:1px solid #2a3440;border-radius:12px;padding:14px;margin:0 0 14px}"
+             "img{max-width:100%;border-radius:8px}")
+
+
+def email_html(title, body_html, url=None):
+    foot = f'<p><a href="{e(url)}">Otevřít dashboard</a></p>' if url else ""
+    return (f'<!doctype html><html lang="cs"><head><meta charset="utf-8"><style>{EMAIL_CSS}</style></head>'
+            f'<body><h2>{e(title)}</h2>{body_html}{foot}'
+            f'<p style="color:#93a1b0;font-size:12px">Kedrivo – papírové obchody a návrhy nejsou investiční doporučení.</p>'
+            f'</body></html>')
+
+
+# ---------------------------------------------------------------- jednou a dost
+
+class Sent:
+    """Evidence odeslaných alertů (každý alert jen jednou)."""
+
+    def __init__(self, now):
+        self.now = now
+        self.data = storage.load(SENT_FILE, {})
+
+    def done(self, key):
+        return key in self.data
+
+    def mark(self, key):
+        self.data[key] = self.now
+
+    def save(self, keep_days=21):
+        self.data = {k: v for k, v in self.data.items() if self.now - v < keep_days * 86400}
+        storage.save(SENT_FILE, self.data)
+
+
+def important(sent, key, text, *, email=True, photo=None, markup=None, url=None, subject=None):
+    """🚨 zpráva: Telegram se zvukem (+ e-mail). Pošle se jen jednou pro daný klíč.
+
+    Vrací message_id (nebo True bez Telegramu), None pokud už bylo odesláno.
+    """
+    if sent.done(key):
+        return None
+    full = f"<b>{IMPORTANT}</b>\n{text}"
+    mid = send_photo(photo, full, markup=markup) if photo else send(full, markup=markup)
+    if email:
+        plain_subject = subject or ("🚨 Kedrivo: " + _strip_tags(text.split("\n", 1)[0])[:90])
+        send_email(plain_subject, email_html(plain_subject, f'<div class="box">{tg_to_html(full)}</div>'
+                                             + ('<img src="cid:graf">' if photo else ""), url),
+                   images={"graf": photo} if photo else None)
+    sent.mark(key)
+    return mid or True
+
+
+def _strip_tags(s):
+    import re
+    return html.unescape(re.sub(r"<[^>]+>", "", s))
+
+
+# ---------------------------------------------------------------- grafy
+
+def chart_png(sym, market, sig=None, trades=(), hours=48):
+    """Graf s 50h průměrem, úrovněmi vstupu, stop-lossu a cílů."""
     import matplotlib
     matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
     import matplotlib.dates as mdates
+    import matplotlib.pyplot as plt
     from datetime import datetime, timezone
 
+    from .prices import series
     from .util import TZ
 
-    h1 = market[sym]["h1"]
-    m5 = market[sym]["m5"]
-    cut = (m5[0][0] if m5 else h1[-1][0])
-    pts = [p for p in h1 if p[0] < cut and p[0] >= cut - 48 * 3600] + m5
+    rec = market["coins"][sym]
+    h1 = rec["h1"]
+    fine = series(rec)
+    cut = fine[0][0] if fine else (h1[-1][0] if h1 else 0)
+    pts = [p for p in h1 if cut - hours * 3600 <= p[0] < cut] + fine
+    if len(pts) < 2:
+        pts = h1[-hours:]
     xs = [datetime.fromtimestamp(t, timezone.utc).astimezone(TZ) for t, _ in pts]
     ys = [p for _, p in pts]
     closes = [p for _, p in h1]
@@ -90,24 +260,27 @@ def chart_png(sym, market, sig=None, trades=()):
     if sma_x:
         ax.plot(sma_x, sma_y, color="#e5c07b", lw=1.2, ls="--", label="průměr 50 h")
     if sig:
-        for lvl, col, lab in ((sig["entry"], "#d8dee9", "vstup"), (sig["sl"], "#ef5350", "stop-loss"),
-                              (sig["tp"], "#26a69a", "cíl")):
+        levels = [(sig["entry"], "#d8dee9", "vstup"), (sig["sl"], "#ef5350", "stop-loss")]
+        if sig.get("tp1"):
+            levels.append((sig["tp1"], "#7fd1b9", "cíl 1"))
+        levels.append((sig.get("tp2") or sig.get("tp"), "#26a69a", "cíl 2" if sig.get("tp1") else "cíl"))
+        for lvl, col, lab in levels:
             ax.axhline(lvl, color=col, lw=1.1, ls=":")
             ax.text(xs[-1], lvl, f" {lab} {price(lvl)}", color=col, va="center", fontsize=9)
     for t in trades:
-        if t["coin"] != sym:
+        if t.get("coin") != sym:
             continue
         x = datetime.fromtimestamp(t["entry_ts"], timezone.utc).astimezone(TZ)
         if x >= xs[0]:
             ax.scatter([x], [t["entry"]], marker="^" if t["direction"] == "long" else "v",
                        color="#26a69a" if t["direction"] == "long" else "#ef5350", s=80, zorder=5)
-    ax.set_xlim(xs[0], xs[-1] + (xs[-1] - xs[0]) * 0.17)  # místo pro popisky úrovní
+    ax.set_xlim(xs[0], xs[-1] + (xs[-1] - xs[0]) * 0.17)
     ax.tick_params(colors=fg)
     for s in ax.spines.values():
         s.set_color(grid)
     ax.grid(color=grid, lw=0.6)
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m. %H:%M", tz=TZ))
-    ax.set_title(f"{COIN_NAMES[sym]} ({sym}) – posledních 48 h", color=fg)
+    ax.set_title(f"{COIN_NAMES[sym]} ({sym}) – posledních {hours} h", color=fg)
     ax.legend(facecolor=bg, edgecolor=grid, labelcolor=fg, loc="upper left")
     fig.autofmt_xdate()
     fig.tight_layout()
@@ -115,77 +288,3 @@ def chart_png(sym, market, sig=None, trades=()):
     fig.savefig(buf, format="png", facecolor=bg)
     plt.close(fig)
     return buf.getvalue()
-
-
-def _sent_word(s):
-    if s >= 0.25:
-        return "pozitivní"
-    if s <= -0.25:
-        return "negativní"
-    return "neutrální"
-
-
-def hourly_summary(ctx):
-    r, lim, st = ctx["risk"], ctx["limits"], ctx["stats"]
-    lines = [f"<b>🕐 Kedrivo · {fmt_dt(ctx['now'])}</b>",
-             f"Riziko trhu: {r['emoji']} <b>{r['label']}</b> ({r['score']}/100)"]
-    if r["hard_red"]:
-        lines.append("⚠️ " + e("; ".join(r["hard_red"])))
-    lines.append("")
-    lines.append("<b>Ceny</b>")
-    for sym in COINS:
-        i = ctx["ind"].get(sym, {})
-        s = ctx["sent"]["coins"][sym]["score"]
-        ch = i.get("change24h")
-        ch1 = i.get("change1h")
-        lines.append(f"{sym} {price(i.get('price'))} · 24h {pct(ch) if ch is not None else '–'}"
-                     f" · 1h {pct(ch1, 2) if ch1 is not None else '–'} · sent. {num(s, 2, True)}")
-    lines.append(f"Nálada zpráv celkem: {num(ctx['sent']['overall'], 2, True)} ({_sent_word(ctx['sent']['overall'])})")
-    lines.append("")
-    lines.append("<b>Papírové obchody (BTC/ETH)</b>")
-    if ctx["paper"]["open"]:
-        for t in ctx["paper"]["open"]:
-            lines.append(f"• {t['coin']} {t['direction'].upper()} @ {price(t['entry'])} · SL {price(t['sl'])}"
-                         f" · cíl {price(t['tp'])} · {usd(t.get('unrealized', 0), True)}")
-    else:
-        lines.append("• žádný otevřený obchod")
-    for t in ctx["opened"]:
-        lines.append(f"🆕 otevřeno: {t['coin']} {t['direction'].upper()} @ {price(t['entry'])}")
-    for t in ctx["closed_now"]:
-        lines.append(f"✅ uzavřeno: {t['coin']} {t['direction'].upper()} ({t['exit_reason']}) {usd(t['pnl'], True)}"
-                     if t["pnl"] >= 0 else
-                     f"❌ uzavřeno: {t['coin']} {t['direction'].upper()} ({t['exit_reason']}) {usd(t['pnl'], True)}")
-    wr = f"{num(st['winrate'], 0)} %" if st["winrate"] is not None else "–"
-    lines.append(f"Hodina {usd(st['pnl_hour'], True)} · Den {usd(st['pnl_day'], True)} · Celkem {usd(st['pnl_total'], True)}")
-    lines.append(f"Účet {usd(st['equity'])} · Úspěšnost {wr} ({st['trades']} obch.) · Max. propad {num(st['max_dd'], 1)} %")
-    lines.append(f"Limity: den {num(lim['day_used_pct'], 0)} % · týden {num(lim['week_used_pct'], 0)} % vyčerpáno"
-                 f" · ztráty v řadě {lim['streak']}/{lim['streak_max']}")
-    if lim["blocks"]:
-        lines.append("⛔ " + e("; ".join(lim["blocks"])))
-    sigs = [s for s in ctx["signals"].values() if s.get("signal") and not s.get("blocked")]
-    if sigs:
-        lines.append("")
-        lines.append("<b>Aktivní návrhy</b>: " + ", ".join(f"{s['coin']} {s['signal']['direction'].upper()}" for s in sigs))
-    if ctx["errors"]:
-        lines.append("")
-        lines.append("⚠️ Problémy: " + e("; ".join(ctx["errors"])[:400]))
-    if ctx.get("url"):
-        lines.append("")
-        lines.append(f'<a href="{e(ctx["url"])}">Otevřít dashboard</a>')
-    return "\n".join(lines)
-
-
-def suggestion_caption(sig, risk):
-    d = "LONG 📈" if sig["direction"] == "long" else "SHORT 📉"
-    half = " (poloviční velikost – střední riziko)" if sig["size_factor"] < 1 else ""
-    return "\n".join([
-        f"<b>🎯 Návrh vstupu: {sig['coin']} {d}</b>",
-        f"Vstup: {price(sig['entry'])}",
-        f"Stop-loss: {price(sig['sl'])} (1,5 × ATR)",
-        f"Cíl: {price(sig['tp'])} (zisk : riziko {num(sig['rr'], 1)} : 1)",
-        f"Velikost: {num(sig['qty'], 5)} {sig['coin']} ≈ {usd(sig['notional'])}, riziko {usd(sig['risk_usd'])}{half}",
-        f"Riziko trhu: {risk['emoji']} {risk['label']}",
-        f"Důvod: {e(sig['reason'])}",
-        "Papírový obchod: " + ("ano" if sig["paper"] else "ne (jen BTC/ETH)"),
-        f"<i>{fmt_time(sig['ts'])} · jen návrh, ne investiční doporučení</i>",
-    ])

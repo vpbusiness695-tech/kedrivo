@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e13">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kedrivo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona.png">
+<link rel="icon" href="ikona.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="app.js"></script>
+<title>Kedrivo – kalendář</title>
+</head>
+<body>
+<div id="hdr"></div>
+<main id="main"></main>
+<script>
+(function () {
+  K.header("kalendar.html");
+  const D = K.D;
+  const ev = (D.macro || []).filter((m) => m.min >= -60);
+  const evHtml = ev.length ? `<div class="tablewrap"><table><thead><tr><th>Kdy</th><th>Událost</th><th>Očekávání</th><th>Minule</th><th>Za</th></tr></thead><tbody>
+    ${ev.map((m) => {
+      const det = m.detail || [];
+      const exp = det.map((d) => `${K.esc(d.co)}: <b>${K.esc(d.ocekavani || "–")}</b>`).join("<br>") || '<span class="muted">–</span>';
+      const prev = det.map((d) => K.esc(d.predchozi || "–")).join("<br>") || '<span class="muted">–</span>';
+      const soon = m.min >= -30 && m.min <= 30;
+      const za = m.min < 0 ? "proběhla" : m.min < 60 ? Math.round(m.min) + " min" : m.min < 2880 ? K.num(m.min / 60, 0) + " h" : K.num(m.min / 1440, 0) + " dní";
+      return `<tr><td><b>${K.day(m.ts)}</b> ${K.time(m.ts)}</td><td style="white-space:normal">${K.esc(m.nazev)}
+        ${soon ? ' <span class="badge yellow">±30 min – bez návrhů</span>' : ""}<div class="hint">${K.esc(m.reakce)}</div></td>
+        <td class="num" style="white-space:normal">${exp}</td><td class="num">${prev}</td><td class="num">${za}</td></tr>`;
+    }).join("")}</tbody></table></div>` : '<div class="empty">Žádné události v kalendáři.</div>';
+  const al = (D.alarms && D.alarms.active) || [];
+  const alHtml = al.length ? `<table><thead><tr><th>Č.</th><th>Mince</th><th>Podmínka</th><th class="r">Teď</th><th class="r">Vzdálenost</th><th>Zadáno</th></tr></thead><tbody>
+    ${al.map((a) => {
+      const c = D.coins.find((x) => x.sym === a.coin) || {};
+      const dist = c.price ? (a.level / c.price - 1) * 100 : null;
+      return `<tr><td class="muted">${a.id}</td><td><b>${a.coin}</b></td><td>cena ${a.dir} ${K.price(a.level)}</td><td class="r num">${K.price(c.price)}</td>
+        <td class="r num">${K.pct(dist, 2)}</td><td>${K.dt(a.created)}</td></tr>`;
+    }).join("")}</tbody></table>` : '<div class="empty">Žádné aktivní alarmy. V Telegramu: /alarm BTC 90000</div>';
+  const done = ((D.alarms && D.alarms.done) || []).slice(-8).reverse();
+  document.getElementById("main").innerHTML = `
+    <h1>Kalendář a alarmy</h1>
+    <h2>Makro události</h2>
+    <div class="card flush">${evHtml}</div>
+    <p class="hint">30 minut před událostí přijde 🚨 upozornění. Od 30 min před do 30 min po události Kedrivo nedává nové návrhy a riziko je aspoň střední.
+      Zdroj: ForexFactory (tento týden) + ruční záznamy v data/makro_kalendar.json.</p>
+    <h2>Cenové alarmy</h2>
+    <div class="card flush tablewrap">${alHtml}</div>
+    ${done.length ? `<h2>Splněné alarmy</h2><div class="card"><ul class="plain">${done.map((a) => `<li>${a.coin} ${a.dir} ${K.price(a.level)} · splněno ${K.dt(a.hit_ts)}</li>`).join("")}</ul></div>` : ""}
+    <p class="hint">Alarmy se zadávají v Telegramu: /alarm BTC 90000, /alarmy (s tlačítkem 🗑), /zrus_alarm 1. Kontrola každých 10 minut.</p>`;
+})();
+</script>
+</body>
+</html>

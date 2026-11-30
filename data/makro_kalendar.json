@@ -1,26 +1,115 @@
 {
  "poznamka": "Velké makro události pro skóre rizika. Časy v UTC. Fed: rozhodnutí FOMC ve 14:00 ET (19:00 UTC v zimě, 18:00 UTC v létě). CPI v 8:30 ET (13:30 UTC v zimě, 12:30 UTC v létě). Termíny FOMC 2027 podle revize Fedu z 12. 11. 2026. Termíny ověř na federalreserve.gov a bls.gov a doplňuj sem.",
  "udalosti": [
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2026-12-09T19:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2026-12-10T13:30:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-01-13T13:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-01-27T19:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-02-11T13:30:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-03-10T13:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-03-17T18:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-04-13T12:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-04-28T18:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-05-12T12:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-06-09T18:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-06-10T12:30:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-07-14T12:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-07-28T18:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-08-11T12:30:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-09-14T12:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-09-15T18:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-10-14T12:30:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-11-10T13:30:00Z"},
-  {"nazev": "Fed – rozhodnutí o sazbách (FOMC)", "cas": "2027-11-17T19:00:00Z"},
-  {"nazev": "Inflace USA (CPI)", "cas": "2027-12-10T13:30:00Z"}
- ]
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2026-12-09T19:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2026-12-10T13:30:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-01-13T13:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-01-27T19:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-02-11T13:30:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-03-10T13:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-03-17T18:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-04-13T12:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-04-28T18:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-05-12T12:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-06-09T18:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-06-10T12:30:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-07-14T12:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-07-28T18:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-08-11T12:30:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-09-14T12:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-09-15T18:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-10-14T12:30:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-11-10T13:30:00Z"
+  },
+  {
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas": "2027-11-17T19:00:00Z"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas": "2027-12-10T13:30:00Z"
+  }
+ ],
+ "auto": [
+  {
+   "nazev": "Mzdy USA",
+   "cas_ts": 1796391000,
+   "druh": "nfp",
+   "detail": [
+    {
+     "co": "Average Hourly Earnings m/m",
+     "ocekavani": "0.3%",
+     "predchozi": "0.4%"
+    },
+    {
+     "co": "Non-Farm Employment Change",
+     "ocekavani": "92K",
+     "predchozi": "165K"
+    },
+    {
+     "co": "Unemployment Rate",
+     "ocekavani": "4.1%",
+     "predchozi": "4.1%"
+    }
+   ],
+   "zdroj": "ForexFactory"
+  }
+ ],
+ "auto_updated": 1796040791
 }
