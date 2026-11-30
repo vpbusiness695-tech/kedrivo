@@ -1,5 +1,5 @@
 {
- "next_id": 3,
+ "next_id": 4,
  "items": {
   "1": {
    "coin": "SOL",
@@ -123,6 +123,64 @@
     7
    ],
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>68</b>/100\nProč vyhrál: shoda zpráv a trendu 20, síla sentimentu 13\n\nVstup: <b>59 247 $</b>\nStop-loss: <b>59 834 $</b> (1,5 × ATR)\nCíl 1: <b>58 366 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>58 073 $</b> (2R)\nVelikost: 0,03407 BTC ≈ 2 018,63 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Bitcoin ETFs near $6B in outflows before November’s final session</a> (Cointelegraph, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzlCbF8tVnB3eUV2dmJmOU5wcnZYSEd6WnFJcGU5cVQwWUxlVGNKSEVzd043UEx0ZGNqeVNQQXlHclFfc2IwLVdMZHZ3dGtJU0o2dVlQT21FNVNBSW0xUnBCb293RmltYW42T1oxV0REd09Ga0duMzF6QV84b21hODVacHNWb2N2QVFuUFBmVmp3Ry1FWUtPQi02bkVxWVk2?oc=5\">Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call - CCN.com</a> (Google News: bitcoin, −0,97)\n• sentiment BTC −0,06 (62 zpráv za 24 h)\n• trend: cena 59 247 $ pod 50h průměrem 59 548 $ (−0,50 %)\n• RSI 14: 42\n• ATR 14 h: 391,33 $ (0,66 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59 834 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 548 $.\n⏳ Platí do 15:27 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: SOL short se skóre 74\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "3": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 77,
+   "components": {
+    "shoda zpráv a trendu": 10.6,
+    "síla sentimentu": 35.0,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 11",
+   "entry": 552.26,
+   "sl": 547.8827148658769,
+   "tp1": 558.8259277011846,
+   "tp2": 561.0145702682462,
+   "tp": 561.0145702682462,
+   "sl_dist": 4.3772851341230865,
+   "qty": 4.569042085947333,
+   "notional": 2523.2991823852744,
+   "risk_usd": 20.0,
+   "profit_tp1": 15.0,
+   "profit_full": 35.0,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BNB +0,72 (1 zpráv za 24 h)",
+    "trend: cena 552,26 $ nad 50h průměrem 552,12 $ (+0,03 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 2,918 $ (0,53 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
+   ],
+   "reason_short": "„USDC and USD1 lead crypto inflows; BNB sees not... - Pluang“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 552,26 $ nad 50h průměrem 552,12 $; RSI 14: 48",
+   "news": [
+    {
+     "title": "USDC and USD1 lead crypto inflows; BNB sees not... - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 547,88 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,12 $.",
+   "ts": 1796043657,
+   "valid_until": 1796050857,
+   "paper": false,
+   "trend_ok": true,
+   "sma50": 552.12062,
+   "rsi": 48.18967259771813,
+   "id": "3",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    18
+   ],
+   "text": "🎯 <b>Nejlepší obchod teď: BNB LONG 📈</b> · skóre <b>77</b>/100\nProč vyhrál: síla sentimentu 35, shoda zpráv a trendu 11\n\nVstup: <b>552,26 $</b>\nStop-loss: <b>547,88 $</b> (1,5 × ATR)\nCíl 1: <b>558,83 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>561,01 $</b> (2R)\nVelikost: 4,56904 BNB ≈ 2 523,30 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5\">USDC and USD1 lead crypto inflows; BNB sees not... - Pluang</a> (Google News: ethereum, +0,72)\n• sentiment BNB +0,72 (1 zpráv za 24 h)\n• trend: cena 552,26 $ nad 50h průměrem 552,12 $ (+0,03 %)\n• RSI 14: 48\n• ATR 14 h: 2,918 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 547,88 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,12 $.\n⏳ Platí do 16:00 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: SOL short se skóre 58 – cena je nad 50h průměrem, skóre kvality 58 &lt; 60\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

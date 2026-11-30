@@ -1063,7 +1063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "718b3017b2a68df6": {
    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
@@ -1185,16 +1185,6 @@
    "kind": "krypto",
    "first_seen": 1796038689,
    "id": "4c61de8c5f83fefe"
-  },
-  "59b4eb156699f8f6": {
-   "title": "World Liberty Says Binance Closed WLFI Futures Bets",
-   "link": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
-   "summary": "World Liberty says some traders reported that positions showing a profit before closure settled at a loss. Binance has not publicly confirmed how it priced the exits.",
-   "published": 1795870221,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "59b4eb156699f8f6"
   },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
@@ -5866,7 +5856,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "111ee8dc14dd84d5": {
    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Yahoo Finance",
@@ -5886,7 +5876,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0a1ef4ec16cd65af": {
    "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
@@ -8417,7 +8407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "221bf3c7427ba567": {
    "title": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week? - CryptoPotato",
@@ -8525,7 +8515,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "655ce3ba30d4cca3": {
    "title": "Gold edges higher but remains on track for third straight monthly loss - Investing.com India",
@@ -8545,7 +8535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "50e8d0ec74df7896": {
    "title": "US Dollar: Jobs data to sustain Fed hike bets – ING | FXStreet - شبكة تواصل الإخبارية",
@@ -8563,6 +8553,386 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "ba88558c10c395b2": {
+   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+   "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+   "summary": "",
+   "published": 1796042267,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "ba88558c10c395b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36c2edc4d8fa9338": {
+   "title": "DeFi Basics",
+   "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
+   "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners.",
+   "published": 1796042897,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "36c2edc4d8fa9338",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0f219b7c8846d21": {
+   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+   "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+   "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+   "published": 1796042546,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "b0f219b7c8846d21",
+   "score": -0.197,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b9e3e5c3b242dc3d": {
+   "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
+   "link": "https://thedefiant.io/news/security/researcher-claims-classical-attack-on-a-narrow-form-of-lwe",
+   "summary": "Lukasz Olejnik’s claim covers a restricted case in which the errors can take just three values. His announcement does not show a break of ML-KEM or ML-DSA.",
+   "published": 1796043542,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "b9e3e5c3b242dc3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72bcae973cf2989a": {
+   "title": "Bitcoin Cycle Heatmap Nears Blue Zone as BTC Trades Below $60,000 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm14NGdSYVVUdkR1QnNqSTlQSDBLM1lDUjdDLS1jQXA3bnVkTWxOdVF1eVFNU3pOQ2w1WVRZQTlUVmdJZWpXd2t0R3RHUHM1NDF0SEVreW1EX2F1WU51dmZTSDd5X2Q1QVU2bVFzS1hITE5lQUN5MlhxdkVpS0d5aHNlUmR6T1ZEVm5HU0pqQWJ4MEVxdml3UmowXzJqQQ?oc=5",
+   "summary": "Bitcoin Cycle Heatmap Nears Blue Zone as BTC Trades Below $60,000 Yahoo Finance",
+   "published": 1796041935,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "72bcae973cf2989a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9cf527b0304400c4": {
+   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDRYWjVuNHVBNzNDV0tRNkhLVFJObFF2MzdqdVZsZFo5N3VtNHV1UHRCS1o0d29YUHE4ekVSejNCeEMtQ1Z3LTAyY2F4Z1hlaTNuQWZlMnY5NEQweHZJRl9HNk9vQ0Y1OEJsVWNSajhVUm1KWjFidFphX0kxRUpWcWF2TUtNdHVPb2R2RTl0SThqdzJ0Vlp6TlVkLURqNzJ3QU5Ldk5Fb3dINXBqUEJFMkdTZw?oc=5",
+   "summary": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 Decrypt",
+   "published": 1796042546,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "9cf527b0304400c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f967bf349742e56f": {
+   "title": "Bitcoin’s Weak November Leaves December Exposed - Bitfinex",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVVFuNlljMmxqZmpkbWQwMi03THpfSGhhOEJEaUp2VHNvLWJvVDJpbGpWZlFKdnRfencxNF9QcWcyQ3VNd0dJbzFMUHJaVEJESDcxZ2NSUHVYU09lcXNTZFV4OFVnV3FuakhYam5Wdlh5SG1MaGRjQVFlY29HVHNOaVdKSUhpQUtWNlVHNm03ZHJsQQ?oc=5",
+   "summary": "Bitcoin’s Weak November Leaves December Exposed Bitfinex",
+   "published": 1796043047,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "f967bf349742e56f",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4b56a1396824836": {
+   "title": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
+   "summary": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily CoinDesk",
+   "published": 1796042267,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "e4b56a1396824836",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "362b464e95aee43c": {
+   "title": "Bitcoin looks for 2018/19 parallels - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEVrZXZJZDBxVnB0a2pVc1ppM05lNU14dTdsa0FZYUtZWGNKXzRxOE9OaktDTjluQ3hpSlUyQ1J2VzdZcUpFYkpySGtOVVJkYUNZTWVXb19vdkY0RUI2ODZQTmtpcG1pTWZkYW9ZbkFla1VTTmNMZjh1T0VfbVczcXUtSl9rOFU3WVJRT2pkZ2IxeDZHak5uZWNFRTgyeDZGdTFfTlVhR00?oc=5",
+   "summary": "Bitcoin looks for 2018/19 parallels TradingView",
+   "published": 1796041560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "362b464e95aee43c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8e20f2f70d47a08": {
+   "title": "SpaceX, Tesla close in on merger deal that could consolidate 30,221 Bitcoin under one company - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WeUttR1lMdU9kVXBLenpZdUtqWXZaTWxWV25rRFA0X0JEUC1hcm1ESDFhc2t0ZVZlMXhyZHhrY3J5WFlmVXFHODJTQnprdlRHbDJrSm95YXVKWVhSSlR3aEQ1RVJHenRUdmJiRVlGdl8?oc=5",
+   "summary": "SpaceX, Tesla close in on merger deal that could consolidate 30,221 Bitcoin under one company Crypto News",
+   "published": 1796042400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "c8e20f2f70d47a08",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "218d7274c783edc3": {
+   "title": "Top-50 Altcoins See No Gains Since Q4 2026 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmZHRi13bGxBZ3JteHF1TEpUblB4dVVFamswbE9fV3pLeEJsdm9LMzhqbnZOT3A3RmZWejAwanVXQjlLWFVIa2ZSeWhGd0pBdzdGV2ljVWFYT21rQnNDNmhBZWdmTy1wc3NZTThpRVpQNlA5ZDhSTUFoWUNHcWVScUtB?oc=5",
+   "summary": "Top-50 Altcoins See No Gains Since Q4 2026 KuCoin",
+   "published": 1796021830,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "218d7274c783edc3",
+   "score": -0.397,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a09177b30759765f": {
+   "title": "USDC and USD1 lead crypto inflows; BNB sees not... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5",
+   "summary": "USDC and USD1 lead crypto inflows; BNB sees not... Pluang",
+   "published": 1796042704,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796043657,
+   "id": "a09177b30759765f",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d5fddb9094e5100": {
+   "title": "5 Things You Need to Know About Monday’s Markets - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWcybnYyaVFuNVBrQUQtLTY0Vld0Z3pMNW1GY3B1T0NVM1F0cmVuc3ZJdGNzdTA4VG9obVVXdE43V0Zsd1FOVnkwUXZPVFZ5bElBT2toNjlKN2NkdjVKNG5MVzNZRXM2ZzZrU1IzZjhUeWtiY05SaFFORzNCeW1nSlFaR1BxUWJHbnk4Xw?oc=5",
+   "summary": "5 Things You Need to Know About Monday’s Markets Investopedia",
+   "published": 1796042229,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796043657,
+   "id": "5d5fddb9094e5100",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8de9ab45493fd939": {
+   "title": "Gold gains ground but interest rate bets set it up for third monthly decline - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+   "summary": "Gold gains ground but interest rate bets set it up for third monthly decline Reuters",
+   "published": 1796010600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "8de9ab45493fd939",
+   "score": 0.291,
+   "words": [
+    "decline",
+    "gains",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcb33e9a7cb62142": {
+   "title": "Nasdaq 100: Can Buyers Extend the Rebound as Fed and AI Risks Linger? - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3E3QW5FU0RrUU92elFXR2s1N19FSHdCVklUWGFUaHRnUk0yT3djUHVPdEJGbVZxaXQ0NFd0cUx3VGZoQVY3Qlp1ODhFUkhEMXd0c1dhT2JYSkRfTjA2Z2dtdXg1a3RfWnVpeGVHc3dRMnJoZWplZzBpLWotbm9hVXhvX0hQTWdHRWZ4LXFydmZVVkJIQWJUenJfZmpwM2VkRDBQV01wV2xRYkhjZ1lJVmNoU1VDUDRmckE?oc=5",
+   "summary": "Nasdaq 100: Can Buyers Extend the Rebound as Fed and AI Risks Linger? FXEmpire",
+   "published": 1796043212,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "bcb33e9a7cb62142",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe70eeb4450a0a70": {
+   "title": "US Dollar: Fed hike bets support year-end strength - MUFG - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemFqMXUxcmcwdGs0RUR4TFB0OW5uakZsZ3NnWUZSU2loQm1PRjZ3T0hlLUtiTkZ0Zm0tVTFfMmpWZlRyQ0tiMXNaNUVCLURuck1rUGx2bzNIQXRIcHVMVV84OFFRZ3BUbDY2RUhvX2VRZnJoUGFQM3h3aUNyX0dHME05MTc2bWQ3eWl5ME44aThDYXZ4dzU4ckFOMFZ0UQ?oc=5",
+   "summary": "US Dollar: Fed hike bets support year-end strength - MUFG FXStreet",
+   "published": 1796043131,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "fe70eeb4450a0a70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5412bb5576aa1f26": {
+   "title": "Gold edges higher but remains on track for third straight monthly loss By Investing.com - Investing.com South Africa",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGhWWmNNcHZUeFRyVFJtNmxpNVRVNW54UXlrRjY1NXIyN3B6d0hKYU5OdW45WmduYnZXLXFtYkUzYXprcnRMRElxc1V3NmxxWk5HN0lpMDdwaU1yUHc3MkVvcXBoTTViODQ0emhFdEM1dmc0YUJQWV9fVEFmVmpFQ2hTSjVaOEJHMVpONjVFekNVNzhKZUlPcHM5WmUtZ04zd3luWWFIbEtNMDVDZk1aTWtsUW84TlhGR0t4eURJQWJKemF1MUE?oc=5",
+   "summary": "Gold edges higher but remains on track for third straight monthly loss By Investing.com Investing.com South Africa",
+   "published": 1796029096,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "5412bb5576aa1f26",
+   "score": -0.221,
+   "words": [
+    "higher",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a27770b3ddb9216d": {
+   "title": "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSi1UdjNfaGlKd1RjRGN0bWR6WktZZGc1VTF2eUxwaTNNZjNhRk41M2EycHlGS2xZc2lCRUZpbVV5aXdSU1NvSkRCUHNqdFU1Z282VGRfS3g4bTUzd1Y4R19EaFFmRU41V1lNakFWelc4YzRlcjhHVE9DNzkyalVjZDJGdWs5LV8xUmdraGpTRmdOYUpLZy02Sk9lRzNHSWE0cE0tbkx4ZU43Y1lGQ28xVkxSdDNLS3FIMGNxbkpxY2FmU0MtUkRUR2U5QU52Zw?oc=5",
+   "summary": "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets FXStreet",
+   "published": 1796041524,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "a27770b3ddb9216d",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "734bf3be579ede0b": {
+   "title": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nRXJYVkdFcy1jRFVjdXJEMzlBVnlfeFVuTi1xVHl5emhBWTgwbUtWQmhBeGdKMXQ5XzlSak5sMktJaTZTOGZubXFuYU14TkVfVUF0azFsNmtMTmpnZzByYUVUSTBFRk8xNUVQQ3JuOUJMTGZEZHk0?oc=5",
+   "summary": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It AOL.com",
+   "published": 1796041952,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "734bf3be579ede0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1d10db6665759685": {
+   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHc0OHotMUhZcHNmT0hyM1dYbjItcW45OWp4aXpXV3ItUW85R3lOUDBSU095Qnc4X0JTOTUxUnkwaDBnRG1jdU9ZU0Ezb2E4U2pYa1JPWGxfQVgzY3NRaC00OUxOZGRPM0tValhlR3lvWmN1YWY1WFU5dzg4NnJybDhkMmdES2JJamgwdEVYTVRIcFV0N3UwVTBXdHRrbnBaV1hwUkRFUXV6MGdsTjA4elVPQlc?oc=5",
+   "summary": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets marketscreener.com",
+   "published": 1796002995,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796043657,
+   "id": "1d10db6665759685",
+   "score": 0.149,
+   "words": [
+    "hawkish",
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
