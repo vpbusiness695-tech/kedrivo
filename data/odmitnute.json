@@ -1,6 +1,67 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 1,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.928549,
+   "sl": 0.9391595686004406,
+   "sl_initial": 0.9391595686004406,
+   "tp1": 0.912633147099339,
+   "tp2": 0.9073278627991186,
+   "tp": 0.9073278627991186,
+   "qty": 1884.9131232391617,
+   "qty_open": 1884.9131232391617,
+   "risk_usd": 20.0,
+   "notional": 1750.23,
+   "entry_ts": 1796053848,
+   "checked": 1796053848,
+   "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "7",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.928549,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "source": "neplatny",
+   "reject_reason": "celkové riziko účtu je vyčerpané"
+  },
+  {
+   "id": 2,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1633.84,
+   "sl": 1651.9797220486553,
+   "sl_initial": 1651.9797220486553,
+   "tp1": 1606.630416927017,
+   "tp2": 1597.5605559026892,
+   "tp": 1597.5605559026892,
+   "qty": 1.1025527263513155,
+   "qty_open": 1.1025527263513155,
+   "risk_usd": 20.0,
+   "notional": 1801.39,
+   "entry_ts": 1796054482,
+   "checked": 1796054482,
+   "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,11 (32 zpráv za 24 h); trend: cena 1 634 $ pod 50h průměrem 1 651 $; RSI 14: 39",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": "8",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1633.84,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "source": "neplatny",
+   "reject_reason": "ETH už je v otevřených obchodech"
+  }
+ ],
  "closed": [],
  "equity": [
   [
@@ -16,11 +77,11 @@
    2000.0
   ]
  ],
- "next_id": 1,
+ "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796054482,
+  1796055049,
   2000.0
  ]
 }

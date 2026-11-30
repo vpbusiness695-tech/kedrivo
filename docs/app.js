@@ -50,9 +50,9 @@
       return `<div class="sentbar"><i style="left:${left}%;width:${w}%;background:${s >= 0 ? "var(--pos)" : "var(--neg)"}"></i></div>`;
     },
     dir(d) { return d === "long" ? "Long" : "Short"; },
-    header(active) {
-      const pages = [["index.html", "Přehled"], ["charts.html", "Grafy"], ["obchody.html", "Obchody"], ["risk.html", "Rizika"],
-        ["news.html", "Zprávy"], ["kalendar.html", "Kalendář"]];
+    header(active, opts = {}) {
+      const pages = [["index.html", "Přehled"], ["navrhy.html", "Návrhy"], ["vysledky.html", "Výsledky"], ["charts.html", "Grafy"],
+        ["obchody.html", "Obchody"], ["risk.html", "Rizika"], ["news.html", "Zprávy"], ["kalendar.html", "Kalendář"]];
       const nav = pages.map(([h, t]) => `<a href="${h}" class="${h === active ? "active" : ""}">${t}</a>`).join("");
       const stale = D.generated && Date.now() / 1000 - D.generated > 45 * 60;
       let html = `<header class="top"><div class="bar"><span class="brand"><span class="logo"></span>Kedrivo</span>
@@ -60,6 +60,7 @@
         <span class="status" title="${D.generated ? "Aktualizováno " + K.esc(D.generated_text) : ""}"><span class="dot ${stale ? "bad" : "ok"}"></span><span class="txt">${D.generated ? "Aktualizováno " + K.esc(D.generated_text) : "–"}</span></span></div></header>`;
       if (stale) html += `<div class="notice warn">Data jsou stará (${K.ago(D.generated)}). Kedrivo běží každých 10 minut – zkontroluj GitHub Actions.</div>`;
       if (D.errors && D.errors.length) html += `<div class="notice err">Problémy posledního běhu: ${K.esc(D.errors.join("; "))}</div>`;
+      if (D.warnings && D.warnings.length && opts.warnings) html += `<div class="notice warn">Varování: ${K.esc(D.warnings.join("; "))}</div>`;
       document.getElementById("hdr").innerHTML = html;
     },
     sparkline(points, opts = {}) {
@@ -79,6 +80,30 @@
       });
       return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none" role="img">
         ${extra}<path d="${d}" fill="none" stroke="${opts.color || "var(--accent)"}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>`;
+    },
+    // verze 3: tlačítka Beru/Neberu na webu otevřou Telegram bota (web je statický, nemůže zapisovat)
+    tgLink(id, kind) {
+      const u = D.bot && D.bot.username;
+      return u ? `https://t.me/${encodeURIComponent(u)}?start=${kind}_${id}` : null;
+    },
+    typeBadge(t) {
+      return t === "graf" ? '<span class="badge">📈 jen graf</span>' : '<span class="badge blue">📰 + 📈 zprávy i graf</span>';
+    },
+    statusBadge(st) {
+      const m = { novy: ["blue", "čeká"], beru: ["green", "✅ vzato"], neberu: ["", "❌ odmítnuto"], vyprsel: ["", "⌛ vypršelo"], neplatny: ["yellow", "🚫 neplatné"] };
+      const [c, t] = m[st] || ["", st];
+      return `<span class="badge ${c}">${t}</span>`;
+    },
+    lwc(el, height) {
+      const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || undefined;
+      return LightweightCharts.createChart(el, {
+        height, autoSize: true,
+        layout: { background: { color: "transparent" }, textColor: css("--muted") || "#8b95a5", fontFamily: "Inter, sans-serif" },
+        grid: { vertLines: { color: "rgba(46,55,68,.35)" }, horzLines: { color: "rgba(46,55,68,.35)" } },
+        rightPriceScale: { borderColor: "#2e3744" },
+        timeScale: { borderColor: "#2e3744", timeVisible: true, tickMarkFormatter: (t) => { const d = new Date(t * 1000); return d.getUTCHours() === 0 && d.getUTCMinutes() === 0 ? K.day(t) : K.time(t); } },
+        localization: { locale: "cs-CZ", timeFormatter: (t) => K.dt(t) },
+      });
     },
     tradeTable(rows, opts = {}) {
       if (!rows.length) return `<div class="empty">${opts.empty || "Žádné obchody."}</div>`;
