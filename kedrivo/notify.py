@@ -185,7 +185,9 @@ def _brevo_send(subject, html_body, text_body, images, to):
     except ValueError:
         detail = r.text[:200]
     hint = ""
-    if r.status_code == 401:
+    if r.status_code == 401 and "ip address" in detail.lower():
+        hint = " – Brevo blokuje neznámé IP: Security → Authorized IPs → vypnout blokování pro API keys."
+    elif r.status_code == 401:
         hint = " – neplatný BREVO_API_KEY (v Brevu: SMTP & API → API Keys)."
     elif "sender" in detail.lower():
         hint = " – adresa odesílatele není v Brevu ověřená (Senders, Domains & Dedicated IPs → Senders)."

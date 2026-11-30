@@ -78,6 +78,15 @@ API klíče a token Telegramu se **nikdy nepíšou do kódu**. Ukládají se v r
 - GitHub vypíná plánované workflow v repozitáři, ve kterém 60 dní neproběhla žádná aktivita. Hodinové commity dat by tomu měly předejít.
 - Každý běh začíná „načisto“, takže všechno, co si má Kedrivo pamatovat (otevřené papírové obchody, historie), musí být uložené v `data/`.
 
+## Spouštění přes cron-job.org
+Plánované běhy GitHubu (`schedule`) se můžou zpožďovat nebo se u nového repozitáře dlouho nerozjedou. Proto Kedrivo každých 10 minut spouští také služba **cron-job.org** přes GitHub API:
+- URL: `https://api.github.com/repos/vpbusiness695-tech/kedrivo/actions/workflows/hourly.yml/dispatches`, metoda `POST`, tělo `{"ref":"main"}`
+- hlavičky: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`
+- token: fine-grained personal access token jen pro repozitář `kedrivo`, oprávnění **Actions: Read and write**
+- odpověď `204` = běh spuštěn.
+
+Když se sejde běh z cron-job.org s plánem GitHubu, druhý z nich se přeskočí (běh do 6 minut po předchozím úspěšném se nespustí; vynutit jde proměnnou `KEDRIVO_FORCE=1`).
+
 ## Postup zprovoznění
 1. Založit účet na github.com a repozitář `kedrivo`.
 2. V Telegramu vytvořit bota přes @BotFather a uložit token a chat ID do Secrets.

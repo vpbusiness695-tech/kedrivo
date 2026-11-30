@@ -5,7 +5,7 @@ import traceback
 
 from . import (alarms, bot, dashboard, health, macro, market_extra, news, notify, prices, reports,
                risk, sentiment, signals, storage, trades)
-from .config import (IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
+from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
                      PAPER_COINS, WEEKLY_HOUR, WEEKLY_WEEKDAY)
 from .notify import e
 from .util import from_ts, fmt_time, local, now_utc, num, price, ts, usd
@@ -301,6 +301,10 @@ def summaries(ctx, state):
 
 def main():
     now = ts(now_utc())
+    hl = health.load()
+    if os.environ.get("KEDRIVO_FORCE") != "1" and hl.get("last_ok") and now - hl["last_ok"] < MIN_RUN_GAP_MIN * 60:
+        print(f"Předchozí běh proběhl před {(now - hl['last_ok']) / 60:.1f} min – tento přeskakuji (dvojí spuštění).")
+        return 0
     try:
         return run(now)
     except Exception as exc:
