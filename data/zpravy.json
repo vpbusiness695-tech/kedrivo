@@ -5271,7 +5271,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "79f204551d76af3f": {
    "title": "Jim Himes Questions Trump's Nvidia Stake After Huang's Return - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -8385,7 +8385,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "94c7641388aa3a14": {
    "title": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It - 24/7 Wall St.",
@@ -9494,7 +9494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "affc504711272e77": {
    "title": "Major Whale Move on Ethereum: $50 Million Long Position - Kriptofoni",
@@ -12149,7 +12149,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cbfcced335f09b15": {
    "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck - Yahoo Finance",
@@ -12462,7 +12462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "31b761ae5c80f538": {
    "title": "Bitcoin: Record Oversold, Fed Hiking And I'm A Buyer (Cryptocurrency:BTC-USD) - Seeking Alpha",
@@ -13434,7 +13434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6380cdcc48dbbbc9": {
    "title": "Ether falls 27% in November amid $592.7M withdr... - Pluang",
@@ -14204,7 +14204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5b1546a2f3b24547": {
    "title": "Crypto Solana SOL/USD Chart 15 minute - Finviz",
@@ -15136,7 +15136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -15193,7 +15193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -15370,7 +15370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "38b882f9910a4562": {
    "title": "XRP price at Nov 30, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -15389,7 +15389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "835f5dd12749231a": {
    "title": "XRP price at Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
@@ -15408,7 +15408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "9a96c7dde1fa4a29": {
    "title": "$9B drop in November futures trading: Ripple Price Forecast as XRP stalls - www.tmgm.com",
@@ -15703,7 +15703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -16101,7 +16101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16154,7 +16154,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -16484,7 +16484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6a38b051f8177acb": {
    "title": "Can DOGE survive its 90% crash? Unpacking the death of Dogecoin - www.tmgm.com",
@@ -16545,7 +16545,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "6985463499b296b5": {
    "title": "Gemini AI Predicts Dogecoin Bull Run and $1.15 DOGE Peak - Cryptonews",
@@ -19585,7 +19585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -19642,7 +19642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "282eba99b0306155": {
    "title": "Solana node updates require full RPC to access circulating supply data endpoint. - Pluang",
@@ -20774,7 +20774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ab44f351e70aaf4c": {
    "title": "Kobeissi Says Reported Anthropic Finding Unlikely to Affect Bitcoin Today - The Defiant",
@@ -20869,7 +20869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "bf501dc96061d121": {
    "title": "Dogecoin Hits Four-Year Low Near $0.05 - Wisevoter",
@@ -21704,7 +21704,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -22133,7 +22133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "454c55717cb46977": {
    "title": "Threat actor reportedly pitches Telegram bot that drains Kraken accounts via stolen email sessions - PrimeXBT",
@@ -22845,7 +22845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "876178247ca33728": {
    "title": "Cardano price: Hoskinson predicts congressional scrutiny of crypto dealings - ad-hoc-news.de",
@@ -22881,7 +22881,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "80348dac022d20c3": {
    "title": "Australian Dollar flirts with 0.6600 as Fed tightening bets mount - FXStreet",
@@ -23502,7 +23502,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23519,7 +23519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -23935,7 +23935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "6d0785873168fa94": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
@@ -24005,6 +24005,395 @@
    "kind": "makro",
    "first_seen": 1796063498,
    "id": "8bb6a9d6cf642f5f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "89d8feff3b676661": {
+   "title": "Bitcoin Finds New 2026 Low as Strategy Makes New Buy -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXQxNWlQM0M1Y1pmY015Q2VxOXFlUVVSOUlUbFVyOHNmcXpock1NNUhOdnpoMlZaazlsQzhLSkM4eDZvUUlPRy1yODUzVkpaNGpwLXZ0TzdFMkJzZ295dGRXRXh5NzZNcWgtNnFpaFEwdnk2YXl5VzNMb3BWYXZJREJoWGVGLV9CUWZuZWpFd1phRlh1UzNBbkxqWjY?oc=5",
+   "summary": "Bitcoin Finds New 2026 Low as Strategy Makes New Buy -- Market Talk Moomoo",
+   "published": 1796063640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "89d8feff3b676661",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d40c09e03180d58": {
+   "title": "Bitcoin Risks 'True Violence' Below $59,000, Analysts Warn - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR29DWE5OV1NLWG1TS3IxMmpfem1hYzRKYXlCWHd0T0IxckltaG9YVmRzZm04MjJtVEZYTnVQb0lBS2EtX0hQRkplTEFkd0IwMENubEZyS0tEZVJjVUJjT0JEY3dzUmU4VkJiVHdaWUNJeEJ6OW9KbWlzWDVPem1xZkVhRHpJMTkxQnloQ0FCbzRCLUtaU1BkVGNxb0NmVDF3Q1NOTmh5QmZNMW80S2FJZ1BxLTEwUQ?oc=5",
+   "summary": "Bitcoin Risks 'True Violence' Below $59,000, Analysts Warn Benzinga",
+   "published": 1796063346,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "8d40c09e03180d58",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c9e48eb1277d637": {
+   "title": "Binance's emergency fund is fresh out of bitcoin, but there is some good news - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzJfVlM4dVBsM3FwUllpcGFQVDdrM2tGdWFheGQ3OXNGQzNwUVMxU1M4U2VtUno4STFVLWQxRDZQZ1lHaDlXQWZIejNDNEFWd0tvMHRxX1paRGFGWEJIeXEtSlNpdTJHMWYxVE0wOG5wLUF4TDF1c1dCRHVJM3U2TExpVGpvY3dEazI5LXlMOXZjNHNUc092eUxvdHBiVjd4bEg4RjBWMzFoNFpibnpDV2dLNkFtakk2MGN5MjZ6SQ?oc=5",
+   "summary": "Binance's emergency fund is fresh out of bitcoin, but there is some good news Yahoo Finance",
+   "published": 1796061600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "8c9e48eb1277d637",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "82f5082673a48fcc": {
+   "title": "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnI0OHI4cUxHNVBkMnBuQW5MTlNKTnpVVGdyRGJYS0VVaXdyYVo4OUQtc0RXci0tb05GMFBVWkZlejFHTnFSdFBkdHlCbzZvVmlHaE96YjhNTUVaR0I5RmNWNnBXb3N5OW5LaDFRRWQ2STVBRWFsY3ZrWlVoOWh5MTdrQ3Rhd21kTGx4UzJOSFl5Vl9RZkpHWmlpaGJzdzg2WmZjWmF2WnNLNVBiTXVKMGdGZ2U0aHR1WThZ?oc=5",
+   "summary": "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization CryptoRank",
+   "published": 1796058178,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "82f5082673a48fcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ab8bec62fcb1178": {
+   "title": "ETH price range on Nov 30, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JWUEo5bHpXU1lPV2QtakFIUHV5YjF1bWx2SFdIejRxZ2oyVEkwYlJPa3dXS1FlSXc0bXdyOEhsVERhTkJWWm9oUVpTaVl5SUc1RGd6M01sZl9ablB2bFNOMzhBc0VVcXhGX25RVDdqNVdsV0hCaXRvMTIzV040TGd5QUN3QnQyWHlDb29EeW95MnA2ZFpHaWVJRjJsX1dCbnpaZk5MWEhKV2RXRHFZbkFObkM0dw?oc=5",
+   "summary": "ETH price range on Nov 30, 2026 at 1pm EST Crypto Prediction Market Robinhood",
+   "published": 1796058394,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "8ab8bec62fcb1178",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "de09212090504313": {
+   "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzdKMWFYSFRMazNSZGRydTBzTGl3LV85Y1NqZFJBWmFnc2p4bkFDcE4wVVBLSUFVbkdRTUtIempJUkNBV2pYckJCRW53TkxHMFh3cWhJQ1BRUXd3ZDZITmU5NWMwUFREaktsRHAtSWQwWWtvNzYxcUtjcTlaVnk3ZUh2aVkxRGtzd0pJbVlWT0R5NUpMQVM5U3VUNUVYTDlwWkk3dFhJbmZPTUZFZExaaWszT0JiejdBb1NlazR1ZFVkVXVJRFRZWTFaV1dObm1v?oc=5",
+   "summary": "Solana Price Prediction for December 2026 24/7 Wall St.",
+   "published": 1796056020,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "de09212090504313",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "7ee872529a8ab301": {
+   "title": "Ripple’s RLUSD climbs the stablecoin ranks with $2.807 billion in supply - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xYjRpN3hNNlVNeVdFWExsQTBON1pEMnVpS0Y2a1JnYTZ1OW5ZQUZxQXBYVGhQVEtjcmNOdmVXYVRUczg0Yl9DWXNzclA1a3hyenZqZTB6Z25MNUhuVTBGdllpYW52RTM4b3JZaEFhLWZXeml1?oc=5",
+   "summary": "Ripple’s RLUSD climbs the stablecoin ranks with $2.807 billion in supply Crypto Briefing",
+   "published": 1796062847,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "7ee872529a8ab301",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2051bb8f73f2bc0a": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796004900,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "2051bb8f73f2bc0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0a89f5b8ec983713": {
+   "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWmNMdEVYUmNpUXF2ZFM1S01KTHdFRjNMbjBYRmFPSk5JSzdUSnBaOTJDRkNnMnFXUDJDR3pPSUJDNURIX3E3WklhbGNlODg1YUhROVl0b1lZUQ?oc=5",
+   "summary": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% www.tokenpost.com",
+   "published": 1796061848,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "0a89f5b8ec983713",
+   "score": -0.716,
+   "words": [
+    "falls",
+    "outflow",
+    "record"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d61a2a0459f1ba3a": {
+   "title": "A First for Malaysia: Bitcoin Investment Comes to Stock Brokerage Accounts - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaXdoQWEzT1phaHdGWGRLLTVldWxMbGl6V0ZIakQ4bzg4c1JuUENfeGxqYnZhU1FSaHFjRm5aZkc5YUdjTkV5U2FwdjEzbXBZMW5Fb2FvLTdqRXFqbVJza01HUGZYcG9nSHh2Ti1sa3lkcXNyMkR6dGd3XzBxLXRQdUxzUHo5LUxkV1VjNERPcW9aZ3dEVlRGRnUxc2x0TTVEWGNsbFdzTUVTajVIRE55dV9R?oc=5",
+   "summary": "A First for Malaysia: Bitcoin Investment Comes to Stock Brokerage Accounts Koin Bülteni",
+   "published": 1796052919,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796064053,
+   "id": "d61a2a0459f1ba3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dda2a4394fa155b": {
+   "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUFkR2pseXF6b2V6OXlqY0IzZlRrUXFybHpsRVIwaFNmWFdaQm9uZG1UbkpFX3FwVWg2am9iNGtoZDZrVTZPU1ZOU3hoVEFnWGZVaUc5S0ZMb2tlX3lxV3hINFJfcVpDb2JOVGMzeEJaNVN6UmZjbHN2czY3SzQtaVhCb0RKOUpoS2ZQMTc5aG5pZ0JFWVlDSzV6QnIzTEh0?oc=5",
+   "summary": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return Yahoo Finance",
+   "published": 1796041802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "3dda2a4394fa155b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aab6623bfb61fd4b": {
+   "title": "5 things to know about Ro Khanna’s stock trading controversy - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNURsWnNVajlFTnNtLTJLa2pZMmhaMmt3aUhyWjZ4bTd4c2dSTW5YSVY4SGotUExuUl94ZjgyM1hVOHlSdk11dkZBdHoxWU1Gd2R1TzJ6WFMwUkhyMURkRUo1WWxVSlhJYjBfQUFqSFlyYjhKaUgwZkU1TFhIZmRIcUFB0gGHAUFVX3lxTE5oZ1hQbGhvTThHY3BwMWdDS0ViTFR4RmQtTDVEQUpqZWFnM01BUzdNNm42MkpwSUNmQlFNU1d3V0ZyLU9HTEVjNkYteDZqR1NMNlI4MTVPX0ROUDF0NkhBX0VaUV91cGxfMFVub0Exd01ia2ZXUzlaOWNQX2VZVm5HWlIwcFdxQQ?oc=5",
+   "summary": "5 things to know about Ro Khanna’s stock trading controversy The Hill",
+   "published": 1796062260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "aab6623bfb61fd4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88bd948a7da063fb": {
+   "title": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmo4QkFkaUtGYVBpTFROUEkxQmNEWG5uZFZYTHZ2MVk3MzV4TUp2MDlzQ24tTGtJWnFDYlB6YkpMUXpVb2dFLU9Xek1GSzJZWUVxeGllVjFWMW5hUTJmMW9NS1lEaGRFME1MaXN3dW9zbEVkNGR4a0Q5QzU1WXRaVTFQV003UWg2V0RQcTZCOFhGZHpHNHRWY2hYUQ?oc=5",
+   "summary": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. Yahoo Finance",
+   "published": 1796041802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "88bd948a7da063fb",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1124cdf90d5d4f39": {
+   "title": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmJKQlhPNnNaWW50RDRKdmcyWFZlTV9xNWVDUzMzam9aV3hURmVvUElPZjZGcXJDVllYWFotcm5DTWswaXR2M2lMNkVYVW5iNlNwbW9td1JkSGlId3l2UjY3Q2E2VDM0LW9CVUZSam5CZ2dWaGREOGFCOHdKOXBZOTMxUlo4ZmdUS0NvSg?oc=5",
+   "summary": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? Yahoo Finance",
+   "published": 1796062022,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "1124cdf90d5d4f39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "60cba47634b60307": {
+   "title": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2VINGptNTFXQ3MxWlNMYTBwUmE2U3d1S3F5VjFfWkZCUDVFSUNzMmdqd3g5Q3Ezc3l3RTdaQU1obkF5ZjZjWE9Zd3N6dHEtWURnajM1TkZ4dVFRaXZOalgxeFZpU3BEdklaVENYUGg2QzJZcHNCUnZPajV4MlU1WnZyQzNGZ09LVGVFc01EZThpS0JmeFg1SUVB?oc=5",
+   "summary": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). Yahoo Finance",
+   "published": 1796061121,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "60cba47634b60307",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ebac7384c8c01f70": {
+   "title": "The Real Nvidia GTC Is Happening on Capitol Hill This Week - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0FxaFBydW9jSF9GWVh5ZTYySWYtZXVJRkRXZ2trX2luWkxDa3Exa0owWmFZcTdjSnRVbDY5aTRiTWZYVEFMWk5oZGI3TkVPQnhtbDUtMVpOWVNlWXFKZ1dqS3BOU19LZkRidHhzWUxMeWQyVjhPbUhCZ1hCNUhKbGhQNA?oc=5",
+   "summary": "The Real Nvidia GTC Is Happening on Capitol Hill This Week Barron's",
+   "published": 1796063340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "ebac7384c8c01f70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14fa510637d923a6": {
+   "title": "Ro Khanna’s family sold Nvidia shares weeks before Jensen Huang scandal - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOazVBbEJLLTR6T1VjOVAxZi14SDFpX1JjWmpXNHFVWDBIeXlRZHRxblBUYjVoRzdFa0NxQjUxUDI1TTRITDN2aEFNckNVS1pnLVZ4WmZxMWxKRzl1OWVRd0hxdEtjT1VCVkx5RFVNZ2JYNm5KVE4xMG14S1F4R3I4bUU1eEs4Nmd3ZWVxazkwM1NfQXl6cDRBSGlOZ2xIRDBEdnhrUWpWSVUtbjNmMkE?oc=5",
+   "summary": "Ro Khanna’s family sold Nvidia shares weeks before Jensen Huang scandal The American Bazaar",
+   "published": 1796063383,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "14fa510637d923a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "428fff72481dafe4": {
+   "title": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1o3NjdHQkhqTFhPY3JzWkJKeEliMUZpUEVrd1Vza0RZb0J3dnNFOUZmV2YxVjBwbklmLW5EZXpnVjhHLXVpYTNBZ0tTTmZzQjJ4ZzkybTB0dlNxcmdtS2tkSDdEaVlrTmlXVTRlU0wyaFlOYWNrZFV4VjAzaTJpQ0NIZ3JFdTRSNmtiWTRneWVZalZlZ2tYcXVvTQ?oc=5",
+   "summary": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock? Yahoo Finance",
+   "published": 1796062069,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "428fff72481dafe4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "197b982b11386a3a": {
+   "title": "2 AI Stocks Down More Than 25% to Buy Instead of Rushing Into Nvidia - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnphT2RUN0RqQUNVZnAyeTRHWTRGVTR0VTJqaUJJUHRqNlAwR2RrWnBDQ2lLUElSb0ZrVGh0YWVXSFZLNmY4eEp1eHZvTnZEcFJZbXdFQzdBaGxvVlEzT19ZSUxUbVF3M2hVS2V3cWo5UU5MSEZJTHRlZFlCeGxiNkxwVjRXemxjNWtfWjdhNm5MUHRseGRCTDZWSXZZNk5wSzhiandocFduLUswTlJR?oc=5",
+   "summary": "2 AI Stocks Down More Than 25% to Buy Instead of Rushing Into Nvidia The Motley Fool",
+   "published": 1796061606,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "197b982b11386a3a",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "33ab03250e84a14f": {
+   "title": "Nvidia Gets the Attention. This Stock Could Get the Orders. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGVBeHVsNjBmdVNlelJKejlOQmY4ZERWZU1EU0dScHc3MXc0eW16eFhCZ2NzS3Ewc3pqV09YUlJwRkszSzBybm9xeDFOTHNRRV9ZaVpCTzVYbUplQktxQmI2Q1R4QmFDOXpSelZ6dzFzWFRjVjlHV3l1aGNlVGM1V0lLQmJxeUZxNUx2QVdhcTA5QlI5amI0RUNPT1d4c0U?oc=5",
+   "summary": "Nvidia Gets the Attention. This Stock Could Get the Orders. Yahoo Finance",
+   "published": 1796049199,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796064053,
+   "id": "33ab03250e84a14f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "381c59ca3e799c31": {
+   "title": "Fed Rate Hike On December 9 Firmly Expected - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
+   "summary": "Fed Rate Hike On December 9 Firmly Expected Forbes",
+   "published": 1796063495,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796064053,
+   "id": "381c59ca3e799c31",
    "score": -0.834,
    "words": [
     "rate hike"
