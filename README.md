@@ -11,12 +11,12 @@ hlídá mé skutečné obchody, odpovídá v Telegramu, posílá e-maily a gener
 - **Návrhy:** skóre kvality 0–100 (min. 60), stop-loss 1,5 × ATR, cíl 1 (1,5R, polovina) a cíl 2 (2R), platnost 2 h, tlačítka ✅ Beru / ❌ Neberu.
 - **Obchody:** papírové (automaticky), moje (✅ Beru, hlídání SL a cílů, připomínka posunu SL na vstup), odmítnuté (dopočítá výsledek). Deníky v `data/denik_*.csv`.
 - **Telegram bot:** /navrh, /stav, /obchody, /navrhy, /riziko, /zpravy, /graf, /vysledky, /ticho, /hlasite, /kalendar, /alarm, /alarmy, /zrus_alarm, /zavri, /rano, /tyden, /pomoc.
-- **E-mail:** 🚨 důležité zprávy, hodinový souhrn s grafy, ranní přehled (8:00), týdenní report (neděle 20:00).
+- **E-mail (Brevo API):** 🚨 důležité zprávy, hodinový souhrn s grafy, ranní přehled (8:00), týdenní report (neděle 20:00).
 - **Hlídač:** 3 selhání v řadě → „Kedrivo nefunguje“, po obnovení „✅ Kedrivo znovu běží“, upozornění na vynechané běhy.
 - **Dashboard:** Přehled (mind map), Grafy, Obchody, Rizika, Zprávy, Kalendář a alarmy.
 
 ## Zprovoznění
-1. Secrets (Settings → Secrets and variables → Actions): `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `SMTP_USER`, `SMTP_PASSWORD` (heslo aplikace Google), `EMAIL_TO`; volitelně `COINGECKO_API_KEY`.
+1. Secrets (Settings → Secrets and variables → Actions): `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `BREVO_API_KEY`, `SMTP_USER` (odesílatel ověřený v Brevu), `EMAIL_TO`; volitelně `COINGECKO_API_KEY`. Test e-mailu: Actions → Kedrivo → Run workflow → „test_email“.
 2. Settings → Pages: branch `main`, složka `/docs`.
 3. Actions → *Kedrivo* → *Run workflow*.
 4. V Telegramu napiš botovi `/pomoc`; na tabletu otevři dashboard a zvol „Přidat na plochu“.

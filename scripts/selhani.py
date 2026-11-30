@@ -58,6 +58,20 @@ def telegram(text):
 
 
 def email(subject, text):
+    key = "".join(os.environ.get("BREVO_API_KEY", "").split())
+    to_list = [a.strip() for a in os.environ.get("EMAIL_TO", "").replace(";", ",").split(",") if a.strip()]
+    sender = os.environ.get("EMAIL_FROM", "").strip() or os.environ.get("SMTP_USER", "").strip() or (to_list[0] if to_list else "")
+    if key and to_list and sender:
+        body = json.dumps({"sender": {"name": "Kedrivo", "email": sender}, "to": [{"email": a} for a in to_list],
+                           "subject": subject, "textContent": text}).encode()
+        req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", body, method="POST",
+                                     headers={"api-key": key, "content-type": "application/json", "accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.status in (200, 201, 202)
+        except OSError as exc:
+            print(f"E-mail (Brevo) chyba: {exc}")
+            return False
     user, pwd, to = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD"), os.environ.get("EMAIL_TO")
     if not (user and pwd and to):
         print("E-mail není nastaven.")

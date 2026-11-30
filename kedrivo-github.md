@@ -3,7 +3,7 @@
 ## Rozhodnutí
 - Kedrivo neběží na vlastním hardwaru. **Každých 10 minut** ho spouští **GitHub Actions**.
 - Dashboard je statická webová stránka na **GitHub Pages** a otevírá se v prohlížeči na tabletu, kde je přidaná na plochu jako appka.
-- Upozornění chodí přes **Telegram** (interaktivní bot) a **e-mail** (Gmail SMTP).
+- Upozornění chodí přes **Telegram** (interaktivní bot) a **e-mail** (Brevo API; Gmail SMTP Google ze serverů GitHubu blokuje).
 - Na VPS nebo Raspberry Pi se přechází až ve chvíli, kdy tohle přestane stačit. Kód se kvůli tomu nepřepisuje.
 
 ## Jak to funguje
@@ -56,8 +56,9 @@ API klíče a token Telegramu se **nikdy nepíšou do kódu**. Ukládají se v r
 | Secret | K čemu |
 |---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | bot Kedrivo (bot odpovídá jen na tento chat) |
-| `SMTP_USER` | Gmail adresa, ze které se posílá |
-| `SMTP_PASSWORD` | **heslo aplikace** Google (Účet Google → Zabezpečení → Dvoufázové ověření → Hesla aplikací), ne běžné heslo |
+| `BREVO_API_KEY` | klíč k Brevo API – přes něj chodí e-maily (Gmail SMTP je ze serverů GitHub Actions blokovaný) |
+| `SMTP_USER` | adresa odesílatele (musí být v Brevu ověřená jako sender) |
+| `SMTP_PASSWORD` | heslo aplikace Google – jen záloha pro běh mimo GitHub (např. na vlastním PC) |
 | `EMAIL_TO` | kam e-maily chodí |
 | `COINGECKO_API_KEY` | volitelné, bezplatný demo klíč – méně odmítnutých dotazů |
 
@@ -72,6 +73,7 @@ API klíče a token Telegramu se **nikdy nepíšou do kódu**. Ukládají se v r
 
 ## Omezení, se kterými počítat
 - Plánované běhy na GitHubu se můžou zpozdit o několik minut (výjimečně je GitHub i vynechá – Kedrivo pak upozorní na mezeru delší než 45 min). Odpověď bota proto přijde do ~10 minut; na reakci v řádu sekund to stavěné není.
+- Gmail SMTP z GitHub Actions nefunguje (Google utne přihlášení i se špatným heslem), proto e-mail jde přes Brevo API. Test: Actions → Kedrivo → Run workflow → zaškrtnout „test_email“.
 - Každý běh commitne data, takže repozitář pomalu roste (desítky MB měsíčně). Jednou za čas jde historii `data/` a `docs/` zkrátit.
 - GitHub vypíná plánované workflow v repozitáři, ve kterém 60 dní neproběhla žádná aktivita. Hodinové commity dat by tomu měly předejít.
 - Každý běh začíná „načisto“, takže všechno, co si má Kedrivo pamatovat (otevřené papírové obchody, historie), musí být uložené v `data/`.

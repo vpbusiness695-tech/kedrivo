@@ -1,7 +1,10 @@
-"""Odesílání: Telegram (bot Kedrivo) a e-mail (Gmail SMTP).
+"""Odesílání: Telegram (bot Kedrivo) a e-mail.
+
+E-mail jde přes Brevo API (HTTPS), pokud je nastaven BREVO_API_KEY – Gmail SMTP je ze serverů
+GitHub Actions blokovaný. Bez Brevo klíče se zkusí Gmail SMTP (funguje např. při běhu na vlastním PC).
 
 Tajné údaje se čtou jen z proměnných prostředí (GitHub Secrets):
-TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, SMTP_USER, SMTP_PASSWORD, EMAIL_TO.
+TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, BREVO_API_KEY, SMTP_USER (odesílatel), SMTP_PASSWORD, EMAIL_TO.
 """
 import html
 import io
@@ -124,8 +127,97 @@ MAIN_KEYBOARD = {
 
 # ---------------------------------------------------------------- E-mail
 
+def _smtp_creds():
+    """Hodnoty secrets očištěné o mezery a nové řádky (časté při kopírování).
+    Heslo aplikace Google se zobrazuje se mezerami („abcd efgh …“) – ty se odstraní."""
+    user = os.environ.get("SMTP_USER", "").strip()
+    pwd = "".join(os.environ.get("SMTP_PASSWORD", "").split())
+    to = [a.strip() for a in os.environ.get("EMAIL_TO", "").replace(";", ",").split(",") if a.strip()]
+    return user, pwd, to
+
+
+BREVO_URL = "https://api.brevo.com/v3/smtp/email"
+
+
+def _brevo_key():
+    return "".join(os.environ.get("BREVO_API_KEY", "").split())
+
+
+def _sender():
+    """Odesílatel: EMAIL_FROM, jinak SMTP_USER, jinak první adresa z EMAIL_TO (v Brevu musí být ověřený)."""
+    user, _, to = _smtp_creds()
+    return os.environ.get("EMAIL_FROM", "").strip() or user or (to[0] if to else "")
+
+
 def email_enabled():
-    return bool(os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD") and os.environ.get("EMAIL_TO"))
+    user, pwd, to = _smtp_creds()
+    if _brevo_key():
+        return bool(to and _sender())
+    return bool(user and pwd and to)
+
+
+def _brevo_send(subject, html_body, text_body, images, to):
+    """Brevo API přes HTTPS (Gmail SMTP je ze serverů GitHubu blokovaný). Grafy jdou jako přílohy."""
+    import base64
+    import re
+    if images:
+        html_body = re.sub(r'<img src="cid:[^"]+">', "", html_body)
+        html_body = html_body.replace("</body>", '<p style="color:#93a1b0">Grafy jsou v příloze e-mailu.</p></body>', 1)
+    payload = {
+        "sender": {"name": "Kedrivo", "email": _sender()},
+        "to": [{"email": a} for a in to],
+        "subject": subject, "htmlContent": html_body,
+        "textContent": text_body or _strip_tags(html_body)[:5000],
+    }
+    if images:
+        payload["attachment"] = [{"name": f"{n}.png", "content": base64.b64encode(png).decode()}
+                                 for n, png in images.items()]
+    try:
+        r = requests.post(BREVO_URL, json=payload, timeout=30,
+                          headers={"api-key": _brevo_key(), "accept": "application/json"})
+    except requests.RequestException as exc:
+        return f"Brevo nedostupné: {exc}"
+    if r.status_code in (200, 201, 202):
+        return None
+    try:
+        j = r.json()
+        detail = f"{j.get('code', '')}: {j.get('message', '')}"
+    except ValueError:
+        detail = r.text[:200]
+    hint = ""
+    if r.status_code == 401:
+        hint = " – neplatný BREVO_API_KEY (v Brevu: SMTP & API → API Keys)."
+    elif "sender" in detail.lower():
+        hint = " – adresa odesílatele není v Brevu ověřená (Senders, Domains & Dedicated IPs → Senders)."
+    return f"Brevo HTTP {r.status_code} {detail}{hint}"
+
+
+def _smtp_send(msg, user, pwd):
+    """Gmail: nejdřív port 465 (SSL), při chybě 587 (STARTTLS). Vrací None nebo popis chyby."""
+    errors = []
+    for port in (465, 587):
+        stage = "spojení"
+        try:
+            ctx = ssl.create_default_context()
+            if port == 465:
+                s = smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ctx, timeout=30)
+            else:
+                s = smtplib.SMTP("smtp.gmail.com", 587, timeout=30)
+                s.ehlo()
+                s.starttls(context=ctx)
+                s.ehlo()
+            with s:
+                stage = "přihlášení"
+                s.login(user, pwd)
+                stage = "odeslání"
+                s.send_message(msg)
+            return None
+        except smtplib.SMTPAuthenticationError as exc:
+            return (f"Gmail odmítl přihlášení ({exc.smtp_code}). Zkontroluj SMTP_USER (celá Gmail adresa) a "
+                    "SMTP_PASSWORD (heslo aplikace, ne běžné heslo; dvoufázové ověření musí být zapnuté).")
+        except (smtplib.SMTPException, OSError) as exc:
+            errors.append(f"port {port}, krok {stage}: {type(exc).__name__}: {exc}")
+    return "; ".join(errors)
 
 
 def send_email(subject, html_body, images=None, text_body=None):
@@ -134,13 +226,20 @@ def send_email(subject, html_body, images=None, text_body=None):
         TEST_OUTBOX.append(("email", subject, html_body, list((images or {}).keys())))
         return True
     if not email_enabled():
-        print(f"[e-mail] není nastaven (SMTP_USER/SMTP_PASSWORD/EMAIL_TO) – „{subject}“ neodesláno")
+        print(f"[e-mail] není nastaven (BREVO_API_KEY nebo SMTP_USER/SMTP_PASSWORD, a EMAIL_TO) – „{subject}“ neodesláno")
         return False
-    user, pwd, to = os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"], os.environ["EMAIL_TO"]
+    user, pwd, to = _smtp_creds()
+    if _brevo_key():
+        err = _brevo_send(subject, html_body, text_body, images, to)
+        if err:
+            print(f"[e-mail] chyba při odesílání „{subject}“: {err}")
+            return False
+        print(f"[e-mail] odesláno přes Brevo: {subject}")
+        return True
     msg = EmailMessage()
     msg["Subject"] = subject
     msg["From"] = f"Kedrivo <{user}>"
-    msg["To"] = to
+    msg["To"] = ", ".join(to)
     cids = {name: make_msgid(domain="kedrivo")[1:-1] for name in (images or {})}
     for name, cid in cids.items():
         html_body = html_body.replace(f"cid:{name}", f"cid:{cid}")
@@ -149,15 +248,12 @@ def send_email(subject, html_body, images=None, text_body=None):
     related = msg.get_payload()[1]
     for name, png in (images or {}).items():
         related.add_related(png, maintype="image", subtype="png", cid=f"<{cids[name]}>", filename=f"{name}.png")
-    try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as s:
-            s.login(user, pwd)
-            s.send_message(msg)
-        print(f"[e-mail] odesláno: {subject}")
-        return True
-    except (smtplib.SMTPException, OSError) as exc:
-        print(f"[e-mail] chyba při odesílání „{subject}“: {exc}")
+    err = _smtp_send(msg, user, pwd)
+    if err:
+        print(f"[e-mail] chyba při odesílání „{subject}“: {err}")
         return False
+    print(f"[e-mail] odesláno: {subject}")
+    return True
 
 
 def tg_to_html(text):
