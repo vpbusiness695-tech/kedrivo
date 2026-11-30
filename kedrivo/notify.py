@@ -263,18 +263,16 @@ def tg_to_html(text):
     return text.replace("\n", "<br>\n")
 
 
-EMAIL_CSS = ("body{background:#0f1419;color:#e6ebf1;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;"
-             "font-size:15px;line-height:1.5;padding:16px}a{color:#5fb3f9}"
-             ".box{background:#171d25;border:1px solid #2a3440;border-radius:12px;padding:14px;margin:0 0 14px}"
-             "img{max-width:100%;border-radius:8px}")
-
-
 def email_html(title, body_html, url=None):
-    foot = f'<p><a href="{e(url)}">Otevřít dashboard</a></p>' if url else ""
-    return (f'<!doctype html><html lang="cs"><head><meta charset="utf-8"><style>{EMAIL_CSS}</style></head>'
-            f'<body><h2>{e(title)}</h2>{body_html}{foot}'
-            f'<p style="color:#93a1b0;font-size:12px">Kedrivo – papírové obchody a návrhy nejsou investiční doporučení.</p>'
-            f'</body></html>')
+    """Obecný e-mail ve světlém vzhledu. <div class="box">…</div> se převede na kartu."""
+    import re
+    from . import emails
+    blocks = re.findall(r'<div class="box">(.*?)</div>', body_html, flags=re.S)
+    rest = re.sub(r'<div class="box">.*?</div>', "", body_html, flags=re.S)
+    cards = "".join(emails.text_card(b, important="🚨 DŮLEŽITÉ" in b) for b in blocks)
+    if rest.strip():
+        cards += emails.card(rest)
+    return emails.wrap(title, cards, url)
 
 
 # ---------------------------------------------------------------- jednou a dost
@@ -308,8 +306,7 @@ def important(sent, key, text, *, email=True, photo=None, markup=None, url=None,
     mid = send_photo(photo, full, markup=markup) if photo else send(full, markup=markup)
     if email:
         plain_subject = subject or ("🚨 Kedrivo: " + _strip_tags(text.split("\n", 1)[0])[:90])
-        send_email(plain_subject, email_html(plain_subject, f'<div class="box">{tg_to_html(full)}</div>'
-                                             + ('<img src="cid:graf">' if photo else ""), url),
+        send_email(plain_subject, email_html(plain_subject, f'<div class="box">{full}</div>', url),
                    images={"graf": photo} if photo else None)
     sent.mark(key)
     return mid or True
@@ -322,7 +319,7 @@ def _strip_tags(s):
 
 # ---------------------------------------------------------------- grafy
 
-def chart_png(sym, market, sig=None, trades=(), hours=48):
+def chart_png(sym, market, sig=None, trades=(), hours=48, light=False):
     """Graf s 50h průměrem, úrovněmi vstupu, stop-lossu a cílů."""
     import matplotlib
     matplotlib.use("Agg")
@@ -351,14 +348,14 @@ def chart_png(sym, market, sig=None, trades=(), hours=48):
 
     plt.rcParams.update({"font.size": 11})
     fig, ax = plt.subplots(figsize=(9, 4.8), dpi=110)
-    bg, fg, grid = "#0f1419", "#d8dee9", "#2a313c"
+    bg, fg, grid = ("#ffffff", "#1d2430", "#e6e9ef") if light else ("#0f1419", "#d8dee9", "#2a313c")
     fig.patch.set_facecolor(bg)
     ax.set_facecolor(bg)
-    ax.plot(xs, ys, color="#5fb3f9", lw=1.8, label=f"{sym}/USD")
+    ax.plot(xs, ys, color="#2f6fe4" if light else "#5fb3f9", lw=1.8, label=f"{sym}/USD")
     if sma_x:
-        ax.plot(sma_x, sma_y, color="#e5c07b", lw=1.2, ls="--", label="průměr 50 h")
+        ax.plot(sma_x, sma_y, color="#c08a1e" if light else "#e5c07b", lw=1.2, ls="--", label="průměr 50 h")
     if sig:
-        levels = [(sig["entry"], "#d8dee9", "vstup"), (sig["sl"], "#ef5350", "stop-loss")]
+        levels = [(sig["entry"], fg, "vstup"), (sig["sl"], "#ef5350", "stop-loss")]
         if sig.get("tp1"):
             levels.append((sig["tp1"], "#7fd1b9", "cíl 1"))
         levels.append((sig.get("tp2") or sig.get("tp"), "#26a69a", "cíl 2" if sig.get("tp1") else "cíl"))

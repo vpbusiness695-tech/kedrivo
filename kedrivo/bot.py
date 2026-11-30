@@ -126,8 +126,9 @@ def send_suggestion(ctx, s, runner, auto, important_alert):
         notify.send_photo(png, head + reports.suggestion_caption(s))
         mid = notify.send(head + text, silent=True, markup=suggestion_markup(sid))
         subject = f"🚨 Kedrivo: návrh {s['coin']} {s['direction'].upper()} (skóre {s['quality']})"
-        notify.send_email(subject, notify.email_html(subject, f'<div class="box">{notify.tg_to_html(text)}</div><img src="cid:graf">',
-                                                     ctx.get("url")), images={"graf": png})
+        png_mail = notify.chart_png(s["coin"], ctx["market"], s, ctx["books"]["papir"]["open"], light=True)
+        notify.send_email(subject, notify.email_html(subject, f'<div class="box"><b>🚨 DŮLEŽITÉ</b>\n{text}</div>',
+                                                     ctx.get("url")), images={"graf": png_mail})
     else:
         notify.send_photo(png, reports.suggestion_caption(s))
         mid = notify.send(text, markup=suggestion_markup(sid))
