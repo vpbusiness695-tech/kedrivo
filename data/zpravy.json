@@ -4572,7 +4572,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -7135,7 +7135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "63ae58e387c17b91": {
    "title": "Nvidia Stock: Congress and GTC Collide This Week - The Motley Fool",
@@ -7906,7 +7906,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d9a675f762422ff2": {
    "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months - Yahoo Finance",
@@ -8409,7 +8409,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ad30bd50f287c1ea": {
    "title": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. - Barchart.com",
@@ -12374,7 +12374,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4f8abcaefba820cb": {
    "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings - The Audubon County Advocate Journal",
@@ -12834,7 +12834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "389da1590fbeb7ee": {
    "title": "Microsoft Keeps Agent Framework Repository Offline",
@@ -13163,6 +13163,198 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a356998ad6700be0": {
+   "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
+   "link": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+   "summary": "Strategy disclosed its largest Bitcoin purchase of the fourth quarter on Monday as its shares faced removal from major global stock indexes. On Nov. 30, the company reported that it acquired 1,195 BTC for $71.5 million between Nov. 23 and 29 at an average price of $59,842. The purchase increased its holdings to 852,500 BTC,… Read the full story on CryptoSlate Understand the crypto stories that mat",
+   "published": 1796052649,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796053248,
+   "id": "a356998ad6700be0",
+   "score": -0.1,
+   "words": [
+    "buys",
+    "purchase",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c7a9eac2fb1e6bd": {
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2NFbUVybzR2SUVNMWFHdGtHUTU5X1ctNkNQVTFkOGIyOG5ISFFtamlKNUlPaFh4NnlodXdYeExraHA2N1cxWjZ2Y05mUklNSzN3Tl9uY1FkdEsydUNhbHRydUNkTFNuMlQtSWE0aVFqOHB0VWxrMXVLbjUyTmRiejN3Rks4dWt1Qm9VenB0WXBrUFZvcmpmYkFSSkY4aFoxUXpmYzBpc1pQTHNZY1pGb2hsbWJLY3M3ZkJVZFNiNkpYOHgydkw5R1AxQlJGTFRS?oc=5",
+   "summary": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in CoinDesk",
+   "published": 1796052316,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796053248,
+   "id": "9c7a9eac2fb1e6bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6be574054a814ed6": {
+   "title": "Capital B’s Bitcoin Treasury Needs a 60% Rebound to Match Its Cost - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUc3Q2xxb2N1dU5HQmxCVGtyODQwR1Z3S015eHRaeFZ4RkZPZVZaekc0SmZkYVlnM3pyaktoOVkwSGRMVjZHLXJiOTI2clJydkU3RXVTUzNlb3lzY1RteUF5ZFlvLTNGMzdYMjRsc3FsazlvMDRvUjY3ZDhKNWVXVGlaVGs0OFN3QnA1dWk3eFp0eFBTVFNYeGQzT014dmM2Q2NXUFZNbktaZEpBR2x6NjVFQWZPZjlrZFZCSml6T0g?oc=5",
+   "summary": "Capital B’s Bitcoin Treasury Needs a 60% Rebound to Match Its Cost TradingView",
+   "published": 1796050507,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796053248,
+   "id": "6be574054a814ed6",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7c28e9829907abb": {
+   "title": "MARA uses Bitcoin sales to close $1.5B Long Ridge deal - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcW1rSG1wUWVUdjFoQi1ZcE1sbGlMTmRIZTlSbl9Zd19QR0M3SXp4TEVsbHNZTkFpdERCckhJNHhRMG9ZU3JBUC1lOWx3MTR2VHc0Y3lRcHo0d0FZT3lJ?oc=5",
+   "summary": "MARA uses Bitcoin sales to close $1.5B Long Ridge deal Crypto News",
+   "published": 1796052919,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796053248,
+   "id": "c7c28e9829907abb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40edb0289fafb04c": {
+   "title": "Lido’s share of staked Ether drops to 21.9%, lowest since March 2022 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmVpU2YxOWFPem5iX3VUQ1VzZ0hvbE9oM0NxbmQ4NXExVmVsOG5VUXluZDFybTZBMTdPQzlKdWFnM2I1YkdpU3V4YzkwQ2Ryalh0aE5vMWNCRkJQS212OEFfYU9oVnFQRU5MNGhaMkloM0RjWmxSdXlLM2xfbUhYYQ?oc=5",
+   "summary": "Lido’s share of staked Ether drops to 21.9%, lowest since March 2022 Crypto Briefing",
+   "published": 1796052751,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796053248,
+   "id": "40edb0289fafb04c",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63e93c91914ce9c7": {
+   "title": "Here’s How Much Traders Expect Nvidia Stock to Move This Week - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZngxUXFvY0YwUTBYTFY1ME5IWlJPTkVYU2xJZVBQR3lSa19FRVFkNjJuZG1qX0FDTU9zS0Q2YXFldVNlMjdLQzREc2ZSMGp5MjNPTTdFRmFsT2wzckdqRl9aNFJnRnlrMHlBYW10RGJrSkhINWJxZktoUmxUS2VhbHdRUjlWaWFEYXZUZmhVVEI5MDhvODM0bFhaZ2tnU0VMemdCQlZzTQ?oc=5",
+   "summary": "Here’s How Much Traders Expect Nvidia Stock to Move This Week Investopedia",
+   "published": 1796050368,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796053248,
+   "id": "63e93c91914ce9c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b83b946a7e3e5d3f": {
+   "title": "Nvidia, Huang, and Why Cultures Outlast Leaders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3JlX3B4UWpST2h6OURBSTRxSzhGTWpFYjFtLTVhelMzMXZfZ21ZZmlkX1NvVEdlNlZrY0paM0cyT2pLQm80Q1NRWkpzOGhvYTFzMVpsU05NeDd3SlhWLTE1SU9Ja2Y1Q2d4bS1obnk5UzNqaG4zVThCSHlBVl9fczlaWnQwRjREQzk0MFhYY1NRdmNiRGNuS3lEcnVKclk?oc=5",
+   "summary": "Nvidia, Huang, and Why Cultures Outlast Leaders Yahoo Finance",
+   "published": 1796050202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796053248,
+   "id": "b83b946a7e3e5d3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e98a365e0d72a9e": {
+   "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPLTJHX1piZ2Q2U0o2WFRINWxWTnZSNmQtNlRJR3JaeFp1N09XQTdJcG9HcFBfWjZUYjB6MkJSNjJJWWhyVl94T2tuUGx3MGRLRGVYRnBYM2dGSDVhemNXUk9sWTh3S0cwZmtNU2l5UTA2STkxLXNWVkp1dWZaXzlNdWh0a0swQzllSXpwTWE1UDd3el95VGlwbmVaVzJUd2R5RUFnTDVJNUN5LW1qMHlCMUhtN1RRME0xY2E3S2ZhN1NnY2R6UXlNd0tsUjhmS2FLOG9oZGx3Zm5IOHZGQnB2YThyc1QzOWdZYkVYWkdCa2R6c29hSl82eWt4THk4djQzM2hqcl84U1B4eWR0OV9ZWWdVU2pSQ3BGaTJjcjVYZGVNSEZwaFFLYU9JcU9NZDBuM0o2NUJIYTZOZ0E?oc=5",
+   "summary": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street The Globe and Mail",
+   "published": 1796037902,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796053248,
+   "id": "3e98a365e0d72a9e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3c249991a9f067f5": {
+   "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUozWF96Y1VHY08yUVNqZ2Zta2xtSUlVdmpmTm8tUzRmazhXT1h5ejgwQ3E3Nk9nYTlSUHVZV3NvYnplTFpvbzhuckkyTHhSM0FqY29uUm0yMkJsa0tHYkhfREpQZGJVcjlXVHdwQXc4MFlzaEJNaXY4SkF0R2VJZ3l5WEFVLV8wRWZJVWRFX2M2T3lyYmtCaGF3UEJaM0xyWmRQemtKQ1NYeHB2bVRZbldiY2FBY2xQ?oc=5",
+   "summary": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING www.tmgm.com",
+   "published": 1796046319,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796053248,
+   "id": "3c249991a9f067f5",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d57bb3156afaefab": {
+   "title": "Rand weakens despite S&P upgrade as firm dollar keeps pressure on emerging markets - thenational.co.za",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2M5WG1ha2kxM0tzam84OVB2Q3c5dmtJOHo4eW1qVVdrUEtFX09SMVNua2dTVXktZl9oQ3JUTWR6bFdzbXB2UFFEQVBEMzBVSkUxbEwzN1RQZzI3dWtHYy03bDFmdldqWml5Mi1XOTZDd1dsQ1NPNWFtbHhsRUM4MHlzcEprMlgtc09iUTFNX0hhUXJ3dVh4M3VCNExyclJmMEJYbk9XYVhxWllDUUxaNGJXUWItanpmQUJYUFA2eVY0dkk?oc=5",
+   "summary": "Rand weakens despite S&P upgrade as firm dollar keeps pressure on emerging markets thenational.co.za",
+   "published": 1796052600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796053248,
+   "id": "d57bb3156afaefab",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
