@@ -5580,7 +5580,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8208cfe3f7460709": {
    "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
@@ -7856,7 +7856,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "8ebf07cb6cbb352c": {
    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
@@ -21947,7 +21947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08edf50b5dc37952": {
    "title": "Trump-Linked WLFI Hits Record Low, Down 71% in a Week",
@@ -23115,6 +23115,347 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1532c4cb6069bf84": {
+   "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+   "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+   "summary": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
+   "published": 1796061797,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "1532c4cb6069bf84",
+   "score": -0.651,
+   "words": [
+    "losses",
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a3d1b5525b55e75": {
+   "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
+   "link": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
+   "summary": "Broadcom’s stock has had a rough year, but Morgan Stanley thinks it could rally more than 50% from current levels.",
+   "published": 1796061900,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796062265,
+   "id": "3a3d1b5525b55e75",
+   "score": 0.336,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5ebb1b996e61a218": {
+   "title": "Bitcoin: Boom or Bust - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ydGtxaEdsV2RRYUdSVlBGWWs4ZVlJdkxDNE5OenNrRnFsa3FZWmhvbUtZZUFBWURNRFVVckJyU2d2dEE2TUI2dzZTYVVpaVlnc2ZXeQ?oc=5",
+   "summary": "Bitcoin: Boom or Bust CNBC",
+   "published": 1796054436,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "5ebb1b996e61a218",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e09ce20d87176a7": {
+   "title": "A $36 Billion Black Hole for Crypto Firms With No Easy Way Out - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTzJWYnVKRTVreU85OHJEN2xtRndFWFdCd0lLS1ozU0RmVnMzMWJWZy1fOHRrSUFfa3R5TVE5Y2FTeTBCZmVMS0VOaFVnRHhRNWZlWk9Db3BJTnZkZ0FvN3E0VGlfWURBMzc5YnFvZlhBRXAtUGU4MGhjWEtERzJLbF9sb0haVWRKN0wtLWF0cnlGWXhVbUV0VDEzckFDYTlla2xoUDdMeTlQM0JiS3picmVB?oc=5",
+   "summary": "A $36 Billion Black Hole for Crypto Firms With No Easy Way Out Bloomberg",
+   "published": 1796057143,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "1e09ce20d87176a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56ab18078f632065": {
+   "title": "IBIT: Bitcoin Is Approaching Attractive Levels For Long-Term Accumulation (NASDAQ:IBIT) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkZLREd2eFcyR2R2NEFySGgxdWRGU002ZWozamlKUTFJZDUycndFSGFHMzF3T0RJOF9JNVhiclY4VzY2YXNmZldhSXdQd3JIQ1I5UHlzcWJmMzlCVlI5VFNnUDhmR29uaHZGZ1c3S2JCREllSm9RS1l6TDhuNzZwRUtuaHBSRGhadHFERHdVRHY5UG9iMXl0Z3NyUFFjakp3Rk00WjZyeUN6ckN1REZSQVE5VQ?oc=5",
+   "summary": "IBIT: Bitcoin Is Approaching Attractive Levels For Long-Term Accumulation (NASDAQ:IBIT) Seeking Alpha",
+   "published": 1796061963,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "56ab18078f632065",
+   "score": 0.537,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9d71450b6828dea": {
+   "title": "BitMine Buys 7,640 ETH, Nears 5% Supply Goal as Chair Warns AI Could Break Encryption - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84MDkxYjAyQ1VueEhXbkV2Mnc2aE1JSkpTN09VTnVhRTlNWkJiY09Sem84NXRFdEN2Zjk2eWZHR0xwM2dJZjU2TzFuMnFZd2tLZ19HbGg0aUJlMmZpM0JNNXJFSlAzb0tEZlI4eDlOdEtfSC1RQXc?oc=5",
+   "summary": "BitMine Buys 7,640 ETH, Nears 5% Supply Goal as Chair Warns AI Could Break Encryption BigGo Finance",
+   "published": 1796059500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "e9d71450b6828dea",
+   "score": 0.0,
+   "words": [
+    "buys",
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52f78e038c7cb1dd": {
+   "title": "World Liberty-linked wallets sold $8.4M in Wrapped Ether and Solana tokens recently - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkZNaWdYQVZWZVY4SlIzd3ZpN0tLYWVhSDR5bEgzdUlJWldLZVBrZzgwV1FzQnlLZDZESXlCMVRFWjVxSVYtMVhoUVh2UDVDN1lSVUF5RjllbDJ3Z3UzYVk4YUZVMUFhdURDSHJ6Qk1XSnBsVmhxSzRKMTBBMkM1c2JpX01tSFBqN3g2aV9pQ0M?oc=5",
+   "summary": "World Liberty-linked wallets sold $8.4M in Wrapped Ether and Solana tokens recently Pluang",
+   "published": 1796062098,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "52f78e038c7cb1dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3ebddd91e83b572e": {
+   "title": "World Liberty-Linked Wallets Sell $8.4 Million in WETH and SOL - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hUklKTFBiclhOcEpDY1kxaU8zUzhEU2NFVEJJN0Z4U2NYTE9qVVZLQUNmRktXYzRZbzZrYW03aFd3bTh2ampLQkFVOEYtUm14LVZfckpXYWh1Zw?oc=5",
+   "summary": "World Liberty-Linked Wallets Sell $8.4 Million in WETH and SOL www.tokenpost.com",
+   "published": 1796060592,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "3ebddd91e83b572e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d81cb099461aadd": {
+   "title": "Solana Co-Founder Yakovenko Proposes Quantum-Resistant Multisig Design - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRUFHYjdOR09Fc09LQnBBZkpfRWxjOE5ES2FNdlkzLWxaYjdDRmVZVWU0dDdDWEFrN3d6NjdGamNVdEF2LWhMUVpNU09qSVVXZXdEM2pGTGN2QzA?oc=5",
+   "summary": "Solana Co-Founder Yakovenko Proposes Quantum-Resistant Multisig Design www.tokenpost.com",
+   "published": 1796060051,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "2d81cb099461aadd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93778b8d35b9042c": {
+   "title": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWdoR0pLYlB5NVRqSmp4NHQtcVZ1OFRHS29rQ0NTR2lJLWE1SEhHTU80enNCaUVTc0k0RHZMRVJmMWlkMkQxd2lwMVhmTFlBZ3VPclNBQ3piazByRWlCcDVOOTVJMkdZM2hDQWRKSHlKRjNfR1A3clFXNXd6XzhZNmJZX0MyVEs0QkF2NE44V2VlTk9JeFdMTTFPNnRsbEJPdnhvcDFyLWJucFd0QjVqQnJrT0RlV3dSZFV4enBVcw?oc=5",
+   "summary": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? 24/7 Wall St.",
+   "published": 1796062020,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "93778b8d35b9042c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f7b83185e800edf": {
+   "title": "Cardano Founder Says Roadmap Complete as ADA Sits 65% Below Year-Ago Levels - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Z1FWNGJvblZ3UGUtb1V6MmtfSTlkMWczZkhHSXkwb1l6UEozWUhYVDVydVJtdVF3clJ1YVVYelNkYVJwWmFXTHF5YVV2VHRQT2I5VEVyOEhLcTItSC1tQzQ5NU0wWTRFSnNFUEJTMXp1TUJRY0E?oc=5",
+   "summary": "Cardano Founder Says Roadmap Complete as ADA Sits 65% Below Year-Ago Levels finance.biggo.com",
+   "published": 1796061900,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "7f7b83185e800edf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "637cc6efdf91121f": {
+   "title": "Cardano Foundation Unveils Free MiCA Tool to Simplify EU Crypto Compliance - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem9kY1NVZmp3aWpSSFlfLXVEV0xrNnZVSXNyTl9PTFhxUUFLWC1maG9RWG9TWUt6VnVaNHNDelI4U0xsNUVad2E0Ym95SEIwQ21iSHZ0aEdoYXBNQ2ZVMHJsZ3FzQjBIODlqUzRzek1OTUl6WjdaT2ViYkl0eEw3dGlXUHRYR09sT084ZzFsTjhTdUI1cEpyd1pCMVVhSFE?oc=5",
+   "summary": "Cardano Foundation Unveils Free MiCA Tool to Simplify EU Crypto Compliance Coin Edition",
+   "published": 1796061492,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "637cc6efdf91121f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f2390c2c1f1bf97": {
+   "title": "Bitcoin Short-Term Holders’ Losses Hit 26%: What Happened After the Previous Three Instances? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUxpMEdLVUd5LUFDU003QzFJd0VzSkFwSkppOGtDU2dDSzFiNXc2bFY5bE9pWGZiY01UeE9NeGhISnFCLWU0ak9CLUNEakV3Q2R4a3VqYUNXVUZicmpCbXFldXBNVlhsdVc5WlVDNHoyZlVwR3puNWFmeTRLbU56aXh0ZDJlR3dOcldNemNpeWdSQkFfNUtXZnBwT2N2TDBDUkxfLVJZTFktckNYcmI4Q2J1QUVOa1htSVNpY00zUnFBT216WHlR?oc=5",
+   "summary": "Bitcoin Short-Term Holders’ Losses Hit 26%: What Happened After the Previous Three Instances? Koin Bülteni",
+   "published": 1796035812,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796062265,
+   "id": "8f2390c2c1f1bf97",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2271fa09bd7844fe": {
+   "title": "House Intel Committee Dropped From Jensen Huang Hearing - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0ljQ01IQVJiWEFFQmlBa0lNaFo0aE9uUmZZUEtlYjFDaFRJS3FLQVVHX2NDUEVwQ3ZHU0ZFajQ4ZVFlYnRFaV9PbjNrT1ZwMGFfLWpRMVRoLWpZbk05NWllRmt5YVpHa0pkdEo3LUFMby00MUc4NmtlbHFRU3lTRHlpMmd5bm5JNUpXdlBwcWtlUS1tSEZBcXQ3MA?oc=5",
+   "summary": "House Intel Committee Dropped From Jensen Huang Hearing Business Insider",
+   "published": 1796060820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796062265,
+   "id": "2271fa09bd7844fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1839f7963be07055": {
+   "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMW9mdGFqdlVLSUxTcllJcFI3YzNhOEpaX2hHd2R1U1A5N0lVdE9qQWtiMktYa0I5UTJlaXJ0elVMRlRFWlZGU0lUMWRPWlVsNm1qT3lfRnd6bHJpTlI0Zl9NUHROSFo2ZXRycGNkN3pTdzl6RjBtWjJBcTV1NUh4cUhGS2h4dHFkVnpXMlhLQ0RxekIxN2w2Z0dLRlhYWDc4YjhvVDhFMmxXelo3RGRnU2hncHVVcjQ?oc=5",
+   "summary": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot MarketWatch",
+   "published": 1796061900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796062265,
+   "id": "1839f7963be07055",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "604715b3e13f1f6d": {
+   "title": "Watch Stocks Rise as Lawmakers Prepare to Grill Nvidia Boss Jensen Huang - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLW95cjhZWUViWmxPWl9CZmJES1VPam5vODBUYURjZ0VyMlVrd2dmcVg0MERQaXVpVXhScVB1aU9DWVByOXVWdkp5ZUxGSkJMMEhKNnFsMFhBUXdoWTNPandWZ1VJNDR0aENkSHlFZ0J4NXpiM0kwR0VaT0xBTk5UczA2MlBTeTZhTF9zSGM0Q2I4Zw?oc=5",
+   "summary": "Watch Stocks Rise as Lawmakers Prepare to Grill Nvidia Boss Jensen Huang Bloomberg",
+   "published": 1796060473,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796062265,
+   "id": "604715b3e13f1f6d",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0620d5a1ce3c3d5d": {
+   "title": "US Treasury yields mixed as investors await November jobs report and key economic data ahead of Fed rate decision | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZGpiRHBBUnZBUTZjaFpSLWRvYUpBSnVONDB0c3g0QlFCMFJWZ3Q5M1R4M2hibnFWaDR0cVl2S0hhdHJCZnJQelo0VWFqQ1pIZVcxSV9Za29zbTlvZWNmSExNT3owc1NuWWN5VEVJYzNsOTJMUG1wTzFKMmY4a282QzRKZE5QVTRJQXIxZU45cHZGUzVtU0N3SmpkUUFTQ1Z3TFpQUWotblJJYUptQmdqc0pOazUzRUpHX2NiQl9UeTM3Q1JOcUFmLVFKdF9CNXl5aFlMSWNaQzdLN250akNEdV9rSVM2Y0xOWS03ODJtRjBWMjJhcE03OU1JZ1RQc09hTHRwMzhKdHd2ZWhvNjl4SjZR0gGXAkFVX3lxTE81N2psQ3lmMTdEMEc5STNuaVllR3NfSmlXVHV3aFp6aHNad2JSMkc3S0RfTUdxTDNabkZRd2ZaRWJRV0YwSGdvdkp1bnNMQlhlaWtGSzlWRnVQdzcxM2xXN3RMVmJxNTlZVzRGOFRVTEdIejhISUJycUJEU1kyUUQyaUo5dWxUQ0pwZXN5WWpiSFRiWVEwUDk0eFBRTTE5Z1ZhcEV2MnJwUjBfdXVjMEgyYm0zUm1JVDlNSDdMX2pkLXVZcTltazlNZ2g2MHpPc05CdEtweUg2NkpiVG5URXdCQk1Idld5OWRrZjBFaEx0YXBKNi1VZk8zTlNWUFA2WGJYcTFyOUpiMG94ZHpOUm95UnlUVjF6Yw?oc=5",
+   "summary": "US Treasury yields mixed as investors await November jobs report and key economic data ahead of Fed rate decision | Hindustan Times Hindustan Times",
+   "published": 1796056483,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796062265,
+   "id": "0620d5a1ce3c3d5d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5da6664d4ac80206": {
+   "title": "Bond traders look to jobs data for clues on Fed rate hikes - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2lmN0NYa0RKeFlCanNzVUdNcHhFMzNkMWo0eEFUNDFheDdobHRyeVpOSFRmVkhOeDdzWkh1M0JoMGxZcVlxU0JSWE43cVllNm82WU1PLTY5SUx4MjFCNjFDTklWOW0tODczUVhfOXR6eU4yNkxlR3JhV0hraXVNUGEtSUNubm9DaTZwS1ZfcjJiNC1peHlXTHgtenliUG5PZ2tlOXhUbC1KekU?oc=5",
+   "summary": "Bond traders look to jobs data for clues on Fed rate hikes JournalArta",
+   "published": 1796061973,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796062265,
+   "id": "5da6664d4ac80206",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
