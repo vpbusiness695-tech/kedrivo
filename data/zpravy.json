@@ -556,16 +556,6 @@
    "first_seen": 1796038689,
    "id": "2131d4eae239416d"
   },
-  "f0444da2e9b0960e": {
-   "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-   "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-   "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
-   "published": 1795874462,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "f0444da2e9b0960e"
-  },
   "c593f4bf9ac634bc": {
    "title": "Daniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold",
    "link": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
@@ -4488,7 +4478,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "316c794bc09a3f6d": {
    "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes",
@@ -7192,7 +7182,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da969c4491c1e24e": {
    "title": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - Yahoo Finance",
@@ -9002,7 +8992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b1c251037c1f3532": {
    "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
@@ -9182,7 +9172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0dfe667ff3bb7694": {
    "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 - Decrypt",
@@ -10357,7 +10347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bcb4a4a7cdbd3610": {
    "title": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow - Barron's",
@@ -10397,7 +10387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bfd15d42bd82c18f": {
    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion - Cryptonews.net",
@@ -10860,6 +10850,475 @@
    "macro": false,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "5c2152b0c7030ef1": {
+   "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+   "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+   "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+   "published": 1796048285,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "5c2152b0c7030ef1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64cdd00659148b0c": {
+   "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI drops it from its indexes. This post Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI first appeared on Bitcoin Magazine and is written by Micah Zimmerman",
+   "published": 1796047443,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "64cdd00659148b0c",
+   "score": 0.462,
+   "words": [
+    "buys",
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0ebdb865a1436b5": {
+   "title": "Spain could freeze crypto accounts for up to five business days",
+   "link": "https://cryptoslate.com/spain-could-freeze-crypto-accounts-for-up-to-five-business-days/",
+   "summary": "If the decree takes effect, Spain’s financial intelligence unit could restrict covered accounts when it finds indications of money laundering or terrorist financing. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796047253,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "c0ebdb865a1436b5",
+   "score": -0.422,
+   "words": [
+    "freeze",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8573d869acc05594": {
+   "title": "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+   "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+   "published": 1796047140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796048342,
+   "id": "8573d869acc05594",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f31d65e3ba1996d3": {
+   "title": "Bitcoin Dented by Forced Liquidations, ETF Outflows -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWVKYVkxYjB6SThINEhnSDRWaHlmLS03SkN3VHR5NFdad3FNa0ZoQktWa3BKeU1rd2pNUjc4cE43c1dKZ1lyaVpSYjY1WG5qdm52VE9DZlVhVlhxai03ZndiSzZEcXdVdDZqZXpTb2ZpZDBqU1hHX0hnVmRVbEtJQ3hoMzJmX0o4aC1kVUtaRmN4SDkwaEVCbnJXU01VUk5NanBSNmo2QnFudw?oc=5",
+   "summary": "Bitcoin Dented by Forced Liquidations, ETF Outflows -- Market Talk Moomoo",
+   "published": 1796047247,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "f31d65e3ba1996d3",
+   "score": -0.96,
+   "words": [
+    "liquidations",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b9c96d25cff29d68": {
+   "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tNklIektJbUJBdDdvQVNkbFhtVU0xbzM3RU1TWmNNZG1oZ1JuNjRxSmE1ak5UOExldGZMaU9UMXhMN0J1NW9CWHFIWS0tQTVVdFRLUTVsa2ROaWt0NmYxSlZGbWQ5RWFwYXBaMUwyeHh0dw?oc=5",
+   "summary": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Bitcoin Magazine",
+   "published": 1796047443,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "b9c96d25cff29d68",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "644ed685e7480b83": {
+   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXp5d2E3UHNKR0wzMWlZSGs2WHg5RnBuVlVQYkdFVHduQmNqelpmdXhtN2NHMjk1Q0hreVlEemo2dGZrUDk0dm1BbHZVWXZZdlhxVnMwOENpRjZkX0N2Vjk4VkxreFhZM0p0VldRUWVJRjVkYk9wdE5vX1Q4RkZoWTJTbWRSd1F3TFVfMDE0THJWV3dIQ2JwYVB0RU85NW5kRGc?oc=5",
+   "summary": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes Decrypt",
+   "published": 1796045879,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "644ed685e7480b83",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c1c14f0062f1b65e": {
+   "title": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQTZ1eUs4TWpSM1lST25ramYtM0F0di1kbjdGMy1mdlhWbThQLWpsRmFnSVVablAzRl9rZVV2Ynk4V1JZbldaMlhNVGQwZk0xSDVjcExDMGJlNzNUSlBGWjlEQWtUaElPemhIMmtnck9rY1M1SWR4YW9iVkxSX3NadmxlT0hvZXFqUFdDQUMzSFp0QjZ2blI3S2VSLUZlQW9aVnBiVXlSbm9iUHRkNVpWa1ZrWG1vTloxWlRjdEdXb2thWGw0bzFRdjVsWEs5OWlwcGxKVC1Eb3hKcldKRHRYdXY0cmJIUnZDajR4MlM5YUtrak1iNGV1R09IRzNEZHRRMzl6VTdUbUlSSDRVUF96QkF3M0Q?oc=5",
+   "summary": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did 24/7 Wall St.",
+   "published": 1796047980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "c1c14f0062f1b65e",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f24595ac4009dce5": {
+   "title": "Bitcoin Falls 23% in November as $16B Open Interest Vanishes – Can a Short Squeeze Push BTC Price to $65,000 in December? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVZrRU5TVVdOQjAxanBSOEtzU3N1LTdSeXlQOVEyZTdmQ0dRd3lwamczZ3NQSWtDcVBNWl9ncHh5dHpGbFg2ZkpyZThQNkEwb1dvdGhKUWF5WWl3Z0JfY3FFcHp5dmdVS1ozcVk3Qlc3SHdac0ZEZ0lldkhlSmFUZEt5dXlBUnpaWjgwRHJrSnI2bWVpQ0VWcDA0bFFpblh1NS1seHFnTm1LaFhWbks0VDZ0UDJTS2RZTk83TndXZ09ySGVuaExYaFYtQmNMWDZRTk5jWUZRQ2RWczZsVFVEdHRzdE1rcHfSAewBQVVfeXFMUDZBdVkzXzJBcjRMeWlDbF9GV3dvWG5FN0tJaW9KU3dHcXNqeGNCS0NCcHV6dVA0cEF6Rk5zaEl5Wko3WElrMGxsVXNNQ3lRNWxJUm1vZkNtNXBBRUFRUTZVLXRvcUpLNjd2Q0ZRYUt4YVZHdkR1OFV5QkJiRTRXTGVCUGlzU1NMdUxRcmdtS29ZWjRKYUdDTWJsMmxpNlBsY1B0V1hXclRnT1gtZXEtdHJ4U1Biak12al85LVRzUWZXb24xSmEzYmZCVXV6SEtLc2RpZDFXQ0RHMTFvU0pWOURBU0dXZGlIR3lSajQ?oc=5",
+   "summary": "Bitcoin Falls 23% in November as $16B Open Interest Vanishes – Can a Short Squeeze Push BTC Price to $65,000 in December? Coinpedia",
+   "published": 1796047302,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "f24595ac4009dce5",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c1e04d33070c56d": {
+   "title": "Bitcoin is on pace for the worst trading month since June 2022 - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTNEOWVSdlFfYTBnWm9kQ2xMOU9TNTd1MUxMa25wdnZWZ1VtaFdzWGd5NXhpcmxPWk4wSEJ3dUd2ZldUVWYxSkJtT3JleFJhdDdEdWY0RENTNGNqMk9XbEk2MVpxOVNWLURVZVRSNENBQ0xkcnJQYXpHNUhTOVdYRW1WZllKMlZ3UmxySmN6dVNvbGVrdEdqblFtb0tCMnBiMlE?oc=5",
+   "summary": "Bitcoin is on pace for the worst trading month since June 2022 Seeking Alpha",
+   "published": 1796048008,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "8c1e04d33070c56d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec335ee7fc7de926": {
+   "title": "Bitcoin outlook: What could move BTC after a bruising November? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZE5uOGtYMlI4Q3ZycmNPTW9WQmNzV3VwU1pGaXpTXzJ0RzZZYzd6bm92QWFYU1dONHBlcDZhQkpETkQxTU54ajNfMkp1dEVFYWFuMUttQjRpeU9RbEVyTzNXRzk2bm5QeFIzekhwamRPU1BpcS0yaWxzTUhRMjl3eEx1bEdPUnZ2TVhkN0JLb3JBV3hZQUljZko3cjl6V0JDb08wTUdJbXI1UUJGZ2R0NldRT3FnT24wNjVELXln?oc=5",
+   "summary": "Bitcoin outlook: What could move BTC after a bruising November? FXStreet",
+   "published": 1796045463,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "ec335ee7fc7de926",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a469c991fd77f98e": {
+   "title": "Bitcoin Below $60,000 as Gains Subside -- Update - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVBjZDZDYldRVVkyMmRzYXdHZXE4WUFpNkh0bmtzMm8tQjBPM0VFekoyMnBLTDNwNmFCaWN5VThxYTlwSVZGOE1WNDc3YUFuaXlEWmFZc0xFZE1IU1NUMEhvVFJXSFR5XzJsMWFBTmdIdU8zTFJ3Q0xhc3dHM2pRVXktWEV4SGRVckowV3ZzM2J0bW1ZOUtwR09HSUhNZw?oc=5",
+   "summary": "Bitcoin Below $60,000 as Gains Subside -- Update marketscreener.com",
+   "published": 1796046527,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "a469c991fd77f98e",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c69c4d0a8889027b": {
+   "title": "Dolomite USD1 Liquidity Falls to 46K Tokens After 25M Withdrawn - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVdLN1I5SEdaYnRIbk90ZVBZd0pzdExxYXBPemUzY0kxVnhLZzdUekJCMGgwSl9BMFB1VkVvZi1uYWhOaGZIMklLUmNPaVB2SjhLbFZwODQ5LWpIcnhBdnpMc2pCNlN1b1hiYkNhMVU0THllcWVkR2F0X3hmZEQ1aXVhbndZRzlyY083bmxOM08ybG1fSER1aHF1NGUtOTlCR191S1pjUQ?oc=5",
+   "summary": "Dolomite USD1 Liquidity Falls to 46K Tokens After 25M Withdrawn Bitcoin Foundation",
+   "published": 1796047236,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "c69c4d0a8889027b",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "215ebb5ad8dae892": {
+   "title": "Tom Lee’s BitMine Buys 7,640 Ethereum as ETH Holdings Reach 6.09 Million - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQtbWNveHZJQndpa3ZOU1lDTFBqbDVfRGpmQXVqa1pYbk5KdXRMaFN2bk4xMHZPU01kZnNLRDRuWVFyVjB0em96a2VqOHlTbUQ2c1dDZGZ4MGJsa19GSGVuTjFpdkJHbmNxS2JtMkhoVklzLXM1cDRpZ3NEYThITktOUktpTHNUZG8zelhkLTdvWExGbmRZ?oc=5",
+   "summary": "Tom Lee’s BitMine Buys 7,640 Ethereum as ETH Holdings Reach 6.09 Million CoinGape",
+   "published": 1796047977,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "215ebb5ad8dae892",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b0927268a0ca132": {
+   "title": "Ethereum price faces short-term drop to $1,000 amid US midterm impact and rate hike fears. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0ZHcmh2WERGdE5qLU9rNXQtYmhpM3FvZjlXcXR5enB0V0hEWFBqRFFxbzBGVDRZdlRCWkNaMFlLLTEyQmJJREEyRUlYYUdmbmxWNXc1TnhUZVA2eWppQW82c0tYZHJSMzVocUhFYW1oWHZHekxKNWlpZ1JGSy1PTzd0ajMzYzh0R09ndXVNT0FjVW9hZ2ZpSWVtRWwtVFg5WDE4ekxaSHlzemUy?oc=5",
+   "summary": "Ethereum price faces short-term drop to $1,000 amid US midterm impact and rate hike fears. Pluang",
+   "published": 1796047645,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796048342,
+   "id": "3b0927268a0ca132",
+   "score": -0.947,
+   "words": [
+    "drop",
+    "rate hike"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3ce3df24a3097156": {
+   "title": "Anthropic’s Amodei outlines five principles for frontier AI laws - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UQW1pNTM3S2FaNVJFMmZBbHJVU0VKRGt6NXcxVmItcXp0cmxheGQtNmZEN0gwclpYdUFxcTVjcG1OV1pCT3NiajJKZENQNEJhTU9Pc3VKRzJRbWFkb2txeVYwS0lPZGdMcE14SUJaa2Y4Q2F1aDZXM2Z2MG8?oc=5",
+   "summary": "Anthropic’s Amodei outlines five principles for frontier AI laws Crypto Briefing",
+   "published": 1796046257,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796048342,
+   "id": "3ce3df24a3097156",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e53ab6234a2d9a2": {
+   "title": "South Korea Delays 22% Crypto Tax as Investors Get Two-Year Relief - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLWZycjNXOU16R2tLcVZfTG1uaXRFSGszOTBZSTJ2WTJlc3FJSFYydlRSU2V0SDMwb1BQRzd3V1VNZ1FGMWpNdTlNcVVSNkx1N2JSQjZRMDlQMnIzbnIzQzVYRFZwT1VkMFFYUUFPQ2F3djVZWW5obW5rT3NRdUN3aGZUbzRjR1JFdHp2SnRpeFZid2RiVVQxTzNlbHRjaDRpbnhSWjB2RFJxRHJzRG9aMWRZS01MWF9Sak1Vd0lRY0xySnc?oc=5",
+   "summary": "South Korea Delays 22% Crypto Tax as Investors Get Two-Year Relief TradingView",
+   "published": 1796040519,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796048342,
+   "id": "1e53ab6234a2d9a2",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5447450c4b6b0c6": {
+   "title": "Trump Crypto Corruption Claims by Cardano's Hoskinson - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRaGlvTDJqOWZPTFpGMlFia25OdDY3TkZVZTlpeTJIV2NjR0FMRHdWWDlwTkRidWN4Skw4T3ZCeUdhVDYxUG9DUmtXLWxteEJ4R1RaazcyZHV3b0hyQWYzc01wcUxza0g5dGdTM09qWQ?oc=5",
+   "summary": "Trump Crypto Corruption Claims by Cardano's Hoskinson The Cryptonomist",
+   "published": 1796047927,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796048342,
+   "id": "f5447450c4b6b0c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c84a4012dd3219c": {
+   "title": "How Traditional Finance Is Adapting to Blockchain-Driven Markets - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNME44VFc3UmMtc1h4enkyWWEyVl85VnpoMmlwZllMbTVjeW9XaU5CbDNpbERaOFc3azQ4NGpxcFZRVV9TZmVtZzFubFZQSTl1elJSVGVWd2FjdG5uS1J1ZC1wb3dMRHBGSjJ0a2FzMmF5bWUzQjVYc0FlVTVvYThtYzhPcW4zZWFEbGZvMml0UnNNU0x1eE5BazVhUmJnaTE2Q2ZXaQ?oc=5",
+   "summary": "How Traditional Finance Is Adapting to Blockchain-Driven Markets DailyCoin",
+   "published": 1796047387,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796048342,
+   "id": "7c84a4012dd3219c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32a1ab7e0538cc37": {
+   "title": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5",
+   "summary": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy. Barron's",
+   "published": 1796042340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796048342,
+   "id": "32a1ab7e0538cc37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba605181f5995293": {
+   "title": "Nvidia Stock: Congress and GTC Collide This Week - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0VneXU3LUJiMEttSDB6MFVwaHZDTXBmWFY2eU00VGxrdlh6WVNjb25TamJwdkhiUWMwNDhHYWNRX2IxdFh5alNXTkJLR3NqMmVnMC1NT3d0WVBCQklfbVNqOEp3ekJyZTdnU1Rxa29UQThOd01OLWhIdFRVcURoUDQweEwtaHFvZzBPMHBWWXZuUUV0QjZUNW5YRFJfT0tWSEIwNGpSY2hvdzM1eXIySkhSbDFudDhMbnFEQW5QSmowMi14YkV0TmZNUGJMQQ?oc=5",
+   "summary": "Nvidia Stock: Congress and GTC Collide This Week The Globe and Mail",
+   "published": 1796035865,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796048342,
+   "id": "ba605181f5995293",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3375375caeea1245": {
+   "title": "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0N3UHFtT0h3Nm80azM2YUZBOVU0TVVxd3JVUDJZaWxvdW5jTTEwNm9yRTNkYUtiVlJjLVhVX1kzaW1Pa0ZjT0xDQWVsajhuUU82MjhSNTFLaS1hbXpsSDJOek1EQ0s3Nk5JSjBOaVgtTEVfT2huNzFNbDYzNHliQnlVZTh0YnhFSnl5RUJfQ0hqUXM2WnVvQWxLVFNjSXdWY2M4?oc=5",
+   "summary": "Federal Reserve: Three further hikes expected - Deutsche Bank FXStreet",
+   "published": 1796046718,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796048342,
+   "id": "3375375caeea1245",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbceb15098875282": {
+   "title": "Australian Dollar loses ground as Fed hike bets lift the US Dollar again - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0Y2cDRNTTBsRHhacTk0YTVUaXNrcURXUWpSRHEteEVLbFV6c3BwS1JpZWNrcWFnTldlTjdYSkxSQ1YxaGVkdUllYkZsWmRHdjFPUXNicVNJbldkcDB3SFZvRS14TkFBWHA3bmFzOU1wdlRpNjVYay1KTURhQXAyYUVXT0dGUkw5TF9PT3A2azdjUE92N3ZWRk1QcWtsWnd2enlkM2lSLUdxbm12d1lyZDl4bG9DRFJITVRj?oc=5",
+   "summary": "Australian Dollar loses ground as Fed hike bets lift the US Dollar again FXStreet",
+   "published": 1796047053,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796048342,
+   "id": "bbceb15098875282",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e88e476c42f842d": {
+   "title": "20-month highs within reach for US Dollar Index (DXY) amid AI rebound and Fed tightening bets - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc1c5emxKamVWbU5jN1VaaFVCV1QtUlhPT3lpVHAwY19hNkF4clVoa3o4RmJfbVBUNkhranVtNE52cTlQeVhvVUp1cWdtb0t5eF81dFJaNVpUOTZ3aUsycUZzR0VWY1ZYZXhQN2dvLUpuMUw3Rmpqd3cwNjNuenZKUEd1UmxLUUZMdDc3Nl95YVY2WWpJOXAwOHNlVEUyTFBoUXl4TXgxODJ1MXNLWHA5aVpkR3ZKREE1WDBTQkdoeTM0Qnd3MUZzSms2MFJ4MTBMbWF0SFhHNjRRMlVwYXVv?oc=5",
+   "summary": "20-month highs within reach for US Dollar Index (DXY) amid AI rebound and Fed tightening bets www.tmgm.com",
+   "published": 1796038947,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796048342,
+   "id": "1e88e476c42f842d",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
