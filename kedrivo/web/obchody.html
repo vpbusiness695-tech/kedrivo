@@ -31,8 +31,8 @@
   const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy" };
   const NOTES = {
     moje: "Návrhy, které jsi přijal tlačítkem ✅ Beru. Kedrivo hlídá stop-loss a cíle a po cíli 1 připomene posun SL na vstup.",
-    papir: "Automatické obchody BTC/ETH podle stejných pravidel jako návrhy. Po cíli 1 se polovina zavře a SL jde na vstup.",
-    odmitnute: "Návrhy, které jsi odmítl (❌ Neberu). Kedrivo dopočítává, jak by dopadly.",
+    papir: "Automatické obchody na všech sledovaných mincích podle stejných pravidel jako návrhy (s limitem korelace a celkového rizika). Po cíli 1 se polovina zavře a SL jde na vstup.",
+    odmitnute: "Návrhy, které jsi odmítl (❌ Neberu), nechal vypršet nebo které přestaly platit dřív, než jsi rozhodl. Kedrivo dopočítává, jak by dopadly.",
   };
   const card = (k) => {
     const s = S[k];

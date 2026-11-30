@@ -4,7 +4,7 @@ import sys
 import traceback
 
 from . import (alarms, bot, dashboard, health, macro, market_extra, news, notify, prices, reports,
-               risk, sentiment, signals, storage, trades)
+               results, risk, sentiment, signals, storage, trades)
 from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
                      PAPER_COINS, WEEKLY_HOUR, WEEKLY_WEEKDAY)
 from .notify import e
@@ -26,6 +26,7 @@ def dashboard_url():
 def run(now=None):
     now = now or ts(now_utc())
     errors = []
+    warnings = []  # verze 3: problémy, které běh nezastaví (např. limit CoinGecko → stará data)
     state = storage.load(STATE, {})
     state.setdefault("last_level", None)
     hl = health.load()
@@ -54,7 +55,7 @@ def run(now=None):
     # 2) makro kalendář, ceny, Fear & Greed, likvidace
     cal = macro.update(now, errors)
     mev = macro.events(now, cal)
-    market = prices.fetch(now, errors)
+    market = prices.fetch(now, errors, warnings)
     ind = prices.analyze(market, now)
     extra = market_extra.fetch(now, errors)
     for sym, i in ind.items():
@@ -62,14 +63,15 @@ def run(now=None):
             print(f"  {sym}: {i['price']:.6g} $  1h {i['change1h'] or 0:+.2f} %  RSI {i['rsi'] or 0:.0f}  ATR(h) {i['atr_h_pct'] or 0:.2f} %")
         else:
             errors.append(f"{sym}: chybí cenová data")
-    have_prices = all(ind.get(s, {}).get("ok") for s in PAPER_COINS)
+    have_prices = any(i.get("ok") for i in ind.values())
 
-    # 3) obchody: papír, moje, odmítnuté
+    # 3) obchody: papír, moje, odmítnuté – SL a cíle podle 1min svíček OKX (high/low mezi běhy)
     books = {k: trades.load(k) for k in trades.BOOKS}
+    candles = _candles(books, now, warnings)
     trade_events = []
     if have_prices:
         for kind, b in books.items():
-            for t, evs in trades.update_book(b, market, now, manual_be=(kind == "moje")):
+            for t, evs in trades.update_book(b, market, now, manual_be=(kind == "moje"), candles=candles):
                 trade_events.append((kind, t, evs))
 
     # 4) riziko a limity
@@ -81,20 +83,45 @@ def run(now=None):
     # 5) návrhy
     ev = signals.evaluate(ind, sent, mrisk, now, limits["moje"]["capital"], books["papir"],
                           limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"])
-    print(f"Návrhy: {len(ev['valid'])} platných podle pravidel, pro mě {len(ev['suggestions'])}, blokace: {ev['blocks'] or 'žádné'}")
+    # verze 3: korelace a celkové riziko mého účtu (každý návrh zvlášť vůči otevřeným obchodům)
+    mine, dropped = [], []
+    for s in ev["suggestions"]:
+        adj, why = signals.apply_portfolio(s, books["moje"]["open"], limits["moje"]["capital"])
+        if adj:
+            mine.append(adj)
+        else:
+            dropped.append((s, why))
+    ev["suggestions"], ev["portfolio_dropped"] = mine, dropped
+    for x in mine:
+        if ev["per_coin"].get(x["coin"], {}).get("suggestion"):
+            ev["per_coin"][x["coin"]]["suggestion"] = x
+    for x, why in dropped:
+        pc = ev["per_coin"].get(x["coin"])
+        if pc and pc.get("suggestion") and pc["suggestion"]["direction"] == x["direction"]:
+            pc["suggestion"] = None
+            pc["status"] = f"{x['direction']} by prošel (skóre {x['quality']}), ale: {why}"
+    ev["best"] = mine[0] if mine else None
+    if ev["best"]:
+        others = [c for c in ev["candidates"] if not (c["coin"] == ev["best"]["coin"] and c["direction"] == ev["best"]["direction"])]
+        ev["runner"] = others[0] if others else None
+    print(f"Návrhy: {len(ev['valid'])} platných podle pravidel, pro mě {len(ev['suggestions'])}"
+          f" (korelace/limity vyřadily {len(dropped)}), blokace: {ev['blocks'] or 'žádné'}")
 
-    # 6) nové papírové obchody (stejná pravidla; blokuje trh a limity papíru)
+    # 6) nové papírové obchody (stejná pravidla; blokuje trh a limity papíru; korelace a celkové riziko)
     opened = []
     if have_prices and not ev["market_blocks"] and not limits["papir"]["blocks"]:
-        scale = limits["papir"]["capital"] / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
+        cap_p = limits["papir"]["capital"]
+        scale = cap_p / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
         for s in ev["valid"]:
             if s["coin"] not in PAPER_COINS:
                 continue
             bp = books["papir"]
-            if len(bp["open"]) >= limits["papir"]["open_max"] or any(t["coin"] == s["coin"] for t in bp["open"]):
-                continue
-            ps = {**s, "qty": s["qty"] * scale, "notional": s["notional"] * scale, "risk_usd": s["risk_usd"] * scale}
-            opened.append(trades.new_trade(bp, ps, now, "papir"))
+            if len(bp["open"]) >= limits["papir"]["open_max"]:
+                break
+            ps = signals._rescale(s, scale)
+            ps, _ = signals.apply_portfolio(ps, bp["open"], cap_p)
+            if ps:
+                opened.append(trades.new_trade(bp, ps, now, "papir"))
     limits = {"papir": risk.account_limits(books["papir"], now, "papír"),
               "moje": risk.account_limits(books["moje"], now, "moje")}
 
@@ -108,12 +135,14 @@ def run(now=None):
     ctx = {"now": now, "ind": ind, "sent": sent, "risk": mrisk, "limits": limits, "signals": ev, "extra": extra,
            "macro": mev, "books": books, "stats": stats, "market": market, "opened": opened,
            "events": trade_events, "sources": sources, "errors": errors, "url": dashboard_url(),
-           "suggestions": sugs, "alarms": al, "bot_state": bst, "state": state,
+           "suggestions": sugs, "alarms": al, "bot_state": bst, "state": state, "warnings": warnings, "health": hl,
            "night_change": _night_change(market, now)}
     sent_reg = notify.Sent(now)
 
     # 7) odpovědi bota
     bot.ensure_commands(bst)
+    bot.ensure_username(bst)
+    bot.sync_suggestions(ctx)
     if not bst.get("keyboard_sent") and notify.tg_enabled():
         notify.send("Ahoj, tady Kedrivo verze 2 🤖\n\n" + reports.pomoc(), silent=True, markup=notify.MAIN_KEYBOARD)
         bst["keyboard_sent"] = True
@@ -145,14 +174,32 @@ def run(now=None):
     dashboard.build(ctx)
     print("Dashboard vygenerován do docs/")
 
-    if health.record_ok(hl, now):
+    if health.record_ok(hl, now, warnings):
         notify.send("✅ <b>Kedrivo znovu běží.</b> Poslední chyba: " + e(hl.get("last_error", "")[:300]))
         notify.send_email("✅ Kedrivo znovu běží", notify.email_html("✅ Kedrivo znovu běží",
                           f"<p>Poslední chyba byla: {e(hl.get('last_error', ''))}</p>", ctx["url"]))
     if errors:
         print("Upozornění:", *errors, sep="\n  ")
+    if warnings:
+        print("Varování:", *warnings, sep="\n  ")
     print("Hotovo.")
     return 0
+
+
+def _candles(books, now, warnings):
+    """1min/5min svíčky z OKX pro mince s otevřeným obchodem (jeden dotaz na minci)."""
+    since = {}
+    for b in books.values():
+        for t in b["open"]:
+            c = t.get("checked", t["entry_ts"])
+            since[t["coin"]] = min(since.get(t["coin"], c), c)
+    out = {}
+    for sym, t0 in since.items():
+        try:
+            out[sym] = prices.okx_candles(sym, t0, now)
+        except Exception as exc:
+            warnings.append(f"OKX svíčky {sym}: {str(exc)[:80]} – SL/cíle podle bodů CoinGecko")
+    return out
 
 
 def _night_change(market, now):
@@ -174,16 +221,18 @@ def alerts(ctx, sent, gap, hl):
         notify.important(sent, f"mezera-{now // 3600}", f"⏱ Kedrivo neběželo {int(gap)} min (GitHub běh vynechal). "
                          "Data mezi tím mohou chybět.", email=False)
 
-    # návrhy vstupu (automaticky nejvýš 2 nejlepší za běh, ostatní v /navrhy)
+    # návrhy vstupu: do Telegramu jen nejlepší NOVÝ návrh za běh, ostatní jsou na webu (sekce Návrhy) a v /navrh
     sent_now = 0
     for s in ctx["signals"]["suggestions"]:
-        if sent_now >= 2:
+        if sent_now >= 1:
             break
         key = f"navrh-{s['coin']}-{s['direction']}"
-        active = any(it["coin"] == s["coin"] and it["direction"] == s["direction"] and it["valid_until"] > now
-                     for it in ctx["suggestions"]["items"].values())
+        it = next((x for x in ctx["suggestions"]["items"].values() if x["coin"] == s["coin"]
+                   and x["direction"] == s["direction"] and x.get("status") == "novy"), None)
+        if it is None:  # nedávno odmítnutý – nenabízet znovu
+            continue
         last = sent.data.get(key, 0)
-        if active or now - last < 2 * 3600:
+        if it.get("messages") or now - last < 2 * 3600:
             continue
         others = [c for c in ctx["signals"]["candidates"] if not (c["coin"] == s["coin"] and c["direction"] == s["direction"])]
         bot.send_suggestion(ctx, s, others[0] if others else None, auto=True, important_alert=True)

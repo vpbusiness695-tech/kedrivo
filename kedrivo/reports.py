@@ -53,10 +53,13 @@ def _trade_line(t, kind=None):
 def suggestion(s, runner=None, auto=False):
     d = DIR[s["direction"]]
     head = f"🎯 <b>{'Nový návrh' if auto else 'Nejlepší obchod teď'}: {s['coin']} {d}</b> · skóre <b>{s['quality']}</b>/100"
-    half = " (poloviční – střední riziko)" if s["size_factor"] < 1 else ""
+    pf = s.get("portfolio") or {}
+    half = " (poloviční – střední riziko)" if s["size_factor"] < 1 and not pf.get("notes") else \
+        (f" ({num(pf.get('factor', 1) * 100, 0)} % normální velikosti)" if s["size_factor"] < 1 else "")
+    typ = "📰 + 📈 zprávy i graf" if s.get("signal_type", "zpravy") == "zpravy" else "📈 jen graf"
     lines = [
         head,
-        f"Proč vyhrál: {e(s['why'])}",
+        f"Typ: {typ} · Proč vyhrál: {e(s['why'])}",
         "",
         f"Vstup: <b>{price(s['entry'])}</b>",
         f"Stop-loss: <b>{price(s['sl'])}</b> (1,5 × ATR)",
@@ -64,16 +67,19 @@ def suggestion(s, runner=None, auto=False):
         f"Cíl 2: <b>{price(s['tp2'])}</b> ({num(TP2_R, 0)}R)",
         f"Velikost: {num(s['qty'], 5)} {s['coin']} ≈ {usd(s['notional'])}{half}",
         f"Riziko: <b>{usd(s['risk_usd'])}</b> · zisk při cíli 1: {usd(s['profit_tp1'])} · při cíli 2 celkem: <b>{usd(s['profit_full'])}</b>",
-        "",
-        "<b>Důvody</b>",
     ]
+    for note in pf.get("notes", []):
+        lines.append(f"⚖️ {e(note)}")
+    if pf:
+        lines.append(f"Celkové riziko po vstupu: <b>{num(pf['risk_after_pct'], 1)} %</b> (limit {num(pf['risk_limit_pct'], 0)} %)")
+    lines += ["", "<b>Důvody</b>"]
     for n in s["news"]:
         cnt = f", {n['count']}× zdroje" if n.get("count", 1) > 1 else ""
         lines.append(f'📰 <a href="{e(n["link"])}">{e(n["title"][:120])}</a> ({e(n["source"])}, {num(n["score"], 2, True)}{cnt})')
     for r in s["reasons"]:
         lines.append(f"• {e(r)}")
     lines += ["", f"⚠️ {e(s['invalidation'])}",
-              f"⏳ Platí do {fmt_time(s['valid_until'])} ({SUGGESTION_VALID_H} h)."]
+              f"⏳ Platí do {fmt_time(s['valid_until'])} – dokud podmínky trvají, platnost se prodlužuje."]
     h = s.get("history") or {}
     if h.get("same") and h["same"]["n"] >= 5:
         x = h["same"]
@@ -165,7 +171,7 @@ def hourly_summary(ctx):
 
 def trades_block(ctx):
     st = ctx["stats"]["papir"]
-    out = ["<b>Papírové obchody (BTC/ETH)</b>"]
+    out = ["<b>Papírové obchody</b>"]
     po = ctx["books"]["papir"]["open"]
     out += [_trade_line(t) for t in po] or ["• žádný otevřený"]
     for kind, t, evs in ctx.get("events", []):
@@ -359,6 +365,13 @@ def rano(ctx):
     lines += ["", "<b>Dnešní makro události</b>"]
     lines += [f"• {fmt_time(m['ts'])} {e(m['nazev'])}" for m in today] or ["• žádné"]
     lines += [""] + trades_block(ctx)
+    if ctx.get("health") is not None:
+        from .health import stats_24h
+        h = stats_24h(ctx["health"], now)
+        lines += ["", f"<b>Zdraví Kedriva (24 h)</b>: {h['runs']} běhů z ~{h['expected']}, včas "
+                  f"{h['on_time_pct'] if h['on_time_pct'] is not None else '–'} %, nejdelší mezera "
+                  f"{h['max_gap_min'] if h['max_gap_min'] is not None else '–'} min"
+                  + (f", chyb {h['errors']}" if h["errors"] else "")]
     return "\n".join(lines)
 
 

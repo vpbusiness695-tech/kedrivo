@@ -6,9 +6,10 @@ Data: docs/data.js (každý běh) a docs/grafy-data.js (historické řady, jedno
 import json
 import shutil
 
-from . import storage
-from .config import (COIN_NAMES, COINS, DOCS_DIR, MIN_QUALITY, PAPER_COINS, RISK_PER_TRADE, SL_ATR_MULT,
-                     TP1_R, TP2_R, WEB_DIR, YELLOW_SIZE_FACTOR)
+from . import health, results, storage
+from .config import (COIN_NAMES, COINS, DOCS_DIR, MAP_COINS, MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_QUALITY,
+                     MIN_QUALITY_CHART_ONLY, PAPER_COINS, RISK_PER_TRADE, SL_ATR_MULT, TP1_R, TP2_R,
+                     WATCH_MIN_QUALITY, WEB_DIR, YELLOW_SIZE_FACTOR)
 from .util import fmt_dt
 
 
@@ -38,7 +39,7 @@ def _news_item(e):
 def _trade(t):
     keep = ("id", "coin", "direction", "entry", "sl", "sl_initial", "tp1", "tp2", "qty", "risk_usd", "notional",
             "entry_ts", "exit", "exit_ts", "exit_reason", "pnl", "r", "unrealized", "tp1_hit", "reason",
-            "quality", "be_confirmed", "kind")
+            "quality", "be_confirmed", "kind", "signal_type", "source", "reject_reason", "suggestion_id")
     return {k: t.get(k) for k in keep if k in t}
 
 
@@ -65,6 +66,9 @@ def build(ctx):
             sizing = {"sl_dist": sl_dist, "sl_pct": sl_dist / i["price"] * 100, "risk_usd": risk_usd,
                       "qty": risk_usd / sl_dist, "notional": risk_usd / sl_dist * i["price"]}
         sug = pc.get("suggestion")
+        if sug and not any(it["coin"] == sym and it["direction"] == sug["direction"] and it.get("status") == "novy"
+                           for it in ctx["suggestions"]["items"].values()):
+            sug = None  # už rozhodnuto (vzato/odmítnuto) – na mapě se neukazuje jako otevřený návrh
         coins.append({
             "sym": sym, "name": COIN_NAMES[sym], "paper": sym in PAPER_COINS,
             **{k: i.get(k) for k in ("price", "change1h", "change24h", "sma50", "rsi", "atr_h", "atr_h_pct",
@@ -77,11 +81,9 @@ def build(ctx):
 
     books = ctx["books"]
     now = ctx["now"]
-    active = [{k: it.get(k) for k in ("coin", "direction", "quality", "entry", "sl", "tp1", "tp2", "valid_until", "status")}
-              for it in ctx["suggestions"]["items"].values() if it["valid_until"] > now and it.get("status") in ("novy", "beru")]
-    if not active:
-        active = [{k: s[k] for k in ("coin", "direction", "quality", "entry", "sl", "tp1", "tp2", "valid_until")}
-                  for s in ev["suggestions"]]
+    active = [{k: it.get(k) for k in ("id", "coin", "direction", "quality", "entry", "sl", "tp1", "tp2", "valid_until", "status")}
+              for it in sorted(ctx["suggestions"]["items"].values(), key=lambda x: -(x.get("quality") or 0))
+              if it["valid_until"] > now and it.get("status") == "novy"]
     markers = {sym: [] for sym in COINS}
     for kind in ("papir", "moje"):
         for t in books[kind]["open"] + books[kind]["closed"][-200:]:
@@ -111,7 +113,15 @@ def build(ctx):
         "alarms": {"active": ctx["alarms"]["active"], "done": ctx["alarms"]["done"][-10:]},
         "markers": markers, "live": live,
         "rules": {"risk_per_trade": RISK_PER_TRADE, "sl_atr": SL_ATR_MULT, "tp1_r": TP1_R, "tp2_r": TP2_R,
-                  "min_quality": MIN_QUALITY},
+                  "min_quality": MIN_QUALITY, "min_quality_chart": MIN_QUALITY_CHART_ONLY,
+                  "max_total_risk": MAX_TOTAL_RISK, "max_notional": MAX_NOTIONAL_MULT},
+        "map_coins": MAP_COINS,
+        "warnings": ctx.get("warnings", []),
+        # verze 3: stránky Výsledky a Návrhy
+        "results": results.all_results(books, now),
+        "health": health.stats_24h(ctx["health"], now) if ctx.get("health") is not None else None,
+        "bot": {"username": ctx["bot_state"].get("username")},
+        "proposals": _proposals(ctx),
     }
     _js(DOCS_DIR / "data.js", "KEDRIVO", data)
 
@@ -122,6 +132,80 @@ def build(ctx):
             charts[sym] = {"d1": _series(m["d1"]), "h1": _series(m["h1"][-24 * 31:]), "m5": _series(m["m5"]),
                            "cg": COINS[sym]}
         _js(DOCS_DIR / "grafy-data.js", "KEDRIVO_GRAFY", charts)
+
+
+PROP_KEYS = ("id", "coin", "direction", "quality", "components", "why", "reasons", "news", "invalidation",
+             "entry", "sl", "tp1", "tp2", "qty", "notional", "risk_usd", "profit_tp1", "profit_full", "rr",
+             "size_factor", "portfolio", "signal_type", "ts", "valid_until", "updated_ts", "checked_ts", "status",
+             "invalid_reason", "reject_reason", "closed_ts", "decided_ts", "trade_id", "atr", "sma50", "rsi")
+
+
+def _spark(market, sym, now):
+    """Cena za posledních 48 h (hodinové body + čerstvé ticky) pro malý graf u návrhu."""
+    rec = market["coins"].get(sym) or {}
+    h1 = [p for p in rec.get("h1", []) if p[0] >= now - 48 * 3600]
+    last = h1[-1][0] if h1 else 0
+    live = [p for p in rec.get("live", []) if p[0] > last]
+    return _series(h1 + live)
+
+
+def _outcome(it, books):
+    book = "moje" if it.get("status") == "beru" else "odmitnute"
+    if it.get("trade_id") is None:
+        return None
+    t = next((x for x in books[book]["open"] + books[book]["closed"] if x["id"] == it["trade_id"]
+              and (book == "moje" or x.get("suggestion_id") in (None, it["id"]))), None)
+    if not t:
+        return None
+    done = "exit_ts" in t
+    return {"book": book, "pnl": t.get("pnl") if done else t.get("unrealized"), "r": t.get("r") if done else None,
+            "closed": done, "exit_reason": t.get("exit_reason"), "tp1_hit": t.get("tp1_hit")}
+
+
+def _proposals(ctx):
+    now, items, ev = ctx["now"], list(ctx["suggestions"]["items"].values()), ctx["signals"]
+    books = ctx["books"]
+    active = sorted((it for it in items if it.get("status") == "novy" and it["valid_until"] > now),
+                    key=lambda x: -(x.get("quality") or 0))
+    act = []
+    for it in active:
+        d = {k: it.get(k) for k in PROP_KEYS}
+        d["spark"] = _spark(ctx["market"], it["coin"], now)
+        act.append(d)
+    keys = {(it["coin"], it["direction"]) for it in active}
+    dropped = {(s["coin"], s["direction"]): why for s, why in ev.get("portfolio_dropped", [])}
+    watch = []
+    for c in ev["candidates"]:
+        k = (c["coin"], c["direction"])
+        if k in keys or c["quality"] < WATCH_MIN_QUALITY:
+            continue
+        missing = list(c["failed"])
+        dec = max((it for it in items if (it["coin"], it["direction"]) == k and it.get("status") in ("beru", "neberu")
+                   and now - it.get("decided_ts", it["ts"]) < 6 * 3600), key=lambda x: x.get("decided_ts", 0), default=None)
+        if dec:
+            missing.append(f"nedávno rozhodnuto u návrhu č. {dec['id']}: "
+                           + ("✅ vzato" if dec["status"] == "beru" else "❌ odmítnuto – znovu se nabídne později"))
+        if k in dropped:
+            missing.append(dropped[k])
+        if ev["blocks"]:
+            missing.append("; ".join(ev["blocks"]))
+        watch.append({"coin": c["coin"], "direction": c["direction"], "quality": c["quality"],
+                      "components": c["components"], "missing": missing or ["čeká na další běh"],
+                      "signal_type": c.get("signal_type"), "min_quality": c.get("min_quality")})
+    watch = watch[:12]
+    invalid = sorted((it for it in items if it.get("status") == "neplatny" and now - it.get("closed_ts", 0) < 12 * 3600),
+                     key=lambda x: -x.get("closed_ts", 0))
+    hist = sorted((it for it in items if it.get("status") != "novy" or it["valid_until"] <= now),
+                  key=lambda x: -x["ts"])[:50]
+    return {
+        "active": act,
+        "watch": watch,
+        "invalid": [{**{k: it.get(k) for k in PROP_KEYS}, "outcome": _outcome(it, books)} for it in invalid[:10]],
+        "history": [{**{k: it.get(k) for k in ("id", "coin", "direction", "quality", "ts", "status", "entry",
+                                                 "invalid_reason", "reject_reason", "signal_type")},
+                     "outcome": _outcome(it, books)} for it in hist],
+        "blocks": ev["blocks"],
+    }
 
 
 def _icon():
