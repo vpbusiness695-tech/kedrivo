@@ -504,7 +504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "28a67bcff7b2a97f": {
    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
@@ -2809,7 +2809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c034c396d3d6c194": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Gain, but ‘Extreme Fear’ Persists: Analyst Explains Why BTC on the ‘Verg - Benzinga",
@@ -4652,7 +4652,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -5866,7 +5866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "111ee8dc14dd84d5": {
    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Yahoo Finance",
@@ -7215,7 +7215,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "63ae58e387c17b91": {
    "title": "Nvidia Stock: Congress and GTC Collide This Week - The Motley Fool",
@@ -7916,7 +7916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "645cf17e60296f83": {
    "title": "Binance moves 7,500 BTC out of SAFU fund and swaps in $500 million in USDC - Crypto Briefing",
@@ -7986,7 +7986,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d9a675f762422ff2": {
    "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months - Yahoo Finance",
@@ -8398,6 +8398,170 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "3b5b05aea6f0190c": {
+   "title": "Bitcoin Cycle Heatmap Nears Blue Zone as BTC Trades Below $60,000 - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0YVU2UzRwVV8wTmJHb0tjb3FraVpZbm95bXZBRHQwUVFTaW91Q2xqVHNpV2VwUUM0QkVkMm13eTJtaE9fZWVMNmprNjA1LWdpQ2lZa1hkTVpNc3BCaTRQdVRXa2luMzNFVnpIY2RMQkhUVTg5U1NsS3N3?oc=5",
+   "summary": "Bitcoin Cycle Heatmap Nears Blue Zone as BTC Trades Below $60,000 CCN.com",
+   "published": 1796042092,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796042261,
+   "id": "3b5b05aea6f0190c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "221bf3c7427ba567": {
+   "title": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVFiTGFJNHBHcExoWVA1U0FMTjd1SndNWjZGdU5JOXhFZ3JnM3l5QXJIYXpnalU2bXJHbG5RZFRHUUNmSmNVQS1FbXNSX0hXQi1KUWpOUlgzRzFxcVAzUTZzR1JKTEhmUFQtQlRqeWY3VEgwZHNFMkRmUUR0amlfc3BDbDJ2M3VYZnYwNy1BY011a08wN2RrMG1rSXFpR1VJOHc?oc=5",
+   "summary": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week? CryptoPotato",
+   "published": 1796020620,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796042261,
+   "id": "221bf3c7427ba567",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "faa015a178f8f3e7": {
+   "title": "RUSI warns governments risk becoming part of the crypto crime threat - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xVDFnOWZHX0J4c2pUeDBvNzR4VHItRVBXbzIyS29HMkd0WHVOMkNpMzgtTUFKU3BtZlFGRy0yM1BoTmFvbUswMnNmZmRkZXV6Z2VsT3IwZm5FS3JmbzVCRWp3UFVYTzc1d2tLbFVBQ2pzQQ?oc=5",
+   "summary": "RUSI warns governments risk becoming part of the crypto crime threat Crypto Briefing",
+   "published": 1796039446,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796042261,
+   "id": "faa015a178f8f3e7",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8296a6f23da8a31c": {
+   "title": "Illegal Crypto Addresses Received at Least $154 Billion in 2025 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQTVZTzc4c1BIV1ZVM21DQTdNemdRUTQ2NnlPcUdCUTZPZEloMWVQZWhsOHZaY05rVkZpc0IxZUNRU0dRdzNMekVIR2lucWxxRl9BMU4wMmtna1E?oc=5",
+   "summary": "Illegal Crypto Addresses Received at Least $154 Billion in 2025 www.tokenpost.com",
+   "published": 1796039259,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796042261,
+   "id": "8296a6f23da8a31c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a973c17f87c6f5b": {
+   "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQQ1ZWZ1RYenhoQktJanh3TG9sVGljZDZZbzZDT0FFSkg1dFowVkcwd0JCU2E3VkxtNHVrcVNUc0hCdm1za04wX3pvZVZvdXdYSUw1TnVwRXJYdXhwVkFNYWcyenhqNjZmc2Z4QkhTWnBISDNmdFFPcGhVUE85elBzdG9Pemp1cU5UN21TWUotNTVnY1BvejhyTUtIb0RYdFhFVkVfb3FJdGF2ai1SdjFrODlvZjV2OXYzaEt1RnU1UnZfbUExcmtqeDZTelJfSVMxYXJXM29KQWR2bzVzcldZLXowUmY0dmluQmJ0VU8tS1pfVU5HX1ZvdDkwUVFzZDFIUUY0VDF5eGZIODl4aFBKdjkzeGpndFVIU05DTHozX2h3a1dJSFByU1FVSnRKSlhoaWc?oc=5",
+   "summary": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street The Globe and Mail",
+   "published": 1796036909,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796042261,
+   "id": "6a973c17f87c6f5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ad30bd50f287c1ea": {
+   "title": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHJaQXc3cEZvREdoRXJTNUI2Z0Z3U1RlREFpT3FiYkRKdFlzN21jZlE3S0xWQjFOb1JGQnZ0azh0VndhRFpsQ2NiWUVWQ081SlJnM2dhbDNGTnVPUnpfZ1Z0bjdpVGJNajd6VTk2NGR5UzJLSlljOFBHOTFYMHV3aHFhY2k5dEotYW1lN1c4aV85N0pfVS1jcnVuVlZ2eXhtWmlFMXVpR1hwV0h5akMzTDBpcVMxc3M?oc=5",
+   "summary": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. Barchart.com",
+   "published": 1796041802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796042261,
+   "id": "ad30bd50f287c1ea",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94c7641388aa3a14": {
+   "title": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlhOR0gyeUFFZW5wRXRac29YOXZBMkZHOGdJWmF5UUJrQ0lYQWVnZGlzS2pTU3ZoY1pVVXNoVVpJRXJ3QVphMVVGY194RENGNHc2cTREc2ZjeVY2Slp6bzRkNGpnbkladjBuamRXZDk2OC15aFBkTkplQXpmVDFyTDgwRWZ2T2o3elpIRFY4VjRPN2FjZXl5ZEdpaXRROWc4bnZiMmlYZ1lPS0ZkbmJFSXNrUEJ0TUdDSWVrRDlmM2ZudjJIc0gwWVlR?oc=5",
+   "summary": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It 24/7 Wall St.",
+   "published": 1796041920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796042261,
+   "id": "94c7641388aa3a14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "655ce3ba30d4cca3": {
+   "title": "Gold edges higher but remains on track for third straight monthly loss - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFRNQ0ctT1hDWXREOWtkblJQbmFBa3pCOU5sQm1mT3RwWHVzS2xiMzJZamRDaHo5UEtGUTNLdUxOakZ5R3M0Yi1MRVRGQjhPLUEwYWlTZWdENjllV0c1cHhST2JNTmFvSEo1Z2piS0loVllITnlmcjFPRjBNV0Fmal9DcktlMFhxaTNZVmwwZkNsdndZSzBMNjkxWXpoLWtURGVpbzE1VXA5Sno2M0VYb29CSkstdzk3eDhGU283TTd2cHY4dWc?oc=5",
+   "summary": "Gold edges higher but remains on track for third straight monthly loss Investing.com India",
+   "published": 1796026389,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796042261,
+   "id": "655ce3ba30d4cca3",
+   "score": -0.221,
+   "words": [
+    "higher",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50e8d0ec74df7896": {
+   "title": "US Dollar: Jobs data to sustain Fed hike bets – ING | FXStreet - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vcUR3UW0xYk43N2YwTS1aWlgtUUQ2cUp3ekZ3ZUFvWm5TeTZHT3EwcDFDWTJKMXFndzcxcjBDdnZqdkl0Zk9KSjZINXZONEt5NDVr?oc=5",
+   "summary": "US Dollar: Jobs data to sustain Fed hike bets – ING | FXStreet شبكة تواصل الإخبارية",
+   "published": 1796042032,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796042261,
+   "id": "50e8d0ec74df7896",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
