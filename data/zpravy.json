@@ -1048,16 +1048,6 @@
    "first_seen": 1796038689,
    "id": "deb443f8b7967552"
   },
-  "3b6c46da11efcab3": {
-   "title": "Fluid Restores Swaps on All Smart Collateral Pools",
-   "link": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
-   "summary": "Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions.",
-   "published": 1795909692,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "3b6c46da11efcab3"
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -16061,7 +16051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16114,7 +16104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -20579,7 +20569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c14d31c0527e56c9": {
    "title": "Extended’s XTEN Debuts Near 13 Cents in Spot Trading",
@@ -22989,7 +22979,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -23462,7 +23452,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23479,7 +23469,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -24125,7 +24115,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -29693,7 +29683,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -30190,7 +30180,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6a2322ef0f6eeaa7": {
    "title": "Bitcoin Ends Worst Month in Four Years -- WSJ - Moomoo",
@@ -30395,7 +30385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9ccaa546cc0f0919": {
    "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin - Yahoo Finance",
@@ -30529,6 +30519,271 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "a52772108cbbc0f4": {
+   "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+   "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+   "summary": "The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC.",
+   "published": 1796082640,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "a52772108cbbc0f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5287a72a4b8fd173": {
+   "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+   "link": "https://cryptoslate.com/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook/",
+   "summary": "Historian Mark Humphries checked the AI’s proposed artist against handwriting, travel dates and an entry about drawing a Great Lakes fort. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796082040,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "5287a72a4b8fd173",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b30761402ce51f11": {
+   "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1Utd2ZsQVRDd2dQeTdubVBPZEpkX1F1OFhzaUwzX2RKcGVyYmZibkF5ME9WZVlzdlRESmZId25LV3lPelJDT2Z1SklaWE9RR1MyM25FLTA2OGtCRjAtSDBvUV9Zb2dKZDBVTW1EUkJCRW5weGRTY0N5Ni05UjFmMzdn?oc=5",
+   "summary": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger Yahoo! Finance Canada",
+   "published": 1796079189,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "b30761402ce51f11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0013e92cefaaa27e": {
+   "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5",
+   "summary": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes The Defiant",
+   "published": 1796082471,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "0013e92cefaaa27e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c64561003a3e8573": {
+   "title": "Anthropic’s Claude-assisted paper targets lattice cryptography, not Bitcoin or Ethereum - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2R0T1pmT1haUEtxbm9ZeXU4WXBrZURCdjY0SWFlNnVIa3A0RWluZDk1Q3JMcFdLZ0w3dzV1OEZMY3JjNjA0ZHFwaUo1OFU4NV93SlVlWG5Lc0VNalJWamxwZmI2dFJXNDBhdlg4bF9qMWdFUDBZd2lJQTc3eDRMc0VkS3htT3Rfc3cyekxZVWM4OEVuRUMzZHpBenQ4Z0dsQktCNWdYMDRMbnM?oc=5",
+   "summary": "Anthropic’s Claude-assisted paper targets lattice cryptography, not Bitcoin or Ethereum PrimeXBT",
+   "published": 1796072540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "c64561003a3e8573",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90ef92c24bee9af4": {
+   "title": "Solana leads crypto perpetual-futures with high... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLXVXTkxTVFVZS0xHNENUUERsWkdsTU4tdE1zbVBkQ3NDdnN3WlA3dWVGZVF0U3lEYnUwM3B5Nm5wY2hQWFEzaXpsajUtdF9jRUd6aTRJLTVURlRmNmt1TVo1YVluT0Q5bF96aDhNRHdQNTc1TFZDWUp6VkZRNUdiOE1OMmJaMkUyZm80NTlTcnNKcnJST1E?oc=5",
+   "summary": "Solana leads crypto perpetual-futures with high... Pluang",
+   "published": 1796081367,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "90ef92c24bee9af4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0eb6361889d2775": {
+   "title": "Solana CEO urges blockchain developers to build products that drive network demand and value for users. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFZRFFQeG1pUzNQUVdBek1fUDY0MWY4S1FCemFOM0xLcmxSR0FUR0xsd1lQYlRkUzJucFpBMW9LSEcxN1ZYZUtDLVFoU1d4czhwQUZLQS0yajlZTEtxV0lWcU5xWDE4WkxNYTY4WTFfZlNCOG5fcnJMV013cXJuRTBMQWpyZF8tTTJJX1o1LUx0WTMweXRVZmpERmx0T1VKS2tF?oc=5",
+   "summary": "Solana CEO urges blockchain developers to build products that drive network demand and value for users. Pluang",
+   "published": 1796081128,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "b0eb6361889d2775",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69cdf9ecdfc4456a": {
+   "title": "Jupiter: Perp DEX Momentum Builds on Solana - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxRERXM2tNRDBMWWEwbXNCR2VEdDRJanJYMlgtRWJpOUt3NnR4S2dvRXJsYXNDekMzcjBHUWZsMmdYVGlIMDNnbm1aazJZZDI4TjhtSW1pcl9yNFlEV1pBMnJKbFBUMVQxSUR5RUM1Vzh3Uk1LcjFQa0FJY2tyQQ?oc=5",
+   "summary": "Jupiter: Perp DEX Momentum Builds on Solana Blockchain News",
+   "published": 1796017140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "69cdf9ecdfc4456a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88cabdb845909678": {
+   "title": "Solana proposes 2-of-3 multisig with post-quant... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaU5TV3NjTXNQTnk5d1N6WEI0VEJmUG53bk5lUjhpaHFvS1A3S3V3M2JULUp1YVY3LTdlV1VqS1FWcmdWWjllUzl2WmNIR19sSkNRYzctYU1XTWdBOWhUQVlYX3RwaHlsWm1LeVdiSTRkdlp1VTYyWnZyOGVhejRwbUV2LXJUTVBNZC1OWEY3Y1FKZw?oc=5",
+   "summary": "Solana proposes 2-of-3 multisig with post-quant... Pluang",
+   "published": 1796082207,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "88cabdb845909678",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e35ade5bb083f07": {
+   "title": "XRP or Shiba Inu: Where Could $500 Grow More by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzBQQWZMeWdvZ3Fod0JCOUpGb3BxdWRUaE1pR1lfdGY0Z0ptNXlxYkRvVDNYdmpRNk9Uenh3dWgxNkRIUW5xNE9Gdm9WT2tZVm1qUmpobUMtMmVlNmlrMEJvRkRLQWoyYzBuWGRfQzFBZUZ3T3dHbXBZZ3JnOTBLV1JmdVpldXBMc2ZfbkdyNzVRb1ZPdzg2ZmpESm1vbXFDS0FiZzZQMFYwUjNBM1E?oc=5",
+   "summary": "XRP or Shiba Inu: Where Could $500 Grow More by 2028? 24/7 Wall St.",
+   "published": 1796082060,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "5e35ade5bb083f07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99f90291fd229f99": {
+   "title": "XRP Ledger Tokenized Funds Surge 10-Fold to $3.2 Billion, Credit Strategies Lead: how 7 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZjVrenB0ZWhnNTFBcjAwODlveVlZcHlhUVFCd1YxUDZDMkJjS2VwdEExR1JWSFVHMnRUVFh2NFhFWFFXSDNvaWNkSk5IakZmUWRuQmgwcFd0dUZRdW9DanZya3pLYS1MUGJFcG5Ycmt1VFdONGZGYmNIMUhnRHRUMXNrcGRaeEs5anE5dlVGNGJ0ejJCcC0yUmh5YVFwdG5jbnVWZU5QN21ManFyd3BIN2RxVUdyd2pBN0ZWZGNoWTRHSFpXbWxqV05OOG1ScE0yQThYR1J1Rm1BTDdtYzdFaUdoaWxFUQ?oc=5",
+   "summary": "XRP Ledger Tokenized Funds Surge 10-Fold to $3.2 Billion, Credit Strategies Lead: how 7 outlets framed it NewsCord",
+   "published": 1796080867,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "99f90291fd229f99",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "155fb74ce85ab83a": {
+   "title": "More Than Half of Bitcoin’s Supply Is at a Loss: How Did Prices Move at Past Bottoms? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVFybWZBanBtaXdQN1JQOGNMSEZrdXlBQUR6UC1UWnhrdTBqUkZtYWthNERPZ0h1ZzhGSnRZc3lEUlJicUNKU2EwbnlPNEM4cFlPRUJTaDhPbENQaHpxZHdaYXZTOHlzNUFwNk5aNkgyZ1doRmZ2UWtMZ3ZWaWdRLW5TZ0x3OUlpWGR4bDhVLThQWFlGYVVBU0l5ZWhWX0sta21uZ3V2cnBBMjBHX2NIRi1uQzh3clIxYTBYb1Fn?oc=5",
+   "summary": "More Than Half of Bitcoin’s Supply Is at a Loss: How Did Prices Move at Past Bottoms? Koin Bülteni",
+   "published": 1796074628,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796082653,
+   "id": "155fb74ce85ab83a",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7553ce17a705c000": {
+   "title": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZcWtxUFowTlZCSjZncF9kamZtYk9UM0ZndlR5X3piUDBlTDVtNUJ3cS12RU00ellxelZuckFiQ1JOZzBxV3JoRHFhMW1heHhvUDhhS2haT2VNdDg?oc=5",
+   "summary": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock Fox Business",
+   "published": 1796082129,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796082653,
+   "id": "7553ce17a705c000",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2a152b090bcb87d": {
+   "title": "Khanna stock trading scrutiny complicates 2028 prospects - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlNzWV90dkZhb1RNYUZiMkNINWF0VDc2cV81bm5ZTWRHQVpUTkZMZ3BPQlIyRWFacl9Tck5QRTRocU9VWWZuZ1VHakswbW5lTmo4ZmxzWlI5eXg5R3Q4LVdHallDQW01R3k3YjZGUXFzc1dIaVZFSkQ1WU9qeEY2MF9pU0F1ZmxhWVI3TdIBkgFBVV95cUxNMzdXVkxaZkg5ajFDYl80Q2JfNGo2RFBIQ1FyV0ZLcnN0VEJaRTRKck5RUF9lNXlIUFJISHpYZmZEX3JyVkRjTnk3SlFYMjR4d3R4QTRMWWlLd1doOHplUUVYbDBXRkUzSzBNeHZZME05SF9BR2xWVUF1cElWNFJJMnFJLVU1UFJUZTdZVW8tTElBdw?oc=5",
+   "summary": "Khanna stock trading scrutiny complicates 2028 prospects The Hill",
+   "published": 1796081580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796082653,
+   "id": "e2a152b090bcb87d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
