@@ -19,7 +19,7 @@ def one_signal_at(k, coin="BTC", direction="long", sl_dist=2.0, risk=40.0):
     """signal_fn, která dá jeden návrh na konci hodiny k (vstup tedy na otevření hodiny k+1)."""
     fired = {"done": False}
 
-    def fn(ind_all, close_ts, book, fng):
+    def fn(ind_all, close_ts, book, fng, **kw):
         if fired["done"] or close_ts != T0 + (k + 1) * H:
             return [], {"valid": []}, {}
         fired["done"] = True

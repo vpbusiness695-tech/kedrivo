@@ -159,7 +159,15 @@ def llm_refine(articles):
     raise NotImplementedError("Vrstva 2 (LLM) přijde v další verzi.")
 
 
-def analyze(store, now_s):
+def _src_weight(members, weights):
+    """Verze 6 / B1: průměrná váha zdrojů událostí (zdroj bez dost obchodů = 1,0)."""
+    if not weights:
+        return 1.0
+    ws = [weights.get(a["source"], 1.0) for a in members]
+    return sum(ws) / len(ws) if ws else 1.0
+
+
+def analyze(store, now_s, source_weights=None):
     """Ohodnotí články za posledních 24 h a spočítá sentiment pro mince i celkově."""
     window = [a for a in store["articles"].values()
               if now_s - a["published"] <= NEWS_WINDOW_H * 3600]
@@ -190,7 +198,7 @@ def analyze(store, now_s):
             "macro": any(a.get("macro") for a in m), "big": any(a.get("big") for a in m),
             "crypto": any(a.get("crypto") for a in m),
             # duplicity zvyšují váhu události
-            "weight": 1.0 + 0.5 * (len({a["source"] for a in m}) - 1),
+            "weight": (1.0 + 0.5 * (len({a["source"] for a in m}) - 1)) * _src_weight(m, source_weights),
             "relevance": relevance(lead["title"]),
             "ids": [a["id"] for a in m],
         })

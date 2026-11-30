@@ -15,6 +15,7 @@ hlídá mé skutečné obchody, odpovídá v Telegramu, posílá e-maily a gener
 - **Pozdní vstup a zprávy (v4):** ✅ Beru se počítá s aktuální cenou (posun víc než 0,3R k cíli = zamítnuto, jinak se přepočítá velikost); jedna zpráva otevře na účtu nejvýš jeden obchod na minci a směr za 24 h.
 - **CONFIG_VERSION (v4):** každý obchod ví, s jakým nastavením vznikl; změna parametru bez nové verze = upozornění (pravidlo v PLAN.md).
 - **Zpětný test (v5):** `python -m scripts.backtest` přehraje pravidla na 12 měsících hodinových svíček OKX (jen návrhy „jen z grafu“, se všemi limity, poplatky, fundingem a časovým stopem), 8 měsíců vývoj + 4 ověření, srovnání s držením BTC. Stránka **Zpětný test**, týdenní běh v neděli v noci + shrnutí na Telegram. Grafové návrhy (bez zpráv) ve zpětném testu prodělávají, proto se nenavrhují mně, ale obchoduje je samostatný účet **Papír – jen graf** (Výsledky → Papír – jen graf). Volitelná mřížka: `--grid SL_ATR_MULT=1.0,1.5,2.0`.
+- **Verze 6:** pravidla A1–A4 (posuvný stop, vyšší trend, BTC jako vůdce, potvrzení reakce ceny) jsou vypnutá a počítají se ve stínu i ve zpětném testu (zapnout jen když ho zpětný test podpoří); váhy zdrojů zpráv podle výsledků, ztrátové hodiny (blokují jen můj účet), riziko krachu (Monte Carlo), srovnání s držením BTC, deník rozhodnutí (`/denik`, `/preskocit`). Výsledky → **Analýzy**.
 - **Riziko 0–100:** volatilita, sentiment, náhlé pohyby, makro události, Fear & Greed, likvidace a funding (OKX).
 - **Návrhy:** každý běh se projdou všechny mince v obou směrech; skóre kvality 0–100 (min. 60, návrh „jen graf“ 70; sentiment se plně počítá až od 5 zpráv, pod |0,10| je mrtvá zóna), stop-loss 1,5 × ATR, cíl 1 (1,5R, polovina) a cíl 2 (2R). Platnost se prodlužuje, dokud podmínky trvají; při pohybu ceny o víc než 0,5 × ATR se návrh přepočítá. Do Telegramu chodí jen nejlepší nový návrh, všechny jsou na stránce Návrhy.
 - **Obchody:** papírové (automaticky), moje (✅ Beru, hlídání SL a cílů, připomínka posunu SL na vstup), odmítnuté, propadlé a neplatné návrhy (dopočítá, jak by dopadly; u ❌ Neberu se bot zeptá na důvod). Deníky v `data/denik_*.csv`.
@@ -62,3 +63,19 @@ Bez Telegram a SMTP proměnných se zprávy jen vypíšou do konzole.
 - Automatické testy: `pip install pytest && python -m pytest -q tests` (spouští se i v GitHub Actions před každým během; když selžou, Kedrivo neběží a hlídač pošle upozornění).
 
 > Obchody jsou papírové a návrhy nejsou investiční doporučení. Měř, nehádej.
+
+## Data ve větvi `data` (verze 6)
+Data (`data/`) a dashboard (`docs/`) jsou ve větvi **`data`**, větev `main` obsahuje jen kód a specifikace.
+Běhy Kedriva si větev `data` při běhu vezmou a zapisují jen do ní. GitHub Pages: Settings → Pages → branch `data`, složka `/docs`.
+
+Přesun (jednou): Actions → **Kedrivo – údržba dat** → Run workflow → `1-vytvorit-vetev-data` (ověří, že kapitál a otevřené
+obchody sedí na korunu) → přepnout Pages na větev `data` → `2-uklid-main`.
+
+**Zálohy:** každou neděli workflow „Kedrivo – údržba dat“ uloží celou složku `data/` jako artefakt (90 dní)
+a větev `data` přepíše jedním čistým commitem (repozitář neroste).
+
+**Obnova dat ze zálohy:**
+1. Actions → Kedrivo – údržba dat → vybrat běh → dole **Artifacts** → stáhnout `kedrivo-data-…` (zip).
+2. Rozbalit do složky `data/` ve větvi `data` (nahradit soubory), např. lokálně:
+   `git fetch origin data && git switch data`, rozbalit zip do `data/`, `git add data && git commit -m "Obnova dat ze zálohy" && git push`.
+3. Ověřit stav účtů: `python scripts/migrace.py souhrn data`.

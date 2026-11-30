@@ -22,6 +22,19 @@ jobs:
       TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
+      - name: Data z větve „data“ (verze 6 – když větev existuje)
+        id: data
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch -q --depth=50 origin data
+            git worktree add -q -B data _data FETCH_HEAD
+            rm -rf data docs
+            ln -s _data/data data
+            ln -s _data/docs docs
+            echo "mode=branch" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=main" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,7 +49,15 @@ jobs:
         run: |
           git config user.name "kedrivo-bot"
           git config user.email "kedrivo-bot@users.noreply.github.com"
-          git add data/backtest
-          git diff --cached --quiet && exit 0
-          git commit -q -m "Zpětný test $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
+          if [ "${{ steps.data.outputs.mode }}" = "branch" ]; then
+            cd _data
+            git add data/backtest
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Zpětný test $(date -u +%F)"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs -q origin data && git push -q origin HEAD:data && break; sleep 10; done
+          else
+            git add data/backtest
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Zpětný test $(date -u +%F)"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
+          fi

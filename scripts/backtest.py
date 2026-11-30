@@ -35,7 +35,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from kedrivo import config as cfg  # noqa: E402
-from kedrivo import indicators, results, risk, signals, sizing, trades  # noqa: E402
+from kedrivo import indicators, results, risk, rules, signals, sizing, trades  # noqa: E402
 from kedrivo.util import fmt_dt, num  # noqa: E402
 
 BT_DIR = cfg.DATA_DIR / "backtest"
@@ -198,12 +198,17 @@ def find_gaps(candles):
 
 # ============================================================ parametry (mřížka, pravidla v6)
 
+RULES = [("A1", "TRAILING_ENABLED", "posuvný stop-loss po cíli 1"),
+         ("A2", "HTF_FILTER_ENABLED", "filtr vyššího (denního) trendu"),
+         ("A3", "BTC_LEADER_ENABLED", "bitcoin jako vůdce"),
+         ("A4", "PRICE_CONFIRM_ENABLED", "potvrzení reakce ceny")]
+
 @contextmanager
 def patched(params):
     """Dočasně změní parametry v config i v modulech, které je importovaly (mřížka variant)."""
     import importlib
     mods = [cfg] + [importlib.import_module(f"kedrivo.{m}") for m in
-                    ("signals", "sizing", "trades", "risk", "indicators", "results", "prices")]
+                    ("signals", "sizing", "trades", "risk", "indicators", "results", "prices", "rules")]
     saved = []
     for name, val in (params or {}).items():
         for m in mods:
@@ -234,8 +239,11 @@ def _book(capital):
             "streak_reset": 0, "pause_until": 0}
 
 
-def default_signals(ind_all, close_ts, book, fng):
-    """Návrhy přesně jako naživo – jen bez zpráv (sentiment neutrální → návrhy „jen z grafu“)."""
+def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
+    """Návrhy přesně jako naživo – jen bez zpráv (sentiment neutrální → návrhy „jen z grafu“).
+
+    Verze 6: rctx = data pro pravidla A2/A3 (stejná funkce rules.check jako naživo); hist = svíčky do T pro A4.
+    """
     sent = dict(SENT_NEUTRAL)
     sent["coins"] = {s: {"score": 0.0, "n": 0, "top": None} for s in cfg.COINS}
     extra = {"fng": _fng_at(fng, close_ts)}
@@ -245,8 +253,15 @@ def default_signals(ind_all, close_ts, book, fng):
     table, _ = sizing.calibrate(book, state)
     guard = sizing.guard_active(book, limits)
     ev = signals.evaluate(ind_all, sent, mrisk, close_ts, limits["capital"], book,
-                          limit_blocks=limits["blocks"], table=table, guard=guard)
-    entries = signals.paper_entries(book, ev["valid"], limits, ev["market_blocks"], 1.0, close_ts)
+                          limit_blocks=limits["blocks"], table=table, guard=guard, rctx=rctx)
+    valid = ev["valid"]
+    if cfg.PRICE_CONFIRM_ENABLED:
+        # A4: v backtestu nejsou zprávy, proto se potvrzení zkouší na grafových návrzích (stejná logika jako naživo)
+        store = book.setdefault("_a4", {"pending": {}})
+        pend = {p["coin"] for p in store["pending"].values() if p["status"] is None}
+        rules.a4_update(store, {s: (hist or {}).get(s, []) for s in pend}, close_ts)
+        valid = [s for s in valid if rules.a4_gate(store, s, close_ts)[0] == "allow"]
+    entries = signals.paper_entries(book, valid, limits, ev["market_blocks"], 1.0, close_ts)
     return entries, ev, mrisk
 
 
@@ -313,7 +328,7 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
             (book["closed"] if "exit_ts" in t else still).append(t)
         book["open"] = still
         # 3) ukazatele a signály na konci hodiny T – jen data do T
-        ind_all = {}
+        ind_all, h1_all, hist = {}, {}, {}
         for sym, rows in candles.items():
             i = idx[sym].get(T)
             if i is None or i < MIN_HISTORY:
@@ -327,8 +342,12 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
                                    signals_sma(), cfg.RSI_PERIOD, cfg.ATR_PERIOD)
             if r.get("ok"):
                 ind_all[sym] = r
+                h1_all[sym] = h1 + [[close_ts, price]]
+                hist[sym] = rows[max(0, i - 25):i + 1]
         if ind_all:
-            entries, ev, mrisk = signal_fn(ind_all, close_ts, book, fng)
+            rctx = {"h1": h1_all, "btc": {"price": (ind_all.get("BTC") or {}).get("price"),
+                                          "atr": (ind_all.get("BTC") or {}).get("atr_h")}}
+            entries, ev, mrisk = signal_fn(ind_all, close_ts, book, fng, rctx=rctx, hist=hist)
             pending = entries
             if record:
                 for s in ev.get("valid", []):
@@ -337,6 +356,7 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
         eq = capital + sum(t["pnl"] for t in book["closed"]) + sum(t.get("unrealized", 0) for t in book["open"])
         book["equity"].append([close_ts, round(eq, 2)])
     book.pop("_calib_state", None)
+    book.pop("_a4", None)
     return {"book": book, "log": log, "timeline": timeline}
 
 
@@ -463,7 +483,8 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
         "split": {"vyvoj_mesicu": DEV_MONTHS, "overeni_mesicu": VAL_MONTHS},
         "gaps": {s: {"pocet": sum(g[2] for g in gl), "useky": [[a, b, n] for a, b, n in gl[:20]]}
                  for s, gl in gaps.items()},
-        "warnings": warnings, "variants": [],
+        "warnings": warnings, "variants": [], "rule_variants": [],
+        "base": _brief(res["overeni"]),
         "rules": {"sl_atr": cfg.SL_ATR_MULT, "tp1_r": cfg.TP1_R, "tp2_r": cfg.TP2_R, "risk": cfg.RISK_PER_TRADE,
                   "fee": cfg.FEE_RATE, "slippage": cfg.SLIPPAGE_RATE, "max_hold_h": cfg.MAX_HOLD_H,
                   "min_quality_chart": cfg.MIN_QUALITY_CHART_ONLY},
@@ -477,6 +498,24 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
                 r2 = evaluate_run(s2, candles)
             res["variants"].append({"param": name, "value": v, "current": v == getattr(cfg, name),
                                     "overeni": _brief(r2["overeni"]), "vyvoj": _brief(r2["vyvoj"])})
+    # verze 6 / A: každé pravidlo zapnuté vs. současné nastavení (ověřovací data rozhodují)
+    base_v = res["overeni"]
+    for code, flag, name in RULES:
+        with patched({flag: True}):
+            s2 = simulate(candles, funding, fng, record=False)
+            r2 = evaluate_run(s2, candles)
+        v2 = r2["overeni"]
+        r_new = -9.0 if v2["avg_r"] is None else v2["avg_r"]      # pozor: 0,0 R je platná hodnota
+        r_base = -9.0 if base_v["avg_r"] is None else base_v["avg_r"]
+        ok_r = r_new > r_base
+        ok_dd = v2["max_dd_pct"] <= base_v["max_dd_pct"] * (1 + cfg.RULE_MAX_DD_WORSE) + 1e-9
+        res["rule_variants"].append({
+            "code": code, "flag": flag, "name": name, "enabled_now": bool(getattr(cfg, flag)),
+            "overeni": _brief(v2), "vyvoj": _brief(r2["vyvoj"]),
+            "better_r": ok_r, "dd_ok": ok_dd, "allowed": ok_r and ok_dd and v2["n"] >= RELIABLE_N,
+        })
+        log(f"  {code} {name}: ověření {v2['n']} obch., průměr {v2['avg_r']} R, max. propad {v2['max_dd_pct']} %"
+            f" → {'smí se zapnout' if res['rule_variants'][-1]['allowed'] else 'nezapínat'}")
     trades.write_journal("backtest", sim["book"], path=BT_DIR / "obchody.csv")
     (BT_DIR / "vysledky.json").write_text(json.dumps(res, ensure_ascii=False, indent=0, separators=(",", ":")),
                                           encoding="utf-8")

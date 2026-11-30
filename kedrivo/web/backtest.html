@@ -72,6 +72,14 @@
     <div class="card flush tablewrap"><table><thead><tr><th>Parametr</th><th class="r">Hodnota</th><th class="r">Ověření: obchodů</th><th class="r">Úspěšnost</th><th class="r">Průměr R</th><th class="r">Max. propad</th><th class="r">Vývoj: průměr R</th></tr></thead><tbody>
     ${B.variants.map((x) => `<tr><td>${K.esc(x.param)}${x.current ? ' <span class="badge blue">teď</span>' : ""}</td><td class="r num">${K.esc(String(x.value))}</td><td class="r num">${x.overeni.n}</td><td class="r num">${wr(x.overeni.winrate)}</td><td class="r num">${ar(x.overeni.avg_r)}</td><td class="r num">${K.num(x.overeni.max_dd_pct, 1)} %</td><td class="r num">${ar(x.vyvoj.avg_r)}</td></tr>`).join("")}
     </tbody></table></div><p class="hint">Rozhoduje sloupec Ověření. Skript nehledá vítěze – jen ukazuje předem zadané varianty.</p>` : "";
+  const rv = B.rule_variants || [];
+  const rulesHtml = rv.length ? `<h2>Pravidla verze 6 – zapnuté vs. současné nastavení (ověřovací data)</h2>
+    <div class="card flush tablewrap"><table><thead><tr><th>Pravidlo</th><th class="r">Obchodů</th><th class="r">Průměr R</th><th class="r">Max. propad</th><th class="r">Úspěšnost</th><th>Smí se zapnout?</th></tr></thead><tbody>
+    <tr><td><b>Teď</b> (současné nastavení)</td><td class="r num">${B.base.n}</td><td class="r num">${ar(B.base.avg_r)}</td><td class="r num">${K.num(B.base.max_dd_pct, 1)} %</td><td class="r num">${wr(B.base.winrate)}</td><td class="muted">–</td></tr>
+    ${rv.map((x) => `<tr><td><b>${x.code}</b> ${K.esc(x.name)}${x.enabled_now ? ' <span class="badge blue">zapnuto</span>' : ""}</td><td class="r num">${x.overeni.n}</td>
+      <td class="r num ${x.better_r ? "pos" : "neg"}">${ar(x.overeni.avg_r)}</td><td class="r num ${x.dd_ok ? "" : "neg"}">${K.num(x.overeni.max_dd_pct, 1)} %</td><td class="r num">${wr(x.overeni.winrate)}</td>
+      <td>${x.allowed ? '<span class="badge green">ano – splňuje podmínky</span>' : '<span class="badge">ne</span>'}</td></tr>`).join("")}
+    </tbody></table></div><p class="hint">Podmínka: lepší průměrné R na ověření, max. propad horší nejvýš o 20 %, aspoň 30 obchodů. Zapnutí = jedno pravidlo, nová CONFIG_VERSION (PLAN.md).</p>` : "";
   const gapTotal = Object.values(B.gaps || {}).reduce((a, g) => a + (g.pocet || 0), 0);
   const gaps = `<h2>Kvalita dat</h2><div class="card"><div class="kv"><span>Období</span><b>${K.day(B.period.start)} – ${K.day(B.period.end)} (hranice vývoj/ověření ${K.day(B.period.split)})</b></div>
     <div class="kv"><span>Chybějící hodiny (nic se nedoplňuje)</span><b>${gapTotal}</b></div>
@@ -85,7 +93,7 @@
       <div class="label" style="margin-top:14px">Propad od maxima (%)</div><div class="chartbox sm" id="dd"></div></div>
     <h2>Výsledky</h2><div class="grid cols-3">${statCol("overeni")}${statCol("vyvoj")}${statCol("celkem")}</div>
     <h2>Co funguje a co ne</h2><div id="bd"></div>
-    ${variants}${gaps}
+    ${rulesHtml}${variants}${gaps}
     <p class="foot-note">Výsledky zpětného testu se nemíchají do kalibrace dávkování – ta se počítá jen z živých papírových obchodů.</p>`;
   function renderBd() {
     document.getElementById("bd").innerHTML = breakdowns();
