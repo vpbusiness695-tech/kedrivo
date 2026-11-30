@@ -3,7 +3,7 @@ from datetime import timedelta
 
 from .config import (DAILY_LOSS_LIMIT, FUNDING_EXTREME, LIQ_BIG_USD_H, LOSS_STREAK,
                      LOSS_STREAK_PAUSE_H, MACRO_BLOCK_MIN, MACRO_WATCH_H, MAX_OPEN_TRADES,
-                     PAPER_COINS, RISK_RED_FROM, RISK_YELLOW_FROM, STRONG_NEGATIVE_SENTIMENT,
+                     MAJOR_COINS, RISK_RED_FROM, RISK_YELLOW_FROM, STRONG_NEGATIVE_SENTIMENT,
                      SUDDEN_MOVE_PCT, WEEKLY_LOSS_LIMIT)
 from .util import TZ, from_ts, num
 
@@ -27,19 +27,19 @@ def market_risk(ind, sent, now_s, macro_events=(), extra=None):
 
     # 1) hodinová volatilita za posledních 14 h proti běžnému stavu za 30 dní – BTC a ETH
     ratios = []
-    for sym in PAPER_COINS:
+    for sym in MAJOR_COINS:
         i = ind.get(sym, {})
         if i.get("move_h_pct") and i.get("move_h_base_pct"):
             ratios.append(i["move_h_pct"] / i["move_h_base_pct"])
     r = sum(ratios) / len(ratios) if ratios else 1.0
-    atr_txt = ", ".join(f"{s} {num(ind[s]['atr_h_pct'])} %" for s in PAPER_COINS if ind.get(s, {}).get("atr_h_pct"))
+    atr_txt = ", ".join(f"{s} {num(ind[s]['atr_h_pct'])} %" for s in MAJOR_COINS if ind.get(s, {}).get("atr_h_pct"))
     p = 20 * _clamp((r - 1.0) / (2.5 - 1.0))
     comps.append({"nazev": "Volatilita za poslední hodiny (14 h)", "body": round(p, 1), "max": 20,
                   "hodnota": f"{num(r)}× běžné úrovně (ATR {atr_txt})",
                   "popis": "Průměrný hodinový pohyb BTC/ETH za 14 h dělený průměrem za 30 dní; 1× = normál, 2,5× a víc = bouře."})
 
     # 2) denní volatilita (ATR 14 dní)
-    d = [ind[s]["atr_d_pct"] for s in PAPER_COINS if ind.get(s, {}).get("atr_d_pct")]
+    d = [ind[s]["atr_d_pct"] for s in MAJOR_COINS if ind.get(s, {}).get("atr_d_pct")]
     dv = sum(d) / len(d) if d else 0
     p = 15 * _clamp((dv - 2.0) / (6.0 - 2.0))
     comps.append({"nazev": "Volatilita za poslední dny (ATR 14 dní)", "body": round(p, 1), "max": 15,
@@ -64,8 +64,8 @@ def market_risk(ind, sent, now_s, macro_events=(), extra=None):
     p = 15 * _clamp(mx / SUDDEN_MOVE_PCT)
     comps.append({"nazev": "Náhlý pohyb ceny (1 h)", "body": round(p, 1), "max": 15,
                   "hodnota": f"{num(mx)} % ({mx_sym})" if mx_sym else "–",
-                  "popis": f"Největší hodinová změna z 5 mincí; nad {SUDDEN_MOVE_PCT:.0f} % u BTC/ETH = vysoké riziko."})
-    for sym in PAPER_COINS:
+                  "popis": f"Největší hodinová změna ze všech sledovaných mincí; nad {SUDDEN_MOVE_PCT:.0f} % u BTC/ETH = vysoké riziko."})
+    for sym in MAJOR_COINS:
         if moves.get(sym, 0) >= SUDDEN_MOVE_PCT:
             hard_red.append(f"prudký pohyb {sym} {num(ind[sym]['change1h'], 1, True)} % za hodinu")
 

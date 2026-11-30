@@ -70,9 +70,9 @@
     <ul class="plain">${allOpen.slice(0, 4).map((t) => `<li class="num"><b>${t.coin} ${K.dir(t.direction)}</b> ${t.mine ? '<span class="badge blue">moje</span>' : '<span class="badge">papír</span>'}
       <span style="float:right" class="${K.cls(t.unrealized)}">${K.usd(t.unrealized, true)}</span></li>`).join("") || '<li class="muted">Žádný otevřený obchod</li>'}</ul></a>`;
 
-  const sugs = D.suggestions_active || [];
-  const sugNode = `<a class="node" data-branch href="risk.html#navrhy">
-    <div class="head"><span class="sym">Návrhy</span><span class="name">min. skóre ${D.rules.min_quality}</span></div>
+  const sugs = (D.suggestions_active || []).slice(0, 4);
+  const sugNode = `<a class="node" data-branch href="navrhy.html">
+    <div class="head"><span class="sym">Návrhy</span><span class="name">aktivních ${(D.suggestions_active || []).length} · min. skóre ${D.rules.min_quality}</span></div>
     <ul class="plain">${sugs.map((s) => `<li class="num"><b>${s.coin} ${K.dir(s.direction)}</b> <span class="badge blue">${s.quality}</span>
       <div class="hint">vstup ${K.price(s.entry)} · SL ${K.price(s.sl)} · cíle ${K.price(s.tp1)} / ${K.price(s.tp2)} · do ${K.time(s.valid_until)}</div></li>`).join("")
       || `<li class="muted">Teď žádný dobrý obchod není${D.blocks.length ? " – " + K.esc(D.blocks[0]) : " – zprávy a graf se neshodují"}.</li>`}</ul></a>`;
@@ -83,9 +83,23 @@
     <ul class="plain">${topNews.map((n) => `<li><b class="${K.cls(n.score)} num">${K.num(n.score, 2, true)}</b> ${K.esc(n.title)}${n.count > 1 ? ` <span class="muted">· ${n.count}×</span>` : ""}</li>`).join("")
       || '<li class="muted">Žádné výrazné zprávy.</li>'}</ul></a>`;
 
-  const c = (s) => coinNode(D.coins.find((x) => x.sym === s));
+  // verze 3: Výsledky a ostatní mince
+  const R = D.results || {}, rp = R.papir, rm = R.moje;
+  const resNode = rp ? `<a class="node" data-branch href="vysledky.html">
+    <div class="head"><span class="sym">Výsledky</span><span class="name">uzavřeno ${rp.n} / ${rp.reliable_n}</span></div>
+    <div class="price num ${K.cls(rp.pnl_total)}">${K.usd(rp.pnl_total, true)}</div>
+    <div class="row num"><span>Papír <b>${K.usd(rp.equity)}</b></span><span>Můj <b class="${K.cls(rm.pnl_total)}">${K.usd(rm.pnl_total, true)}</b></span>
+      <span>Úspěšnost <b>${rp.winrate === null ? "–" : K.num(rp.winrate, 0) + " %"}</b></span></div>
+    <div class="foot">${rp.reliable ? "Dost dat na hodnocení" : "Do 30 obchodů jen orientační"}</div></a>` : "";
+  const MAP = D.map_coins || ["BTC", "ETH", "SOL", "XRP", "BNB"];
+  const rest = D.coins.filter((x) => !MAP.includes(x.sym));
+  const restNode = rest.length ? `<a class="node" data-branch href="charts.html">
+    <div class="head"><span class="sym">Další mince</span><span class="name">${rest.length}</span></div>
+    <ul class="plain">${rest.map((x) => `<li class="num"><b>${x.sym}</b> ${K.price(x.price)} <span class="${K.cls(x.change24h)}">${K.pct(x.change24h)}</span>
+      ${x.suggestion ? `<span class="badge blue">návrh ${K.dir(x.suggestion.direction).toLowerCase()}</span>` : ""}<span style="float:right" class="${K.cls(x.sentiment)}">${K.num(x.sentiment, 2, true)}</span></li>`).join("")}</ul></a>` : "";
+  const c = (s) => { const x = D.coins.find((y) => y.sym === s); return x ? coinNode(x) : ""; };
   const mapa = document.getElementById("mapa");
-  mapa.insertAdjacentHTML("beforeend", c("BTC") + c("ETH") + c("SOL") + c("XRP") + center + c("BNB") + sugNode + tradesNode + newsNode);
+  mapa.insertAdjacentHTML("beforeend", c(MAP[0]) + c(MAP[1]) + c(MAP[2]) + c(MAP[3]) + center + c(MAP[4]) + sugNode + resNode + tradesNode + newsNode + restNode);
 
   function drawLines() {
     const svg = document.getElementById("lines");

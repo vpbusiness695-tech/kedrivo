@@ -158,3 +158,30 @@ td.wrap { white-space: normal; min-width: 280px; color: var(--text-2); font-size
   .node.center { order: -1; }
   .status { display: none; }
 }
+
+/* --- verze 3: Návrhy a Výsledky --- */
+.prop { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; }
+.prop .top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.prop .title { font-size: 19px; font-weight: 700; }
+.prop .score-big { margin-left: auto; font-size: 26px; font-weight: 700; }
+.prop .levels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 18px; margin-top: 10px; }
+.prop ul { margin: 6px 0 0; padding-left: 18px; color: var(--text-2); font-size: 14px; line-height: 1.5; }
+.btns { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border-radius: 9px;
+  font-weight: 600; font-size: 16px; border: 1px solid var(--border-strong); color: var(--text); background: var(--surface-2); flex: 1 1 140px; }
+.btn.yes { background: rgba(35, 169, 121, .16); border-color: rgba(35, 169, 121, .55); color: #8ee0bf; }
+.btn.no { background: rgba(224, 87, 79, .1); border-color: rgba(224, 87, 79, .45); color: #f3a39d; }
+.btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.btn:hover { text-decoration: none; filter: brightness(1.12); }
+.cbar { display: grid; grid-template-columns: 150px 1fr 40px; gap: 10px; align-items: center; font-size: 13px; color: var(--text-2); margin: 5px 0; }
+.cbar .bar { margin: 0; }
+.cbar .bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.tabs { display: inline-flex; gap: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 4px; margin-bottom: 16px; flex-wrap: wrap; }
+.tabs button { background: none; border: 0; color: var(--text-2); font: inherit; font-weight: 600; font-size: 14.5px; padding: 9px 16px; border-radius: 6px; cursor: pointer; }
+.tabs button.on { background: var(--accent-soft); color: #8fb6ff; }
+.chartbox { height: 280px; margin-top: 10px; }
+.chartbox.sm { height: 150px; }
+.gray-note { color: var(--muted); font-size: 12px; font-weight: 500; }
+details.why summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+@media (max-width: 900px) { .prop { grid-template-columns: 1fr; } .cbar { grid-template-columns: 120px 1fr 34px; } }
+@media (max-width: 680px) { .prop .levels { grid-template-columns: 1fr; } .prop .score-big { font-size: 22px; } }

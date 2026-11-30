@@ -6,7 +6,7 @@ Vrstva 2 (jazykový model jen u vybraných článků) je ve verzi 1 vypnutá.
 import math
 import re
 
-from .config import COINS, LLM_ENABLED, NEWS_WINDOW_H
+from .config import COINS, COIN_NAMES, INCIDENT_WEIGHT, LLM_ENABLED, NEWS_WINDOW_H
 
 # fráze -> váha (kladná = dobrá zpráva pro krypto, záporná = špatná)
 LEXICON = {
@@ -58,6 +58,12 @@ COIN_PATTERNS = {
     "SOL": r"\b(solana|sol)\b",
     "XRP": r"\b(xrp|ripple)\b",
     "BNB": r"\b(bnb|binance coin|bnb chain)\b",
+    # verze 3 – dvojznačná slova (ADA, LINK) jen velkými písmeny nebo s $
+    "DOGE": r"\b(dogecoin|doge)\b",
+    "ADA": r"\bcardano\b|\$ada\b|(?-i:\bADA\b)",
+    "AVAX": r"\b(avalanche|avax)\b",
+    "LINK": r"\bchainlink\b|\$link\b|(?-i:\bLINK\b)",
+    "LTC": r"\b(litecoin|ltc)\b",
 }
 COIN_RE = {k: re.compile(v, re.I) for k, v in COIN_PATTERNS.items()}
 
@@ -68,6 +74,26 @@ BIG_EVENT_RE = re.compile(r"\b(hack(ed)?|exploit|etf|sec|bankrupt\w*|insolven\w*
                           r"all-time high|record high|liquidations?)\b", re.I)
 CRYPTO_RE = re.compile(r"\b(crypto\w*|bitcoin|ethereum|blockchain|stablecoin|defi|token|"
                        r"altcoin|web3|exchange)\b", re.I)
+
+# verze 3: hack/exploit konkrétního protokolu, mostu, peněženky nebo burzy není zpráva o celé síti
+INCIDENT_RE = re.compile(r"\b(exploit\w*|hack(ed|s|er|ers)?|drain(ed|s)?|stolen|breach\w*|attack(ed)?)\b", re.I)
+PROTOCOL_RE = re.compile(r"\b(router|proxy|bridge|wallet|protocol|dex|defi|exchange|lending|vault|"
+                         r"contract|platform|pool|dapp|app)\b", re.I)
+
+
+def relevance(title):
+    """Váha zprávy pro sentiment mince: 1 = o minci/síti, INCIDENT_WEIGHT = incident jednoho projektu."""
+    if not INCIDENT_RE.search(title):
+        return 1.0
+    low = title.lower()
+    for sym in COINS:
+        name = COIN_NAMES[sym].lower()
+        # „Ethereum network halted“, „Solana hacked“ – cílem je přímo síť
+        if re.search(rf"\b{re.escape(name)}('s)? (network|blockchain|mainnet|chain)\b", low) or \
+                re.search(rf"\b{re.escape(name)} (is |was |gets )?(hacked|exploited|attacked)\b", low):
+            return 1.0
+    return INCIDENT_WEIGHT if PROTOCOL_RE.search(title) else 1.0
+
 
 # předkompilované fráze (nejdřív delší, aby „rate cut“ vyhrálo nad „cut“)
 _PHRASES = sorted(LEXICON, key=len, reverse=True)
@@ -165,6 +191,7 @@ def analyze(store, now_s):
             "crypto": any(a.get("crypto") for a in m),
             # duplicity zvyšují váhu události
             "weight": 1.0 + 0.5 * (len({a["source"] for a in m}) - 1),
+            "relevance": relevance(lead["title"]),
             "ids": [a["id"] for a in m],
         })
         for a in m:
@@ -177,7 +204,7 @@ def analyze(store, now_s):
                 continue  # neutrální články skóre neředí
             age_h = (now_s - e["published"]) / 3600
             w = e["weight"] * 0.5 ** (age_h / 6)  # poločas 6 h
-            num += w * e["score"]
+            num += w * e["score"] * e.get("relevance", 1.0)  # incident jednoho projektu jen 30 %
             den += w
         return (round(num / den, 3) if den else 0.0), sum(1 for e in evts if abs(e["score"]) >= 0.05)
 
