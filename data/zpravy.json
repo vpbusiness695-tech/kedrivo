@@ -15475,7 +15475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fc81ba64bbed751e": {
    "title": "Prediction: Can XRP Reach $10 by 2030? - Yahoo Finance",
@@ -15934,7 +15934,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7bc348ddb3853d31": {
    "title": "Ripple (XRP) Investment Analysis: The Risk-Reward Equation After Regulatory Progress - OneBullEx",
@@ -21152,7 +21152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -22027,7 +22027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -22982,7 +22982,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5cf274a9e5da7697": {
    "title": "tappycoin Price: TAPPY/USD Live Price Chart, Market Cap & News Today - Coingecko",
@@ -23769,7 +23769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2eda815f3e9b0887": {
    "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Yahoo Finance",
@@ -24703,7 +24703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -24722,7 +24722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "15ca4c1ea2784ea2": {
    "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
@@ -28034,7 +28034,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a605982bbe279d11": {
    "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - CFO Dive",
@@ -28067,6 +28067,140 @@
     "drop",
     "higher"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2e89e313c9919d56": {
+   "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+   "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+   "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+   "published": 1796074560,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796074870,
+   "id": "2e89e313c9919d56",
+   "score": 0.197,
+   "words": [
+    "launch",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6960bcaf3723c6eb": {
+   "title": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZTdGR2l4Q2dyZmJxbHpwTmtTR1MyY1c0aWstUU1GY3Y2RG9mbV9SY2Y4cUVYX3dPNW1zZU5qWUxCbngtTUhpbGVzb1RKd1Q5bVcwcm1vWGU5UQ?oc=5",
+   "summary": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test Cryptonews.net",
+   "published": 1796074394,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796074870,
+   "id": "6960bcaf3723c6eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8dd6c680c250a724": {
+   "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVl9rcUtCckpMWmN4OEVFWFJaalpvRnVGM2k1OHpHMjRUa1ZRVFZKMXZYU1c4cHEzWS02dC1JVHhEU1I4OWJOSWMzcFQta0UwUjFuWTN5c0NkSm9kZkczLW5yay1VMXgyWk04ZFBjWWVJaTRoUU15UkJpeEFwZGJZU2RsWThHbk95WDQ5cHZlQWZFSDZoY3l3?oc=5",
+   "summary": "Ethereum Holders Pass 215M While Price Lags Cost Basis CryptoRank",
+   "published": 1796068468,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796074870,
+   "id": "8dd6c680c250a724",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4cea5e42059f2767": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQY29OS0t0WFFLYURnVlp1RVRWcFRYMThITXA3OV9oakpJd3d3QUZkUFRXYWc5VHdFZmhlenllX1dXTGc2VUlGTWt1QzdoQkZpNUJtWTNnSVd0Z3J3TU1xUFRGNEhUNWdHU3I4LVZka1NtQlIxdVNOXzhxcE5zSlo1M2xxeVFqUlYyWEFTQmVZUVZZU0ZkX05ZTmxZekxjd1V2c3ppY3dLNjVBTGpNVlFKNThseUlYRl9wMEk2NlE0SzgzS1N4WXNsY0wwMTU5blZ4OGN2eHpkSHRNcTIyVFRkZlNVT29Va0dqWFM5X1dzQ0tiMDNycVc3aDV5NWF0U1EwSnpkOGs3Z1F2NzNRYlVzbFpNS2JFTk02ckQ5cU8wTkNfTGU0a0g0c2Z6S2lnUnJTWGVReHJWd0pEOVo1UEpVUk9UNUZqVS02OGp0S3pDdmZQZTRyTXgydEMtSXpVRllyYWJDYzNjSC1yYXp5Ync?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1796066700,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796074870,
+   "id": "4cea5e42059f2767",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "eb9a49ff6e332585": {
+   "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TR3NzRDNfU0xLOUxLWTJNVEdRY1dXV2VVaDlyYmQwcV8zZHdoRm4wakJUUTJzRUxVR0tFMmlnZ3FtRE5FYVphTlh5dTVubVNBcEtqdUx0WGwtQQ?oc=5",
+   "summary": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M Cryptonews.net",
+   "published": 1796074400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796074870,
+   "id": "eb9a49ff6e332585",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc8993c0feb8d1a0": {
+   "title": "XRP Price Prediction as BoJ Governor Signals December Rate Hike - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HUWdEeHlEaTNGck5SanZtWjlYay1HV1JQWWJ2TzR6YzQzMFpUTUVXTEh2dnBMR1I3ZHMtcDVRX1hZLXlsXzFJMmFFRmpFbF95VjRRVnp3R2hsR0k?oc=5",
+   "summary": "XRP Price Prediction as BoJ Governor Signals December Rate Hike Cryptonews.net",
+   "published": 1796074399,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796074870,
+   "id": "cc8993c0feb8d1a0",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "5bc16811c47172b6": {
+   "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3c3Uzdselp3ZHE2dEp4eURUZHo5TDBHSXY1elFHamJaUG12NkRWQXpSZ1BrZWMxbDRrR2ZvUmYtNTR5QVktTFVCYlFLd1JzTFV0aTRxTmYxZzgya3JKcnNoeGZMaXFiaHpqVmZhZUhRUDMwczEwWFNoaTJHbThiNjNUSUdsVFhmbzVqNnNTajA1UEdyVDVub3JJMEtsWTRMbFU3NV8xZnFIUQ?oc=5",
+   "summary": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? The Motley Fool",
+   "published": 1796070601,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796074870,
+   "id": "5bc16811c47172b6",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,

@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796074272,
+   "checked": 1796074870,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.37,
-   "last_price": 1637.91,
+   "unrealized": -2.29,
+   "last_price": 1642.1,
    "sign": -1,
    "kind": "papir",
    "quality_factor": 1.0,
@@ -312,6 +312,10 @@
   [
    1796071262,
    2004.66
+  ],
+  [
+   1796074870,
+   2000.0
   ]
  ],
  "next_id": 7,
