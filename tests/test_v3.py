@@ -2,14 +2,17 @@
 import pytest
 
 from kedrivo import bot, notify, results, sentiment, signals, trades
-from kedrivo.config import MIN_NEWS_COUNT, RISK_PER_TRADE
+from kedrivo.config import MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_NEWS_COUNT, MIN_SIZE_SHARE, RISK_PER_TRADE
 
 NOW = 1_800_000_000
+CAP = 2000.0
+R = CAP * RISK_PER_TRADE          # normální riziko jednoho obchodu v $ (podle config.py)
 
 
 # ------------------------------------------------------------ pomocné
 
-def sug(coin="BTC", direction="short", entry=100.0, sl_dist=2.0, risk=20.0, **kw):
+def sug(coin="BTC", direction="short", entry=100.0, sl_dist=2.0, risk=None, **kw):
+    risk = R if risk is None else risk
     sign = 1 if direction == "long" else -1
     qty = risk / sl_dist
     s = {"coin": coin, "direction": direction, "quality": 70, "entry": entry, "sl": entry - sign * sl_dist,
@@ -20,46 +23,49 @@ def sug(coin="BTC", direction="short", entry=100.0, sl_dist=2.0, risk=20.0, **kw
     return s
 
 
-def open_trade(coin, direction, entry=100.0, sl_dist=2.0, risk=20.0):
+def open_trade(coin, direction, entry=100.0, sl_dist=2.0, risk=None):
     b = {"next_id": 1, "open": [], "closed": []}
     return trades.new_trade(b, sug(coin, direction, entry, sl_dist, risk), NOW - 3600, "papir")
 
 
 # ------------------------------------------------------------ korelace a celkové riziko
+# Testy berou limity z config.py, takže platí i po změně rizika na obchod.
 
 def test_first_trade_full_size():
-    s, why = signals.apply_portfolio(sug("BTC"), [], 2000)
-    assert why is None and s["risk_usd"] == pytest.approx(20)
+    s, why = signals.apply_portfolio(sug("BTC"), [], CAP)
+    assert why is None and s["risk_usd"] == pytest.approx(R)
 
 
 def test_second_same_direction_half():
-    s, why = signals.apply_portfolio(sug("ETH"), [open_trade("BTC", "short")], 2000)
+    s, why = signals.apply_portfolio(sug("ETH"), [open_trade("BTC", "short")], CAP)
     assert why is None
-    assert s["risk_usd"] == pytest.approx(10)
-    assert s["qty"] == pytest.approx(5)
+    assert s["risk_usd"] == pytest.approx(R / 2)
+    assert s["qty"] == pytest.approx(R / 2 / 2.0)
     assert "korelac" in s["portfolio"]["notes"][0]
-    assert s["portfolio"]["risk_after_pct"] == pytest.approx(1.5)
+    assert s["portfolio"]["risk_after_pct"] == pytest.approx(1.5 * R / CAP * 100)
 
 
 def test_opposite_direction_not_reduced():
-    s, _ = signals.apply_portfolio(sug("ETH", "long"), [open_trade("BTC", "short")], 2000)
-    assert s["risk_usd"] == pytest.approx(20)
+    s, _ = signals.apply_portfolio(sug("ETH", "long"), [open_trade("BTC", "short")], CAP)
+    assert s["risk_usd"] == pytest.approx(R)
 
 
 def test_total_risk_limit_blocks_third():
-    # dva plné obchody = 2 % → nic volného
-    o = [open_trade("BTC", "short"), open_trade("ETH", "long")]
-    s, why = signals.apply_portfolio(sug("SOL", "long"), o, 2000)
+    # otevřené obchody vyčerpají celé povolené riziko → nic volného
+    half = CAP * MAX_TOTAL_RISK / 2
+    o = [open_trade("BTC", "short", risk=half), open_trade("ETH", "long", risk=half)]
+    s, why = signals.apply_portfolio(sug("SOL", "long"), o, CAP)
     assert s is None and "vyčerpané" in why
 
 
 def test_third_same_direction_too_small():
-    o = [open_trade("BTC", "short", risk=10), open_trade("ETH", "short", risk=5)]
-    # 0,5^2 = 25 % → 5 $ = přesně hranice 25 % normální velikosti (20 $) → ještě projde
-    s, why = signals.apply_portfolio(sug("SOL"), o, 2000)
-    assert s is not None and s["risk_usd"] == pytest.approx(5)
-    o.append(open_trade("XRP", "short", risk=5))
-    s, why = signals.apply_portfolio(sug("BNB"), o, 2000)
+    o = [open_trade("BTC", "short", risk=R / 2), open_trade("ETH", "short", risk=R / 4)]
+    # 0,5^2 = 25 % normální velikosti = přesně hranice MIN_SIZE_SHARE → ještě projde
+    assert MIN_SIZE_SHARE == pytest.approx(0.25)
+    s, why = signals.apply_portfolio(sug("SOL"), o, CAP)
+    assert s is not None and s["risk_usd"] == pytest.approx(R / 4)
+    o.append(open_trade("XRP", "short", risk=R / 4))
+    s, why = signals.apply_portfolio(sug("BNB"), o, CAP)
     assert s is None
 
 
@@ -67,19 +73,21 @@ def test_break_even_counts_zero_risk():
     t = open_trade("BTC", "short")
     t["sl"] = t["entry"]
     assert signals.open_risk(t) == 0
-    s, _ = signals.apply_portfolio(sug("ETH", "long"), [t], 2000)
-    assert s["portfolio"]["risk_after_pct"] == pytest.approx(1.0)
+    s, _ = signals.apply_portfolio(sug("ETH", "long"), [t], CAP)
+    assert s["portfolio"]["risk_after_pct"] == pytest.approx(R / CAP * 100)
 
 
 def test_same_coin_rejected():
-    s, why = signals.apply_portfolio(sug("BTC", "long"), [open_trade("BTC", "short")], 2000)
+    s, why = signals.apply_portfolio(sug("BTC", "long"), [open_trade("BTC", "short")], CAP)
     assert s is None and "BTC" in why
 
 
 def test_notional_limit():
-    # SL velmi blízko → obrovská pozice; limit 1,5 × kapitál ji zmenší
-    s, _ = signals.apply_portfolio(sug("BTC", sl_dist=0.5), [], 2000)
-    assert s["notional"] <= 3000 + 1e-6
+    # SL tak blízko, že by pozice měla 2× víc než limit MAX_NOTIONAL_MULT × kapitál → zmenší se na polovinu
+    sl = R * 100.0 / (2 * CAP * MAX_NOTIONAL_MULT)
+    s, _ = signals.apply_portfolio(sug("BTC", sl_dist=sl), [], CAP)
+    assert s["notional"] <= CAP * MAX_NOTIONAL_MULT + 1e-6
+    assert s["risk_usd"] < R
 
 
 # ------------------------------------------------------------ přísnější zprávy
