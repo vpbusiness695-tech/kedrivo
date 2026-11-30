@@ -130,3 +130,34 @@ def test_chart_only_goes_to_separate_paper_not_to_me():
     assert ev["per_coin"]["BTC"]["suggestion"] is None and "Papír – jen graf" in ev["per_coin"]["BTC"]["status"]
     from kedrivo import trades as tr
     assert "papir_graf" in tr.BOOKS
+
+
+def test_to_daily_aggregates_and_skips_partial_days():
+    D = 86400
+    d0 = T0 // D * D + D
+    rows = [(d0 + h * H, 100 + h, 101 + h, 99 + h, 100.5 + h, 2.0) for h in range(24)]
+    rows += [(d0 + D + h * H, 50.0, 51.0, 49.0, 50.0, 1.0) for h in range(5)]  # neúplný den
+    d = bt.to_daily({"BTC": rows})["BTC"]
+    assert len(d) == 1
+    assert d[0] == (d0, 100, 124, 99, 123.5, 48.0)
+
+
+def test_daily_simulation_enters_next_day():
+    D = 86400
+    c = {"BTC": [(T0 // D * D + i * D, 100.0, 100.5, 99.5, 100.0, 1.0) for i in range(bt.MIN_HISTORY + 10)]}
+    k = bt.MIN_HISTORY + 2
+    fired = {"done": False}
+
+    def fn(ind_all, close_ts, book, fng, **kw):
+        if fired["done"] or close_ts != c["BTC"][k][0] + D:
+            return [], {"valid": []}, {}
+        fired["done"] = True
+        p = ind_all["BTC"]["price"]
+        s = {"coin": "BTC", "direction": "long", "entry": p, "sl": p - 2, "tp1": p + 3, "tp2": p + 4,
+             "risk_usd": 40.0, "qty": sizing.qty_for_risk(40.0, p, p - 2), "quality": 75, "quality_factor": 1.0,
+             "signal_type": "graf", "ts": close_ts}
+        s["notional"] = s["qty"] * p
+        return [s], {"valid": [s]}, {}
+    sim = bt.simulate(c, signal_fn=fn, bar=D)
+    tr = (sim["book"]["open"] + sim["book"]["closed"])[0]
+    assert tr["entry_ts"] == c["BTC"][k + 1][0]

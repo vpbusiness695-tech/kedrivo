@@ -161,3 +161,16 @@ Data se ukládají každých 10 minut (přes 140 commitů denně) a repozitář 
 
 Podle zadání zůstávají všechna pravidla vypnutá; rozhodnutí o zapnutí je na majiteli (žádné z nich ale
 nedostane systém do zisku – nejlepší A3 je na nule).
+
+## Doplněk 30. 11. 2026: zpětný test na denním grafu
+Podnět: manuál „Kompletní krypto investorský a kvantitativní AI manuál“ (obchodování na hodinovém grafu po
+nákladech dlouhodobě vydělává málokdy, denní graf je levnější). Zpětný test proto navíc přehraje **stejná pravidla
+a stejný kód na denních svíčkách** (`scripts/backtest.py`: `to_daily`, `simulate(..., bar=DAY)`, `run_daily`):
+- denní svíčky UTC 00:00–24:00 z hodinových OKX; den s méně než 20 hodinami se vynechá,
+- průměr 50 dní, RSI a ATR z denních svíček, stop-loss 1,5× denní ATR, vstup na otevření dalšího dne,
+- časový stop 10 dní (místo 24 h); poplatky, skluz, funding a limity rizika stejné,
+- body za volatilitu a riziko trhu jsou nastavené na hodinové ATR → denní ATR % se pro ně dělí √24;
+  „změna za hodinu“ (tvrdé červené riziko) se v denní variantě nepoužívá.
+Verdikt zpětného testu teď rozhoduje podle průměrného R **i** výsledku v dolarech (limit celkového rizika zmenšuje
+obchody otevřené vedle jiných, takže kladné průměrné R může být ztráta v dolarech).
+Živý běh se nemění – jen porovnání na stránce Zpětný test.
