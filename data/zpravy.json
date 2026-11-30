@@ -7566,7 +7566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6d5021bb43ac2564": {
    "title": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto - BigGo Finance",
@@ -9176,7 +9176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f6ca64c4e0e0ab30": {
    "title": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC - Coinpedia",
@@ -12910,7 +12910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a81dc219eae1db70": {
    "title": "A UK bill could help recover stablecoins from self-hosted wallets - CryptoSlate",
@@ -16061,7 +16061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16114,7 +16114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -18954,7 +18954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -19189,7 +19189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19384,7 +19384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -21142,7 +21142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -22017,7 +22017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -23445,7 +23445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23462,7 +23462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -24125,7 +24125,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -24326,7 +24326,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "33ab03250e84a14f": {
    "title": "Nvidia Gets the Attention. This Stock Could Get the Orders. - Yahoo Finance",
@@ -24693,7 +24693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -25818,7 +25818,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f1f48da3687f21ea": {
    "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
@@ -26260,7 +26260,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "18f4ed7c8b17383f": {
    "title": "Solana's Yakovenko Proposes Quantum 'Bunker Mode' to Shield Staked SOL - BigGo Finance",
@@ -26373,7 +26373,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27378,7 +27378,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "194e401541393b0b": {
    "title": "Researchers say Claude AI model research poses no threat to Bitcoin and Ethereum — CoinDesk - UA.NEWS",
@@ -27436,7 +27436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -27659,7 +27659,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cfe0687cfdba60ec": {
    "title": "ASTER Price Prediction: Can Aster Hold $0.50 After Its Latest 5% Decline? - CryptoRank",
@@ -27733,7 +27733,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eaa0de6dc66ecf40": {
    "title": "[Coin Market Update] Bitcoin at $59,000 …Supply and demand pressures persist due to net outflows from ETFs - 뉴스웍스",
@@ -27973,7 +27973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -28138,7 +28138,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -28273,7 +28273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a940b767de5117fe": {
    "title": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain - Yahoo! Finance Canada",
@@ -28662,7 +28662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "650b5bcfc98f6f1f": {
    "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
@@ -28892,7 +28892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -29176,7 +29176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e2157e5dd977eda1": {
    "title": "Jensen Huang Returns to Nvidia, But That Doesn’t Solve All of Nvidia’s Concerns - Carson Group",
@@ -29484,6 +29484,343 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "b0de5bbe674a478c": {
+   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+   "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+   "published": 1796078555,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "b0de5bbe674a478c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb576b1a7c2adaf5": {
+   "title": "Mercado Bitcoin restores more trading services after $49M hack",
+   "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+   "published": 1796078263,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "fb576b1a7c2adaf5",
+   "score": -0.914,
+   "words": [
+    "hack",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "6db7bc23fab39c03": {
+   "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+   "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+   "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+   "published": 1796078763,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "6db7bc23fab39c03",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e97e0dd071d8e7a": {
+   "title": "FBI Launches Campaign Against AI-Enabled Cyberattacks",
+   "link": "https://thedefiant.io/frontier/ai/fbi-launches-campaign-against-ai-enabled-cyberattacks",
+   "summary": "Countershift starts with advice on which defenses to automate and who can authorize a response that might interrupt an essential service.",
+   "published": 1796078929,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "6e97e0dd071d8e7a",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86b4f9f770009c39": {
+   "title": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? - WKYC",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXpJakVJeVVKMk5EVk50VmhpbVpBUHlxLUZNbE1zTURrUXdpSXktS092MjFPWmlySTJMNDN5X2JmMEd2Vk9hTmRrTlpkWWFCeUxSZ0lvTmsyQmJ3RkJqQXJ1dmpJZ19GSkY2LVVtdzBReVQzbjIzRm1GbTJYa3puWnJ3WDBSOTlrSVBwUXRCSHJwSThXMXJtQTdWTHprQzRBaW55NTdILVFFV2UtempCblRWSE5nb2E5cmlwc2NnVmhTR3VIZUJ1N3JOYnZaNUNJcGpHa00xTVhjbEMxS3U4aGVDOHViZGg1MVFjM19aLVFublE?oc=5",
+   "summary": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? WKYC",
+   "published": 1796078220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "86b4f9f770009c39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1586cf4c29730041": {
+   "title": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZhUW1zb0ZPVktXUWFGeXdkcnoxMVVfY3M4VDNSS2JJZlkySWFkc0J5WnM5VnNVaDR3dC1IQmxJZmtOTVA2Z09saXBhYUVpaGQ0T0s5Y1R0anRZSWFKRmZzbnBsVmt0eVlSWDQtekxvak11cUtjTVdtbTcwc2k0WFRZR1luLWhTRnF6Y0R3LXdNRXl0dzg5QmNITlM4S3JQeEpXOGVpb2pwQk1FZkNCbWVtVExmdC1lZ3dNaA?oc=5",
+   "summary": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? 24/7 Wall St.",
+   "published": 1796078340,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "1586cf4c29730041",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44d3a7ace5c8a1d3": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPX1RkNmlEYUg3U1dJQzgtNXFmSml6Z1A5YkptVjRiT0F5b1FWeC1lV2p3VGlvTVZ6a1lIUTVQSlpxUk5rX2o2MGNjNlFPQ3gyTjRheF9MN1ZmWUJZTnQ4T2JMNzJaOG5pWXJDNEVxU0N2NHEwTHZ4V3JDTkdVYjRmTERnZlRXTjJ2WEV4aWJOMml5Q1MyaFZpSWNpX0ZfYkdOUG8zRmRKMTVydUJ3aW5zQzI5dHdJSlZkaENMMHFZdV9EOGFHUV9meFYwRGZPWDZBdUlxSzdTNE5lc3dQOGg0bFkwRndHRmI2UE53M0pneXRIY1dmVzZfVld2RTJ2VVF4U1RRa3c1bGE0TFJ0MG9PREhvY29SUFpmQ0VhUDNHeHA3d0NEcFpKYXRlMmVIUQ?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796070183,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "44d3a7ace5c8a1d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3a317839364bd1f0": {
+   "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWF4Q3d6VjZKRkI4eWYwWnhVTnJrYlJzd1NMcGRWQ3BJZUY4ZUFPeG9Dd3pVbUVpWGJ6WXhaT0tmVHJRLVh1b3VCbm9VcHZYZ3hUV2pqV2lGc3FZbkZZbWhueVRJQlQ0c3M1Sk1adjBFRHQ5R1Ita1RhR2ZpVTZHWmNtS0FCbFRQY0hhTFpWS3pOOU9RNkI0VXE3NWRCOTdRYkMwbnpoTE8?oc=5",
+   "summary": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs CryptoRank",
+   "published": 1796071140,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "3a317839364bd1f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd86153448d1b450": {
+   "title": "$10B loss faces BitMine as ETH ETF outflows exceed $3B: Ethereum Price Forecast - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMl9IalY0QkQ2RHNoSkt0ZnFLbWlOUklWUVlESDMtaENJb3hZV1FyYVU2ZHA3WkZiMDRDSHRRemowWkQyVmZwMmtuaG5fOVdsQjM2VVZRaHZvbE16QU1YRy1sMGVTLXdRdU5MVHFoYWoxRF9wWm15ODRNM0Z2UzFwUE8xWllSRVFuLVBXa19BaDhucTE4WlZOb0R2cmFvbzJ2OXpwTjRIRG92NjdabFBoVnFjekoxUkY3XzZnZVV5aS0xRm91RHpZX3NUQmlzdUEyMlFTVzF5QnM?oc=5",
+   "summary": "$10B loss faces BitMine as ETH ETF outflows exceed $3B: Ethereum Price Forecast www.tmgm.com",
+   "published": 1796072620,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "bd86153448d1b450",
+   "score": -0.874,
+   "words": [
+    "loss",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 4
+  },
+  "7ca9949ce0d88217": {
+   "title": "ETH price range on Nov 30, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWFuSVk3U1dnT1NUSC1nUFVFLWJzT1RDM0llckRxbVg5VE5iSVpjaW5aTVQ0TXQxbWJUc2FFNGRZeXBXZ1dYQ1l5MHFZZVRFUXgwYzFtSHVGZHZXclJGRF84NzlBTUMzem9RZWQydUl1bzFLMDJZc0R0UzdxNGtLd0c1WkZlSWMyYlZJNThNUWFyclQzUmZpaktFRHgwNzhMUC04amxDR2hLX0ZwSkd4b1B5Q0hTZw?oc=5",
+   "summary": "ETH price range on Nov 30, 2026 at 3pm EST Crypto Prediction Market Robinhood",
+   "published": 1796065379,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "7ca9949ce0d88217",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cd98980a156228be": {
+   "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNjZVX2I1TTJmM0JrSGs2cUdab01iaGlueGxubno0S3BWZjhSWUc3VFhWZFF5VkZiRXBhRHRnV3VLbTBUUERTcXlocnlVeGg0OV9NM2FR?oc=5",
+   "summary": "Touriva Price Today | Live TOUR Price, Chart & Market Data Binance",
+   "published": 1796020860,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "cd98980a156228be",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "0b881d130e601da3": {
+   "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIVEJ4V3oyZ3FWczlDSTFWSWotYzhDUm56U2drX084TTVPODNGQ3dTdVdJemdDVEF3aVJsVC1FQV9BMmliQkRYN29GV2dTbjFRUl9aWnFoRXl5UHZyR2c?oc=5",
+   "summary": "o1.exchange price today, O to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796070895,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "0b881d130e601da3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "bcee7deda8757ccb": {
+   "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTHAyU2hGc21Xak1EZGdyS19RRXYtQzVtLVlJVjNqU2x2UDVqV3dMUW1BS0Jjc1RSbjVCWHVYVkwtUm4tczZIanVZZkZScVBKSXBiUmkxdFozazZONGM5SE9UZVhaWC1kaWpKZUhMMG5MRm1hcDhGSlRzNmdSbDhjSTNqUFh2Q0x6TVZVeHliU1RTcVlp?oc=5",
+   "summary": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs Coin Edition",
+   "published": 1796050200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "bcee7deda8757ccb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef87e34501da51c8": {
+   "title": "Dogecoin Slides 23% in November: What's Going On? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSktEOGZXcmVqaFJvMWkxZEpzVVlCSXpmSm9PVzFCYVAtTkNJSlpHXzdfMzdvZWV5OG13R3dXcTRCN2ZCTUlVM3RSckdqNFlpVDB4S2x6OXY3bThMa01yalVMMlllWTVNSmV2MzN3NE9abkpza2FxcmhlUmFNc0pwdkpUY2JOeThfQ2hISTFRMlZQaktlR01mX1BKSU1RTHRYSzBrTGVMazZEN3c?oc=5",
+   "summary": "Dogecoin Slides 23% in November: What's Going On? Benzinga",
+   "published": 1796078705,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "ef87e34501da51c8",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a114747ae6480593": {
+   "title": "Midnight Network launches private NFT minting a... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTVobkRoRmN4b3dpSGlhVjNwdFd1RVl2OFJRWjFPSGlBcTl0OUFZeF9MeTR1bHF5UFdEenM0ZFNoUHB4MUQzbVg0eEVBaVpYdjhMMFVFWDh6Q1dJaHhYNkYyVFNXbEJVN2pxblRsZ3F2WERneDQ2ZXRFa2IyeWlpWkpjd0Q1MTZPaEVxa3pyOXdyckZ4MmlBdUs1SVdwOERJ?oc=5",
+   "summary": "Midnight Network launches private NFT minting a... Pluang",
+   "published": 1796078601,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "a114747ae6480593",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bb323a74bfc8b0f": {
+   "title": "Litecoin (LTC) Price Prediction 2026, 2027 – 2030: How High Will LTC Price Go? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQmM1MDdXQnQwZ2FKSkl1YW9UZjZEcDM4N21vS1BMcmkybnpDVDN1U1NuUm9xYjg0TVdpVWJyb2J2TWdsRlpnWkhfRHdZSFludENNWVhhRGlKeUVwTWVCRGFVc0NPOVFSMzNIa2cwajVkdEdNelVSNdIBfkFVX3lxTFB4QnZQMDM3bXZ1aFZ3RjJZbWtreWtXMHNpUUFmMkd5TXVnSkxNSkQySlRsZHNxMmQ2SVl4SEdwWjBuZEdfVDA0ZFptcm5USkRyMU5EMTJ0NE1ueU5TMm43dHF2MzRhcDRIMjFUSTlmMmIyeEhwTTUtYzY5TnFNZw?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction 2026, 2027 – 2030: How High Will LTC Price Go? Coinpedia",
+   "published": 1796032103,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796079058,
+   "id": "9bb323a74bfc8b0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f0fe7fb41f0e0fb5": {
+   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbThrWXA1LWltVEx0b3ozX3g1dWx5bDdiNTZnN1hUUER6YTNWQ2phWVJhRG9OWm5mOFZEd0E4SnhLcXJKQ2dUaEFPZ0RVN1BnYWtxd1ZUOFJyUU1HbzgzMW9TbEFvWmczU0c4bC1PVlZJbW9ia0p5ZDRHeXZLQU5RcDdhWm82YkRvOFdTNGhvRElTUm5ZNnJWT3NHXzJ0WEhvV1V3?oc=5",
+   "summary": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky Yahoo Finance",
+   "published": 1796077174,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796079058,
+   "id": "f0fe7fb41f0e0fb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "134dde6dafa408c2": {
+   "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUFHZWhJLVRSQlNXa19vT3FUZlRZaDlwaDJfNEhpWEMtbUZLY0xNMU83Z2pHLUliY2V2QTNCNGc2OE8tN1U3ZGlPbk15V0xQSy1wSWRMaVJqYzBXRDcwbzhlTVRoUVBELVg5cVBSN0tzejk4Vkk3REZHV0hNMjNWTkVLZkhkamNkcS05OWxyaTZieEllUzh4X3UzbWcySE0?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. Yahoo Finance",
+   "published": 1796077502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796079058,
+   "id": "134dde6dafa408c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
