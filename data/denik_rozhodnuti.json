@@ -1,3 +1,17 @@
 {
- "items": {}
+ "items": {
+  "16": {
+   "sid": "16",
+   "coin": "BTC",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796073071,
+   "quality": 74,
+   "trade_id": 5,
+   "book": "moje",
+   "confidence": null,
+   "why": null,
+   "plan": null
+  }
+ }
 }

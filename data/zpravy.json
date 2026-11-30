@@ -27570,6 +27570,25 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "dc56f93f70e042bc": {
+   "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
+   "link": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze",
+   "summary": "Sky.money showed about $19.1 million available for withdrawals Monday afternoon. Rune Christensen said 5.55 million USDS of his pool debt remained.",
+   "published": 1796072683,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796073071,
+   "id": "dc56f93f70e042bc",
+   "score": 0.38,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
