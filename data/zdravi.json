@@ -1,6 +1,6 @@
 {
- "last_run": 1796051489,
- "last_ok": 1796051489,
+ "last_run": 1796052161,
+ "last_ok": 1796052161,
  "consecutive_failures": 0,
  "last_error": "RuntimeError: Testovací selhání (data/test_selhani.json – přepínač „aktivni“)",
  "alerted_down": false,
@@ -57,6 +57,11 @@
   ],
   [
    1796051489,
+   "ok",
+   ""
+  ],
+  [
+   1796052161,
    "ok",
    ""
   ]

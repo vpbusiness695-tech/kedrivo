@@ -446,16 +446,6 @@
    "first_seen": 1796038689,
    "id": "d3c05a9ccbd176e2"
   },
-  "2eb926d006c0440c": {
-   "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
-   "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
-   "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
-   "published": 1795879008,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "2eb926d006c0440c"
-  },
   "1134560857db5cb3": {
    "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
    "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
@@ -1013,7 +1003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "718b3017b2a68df6": {
    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
@@ -1440,16 +1430,6 @@
    "kind": "trhy",
    "first_seen": 1796038689,
    "id": "3223b5f4b150cb27"
-  },
-  "c11c569a334f586c": {
-   "title": "Binance receives preliminary approval for Asia hub in Bhutan",
-   "link": "https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
-   "summary": "",
-   "published": 1795878885,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "c11c569a334f586c"
   },
   "2bbfa26bc9b5bd69": {
    "title": "Piero Cipollone: Interview with The Asian Banker",
@@ -3870,7 +3850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2d32040f1da1f67": {
    "title": "Coinbase CEO sees regulatory progress, adoption boosting crypto industry - Crypto Briefing",
@@ -8559,7 +8539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b9e3e5c3b242dc3d": {
    "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
@@ -8614,7 +8594,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f967bf349742e56f": {
    "title": "Bitcoin’s Weak November Leaves December Exposed - Bitfinex",
@@ -9099,7 +9079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c291f38f152081ea": {
    "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions - The Block",
@@ -9181,7 +9161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b50625df28db8b2a": {
    "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC - CoinDesk",
@@ -12043,7 +12023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2ff9ed256ffe5ae": {
    "title": "Bitmine Acquires 7,640 ETH - ForkLog",
@@ -12136,7 +12116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3c6dc1fa39648a34": {
    "title": "Spain’s Crypto-Freeze Decree Awaits Parliamentary Validation - www.tokenpost.com",
@@ -12431,6 +12411,411 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "72017b555770f4db": {
+   "title": "Anthropic Confirms Limited Mythos 5.2 Access in AWS GovCloud",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-confirms-limited-mythos-5-2-access-in-aws-govcloud",
+   "summary": "Anthropic says approved teams can use the AI model to find software flaws and draft fixes, including on workloads subject to the International Traffic in Arms Regulations.",
+   "published": 1796051727,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "72017b555770f4db",
+   "score": 0.291,
+   "words": [
+    "approved"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04f2bec3a083fb3a": {
+   "title": "Binance RWA Earn: $300,000 in Bonuses for a Vault With Up to 5× Leverage",
+   "link": "https://bitcoinist.com/binance-rwa-earn-pplus-leverage/",
+   "summary": "Key takeaways Binance RWA Earn brings third-party tokenized investment products into Binance Wallet. A shared 300,000 USDC bonus pool for eligible PPLUS deposits opens December 1. PPLUS permits up to 5× leverage; Bitwise curates the strategy and Ember operates the vault. PPLUS withdrawals use settlement-date net asset value, with published T+4/T+7 schedules that can take […]",
+   "published": 1796051493,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "04f2bec3a083fb3a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1840ab798adc50ac": {
+   "title": "Dads are using paternity leave to save their families thousands of dollars — but it’s still a ‘boss lottery’",
+   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "published": 1796051400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796052161,
+   "id": "1840ab798adc50ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a8f41a36e858942": {
+   "title": "Bitcoin Closes Out Worst Month Since 2022 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnVJYTZGSVcxQ1duTmdLTW1MUzZPSjN0QjdyTk5tRHQwZVE1X0owNDc4QVJRUDc3cHdnS3JHUjViV2xZb0UtTXZ4SldnaXAwYVUzcWZzVmdMcFg5c015T2pTdm9PbnpmU29jenp5QXFRa1pMaDl3UjBEY2ctR2NhaFVPN3BJZVMtTFBrQ2JvMVdOZ1BVajZwS19ibl9nQQ?oc=5",
+   "summary": "Bitcoin Closes Out Worst Month Since 2022 Yahoo Finance",
+   "published": 1796050380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "2a8f41a36e858942",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "6bdc800eb90c6072": {
+   "title": "Binance's Emergency Fund Is Reportedly Out Of Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0dld3pQMDZKME1DcU9QV24yRHQweVFlbkpoRFhuaFRBa1g3d0RfVnBlMXBYLThaSmxrWEh0SkpfN2VWdVpwTWkwUTUxSi03ZFVLMkVMSVBOT3FfMmJSN0lVYVNjdnhuWFRjNnpENEdkZGF4U2RTelROa2ZuQzdoUmhJTGRJM0VacnZOV00zamJ5SF9nekVHSzlQbW93VUNMMzJ4Q2k4X3oxcDg?oc=5",
+   "summary": "Binance's Emergency Fund Is Reportedly Out Of Bitcoin Yahoo Finance",
+   "published": 1796050020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "6bdc800eb90c6072",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31b761ae5c80f538": {
+   "title": "Bitcoin: Record Oversold, Fed Hiking And I'm A Buyer (Cryptocurrency:BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1VYc3RKTWZaYXlFMXcyZnJYUm5sTWt1QjdITzlRVmhMRkk1U0FMUUtrZmJjNlBsYlhadjliQ2R1NHkwTHhHVWYxbmg4NDVHeVNhSEpPLTNMcUVEREZlXzRLTVllVU9raG5FOGxaNlE4TjlNeHA1VXoyRGtnbVlBZkRYdVlqckJhWWViV2pzd3ZHei1O?oc=5",
+   "summary": "Bitcoin: Record Oversold, Fed Hiking And I'm A Buyer (Cryptocurrency:BTC-USD) Seeking Alpha",
+   "published": 1796051485,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "31b761ae5c80f538",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc011bcb9e7d0fc3": {
+   "title": "Global X Ethereum Covered Call ETF cuts weekly dividend to $0.1296, payable Dec 3 - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWks3eFFKY2k2MW9LSjZNSkp0M05ObVVac043U2RQVUExOG5ZM3B2R2hmbkRMTUt2bkVDallWT3FrMmdDMG5VWWlrZk1fZVRXOXNCeDJmeXZrbWczVXhHMG9RY3ZaXzhScVlHNG02ZWdlNTJ0N0t2M0duN2FPRGk3ZkFEdEtZa1l0Qi1rbHNkZ2VIWmpLajRZTTcwaVMyNWxa?oc=5",
+   "summary": "Global X Ethereum Covered Call ETF cuts weekly dividend to $0.1296, payable Dec 3 Pluang",
+   "published": 1796045066,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "dc011bcb9e7d0fc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46777b6e016240e3": {
+   "title": "DeepSigma plans $10 million token offering ahead of 2027 mainnet launch - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mOXFXVEZyNUxxMGt1czdxNk5scXVvV2hwa2s2OEs3eU9MUjl0UlRLSVNVZi11TTlJVFkxTktkclNIUnRSQXVKR0pYbW5fdEhCcUFvSkNyMVQteXNURTQ3SU5PcmhqSFM2Z3oyUEh0Rm0?oc=5",
+   "summary": "DeepSigma plans $10 million token offering ahead of 2027 mainnet launch Crypto Briefing",
+   "published": 1796051137,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "46777b6e016240e3",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9dee2e5c471f2ff9": {
+   "title": "Ethereum trades near $1,664 as a $50M long bet contrasts with nine weeks of ETF outflows. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXJMVldYeDZyYkJ0cTlqSlpoVlc0dlNnbnRDVjdrcng3VkhCTDZWZkxNQ21OOENzdU9fWk5MZ3lFMUVIT3dScmlCZzFkaWNpY0VKYkVNbGZqVUdnOV9iMDk0R1pxWEtMZEVTeGUxc2ljTjMzNUZHd0g3NHhuZXFmcm0tOXpuOWRSYU5JSmdlNGUxbFpIR2JCVEx6T3pnc05pUXc?oc=5",
+   "summary": "Ethereum trades near $1,664 as a $50M long bet contrasts with nine weeks of ETF outflows. Pluang",
+   "published": 1796050295,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "9dee2e5c471f2ff9",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9ebc61ce4109c984": {
+   "title": "Russia's Sberbank launches crypto wallet for Bi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQl9YY1lFazN6WlRVS3AtbXVNSmVGOU9tUGtkanFGVzFyTUdPOHFCX05LS3NmTjJsUG01a3pXTUFtTXFRbHJBUW1PRWV1aS1OYkRFd2hwMjljei1BdGotWUh5OXVjMHY5aDdpa0JIMFVpMTNCUDVvMmZDMDBfZGFjMmtRWHh0R2I5MGQ4WmZGTQ?oc=5",
+   "summary": "Russia's Sberbank launches crypto wallet for Bi... Pluang",
+   "published": 1796049936,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "9ebc61ce4109c984",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "96a8277931c39a95": {
+   "title": "BitMine Immersion holds $10.9B in crypto, mostl... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0I2aDl1cktCYlk4R0VwbGdfNHNWOVlTeWRJRDNoR0tVUjUtOFhVLW5VNl9teUxZVnhSazBxd1c4Rjg3UkNNcWh0OU9neEQ2b0Exc2d1c0w5VnRDeV9DYzFhQ2VRSWNHbHBmMDQ4WkFTNzF1dm9xRHNDT0lrNVJndUphRVdIWXpzNXoxWm82bEViVWZSQmZOclYtWU5Ddw?oc=5",
+   "summary": "BitMine Immersion holds $10.9B in crypto, mostl... Pluang",
+   "published": 1796050295,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052161,
+   "id": "96a8277931c39a95",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b5371def818d8c9": {
+   "title": "Crypto Regulations India 2026 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14Vm1nRDkxNEMtXzFDTU9qb2NIdDlBdVlJX3ZJNUF0MDBiaTJJdksyWmRTempnaEJ6Z3o4cnpmbXM3QjhjcGZtaEFYNVlaNTd1ZWtPOEhrRTl4VnNTUWtlQzJsWXNqcTJSd1ZHYkRQOWpJVUZVMzZBS0dYVjNIUdIBgwFBVV95cUxQN1RkZDJ1dDY0cnAtdi1ONTVnUGxISlFjWFl2cWstVWc3WEcyaVJTT19IdnBzR3JMSGVtckFDV1hoTXdRNElYNThzaC12ZnV5SlJkS0ZVMU1qa3JxSVNvNTVidEsxRVZCZVFEbl9MdmRRVU1vV2x1ZWJkU213dGNVcFZUcw?oc=5",
+   "summary": "Crypto Regulations India 2026 Coinpedia",
+   "published": 1796040935,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052161,
+   "id": "0b5371def818d8c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a97c7e233b34b84f": {
+   "title": "Russia Crypto Sanctions: Has The A7 Network Adapted To US Sanctions? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVlOYk93SzlaSjQ0SWI3cXhHSjlIcWpWZFRKTHVnT25PV3RaLW53Q2FXX0lFY29ST3YxUjI1ZDQxcHFfakx0aGROSHlWUEZVYThmNjM5bVczNWlVbk83MnZUWUNpTFZjclVVMEZQUU9ZMmpXUVk2a1FDekJUcnBzcWc3akJSbmVEbGhtd0ZnMU1VRUNDeUlweEo5R1lJTUstRTJWbWJ4OG9MRzJHcUVBLUp2ZmxFQXZhQmtkVTNnRkNEa1Bj?oc=5",
+   "summary": "Russia Crypto Sanctions: Has The A7 Network Adapted To US Sanctions? TradingView",
+   "published": 1796025120,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052161,
+   "id": "a97c7e233b34b84f",
+   "score": -0.834,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c2304d97934ba28e": {
+   "title": "Jensen Huang’s Return Has Left Steve Eisman Furious: Nvidia’s Board Should ‘Resign in Disgrace’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzdOMDlnWS1HakVid1M0U056NTdKcFk1ckNLYnBRLVZUTHZGUFVQTEk0elItT3A3LWtoVjZNNUdCSkktM0pseVJlcWREbW0zTnQ3Y0IxRlF4bnBBSTVOQmRHeDNicTJfVU56dGNMeFVQbF9tdlJVSkhpWElNODlCdUdFS2dZZnhZOEkyeXRtSkFBTHc5VDdEZHRFYw?oc=5",
+   "summary": "Jensen Huang’s Return Has Left Steve Eisman Furious: Nvidia’s Board Should ‘Resign in Disgrace’ Yahoo Finance",
+   "published": 1796049022,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052161,
+   "id": "c2304d97934ba28e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51c169a1a7dde79f": {
+   "title": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFZzNWN4cXNQRm92LUFNdnR1M1BiQWFlS1dYdnVwVXZ5VTJBazhQT040MlhzdFJoZ0JMT2Vfc0pYMHJmVTBUYS1FVTBUTnk4cm1nUkRBUW40WUR4ZzhVR1hGdzlweDZwWHJRX0YzTmRPVVRjQTFGLXRFZ2xLbWVTZ092SEhBMVlmbmNOdG1NOXM?oc=5",
+   "summary": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock Barron's",
+   "published": 1796051760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052161,
+   "id": "51c169a1a7dde79f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48262580df7d2a04": {
+   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGcyMHFkcmQyTlBCWGV6dkE3Y29FMFhOSDYyWU1UYVpsbWg1QXZleUVBcHRZdGtDcDlzVlYyMXRoYWx0RDBRWEplVlRaODN1VjZtOGU0MXNBSjNQdWZoWGhBaGpGNHlVYjRNRm15TjVTXzJWSjJoWHJyNzV4UEx2Mm5vT0lSdjl4SjFxNWxvQWM5VjZscjA1LU5LeDZqQTFRXzZN?oc=5",
+   "summary": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return Yahoo Finance",
+   "published": 1796002860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052161,
+   "id": "48262580df7d2a04",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a3efd3edd485518": {
+   "title": "How will Fed rate hikes impact markets? - UBS",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1d4eXdRUnAwRzQ3ZWg0blBPM21qejgzNTZldWxFdGZfVmlGY0ZJcmdCelZJRV91bHUzX0NtUFdWQ3ltb1FWVGpnd3pPSVVDWlJVRk85WXU1ODgyelEtTXlCeldKeXZDdzExdnl3T0lNN0tYcHp2d0JLMHlmcUxJTkJIT1gydjU0UFhzdkVn?oc=5",
+   "summary": "How will Fed rate hikes impact markets? UBS",
+   "published": 1796023737,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "9a3efd3edd485518",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9567b13ba1e14b2e": {
+   "title": "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January - CU Today",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2Q0MGdicXlnd0V3T01sVUNrM21TOVZoUF9JdmNFczlGc1Q4SVBwMEkySFRzNEp2UzUzSE1NdTM2M19WT0llXzcwU195QnpLeG5WZzdXX1VXem5zdGVnVUdMZXVhaHZPazJpamM4VWVTZXVuMkpmbTRaUXczNERfZFRvazVzLUI0eGVVam5Md1R0SlpTVmw4MUM4OU5MUEI1NGVHQW1OMDRMRlgxd1FGWndfZHphYm8?oc=5",
+   "summary": "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January CU Today",
+   "published": 1796048443,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "9567b13ba1e14b2e",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "70621936d530103a": {
+   "title": "Compare Today’s Refinance Rates - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ERXVoRmdrMnFCZHB0cDEwZlUwRDZCTmdQYUVURFplYm5SVFJyU25UbkItZXkwZnpDd1I5NVJKMGNxMnJaaHRpMHVtLWZwNGpIV213dWRTMnJXdVgyWEEtTmhhSVVKUWdQdmxBYUVMNHMxb25oNUE?oc=5",
+   "summary": "Compare Today’s Refinance Rates Forbes",
+   "published": 1796044200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "70621936d530103a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "582f564874b1063b": {
+   "title": "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXllcTJVejhFOUI4aTVzX0dGLTA5ZGRIRWNnSmxRX1l2eUdaSjFMeG80aEpCM2ozazlWaWJFaWpKR1NBOHFIRzRUSXN1Si1lVDNic0JZM1h3NjFOc2tSelVxYk1yWW56RG53SWJxMGlSaGY2Zzl1OXZEb3hVc3JORXFvYmxqMEJGYUZtdnhJdG5XcFJVRVJFM29QTXcxN29F?oc=5",
+   "summary": "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets KuCoin",
+   "published": 1796044199,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "582f564874b1063b",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec0c3e6789803b10": {
+   "title": "David McNamara: Warsh's Fed, rate hikes, and AI market turbulence - Irish Examiner",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iOWFkc2lkNzJtcWZSSXNwTWNYckNpRDdLNXVleUo0dXAtM1ZRd0ZxTVpKX2hXSnpQZHV0SVluTk10UWNZRWotUkw5RnR2eEF5SEhKQkdvNFJMRG5sOV9mcEd0d3pUeTZZTm9BRWc3YldiNjlXSWVF?oc=5",
+   "summary": "David McNamara: Warsh's Fed, rate hikes, and AI market turbulence Irish Examiner",
+   "published": 1796050620,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "ec0c3e6789803b10",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47d8e3f54465e72d": {
+   "title": "Weak Ahead: Fed Rate Risks Meet AI Uncertainty - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNEpQcmJ4Q3BXNTdqSEZFZFVJVUpTOFBaNHdrWFVzVGxJdF9CUnB5ZUxEbmo0U1VUZVlRdzVLcUtuR3MzVllnX2N1MUN3QzlGd0lNTHFJY01IUUtzeGItSkdBUG00amxOel9RRC1fVWJiUlpDdzVpbE5YazRfX0hiX2laWUZ0eDNVVnJLOFNuZVA?oc=5",
+   "summary": "Weak Ahead: Fed Rate Risks Meet AI Uncertainty VT Markets",
+   "published": 1796023056,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796052161,
+   "id": "47d8e3f54465e72d",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

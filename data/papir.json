@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 2018.63,
    "entry_ts": 1796041672,
-   "checked": 1796051489,
+   "checked": 1796052161,
    "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 14.55,
-   "last_price": 58820.0,
+   "unrealized": 8.86,
+   "last_price": 58987.0,
    "sign": -1,
    "kind": "papir"
   },
@@ -43,15 +43,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796051489,
+   "checked": 1796052161,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.61,
-   "last_price": 1632.31,
+   "unrealized": 1.97,
+   "last_price": 1638.27,
    "sign": -1,
    "kind": "papir"
   }
@@ -73,6 +73,10 @@
   [
    1796048342,
    2023.16
+  ],
+  [
+   1796052161,
+   2010.83
   ]
  ],
  "next_id": 3,
