@@ -1,6 +1,7 @@
 """Texty zpráv pro Telegram (HTML) a e-mail."""
 from .config import (COIN_NAMES, COINS, DAILY_LOSS_LIMIT, LOSS_STREAK, MIN_QUALITY, SUGGESTION_VALID_H,
                      TP1_R, TP2_R, WEEKLY_LOSS_LIMIT)
+from . import sizing
 from .notify import e
 from .risk import _musd
 from .util import fmt_dt, fmt_time, local, num, pct, price, usd
@@ -54,8 +55,8 @@ def suggestion(s, runner=None, auto=False):
     d = DIR[s["direction"]]
     head = f"🎯 <b>{'Nový návrh' if auto else 'Nejlepší obchod teď'}: {s['coin']} {d}</b> · skóre <b>{s['quality']}</b>/100"
     pf = s.get("portfolio") or {}
-    half = " (poloviční – střední riziko)" if s["size_factor"] < 1 and not pf.get("notes") else \
-        (f" ({num(pf.get('factor', 1) * 100, 0)} % normální velikosti)" if s["size_factor"] < 1 else "")
+    # verze 4: jeden řádek o velikosti spojuje faktor kvality, riziko trhu, korelaci i strop
+    half = ""
     typ = "📰 + 📈 zprávy i graf" if s.get("signal_type", "zpravy") == "zpravy" else "📈 jen graf"
     lines = [
         head,
@@ -65,10 +66,13 @@ def suggestion(s, runner=None, auto=False):
         f"Stop-loss: <b>{price(s['sl'])}</b> (1,5 × ATR)",
         f"Cíl 1: <b>{price(s['tp1'])}</b> ({num(TP1_R, 1)}R – zavři polovinu, SL posuň na vstup)",
         f"Cíl 2: <b>{price(s['tp2'])}</b> ({num(TP2_R, 0)}R)",
-        f"Velikost: {num(s['qty'], 5)} {s['coin']} ≈ {usd(s['notional'])}{half}",
+        f"Velikost: <b>{e(sizing.size_line(s))}</b>",
+        f"Pozice: {num(s['qty'], 5)} {s['coin']} ≈ {usd(s['notional'])}{half}",
         f"Riziko: <b>{usd(s['risk_usd'])}</b> · zisk při cíli 1: {usd(s['profit_tp1'])} · při cíli 2 celkem: <b>{usd(s['profit_full'])}</b>",
     ]
     for note in pf.get("notes", []):
+        if note.startswith("Už máš otevřeno"):
+            continue  # korelace je už v řádku Velikost
         lines.append(f"⚖️ {e(note)}")
     if pf:
         lines.append(f"Celkové riziko po vstupu: <b>{num(pf['risk_after_pct'], 1)} %</b> (limit {num(pf['risk_limit_pct'], 0)} %)")
@@ -214,6 +218,46 @@ def stav(ctx):
     lines += ["", f"Papírový účet: <b>{usd(sp['equity'])}</b> ({usd(sp['pnl_total'], True)} celkem, {usd(sp['pnl_day'], True)} dnes)",
               f"Moje obchody: {usd(sm['pnl_total'], True)} celkem · otevřené {sm['open']}"]
     lines += [""] + limits_block(ctx)
+    lines += [""] + by_config_lines(ctx)
+    return "\n".join(lines)
+
+
+def by_config_lines(ctx):
+    """Verze 4: výsledky papíru a mého účtu rozdělené podle CONFIG_VERSION (kdy jaké nastavení platilo)."""
+    from .config import CONFIG_VERSION
+    out = [f"<b>Podle nastavení</b> (teď {e(CONFIG_VERSION)})"]
+    for kind, lbl in (("papir", "Papír"), ("moje", "Moje")):
+        groups = {}
+        for t in ctx["books"][kind]["closed"]:
+            groups.setdefault(t.get("config_version", "v3"), []).append(t)
+        if not groups:
+            out.append(f"{lbl}: zatím žádný uzavřený obchod")
+            continue
+        parts = []
+        for v in sorted(groups):
+            g = groups[v]
+            avg = sum(t["r"] for t in g) / len(g)
+            parts.append(f"{e(v)}: {len(g)} obch., {num(avg, 2, True)}R, {usd(sum(t['pnl'] for t in g), True)}")
+        out.append(f"{lbl}: " + " · ".join(parts))
+    return out
+
+
+def kalibrace(ctx):
+    """/kalibrace – dávkování podle šance (verze 4)."""
+    tab = ctx.get("calibration") or {}
+    lines = ["<b>📐 Dávkování podle šance</b>",
+             "Velikost obchodu podle pásma skóre. Fáze A = málo dat (jen zmenšovat), "
+             "fáze B = ověřeno (čtvrtinový Kelly z dolní hranice úspěšnosti).", ""]
+    for k, row in tab.items():
+        if row["n"] == 0 and k.startswith("graf"):
+            continue
+        wr = "–" if row["winrate"] is None else f"{num(row['winrate'], 0)} %"
+        lo = "–" if row["winrate_low"] is None else f"{num(row['winrate_low'], 0)} %"
+        ar = "–" if row["avg_r"] is None else num(row["avg_r"], 2, True) + "R"
+        lines.append(f"<b>{e(k)}</b>: {row['n']}/{row['min_n']} obch. · úspěšnost {wr} (≥ {lo}) · průměr {ar} · "
+                     f"fáze {row['phase']} · faktor <b>{num(row['factor'] * 100, 0)} %</b>")
+    if ctx.get("sizing_guard"):
+        lines += ["", f"⚠️ Pojistka: {e(ctx['sizing_guard'])} → faktor max 100 %."]
     return "\n".join(lines)
 
 
@@ -339,6 +383,7 @@ def pomoc():
         "/alarm BTC 90000 · /alarmy · /zrus_alarm 1 – cenové alarmy",
         "/zavri 3 61000 – ručně uzavřít můj obchod č. 3 za danou cenu",
         "/rano – ranní přehled · /tyden – týdenní report",
+        "/kalibrace – dávkování podle šance (pásma skóre)",
         "/pomoc – tento seznam",
         "",
         "Odpověď přijde do ~10 minut (Kedrivo běží každých 10 min).",

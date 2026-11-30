@@ -1,5 +1,21 @@
-"""Nastavení Kedriva. Hodnoty označené „lze změnit“ upravuj tady."""
+"""Nastavení Kedriva. Hodnoty označené „lze změnit“ upravuj tady.
+
+PRAVIDLO ZMĚN (PLAN.md): parametry obchodování se mění nejdřív po 30 uzavřených obchodech od poslední
+změny, vždy jen jeden parametr najednou, a každá změna = nová CONFIG_VERSION + řádek v CONFIG_CHANGES.
+Kedrivo hlídá, jestli se parametr obchodování nezměnil bez zvýšení CONFIG_VERSION (pošle upozornění).
+"""
 from pathlib import Path
+
+# Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
+CONFIG_CHANGES = [
+    ("30. 11. 2026", "v4.0", "dávkování podle šance (faktor kvality), strop 3 % na obchod, poplatky, skluz, "
+                             "funding, časový stop 24 h, kontrola pozdního vstupu, jedna zpráva = jeden obchod",
+     "kedrivo-v4.md"),
+    ("30. 11. 2026", "v3.1", "riziko na obchod 2 %, denní limit 6 %, týdenní 12 %, celkové riziko 4 %, pozice 3× kapitál",
+     "moje rozhodnutí"),
+    ("30. 11. 2026", "v3.0", "10 mincí, korelace, celkové riziko, přísnější zprávy", "kedrivo-v3.md"),
+]
+CONFIG_VERSION = "v4.0"
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -38,6 +54,36 @@ WEEKLY_LOSS_LIMIT = 0.12       # 12 % kapitálu (lze změnit; dřív 6 %)
 LOSS_STREAK = 3                # po 3 ztrátách v řadě ...
 LOSS_STREAK_PAUSE_H = 24       # ... pauza 24 h
 YELLOW_SIZE_FACTOR = 0.5       # při středním riziku poloviční pozice
+MAX_RISK_PER_TRADE = 0.03      # tvrdý strop na jeden obchod po všech úpravách (lze změnit)
+
+# --- Dávkování podle šance (verze 4) ---------------------------------------
+# pásma skóre kvality (dřív results.QUALITY_BUCKETS): (od, do včetně, popisek)
+QUALITY_BUCKETS = [(60, 69, "60–69"), (70, 79, "70–79"), (80, 101, "80+")]
+QUALITY_SIZE_TABLE = {         # faktor podle pásma skóre ve fázi A (lze změnit)
+    "60–69": 0.5,
+    "70–79": 1.0,
+    "80+": 1.0,                # ve fázi A se NIKDY nezvětšuje
+}
+CALIBRATION_MIN_N = 50         # od kolika uzavřených obchodů v pásmu se smí přejít do fáze B (lze změnit)
+KELLY_FRACTION = 0.25          # čtvrtinový Kelly (lze změnit)
+QUALITY_FACTOR_MIN = 0.5       # (lze změnit)
+QUALITY_FACTOR_MAX = 1.5       # nikdy víc než 1,5× normální velikost (lze změnit)
+CALIBRATION_WINDOW = 200       # počítá se z posledních N uzavřených obchodů pásma (lze změnit)
+CALIBRATION_Z = 1.645          # Wilsonův interval 90 % (oboustranný) → dolní hranice
+DRAWDOWN_NO_UPSIZE = 0.05      # propad nad 5 % od maxima → faktor kvality max 1,0 (lze změnit)
+CALIBRATION_FAIL_STREAK = 20   # fáze B s f ≤ 0 tolikrát po sobě → pásmo zpět do fáze A
+
+# --- Náklady (verze 4): platí jen pro obchody otevřené od verze 4 ----------------
+FEE_RATE = 0.0005              # poplatek za stranu (taker), 0,05 % z hodnoty pozice (lze změnit)
+SLIPPAGE_RATE = 0.0002         # skluz za stranu, 0,02 % (lze změnit)
+APPLY_FUNDING = True           # započítávat funding futures každých 8 h (lze změnit)
+FUNDING_HOURS_UTC = (0, 8, 16)
+
+# --- Časový stop, pozdní vstup, jedna zpráva = jeden obchod (verze 4) --------
+MAX_HOLD_H = 24                # obchod bez cíle 1 se po 24 h zavře (lze změnit)
+MAX_ENTRY_DRIFT_R = 0.3        # max posun ceny od návrhu ve prospěch obchodu, v R (lze změnit)
+NEWS_REUSE_H = 24              # (lze změnit)
+NEWS_SIMILARITY = 0.8          # podobnost titulků, od které jde o tutéž zprávu
 
 # --- Korelace a celkové riziko (verze 3) -----------------------------------
 CORRELATED_SIZE_FACTOR = 0.5   # každý další obchod stejným směrem má poloviční velikost (lze změnit)
@@ -118,3 +164,25 @@ HIST_COINS_PER_RUN = 4         # historie se stahuje postupně, nejvýš 4 mince
 DAILY_COINS_PER_RUN = 2        # roční řady nejvýš 2 mince za běh
 OKX_CANDLES = True             # stop-loss a cíle podle 1min svíček OKX (nejvyšší/nejnižší cena)
 HTTP_USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) Kedrivo/1.0 (osobni projekt)"
+
+
+# --- Parametry obchodování hlídané kvůli CONFIG_VERSION (verze 4) ------------------
+TRADING_PARAMS = [
+    "RISK_PER_TRADE", "MAX_RISK_PER_TRADE", "MIN_REWARD_RISK", "MAX_OPEN_TRADES", "DAILY_LOSS_LIMIT",
+    "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR",
+    "MAX_TOTAL_RISK", "MAX_NOTIONAL_MULT", "MIN_SIZE_SHARE", "SMA_PERIOD", "RSI_PERIOD", "ATR_PERIOD",
+    "RSI_OVERBOUGHT", "RSI_OVERSOLD", "SL_ATR_MULT", "TP1_R", "TP2_R", "TP1_EXIT_SHARE", "MIN_QUALITY",
+    "MIN_QUALITY_CHART_ONLY", "SENTIMENT_SIGNAL", "STRONG_NEWS", "MIN_NEWS_COUNT", "SENTIMENT_DEADZONE",
+    "QUALITY_BUCKETS", "QUALITY_SIZE_TABLE", "CALIBRATION_MIN_N", "KELLY_FRACTION", "QUALITY_FACTOR_MIN",
+    "QUALITY_FACTOR_MAX", "CALIBRATION_WINDOW", "DRAWDOWN_NO_UPSIZE", "FEE_RATE", "SLIPPAGE_RATE",
+    "APPLY_FUNDING", "MAX_HOLD_H", "MAX_ENTRY_DRIFT_R", "NEWS_REUSE_H",
+]
+
+
+def trading_params_hash():
+    """Otisk hodnot parametrů obchodování – změna bez nové CONFIG_VERSION se ohlásí."""
+    import hashlib
+    import json
+    g = globals()
+    vals = {k: g.get(k) for k in TRADING_PARAMS}
+    return hashlib.sha1(json.dumps(vals, sort_keys=True, default=str).encode()).hexdigest()[:12]

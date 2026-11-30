@@ -5,11 +5,19 @@ Všechny tři „knihy“ používají stejný model:
 - po dosažení cíle 1 se stop-loss posune na vstupní cenu (break-even).
   U mých skutečných obchodů posun dělám ručně; dokud ho nepotvrdím (✅ Posunuto),
   Kedrivo počítá s původním stop-lossem.
+
+Verze 4 (jen obchody otevřené od v4, poznají se podle "costs": True):
+- poplatek FEE_RATE a skluz SLIPPAGE_RATE za každou stranu (vstup, částečný výstup u cíle 1, výstup),
+- funding každých 8 h (00, 08, 16 UTC): long při kladném fundingu platí, short dostává,
+- "pnl" a "r" jsou čisté (po nákladech), hrubý výsledek je v "gross_pnl",
+- časový stop: bez cíle 1 do MAX_HOLD_H hodin → výstup „čas“ za aktuální cenu.
+Obchody z verze 3 dobíhají beze změny (bez nákladů a bez časového stopu).
 """
 import csv
 
 from . import storage
-from .config import DATA_DIR, START_CAPITAL, TP1_EXIT_SHARE, TP1_R, TP2_R
+from .config import (APPLY_FUNDING, CONFIG_VERSION, DATA_DIR, FEE_RATE, FUNDING_HOURS_UTC, MAX_HOLD_H,
+                     SLIPPAGE_RATE, START_CAPITAL, TP1_EXIT_SHARE, TP1_R, TP2_R)
 from .util import local
 
 BOOKS = {
@@ -45,6 +53,12 @@ def _migrate(t):
     t.setdefault("tp1_hit", False)
     t.setdefault("partial_pnl", 0.0)
     t.setdefault("qty_open", t["qty"] * (1 - TP1_EXIT_SHARE) if t["tp1_hit"] else t["qty"])
+    # verze 4: starý obchod bez faktoru kvality = 1,0; bez nákladů; config_version „v3“
+    t.setdefault("quality_factor", 1.0)
+    t.setdefault("base_risk_usd", t.get("risk_usd"))
+    t.setdefault("config_version", "v3")
+    for k in ("fees", "slippage", "funding"):
+        t.setdefault(k, 0.0)
 
 
 def save(kind, b):
@@ -68,10 +82,66 @@ def new_trade(b, sug, entry_ts, kind):
         "tp1_hit": False, "partial_pnl": 0.0, "unrealized": 0.0, "last_price": sug["entry"],
         "sign": sign, "kind": kind,
         "signal_type": sug.get("signal_type", "zpravy"),
+        # verze 4
+        "config_version": sug.get("config_version", CONFIG_VERSION), "costs": True, "max_hold_h": MAX_HOLD_H,
+        "quality_factor": sug.get("quality_factor", 1.0), "sizing_phase": sug.get("sizing_phase", "A"),
+        "news_source": sug.get("news_source"), "news_title": sug.get("news_title"),
+        "fees": 0.0, "slippage": 0.0, "funding": 0.0, "funding_ts": entry_ts,
     }
+    qf = t["quality_factor"] or 0.0
+    t["base_risk_usd"] = round(t["risk_usd"] / qf, 2) if qf > 0 else t["risk_usd"]
+    _cost(t, t["qty"] * t["entry"])  # vstup: poplatek + skluz
+    t["unrealized"] = round(-(t["fees"] + t["slippage"]), 2)
     b["next_id"] += 1
     b["open"].append(t)
     return t
+
+
+def _cost(t, value):
+    """Poplatek a skluz za jednu stranu obchodu (jen obchody od verze 4)."""
+    if not t.get("costs"):
+        return
+    t["fees"] = round(t.get("fees", 0.0) + value * FEE_RATE, 6)
+    t["slippage"] = round(t.get("slippage", 0.0) + value * SLIPPAGE_RATE, 6)
+
+
+def costs_total(t):
+    return t.get("fees", 0.0) + t.get("slippage", 0.0) + t.get("funding", 0.0)
+
+
+def _net(t):
+    """Čistý výsledek uzavřeného obchodu = hrubý − poplatky − skluz − funding."""
+    t["pnl"] = round(t["gross_pnl"] - costs_total(t), 2)
+    t["r"] = round(t["pnl"] / t["risk_usd"], 2) if t["risk_usd"] else 0
+
+
+def funding_times(t0, t1):
+    """Časy výplaty fundingu (00, 08, 16 UTC) v intervalu (t0, t1]."""
+    out = []
+    h = int(t0 // 3600 + 1) * 3600
+    while h <= t1:
+        if (h // 3600) % 24 in FUNDING_HOURS_UTC:
+            out.append(h)
+        h += 3600
+    return out
+
+
+def apply_funding(t, upto_ts, rates):
+    """Započte funding za každý 8hodinový interval, kdy byla pozice otevřená.
+
+    rates: {mince: funding rate} (aktuální sazba z OKX) nebo funkce (mince, ts) → sazba (backtest).
+    """
+    if not (t.get("costs") and APPLY_FUNDING) or rates is None:
+        return
+    sign = 1 if t["direction"] == "long" else -1
+    for ft in funding_times(t.get("funding_ts", t["entry_ts"]), upto_ts):
+        rate = rates(t["coin"], ft) if callable(rates) else rates.get(t["coin"])
+        if rate is None:
+            continue
+        value = t.get("qty_open", t["qty"]) * t.get("last_price", t["entry"])
+        t["funding"] = round(t.get("funding", 0.0) + sign * rate * value, 6)
+        t["funding_ts"] = ft
+
 
 
 def _close(t, px, ts_, why):
@@ -80,8 +150,9 @@ def _close(t, px, ts_, why):
     t["exit_ts"] = ts_
     t["exit_reason"] = why
     rest = (px - t["entry"]) * t["qty_open"] * sign
-    t["pnl"] = round(t["partial_pnl"] + rest, 2)
-    t["r"] = round(t["pnl"] / t["risk_usd"], 2) if t["risk_usd"] else 0
+    _cost(t, t["qty_open"] * px)  # výstup: poplatek + skluz
+    t["gross_pnl"] = round(t["partial_pnl"] + rest, 2)
+    _net(t)
     t["unrealized"] = 0.0
     t["qty_open"] = 0.0
 
@@ -127,6 +198,7 @@ def advance(t, pts, manual_be=False, now_s=None):
         if not t["tp1_hit"] and sign * (favor - t["tp1"]) >= 0:
             part = t["qty"] * TP1_EXIT_SHARE
             t["partial_pnl"] = round((t["tp1"] - t["entry"]) * part * sign, 2)
+            _cost(t, part * t["tp1"])  # částečný výstup u cíle 1
             t["qty_open"] = t["qty"] - part
             t["tp1_hit"] = True
             t["tp1_ts"] = ts_
@@ -142,19 +214,25 @@ def advance(t, pts, manual_be=False, now_s=None):
             _close(t, t["tp2"], ts_, "cíl 2")
             events.append(("close", ts_, t["tp2"]))
             break
+        # verze 4: časový stop – bez cíle 1 do MAX_HOLD_H hodin → výstup za aktuální cenu
+        if t.get("max_hold_h") and not t["tp1_hit"] and ts_ - t["entry_ts"] >= t["max_hold_h"] * 3600:
+            _close(t, close, ts_, "čas")
+            events.append(("close", ts_, close))
+            break
     if "exit_ts" not in t and bars:
         t["checked"] = max(checked, min(bars[-1][0], now_s) if now_s else bars[-1][0])
         if last_close is not None:
             t["last_price"] = last_close
         lp = t.get("last_price", t["entry"])
-        t["unrealized"] = round(t["partial_pnl"] + (lp - t["entry"]) * t["qty_open"] * sign, 2)
+        t["unrealized"] = round(t["partial_pnl"] + (lp - t["entry"]) * t["qty_open"] * sign - costs_total(t), 2)
     return events
 
 
-def update_book(b, market, now_s, manual_be=False, candles=None):
+def update_book(b, market, now_s, manual_be=False, candles=None, funding=None):
     """Vyhodnotí otevřené obchody knihy. Vrací [(obchod, události)].
 
     candles: {mince: svíčky z OKX} – když chybí, použijí se body z CoinGecko.
+    funding: {mince: aktuální funding rate} – verze 4, započítá se každých 8 h.
     """
     from .prices import points_since
     out = []
@@ -171,6 +249,14 @@ def update_book(b, market, now_s, manual_be=False, candles=None):
         if cur is not None:
             pts = list(pts) + [[now_s, cur]]
         ev = advance(t, pts, manual_be=manual_be, now_s=now_s)
+        if t.get("costs"):
+            apply_funding(t, t.get("exit_ts", now_s), funding)
+            if "exit_ts" in t:
+                _net(t)
+            else:
+                sign = 1 if t["direction"] == "long" else -1
+                lp = t.get("last_price", t["entry"])
+                t["unrealized"] = round(t["partial_pnl"] + (lp - t["entry"]) * t["qty_open"] * sign - costs_total(t), 2)
         if ev:
             out.append((t, ev))
         if "exit_ts" in t:

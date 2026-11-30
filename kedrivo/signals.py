@@ -16,6 +16,8 @@ from .config import (COINS, CORRELATED_SIZE_FACTOR, MAX_NOTIONAL_MULT, MAX_TOTAL
                      RSI_OVERBOUGHT, RSI_OVERSOLD, SENTIMENT_DEADZONE, SENTIMENT_SIGNAL, SL_ATR_MULT,
                      STRONG_NEWS, STRONG_NEWS_MAX_AGE_H, SUGGESTION_VALID_H, TP1_EXIT_SHARE, TP1_R, TP2_R,
                      YELLOW_SIZE_FACTOR)
+from . import sizing
+from .config import CONFIG_VERSION, MAX_RISK_PER_TRADE
 from .util import num, price
 
 DIR_CZ = {"long": "LONG 📈", "short": "SHORT 📉"}
@@ -126,14 +128,21 @@ def _history(paper_book, sym, direction):
     return {"same": st(same), "direction": st(alld)}
 
 
-def build(c, i, sent, mrisk, capital, now_s, paper_book):
-    """Z kandidáta udělá kompletní návrh (úrovně, velikost, důvody, platnost)."""
+def build(c, i, sent, mrisk, capital, now_s, paper_book, table=None, guard=None):
+    """Z kandidáta udělá kompletní návrh (úrovně, velikost, důvody, platnost).
+
+    Verze 4: velikost = kapitál × RISK_PER_TRADE × riziko trhu × faktor kvality, strop MAX_RISK_PER_TRADE,
+    počet kusů tak, aby ztráta na stop-lossu VČETNĚ poplatků a skluzu odpovídala riziku v $.
+    """
     sign = c["sign"]
     p, sma, rsi, atr = i["price"], i["sma50"], i["rsi"], i["atr_h"]
     sl_dist = SL_ATR_MULT * atr
-    factor = YELLOW_SIZE_FACTOR if mrisk["level"] == "yellow" else 1.0
-    risk_usd = capital * RISK_PER_TRADE * factor
-    qty = risk_usd / sl_dist
+    factor = sizing.market_factor(mrisk["level"])
+    qf = sizing.quality_factor(c["quality"], paper_book, c.get("signal_type", "zpravy"), table, guard)
+    risk_usd, normal = sizing.risk_for(capital, mrisk["level"], qf["factor"])
+    capped = normal * factor * qf["factor"] > capital * MAX_RISK_PER_TRADE + 1e-9
+    base_risk = min(normal * factor, capital * MAX_RISK_PER_TRADE)  # riziko bez faktoru kvality
+    qty = sizing.qty_for_risk(risk_usd, p, p - sign * sl_dist)
     sym = c["coin"]
     news = [e for e in sent["events"] if sym in e["coins"] and sign * e["score"] > 0]
     news.sort(key=lambda e: (sign * e["score"] * e["weight"], e["published"]), reverse=True)
@@ -170,11 +179,14 @@ def build(c, i, sent, mrisk, capital, now_s, paper_book):
         "invalidation": inval, "ts": now_s, "valid_until": now_s + SUGGESTION_VALID_H * 3600,
         "history": _history(paper_book, sym, sign > 0 and "long" or "short"),
         "paper": sym in PAPER_COINS, "trend_ok": c["trend_ok"], "sma50": sma, "rsi": rsi,
-        "signal_type": c.get("signal_type", "zpravy"), "atr": atr, "base_risk_usd": risk_usd,
+        "signal_type": c.get("signal_type", "zpravy"), "atr": atr, "base_risk_usd": base_risk,
+        "normal_risk_usd": normal, "market_factor": factor, "quality_factor": qf["factor"], "sizing": qf,
+        "sizing_phase": qf["phase"], "capped": capped, "config_version": CONFIG_VERSION,
+        "news_source": news[0]["source"] if news else None, "news_title": news[0]["title"] if news else None,
     }
 
 
-def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=()):
+def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), table=None, guard=None):
     """Vyhodnotí všechny kandidáty.
 
     valid       = návrhy splňující pravidla a skóre (bez ohledu na blokace),
@@ -195,8 +207,17 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=()):
     if mrisk.get("macro_window"):
         market_blocks.append(f"makro událost ±30 min: {mrisk['macro_window']['nazev']}")
     blocks = market_blocks + list(limit_blocks)
-    valid = [build(c, ind[c["coin"]], sent, mrisk, capital, now_s, paper_book)
-             for c in cands if c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)]
+    valid = []
+    for c in cands:
+        if not (c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)):
+            continue
+        s = build(c, ind[c["coin"]], sent, mrisk, capital, now_s, paper_book, table, guard)
+        if s["quality_factor"] <= 0 and mrisk["level"] != "red":
+            # verze 4: kalibrované pásmo dlouhodobě prodělává → návrh se nedá
+            c["failed"].append(s["sizing"]["why"])
+            c["rules_ok"] = False
+            continue
+        valid.append(s)
     suggestions = [] if blocks else valid
     best = suggestions[0] if suggestions else None
     runner = None

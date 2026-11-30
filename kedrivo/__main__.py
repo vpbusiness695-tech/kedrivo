@@ -3,8 +3,9 @@ import os
 import sys
 import traceback
 
-from . import (alarms, bot, dashboard, emails, health, macro, market_extra, news, notify, prices, reports,
-               results, risk, sentiment, signals, storage, trades)
+from . import (alarms, bot, dashboard, emails, health, macro, market_extra, news, news_reuse, notify, prices,
+               reports, results, risk, sentiment, signals, sizing, storage, trades)
+from . import config as cfg
 from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
                      PAPER_COINS, WEEKLY_HOUR, WEEKLY_WEEKDAY)
 from .notify import e
@@ -71,7 +72,8 @@ def run(now=None):
     trade_events = []
     if have_prices:
         for kind, b in books.items():
-            for t, evs in trades.update_book(b, market, now, manual_be=(kind == "moje"), candles=candles):
+            for t, evs in trades.update_book(b, market, now, manual_be=(kind == "moje"), candles=candles,
+                                             funding=extra.get("funding") or {}):
                 trade_events.append((kind, t, evs))
 
     # 4) riziko a limity
@@ -80,12 +82,20 @@ def run(now=None):
     mrisk = risk.market_risk(ind, sent, now, mev, extra)
     print(f"Riziko: {mrisk['label']} ({mrisk['score']}/100); F&G {extra['fng'] and extra['fng']['value']}")
 
-    # 5) návrhy
+    # 5) návrhy – verze 4: dávkování podle šance (kalibrace z papírového účtu)
+    calib_state = storage.load("kalibrace.json", {})
+    calib, calib_events = sizing.calibrate(books["papir"], calib_state)
+    guard = sizing.guard_active(books["papir"], limits["papir"])
     ev = signals.evaluate(ind, sent, mrisk, now, limits["moje"]["capital"], books["papir"],
-                          limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"])
+                          limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"], table=calib, guard=guard)
+    used = news_reuse.load()
     # verze 3: korelace a celkové riziko mého účtu (každý návrh zvlášť vůči otevřeným obchodům)
     mine, dropped = [], []
     for s in ev["suggestions"]:
+        x = news_reuse.used_by(used, "moje", s, now)
+        if x:  # verze 4: jedna zpráva = jeden obchod → do „Sledovaných“
+            dropped.append((s, news_reuse.reason(x)))
+            continue
         adj, why = signals.apply_portfolio(s, books["moje"]["open"], limits["moje"]["capital"])
         if adj:
             mine.append(adj)
@@ -118,10 +128,14 @@ def run(now=None):
             bp = books["papir"]
             if len(bp["open"]) >= limits["papir"]["open_max"]:
                 break
+            if news_reuse.used_by(used, "papir", s, now):
+                continue
             ps = signals._rescale(s, scale)
             ps, _ = signals.apply_portfolio(ps, bp["open"], cap_p)
             if ps:
-                opened.append(trades.new_trade(bp, ps, now, "papir"))
+                t_new = trades.new_trade(bp, ps, now, "papir")
+                news_reuse.register(used, "papir", ps, t_new["id"], now)
+                opened.append(t_new)
     limits = {"papir": risk.account_limits(books["papir"], now, "papír"),
               "moje": risk.account_limits(books["moje"], now, "moje")}
 
@@ -136,6 +150,7 @@ def run(now=None):
            "macro": mev, "books": books, "stats": stats, "market": market, "opened": opened,
            "events": trade_events, "sources": sources, "errors": errors, "url": dashboard_url(),
            "suggestions": sugs, "alarms": al, "bot_state": bst, "state": state, "warnings": warnings, "health": hl,
+           "calibration": calib, "calibration_events": calib_events, "sizing_guard": guard, "news_used": used,
            "night_change": _night_change(market, now)}
     sent_reg = notify.Sent(now)
 
@@ -156,6 +171,8 @@ def run(now=None):
     summaries(ctx, state)
 
     # 10) uložit a dashboard
+    storage.save("kalibrace.json", calib_state)
+    news_reuse.save(used, now)
     for k, b in books.items():
         trades.save(k, b)
     alarms.save(al)
@@ -216,6 +233,25 @@ def _night_change(market, now):
 def alerts(ctx, sent, gap, hl):
     now, r = ctx["now"], ctx["risk"]
     url = ctx["url"]
+
+    # verze 4: přechody pásem dávkování A ↔ B
+    for phase, k, text in ctx.get("calibration_events", []):
+        if phase == "B":
+            if not sent.done(f"kalib-B-{k}-{now // 86400}"):
+                notify.send(f"📐 {e(text)}")
+                sent.mark(f"kalib-B-{k}-{now // 86400}")
+        else:
+            notify.important(sent, f"kalib-A-{k}-{now // 86400}", f"📐 <b>Dávkování podle šance</b>\n{e(text)}", url=url)
+
+    # verze 4: parametr obchodování změněn bez nové CONFIG_VERSION?
+    st = ctx["state"]
+    h = cfg.trading_params_hash()
+    if st.get("config_version") == cfg.CONFIG_VERSION and st.get("config_hash") and st["config_hash"] != h:
+        notify.important(sent, f"config-{h}", "⚙️ <b>Změna nastavení bez nové CONFIG_VERSION</b>\n"
+                         f"Parametr obchodování se změnil, ale CONFIG_VERSION zůstala {e(cfg.CONFIG_VERSION)}. "
+                         "Zvyš verzi a zapiš změnu do CONFIG_CHANGES v config.py (pravidlo v PLAN.md).",
+                         email=False)
+    st["config_version"], st["config_hash"] = cfg.CONFIG_VERSION, h
 
     if gap:
         notify.important(sent, f"mezera-{now // 3600}", f"⏱ Kedrivo neběželo {int(gap)} min (GitHub běh vynechal). "
