@@ -15467,7 +15467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7ecd12b709214a7e": {
    "title": "Ripple's XRPL Lending System Clears Vote, Set for Dec. 11 - CoinMarketCap",
@@ -15562,7 +15562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "06be919ded8863ab": {
    "title": "XRP News: Ripple-Proposed XRPL Lending Protocol Secures Validator Approval, Targets Dec. 11 Launch - CoinGape",
@@ -23691,6 +23691,25 @@
    "big": false,
    "cluster_size": 3
   },
+  "38502b77cabbd657": {
+   "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
+   "link": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market/",
+   "summary": "Buying clearing members pay the tax to the clearinghouse in rubles at settlement, and brokers’ terms will determine what reaches customers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796063404,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "38502b77cabbd657",
+   "score": 0.197,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
   "6ace1f452ab8e971": {
    "title": "Galaxy’s $103 Million SKY Deal Takes Aim at DeFi’s Withdrawal Crisis",
    "link": "https://bitcoinist.com/galaxy-sky-protocol-103-million-defi-deal/",
@@ -23698,7 +23717,7 @@
    "published": 1796062697,
    "source": "Bitcoinist",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "6ace1f452ab8e971",
    "score": 0.0,
    "words": [],
@@ -23715,7 +23734,7 @@
    "published": 1796063040,
    "source": "MarketWatch",
    "kind": "trhy",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "fb0972e34517065a",
    "score": 0.0,
    "words": [],
@@ -23732,7 +23751,7 @@
    "published": 1796063048,
    "source": "Google News: bitcoin",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "d694afe95e589d7a",
    "score": 0.0,
    "words": [],
@@ -23744,44 +23763,24 @@
    "big": false,
    "cluster_size": 1
   },
-  "14561db30525afa8": {
-   "title": "Cryptocurrencies price prediction: XRP, Bitcoin & Cryptos – American Wrap 30 November - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFpaZ0JsRXFMOGtJeDdqUWVWMlc2c3ItUzBxdTJjUzFIQy0zbC1kSDhuOVhpRXFmWm0wRkg4dmFxZnlzUERjWk9mNFVyWTBLbi1YRHU5VUVqZGZYdGhZeVdlZG5pMFoteER3cWhBS19uUlNaSTJoM3JXZExhU1NpZDByOHZ3RGptQ2FQSFpmTW9MN01XOGROQ3kxU1lnX3d2d2d5enFWUm9xSjlScmxiWGVnOUNLRDhpOXJPNFBZdzJiZFY3MkctbE1URjFYdEV6M3htMlVR?oc=5",
-   "summary": "Cryptocurrencies price prediction: XRP, Bitcoin & Cryptos – American Wrap 30 November FXStreet",
-   "published": 1796061124,
+  "5c937318cee9ec7b": {
+   "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmFnUjV0LUd6cTBoNkNvZG5icGJYeVFlSWU5TlNNeXJDR0Y3OXVjMW9SeEFucklFbDVETlZqenI5U3VSVTQ3MklLY3lDdG9sTUNBY1ZWbzhOTGRTQ2VzWmpHRWNGdG02SGkwZ29Yd21fcVgxSWRoMHAtM3E4SFZ5RkQ4bTNuQVVqUnlRMmRiZncxRXF3bnZn?oc=5",
+   "summary": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon Fortune",
+   "published": 1796063160,
    "source": "Google News: bitcoin",
    "kind": "krypto",
-   "first_seen": 1796063393,
-   "id": "14561db30525afa8",
+   "first_seen": 1796063498,
+   "id": "5c937318cee9ec7b",
    "score": 0.0,
    "words": [],
    "coins": [
-    "BTC",
-    "XRP"
+    "BTC"
    ],
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
-  },
-  "2eda815f3e9b0887": {
-   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWERNX0I4UV8wUm1IUTM5VnpNSkI1VVYwd2xlSldtdkcwa2JaOGl6U1lVNGJJdjhNYnozcEpoRXYtQTFDYlFJWktqLThUM25DU1pMa2c4dExic0M2enZZTzZUaUtxbmdRVk1lcmxiX0VCcjJFckRVemxxbXZsbGZRa3lqTTB5NnROVkM4N0UwSWhEZw?oc=5",
-   "summary": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked Yahoo Finance",
-   "published": 1796060762,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796063393,
-   "id": "2eda815f3e9b0887",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "76752fcffec5249b": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - TradingView",
@@ -23790,7 +23789,7 @@
    "published": 1796056680,
    "source": "Google News: ethereum",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "76752fcffec5249b",
    "score": 0.0,
    "words": [],
@@ -23802,6 +23801,25 @@
    "big": false,
    "cluster_size": 1
   },
+  "2eda815f3e9b0887": {
+   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWERNX0I4UV8wUm1IUTM5VnpNSkI1VVYwd2xlSldtdkcwa2JaOGl6U1lVNGJJdjhNYnozcEpoRXYtQTFDYlFJWktqLThUM25DU1pMa2c4dExic0M2enZZTzZUaUtxbmdRVk1lcmxiX0VCcjJFckRVemxxbXZsbGZRa3lqTTB5NnROVkM4N0UwSWhEZw?oc=5",
+   "summary": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked Yahoo Finance",
+   "published": 1796060762,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "2eda815f3e9b0887",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
   "cc9a75856d033da6": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - TradingView",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0JUTEIwMjZSNTlXQnUzUVNQSV83d2RPMFF6OHJrMFQxTXA5UDFUYjRlOEdocjY1bG5zY05FT3daa04tNERBSEZoWmMtMDZ1bTM0MWdIM1RYWURCWUNicl9WNXliUDU5bDdwd3RUZmpoRzhRSUV5ekZzT2FCYTRhV2Y3eW5ORVFPdlZrdzhrdWZDbjZkdW85bGN4aG55SWV6ZXJGaXBhQ003VUVCR1hkSHpVVk1lMndfX2RLS2dKWVZVcVN5bTFz?oc=5",
@@ -23809,7 +23827,7 @@
    "published": 1796056207,
    "source": "Google News: ethereum",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "cc9a75856d033da6",
    "score": -0.537,
    "words": [
@@ -23830,12 +23848,32 @@
    "published": 1796061905,
    "source": "Google News: ethereum",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "4ee69a6bdcb67f3c",
    "score": 0.0,
    "words": [],
    "coins": [
     "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84fb0ba09c2e5a84": {
+   "title": "WLFI-linked wallets sell $8.4M in ether and SOL on Nov. 30 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KZnJTR3czdVhZLVAzckZmckxtZDRpMnpfQXcwSk95MEJJTnIzR3lhLTV1NGFRa0pMaVB4cWZtUm9FYU84YTAxU3ctbkZxNnQzYXBtXzNaT1N0bHZJd3pVNkkyX3o4bjg?oc=5",
+   "summary": "WLFI-linked wallets sell $8.4M in ether and SOL on Nov. 30 Crypto News",
+   "published": 1796063176,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "84fb0ba09c2e5a84",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -23849,12 +23887,31 @@
    "published": 1796062709,
    "source": "Google News: solana",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "0424af03b8bf46a7",
    "score": 0.0,
    "words": [],
    "coins": [
     "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c91be418ccb43a7": {
+   "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tbkhHNEN1cm1jSjJ4SmctZ1pQSnBCOTBqNVRjeVpWUWhVQ0FmQTRQLVJzZ2p5MDc0QXlWN1YxZFJpSEdRTm9yOE9rd2JFejA?oc=5",
+   "summary": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History Benzinga",
+   "published": 1796034554,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "3c91be418ccb43a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -23868,7 +23925,7 @@
    "published": 1796029498,
    "source": "Google News: XRP",
    "kind": "krypto",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "b123a94d662e77c2",
    "score": 0.0,
    "words": [],
@@ -23880,32 +23937,15 @@
    "big": false,
    "cluster_size": 11
   },
-  "3dda2a4394fa155b": {
-   "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUFkR2pseXF6b2V6OXlqY0IzZlRrUXFybHpsRVIwaFNmWFdaQm9uZG1UbkpFX3FwVWg2am9iNGtoZDZrVTZPU1ZOU3hoVEFnWGZVaUc5S0ZMb2tlX3lxV3hINFJfcVpDb2JOVGMzeEJaNVN6UmZjbHN2czY3SzQtaVhCb0RKOUpoS2ZQMTc5aG5pZ0JFWVlDSzV6QnIzTEh0?oc=5",
-   "summary": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return Yahoo Finance",
-   "published": 1796041802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796063393,
-   "id": "3dda2a4394fa155b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1124cdf90d5d4f39": {
-   "title": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmJKQlhPNnNaWW50RDRKdmcyWFZlTV9xNWVDUzMzam9aV3hURmVvUElPZjZGcXJDVllYWFotcm5DTWswaXR2M2lMNkVYVW5iNlNwbW9td1JkSGlId3l2UjY3Q2E2VDM0LW9CVUZSam5CZ2dWaGREOGFCOHdKOXBZOTMxUlo4ZmdUS0NvSg?oc=5",
-   "summary": "XRP vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? Yahoo Finance",
-   "published": 1796062022,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796063393,
-   "id": "1124cdf90d5d4f39",
+  "6d0785873168fa94": {
+   "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS0lBWWp3WFBXME96VjZHRmttY3BBVlpzbk5MTGoyT3NmRkd1Q1l3WU9uaFI0cnd3Zmpwd0U0ZWd3QUpEalJoWm1PT1c1WjhaQlZBcWZHQ0hIZTBaclVsSFJ1VHItTWIyaDA4YlFoNldpOXY1SDVlM0JZVy0zU1RHRGpsVTZwWTZYc296dXZabHUwNVlGRzgxSTVWTVVfQU0wY0MybXdjZkZvdUpfR2NoQW95aE9YWElNLWtZT1ZEN0hxaFNBVkliUjM0U3Z4X0ctNXVSZkNhMHl4NWR4bUY0?oc=5",
+   "summary": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? 24/7 Wall St.",
+   "published": 1795996740,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "6d0785873168fa94",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -23914,22 +23954,45 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
-  "428fff72481dafe4": {
-   "title": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1o3NjdHQkhqTFhPY3JzWkJKeEliMUZpUEVrd1Vza0RZb0J3dnNFOUZmV2YxVjBwbklmLW5EZXpnVjhHLXVpYTNBZ0tTTmZzQjJ4ZzkybTB0dlNxcmdtS2tkSDdEaVlrTmlXVTRlU0wyaFlOYWNrZFV4VjAzaTJpQ0NIZ3JFdTRSNmtiWTRneWVZalZlZ2tYcXVvTQ?oc=5",
-   "summary": "Which ETFs Give You NVIDIA Without Tying You To Just One Stock? Yahoo Finance",
-   "published": 1796062069,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796063393,
-   "id": "428fff72481dafe4",
+  "f1ee54e892fa2197": {
+   "title": "XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTkVqV3V1M1pjTEdsejk2YlBuZGJwY1d0WDNMU0ZoX2hKNTJmMEF1cEtKNUlaTnB4dmhPNjluRWkxenhJZTFPZUJLR0VJM1hRNUhrZW8yOG4wUDN0d09IdDlER3lKVnZFQURWUHFoTlZBNk1aZDdmclhMelJQakZxX09Qd3NESGxYWWZSRWlBVU9XTkxhUUI2NXdEWVJNT1V2a1RPZ25wV1NodjJtRl9Kb2w5Z1Z6dUNjVGpxMVhhaEFENmFMN3ZKdjY0Vm8tZnM?oc=5",
+   "summary": "XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue? TradingView",
+   "published": 1796049909,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "f1ee54e892fa2197",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "113221b9cfdb08f9": {
+   "title": "Convert 10 MKD (Macedonian Denar) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNzdFcDE5bkRvN3JybmZ5aE14VF8yZm51RTYzRERZaFRvSHdqLUxDdW9tQ3FXTWdDVmd4NUZRTTVsWC1wTUhYZnYwc282VUNzRVpnQXpvUzlCUGs?oc=5",
+   "summary": "Convert 10 MKD (Macedonian Denar) to LTC (Litecoin) Bybit",
+   "published": 1795996800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796063498,
+   "id": "113221b9cfdb08f9",
    "score": 0.0,
    "words": [],
-   "coins": [],
+   "coins": [
+    "LTC"
+   ],
    "macro": false,
-   "crypto": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -23940,7 +24003,7 @@
    "published": 1796062560,
    "source": "Google News: Fed rate",
    "kind": "makro",
-   "first_seen": 1796063393,
+   "first_seen": 1796063498,
    "id": "8bb6a9d6cf642f5f",
    "score": -0.834,
    "words": [
