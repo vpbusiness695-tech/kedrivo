@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1750.23,
    "entry_ts": 1796053848,
-   "checked": 1796069462,
+   "checked": 1796070056,
    "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "7",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.89,
-   "last_price": 0.9233,
+   "unrealized": 6.88,
+   "last_price": 0.9249,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -304,14 +304,14 @@
   ],
   [
    1796067561,
-   1920.94
+   1917.93
   ]
  ],
  "next_id": 8,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796069462,
-  1920.94
+  1796070056,
+  1917.93
  ]
 }

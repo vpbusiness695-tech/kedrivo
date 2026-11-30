@@ -16,15 +16,15 @@
    "risk_usd": 40.0,
    "notional": 2904.17,
    "entry_ts": 1796062862,
-   "checked": 1796069462,
+   "checked": 1796070056,
    "reason": "„Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar“; sentiment DOGE +0,04 (10 zpráv za 24 h); trend: cena 0,0580 $ nad 50h průměrem 0,0572 $; RSI 14: 55",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -24.37,
-   "last_price": 0.05754,
+   "unrealized": -19.86,
+   "last_price": 0.05763,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -56,15 +56,15 @@
    "risk_usd": 40.0,
    "notional": 2969.97,
    "entry_ts": 1796062862,
-   "checked": 1796069462,
+   "checked": 1796070056,
    "reason": "„Chainlink to drop CCIP support for 11 blockchains as LINK price falls below $9 - Crypto Ne“; sentiment LINK −0,04 (9 zpráv za 24 h); trend: cena 9,090 $ pod 50h průměrem 9,125 $; RSI 14: 49",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 24.39,
-   "last_price": 9.009,
+   "unrealized": 23.08,
+   "last_price": 9.013,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -94,14 +94,14 @@
   ],
   [
    1796068260,
-   2000.02
+   2003.22
   ]
  ],
  "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796069462,
-  2000.02
+  1796070056,
+  2003.22
  ]
 }

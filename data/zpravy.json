@@ -9484,7 +9484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "affc504711272e77": {
    "title": "Major Whale Move on Ethereum: $50 Million Long Position - Kriptofoni",
@@ -15183,7 +15183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -15379,7 +15379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "835f5dd12749231a": {
    "title": "XRP price at Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
@@ -15398,7 +15398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "9a96c7dde1fa4a29": {
    "title": "$9B drop in November futures trading: Ripple Price Forecast as XRP stalls - www.tmgm.com",
@@ -15693,7 +15693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -16535,7 +16535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6985463499b296b5": {
    "title": "Gemini AI Predicts Dogecoin Bull Run and $1.15 DOGE Peak - Cryptonews",
@@ -19575,7 +19575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -20859,7 +20859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "bf501dc96061d121": {
    "title": "Dogecoin Hits Four-Year Low Near $0.05 - Wisevoter",
@@ -21656,7 +21656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b86564cf69ff95c0": {
    "title": "AI Is Forcing Ethereum To Rethink Its Security Roadmap - Forbes",
@@ -21694,7 +21694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -22123,7 +22123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "454c55717cb46977": {
    "title": "Threat actor reportedly pitches Telegram bot that drains Kraken accounts via stolen email sessions - PrimeXBT",
@@ -23057,7 +23057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3847a79514a0737d": {
    "title": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China - Fox Business",
@@ -23925,7 +23925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6d0785873168fa94": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
@@ -24098,7 +24098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25467,7 +25467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -26060,7 +26060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9868ef624a974468": {
    "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - Yahoo Finance",
@@ -26345,7 +26345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26514,6 +26514,369 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "3997401d2c01257d": {
+   "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
+   "summary": "▶ Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796066126,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "3997401d2c01257d",
+   "score": 0.941,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "400747c6b01ce459": {
+   "title": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam",
+   "link": "https://thedefiant.io/news/blockchains/ethereum-sets-dec-15-hoodi-test-for-glamsterdam",
+   "summary": "Core developers agreed on Nov. 26 to keep EIP-8037 unchanged, giving app teams a specification to test against but no mainnet date.",
+   "published": 1796069796,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "400747c6b01ce459",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eedaaf583305570c": {
+   "title": "Crypto Stocks Track Bitcoin’s Bear Market, Not the S&P 500 - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjkzVG1DTXFaVmVKc1I1dDlOczlzdHk4WDB5d3BoTzVnY09uY2pYdHVUMHlhbmlWRXdsMjR5Z3pnMF9ua05ZZ1J6SzRXMDJxZ0RlQzNqYy1aM0ZyXzFHcGNjSWFLb0l0UEFxT2J6RlRCWlZ1dHEtYWdSc1JSNUI1Uk5HVUctVGxwcUt0U2lfbzUxUGFUM0pDV0JrMTB5d2kxQ0FIdzlDUFNldnVIRDFMWFJXRQ?oc=5",
+   "summary": "Crypto Stocks Track Bitcoin’s Bear Market, Not the S&P 500 ETF Database",
+   "published": 1796068588,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "eedaaf583305570c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c3e10e2d7f03f380": {
+   "title": "Micheal Saylor intends to purchase all Bitcoin and drive price to $10 million, Saylor claims - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWDRRRmgyV09tekZzZXN4V2Z5MFlvbmN1OHlPMnpjS2t1bmplRHNTanp1Q1JtUE1hQnhRM21sdFVvLTR0QmdzUnJLYWpJaDJwaGNwX1NPbFM1OXRWRmhqTlVvb2xDUFR4LUdZVi1oeWV3UVpUUkk5UlZVOTBoSXctZnNJbnhiQmE1V3c?oc=5",
+   "summary": "Micheal Saylor intends to purchase all Bitcoin and drive price to $10 million, Saylor claims Traders Union",
+   "published": 1796065857,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "c3e10e2d7f03f380",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5125bc06624ce7f": {
+   "title": "Best Crypto Casinos in 2026 – Top Bitcoin Gambling Sites Compared - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGt1UmNWNHZCOS1LNmJOQnRKMU9NTmFXNkllSlhmTklUVlMtOTdkVF9ydzR3RUV6WXY2dFFxOUxnYlZ4NFg5NjRlc1RsbUtjR21KVExDNkdMYXZ2bjQ5UDJpR0ppZVF1RlNpN0VLUnJ6MFZnbWc4amlkalZ4UjNoLUI5ZnAyNjN1WlNGX3NsOXlGNUExamppbUQxX1FBTWpZMmtzX2RB?oc=5",
+   "summary": "Best Crypto Casinos in 2026 – Top Bitcoin Gambling Sites Compared Houston Press",
+   "published": 1796069475,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "a5125bc06624ce7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16c7f5736d70b306": {
+   "title": "Bitcoin: Santa Claus Rally, Or Coal For Christmas? - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbU9DeTZXMDVVRDh3TWZFMEhob0RYVUxrakZQdmE0anB6ZERkelVwN2I3dkdBZEFvYV9XSnNlUkhlVWdMajdPdjlCZklGRUJFVF9wTmUxa3pCYkw2c3owOGJJTDRaalB5YlozeE5DaEdrYVFFdTFVYUp3Z0swelAwSXZ1SHNqeHhVcWc?oc=5",
+   "summary": "Bitcoin: Santa Claus Rally, Or Coal For Christmas? Bitcoin Magazine",
+   "published": 1796066126,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "16c7f5736d70b306",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "410a2eb07184184d": {
+   "title": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWZyMllNT0JaTVpzNzd2OXpsZmNOb2ZIN2Z0TkljMXY4UmZRNzJ4QlA4V1BvS0xvVHV6bnlBa0ZxN21fNmhUb2VaZVUzQVZNZjM4bHhSSnJZZTVSM2RtSFFwOGo5ckxKWXlQTUxsZXM4N0pXWXZYV3FON09aSFV5aXJlQkI4ZWItbF81Y2dJQQ?oc=5",
+   "summary": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam The Defiant",
+   "published": 1796069874,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "410a2eb07184184d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0cef73303ac0b6cc": {
+   "title": "Phylax's Odysseas Lamtzidis: Crypto's Next Safety Layer Runs Off-Chain, and Titan Is Building It - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM1pjZDZZeFJEQUtlR0VIZ201N0ZvUlVhQ21OMlh4a0hDSEFqMVkxaHlGUXNGS1NiOXZRcThzdmd6cnBKcXlMbDVvVVBPUmFEYXZReS13N1ZHWkU?oc=5",
+   "summary": "Phylax's Odysseas Lamtzidis: Crypto's Next Safety Layer Runs Off-Chain, and Titan Is Building It BigGo Finance",
+   "published": 1796047680,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "0cef73303ac0b6cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "316e940264b9857e": {
+   "title": "US Crypto Spot ETF Overview - SoSoValue",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Eb0VMWkFGVWQ1WkdaV1FnQjlPOHVjc0JkbzlfRzJhOW1Pa2ZVSWU3VnEzSXhtUkpRU1ZoLWhvdHVRalhaMWh0dzRrVjA3WWJ0U3EtODE1bGlSZmM?oc=5",
+   "summary": "US Crypto Spot ETF Overview SoSoValue",
+   "published": 1796000003,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "316e940264b9857e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f11c9af79e8d83d8": {
+   "title": "DeFi Development Adds 4,308 SOL for a 12th Straight Week - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQekVDakxrYURFX0IxanNxUVJGeFFFbUVzNGF2SDhkY3Z2VWtQVXkzTE9OVVNRRlFPUTdhOEJva1Jfa2NuS1BqVG9YQXlpbXlIX1RyTER3ZVY2MmNxRHZzVXJ6QS1ma3BTOGZ3VFRTS1JFTmhiUUhxRlhwSnAxMURXZUZ6anpYSEZ1ZHpR?oc=5",
+   "summary": "DeFi Development Adds 4,308 SOL for a 12th Straight Week Altcoin Buzz",
+   "published": 1796063294,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "f11c9af79e8d83d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e644096a4ba2e53": {
+   "title": "XRP price at Nov 30, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHk5bVNBUjBBYjdGQnpjT0lyc3JjOUtFOHRvZHg3c29sRS10OFpYN2NwOXpXWjNHaWFTcTZmNW9ycXczWkhIRWRVUXhMWjk5cWVtNEdPQl9qR2FtOU9GMjVuSFphczNkeVFUcl9WU1hHTXZ2U2U5eVlZYTZqa3gwQUY2ZXNYWWpzcXd6RHcyaEd0bmFnek80NnpxQno4a2d1WWJqMzBJVmNqZmR0c0E?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 9am EST Crypto Prediction Market Robinhood",
+   "published": 1796043826,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "6e644096a4ba2e53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "eaa174026143c10c": {
+   "title": "Avalanche targets institutional finance with to... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0x4bjZ3V1FtVDVQcnBjN0R6N1BXSzdKLW5jcXNZNTM2ODNOblVfM2hvNWtYcWNfY01MRzQ1VUh3ZlRnYjQ0Zzd0RTR5QlpCbW1tTndQMGduaW93MGtiMXNvSDFvZG1pYkZrR283QUVHM0J6bU9BZG8xTWJLV2dkcnRJUDlNOS0xNkNEdm40X0twdGxv?oc=5",
+   "summary": "Avalanche targets institutional finance with to... Pluang",
+   "published": 1796069813,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "eaa174026143c10c",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68f89bfffc1f7147": {
+   "title": "Bitmine Nears 5% of Ethereum Supply; Staking Revenue in Focus After New Purchase - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3lORkJzNjRTMTl3MnFXMWl1aXYzal9ZVFdUU3EzZWliTy1TOUtlSlEtVndjbGpLZHBEUEVzRzBMNGlsZERscHBaQTZuZ2hpZTJvWUJwckpQNktUVlZqckNKUllhUldRbnA1cnhqQnBrenpUczhlMGFxTTZsSmhvNGtHYUFHa2lfcXJpY1hrR2N4b3VFQW1mVzIwaWJVcUlNU0JSTjRROTlNNTd3b3daMzIxVnhoVG5K?oc=5",
+   "summary": "Bitmine Nears 5% of Ethereum Supply; Staking Revenue in Focus After New Purchase Koin Bülteni",
+   "published": 1796050924,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "68f89bfffc1f7147",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33a74b28dc809852": {
+   "title": "ErinaCrypto(@Erina-Crypto)'s insights - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmY19sbGRaZm9PUTl2Vy1WN3VOejFDR2I3Sjc0TE9JM1k2cUxxZ1l2cGRmaDg0R0piaDlNckwtLTczMlFZczJiel9qVzRnRlVsaXhYejJrekxzSllGV0djMl9RUnU?oc=5",
+   "summary": "ErinaCrypto(@Erina-Crypto)'s insights Binance",
+   "published": 1796030108,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "33a74b28dc809852",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f61932d039f72d0c": {
+   "title": "XRP’s Price Carries On Sliding: Wall Street Inflows Dip - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXduRV8xbFl6eFh4NmNwZHlwZ1ZYeG9GTUFQeWtHMExBNS1BR0UzSldZMi1HQWVhejBSSDJ0YXZZaFhZMFFuSHhOOG5QRFVCYzdheFVBVXgySDhXM09kbFloNkdhVDQ3QmFkdHpmb3dyTUdvNko1ZWhFdThaUl9qVG13?oc=5",
+   "summary": "XRP’s Price Carries On Sliding: Wall Street Inflows Dip DailyCoin",
+   "published": 1796069340,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796070056,
+   "id": "f61932d039f72d0c",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "679d543b0751e4f4": {
+   "title": "Sweden’s Center Party Joins New Government After Deadlock - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkcVRCMmxxRjFCaGVnRHh4Wmh3LUpUblkzSUNZMUM1Mng0TEVfdFpVMzFhZUdtRy0wcTNSU0tCWUV6OGhfbGs1M3QzV281MTYta0pHT1lEeVdNUEE?oc=5",
+   "summary": "Sweden’s Center Party Joins New Government After Deadlock www.tokenpost.com",
+   "published": 1796068432,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796070056,
+   "id": "679d543b0751e4f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8ee06a0d2a7c272": {
+   "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) stock price, news, quote and history Yahoo Finance Australia",
+   "published": 1796051870,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796070056,
+   "id": "d8ee06a0d2a7c272",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "28eb724d4763a6e9": {
+   "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHBaU1ZGMktNREp0THZGQmZ3ZWV2YjI2U2dFdUZlMDFTX21idUxqUzNwVUFGWGl4MHo4UndPRVltWTljYXhET2xiU2FFTy1uOTl6SjlPdTdpVlk0UkMzeVZnUXZ0a2hfLXJ1WGtZb3Z1Sl9RXzQ5U0NfakVvM1hjNlpidVVJd0U?oc=5",
+   "summary": "Fed Rate Hike Expected December 9 As Inflation Stays High Yahoo Finance Singapore",
+   "published": 1796063495,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796070056,
+   "id": "28eb724d4763a6e9",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e8d6fd29faf526a9": {
+   "title": "Australian Dollar finds little support as Fed rate hike expectations strengthen - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaXlJcDZ3Y3pXSkZ3R25sNGVoazV6bnJueVFSdmhqZ2s2QWhHRElEMEhhQXdCQ1BSSUhMblpQVXlpVU1WNFkzV3ZMdm1UVWZ5bHg3d1psaUVpVHM5cXNOcjdCSFJTR1NUQTROUGNrNVNObnB2WmhBUU5qYS1KRG5WVGdsWXplbHM3MERqNFBkZUtMdkxjS1ZsN1FLaTFvdVk2MDhXb0hPTnl6TG5SRDlvZnBZRlRDQkZzVUFTUC01M2d0REtoMWV0ZjVhM19iQ1F1YVQ4NA?oc=5",
+   "summary": "Australian Dollar finds little support as Fed rate hike expectations strengthen www.tmgm.com",
+   "published": 1796065190,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796070056,
+   "id": "e8d6fd29faf526a9",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
