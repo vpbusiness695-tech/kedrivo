@@ -8,6 +8,24 @@ import sys
 from . import notify
 
 
+def probe(user):
+    """Diagnostika: odpověď serveru a reakce na schválně špatné heslo (pro porovnání)."""
+    import smtplib
+    import ssl
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as s:
+            code, msg = s.ehlo()
+            print(f"  server: EHLO {code}, AUTH: {s.esmtp_features.get('auth', '?')}")
+            try:
+                s.login(user, "spatneheslo00000")
+            except smtplib.SMTPAuthenticationError as exc:
+                print(f"  zkouška se špatným heslem: {exc.smtp_code} {exc.smtp_error[:90]!r} (očekáváno 535)")
+            except smtplib.SMTPException as exc:
+                print(f"  zkouška se špatným heslem: {type(exc).__name__}: {exc}")
+    except Exception as exc:
+        print(f"  diagnostika selhala: {type(exc).__name__}: {exc}")
+
+
 def main():
     raw_user, raw_pwd, raw_to = (os.environ.get(k, "") for k in ("SMTP_USER", "SMTP_PASSWORD", "EMAIL_TO"))
     user, pwd, to = notify._smtp_creds()
@@ -17,6 +35,7 @@ def main():
     print(f"  SMTP_PASSWORD: {'nastaven' if pwd else 'CHYBÍ'}; délka bez mezer: {len(pwd)} (heslo aplikace má 16 znaků); "
           f"obsahovalo mezery: {raw_pwd != pwd}")
     print(f"  EMAIL_TO: {'nastaven' if to else 'CHYBÍ'}; adres: {len(to)}; všechny obsahují @: {all('@' in a for a in to)}")
+    probe(user)
     ok = notify.send_email("✉️ Kedrivo – testovací e-mail", notify.email_html(
         "Testovací e-mail", '<div class="box">Pokud čteš tuto zprávu, e-maily z Kedriva fungují. 👍</div>'))
     print("VÝSLEDEK:", "e-mail odeslán" if ok else "e-mail NEODESLÁN")
