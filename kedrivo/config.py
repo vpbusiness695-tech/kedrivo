@@ -76,6 +76,7 @@ WEEKLY_HOUR = 20               # týdenní report ve 20:00
 # --- Hlídač funkčnosti ----------------------------------------------------
 FAIL_ALERT_AFTER = 3           # po 3 selháních v řadě 🚨 „Kedrivo nefunguje“
 MISSED_RUN_MIN = 45            # mezera mezi běhy delší než 45 min = upozornění
+MIN_RUN_GAP_MIN = 6            # běh do 6 min po předchozím úspěšném se přeskočí (cron-job.org + plán GitHubu)
 
 # --- Fear & Greed, likvidace, funding -------------------------------------
 FNG_URL = "https://api.alternative.me/fng/?limit=8"
