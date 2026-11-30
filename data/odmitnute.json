@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1750.23,
    "entry_ts": 1796053848,
-   "checked": 1796073527,
+   "checked": 1796074272,
    "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "7",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.75,
-   "last_price": 0.9316,
+   "unrealized": -4.62,
+   "last_price": 0.931,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -52,15 +52,15 @@
    "risk_usd": 9.85,
    "notional": 701.27,
    "entry_ts": 1796059250,
-   "checked": 1796073527,
+   "checked": 1796074272,
    "reason": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 43,18 $ pod 50h průměrem 43,45 $; RSI 14: 49",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "11",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.56,
-   "last_price": 43.29,
+   "unrealized": -3.26,
+   "last_price": 43.21,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -353,14 +353,14 @@
   ],
   [
    1796071262,
-   1900.74
+   1903.17
   ]
  ],
  "next_id": 9,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796073527,
-  1900.74
+  1796074272,
+  1903.17
  ]
 }

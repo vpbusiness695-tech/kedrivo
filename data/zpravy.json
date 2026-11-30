@@ -16071,7 +16071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16124,7 +16124,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -20107,7 +20107,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7a0593b33359be5b": {
    "title": "What it may mean for Nvidia stock if Huang invokes 5th Amendment right - TradingView",
@@ -23074,7 +23074,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1532c4cb6069bf84": {
    "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
@@ -23472,7 +23472,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23489,7 +23489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -24135,7 +24135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -25084,7 +25084,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8c8fda16973f663e": {
    "title": "Sequent Publishes Proof for Vyper’s Compiler Model",
@@ -25139,7 +25139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8c5cc0a8a449a767": {
    "title": "BlackRock Moves $400M in Bitcoin, Ether to Coinbase as ETF Withdrawals Hit Record - BigGo Finance",
@@ -26383,7 +26383,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27871,6 +27871,204 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0501c120ab519950": {
+   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+   "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+   "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+   "published": 1796073962,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796074272,
+   "id": "0501c120ab519950",
+   "score": -0.291,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3323d96a5e70dc2": {
+   "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
+   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+   "published": 1796074020,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796074272,
+   "id": "f3323d96a5e70dc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0120f652fc6cf4af": {
+   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook - InsuranceNewsNet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeS1mb3AwbFBRZFNIV3RfcklkOEtqODVIYmdVY21iQmE2M2ZhWVRuWG43OVZremJSWlJQSnotRm91aW9obmhHUWFHaFRUM21YaF9VVkhHUWExSndfaXJaV0g0VGJGSDRGemxSNzJpbVdwVDBFSm9xcTlpQXA2eFBfbWRmTEljamtWbzhOR2xQdFd4SVYzTnozZVpxdDdLVGVJb3BN?oc=5",
+   "summary": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook InsuranceNewsNet",
+   "published": 1796066391,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796074272,
+   "id": "0120f652fc6cf4af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ee930a48155908d8": {
+   "title": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYzRHdnV1NzJlM1haaHoyYUZOaEVzbmRvcjFybHdJem5aY3UxVHdZNV90RDVlamFPZF90MzFWYnB3VWZmaHI2X1ZYMlZvYlc4dC02ZTZPNHY5Qms2VkdMOTFLNDBvZDBoVWRyTWdkV1VCcXllYkNrOV9OU3A1M2wzNU9WSlZqbkhaR1RKZ3lkazFpTTVhY0VoWmhFRDlaLXl3UjJ0MDY4NkhabHEzbm9UczlObFYybHd4NllKTDFTWHZwUEtTTXlXUHJGcEctV1VxZWw0?oc=5",
+   "summary": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy Benzinga",
+   "published": 1796073307,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796074272,
+   "id": "ee930a48155908d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcf739f1579d6136": {
+   "title": "Convert 1 SOL (Solana) to TRX (TRON) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uWElFWlhuM0toU0dzZ1c5Z24xaHB0WFdrWUIxM3M3QU56LV82NFh4VlFCTE9Pc2JYSUF3R29PQmJQMmRqZFUxV3BuZGZhQVlaTnFvUW9IMGpLZw?oc=5",
+   "summary": "Convert 1 SOL (Solana) to TRX (TRON) Bybit",
+   "published": 1795996800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796074272,
+   "id": "dcf739f1579d6136",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b7fa66fcbd77ebc": {
+   "title": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1dmtjTkZrWWVuYnBRMXp6SDhWMTJlbDhiTEQ2WGkyRnluQmdSZnR2d2UwcUpLOWFYajlqTUNHam01NGtRU1lvLXM1cGF0czRkX2pEZXl3?oc=5",
+   "summary": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796046420,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796074272,
+   "id": "7b7fa66fcbd77ebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "b7284c7239136c35": {
+   "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUW42Q3pQYUZwMjR4M19vbmxIMG0zYnNKeFFCN1NtQTA1cUxNdFNLX1htVGpRRW54bmFzTVYzZ2FmT3JObUNtbzltV1JuLUwxTnRZSndQY2szVzUxNjZiUUppUlJMdUUxUzN3MzN0SXlTTkZIamZDLTRFRnJWUQ?oc=5",
+   "summary": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying Crypto Briefing",
+   "published": 1796073920,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796074272,
+   "id": "b7284c7239136c35",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c839d100f9adb0d6": {
+   "title": "This AI Stock Has a Different Path to Doubling Than Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlliZEZsalJDNm4tdUZ3SkNRX2NiUlc2al9kOG1HSkQtZHN5dHcyaVMyOHphenZzSzdsTzVZOGNDeFNvNk9VaTZad0c0dlFLbE1BZ1l6bmpYVW12SjMyZkk1Ylc4NVdfRDdHWjctUVNTTnpUcXdVSk9idlFvaEVtR2tJUXFTWEZuWUZxc2gtSTVLWmhvYURkamxISzlRZw?oc=5",
+   "summary": "This AI Stock Has a Different Path to Doubling Than Nvidia Yahoo Finance",
+   "published": 1796054581,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796074272,
+   "id": "c839d100f9adb0d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "746f45dc446fb183": {
+   "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTVmNTVLN1NUdmdINktnMm5uR2V2Y2RZY1hIdEM2d0Q2QTJhblhIWEJCbEVXRkRYYldlZFRTY1NYYzlXV1hzUjFFSkY3UUVka2h3dXROY09VV3pwSm1pdFBvSnJSMkd3aEtGaXVEclRXZU1RdHltb3BrbDdMMEpQdnlaMVBoc1ZNU09lOGJIZGNoREJaZ3RTTTkwenZ6NUJjSXBkZQ?oc=5",
+   "summary": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? Yahoo Finance",
+   "published": 1796071801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796074272,
+   "id": "746f45dc446fb183",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a605982bbe279d11": {
+   "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - CFO Dive",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUtKZzhtLWliVXNrc1U3angxaHQ0SHJicTl3dW9HU09iMWhDR3E1RGJlbnJqTEpmQW1TaXZHYnJGdjNreTN6aDRpZWQxTl83aUF1cFV2clAyaTBRZFM1NVZRS21GZTJBdjRST1psU0l6ZDN4alJkQ0pISHItOG50NDBOQVh4Z2I0X2xrYjdfN3YtakE0d0FhOTloM2JiZXFGX3c?oc=5",
+   "summary": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders CFO Dive",
+   "published": 1796073529,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796074272,
+   "id": "a605982bbe279d11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb99af3051e47816": {
+   "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
+   "summary": "Gold heads for third monthly drop on higher dollar, rate-hike bets CNBC",
+   "published": 1796013720,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796074272,
+   "id": "bb99af3051e47816",
+   "score": -0.358,
+   "words": [
+    "drop",
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2
