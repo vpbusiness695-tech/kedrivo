@@ -21182,7 +21182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -22057,7 +22057,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -22936,7 +22936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a57b41545100590b": {
    "title": "Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon - The Independent",
@@ -23799,7 +23799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2eda815f3e9b0887": {
    "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Yahoo Finance",
@@ -24659,6 +24659,159 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "9c62543d0dbedb12": {
+   "title": "Lighter’s US App Listing Doesn’t Confirm Trading Access",
+   "link": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
+   "summary": "Apple lists the same Lighter Mobile app the exchange announced in January. Lighter’s published terms still exclude US residents and people in the country from the services they cover.",
+   "published": 1796065077,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "9c62543d0dbedb12",
+   "score": 0.501,
+   "words": [
+    "listing",
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f521f4a710baa62d": {
+   "title": "Cosmos Hub Draft Targets 10% Annualized ATOM Issuance",
+   "link": "https://thedefiant.io/news/blockchains/cosmos-hub-draft-targets-10-annualized-atom-issuance",
+   "summary": "Faster blocks pushed annualized issuance to about 12.7%, the draft estimates. The fix would slow dilution and trim staking rewards.",
+   "published": 1796064701,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "f521f4a710baa62d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c74399ff275574ac": {
+   "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalNKUS1Wci1XbV85Rm5BbDRNZTNua0dpX3RvRFVka0lITlVqclJqM1NDelVZY3VmNkYxb3J6TThCZ2tYX3phYzNIcExBQW8zUS1xYjJnbmV5eVA1cFJZYjRac0VhUUhLeU9HanRzekhPQWFiYllzRk9UUDl5RFd0ZXdVbW1MWTBidHNaajEyWXYwN1lIR2c?oc=5",
+   "summary": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? Yahoo Finance",
+   "published": 1796060160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "c74399ff275574ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc7d0c929e31c725": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPTTBxcmtWUC1SWERlTW5kM2RtSmlhZk1zQ3lIT0p4eTNXNnN4dGZmSTBJSjd0NVd4WldlbWV6TGpEMkFCdmtFUFNqX0t1Q0ZhOFYyQ3BSNnZ2ZDAxc2tuRmV6VWF0SlZCNUVDSC1wcmJPTVU0cE5FckpJSVJKYXFhNkFWa0VkVUNhVkdJY2RQaUFUbDhtY0RhdHoyQmh1a3djWUpCTTZFVmc4SnpOckpqRU5ZVTBYRFJWME16TGZ6aFRwVFdONUFYanU3RXI3bFZNT3pZR05MUWl6MjRnWGJwSXhDS0NTeDA1OXRPMU5mTHRIb21uV3ZndEhtRUxnUm10MVp1NFAwM0E5NjdtTlV2Rkdaa1JPS01LVXVFbjRIdnNNR2xZQ2F1a0ZHVmUyNVlITENTYS04bS1mSlBCS3pKaUEtQWVNenF3UTNISkVtclBsT3B1akt6TXZNMTBxbWY5VU54OWFnNGlfU2tUbEE?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1796059818,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "dc7d0c929e31c725",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "611ba90acb37e0ab": {
+   "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3VuZXJ0LUZkTGlqdFlJWlBFcFVUV1oyaWoyY05zWlBacGtpQUdVWmJzSHN6eVB5Sk1HQjRxdWx4ODlMZHpYbDNuRmRjNXlQTlFiNnNiMlQtZzVWaFNWRVp3b1hLS1JsSTNweTNrVjh6YmxKQmFVZzRReF9TU0VOYmdxWDMwQWlYTDNHM1lVZFdBa3ZoZGN2a1VaQ1bSAZwBQVVfeXFMUGd1bmVydC1GZExpanRZSVpQRXBVVFdaMmlqMmNOc1pQWnBraUFHVVpic0hzenlQeUpNR0I0cXVseDg5TGR6WGwzbkZkYzV5UE5RYjZzYjJULWc1VmhTVkVad29YS0tSbEkzcHkza1Y4emJsSkJhVWc0UXhfU1NFTmJncVgzMEFpWEwzRzNZVWRXQWt2aGRjdmtVWkNW?oc=5",
+   "summary": "Ethereum Holders Pass 215M While Price Lags Cost Basis Coinpedia",
+   "published": 1796057090,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "611ba90acb37e0ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15ca4c1ea2784ea2": {
+   "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXZZZ1dIcVhtVFEwMENFVzFxRUVHektRRjJkSlV6di01QXAteXc3MHhLamRlR3VaVmZwSnFFRHFJTTNJN2FsT0ozcUtoakItWWdIaFpfTENuYTJydDItcjlvUDRva2l3dHlLLVJnM3RxUlRNbW1fTDJDenVkTGZzRHN6VVFfWTd6bldFMFR5T19VZUV0V0ZtLVVTeHg?oc=5",
+   "summary": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps The Defiant",
+   "published": 1795997588,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "15ca4c1ea2784ea2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d72695f417ef321": {
+   "title": "WLFI Crash Could Reach Washington: TD Cowen Warns on Crypto Bill - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX29icUZsWnNQQXpXendYQTNWRDRZX1NEU0NRX2RGVlJ0dFJSaElycnVsd3N3d0F5aE1NWl94aFd3WDNlVWF6Sk5kX2Jxb0l6WnN6MkUxZTRiMlFLMXFoc2VlQ2E1TUZMRjhPTFZZVXVuSzF6NFdqRVBWam9HNEhGVHZ4clZfeGdQOXdUdmtsMFp4UmtsNWZ1T19pbjhzVTlNakN6bQ?oc=5",
+   "summary": "WLFI Crash Could Reach Washington: TD Cowen Warns on Crypto Bill Koin Bülteni",
+   "published": 1796062437,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796065281,
+   "id": "7d72695f417ef321",
+   "score": -0.975,
+   "words": [
+    "crash",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1eef2ffd0f93cacb": {
+   "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZTbTAzVm1WdGJ6V3dEZ3VIamdRb2F3d2d3eHFnZ0h5cWNqVzZKdktJQmc3SG9PaUVvTVpOTG16cVRpNllhNXJNWHZieFRrbmlHSHFCSGVFajdQNC01S1ZKYl8wRVdHcnFUZ3RoLXJNZjRTVWZraEdGaGdVMDFtNWZncm5lUTZaVE1Qb05nSnlUdXNTdXJKbUZZMlVpQQ?oc=5",
+   "summary": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? CoinGape",
+   "published": 1796064123,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796065281,
+   "id": "1eef2ffd0f93cacb",
+   "score": -0.993,
+   "words": [
+    "crash",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
