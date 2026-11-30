@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 data/*.tmp
 .venv/
+
+# verze 6: data a dashboard jsou ve větvi „data“
+data/
+docs/
