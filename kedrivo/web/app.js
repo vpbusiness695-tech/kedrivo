@@ -52,7 +52,8 @@
     dir(d) { return d === "long" ? "Long" : "Short"; },
     header(active, opts = {}) {
       const pages = [["index.html", "Přehled"], ["navrhy.html", "Návrhy"], ["vysledky.html", "Výsledky"], ["charts.html", "Grafy"],
-        ["obchody.html", "Obchody"], ["risk.html", "Rizika"], ["news.html", "Zprávy"], ["kalendar.html", "Kalendář"]];
+        ["obchody.html", "Obchody"], ["risk.html", "Rizika"], ["news.html", "Zprávy"], ["kalendar.html", "Kalendář"],
+        ["backtest.html", "Zpětný test"]];
       const nav = pages.map(([h, t]) => `<a href="${h}" class="${h === active ? "active" : ""}">${t}</a>`).join("");
       const stale = D.generated && Date.now() / 1000 - D.generated > 45 * 60;
       let html = `<header class="top"><div class="bar"><span class="brand"><span class="logo"></span>Kedrivo</span>

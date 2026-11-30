@@ -107,7 +107,9 @@ def test_deadzone_is_chart_only():
     c = signals.candidate("BTC", "short", ind(), sent_for(-0.05, 40), MR, NOW)
     assert c["signal_type"] == "graf"
     assert c["components"]["síla sentimentu"] == 0
-    assert c["components"]["shoda zpráv a trendu"] <= 15
+    # verze 5 (rozhodnutí 30. 11. 2026): grafový návrh má vlastní skóre 0–100, trend max 40 bodů
+    assert c["components"]["shoda zpráv a trendu"] <= 40
+    assert sum(c["components"].values()) <= 100
     assert c["min_quality"] == 70
 
 

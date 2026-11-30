@@ -8,6 +8,9 @@ from pathlib import Path
 
 # Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
 CONFIG_CHANGES = [
+    ("30. 11. 2026", "v5.0", "návrh „jen z grafu“ má vlastní skóre 0–100 z grafových složek (trend 40, RSI 20, "
+                             "volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 beze změny",
+     "kedrivo-v5.md – dřív měl strop 35 bodů a nemohl nikdy vzniknout; potřebuje ho zpětný test"),
     ("30. 11. 2026", "v4.0", "dávkování podle šance (faktor kvality), strop 3 % na obchod, poplatky, skluz, "
                              "funding, časový stop 24 h, kontrola pozdního vstupu, jedna zpráva = jeden obchod",
      "kedrivo-v4.md"),
@@ -15,7 +18,7 @@ CONFIG_CHANGES = [
      "moje rozhodnutí"),
     ("30. 11. 2026", "v3.0", "10 mincí, korelace, celkové riziko, přísnější zprávy", "kedrivo-v3.md"),
 ]
-CONFIG_VERSION = "v4.0"
+CONFIG_VERSION = "v5.0"
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"

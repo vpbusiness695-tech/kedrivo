@@ -119,23 +119,13 @@ def run(now=None):
 
     # 6) nové papírové obchody (stejná pravidla; blokuje trh a limity papíru; korelace a celkové riziko)
     opened = []
-    if have_prices and not ev["market_blocks"] and not limits["papir"]["blocks"]:
-        cap_p = limits["papir"]["capital"]
-        scale = cap_p / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
-        for s in ev["valid"]:
-            if s["coin"] not in PAPER_COINS:
-                continue
-            bp = books["papir"]
-            if len(bp["open"]) >= limits["papir"]["open_max"]:
-                break
-            if news_reuse.used_by(used, "papir", s, now):
-                continue
-            ps = signals._rescale(s, scale)
-            ps, _ = signals.apply_portfolio(ps, bp["open"], cap_p)
-            if ps:
-                t_new = trades.new_trade(bp, ps, now, "papir")
-                news_reuse.register(used, "papir", ps, t_new["id"], now)
-                opened.append(t_new)
+    if have_prices:
+        scale = limits["papir"]["capital"] / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
+        for ps in signals.paper_entries(books["papir"], ev["valid"], limits["papir"], ev["market_blocks"],
+                                        scale, now, used):
+            t_new = trades.new_trade(books["papir"], ps, now, "papir")
+            news_reuse.register(used, "papir", ps, t_new["id"], now)
+            opened.append(t_new)
     limits = {"papir": risk.account_limits(books["papir"], now, "papír"),
               "moje": risk.account_limits(books["moje"], now, "moje")}
 

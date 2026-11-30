@@ -1,7 +1,7 @@
 # Kedrivo – plán
 
 Jeden přehled: kde Kedrivo je, jaká jsou pravidla obchodování a co se bude dělat dál.
-Podrobná zadání jednotlivých verzí jsou v `kedrivo.md`, `kedrivo-github.md`, `kedrivo-v2.md` … `kedrivo-v4.md`.
+Podrobná zadání jednotlivých verzí jsou v `kedrivo.md`, `kedrivo-github.md`, `kedrivo-v2.md` … `kedrivo-v5.md`.
 
 ---
 
@@ -38,6 +38,8 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 ### 1.4 Deník a hodnocení
 - Každé rozhodnutí přes tlačítka (✅ Beru / ❌ Neberu + důvod), aby se dalo vyhodnotit.
 - **Týdně (neděle, týdenní report):** projít stránku Výsledky – papír vs. můj účet vs. odmítnuté. 10 minut, bez změn pravidel.
+- **Zpětný test (v5):** v neděli v noci se pravidla přehrají na posledních 12 měsících (jen návrhy „jen z grafu“).
+  Rozhoduje část **ověření** (poslední 4 měsíce). Pravidlo se mění jen když ho ověření podpoří – a i pak podle 1.5.
 - **Po 30 uzavřených papírových obchodech (první velké hodnocení):**
   - úspěšnost, průměrné R, profit factor, max. pokles,
   - rozpad podle mince, směru, skóre, typu návrhu a hodiny → co vypnout (např. mince se ztrátou, skóre 60–69),
@@ -60,7 +62,7 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 | Co | Kde |
 |---|---|
 | Plán a pravidla (tento soubor) | `PLAN.md` |
-| Zadání verzí | `kedrivo.md` (v1), `kedrivo-github.md` (běh na GitHubu), `kedrivo-v2.md` … `kedrivo-v4.md` |
+| Zadání verzí | `kedrivo.md` (v1), `kedrivo-github.md` (běh na GitHubu), `kedrivo-v2.md` … `kedrivo-v5.md` |
 | Návod na zprovoznění | `README.md` |
 | Nastavení (čísla, limity, mince) | `kedrivo/config.py` |
 | Program | `kedrivo/*.py` |
@@ -93,10 +95,12 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 |---|---|---|---|
 | 30. 11. 2026 | Korelace (½ velikost), celkové riziko max 2 %, přísnější zprávy, 10 mincí | BTC a ETH short současně = dvojnásobné riziko; návrhy stály na slabých zprávách | rozbor prvních 3 h provozu |
 | 30. 11. 2026 | Riziko na obchod 2 % (z 1 %), denní limit 6 %, týdenní 12 %, celkové riziko 4 %, hodnota pozic 3 × kapitál | moje rozhodnutí: vyšší riziko na obchod | – |
+| 30. 11. 2026 | **v5.0** – vlastní skóre pro návrh „jen z grafu“ (trend 40, RSI 20, volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 | dřív měl strop 35 bodů a nemohl nikdy vzniknout; potřebuje ho zpětný test | `kedrivo-v5.md` |
 | 30. 11. 2026 | **v4.0** – faktor kvality (fáze A/B), strop 3 % na obchod, poplatky/skluz/funding, časový stop 24 h, pozdní vstup max 0,3R, jedna zpráva = jeden obchod | velikost má odpovídat ověřené šanci; papírové výsledky bez nákladů byly příliš optimistické | `kedrivo-v4.md` |
 
 ## 5. Historie verzí
 - **v1** – zprávy, sentiment, riziko, papírové obchody BTC/ETH, dashboard.
 - **v2** – běh každých 10 min, interaktivní Telegram bot, e-maily, hlídač, makro, alarmy, Fear & Greed, likvidace.
 - **v3** (30. 11. 2026) – 10 mincí, korelace a celkové riziko, přísnější zprávy, SL/cíle podle svíček OKX, stránky Návrhy a Výsledky, tlačítka Beru/Neberu z webu, testy.
+- **v5** (30. 11. 2026) – zpětný test na 12 měsících hodinových svíček z OKX (8 měsíců vývoj + 4 ověření), stránka Zpětný test, týdenní běh s Telegram shrnutím, vlastní skóre grafových návrhů.
 - **v4** (30. 11. 2026) – dávkování podle šance (`/kalibrace`, Výsledky → Dávkování), strop 3 %, čisté výsledky po nákladech, časový stop, kontrola pozdního vstupu, jedna zpráva = jeden obchod, CONFIG_VERSION.
