@@ -5416,7 +5416,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "cc7f3aa44e0f3c74": {
    "title": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes - Modern Diplomacy",
@@ -10206,7 +10206,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3feac5eb963c0ddc": {
    "title": "Core Scientific secures $1.125B loan for AI data center expansion",
@@ -20346,7 +20346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6bd4dd787cb83e0": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
@@ -22906,7 +22906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a57b41545100590b": {
    "title": "Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon - The Independent",
@@ -23436,7 +23436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c3be6f6d33efed89": {
    "title": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -24684,7 +24684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc7d0c929e31c725": {
    "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
@@ -26879,7 +26879,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cb0363b9a7394e92": {
    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt",
@@ -26900,7 +26900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60a862ed4278fca1": {
    "title": "Hedera, Chainlink and Avalanche Price Predictions for December 2026 - 24/7 Wall St.",
@@ -26940,7 +26940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "21c7e010db78b8d6": {
    "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
@@ -27152,6 +27152,140 @@
     "BTC"
    ],
    "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2aee1c967c6aeb39": {
+   "title": "Robinhood Targets January for Weekend Trading: WSJ",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/robinhood-targets-january-for-weekend-trading-wsj",
+   "summary": "The brokerage says the expansion would start with select US stocks and ETFs across all account types, with trades handled by Bruce ATS. The plan is subject to regulatory review.",
+   "published": 1796071822,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "2aee1c967c6aeb39",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2c7485689497f67": {
+   "title": "Google Sets New Gmail Access Rules for Outside AI Agents",
+   "link": "https://thedefiant.io/frontier/ai/google-sets-new-gmail-access-rules-for-outside-ai-agents",
+   "summary": "AI agents that connect directly to Gmail and other Workspace apps must switch to Google-managed tools by Feb. 1, 2027. Paid-tier billing starts April 1.",
+   "published": 1796071305,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "b2c7485689497f67",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d4e46ac7ed3094b": {
+   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajlfeDYzLVBQZElKTU1aRFVuMEwyQ3NxNXVJZ0xLaHZXemlOTE1kTjVPSl91UFhrLU5jLU1YYjRhYmtwTVZRVno2MFZTS3FvNTFHWmdUWXhQSFRhckV1c0VRZXh1ejBMSGNlXzFuVy1yUkhGZzNZZVd1S0ZGcUZ1elVKTnp2MklTWEF1bzhvRlR2QXE1amRTd01HdHY?oc=5",
+   "summary": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November Yahoo Finance",
+   "published": 1796070362,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "8d4e46ac7ed3094b",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "baea9f70d378babf": {
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
+   "summary": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe CoinDesk",
+   "published": 1796071081,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "baea9f70d378babf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "76c8f11ff84f6b94": {
+   "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTi1UblZlaWRTbHpRaHdlZG1FS29ZSWdha2xrQjRZclVMLUY3bFJDRWtfV0FlcjRrYlpDRmk3NXNBRHB0a29EcmRKWTJ6Sk8zVzlrNERVZGsyZnJldF94bDVDaTJPYmtHNzNETFFPeHpiaVRaMUQwYzV3V3dvZ0NCSQ?oc=5",
+   "summary": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? Yahoo Finance Singapore",
+   "published": 1796060160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "76c8f11ff84f6b94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2e99c00b777a49ad": {
+   "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3pVNm5VMzFsUWJSRnBWTDRXWEJRMW5OaldtbVlzd1hnZ0hGcFpzd2tSdjJWMEYtVExSUUJsOTd2X1VBdS1HUmZNeHNuTGFYTHhXWEx6M3JUVDBxMDQwSnZRT1FUQ3E0c3V6RHA1NDZzQUFsOFYtb25vb25aazlZN3ZEcFdKdWt2Z3ptWVJBNmlYTDRZTnRjSjM1Q2ZNd0pYQ2VRS1dPTzI2QzVkcENoUWJDOA?oc=5",
+   "summary": "Bitcoin closes its worst month since 2022 as Trump's token sinks Yahoo! Finance Canada",
+   "published": 1796058000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "2e99c00b777a49ad",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6685137a073e69cb": {
+   "title": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGhiTTVYSUpQdTRJc0tpSC1yT1pOd3hEQ1JSOEpHNzl6QTNGQkFMMkVMVEdDYTNSUHJfWk5XbWVsc3I0NDRtbm9NN25LaVVmYnFoeVNQSEtIcHJndm4wWnZHUFpyWEF0Zm9LYjdqczBVbzhqVUF2U0dRZXA5ZDRxNzFKR2lPeEhfM1hIUTY2Tmd3amZWeHZfS0JueU1VcUNETktxT3NPM0J3OUdvUjFSc0FDRjRFTkQ3N3o5OEpLNU5EcTR3Z0xiMVJn?oc=5",
+   "summary": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares TradingView",
+   "published": 1796069351,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796071860,
+   "id": "6685137a073e69cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
