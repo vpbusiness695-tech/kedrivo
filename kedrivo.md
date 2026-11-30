@@ -80,7 +80,7 @@ Tmavý režim, střídmý vzhled, velká čísla, česky. Aktualizace každých 
 ## 8. Upozornění
 Co kam chodí (podrobně v kedrivo-v2.md):
 - **Telegram (bot Kedrivo):** tichý souhrn každých 10 min (vypnutelný `/ticho`), hodinový souhrn, 🚨 DŮLEŽITÉ se zvukem (návrh vstupu s grafem a tlačítky, riziko 🔴, limity a pauza, zásah SL/cíle u mého obchodu, cíl 1 → posuň SL, velká zpráva, makro událost za 30 min, cenový alarm), ranní přehled v 8:00, týdenní report v neděli ve 20:00, odpovědi na příkazy (do ~10 min).
-- **E-mail (Gmail SMTP):** 🚨 důležité zprávy (kromě cenových alarmů), hodinový souhrn s grafy, ranní přehled, týdenní report, „Kedrivo nefunguje / znovu běží“.
+- **E-mail (Brevo API, z adresy v `SMTP_USER`):** 🚨 důležité zprávy (kromě cenových alarmů), hodinový souhrn s grafy, ranní přehled, týdenní report, „Kedrivo nefunguje / znovu běží“.
 - **Příkazy bota:** /navrh, /stav, /obchody, /navrhy, /riziko, /zpravy, /graf, /vysledky, /ticho, /hlasite, /kalendar, /alarm, /alarmy, /zrus_alarm, /zavri, /rano, /tyden, /pomoc. Tlačítka: 🔍 Najdi obchod, 📊 Stav, 📈 Obchody.
 
 ## 9. Data

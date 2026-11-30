@@ -35,7 +35,12 @@ def main():
     print(f"  SMTP_PASSWORD: {'nastaven' if pwd else 'CHYBÍ'}; délka bez mezer: {len(pwd)} (heslo aplikace má 16 znaků); "
           f"obsahovalo mezery: {raw_pwd != pwd}")
     print(f"  EMAIL_TO: {'nastaven' if to else 'CHYBÍ'}; adres: {len(to)}; všechny obsahují @: {all('@' in a for a in to)}")
-    probe(user)
+    key = notify._brevo_key()
+    print(f"  BREVO_API_KEY: {'nastaven' if key else 'chybí'}" + (f"; začíná „xkeysib-“: {key.startswith('xkeysib-')}" if key else ""))
+    print(f"  Odesílatel (musí být v Brevu ověřený): {'nastaven' if notify._sender() else 'CHYBÍ'}")
+    print(f"  Cesta: {'Brevo API' if key else 'Gmail SMTP'}")
+    if not key:
+        probe(user)
     ok = notify.send_email("✉️ Kedrivo – testovací e-mail", notify.email_html(
         "Testovací e-mail", '<div class="box">Pokud čteš tuto zprávu, e-maily z Kedriva fungují. 👍</div>'))
     print("VÝSLEDEK:", "e-mail odeslán" if ok else "e-mail NEODESLÁN")

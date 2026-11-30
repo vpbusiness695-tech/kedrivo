@@ -1,7 +1,10 @@
-"""Odesílání: Telegram (bot Kedrivo) a e-mail (Gmail SMTP).
+"""Odesílání: Telegram (bot Kedrivo) a e-mail.
+
+E-mail jde přes Brevo API (HTTPS), pokud je nastaven BREVO_API_KEY – Gmail SMTP je ze serverů
+GitHub Actions blokovaný. Bez Brevo klíče se zkusí Gmail SMTP (funguje např. při běhu na vlastním PC).
 
 Tajné údaje se čtou jen z proměnných prostředí (GitHub Secrets):
-TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, SMTP_USER, SMTP_PASSWORD, EMAIL_TO.
+TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, BREVO_API_KEY, SMTP_USER (odesílatel), SMTP_PASSWORD, EMAIL_TO.
 """
 import html
 import io
@@ -133,9 +136,60 @@ def _smtp_creds():
     return user, pwd, to
 
 
+BREVO_URL = "https://api.brevo.com/v3/smtp/email"
+
+
+def _brevo_key():
+    return "".join(os.environ.get("BREVO_API_KEY", "").split())
+
+
+def _sender():
+    """Odesílatel: EMAIL_FROM, jinak SMTP_USER, jinak první adresa z EMAIL_TO (v Brevu musí být ověřený)."""
+    user, _, to = _smtp_creds()
+    return os.environ.get("EMAIL_FROM", "").strip() or user or (to[0] if to else "")
+
+
 def email_enabled():
     user, pwd, to = _smtp_creds()
+    if _brevo_key():
+        return bool(to and _sender())
     return bool(user and pwd and to)
+
+
+def _brevo_send(subject, html_body, text_body, images, to):
+    """Brevo API přes HTTPS (Gmail SMTP je ze serverů GitHubu blokovaný). Grafy jdou jako přílohy."""
+    import base64
+    import re
+    if images:
+        html_body = re.sub(r'<img src="cid:[^"]+">', "", html_body)
+        html_body = html_body.replace("</body>", '<p style="color:#93a1b0">Grafy jsou v příloze e-mailu.</p></body>', 1)
+    payload = {
+        "sender": {"name": "Kedrivo", "email": _sender()},
+        "to": [{"email": a} for a in to],
+        "subject": subject, "htmlContent": html_body,
+        "textContent": text_body or _strip_tags(html_body)[:5000],
+    }
+    if images:
+        payload["attachment"] = [{"name": f"{n}.png", "content": base64.b64encode(png).decode()}
+                                 for n, png in images.items()]
+    try:
+        r = requests.post(BREVO_URL, json=payload, timeout=30,
+                          headers={"api-key": _brevo_key(), "accept": "application/json"})
+    except requests.RequestException as exc:
+        return f"Brevo nedostupné: {exc}"
+    if r.status_code in (200, 201, 202):
+        return None
+    try:
+        j = r.json()
+        detail = f"{j.get('code', '')}: {j.get('message', '')}"
+    except ValueError:
+        detail = r.text[:200]
+    hint = ""
+    if r.status_code == 401:
+        hint = " – neplatný BREVO_API_KEY (v Brevu: SMTP & API → API Keys)."
+    elif "sender" in detail.lower():
+        hint = " – adresa odesílatele není v Brevu ověřená (Senders, Domains & Dedicated IPs → Senders)."
+    return f"Brevo HTTP {r.status_code} {detail}{hint}"
 
 
 def _smtp_send(msg, user, pwd):
@@ -172,9 +226,16 @@ def send_email(subject, html_body, images=None, text_body=None):
         TEST_OUTBOX.append(("email", subject, html_body, list((images or {}).keys())))
         return True
     if not email_enabled():
-        print(f"[e-mail] není nastaven (SMTP_USER/SMTP_PASSWORD/EMAIL_TO) – „{subject}“ neodesláno")
+        print(f"[e-mail] není nastaven (BREVO_API_KEY nebo SMTP_USER/SMTP_PASSWORD, a EMAIL_TO) – „{subject}“ neodesláno")
         return False
     user, pwd, to = _smtp_creds()
+    if _brevo_key():
+        err = _brevo_send(subject, html_body, text_body, images, to)
+        if err:
+            print(f"[e-mail] chyba při odesílání „{subject}“: {err}")
+            return False
+        print(f"[e-mail] odesláno přes Brevo: {subject}")
+        return True
     msg = EmailMessage()
     msg["Subject"] = subject
     msg["From"] = f"Kedrivo <{user}>"
