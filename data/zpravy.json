@@ -644,7 +644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "36b14647584411a1": {
    "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
@@ -1262,16 +1262,6 @@
    "kind": "krypto",
    "first_seen": 1796038689,
    "id": "6ecb9898a0d9f770"
-  },
-  "f3c7924fa8c1e9db": {
-   "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
-   "link": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
-   "summary": "Key takeaways CoinMarketCap’s Crypto Fear and Greed Index read 9 out of 100 on Saturday, reportedly its 16th straight day in extreme fear. Bitcoin briefly approached $55,000 last week, a two-year low. Extreme fear is partly a product of falling prices, so it is a weak buy signal on its own. In March, Alternative.me’s index […]",
-   "published": 1795868973,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "f3c7924fa8c1e9db"
   },
   "ba435ed71a19432a": {
    "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
@@ -4961,7 +4951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "551d70287db2793e": {
    "title": "Morning Bid: Mr Huang goes to Washington - Reuters",
@@ -8245,6 +8235,169 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "f7b32ad091587274": {
+   "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW1Mbmh6dndPVzJWZ0lIU0VzY1E1elJWdnZ3UGpmWmR5b1AtWUJvSmlJMlVnLUJMbm9UOEc5a1BGT2NyeEw3MlpXMmE0SnB3TTJmRVJwN2V6cXIxaTJMQ1RhMDdlMUhwUnc3eFBUalp4czZ2Y0JFUV9RMGVZVUJ2V1hiZW1GLURXV2JHaDR3QW5SbWtKdE5kOWQ1dHJneHR1bUVUZGIybndsQ3BLQzlFeEhMdi1rRjg?oc=5",
+   "summary": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell CryptoSlate",
+   "published": 1796036452,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796042054,
+   "id": "f7b32ad091587274",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d2d3d93cc75d5e6b": {
+   "title": "Ethereum Mainnet Revenue Drops 88% From Four Weeks Earlier to $1.51M - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRk5hQ0hUeWppRjNEVzV0aHhvU0FBWk5kaHBDSk1rMjhiYTkyMFE1bk83VzkyUzN3VlRlUkZLV2UwSGdvMEt3MHZ6M2FlNlpOVVRZTzUxeUZjdw?oc=5",
+   "summary": "Ethereum Mainnet Revenue Drops 88% From Four Weeks Earlier to $1.51M www.tokenpost.com",
+   "published": 1796040325,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796042054,
+   "id": "d2d3d93cc75d5e6b",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1d6058ad0ed282b": {
+   "title": "What Ukrainian Binance Users Can Expect after Crypto Legalization — Interview with Kyrylo Khomiakov - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWRENWNqeklSMXA0bEh4aTUtdUkxeVFYQzZ5eXE3dXJpNzdvdC1HS2RFMXl6ZVp6RzZMRENrTXZyWmRPV3RabWNyRTE4NUFDbHFzWmtiQmFmMEFvSmdYVWtFUjgwUDZmZWszREpuSVRkWWNubnJGZGFoQzhackh4UzdhbEs2dzdCR1ZycE1YOHBxLUtIRUE?oc=5",
+   "summary": "What Ukrainian Binance Users Can Expect after Crypto Legalization — Interview with Kyrylo Khomiakov Incrypted",
+   "published": 1795956774,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796042054,
+   "id": "e1d6058ad0ed282b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5ba8410386feef1": {
+   "title": "Russia curbs crypto and foreign exchange operations for unfriendly non-residents - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbU54NGNwcmpDV1dNTk8xR3pudndNRHNBQUpWbnBEdV9NbmpLeVVWbElNM0xiLWlPb1FmN1dvRmFlMURha0ZiUDhFQWcxaV8tSnBTWU56UV9GWW95ZEFCeW85R1BCZHhsSHh2V19tRjVHVFJOUnQ5Wk9MMGx5UUd6bA?oc=5",
+   "summary": "Russia curbs crypto and foreign exchange operations for unfriendly non-residents Crypto Briefing",
+   "published": 1796041828,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796042054,
+   "id": "b5ba8410386feef1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "467df2f4ffc587f0": {
+   "title": "Binance Adds $500 Million USDC as SAFU Fund Reaches Halfway Mark - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQUmphTzlZSFBZOEVZb0RmRGs5aFpJUERVaEJ3M3NSTVRWVzBVbjhRN0t4TnBMZHR3S0ozbGpqQWdhT0I0VTZxNVYxRHNzNTgwT3pGU3hsRlBNZTA?oc=5",
+   "summary": "Binance Adds $500 Million USDC as SAFU Fund Reaches Halfway Mark www.tokenpost.com",
+   "published": 1796038642,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796042054,
+   "id": "467df2f4ffc587f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a265ffb2e93e76b": {
+   "title": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekotQmg4ZkpwZGRLY2pVNUVvTEZEdWlsQlRsOFNZdEowejVBb0NrQkZiREszT1ZEenZMMW5EUDJvOHBFM1pBRXVWQWc1eWx5UGxCbC1NdHJ2b1p6ZFUzUHRFTjZOS0tqSWpSb3AtTVlRWDVDaU9PZEs5LUZXQzk2T292aEpCc00yYllpeWhla0JLZF9GdnBqQWhRMDJuT0taY1lkVDVUbVhBZjRacXpBMGhhSFVpLWEyLXFDNmt6SXozRWZQalZwWkZPRGtfakVoSElKVU4wOHZMYk9ibFE?oc=5",
+   "summary": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market The Globe and Mail",
+   "published": 1796035811,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796042054,
+   "id": "1a265ffb2e93e76b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "20dbc2c80805d403": {
+   "title": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanZyZFJIbmhJR3dGR3NOZTZJRGV6VWxMNGlGZllNM0s4T0Nqc3VLYWg3WV85SEQ3MjViZ05XRXhLV09vWHIyVWExZklDNXNYc1g0WXc3cHlaeFJmQ2tvNjJKRUQtRkxLUU52M0x1azFUWGRVdVBjUkVGaExtZkR0bTJqUW5WTnczbjBkNVFGcDFocWtZbEpVNkVvbnNjU3hvRHpmSkFZTUZNUlBwUTZDQ1o3dEpqQQ?oc=5",
+   "summary": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron. The Motley Fool",
+   "published": 1796041862,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796042054,
+   "id": "20dbc2c80805d403",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbcc4bbf24464998": {
+   "title": "Markets Face Fed Rate Uncertainty and Nvidia Testimony - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ekNlYl9NbVVvZGVxRkdIX3JmbVYyYkFsUzRmRkNKX2JpbzRxVER0REFTblFZQ25uY0V0d2lPX2g3YVhaQlluNFlmWjU0NlJSVjIwUFJZZlRZTG5NTkNIcFB6M191MTdUb2c?oc=5",
+   "summary": "Markets Face Fed Rate Uncertainty and Nvidia Testimony Peradaban.id",
+   "published": 1796003027,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796042054,
+   "id": "cbcc4bbf24464998",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d29b865ac2405b18": {
+   "title": "Bitcoin trades between $57,700 and $61,400 amid Fed rate hike uncertainty before December meeting. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjNxam9kU1luREt0VmNyaWxfOTFna25mSktWczN5WUgxMTg2N2lPbzI5aWNmUk1Vckp2bkluSV9MUmhTUDNndHdGNDF6TEQxRXZfTnowdzl1OFpjNFZIUE1TVHJqbkE3c1NRYWtETjVnSlFMZDJJeS1oT0xTUUp5a3htcGNPMU90eVFjbHJ3TGZLa0lfaUYxWnVyR1RRZWFybkhpYVpsVQ?oc=5",
+   "summary": "Bitcoin trades between $57,700 and $61,400 amid Fed rate hike uncertainty before December meeting. Pluang",
+   "published": 1795959827,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796042054,
+   "id": "d29b865ac2405b18",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }

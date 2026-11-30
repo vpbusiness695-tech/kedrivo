@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 2018.63,
    "entry_ts": 1796041672,
-   "checked": 1796041672,
+   "checked": 1796042054,
    "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.0,
-   "last_price": 59247,
+   "unrealized": -3.44,
+   "last_price": 59348.0,
    "sign": -1,
    "kind": "papir"
   }
@@ -37,14 +37,14 @@
   ],
   [
    1796039205,
-   2000.0
+   1996.56
   ]
  ],
  "next_id": 2,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796041672,
-  2000.0
+  1796042054,
+  1996.56
  ]
 }
