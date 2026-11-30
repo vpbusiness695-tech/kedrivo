@@ -16,20 +16,26 @@
    "risk_usd": 20.0,
    "notional": 1750.23,
    "entry_ts": 1796053848,
-   "checked": 1796058087,
+   "checked": 1796058569,
    "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "7",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.28,
-   "last_price": 0.9287,
+   "unrealized": -0.85,
+   "last_price": 0.929,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
    "source": "neplatny",
-   "reject_reason": "celkové riziko účtu je vyčerpané"
+   "reject_reason": "celkové riziko účtu je vyčerpané",
+   "quality_factor": 1.0,
+   "base_risk_usd": 20.0,
+   "config_version": "v3",
+   "fees": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0
   },
   {
    "id": 2,
@@ -46,20 +52,26 @@
    "risk_usd": 20.0,
    "notional": 1801.39,
    "entry_ts": 1796054482,
-   "checked": 1796058087,
+   "checked": 1796058569,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,11 (32 zpráv za 24 h); trend: cena 1 634 $ pod 50h průměrem 1 651 $; RSI 14: 39",
    "quality": 80,
    "trend_ok": true,
    "suggestion_id": "8",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.42,
-   "last_price": 1635.13,
+   "unrealized": -5.77,
+   "last_price": 1639.07,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
    "source": "neplatny",
-   "reject_reason": "ETH už je v otevřených obchodech"
+   "reject_reason": "ETH už je v otevřených obchodech",
+   "quality_factor": 1.0,
+   "base_risk_usd": 20.0,
+   "config_version": "v3",
+   "fees": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0
   }
  ],
  "closed": [],
@@ -78,14 +90,14 @@
   ],
   [
    1796055869,
-   1998.3
+   1993.38
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796058087,
-  1998.3
+  1796058569,
+  1993.38
  ]
 }

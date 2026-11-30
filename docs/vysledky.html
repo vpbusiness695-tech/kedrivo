@@ -31,7 +31,7 @@
   if (!R) { main.innerHTML = '<div class="empty">Data zatím nejsou k dispozici.</div>'; return; }
   const NAMES = { papir: "Papírový účet", moje: "Můj účet", odmitnute: "Odmítnuté návrhy" };
   let tab = (location.hash || "#papir").slice(1);
-  if (!["papir", "moje", "porovnani"].includes(tab)) tab = "papir";
+  if (!["papir", "moje", "porovnani", "davkovani"].includes(tab)) tab = "papir";
 
   const few = (r) => r.reliable ? "" : ' <span class="gray-note">málo dat</span>';
   const pf = (x) => x === null || x === undefined ? "–" : x === "∞" ? "∞" : K.num(x, 2);
@@ -63,7 +63,10 @@
       ${kv("Průměrná doba držení", r.avg_hold_h === null ? "–" : K.num(r.avg_hold_h, 1) + " h")}
       ${kv("Cíl 1 (částečně) / cíl 2", `${ex["cíl 1 (částečně)"] || 0} / ${ex["cíl 2"] || 0}`)}
       ${kv("Stop-loss / break-even / ručně", `${ex["stop-loss"] || 0} / ${ex["break-even"] || 0} / ${ex["ručně"] || 0}`)}
-    </div></div>`;
+      ${kv("Časový stop (24 h bez cíle 1)", r.time_exits ? `${r.time_exits.n}× · průměr ${r.time_exits.avg_r === null ? "–" : K.num(r.time_exits.avg_r, 2, true) + " R"}` : "–")}
+      ${r.costs ? kv("Náklady (poplatky / skluz / funding)", `${K.usd(r.costs.fees)} / ${K.usd(r.costs.slippage)} / ${K.usd(r.costs.funding)}`) : ""}
+      ${r.costs ? kv("Náklady celkem", `${K.usd(r.costs.total)}${r.costs.share_of_gross_pct === null ? "" : " · " + K.num(r.costs.share_of_gross_pct, 1) + " % hrubého zisku"}`) : ""}
+    </div><div class="hint">Od verze 4 jsou výsledky čisté – po poplatcích, skluzu a fundingu (obchody z verze 3 bez nákladů).</div></div>`;
   }
   function table(title, rows, label) {
     if (!rows || !rows.length) return "";
@@ -77,7 +80,8 @@
       <p class="hint" style="margin:-4px 0 10px">Po 30+ obchodech tady uvidíš, které mince, směry, skóre a hodiny vydělávají – a co vypnout.</p>
       <div class="grid cols-2">${table("Podle mince", r.by_coin, "Mince")}${table("Podle směru", r.by_direction, "Směr")}
       ${table("Podle skóre návrhu", r.by_quality, "Skóre")}${table("Podle typu návrhu", (r.by_type || []).map((x) => ({ ...x, key: TYPE[x.key] || x.key })), "Typ")}
-      ${table("Podle hodiny vstupu (Praha)", r.by_hour, "Hodiny")}</div>`;
+      ${table("Podle hodiny vstupu (Praha)", r.by_hour, "Hodiny")}
+      ${table("Podle nastavení (CONFIG_VERSION)", r.by_config, "Verze")}</div>`;
   }
   function closedTable(k) {
     const rows = ((D.books[k] || {}).closed || []);
@@ -114,9 +118,43 @@
     </div>`;
   }
 
+  function sizingTab() {
+    const C = D.calibration || {};
+    const rows = Object.values(C).filter((x) => x.n > 0 || !x.key.startsWith("graf"));
+    const bt = (D.backtest_buckets || {});
+    const pc = (x) => x === null || x === undefined ? "–" : K.num(x, 0) + " %";
+    const tableHtml = `<div class="card flush tablewrap"><table><thead><tr><th>Pásmo skóre</th><th class="r">Obchodů</th><th class="r">Úspěšnost</th><th class="r">Dolní hranice</th><th class="r">Průměr R</th><th>Fáze</th><th class="r">Faktor</th><th class="r">Backtest</th></tr></thead><tbody>
+      ${rows.map((x) => `<tr><td><b>${K.esc(x.key)}</b></td><td class="r num">${x.n}/${x.min_n}</td><td class="r num">${pc(x.winrate)}</td><td class="r num">${pc(x.winrate_low)}</td>
+        <td class="r num">${x.avg_r === null ? "–" : K.num(x.avg_r, 2, true)}</td><td>${x.phase === "B" ? '<span class="badge green">B – ověřeno</span>' : '<span class="badge">A – málo dat</span>'}</td>
+        <td class="r num"><b>${K.num(x.factor * 100, 0)} %</b></td><td class="r num">${bt[x.key] ? pc(bt[x.key].winrate) + ` <span class="muted">(${bt[x.key].n})</span>` : "–"}</td></tr>`).join("")}
+      </tbody></table></div>`;
+    // graf: úspěšnost podle pásma s intervalem (Wilson 90 %)
+    const W = 560, H = 190, padL = 40, padB = 26, bw = 46;
+    const live = rows.filter((x) => !x.key.startsWith("graf"));
+    const xs = (i) => padL + 30 + i * ((W - padL - 60) / Math.max(1, live.length - 1));
+    const ys = (v) => H - padB - (v / 100) * (H - padB - 10);
+    let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img">`;
+    [0, 25, 50, 75, 100].forEach((v) => { svg += `<line x1="${padL}" x2="${W - 10}" y1="${ys(v)}" y2="${ys(v)}" stroke="#222a35"/><text x="${padL - 6}" y="${ys(v) + 4}" text-anchor="end" font-size="11" fill="#7d8796">${v} %</text>`; });
+    live.forEach((x, i) => {
+      const cx = xs(i);
+      if (x.winrate_low !== null && x.winrate_high !== null) svg += `<rect x="${cx - bw / 2}" y="${ys(x.winrate_high)}" width="${bw}" height="${Math.max(2, ys(x.winrate_low) - ys(x.winrate_high))}" rx="4" fill="rgba(76,141,255,.22)"/>`;
+      if (x.winrate !== null) svg += `<circle cx="${cx}" cy="${ys(x.winrate)}" r="5" fill="#4c8dff"/><text x="${cx}" y="${ys(x.winrate) - 10}" text-anchor="middle" font-size="12" fill="#e3e7ed">${K.num(x.winrate, 0)} %</text>`;
+      svg += `<text x="${cx}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#b3bcc8">${K.esc(x.key)} (${x.n})</text>`;
+    });
+    svg += "</svg>";
+    const cmp = ["papir", "moje"].map((k) => { const c = (R[k] || {}).sizing_compare || {}; return `<div class="kv"><span>${NAMES[k]}</span><b class="num">S dávkováním: <span class="${K.cls(c.with)}">${K.usd(c.with || 0, true)}</span> / Bez dávkování: <span class="${K.cls(c.without)}">${K.usd(c.without || 0, true)}</span></b></div>`; }).join("");
+    return `<div class="card"><div class="label">Dávkování podle šance</div>
+        <p class="hint" style="margin:6px 0 10px">Fáze A (méně než ${(rows[0] || {}).min_n || 50} obchodů v pásmu): velikost se smí jen zmenšovat. Fáze B: čtvrtinový Kelly z dolní hranice úspěšnosti, 50–150 % normální velikosti. Kalibrace jen z papírového účtu.
+        ${D.sizing_guard ? "<br><b>Pojistka aktivní:</b> " + K.esc(D.sizing_guard) + " → faktor max 100 %." : ""}</p>${tableHtml}</div>
+      <div class="card" style="margin-top:16px"><div class="label">Úspěšnost podle pásma skóre (bod = skutečnost, pruh = 90% interval)</div>${svg}</div>
+      <div class="card" style="margin-top:16px"><div class="label">Pomáhá dávkování? Stejné obchody s faktorem kvality a bez něj</div>${cmp}
+        <div class="hint">„Bez dávkování“ = každý obchod přepočtený na riziko bez faktoru kvality (base_risk_usd).</div></div>`;
+  }
+
   function render() {
     document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.t === tab));
     const body = document.getElementById("body");
+    if (tab === "davkovani") { body.innerHTML = sizingTab(); return; }
     if (tab === "porovnani") {
       const rows = ["papir", "moje", "odmitnute"].map((k) => ({ k, r: R[k] }));
       body.innerHTML = `<div class="card"><div class="label">Křivka kapitálu – papír vs. můj účet</div><div class="chartbox" id="eq"></div>
@@ -163,7 +201,7 @@
     ch.timeScale().fitContent();
   }
   main.innerHTML = `<h1>Výsledky</h1>
-    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button></div>
+    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button><button data-t="davkovani">Dávkování</button></div>
     <div id="body"></div>
     <p class="foot-note">Jen čísla z uzavřených obchodů. Do 30 obchodů je to šum – „pár výher vypadá jako talent“.</p>`;
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => { tab = b.dataset.t; history.replaceState(null, "", "#" + tab); render(); }));

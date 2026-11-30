@@ -16,17 +16,23 @@
    "risk_usd": 20.0,
    "notional": 2018.63,
    "entry_ts": 1796041672,
-   "checked": 1796058087,
+   "checked": 1796058569,
    "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.67,
-   "last_price": 58933.7,
+   "unrealized": 9.08,
+   "last_price": 58980.5,
    "sign": -1,
-   "kind": "papir"
+   "kind": "papir",
+   "quality_factor": 1.0,
+   "base_risk_usd": 20.0,
+   "config_version": "v3",
+   "fees": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0
   },
   {
    "id": 2,
@@ -43,17 +49,23 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796058087,
+   "checked": 1796058569,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.47,
-   "last_price": 1635.13,
+   "unrealized": 1.08,
+   "last_price": 1639.07,
    "sign": -1,
-   "kind": "papir"
+   "kind": "papir",
+   "quality_factor": 1.0,
+   "base_risk_usd": 20.0,
+   "config_version": "v3",
+   "fees": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0
   },
   {
    "id": 3,
@@ -70,18 +82,24 @@
    "risk_usd": 10.0,
    "notional": 778.76,
    "entry_ts": 1796055869,
-   "checked": 1796058087,
+   "checked": 1796058569,
    "reason": "„Cardano founder denies hack after posting crypt... - Pluang“; sentiment ADA −0,43 (11 zpráv za 24 h); trend: cena 0,1436 $ pod 50h průměrem 0,1442 $; RSI 14: 48",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.4,
-   "last_price": 0.1437,
+   "unrealized": -4.19,
+   "last_price": 0.1444,
    "sign": -1,
    "kind": "papir",
-   "signal_type": "zpravy"
+   "signal_type": "zpravy",
+   "quality_factor": 1.0,
+   "base_risk_usd": 10.0,
+   "config_version": "v3",
+   "fees": 0.0,
+   "slippage": 0.0,
+   "funding": 0.0
   }
  ],
  "closed": [],
@@ -108,14 +126,14 @@
   ],
   [
    1796055869,
-   2015.74
+   2005.97
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796058087,
-  2015.74
+  1796058569,
+  2005.97
  ]
 }
