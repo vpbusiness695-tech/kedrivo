@@ -1,0 +1,24 @@
+name: probe-zdroju
+on:
+  push:
+    branches: [claude/gracious-darwin-kzdore]
+    paths: [.github/workflows/probe.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            "https://api.alternative.me/fng/?limit=2" \
+            "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&uly=BTC-USDT&state=filled&limit=2" \
+            "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP" \
+            "https://api.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT" \
+            "https://fapi.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT" \
+            "https://api.hyperliquid.xyz/info" \
+            "https://futures.kraken.com/derivatives/api/v3/tickers" \
+            "https://www.bitmex.com/api/v1/liquidation?count=2" \
+            "https://nfs.faireconomy.media/ff_calendar_thisweek.json" \
+            "https://api.coingecko.com/api/v3/derivatives?include_tickers=unexpired" ; do
+            echo "=== $u"; curl -s -m 20 -A "Mozilla/5.0 Kedrivo" -o /tmp/o -w "HTTP %{http_code} %{size_download}B\n" "$u"; head -c 400 /tmp/o; echo; done
+          echo "=== hyperliquid POST"; curl -s -m 20 -X POST -H 'Content-Type: application/json' -d '{"type":"metaAndAssetCtxs"}' https://api.hyperliquid.xyz/info | head -c 300; echo
+          echo "=== smtp 465"; timeout 10 bash -c 'cat < /dev/null > /dev/tcp/smtp.gmail.com/465' && echo OK
