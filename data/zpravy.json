@@ -8828,7 +8828,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4751a0046c300a1a": {
    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
@@ -9127,7 +9127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4ec8ffe9b0aefa73": {
    "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today - The Defiant",
@@ -18851,7 +18851,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "298c710192f7c812": {
    "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia - Yahoo Finance",
@@ -20968,7 +20968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c187313c5cc0fb88": {
    "title": "NVIDIA Upgraded, Five Below Downgraded: Updated Rankings on Top Blue-Chip Stocks - InvestorPlace",
@@ -21375,7 +21375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3f3d28da6f1d332a": {
    "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - The Globe and Mail",
@@ -25068,7 +25068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "49747cccaf6531ed": {
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance",
@@ -25388,7 +25388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "89a556e74360035d": {
    "title": "Bitcoin Drops 2% to $58K as Anthropic Leads Tech Stock Rebound - Bitbo",
@@ -25560,6 +25560,274 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "3ac380d3ff4d37eb": {
+   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+   "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network.",
+   "published": 1796066805,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "3ac380d3ff4d37eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "940c7aaf6e2d1661": {
+   "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+   "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+   "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.",
+   "published": 1796067362,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "940c7aaf6e2d1661",
+   "score": -0.245,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbb617fd47c3cff0": {
+   "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+   "link": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test/",
+   "summary": "CryptoQuant found that the 1,000-to-10,000-BTC address group’s unrealized margin fell to 5.7% by Nov. 21, ahead of Friday’s U.S. jobs report. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796067004,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "cbb617fd47c3cff0",
+   "score": -0.604,
+   "words": [
+    "accumulation",
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "df08d329b8a0a7e8": {
+   "title": "Cardinal Turns Real-world Assets Into Yield Markets As Season 2 Kicks Off",
+   "link": "https://www.investing.com/news/cryptocurrency-news/cardinal-turns-realworld-assets-into-yield-markets-as-season-2-kicks-off-5056613",
+   "summary": "",
+   "published": 1796066418,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796067561,
+   "id": "df08d329b8a0a7e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed3420f3888d1491": {
+   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000 - The Block",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbThKUzlocDJyR3hZR25MS3ZmdWlYOFZzY2lBQ242MjVjM3k3c3VkdDFyUkFwUy0wd1BrYnE5bWFJWnFoX0JZcGNVTHBHMVJiUm5NcTJuZjNVREs5X2MtNXU1bC1ULXE0V21VdnBKWm9ncDdnQ3c2M3R3b01HbThVc1VRSHpNZ3M1Q0tHZTJQeWZ3bW5rTnVNbUcxcS1CTno1Y2pwWDc0Yw?oc=5",
+   "summary": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000 The Block",
+   "published": 1796067000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "ed3420f3888d1491",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9cbb88880a284638": {
+   "title": "Binance's Emergency Fund Is Out of Bitcoin, Months After Buying 15,000 BTC - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVMtd0F5WjhLT0RabVYwQ3FmVnZYSkQwYWxhc0ZDU19ybXUxZjdrTzlzVXo0WXd4cHFaeWUzNUVKdUN1X1lfZ0RhOVVCWGhzVlR0bHNwTTY4Ry14NFVjR3B1dzA5bHRnd2lFVGEzN21UbDRsdUtLWkpkV016Wkx6SFRXVHJPV0NRdndHRWtsYXlJSkFnc2pJWFVZUF9XUFU4?oc=5",
+   "summary": "Binance's Emergency Fund Is Out of Bitcoin, Months After Buying 15,000 BTC Moomoo",
+   "published": 1796058728,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "9cbb88880a284638",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6840a769d9bce081": {
+   "title": "Elon Musk Could Jump Into Bitcoin’s Top 5 With a $1.8 Billion Tesla-SpaceX Merger - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFRROHU5ZDRrbHA2TEVUR3hqVWFLNVNqRUF1QmdkQXZtUGlUN0JlQUhqNzlVWG9kN3hrQ19LcUlQNmtTLWVObEFub1lOcWxUVzhWQmFBOGFyOWtKYWJQXzU1TERhNWVFRk0tZ3I2VkZFekttMHFzNlY4OHFKSjVhODFWbDVUMHVHNk1Db2FFb3hTTUUxMnRUT0tNNkpnSzhW?oc=5",
+   "summary": "Elon Musk Could Jump Into Bitcoin’s Top 5 With a $1.8 Billion Tesla-SpaceX Merger Benzinga",
+   "published": 1796066935,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "6840a769d9bce081",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dea82030217140b3": {
+   "title": "XRP Ledger tokenized fund market jumps 10-fold, led by credit funds - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdS1udG9kQnEwUGdxN2tMSXNHeDh1SEFyQ0ZjM3B5eDdCRDVzbnVIQ2lfSTlVU1BUSlNRZkgxbjkxMVF3UWFKU0duMWVvV3dmUTd2ZTZPRm5tUncxMjdtWlByQkpIMzdzMDUzeVRiM1hyTjhPUFowQTAyVVRJSzlabE9PLUNnTHpPRmZnT2VRelVYSEpuN3dVeGtsQUdjdw?oc=5",
+   "summary": "XRP Ledger tokenized fund market jumps 10-fold, led by credit funds Traders Union",
+   "published": 1796067216,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "dea82030217140b3",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "34362882232728b3": {
+   "title": "Cardano's fork now has a Q1 2027 target. ADA is LOADING! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xOEw2ZjFYWG1hTlJ6ZW5yOEpoSGlZT25JWkFjbm41NmwwVjVRcy1KcmdVMmJGU0tIdktR?oc=5",
+   "summary": "Cardano's fork now has a Q1 2027 target. ADA is LOADING! | Cardano Feed Howl.Link",
+   "published": 1796061632,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "34362882232728b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12aaaefdb0d685de": {
+   "title": "Chainlink’s LINK Trades Near $9 as Liquidation Levels Shape Recovery - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KcDZ4azY3NHVwVWl4Qk9LbFJTX2N5RlJySENYaXpRNGlMUWV4dmJmUEM1SGhBX0RienpuSUVJM3pySEJ4UWdUVm5WYTdoMWpPSVFjTWZMQXg1dw?oc=5",
+   "summary": "Chainlink’s LINK Trades Near $9 as Liquidation Levels Shape Recovery www.tokenpost.com",
+   "published": 1796065481,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796067561,
+   "id": "12aaaefdb0d685de",
+   "score": -0.291,
+   "words": [
+    "liquidation",
+    "recovery"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e17ec9dde0bfa094": {
+   "title": "Jensen Huang Is Back at Nvidia. The Stock Is Surging, but the Problems Remain. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fN3hxWUc4RGwweVk4bk9Kak9VT21rd0czY1V3bzQ4anFGUERTYlJNRzk5eUozQ2dPU0oxMzk4Xzk0akJrQU8ya2w5clZWYnlFNHJ1amhkenU1QUt5T3BseGlueHZBNHVFTjNkajJzQnpwTkk?oc=5",
+   "summary": "Jensen Huang Is Back at Nvidia. The Stock Is Surging, but the Problems Remain. Barron's",
+   "published": 1796063347,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796067561,
+   "id": "e17ec9dde0bfa094",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3d396aa05e101a3": {
+   "title": "Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmtmMHZtZnhTQkZua2JoUC0wVDRLUlVIbUJ1M2xhSVhZbk5lS0ZHU3hOMDVLM0hBZ2MyT0JMdF9KenhVZE1CQm5wV0YyNF9WT1BOZHFoSC1lSDhfcUxDVTdoRnU5RUZ2RXdyNGFzTmZXLTg2RF9GcUhOZkhMQUJpNndjakFyQ25COVRicHo2YjNmYlVZNkdUMDVjdVFEVG9LWkFmeFFkRHA5dm12cG1Vc1NUdEFzS3JpWENkZHlMLTBMVUdabUE?oc=5",
+   "summary": "Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town Yahoo Finance",
+   "published": 1796066635,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796067561,
+   "id": "f3d396aa05e101a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b6305a17998ca27": {
+   "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFXRExyQkk5aFlGcGlDbTgxcDlENVJyaWxCTndXcDVYZTEyWTZzdkppZ3BBeUZmcGROOEZaeXVjOFRGdU5lM1RQdTBCQjZkSnFJaFlaMll6M21NLV9MZzhuSzJxYUcyYTJETk5Fb2EyVGxBWTRrTHQ4a2pFbEI0Ui1hS0doWVR5M2dfYjNwdnhydDRXRktF?oc=5",
+   "summary": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take. Yahoo Finance",
+   "published": 1796066402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796067561,
+   "id": "3b6305a17998ca27",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74eb36eb5820c4f0": {
+   "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUzVwVUNTNUNXNHFrQmRTRXliRm54NlpOVnNQTFBnRzZTRlhMc2RUdDVTVHBCcGhwTFNLdGZkMGRneVlvYzVid244R1VBVWtrLUMtOE82YWQ5TDR6T2FLd1pocVFKR1BrejZyazUwVUFWUEU1Yms4UkcxbVdzUG9NLUtvYkJ0LTdwcjZfR3V2V0xpTVo3ZDRocThrLWZmNW02LWwzdkRUbEcyWElZdTBtTC1DMnBIcUlNdHN3ZUJ3dWFET3hYbjZhOXBtNlludnRzNFJEQ3Q3a3pTblRfM2xEUjJtakJ3RTJMY2JMYmlB?oc=5",
+   "summary": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. The Globe and Mail",
+   "published": 1796056139,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796067561,
+   "id": "74eb36eb5820c4f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
