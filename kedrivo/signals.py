@@ -1,13 +1,21 @@
-"""Návrhy vstupů (verze 2).
+"""Návrhy vstupů (verze 2, upraveno ve verzi 3).
 
 Pro každou minci a oba směry se spočítá skóre kvality 0–100. Návrh je platný jen když:
 - se shodnou zprávy i graf (pravidla z verze 1: sentiment/zpráva, 50h průměr, RSI),
 - skóre kvality je aspoň 60,
 - riziko trhu není 🔴, limity nejsou vyčerpané, není pauza ani makro okno.
+
+Verze 3:
+- sentiment mince se plně počítá až od MIN_NEWS_COUNT zpráv, pod tím se škáluje,
+- mrtvá zóna: |sentiment| < SENTIMENT_DEADZONE bez silné zprávy = návrh „jen graf“ (vyšší práh),
+- zprávy o incidentu jednoho projektu mají jen INCIDENT_WEIGHT (viz sentiment.relevance),
+- korelace a celkové riziko účtu: apply_portfolio().
 """
-from .config import (COINS, MIN_QUALITY, PAPER_COINS, RISK_PER_TRADE, RSI_OVERBOUGHT, RSI_OVERSOLD,
-                     SENTIMENT_SIGNAL, SL_ATR_MULT, STRONG_NEWS, STRONG_NEWS_MAX_AGE_H,
-                     SUGGESTION_VALID_H, TP1_EXIT_SHARE, TP1_R, TP2_R, YELLOW_SIZE_FACTOR)
+from .config import (COINS, CORRELATED_SIZE_FACTOR, MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_NEWS_COUNT,
+                     MIN_QUALITY, MIN_QUALITY_CHART_ONLY, MIN_SIZE_SHARE, PAPER_COINS, RISK_PER_TRADE,
+                     RSI_OVERBOUGHT, RSI_OVERSOLD, SENTIMENT_DEADZONE, SENTIMENT_SIGNAL, SL_ATR_MULT,
+                     STRONG_NEWS, STRONG_NEWS_MAX_AGE_H, SUGGESTION_VALID_H, TP1_EXIT_SHARE, TP1_R, TP2_R,
+                     YELLOW_SIZE_FACTOR)
 from .util import num, price
 
 DIR_CZ = {"long": "LONG 📈", "short": "SHORT 📉"}
@@ -24,7 +32,8 @@ def _strong_news(sent, sym, now_s, sign):
             continue
         if not (len(e["sources"]) >= 2 or e["big"]):
             continue
-        if sign * e["score"] >= STRONG_NEWS and (best is None or abs(e["score"]) > abs(best["score"])):
+        eff = e["score"] * e.get("relevance", 1.0)  # incident jednoho projektu není silná zpráva o minci
+        if sign * eff >= STRONG_NEWS and (best is None or abs(e["score"]) > abs(best["score"])):
             best = e
     return best
 
@@ -72,12 +81,23 @@ def candidate(sym, direction, i, sent, mrisk, now_s):
         comps["shoda zpráv a trendu"] = round(5 * _clamp(dist / 1.5) + 3, 1)
     else:
         comps["shoda zpráv a trendu"] = 0.0
-    comps["síla sentimentu"] = round(min(35.0, 35 * _clamp(s_al / 0.6) + (10.0 if strong else 0.0)), 1)
+    sent_pts = min(35.0, 35 * _clamp(s_al / 0.6) + (10.0 if strong else 0.0))
+    if cs["n"] < MIN_NEWS_COUNT and not strong:
+        sent_pts *= cs["n"] / MIN_NEWS_COUNT  # málo zpráv = slabý důkaz
+    chart_only = abs(cs["score"]) < SENTIMENT_DEADZONE and strong is None
+    if chart_only:
+        sent_pts = 0.0
+        comps["shoda zpráv a trendu"] = round(min(comps["shoda zpráv a trendu"], 15.0), 1)
+    comps["síla sentimentu"] = round(sent_pts, 1)
     comps["RSI"] = round(_rsi_points(rsi, sign), 1)
     comps["zisk : riziko"] = 5.0 if TP2_R >= 2 else 5 * TP2_R / 2
     comps["riziko trhu"] = {"green": 10.0, "yellow": 5.0, "red": 0.0}[mrisk["level"]]
     comps["volatilita"] = round(_vol_points(i.get("atr_h_pct")), 1)
     quality = round(sum(comps.values()))
+    signal_type = "graf" if chart_only else "zpravy"
+    min_q = MIN_QUALITY_CHART_ONLY if chart_only else MIN_QUALITY
+    if chart_only:
+        news_ok = s_al > -SENTIMENT_SIGNAL  # bez zpráv stačí, že zprávy nejdou proti
     failed = []
     if not news_ok:
         failed.append(f"zprávy nepodporují {direction} (sentiment {num(cs['score'], 2, True)})")
@@ -85,11 +105,14 @@ def candidate(sym, direction, i, sent, mrisk, now_s):
         failed.append(f"cena je {'pod' if sign > 0 else 'nad'} 50h průměrem")
     if not rsi_ok:
         failed.append(f"RSI {num(rsi, 0)} je {'překoupené' if sign > 0 else 'přeprodané'}")
-    if quality < MIN_QUALITY:
-        failed.append(f"skóre kvality {quality} < {MIN_QUALITY}")
+    if quality < min_q:
+        failed.append(f"skóre kvality {quality} < {min_q}" + (" (návrh jen z grafu)" if chart_only else ""))
+    if cs["n"] < MIN_NEWS_COUNT and not strong and not chart_only and quality < min_q:
+        failed.append(f"jen {cs['n']} zpráv za 24 h (plná váha od {MIN_NEWS_COUNT})")
     return {"coin": sym, "direction": direction, "sign": sign, "quality": quality, "components": comps,
             "news_ok": news_ok, "trend_ok": trend_ok, "rsi_ok": rsi_ok, "strong_news": strong,
-            "rules_ok": news_ok and trend_ok and rsi_ok, "failed": failed}
+            "rules_ok": news_ok and trend_ok and rsi_ok, "failed": failed,
+            "signal_type": signal_type, "min_quality": min_q}
 
 
 def _history(paper_book, sym, direction):
@@ -147,6 +170,7 @@ def build(c, i, sent, mrisk, capital, now_s, paper_book):
         "invalidation": inval, "ts": now_s, "valid_until": now_s + SUGGESTION_VALID_H * 3600,
         "history": _history(paper_book, sym, sign > 0 and "long" or "short"),
         "paper": sym in PAPER_COINS, "trend_ok": c["trend_ok"], "sma50": sma, "rsi": rsi,
+        "signal_type": c.get("signal_type", "zpravy"), "atr": atr, "base_risk_usd": risk_usd,
     }
 
 
@@ -172,7 +196,7 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=()):
         market_blocks.append(f"makro událost ±30 min: {mrisk['macro_window']['nazev']}")
     blocks = market_blocks + list(limit_blocks)
     valid = [build(c, ind[c["coin"]], sent, mrisk, capital, now_s, paper_book)
-             for c in cands if c["rules_ok"] and c["quality"] >= MIN_QUALITY]
+             for c in cands if c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)]
     suggestions = [] if blocks else valid
     best = suggestions[0] if suggestions else None
     runner = None
@@ -189,7 +213,7 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=()):
         sug = next((s for s in suggestions if s["coin"] == sym), None)
         if sug:
             status = f"NÁVRH {sug['direction'].upper()} (skóre {sug['quality']})"
-        elif blocks and top["rules_ok"] and top["quality"] >= MIN_QUALITY:
+        elif blocks and top["rules_ok"] and top["quality"] >= top.get("min_quality", MIN_QUALITY):
             status = f"{top['direction']} by prošel, ale je blokován"
         else:
             status = f"bez návrhu – nejlepší {top['direction']} skóre {top['quality']}: " + (", ".join(top["failed"]) or "–")
@@ -197,3 +221,63 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=()):
                          "components": top["components"], "failed": top["failed"], "suggestion": sug}
     return {"candidates": cands, "suggestions": suggestions, "valid": valid, "best": best, "runner": runner,
             "blocks": blocks, "market_blocks": market_blocks, "per_coin": per_coin}
+
+
+# ------------------------------------------------------------------ korelace a celkové riziko (verze 3)
+
+def open_risk(t):
+    """Riziko otevřeného obchodu v $: vzdálenost ke stop-lossu × otevřená velikost (SL na vstupu = 0)."""
+    sign = 1 if t["direction"] == "long" else -1
+    return max(0.0, sign * (t["entry"] - t["sl"])) * t.get("qty_open", t["qty"])
+
+
+def _rescale(s, factor):
+    s = dict(s)
+    for k in ("qty", "notional", "risk_usd", "profit_tp1", "profit_full"):
+        s[k] = s[k] * factor
+    s["size_factor"] = s.get("size_factor", 1.0) * factor
+    return s
+
+
+def apply_portfolio(s, open_trades, capital):
+    """Upraví velikost návrhu podle otevřených obchodů účtu.
+
+    - každý otevřený obchod stejným směrem → velikost × CORRELATED_SIZE_FACTOR (krypto se hýbe spolu),
+    - součet rizika otevřených obchodů max MAX_TOTAL_RISK kapitálu,
+    - součet hodnoty pozic max MAX_NOTIONAL_MULT × kapitál,
+    - menší než MIN_SIZE_SHARE normální velikosti → vrací (None, důvod).
+    Vrací (upravený návrh, None) nebo (None, důvod).
+    """
+    normal = capital * RISK_PER_TRADE
+    same = [t for t in open_trades if t["direction"] == s["direction"]]
+    if any(t["coin"] == s["coin"] for t in open_trades):
+        return None, f"{s['coin']} už je v otevřených obchodech"
+    notes = []
+    factor = CORRELATED_SIZE_FACTOR ** len(same)
+    if same:
+        names = ", ".join(f"{t['coin']} {t['direction']}" for t in same)
+        notes.append(f"Už máš otevřeno: {names}. Velikost snížena na {factor * 100:.0f} % kvůli korelaci.")
+    risk_now = sum(open_risk(t) for t in open_trades)
+    notional_now = sum(t["entry"] * t.get("qty_open", t["qty"]) for t in open_trades)
+    want_risk = s["risk_usd"] * factor
+    room_risk = max(0.0, capital * MAX_TOTAL_RISK - risk_now)
+    if want_risk > room_risk:
+        notes.append(f"Zmenšeno na volné riziko {room_risk:.2f} $ (limit {MAX_TOTAL_RISK * 100:.0f} % kapitálu).")
+        want_risk = room_risk
+    room_notional = max(0.0, capital * MAX_NOTIONAL_MULT - notional_now)
+    if s["risk_usd"] > 0 and s["notional"] * want_risk / s["risk_usd"] > room_notional:
+        want_risk = room_notional / s["notional"] * s["risk_usd"]
+        notes.append(f"Zmenšeno kvůli limitu hodnoty pozic {MAX_NOTIONAL_MULT:g} × kapitál.")
+    if want_risk < normal * MIN_SIZE_SHARE - 1e-9:
+        return None, ("celkové riziko účtu je vyčerpané" if room_risk < normal * MIN_SIZE_SHARE
+                      else "po snížení kvůli korelaci a limitům by byl obchod příliš malý")
+    out = _rescale(s, want_risk / s["risk_usd"]) if s["risk_usd"] else dict(s)
+    total_after = (risk_now + out["risk_usd"]) / capital * 100 if capital else 0
+    out["portfolio"] = {
+        "same_dir": [f"{t['coin']} {t['direction']}" for t in same],
+        "factor": round(want_risk / normal, 3) if normal else 1.0,
+        "notes": notes,
+        "risk_after_pct": round(total_after, 2), "risk_limit_pct": MAX_TOTAL_RISK * 100,
+        "notional_after": round(notional_now + out["notional"], 2),
+    }
+    return out, None

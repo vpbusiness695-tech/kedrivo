@@ -67,6 +67,7 @@ def new_trade(b, sug, entry_ts, kind):
         "trend_ok": sug.get("trend_ok", True), "suggestion_id": sug.get("id"),
         "tp1_hit": False, "partial_pnl": 0.0, "unrealized": 0.0, "last_price": sug["entry"],
         "sign": sign, "kind": kind,
+        "signal_type": sug.get("signal_type", "zpravy"),
     }
     b["next_id"] += 1
     b["open"].append(t)
@@ -85,45 +86,76 @@ def _close(t, px, ts_, why):
     t["qty_open"] = 0.0
 
 
-def advance(t, pts, manual_be=False):
-    """Projde cenové body od poslední kontroly. Vrací seznam událostí [(typ, ts, cena)].
+def _bars(pts):
+    """Body [ts, cena] i svíčky [ts, high, low, close, ts_konce] → [(ts, high, low, close)]."""
+    out = []
+    for p in pts:
+        if len(p) >= 4:
+            out.append((p[4] if len(p) > 4 else p[0], p[1], p[2], p[3]))
+        else:
+            out.append((p[0], p[1], p[1], p[1]))
+    out.sort(key=lambda x: x[0])
+    return out
 
+
+def advance(t, pts, manual_be=False, now_s=None):
+    """Projde ceny od poslední kontroly. Vrací seznam událostí [(typ, ts, cena)].
+
+    `pts` může obsahovat body [ts, cena] i svíčky [ts, high, low, close, ts_konce] (verze 3:
+    hodnotí se nejvyšší a nejnižší cena mezi běhy, takže se nepropásne krátký zásah SL nebo cíle).
     manual_be=True (moje obchody): po cíli 1 zůstává původní SL, dokud uživatel nepotvrdí posun.
-    Pokud by v jednom kroku padl SL i cíl, počítá se opatrně se ztrátou.
+    Konzervativně: když v jedné svíčce padl SL i cíl, počítá se SL.
     """
     sign = 1 if t["direction"] == "long" else -1
     events = []
-    for ts_, px in pts:
-        if ts_ <= t.get("checked", t["entry_ts"]):
+    bars = _bars(pts)
+    checked = t.get("checked", t["entry_ts"])
+    last_close = None
+    for ts_, hi, lo, close in bars:
+        if ts_ <= checked:
             continue
-        if sign * (px - t["sl"]) <= 0:
+        if now_s is not None:
+            ts_ = min(ts_, now_s)
+        adverse = lo if sign > 0 else hi     # nejhorší cena pro obchod
+        favor = hi if sign > 0 else lo       # nejlepší cena pro obchod
+        last_close = close
+        if sign * (adverse - t["sl"]) <= 0:
             why = "break-even" if t["tp1_hit"] and abs(t["sl"] - t["entry"]) < 1e-12 else "stop-loss"
             _close(t, t["sl"], ts_, why)
             events.append(("close", ts_, t["sl"]))
             break
-        if not t["tp1_hit"] and sign * (px - t["tp1"]) >= 0:
+        if not t["tp1_hit"] and sign * (favor - t["tp1"]) >= 0:
             part = t["qty"] * TP1_EXIT_SHARE
             t["partial_pnl"] = round((t["tp1"] - t["entry"]) * part * sign, 2)
             t["qty_open"] = t["qty"] - part
             t["tp1_hit"] = True
             t["tp1_ts"] = ts_
+            events.append(("tp1", ts_, t["tp1"]))
             if not manual_be:
                 t["sl"] = t["entry"]  # posun stop-lossu na vstup
-            events.append(("tp1", ts_, t["tp1"]))
-        if t["tp1_hit"] and sign * (px - t["tp2"]) >= 0:
+                # ve stejné svíčce se cena mohla vrátit na vstup – pořadí neznáme, počítá se opatrně
+                if sign * (adverse - t["sl"]) <= 0 and (hi != lo):
+                    _close(t, t["sl"], ts_, "break-even")
+                    events.append(("close", ts_, t["sl"]))
+                    break
+        if t["tp1_hit"] and sign * (favor - t["tp2"]) >= 0:
             _close(t, t["tp2"], ts_, "cíl 2")
             events.append(("close", ts_, t["tp2"]))
             break
-    if "exit_ts" not in t and pts:
-        t["checked"] = max(p[0] for p in pts)
-        last = pts[-1][1]
-        t["last_price"] = last
-        t["unrealized"] = round(t["partial_pnl"] + (last - t["entry"]) * t["qty_open"] * sign, 2)
+    if "exit_ts" not in t and bars:
+        t["checked"] = max(checked, min(bars[-1][0], now_s) if now_s else bars[-1][0])
+        if last_close is not None:
+            t["last_price"] = last_close
+        lp = t.get("last_price", t["entry"])
+        t["unrealized"] = round(t["partial_pnl"] + (lp - t["entry"]) * t["qty_open"] * sign, 2)
     return events
 
 
-def update_book(b, market, now_s, manual_be=False):
-    """Vyhodnotí otevřené obchody knihy. Vrací [(obchod, události)]."""
+def update_book(b, market, now_s, manual_be=False, candles=None):
+    """Vyhodnotí otevřené obchody knihy. Vrací [(obchod, události)].
+
+    candles: {mince: svíčky z OKX} – když chybí, použijí se body z CoinGecko.
+    """
     from .prices import points_since
     out = []
     still = []
@@ -132,11 +164,13 @@ def update_book(b, market, now_s, manual_be=False):
         if not rec:
             still.append(t)
             continue
-        pts = points_since(rec, t.get("checked", t["entry_ts"]))
+        since = t.get("checked", t["entry_ts"])
+        cs = [c for c in (candles or {}).get(t["coin"], []) if c[0] >= since]
+        pts = cs if cs else points_since(rec, since)
         cur = rec["current"].get("price")
-        if cur is not None and (not pts or pts[-1][0] < now_s):
-            pts.append([now_s, cur])
-        ev = advance(t, pts, manual_be=manual_be)
+        if cur is not None:
+            pts = list(pts) + [[now_s, cur]]
+        ev = advance(t, pts, manual_be=manual_be, now_s=now_s)
         if ev:
             out.append((t, ev))
         if "exit_ts" in t:

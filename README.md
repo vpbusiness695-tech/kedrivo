@@ -1,25 +1,48 @@
 # Kedrivo
 
-Osobní program pro krypto day trading – **verze 2** podle [kedrivo.md](kedrivo.md), [kedrivo-github.md](kedrivo-github.md) a [kedrivo-v2.md](kedrivo-v2.md).
-Každých 10 minut (GitHub Actions) projde zprávy a ceny, spočítá riziko, navrhne vstupy, obchoduje „na papíře“ (BTC/ETH),
+Osobní program pro krypto day trading – **verze 3** podle [kedrivo.md](kedrivo.md), [kedrivo-github.md](kedrivo-github.md), [kedrivo-v2.md](kedrivo-v2.md) a [kedrivo-v3.md](kedrivo-v3.md).
+Plán dalšího vývoje a pravidla obchodního systému: [PLAN.md](PLAN.md).
+Každých 10 minut (GitHub Actions) projde zprávy a ceny, spočítá riziko, navrhne vstupy, obchoduje „na papíře“ (všech 10 mincí),
 hlídá mé skutečné obchody, odpovídá v Telegramu, posílá e-maily a generuje dashboard do `docs/`.
 
 ## Co umí
-- **Zprávy:** 21 zdrojů + 2 záložní, slovníkový sentiment −1 až +1, sloučené duplicity, 🚨 u silných zpráv a klíčových událostí.
-- **Ceny:** CoinGecko (BTC, ETH, SOL, XRP, BNB) – hromadný dotaz každých 10 min, historie jednou za hodinu; RSI, 50h průměr, ATR.
+- **Zprávy:** 29 zdrojů + 2 záložní (Google News dotaz pro každou minci), slovníkový sentiment −1 až +1, sloučené duplicity, 🚨 u silných zpráv. Zpráva o hacku jednoho protokolu/mostu/peněženky váží pro minci jen 30 %.
+- **Ceny:** CoinGecko (BTC, ETH, SOL, XRP, BNB, DOGE, ADA, AVAX, LINK, LTC) – hromadný dotaz každých 10 min, historie postupně (4 mince za běh, každá zhruba jednou za hodinu); RSI, 50h průměr, ATR.
+- **Stop-loss a cíle:** podle 1min svíček OKX (nejvyšší a nejnižší cena mezi běhy), konzervativně – když v jedné svíčce padl SL i cíl, počítá se SL.
+- **Korelace a celkové riziko:** další obchod stejným směrem má poloviční velikost, součet rizika max 2 % kapitálu, hodnota pozic max 1,5 × kapitál.
 - **Riziko 0–100:** volatilita, sentiment, náhlé pohyby, makro události, Fear & Greed, likvidace a funding (OKX).
-- **Návrhy:** skóre kvality 0–100 (min. 60), stop-loss 1,5 × ATR, cíl 1 (1,5R, polovina) a cíl 2 (2R), platnost 2 h, tlačítka ✅ Beru / ❌ Neberu.
-- **Obchody:** papírové (automaticky), moje (✅ Beru, hlídání SL a cílů, připomínka posunu SL na vstup), odmítnuté (dopočítá výsledek). Deníky v `data/denik_*.csv`.
+- **Návrhy:** každý běh se projdou všechny mince v obou směrech; skóre kvality 0–100 (min. 60, návrh „jen graf“ 70; sentiment se plně počítá až od 5 zpráv, pod |0,10| je mrtvá zóna), stop-loss 1,5 × ATR, cíl 1 (1,5R, polovina) a cíl 2 (2R). Platnost se prodlužuje, dokud podmínky trvají; při pohybu ceny o víc než 0,5 × ATR se návrh přepočítá. Do Telegramu chodí jen nejlepší nový návrh, všechny jsou na stránce Návrhy.
+- **Obchody:** papírové (automaticky), moje (✅ Beru, hlídání SL a cílů, připomínka posunu SL na vstup), odmítnuté, propadlé a neplatné návrhy (dopočítá, jak by dopadly; u ❌ Neberu se bot zeptá na důvod). Deníky v `data/denik_*.csv`.
 - **Telegram bot:** /navrh, /stav, /obchody, /navrhy, /riziko, /zpravy, /graf, /vysledky, /ticho, /hlasite, /kalendar, /alarm, /alarmy, /zrus_alarm, /zavri, /rano, /tyden, /pomoc.
 - **E-mail (Brevo API):** 🚨 důležité zprávy, hodinový souhrn s grafy, ranní přehled (8:00), týdenní report (neděle 20:00).
-- **Hlídač:** 3 selhání v řadě → „Kedrivo nefunguje“, po obnovení „✅ Kedrivo znovu běží“, upozornění na vynechané běhy.
-- **Dashboard:** Přehled (mind map), Grafy, Obchody, Rizika, Zprávy, Kalendář a alarmy.
+- **Hlídač:** 3 selhání v řadě → „Kedrivo nefunguje“, po obnovení „✅ Kedrivo znovu běží“, upozornění na mezeru delší než 25 min, statistika běhů za 24 h (web + ranní přehled).
+- **Dashboard:** Přehled (mind map), **Návrhy** (aktivní návrhy se vším sepsaným a tlačítky ✅ Beru / ❌ Neberu, sledované, historie), **Výsledky** (kapitál, pokles, statistiky, rozpad podle mince/směru/skóre/typu/hodiny, odmítnuté návrhy, zdraví), Grafy, Obchody, Rizika, Zprávy, Kalendář a alarmy.
+- **Tlačítka na webu:** web je statický, takže ✅ Beru / ❌ Neberu otevře Telegram bota (`t.me/<bot>?start=beru_5`). V Telegramu klepni na *Start*; bot to zpracuje stejně jako tlačítko pod zprávou.
 
 ## Zprovoznění
 1. Secrets (Settings → Secrets and variables → Actions): `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `BREVO_API_KEY`, `SMTP_USER` (odesílatel ověřený v Brevu), `EMAIL_TO`; volitelně `COINGECKO_API_KEY`. Test e-mailu: Actions → Kedrivo → Run workflow → „test_email“.
 2. Settings → Pages: branch `main`, složka `/docs`.
 3. Actions → *Kedrivo* → *Run workflow*.
 4. V Telegramu napiš botovi `/pomoc`; na tabletu otevři dashboard a zvol „Přidat na plochu“.
+
+## Spolehlivé spouštění (cron-job.org)
+Plán GitHubu (`schedule`) běhy často zpozdí o 30–60 min. Hlavní spouštění proto dělá **cron-job.org** každých 10 minut; plán GitHubu je jen záloha (dvojí běh do 6 min se přeskočí).
+
+**1. Token na GitHubu (iPhone, Safari):**
+1. github.com → vpravo nahoře tvoje ikona → *Settings* → dole *Developer settings* → *Personal access tokens* → *Fine-grained tokens* → *Generate new token*.
+2. *Token name*: `cron-job kedrivo`, *Expiration*: 1 rok (do kalendáře si dej připomínku obnovení).
+3. *Repository access*: *Only select repositories* → `kedrivo`.
+4. *Permissions* → *Repository permissions* → **Actions: Read and write** (nic jiného).
+5. *Generate token* a token hned zkopíruj (víc se nezobrazí).
+
+**2. Úloha na cron-job.org:**
+1. console.cron-job.org → *Create cronjob*.
+2. *URL*: `https://api.github.com/repos/vpbusiness695-tech/kedrivo/actions/workflows/hourly.yml/dispatches`
+3. *Execution schedule*: *Every 10 minutes*.
+4. Záložka *Advanced*: *Request method* **POST**; *Headers*: `Authorization` = `Bearer <token>`, `Accept` = `application/vnd.github+json`, `X-GitHub-Api-Version` = `2022-11-28`; *Request body*: `{"ref":"main"}`.
+5. Ulož a dej *Test run* – odpověď **204** = v pořádku. 401/403 = špatný token nebo oprávnění, 404 = překlep v URL nebo token nemá přístup k repozitáři.
+
+**3. Kontrola:** stránka Výsledky → *Zdraví programu*: „včas“ by mělo být kolem 95 % a nejdelší mezera pod 20 min. V cron-job.org → *History* musí být samé 204.
 
 ## Spuštění lokálně
 ```bash
@@ -31,5 +54,6 @@ Bez Telegram a SMTP proměnných se zprávy jen vypíšou do konzole.
 ## Nastavení a testy
 - Parametry: `kedrivo/config.py`. Ruční makro události: `data/makro_kalendar.json`.
 - Test hlídače: v `data/test_selhani.json` nastav `"aktivni": true` (běhy pak úmyslně selžou), po testu vrať `false`.
+- Automatické testy: `pip install pytest && python -m pytest -q tests` (spouští se i v GitHub Actions před každým během; když selžou, Kedrivo neběží a hlídač pošle upozornění).
 
 > Obchody jsou papírové a návrhy nejsou investiční doporučení. Měř, nehádej.

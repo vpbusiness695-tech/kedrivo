@@ -9,7 +9,7 @@ import re
 
 from . import alarms as alarms_mod
 from . import notify, reports, storage, trades
-from .config import COINS
+from .config import COINS, INVALID_HYSTERESIS, REPRICE_ATR, SUGGESTION_VALID_H
 from .notify import e, inline
 from .util import fmt_time, num, price, usd
 
@@ -17,7 +17,7 @@ STATE = "bot.json"
 SUG_FILE = "navrhy.json"
 
 COMMANDS = [
-    ("navrh", "Nejlepší aktuální obchod"),
+    ("navrh", "3 nejlepší aktuální obchody"),
     ("stav", "Riziko, ceny, stav účtu"),
     ("obchody", "Otevřené obchody (moje i papírové)"),
     ("navrhy", "Aktuálně platné návrhy"),
@@ -86,6 +86,16 @@ def fetch_updates(st):
     return mine
 
 
+def ensure_username(st):
+    """Jméno bota pro odkazy z webu (t.me/<jméno>?start=beru_5)."""
+    if st.get("username"):
+        return st["username"]
+    me = notify.tg("getMe", {}, quiet_errors=True)
+    if isinstance(me, dict) and me.get("username"):
+        st["username"] = me["username"]
+    return st.get("username")
+
+
 def ensure_commands(st):
     h = hashlib.sha1(json.dumps(COMMANDS, ensure_ascii=False).encode()).hexdigest()[:12]
     if st.get("commands_hash") == h:
@@ -97,6 +107,13 @@ def ensure_commands(st):
 
 # ------------------------------------------------------------------ návrhy
 
+def recently_rejected(sugs, coin, direction, now_s):
+    """Návrh, který jsem odmítl, se stejnou mincí a směrem hned znovu nenabízí."""
+    return any(it["coin"] == coin and it["direction"] == direction and it.get("status") == "neberu"
+               and now_s - it.get("decided_ts", it["ts"]) < SUGGESTION_VALID_H * 3600
+               for it in sugs["items"].values())
+
+
 def register(sugs, s, now_s, auto):
     """Uloží návrh (nebo vrátí existující platný pro stejnou minci a směr)."""
     for sid, it in sugs["items"].items():
@@ -106,7 +123,7 @@ def register(sugs, s, now_s, auto):
     sid = str(sugs["next_id"])
     sugs["next_id"] += 1
     it = {**{k: v for k, v in s.items() if k != "history"}, "id": sid, "status": "novy", "auto": auto,
-          "messages": []}
+          "messages": [], "checked_ts": now_s}
     sugs["items"][sid] = it
     return sid, it, True
 
@@ -138,12 +155,102 @@ def send_suggestion(ctx, s, runner, auto, important_alert):
     return sid
 
 
+def track_rejected(ctx, it, source, reason=""):
+    """Odmítnutý / propadlý návrh se dál hlídá v knize „odmitnute“ – jak by dopadl."""
+    if it.get("tracked"):
+        return None
+    t = trades.new_trade(ctx["books"]["odmitnute"], it, it["ts"], "odmitnute")
+    t["source"] = source
+    t["reject_reason"] = reason
+    it["tracked"] = True
+    it["trade_id"] = t["id"]
+    return t
+
+
+def _close_messages(it, note):
+    for mid in it.get("messages", []):
+        notify.edit(mid, text=(it.get("text", "") + "\n\n" + note), markup={"inline_keyboard": []})
+
+
 def expire_suggestions(ctx):
     for it in ctx["suggestions"]["items"].values():
         if it.get("status") == "novy" and it["valid_until"] <= ctx["now"]:
             it["status"] = "vyprsel"
-            for mid in it.get("messages", []):
-                notify.edit(mid, text=(it.get("text", "") + "\n\n⌛ <b>Platnost vypršela.</b>"), markup={"inline_keyboard": []})
+            it["closed_ts"] = ctx["now"]
+            track_rejected(ctx, it, "vyprsel", "nechal jsem vypršet")
+            _close_messages(it, "⌛ <b>Platnost vypršela.</b>")
+
+
+SIZE_KEYS = ("risk_usd", "profit_tp1", "profit_full", "size_factor", "portfolio", "base_risk_usd")
+LEVEL_KEYS = ("entry", "sl", "tp1", "tp2", "tp", "sl_dist", "qty", "notional", "invalidation", "sma50", "rsi",
+              "atr", "rr")
+INFO_KEYS = ("quality", "components", "why", "reasons", "reason_short", "news", "signal_type", "trend_ok")
+
+
+def sync_suggestions(ctx):
+    """Verze 3: každý běh projde všechny platné návrhy (nejen ten poslaný do Telegramu).
+
+    - nový platný návrh → uloží se (stránka Návrhy, tlačítka Beru/Neberu přes Telegram),
+    - trvající návrh → obnoví se skóre, důvody i velikost a prodlouží platnost;
+      když se cena vzdálí o víc než REPRICE_ATR × ATR, přepočítají se vstup, SL a cíle,
+    - návrh, který přestal platit → „neplatny“ s důvodem a dál se hlídá, jak by dopadl.
+    """
+    sugs, now, ev = ctx["suggestions"], ctx["now"], ctx["signals"]
+    valid = {(s["coin"], s["direction"]): s for s in ev["suggestions"]}
+    cands = {(c["coin"], c["direction"]): c for c in ev["candidates"]}
+    dropped = {(s["coin"], s["direction"]): why for s, why in ev.get("portfolio_dropped", [])}
+    for it in list(sugs["items"].values()):
+        if it.get("status") != "novy":
+            continue
+        key = (it["coin"], it["direction"])
+        s = valid.get(key)
+        sign = 1 if it["direction"] == "long" else -1
+        cur = ctx["ind"].get(it["coin"], {}).get("price")
+        if s is not None:
+            for k in INFO_KEYS:
+                if k in s:
+                    it[k] = s[k]
+            atr = s.get("atr") or it.get("atr") or 0
+            if atr and abs(s["entry"] - it["entry"]) > REPRICE_ATR * atr:
+                for k in LEVEL_KEYS:
+                    if k in s:
+                        it[k] = s[k]
+                it["updated_ts"] = now
+            for k in SIZE_KEYS:
+                if k in s:
+                    it[k] = s[k]
+            dist = abs(it["entry"] - it["sl"])
+            if dist:
+                it["qty"] = it["risk_usd"] / dist
+                it["notional"] = it["qty"] * it["entry"]
+            it["valid_until"] = max(it["valid_until"], now + SUGGESTION_VALID_H * 3600)
+            it["checked_ts"] = now
+            continue
+        reason = None
+        if cur is not None and sign * (cur - it["sl"]) <= 0:
+            reason = f"cena {cur:.6g} prošla stop-lossem ještě před vstupem"
+        elif ev["blocks"]:
+            reason = "; ".join(ev["blocks"])
+        elif key in dropped:
+            reason = dropped[key]
+        else:
+            c = cands.get(key)
+            if c is None:
+                reason = "chybí cenová data"
+            elif not c["rules_ok"]:
+                reason = ", ".join(c["failed"]) or "přestala platit pravidla"
+            elif c["quality"] < c.get("min_quality", 60) - INVALID_HYSTERESIS:
+                reason = f"skóre kleslo na {c['quality']}"
+        if reason:
+            it["status"] = "neplatny"
+            it["invalid_reason"] = reason
+            it["closed_ts"] = now
+            track_rejected(ctx, it, "neplatny", reason)
+            _close_messages(it, f"🚫 <b>Návrh přestal platit:</b> {e(reason)}")
+    for key, s in valid.items():
+        if recently_rejected(sugs, s["coin"], s["direction"], now):
+            continue
+        register(sugs, s, now, auto=False)
 
 
 # ------------------------------------------------------------------ zpracování
@@ -180,17 +287,34 @@ def _message(ctx, msg):
     fn(ctx, args)
 
 
+DEEP_RE = re.compile(r"^(beru|neberu)_(\d+)$")
+
+
 def cmd_start(ctx, args):
+    m = DEEP_RE.match(args[0]) if args else None
+    if m:  # tlačítko z webu: t.me/<bot>?start=beru_5
+        decide(ctx, "b" if m.group(1) == "beru" else "n", m.group(2))
+        return
     ctx["bot_state"]["keyboard_sent"] = True
     notify.send(reports.pomoc(), markup=notify.MAIN_KEYBOARD)
 
 
 def cmd_navrh(ctx, args):
+    """Nejlepší návrh s grafem a tlačítky, další dva krátce (taky s tlačítky)."""
     ev = ctx["signals"]
-    if ev["best"]:
-        send_suggestion(ctx, ev["best"], ev["runner"], auto=False, important_alert=False)
-    else:
+    if not ev["best"]:
         notify.send(reports.no_trade(ev, ctx["risk"]))
+        return
+    send_suggestion(ctx, ev["best"], ev["runner"], auto=False, important_alert=False)
+    for s in ev["suggestions"][1:3]:
+        sid, it, _ = register(ctx["suggestions"], s, ctx["now"], auto=False)
+        text = (f"🥈 <b>{s['coin']} {s['direction'].upper()}</b> · skóre {s['quality']}\n"
+                + reports.suggestion_caption(s).split("\n", 1)[1]
+                + f"\nRiziko {usd(s['risk_usd'])} · celý návrh na webu v sekci Návrhy")
+        mid = notify.send(text, markup=suggestion_markup(sid))
+        if mid:
+            it["messages"].append(mid)
+            it["text"] = text
 
 
 def cmd_graf(ctx, args):
@@ -292,30 +416,19 @@ def _callback(ctx, cb):
     kind, _, ref = data.partition(":")
     now = ctx["now"]
     if kind in ("b", "n"):
-        it = ctx["suggestions"]["items"].get(ref)
-        if not it:
-            notify.answer_callback(cb["id"], "Návrh už neexistuje.")
-            return
-        if it["status"] in ("beru", "neberu"):
-            notify.answer_callback(cb["id"], "Už rozhodnuto.")
-            return
-        if kind == "b":
-            t = trades.new_trade(ctx["books"]["moje"], it, now, "moje")
-            t["late"] = now > it["valid_until"]
-            t["blocked_at_entry"] = bool(ctx["limits"]["moje"]["blocks"])
-            it["status"], it["trade_id"] = "beru", t["id"]
-            note = (f"✅ <b>Beru</b> ({fmt_time(now)}) – zapsáno jako můj obchod č. {t['id']}. "
-                    f"Hlídám stop-loss {price(t['sl'])} a cíle.")
-            if t["late"]:
-                note += " ⚠️ Návrh už byl po platnosti."
-            notify.answer_callback(cb["id"], "Zapsáno jako tvůj obchod.")
-        else:
-            t = trades.new_trade(ctx["books"]["odmitnute"], it, it["ts"], "odmitnute")
-            it["status"], it["trade_id"] = "neberu", t["id"]
-            note = f"❌ <b>Neberu</b> ({fmt_time(now)}) – dopočítám, jak by návrh dopadl."
-            notify.answer_callback(cb["id"], "Uloženo jako odmítnuté.")
-        base = it.get("text") or e(old)
-        notify.edit(mid, text=base + "\n\n" + note, markup={"inline_keyboard": []})
+        decide(ctx, kind, ref, cb_id=cb["id"], mid=mid, old=old)
+    elif kind == "r":
+        sid, _, code = ref.partition(":")
+        it = ctx["suggestions"]["items"].get(sid)
+        why = REJECT_REASONS.get(code, "jiný")
+        if it:
+            it["reject_reason"] = why
+            t = next((x for x in ctx["books"]["odmitnute"]["open"] + ctx["books"]["odmitnute"]["closed"]
+                      if x["id"] == it.get("trade_id")), None)
+            if t:
+                t["reject_reason"] = why
+        notify.answer_callback(cb["id"], "Důvod uložen.")
+        notify.edit(mid, text=f"❌ Návrh č. {e(sid)} odmítnut · důvod: <b>{e(why)}</b>", markup={"inline_keyboard": []})
     elif kind == "p":
         t = next((x for x in ctx["books"]["moje"]["open"] if str(x["id"]) == ref), None)
         if not t:
@@ -334,3 +447,69 @@ def _callback(ctx, cb):
         notify.edit(mid, text=reports.alarmy(a), markup=inline(rows))
     else:
         notify.answer_callback(cb["id"])
+
+
+REJECT_REASONS = {"z": "nevěřím zprávě", "c": "špatný čas", "p": "už mám dost pozic", "j": "jiný"}
+
+
+def decide(ctx, kind, ref, cb_id=None, mid=None, old=""):
+    """✅ Beru / ❌ Neberu – z tlačítka v Telegramu i z odkazu na webu (/start beru_5)."""
+    now = ctx["now"]
+    answer = (lambda txt: notify.answer_callback(cb_id, txt)) if cb_id else (lambda txt: None)
+    it = ctx["suggestions"]["items"].get(str(ref))
+    if not it:
+        answer("Návrh už neexistuje.")
+        if not cb_id:
+            notify.send(f"Návrh č. {e(ref)} už neexistuje (staré návrhy se po 14 dnech mažou).")
+        return None
+    if it["status"] in ("beru", "neberu"):
+        answer("Už rozhodnuto.")
+        if not cb_id:
+            notify.send(f"Návrh č. {e(ref)} ({it['coin']} {it['direction']}) už je rozhodnutý: "
+                        f"{'✅ vzato' if it['status'] == 'beru' else '❌ odmítnuto'}.")
+        return None
+    head = f"{it['coin']} {it['direction'].upper()} (návrh č. {it['id']})"
+    if kind == "b":
+        t = trades.new_trade(ctx["books"]["moje"], it, now, "moje")
+        t["late"] = now > it["valid_until"] or it["status"] != "novy"
+        t["blocked_at_entry"] = bool(ctx["limits"]["moje"]["blocks"])
+        was = it["status"]
+        if it.get("tracked"):  # propadlý návrh, který nakonec beru – z odmítnutých pryč
+            ob = ctx["books"]["odmitnute"]
+            ob["open"] = [x for x in ob["open"] if x["id"] != it.get("trade_id")]
+            ob["closed"] = [x for x in ob["closed"] if x["id"] != it.get("trade_id")]
+            it["tracked"] = False
+        it["status"], it["trade_id"], it["decided_ts"] = "beru", t["id"], now
+        note = (f"✅ <b>Beru</b> ({fmt_time(now)}) – {head} zapsáno jako můj obchod č. {t['id']}.\n"
+                f"Vstup {price(t['entry'])} · SL {price(t['sl'])} · cíl 1 {price(t['tp1'])} · cíl 2 {price(t['tp2'])} · "
+                f"velikost {num(t['qty'], 5)} {t['coin']} (riziko {usd(t['risk_usd'])}).")
+        if t["late"]:
+            note += "\n⚠️ Návrh už " + ("neplatil: " + e(it.get("invalid_reason", "")) if was == "neplatny" else "byl po platnosti") + "."
+        if t["blocked_at_entry"]:
+            note += "\n⚠️ Pozor: na tvém účtu teď platí blokace (" + e("; ".join(ctx["limits"]["moje"]["blocks"])) + ")."
+        answer("Zapsáno jako tvůj obchod.")
+    else:
+        if it.get("tracked"):
+            t = next((x for x in ctx["books"]["odmitnute"]["open"] + ctx["books"]["odmitnute"]["closed"]
+                      if x["id"] == it.get("trade_id")), None)
+            if t:
+                t["source"] = "neberu"
+        else:
+            t = track_rejected(ctx, it, "neberu")
+        it["status"], it["decided_ts"] = "neberu", now
+        note = f"❌ <b>Neberu</b> ({fmt_time(now)}) – {head}. Dopočítám, jak by návrh dopadl."
+        answer("Uloženo jako odmítnuté.")
+    if mid:
+        base = it.get("text") or e(old)
+        notify.edit(mid, text=base + "\n\n" + note, markup={"inline_keyboard": []})
+        for other in it.get("messages", []):
+            if other != mid:
+                notify.edit(other, markup={"inline_keyboard": []})
+    else:
+        _close_messages(it, note)
+        notify.send(note)
+    if kind == "n":
+        notify.send("Proč ne? (nepovinné – pomůže to vyhodnotit tvoje rozhodnutí)",
+                    markup=inline([[(v, f"r:{it['id']}:{k}") for k, v in list(REJECT_REASONS.items())[:2]],
+                                   [(v, f"r:{it['id']}:{k}") for k, v in list(REJECT_REASONS.items())[2:]]]))
+    return it
