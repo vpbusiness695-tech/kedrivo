@@ -1642,7 +1642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0c3749ae8e029a22": {
    "title": "Worst November since 2018: Three things to know in Bitcoin this week - TradingView",
@@ -11583,7 +11583,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5cb0fd25b9581426": {
    "title": "Strategy Buys 1,195 Bitcoin but MSTR Slips Below $80: What's Going On? - Benzinga",
@@ -14522,7 +14522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "c562bcf98412fd0e": {
    "title": "Can You Write Off Crypto Losses on Your 2026 Taxes? - 24/7 Wall St.",
@@ -16141,7 +16141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16435,7 +16435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6730dfcc45ba4ee3": {
    "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
@@ -16452,7 +16452,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "89cd5feb719efcce": {
    "title": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials - The Market Periodical",
@@ -18752,7 +18752,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0c0e3256f5bacfad": {
    "title": "Crypto & Bitcoin Casino truewin betting app login with Sportsbook and Instant Withdrawals - 88.9 Noticias | Noticias en Vivo | Información Que Sirve",
@@ -19005,13 +19005,74 @@
    "published": 1796055026,
    "source": "CryptoSlate",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "6e327cd09a1b6b3a",
    "score": 0.38,
    "words": [
     "recovery"
    ],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdc783d24b66f1a7": {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to save economy - WJTV",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdl8tQTFYQnJOdFgxVFFQb0dsaUVnaGFQVmhDZnZxT2VGMEllQ0hEMFBFZ2h3MWlPMXZ1ZjRlTldkNXhaaFNtYndzd1FDcm5OV18yY1ZSUTdYb0M0UmFiaFRHY3RXSU5fdkNBaS04ZzFhaXhZSnZWOEFkcU1NdnFZTUt0aDY2eXd0ekVBcjA4RTJ4QdIBlwFBVV95cUxPQ3dRZDgxaEoxRnJCSlBWQkwzYnR3bVFVWlBRbEx1YlRjVG43YWpXd05yT245akRNMk5UTHFidDZOanNKY1RWWHNkQWNhYnhDVXhrODQtRnlJNGJuOXhYLWR4ZS14SS1wTXBhZEZESk9sMF94ZDAtdXZjRGlCZHg0c1Z2ajJmMUFCT2dKTzYxMlJaMVdSbWFn?oc=5",
+   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to save economy WJTV",
+   "published": 1796051750,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796055869,
+   "id": "fdc783d24b66f1a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "99e01a54d8285ba5": {
+   "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3o5TEp3eTcteUtQT3N6Mzh1RDVuVXYyY0JBck55RTFVYXBKTlJ0aThsWk9RUHhUYTNJR1JST2N0SnhxRWZmTjNSOHBBR2dfOWtRck5TSXZqSzhQN3VLVGVqUGh1M2RXbTFueEo2Um03MkU3d0F0WkMzVUVEcUIxWTFyaFhENGJfOHEwd2Z6MmQ2ci1KSEVyRzVsdmVpS2w0Y1NwTzFFOUNEZGN1clA3WmhoYjJkWnlNREplX2tIOERRdTlX?oc=5",
+   "summary": "Large cryptocurrencies mixed as Bitcoin declines MarketWatch",
+   "published": 1796050800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796055869,
+   "id": "99e01a54d8285ba5",
+   "score": -0.482,
+   "words": [
+    "declines"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "891dad69ba8729c9": {
+   "title": "Strive Adds 48 Bitcoin, Shrinks Its Board as Marketing Chief Gives Up His Seat - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemtmVC1KUHpPYWVrbnJvNk56Q2N0MDdCT09UcFJWNGxFTXdNQTUxQmRfWjIyOVNKM1lRb0FoNGEzbmUwUU82V3B3ZWoyWlAySFV4VDdKWEJ0YS1zYUhXOXpFZ1UwaUpkcGJjOURtamIyOERSLXBHbVR2SU85NEEwdU5ORmlITk5oWFBnakE1eEZVaGQ5bW1QN3FjdmdWWVRQbDBIMkVtVzZxZw?oc=5",
+   "summary": "Strive Adds 48 Bitcoin, Shrinks Its Board as Marketing Chief Gives Up His Seat unchainedcrypto.com",
+   "published": 1796050800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796055869,
+   "id": "891dad69ba8729c9",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -19024,7 +19085,7 @@
    "published": 1796053694,
    "source": "Google News: bitcoin",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "155fd3e1d85f895c",
    "score": 0.0,
    "words": [],
@@ -19043,7 +19104,7 @@
    "published": 1796052853,
    "source": "Google News: ethereum",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "c575e7c8c8a54b4b",
    "score": -0.537,
    "words": [
@@ -19064,7 +19125,7 @@
    "published": 1796054526,
    "source": "Google News: ethereum",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "35b3b9d8df1c5974",
    "score": 0.482,
    "words": [
@@ -19078,394 +19139,58 @@
    "big": false,
    "cluster_size": 1
   },
-  "906c29b6ac12c4a5": {
-   "title": "BitMine buys 7,640 ETH, nearing 5% Ethereum sup... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT192MkxLLXdWUEVzWlFMUG1aWklGeWwxaFp2d2FsWnA2OVZqcW5BbnBJaS05MGRFSFJrWWlwZlpIamlMNjgwaFdhNjZ3Ul9RbldaYi03ODZOY0FsaU52bmEwMkpOYVVzS3hBaXRIcHRtOUxHTU9BeHI0TDJwSWY2Wk9uby1ScFA4c19yRUJNV0JZV0otYjFLNFd2cVdIX2F4aWEwd2ZBQ3NDdDQ?oc=5",
-   "summary": "BitMine buys 7,640 ETH, nearing 5% Ethereum sup... Pluang",
-   "published": 1796054752,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "906c29b6ac12c4a5",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "885eca0093829c3c": {
-   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMnZvcGJsNHFlMnFYWDNWb21NeXg1djg0QXEtY0FzVWpMSVV4Qml5bU5pZEJtUVlTWWhZYkktdTVCR1ZvSnljY3BYVEYxeFZsaVRPTVpCaW1MYlItNzk3SlVOdnJPSDN0endHdEh1T0ljNmljdWo1b1BybG9xS3FydFphUnktVVNBal83Sks5dFduYUljckpYdm5KT29vUFpqUWNvLWJSMzdTUHB6UXFyN0NraDEtbFF3ZUJxeERsMzFwbEJvaHk0SURGMmNMNjR4Q0MxbDQxbXRsY2I2ZHQ0UTczQ3A2Xzg2d0VFclVNS3N2ekI1eW4zQXdMQUd3Q0U1SFUwLUs0R1hweHZUaFg1MVFEbWdPb3BGRzFGb0dB?oc=5",
-   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
-   "published": 1796028970,
+  "fb9dac3a6d60a3ee": {
+   "title": "Solana (SOL) Price Prediction: Bulls Still Have a Fight on Their Hands as Spot Rebounds Meet Heavy Derivatives Selling - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm54dWJISzNiaURCRWd1RS1nbGVGbEU4aDBycU1LRVNfVXkzWTZrVVVjbEx4YklTZ09uZF94TU5TQVVmYzRTN0lXUDFNVjJJRlIyZUI2VzhudHdPUHZuUko0WG1BS2ZOdkhQQTA2UGp4ZVRlZTZlaTQtbkstbF9vS1JLeUszS0Z5MUZUak5DSQ?oc=5",
+   "summary": "Solana (SOL) Price Prediction: Bulls Still Have a Fight on Their Hands as Spot Rebounds Meet Heavy Derivatives Selling Blockchain News",
+   "published": 1796022300,
    "source": "Google News: solana",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "885eca0093829c3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4268911a5dc73b9c": {
-   "title": "XST AI Infrastructure Explained: What XSolut Is Actually Building on Solana - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVXlLaGpzalFLektIUHNuTk5FNzBCMnBqM0JjeEpnYUZtUmVWcW1VUWEyQkpjWURqalZvblJEOEtGZDZLU2NMaXo5QUdwVnZCQ1JUY2ptWG5FWlQ4aTRBZVNnV08tYWQ4ZVptUVZSQmVnUDdQN2N6TnVhT3U4cG9TaERJNTZKYlVPal95T1RwTngzQlRiQmdPX2J6N015bUlKbXoyX0pVN0lhMUNBWlFIZGZObm9QV2VVME54UDdLTG02RUFrZHRaalRwVWNXVGtm?oc=5",
-   "summary": "XST AI Infrastructure Explained: What XSolut Is Actually Building on Solana WEEX",
-   "published": 1795997885,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "4268911a5dc73b9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02b66f23a7243f27": {
-   "title": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlQnFiN0FId2ZWRlFLZU55TE8zaXlGaDR2V0hkTTh3aXdCOTJZYXY2eTdFc1htYUVmYzFrRTFmbk5GVE9yOTFET0VHWjlNM2hqX1VGbHA4d2JMSFNmb1FNU0RmYUFFVEk?oc=5",
-   "summary": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC TradingView",
-   "published": 1795997100,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "02b66f23a7243f27",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "009ddf6fa11891b9": {
-   "title": "Jean Phil price today, JEANPHIL to USD chart, marketcap and volume - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wcVBoUWhGZ2FaVzZxZU1yZXBfWTVIUFFlQVdfUWhXRWZTc2d0SnZyTDVOZjBfaVdzQUpibHE3Rl9yMFlIaEFjcm9fR3pldGZNV2c?oc=5",
-   "summary": "Jean Phil price today, JEANPHIL to USD chart, marketcap and volume CryptoSlate",
-   "published": 1795980468,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "009ddf6fa11891b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7cad0eb54632fcb8": {
-   "title": "What Is the Most Likely Scenario for Stellar (XLM) in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUkxR1FLcnVFTE5IRXVHY1RQczlyZ1J5X19rWjlhaHY0anhpMTVZejU5MExBdUdlZWwxQVVxbEZFTlY5M0NxMDh3RVZJbG15RUpIbkhhemY1OXg4cmZJd3hndVlQR1cyQWpWYnZBSlBONGdyQkVxV2swV2psOThyd0p0cTFPekpMNm5zM3ZBT2JFM0V5OU1zVGVQa0NMNUhwbTNvRk5Cc18tLXBaamhBNE44a3A0QQ?oc=5",
-   "summary": "What Is the Most Likely Scenario for Stellar (XLM) in 2027? 24/7 Wall St.",
-   "published": 1795985340,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "7cad0eb54632fcb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "281dc279ba184d7c": {
-   "title": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQ3V0dHBVd3M1dEFSTUY4LXAzWG5lRkZSbXVxUnVOQk8xLVhadVJKbl84RUlXWGtRZWY3YlNJYWlkU040ZDJsSVlRMF95WE85WXlTTjNOUTRTTDA?oc=5",
-   "summary": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points Cryptonews.net",
-   "published": 1795972269,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "281dc279ba184d7c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5cf274a9e5da7697": {
-   "title": "tappycoin Price: TAPPY/USD Live Price Chart, Market Cap & News Today - Coingecko",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LTklmYmg3NHNmWlF6ZU1kVVU1VjJqNVhITXFTYzd3ZG8yWmtKUXh5SmVsZmg1eVplNEhoVUN4Y3NaV1lyWXIxbFlmWEZhNTFnem1vaTVoMA?oc=5",
-   "summary": "tappycoin Price: TAPPY/USD Live Price Chart, Market Cap & News Today Coingecko",
-   "published": 1796033063,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "5cf274a9e5da7697",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20e13a95c3bf9146": {
-   "title": "Bitcoin falls below $60,000 as US spot ETF outflows continue - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazNhREM0Tzk3TVN4d1dBMGdvSTdDZEFFdzBQWVhZY1pmanFvbDR1X3hQZkpfWGdCVUtScURpYU9wNm9ENXN3dURFMVJtSUdsMFgtcFBta2lWWnJWVkVpWWhXYjFxYXpBWUlVTE5QdG42d0JMM3dtQi1mbHdacDNfUGQyYjZEVE5CY3kzWHBVdmNzZEhw0gGUAUFVX3lxTE9rM2FEQzRPOTdNU3h3V0EwZ29JN0NkQUV3MFBZWFljWmZqcW9sNHVfeFBmSl9YZ0JVS1JxRGlhT3A2b0Q1c3d1REUxUm1JR2wwWC1wUG1raVZaclZWRWlZaFdiMXFhekFZSVVMTlB0bjZ3Qkwzd21CLWZsd1pwM19QZDJiNkRUTkJjeTNYcFV2Y3NkSHA?oc=5",
-   "summary": "Bitcoin falls below $60,000 as US spot ETF outflows continue Chosunbiz",
-   "published": 1795994700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "20e13a95c3bf9146",
-   "score": -0.905,
-   "words": [
-    "falls",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ade766b81d7cee78": {
-   "title": "SkyAI Sells All Its SOL, Drops Price Condition From $201M Offer - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUNUSGRKNE9yQmphQnBDRk9BLXpOYmN3bWlPdU56MTRNdVR5c01sbDdjTW9zSVFYVGItSTJicWxMai1fd0E2UlJZRjduVzdnU1JaZW9NLUhCMHJBNDQ3RkdHR0RtTWlnWW5xZzNuVEk2akNWQUFPSXJsVElhSk9qV2g3MlVGY3ByNy1PRlBNVXNfZFJ3cHpn?oc=5",
-   "summary": "SkyAI Sells All Its SOL, Drops Price Condition From $201M Offer CoinMarketCap",
-   "published": 1796041958,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "ade766b81d7cee78",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a60983207e691b4": {
-   "title": "Convert 500 PLN (Poland Złoty) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tb3d1cGpkaWRiY1NDMDRjeW5TM2dMUlI4TWpsX0U5M25HSmFJZ3ZhMXpVOU1Uc2lLMkE4U2pwZjUxU1dLOWM0RFBwNU1uaTJUa0xRSjZDMGVWSVlL?oc=5",
-   "summary": "Convert 500 PLN (Poland Złoty) to SOL (Solana) Bybit",
-   "published": 1795996800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "2a60983207e691b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f492c721beaac0ca": {
-   "title": "Ripple’s Lending Protocol Secures All Required Validators’ Approval - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVZ3QWUtMXNXUEpuT0d4MzB1OGIteTJBV2RMOXhlMzdFcjJpdWxRX1E2NWlfY3lIdnBhSnZIS1lyelI0TS1kY2xNcFIweWFnQzc1WHZMUGdpZG5sVmtrY3FNR2dIeXp0TjBqR2hwOWpVaGN0amhHanRMMm1RS1NKU0FLY2c2WjZjQlN3NlN2QUJDM19Ja05FZmQ5MkdORDRWcUhuNlU0R1VxVWROSVRyVTVXdjBXSUl2bjhtOTBkb1lRdw?oc=5",
-   "summary": "Ripple’s Lending Protocol Secures All Required Validators’ Approval TradingView",
-   "published": 1796039147,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "f492c721beaac0ca",
+   "first_seen": 1796055869,
+   "id": "fb9dac3a6d60a3ee",
    "score": 0.635,
    "words": [
-    "approval"
+    "rebounds"
    ],
    "coins": [
-    "XRP"
+    "SOL"
    ],
    "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
   },
-  "503070efccd85e1a": {
-   "title": "Ripple's lending protocol on XRP Ledger secures 85.7% validator approval, set to launch Dec 11. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjIxbWFnU2gtMU5HYS1LbVF1MWJKR1NWU1ExbDlZNnNUQ1Y3MGVlby1YODVGNDllYkk2ZUhtRnZtcW5FSkFzdjBIQndXdnVMR0dxbk5PNUhFODJxampxUGd0LU1FOUxueXk4ZlZudF8wTmtxSWFYVUgzUk5sWXQyNVR4ZWxTaWphVFBNeg?oc=5",
-   "summary": "Ripple's lending protocol on XRP Ledger secures 85.7% validator approval, set to launch Dec 11. Pluang",
-   "published": 1796047042,
-   "source": "Google News: XRP",
+  "d3ad08df87baa9bd": {
+   "title": "Solana Climbs 2.01% in One Hour to $71.44 Amid $170,000 Short Liquidations - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDWVdSZHdfU0xGNXFqLTVTTmNUazYzSC1VM1FLaGNmaWxRd1YwTl9KbncxM0lwWk1feVhCdTM4NmN0N2ZPenFEWWFIVXctUE0tY1BEOGlQaDRUZw?oc=5",
+   "summary": "Solana Climbs 2.01% in One Hour to $71.44 Amid $170,000 Short Liquidations TOKENPOST",
+   "published": 1795997340,
+   "source": "Google News: solana",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "503070efccd85e1a",
-   "score": 0.809,
+   "first_seen": 1796055869,
+   "id": "d3ad08df87baa9bd",
+   "score": -0.291,
    "words": [
-    "approval",
-    "launch"
+    "climbs",
+    "liquidations"
    ],
    "coins": [
-    "XRP"
+    "SOL"
    ],
    "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
   },
-  "9ae2e5bf808da713": {
-   "title": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1hBVFo3cG1QRkU4dDdnUXk1QzFCZGR3LXllUVAzazJkal9oMHloU1dJRFo5TDlScm0wRE9WamdyR3hnYjdSZ2wxTXZfQXpmbHgxYXRkVTgtZEZuMlh1djltMkp5Y25YYW1yMXdDY1FIMW50WU5XLU1WRF9sWlFFWVA5dzFuWlpCR01jVnRqLUljVm1oMENubldLbkRTMXlYRDdnYkxoRWt1Wjg2T3dsR1hn?oc=5",
-   "summary": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In CryptoPotato",
-   "published": 1796013660,
+  "01aa416559dd0a8c": {
+   "title": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXI3dGFyOUp2b3g5bElBNk92d21wZWYtVTB0MS02VXk2d2lEVVcwX0FtSHNER3VucXN5MGxGN3o2YUNHX0htc0FJTk14SVFwSUJOQWhtUFRpNXAtTkg5V2dscjdtUm1YdmRnTUJWQV9lajdTa0FFbjJKWlN5aGFwbmVwZmlubE5xSDJCSkJZRDN1U1VsRlF5eFJ3aw?oc=5",
+   "summary": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal CoinMarketCap",
+   "published": 1796034666,
    "source": "Google News: XRP",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "9ae2e5bf808da713",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f375fd61ea9d6de0": {
-   "title": "XRP Tests $0.92 Support as 22 of 30 Indicators Flash Bearish - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LeGhfTnVVX1N1NE9sU0R0YnJHRlBjNkJjNU1xVV9tQm0wbjNKYU5hWk1jMVV3V1BZMURIUnpiZHk1cS1FdUFTYl8xU2lHY1ZlVDFHdmR1YnRKb3U3TTQzeGczdUoyamRuTktJdXlJT1ZZRzduaFE?oc=5",
-   "summary": "XRP Tests $0.92 Support as 22 of 30 Indicators Flash Bearish BigGo Finance",
-   "published": 1795973100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "f375fd61ea9d6de0",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a914610d46762bb": {
-   "title": "Ripple's RLUSD stablecoin circulation rises $39... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzVnTTFRYm56RExma0FvYmEyV0pHM1NhRm42Z1ZzUWp0dkVwbWM1TC1SVTQ5ZDl4Q0lRX0hFbzFWcUVUdldibUx6blE0Yk1kaFNUc2lDbGdLX0FJOERodWQ1d01hR1JYcC0xQktjY3ZFSWR1QXktbnpQR3NIeXdrWkxkOHFkNzh6bXl4bWZ4N2U5Zw?oc=5",
-   "summary": "Ripple's RLUSD stablecoin circulation rises $39... Pluang",
-   "published": 1796053066,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "0a914610d46762bb",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b4843131be9ea367": {
-   "title": "UE Crypto wins cloud mining app of the year award: XRP holders flock to UE Crypto, seeking to earn $3,000 in daily passive income - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWDhJMnlTdUd1TzBadHNkTVFYbUg5ZzFWbzhGS3lIdkljVVhJSWFsYWFzTnM0Z1Ytc25mdm5hdHBYYXNCVzg5eHl3LU5hdzBmNWJENTgtY2lhOTRvR3JmQzlCU2hGZG5aM2hiVTljd3ZIUUVURENySmFR?oc=5",
-   "summary": "UE Crypto wins cloud mining app of the year award: XRP holders flock to UE Crypto, seeking to earn $3,000 in daily passive income Crypto News",
-   "published": 1796032985,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "b4843131be9ea367",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0faf5af9c8e1420f": {
-   "title": "XRP price prediction as ETF outflows rise, RLUSD market cap falls - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YcjdqWTd2b0JvNTVibnFVdmtxZTFXc20yeTN3cXlYYjJpRUZHZFBUUVBhNHJIWVZNd3pfM3Y0Wi1tU0xFVWZXOWw5RlRXMjVwTDR0dW53akpIbGs?oc=5",
-   "summary": "XRP price prediction as ETF outflows rise, RLUSD market cap falls Cryptonews.net",
-   "published": 1795972906,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "0faf5af9c8e1420f",
-   "score": -0.782,
-   "words": [
-    "falls",
-    "outflows",
-    "rise"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "26719bb98846b370": {
-   "title": "XRP leverage hits two-year low as futures volume drops ahead of Ripple's 1 billion XRP escrow release - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUEhxeXJZcFNlYnU1MzRucGJTdF9Da3YxSU5lcDF3OFdwMTBRWjVVMzlkOTN3REw5QzlDcXFzVkNHd0JDREhxYVBCZzVZdjRzMUw1SXptd0lYV2ZPX0NqMHJ1dVIxU0I1TWFsT0c2ZWZ1c2E5WFZORjB2U0xKZmwwSEpNZF8zYnBkemQ1NGtneFVOMmRJN2MydUR3YUt0QThMS1JZdkJXdzZicWxFQmhUcg?oc=5",
-   "summary": "XRP leverage hits two-year low as futures volume drops ahead of Ripple's 1 billion XRP escrow release Pluang",
-   "published": 1796034874,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "26719bb98846b370",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c638d2d475caa8c4": {
-   "title": "XRP ETFs drew buyers again while the token stayed below $1 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME9hdXZhbFBZOG9YZ3U1NC1vSkhKbV9KeUNfLVNpUlhwRGZybFFFTU9xWkRHZ1dHc0pUYXRFM0o5UFRFaHVHd200WmdNN0cycHliY2E4bi1wUHRTNXJKY2F3dHFZVXY1X2MwS2J0LS0wdTM0V0Rnay1icG02UU9lRHA2eVo?oc=5",
-   "summary": "XRP ETFs drew buyers again while the token stayed below $1 Crypto News",
-   "published": 1796018400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "c638d2d475caa8c4",
+   "first_seen": 1796055869,
+   "id": "01aa416559dd0a8c",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -19476,64 +19201,24 @@
    "big": false,
    "cluster_size": 1
   },
-  "0d47751ecc8cf24c": {
-   "title": "XRP derivatives activity drops in November as B... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXhMTXA4V0JRTHB5ZW9PczJjZ0xmaGZRRHl6TjBiaHlUdFcxTVdUekxiZzFGQnpLUGlQdlE4ODVwMWQzZXFzNzZSb0gtX05RcFZHaUNlNFN1Z2Q5Y0UtT09QcEI4QU13YjB2MmRKWDlIa2dxWmdLaWdTTWRQTFhaaVZnTjB6NGZ5TGZVbGxQd0hINTNseE9zZVBVZHA4dFVZY1R2VUhQM0RseWpEUGc?oc=5",
-   "summary": "XRP derivatives activity drops in November as B... Pluang",
-   "published": 1796035597,
-   "source": "Google News: XRP",
+  "0400a30562c6639d": {
+   "title": "Baby Doge Coin Price Today | Live 1MBABYDOGE Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44bEJzZnhjTkRKNnd4N2FONGRfOFV3NU4yUmZkRHBKc01HbHNvT0VrVWczMk95QXk4b1h3TVZJU1lfU3cxVkJjT0JZU0lvRzZFbjFlWjR0UGVmUUVwejg4?oc=5",
+   "summary": "Baby Doge Coin Price Today | Live 1MBABYDOGE Price, Chart & Market Data Binance",
+   "published": 1795989540,
+   "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "0d47751ecc8cf24c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d5f6ab12b33cf50c": {
-   "title": "Can Ripple's XRPL Lending Protocol Expand DeFi? - Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRZM1NFaEw3VTVyTXAxUTE4TTdrTDMyMFBzemVnRVRlb2NUaGpLc2hveDBmLU9vcjIwR0Q5MGFXMWc4LThhY3g3M0twd2pZbWhXZGlKMHRKTVBHZEdnTHFaekVtNm9DUWk5SDROMkNsSVZ4ZnIybWtYXzB2QzNxMUhHUnBKTXBkU0FUTURfbF9BLWQy?oc=5",
-   "summary": "Can Ripple's XRPL Lending Protocol Expand DeFi? Kalkine Media",
-   "published": 1796019000,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "d5f6ab12b33cf50c",
+   "first_seen": 1796055869,
+   "id": "0400a30562c6639d",
    "score": 0.0,
    "words": [],
    "coins": [
-    "XRP"
+    "DOGE"
    ],
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "7fe386acd823dc4a": {
-   "title": "Ripple Schedules Final 2026 XRP Escrow Release With 300 Million Baseline - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcGtYV3JEYU1YblZtblRTYlRCSlUyUVFwTGVnbjlXOGpNOXUyUWNULVpoZ2t5Yy1qVFhTaHRUTGZlaUFzQjRhZF92MzhnaGpKd21TQlN5TTA0dw?oc=5",
-   "summary": "Ripple Schedules Final 2026 XRP Escrow Release With 300 Million Baseline www.tokenpost.com",
-   "published": 1796031427,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "7fe386acd823dc4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
@@ -19542,7 +19227,7 @@
    "published": 1796040216,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "fec7008547e5cca2",
    "score": 0.0,
    "words": [],
@@ -19559,7 +19244,7 @@
    "published": 1795995960,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "a55a1a5f76727d8c",
    "score": 0.0,
    "words": [],
@@ -19569,23 +19254,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "8dfe45da2551ed1c": {
-   "title": "CoreWeave Tokenized Stock (Robinhood) Price Today in Turkey | CRWV to TRY | CRWV/TRY Live Price - Binance",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91X0tmUWxNbDdERDF2NVBUd1owRzRSTzUwT2RMa2hHLUZLVG1lMG1OcUp4ZS1PYUtkdDFIb0diakFnLW9mSTRRd0NMcVAwcXQ5czdLYTBOVmZNZVNWMUZJT3pDclJoMXVwOWRFMmE0NExMLWlsMTk0TDl1aw?oc=5",
-   "summary": "CoreWeave Tokenized Stock (Robinhood) Price Today in Turkey | CRWV to TRY | CRWV/TRY Live Price Binance",
-   "published": 1795988160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "8dfe45da2551ed1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
@@ -19593,7 +19261,7 @@
    "published": 1796032658,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "655e23aed57a806b",
    "score": 0.0,
    "words": [],
@@ -19610,7 +19278,7 @@
    "published": 1795974120,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "1b45526091a1fb60",
    "score": 0.0,
    "words": [],
@@ -19618,25 +19286,40 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
-  "86eb518fa28461e9": {
-   "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBadnkxUzcyMFZSSEFTQ2lUajFXUGh3UU1UWDEwdWxqT1NZbWt2YVg3eE43dEZmNnlDRzJnNGF6Y2dGQkk3cDVuRVFJb3R4cVExWlBuc284VC1nY2pVdWhNNnpjMXU4NlNySllSM0xQUEhVd3c?oc=5",
-   "summary": "Binance Stablecoin License Seeks Philippine SEC Approval The Cryptonomist",
-   "published": 1796030549,
+  "8de03eb422ca979b": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xVzZBNlBjUHJndUFsNW5qZmlVSkp4amZzMnpGM2F3cWF6ZDV3ZE1IaEFtcm5UZDBTT3lQdTJBSzVSNVUzSUc1MllKRDE0QnpjcmkzUnRGYVRCVlpwTDBfWjczUQ?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1795984380,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "86eb518fa28461e9",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
+   "first_seen": 1796055869,
+   "id": "8de03eb422ca979b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "af5e7224a96878f3": {
+   "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsQnEtWVR0ZGJEX3M1RjhXekNTVzdzOEJBdEZQd0thVUJ4UFA4VkJoekxYLWpNTldQY1E?oc=5",
+   "summary": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex CoinCodex",
+   "published": 1796016341,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796055869,
+   "id": "af5e7224a96878f3",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": true,
+   "big": false,
    "cluster_size": 1
   },
   "d050ccb874e5be95": {
@@ -19646,7 +19329,7 @@
    "published": 1796006250,
    "source": "Google News: BNB",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "d050ccb874e5be95",
    "score": 0.0,
    "words": [],
@@ -19663,7 +19346,7 @@
    "published": 1796033340,
    "source": "Google News: dogecoin",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "b9562ce8cb5a423f",
    "score": 0.0,
    "words": [],
@@ -19680,7 +19363,7 @@
    "published": 1795995772,
    "source": "Google News: cardano",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "5e8404d6b3927d09",
    "score": 0.0,
    "words": [],
@@ -19697,7 +19380,7 @@
    "published": 1796022342,
    "source": "Google News: cardano",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "7aba5a490dd1ce44",
    "score": 0.0,
    "words": [],
@@ -19716,7 +19399,7 @@
    "published": 1796003040,
    "source": "Google News: cardano",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "c725d614de325977",
    "score": 0.0,
    "words": [],
@@ -19733,7 +19416,7 @@
    "published": 1795998459,
    "source": "Google News: cardano",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "b6f4694044f81054",
    "score": 0.0,
    "words": [],
@@ -19752,7 +19435,7 @@
    "published": 1796037300,
    "source": "Google News: cardano",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "65766dbf0c2b38a7",
    "score": 0.0,
    "words": [],
@@ -19771,7 +19454,7 @@
    "published": 1796037988,
    "source": "Google News: chainlink",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "e5d14f05c5100205",
    "score": 0.0,
    "words": [],
@@ -19783,25 +19466,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "76ede386976ab430": {
-   "title": "Chainlink Set to End CCIP Support for 11 Blockchains - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUxQM0kxaGp4R3g4aW83ZjhGemlmOXFPZXpQUGZEd3pEZXhnV0xSc2xCaFE2RGNDWmZ3ckJjOHJZcDRaRm5ZM0VDdy1XWlBINTdPTnFlNWRRd1IzeDdWeTQxZmZrQmR0X1NiZS1JODdDSHJ3Z1NfdHlHZlRpSGlUaC1Ga0ZyUVZaVmFhUEhmaUJUQnYwX3F6cDN3?oc=5",
-   "summary": "Chainlink Set to End CCIP Support for 11 Blockchains The Defiant",
-   "published": 1796020973,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "76ede386976ab430",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbm5UTjROM1ZSN2NmbjRlUUZwRndaWHJGd0U2UHFvVHI4R0RqeU5qbVMxbG1VZjE4VUNodjVyQ0dDZXRSNTI3QUozOHZsVEdqenFIME51Y2RDM2pmZkE?oc=5",
@@ -19809,7 +19473,7 @@
    "published": 1795996800,
    "source": "Google News: chainlink",
    "kind": "krypto",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "75a52c2419ff58a3",
    "score": 0.0,
    "words": [],
@@ -19819,99 +19483,21 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "3c11ca3bba41fea1": {
-   "title": "Nevis plans a $1B crypto-focused tax-free zone excluding traditional banks - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTZCQVlXajgtMHk3cGl2OFZaS0xnaEdvQWJOeDJ2Zlp2TlVSWXBTQTFTal9qX0xfWF94YXVLakk0MUVzek5CWENieU5BZ1dpTFRXWmFVUDVFWTJ5NjloOUl0UERIUExCdkZUbkFBMzJMQ3Zhdl9laHRVS3pGQ3IyNElsT0I?oc=5",
-   "summary": "Nevis plans a $1B crypto-focused tax-free zone excluding traditional banks Pluang",
-   "published": 1795985641,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "3c11ca3bba41fea1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
-  "4abf5a77a426aee0": {
-   "title": "Chainlink CCIP to Drop 11 Blockchains: Why Demand Matters - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04VVNzRV96STIyZ2NxOUdDYm9YZFBJcVlPR2l4NUZad3Myb013OEp1aTUyaHY0WTh0MzRIUGk0Vi1VRTdDbkhsS1ZiMFhBcnRjQ1ZkeW9ZZkNNRGlWRTh3YURNY9IBaEFVX3lxTE0wNGVPVzVlOW1pbkJrYXNqc0dfYzB3a29DZ2dkNXRldWdxd2VlNVctbmJzQzVpOVJIVXlsR21OTER1NmpRTzRkbnlnTDRRdnlLLXN0eEpkZXdFcVkxY0ZINXdmMDd0MERJ?oc=5",
-   "summary": "Chainlink CCIP to Drop 11 Blockchains: Why Demand Matters Bitcoinist.com",
-   "published": 1796019833,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "4abf5a77a426aee0",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7e05449d7b79729a": {
-   "title": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHZycjl6WUNmQ092OXE5UXhqUXFnUzVNWkVFNVNlakZpa3RfMHVhMEVvMENkcHNubGd6dGVVcHJBNFl4NHFTY3l2RUhGdDRRak5zQ1NaZzhwZFhzTkc4ZEJKWnQxS2VnYW1PWmlHRjEzdUhTZUpvbjJJcWRVZ0lvcTV1YUhjU2tiVVNTeHl1LUNlTXFjSGVBV3JHSmF1a3FJS3pWRDVfY0xNamvSAbABQVVfeXFMUFlvbm1HSUVJS1R0Uk5uZmxBRnJONU54T3ZsU25zVGI0U29jOWdYaEpUV0pjV081eGx2ZFFzX3lZVTdGZ0NyQ3VzcVhjdFV0Y09NeGJfS2xySWVZTnVqMmI0YjRpbS0wOGxmMW10TVcyYm01SDdBaVVJQjM0UFFLb2RPM3oyUFVZNktDTHZUMkthRkhzU0xNZXR3cHlpSlRaV1FYeTJvZjVIUnBOS2ZBUTY?oc=5",
-   "summary": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform U.Today",
-   "published": 1796008018,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "7e05449d7b79729a",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45555fd06667c97e": {
-   "title": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOF95RVR0M3hUeHAyeXUzX0d6REpuWkduOVhSRlFPc2xYTk1xdEt4SUVydU1DM294Tld6SnRlRjRrLURCMGFORnVlbXg4aGpwZFExNEJpSlRWU202cmpweDRlNWxFZGVZajNfbmRUcjhlY1hiV0xoS3RCMlBZVWVXQW9VTlJaNnFyYkxLcUJlbVRBdDlHVllZOVE4VHgydm9tM19zdnJn?oc=5",
-   "summary": "Crypto Analysis: Is Confidence Still Struggling to Return? FOREX.com",
-   "published": 1795971923,
+  "d7e36ba198a90141": {
+   "title": "Convert 0.001 LTC (Litecoin) to ILS (Israeli New Shekel) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jbVFCYVFueDl0dHNSTmtwSFpiR0RCUUtOVXlJNWtkOEFrdlB1RnFPNkNVZi1HamJEcWt4cUJ4MGtIa25CUENSLUdPYzZHc0UyM2Z4aXp5dkd4bjFsRFpZ?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to ILS (Israeli New Shekel) Bybit",
+   "published": 1795996800,
    "source": "Google News: litecoin",
    "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "45555fd06667c97e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8267af14e1850595": {
-   "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500? - Finanzen.net",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0p5eW1tNFlibkFVYXp5dDA5MlJacmliVlpnR1l6NXRJY0NIcG85UDhIUHA5Rm9uclZjR3hkSF94WUpnVUwyb2s2dTZRQ04zN3FRNWpWNDdiZHdsZndINER5SEQ0S3luZ2RQVHVNVGd0ZGJRRDFTQlhKU0JDcnJmSUV3ZUdpNXo0NUJkLVZTMmtaemhkaEpOaXBXQnFxOEtGQzkzWGVtZEJUM2VGeXpwcNIBekFVX3lxTE41YW1Jc0N5OEVKaVJ6ZWRhQVRlbVhkQWdsZGR5SnRIdXM0bS1HMzkxWS1lRU9LcGt0VHYzQjdvNWNrWnVXbEpETDMzQnJvSGtGY2ZCbU1hcW5tWmc3V3ZuNDhabzk1SFZGOVRDN1BfZnpJWl91QVM4cHVn?oc=5",
-   "summary": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500? Finanzen.net",
-   "published": 1796028600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796055794,
-   "id": "8267af14e1850595",
+   "first_seen": 1796055869,
+   "id": "d7e36ba198a90141",
    "score": 0.0,
    "words": [],
    "coins": [
-    "BTC"
+    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -19925,7 +19511,7 @@
    "published": 1796055189,
    "source": "Google News: crypto regulation",
    "kind": "regulace",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "4430504b1dbd28f0",
    "score": 0.0,
    "words": [],
@@ -19942,7 +19528,7 @@
    "published": 1796049813,
    "source": "Google News: Nvidia",
    "kind": "trhy",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "0689a3aebc00df7e",
    "score": 0.0,
    "words": [],
@@ -19959,7 +19545,7 @@
    "published": 1796053928,
    "source": "Google News: Nvidia",
    "kind": "trhy",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "6a29bea4a804d745",
    "score": 0.0,
    "words": [],
@@ -19976,7 +19562,7 @@
    "published": 1796055057,
    "source": "Google News: Nvidia",
    "kind": "trhy",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "a78bd56e1f43d4b0",
    "score": 0.0,
    "words": [],
@@ -19993,7 +19579,7 @@
    "published": 1796054545,
    "source": "Google News: Fed rate",
    "kind": "makro",
-   "first_seen": 1796055794,
+   "first_seen": 1796055869,
    "id": "7e640e02c1b62846",
    "score": 0.0,
    "words": [],
