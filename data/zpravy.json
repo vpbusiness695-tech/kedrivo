@@ -15108,7 +15108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b0c96dc9f877548": {
    "title": "Ripple news: You could soon earn interest directly on XRP Ledger - CoinDesk",
@@ -20842,7 +20842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c90be54f5c92c7be": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - Crypto Briefing",
@@ -21772,7 +21772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e49e576770eb2905": {
    "title": "XRP Faces $1 Test as Analyst Warns Token Could Mirror Cardano's Slide - BigGo Finance",
@@ -22125,7 +22125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "afcc825f4ed9be39": {
    "title": "Ripple’s RLUSD vs Trump’s USD1: Which Stablecoin Is Safer for 2027? - 24/7 Wall St.",
@@ -22289,6 +22289,200 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d463e9851557fea": {
+   "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
+   "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+   "summary": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
+   "published": 1796059560,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796059808,
+   "id": "7d463e9851557fea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8988bbe8a29cf29f": {
+   "title": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YX2g5cTdWcXd6MzIxU0JWOUVOemVuZGxybi0wTEJIc2tEbkdyVGR6bHF3U0Z2RnZQOXhIc1c3MDFySFVfSlBGZ1ZnRDlMdGVYYk1yVy12QVZyOXY4bEJMWU9yVGJTV2hoa3g1R3Y5cmhrTXBU?oc=5",
+   "summary": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues Crypto Briefing",
+   "published": 1796059383,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "8988bbe8a29cf29f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c8d556524caac097": {
+   "title": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3pjRC05a3YtY1cyNVNtdDVlZklzVTlQTDZSVGo3b3AwMGdrQ2lMcjc1ZGdRRTBNeWRWNVo0eEZoZnFreUZVc3ZDSG9IZUJoNjJrOGx5VmkyN2I1VG9FMFFXNXFGLTlmalA4a25xWTI2eW5LandPcGxnRkh5WVphNmZTbw?oc=5",
+   "summary": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET Crypto Briefing",
+   "published": 1796059321,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "c8d556524caac097",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fab779842404ad23": {
+   "title": "Stellar Tokenized U.S. Treasury Holdings Reach $2.11 Billion, Surpassing Solana - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd18yT0VxNkRVbFIzdE1peHBCZ0lYUmpGa2hnaEhrM2xpYlMtQklmdUg3X01RLVg5SHBFeDBMMWVMVFNzVzV1blIxM3hPbDFxNlVsVkRPWEYwSlBhdUx3bkRkeWVvSEQ2WF9WeUtocjhfN1k4VUFsRVJLcHBWaVdkd2xMdi1vTDFCMjRfdjVaRmU0NUprUXBDR3kzQjU2cmhhZ3NOeGZzNGpwTUZ0U3RZ?oc=5",
+   "summary": "Stellar Tokenized U.S. Treasury Holdings Reach $2.11 Billion, Surpassing Solana KuCoin",
+   "published": 1796021875,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "fab779842404ad23",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21ca1caa6f77b8aa": {
+   "title": "3 Reasons XRP Could Bounce Back in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWY1SmF3NTdQdjlHMnBpN1hPS2lIOG8waWxINExsRm9QYmNxR0NGOEdYNzU5OHJ2VVBZckQ2S05fbXlpUVIyS0tSZVZCbjFqMk15OG5SRjUxc04zV05MRjJjTGtVbmgydERrUXZoekdzald0b2pvckFZeWdBUmtjVm9ONENMY1d1d1A1dHVubU5iQ21HelFSQWVIVnpDdllpTEJFRjhRQVhZanJndW40NE1rV2pTdTQzeEFDYzc0V0o5X3lj?oc=5",
+   "summary": "3 Reasons XRP Could Bounce Back in 2027 The Globe and Mail",
+   "published": 1796057879,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "21ca1caa6f77b8aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4efbdeb770b3ab22": {
+   "title": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOVNCLVdwT3BnVEFvc2kxUG0xWGJzZTVMa0hidXZ3MG5Hc3pLWTNONHd1RVVraDF6akFyNGdqWGxZT09tQVpQNTZGZWhmNGFKSGJvQWVxR2ttaWhqRl9oR3FfZlhhT2JMSDZwaVBiellNQWg5cFlBR0QxZnZhbnBCSXllR09nTTdva1ZGWA?oc=5",
+   "summary": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow MarketForces Africa",
+   "published": 1796059282,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "4efbdeb770b3ab22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc6aa63ecbdc5260": {
+   "title": "Important Cardano News and ADA Price Update: November 30 - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjVmeXkxMVBiaWx6RmdWZ2ZCbk9wclFhZlNCNm5ud2p3dFFhYnJvUGVnU2NJZ2ZhVW1YQzdWSExUNDNWdGdJMHF2dzZUd01RUW5pQlIwbUw5bUhxVkMxQmhfNWYwaFA3N2hPQVE4OFdNZEdLbmQycGowdzdlVTgyVVRKRDYzT3Vr?oc=5",
+   "summary": "Important Cardano News and ADA Price Update: November 30 CryptoPotato",
+   "published": 1796059380,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "dc6aa63ecbdc5260",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "513eada35b7a853b": {
+   "title": "Cardano partners launch free open-source tool t... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnN6TnZwcy1sTTljUDlrclo3YjdPeHhxTUQ0S2Q1UFR6S2huQkJUeWxyUkpnWTdCVS0zRDZFVEE0MTU4TGlvUEVyNlRtLTVoS3I0b1plOGVNZzNmclplcXBTZ1dwSmlaUkVyX3lVMFZNTGs5V3dzUV9ubVVjaWoyZW1FS2tGa0w2dy1Scjlsa2tNM1hoYXg0Z0VUZWd3Wm5i?oc=5",
+   "summary": "Cardano partners launch free open-source tool t... Pluang",
+   "published": 1796059573,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "513eada35b7a853b",
+   "score": 0.678,
+   "words": [
+    "launch",
+    "partners"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cad888faa8950523": {
+   "title": "Chainlink price falls 22% in November, Reserve adds $4.4M in LINK tokens. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNF9YM2F1TjBrUUJ1UTlpN0FmSGtBaEZqM1FHOHFGVDNtbUM1TDdjemk3dVlocnF2NlFkRUlCU2tudzFqNVNxMUFGY0lkSzMyS1l5bkpteFhpS1JCZTdlQnpjblZuVk04NjRQVHZ5OVA2NVBUZGY5NHVQWWlHdlc2T1R3M0xzaHdMM3g0eW1nTms?oc=5",
+   "summary": "Chainlink price falls 22% in November, Reserve adds $4.4M in LINK tokens. Pluang",
+   "published": 1796059572,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "cad888faa8950523",
+   "score": -0.149,
+   "words": [
+    "falls",
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a87424830ddaf2d5": {
+   "title": "Chainlink CCIP will stop supporting 11 networks on November 30th - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMDlGbXNXYW92bHNQbWpVZHFMc2xvcDhMZXJOeHdrS1F6bGxJTlloTV9SSG1ITW8tM2RnSXUxQ0hRRURIYWU0R2tJRllyMGNWUWNaTktaYUhXdXhObGZWbDB0VVo3TUdKU1QxN0pNWnpncHRs?oc=5",
+   "summary": "Chainlink CCIP will stop supporting 11 networks on November 30th Bit2Me News",
+   "published": 1796047200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796059808,
+   "id": "a87424830ddaf2d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
