@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1750.23,
    "entry_ts": 1796053848,
-   "checked": 1796057456,
+   "checked": 1796058087,
    "reason": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9285 $ pod 50h průměrem 0,9368 $; RSI 14: 41",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "7",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.11,
-   "last_price": 0.9269,
+   "unrealized": -0.28,
+   "last_price": 0.9287,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -46,15 +46,15 @@
    "risk_usd": 20.0,
    "notional": 1801.39,
    "entry_ts": 1796054482,
-   "checked": 1796057456,
+   "checked": 1796058087,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,11 (32 zpráv za 24 h); trend: cena 1 634 $ pod 50h průměrem 1 651 $; RSI 14: 39",
    "quality": 80,
    "trend_ok": true,
    "suggestion_id": "8",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.35,
-   "last_price": 1631.71,
+   "unrealized": -1.42,
+   "last_price": 1635.13,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -78,14 +78,14 @@
   ],
   [
    1796055869,
-   2005.46
+   1998.3
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796057456,
-  2005.46
+  1796058087,
+  1998.3
  ]
 }

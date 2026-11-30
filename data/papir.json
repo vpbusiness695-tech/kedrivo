@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 2018.63,
    "entry_ts": 1796041672,
-   "checked": 1796057456,
+   "checked": 1796058087,
    "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 16.39,
-   "last_price": 58765.9,
+   "unrealized": 10.67,
+   "last_price": 58933.7,
    "sign": -1,
    "kind": "papir"
   },
@@ -43,15 +43,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796057456,
+   "checked": 1796058087,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.28,
-   "last_price": 1631.71,
+   "unrealized": 5.47,
+   "last_price": 1635.13,
    "sign": -1,
    "kind": "papir"
   },
@@ -70,15 +70,15 @@
    "risk_usd": 10.0,
    "notional": 778.76,
    "entry_ts": 1796055869,
-   "checked": 1796057456,
+   "checked": 1796058087,
    "reason": "„Cardano founder denies hack after posting crypt... - Pluang“; sentiment ADA −0,43 (11 zpráv za 24 h); trend: cena 0,1436 $ pod 50h průměrem 0,1442 $; RSI 14: 48",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.4,
-   "last_price": 0.143,
+   "unrealized": -0.4,
+   "last_price": 0.1437,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy"
@@ -108,14 +108,14 @@
   ],
   [
    1796055869,
-   2029.07
+   2015.74
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796057456,
-  2029.07
+  1796058087,
+  2015.74
  ]
 }
