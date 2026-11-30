@@ -5400,7 +5400,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "327ef5a8bfe6fb82": {
    "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
@@ -5841,7 +5841,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "52b269b5da935b72": {
    "title": "Gold falters near $3,700 as USD gains support from Fed hike bets and geopolitical risks - www.tmgm.com",
@@ -14472,7 +14472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c562bcf98412fd0e": {
    "title": "Can You Write Off Crypto Losses on Your 2026 Taxes? - 24/7 Wall St.",
@@ -15087,7 +15087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "264706282672514a": {
    "title": "XRP Escrow Unlock: Ripple’s Final 1 Billion of 2026 - Bitcoin Foundation",
@@ -16385,7 +16385,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6730dfcc45ba4ee3": {
    "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
@@ -19168,7 +19168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
@@ -19253,7 +19253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "af5e7224a96878f3": {
    "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
@@ -25429,7 +25429,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d816874373159c69": {
    "title": "XRP’s Striking $100 Scenario: Analyst Reveals Three Price Targets - Kriptofoni",
@@ -25619,7 +25619,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "df08d329b8a0a7e8": {
    "title": "Cardinal Turns Real-world Assets Into Yield Markets As Season 2 Kicks Off",
@@ -26042,6 +26042,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ce9149f5044ad78f": {
+   "title": "Crypto Stocks Track Bitcoin’s Bear Market, Not the S&P 500 - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQm1ZdEUtNlFackdOdS1yeUwzRG1yR1VuZWJCSUxiRTFoaU43NUlEUFlVeGU1Tmk4N29yVDdORHlTU2ZFa29NQ3hlRU9YbU14WVEzMjFrTHlMNllEWGQyRDEtQ0xTNE9WeGxnbUhicmUzMHpJT0dqTzVCQTVOY2tCS2R3eXg5QlFKUWhhSk94LWR4ZGVCTFZfdm8ta2k5dWxfVXJIdnVFTFFUZU96UmI3UlV4SzE?oc=5",
+   "summary": "Crypto Stocks Track Bitcoin’s Bear Market, Not the S&P 500 ETF Database",
+   "published": 1796068489,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "ce9149f5044ad78f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9868ef624a974468": {
+   "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtFSjdJRE02R0lVcmZhTEkxeHQ4Z2k0NUpiUnRFdmdYbTRBRjU5a2h4bGgxS0pIMExsMk56TGZWTnJrYkxzTHR5RzE2Y0RjWVhHZUMyS1AtMHEweVp0ekdDSmVmRWRYNHVnWkctSHJMSkh3c0U4V0dUdkJONmdSbUZ1eEF1R0pCd1VOa0QtM3NzQzhZQnB2d21qN242Zw?oc=5",
+   "summary": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave Yahoo Finance",
+   "published": 1796066628,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "9868ef624a974468",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74471e13b9a85b55": {
+   "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlBBZXhnWkFldW9VRENsbW9DQ3JhUENXSnFXa3ppLUtoNkJjVXJpWkVnNk9qNkhHb1ZKNVpKV3FpLVV6VnZ0OGRxZmtTc1lJeU9PY3NwMDh1Zzhkb19OVlBxWmItbmJiLTRYV0pNSjl1bFFLdlVaRjM4RGc5WXhMVlk0Z045VjNyd0NUMzZscTQ2bUR6cGdTMmZScHdqLXNrOG1qYnh5bXJpUG85ZkZLNg?oc=5",
+   "summary": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test CryptoSlate",
+   "published": 1796067004,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "74471e13b9a85b55",
+   "score": -0.782,
+   "words": [
+    "accumulation",
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "9bcb20e77b714125": {
+   "title": "Sberbank Crypto Wallet Puts Bitcoin, Ethereum, and USDT in Front of 100 Million Russian Customers - genfinity.io",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3BSZGU4MkZtSGExS0tJVGNBQWRtWmdFLV9mb2VXb2llQVZjU3d2Sjk3R3VfWTVkbVBINjVFOFZic0dkRGVWSktoclJaZ21SQTJiVU5RUHh1c3lKbzdKVWNqZy0yZWp3UlNSMWt0eDFxSnBvUmFrVENUZ1JSRlR4ZG1xV3U2SXRYTlQ5dF9SSG5tZw?oc=5",
+   "summary": "Sberbank Crypto Wallet Puts Bitcoin, Ethereum, and USDT in Front of 100 Million Russian Customers genfinity.io",
+   "published": 1796068211,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "9bcb20e77b714125",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7581ed332b1436f0": {
+   "title": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlFqU21ZYnFDcEhkbzhPeTlhZkZCWTR3UmdQWXJ0QWhIR19GZ29TaExodUV4aVY0bmNZUUU4c0VhWnJSS2xhTi1DVmVaQXFGNXNZR0xXYkZ2djNvNzI5UFdjRWtXVDVYQzZVOUV1M3hlemtBVnlNb3JabHRyRFViUFVlQ2N4NW9oOVJUODIyMW5zd0FxRVJ2OHNxWWNKX2taRzNYS2dn?oc=5",
+   "summary": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? Coinpaper",
+   "published": 1796068665,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "7581ed332b1436f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef5a6f6b5a463f04": {
+   "title": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVXWEt6Qkl1N05sMnQ5LTZfMGMwMUc2VmJtWF9hRGhOMk84RkdWVzA4RjBSZFFBN0pzeXNzX1JVdlU5dEVqUDljZlJ4UlptY2g3OTFybXVxb0dXQ2xXX3ZmTFhHeHUza0dzNWY1Y0tneXNONHRZZWlGTTdrZEU1eDh3S0VpQlE5ZFlEQ25XemU0Smc?oc=5",
+   "summary": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? Coinpaper",
+   "published": 1796068665,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "ef5a6f6b5a463f04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26e85936169738a9": {
+   "title": "Buy Tron in Malaysia | How to Buy TRX with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55cTVyTV85YjlnQ1VMNTlFN1Y1M2RXTjBTMGd4VzlidVFiYUpDVU05MnhJVXVKWHJtdnJlZ3RwM1hNc2pUQzhr?oc=5",
+   "summary": "Buy Tron in Malaysia | How to Buy TRX with Credit & Debit Card Changelly",
+   "published": 1796051082,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "26e85936169738a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d676ccaa5c50e7c5": {
+   "title": "Binance Founder CZ Signals a Bottom: Why Is This Bear Market Different? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFZ2RFV5QWhMQThyUjBxejJIVzRtRFhNTlZMdEVyM04zcTEtam9mWXI3NEFhZkVqODJ6ZUVPX2ppY0xQcm03Z2o4empTbjNOYnNoazZadnl3U3FkeGpVVzdoMVdOMXJVSGRLMzN5MUlCSTZkMGJLU1dXT2dRcWRuYjZLa3E1NjhGZGF6TTZNUC0zXzdFWFh5bWtaZGlNNnY0cno3UmMxZUZOeFMw?oc=5",
+   "summary": "Binance Founder CZ Signals a Bottom: Why Is This Bear Market Different? Koin Bülteni",
+   "published": 1795997362,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796068883,
+   "id": "d676ccaa5c50e7c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35294b8914d5c757": {
+   "title": "Trump Says a Pardon for Jensen Huang Is ‘Always an Option.’ What It Means for Nvidia Stock. - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTR2N3dkSlpZOU05MEg0RndVVFIyR3dGeUIzTlVaTEdqZDBCRXk5QnN2dFAzR2pZSy10amJ5YlZMeXFITTdqNnhzbXpxc1Zac09PX28xaDdTbUFoaWJ4LTltRFA0RlZndkFXcTZ0U1VKOEoxT3FaMFlaazM2Sjg3blo0a0Y5d0lpWHBJVnA5VFp5RmgySVgwblBrZWxDdnB1bjU3T2R3LVhtcGlzUHVscUZiWkZ4dkY2N2xlMGF3TGZuU00yMUxQQkFoTQ?oc=5",
+   "summary": "Trump Says a Pardon for Jensen Huang Is ‘Always an Option.’ What It Means for Nvidia Stock. Barchart.com",
+   "published": 1796067109,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796068883,
+   "id": "35294b8914d5c757",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
