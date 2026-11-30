@@ -1,66 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 9,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 71.16,
-   "sl": 71.16,
-   "sl_initial": 70.36085319723988,
-   "tp1": 72.35872020414018,
-   "tp2": 72.75829360552024,
-   "tp": 72.75829360552024,
-   "qty": 32.34294713375319,
-   "qty_open": 16.171473566876596,
-   "risk_usd": 29.05,
-   "notional": 2301.52,
-   "entry_ts": 1796075460,
-   "checked": 1796081468,
-   "reason": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,33 (17 zpráv za 24 h); trend: cena 71,37 $ nad 50h průměrem 71,11 $; RSI 14: 57",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": "17",
-   "tp1_hit": true,
-   "partial_pnl": 19.39,
-   "unrealized": 37.34,
-   "last_price": 72.42,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
-   "fees": 1.735836,
-   "slippage": 0.694334,
-   "funding": 0.0,
-   "funding_ts": 1796075460,
-   "trailing": false,
-   "atr": 0.5327645351734144,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.9 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 29.05,
-   "source": "neplatny",
-   "reject_reason": "moje: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1796077080
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -456,6 +396,71 @@
    "gross_pnl": 30.76,
    "pnl": 28.6,
    "r": 1.45
+  },
+  {
+   "id": 9,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 71.16,
+   "sl": 71.16,
+   "sl_initial": 70.36085319723988,
+   "tp1": 72.35872020414018,
+   "tp2": 72.75829360552024,
+   "tp": 72.75829360552024,
+   "qty": 32.34294713375319,
+   "qty_open": 0.0,
+   "risk_usd": 29.05,
+   "notional": 2301.52,
+   "entry_ts": 1796075460,
+   "checked": 1796081468,
+   "reason": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,33 (17 zpráv za 24 h); trend: cena 71,37 $ nad 50h průměrem 71,11 $; RSI 14: 57",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": "17",
+   "tp1_hit": true,
+   "partial_pnl": 19.39,
+   "unrealized": 0.0,
+   "last_price": 72.42,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+   "fees": 2.32414,
+   "slippage": 0.929656,
+   "funding": 0.0,
+   "funding_ts": 1796075460,
+   "trailing": false,
+   "atr": 0.5327645351734144,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 29.05,
+   "source": "neplatny",
+   "reject_reason": "moje: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1796077080,
+   "exit": 72.75829360552024,
+   "exit_ts": 1796081880,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 45.24,
+   "pnl": 41.99,
+   "r": 1.45
   }
  ],
  "equity": [
@@ -497,14 +502,14 @@
   ],
   [
    1796079058,
-   1947.14
+   1951.79
   ]
  ],
  "next_id": 11,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796081468,
-  1947.14
+  1796082060,
+  1951.79
  ]
 }

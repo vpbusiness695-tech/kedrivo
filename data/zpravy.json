@@ -787,7 +787,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1efc6efe38f58eca": {
    "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
@@ -19945,7 +19945,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3c11ca3bba41fea1": {
    "title": "Nevis plans a $1B crypto-focused tax-free zone excluding traditional banks - Pluang",
@@ -30376,6 +30376,159 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 2
+  },
+  "496ebc6a49dc2117": {
+   "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+   "summary": "The Truth Social operator says it used cash on hand and the net proceeds of about $450 million in new financing to retire $883.5 million in notes. It will seek to sell unpledged bitcoin to fund the planned combined business with TAE Technologies.",
+   "published": 1796081799,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796082060,
+   "id": "496ebc6a49dc2117",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ccaa546cc0f0919": {
+   "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmRxSy1UWUVjUXl1VUx0NEFyRnBLdHBTdkwzbFMxNnZheU1zc19vQUlGSkFjZy1sdTlfM1pXT0FxY3pWbkpxM2lxZXNJd3FHQkZxOGVKYkl6MkYyaGpqcnJzTFpjRlpKY2VLMkJESmdqZVhrMXg1cVY1YUVxOG83bkJrY0xrbDRLT1NiT2c2MWVBaEtXVkJEdXpjTDg?oc=5",
+   "summary": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin Yahoo Finance",
+   "published": 1796078940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796082060,
+   "id": "9ccaa546cc0f0919",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9686d55488a3d332": {
+   "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3BZOHhiaGFOclZHUkhjekp3cVBsaVJGcWIzakdHX2R6a0ZSYXl4RlVWdXhUZEtnVnJIMlJMcG9wMXREZkNObXdoUmJmVmlPcWJHd3FtbUpPMEh1SnJsNnBXdUNXRWI5ZE50cjJTUGRlUUJVblVlWnNpT2JBejRyVHotT2xqcU84SHc?oc=5",
+   "summary": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features Decrypt",
+   "published": 1796081162,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796082060,
+   "id": "9686d55488a3d332",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "07906b3cee76394e": {
+   "title": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk1oSmhJVDBUZVZKTnRjaFFKV000UmlJaDJ3SkFQU2tXeExtOXNNWlpZb2NYT3B3LUVZU0pFYndBeVo1dUlUTkthMHlfYjNQSzBYQjdiR1hRSGRWTGQ1RFYzWnUwMkR3QWh5S0pRV1pBWHhCTWJyOV8zdDhpTW1Fd3NSQTVhSWVsSldJdGgxbDI?oc=5",
+   "summary": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain Yahoo Finance",
+   "published": 1796079420,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796082060,
+   "id": "07906b3cee76394e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4ad789580c5df49": {
+   "title": "Chainlink Ends CCIP Support For 11 Blockchains On Nov. 30 - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMVBmLS1aTF9oRlpSb2FXTWRRcWFIZDVPWkxsQnJUWmF0aFZoUTZaSVpHakdFZC1OZ2NScFRhaEF2UFB6dm04V0RRdGFKMmdmckRCcDNGNk9ac0pCd0ltWThvNGNZRmd5TURoSUdXUnVXaFBhcU1kNXNjcFN3LTA?oc=5",
+   "summary": "Chainlink Ends CCIP Support For 11 Blockchains On Nov. 30 TronWeekly",
+   "published": 1796081400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796082060,
+   "id": "f4ad789580c5df49",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d70aad8e78c23e0e": {
+   "title": "US Senate Agriculture Committee Advances 2 CFTC Nominees, Sending Picks to Full Senate - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZVpLZlRPXzJMaEJkUXk2X1lSWmNzR25UTUIzZFpEc3BNTk9OQVVwV0xMRGVlMlVwMTRtWnpmbXFhbURqYVVHV19maDRHSGpUS0JJcw?oc=5",
+   "summary": "US Senate Agriculture Committee Advances 2 CFTC Nominees, Sending Picks to Full Senate bloomingbit",
+   "published": 1796081751,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796082060,
+   "id": "d70aad8e78c23e0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2f33d3e385fbd2e": {
+   "title": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTByb3pRTnRLNU5FcEl6YTQ0MXZZTjc3RFRUdkJ0Ni1vbkgtaUZkWnZpa3dBazZUbDlXVkd4T1VHYzk0TnU0b2ZNRDY2dmpyYXk3YzQ0ZkIwWlF0bDMxcWJSYl9YZnZ3SXhZcGk5a1dQNzFRdW9qU0lKUWl0bTRyX1B6clMxZVdkNl9VMWZTVWZxMWoxcTgzMER2NU1xbUROQ21lZGlnYmtwM0lVUXZDRkU2MA?oc=5",
+   "summary": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets FXStreet",
+   "published": 1796080919,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796082060,
+   "id": "f2f33d3e385fbd2e",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f729a262e7eb7bc9": {
+   "title": "Gold notches another monthly loss ahead of expected rate hike - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2p6UkYwa2NpdWpIbXVJbFowNXU4ZEdXd1FZUWFhc3NFZ2QwZjJBbWdWaVY1ODNraDFWcEk5Vm5PcGxLT0UzRklhZTJ3VWM5UVp5ZU41ZUtyLWVyaU1pRDFCTXAwVzhyTm1BdU5QcVdUT2c5V1QySGluTklGT2E4eGFyX0FvSjQwWkxaQ1ZiamVYV2xoVUJTMkF5T0poVVBreGhGZEUwLXJOMldvVGR0MVpsOFI5M1lFc3dYOHpQckdTZw?oc=5",
+   "summary": "Gold notches another monthly loss ahead of expected rate hike TradingView",
+   "published": 1796080066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796082060,
+   "id": "f729a262e7eb7bc9",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
