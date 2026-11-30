@@ -6,7 +6,7 @@
     D,
     num(x, d = 2, sign = false) {
       if (x === null || x === undefined || isNaN(x)) return "–";
-      if (Math.abs(x) < 0.5 * Math.pow(10, -d)) x = 0; // žádné „−0,00“
+      if (Math.abs(x) < 0.5 * Math.pow(10, -d)) x = 0;
       const s = nf(d).format(x);
       return sign && x > 0 ? "+" + s : s;
     },
@@ -16,17 +16,26 @@
       return K.num(x, d) + " $";
     },
     usd(x, sign = false) { return K.num(x, 2, sign) + " $"; },
+    musd(x) {
+      if (x === null || x === undefined) return "–";
+      if (x >= 1e9) return K.num(x / 1e9, 2) + " mld. $";
+      if (x >= 1e6) return K.num(x / 1e6, 1) + " mil. $";
+      return K.num(x / 1e3, 0) + " tis. $";
+    },
     pct(x, d = 1) { return x === null || x === undefined ? "–" : K.num(x, d, true) + " %"; },
-    cls(x) { return x > 0 ? "up" : x < 0 ? "down" : "muted"; },
+    cls(x) { return x > 0 ? "pos" : x < 0 ? "neg" : "muted"; },
     dt(ts) {
-      const d = new Date(ts * 1000);
-      return d.toLocaleString("cs-CZ", { timeZone: "Europe/Prague", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" });
+      return new Date(ts * 1000).toLocaleString("cs-CZ", { timeZone: "Europe/Prague", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" });
+    },
+    day(ts) {
+      return new Date(ts * 1000).toLocaleDateString("cs-CZ", { timeZone: "Europe/Prague", weekday: "short", day: "numeric", month: "numeric" });
     },
     time(ts) {
       return new Date(ts * 1000).toLocaleTimeString("cs-CZ", { timeZone: "Europe/Prague", hour: "2-digit", minute: "2-digit" });
     },
     ago(ts) {
       const m = Math.round((Date.now() / 1000 - ts) / 60);
+      if (m < 1) return "teď";
       if (m < 60) return `před ${m} min`;
       const h = Math.floor(m / 60);
       return h < 48 ? `před ${h} h` : `před ${Math.floor(h / 24)} dny`;
@@ -34,43 +43,56 @@
     esc(s) {
       return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     },
-    levelCls(l) { return { green: "green", yellow: "yellow", red: "red" }[l] || ""; },
+    riskBadge(r) { return r ? `<span class="badge ${r.level}"><span class="dot ${r.level}"></span>Riziko ${K.esc(r.label.toLowerCase())} · ${r.score}</span>` : ""; },
     sentWord(s) { return s >= 0.25 ? "pozitivní" : s <= -0.25 ? "negativní" : "neutrální"; },
     sentBar(s) {
-      const w = Math.min(50, Math.abs(s) * 50);
-      const left = s >= 0 ? 50 : 50 - w;
-      return `<div class="sentbar"><i style="left:${left}%;width:${w}%;background:${s >= 0 ? "var(--up)" : "var(--down)"}"></i></div>`;
+      const w = Math.min(50, Math.abs(s) * 50), left = s >= 0 ? 50 : 50 - w;
+      return `<div class="sentbar"><i style="left:${left}%;width:${w}%;background:${s >= 0 ? "var(--pos)" : "var(--neg)"}"></i></div>`;
     },
+    dir(d) { return d === "long" ? "Long" : "Short"; },
     header(active) {
-      const pages = [["index.html", "Mapa"], ["charts.html", "Grafy"], ["risk.html", "Rizika"], ["news.html", "Zprávy"]];
+      const pages = [["index.html", "Přehled"], ["charts.html", "Grafy"], ["obchody.html", "Obchody"], ["risk.html", "Rizika"],
+        ["news.html", "Zprávy"], ["kalendar.html", "Kalendář"]];
       const nav = pages.map(([h, t]) => `<a href="${h}" class="${h === active ? "active" : ""}">${t}</a>`).join("");
-      let html = `<header class="top"><span class="brand">Kedrivo</span><nav>${nav}</nav>
-        <span class="updated">Aktualizováno ${K.esc(D.generated_text || "–")}</span></header>`;
-      if (D.generated && Date.now() / 1000 - D.generated > 2.5 * 3600) {
-        html += `<div class="stale">⚠️ Data jsou stará (${K.ago(D.generated)}). Zkontroluj běh v GitHub Actions.</div>`;
-      }
-      if (D.errors && D.errors.length) {
-        html += `<div class="errors">Problémy posledního běhu: ${K.esc(D.errors.join("; "))}</div>`;
-      }
+      const stale = D.generated && Date.now() / 1000 - D.generated > 45 * 60;
+      let html = `<header class="top"><div class="bar"><span class="brand"><span class="logo"></span>Kedrivo</span>
+        <nav class="tabs-nav">${nav}</nav>
+        <span class="status" title="${D.generated ? "Aktualizováno " + K.esc(D.generated_text) : ""}"><span class="dot ${stale ? "bad" : "ok"}"></span><span class="txt">${D.generated ? "Aktualizováno " + K.esc(D.generated_text) : "–"}</span></span></div></header>`;
+      if (stale) html += `<div class="notice warn">Data jsou stará (${K.ago(D.generated)}). Kedrivo běží každých 10 minut – zkontroluj GitHub Actions.</div>`;
+      if (D.errors && D.errors.length) html += `<div class="notice err">Problémy posledního běhu: ${K.esc(D.errors.join("; "))}</div>`;
       document.getElementById("hdr").innerHTML = html;
     },
     sparkline(points, opts = {}) {
-      // points: [[t, v], ...] -> jednoduchý SVG graf
-      if (!points || points.length < 2) return `<div class="muted">Zatím málo dat – graf se naplní během dalších hodin.</div>`;
-      const W = opts.w || 600, H = opts.h || 140, pad = 6;
+      if (!points || points.length < 2) return `<div class="hint">Zatím málo dat – graf se naplní během dalších hodin.</div>`;
+      const W = opts.w || 600, H = opts.h || 120, pad = 4;
       const xs = points.map((p) => p[0]), ys = points.map((p) => p[1]);
       const x0 = Math.min(...xs), x1 = Math.max(...xs);
       let y0 = opts.min ?? Math.min(...ys), y1 = opts.max ?? Math.max(...ys);
+      if (opts.minRange && y1 - y0 < opts.minRange) { const mid = (y0 + y1) / 2; y0 = mid - opts.minRange / 2; y1 = mid + opts.minRange / 2; }
       if (y1 === y0) { y1 += 1; y0 -= 1; }
       const X = (x) => pad + ((x - x0) / (x1 - x0 || 1)) * (W - 2 * pad);
       const Y = (y) => H - pad - ((y - y0) / (y1 - y0)) * (H - 2 * pad);
       const d = points.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" ");
       let extra = "";
       (opts.hlines || []).forEach(([v, col]) => {
-        extra += `<line x1="${pad}" x2="${W - pad}" y1="${Y(v)}" y2="${Y(v)}" stroke="${col}" stroke-dasharray="4 4" stroke-width="1"/>`;
+        extra += `<line x1="${pad}" x2="${W - pad}" y1="${Y(v)}" y2="${Y(v)}" stroke="${col}" stroke-dasharray="3 4" stroke-width="1" vector-effect="non-scaling-stroke"/>`;
       });
       return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none" role="img">
-        ${extra}<path d="${d}" fill="none" stroke="${opts.color || "var(--accent)"}" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>`;
+        ${extra}<path d="${d}" fill="none" stroke="${opts.color || "var(--accent)"}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>`;
+    },
+    tradeTable(rows, opts = {}) {
+      if (!rows.length) return `<div class="empty">${opts.empty || "Žádné obchody."}</div>`;
+      return `<div class="tablewrap"><table><thead><tr>${opts.id ? "<th>Č.</th>" : ""}<th>Vstup</th><th>Mince</th><th>Směr</th><th class="r">Vstup</th><th class="r">SL</th>
+        <th class="r">Cíl 1</th><th class="r">Cíl 2</th><th class="r">Výstup</th><th class="r">Výsledek</th><th class="r">R</th><th>Důvod</th></tr></thead><tbody>
+        ${rows.map((t) => {
+          const open = !t.exit_ts;
+          const res = open ? t.unrealized : t.pnl;
+          const exit = open ? `<span class="badge blue">otevřený${t.tp1_hit ? " · cíl 1 ✓" : ""}</span>` : `${K.price(t.exit)}<div class="hint">${K.esc(t.exit_reason)}</div>`;
+          return `<tr>${opts.id ? `<td class="muted">${t.id}</td>` : ""}<td>${K.dt(t.entry_ts)}</td><td><b>${t.coin}</b></td><td>${K.dir(t.direction)}</td>
+            <td class="r num">${K.price(t.entry)}</td><td class="r num">${K.price(t.sl)}</td><td class="r num">${K.price(t.tp1)}</td><td class="r num">${K.price(t.tp2)}</td>
+            <td class="r num">${exit}</td><td class="r num ${K.cls(res)}">${K.usd(res, true)}</td><td class="r num">${open ? "–" : K.num(t.r, 2, true)}</td>
+            <td class="wrap">${K.esc(t.reason)}</td></tr>`;
+        }).join("")}</tbody></table></div>`;
     },
   };
   window.K = K;

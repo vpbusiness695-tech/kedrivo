@@ -1,0 +1,128 @@
+{
+ "next_id": 3,
+ "items": {
+  "1": {
+   "coin": "SOL",
+   "direction": "short",
+   "quality": 74,
+   "components": {
+    "shoda zpráv a trendu": 12.3,
+    "síla sentimentu": 27.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 27, shoda zpráv a trendu 12",
+   "entry": 70.91,
+   "sl": 71.69414571579615,
+   "tp1": 69.73378142630577,
+   "tp2": 69.3417085684077,
+   "tp": 69.3417085684077,
+   "sl_dist": 0.7841457157961513,
+   "qty": 25.505463585545183,
+   "notional": 1808.592422851009,
+   "risk_usd": 20.0,
+   "profit_tp1": 15.0,
+   "profit_full": 35.0,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment SOL −0,47 (2 zpráv za 24 h)",
+    "trend: cena 70,91 $ pod 50h průměrem 71,00 $ (−0,13 %)",
+    "RSI 14: 44",
+    "ATR 14 h: 0,5228 $ (0,74 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk“; sentiment SOL −0,47 (2 zpráv za 24 h); trend: cena 70,91 $ pod 50h průměrem 71,00 $; RSI 14: 44",
+   "news": [
+    {
+     "title": "BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 71,69 $ nebo se hodinová svíčka uzavře nad 50h průměrem 71,00 $.",
+   "ts": 1796041672,
+   "valid_until": 1796048872,
+   "paper": false,
+   "trend_ok": true,
+   "sma50": 71.001546,
+   "rsi": 44.17436550374455,
+   "id": "1",
+   "status": "novy",
+   "auto": true,
+   "messages": [
+    5
+   ],
+   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>74</b>/100\nProč vyhrál: síla sentimentu 27, shoda zpráv a trendu 12\n\nVstup: <b>70,91 $</b>\nStop-loss: <b>71,69 $</b> (1,5 × ATR)\nCíl 1: <b>69,73 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>69,34 $</b> (2R)\nVelikost: 25,50546 SOL ≈ 1 808,59 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5\">BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk</a> (Google News: bitcoin, −0,54)\n• sentiment SOL −0,47 (2 zpráv za 24 h)\n• trend: cena 70,91 $ pod 50h průměrem 71,00 $ (−0,13 %)\n• RSI 14: 44\n• ATR 14 h: 0,5228 $ (0,74 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 71,69 $ nebo se hodinová svíčka uzavře nad 50h průměrem 71,00 $.\n⏳ Platí do 15:27 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: BTC short se skóre 68\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "2": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 68,
+   "components": {
+    "shoda zpráv a trendu": 20.2,
+    "síla sentimentu": 13.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 20, síla sentimentu 13",
+   "entry": 59247,
+   "sl": 59834.001250048335,
+   "tp1": 58366.49812492749,
+   "tp2": 58072.99749990333,
+   "tp": 58072.99749990333,
+   "sl_dist": 587.0012500483365,
+   "qty": 0.03407147769847697,
+   "notional": 2018.6328392016649,
+   "risk_usd": 20.0,
+   "profit_tp1": 15.0,
+   "profit_full": 35.0,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC −0,06 (62 zpráv za 24 h)",
+    "trend: cena 59 247 $ pod 50h průměrem 59 548 $ (−0,50 %)",
+    "RSI 14: 42",
+    "ATR 14 h: 391,33 $ (0,66 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42",
+   "news": [
+    {
+     "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+     "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "score": -0.716,
+     "count": 2
+    },
+    {
+     "title": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call - CCN.com",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzlCbF8tVnB3eUV2dmJmOU5wcnZYSEd6WnFJcGU5cVQwWUxlVGNKSEVzd043UEx0ZGNqeVNQQXlHclFfc2IwLVdMZHZ3dGtJU0o2dVlQT21FNVNBSW0xUnBCb293RmltYW42T1oxV0REd09Ga0duMzF6QV84b21hODVacHNWb2N2QVFuUFBmVmp3Ry1FWUtPQi02bkVxWVk2?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.97,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 59 834 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 548 $.",
+   "ts": 1796041672,
+   "valid_until": 1796048872,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 59547.664000000004,
+   "rsi": 42.257700453788075,
+   "id": "2",
+   "status": "novy",
+   "auto": true,
+   "messages": [
+    7
+   ],
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>68</b>/100\nProč vyhrál: shoda zpráv a trendu 20, síla sentimentu 13\n\nVstup: <b>59 247 $</b>\nStop-loss: <b>59 834 $</b> (1,5 × ATR)\nCíl 1: <b>58 366 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>58 073 $</b> (2R)\nVelikost: 0,03407 BTC ≈ 2 018,63 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Bitcoin ETFs near $6B in outflows before November’s final session</a> (Cointelegraph, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzlCbF8tVnB3eUV2dmJmOU5wcnZYSEd6WnFJcGU5cVQwWUxlVGNKSEVzd043UEx0ZGNqeVNQQXlHclFfc2IwLVdMZHZ3dGtJU0o2dVlQT21FNVNBSW0xUnBCb293RmltYW42T1oxV0REd09Ga0duMzF6QV84b21hODVacHNWb2N2QVFuUFBmVmp3Ry1FWUtPQi02bkVxWVk2?oc=5\">Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call - CCN.com</a> (Google News: bitcoin, −0,97)\n• sentiment BTC −0,06 (62 zpráv za 24 h)\n• trend: cena 59 247 $ pod 50h průměrem 59 548 $ (−0,50 %)\n• RSI 14: 42\n• ATR 14 h: 391,33 $ (0,66 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59 834 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 548 $.\n⏳ Platí do 15:27 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: SOL short se skóre 74\n<i>Jen návrh, ne investiční doporučení.</i>"
+  }
+ }
+}

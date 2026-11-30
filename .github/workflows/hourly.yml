@@ -1,17 +1,23 @@
-name: Kedrivo hourly
+name: Kedrivo
 on:
   schedule:
-    - cron: "7 * * * *"        # v 7. minutě každé hodiny (UTC)
+    - cron: "*/10 * * * *"     # každých 10 minut (GitHub může běh o pár minut zpozdit)
   workflow_dispatch: {}        # ruční spuštění tlačítkem
 permissions:
   contents: write
 concurrency:
-  group: kedrivo
+  group: kedrivo               # dva běhy se nikdy nepřekrývají
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 9
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+      SMTP_USER:          ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD:      ${{ secrets.SMTP_PASSWORD }}
+      EMAIL_TO:           ${{ secrets.EMAIL_TO }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,15 +27,17 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m kedrivo
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
-          LLM_API_KEY:        ${{ secrets.LLM_API_KEY }}            # vrstva 2, ve verzi 1 nepoužito
-          COINGECKO_API_KEY:  ${{ secrets.COINGECKO_API_KEY }}      # volitelné (bezplatný demo klíč)
+          LLM_API_KEY:       ${{ secrets.LLM_API_KEY }}          # vrstva 2, zatím nepoužito
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}    # volitelné (bezplatný demo klíč)
+      - name: Hlídač – při selhání
+        if: failure()
+        run: python scripts/selhani.py
       - name: Uložit data a dashboard
+        if: always()
         run: |
           git config user.name "kedrivo-bot"
           git config user.email "kedrivo-bot@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "Kedrivo $(date -u +%F\ %H:%M)"
-          git pull --rebase --autostash || true
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Kedrivo $(date -u +%F\ %H:%M)"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
