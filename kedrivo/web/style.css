@@ -186,3 +186,11 @@ td.wrap { white-space: normal; min-width: 280px; color: var(--text-2); font-size
 details.why summary { cursor: pointer; color: var(--accent); font-size: 13px; }
 @media (max-width: 900px) { .prop { grid-template-columns: 1fr; } .cbar { grid-template-columns: 120px 1fr 34px; } }
 @media (max-width: 680px) { .prop .levels { grid-template-columns: 1fr; } .prop .score-big { font-size: 22px; } }
+
+/* stránka Mapa: myšlenková mapa zůstane mapou i na telefonu (posun do stran) */
+.mapa-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
+@media (max-width: 680px) {
+  .mapa.vzdy { grid-template-columns: repeat(3, 300px); gap: 34px 40px; width: max-content; }
+  .mapa.vzdy svg.lines { display: block; }
+  .mapa.vzdy .node.center { order: 0; }
+}
