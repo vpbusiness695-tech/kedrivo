@@ -7681,7 +7681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3b08fd17fd16f56f": {
    "title": "China orders banks to police crypto transfers tied to cross-border gambling from 2027 - Cryptonews.net",
@@ -14202,7 +14202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "1eccc00135e4eefe": {
    "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
@@ -18954,7 +18954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -24771,7 +24771,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e0c22ea3a6aa8323": {
    "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
@@ -29307,7 +29307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9092ba5a64488e22": {
    "title": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia",
@@ -29577,7 +29577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1586cf4c29730041": {
    "title": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? - 24/7 Wall St.",
@@ -29821,6 +29821,204 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "8733583477af36b2": {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to save its economy - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2RSVmhKcWpUWkFBTXJXekRYenBpTktfSzczak5OMG5rQ09rdGRUdkFIMWNtQWx1bmJ2cFpHZmNOZGdaTTVtX01MT1dqcVhGR01ZVXZ0NEtIZXJqaV9pbjFWMWlhcEJkSDVpYUQ3c2J6Zm1Lek5KNHJyaUt6WDVyRzVmaDhuODdwRDRMbW5OaUNCUklTVVo2UDZlcmZONFU?oc=5",
+   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to save its economy NBC News",
+   "published": 1796034448,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "8733583477af36b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "771d883e48547d8c": {
+   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdGNYSDY3VnUzZnhfYVlWblpKNVlmVlIyLVZlTzQ5b1FMbUxuMmh4UThKaXUxM0RlaEM5WEVQdnpwS0RqQjVZVXBBS3AzdEJtMDV6WjlSQWhyNFhQYzdyMXM0VlpId0lxTjJxWE5MZ1doRUt6MGRWY2plcmVVQWRIMFFPejRma1pLUlhtYWFNRktOM0FrZkRZNGN6VHFab2oxSXEwc290NzRpTlFaellQX1dkc2ZfajR0VHplVlJFUmxhTnAxNXZfSWV5RnhPY0h1Si1YaHBrNXNHOGtoNUc1SlVSUWl6d1ZvQVdrZURkUExEXzFLcGpEZk81RXg4Z0lWVml5U0dwaEZld3BWdm5LNG4zUTJnYWJZSndUZDBObFBsT0Z4LWxUODM5c3BBbUVZbWVrZEZXTTR5bTNxV1N2bGpTSWtVQQ?oc=5",
+   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
+   "published": 1796078288,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "771d883e48547d8c",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a9d0a443baaf1449": {
+   "title": "1D NetFlow: -7,558 $Bitcoin (BTC.CC)$ (-$450.22M)🔴 7D NetFlow: -28,906 $Bitcoin (BTC.CC)$ (-$1.72B)🔴 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmxIbFlXaTNUcTc0ZEZxSENxZDZSQzVkYS1TdFh3eEhBclBWdjJ0cV9NRFhfaVBRTFZNM0F1VW16OHdfRkJFcDFBLUpaYjVVcFRDSkM2MjhmeC1BU1VXWkVScnBLTmJwbWhMNE41RW1aLUNRT1NqSEtCd1RwMHlKbFdIc1NsTk5ONkhfc25NMkJUN2dvUVI0d09SajFCUUtUS3ZlLU9kdk0?oc=5",
+   "summary": "1D NetFlow: -7,558 $Bitcoin (BTC.CC)$ (-$450.22M)🔴 7D NetFlow: -28,906 $Bitcoin (BTC.CC)$ (-$1.72B)🔴 Moomoo",
+   "published": 1796046501,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "a9d0a443baaf1449",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad0f058f3da2cce3": {
+   "title": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84QzVTT3lsSHB6bUV4MDdURktwVjFoLVMtWUM1MXFkMmc1WmpjSzI1bUcxRHoxcEtzX3Y5eTE5eFR4c000SmE2OFRaQzBRdmJjVGRFRVIwSXNvdw?oc=5",
+   "summary": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours Cryptonews.net",
+   "published": 1796078898,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "ad0f058f3da2cce3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b356c9a5ef874b98": {
+   "title": "Solana Co-Founder Reveals All 16 Rust Percolator Versions Drained in 24 Hours - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1c2N20tVHJPWUxFZnJjMHhGQjc3THRjSHVGb3QzclljN0tNQVBPWmFuenc1QmpUMXlDNzJfQU14LW1ZOE1tNTZVdXZ6Z1QyYVhHRHJ6VkN2aXJhcTlUUGNSLWVjUDhBclBkejlrVVZDd3hyUDdYUnV5NTc3dXBrT01jUmRhVEdZRGFyY2RlWlpVdUx0allPcy11Qm9SMjJnaXpvREZ5UnV6VTFXcEtEbw?oc=5",
+   "summary": "Solana Co-Founder Reveals All 16 Rust Percolator Versions Drained in 24 Hours KuCoin",
+   "published": 1796046654,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "b356c9a5ef874b98",
+   "score": -0.929,
+   "words": [
+    "drained"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "df0170fe5a57b14e": {
+   "title": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2xQMzNwcjNoRm91UWJrYVEyTDMya3RxN0FvdTlaZUN0eWp2Y3BGLVpBb1lzVWQtWnJ6dldtNEprZ1R0R29zMWtLd1h2YkZWd1prNldfUXRMY1ZNUHNzOFp6TERaZjFUbHpsWmdiMVA1NExTUWxoXzQzZEhtaEZlbHpPd2lPUFlrUU9DSUJwNzdPdm95Z1FSSmw1ZjlBLTRS?oc=5",
+   "summary": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. Pluang",
+   "published": 1796079083,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "df0170fe5a57b14e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "329086c299538ca4": {
+   "title": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnR6MF9wOUlzalh5bnYzV0ZUcHR4UllWOF80NkpFLWpSeDdETUE2NXhObGhXcjRDWllKZ2pUNWRDUjdWVXBpU0FoZl9VOHc2SVNZSE1fNTdjRXV6UUNYZWF5VGpINFo4S09PR1l4Nk5HNXVSRkZ1V0xyREtiM05XN01yNDc4VnZlRmlGOUM0Y0VNdkhVNGhGeVV5elk1Ri10MTRUZVI3MEg0M3VoeElEXzZYSlhCekZwRkQ0anFsc3llUld5?oc=5",
+   "summary": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb Business Upturn",
+   "published": 1796079300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "329086c299538ca4",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "047edc527d62a03a": {
+   "title": "5 Key Crypto Market Trends Before Christmas 2026 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcV90Y0ZqSE4zZ3F2MzI3VHhWN0I3U3k0UDVJd0VHWkdldzlHRzZNT0wwZHlrUXZUcTd1LWo1WnZyMzJsME9xOVNXRTJDOW1mZG5Zclh5cmRSM25Da055dlluTlJMZWYwWTJUWGMyLVFhWDJ4RXBNeTRacDFCTGdpTWF1TW0zQ2NIaGc?oc=5",
+   "summary": "5 Key Crypto Market Trends Before Christmas 2026 KuCoin",
+   "published": 1796041496,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796079685,
+   "id": "047edc527d62a03a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ca78a6b0d5a2897": {
+   "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
+   "summary": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? Cryptonews.net",
+   "published": 1796079501,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796079685,
+   "id": "0ca78a6b0d5a2897",
+   "score": -0.993,
+   "words": [
+    "crash",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "59cd9bb73c43133b": {
+   "title": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEw4Y05RR0Q1eVdUNnlESHFUS1BCR1BweVJUWE9VTHpaaU9fMVRpSTBpRUpWeGpfLW1WU3UzSERFVzRDSURrXzdYa29JSzBHQUwwb2otQkVLUmpzMXBGbUVpSlM3cGJBNDEtOS1CVDVaaXNueEREdU1yYWc2aXlHdW4zdEU3cGRzOGVBd2Y5LThuOUE?oc=5",
+   "summary": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD Traders Union",
+   "published": 1796049061,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796079685,
+   "id": "59cd9bb73c43133b",
+   "score": -0.751,
+   "words": [
+    "higher",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
