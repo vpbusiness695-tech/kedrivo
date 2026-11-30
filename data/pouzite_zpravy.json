@@ -1,0 +1,21 @@
+{
+ "papir": [
+  {
+   "key": "bitcoin spot etfs see 5 7 billion outflows in november zcash litecoin xrp at risk",
+   "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
+   "coin": "LTC",
+   "direction": "short",
+   "ts": 1796059250,
+   "trade_id": 4
+  },
+  {
+   "key": "tokenized equity holders on solana jump 26 9 to a record 2 2 million",
+   "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+   "coin": "SOL",
+   "direction": "long",
+   "ts": 1796059250,
+   "trade_id": 5
+  }
+ ],
+ "moje": []
+}
