@@ -23,13 +23,15 @@
    "direction": "short",
    "since": 1796065869,
    "until": 1796073069,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      6
     ]
-   ]
+   ],
+   "confirm_ts": 1796072400,
+   "confirm_price": 58311.0
   }
  }
 }
