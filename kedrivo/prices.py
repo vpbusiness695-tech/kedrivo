@@ -22,18 +22,18 @@ def _headers():
     return h
 
 
-def _get(path, params, tries=4):
+def _get(path, params, tries=4, pause=1.5):
     last = None
     for attempt in range(tries):
         try:
             r = requests.get(COINGECKO_BASE + path, params=params, headers=_headers(), timeout=25)
             if r.status_code == 429:
-                wait = 20 * (attempt + 1)
+                wait = 15 * (attempt + 1)
                 print(f"[ceny] CoinGecko omezil počet dotazů, čekám {wait} s")
                 time.sleep(wait)
                 continue
             r.raise_for_status()
-            time.sleep(1.5)  # šetrně k bezplatnému limitu
+            time.sleep(pause)  # šetrně k bezplatnému limitu (sdílené IP GitHubu)
             return r.json()
         except (requests.RequestException, ValueError) as exc:
             last = exc
@@ -88,12 +88,12 @@ def fetch(now_s, errors):
                "d1_updated": c.get("d1_updated", 0), "live": c.get("live", []), "stale": False}
         if refresh_hist:
             try:
-                rec["m5"] = _pts(_get(f"/coins/{cid}/market_chart", {"vs_currency": "usd", "days": 1})["prices"])
+                rec["m5"] = _pts(_get(f"/coins/{cid}/market_chart", {"vs_currency": "usd", "days": 1}, pause=4)["prices"])
             except RuntimeError as exc:
                 errors.append(f"{sym} 5min data: {exc}")
                 rec["stale"] = hist_ok = False
             try:
-                h1 = _pts(_get(f"/coins/{cid}/market_chart", {"vs_currency": "usd", "days": 30})["prices"])
+                h1 = _pts(_get(f"/coins/{cid}/market_chart", {"vs_currency": "usd", "days": 30}, pause=4)["prices"])
                 rec["h1"] = _merge(rec["h1"], h1, now_s - HOUR_KEEP_S)
             except RuntimeError as exc:
                 errors.append(f"{sym} hodinová data: {exc}")
@@ -101,7 +101,7 @@ def fetch(now_s, errors):
         if now_s - rec["d1_updated"] > DAILY_REFRESH_H * 3600 or not rec["d1"]:
             try:
                 rec["d1"] = _pts(_get(f"/coins/{cid}/market_chart",
-                                      {"vs_currency": "usd", "days": 365, "interval": "daily"})["prices"])
+                                      {"vs_currency": "usd", "days": 365, "interval": "daily"}, pause=4)["prices"])
                 rec["d1_updated"] = now_s
             except RuntimeError as exc:
                 errors.append(f"{sym} denní data: {exc}")

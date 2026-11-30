@@ -1,92 +1,78 @@
 # Kedrivo: provoz přes GitHub (doplněk ke kedrivo.md)
 
 ## Rozhodnutí
-- Kedrivo neběží na vlastním hardwaru. Každou hodinu ho spouští **GitHub Actions**.
+- Kedrivo neběží na vlastním hardwaru. **Každých 10 minut** ho spouští **GitHub Actions**.
 - Dashboard je statická webová stránka na **GitHub Pages** a otevírá se v prohlížeči na tabletu, kde je přidaná na plochu jako appka.
-- Upozornění chodí přes **Telegram** (záložní souhrn e-mailem), jak bylo dohodnuto.
+- Upozornění chodí přes **Telegram** (interaktivní bot) a **e-mail** (Gmail SMTP).
 - Na VPS nebo Raspberry Pi se přechází až ve chvíli, kdy tohle přestane stačit. Kód se kvůli tomu nepřepisuje.
 
 ## Jak to funguje
-1. **Každou hodinu** (cron `7 * * * *`, tedy v 7. minutě, protože v celou hodinu bývá GitHub přetížený a spouští se pozdě):
-   - stáhne zprávy z 20–25 zdrojů (RSS/API),
-   - spočítá sentiment: vrstva 1 je slovník klíčových slov u všech článků, vrstva 2 je jazykový model přes API jen u vybraných,
-   - stáhne ceny BTC/ETH/SOL/XRP/BNB,
-   - spočítá rizika a limity účtu (kapitál 2000, riziko 1 % na obchod),
-   - vyhodnotí papírové obchody (jen BTC/ETH),
-   - pošle zprávu na Telegram: hodinový souhrn, při silném signálu okamžitý alert s grafem,
-   - uloží výsledky jako JSON do složky `data/` a commitne je do repozitáře,
-   - vygeneruje dashboard do složky `docs/`.
-2. **GitHub Pages** zveřejní obsah `docs/`, takže dashboard je hned aktuální.
-3. **Na tabletu** se otevře odkaz na dashboard a v prohlížeči se zvolí „Přidat na plochu“.
+1. **Každých 10 minut** (cron `*/10 * * * *`, `concurrency` zajistí, že se běhy nepřekrývají):
+   - načte nové zprávy pro bota (`getUpdates`, offset v `data/bot.json`),
+   - stáhne zprávy z 20+ zdrojů a spočítá sentiment (slovník; jazykový model zatím vypnutý),
+   - stáhne aktuální ceny jedním hromadným dotazem na CoinGecko (historické řady jen jednou za hodinu),
+   - načte Fear & Greed (hodinově), likvidace a funding z OKX a makro kalendář,
+   - spočítá rizika a limity, vyhodnotí papírové obchody, mé obchody a odmítnuté návrhy,
+   - odpoví na příkazy bota, pošle 🚨 alerty (každý jen jednou, evidence v `data/odeslane.json`) a souhrny,
+   - uloží výsledky jako JSON do `data/`, vygeneruje dashboard do `docs/` a obojí commitne.
+2. **Při selhání** krok `if: failure()` spustí `scripts/selhani.py` (jen standardní knihovna Pythonu): započítá selhání do `data/zdravi.json` a po 3 selháních v řadě pošle „Kedrivo nefunguje“ na Telegram i e-mail. Data se ukládají i po selhání (`if: always()`).
+3. **GitHub Pages** zveřejní obsah `docs/`.
+4. **Na tabletu** se otevře dashboard a v prohlížeči se zvolí „Přidat na plochu“.
 
 ## Struktura repozitáře
 ```
 kedrivo/
-├─ .github/workflows/hourly.yml   # plán spouštění
+├─ .github/workflows/hourly.yml   # plán spouštění (každých 10 min)
 ├─ kedrivo/
+│  ├─ __main__.py    # jeden běh: pořadí kroků, plánování souhrnů
+│  ├─ config.py      # všechny parametry (limity, prahy, časy)
 │  ├─ news.py        # sběr zpráv
-│  ├─ sentiment.py   # slovník + LLM
-│  ├─ prices.py      # ceny kryptoměn
-│  ├─ risk.py        # výpočty rizik a limitů
-│  ├─ paper.py       # papírové obchodování BTC/ETH
-│  ├─ notify.py      # Telegram + e-mail
-│  └─ dashboard.py   # generuje docs/
-├─ data/             # historie (JSON), commitovaná každou hodinu
+│  ├─ sentiment.py   # slovník (+ místo pro LLM)
+│  ├─ prices.py      # ceny (CoinGecko)
+│  ├─ market_extra.py# Fear & Greed, likvidace a funding (OKX)
+│  ├─ macro.py       # makro kalendář (ForexFactory + ruční)
+│  ├─ risk.py        # skóre rizika a limity
+│  ├─ signals.py     # kandidáti, skóre kvality, návrhy
+│  ├─ trades.py      # papírové, moje a odmítnuté obchody, cíl 1/2, break-even
+│  ├─ alarms.py      # cenové alarmy
+│  ├─ bot.py         # Telegram bot: příkazy a tlačítka
+│  ├─ reports.py     # texty zpráv, ranní přehled, týdenní report
+│  ├─ notify.py      # Telegram + e-mail, „jen jednou“
+│  ├─ health.py      # hlídač funkčnosti
+│  ├─ dashboard.py   # generuje docs/
+│  └─ web/           # šablony dashboardu
+├─ scripts/selhani.py  # hlášení výpadku z workflow
+├─ data/             # stav a historie (JSON, CSV deníky)
 ├─ docs/             # dashboard pro GitHub Pages
-│  ├─ index.html     # mind map investic
-│  ├─ charts.html    # grafy rok/měsíc/týden/hodina
-│  └─ risk.html      # stránka s výpočty rizik
 └─ requirements.txt
 ```
 
-## Workflow (.github/workflows/hourly.yml)
-```yaml
-name: Kedrivo hourly
-on:
-  schedule:
-    - cron: "7 * * * *"
-  workflow_dispatch: {}        # ruční spuštění tlačítkem
-permissions:
-  contents: write
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m kedrivo
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
-          LLM_API_KEY:        ${{ secrets.LLM_API_KEY }}
-      - name: Uložit data a dashboard
-        run: |
-          git config user.name "kedrivo-bot"
-          git config user.email "kedrivo-bot@users.noreply.github.com"
-          git add data docs
-          git diff --cached --quiet || git commit -m "Kedrivo $(date -u +%F\ %H:%M)"
-          git push
-```
+## Workflow
+Viz `.github/workflows/hourly.yml`: checkout → Python 3.12 → `pip install` → `python -m kedrivo` → při selhání `python scripts/selhani.py` → vždy commit `data/` a `docs/`.
 
 ## Tajné klíče
 API klíče a token Telegramu se **nikdy nepíšou do kódu**. Ukládají se v repozitáři do Settings → Secrets and variables → Actions. Tam jsou v bezpečí i ve veřejném repozitáři.
 
+| Secret | K čemu |
+|---|---|
+| `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | bot Kedrivo (bot odpovídá jen na tento chat) |
+| `SMTP_USER` | Gmail adresa, ze které se posílá |
+| `SMTP_PASSWORD` | **heslo aplikace** Google (Účet Google → Zabezpečení → Dvoufázové ověření → Hesla aplikací), ne běžné heslo |
+| `EMAIL_TO` | kam e-maily chodí |
+| `COINGECKO_API_KEY` | volitelné, bezplatný demo klíč – méně odmítnutých dotazů |
+
 ## Veřejný, nebo soukromý repozitář?
 | | Veřejný | Soukromý |
 |---|---|---|
-| Minuty Actions | neomezeně zdarma | omezený měsíční limit zdarma, hodinové běhy se do něj vejdou jen tak tak |
+| Minuty Actions | neomezeně zdarma | omezený měsíční limit zdarma, 10minutové běhy se do něj nevejdou |
 | GitHub Pages | zdarma | jen s placeným účtem |
 | Kdo vidí data | kdokoli (papírové obchody, signály) | jen ty |
 
 **Volba pro start:** veřejný repozitář, protože obchody jsou jen papírové a klíče jsou v Secrets. Pokud mají být data soukromá, použije se soukromý repozitář a dashboard se hostí zdarma na Cloudflare Pages.
 
 ## Omezení, se kterými počítat
-- Plánované běhy na GitHubu se můžou zpozdit o několik minut. Na hodinové skenování to nevadí, na reakci v řádu sekund to stavěné není.
+- Plánované běhy na GitHubu se můžou zpozdit o několik minut (výjimečně je GitHub i vynechá – Kedrivo pak upozorní na mezeru delší než 45 min). Odpověď bota proto přijde do ~10 minut; na reakci v řádu sekund to stavěné není.
+- Každý běh commitne data, takže repozitář pomalu roste (desítky MB měsíčně). Jednou za čas jde historii `data/` a `docs/` zkrátit.
 - GitHub vypíná plánované workflow v repozitáři, ve kterém 60 dní neproběhla žádná aktivita. Hodinové commity dat by tomu měly předejít.
 - Každý běh začíná „načisto“, takže všechno, co si má Kedrivo pamatovat (otevřené papírové obchody, historie), musí být uložené v `data/`.
 
