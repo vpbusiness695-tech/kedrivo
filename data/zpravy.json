@@ -29067,6 +29067,152 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "29719403055bf913": {
+   "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+   "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+   "published": 1796076984,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796077667,
+   "id": "29719403055bf913",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c132d2b1d75c483": {
+   "title": "Trump Media locks in $450M bitcoin-backed loan to clear $883.5M debt - Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjZXeVFQa05sR3U2SmE3Q09QNTdTVFpDb1ZPWHNfUjZkbUt1SVAyNjctXzZLX0NCcHJvODRCVFB6QnBTeV9fSDEteUhqNEZHNzlMNFZHVjA1U2RWcUhucERHUTExMUJhSmg4TkFWR3lnVjJ6VEplTDlGZEFtQ3lBNlU3NHNyczdzZ0lkNWVsYksteXg4ZVR1cnVOVkRWek1CMkE?oc=5",
+   "summary": "Trump Media locks in $450M bitcoin-backed loan to clear $883.5M debt Dealroom",
+   "published": 1796077376,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077667,
+   "id": "2c132d2b1d75c483",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "588582f22413db11": {
+   "title": "Tesla's Bitcoin holding loses 98% of last quarter's gain - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkxoV0hQN28zSHVPOGk4S09YZUs0eGlBSFZGZkplQ1pMVlFXOTh2SFpLa0lTajM5QUFUd1cyQ0ltMk00MEFVdGI5X0JCU3hZOEc0dEVQYkVyZW0zWHhGNG0zUzF1aVYxbE1abFI2alBiNnJvUVJtSzBzczYtVnViN3lrcFMycUE?oc=5",
+   "summary": "Tesla's Bitcoin holding loses 98% of last quarter's gain Yahoo Finance Singapore",
+   "published": 1796071800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077667,
+   "id": "588582f22413db11",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d682344f4d55508d": {
+   "title": "Solana Price Forecast — SOL-USD ($71.63) $78.35 Upside Target on Positive Funding and Solana 1.0 - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWUx5bnl1TFNVdS1WVUpwd3poNTlyMlMtaFZmb1ZKMnpUNHNEeHl2SVhTZENPd3QxZDRicXA5OGRJNzNhLTNEUVB2SHB0Ympmblc4MVc0UXQ4T2JyZk1oUmdZX0JDbHZ3S2g3dU95VWZMMG5nNzFZQVRoWkhYQU1NTHh6c204YnN1dDlRYVlZX1l6WXBTSUNuOWtlbVVZOGZBRmtzd0ExYmZTbktTalNVVGdBckg5a3lobV83OWJsRWdRaHpWTmxVMkd2N2xlUlk?oc=5",
+   "summary": "Solana Price Forecast — SOL-USD ($71.63) $78.35 Upside Target on Positive Funding and Solana 1.0 TradingNEWS",
+   "published": 1796075100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796077667,
+   "id": "d682344f4d55508d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "687db9fc34dbfc63": {
+   "title": "Tesla and SpaceX in merger talks amid valuation, regulatory hurdles: CNBC - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHZHNWxNay1jSWZ5REZxNHgxaUlDNGx5dTdib0RfbkpLNHdncUdEdFdnQmFiUzJOZWx2WURYWGJmV3BMenhkanBEMmRScnFfenZ6VjdndTFTV3VrdjduQjRZb0Y1ODJHZHpkVG85MVFoV19fNHJSVzZBcHJUZi1XMUtqTEJqUnRFUnRTcWlmWW14TmRVNzRJWEhEa2dRNGJk?oc=5",
+   "summary": "Tesla and SpaceX in merger talks amid valuation, regulatory hurdles: CNBC Crypto Briefing",
+   "published": 1796070675,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796077667,
+   "id": "687db9fc34dbfc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d420e75101782333": {
+   "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3hTVlFxdF8xV2RIbS1wSXgxSHp3ZmFuWGxhQzhRczFFNXBBcDA5WWtSWVQ1WWhfWnduaHdMTzFmbEVMaXdYRnRYZ0M3dWhUTjhFek1kNF9TckdISWNISXJKdUxkeWhILW9pc1VfZU9BU2Iza084QVB1WDRhQXRNRjBrd2szcVYtaG12RU54blZqbVJjX1BpMXFaemlweUZNZG50WHBLSi1zNmgtUXhGZXpuQ2lzQ2h3V2NwdWxNTG9NSE80b2VCZkNVWWNESGJjcWNDZWFfMF9NV2VGc0xR?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. The Motley Fool",
+   "published": 1796076302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796077667,
+   "id": "d420e75101782333",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2157e5dd977eda1": {
+   "title": "Jensen Huang Returns to Nvidia, But That Doesn’t Solve All of Nvidia’s Concerns - Carson Group",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS0w1TkdSNGZhc0VSdmVzVHl1cndzLUlsNkZIdjBfc25JY1h1MzhhV1VLYks0QWU5WjFmSnBRaldTSThxWHk1ZTRQa24yMWdZTnZpLU4tRDFYOFpva3lxOGlrWUJ0RGFFdTBXRmhDRjFrNFdoUW1mYjZWdVdOcUVmck9OZVd5SkRKYTFWZko4amIydENOcGJWejdkQmQzVlo2Z1JibDd6UkJua1BlRXVjYkJzdTlJS3VwYzBZ?oc=5",
+   "summary": "Jensen Huang Returns to Nvidia, But That Doesn’t Solve All of Nvidia’s Concerns Carson Group",
+   "published": 1796059096,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796077667,
+   "id": "e2157e5dd977eda1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c6721be4cfa58e3": {
+   "title": "Markets price Fed rate hike as Treasury bill yi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ25uV3Q2SkcwTTV4VU9QVjFGYzdMWmpTa1JtTGxla1g5d011WWM2RWR3R182ZjNnQUllZkRISDI5b1NiY3VlcjVzTlRzZGpCZzNXcTVnSXF2azR2RFRYUWFpZE1ZQnl6bXI5YTRTSmp3Slp2QXVJY1ZMdVJib1Nrel9UVUFPcm40ZU9CZnRMbGFEUUhS?oc=5",
+   "summary": "Markets price Fed rate hike as Treasury bill yi... Pluang",
+   "published": 1796067401,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796077667,
+   "id": "9c6721be4cfa58e3",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
