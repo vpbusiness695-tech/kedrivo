@@ -23445,7 +23445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23759,7 +23759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2eda815f3e9b0887": {
    "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Yahoo Finance",
@@ -24712,7 +24712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "15ca4c1ea2784ea2": {
    "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
@@ -26239,7 +26239,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "946666074d6049ed": {
    "title": "Mercado Bitcoin Restores Order-Book Trading After Hack - The Defiant",
@@ -26484,7 +26484,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3997401d2c01257d": {
    "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
@@ -26930,7 +26930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "21c7e010db78b8d6": {
    "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
@@ -27219,7 +27219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76c8f11ff84f6b94": {
    "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Yahoo Finance Singapore",
@@ -27356,7 +27356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "07f20459137bc255": {
    "title": "Ethereum Price Forecast: What Lies Ahead as ETH ETF Outflows Exceed $3B and BitMine Faces a $10B Loss? - www.tmgm.com",
@@ -27436,7 +27436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28119,7 +28119,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4cea5e42059f2767": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -28646,6 +28646,427 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "75c1e8cba5530577": {
+   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+   "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+   "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+   "published": 1796077174,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "75c1e8cba5530577",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "650b5bcfc98f6f1f": {
+   "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
+   "link": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
+   "summary": "▶ Bitcoin Magazine $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796074224,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "650b5bcfc98f6f1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6ee1f70fefacd6e8": {
+   "title": "Fluid Details Pricing Flaw That Prompted DEX v1 Pause",
+   "link": "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause",
+   "summary": "Smart Debt swaps on Fluid’s DEX v1 remain paused. Fluid expects them to resume in about four days if the proposal passes and the fix is installed after the timelock.",
+   "published": 1796077129,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "6ee1f70fefacd6e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60709317d281f233": {
+   "title": "Nvidia Requires Neocloud Customer Lists for GPUs: Report",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-requires-neocloud-customer-lists-for-gpus-report",
+   "summary": "The Information says Nvidia’s legal team set a 51% guideline for China-based AI customers. A new US remote-access provision looks instead at who can access computing power and how much is made available.",
+   "published": 1796076785,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "60709317d281f233",
+   "score": 0.291,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d4b1bb539578d2f1": {
+   "title": "Bitcoin has worst month since 2022 - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkhWRTM4TWtMcjdvM2pPVVVmS0prLW1oMm90MU1KR0dvanpZOUUxOVBxLV9nLS1yN0dSUFEwUktxd0x6YVRubUdyOWFrSmdoa3Nsb0l1V2hSU285V3A5SXdNd1NoMVIyX2V3QS15bDZEcmd4ajhVN3hqaFhIc0Fwc3VwUQ?oc=5",
+   "summary": "Bitcoin has worst month since 2022 CNBC",
+   "published": 1796074054,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "d4b1bb539578d2f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87026cc0dc2b823d": {
+   "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQm9yWnRQTnd5TDFTLVIzU0RrR04yZnVLRUdja2s2ZTlYNlNNeWFkRVpDMzI2OHRVaTZJdEVTT3FJQjNFQ3JjTUtCY1pSaHd3V0tlN1RPdW9JNXpYWkh2UDE0WkNBV2gxY25sYTNTRGRtY3ROc3RKdHFTXy0xN3BCS2xDVmNGRkJNZU02UDJLZVFqdkZq0gGgAUFVX3lxTE56WUx3RUNzLURiR0NmeDBnY2pHelptSG8xNEtzZ3p1SzVUZGFMYmlPdlRPck9lTUlUdlVLWUJfWGcybkJ2cXBNZ1lmeWRIdFVWRktYQlBJN0htOVNEYjQ4anF5dWJLdUlCenpGdFJEcm1KWm15Um1rZDd4WHJwV3VLQUl0bE1pSFRkNTZWYnVrYjk3eWZUSmJOVm9jcGRXS0o?oc=5",
+   "summary": "Bitcoin Update: Is Demand Still Disappearing? FOREX.com",
+   "published": 1796072837,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "87026cc0dc2b823d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "690853420d0f64ff": {
+   "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlZxZEc2SEpnR1EyZ3lJdXBwVWhNN3RVTWx6OHRNcnBSUkRFM2Y4aEVWWWowSGhIcVI0TW5fSkxNMzRLdFdLVU94WXJocUtkdm1FT2xnckVkaUVXSDcxeWM4TlFmbnhHNmRUcHZHLXBMVjJKUV9JRnlfMnJzM2RNN3BqNU5CWFhOa0J1UHdEbFlocDFkTFNPaEVWYTlTQlZURGJIZGotckVDdXA0bGc?oc=5",
+   "summary": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom Bitcoin Magazine",
+   "published": 1796074224,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "690853420d0f64ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cfc2969956a59dae": {
+   "title": "Bitcoin price falls below $59,000 as Strategy exits the MSCI indices - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVAyVDhRSTdIOF9fLXlXcm9sMmphdHNXU3JmYWVtZTVXanN0dkJ6ZjBsX3Btc0dzRFN2eGFfY3ZRbnhVMkFLcVpUTnhNaFp6ZEdybXlrY0JqVkY0VjMxYnlDZXV1Z2ZMaHBidjRzQ3pCcWpJVHpJbURRbF9wdmJHRDNGSlY?oc=5",
+   "summary": "Bitcoin price falls below $59,000 as Strategy exits the MSCI indices CryptoTicker.io",
+   "published": 1796066555,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "cfc2969956a59dae",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a01ec12b292e1fb": {
+   "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROGVfYS1iZXIyblpRaHlFX2p1THZCck50ZFpCM01HVEtETGRGX3FHY0JDYnhBMUY5U0M2ZG5jeGJJM0drcEdlY0U2RU1mS2lzTWVZc2lONTBXQQ?oc=5",
+   "summary": "Ethereum Holders Pass 215M While Price Lags Cost Basis Cryptonews.net",
+   "published": 1796077079,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "4a01ec12b292e1fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5376f86c1a31a416": {
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ON2xZUUgxV19IWFpkRE9pZUY0Tlk4bnVnaHpBam5oclFkaGRqeTJuZHZsa09zWDVEV0JyTGlmdTNqOWlSUDk1YVA3T3pkUUZyWmFtdU9IbnUwUQ?oc=5",
+   "summary": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe Cryptonews.net",
+   "published": 1796076452,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "5376f86c1a31a416",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b3decba714ca7d8b": {
+   "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jR0FOcXBGd3lwZ3A5eEh1Uno0SmZvZzFTMXFqMnY1NDNZTk1TcXRPOTkwVFlJNXlBQ1pCX0hDTzNlQUg2LWF5b01qN3dPSlpTV0d6bkktTUU?oc=5",
+   "summary": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana Cryptonews.net",
+   "published": 1796077105,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "b3decba714ca7d8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32c1a9e874b37fcf": {
+   "title": "What Is RWA Tokenization? How XSolut Is Bringing Real World Assets to Solana - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcGJhS1g5b1o5cUVXRGlEU3JjVkNxTVRjYXZoTldtYUtsT21TeFBQakktNEFkZXhJdGxrZGczVXdyZmE5MW84dDUwcnczbnZxUXhjbzNvcHg0M3p4YWZsdEdLOUJ3ajh5ZHBndGI1Yi1XQ3pIeWNRWTRFeXRESVdGbFZZc3pBckotWnpXekdNWVRfWE1GQTdqc2hQb0U4VWxoR2hFZ2NKOXBkbzVnekljYnFxM1VBd2FSVEs2OHN5YjR6TUNyempsakdKVUdqVkFSQWc?oc=5",
+   "summary": "What Is RWA Tokenization? How XSolut Is Bringing Real World Assets to Solana WEEX",
+   "published": 1796042167,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "32c1a9e874b37fcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a91da01fd335fcb8": {
+   "title": "XRP price at Nov 30, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1ENjZKaDlZczBndDJZcTVNblFobUFmOGJxZFRDRTZfWGNmTzJ0RnU0YkE2eXV5TWlxY19vbjh1Q21jeDViYkU1S09TYVZwZmd3eGlzd01GUGJ5bDFGTVJ1N2JGb1otWEJPaERSOW1oUDVnbW8zX2x4U0NHTmJsSTdYdkxjMmx6VEs3amV6b3RxbUp4ZmhsUTBvVTAySkRXUTZsbkIwNzBtOHN6bWc?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 6pm EST Crypto Prediction Market Robinhood",
+   "published": 1796076202,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "a91da01fd335fcb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a1b35ffe0e5ccf85": {
+   "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMTZLWXdKS2dtU3ZSN214c3ZDUDZkMmRwVUtBX2c4bU10dTZwdHZiVlZlYWtuTXI4R3BNTENBQXF0WDB4Z3cwbVJGTk1BOHdSTWtmWTJSdm5fenhoNmlrb3RuTm9DNzZweGs3T0xXVEh6bThqVUdXV20zcFdIUjJaNHJGOHhILUpCd0pqUGNUMVU4cDdlbHU1ei1JVHFCVEZFVk1TWVAwZW82NFVpaXMxbm1qdFpFbzhpVkI3Uml5N1VyY09fdjRZUG9SWQ?oc=5",
+   "summary": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows TradingNEWS",
+   "published": 1796076541,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "a1b35ffe0e5ccf85",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f2549e3fbc361d3a": {
+   "title": "XRP Clings to $0.93 as ETF Inflows Return and XRPL Lending Launch Puts $1.13 Upside in Focus - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajBzeHhJZkhWNm9RYWN5ek9GczJJTko0dE1KRDFJSm14R2pRTU9kbTE5LUNMT1lKMUItUGZYeGhUNlNhQjdhT1lvc0tYWi1MNHZiMkY5M1h1WjVwMnRtdW9Zb2o2cG10UXgwTG1DMHlwcTNjcHZ0ZTMwYVZGZGNEbjh5RGVEUmZRdUtkNHFzVExjd1FwelRCM3ZsSnctbUIxMTlJODBZd1VLSDZMQTQzdUpHS2tFc0NMQ0JyZW1BUGVHWXFpdEE?oc=5",
+   "summary": "XRP Clings to $0.93 as ETF Inflows Return and XRPL Lending Launch Puts $1.13 Upside in Focus TradingNEWS",
+   "published": 1796063491,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "f2549e3fbc361d3a",
+   "score": 0.855,
+   "words": [
+    "inflows",
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "46333f36e5cd9265": {
+   "title": "XRP Leverage Drops to Two-Year Low Ahead of Ripple's 1 Billion XRP Unlock - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1JpTzJfQTRKd0tHcW9Xd3lqR0RDa1pUZm5sOGVvaUJpNUdfYnc3Y211ajBJcVpqNUMxU2VWdE1raFBheEFQMWo2Z1pRZnhsVlIyWVE3dFRRbEh2d2Zkc3o0N0hUVEVQcmw4SGFhS1lCaWdibGJyUkU4OEo5eHM3dy01b2dQS2tvUWtUZUdUbG5xd9IBlwFBVV95cUxPRmVhSl9iTFhfQ0o5cXpaaDBSNERLdHBaM0ZwSWFuS1J2dnpuVXVETlBVeUh2TnY1dWlMd1E5eWdsYXM0UWtTRGpRVWZFUUNqY0R6Q0VnOVRKWFF5YjhEUFN6dHpMNlZuYVFlSzFSNDduZWVmZ3RiMTFxT0dVVzNWMW5ldmZjbkd2MERHWklfY3JxNFJwd1Br?oc=5",
+   "summary": "XRP Leverage Drops to Two-Year Low Ahead of Ripple's 1 Billion XRP Unlock U.Today",
+   "published": 1796033925,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "46333f36e5cd9265",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b30409ddc66f8b43": {
+   "title": "Sell Polygon (POL, formerly MATIC) for Cash - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HYTBDck9VcW1zMHd2MUxONURYTW1ic2hPOXJyU0FVUHZfZDZSbGN3ckZzdEluUXJrSGczQUo3S1JiZGFlcnFySA?oc=5",
+   "summary": "Sell Polygon (POL, formerly MATIC) for Cash Bitcoin.com",
+   "published": 1796058596,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "b30409ddc66f8b43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a34a66e2c3671790": {
+   "title": "Bitcoin Options Shift: $403 Million in Positions at One Strike - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTdaVmRqdGUwN19XcHpSV25Ub1Y0Nnl2emNrV3NHNF9objk1Mll2MEdacTZEN1VsSnVNaDRqVnowa1NqdjVIdGIydzlwQ28yZVhySm5sei04V2ZxLUxhZFYzYTgwMFo1NDNXdUZlUUFPMGxMWmFLTHE5U1dCYzlhSUNXZDROYkJHVnA3V180aXJFRVVsOTBTY3BvZG5GbmVO?oc=5",
+   "summary": "Bitcoin Options Shift: $403 Million in Positions at One Strike Koin Bülteni",
+   "published": 1796039231,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796077259,
+   "id": "a34a66e2c3671790",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14daa195b56716ed": {
+   "title": "Russia Imposes Six-Month Crypto Restrictions On Foreign Investors: Report - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMHlFTjNHZmZ6V2lUMEMtdWZZOEJ4eklVaUlIRjc3cXhXUGRpRXRZcjQwTTdKSzZibDNQdm9YTHF4OHdLTWw4YzNfWlBvR0Z5eVBQNUx1aU1QZ1RCNzdwN1JOSU90MG5Vd0ozX1o5VkFZWDJIeE5lNGdXRXo?oc=5",
+   "summary": "Russia Imposes Six-Month Crypto Restrictions On Foreign Investors: Report TronWeekly",
+   "published": 1796076799,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796077259,
+   "id": "14daa195b56716ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb869f7882d1c0dd": {
+   "title": "We asked readers if Jensen Huang deserved a second chance as Nvidia's CEO. Most said no. - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTVQR1RCZVVhRmt4S0paMDhsMVBfMjZRV3NfOHpoSWdZOElZMkRBOTZRRW1RbG9iZ1pmQWd2SWhSWThSTkloUnptaUF1emtMb01iYU9EMGNFVEwxbzBTczVUeHk5LU85MFFXa1c3NngtdnRTQUpvcDdOQ0g1NGY4ak5BYmc1YmY1MDBjUXk3a2JrdWlEMnVhemlEb3A?oc=5",
+   "summary": "We asked readers if Jensen Huang deserved a second chance as Nvidia's CEO. Most said no. Business Insider",
+   "published": 1796074560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796077259,
+   "id": "cb869f7882d1c0dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "897dd7aedf24efe8": {
+   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
+   "summary": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify Investor's Business Daily",
+   "published": 1796076000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796077259,
+   "id": "897dd7aedf24efe8",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3994f767ecdb3460": {
+   "title": "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcDQ0ZmZ6eDRyb08tYTJJRllMZlN4RklNUTlLdEtCY0tHRXprWXR6NGNtRjlQT3F1SU11ZXpDdHdKTnEtM0s1bWN5UVR3c1l5U2MxQmZRY1hOeUlUaVNfX1g1bUpNUGdjVWI1M0x0eVFzUHBfaFN3T2xKUkNoeTJQY0hMRXFHU0JQZ1dKa01PdlFyVmJsRXFpTXZZZzBGWlVXMDZ6WGFlNGxSeVk5OXBuNG9PTGctNUY0bkNKZEMwUmFJd2NNYmo4MkhjNXNCVWlVd3I1cDUwbHdxT1J0STdmcGswYllEODBWekdXWEhfSEp1VzZ0OGc0TGdoZmF6S28?oc=5",
+   "summary": "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike 24/7 Wall St.",
+   "published": 1796068980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796077259,
+   "id": "3994f767ecdb3460",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

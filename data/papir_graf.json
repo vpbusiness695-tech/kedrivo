@@ -6,25 +6,25 @@
    "coin": "DOGE",
    "direction": "long",
    "entry": 0.057986,
-   "sl": 0.05726801955290307,
+   "sl": 0.057986,
    "sl_initial": 0.05726801955290307,
    "tp1": 0.05906297067064541,
    "tp2": 0.059421960894193875,
    "tp": 0.059421960894193875,
    "qty": 50083.99958292016,
-   "qty_open": 50083.99958292016,
+   "qty_open": 25041.99979146008,
    "risk_usd": 40.0,
    "notional": 2904.17,
    "entry_ts": 1796062862,
-   "checked": 1796076666,
+   "checked": 1796077259,
    "reason": "„Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar“; sentiment DOGE +0,04 (10 zpráv za 24 h); trend: cena 0,0580 $ nad 50h průměrem 0,0572 $; RSI 14: 55",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 26.72,
-   "last_price": 0.05856,
+   "tp1_hit": true,
+   "partial_pnl": 26.97,
+   "unrealized": 50.3,
+   "last_price": 0.05904,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -35,11 +35,12 @@
    "sizing_phase": "A",
    "news_source": "Google News: dogecoin",
    "news_title": "Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar",
-   "fees": 1.452085,
-   "slippage": 0.580834,
+   "fees": 2.191612,
+   "slippage": 0.876645,
    "funding": 0.0,
    "funding_ts": 1796062862,
-   "base_risk_usd": 40.0
+   "base_risk_usd": 40.0,
+   "tp1_ts": 1796077080
   }
  ],
  "closed": [
@@ -109,14 +110,14 @@
   ],
   [
    1796075460,
-   1986.72
+   2010.3
   ]
  ],
  "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796076666,
-  1986.72
+  1796077259,
+  2010.3
  ]
 }

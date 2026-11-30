@@ -11,7 +11,8 @@
    "book": "moje",
    "confidence": 4,
    "why": null,
-   "plan": null
+   "plan": null,
+   "plan_asked": 1796077259
   },
   "10": {
    "sid": "10",
@@ -25,6 +26,19 @@
    "why": null,
    "plan": null,
    "plan_asked": 1796076666
+  },
+  "5": {
+   "sid": "5",
+   "coin": "ETH",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796052670,
+   "trade_id": 1,
+   "book": "moje",
+   "confidence": null,
+   "why": null,
+   "plan": null,
+   "plan_asked": 1796077259
   }
  }
 }

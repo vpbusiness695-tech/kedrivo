@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 1550.64,
    "entry_ts": 1796076086,
-   "checked": 1796076666,
+   "checked": 1796077259,
    "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.68,
-   "last_price": 6.509,
+   "unrealized": 19.08,
+   "last_price": 6.544,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.01,
    "notional": 839.69,
    "entry_ts": 1796076666,
-   "checked": 1796076666,
+   "checked": 1796077259,
    "reason": "„Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto“; sentiment BTC −0,04 (131 zpráv za 24 h); trend: cena 58 983 $ pod 50h průměrem 59 347 $; RSI 14: 51",
    "quality": 65,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.59,
-   "last_price": 58983,
+   "unrealized": -4.23,
+   "last_price": 59239.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -114,6 +114,63 @@
    },
    "base_risk_usd": 20.02,
    "orig": "papir:8"
+  },
+  {
+   "id": 4,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.942499,
+   "sl": 0.9322875121085064,
+   "sl_initial": 0.9322875121085064,
+   "tp1": 0.9578162318372405,
+   "tp2": 0.9629219757829873,
+   "tp": 0.9629219757829873,
+   "qty": 860.0823452211938,
+   "qty_open": 860.0823452211938,
+   "risk_usd": 9.91,
+   "notional": 810.63,
+   "entry_ts": 1796077259,
+   "checked": 1796077259,
+   "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.57,
+   "last_price": 0.942499,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar",
+   "fees": 0.405313,
+   "slippage": 0.162125,
+   "funding": 0.0,
+   "funding_ts": 1796077259,
+   "trailing": true,
+   "atr": 0.006807658594329116,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.91,
+   "orig": "papir:9"
   }
  ],
  "closed": [
@@ -192,14 +249,14 @@
   ],
   [
    1796074272,
-   2000.06
+   2004.25
   ]
  ],
- "next_id": 4,
+ "next_id": 5,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796076666,
-  2000.06
+  1796077259,
+  2004.25
  ]
 }

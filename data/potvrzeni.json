@@ -59,6 +59,27 @@
      7
     ]
    ]
+  },
+  "XRP-long": {
+   "coin": "XRP",
+   "direction": "long",
+   "since": 1796077259,
+   "until": 1796084459,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     9
+    ]
+   ]
+  },
+  "BNB-long": {
+   "coin": "BNB",
+   "direction": "long",
+   "since": 1796077259,
+   "until": 1796084459,
+   "status": null,
+   "trades": []
   }
  }
 }
