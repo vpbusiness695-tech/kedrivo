@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 1,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1640.04,
+   "sl": 1657.999270899954,
+   "sl_initial": 1657.999270899954,
+   "tp1": 1613.1010936500693,
+   "tp2": 1604.1214582000923,
+   "tp": 1604.1214582000923,
+   "qty": 1.1136309548096077,
+   "qty_open": 1.1136309548096077,
+   "risk_usd": 20.0,
+   "notional": 1826.4,
+   "entry_ts": 1796052670,
+   "checked": 1796052670,
+   "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": "5",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1640.04,
+   "sign": -1,
+   "kind": "moje",
+   "late": false,
+   "blocked_at_entry": false
+  },
+  {
+   "id": 2,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58820,
+   "sl": 59440.55468326942,
+   "sl_initial": 59440.55468326942,
+   "tp1": 57889.167975095865,
+   "tp2": 57578.89063346115,
+   "tp": 57578.89063346115,
+   "qty": 0.03222923062094858,
+   "qty_open": 0.03222923062094858,
+   "risk_usd": 20.0,
+   "notional": 1895.72,
+   "entry_ts": 1796052670,
+   "checked": 1796052670,
+   "reason": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,01 (91 zpráv za 24 h); trend: cena 58 820 $ pod 50h průměrem 59 542 $; RSI 14: 37",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "6",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 58820,
+   "sign": -1,
+   "kind": "moje",
+   "late": false,
+   "blocked_at_entry": false
+  }
+ ],
  "closed": [],
  "equity": [
   [
@@ -16,11 +75,11 @@
    2000.0
   ]
  ],
- "next_id": 1,
+ "next_id": 3,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796052161,
+  1796052670,
   2000.0
  ]
 }

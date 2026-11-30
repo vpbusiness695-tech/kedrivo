@@ -4412,7 +4412,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76fa09a34b43c475": {
    "title": "Trump Is Bullish on Nvidia and Huang. Why the Shares Are Still Struggling. - Barron's",
@@ -4448,7 +4448,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "316c794bc09a3f6d": {
    "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes",
@@ -4854,7 +4854,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6a1ee43988dfb30c": {
    "title": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market - The Motley Fool",
@@ -5296,7 +5296,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1e71cf4d7022a4e1": {
    "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - Yahoo Finance",
@@ -7152,7 +7152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "da969c4491c1e24e": {
    "title": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - Yahoo Finance",
@@ -7940,7 +7940,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "27fcabd8be9b3e9c": {
    "title": "Nvidia vs. Broadcom: Which AI Chip Stock Is the Better Buy for 2027? - The Motley Fool",
@@ -9259,7 +9259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6ca64c4e0e0ab30": {
    "title": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC - Coinpedia",
@@ -11232,7 +11232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3375375caeea1245": {
    "title": "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
@@ -12340,7 +12340,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "95bc24c382d92077": {
    "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027 - Yahoo Finance",
@@ -12391,7 +12391,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ef5f8300c600ec49": {
    "title": "NVIDIA Is Down 28% in a Month Despite Cathie Wood's 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now? - 24/7 Wall St.",
@@ -12811,6 +12811,356 @@
    "words": [
     "weak"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cc7ab96ed30fcdd": {
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+   "summary": "",
+   "published": 1796052316,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "7cc7ab96ed30fcdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "389da1590fbeb7ee": {
+   "title": "Microsoft Keeps Agent Framework Repository Offline",
+   "link": "https://thedefiant.io/frontier/ai/microsoft-keeps-agent-framework-repository-offline",
+   "summary": "Microsoft says two unauthorized Python releases contained credential-stealing code. It advises anyone who installed either version to rebuild affected environments and rotate credentials.",
+   "published": 1796052322,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "389da1590fbeb7ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ea77c82fb7123c3": {
+   "title": "XTEN is available for trading!",
+   "link": "https://blog.kraken.com/product/asset-listings/xten-is-available-for-trading",
+   "summary": "We’re thrilled to announce that XTEN is available for trading on Kraken! Funding and trading XTEN trading is live as of Nov. 30, 2026. To add an asset to your Kraken account, navigate to Funding, select the asset you’re after, and hit ‘Deposit’. Make sure to deposit your tokens into networks supported by Kraken. Deposits […] The post XTEN is available for trading! appeared first on Kraken Blog .",
+   "published": 1796052624,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1796052670,
+   "id": "3ea77c82fb7123c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4848200497d94a09": {
+   "title": "Bitmine Buys Record 71,179 Ethereum in 2026, Tom Lee Cites War-Time Value - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUlVMG1pamZmMHluVFc1c0pEZWJzcWtENkhOZHRWS2V5LUlHbVZpcEZnYVVGeUJMdlNPQWhuWHBaUnhFSHNRajlhZnBrUDdfcHk0amFtMXl3S2xVV1ktRmZnSG0tWkhxak1NNkdJUThuaEdVWWQyNmt0Z0tVb09vWWlqQ2J6NjF0eExCQWJObUI5eDZoZGstYmVYdWp0VEpXVUtwcEdvWWl1ZEY0ZEhqTDlrcw?oc=5",
+   "summary": "Bitmine Buys Record 71,179 Ethereum in 2026, Tom Lee Cites War-Time Value CoinMarketCap",
+   "published": 1796024839,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "4848200497d94a09",
+   "score": 0.751,
+   "words": [
+    "buys",
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0888e58aadeea0f6": {
+   "title": "Ethereum’s November rebound fades as ETH sinks to $1,633 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVa0tCVlc3RjV6NHdRNXNfa3k4MTlVSVZYSW55cEFUMWVyWloxVjE0cHFrSUtKdGY5a2pfTDFjQUZTODFESVp1a014Z19Sdmo0V29mZmZac1pqNVlGbEZkS1BQc0xpZ1hsaVV1NEtHdw?oc=5",
+   "summary": "Ethereum’s November rebound fades as ETH sinks to $1,633 Crypto News",
+   "published": 1796052248,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "0888e58aadeea0f6",
+   "score": -0.149,
+   "words": [
+    "rebound",
+    "sinks"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ad284446d8041b0": {
+   "title": "Bitcoin Falls for the Eighth Week in a Row as the DXY Rises: a Trader Weighs Possible Market Scenarios - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3NTcjZYdEFnZktTVS1OZTl1ZC1xUF82czNTVmN5MExIc01WbU9rRzNaclpOMkZ1N3VtX1hOZWRtZXB4M1VfLWxHOERIeXRzSDBUSW5Jc09rLVljSlRwRklFNnItZXdHWnBZT0dmRjYwS2ljMzNWYUwxbHI3ZWpQR3I2QnpuQ180N2FPWkhOQ1FCNFVPdHdEM2lSeE95enlYZEp1Zm80dkRVXzFWb1hZb3hWcnNfWG5GOTAzR0lxTXRfQXBCY2c?oc=5",
+   "summary": "Bitcoin Falls for the Eighth Week in a Row as the DXY Rises: a Trader Weighs Possible Market Scenarios Incrypted",
+   "published": 1796039465,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "5ad284446d8041b0",
+   "score": -0.075,
+   "words": [
+    "falls",
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc7739f86a15019c": {
+   "title": "BitMine Buys 7,640 More ETH, Lifting Holdings to 6.09 Million Tokens - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGZJWi1ZTTRzOVR4c3VpX1BvN2h0TWQxNXdsZEExZ3JCX2Z1TjdmbU55eE8wX2lQSEhjTTRiUElBZFRnVVBPa1BlYjh2dUJVcFo5REt5V2drNUpodFZqaFNaN1EtQURsT2NOYnJ1djYwNXdEUm1IdlRyTVZpMGJGc1Fjd1liNEowTV9xYndDdnl4em5wVWpLdw?oc=5",
+   "summary": "BitMine Buys 7,640 More ETH, Lifting Holdings to 6.09 Million Tokens PrimeXBT",
+   "published": 1796047343,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796052670,
+   "id": "fc7739f86a15019c",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a04b6674387d335c": {
+   "title": "Russia 2026 Crypto Rules Restrict Unfriendly Non-Residents While Licensed Domestic Trading Opens - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObWlfYXRTaC1FdHN2SmNfU3NYczZfOThTcWwwam9QY00wa2NBMVFLZWRPX2RXaGd1RTRENk5Sc3o1REM3YnUwVFI2ZWJJbDIzNE1OV1I4SVdSQXpXcXdoblNWd1pSSTllVTg1R1ZDMUVOc2hUNy1xZldoYWNyc3hRS1Q4VG51Nll6RGozUGcwbXVpZXc0WHpUVGt4Y2pNR2prNnVHakJLR2tWaUthQWhQQXZOMmFYOGI4QndlNmVOdlppQWJVT1U1bGhXb3Z5SEtwY3c?oc=5",
+   "summary": "Russia 2026 Crypto Rules Restrict Unfriendly Non-Residents While Licensed Domestic Trading Opens OneBullEx",
+   "published": 1796042689,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052670,
+   "id": "a04b6674387d335c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "345d9b5767fa1c17": {
+   "title": "Bitcoin Price Prediction: Will BTC Hit $100K In Q1 2027? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlkxVGVMNGhvV0F2RjdwMWFUek03Mlk3Z2RmMEI3ckt4XzdJZkh2ekY2cXM4aUFPZ0FKbzVyNnhoRUEtSmVyQUtWWTBZTVJLNVhqNjVZT3VoZi1yUFBkYloyMUZMczZyTC1BSWJkUjBrWUhsSTJFenVaMnJFd3RJNEtxdmUxTlB5UEpRMmphOE5RWHVnSlVlQUlwVGpDQdIBngFBVV95cUxNQlkxVGVMNGhvV0F2RjdwMWFUek03Mlk3Z2RmMEI3ckt4XzdJZkh2ekY2cXM4aUFPZ0FKbzVyNnhoRUEtSmVyQUtWWTBZTVJLNVhqNjVZT3VoZi1yUFBkYloyMUZMczZyTC1BSWJkUjBrWUhsSTJFenVaMnJFd3RJNEtxdmUxTlB5UEpRMmphOE5RWHVnSlVlQUlwVGpDQQ?oc=5",
+   "summary": "Bitcoin Price Prediction: Will BTC Hit $100K In Q1 2027? Coinpedia",
+   "published": 1796043947,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052670,
+   "id": "345d9b5767fa1c17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a81dc219eae1db70": {
+   "title": "A UK bill could help recover stablecoins from self-hosted wallets - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTF2NDFJdllQcm4zOFJKZEUxWXN4b2ZyUS14XzBqQWJqRXVkTVVIR0g5YUpIZm9ZWEJOTDFsQlNmNzc2a19aZXJpbk9xbjFQVjBIamZJLUJZSU1WeWcyeDNqcUhMS3EyOW5UYUJfYXdBNncyZzJ1NzFXR2ViYjhXSWk5UWowT2V1Tlgya3hBYnlYRXRF?oc=5",
+   "summary": "A UK bill could help recover stablecoins from self-hosted wallets CryptoSlate",
+   "published": 1795983047,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052670,
+   "id": "a81dc219eae1db70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8031d763ec037d02": {
+   "title": "DWF Labs Reports $9.3 Billion Stablecoin Card Spend As Private Crypto Funding Falls 7% - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnJuampIRmhSQkZkVU9DNkM5Mk5UQ1lnSHF0T1pEdHJnQk9MTm9iTXhESmVzbGp5R3dhcjFWRFA0VDg5MTJTcE1wUTVmZGxnSTNuQTRiSk5sOTJDckdpbW9sUW1acGdVTnQxRVF6LW9LNXZOV1BkbW5POXhTQURaRlhZNk5yck5GcFhPbS1uMnJkYlMzSDJ3eng3cVd6dTdOZTRzUnV2TFNDYzZueHJPM2JZWW5Hc3BXY0g3Wk1yWVExdw?oc=5",
+   "summary": "DWF Labs Reports $9.3 Billion Stablecoin Card Spend As Private Crypto Funding Falls 7% OneBullEx",
+   "published": 1796043898,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796052670,
+   "id": "8031d763ec037d02",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e93ceff04a214ed5": {
+   "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings - Daily Gate City",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdV85NGF3THlYWWl0b1VIZTczemRWaFpibFZRZTdKWUpjdGpqaC0waWZVRUxJUEhlRE5qdkZqSUFQNERicWtqbVRuNm1pbVFjeWJJRndHZlBHVkJxS2ZJckF6MHZXYmNXVkxva0FfcXVZNzJIQnFPWm1nOWpwREI1U3hNWENxaVZ3MnVZM0FmS2J0OGVIVHBHdzVnWHk0WklRWmM4d2tZZTg3MUM2TE5MMHk3NEdWMjRKOUV0WnlpaFlCcXVkRy1iS1oyOEtRS3o2ZjBqUnBadDNuWlVnalZJdG96NFpiZlRfQm83MW9TaE85R0J5eVNoWVlR?oc=5",
+   "summary": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings Daily Gate City",
+   "published": 1796050078,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "e93ceff04a214ed5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14aa117216f48548": {
+   "title": "Stocks bounce in risk-heavy week, Nvidia back in spotlight - Miami Herald",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WZU10VG5td3NVOWFpb0t1SWtUenNzeGRMSGcwS2dObkRFazBGNWpWcU9HQ1plMDVSOVV0TXVJOV9rNS1HeDkxcHdsVkxROTY0bDBiOVBPRDdVbW03SHZiWFU0cWRhR2szdEk0QncyelU?oc=5",
+   "summary": "Stocks bounce in risk-heavy week, Nvidia back in spotlight Miami Herald",
+   "published": 1796033649,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "14aa117216f48548",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ed690c717f3f048c": {
+   "title": "Nvidia Stock: Congress and GTC Collide This Week - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVJjT25yWW5pNGNjYjlDeHNCYnRVb2d1dlBaeHg5S3FQeUMyWnQ3THZJdUNMSm9EZWEyR1NfR0hFMEJYS0FhN1ZUUVo0S09udS1WLWlNUV9JQ0ljWEhLc0RrTDhyZTBxOVJDb2ViNE82UXZNbDQzOERIQzltTDlVZ0lsV01FelVVUWFQbFZLSE1iWGdNTm1ZQnBTSTFQYWFfYTZNMGdZSTFxTFYtZDItTWs5eHlvd0UtRC1CT0pRT2pSOHNudzhVb0QyWGRDTzA?oc=5",
+   "summary": "Nvidia Stock: Congress and GTC Collide This Week The Globe and Mail",
+   "published": 1796035925,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "ed690c717f3f048c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f7f8a13dea0ed373": {
+   "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYmpxMTBJRVNqR0FXZnppWTRwNlZaWTlVN2tYS2ZxN2VqNHpzVWhMZTVxdl9FTHY4LVIxOG4xQzBKS1IxOUxzZl9ySDhYeHphYmNLU1pjbWdiTG5RSVd3WGxQMzNJaXRhcHVMX1dSeFprTVdGS2VqX1NuVjVyam5kakFCM00wNUJwYm12aUp6ZnQzbDI5X2dpNUVBUDFDVjV0dm1hS3NHZC1BX3ROSFZxUFdsVWoxcXlJSzlYZ0pFaFhWWVZBXzB2ckdMZm1NSklXdDZBbEtVLVVHSWFBWEJiLUNtSE1BRzhOWHdoNnFCZjhTVms2cnlnV1NHUS1NSmxianY0SWl1c2N1dw?oc=5",
+   "summary": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year The Globe and Mail",
+   "published": 1796034024,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "f7f8a13dea0ed373",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "92d93bdb51736c56": {
+   "title": "California teacher pension fund vulnerable to stock market’s Nvidia-fueled AI turmoil - Lake County News,California",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWEt5YTdqMnBmSzBSZHpIeER2SFpZMUtxTUZDaDFlWXRMV29abXdtSVhqaUQzVWEtejJydXBLdnpFUmg5XzByQ3hjUVdUUjVhTDFjOV95MWxCd2duY3lQdmJ6dk1yWXRVYlpEb1VmUUlPZkxhcm9FSkRZdkh5ZlhWZTZUWWUxZW82TkI5Nkx0UVJ4RkUwTzFUYU5HQzd1NUFFWDc1SnEyMnM2OWRIc2VzX2pIdXE3eTA?oc=5",
+   "summary": "California teacher pension fund vulnerable to stock market’s Nvidia-fueled AI turmoil Lake County News,California",
+   "published": 1796029772,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "92d93bdb51736c56",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8be249bcd5adb7f6": {
+   "title": "US futures rise as Nvidia’s Jensen Huang heads to the Hill - Daily Breeze",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQ204dEJCRUtWWHEyaWpoTTNNc05pN2pLcjNvQUxiNGkxYTdEdXZ6aDRXWU92cmJFOWlMSndGelEzNm8zbUltdklXWUhIUmx4NDgzaVRfandxZDRHSlFwSi1tUmd5VzA0VmJSQlU4enRsOEVLWVZaODd1WnBxZw?oc=5",
+   "summary": "US futures rise as Nvidia’s Jensen Huang heads to the Hill Daily Breeze",
+   "published": 1796045978,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "8be249bcd5adb7f6",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9130120a4003f8d1": {
+   "title": "Jensen Huang's Return to Nvidia Is Both Good News and Bad News for Anthropic - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnVnRXdjUmVZUGY4al9LVVdiUHg5MGVGLUxQVnRPZmFZWWc4Y0UyYV9PeDBucUJfLTN3cjdCWVg3Zmd2OGc4RVVUWmVlS3Y1SlVORkhTV19sdG53R2o0SF9Fc19RVmJweUY3aS1Zb0RKbWVWNW1DQV9QQTZhLVhCa1Z1SkxfZnJkS081WVFvdDc0SDRNNXNSeDhMRzVDcl82UlE?oc=5",
+   "summary": "Jensen Huang's Return to Nvidia Is Both Good News and Bad News for Anthropic The Motley Fool",
+   "published": 1796051702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "9130120a4003f8d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cafd8bd23238cf64": {
+   "title": "Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTFFOSFFUMnVNanN1TTVldHdHUFFZQ3FSVk5MaU5xcEZxOXNOOFZkREZBdmRySE1BbTR4NDcxcGc0VG1SMFZNZ2p5SUNuM000dHhnUDZDdFB3OHYyOUVSM0dJMFF2NkRGaXM4bFF0ZF9uc3lRelE2VkpQdXA4NzZEQ2V4a3JiVFA2QjdsQUVrd20wdjZPWmd6b0ln?oc=5",
+   "summary": "Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings Yahoo Finance",
+   "published": 1796039273,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796052670,
+   "id": "cafd8bd23238cf64",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
