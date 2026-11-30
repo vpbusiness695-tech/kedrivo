@@ -20,7 +20,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "559f6e86deab4cdb": {
    "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
@@ -12718,7 +12718,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "582f564874b1063b": {
    "title": "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
@@ -18994,7 +18994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -19097,7 +19097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fb9dac3a6d60a3ee": {
    "title": "Solana (SOL) Price Prediction: Bulls Still Have a Fight on Their Hands as Spot Rebounds Meet Heavy Derivatives Selling - Blockchain News",
@@ -19767,7 +19767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b4843131be9ea367": {
    "title": "UE Crypto wins cloud mining app of the year award: XRP holders flock to UE Crypto, seeking to earn $3,000 in daily passive income - Crypto News",
@@ -20580,7 +20580,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7f7c3e12487b4ae": {
    "title": "Anthropic’s impending cryptanalysis discovery threatens Bitcoin’s quantum-proof future – reports",
@@ -21937,7 +21937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "08edf50b5dc37952": {
    "title": "Trump-Linked WLFI Hits Record Low, Down 71% in a Week",
@@ -23242,7 +23242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3ebddd91e83b572e": {
    "title": "World Liberty-Linked Wallets Sell $8.4 Million in WETH and SOL - www.tokenpost.com",
@@ -24403,6 +24403,262 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "f7dd2298f7836caa": {
+   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+   "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+   "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
+   "published": 1796064530,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "f7dd2298f7836caa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52fe0453eb655744": {
+   "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
+   "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
+   "summary": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH.",
+   "published": 1796064480,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "52fe0453eb655744",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae14cfc220660ba9": {
+   "title": "Bitcoin Set for November Drop as Stocks Rebound, Options Traders Turn to Puts - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHVwMzRaVXNFYTd6U21GX2dqMFRobVBUZkFZQzZpRFd0bEJjY1lGV09YZmhPRGFkRXRETjc5UVhuaGlrRVBLcGdfOWZmY01uTE5mTHR2dU16QkxXM2JuOG9pMlBYaE5td2FuTEgtc0lyc01sQWpkUTlmRWowNC1UYTNVVG4zbU9SbjRodTJ4d01TWUN1ZE5qLVZYWF9GQTF2bXJ0ZXc5ZGxMbEE?oc=5",
+   "summary": "Bitcoin Set for November Drop as Stocks Rebound, Options Traders Turn to Puts Moomoo",
+   "published": 1796058728,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "ae14cfc220660ba9",
+   "score": 0.149,
+   "words": [
+    "drop",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a832a309a23d734f": {
+   "title": "JUST IN: 🇺🇸 Bitcoin treasury companies Strategy and Metaplanet will be removed from MSCI’s equity indexes after today’s market close. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVpyeFdXRkZMZVk0SlNnWlFwMFkwRlQ3dEZscU5xelJTLXdsekF6N2pzY0M0RmN5SkRxYm54dVhKcFhtRE93V2NyUGZ0alZFUjBzQ2FZOEJsVEpLTm45TVYtVlo1QXJTRkJOa0NiM3RMbXM4dUdBVVhNSGZzcWVNWm9rZUlVYnFnY0hsai1LWm0xSEJKWTRxNUg4OFIwZURaNzVzazBQXy1Uemc3dmVSSkMzbDZqTlNBZ3dzUA?oc=5",
+   "summary": "JUST IN: 🇺🇸 Bitcoin treasury companies Strategy and Metaplanet will be removed from MSCI’s equity indexes after today’s market close. Moomoo",
+   "published": 1796064119,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "a832a309a23d734f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6dec0346e38c1de7": {
+   "title": "Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclVKUFBGYUxpSXVqVUdDcUgzaXJ1UXZfLVYwbTZTRjRvU2ZzWE9hM2N3SmNfSS1JSUdmVTdud0FPdU9QN3VRdU1sb2pNcFh0cE9pemlMYWpTYVFFX1BKdmdLMGVlZTVfbTNJWlVJTXFkVm5kMFZUcDV1d0pnVlB6dUVfWjJlbUR3azhVM1U3M3YzXzhodl9IcU44enFFeTZNX3dJRFNWaVZRSFVJeGpaQkFVd210bHg0RS1Cd2JSXzVzal9RQU5N?oc=5",
+   "summary": "Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K FXEmpire",
+   "published": 1796064186,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "6dec0346e38c1de7",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b11bf791f6ca257": {
+   "title": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHRIbmFGalc2RlNhRXlocDV4N1FsZ1ZOLU9SU0RMdEpNLUp5OHh0U3laTjk2VTZXc01MSWgxa1hxSEhUaURCYkpXVHJrNUVlZmUtdDJqcmRpSkw1RXhNb3lUQ0JMNkZfTW0tNGRfRDIxWWtDb0N3ai1zbnM3RUk3QWk4QUNtWFJsNzdGMzFqazI4dw?oc=5",
+   "summary": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity Traders Union",
+   "published": 1796064094,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "8b11bf791f6ca257",
+   "score": -0.149,
+   "words": [
+    "declines",
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d001ff6f6b108ce3": {
+   "title": "Tom Lee Lauds 'Unmatched' Streak as Bitmine Buys Another 7,640 ETH - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeVhJNm9TenNuUE5pVXBVVGhLWHhTemJHUV95VnNNNUQwNXFTcDBGR2JRZ1U0XzVhbE1GMHRBMUM1b2duSnNBY1FWdWtkaGRhZUt6OTh5VWNxZWppQ2RPeFFIZmhMc1FoVUJaR3AzYTNGdU1nWEFWekQtS2w0OTZsbFI5bWJmOFpSeGl6RE1yeFlGaVBabmlrVHRQeWx0aHRqTURDR0VnZ2t6RkRrc2d1aHZjTm9mTjNWNFdGNWNpcHA?oc=5",
+   "summary": "Tom Lee Lauds 'Unmatched' Streak as Bitmine Buys Another 7,640 ETH TradingView",
+   "published": 1796054526,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "d001ff6f6b108ce3",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "228f25ee72893b25": {
+   "title": "Galaxy Digital leads $103 million SKY deal to help unfreeze Sky's stUSDS lending pool - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeEtVMEowYlNuR0NDTGFvRmlMQnljdXYxbks3czltU3ZHdG9HVm9hdmVkUzhxUTNmbVJSV2xEWVl1RDNSd3JxM0U0ZHpFcHlxenVwLW0wckVadlg1VFE0YUpJSnVMRFRyYnVOcUh2a18yRDRQTjNrQ3ZoS18ySE4xX2k5czczd2xXWHJkV29yY2dTd2dhYXlSZ1ZNc216SHdyXzlINWxNd25iQVg0OXQ4bHFTdTR1R09vZDdIOU5lci0zZzFUeUw3MkJwdw?oc=5",
+   "summary": "Galaxy Digital leads $103 million SKY deal to help unfreeze Sky's stUSDS lending pool CoinDesk",
+   "published": 1796057232,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "228f25ee72893b25",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a019e7ea9d9ee9e": {
+   "title": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2V4Y29EX2cxeXNnWVVFdF9kemZUNXpjc1NITV9HNlgwa1M0dTFIVkNBcmRacl8yTnd2bTloeHNfSEM2S3N3cEN2aS1LZllzYmQ4Vk1nMEJDYWQxb0ZYWmlKOEF3ZDZxbjlwN19PaW1JRGxPUU03TklwOWl6cUhvemdqTGMydWhMcEtmRTcxQk5fTUFZa1ZHNmhqR3AwZ2RmQ2lDZ0UxLXl1Rkl4SUMwZ2JjQlVzUXdoRXc?oc=5",
+   "summary": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain CoinDesk",
+   "published": 1796064314,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "9a019e7ea9d9ee9e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9000cc210e099844": {
+   "title": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSklXVXpKV2prUGhfU09ROGRBTDd0ZWw1WFhBWHc2bmZPcm5yZjE4TXpHUUNGYkczTUdvUDRRdFA3QVBIcEZOZWRxdXE0eHVnajkwS1hoQmRCTHFMVzhka3RfYkF0VzNEVlBkU25vTlpaMXJJeFZRSGIyTnRZOXcyZkZLcTdpa1puV2hOUTV1UzFaNi1u?oc=5",
+   "summary": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. Pluang",
+   "published": 1796064514,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "9000cc210e099844",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7f73a8779ce80fef": {
+   "title": "Ripple's RLUSD stablecoin surpasses PayPal's PY... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzdrc0dCLWJ1LXZtekFFZ0hEOTBBZ1gxd3VJMUlUWkQxVk92dWcxZlg2b05WY2NkT1dOd3pMRDdJaFhmeVpwaTd2ZDBrNEtOR1ZsSmRkZUppWWd5aU5UTVZDUGJkUzQwV2pHRnowcmtHS2pLYXZ1Y2IyVlNxT3REdUVxUlE0ZUVvdzZ5alRqMHhmdmpGOVIwTGRjY1M?oc=5",
+   "summary": "Ripple's RLUSD stablecoin surpasses PayPal's PY... Pluang",
+   "published": 1796063914,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "7f73a8779ce80fef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fc1184a92a49b9bc": {
+   "title": "Ripple USD (RLUSD) rises to 6th largest stablec... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTVoVnNQUXNOakJHQlFtS3hVY0otNVhYcnpJNjFLbGVEQTNJN2dZcFZ6Z01rUjM3X3JHS2dnVkJybjdtVWNBS0k0SGRoeGFtbGhOcm0yZjg5UURDekF2T0tXOWxqblZiS0thRHJUTVNUVzNRbXIyX3gyRUw2X2xTTF8yT1c4SXJYaG9ZMkFaSS1RRXpZNFc0U3dOU2M?oc=5",
+   "summary": "Ripple USD (RLUSD) rises to 6th largest stablec... Pluang",
+   "published": 1796064268,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796064652,
+   "id": "fc1184a92a49b9bc",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1076c95492c39d2b": {
+   "title": "Compare Today’s Mortgage Rates - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
+   "summary": "Compare Today’s Mortgage Rates Forbes",
+   "published": 1796044200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796064652,
+   "id": "1076c95492c39d2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
