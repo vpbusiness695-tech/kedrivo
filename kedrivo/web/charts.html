@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1419">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kedrivo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona.png">
+<link rel="icon" href="ikona.png">
+<link rel="stylesheet" href="style.css">
+<title>Kedrivo – grafy</title>
+<script src="data.js"></script>
+<script src="grafy-data.js"></script>
+<script src="app.js"></script>
+<script src="vendor/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+  <div class="tabs" id="coins"></div>
+  <div class="tabs" id="ranges"></div>
+  <div class="grid cols-3" style="margin-bottom:12px">
+    <div class="card"><div class="label">Cena</div><div class="big num" id="px">–</div><div class="muted" id="live"></div></div>
+    <div class="card"><div class="label">Změna v zobrazeném období</div><div class="big num" id="chg">–</div></div>
+    <div class="card"><div class="label">Ukazatele (hodinové)</div><div class="num" id="ind" style="font-size:19px"></div></div>
+  </div>
+  <div id="chart"></div>
+  <div class="legend">
+    <span><b style="color:var(--up)">▲</b> vstup long</span><span><b style="color:var(--down)">▼</b> vstup short</span>
+    <span>● výstup (zelená zisk / červená ztráta)</span><span>čárkovaně: SL a cíl otevřeného obchodu</span>
+  </div>
+  <p class="muted">Rok = denní ceny · Měsíc a Týden = hodinové ceny · Hodina = 5minutové ceny (zobrazí poslední hodinu, posunutím uvidíš celý den).
+  Cena se na této stránce každou minutu obnovuje živě z CoinGecko.</p>
+</main>
+<script>
+(function () {
+  K.header("charts.html");
+  const G = window.KEDRIVO_GRAFY || {};
+  const D = K.D;
+  const syms = Object.keys(G);
+  let sym = (location.hash || "#BTC").slice(1).toUpperCase();
+  if (!syms.includes(sym)) sym = syms[0];
+  const RANGES = [["rok", "Rok", "d1"], ["mesic", "Měsíc", "h1"], ["tyden", "Týden", "h1"], ["hodina", "Hodina", "m5"]];
+  let range = "tyden";
+  const live = {}; // sym -> [[t, p]] živé body z prohlížeče
+
+  const css = getComputedStyle(document.documentElement);
+  const color = (v) => css.getPropertyValue(v).trim();
+  const tz = "Europe/Prague";
+  const fmtT = (t, o) => new Date(t * 1000).toLocaleString("cs-CZ", { timeZone: tz, ...o });
+  const chart = LightweightCharts.createChart(document.getElementById("chart"), {
+    autoSize: true,
+    layout: { background: { color: color("--panel") }, textColor: color("--text"), fontSize: 14 },
+    grid: { vertLines: { color: color("--line") }, horzLines: { color: color("--line") } },
+    rightPriceScale: { borderColor: color("--line") },
+    timeScale: { borderColor: color("--line"), timeVisible: true, secondsVisible: false,
+      tickMarkFormatter: (t, type) => type <= 1 ? fmtT(t, { year: "numeric" }) : type === 2 ? fmtT(t, { day: "numeric", month: "numeric" }) : fmtT(t, { hour: "2-digit", minute: "2-digit" }) },
+    localization: { locale: "cs-CZ", timeFormatter: (t) => fmtT(t, { day: "numeric", month: "numeric", year: "numeric", hour: "2-digit", minute: "2-digit" }),
+      priceFormatter: (p) => K.num(p, p >= 10000 ? 0 : p >= 10 ? 2 : 4) },
+    crosshair: { mode: 0 },
+    handleScale: { pinch: true, mouseWheel: true }, handleScroll: { horzTouchDrag: true, vertTouchDrag: false },
+  });
+  const series = chart.addAreaSeries({ lineColor: color("--accent"), topColor: "rgba(95,179,249,.35)", bottomColor: "rgba(95,179,249,.02)", lineWidth: 2 });
+  let priceLines = [];
+
+  function points() {
+    const key = RANGES.find((r) => r[0] === range)[2];
+    let pts = (G[sym][key] || []).slice();
+    const last = pts.length ? pts[pts.length - 1][0] : 0;
+    if (key !== "d1") pts = pts.concat((live[sym] || []).filter((p) => p[0] > last));
+    if (range === "tyden") pts = pts.filter((p) => p[0] >= Date.now() / 1000 - 7 * 86400);
+    return pts;
+  }
+  function nearest(data, t) {
+    let best = data[0].time, bd = Infinity;
+    for (const d of data) { const x = Math.abs(d.time - t); if (x < bd) { bd = x; best = d.time; } }
+    return best;
+  }
+
+  function render(fit = true) {
+    const pts = points();
+    const data = pts.map(([t, v]) => ({ time: t, value: v }));
+    series.setData(data);
+    priceLines.forEach((l) => series.removePriceLine(l));
+    priceLines = [];
+    const marks = [];
+    if (data.length) {
+      const t0 = data[0].time, t1 = data[data.length - 1].time;
+      (G[sym].trades || []).forEach((tr) => {
+        if (tr.entry_ts >= t0 - 3600 && tr.entry_ts <= t1 + 3600) {
+          const long = tr.direction === "long";
+          marks.push({ time: nearest(data, tr.entry_ts), position: long ? "belowBar" : "aboveBar", color: long ? color("--up") : color("--down"),
+            shape: long ? "arrowUp" : "arrowDown", text: (long ? "Long " : "Short ") + K.price(tr.entry) });
+        }
+        if (tr.exit_ts && tr.exit_ts >= t0 - 3600 && tr.exit_ts <= t1 + 3600) {
+          marks.push({ time: nearest(data, tr.exit_ts), position: "inBar", color: tr.pnl >= 0 ? color("--up") : color("--down"),
+            shape: "circle", text: "výstup " + K.usd(tr.pnl, true) });
+        }
+        if (tr.open) {
+          priceLines.push(series.createPriceLine({ price: tr.sl, color: color("--down"), lineStyle: 2, lineWidth: 1, title: "SL" }));
+          priceLines.push(series.createPriceLine({ price: tr.tp, color: color("--up"), lineStyle: 2, lineWidth: 1, title: "cíl" }));
+          priceLines.push(series.createPriceLine({ price: tr.entry, color: color("--text"), lineStyle: 1, lineWidth: 1, title: "vstup" }));
+        }
+      });
+    }
+    marks.sort((a, b) => a.time - b.time);
+    series.setMarkers(marks);
+    if (fit) {
+      if (range === "hodina" && data.length) {
+        const end = data[data.length - 1].time;
+        chart.timeScale().setVisibleRange({ from: end - 3600, to: end });
+      } else chart.timeScale().fitContent();
+    }
+    const c = D.coins.find((x) => x.sym === sym) || {};
+    const lastP = pts.length ? pts[pts.length - 1][1] : c.price;
+    document.getElementById("px").textContent = K.price(lastP);
+    let first = pts.length ? pts[0][1] : null;
+    if (range === "hodina" && pts.length) {
+      const end = pts[pts.length - 1][0];
+      const p = pts.find((x) => x[0] >= end - 3600);
+      first = p ? p[1] : first;
+    }
+    const ch = first ? (lastP / first - 1) * 100 : null;
+    const el = document.getElementById("chg");
+    el.textContent = K.pct(ch, 2);
+    el.className = "big num " + K.cls(ch);
+    document.getElementById("ind").innerHTML = `50h průměr: <b>${K.price(c.sma50)}</b><br>RSI 14: <b>${K.num(c.rsi, 0)}</b><br>ATR 14 h: <b>${K.price(c.atr_h)}</b> (${K.num(c.atr_h_pct, 2)} %)`;
+  }
+
+  function tabs() {
+    document.getElementById("coins").innerHTML = syms.map((s) => `<button data-s="${s}" class="${s === sym ? "active" : ""}">${s}</button>`).join("");
+    document.getElementById("ranges").innerHTML = RANGES.map(([k, t]) => `<button data-r="${k}" class="${k === range ? "active" : ""}">${t}</button>`).join("");
+  }
+  document.getElementById("coins").addEventListener("click", (e) => {
+    const s = e.target.dataset.s; if (!s) return;
+    sym = s; history.replaceState(null, "", "#" + s); tabs(); render();
+  });
+  document.getElementById("ranges").addEventListener("click", (e) => {
+    const r = e.target.dataset.r; if (!r) return;
+    range = r; tabs(); render();
+  });
+  tabs(); render();
+
+  // živá cena z CoinGecko (jen v prohlížeči, data dashboardu se tím nemění)
+  async function poll() {
+    try {
+      const ids = syms.map((s) => G[s].cg).join(",");
+      const r = await fetch(`https://api.coingecko.com/api/v3/simple/price?ids=${ids}&vs_currencies=usd`);
+      if (!r.ok) throw new Error(r.status);
+      const j = await r.json();
+      const t = Math.floor(Date.now() / 1000);
+      syms.forEach((s) => { const p = j[G[s].cg] && j[G[s].cg].usd; if (p) (live[s] = live[s] || []).push([t, p]); });
+      document.getElementById("live").textContent = "živě · " + new Date().toLocaleTimeString("cs-CZ");
+      if (range !== "rok") {
+        const pts = live[sym] || [];
+        if (pts.length) { series.update({ time: pts[pts.length - 1][0], value: pts[pts.length - 1][1] }); }
+        document.getElementById("px").textContent = K.price(pts.length ? pts[pts.length - 1][1] : null);
+      }
+    } catch (err) {
+      document.getElementById("live").textContent = "živá cena nedostupná – zobrazeno z posledního běhu";
+    }
+  }
+  poll();
+  setInterval(poll, 60000);
+})();
+</script>
+</body>
+</html>

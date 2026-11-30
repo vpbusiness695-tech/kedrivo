@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1419">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kedrivo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona.png">
+<link rel="icon" href="ikona.png">
+<link rel="stylesheet" href="style.css">
+<title>Kedrivo – mapa investic</title>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+  <div class="mapa" id="mapa"><svg class="lines" id="lines"></svg></div>
+  <h2>Papírové obchody</h2>
+  <div class="card tablewrap" id="journal"></div>
+  <p class="muted">Kedrivo je jen pomocník: obchody jsou papírové a návrhy nejsou investiční doporučení. Měř, nehádej – papírové obchody musí běžet aspoň několik týdnů.</p>
+</main>
+<script>
+(function () {
+  const D = K.D;
+  K.header("index.html");
+  if (!D.coins) { document.getElementById("mapa").innerHTML = "<p>Data zatím nejsou k dispozici.</p>"; return; }
+  const coin = (sym) => D.coins.find((c) => c.sym === sym);
+  const st = D.stats, r = D.risk, lim = D.limits;
+
+  function coinNode(sym) {
+    const c = coin(sym);
+    const top = c.top ? `<div class="news">📰 <a href="${K.esc(c.top.link)}" target="_blank" rel="noopener">${K.esc(c.top.title)}</a>
+      <span class="muted">(${K.num(c.top.score, 2, true)})</span></div>` : `<div class="news muted">Žádná výrazná zpráva za 24 h.</div>`;
+    const sig = c.signal && !c.blocked ? `<span class="chip blue">🎯 ${c.signal.direction.toUpperCase()}</span>` :
+      c.signal ? `<span class="chip red">⛔ signál blokován</span>` : "";
+    return `<div class="node" data-branch>
+      <a class="cover" href="charts.html#${sym}">
+      <div class="head"><span class="sym">${sym}</span><span class="name">${K.esc(c.name)}${c.paper ? " · papír" : ""}</span></div>
+      <div class="price num">${K.price(c.price)}</div>
+      <div class="row num"><span>1 h <b class="${K.cls(c.change1h)}">${K.pct(c.change1h, 2)}</b></span>
+        <span>24 h <b class="${K.cls(c.change24h)}">${K.pct(c.change24h)}</b></span></div>
+      <div class="row" style="margin-top:6px"><span>Sentiment <b class="${K.cls(c.sentiment)}">${K.num(c.sentiment, 2, true)}</b>
+        <span class="muted">· ${K.sentWord(c.sentiment)} · ${c.news_n} zpráv</span></span></div>
+      ${K.sentBar(c.sentiment)}</a>
+      ${top}
+      <div class="status">${sig} <span class="muted">${K.esc(c.status)}</span></div>
+    </div>`;
+  }
+
+  const center = `<div class="node center" id="center">
+    <div class="label">Účet (papír)</div>
+    <div class="big num">${K.usd(st.equity)}</div>
+    <div class="num">Celkem <b class="${K.cls(st.pnl_total)}">${K.usd(st.pnl_total, true)}</b> · dnes <b class="${K.cls(st.pnl_day)}">${K.usd(st.pnl_day, true)}</b></div>
+    <div><a href="risk.html" class="riskbadge ${K.levelCls(r.level)}">${r.emoji} Riziko ${K.esc(r.label.toLowerCase())} · ${r.score}/100</a></div>
+    <div class="muted" style="font-size:15px">${K.esc(r.popis)}</div>
+    ${lim.blocks.length ? `<div class="chip red">⛔ ${K.esc(lim.blocks.join("; "))}</div>` : ""}
+  </div>`;
+
+  const open = D.paper.open.map((t) => `<li><b>${t.coin} ${t.direction.toUpperCase()}</b> @ ${K.price(t.entry)}
+     · <span class="${K.cls(t.unrealized)}">${K.usd(t.unrealized, true)}</span><br><span class="muted">SL ${K.price(t.sl)} · cíl ${K.price(t.tp)}</span></li>`).join("")
+     || "<li class='muted'>Žádný otevřený obchod</li>";
+  const paperNode = `<div class="node" data-branch>
+    <div class="head"><span class="sym">Papírové obchody</span><span class="name">BTC · ETH</span></div>
+    <div class="row num" style="margin-top:6px"><span>Hodina <b class="${K.cls(st.pnl_hour)}">${K.usd(st.pnl_hour, true)}</b></span>
+      <span>Den <b class="${K.cls(st.pnl_day)}">${K.usd(st.pnl_day, true)}</b></span></div>
+    <div class="row num"><span>Úspěšnost <b>${st.winrate === null ? "–" : K.num(st.winrate, 0) + " %"}</b> (${st.trades})</span>
+      <span>Max. propad <b>${K.num(st.max_dd, 1)} %</b></span></div>
+    <ul class="plain">${open}</ul>
+  </div>`;
+
+  const sigs = D.coins.filter((c) => c.signal);
+  const sigNode = `<div class="node" data-branch>
+    <div class="head"><span class="sym">Návrhy vstupů</span><a class="name" href="risk.html">detail →</a></div>
+    <ul class="plain">${sigs.map((c) => `<li><b>${c.sym} ${c.signal.direction.toUpperCase()}</b>
+      ${c.blocked ? '<span class="chip red">blokováno</span>' : '<span class="chip blue">aktivní</span>'}<br>
+      <span class="muted num">vstup ${K.price(c.signal.entry)} · SL ${K.price(c.signal.sl)} · cíl ${K.price(c.signal.tp)}</span></li>`).join("")
+      || "<li class='muted'>Teď žádný signál – zprávy a graf se neshodují.</li>"}</ul>
+  </div>`;
+
+  const topNews = (D.news || []).filter((n) => Math.abs(n.score) >= 0.3).sort((a, b) => Math.abs(b.score) * b.count - Math.abs(a.score) * a.count).slice(0, 4);
+  const newsNode = `<div class="node" data-branch>
+    <div class="head"><span class="sym">Hlavní zprávy</span><a class="name" href="news.html">vše →</a></div>
+    <div class="row"><span>Nálada celkem <b class="${K.cls(D.sentiment.overall)}">${K.num(D.sentiment.overall, 2, true)}</b></span></div>
+    <ul class="plain">${topNews.map((n) => `<li><b class="${K.cls(n.score)}">${K.num(n.score, 2, true)}</b>
+      <a href="${K.esc(n.link)}" target="_blank" rel="noopener">${K.esc(n.title)}</a>${n.count > 1 ? ` <span class="muted">(${n.count}×)</span>` : ""}</li>`).join("")
+      || "<li class='muted'>Žádné výrazné zprávy.</li>"}</ul>
+  </div>`;
+
+  const mapa = document.getElementById("mapa");
+  mapa.insertAdjacentHTML("beforeend",
+    coinNode("BTC") + coinNode("ETH") + coinNode("SOL") +
+    coinNode("XRP") + center + coinNode("BNB") +
+    sigNode + paperNode + newsNode);
+
+  function drawLines() {
+    const svg = document.getElementById("lines");
+    const box = mapa.getBoundingClientRect();
+    const c = document.getElementById("center").getBoundingClientRect();
+    const cx = c.left + c.width / 2 - box.left, cy = c.top + c.height / 2 - box.top;
+    let out = "";
+    mapa.querySelectorAll("[data-branch]").forEach((n) => {
+      const b = n.getBoundingClientRect();
+      const x = b.left + b.width / 2 - box.left, y = b.top + b.height / 2 - box.top;
+      const mx = (cx + x) / 2;
+      out += `<path d="M${cx},${cy} C${mx},${cy} ${mx},${y} ${x},${y}" stroke="#3b4a5c" stroke-width="3" fill="none"/>`;
+    });
+    svg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
+    svg.innerHTML = out;
+  }
+  drawLines();
+  window.addEventListener("resize", drawLines);
+
+  const rows = [...D.paper.open.map((t) => ({ ...t, isOpen: true })), ...D.paper.closed].slice(0, 30);
+  document.getElementById("journal").innerHTML = rows.length ? `<table>
+    <tr><th>Vstup</th><th>Mince</th><th>Směr</th><th class="r">Vstup</th><th class="r">SL</th><th class="r">Cíl</th>
+      <th class="r">Výstup</th><th class="r">Zisk/ztráta</th><th class="r">R</th><th>Důvod</th></tr>
+    ${rows.map((t) => `<tr><td>${K.dt(t.entry_ts)}</td><td><b>${t.coin}</b></td><td>${t.direction === "long" ? "Long" : "Short"}</td>
+      <td class="r num">${K.price(t.entry)}</td><td class="r num">${K.price(t.sl)}</td><td class="r num">${K.price(t.tp)}</td>
+      <td class="r num">${t.isOpen ? '<span class="chip blue">otevřený</span>' : K.price(t.exit) + "<br><span class='muted'>" + K.esc(t.exit_reason) + "</span>"}</td>
+      <td class="r num ${K.cls(t.isOpen ? t.unrealized : t.pnl)}">${K.usd(t.isOpen ? t.unrealized : t.pnl, true)}</td>
+      <td class="r num">${t.isOpen ? "–" : K.num(t.r, 2, true)}</td><td class="wrap muted">${K.esc(t.reason)}</td></tr>`).join("")}
+    </table>` : '<p class="muted">Zatím žádné papírové obchody. Kedrivo otevře obchod, až se shodnou zprávy i graf (a riziko to dovolí).</p>';
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1419">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kedrivo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona.png">
+<link rel="icon" href="ikona.png">
+<link rel="stylesheet" href="style.css">
+<title>Kedrivo – rizika</title>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</head>
+<body>
+<div id="hdr"></div>
+<main id="main"></main>
+<script>
+(function () {
+  K.header("risk.html");
+  const D = K.D, r = D.risk, lim = D.limits, st = D.stats;
+  if (!r) return;
+  const bar = (pct) => {
+    const c = pct >= 100 ? "bad" : pct >= 60 ? "warn" : "";
+    return `<div class="bar ${c}"><i style="width:${Math.min(100, Math.max(0, pct))}%"></i></div>`;
+  };
+  const comps = r.components.map((c) => `<div class="limit">
+      <div class="t"><span><b>${K.esc(c.nazev)}</b> <span class="muted">· ${K.esc(c.hodnota)}</span></span><span class="num">${K.num(c.body, 1)} / ${c.max}</span></div>
+      ${bar(c.body / c.max * 100)}<div class="muted" style="font-size:14px;margin-top:3px">${K.esc(c.popis)}</div></div>`).join("");
+  const macro = r.macro.length ? r.macro.map((m) => `<li><b>${K.esc(m.nazev)}</b> · ${K.dt(m.ts)} <span class="muted">(${m.hodin >= 0 ? "za " + K.num(m.hodin, 0) + " h" : "právě teď"})</span></li>`).join("")
+    : "<li class='muted'>Žádná v kalendáři (data/makro_kalendar.json)</li>";
+
+  const limitRow = (name, used, text) => `<div class="limit"><div class="t"><span><b>${name}</b></span><span class="num">${text}</span></div>${bar(used)}</div>`;
+  const pauseText = lim.pause_until ? "pauza do " + K.dt(lim.pause_until) : `${lim.streak} / ${lim.streak_max}`;
+
+  const sizing = D.coins.map((c) => c.sizing ? `<tr><td><b>${c.sym}</b></td><td class="r num">${K.price(c.price)}</td>
+      <td class="r num">${K.price(c.atr_h)}</td><td class="r num">${K.price(c.sizing.sl_dist)} <span class="muted">(${K.num(c.sizing.sl_pct, 2)} %)</span></td>
+      <td class="r num">${K.price(c.sizing.tp_dist)}</td><td class="r num">${K.usd(c.sizing.risk_usd)}</td>
+      <td class="r num">${K.num(c.sizing.qty, c.price > 100 ? 5 : 2)}</td><td class="r num">${K.usd(c.sizing.notional)}</td></tr>` : "").join("");
+
+  const checks = D.coins.map((c) => `<div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center"><span class="sym" style="font-size:22px;font-weight:800">${c.sym}</span>
+        ${c.signal ? (c.blocked ? '<span class="chip red">blokováno</span>' : '<span class="chip blue">' + c.signal.direction.toUpperCase() + "</span>") : '<span class="chip">bez signálu</span>'}</div>
+      <ul class="plain">${(c.checks || []).map((x) => `<li>${K.esc(x.nazev)}: <b>${K.esc(x.text)}</b></li>`).join("")}</ul>
+      <div class="muted" style="margin-top:6px">${K.esc(c.status)}</div>
+      ${c.signal ? `<div class="num" style="margin-top:8px">Vstup <b>${K.price(c.signal.entry)}</b> · SL <b>${K.price(c.signal.sl)}</b> · cíl <b>${K.price(c.signal.tp)}</b><br>
+        Velikost ${K.num(c.signal.qty, 5)} ${c.sym} ≈ ${K.usd(c.signal.notional)} · riziko ${K.usd(c.signal.risk_usd)}</div>
+        <div class="muted" style="font-size:14px;margin-top:4px">${K.esc(c.signal.reason)}</div>` : ""}
+    </div>`).join("");
+
+  const hist = (D.risk_history || []).map((h) => [h[0], h[1]]);
+  const eq = D.equity || [];
+
+  document.getElementById("main").innerHTML = `
+    <h1>Rizika a limity</h1>
+    <div class="grid cols-2">
+      <div class="card" style="text-align:center">
+        <div class="label">Úroveň rizika trhu</div>
+        <div class="riskbadge ${K.levelCls(r.level)}" style="font-size:34px;margin:10px 0">${r.emoji} ${K.esc(r.label)}</div>
+        <div class="big num">${r.score} <span class="muted" style="font-size:20px">/ 100</span></div>
+        <div class="muted">${K.esc(r.popis)}</div>
+        ${r.hard_red.length ? `<p class="chip red" style="margin-top:10px">⚠️ ${K.esc(r.hard_red.join("; "))}</p>` : ""}
+        <p class="muted" style="font-size:14px">🟢 pod 35 · 🟡 35–59 (poloviční pozice) · 🔴 60+ nebo tvrdý spouštěč (žádné nové obchody)</p>
+      </div>
+      <div class="card"><div class="label">Z čeho se skóre skládá</div>${comps}</div>
+    </div>
+
+    <h2>Limity účtu</h2>
+    <div class="grid cols-2">
+      <div class="card">
+        ${limitRow("Denní limit ztráty (3 %)", lim.day_used_pct, K.usd(Math.min(0, lim.pnl_day)) + " z −" + K.usd(lim.day_limit) + " · " + K.num(lim.day_used_pct, 0) + " %")}
+        ${limitRow("Týdenní limit ztráty (6 %)", lim.week_used_pct, K.usd(Math.min(0, lim.pnl_week)) + " z −" + K.usd(lim.week_limit) + " · " + K.num(lim.week_used_pct, 0) + " %")}
+        ${limitRow("Ztráty v řadě (pauza 24 h po 3)", lim.pause_until ? 100 : lim.streak / lim.streak_max * 100, pauseText)}
+        ${limitRow("Otevřené obchody", lim.open / lim.open_max * 100, lim.open + " / " + lim.open_max)}
+        <p>${lim.blocks.length ? '<span class="chip red">⛔ ' + K.esc(lim.blocks.join("; ")) + "</span>" : '<span class="chip green">✓ Obchodování povoleno limity účtu</span>'}</p>
+      </div>
+      <div class="card">
+        <div class="label">Účet (papír)</div>
+        <div class="big num">${K.usd(st.equity)}</div>
+        <div class="num">Realizováno ${K.usd(st.realized, true)} · nerealizováno ${K.usd(st.unrealized, true)}</div>
+        <div class="num">Max. propad ${K.num(st.max_dd, 1)} % · aktuální propad ${K.num(st.cur_dd, 1)} %</div>
+        <div class="num">Úspěšnost ${st.winrate === null ? "–" : K.num(st.winrate, 0) + " %"} z ${st.trades} obchodů · průměr ${st.avg_r === null ? "–" : K.num(st.avg_r, 2, true) + " R"}</div>
+        <div style="margin-top:10px">${K.sparkline(eq, { color: "var(--gold)", hlines: [[D.paper.start_capital, "#3b4a5c"]] })}</div>
+        <div class="muted" style="font-size:14px">Křivka kapitálu (každou hodinu)</div>
+      </div>
+    </div>
+
+    <h2>Velikost pozic</h2>
+    <div class="card tablewrap">
+      <p class="muted" style="margin-top:0">Pozice = (kapitál × ${K.num(D.rules.risk_per_trade * 100, 0)} %) ÷ vzdálenost ke stop-lossu. Stop-loss = ${K.num(D.rules.sl_atr, 1)} × ATR (14 h), cíl = ${K.num(D.rules.tp_sl, 0)} × vzdálenost stop-lossu.
+      ${r.level === "yellow" ? "Teď je střední riziko → poloviční velikost." : r.level === "red" ? "Teď je vysoké riziko → žádné nové pozice (velikost 0)." : ""}</p>
+      <table><tr><th>Mince</th><th class="r">Cena</th><th class="r">ATR 14 h</th><th class="r">Vzdálenost SL</th><th class="r">Vzdálenost cíle</th>
+        <th class="r">Riziko</th><th class="r">Velikost</th><th class="r">Hodnota pozice</th></tr>${sizing}</table>
+    </div>
+
+    <h2>Návrhy vstupů – kontrola podmínek</h2>
+    <div class="grid cols-3">${checks}</div>
+
+    <h2>Makro kalendář</h2>
+    <div class="card"><ul class="plain">${macro}</ul></div>
+
+    <h2>Historie skóre rizika</h2>
+    <div class="card">${K.sparkline(hist, { min: 0, max: 100, hlines: [[35, "#7a6520"], [60, "#8a2b2b"]] })}
+      <div class="muted" style="font-size:14px">Posledních 14 dní; čárkovaně hranice 35 a 60.</div></div>
+  `;
+})();
+</script>
+</body>
+</html>
