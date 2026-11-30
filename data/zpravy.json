@@ -526,16 +526,6 @@
    "first_seen": 1796038689,
    "id": "ef1cb3f847f39da4"
   },
-  "2131d4eae239416d": {
-   "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-   "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-   "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-   "published": 1795885262,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "2131d4eae239416d"
-  },
   "c593f4bf9ac634bc": {
    "title": "Daniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold",
    "link": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
@@ -10837,7 +10827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "64cdd00659148b0c": {
    "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
@@ -11687,7 +11677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f7942cb6352ec0ad": {
    "title": "Strategy buys $71.5M of bitcoin, repurchases $227M of Stretch preferred (MSTR:NASDAQ) - Seeking Alpha",
@@ -13970,7 +13960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "953573857053f704": {
    "title": "Ethereum Whales Under Pressure as All Three Major Holder Groups Enter Unrealized Losses - Kriptofoni",
@@ -14399,7 +14389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "be08812b1680f3c0": {
    "title": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed - Crypto Briefing",
@@ -14923,7 +14913,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "135b5648fe954d54": {
    "title": "Solana (SOL) drops 3.5% to $70 amid $1.29M long position liquidations on major exchanges - Pluang",
@@ -15705,7 +15695,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "abbc7f7d7db668c8": {
    "title": "Which Big Banks Actually Use XRP Right Now? - 24/7 Wall St.",
@@ -18884,7 +18874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "343e3a4506bdc39b": {
    "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Motley Fool",
@@ -18901,7 +18891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "298c710192f7c812": {
    "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia - Yahoo Finance",
@@ -20569,7 +20559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f192638275ee4f1c": {
    "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months. - The Globe and Mail",
@@ -21018,7 +21008,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c187313c5cc0fb88": {
    "title": "NVIDIA Upgraded, Five Below Downgraded: Updated Rankings on Top Blue-Chip Stocks - InvestorPlace",
@@ -21084,6 +21074,433 @@
    "words": [
     "hawkish"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6f86ace8ea6144d": {
+   "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+   "link": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+   "summary": "Bitcoin Magazine Cryptographer Says Anthropic Result Does Not Affect Bitcoin Cryptographer Nadim Kobeissi says Anthropic’s forthcoming Claude-discovered cryptanalysis result is significant but does not affect bitcoin or ethereum as deployed today. This post Cryptographer Says Anthropic Result Does Not Affect Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796057700,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "b6f86ace8ea6144d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e1c2ece98840fae4": {
+   "title": "Google to Add Separate AI Training Opt-Out for Search",
+   "link": "https://thedefiant.io/frontier/ai/google-to-add-separate-ai-training-opt-out-for-search",
+   "summary": "The setting will roll out globally over the coming months. It covers future activity, not data already selected for training.",
+   "published": 1796058085,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "e1c2ece98840fae4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a14ddbfeacf0faf4": {
+   "title": "These were the worst-performing stocks during a November marked by market mood swings",
+   "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+   "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 81% gain.",
+   "published": 1796058000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796058087,
+   "id": "a14ddbfeacf0faf4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18f4626f376b6f7a": {
+   "title": "Ethereum passes 215 million non-empty wallets as ETH price lags - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDelA1REx3S0ZQNTh2TjNXYVgwUEhqa2g3WjVNbGY2M05IWkpPYjVBQWNxc0NfMU9QRXR4Zk05UE5keExRNDlpRzBjZHZ4ZFZQbFJiU1JZbnJvUQ?oc=5",
+   "summary": "Ethereum passes 215 million non-empty wallets as ETH price lags Cryptonews.net",
+   "published": 1796056117,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "18f4626f376b6f7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de29581ef0027495": {
+   "title": "Ethereum Price Slides To $1,630 Amid Ongoing ETF Withdrawals - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFVGaWFtYWp4aC1pTEp0Z1Z2SXZZRVNlQmJlNlVLZEwxZ2lMX3VBbS13clBZaDZDQmhfbWcyTTlYd0xlM3lvQ1k1aDQwTkJhX3lSTXA3eVRYSGRuM1VHS3ZYZ0VtOHJ5Qlo3MzVWTVhfMDY3alAxRldjcnJ2VTk4TC05aTdya3E2UVZFaDJR?oc=5",
+   "summary": "Ethereum Price Slides To $1,630 Amid Ongoing ETF Withdrawals MarketForces Africa",
+   "published": 1796057612,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "de29581ef0027495",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f7fd8b42bfad2986": {
+   "title": "Crypto Crash Is NOT What You Think... Ethereum Has Only Done This 4 Times (All 4 Were BOTTOMS) - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iNmN0RVBBYXhPQW9ZS2hnU0tMZ2doNmRZa2dSRXlHalR5Z3hISmFHNy1XT2t5VWxfcFFN?oc=5",
+   "summary": "Crypto Crash Is NOT What You Think... Ethereum Has Only Done This 4 Times (All 4 Were BOTTOMS) Howl.Link",
+   "published": 1796053119,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "f7fd8b42bfad2986",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "885eca0093829c3c": {
+   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMnZvcGJsNHFlMnFYWDNWb21NeXg1djg0QXEtY0FzVWpMSVV4Qml5bU5pZEJtUVlTWWhZYkktdTVCR1ZvSnljY3BYVEYxeFZsaVRPTVpCaW1MYlItNzk3SlVOdnJPSDN0endHdEh1T0ljNmljdWo1b1BybG9xS3FydFphUnktVVNBal83Sks5dFduYUljckpYdm5KT29vUFpqUWNvLWJSMzdTUHB6UXFyN0NraDEtbFF3ZUJxeERsMzFwbEJvaHk0SURGMmNMNjR4Q0MxbDQxbXRsY2I2ZHQ0UTczQ3A2Xzg2d0VFclVNS3N2ekI1eW4zQXdMQUd3Q0U1SFUwLUs0R1hweHZUaFg1MVFEbWdPb3BGRzFGb0dB?oc=5",
+   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
+   "published": 1796028970,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "885eca0093829c3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c47c3afc418153b2": {
+   "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVFKSkItSzZFWWZsc2lkcFJheU1DRC1DRmwxMUN0NER3bWpYUWF1eVdPTXNrWjBTSU10bWdsc0RvTkVNLXh3WDJiOGtkZTc5SkltMlY5eWhpSU50OXRDN05MNjVWM09zMnNMSmRwRjhtbXNUWUNkWVNHdmhTVVZ4eE9vekFkVXM3SWdNSWUxeVoweUtWRGpJZ1o2TENBbEZUVDN0SGVZY3lrVVFjbUJCa3NweGFmNVVR0gG4AUFVX3lxTE9BUUpKQi1LNkVZZmxzaWRwUmF5TUNELUNGbDExQ3Q0RHdtalhRYXV5V09Nc2taMFNJTXRtZ2xzRG9ORU0teHdYMmI4a2RlNzlKSW0yVjl5aGlJTnQ5dEM3Tkw2NVYzT3Myc0xKZHBGOG1tc1RZQ2RZU0d2aFNVVnh4T296QWRVczdJZ01JZTF5WjB5S1ZEaklnWjZMQ0FsRlRUM3RIZVljeWtVUWNtQkJrc3B4YWY1VVE?oc=5",
+   "summary": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call Coinpedia",
+   "published": 1796038826,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "c47c3afc418153b2",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "02b66f23a7243f27": {
+   "title": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlQnFiN0FId2ZWRlFLZU55TE8zaXlGaDR2V0hkTTh3aXdCOTJZYXY2eTdFc1htYUVmYzFrRTFmbk5GVE9yOTFET0VHWjlNM2hqX1VGbHA4d2JMSFNmb1FNU0RmYUFFVEk?oc=5",
+   "summary": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC TradingView",
+   "published": 1795997100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "02b66f23a7243f27",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4268911a5dc73b9c": {
+   "title": "XST AI Infrastructure Explained: What XSolut Is Actually Building on Solana - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVXlLaGpzalFLektIUHNuTk5FNzBCMnBqM0JjeEpnYUZtUmVWcW1VUWEyQkpjWURqalZvblJEOEtGZDZLU2NMaXo5QUdwVnZCQ1JUY2ptWG5FWlQ4aTRBZVNnV08tYWQ4ZVptUVZSQmVnUDdQN2N6TnVhT3U4cG9TaERJNTZKYlVPal95T1RwTngzQlRiQmdPX2J6N015bUlKbXoyX0pVN0lhMUNBWlFIZGZObm9QV2VVME54UDdLTG02RUFrZHRaalRwVWNXVGtm?oc=5",
+   "summary": "XST AI Infrastructure Explained: What XSolut Is Actually Building on Solana WEEX",
+   "published": 1795997885,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "4268911a5dc73b9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cad0eb54632fcb8": {
+   "title": "What Is the Most Likely Scenario for Stellar (XLM) in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUkxR1FLcnVFTE5IRXVHY1RQczlyZ1J5X19rWjlhaHY0anhpMTVZejU5MExBdUdlZWwxQVVxbEZFTlY5M0NxMDh3RVZJbG15RUpIbkhhemY1OXg4cmZJd3hndVlQR1cyQWpWYnZBSlBONGdyQkVxV2swV2psOThyd0p0cTFPekpMNm5zM3ZBT2JFM0V5OU1zVGVQa0NMNUhwbTNvRk5Cc18tLXBaamhBNE44a3A0QQ?oc=5",
+   "summary": "What Is the Most Likely Scenario for Stellar (XLM) in 2027? 24/7 Wall St.",
+   "published": 1795985340,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "7cad0eb54632fcb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ade766b81d7cee78": {
+   "title": "SkyAI Sells All Its SOL, Drops Price Condition From $201M Offer - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUNUSGRKNE9yQmphQnBDRk9BLXpOYmN3bWlPdU56MTRNdVR5c01sbDdjTW9zSVFYVGItSTJicWxMai1fd0E2UlJZRjduVzdnU1JaZW9NLUhCMHJBNDQ3RkdHR0RtTWlnWW5xZzNuVEk2akNWQUFPSXJsVElhSk9qV2g3MlVGY3ByNy1PRlBNVXNfZFJ3cHpn?oc=5",
+   "summary": "SkyAI Sells All Its SOL, Drops Price Condition From $201M Offer CoinMarketCap",
+   "published": 1796041958,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "ade766b81d7cee78",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "009ddf6fa11891b9": {
+   "title": "Jean Phil price today, JEANPHIL to USD chart, marketcap and volume - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wcVBoUWhGZ2FaVzZxZU1yZXBfWTVIUFFlQVdfUWhXRWZTc2d0SnZyTDVOZjBfaVdzQUpibHE3Rl9yMFlIaEFjcm9fR3pldGZNV2c?oc=5",
+   "summary": "Jean Phil price today, JEANPHIL to USD chart, marketcap and volume CryptoSlate",
+   "published": 1795980468,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "009ddf6fa11891b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "281dc279ba184d7c": {
+   "title": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQ3V0dHBVd3M1dEFSTUY4LXAzWG5lRkZSbXVxUnVOQk8xLVhadVJKbl84RUlXWGtRZWY3YlNJYWlkU040ZDJsSVlRMF95WE85WXlTTjNOUTRTTDA?oc=5",
+   "summary": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points Cryptonews.net",
+   "published": 1795972269,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "281dc279ba184d7c",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08859652b6b10419": {
+   "title": "All 16 Rust versions of Solana's Percolator wer... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnRnUTFfVXdfNzZGZzB5TUE1S1RlOGh1a1BCYV83RXNuRkxwQXNfd2RFYURjRzRIaE9KM2tEc292QVFqSW5LR2oyUWxkZmRpd2NBX0cyWXc1MEwwN2dTN0RoYkxMb2dRQlUtbm1kSm1hVURCVzEyTlgzYWJXYnJrcHQ3aVA4M3EtM1FsY2ltOHV1MEZyaHdqQXduWFJ3QUxq?oc=5",
+   "summary": "All 16 Rust versions of Solana's Percolator wer... Pluang",
+   "published": 1796031858,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "08859652b6b10419",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a6175f294f5b4a4c": {
+   "title": "Ethereum Eyes $1,500 Support as ETH Heads for Eighth Straight Red Week - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVl6Y0JRV3VYZWdpLWwtRDEtLXI0ZU43ZzE5bC1CRm1nQkNPM3B0U3VqSTR1VFNoSTVjTFh3NXd6RVBhdGFXYXRYQ3hQLW9kRmJoUVdVTTgtWUFNSVBIUmxORXlpLTl4TjY3RFEzUHM0N0FwTXQybG9kLU5XUUtCNWc3Mi1uNVRmWmYzeDRoLWE?oc=5",
+   "summary": "Ethereum Eyes $1,500 Support as ETH Heads for Eighth Straight Red Week CoinGabbar",
+   "published": 1796035380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "a6175f294f5b4a4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "677f1447682d0d70": {
+   "title": "\"Applied Optoelectronics Tokenized Stock (Robinhood)\" price data - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk1NcnZKbmFVUU9EVmlBNUU4UDY0YnhDU0xrOGtRV3JFVHVQWVdsNUVHV09oOVpMQlllOXdZMFNQenJVM0FjTjh5ZVZtb0tuN3lNM01yV0NtalFiVkJKMThQZE5TQTQ1akU4OXhjV2YzYUdtTWEyMjBDbGItVG9hRU4wTXVyS1Rx?oc=5",
+   "summary": "\"Applied Optoelectronics Tokenized Stock (Robinhood)\" price data CryptoDaily",
+   "published": 1796020624,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796058087,
+   "id": "677f1447682d0d70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4397bfb21e1deebe": {
+   "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVGdqNm5EeUFjMHE2eWY2YTdMTXlDaHdOMHRDbHQyS0dNT25GV1cyVTc0TF81N2UxQ2p1VEpaSDl4RGpHZmItRXpXOVlQMnFnMG12UkJma0EwYnpNbDhKcEZBV1ZVclJYQzg4QlVjZVA2NThLdC1OLVUyVWpQUGlVV3lac0MtdmJXY2VwOEVocjFzWk81dlRQRmlWWEFqbzVIS184WVF1Qkt4LVFfUXpuUzJIR2VUTEpMTUM3RGxZZG14RXBWa3h4ZDBDdlRpMmkzMkVDdjdSREFKMFYwMkMwS2VwNjh6MlBpN1ZRS0czMzk?oc=5",
+   "summary": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. The Globe and Mail",
+   "published": 1796055949,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796058087,
+   "id": "4397bfb21e1deebe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3f3d28da6f1d332a": {
+   "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDA0aURTZXJaTVkxYnZfb2pKUDZfbDkxem14T2Y4V21TZjBZSUVVaGx3aDJ6amJtOHktQ3NsQ2RObkE1S1VrZkpvb2pvVmJKV1VsNDFhODNIVnBhTmxrUmoyY1ZVQnAxMVF5SVBSNjBSLTNKaG9NYV9YSUFiajc5UFAySW1LWGZmbDNNMFRlck1Sd0JScnNEa283U0E5a2RzUTJ1VERoNmJRY3BhMTI4cGZHZjdPT3dCd0VZUGhYNWhxTWdtWFJLRi1YREVjUzQyc1JBaUQ0NS14UGNR?oc=5",
+   "summary": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think The Globe and Mail",
+   "published": 1796055730,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796058087,
+   "id": "3f3d28da6f1d332a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0418a801f2a033dc": {
+   "title": "What a wobbling stock market means for Fed rate hikes - Axios",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+   "summary": "What a wobbling stock market means for Fed rate hikes Axios",
+   "published": 1796057791,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796058087,
+   "id": "0418a801f2a033dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a0c4a70f871ddfd": {
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "summary": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop Forbes",
+   "published": 1796044200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796058087,
+   "id": "5a0c4a70f871ddfd",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68db334ee219d0a6": {
+   "title": "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON0dKY2VDUEUydERKcnA3dFpRektvZG5vNTZkMTFpODdsSWh4NWZzZVRjcTU4d3dCRGZfSk1fSHBUZF9oS3BaYXlJU25mREtUdnFxTXUxdGhYbUVDNTJIZE9pdjJUUGl4WERudFNrdlBreDhpQ2NLaTNXZlg4NWhhN3FvSGhlTmFRQTk0UXZXOWtIc0NsVVNaaG9ZNWVEREVBcFVJSmZVXzlnZkdwTG5KS1Rvek42QQ?oc=5",
+   "summary": "How much further can the US Dollar rally as Fed rate hike bets persist? FXStreet",
+   "published": 1796057903,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796058087,
+   "id": "68db334ee219d0a6",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de0f70b05ffbd535": {
+   "title": "Fed Expected To Continue Raising Rates, Shining Spotlight On Xtrackers’ T-Bill ETF TRSY - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTWtuSnAxcjhPazJCdGN4XzZBZnRMSDNXV0I4blhISTdnbUttdnB0Zkx6WnZFTUpGS2FOTFFFZmZjZVZrLTdveWdPdWJGRUtGUEtJNENkcWY5TFg2OUFsV0VYWnBybXAyejVfaHdjM01ZMzZ4N0lZdFJOX2p3elo1clhjZFpFenZfSTByTWxOdlNXV2RzQkJGaDdDeWtKMEUybUxvTEwwaFJLSEE4WGRpbFF0c2dOTzJZbUF6R2FYcWxPbU14R1RmazdhajRiT2U0OVk0SFhGbDlILVVfazZlRg?oc=5",
+   "summary": "Fed Expected To Continue Raising Rates, Shining Spotlight On Xtrackers’ T-Bill ETF TRSY Benzinga",
+   "published": 1796057384,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796058087,
+   "id": "de0f70b05ffbd535",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
