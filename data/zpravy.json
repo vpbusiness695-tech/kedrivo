@@ -2483,7 +2483,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1f575435abc0c3ed": {
    "title": "'Big Short' Investor Steve Eisman Reveals That He Owns A 'Token Amount' Of Bitcoin – But Says Crypto Has ‘No Thesis’ - TradingView",
@@ -4548,7 +4548,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "316c794bc09a3f6d": {
    "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes",
@@ -4672,7 +4672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -5005,7 +5005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5cba81bfd46d1852": {
    "title": "Broadcom Stock Is Down 30% and Is a Beneficiary of Nvidia's Fall. Here's What I'm Doing With the Stock. - The Motley Fool",
@@ -6648,6 +6648,779 @@
    "coins": [],
    "macro": false,
    "big": false
+  },
+  "e4f6b866f5f70d01": {
+   "title": "Bitcoin Flashes a 2022 Bottom Signal, but $87,000 Leaves a Supply Problem",
+   "link": "https://bitcoinist.com/bitcoin-2022-bottom-signal-supply-wall/",
+   "summary": "Key takeaways FundingVest’s block-profitability ratio fell to 4.95, below the researcher’s historical bottoming threshold of 6. Glassnode places 40% of measured invested capital between estimated cost bases of $63,448 and $85,032. From a $60,000 reference price, reaching the $82,417 median invested-capital cost basis requires a roughly 37% gain. Bitcoin closed 13.3% above its $52,969 realized […]",
+   "published": 1796038774,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796039205,
+   "id": "e4f6b866f5f70d01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99819710c6e10b4f": {
+   "title": "One-in-Three Chance of Down Year for Bitcoin in 2027, Morgan Stanley Says -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVkyY195UFlVYWJqUzBTV3FQQmJWZ2JrZ2Y0djV4ZWhoUFpqdmlZUy1PV0x6VV90UlNwcjJkOE5CNjk0RHo5amdLVmRRVHVzSTdVNHB4NExzOWNoVUdXeS1SbHdJRjZjVkFzUnYyamJ1OEVLQVZJZTR5Y0J5aTlQODJsSU80SVhyRTVCSklEZUxDR1NuNHc?oc=5",
+   "summary": "One-in-Three Chance of Down Year for Bitcoin in 2027, Morgan Stanley Says -- Market Talk Moomoo",
+   "published": 1796038716,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796039205,
+   "id": "99819710c6e10b4f",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16248c40290b202f": {
+   "title": "Bitcoin heads for worst November since 2018 after eight straight weekly losses, QCP eyes Fed policy shift - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHc0TFBmSXNfaEcxVEg0cDB3LXM2a2RFQWg3RnNnc1RDNnNyUDZjWkh0UVJGVjRyUFFMS3BnbEVWajJuNk9KVkpaTlNmOVo3SW5HdFJEUm5Rcks2dC1KdndTR014QlM4VGxRTW4ybjg4cnRrMEtrWEl2U0ViOUJ6Mw?oc=5",
+   "summary": "Bitcoin heads for worst November since 2018 after eight straight weekly losses, QCP eyes Fed policy shift Crypto News",
+   "published": 1796038800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796039205,
+   "id": "16248c40290b202f",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4911d13b65e79786": {
+   "title": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzlCbF8tVnB3eUV2dmJmOU5wcnZYSEd6WnFJcGU5cVQwWUxlVGNKSEVzd043UEx0ZGNqeVNQQXlHclFfc2IwLVdMZHZ3dGtJU0o2dVlQT21FNVNBSW0xUnBCb293RmltYW42T1oxV0REd09Ga0duMzF6QV84b21hODVacHNWb2N2QVFuUFBmVmp3Ry1FWUtPQi02bkVxWVk2?oc=5",
+   "summary": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone’s Crash Call CCN.com",
+   "published": 1796038168,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796039205,
+   "id": "4911d13b65e79786",
+   "score": -0.97,
+   "words": [
+    "crash",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ac11e4da626d6268": {
+   "title": "Bitcoin Drops 23% in November as MSCI’s Strategy Removal Fuels Selling Pressure - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRHlfZ1VIU3hrcUhhWnNHRm1nUW5Ob3Uyc2pyT2xPMzVTa3R6ejJrT2FlMDh1RG51N2lGY1ByN3g1aUhqLVdSVmNZMF9Ra2lMTFl3WQ?oc=5",
+   "summary": "Bitcoin Drops 23% in November as MSCI’s Strategy Removal Fuels Selling Pressure bloomingbit",
+   "published": 1796038680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796039205,
+   "id": "ac11e4da626d6268",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca2af934b9860553": {
+   "title": "BoJ governor Ueda watches stock volatility as US AI rules stay murky - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wTmFWLTVlQ2NKRkVvZVRSNkY2YmxXN25kbjF2QnVkRDYxTkFLb0lENjlmdXo4Y3dSZ2dMSjlhWVRlLUdLY2t5SGFSWVFLdE9xNmRzdnhKOUc2WV9XZWhKQlFJRnhZVGxuUWtqdTJZVzVja2hNVE9aQnJR?oc=5",
+   "summary": "BoJ governor Ueda watches stock volatility as US AI rules stay murky Crypto Briefing",
+   "published": 1796004167,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "ca2af934b9860553",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04239ac192a60ebc": {
+   "title": "Massachusetts Crypto ATM Ban Bill Faces Jan. 5 Deadline - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHpoMWZtbG5BSTg3TS1MbXlSYTh2R3hTXzU2a0h6QmNUY2pRTkRuTThHeTRGN2hSX1B2ZEFQd011NUw2OWp6X2xuekxQYzJ3eE5VZXNFQzlJY0d2M0V6S2hBN1RXUk5WaGk1aDNpMTk5Z2lSTGE1a1psM1VPVkNmbjNoWmJ3NDlCVWdLaE5OMUdjNjBhMUVJbjdyZ3Jyc29HLVR6bjZhUERkanJ3RUlIYVVkZEVXMS1E?oc=5",
+   "summary": "Massachusetts Crypto ATM Ban Bill Faces Jan. 5 Deadline TradingView",
+   "published": 1795958648,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "04239ac192a60ebc",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d0c1676f71c8f9dc": {
+   "title": "Spain's conservative party wins election; Bitco... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1cydXdCMy1yTmpyWFpEQlRmWGhRZjV4Z2tBVktBNjV2bkN2YXAtdllLLTJqakxhNzJoX01hdWhKY0tHQml4Z0tRN0V2SjJJNTd1aDVidGNLUlZ2R0Z6YW56dHJ6NVF2eFhMY25VYXAwNmJpTlVkWWZDbUMtWGtLREJJMHB5YU1NalRnc0l4elM5Wm5rMkg2V0FSbw?oc=5",
+   "summary": "Spain's conservative party wins election; Bitco... Pluang",
+   "published": 1796008071,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "d0c1676f71c8f9dc",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f720d6093866b7c": {
+   "title": "World Liberty Financial Sells ETH and mETH to Repay Debt, Says It Sold No WLFI Tokens - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFJUTkFyNHUwaHRocjJRT004V3BhU081S2xlM1VjNV9EV0F4MWZnbkoxakQyV3RaWVdpOFBQTG91amFfOEtoaUhxczN2Vndpbm5SdVVnbFM5TWZpU3dsaUFRSEtUcDVtR2VpYWxNUG05SGtxcG9XZHBXbWtHUXVfYzhCZHpoWElQbnc?oc=5",
+   "summary": "World Liberty Financial Sells ETH and mETH to Repay Debt, Says It Sold No WLFI Tokens CCN.com",
+   "published": 1796034868,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "0f720d6093866b7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62b28391a01b379a": {
+   "title": "Solana Privacy Rings Hold Over $600,000 as Helius Targets Business Payments - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlh1MC1qR1R1LTNKVFNhVVVwUV91YnVmZXp0SkNVVXN2NWNISHJzZTVNeVJwblQ5THlEQ3Y2QndFYkhZUlhFQkhNcmhLNnY2NGI4dEVGV3pLeHhEcDE2Y1BLbjhveUtkcTZLbUEzMmJwLUttYXlOcDhCOGI3ZnNEdWZmdHM?oc=5",
+   "summary": "Solana Privacy Rings Hold Over $600,000 as Helius Targets Business Payments CCN.com",
+   "published": 1796006068,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "62b28391a01b379a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46f268fa04fd0687": {
+   "title": "CertiK Pitches Brazil’s CVM on a Shared Framework for Testing Tokenized Securities - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEJqQXlEVFE2aGFIMWFxa3RTWXQ3QWJ1NTB2YkZMTldfWWFlZ3BwUTVxMGM5Rk5iTTVTX2Y3RUhmcExWaW9NZTQ2S0wtQkJqOERDWk54dWlRR0xOeDdUT2VieVlCQnJ1SU10SHE1dVpSdENzU21XUlVxdHlJXzhwdUpSZVlQZ0xHdlN3ZXMyZXRQS2ZhNlU0WkRNZ0NlVU44T0NxQ0ZLTXFVWC1FLUduVmZJOXhEbkJSTFNIatIBvAFBVV95cUxQbEJqQXlEVFE2aGFIMWFxa3RTWXQ3QWJ1NTB2YkZMTldfWWFlZ3BwUTVxMGM5Rk5iTTVTX2Y3RUhmcExWaW9NZTQ2S0wtQkJqOERDWk54dWlRR0xOeDdUT2VieVlCQnJ1SU10SHE1dVpSdENzU21XUlVxdHlJXzhwdUpSZVlQZ0xHdlN3ZXMyZXRQS2ZhNlU0WkRNZ0NlVU44T0NxQ0ZLTXFVWC1FLUduVmZJOXhEbkJSTFNIag?oc=5",
+   "summary": "CertiK Pitches Brazil’s CVM on a Shared Framework for Testing Tokenized Securities Coinpedia",
+   "published": 1796028167,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "46f268fa04fd0687",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e3514c02fd36cac": {
+   "title": "REALITY CHECK | ~90% of Recovered Stolen Crypto Remain Frozen Years Later - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvNjZwVmg1MUVKazN3bDd4Qy1MNllRY0VBTGZYdkxNallQZWd4dGFzN3pPOTI5WnZ0dDZ0WXl6d2xZc1JNNXVLaUtpaS1hQlNRTF9DbEpTczFZNFVTZlg5RUhQV21uVV80dWc?oc=5",
+   "summary": "REALITY CHECK | ~90% of Recovered Stolen Crypto Remain Frozen Years Later BitKE",
+   "published": 1796014821,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "0e3514c02fd36cac",
+   "score": -0.991,
+   "words": [
+    "frozen",
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "972e4849c6905430": {
+   "title": "Telegram's Pavel Durov Faces Another Government Clash - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEVTlPV0t4VzNJM3NTWjZkT0dOVDFiMnVndWhIbVVwN1p4MTBPdDhheHRYam51bTdlWlMwTEVPQXVwODlSb25DQ3JOR2w2dzdfdHZKSEdmNHktbzM2QWEyQUhTUy1lanRKTDFBOUpB?oc=5",
+   "summary": "Telegram's Pavel Durov Faces Another Government Clash BeInCrypto",
+   "published": 1795991725,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "972e4849c6905430",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e7fa8a84c1b6a63": {
+   "title": "Latvijas Banka cools talk of a national Bitcoin reserve and 2027 tokenized bonds - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xOHpvOURGNHRJbk5jeDF3clFueXl4LW9lWmtzNFZxNjd3NlkwVGh3dHkwa2RMM1hkMDM1Qjd3VnVmWEhJUksyTVFvbWoxLTJ2U2poc1YzSXVMRlFFNkhUcWpuaHFiVTBpcFk1Q1EtQ3pqUzRRWndDenl5QQ?oc=5",
+   "summary": "Latvijas Banka cools talk of a national Bitcoin reserve and 2027 tokenized bonds Crypto Briefing",
+   "published": 1796005004,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "0e7fa8a84c1b6a63",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "553321054c3ebba9": {
+   "title": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TcXlFbzRvYWFMako4WW1GaS1MeFFZVTR3U2pkdGtEWENHR1ZnTkxKVjRuNVMtbDhndGZDSTN1cE9yZ0g2OGpSa1FvVmtNUXhTb2doQQ?oc=5",
+   "summary": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention bloomingbit",
+   "published": 1796018202,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "553321054c3ebba9",
+   "score": -0.905,
+   "words": [
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "545204811e4fdfd3": {
+   "title": "Bank of Japan Warns Stablecoins Could Fragment Global Money - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vUlpOa2F0dVRfNDlrZ1IwdlJyTU9aZ1FZYkNtXzhzUmFveUtjQlpZaDRtR2lBUEhLZDZjdThVQjVMRkRRQnR2RkdUS19NMVRVbHJHM295eHp4X1J4QTRLZTZ3dlU0U2NNLW9WajVQRDM?oc=5",
+   "summary": "Bank of Japan Warns Stablecoins Could Fragment Global Money BeInCrypto",
+   "published": 1795958150,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "545204811e4fdfd3",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90575171f73ac77c": {
+   "title": "Massachusetts pushes statewide ban on cryptocurrency ATMs as deadline nears - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2V0NW11eEIzcC11WWF5NUhzTE1JaGMzV1M1YlAwMW8yeVFpNnV1TTBnQ3cwdDBmQkpGME13Y0duV1NHaWRTeXdKTVFYd3lueU55Z0lSX0k0a3NuOU5kSEs0Nng1QVJQb0x2azljUkhLMTFwMThodzE1c0lJUEtqM1RCaG9BOVI1TFY2NFFFR1JXSzVGTF8wZmdrM2JvdXdLRXVWTEIwWHprQ3RnWUZ4a3NiZGs1Q3lScHc?oc=5",
+   "summary": "Massachusetts pushes statewide ban on cryptocurrency ATMs as deadline nears 디지털투데이",
+   "published": 1796000325,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "90575171f73ac77c",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7110c6f7eb4d727e": {
+   "title": "The SEC’s custody proposal could leave some client crypto unstaked - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzdBVzlBc0JXMEFzX2FQWlBNSExOeEFxc2loMVJvZDZ3VHE4VUlaWlFXM3RVNXZnWUNDNUEybmgtMENEeWdXN0VJclVBOHFvbmlaYmhTaWxEU1Ruc0hDUm9hcTVCM3M3NXp1Q2tNTldYd0piQWthX0t1ZGtNaUh4dFJxMGxBa2FlUFEtQUgzNVZ0ZmJ6?oc=5",
+   "summary": "The SEC’s custody proposal could leave some client crypto unstaked CryptoSlate",
+   "published": 1795954852,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "7110c6f7eb4d727e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3a7fc10d2bd888c": {
+   "title": "Korean crypto exchanges seek legal advice on proposed ownership cap - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE04UGtidVBFaEV0d0FNc1k5ZjNyOExHRFVtRk9PUjhvZXowbEJDWnpZcnFZblF5eDM3OEtZVko5QlY5RGgzcFlQazFrWEREa2FSVVczVFhxRXJDSDAyaGFRX0NLUlVGc21odkY1Y0YzX3RzOEdSLW1XVGJLTmh1NdIBlAFBVV95cUxPMHZkZTk2akd1dTJpalgzV3lYU3I4UkpwTC1FZHhvR3BhM3FKMzl3R1JlRW1WRS0yZGpoRDN1RXZOV2VmeVUwQmhTRU5VUFVudlRBYjJLQ3p6ZWlIaG5jYTNQWDkwMjIwTWNrSnZ1WnlDczFsWGRCSFZ5WU05YmhHWmtOVzZNZ2RrY3l0Mlh4RTB1cEV3?oc=5",
+   "summary": "Korean crypto exchanges seek legal advice on proposed ownership cap Chosunbiz",
+   "published": 1795986000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "a3a7fc10d2bd888c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be382a2ec1fca2b5": {
+   "title": "Cyprus subsidiary vs branch for crypto (2026): a founder's cost and set-up plan - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNl9zOUFKNl9mS1BjdTV5ckFLdWd1VFVfSHBpOWd0VTVRZ0o4eS15NEVwakVIYzBtTlZXMmhkZlZkcjFWNVJ5ODdVZzNTVjJTenFJekFnRTJodHZjZXhxWU5BVHJOcmhyX3dEVDE2LXg5S2Zxcl9HRmYyM0g3OHVaTlVlbktJVVNUVHNGSktwWTJYYWd1amttREJPRGhzc2xFY0VNenp3?oc=5",
+   "summary": "Cyprus subsidiary vs branch for crypto (2026): a founder's cost and set-up plan Global Advisory Experts",
+   "published": 1795958367,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "be382a2ec1fca2b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84b94f1f36bba92c": {
+   "title": "Is XRP a Security or a Commodity? The SEC's Answer Comes With an Important Catch - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGQ2U09nbEFhZVBDdU1EeU4zdUNXcWRnR0taSFJyM3BvVUQ2WHpTR1oycE9palZaYTNieFFQTGJvOUM4VHltbFJlRlBqa3lVRWNELTVOUGlhSzMteWpRNFFPNmRudC1WaUEyTFpObGFaNXVXbElpcjVyc2czQms2U2RHZ0xDQ1ZvekNzOTl2VmE0UEctaEQtc1lZR2tsaXo5ZHNLNjZvMy1LWENTX1lFRnUtc1I?oc=5",
+   "summary": "Is XRP a Security or a Commodity? The SEC's Answer Comes With an Important Catch Coinpaper",
+   "published": 1795959711,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "84b94f1f36bba92c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d5227c110dc1f5f": {
+   "title": "Web3.0 & AI Issues: Major Trend Forecast for 2027 - Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFJkbGNKX0IzeHNIY1RqR01QcDFQbkJoaVFlbWVOdVJ0c3VQZU1haklPaU5zNVV2SmtDTElkVHBrSEhvSHp5T2FtUEFnMDlZNEtWcW1vTEpLdWZYWVZpYm5oWk55TU50SjJ2SFNMUWpOR2lNNlh5VHJJaEwtTHBlMkZVME9BVmtY?oc=5",
+   "summary": "Web3.0 & AI Issues: Major Trend Forecast for 2027 Iolite（アイオライト）",
+   "published": 1796000400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "8d5227c110dc1f5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b6159f15dc5e9b6": {
+   "title": "Binance wins in-principle approval for Bhutan Asia hub - Coinspeaker",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmZ6RUhIQ1hONWpvRGVDTjFkbUNRV013bTNjUTNLdjdJSnZUM01BaTY5NmRRcUM2U3VCWnMtdlp1WThGU3JOblhPM244N1lqektPMFBRcXJsVzFCekVwc1RRWS01MHdDY05DYjVYLU9TVWN2ZGx2MFZ6SHpmN3h5bmNibE7SAYQBQVVfeXFMTXZmekVISENYTjVqb0RlQ04xZG1DUVdNd20zY1EzS3Y3SUp2VDNNQWk2OTZkUXFDNlN1QlpzLXZadVk4RlNyTm5YTzNuODdZanpLTzBQUXFybFcxQnpFcHNUUVktNTB3Q2NOQ2I1WC1PU1VjdmRsdjBWekh6Zjd4eW5jYmxO?oc=5",
+   "summary": "Binance wins in-principle approval for Bhutan Asia hub Coinspeaker",
+   "published": 1795981578,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "0b6159f15dc5e9b6",
+   "score": 0.905,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ec73b21bc1f4a2db": {
+   "title": "Binance secures conditional approval to build regulated Asia hub in Bhutan - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11bnJDQjNDZjNISFBpeHdfUzJ5ZTFQeHlVNU5NaXlTTDhsTmFSOEhwUktORkJqcnZtNWxuS01Kb19KTTBldDIwdjc2U01MMzdpMHBCM0tuQzdiYTA?oc=5",
+   "summary": "Binance secures conditional approval to build regulated Asia hub in Bhutan Holder.io",
+   "published": 1795981566,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "ec73b21bc1f4a2db",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4182d66b8232b9a7": {
+   "title": "Binance Bhutan Hub: Exchange Wins In-Principle Nod for Asia Base in Gelephu - theopenpress.in",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EcUw2NTYyZi0xSDN5aGJMN3VuU3dORmFJOExZVElwY09IeGxjenVhcU1STnhxdlZjSGpBejIyUW42MGZCOWl2dE03WlVnMlRUQ0FabmNTYXE3QkYtWHF4dWRvRldfLXJGblZReU91czlnLWNZdUV3bkRDTkI?oc=5",
+   "summary": "Binance Bhutan Hub: Exchange Wins In-Principle Nod for Asia Base in Gelephu theopenpress.in",
+   "published": 1795988032,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "4182d66b8232b9a7",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ec97995f5450de12": {
+   "title": "South Korea Tax Panel Advances Crypto Tax Delay Bill to 2029 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZX1hnWDlkV2Q0RjVyVDR1SnQ0U3N1VkRSOVpidWpNWENneVBYNTVxMTdqNGNiaU5UZjFXSnEyRHAwMGpWWXRVOTRhNk9TR0xEQk8wN0ZfNkVFQ2s?oc=5",
+   "summary": "South Korea Tax Panel Advances Crypto Tax Delay Bill to 2029 www.tokenpost.com",
+   "published": 1796032022,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "ec97995f5450de12",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "772f137a4d7ac83a": {
+   "title": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDJSekNzWHAwaG9lQTVEWjFOZ1RZSGRGSHZOSG9mb3FPSEtPMExWcS1nX3VCS3dVM3ZyQ2ZYZFdQZnZCdVQ2Qy1LV0FmajdZYUhSWUtod3dSR1JMcWZPZzRFSGJDV2lUSWpoeHVfaS1ENWFub1Bub3RwcVI1TUJsUWt5T0dpdlNLdERoUm16MXFvamZXUlEtSW9UbTB3c3JBVGpKSmtfS2NYUG5rVjI2VXJR?oc=5",
+   "summary": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater Bitcoin News",
+   "published": 1795987231,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "772f137a4d7ac83a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83c266aa371077e9": {
+   "title": "Crypto news: Feijóo wins Spain with 187 seats, will Bitcoin care? - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vV2lwOEZrekZmRTZ6SnRSYXN5bDVCUjVNMWt3R0VaWHYxTmdlenJEbFBZR1ZwbHlERU43NXFicFVPLW9kUE5QQ3hpZWFfY0dqbU1SVEkyRjI0bkRuM2VXdTloRUpfcnJZdktQOXNGVUhvMzl2V0Z3ZjNfaw?oc=5",
+   "summary": "Crypto news: Feijóo wins Spain with 187 seats, will Bitcoin care? CryptoTicker.io",
+   "published": 1796006724,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "83c266aa371077e9",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b12cfe1ad59343ea": {
+   "title": "CBA seeks to attract legitimate crypto businesses to Azerbaijan - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGF2V0FiaVJJZTB2cHp1a2UyYXNOWFBtMGt5NlhwZ1lycG5xWGJXdHdhX0czOXZ3cVM2YzNRVFMwZkRRSF9XWHpzR1EwSFdUR1I1U1h2d2ZUeVFFVl9ieDM0TTh6cUlFSU9yaFlUbnJfckF4dl9GcEs1OGpMbzUyTTRCUWFXemkwQVlmbA?oc=5",
+   "summary": "CBA seeks to attract legitimate crypto businesses to Azerbaijan Latest news from Azerbaijan",
+   "published": 1796027741,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "b12cfe1ad59343ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "def81dd07cef85c1": {
+   "title": "Kuwait Seizes 362 Bitcoin Mining Machines From Five Homes - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQeTJOVWUtS1l5V1RJUGpKZVJrQ0ZwX0dOLXFqMm1zT0VyaVB1eFdxNmJxSC16LUotMkhIeUZ2SjZKTGx1dUdiWXk1NFFuVnVnQmdLZEMwQk1LVms?oc=5",
+   "summary": "Kuwait Seizes 362 Bitcoin Mining Machines From Five Homes TOKENPOST",
+   "published": 1795988836,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796039205,
+   "id": "def81dd07cef85c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a428027eb540eee9": {
+   "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPblo1SkFINnZkOE1DNG8tUkxGcDIweFBFNW5vM184clo5eXA4cllfZkt2QzcyNjNEMjBQam1pbGxtX2FwUzluUDFGSHNkNDZDdm1zc2FMRVI0MW5OTGtyX2l5N1czY2dQMURFbjdrNlJLQ2lEYUMzS3hoOUpxcmtfQlo4VUx2QnlTc3owLVl3R3ZWM1VpSmVSMU5sTHZ4bkdRWmNhTG44Uzc5SDlEQWFtRW1yWDZmb1BGRGVoT0ZQUEtQNVdrdkRydlNZMXI4TTJFSEVDbjFlYzVfZ0dlazItMWFrMU14VkpTQVQ1d3BmWVl4TmhEOTFDOHRVOFFtcWpFR2xBTUR3?oc=5",
+   "summary": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street The Motley Fool",
+   "published": 1796035682,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "a428027eb540eee9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "63ae58e387c17b91": {
+   "title": "Nvidia Stock: Congress and GTC Collide This Week - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHlxMExHRHFBeWh1blkwRW1SbW5oY2NCbVhFMlJlbWJTRUNqTXkxYTU0THZrYjBFU2kweWRwQnpLenhNUkc3UWw2T2paa2ZyQ2hocGJhTmNHeXU3WXQwaUV3cGV0M1BROHYtSTlDSmZkeVRYWHZHaTNCb0JoR29EWGJTSDN3WGpJUHA3N1JsSlNtdjhK?oc=5",
+   "summary": "Nvidia Stock: Congress and GTC Collide This Week The Motley Fool",
+   "published": 1796034602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "63ae58e387c17b91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "da969c4491c1e24e": {
+   "title": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTkxcmZrN2lNclRZaWRmVUlEcThhWUxaaWFiSUxndEdITDdoc0ZEVnFCX1ktbUJfVmFQQUZzUlZ2RVFkUWptb21VdDhsMU1heXNaNi1IYlY0VmVnQURpZWNiN0hxNDdIcUd2ZXc2ZmlDT3JyWDZUQ1pjZXFXYnN5YlFqd1VGU0xoQ2hmU0pLRVd5UmlITXNJaE91cVIwVEZaRjZVTG1B?oc=5",
+   "summary": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week Yahoo Finance",
+   "published": 1796038110,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "da969c4491c1e24e",
+   "score": 0.834,
+   "words": [
+    "rebound",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e1ad642a01e38d2": {
+   "title": "Trump Adviser Downplays Nvidia Chip Leak Fears. Congress Still Wants Answers - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnpFZ1MxWG9WbUd3ekU2emJpSjhSNXlYUUpMc2tqNkJWSHktUDdOdm0yaHNNb0RvNUEtdGpwSC1UekdPMGVLSFN2cThSc052ZmhuLXVOaWQyZXFmd2xCNTRuYVN3bk5iZEV5RnFpUVJRdW81aUVMRERmWnpqc0oyYUVaZEhrWWdFN24zd2UzV2hZZU5nclYxUXpHLTM?oc=5",
+   "summary": "Trump Adviser Downplays Nvidia Chip Leak Fears. Congress Still Wants Answers Yahoo Finance",
+   "published": 1796037830,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "4e1ad642a01e38d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f15bf0a1a22d2319": {
+   "title": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYng0azdxeEkyLU9DRmVoWkRXWDJQTzRyNXUtR3JNcVNFNzh6ZEwzSmd0Qk1VRUVmNG10Wk0xT3pYYUxqZVVHZ2E4RGRQNXhSRlh4bFYwNlRpSmZFcVdUX0VsSVJ2amwxQ1BXRVBsMC1KMkRlaEQ1QldSdExxVUhJc1BhRGxsaVlhOXpOZFdJdHVFQTBCZ2xaQUhtd3haeEt6?oc=5",
+   "summary": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX) Yahoo Finance",
+   "published": 1796023500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "f15bf0a1a22d2319",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f67239365a07d4da": {
+   "title": "Asia shares build a bounce, Nvidia in focus - Merced Sun-Star",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS29aYVFmMmwzR2VRU1JlUUJRVlUyc2lqU0VhVTBMZk5VTWZIYUVFd0dnb3ZFNWxSMnJmcDhtcFE1MGZHUEFxUUw5Z2N2QkZEY2hDZzhlTUhlWVhYUUZYbXoyWVFZU1gyX3Bxd1ZZWXc1UnhLU3pOdWxEejJ0eEFvcUhranQ?oc=5",
+   "summary": "Asia shares build a bounce, Nvidia in focus Merced Sun-Star",
+   "published": 1796007788,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "f67239365a07d4da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a941ee9c8f116f71": {
+   "title": "Nvidia's $150 Bounce After Huang's Return - Money Morning",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OcDhKaW1ubUVkaFp4eXZMVGlubnhlVGE5LXEyaGhiay1mVTlvZWY5RzIxSEt3a1NaSWRSVERJUnk2T0JkYXNGVjRKZFZxWHRfZ2NkSjB6cHEwMHVOaXpNT05mYmlMc1pHcGhVOW1NdzJFUENsWVdYMHNXRTE?oc=5",
+   "summary": "Nvidia's $150 Bounce After Huang's Return Money Morning",
+   "published": 1796028183,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "a941ee9c8f116f71",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b189a166289598f": {
+   "title": "Almost All Fed Officials See Another Rate Hike Ahead. What It Means If You Have a HELOC - Money Talks News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWd0eUlUUEtkNzB5S3pWSnBscUJnTFF0ODFmZ1lrRGtPYVd5cUpJS1R2Q1BFbXhEN0pFbkc1bnI0bWE5dlpaOGpPYlc1bFUwLUNKRVI2NVlYYUZsV3h2Sm5YYVdoeUFoY1RrSm4wWDE0d3JYSnQzUk1IUWRpZGFlMmxibHZJUFItUlNOLVd6V2JpTHJqb0J4QUlvVy1NODU5MlE0ZGhySnFJZTFrTTEtdVRSNHotZ1hDdkE?oc=5",
+   "summary": "Almost All Fed Officials See Another Rate Hike Ahead. What It Means If You Have a HELOC Money Talks News",
+   "published": 1796038252,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796039205,
+   "id": "3b189a166289598f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "46d8827caaeaa1fa": {
+   "title": "Gold Extends Recovery from 15-Month Low but Faces Third Monthly Decline as Fed Rate Expectations Weigh - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclM2TGJVMllnRmkyTG41MExHNE9Td2UyaUp3VWtBdm5GS3JscU5MNEltY09yazBkSEY1dlpicFRhQkF2bTZqNzc4b0dRS2VmSjJIU1gyTld3andVMVJIaUY3TzNra0ZIOEE0b1hZYUNoSC11d2hqeklsR0FwMzlxclgwX1ZZdw?oc=5",
+   "summary": "Gold Extends Recovery from 15-Month Low but Faces Third Monthly Decline as Fed Rate Expectations Weigh Yahoo Finance UK",
+   "published": 1796034820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796039205,
+   "id": "46d8827caaeaa1fa",
+   "score": 0.075,
+   "words": [
+    "decline",
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bb6537c79807774": {
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+   "published": 1796036792,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "7bb6537c79807774",
+   "score": -0.588,
+   "words": [
+    "rate hike",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6a8f5f437645e51b": {
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+   "published": 1796020994,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796039205,
+   "id": "6a8f5f437645e51b",
+   "score": -0.664,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
