@@ -1,5 +1,5 @@
 {
- "next_id": 17,
+ "next_id": 18,
  "items": {
   "1": {
    "coin": "SOL",
@@ -1321,6 +1321,117 @@
    "updated_ts": 1796073071,
    "trade_id": 5,
    "decided_ts": 1796073071
+  },
+  "17": {
+   "coin": "SOL",
+   "direction": "long",
+   "quality": 66,
+   "components": {
+    "shoda zpráv a trendu": 11.5,
+    "síla sentimentu": 19.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 19, shoda zpráv a trendu 12",
+   "entry": 71.16,
+   "sl": 70.36085319723988,
+   "tp1": 72.35872020414018,
+   "tp2": 72.75829360552024,
+   "tp": 72.75829360552024,
+   "sl_dist": 0.7991468027601216,
+   "qty": 21.932476029629264,
+   "notional": 1560.7149942684184,
+   "risk_usd": 19.7,
+   "profit_tp1": 14.774999999999999,
+   "profit_full": 34.474999999999994,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment SOL +0,33 (17 zpráv za 24 h)",
+    "trend: cena 71,16 $ nad 50h průměrem 71,10 $ (+0,08 %)",
+    "RSI 14: 54",
+    "ATR 14 h: 0,5328 $ (0,75 %)",
+    "riziko trhu: 🟢 Nízké (30/100)"
+   ],
+   "reason_short": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,33 (17 zpráv za 24 h); trend: cena 71,16 $ nad 50h průměrem 71,10 $; RSI 14: 54",
+   "news": [
+    {
+     "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5",
+     "source": "Google News: solana",
+     "score": 0.834,
+     "count": 1
+    },
+    {
+     "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
+     "link": "https://bitcoinist.com/solana-stablecoin-senders-growth-supply/",
+     "source": "Bitcoinist",
+     "score": 0.791,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.",
+   "ts": 1796075460,
+   "valid_until": 1796082660,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 71.10077199999999,
+   "rsi": 54.48969860402908,
+   "signal_type": "zpravy",
+   "atr": 0.5327645351734144,
+   "base_risk_usd": 39.4,
+   "normal_risk_usd": 39.4,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 2,
+    "winrate": 50.0,
+    "winrate_low": 12.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 2/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 2.97,
+    "risk_limit_pct": 4.0,
+    "notional_after": 5070.85
+   },
+   "id": "17",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    168
+   ],
+   "checked_ts": 1796075460,
+   "text": "🎯 <b>Nejlepší obchod teď: SOL LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 19, shoda zpráv a trendu 12\n\nVstup: <b>71,16 $</b>\nStop-loss: <b>70,36 $</b> (1,5 × ATR)\nCíl 1: <b>72,36 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>72,76 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 21,93248 SOL ≈ 1 560,71 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5\">Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing</a> (Google News: solana, +0,83)\n📰 <a href=\"https://bitcoinist.com/solana-stablecoin-senders-growth-supply/\">Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%</a> (Bitcoinist, +0,79)\n• sentiment SOL +0,33 (17 zpráv za 24 h)\n• trend: cena 71,16 $ nad 50h průměrem 71,10 $ (+0,08 %)\n• RSI 14: 54\n• ATR 14 h: 0,5328 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.\n⏳ Platí do 00:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

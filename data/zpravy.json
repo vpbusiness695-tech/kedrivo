@@ -24551,7 +24551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9000cc210e099844": {
    "title": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. - Pluang",
@@ -27388,7 +27388,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "194e401541393b0b": {
    "title": "Researchers say Claude AI model research poses no threat to Bitcoin and Ethereum — CoinDesk - UA.NEWS",
@@ -27669,7 +27669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cfe0687cfdba60ec": {
    "title": "ASTER Price Prediction: Can Aster Hold $0.50 After Its Latest 5% Decline? - CryptoRank",
@@ -28206,6 +28206,143 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "1b64dfa90fb6ba76": {
+   "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+   "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+   "published": 1796075280,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796075460,
+   "id": "1b64dfa90fb6ba76",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6838c592c6b123e5": {
+   "title": "The Anthropic IPO Isn’t Why Bitcoin Is Falling: Abra CEO - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLTZhb3p1YnpyVDQ0M0tWV3NCZ0t1eXJwdUhsNGFnb0ZoaEFWOFdBTGs2U3NfWVJPazVhdXZ3SGctVXZfeVk5bjRfejYxSzhmTDZuMXpyNlloM1JlWUVqNGU1M1BWZEx4NDdHeXdQc2xhcTFsNFNpS2ZySGhFMmxRT2xVOUhKcV9kQUVhdmJIaEgzQQ?oc=5",
+   "summary": "The Anthropic IPO Isn’t Why Bitcoin Is Falling: Abra CEO Yahoo Finance",
+   "published": 1796069820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "6838c592c6b123e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aad0432179da9b40": {
+   "title": "Is XRP Safer Than Bitcoin From Quantum Computers? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHZVeDVKV1ctNzVuQkp3ODFwc2trM2pFaXJjU05rdmZHWTU4SDFTcVlaUXBqTHRkM0xrSmVNZ2hibEkzOTRjZXZsSFdfOHpDZHk5VUpkVE5pMDlIbkVWUUNIUGxhQVI4VW80U3QxcHhxYVY5cGgtS0FtbzBVRF94U0UwM3dpTHdsMFJ5MU5JMkhYMnFGUXpkWUdicTM0ZzhSQ1Y3emt4a3pQQ28?oc=5",
+   "summary": "Is XRP Safer Than Bitcoin From Quantum Computers? 24/7 Wall St.",
+   "published": 1796074980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "aad0432179da9b40",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1e9aaa2ed575e6b": {
+   "title": "Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjN6aHlVVE14aW03QWRRUHpGemltcUtTQ2twaEY2UGlISG9KUlF5T1g1bzBfUWpmMUJ1NnNsOXVpc2lvZXh5dXRuRG5STHYtYk5uU2N5RFJhQ0FLTnNUZmI5NFFxWGVtbGlCalQ2RGZwMDNBQllORDlkejNCemFkTGhaT29CaGMwelVlU1RMOFk2bU80LUgwM3BQSEI0TEVScy1XaHNCZ3QwaHdZQU5CVEZNbmdrRmF6SllBMjZ5Qm9wbXhvMGhMWnozdFFERDREQzhGVG5rMS16WjQ?oc=5",
+   "summary": "Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss www.tmgm.com",
+   "published": 1796075158,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "b1e9aaa2ed575e6b",
+   "score": -0.874,
+   "words": [
+    "loss",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a940b767de5117fe": {
+   "title": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkFmRVBCdEQ5eG1GMWFuNnl2VWdTS2hWVVJ6Ulh3ODJTR1ltVWRLeGlLVnA1R01HbmVYWkVfdk5MVzE5WGV3c0M2cmhETm9rOU5pRVJ6WUZkRnc3MEg1cmdfRTRlVVMzbHp0NnFfdE16TkI5SEF2QVJOb1dPT3BKSkxsNzM?oc=5",
+   "summary": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain Yahoo! Finance Canada",
+   "published": 1796062705,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "a940b767de5117fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ecc5f60786686eb6": {
+   "title": "Solana DeFi's stablecoin and tokenized asset ma... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDUyalBTWUtmU3c4R3BXam5jM2toVXJNZHVxS3pQcE0yMzFIc05YRkNhVkJjQVhEamdELVlsdmEwWnhuNVlMLXRBX3M5NzdMdDhxRURPMEFoaG43V0lfNmJUSExQM19sRjBwUmh4VlFDU3EwUUY1SFd2aWJiM1JwYUo2NENBdzhrRG1Nd0dsSDNIclIySkF6RUNOTQ?oc=5",
+   "summary": "Solana DeFi's stablecoin and tokenized asset ma... Pluang",
+   "published": 1796063230,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "ecc5f60786686eb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1448bba8b61d1fed": {
+   "title": "XRP Ledger Tokenized Fund Market Cap Jumps More Than 10-Fold in a Year, Ranks Fifth Among Blockchains - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxN2FnOUlBNFN6eUNoTWhHVzNla0N4YVo3ZjNGYlJfVzcwdWdxXy1PMHd5RGwzNXl2YjBRZjJkUk9TVUdEVzF0bnAyZHNIckJGamVFdQ?oc=5",
+   "summary": "XRP Ledger Tokenized Fund Market Cap Jumps More Than 10-Fold in a Year, Ranks Fifth Among Blockchains bloomingbit",
+   "published": 1796075291,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796075460,
+   "id": "1448bba8b61d1fed",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

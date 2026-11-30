@@ -32,6 +32,14 @@
    ],
    "confirm_ts": 1796072400,
    "confirm_price": 58311.0
+  },
+  "SOL-long": {
+   "coin": "SOL",
+   "direction": "long",
+   "since": 1796075460,
+   "until": 1796082660,
+   "status": null,
+   "trades": []
   }
  }
 }
