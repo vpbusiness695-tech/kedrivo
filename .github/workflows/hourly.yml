@@ -1,0 +1,35 @@
+name: Kedrivo hourly
+on:
+  schedule:
+    - cron: "7 * * * *"        # v 7. minutě každé hodiny (UTC)
+  workflow_dispatch: {}        # ruční spuštění tlačítkem
+permissions:
+  contents: write
+concurrency:
+  group: kedrivo
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m kedrivo
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY:        ${{ secrets.LLM_API_KEY }}            # vrstva 2, ve verzi 1 nepoužito
+          COINGECKO_API_KEY:  ${{ secrets.COINGECKO_API_KEY }}      # volitelné (bezplatný demo klíč)
+      - name: Uložit data a dashboard
+        run: |
+          git config user.name "kedrivo-bot"
+          git config user.email "kedrivo-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Kedrivo $(date -u +%F\ %H:%M)"
+          git pull --rebase --autostash || true
+          git push

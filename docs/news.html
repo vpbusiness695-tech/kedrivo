@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1419">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kedrivo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikona.png">
+<link rel="icon" href="ikona.png">
+<link rel="stylesheet" href="style.css">
+<title>Kedrivo – zprávy</title>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+  <h1>Zprávy za posledních 24 h</h1>
+  <div class="tabs" id="filters"></div>
+  <div class="card" id="list"></div>
+  <h2>Zdroje</h2>
+  <div class="card" id="sources"></div>
+  <p class="muted">Sentiment: slovník klíčových slov s váhami (−1 až +1). Stejná událost z více zdrojů se sloučí a má vyšší váhu. Jazykový model (vrstva 2) je ve verzi 1 vypnutý.</p>
+</main>
+<script>
+(function () {
+  K.header("news.html");
+  const D = K.D;
+  const F = [["all", "Vše"], ["BTC", "BTC"], ["ETH", "ETH"], ["SOL", "SOL"], ["XRP", "XRP"], ["BNB", "BNB"], ["macro", "Makro"], ["pos", "Pozitivní"], ["neg", "Negativní"]];
+  let f = "all";
+  function render() {
+    document.getElementById("filters").innerHTML = F.map(([k, t]) => `<button data-f="${k}" class="${k === f ? "active" : ""}">${t}</button>`).join("");
+    const items = (D.news || []).filter((n) => f === "all" || (f === "macro" ? n.macro : f === "pos" ? n.score >= 0.2 : f === "neg" ? n.score <= -0.2 : n.coins.includes(f)));
+    let html = "";
+    if (f === "all" && D.trending) html += `<div class="news-item"><div class="score">🔥</div><div><div class="t">${K.esc(D.trending.title)}</div><div class="meta">CoinGecko · bez sentimentu</div></div></div>`;
+    html += items.map((n) => `<div class="news-item">
+      <div class="score num ${n.score >= 0.05 ? "pos" : n.score <= -0.05 ? "neg" : ""}">${K.num(n.score, 2, true)}</div>
+      <div><div class="t"><a href="${K.esc(n.link)}" target="_blank" rel="noopener">${K.esc(n.title)}</a></div>
+      <div class="meta">${K.esc(n.source)} · ${K.dt(n.published)} (${K.ago(n.published)})
+        ${n.count > 1 ? ` · <b>${n.count}× ve zdrojích:</b> ${K.esc(n.sources.join(", "))}` : ""}
+        ${n.coins.map((c) => ` <span class="chip">${c}</span>`).join("")}${n.macro ? ' <span class="chip yellow">makro</span>' : ""}${n.big ? ' <span class="chip red">velká událost</span>' : ""}</div></div>
+    </div>`).join("");
+    document.getElementById("list").innerHTML = html || '<p class="muted">Žádné zprávy pro tento filtr.</p>';
+  }
+  document.getElementById("filters").addEventListener("click", (e) => { if (e.target.dataset.f) { f = e.target.dataset.f; render(); } });
+  render();
+  const src = D.sources || [];
+  const ok = src.filter((s) => s.ok).length;
+  document.getElementById("sources").innerHTML = `<p><b>${ok} z ${src.length}</b> zdrojů odpovědělo v posledním běhu.</p>
+    <div class="tablewrap"><table><tr><th>Zdroj</th><th>Typ</th><th>Stav</th><th class="r">Článků</th><th class="r">Nových</th></tr>
+    ${src.map((s) => `<tr><td>${K.esc(s.name)}</td><td class="muted">${K.esc(s.kind)}</td><td>${s.ok ? '<span class="chip green">OK</span>' : '<span class="chip red">chyba</span> <span class="muted">' + K.esc(s.error) + "</span>"}</td>
+      <td class="r num">${s.ok ? s.items : "–"}</td><td class="r num">${s.ok ? s.new : "–"}</td></tr>`).join("")}</table></div>`;
+})();
+</script>
+</body>
+</html>
