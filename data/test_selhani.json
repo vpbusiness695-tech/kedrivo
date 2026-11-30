@@ -1,1 +1,1 @@
-{"aktivni": true, "poznamka": "Testovací přepínač: true = běh úmyslně selže (test hlídače). Po testu vrať na false."}
+{"aktivni": false, "poznamka": "Testovací přepínač: true = běh úmyslně selže (test hlídače). Po testu vrať na false."}
