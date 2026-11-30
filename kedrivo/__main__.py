@@ -3,7 +3,7 @@ import os
 import sys
 import traceback
 
-from . import (alarms, bot, dashboard, health, macro, market_extra, news, notify, prices, reports,
+from . import (alarms, bot, dashboard, emails, health, macro, market_extra, news, notify, prices, reports,
                results, risk, sentiment, signals, storage, trades)
 from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
                      PAPER_COINS, WEEKLY_HOUR, WEEKLY_WEEKDAY)
@@ -322,12 +322,11 @@ def summaries(ctx, state):
         imgs = {}
         for sym in ("BTC", "ETH"):
             try:
-                imgs[sym.lower()] = notify.chart_png(sym, ctx["market"], None, ctx["books"]["papir"]["open"])
+                imgs[sym.lower()] = notify.chart_png(sym, ctx["market"], None, ctx["books"]["papir"]["open"] + ctx["books"]["moje"]["open"], light=True)
             except Exception as exc:
                 print(f"[graf] {sym}: {exc}")
         subj = f"Kedrivo · {loc:%H:%M} · riziko {ctx['risk']['label'].lower()} · papír {usd(ctx['stats']['papir']['pnl_day'], True)} dnes"
-        notify.send_email(subj, notify.email_html(f"Hodinový souhrn {loc:%d.%m. %H:%M}", reports.hourly_email_html(ctx), ctx["url"]),
-                          images=imgs)
+        notify.send_email(subj, emails.hourly(ctx), images=imgs)
         state["last_hourly"] = hour_key
     elif ctx["bot_state"].get("ten_min_summary", True):
         notify.send(reports.short_summary(ctx), silent=True)
