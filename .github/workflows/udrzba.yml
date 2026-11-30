@@ -1,0 +1,88 @@
+name: Kedrivo – údržba dat
+# Verze 6 / B6: data a dashboard ve větvi „data“, main obsahuje jen kód a specifikace.
+#  - krok 1 (jednou): vytvoří větev data z dnešních data/ a docs/ a ověří stav účtů (main se nemění)
+#  - krok 2 (jednou, AŽ po přepnutí GitHub Pages na větev data / složka /docs): smaže data/ a docs/ z main
+#  - každou neděli: záloha složky data/ jako artefakt (90 dní) + větev data přepsaná jedním čistým commitem
+on:
+  schedule:
+    - cron: "37 2 * * 0"       # neděle 2:37 UTC – týdenní údržba
+  workflow_dispatch:
+    inputs:
+      krok:
+        description: "Co udělat"
+        type: choice
+        options: ["tydenni-udrzba", "1-vytvorit-vetev-data", "2-uklid-main"]
+        default: "tydenni-udrzba"
+permissions:
+  contents: write
+concurrency:
+  group: kedrivo               # stejná skupina jako běh Kedriva – nikdy současně
+  cancel-in-progress: false
+jobs:
+  udrzba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KROK: ${{ inputs.krok || 'tydenni-udrzba' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Nastavení gitu
+        run: |
+          git config user.name "kedrivo-bot"
+          git config user.email "kedrivo-bot@users.noreply.github.com"
+      - name: Krok 1 – vytvořit větev data (s kontrolou stavu účtů)
+        if: env.KROK == '1-vytvorit-vetev-data'
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            echo "Větev data už existuje – nic nedělám."; exit 1
+          fi
+          python3 scripts/migrace.py souhrn data
+          git worktree add -q --orphan -b data _data
+          cp -a data docs _data/
+          printf '# Data Kedriva\n\nTato větev obsahuje jen data (`data/`) a dashboard (`docs/`). Kód je ve větvi `main`.\n' > _data/README.md
+          python3 scripts/migrace.py porovnej data _data/data
+          cd _data
+          git add -A
+          git commit -q -m "Data Kedriva přesunuta z main (verze 6)"
+          git push -q origin data
+          echo "Větev data vytvořena. Teď přepni GitHub Pages na větev data, složku /docs, a pak spusť krok 2."
+      - name: Krok 2 – smazat data a dashboard z main
+        if: env.KROK == '2-uklid-main'
+        run: |
+          git ls-remote --exit-code --heads origin data >/dev/null 2>&1 || { echo "Větev data neexistuje – nejdřív krok 1."; exit 1; }
+          git rm -r -q --cached data docs
+          printf '\n# verze 6: data a dashboard jsou ve větvi „data“\ndata/\ndocs/\n' >> .gitignore
+          git add .gitignore
+          git commit -q -m "Data a dashboard přesunuty do větve data (verze 6)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Týdenní údržba – připravit větev data
+        if: env.KROK == 'tydenni-udrzba'
+        id: weekly
+        run: |
+          if ! git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            echo "Větev data zatím neexistuje – týdenní údržba se přeskakuje."
+            echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git fetch -q --depth=1 origin data
+          git worktree add -q -B data _data FETCH_HEAD
+          python3 scripts/migrace.py souhrn _data/data > /tmp/pred.json
+      - name: Týdenní údržba – záloha dat (artefakt, 90 dní)
+        if: env.KROK == 'tydenni-udrzba' && steps.weekly.outputs.skip != '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kedrivo-data-${{ github.run_id }}
+          path: _data/data
+          retention-days: 90
+      - name: Týdenní údržba – větev data jedním čistým commitem
+        if: env.KROK == 'tydenni-udrzba' && steps.weekly.outputs.skip != '1'
+        run: |
+          cd _data
+          git checkout -q --orphan cisty
+          git add -A
+          git commit -q -m "Data Kedriva – čistý stav $(date -u +%F)"
+          python3 ../scripts/migrace.py souhrn data > /tmp/po.json
+          cmp /tmp/pred.json /tmp/po.json || { echo "Stav účtů se liší – nepřepisuji."; exit 1; }
+          git push -q -f origin HEAD:data
+          echo "Větev data přepsána jedním commitem, záloha je v artefaktech tohoto běhu."

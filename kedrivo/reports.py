@@ -449,6 +449,11 @@ def tyden(ctx, since):
             lines.append(f"   nejlepší {b['coin']} {b['direction']} {usd(b['pnl'], True)} · nejhorší {w['coin']} {w['direction']} {usd(w['pnl'], True)}")
     sp = ctx["stats"]["papir"]
     lines.append(f"Největší propad papírového účtu: {num(sp['max_dd'], 1)} %")
+    for k, lbl in (("papir", "Papír"), ("moje", "Moje")):
+        h = (ctx.get("btc_hold") or {}).get(k)
+        if h:  # verze 6 / B4
+            lines.append(f"{lbl} vs. držení BTC: účet {usd(h['account_pnl'], True)}, BTC {usd(h['hold_pnl'], True)} → program je o "
+                         f"{num(abs(h['diff_pct']), 1)} % {'lepší' if h['diff_pct'] >= 0 else 'horší'}")
     mistakes, recs = analyze_mistakes(ctx, since)
     lines += ["", "<b>Nejčastější chyby</b>"]
     lines += [f"• {e(m)}" for m in mistakes] or ["• žádné zjištěné chyby 👍"]

@@ -141,6 +141,7 @@ def build(ctx):
             _js(DOCS_DIR / "backtest-data.js", "KEDRIVO_BT", bt)
         except (OSError, ValueError) as exc:
             print(f"[dashboard] výsledky zpětného testu nejdou načíst: {exc}")
+    data["v6"] = _v6(ctx, books)
     _js(DOCS_DIR / "data.js", "KEDRIVO", data)
 
     if ctx["market"].get("history_refreshed") or not (DOCS_DIR / "grafy-data.js").exists():
@@ -248,3 +249,50 @@ def _icon():
     ax.scatter([0.76], [0.70], s=90, color="#23a979", zorder=3)
     fig.savefig(path, facecolor="#0b0e13")
     plt.close(fig)
+
+
+def _a1_compare(books):
+    """A1 ve stínu: obchody s posuvným stopem (kniha stin_posuvny) vs. stejné obchody skutečně."""
+    pairs = []
+    for t in books.get("stin_posuvny", {}).get("closed", []):
+        kind, _, tid = (t.get("orig") or "").partition(":")
+        b = books.get(kind) or {"closed": []}
+        o = next((x for x in b["closed"] if str(x["id"]) == tid), None)
+        if o is not None:
+            pairs.append((o, t))
+    n = len(pairs)
+    if not n:
+        return {"n": 0}
+    return {"n": n, "real_pnl": round(sum(o["pnl"] for o, _ in pairs), 2),
+            "shadow_pnl": round(sum(s["pnl"] for _, s in pairs), 2),
+            "real_r": round(sum(o["r"] for o, _ in pairs) / n, 2),
+            "shadow_r": round(sum(s["r"] for _, s in pairs) / n, 2),
+            "trailing_exits": sum(1 for _, s in pairs if s.get("exit_reason") == "posuvný stop")}
+
+
+def _v6(ctx, books):
+    from . import config as cfg
+    from .config import DATA_DIR
+    ruin = {}
+    try:
+        ruin = json.loads((DATA_DIR / "riziko_krachu.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    srcs = (ctx.get("source_weights") or {}).get("sources", {})
+    j = ctx.get("journal") or {"items": {}}
+    hold = {}
+    for k, h in (ctx.get("btc_hold") or {}).items():
+        if h:
+            hold[k] = {kk: vv for kk, vv in h.items() if kk != "curve"}
+            hold[k]["curve"] = h["curve"][-24 * 90:]
+    return {
+        "flags": {"A1": cfg.TRAILING_ENABLED, "A2": cfg.HTF_FILTER_ENABLED, "A3": cfg.BTC_LEADER_ENABLED,
+                  "A4": cfg.PRICE_CONFIRM_ENABLED, "B1": cfg.SOURCE_WEIGHTING_ENABLED, "B2": cfg.HOUR_FILTER_ENABLED},
+        "a1": _a1_compare(books),
+        "hours": ctx.get("hour_stats") or [], "hours_blocked": ctx.get("hours_blocked") or [],
+        "hour_min_n": cfg.HOUR_FILTER_MIN_N, "hour_max_r": cfg.HOUR_FILTER_MAX_R,
+        "sources": sorted(({"source": k, **v} for k, v in srcs.items()), key=lambda x: (-x["n"], x["source"])),
+        "source_min_n": cfg.SOURCE_MIN_N,
+        "ruin": ruin, "btc_hold": hold,
+        "journal_n": len(j.get("items", {})),
+    }

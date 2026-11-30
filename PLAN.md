@@ -1,7 +1,7 @@
 # Kedrivo – plán
 
 Jeden přehled: kde Kedrivo je, jaká jsou pravidla obchodování a co se bude dělat dál.
-Podrobná zadání jednotlivých verzí jsou v `kedrivo.md`, `kedrivo-github.md`, `kedrivo-v2.md` … `kedrivo-v5.md`.
+Podrobná zadání jednotlivých verzí jsou v `kedrivo.md`, `kedrivo-github.md`, `kedrivo-v2.md` … `kedrivo-v6.md`.
 
 ---
 
@@ -49,6 +49,13 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
   - odmítnuté návrhy: pomáhají moje výběry, nebo škodí?
 - Pravidla měním **jen po hodnocení a vždy jen jedno najednou**, se zápisem do sekce 4 (Změny pravidel). Jinak nevím, co pomohlo.
 
+### 1.4b Pravidla A1–A4 (v6) – zapínat jen podle zpětného testu
+- A1 posuvný stop, A2 vyšší trend, A3 BTC jako vůdce, A4 potvrzení reakce ceny: **vypnutá**, počítají se ve stínu.
+- Zapnout smím jen pravidlo, které na **ověřovacích datech** zpětného testu zlepší průměrné R a nezhorší max. propad
+  o víc než 20 % (stránka Zpětný test to ukazuje). Vždy jedno pravidlo, nová CONFIG_VERSION, zápis do sekce 4.
+- **Ztrátové hodiny (B2):** pásmo hodin s aspoň 20 papírovými obchody a průměrem pod −0,2 R se mi nenavrhuje.
+- **Deník (B5):** po každém Beru/Neberu odpovím na jistotu 1–5 (nepovinné); po obchodu, jestli jsem dodržel plán.
+
 ### 1.5 Pravidlo pro změny nastavení (v4)
 - Parametry obchodování se mění nejdřív po **30 uzavřených obchodech** od poslední změny.
 - Vždy **jen jeden** parametr najednou.
@@ -65,12 +72,13 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 | Co | Kde |
 |---|---|
 | Plán a pravidla (tento soubor) | `PLAN.md` |
-| Zadání verzí | `kedrivo.md` (v1), `kedrivo-github.md` (běh na GitHubu), `kedrivo-v2.md` … `kedrivo-v5.md` |
+| Zadání verzí | `kedrivo.md` (v1), `kedrivo-github.md` (běh na GitHubu), `kedrivo-v2.md` … `kedrivo-v6.md` |
 | Návod na zprovoznění | `README.md` |
 | Nastavení (čísla, limity, mince) | `kedrivo/config.py` |
 | Program | `kedrivo/*.py` |
 | Šablony webu | `kedrivo/web/` (do `docs/` se kopírují při běhu – needitovat `docs/` ručně) |
-| Data a deníky | `data/` (zapisuje program) |
+| Data a deníky | větev `data`, složka `data/` (zapisuje program; od verze 6 mimo `main`) |
+| Dashboard | větev `data`, složka `docs/` (GitHub Pages) |
 | Testy | `tests/` |
 
 ### 2.2 Jak se dělají změny
@@ -98,6 +106,7 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 |---|---|---|---|
 | 30. 11. 2026 | Korelace (½ velikost), celkové riziko max 2 %, přísnější zprávy, 10 mincí | BTC a ETH short současně = dvojnásobné riziko; návrhy stály na slabých zprávách | rozbor prvních 3 h provozu |
 | 30. 11. 2026 | Riziko na obchod 2 % (z 1 %), denní limit 6 %, týdenní 12 %, celkové riziko 4 %, hodnota pozic 3 × kapitál | moje rozhodnutí: vyšší riziko na obchod | – |
+| 30. 11. 2026 | **v6.0** – pravidla A1–A4 přidána vypnutá (stín + zpětný test), váhy zdrojů zpráv, ztrátové hodiny jen pro můj účet, riziko krachu, srovnání s BTC, deník rozhodnutí | lepší rozhodování na základě dat | `kedrivo-v6.md` |
 | 30. 11. 2026 | **v5.0** – vlastní skóre pro návrh „jen z grafu“ (trend 40, RSI 20, volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 | dřív měl strop 35 bodů a nemohl nikdy vzniknout; potřebuje ho zpětný test | `kedrivo-v5.md` |
 | 30. 11. 2026 | **v4.0** – faktor kvality (fáze A/B), strop 3 % na obchod, poplatky/skluz/funding, časový stop 24 h, pozdní vstup max 0,3R, jedna zpráva = jeden obchod | velikost má odpovídat ověřené šanci; papírové výsledky bez nákladů byly příliš optimistické | `kedrivo-v4.md` |
 
@@ -105,5 +114,23 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 - **v1** – zprávy, sentiment, riziko, papírové obchody BTC/ETH, dashboard.
 - **v2** – běh každých 10 min, interaktivní Telegram bot, e-maily, hlídač, makro, alarmy, Fear & Greed, likvidace.
 - **v3** (30. 11. 2026) – 10 mincí, korelace a celkové riziko, přísnější zprávy, SL/cíle podle svíček OKX, stránky Návrhy a Výsledky, tlačítka Beru/Neberu z webu, testy.
+- **v6** (30. 11. 2026) – pravidla A1–A4 ve stínu a ve zpětném testu, váhy zdrojů, ztrátové hodiny, riziko krachu (Monte Carlo), srovnání s držením BTC, deník rozhodnutí (`/denik`), data ve větvi `data` s týdenní zálohou, sekce Soukromí.
 - **v5** (30. 11. 2026) – zpětný test na 12 měsících hodinových svíček z OKX (8 měsíců vývoj + 4 ověření), stránka Zpětný test, týdenní běh s Telegram shrnutím, vlastní skóre grafových návrhů.
 - **v4** (30. 11. 2026) – dávkování podle šance (`/kalibrace`, Výsledky → Dávkování), strop 3 %, čisté výsledky po nákladech, časový stop, kontrola pozdního vstupu, jedna zpráva = jeden obchod, CONFIG_VERSION.
+
+## 6. Soukromí (v6 / B7 – zatím nic neměněno)
+**Co je teď veřejně vidět** (repozitář i dashboard jsou veřejné): všechny papírové i moje obchody a výsledky,
+návrhy a jejich důvody, deník rozhodnutí (jistota, „proč“, dodržení plánu), celá strategie a nastavení
+(`kedrivo/config.py`), zpětný test, zdroje zpráv. Tajné klíče (Telegram, Brevo, SMTP, CoinGecko) jsou
+v GitHub Secrets a vidět nejsou.
+
+**Kontrola tajemství (30. 11. 2026):** v souborech ani v historii commitů nejsou tokeny, API klíče ani hesla.
+Jediný osobní údaj: **e-mail majitele účtu je v metadatech commitů** (autor sloučení pull requestů přes GitHub).
+Nic se nemazalo. Pro budoucí commity lze na GitHubu zapnout Settings → Emails → „Keep my email addresses private“.
+
+**Možnosti:**
+1. **Nechat veřejné** – zdarma, Actions bez limitu; kdokoli vidí obchody a strategii.
+2. **Soukromý repozitář + GitHub Pro** – Pages ze soukromého repozitáře; Actions mají měsíční limit minut
+   (10minutové běhy se do bezplatného limitu nevejdou).
+3. **Soukromý repozitář s kódem + veřejný jen dashboard bez detailů obchodů** – např. druhý veřejný repozitář nebo
+   Cloudflare Pages, kam workflow nahraje jen souhrnná čísla (kapitál, riziko), ne obchody, deník a nastavení.
