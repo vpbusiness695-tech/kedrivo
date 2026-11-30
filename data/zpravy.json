@@ -416,16 +416,6 @@
    "first_seen": 1796038689,
    "id": "8adadee4146720b1"
   },
-  "d3c05a9ccbd176e2": {
-   "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
-   "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-   "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
-   "published": 1795898027,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "d3c05a9ccbd176e2"
-  },
   "1134560857db5cb3": {
    "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
    "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
@@ -1077,16 +1067,6 @@
    "kind": "krypto",
    "first_seen": 1796038689,
    "id": "3b6c46da11efcab3"
-  },
-  "4c61de8c5f83fefe": {
-   "title": "World Liberty Says It Lowered WLFI Liquidation Price",
-   "link": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
-   "summary": "Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0.02 to about $0.0063.",
-   "published": 1795898357,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "4c61de8c5f83fefe"
   },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
@@ -14472,7 +14452,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c562bcf98412fd0e": {
    "title": "Can You Write Off Crypto Losses on Your 2026 Taxes? - 24/7 Wall St.",
@@ -19168,7 +19148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
@@ -24895,7 +24875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e54f6df317e41b7f": {
    "title": "Bitcoin Sinks 2% to $58,366 as Anthropic Tops $100 and Tech Stocks Rebound - BigGo Finance",
@@ -26938,6 +26918,240 @@
     "LINK"
    ],
    "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "539f08d68fd999ff": {
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "summary": "",
+   "published": 1796071081,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "539f08d68fd999ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21c7e010db78b8d6": {
+   "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
+   "link": "https://thedefiant.io/news/defi/sky-s-stusds-pool-shows-25-5m-available-for-withdrawals",
+   "summary": "Four large repayments tied to Sky co-founder Rune Christensen totaled about 69.4 million USDS. He said he sold most of his SKY to Galaxy.",
+   "published": 1796071217,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "21c7e010db78b8d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2178f6869849cd9": {
+   "title": "World Liberty Sells Ether as Dolomite’s USD1 Pool Stays Nearly Dry",
+   "link": "https://thedefiant.io/news/defi/world-liberty-sells-ether-as-dolomite-s-usd1-pool-stays-nearly-dry",
+   "summary": "The treasury repaid nearly 14 million USD1 on Monday, but two wallets withdrew roughly the same amount within 24 seconds. Dolomite’s dashboard showed an annualized USD1 borrowing rate of about 35% that afternoon.",
+   "published": 1796070999,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "f2178f6869849cd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b9c02b912eb0230": {
+   "title": "Ethereum Price Prediction: Could ETH Fall Below $1,500 in December? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzR6dXIyWE10R0VyTVE5S0I1dWVmUkdnNzJnT2oxWjR5RS1YZXRPUE1OMFZpY1ZCcGVIWlZMQ3BmT3pXMDAxbTdHMDJmNUJ4ME9NQlc5RkFYSTg5clRpTnppV0R1UHZ2b3NiQWpiYUJjaXRoLV9hTTNVN2stQTlUMm94cE1Ja21EeTU5VmZISjVIaUlFSUVZ?oc=5",
+   "summary": "Ethereum Price Prediction: Could ETH Fall Below $1,500 in December? Coinpaper",
+   "published": 1796070468,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "6b9c02b912eb0230",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7927a55b41cda15": {
+   "title": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVNIXzliMnBIdjFVZVdUNnFnMUxHN1NoSzZ0OXBRVS0tb25neV82MDRGQVhsQlNreEJvYzdPeTkzcXgtLTYyN2lhcHQtX0JlMkxJVDE1a3A4XzRNaHJIQmJpRzl6Q2V2eUFCQ2c0bFd2T0R6TThZcW1nSWtYNEhJMXlvM2dFWURhNWZNN0s0RWEtd3FHV1RtSDdtUk84Q2Y4czZkbDBQWGZaV1ItSURmSXpmSzNVVHlILV9sNTdhMA?oc=5",
+   "summary": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns TradingView",
+   "published": 1796065267,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "f7927a55b41cda15",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3312686656d8a424": {
+   "title": "Ripple holds 31.1B XRP in escrow; 1B XRP releas... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1NramFMa1M2WVF1aDVFVU9oMG5BNHRIWGs5cHVTeDBWbWxYTFhIcUFXQlpfbjdVZ0Fsa1NFeFdvZ1VIaE1OcDdvMHJ3OXR4V2Q3RVVBSVVvby1yNHVrTi0zTTdpc2pMcmpCWmlweXBBN1lHQk9Pb1NFZEVweFNVb1RFMHVtbkxoYm52UmxxOE9fQVhvbU9IV21XUlF0MlJVMk95czNBck1aS1NQdExmZ2lB?oc=5",
+   "summary": "Ripple holds 31.1B XRP in escrow; 1B XRP releas... Pluang",
+   "published": 1796069086,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "3312686656d8a424",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "664fe05e60f5e708": {
+   "title": "Ripple's RLUSD stablecoin nears $3B supply whil... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNci10dERLMkpwZlZoNF8xX19fNEJOMnpNUTBMR29GbzVoTm4ycF9qMS01QTA5ZVZHN01RNzJBLU9MS0ladnlVYVJOcndqNnhyNEFVc19RbmVGNGhhSWdFNTVfOHJhenAyQ3p6SGxpalp3NlQ3MW9FdWhjWDI5X0swYWxuSHlwSlpZNzE0aTh3Wk1iS3B1QVdsZDB4WTYtU1BTTVYzdkhxYU1xZW8?oc=5",
+   "summary": "Ripple's RLUSD stablecoin nears $3B supply whil... Pluang",
+   "published": 1796069812,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "664fe05e60f5e708",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7921242ccb7e8db8": {
+   "title": "XRP price slides near $0.92 despite $1.8B inflo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzZxWWkybWs3bHVlaXprMXBnTFBobWVWUkV5eGRhS0xwRWZsN0FVbEtsVTJwdjRldnhOUzJKN0FRSmEtV0J4RUpnNVNHcG1IQ09kYkRtYWF1M3FrTnA3clFWdGZqOFFjb3Zid3pHTjNLZl9IdHRMbFN2MU1MMm00N3R1UE9TMW5KZFZZZWFQbGQ?oc=5",
+   "summary": "XRP price slides near $0.92 despite $1.8B inflo... Pluang",
+   "published": 1796070533,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "7921242ccb7e8db8",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2277a13aedecc471": {
+   "title": "Cardano's DJED Stablecoin Shuts Down on 31 December - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemRCMmZ2VThjMkh5MEdqQVY2ZUxGeVFPck9zdmZWY0RWYzk5MFRFZVp4dUpEM2lJemN6aURBV3JEenlIR085ZmVYZDlYVXVxQV9saDFnSEoxMU5rb1BIcmo4VUZwYWpTbExGYXJwbTJybEFIT1hmeC12bHhtWjV6c3RXN3A?oc=5",
+   "summary": "Cardano's DJED Stablecoin Shuts Down on 31 December Altcoin Buzz",
+   "published": 1796070254,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796071262,
+   "id": "2277a13aedecc471",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d8c5323b695c1d3": {
+   "title": "Ukraine’s parliament approves bill to regulate and tax crypto assets - DL News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzkwQ1J4YWJJOFJHa01oQWRkdU4wQUxYbFNhSjFJSGl5YVk4N1R2aWltcExfWWtlM2NXdDczTzNJam5iNGxIRlVPa2hyUHM3NUVuSHUxSEttVV9oNnpMS0U4aUV4ZGVVU2ZKU04zNlpNbVpOYm0waEthb21aMDU0Y3dYczRWTXpOQXc2YjlqNVJfWVpxR3QySDd2VzFscVJ4aWJhT2o4NkE4TVJySjEwVA?oc=5",
+   "summary": "Ukraine’s parliament approves bill to regulate and tax crypto assets DL News",
+   "published": 1796070854,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796071262,
+   "id": "5d8c5323b695c1d3",
+   "score": 0.716,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05f003ebbbb90dad": {
+   "title": "Blockchain And Digital Assets News And Trends – Q2 And Q3 2026 - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejVtMFlwRVd4MkN2S1EwR2FXUXdEM2dmczM4eW9kY3c3Qk0wYmxuUXZtMnBmb2F0US1HMU9Ha0ItS0hVWkNkcmhfVnZzamlNdGdqa2V2Z24yRy1zS1hFYXRJV25aMFVUSmtBV2RnQzdOZUxsUTZMYnRtWE5qTF91VUtZNXRFeTdxd0hfUm5jMGdGcnlyTUNSeFFsZEk3elgwTkdxYTdtTWktWms5UUNYTEtCODlrMWVvZWFHd2FabFpnMXpaSVQ0LW11Ylg?oc=5",
+   "summary": "Blockchain And Digital Assets News And Trends – Q2 And Q3 2026 Legal 500",
+   "published": 1796056211,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796071262,
+   "id": "05f003ebbbb90dad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83916fcee53c6755": {
+   "title": "Bitcoin, Gold Look to End 2026 in the Red—And the Fed May Make Things Worse - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQakhPS0p0U0lIdFVnN0pDTGdSXzBzbS0zYU55UTF6VzB2dDhmSkpmYk9xd2dkMDJ2Q29nWFdfTUZjY0RGZGtMay1JMWsyTVFKYzFRU2EzQ0xWWGZSamVxbUw3TjROcDd2SURtSTRTVE92QVlqUjJxU0g1M3Zkd2V2SU9sLVdjTWhfR0VERGJJbkZrUFR1a21nT29QTXh4eFd4WjB1Y0xfaUlHcUR0OExhVjlDQTVGWndPOHAzd1ZpUXJCOTVJRXVvaHVCLXdiSURVSHc?oc=5",
+   "summary": "Bitcoin, Gold Look to End 2026 in the Red—And the Fed May Make Things Worse Benzinga",
+   "published": 1796071025,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796071262,
+   "id": "83916fcee53c6755",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1

@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796070685,
+   "checked": 1796071262,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 18.29,
-   "last_price": 1623.62,
+   "unrealized": 14.09,
+   "last_price": 1627.39,
    "sign": -1,
    "kind": "papir",
    "quality_factor": 1.0,
@@ -49,15 +49,15 @@
    "risk_usd": 9.95,
    "notional": 790.26,
    "entry_ts": 1796059250,
-   "checked": 1796070685,
+   "checked": 1796071262,
    "reason": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 43,34 $ pod 50h průměrem 43,56 $; RSI 14: 49",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.63,
-   "unrealized": 9.36,
-   "last_price": 42.95,
+   "unrealized": 7.99,
+   "last_price": 43.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -74,6 +74,62 @@
    "funding_ts": 1796059250,
    "base_risk_usd": 9.95,
    "tp1_ts": 1796065380
+  },
+  {
+   "id": 6,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58188,
+   "sl": 58840.43027594859,
+   "sl_initial": 58840.43027594859,
+   "tp1": 57209.35458607712,
+   "tp2": 56883.13944810282,
+   "tp": 56883.13944810282,
+   "qty": 0.013663712915620567,
+   "qty_open": 0.013663712915620567,
+   "risk_usd": 10.03,
+   "notional": 795.06,
+   "entry_ts": 1796071262,
+   "checked": 1796071262,
+   "reason": "„Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance“; sentiment BTC +0,00 (126 zpráv za 24 h); trend: cena 58 188 $ pod 50h průměrem 59 398 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.56,
+   "last_price": 58188,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
+   "fees": 0.397532,
+   "slippage": 0.159013,
+   "funding": 0.0,
+   "funding_ts": 1796071262,
+   "trailing": false,
+   "atr": 434.95351729905946,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.03
   }
  ],
  "closed": [
@@ -240,9 +296,13 @@
   [
    1796067561,
    2034.44
+  ],
+  [
+   1796071262,
+   2028.31
   ]
  ],
- "next_id": 6,
+ "next_id": 7,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

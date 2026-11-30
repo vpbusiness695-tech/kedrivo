@@ -24,7 +24,12 @@
    "since": 1796065869,
    "until": 1796073069,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     6
+    ]
+   ]
   }
  }
 }

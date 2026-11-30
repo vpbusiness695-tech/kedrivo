@@ -1,6 +1,64 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 1,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58188,
+   "sl": 58840.43027594859,
+   "sl_initial": 58840.43027594859,
+   "tp1": 57209.35458607712,
+   "tp2": 56883.13944810282,
+   "tp": 56883.13944810282,
+   "qty": 0.013663712915620567,
+   "qty_open": 0.013663712915620567,
+   "risk_usd": 10.03,
+   "notional": 795.06,
+   "entry_ts": 1796071262,
+   "checked": 1796071262,
+   "reason": "„Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance“; sentiment BTC +0,00 (126 zpráv za 24 h); trend: cena 58 188 $ pod 50h průměrem 59 398 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.56,
+   "last_price": 58188,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
+   "fees": 0.397532,
+   "slippage": 0.159013,
+   "funding": 0.0,
+   "funding_ts": 1796071262,
+   "trailing": true,
+   "atr": 434.95351729905946,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.03,
+   "orig": "papir:6"
+  }
+ ],
  "closed": [],
  "equity": [
   [
@@ -9,14 +67,14 @@
   ],
   [
    1796070056,
-   2000.0
+   1999.44
   ]
  ],
- "next_id": 1,
+ "next_id": 2,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796070685,
-  2000.0
+  1796071262,
+  1999.44
  ]
 }
