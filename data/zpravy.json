@@ -516,16 +516,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ef1cb3f847f39da4": {
-   "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-   "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-   "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
-   "published": 1795888862,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "ef1cb3f847f39da4"
-  },
   "c593f4bf9ac634bc": {
    "title": "Daniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold",
    "link": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
@@ -1404,16 +1394,6 @@
    "kind": "trhy",
    "first_seen": 1796038689,
    "id": "abb00dcfc3c9e0e1"
-  },
-  "3223b5f4b150cb27": {
-   "title": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
-   "summary": "",
-   "published": 1795888342,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "3223b5f4b150cb27"
   },
   "2bbfa26bc9b5bd69": {
    "title": "Piero Cipollone: Interview with The Asian Banker",
@@ -21696,7 +21676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b86564cf69ff95c0": {
    "title": "AI Is Forcing Ethereum To Rethink Its Security Roadmap - Forbes",
@@ -21833,7 +21813,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5fd59eb0a5e64e4d": {
    "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - Yahoo Finance",
@@ -22700,7 +22680,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2e6f715b2b272ad6": {
    "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
@@ -22948,6 +22928,193 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "6306dc317a806769": {
+   "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckF1bHo2OWhuTFplSEpjQUh4NnZnOW9SS29oTUo1Y3hqcUpoWEFnQ0R5Q1ZlTkNSZmljVlVCTlZxc2VsVVRWR0tsaHo1c0dFdVNqdHdoWk9IaWNvb0RTdHVsdFdKcUp2Zm9kdy1Eem1qcjMtSlI2ZnJfSWNtX2drV3pjVFdrZURvUi1aeHBVc1BTTlM5THJub2l2OFh1TFR0b2doOG9EeXlfdURn?oc=5",
+   "summary": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? Zacks Investment Research",
+   "published": 1796061645,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "6306dc317a806769",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a57b41545100590b": {
+   "title": "Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSU14ZVFYdzRTVUVwTFBRWE1iRnlkSHJ0SlFlWGxNazgzbGZqbTRlS2pVcWl6TTJ4Y1BscEdCU3h1aVBjRlVLNUNvNjdBYXpjY0w3dlRpWVgwYlVidmdUaDh3S204RGx0UDhLSWo2Wk5PYkplMlRXclFfdmlJNnVYcWdQVkdwQnp5NjRmZzY1OGk2WjhJc2hlQlZfczVkQmpyOVAyZg?oc=5",
+   "summary": "Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon The Independent",
+   "published": 1796055120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "a57b41545100590b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddfbf71f8bf5d945": {
+   "title": "Bitcoin Holds Near $59,000 Despite Encryption Concerns; Buy Wall Forms at $50,000-$56,000 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbk1NcWlpNW1CN0Fjb2hWZzFTclh5VzJtSkNaREpVRTFVWUtNZWxQa0s1Y1J6bDhaLXZCSEZjcFA4bEdNTUl6aDBaS1ZWMFExazR0Yg?oc=5",
+   "summary": "Bitcoin Holds Near $59,000 Despite Encryption Concerns; Buy Wall Forms at $50,000-$56,000 bloomingbit",
+   "published": 1796061056,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "ddfbf71f8bf5d945",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd5c2eaf071e6d45": {
+   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmhDa3dSdVJWczZzbXNVRkhmLVlLMWFIMFJ1d3A3a3pLS2ZVY0pVbzRwRHhna2ZXWVZPZEF6RkdYWEYxd3ZseWtSWHRWZklWTkdSeldPOXZwUUxyYUJaelptS21acS13a2hMUnBDeDRsczZxYkw0TlFUY2lBYnMxZDNmUWRjbURtWFE?oc=5",
+   "summary": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked Decrypt",
+   "published": 1796060762,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "fd5c2eaf071e6d45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b4a12e63c98d18e7": {
+   "title": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUNhTWs3TFlBdjJRMk92T2pWRXMwUlE1bHljTEtjM2FaRkVNcHZLODVoMHhEcURPNlBUNWtUdnotS2hyVWJzU2JSOFJiRlNVQUVKcENqcnRMWDFXazVwLUp5WUdMUmxtY2l0OEJ5WHVKQWlxSnRUUFNlNVlmalU0WjBaODFRSWFaN3Jab2h0dTJQM3g2RUE?oc=5",
+   "summary": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test CoinGape",
+   "published": 1796060007,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "b4a12e63c98d18e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cf274a9e5da7697": {
+   "title": "tappycoin Price: TAPPY/USD Live Price Chart, Market Cap & News Today - Coingecko",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LTklmYmg3NHNmWlF6ZU1kVVU1VjJqNVhITXFTYzd3ZG8yWmtKUXh5SmVsZmg1eVplNEhoVUN4Y3NaV1lyWXIxbFlmWEZhNTFnem1vaTVoMA?oc=5",
+   "summary": "tappycoin Price: TAPPY/USD Live Price Chart, Market Cap & News Today Coingecko",
+   "published": 1796033063,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796061708,
+   "id": "5cf274a9e5da7697",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32bf9498a3c8f6e3": {
+   "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UeThmbWxvSGw4ZGFVaERoc2JTeVV1cjJDUEFQbnNXRnFTR1VCOG05czhNZnV3Z1BKbUtMX2xCRGRieWREZ0lmWV9rbFFtZ2s3NDYxUzlUZ2RfWXV5bHNhX3V6aEV2ZllLZE9HYUtvMzhjQnJuWmxOdDEwSFZvYnM?oc=5",
+   "summary": "Cardano Partners Release Free MiCA Whitepaper Editor Wisevoter",
+   "published": 1796061551,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796061708,
+   "id": "32bf9498a3c8f6e3",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a9fa274cc190bd70": {
+   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "published": 1796048012,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796061708,
+   "id": "a9fa274cc190bd70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3847a79514a0737d": {
+   "title": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajV0VFgtT2VxNjJqTmFGbzFjYzZ6UjlsMXNNYVlPU0pfMlUtaWZRVExxNGIteGxOS1hvRkY5am1BNEVmQ2ppa0JBUXQ3QUh0c1lvbVUwTWh0YUdZWmFyZ0U5WGRtN042T0t3bmxSVFdDM0VyVGFuNnNta3lWU3FxT2FOWGplclAxWXlLbTlVNWZxcVpwSVpIM2l5S1Q4dHFodG83bkFrdXdLNWxxb3Nqb005LWxNMFhjbHlkNdIBwgFBVV95cUxPdXAtaEoxeU53UzY1Tmo5ZlNiczZfM0hRWUJsT3pUeHlKb2o1ejdjUUNOOEZoeEhYbXBGaWFqZEJtakY4M2ZXQnlmazFrU3Z6aU5zTWh2UGdaamRjR2dNaWN2QVB0OTlraGxPNV81a1hkeG9yd2l1UlA5SjVsUkRGQjlIU2tlaW45WV9MakxsRUJISDhmMlV5bEY2S2RycTFzY3VKNWZWakU0OTc1a3Q5enVwdllCMEJnVHBGU0I0ZVRaQQ?oc=5",
+   "summary": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China Fox Business",
+   "published": 1796056920,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796061708,
+   "id": "3847a79514a0737d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d5a98323b82b4b9": {
+   "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcTV6NHJjUzRxVzAyVFUxOUtqSWZWSTRXNzk4ZDgtQUVTdnM5Nzd0OThaSU14OFZ1a0ltVU9UNTZxbm00blVIN3Z0TG9NMmtKYzQzREl4VnFQT0I4al9LUHhMeHc5d21QYXBVeG9FQ1lBY05iZG5tWURfWV9vTGk4OG1rUGlQU0FQWkZTaGx2Z0UyRVdUblYzaGNfeTRiU1ZTbGg2Y21USU1lOGI2V01PYVVBTdIBuAFBVV95cUxOVUZBLXBBTm5sZlhoazd3dFVEX0ZUZGQ0aThYclhYeWtoUEN0YU1zUmdEUmJRRi1Ycmx2UVdDOFBFX0xPazNHN2JaUThyQ1pwNnBtVmszX256cHYzbmF6SHpNLUhPX253bThBRUV6ZEZaTU03bFJUYlU0ZWVQTTNjUV9TQ0pxYi1EaFRUSUMtMlRQZGFvTldrdlpzcTFJNUtpdmhNZlRJWVZKZ1F2ckZDeUlhUk5LcWJW?oc=5",
+   "summary": "Gold heads for third monthly drop on higher dollar and rate-hike bets The Korea Times",
+   "published": 1796061240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796061708,
+   "id": "7d5a98323b82b4b9",
+   "score": -0.358,
+   "words": [
+    "drop",
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796052670,
-   "checked": 1796061054,
+   "checked": 1796061708,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "5",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.24,
-   "last_price": 1642.05,
+   "unrealized": -1.82,
+   "last_price": 1641.67,
    "sign": -1,
    "kind": "moje",
    "late": false,
@@ -51,15 +51,15 @@
    "risk_usd": 10.0,
    "notional": 910.09,
    "entry_ts": 1796056854,
-   "checked": 1796061054,
+   "checked": 1796061708,
    "reason": "„Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash? - Cryp“; sentiment XRP +0,09 (26 zpráv za 24 h); trend: cena 0,9299 $ pod 50h průměrem 0,9368 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "10",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.86,
-   "last_price": 0.928,
+   "unrealized": 2.35,
+   "last_price": 0.9275,
    "sign": -1,
    "kind": "moje",
    "signal_type": "zpravy",
@@ -177,14 +177,14 @@
   ],
   [
    1796059808,
-   1969.62
+   1970.53
   ]
  ],
  "next_id": 5,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796061054,
-  1969.62
+  1796061708,
+  1970.53
  ]
 }
