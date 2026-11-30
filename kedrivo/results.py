@@ -5,9 +5,9 @@ Všechno se počítá jen z uzavřených obchodů. Pod RELIABLE_N obchody jsou �
 from .util import local
 
 RELIABLE_N = 30
-QUALITY_BUCKETS = [(60, 69, "60–69"), (70, 79, "70–79"), (80, 101, "80+")]
+from .config import QUALITY_BUCKETS  # noqa: E402 (pásma jsou od verze 4 v config.py)
 HOUR_BUCKETS = [(0, 4), (4, 8), (8, 12), (12, 16), (16, 20), (20, 24)]
-EXIT_KINDS = ["cíl 2", "stop-loss", "break-even", "ručně"]
+EXIT_KINDS = ["cíl 2", "stop-loss", "break-even", "čas", "ručně"]
 
 
 def _group(trades):
@@ -90,7 +90,26 @@ def book_results(b, now_s=None):
         return next(f"{lo:02d}–{hi:02d}" for lo, hi in HOUR_BUCKETS if lo <= h < hi)
 
     n = len(closed)
+    # verze 4: náklady, stínový výsledek bez faktoru kvality, časové výstupy, rozdělení podle nastavení
+    fees = sum(t.get("fees", 0) for t in closed)
+    slip = sum(t.get("slippage", 0) for t in closed)
+    fund = sum(t.get("funding", 0) for t in closed)
+    gross = sum(t.get("gross_pnl", t["pnl"]) for t in closed)
+    gross_wins = sum(max(0.0, t.get("gross_pnl", t["pnl"])) for t in closed)
+
+    def base_pnl(t):
+        r, b = t.get("risk_usd") or 0, t.get("base_risk_usd") or t.get("risk_usd") or 0
+        return t["pnl"] * b / r if r else t["pnl"]
+    time_exits = [t for t in closed if t.get("exit_reason") == "čas"]
     return {
+        "costs": {"fees": round(fees, 2), "slippage": round(slip, 2), "funding": round(fund, 2),
+                  "total": round(fees + slip + fund, 2), "gross": round(gross, 2),
+                  "share_of_gross_pct": round((fees + slip + fund) / gross_wins * 100, 1) if gross_wins else None},
+        "sizing_compare": {"with": round(realized, 2), "without": round(sum(base_pnl(t) for t in closed), 2),
+                           "n": n},
+        "time_exits": {"n": len(time_exits),
+                       "avg_r": round(sum(t["r"] for t in time_exits) / len(time_exits), 2) if time_exits else None},
+        "by_config": by(lambda t: t.get("config_version", "v3")),
         "start": start, "equity": round(equity_now, 2), "realized": round(realized, 2),
         "unrealized": round(unreal, 2), "pnl_total": round(equity_now - start, 2),
         "pnl_pct": round((equity_now - start) / start * 100, 2) if start else None,

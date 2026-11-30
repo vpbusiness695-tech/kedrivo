@@ -8,8 +8,8 @@ import json
 import re
 
 from . import alarms as alarms_mod
-from . import notify, reports, storage, trades
-from .config import COINS, INVALID_HYSTERESIS, REPRICE_ATR, SUGGESTION_VALID_H
+from . import news_reuse, notify, reports, sizing, storage, trades
+from .config import COINS, INVALID_HYSTERESIS, MAX_ENTRY_DRIFT_R, REPRICE_ATR, SUGGESTION_VALID_H
 from .notify import e, inline
 from .util import fmt_time, num, price, usd
 
@@ -34,6 +34,7 @@ COMMANDS = [
     ("zavri", "Ručně uzavřít můj obchod: /zavri 3 61000"),
     ("rano", "Ranní přehled"),
     ("tyden", "Týdenní report"),
+    ("kalibrace", "Dávkování podle šance: pásma skóre"),
     ("pomoc", "Seznam příkazů"),
 ]
 BUTTONS = {"🔍 Najdi obchod": "/navrh", "📊 Stav": "/stav", "📈 Obchody": "/obchody"}
@@ -181,7 +182,9 @@ def expire_suggestions(ctx):
             _close_messages(it, "⌛ <b>Platnost vypršela.</b>")
 
 
-SIZE_KEYS = ("risk_usd", "profit_tp1", "profit_full", "size_factor", "portfolio", "base_risk_usd")
+SIZE_KEYS = ("risk_usd", "profit_tp1", "profit_full", "size_factor", "portfolio", "base_risk_usd",
+             "normal_risk_usd", "market_factor", "quality_factor", "sizing", "sizing_phase", "capped",
+             "config_version")
 LEVEL_KEYS = ("entry", "sl", "tp1", "tp2", "tp", "sl_dist", "qty", "notional", "invalidation", "sma50", "rsi",
               "atr", "rr")
 INFO_KEYS = ("quality", "components", "why", "reasons", "reason_short", "news", "signal_type", "trend_ok")
@@ -221,7 +224,7 @@ def sync_suggestions(ctx):
                     it[k] = s[k]
             dist = abs(it["entry"] - it["sl"])
             if dist:
-                it["qty"] = it["risk_usd"] / dist
+                it["qty"] = sizing.qty_for_risk(it["risk_usd"], it["entry"], it["sl"])
                 it["notional"] = it["qty"] * it["entry"]
             it["valid_until"] = max(it["valid_until"], now + SUGGESTION_VALID_H * 3600)
             it["checked_ts"] = now
@@ -405,6 +408,7 @@ COMMAND_FN = {
     "zavri": cmd_zavri,
     "rano": _simple(reports.rano),
     "tyden": lambda ctx, a: notify.send(reports.tyden(ctx, ctx["now"] - 7 * 86400)),
+    "kalibrace": lambda ctx, a: notify.send(reports.kalibrace(ctx)),
 }
 
 
@@ -452,6 +456,40 @@ def _callback(ctx, cb):
 REJECT_REASONS = {"z": "nevěřím zprávě", "c": "špatný čas", "p": "už mám dost pozic", "j": "jiný"}
 
 
+def late_entry(it, cur):
+    """✅ Beru při jiné ceně než v návrhu (verze 4).
+
+    Vrací (návrh pro obchod, důvod zamítnutí, poznámka). SL a cíle zůstávají z návrhu, velikost se
+    přepočítá podle skutečné vzdálenosti ke stop-lossu, aby riziko v $ zůstalo stejné.
+    """
+    if cur is None:
+        return dict(it), None, "⚠️ Aktuální cenu teď nemám – zapsáno za cenu z návrhu."
+    sign = 1 if it["direction"] == "long" else -1
+    r0 = abs(it["entry"] - it["sl"])
+    if r0 <= 0:
+        return dict(it), None, ""
+    drift = sign * (cur - it["entry"]) / r0          # kladné = cena ujela směrem k cíli
+    to_sl = sign * (cur - it["sl"])
+    if to_sl <= 0:
+        return None, f"Cena {price(cur)} už je za stop-lossem {price(it['sl'])}. Návrh zrušen.", ""
+    rr = sign * (it["tp2"] - cur) / to_sl
+    if drift > MAX_ENTRY_DRIFT_R:
+        return None, (f"Cena už ujela o {num(drift, 2)} R, poměr zisk : riziko by byl jen {num(rr, 1)} : 1. "
+                      "Návrh zrušen."), ""
+    # Rozhodnutí 30. 11. 2026: o pozdním vstupu rozhoduje jen posun MAX_ENTRY_DRIFT_R. Minimum
+    # MIN_REWARD_RISK platí pro cíle návrhu (cíl 2 = 2R); při posunu ≤ 0,3R vychází poměr 1,3–2 : 1
+    # a napíše se do potvrzení.
+    s = dict(it)
+    s["entry"] = cur
+    s["qty"] = sizing.qty_for_risk(it["risk_usd"], cur, it["sl"])
+    s["notional"] = s["qty"] * cur
+    note = ""
+    if abs(cur - it["entry"]) > 1e-12:
+        note = (f"Skutečný vstup {price(cur)} (návrh {price(it['entry'])}, posun {num(drift, 2, True)} R) · "
+                f"nová velikost {num(s['qty'], 5)} {it['coin']} · poměr ke cíli 2 {num(rr, 1)} : 1.")
+    return s, None, note
+
+
 def decide(ctx, kind, ref, cb_id=None, mid=None, old=""):
     """✅ Beru / ❌ Neberu – z tlačítka v Telegramu i z odkazu na webu (/start beru_5)."""
     now = ctx["now"]
@@ -469,8 +507,24 @@ def decide(ctx, kind, ref, cb_id=None, mid=None, old=""):
                         f"{'✅ vzato' if it['status'] == 'beru' else '❌ odmítnuto'}.")
         return None
     head = f"{it['coin']} {it['direction'].upper()} (návrh č. {it['id']})"
+    drift_note = ""
     if kind == "b":
-        t = trades.new_trade(ctx["books"]["moje"], it, now, "moje")
+        # verze 4: pozdní vstup – SL a cíle z návrhu, vstup a velikost podle aktuální ceny
+        entry_it, why_not, drift_note = late_entry(it, ctx.get("ind", {}).get(it["coin"], {}).get("price"))
+        if why_not:
+            it["status"], it["invalid_reason"], it["closed_ts"] = "neplatny", why_not, now
+            track_rejected(ctx, it, "neplatny", why_not)
+            answer("Návrh zrušen – cena ujela.")
+            msg = f"🚫 <b>{head}</b>: {e(why_not)}"
+            if mid:
+                notify.edit(mid, text=(it.get("text") or e(old)) + "\n\n" + msg, markup={"inline_keyboard": []})
+            else:
+                _close_messages(it, msg)
+                notify.send(msg)
+            return it
+        t = trades.new_trade(ctx["books"]["moje"], entry_it, now, "moje")
+        if ctx.get("news_used") is not None:
+            news_reuse.register(ctx["news_used"], "moje", it, t["id"], now)
         t["late"] = now > it["valid_until"] or it["status"] != "novy"
         t["blocked_at_entry"] = bool(ctx["limits"]["moje"]["blocks"])
         was = it["status"]
@@ -483,6 +537,8 @@ def decide(ctx, kind, ref, cb_id=None, mid=None, old=""):
         note = (f"✅ <b>Beru</b> ({fmt_time(now)}) – {head} zapsáno jako můj obchod č. {t['id']}.\n"
                 f"Vstup {price(t['entry'])} · SL {price(t['sl'])} · cíl 1 {price(t['tp1'])} · cíl 2 {price(t['tp2'])} · "
                 f"velikost {num(t['qty'], 5)} {t['coin']} (riziko {usd(t['risk_usd'])}).")
+        if drift_note:
+            note += "\n" + drift_note
         if t["late"]:
             note += "\n⚠️ Návrh už " + ("neplatil: " + e(it.get("invalid_reason", "")) if was == "neplatny" else "byl po platnosti") + "."
         if t["blocked_at_entry"]:

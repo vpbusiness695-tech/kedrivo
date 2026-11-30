@@ -7,6 +7,7 @@ import json
 import shutil
 
 from . import health, results, storage
+from . import sizing as sizing_mod
 from .config import (DAILY_LOSS_LIMIT, WEEKLY_LOSS_LIMIT, COIN_NAMES, COINS, DOCS_DIR, MAP_COINS, MAX_NOTIONAL_MULT, MAX_TOTAL_RISK, MIN_QUALITY,
                      MIN_QUALITY_CHART_ONLY, PAPER_COINS, RISK_PER_TRADE, SL_ATR_MULT, TP1_R, TP2_R,
                      WATCH_MIN_QUALITY, WEB_DIR, YELLOW_SIZE_FACTOR)
@@ -62,9 +63,13 @@ def build(ctx):
         sizing = None
         if i.get("atr_h") and i.get("price"):
             sl_dist = SL_ATR_MULT * i["atr_h"]
-            risk_usd = cap * RISK_PER_TRADE * factor
+            # verze 4: stejné pořadí jako v návrzích – riziko trhu × faktor kvality, strop MAX_RISK_PER_TRADE
+            qf = sizing_mod.quality_factor(pc.get("quality") or 0, ctx["books"]["papir"], "zpravy",
+                                           ctx.get("calibration"), ctx.get("sizing_guard"))
+            risk_usd, _ = sizing_mod.risk_for(cap, risk["level"], qf["factor"])
+            qty = sizing_mod.qty_for_risk(risk_usd, i["price"], i["price"] - sl_dist)
             sizing = {"sl_dist": sl_dist, "sl_pct": sl_dist / i["price"] * 100, "risk_usd": risk_usd,
-                      "qty": risk_usd / sl_dist, "notional": risk_usd / sl_dist * i["price"]}
+                      "qty": qty, "notional": qty * i["price"], "quality_factor": qf["factor"]}
         sug = pc.get("suggestion")
         if sug and not any(it["coin"] == sym and it["direction"] == sug["direction"] and it.get("status") == "novy"
                            for it in ctx["suggestions"]["items"].values()):
@@ -120,6 +125,8 @@ def build(ctx):
         "warnings": ctx.get("warnings", []),
         # verze 3: stránky Výsledky a Návrhy
         "results": results.all_results(books, now),
+        "calibration": ctx.get("calibration") or {},
+        "sizing_guard": ctx.get("sizing_guard"),
         "health": health.stats_24h(ctx["health"], now) if ctx.get("health") is not None else None,
         "bot": {"username": ctx["bot_state"].get("username")},
         "proposals": _proposals(ctx),
