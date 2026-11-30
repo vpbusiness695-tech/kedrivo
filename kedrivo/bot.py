@@ -63,6 +63,13 @@ def fetch_updates(st):
         return []
     res = notify.tg("getUpdates", {"offset": st.get("offset", 0), "timeout": 0,
                                    "allowed_updates": ["message", "callback_query"]})
+    print(f"[bot] getUpdates (offset {st.get('offset', 0)}): "
+          + (", ".join(f"{u['update_id']}:{'callback' if 'callback_query' in u else 'zpráva' if 'message' in u else 'jiné'}"
+                       for u in res) if res else "nic nového"))
+    if res is None:
+        info = notify.tg("getWebhookInfo", {}, quiet_errors=True) or {}
+        if info.get("url"):
+            print(f"[bot] POZOR: bot má nastavený webhook ({info['url'][:40]}…) – getUpdates pak nefunguje")
     if not res:
         return []
     st["offset"] = max(u["update_id"] for u in res) + 1
