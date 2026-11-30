@@ -3137,7 +3137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc1c2c10e24999da": {
    "title": "Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper",
@@ -5828,7 +5828,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d4b51ff02f74c80e": {
    "title": "Pound Slips as Fed Bets Undermine GBP/USD Recovery - TradingPedia",
@@ -8526,7 +8526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b9e3e5c3b242dc3d": {
    "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
@@ -8581,7 +8581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "f967bf349742e56f": {
    "title": "Bitcoin’s Weak November Leaves December Exposed - Bitfinex",
@@ -9066,7 +9066,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "c291f38f152081ea": {
    "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions - The Block",
@@ -9148,7 +9148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b50625df28db8b2a": {
    "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC - CoinDesk",
@@ -11278,7 +11278,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "4f5298cb40cd2102": {
    "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
@@ -12473,7 +12473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "6bdc800eb90c6072": {
    "title": "Binance's Emergency Fund Is Reportedly Out Of Bitcoin - Yahoo Finance",
@@ -13464,7 +13464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6380cdcc48dbbbc9": {
    "title": "Ether falls 27% in November amid $592.7M withdr... - Pluang",
@@ -14512,7 +14512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "c562bcf98412fd0e": {
    "title": "Can You Write Off Crypto Losses on Your 2026 Taxes? - 24/7 Wall St.",
@@ -15166,7 +15166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -16131,7 +16131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16256,7 +16256,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "47f21eecaf9f2bae": {
    "title": "3 Crypto Coins That Could Deliver Strong Growth by December 2027 🚀 - Binance",
@@ -16408,7 +16408,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -16425,7 +16425,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6730dfcc45ba4ee3": {
    "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
@@ -16442,7 +16442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "89cd5feb719efcce": {
    "title": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials - The Market Periodical",
@@ -16514,7 +16514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6a38b051f8177acb": {
    "title": "Can DOGE survive its 90% crash? Unpacking the death of Dogecoin - www.tmgm.com",
@@ -19208,7 +19208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
@@ -19242,7 +19242,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -19293,7 +19293,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "af5e7224a96878f3": {
    "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
@@ -19672,7 +19672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "282eba99b0306155": {
    "title": "Solana node updates require full RPC to access circulating supply data endpoint. - Pluang",
@@ -19977,7 +19977,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b75b4088b56daac0": {
    "title": "BabyDoge Nears 2 Million Holders as BNB Chain Count Hits 1.96M - CoinGabbar",
@@ -20406,7 +20406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 1
   },
   "d6bd4dd787cb83e0": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
@@ -20842,7 +20842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c90be54f5c92c7be": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - Crypto Briefing",
@@ -21772,7 +21772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e49e576770eb2905": {
    "title": "XRP Faces $1 Test as Analyst Warns Token Could Mirror Cardano's Slide - BigGo Finance",
@@ -22125,7 +22125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "afcc825f4ed9be39": {
    "title": "Ripple’s RLUSD vs Trump’s USD1: Which Stablecoin Is Safer for 2027? - 24/7 Wall St.",
@@ -22383,7 +22383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4efbdeb770b3ab22": {
    "title": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow - MarketForces Africa",
@@ -22503,7 +22503,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8c971fca8111292e": {
    "title": "CryptoQuant data shows Bitcoin whales buying into a 29.5% drawdown - Crypto Briefing",
@@ -22679,6 +22679,275 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "433c39d1da5c4387": {
+   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+   "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+   "summary": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
+   "published": 1796060762,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "433c39d1da5c4387",
+   "score": 0.197,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e6f715b2b272ad6": {
+   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+   "link": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to retail investors as the price closes its worst month since 2022. This post Malaysia’s First Spot Bitcoin ETF Lists Wednes",
+   "published": 1796060700,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "2e6f715b2b272ad6",
+   "score": 0.635,
+   "words": [
+    "lists"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "3192fd1b6ef5f604": {
+   "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
+   "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
+   "summary": "“Last year, our joint income was $188,000 from Social Security, investments and a small business.”",
+   "published": 1796060400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796061054,
+   "id": "3192fd1b6ef5f604",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b98cd14bb9bb7b3f": {
+   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXQtY2JjNEE4QVVtcmZ0MlJaYV9YT0MwZHlmQVJJbE9CNUFtVDJIUnhLUlhPdWtMVmQtYzFRRnRNaHFQbm9OVkNMcmVVU0NqdlY5SjhwYS1xRmU2NmhlQmRqTG9QbHduME04cTRQcXg5S0dJaDJ4bTdMX0dVZlBBOQ?oc=5",
+   "summary": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Bitcoin Magazine",
+   "published": 1796060901,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "b98cd14bb9bb7b3f",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "e1a714b8fa3ab415": {
+   "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaU01VlRuMDVLbmVSb01fcE9JQmQxcXhBTi1UWnZpZHFXa19famJHZkczUjZtWThLYjJyd0V0cFJtb182bjBRNm9xZVd1YkViSXgzNEdxUHlfYU5lZXQ5R05TTkM0ak9SWklZMlAyRmZMalRVbzEyMVdNMDJ0eTVrNFhNQXpta0ZXeDNBZHNmNEZNMW5pZ3FVejFGbmc3VzZuNmc?oc=5",
+   "summary": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC CryptoSlate",
+   "published": 1796059819,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "e1a714b8fa3ab415",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c5161145bc0635c": {
+   "title": "Bitcoin Reclaims US$60,000 As Crypto Market Stages Cautious Recovery - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUpSZlhkYWRXT2FaTnljNDI1OXcyVmdQUzV2S0RnamROTC1aMm9QUGpQVVhMallrLUdGMUtRM01UOVo0T2wwUjZ4VkpFT1NkNGpnbnJwd29QNXllR05LSE9KZ3RXbE1oNjBYMkRaMS1QN3R2UkxyeTFEVURxcWFHSE9MMHNyRjAzaUI4TUF6eVdkcTBqYmt3NUh1cTJuQU5PaG1aSkNLNnkyVko4b1k0Uw?oc=5",
+   "summary": "Bitcoin Reclaims US$60,000 As Crypto Market Stages Cautious Recovery Moomoo",
+   "published": 1796010726,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "7c5161145bc0635c",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "97a11ff3f912e805": {
+   "title": "USDC mints another $250M on Solana, continuing a months-long pattern of identical issuances. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2ZVcWhHVDRWSzNEOGZtOFNMdmdfUFF0ek8zc0hpd2Zac1kxUnc1MDRIUWJnQUZoOGp3Mk5SZWtOYXFSQlpjX0VRbXNxNFlUNk5XelBHZnJfVmcxYlh6VHYySWJvWDN2RXZRYnRSQVV1dmxTX0ltaHcxbE9CWEozak5TTkExampzdlBMTEd2bUVFUTVmek5aT1hhQkc1SUFPMGt2TnJ1b3UyNko0YXlaRUpR?oc=5",
+   "summary": "USDC mints another $250M on Solana, continuing a months-long pattern of identical issuances. Pluang",
+   "published": 1796060778,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "97a11ff3f912e805",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ce3903cce7fdb58": {
+   "title": "3 Reasons XRP Could Bounce Back in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHRpSi1CdnJQOGd6SnJ5MEdvRUFxQ3hVTkRTeDY2b0pkbnNvdkQ3Umh2dW1Ta2YyaEdmZl9BRlozQ3hKT3lDVU83czB1bjR3OVBWak0tLWhIVW9heWpMYjBwd0RpZGhsd1ZwNm9wNWxEM2RhLV82UlI0N3VPTVQyTXZ6UDNucEVUTHhvX2dXWHcxZGo5Y3NmYVNSb1FqbEVJejRQbkc0RVgwcWRkaUUxMTg1UE52NEV1NFY3U2FBcDlaVlk?oc=5",
+   "summary": "3 Reasons XRP Could Bounce Back in 2027 The Globe and Mail",
+   "published": 1796057876,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "0ce3903cce7fdb58",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "46f9cd230922f6b5": {
+   "title": "XRP wallets are safe from AI-driven RSA crack r... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUGxxVkFzdU9ZLUV3X0FyNENNbDVKU0MtRkpoY0lVa2dxU0NqWjYzM1VETVNrU0hFM0NZYUFfcW5XYng2REpNNnlFUDJLNFpaR2xHSUxqSlpTR1hkZklOSTVjZ2lvRXBldTFMNm51OEtvV0ZrSndGN2JzUS12MS04RnA4bkNNOE5NNzZKSHlEa1dySE5uMk9qdi1kZ3ZBR3FnNnRwRFFOczA?oc=5",
+   "summary": "XRP wallets are safe from AI-driven RSA crack r... Pluang",
+   "published": 1796058367,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "46f9cd230922f6b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a739e16082b716ff": {
+   "title": "Cardano (ADA) Price Prediction for December 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3YtN056aE1CVk1HN2RVVkNUQXRINWV4dUdyNFhVUWVOZVJGenA2Z0JIMGc1b0oyeTgwdy1SRTJqYkJ1WS1mTkVvdFhRTHoyTnBHdlJhaWlUejU1TWl2bHdnd3pZLTBxVVpnRTVIaXVMWW9XSnpUMTM1MXBleG15a29RVWwwdEFua2tQRUxzQWRueTZmV3FOODEteXEyUEVHV2lHZG9RcGo?oc=5",
+   "summary": "Cardano (ADA) Price Prediction for December 2026 24/7 Wall St.",
+   "published": 1796060340,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "a739e16082b716ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "876178247ca33728": {
+   "title": "Cardano price: Hoskinson predicts congressional scrutiny of crypto dealings - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFpGNTgxRFpnZFNkWjhIcFBZa05sc1E3RmtlVTh4b0VCeExCdHI1cTJrZG5GOXlBdlM3ODBOSTZjRjk1TkxwM2daMVR3VF9OTXY2OHRpU3dUYkd4SzZQeTFDZThJQ01hMnJQOXJEYXhZWUdGXzRVTFRDVE1QZ3lOaXZmOUJzY0hhV2VJMldOV1RLb0dvbV9wancta0dmcE1GdzFuQm5fMGpWSjJWemRpZ3IzWnUxS1RmY1B3R1BEc2sxcWJ3RWVZeGVJc0lVQnRXNXc?oc=5",
+   "summary": "Cardano price: Hoskinson predicts congressional scrutiny of crypto dealings ad-hoc-news.de",
+   "published": 1796060293,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796061054,
+   "id": "876178247ca33728",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a02ab68496a9f40": {
+   "title": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnNDeWhob2JfZks0Q3AyNDhtU21WdVFjNjdUek51SlBCNlVWS1MzcFhBWWNWZDRoSFg0SDF4UnJHTFJhV01ORVdzaHhPdDNJSjY3NnRtUlFORlBiNzA2UFItM0tpTnZzRTgzWTdOZHNnelNqT3YxcDN2RURBanluSlZ0aWp3RXlwbk81ZWQzMmJQa2tzRHVvd0FEWm9vNXgzNWw0UkV3?oc=5",
+   "summary": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). The Motley Fool",
+   "published": 1796059921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796061054,
+   "id": "6a02ab68496a9f40",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80348dac022d20c3": {
+   "title": "Australian Dollar flirts with 0.6600 as Fed tightening bets mount - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEJyekFmUkpfSU9iRWJzR2hfRVB1cm96RkRlazBGTXlQLTRHRzBiS3FWY29sQk4xai1iTG9iS2Q0ZnRrV2VVU1JXQTl4VFAycmxoNkE5UUxtUmFNeTZuSjB3WDJzTjZXOHpmeWpWekFhTURjTHZUemtRMlA5Ui1BTFpHUHBYcXlMQ1dUUXFjdVk2U3pUWm10X05kUl9RUVc2THMzNHc0dS00YjAtRFJrdFZRa18?oc=5",
+   "summary": "Australian Dollar flirts with 0.6600 as Fed tightening bets mount FXStreet",
+   "published": 1796060474,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796061054,
+   "id": "80348dac022d20c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40832dabc699a163": {
+   "title": "US Dollar Index (DXY) nears 20-month highs on AI recovery and Fed tightening bets - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTU2SG84QnZIUV94R2p1WEYyb0NGMDNqYXZwdDgtLWlhMjUwWnhfS3V0ZXktd2lkenVlZzJnMkZza0tZMHh2MGlNMGtRRUdaZ1IwRHY4bTAzX041WVZQOXdBWGtEbXd0NkVYRkRGSTZvYTdrcjdGMm8tbzE2V0xnR05XZHpjT3piY3ZDbFBxZkYydVhCcGhBTEc3OGtxMFNBOEZnbGpVV1ZHa1BlUFMzbE9YU09OX2lxU21yUGlwb3lNYnJuNVh2aTZSNm1GSE1PRThTdjdTajdOdVJyR3pqakFB?oc=5",
+   "summary": "US Dollar Index (DXY) nears 20-month highs on AI recovery and Fed tightening bets www.tmgm.com",
+   "published": 1796036617,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796061054,
+   "id": "40832dabc699a163",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }

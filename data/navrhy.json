@@ -718,12 +718,12 @@
    "size_factor": 0.25,
    "reasons": [
     "sentiment LTC −0,47 (3 zpráv za 24 h)",
-    "trend: cena 43,03 $ pod 50h průměrem 43,54 $ (−1,16 %)",
-    "RSI 14: 42",
-    "ATR 14 h: 0,3273 $ (0,76 %)",
+    "trend: cena 42,98 $ pod 50h průměrem 43,54 $ (−1,28 %)",
+    "RSI 14: 41",
+    "ATR 14 h: 0,3301 $ (0,77 %)",
     "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 43,03 $ pod 50h průměrem 43,54 $; RSI 14: 42",
+   "reason_short": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 42,98 $ pod 50h průměrem 43,54 $; RSI 14: 41",
    "news": [
     {
      "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
@@ -742,7 +742,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,52 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,55 $.",
    "ts": 1796059250,
-   "valid_until": 1796067650,
+   "valid_until": 1796068254,
    "paper": true,
    "trend_ok": true,
    "sma50": 43.552648,
@@ -781,7 +781,7 @@
     ],
     "risk_after_pct": 2.02,
     "risk_limit_pct": 4.0,
-    "notional_after": 3504.96
+    "notional_after": 3498.46
    },
    "id": "11",
    "status": "novy",
@@ -789,7 +789,7 @@
    "messages": [
     97
    ],
-   "checked_ts": 1796060450,
+   "checked_ts": 1796061054,
    "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, síla sentimentu 17\n\nVstup: <b>43,34 $</b>\nStop-loss: <b>43,82 $</b> (1,5 × ATR)\nCíl 1: <b>42,61 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42,37 $</b> (2R)\nVelikost: <b>25 % (skóre 70–79, zatím neověřeno – 1/50 obchodů; korelace s ETH short, XRP short)</b>\nPozice: 18,05080 LTC ≈ 782,32 $\nRiziko: <b>9,85 $</b> · zisk při cíli 1: 7,39 $ · při cíli 2 celkem: <b>17,24 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzN1eXFlbFV1YkNUUVJNYU41TjFXQ3dQRjAwbV9yN09XQnFWRGRDSncwZ09Wb1JhVzFVQ29iMUZRNHRfa0xxSmxDbjRKQXJ5WGZWZUJYNlZrbGpqY1hDMnA2ZXBPMG96ZE5TcjBrOXlWNWpkTklBdzhiVjJxdVVGOWVqV0l6Y285SFAxX0NkMlhlNlpJaVNwR25yLTRWci1paWk5Rk5NMmtnZ0RGdy0xSUgtWHI4OEN3RHBsTDgwalpWTjFOX1E?oc=5\">Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이</a> (Google News: litecoin, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEVpeDNkS3FmTEJLX3VsckR3Z0NwZ1JLSTJZVWNGc0d0eVNkVnpZdmdnU3VvNmVoMlNhWUhMRFVIT2o5OUd0YTNCRWtjbUxrLWJzVmV3clo1TXljU1E1cVpfSDJPQ3UxWE9GZll0TEJ3QkxfWm1LN3VSdlhvbEtYVjNyUjRwNS1NR2c?oc=5\">Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. - Pluang</a> (Google News: litecoin, −0,42)\n• sentiment LTC −0,47 (3 zpráv za 24 h)\n• trend: cena 43,34 $ pod 50h průměrem 43,56 $ (−0,50 %)\n• RSI 14: 49\n• ATR 14 h: 0,3231 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 43,82 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,56 $.\n⏳ Platí do 20:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 69\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796059808
   },
@@ -980,27 +980,31 @@
     "notional_after": 4610.99
    },
    "id": "13",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     107
    ],
    "checked_ts": 1796060450,
-   "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 14, shoda zpráv a trendu 12\n\nVstup: <b>552,57 $</b>\nStop-loss: <b>547,53 $</b> (1,5 × ATR)\nCíl 1: <b>560,13 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>562,64 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 0/50 obchodů)</b>\nPozice: 3,39233 BNB ≈ 1 874,50 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>2,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5\">USDC and USD1 lead crypto inflows; BNB sees not... - Pluang</a> (Google News: ethereum, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1F3UTE4cTBfX195bzVHSXA0MGd5STRWNU1zXzF6UUhONmVNRGVpdWZqMU53NWJ5bFdKUGx2NU1Oa09naGp0eFM1VjdIdkJVZF9lX2l2aEJCdXBkcU1PdnJkS0hydjVLcGZoUk1LQU90TWJlbFhscTFucXhnczBPeGF0QkJXb2hmRWxrODljZ00?oc=5\">Team Up, Go Solo or Go Live — Split Up to $2,400,000 in USDC and BNB Token Vouchers! - Binance</a> (Google News: BNB, +0,42)\n• sentiment BNB +0,58 (2 zpráv za 24 h)\n• trend: cena 552,57 $ nad 50h průměrem 552,08 $ (+0,09 %)\n• RSI 14: 51\n• ATR 14 h: 3,358 $ (0,61 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 547,53 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,08 $.\n⏳ Platí do 20:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: LTC short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 14, shoda zpráv a trendu 12\n\nVstup: <b>552,57 $</b>\nStop-loss: <b>547,53 $</b> (1,5 × ATR)\nCíl 1: <b>560,13 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>562,64 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 0/50 obchodů)</b>\nPozice: 3,39233 BNB ≈ 1 874,50 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>2,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5\">USDC and USD1 lead crypto inflows; BNB sees not... - Pluang</a> (Google News: ethereum, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1F3UTE4cTBfX195bzVHSXA0MGd5STRWNU1zXzF6UUhONmVNRGVpdWZqMU53NWJ5bFdKUGx2NU1Oa09naGp0eFM1VjdIdkJVZF9lX2l2aEJCdXBkcU1PdnJkS0hydjVLcGZoUk1LQU90TWJlbFhscTFucXhnczBPeGF0QkJXb2hmRWxrODljZ00?oc=5\">Team Up, Go Solo or Go Live — Split Up to $2,400,000 in USDC and BNB Token Vouchers! - Binance</a> (Google News: BNB, +0,42)\n• sentiment BNB +0,58 (2 zpráv za 24 h)\n• trend: cena 552,57 $ nad 50h průměrem 552,08 $ (+0,09 %)\n• RSI 14: 51\n• ATR 14 h: 3,358 $ (0,61 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 547,53 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,08 $.\n⏳ Platí do 20:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: LTC short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 44 < 60, jen 2 zpráv za 24 h (plná váha od 5)",
+   "closed_ts": 1796061054,
+   "tracked": true,
+   "trade_id": 5
   },
   "14": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 70,
+   "quality": 74,
    "components": {
-    "shoda zpráv a trendu": 25.2,
+    "shoda zpráv a trendu": 29.3,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 25, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 29, síla sentimentu 10",
    "entry": 58939,
    "sl": 59600.47612535191,
    "tp1": 57946.78581197213,
@@ -1015,13 +1019,13 @@
    "rr": 2.0,
    "size_factor": 0.25,
    "reasons": [
-    "sentiment BTC +0,03 (109 zpráv za 24 h)",
-    "trend: cena 59 003 $ pod 50h průměrem 59 506 $ (−0,84 %)",
-    "RSI 14: 42",
+    "sentiment BTC +0,05 (110 zpráv za 24 h)",
+    "trend: cena 58 861 $ pod 50h průměrem 59 500 $ (−1,07 %)",
+    "RSI 14: 41",
     "ATR 14 h: 440,98 $ (0,75 %)",
     "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC +0,03 (109 zpráv za 24 h); trend: cena 59 003 $ pod 50h průměrem 59 506 $; RSI 14: 42",
+   "reason_short": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC +0,05 (110 zpráv za 24 h); trend: cena 58 861 $ pod 50h průměrem 59 500 $; RSI 14: 41",
    "news": [
     {
      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
@@ -1040,7 +1044,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 59 600 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 504 $.",
    "ts": 1796059808,
-   "valid_until": 1796067650,
+   "valid_until": 1796068254,
    "paper": true,
    "trend_ok": true,
    "sma50": 59504.468,
@@ -1079,7 +1083,7 @@
     ],
     "risk_after_pct": 2.02,
     "risk_limit_pct": 4.0,
-    "notional_after": 3517.08
+    "notional_after": 3515.41
    },
    "id": "14",
    "status": "novy",
@@ -1087,7 +1091,7 @@
    "messages": [
     103
    ],
-   "checked_ts": 1796060450,
+   "checked_ts": 1796061054,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 27, síla sentimentu 10\n\nVstup: <b>58 939 $</b>\nStop-loss: <b>59 600 $</b> (1,5 × ATR)\nCíl 1: <b>57 947 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>57 616 $</b> (2R)\nVelikost: <b>25 % (skóre 70–79, zatím neověřeno – 1/50 obchodů; korelace s ETH short, XRP short)</b>\nPozice: 0,01323 BTC ≈ 779,83 $\nRiziko: <b>9,85 $</b> · zisk při cíli 1: 7,39 $ · při cíli 2 celkem: <b>17,24 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Bitcoin ETFs near $6B in outflows before November’s final session</a> (Cointelegraph, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtVbTlCWDhNTFVuazJwNEx1MUQ3VzFzaGRXZlhYTURKN2RUbTZ6MXExNHpYczZLdmR1SGlEbDZyR0g2QkFiSkNKaDdPSGoyN3M4cEJzVzZsajRhQTE0QmhLWHRpcWhFWTR6ZHlIY0JXMGFLYmROamxHUlF2eHNJX19nbS1INjNPMFkzY3VZUE5CQQ?oc=5\">Bitcoin ETF Outflows, USDC Seizure, WLFI Crash &amp; Monero Delisting - StealthEX</a> (Google News: ethereum, −1,00)\n• sentiment BTC +0,03 (109 zpráv za 24 h)\n• trend: cena 58 939 $ pod 50h průměrem 59 504 $ (−0,95 %)\n• RSI 14: 41\n• ATR 14 h: 440,98 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59 600 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 504 $.\n⏳ Platí do 20:30 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: LTC short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
