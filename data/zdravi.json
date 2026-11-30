@@ -1,0 +1,14 @@
+{
+ "last_run": 1796041672,
+ "last_ok": 1796041672,
+ "consecutive_failures": 0,
+ "last_error": "",
+ "alerted_down": false,
+ "history": [
+  [
+   1796041672,
+   "ok",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "start_capital": 2000.0,
+ "open": [],
+ "closed": [],
+ "equity": [
+  [
+   1796041672,
+   2000.0
+  ]
+ ],
+ "next_id": 1,
+ "streak_reset": 0,
+ "pause_until": 0
+}

@@ -504,7 +504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "28a67bcff7b2a97f": {
    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
@@ -1195,16 +1195,6 @@
    "kind": "krypto",
    "first_seen": 1796038689,
    "id": "59b4eb156699f8f6"
-  },
-  "286f9886b4a5990d": {
-   "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
-   "summary": "The exploratory project would start with the Brazil–South Korea and Hong Kong–South Korea payment corridors.",
-   "published": 1795867834,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "286f9886b4a5990d"
   },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
@@ -4495,7 +4485,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d57c2b60fda96a8": {
    "title": "Stocks bounce in risk-heavy week, Nvidia back in spotlight - Reuters",
@@ -4655,7 +4645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1ddff681547003b2": {
    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
@@ -4672,7 +4662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -4742,7 +4732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "17cc27053b02219d": {
    "title": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? - The Motley Fool",
@@ -5466,7 +5456,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d997c388cccda506": {
    "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030 - The Motley Fool",
@@ -6632,7 +6622,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: EVAA Protocol (EVAA), World Liberty Financial (WLFI), Euler (EUL), Pudgy Penguins (PENGU), FIGHT (FIGHT), Pons (PONS), Bitcoin (BTC)",
@@ -7235,7 +7225,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "63ae58e387c17b91": {
    "title": "Nvidia Stock: Congress and GTC Collide This Week - The Motley Fool",
@@ -7420,6 +7410,841 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "e9295fae8e41ca56": {
+   "title": "Live updates: Tech futures rise premarket as bitcoin holds near $59,000",
+   "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+   "summary": "",
+   "published": 1796040644,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "e9295fae8e41ca56",
+   "score": 0.291,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "05cb5b356bc79b4f": {
+   "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+   "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery.",
+   "published": 1796040174,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "05cb5b356bc79b4f",
+   "score": -0.8,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "517bb0aee4d15879": {
+   "title": "What diesel prices can tell Bitcoin traders before the Fed meets",
+   "link": "https://cryptoslate.com/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets/",
+   "summary": "The next U.S. diesel reading and jobs report are due before the Fed meets December 8–9, giving investors two signals to track. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796040012,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "517bb0aee4d15879",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3cf140ab377ceefb": {
+   "title": "Core Scientific Secures $1.125B Bridge for Data Centers",
+   "link": "https://thedefiant.io/frontier/infrastructure/core-scientific-secures-1-125b-bridge-for-data-centers",
+   "summary": "The company drew $925 million at closing to fund data center development as it winds down bitcoin mining and pursues project bonds.",
+   "published": 1796041462,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "3cf140ab377ceefb",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21d16dd6fc39c3a9": {
+   "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+   "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+   "summary": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.",
+   "published": 1796041560,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "21d16dd6fc39c3a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "425a3af387308f57": {
+   "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+   "link": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
+   "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
+   "published": 1796040540,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "425a3af387308f57",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38a15b711c3f84c0": {
+   "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+   "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+   "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+   "published": 1796039460,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "38a15b711c3f84c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f17cdbfab8862e9": {
+   "title": "Crypto Fund Custody: the Structure Behind Switzerland's Bitcoin ETF - FinanceX Magazine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2xmbHdSMU5faC1PcC1DOW5KLWpvN1UzWG9yYURPZlp4X0JncVQ3R0k5X2ZmZU9xWGthdi1DbUlQR1U0TVJwQkdRUDFKZXZNSzhmX3BfdUpRU0l5Yi1WUVNMZG5PNjdHQlMtTkpldXNtNEtjSExPX3d1U1JNNUJhSm5jcGdKWi03SmZ5ZTBicXNvTG9zalR3WUVNZW5sVGE5VTdLb3Rkdw?oc=5",
+   "summary": "Crypto Fund Custody: the Structure Behind Switzerland's Bitcoin ETF FinanceX Magazine",
+   "published": 1796037154,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "7f17cdbfab8862e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d5ba175f0561536": {
+   "title": "Bitcoin and Gold Are 2026's Worst-Performing Major Assets, and Few Saw It Coming - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1WHYyU21WTDlIOGNtTzgwWFdld3JJNDJiN1ZubVIydlB1SXFLNmxFb1BvU1pGaGlZR3pCSllmS3I1VmdoZUxaeU5naktlTERCd3hVNk01X2FFT1luWVNGdlZJRFdQZzl5a1VINTEtWS1vdGc?oc=5",
+   "summary": "Bitcoin and Gold Are 2026's Worst-Performing Major Assets, and Few Saw It Coming BeInCrypto",
+   "published": 1796038611,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "5d5ba175f0561536",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bfe8edbf6db9240": {
+   "title": "Bitcoin’s $191,000 Jackpot, Fidelity Targets Chainlink, and BNB Builds a New Blockchain - YouHodler",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjcFdPbm9DTFVVRVNJLUk0b1dnZzc3dDNHMnNBWWxXRHVwZFlkX1NtaXI4VTBmZnh0anBqbDNJQ19ENXBtUDk2eUl2UnpfNk1maHdxZlBpRWYzd09vdEZzTXpvSEw?oc=5",
+   "summary": "Bitcoin’s $191,000 Jackpot, Fidelity Targets Chainlink, and BNB Builds a New Blockchain YouHodler",
+   "published": 1796041046,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "7bfe8edbf6db9240",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1275c5e9c7dc9a2a": {
+   "title": "Live Updates: Tech Futures Rise Premarket as Bitcoin Holds Near $59,000 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakEtOWx1RGVWVE9PTWUxTV9wUGFhMXQ4OHNyZ3pJN0p6Q1EyREhyTVBLdUVLOWFtMFE3RUNDdVBIN3ZZekRIQ1g4TGdSZnNKMWc0dWFhYklHRTR6NXpyVmVqbzlFaEVDX3d4V0VMNExQenMzNnZ0TmNLbDVfN29NMzdsS2pzaEQ4SzRHdmJyVW4wamdGSVYtSlFkM050ZkZqVUpNeXUybU5QZw?oc=5",
+   "summary": "Live Updates: Tech Futures Rise Premarket as Bitcoin Holds Near $59,000 Moomoo",
+   "published": 1796041228,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "1275c5e9c7dc9a2a",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "42d359e7ae8cc155": {
+   "title": "5 events that could move Bitcoin price and crypto this week - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUkNoNGg0bi1fakNrVzFrWHg2cjBlaFlDUGNnNXJMUzJmTzROZFJGbVN6MW5oV1VyUFdrR1FzSl9iM3RQYndQY0ZNZUZOS01pY0kwUWZURjF1NnNGV21nLWU3ZUJOcFFPTlo3dzBzcW5Rd2dKY3l4aQ?oc=5",
+   "summary": "5 events that could move Bitcoin price and crypto this week Crypto News",
+   "published": 1796040528,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "42d359e7ae8cc155",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac19661e59a079b8": {
+   "title": "Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VblQ0WjBGOS00dWlvZUp1SlRfczlrWTZ2UUc4Z01iSFM4RG9JbWpKZVN6TG1KRFZHcWZETERRNVJxaDU2VmYzQXNOSU5yem9DVFlSTmxUaHhhdUt2SUJJWUdoU3NPaEZSajY1dmxwUXA2Y1VWWmZqZGVQM3A?oc=5",
+   "summary": "Bitcoin is heading for its worst month since 2022 with record ETF outflows Quartz",
+   "published": 1796040695,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "ac19661e59a079b8",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "82ee1bf02f9f532f": {
+   "title": "What diesel prices can tell Bitcoin traders before the Fed meets - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE9yQUFDTVVNa0dGM2NhTlJQZFNJLW82S0tnbEtaOEhYMmhMVkpueVVKdkp0UkRPY3cwV0dkMUctVlVZSG5jNmdLbjYyRHg1TTQ1YktzMFNLdFlNY3lnNUx1ZjVPdVpXX0ZSbXlsU1A0RTBMMVJsem1talJHQUpKR0taT0tHRTE3LUM2aDZWMWV5VkE?oc=5",
+   "summary": "What diesel prices can tell Bitcoin traders before the Fed meets CryptoSlate",
+   "published": 1796040012,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "82ee1bf02f9f532f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9f6ab72c132a9caa": {
+   "title": "Mike McGlone Says Bitcoin Downtrend May Continue Through Year-End - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GOXRXQWpaUWw4d2FIMGIyQzVVNTkySVhrQmRpbUxQRkFXaXFacnRDOGJOenduVENqZEd6V2VfZXgyY0tMU3FnLVlhTUtHYlA0alJVXw?oc=5",
+   "summary": "Mike McGlone Says Bitcoin Downtrend May Continue Through Year-End bloomingbit",
+   "published": 1796040967,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "9f6ab72c132a9caa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04cc8d3f24d94626": {
+   "title": "Bitcoin Falls for Eighth Straight Week as Options Market Adds $58,000 Downside Bets - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdnVNUXFnMG85cHhJV2ktUDBpWUhLZ3ZDMFk1NS1TS1ZNQ2V4Ylpza0o0T3N1U3BJbDN0SE1GbHlHMFlWeF9WUXA5NkpLNllTdXZCWA?oc=5",
+   "summary": "Bitcoin Falls for Eighth Straight Week as Options Market Adds $58,000 Downside Bets bloomingbit",
+   "published": 1796041097,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "04cc8d3f24d94626",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3caa4a5e4d708c14": {
+   "title": "Bitcoin SV price today, BSV to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZTlVDVEpjRFA5ZUxaTXdlUlZUWHhad1NFRTl2MWJjN3R5eVJrMlhlOFF1M2hmVXM5WXJWTkNxd2JGNTlkXzEzVFI1RUg4WmhBQmJqUjVTdmdldmtq?oc=5",
+   "summary": "Bitcoin SV price today, BSV to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1795994527,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "3caa4a5e4d708c14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d5021bb43ac2564": {
+   "title": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVXUxNDBQVnQtOHI2ZW4tdU9PWnJBTkd0SUEyeS1oYmhocTV0TlU1TGFUdWp1X0owdy1sMnBMU2tqOWtlNUw2RW5Ya2JxSlBzQjJfYXZ4YzRUZmtVaVotSjNJeTB4TkJHVkZINnVuZkxOc252cVE?oc=5",
+   "summary": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto BigGo Finance",
+   "published": 1796024100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "6d5021bb43ac2564",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b1ef2f6b747db44": {
+   "title": "TradeFlow Debuts $10 Million USDT Note on Ethereum With London Insurance Backing - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02bFZvaXZmUWo3bGdzYXd2UjFjR09jTjBlMGg3TG9VUzJIaTNzSERZLTlBR2dYZm5vS1loNXhjdU5nQ1B2N0dDYmdneDQ0RGpxckhxZzdac3ozZnhPdDhnV3gxRmxzUG9GcjRjcDdVUWpNYlVsWkE?oc=5",
+   "summary": "TradeFlow Debuts $10 Million USDT Note on Ethereum With London Insurance Backing BigGo Finance",
+   "published": 1796039700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "4b1ef2f6b747db44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6e88c2724d95f33": {
+   "title": "Ethereum Short Liquidations Reach 11,200 ETH! Is This a Bullish Signal for ETH? CryptoQuant Analyst Explains! - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSHQzY29WX0hIQVBqUGRnN3JudEc5V3NJZVBoSlpPd00yNTNETzUyTXhaZV91NTh0dnhIeXBCbG1lOVRyb1ZZYmlWbEpVd0FobEtoSXM5MUN1Zw?oc=5",
+   "summary": "Ethereum Short Liquidations Reach 11,200 ETH! Is This a Bullish Signal for ETH? CryptoQuant Analyst Explains! Cryptonews.net",
+   "published": 1796039569,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "d6e88c2724d95f33",
+   "score": -0.149,
+   "words": [
+    "bullish",
+    "liquidations"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1708fe7bf6eb9318": {
+   "title": "Aurora Intents partners with Haedal on Sui - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWhWWkdrUUhQVGFyQ0NQT0Znc2lIMFI3eXg1VnBjSHZYbTJ2NDFXOUJRdnVKaFZ3MnZnTW16RGJPaXk0SEM2OUxSZFNhNkV1ZTlsOVE0Vkpja05kU2FNT3hVd1lfZDFQSl9SOFhsc3FVWnV5VzI1bUx5VTdGeDhMb2tYTGRFUnBlaTBRb25lUXNndzB0Y0doV1N0TDFyaFFfZkZsb3cwSmlpblFZSWlwQjBDNVJ2Vy1CSnlF?oc=5",
+   "summary": "Aurora Intents partners with Haedal on Sui The Paypers",
+   "published": 1796039209,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "1708fe7bf6eb9318",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e2713df01c8a19f": {
+   "title": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckh1SERjU29ORGdrOXo0eWtUYngzOXNETlBVZnJsVUZhbXM0ajhsUnRNZ29OOXd1SDZUMUg3dFR0LXpBbV9TQ2lnNThhYnFrelJJZnFXWDZUVjRtZmVDSnBHTDRWVEZEd2xRanhoSy1tQ2hHVkQxcHlKVTdyRUJuTnl4bTNFWHN3MlpBeHlqYVlETkV6Nm5V?oc=5",
+   "summary": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead? CryptoRank",
+   "published": 1796040707,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "9e2713df01c8a19f",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d09705808d1724c6": {
+   "title": "5 Critical Insights About the Crypto Market Before Christmas 2026 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQU5yQ0oxaVJDZTVRSzY0NW9JVnNGRnJ5aWE3WjBQbmwyWnNzWWRxZTRNX0hQMC1sT29ETkozR05lRExBbElzZHktbUpZTlVsOHQ3NkF3aU1CVk4wXzkzU1NSM2dhNUZIYmdRTGpFOW8zM2xHUDBrUzdwaw?oc=5",
+   "summary": "5 Critical Insights About the Crypto Market Before Christmas 2026 BeInCrypto",
+   "published": 1796035013,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796041672,
+   "id": "d09705808d1724c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b08fd17fd16f56f": {
+   "title": "China orders banks to police crypto transfers tied to cross-border gambling from 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BaXJoZ0xWWjNzN3hwQ1VwSmozTjZpT29FZ3FfVVV5WnpnaUc1SnJidGkxbTdTZmVnb082ZXJkTHhXZDhwOHpuX0R0Sm4wN3htRlp4R0NB?oc=5",
+   "summary": "China orders banks to police crypto transfers tied to cross-border gambling from 2027 Cryptonews.net",
+   "published": 1796041409,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "3b08fd17fd16f56f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c81600bcb847c8cf": {
+   "title": "RUSI Says Crypto Crime Is Spreading, Warns Delayed Government Response Raises Risks - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VNVRDdjRtRnljZE1ZOG5CdTB6YWh3N2R2VnEyem5URHJlV25paUNVZUNQem1vcUl4M2hiZ2ZHMGNpekMyc1Zpc0tGVkZkc0dOYVhmMg?oc=5",
+   "summary": "RUSI Says Crypto Crime Is Spreading, Warns Delayed Government Response Raises Risks bloomingbit",
+   "published": 1796039172,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "c81600bcb847c8cf",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a6a46a1701d8199": {
+   "title": "Crypto Rulebook Advances Without Congress as SEC, CFTC Set December Deadlines - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95QWFraDZlV0tkMFJCMkdOWWRZaVN3M2xpdlVfYnpSLWMwa0x6SGJlcWo2cmVsY3N4aXBlM2UxMWd5V0ppVXdTVVpvZ1dINkJqejI3TlBrTTd6Q0N4d0F6V0FqZHN6NDZWcy1jOWYwcGVkR2hsTGc?oc=5",
+   "summary": "Crypto Rulebook Advances Without Congress as SEC, CFTC Set December Deadlines BigGo Finance",
+   "published": 1796039700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "7a6a46a1701d8199",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d78a55a85a47c1ac": {
+   "title": "RUSI warns governments risk becoming part of the crypto crime threat - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa0c5QW9LTXZnNjljYVM1U3I3YVROem5pTDJWU2lWN1NBdzFreWJfbHd1c0xhNDVsYk1HQTYzUERKUEVSZ0NtcXg4UTVkSHNJTzNQOEItbm5abWNWRXZod0NRbjRZRnJXalZkM2I2bzhCamJfNW5oLTVsTEV3Nnp1SndZamdOLTNabjNXOXVnQjZUTHRYUGFKVEVvbjlMRDExcjA1eVltVzlaOEJXdXdOaDFhdjFZQ1ZyRG93OHdYNEJOLWdVYnZTM3QwYk5sQQ?oc=5",
+   "summary": "RUSI warns governments risk becoming part of the crypto crime threat TradingView",
+   "published": 1796039446,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "d78a55a85a47c1ac",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "645cf17e60296f83": {
+   "title": "Binance moves 7,500 BTC out of SAFU fund and swaps in $500 million in USDC - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuN19kQjQzVmRkZlNBNWRsOUJlTlF6NE00TnpSeDA2LUhjM2RCeVdnQXhNUUJmLVRXMl8yRG5ONHVydVpmMlZGTzBHVWFiemFoSlNrOUREQzQwNmtOTzJWRTBLRlYyb3ZnaDI4b1RTV2VHZHo0Zk1oOA?oc=5",
+   "summary": "Binance moves 7,500 BTC out of SAFU fund and swaps in $500 million in USDC Crypto Briefing",
+   "published": 1796038519,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "645cf17e60296f83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f17ec1ecb0d5fb90": {
+   "title": "BFF Bank Capital Crisis: Plan to Sell BFF Polska Subsidiary - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYT2hxLWJpSVpkanJ4NUJBOEppRUN2MVZZdDJLdHV3UjV5aGpUYjZZczgwbGpzdS1xNHptSkxGaDFXWWk4ZXhrM291a1dhcDR1c2hhREYxSDVLQ0FDTlRFOFNxZUJkNnpSM3RtRndvVQ?oc=5",
+   "summary": "BFF Bank Capital Crisis: Plan to Sell BFF Polska Subsidiary The Cryptonomist",
+   "published": 1796038810,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796041672,
+   "id": "f17ec1ecb0d5fb90",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdc461371fb599cc": {
+   "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXlUdGU5VzlHZkJyQTRSTFJVRGVZNzZrSzY4TzFfS3VOUENjenZ6ZWNOQzdCdEpONVZ3a1hfUGZWNUIxeEpvSm8yU2Y1Nkc1WElObl9DTjFnLTNucWEzU2Zpd20wRzZlcDJLRXEwSGdtaUE3ZTYzODl0dGxPekhTYmNEelVMR3pGN2J0T2EtZVRaLXA4VGktd29tZ1NUZEZpU0swa1EtODlEVFc0R2x6X0o4ZHRmbnBlbmZQRjI4TzhkcDdlSkZnQl83dmdPSHc?oc=5",
+   "summary": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick Investing.com",
+   "published": 1796038461,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "fdc461371fb599cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ebf07cb6cbb352c": {
+   "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPdGdid0htb3h1bzMybEtHdlBoQUY3bUVKejcteWNDRzJnTlhMZDJCWkFLUkRrTW0tMjhuNnAtblg3VHZSTElqNzFYRUlocjA3anV0TUFBQ1VGODFmS05IRzAweVJhaGh2Wl9ON3N6LTU2a2phYmZMQVNiU3lpR2FDNFh1MEJoaWU4STJKMjNRemk3VjNadTMtelI3Y2FMMHJmME5nVEtZNC14TmVfYTBZb0llQ3l2dEk2MFNSdXhDeUxacDYwZGdLbTYwUC1mVFhfaWZVYTNiSmxjVTdCM0Z6U0lSYTl3S3h0LXJkZ0x5SmttVXJsTGthQmpKTk8ya201VWY0dmM2TW1WaVVUbGpkOVNYTVFqSTh2ZmdQbzhlaWFqSkZKc2FFeTYyWlBPM3g2UkVydXJsb3JwdUFm?oc=5",
+   "summary": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street The Globe and Mail",
+   "published": 1796037215,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "8ebf07cb6cbb352c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d9a675f762422ff2": {
+   "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1ZMYXpVMU4xZGpsQVFadV9kclY4X0Nsa3BpNjY2dDB3M2V3ZXZibkQyUUdTa2t0azNuazlzMS1jWXlQOENVNkNfWkI4SzJBcS1DdGpkUmhKUUNLdkJQRDVXYm55UERBaV9LM3dDSFM4SjZTZzRTdlg2aGl4bENHbk1oeG1jZEl2N3JCcE54aDF5UFQ2WkVJai1rU28xZE1V?oc=5",
+   "summary": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months Yahoo Finance",
+   "published": 1796037301,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "d9a675f762422ff2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "530b506bc464358a": {
+   "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5",
+   "summary": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return The Motley Fool",
+   "published": 1796040602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "530b506bc464358a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27fcabd8be9b3e9c": {
+   "title": "Nvidia vs. Broadcom: Which AI Chip Stock Is the Better Buy for 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUdkN2ZlRWNYMFFSM01sNnRvV3FEZ3hJTDlnandxVjhpeHA2X0RHOFFSRDkwQjlpSWhhdDhBTGJjN19ZV0Q5NVZTR2dzQjZqcldzUFdqei05VVBveVgtMW9tS1lUb01nNnFPaEw3d01xc0FIVTVoaW5fVkFaSG01a0FKZlpQbzF6Zm85THhtYmhrSzdJa0xGMG5YTG0tMmttRnA0UVA2NUdMdmt3?oc=5",
+   "summary": "Nvidia vs. Broadcom: Which AI Chip Stock Is the Better Buy for 2027? The Motley Fool",
+   "published": 1796041382,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "27fcabd8be9b3e9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71bf29111f31397a": {
+   "title": "Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcHgxbXV4c0dNSGQxcEYyQm9QNlhXcDVVS3pIYWd1Q1p1MG5mcGRZaWZEZm5JQVdUS3EzMVJQRHk2eEUtTlB4bGJuNGtjeWdZTWpackRnd25kOWNZV2g0V0tWOGZQOFg0WWlTTkNpRVFkbm1Kc1ZnNTZra1F0eVVkZmlpNXhzX3lPS2hHdUpQZFJwX3FiS0ZVakpjTTgyeXhhZFgzWlpLSnd2bXZqOFpvOWxrcGN3ZUJYZUFqUl9KU0dNMC0tNVpkblBWRU55STNjVElLVkR2V3RPX3cxZDhsTHhMLW1RdVNlOGFJRWpJd0pUTUxIZzVwcXljVXZVRWN0?oc=5",
+   "summary": "Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying. The Globe and Mail",
+   "published": 1796039096,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "71bf29111f31397a",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0de7327dc056e86": {
+   "title": "Nvidia stock price prediction: Rebound hinges on reclaiming $150 amid chip export scrutiny - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0ZYV1B5SU5DZmM4N0JqRGZvN2I2MlVnMjh6RlBIcmFQWjhfVHQ5SmltNDk1ZGJTNHJoUmZrWHhnaWRFUEVlaXhLN0MxdDMtWFpVYnNYWEowR281a1BGZ2QtdVQyaFpKYzduRU16NmpMYlVQbnR1UXVESEF4cjlERm5VbWgyNFdO?oc=5",
+   "summary": "Nvidia stock price prediction: Rebound hinges on reclaiming $150 amid chip export scrutiny Traders Union",
+   "published": 1796041006,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "c0de7327dc056e86",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31eafb863b376939": {
+   "title": "'Investors want to hear Nvidia did not break any laws' | Market Talk - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjc0dHdFFVQ3NqZ0VpOVQwS3pheEN0UHdLOFJRWFBYME5URTZiQUdFUXV1dm9YQkhMYjFYdDdGM3FLOU0wV3ZrVUhhWmd5Y0lKSEVfQkZqbGNxeFF6cnVPY3lRZUZHOG8?oc=5",
+   "summary": "'Investors want to hear Nvidia did not break any laws' | Market Talk Reuters",
+   "published": 1796040795,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "31eafb863b376939",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "470d48c86768a3a0": {
+   "title": "Nvidia stock struggles amid unresolved probes, rising interest rates despite CEO’s return - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3Vpa0NidE9qTjE5WGdmeDV1b0VFSy1rS1dNQmNsWmVocXhDQ0kydEE1UEFUOE05SkhwVVpDMm9NLUw1RkdRWEd1Z1c1a3NFZzJqY2g1dFFYVjNNdzdqc2FDbGRLeWRFSFlGWll6WERlY1hja0VBNWpYb1BpZ3haeW5QbEhPbkllbngtTS1JZXN0OG1INVVlaVdVLWlKUlpHUkNiUnJB?oc=5",
+   "summary": "Nvidia stock struggles amid unresolved probes, rising interest rates despite CEO’s return Crypto Briefing",
+   "published": 1796041158,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "470d48c86768a3a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcdf33f22eeeb292": {
+   "title": "Asia shares bounce, Nvidia under the microscope - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbENOT1pyakI0elIyNlFkWmgxYTltRHJPRllnelYzamZzY1d3MlBRelk4elMzamxYelhtWjRrcUxHX0dVUHVwYU41ckN2SlJwUW5tVW03TWJSajBreWNnc0ZYd1ZReHZlUWhTT1dHVGJjczlyczZnTXM1eEkzTk9xWA?oc=5",
+   "summary": "Asia shares bounce, Nvidia under the microscope The Mighty 790 KFGO",
+   "published": 1796018556,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796041672,
+   "id": "bcdf33f22eeeb292",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3fd2507727e6a271": {
+   "title": "Tesla stock price prediction: Fed rate hike bets could fuel profit-taking - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGNQc24xZXkzZC1HcHJTaEpvUHFXRlVTUFhlN18xOHVmSTUyd0dSeFpBOExZSDZBay15VFNLUWFjeUdWQnVuYnlUbzktbTlGOGJITk9vOUpvVEhDVWxFdldXMmc1dFFOVFowNHVseWJWX3drVHcxVFhBX2ZUQjJHeGhR?oc=5",
+   "summary": "Tesla stock price prediction: Fed rate hike bets could fuel profit-taking Traders Union",
+   "published": 1796039395,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "3fd2507727e6a271",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f438343ee7290f79": {
+   "title": "Gold Prices Rise to $3,655 but Remain on Track for Third Consecutive Monthly Loss Ahead of US Jobs Data - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGJzZ1FvMDg1dEF1cXFnNEdxV2xhUkpYUnpUck02bWxtWkd0MW5yQTFiSjNuZVlIcXZiakFzWWRwYnhELW1aQzdPTTZVUjVBZm5tek5MMW13WXBpVk41eU1NbVpSdklnaGNxU3BNVVNqMkhWcmpiS0ZOR3RSc3Q5NlR0VWhHMy0tM3pDTWpGS1BHR1dyN0Nj?oc=5",
+   "summary": "Gold Prices Rise to $3,655 but Remain on Track for Third Consecutive Monthly Loss Ahead of US Jobs Data Yahoo Finance",
+   "published": 1796034704,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "f438343ee7290f79",
+   "score": 0.0,
+   "words": [
+    "loss",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "901bf4b55c27add7": {
+   "title": "Morgan Stanley has urged investors to buy stocks without focusing on the Fed. Which stocks should you buy? - Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY19NaFZWVEpWMDVXazVndnloc3BzeGliNWVIUnNBalVsU0NoMkVIMTZIdkp2akc1Qi1pYnRpZEU5bmRBSGlIZTlWUGZ5eXBwODFlNFkzd2FfQUhqU0E2X003OGp5Vk83ZTJjUXNMYWtkM0pRNEVKMmtkUEZTekRjbHFCeS15Mm1reXBZVllOZmhEZFJqUWxnQ3FKOHVLMkIyYmU1eGk0Wi1ObHpPeGppeGRlRDhmMU13TlRKZjFXdDhta0IyVkNNTGJBX04zVlM2UFE?oc=5",
+   "summary": "Morgan Stanley has urged investors to buy stocks without focusing on the Fed. Which stocks should you buy? Oninvest",
+   "published": 1796038190,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "901bf4b55c27add7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f4ab61ceba26b84": {
+   "title": "Grant Cardone Says ‘Fed Will NOT Raise Rates in December’ and Tells Followers to ‘Bookmark It’ as Wall Street Prices Nearly 90% Odds of a Hike - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazNNWmxrMF9nN0ZWQ09yZ052V19ldGFwWDRiV1IwTVRhWHc2TThhVFpGY2M3MlpyM1JTSklzZ1g1TEJwQWI1eWRyQUVJaExHZWxFei1melpmOFhJMm54RHg0X3hHWVg4S2J6Z3hBc3BLVkhsMXBZdElZLTVwVmtWYVZ2VWxyYkRKQS11V09vcG02YTZNVmc?oc=5",
+   "summary": "Grant Cardone Says ‘Fed Will NOT Raise Rates in December’ and Tells Followers to ‘Bookmark It’ as Wall Street Prices Nearly 90% Odds of a Hike Yahoo Finance",
+   "published": 1795991400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "2f4ab61ceba26b84",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad9e9866bbffaf48": {
+   "title": "USD/CHF Climbs as Fed Rate-Hike Bets Lift Treasury Yields, Eyes Break Above 0.8400 - VT Markets",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjBPYlJyektpU1VyN0NpdjVPeFNVc1NQYVFudjktcUh5d00xeUdEdDJyR3k3T3k0U0xxLXhNbldNS2hreXRBcEVJVmhhU1J0a3N0TDV2T3ZiSk55cXVJUjhGMG14TjhTVlZGY2ZCT3FrcnVkZ1g1SmJfZHJ5aXRYaFRxZEotaElrcDNFeGJJbDBfVzVQLTk4UnR1OEtscVJiV1dMNjVQY3lqV1N4V2IxOC1xRFpUYmlzNWNoaTZndGpIT0djUEE?oc=5",
+   "summary": "USD/CHF Climbs as Fed Rate-Hike Bets Lift Treasury Yields, Eyes Break Above 0.8400 VT Markets",
+   "published": 1795957168,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "ad9e9866bbffaf48",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "466e52e7e9dfcac0": {
+   "title": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq - bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMldUTDB3MGFxdzdqanFUbGxfdTJoY0FMWm92d1VreFJ1c2V5WFpCVTZ6Zno2dTMwRXpXVUhpRkg3SkJXQmpobnMxUWhlU3ZGOEVUWTRvQ0VhMGQtdkRnRUZJcGhMQQ?oc=5",
+   "summary": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq bsinews.id",
+   "published": 1795974420,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796041672,
+   "id": "466e52e7e9dfcac0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

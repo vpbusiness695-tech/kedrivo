@@ -1,1 +1,2 @@
-﻿Datum;Čas vstupu;Mince;Směr;Vstup;Stop-loss;Cíl;Velikost (ks);Hodnota pozice ($);Riziko ($);Datum výstupu;Čas výstupu;Výstup;Důvod výstupu;Zisk/Ztráta ($);R;Důvod vstupu
+﻿Č.;Datum;Čas vstupu;Mince;Směr;Vstup;Stop-loss;Cíl 1;Cíl 2;Velikost (ks);Hodnota pozice ($);Riziko ($);Cíl 1 dosažen;Datum výstupu;Čas výstupu;Výstup;Důvod výstupu;Zisk/Ztráta ($);R;Skóre návrhu;Důvod vstupu
+1;30.11.2026;13:27;BTC;Short;59247,00;59834,00;58366,50;58073,00;0,034071;2018,63;20,00;ne;;;;otevřený;;;68;"„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC −0,06 (62 zpráv za 24 h); trend: cena 59 247 $ pod 50h průměrem 59 548 $; RSI 14: 42"
