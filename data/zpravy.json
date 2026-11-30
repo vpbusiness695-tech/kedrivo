@@ -8412,7 +8412,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "655ce3ba30d4cca3": {
    "title": "Gold edges higher but remains on track for third straight monthly loss - Investing.com India",
@@ -8809,7 +8809,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1d10db6665759685": {
    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - marketscreener.com",
@@ -13787,7 +13787,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5938c6706c7422cb": {
    "title": "EUR/USD Near 1.09 as US Stock Rally and Fed Rate Hike Bets Favor the Dollar - Investing.com",
@@ -14492,7 +14492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c562bcf98412fd0e": {
    "title": "Can You Write Off Crypto Losses on Your 2026 Taxes? - 24/7 Wall St.",
@@ -16111,7 +16111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16164,7 +16164,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -16236,7 +16236,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "47f21eecaf9f2bae": {
    "title": "3 Crypto Coins That Could Deliver Strong Growth by December 2027 🚀 - Binance",
@@ -16388,7 +16388,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -16405,7 +16405,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6730dfcc45ba4ee3": {
    "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
@@ -16422,7 +16422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "89cd5feb719efcce": {
    "title": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials - The Market Periodical",
@@ -18529,7 +18529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e8de038f39ec7a80": {
    "title": "Fidelity Expands U.S. Retail Crypto Platform to Eight Assets - www.tokenpost.com",
@@ -18966,7 +18966,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6e327cd09a1b6b3a": {
    "title": "Donald Trump-backed USD1’s recovery masks a $105 million liquidity crisis on Dolomite",
@@ -19188,7 +19188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
@@ -19222,7 +19222,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -19273,7 +19273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "af5e7224a96878f3": {
    "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
@@ -19957,7 +19957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b75b4088b56daac0": {
    "title": "BabyDoge Nears 2 Million Holders as BNB Chain Count Hits 1.96M - CoinGabbar",
@@ -20386,7 +20386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d6bd4dd787cb83e0": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
@@ -22445,7 +22445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a87424830ddaf2d5": {
    "title": "Chainlink CCIP will stop supporting 11 networks on November 30th - Bit2Me News",
@@ -23456,6 +23456,250 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "14757dcc81cbff3f": {
+   "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkFlaTlNclJqQ0Q1SW1RTzZLYmVZZlJvcTQ5WmI0cFk3cVFQTHZQMXRpMUdzdWZIYzNoQm1QTUhuNzlWQXVKU1FzTHFTVUlxRGlia01jUW9CWDZuOFRWVEIySFJMM1czNmozdDdQS0ZRNEtxd2M2WG4tejFpWWxkU3RPa2dsQQ?oc=5",
+   "summary": "Bitcoin closes its worst month since 2022 as Trump's token sinks Yahoo Finance",
+   "published": 1796058000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "14757dcc81cbff3f",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c3be6f6d33efed89": {
+   "title": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE1iZm9SZW1jdkw3c0s2dG1USWN2NTFWN2RadjlMTWdtT0daMFZyR1lzOHNrWGsyN1NrS1BrN0E4QWh1U1JqM2g3Z0t3RWRHOWkxYjVpX1lWS2dWUXJTekpTZFAtQmZicEw0UUU5Nk9XNnRZalVJRGNiQXQ4aUVyX0FvUDMwRE4yZDRGaFVyNDU3eV9MX3FZZjFEazk0NkUyTFdUQ1hOQ0xPRm1OYmc?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market Robinhood",
+   "published": 1796061890,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "c3be6f6d33efed89",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84bffded9c607f9f": {
+   "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kbUZLRHp1VDdTemFwUFRtUzRjTW9oUlNZZ3VBZzRpQzhQYnh0ZnBTSnJQMlNHYXY4RXcxYXFtS05qSGdIOG1Cc1BUMWl6RWVkUFE?oc=5",
+   "summary": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1795999740,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "84bffded9c607f9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a5121493e2932c37": {
+   "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLRkx6THZyNzdPZzZUUDZRdHJqVDRWbUM3ZHlUTklaRnY3NUJ2LUtUc0U1VlVkeVRGc1NfUzdCWVIxRFVFeE5FNVVHYXJMeG9iUkpQMU52dWtuRGs?oc=5",
+   "summary": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1795998780,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "a5121493e2932c37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "86eb518fa28461e9": {
+   "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBadnkxUzcyMFZSSEFTQ2lUajFXUGh3UU1UWDEwdWxqT1NZbWt2YVg3eE43dEZmNnlDRzJnNGF6Y2dGQkk3cDVuRVFJb3R4cVExWlBuc284VC1nY2pVdWhNNnpjMXU4NlNySllSM0xQUEhVd3c?oc=5",
+   "summary": "Binance Stablecoin License Seeks Philippine SEC Approval The Cryptonomist",
+   "published": 1796030549,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "86eb518fa28461e9",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "de6835260d398b63": {
+   "title": "DOGE ETFs Head for Record Monthly Outflow as Futures Bets Shrink 30% From Peak - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUlJza0t0X0ZVSXI5V0hIUFRkT21QVVFEcmY2bllVa0N0ZUJZZzRTNFA0MUFUdG5Sam1FZjlmS2NSWUNYclFvODVqRVAydDVCcFpjMXRiWWgzUjExNnUwSFpRMUpCdTAtZnpEVlU0UFhaV3RwdEJMZ2hoRkM5OTAwX3FYakRFQXUyYTZvcjJaeWpkUlo3UmVLTlA0cGFfWFRmWl9RYV9FSTRvUm9BTTVzdQ?oc=5",
+   "summary": "DOGE ETFs Head for Record Monthly Outflow as Futures Bets Shrink 30% From Peak CryptoDaily",
+   "published": 1796061600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "de6835260d398b63",
+   "score": -0.291,
+   "words": [
+    "outflow",
+    "record"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f532c19d783ee8c": {
+   "title": "Chainlink Slides 22% in November as CCIP Cuts 11 Chains and Fidelity Files for Spot LINK Fund - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40UjVSSDlTOUxZbnZoME5RVEpMalljZXh2WUltQnVuU3NIRUNnSGZyMHdhUDd4TW1uRE5aWGZfSHE3QTZ4QVlHemh0cG1WY1c1MnBvdkp3dUdfeGJEVk1pdW44VENhdEpqellrZ3RXY05MMGwtbmc?oc=5",
+   "summary": "Chainlink Slides 22% in November as CCIP Cuts 11 Chains and Fidelity Files for Spot LINK Fund BigGo Finance",
+   "published": 1796059500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "0f532c19d783ee8c",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "88b7227d3a7b55fc": {
+   "title": "Chainlink price: Strategic reserve adds 452,134 LINK in November - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0plR1pHTDFTUHF1M1RZYk0tWk5VWnVxWEJLZWVsZEcwTnZldTV0RHhwSmRBU0VzaGxsQ25TR3diTFYyWThnUkVmNmkwcnpBeE9kVE1CbXdvazRfS0UxT1lMb2ZjMDNHQkRqbnZFTGdVY2RmaEJZWTNUbFZSV3hHWUZ3MWhnVGw3NjFIdHNBNFp5Sy1jVkpTaTVybktiZzE0SF9CYWZYaXgzZ0FSblZBYXpYZGppcGV5U1VwWmUyQmlCcjQ?oc=5",
+   "summary": "Chainlink price: Strategic reserve adds 452,134 LINK in November ad-hoc-news.de",
+   "published": 1796060548,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796062862,
+   "id": "88b7227d3a7b55fc",
+   "score": 0.874,
+   "words": [
+    "strategic reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "afbbb450281c1c3e": {
+   "title": "Why Broadcom Stock Popped Today - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pbnFFUGh3R2VSTkxQR1pHZERneVRNdFEzejIzZ2lDaDVBdkY1RHloanlKb1NVY1Z3T1k2dFZDUGtVLWk4dDY4aDUzSXlYVlNFUEhaZDFGRV85dU9EZUpIMW5uMHNZc3o4RnBDanhGRlp1aFlta0dPX0xCY3I0dGM?oc=5",
+   "summary": "Why Broadcom Stock Popped Today The Motley Fool",
+   "published": 1796061107,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796062862,
+   "id": "afbbb450281c1c3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7efcd727c4b89689": {
+   "title": "Why Nvidia's credibility problem could linger for another year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0hkSWNESUg4QkJTVnBBZ2NjNGJ0elFjM2pDcDFNYXdaRnFCYVNlVXJfT1EzTE41UEpZQ1d2Tm9EckJtenlBcGtRNVNBTVotZkt1bjNncXJGMloxOVQ5NEdOTTUxX2U5YnN3Zi1FMFZyUF9TQ1VnOUdHOFFlTk14Zjd1czgwbGxjbGx1U2V6NUtQOU9jX2tSM21Fb01MbnNYVHdJOFF3WF9kU1pj?oc=5",
+   "summary": "Why Nvidia's credibility problem could linger for another year Yahoo Finance",
+   "published": 1796061160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796062862,
+   "id": "7efcd727c4b89689",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c47b98307801e10": {
+   "title": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlpIS0hWVGctLTlzRzJUT2tXUGpnT1lKOUhrUHdoNUFXV0UteEZfS3lHODc2U25DS2YzVGx4NDdVQVk0OGo3YXkwRkNHcnlpaGlHZTZUQXhWQ1pjZ0ptWVp6VDVyWXVzZWJVbGphOGk0X1U2bzF3RmlqVDYxVUx3c0tGMEVYLTVzV1FDSmdQSC1yVlI1NEFfMDNETnNERzBWVVBxRFJCUWdEVXkx?oc=5",
+   "summary": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight StoneX",
+   "published": 1796057528,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796062862,
+   "id": "0c47b98307801e10",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27317a8832f0be3f": {
+   "title": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVWRsYjl3SThETkhHblAxdjBlenZzUFBsNTRmbGJTRkxYQW42Q0xsMjZVZTExUFR0OHQ3UWpUTkJ5Y054UGJlMkQtVF9tVkZMM0xtSU9rUXRyRERnbVZmbGFZTXpuaWlsdWlLZGs2YUh0VEVzNFlVRlh0anVIRFNTaXN3RFNST3F4d2M5NEktajlJdEFtOHVDMHJLNmRNb0pjMjJpa3VrcjFkOTZaV2dRX2pVbUdWNG9mQ2RLWmhBQ0JWN19pYjlJRVJWNk0wTkN2MzFmNFBsY1ZIMXl0eURTa1hGS2NVRm9pdGtYOVo4OGI3MTU1dXkwVg?oc=5",
+   "summary": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It 24/7 Wall St.",
+   "published": 1796041920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796062862,
+   "id": "27317a8832f0be3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4f251b5f0af7e038": {
+   "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdllNVF9yTHVoMXBNTy00U210Y1JzYlhOMVJPRlQ3YnNIQTRSZjItVnRSRmZwS0RRQU1uT3YzVlNpZWtkWFBhZzcyVl9SMFhNMnNhQTlBeFhaZWhFQWlZQkxpLXNxRF9DY3FtWUstSlpTYk54cW5zSUMwT1ZpRUtTbDlnS2JzUG5KemVNZUg5OVZULU9YRUt6Q0Vpb2VRN0ZncXpJUUhMX241UF9TcVRMTVhQRUdnSEppSmpDU3BsOWlGRTlSblRPOGxVTTVLRXM0bUlucmJ3ei1vb2VfMDZpSEVKN1J5WUE5ekJzYWwyQjAxWUFPZE5RTU1UV0VwMkJ0aDNDcHpmbkJDTFVlSlE?oc=5",
+   "summary": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December The Globe and Mail",
+   "published": 1796054726,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796062862,
+   "id": "4f251b5f0af7e038",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
