@@ -51,6 +51,7 @@ nav.tabs-nav a.active { color: var(--text); border-bottom-color: var(--accent); 
 .dot.green, .dot.ok { background: var(--pos); } .dot.yellow { background: var(--warn); } .dot.red, .dot.bad { background: var(--neg); }
 .notice { max-width: 1400px; margin: 12px auto 0; padding: 10px 14px; border-radius: 8px; font-size: 14px; border: 1px solid; }
 .notice.warn { background: rgba(214, 165, 49, .08); border-color: rgba(214, 165, 49, .35); color: #e9c977; }
+.notice.ok { background: rgba(35, 169, 121, .08); border-color: rgba(35, 169, 121, .4); color: #8fe0c0; }
 .notice.err { background: rgba(224, 87, 79, .08); border-color: rgba(224, 87, 79, .35); color: #f0a19b; }
 
 main { max-width: 1400px; margin: 0 auto; padding: 20px 16px 40px; }

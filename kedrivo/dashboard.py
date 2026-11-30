@@ -102,7 +102,7 @@ def build(ctx):
         "coins": coins, "blocks": ev["blocks"],
         "candidates": [{"coin": c["coin"], "direction": c["direction"], "quality": c["quality"],
                         "components": c["components"], "failed": c["failed"],
-                        "valid": c["rules_ok"] and c["quality"] >= MIN_QUALITY} for c in ev["candidates"]],
+                        "valid": c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)} for c in ev["candidates"]],
         "suggestions_active": active,
         "sentiment": {k: sent[k] for k in ("overall", "n", "pos_share", "neg_share")},
         "extra": {"fng": ctx["extra"].get("fng"), "liq": ctx["extra"].get("liq"), "funding": ctx["extra"].get("funding")},
@@ -131,6 +131,16 @@ def build(ctx):
         "bot": {"username": ctx["bot_state"].get("username")},
         "proposals": _proposals(ctx),
     }
+    # verze 5: výsledky zpětného testu (týdenní běh) – pro stránku Zpětný test a porovnání na stránce Dávkování
+    from .config import DATA_DIR
+    bt_file = DATA_DIR / "backtest" / "vysledky.json"
+    if bt_file.exists():
+        try:
+            bt = json.loads(bt_file.read_text(encoding="utf-8"))
+            data["backtest_buckets"] = bt.get("buckets", {})
+            _js(DOCS_DIR / "backtest-data.js", "KEDRIVO_BT", bt)
+        except (OSError, ValueError) as exc:
+            print(f"[dashboard] výsledky zpětného testu nejdou načíst: {exc}")
     _js(DOCS_DIR / "data.js", "KEDRIVO", data)
 
     if ctx["market"].get("history_refreshed") or not (DOCS_DIR / "grafy-data.js").exists():

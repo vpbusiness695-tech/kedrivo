@@ -7,7 +7,7 @@ from .risk import _musd
 from .util import fmt_dt, fmt_time, local, num, pct, price, usd
 
 DIR = {"long": "LONG 📈", "short": "SHORT 📉"}
-BOOK_CZ = {"papir": "Papír", "moje": "Moje", "odmitnute": "Odmítnuté"}
+BOOK_CZ = {"papir": "Papír", "moje": "Moje", "odmitnute": "Odmítnuté", "papir_graf": "Papír – jen graf"}
 
 
 def _sent_word(s):
@@ -195,6 +195,11 @@ def trades_block(ctx):
     mo = ctx["books"]["moje"]["open"]
     if mo:
         out += ["", "<b>Moje obchody</b>"] + [_trade_line(t, "moje") for t in mo]
+    sg = ctx["stats"].get("papir_graf")
+    if sg:
+        go = ctx["books"]["papir_graf"]["open"]
+        out.append(f"Papír – jen graf: {usd(sg['equity'])} ({usd(sg['pnl_day'], True)} dnes) · otevřeno {len(go)}"
+                   f" · uzavřeno {sg['trades']}")
     return out
 
 
@@ -322,8 +327,9 @@ def _book_stats_line(name, st):
 
 def vysledky(ctx):
     lines = ["<b>📊 Výsledky: papír vs. moje vs. odmítnuté</b>"]
-    for kind in ("papir", "moje", "odmitnute"):
-        lines.append(_book_stats_line(BOOK_CZ[kind], ctx["stats"][kind]))
+    for kind in ("papir", "papir_graf", "moje", "odmitnute"):
+        if kind in ctx["stats"]:
+            lines.append(_book_stats_line(BOOK_CZ[kind], ctx["stats"][kind]))
     so, sm = ctx["stats"]["odmitnute"], ctx["stats"]["moje"]
     if so["trades"]:
         lines.append("")

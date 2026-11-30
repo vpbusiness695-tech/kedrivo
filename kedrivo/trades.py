@@ -24,6 +24,8 @@ BOOKS = {
     "papir": {"file": "papir.json", "journal": "denik_papir.csv", "nazev": "Papírové obchody"},
     "moje": {"file": "moje_obchody.json", "journal": "denik_moje.csv", "nazev": "Moje obchody"},
     "odmitnute": {"file": "odmitnute.json", "journal": "denik_odmitnute.csv", "nazev": "Odmítnuté návrhy"},
+    # verze 5: samostatný papírový účet jen pro návrhy „jen z grafu“ (živý protějšek zpětného testu)
+    "papir_graf": {"file": "papir_graf.json", "journal": "denik_papir_graf.csv", "nazev": "Papír – jen graf"},
 }
 EQUITY_KEEP_S = 400 * 24 * 3600
 
@@ -329,8 +331,10 @@ def _c(x, dec=2):
     return "" if x is None else f"{x:.{dec}f}".replace(".", ",")
 
 
-def write_journal(kind, b):
-    """Deník ve formátu pro srovnání s reálným deníkem (CSV se středníky, otevře Excel)."""
+def write_journal(kind, b, path=None):
+    """Deník ve formátu pro srovnání s reálným deníkem (CSV se středníky, otevře Excel).
+
+    path: jiný cílový soubor (zpětný test zapisuje data/backtest/obchody.csv ve stejném formátu)."""
     rows = []
     for t in sorted(b["closed"] + b["open"], key=lambda x: x["entry_ts"]):
         en = local(t["entry_ts"])
@@ -344,7 +348,7 @@ def write_journal(kind, b):
             _c(t.get("exit")) if x else "", t.get("exit_reason", "otevřený"),
             _c(t.get("pnl")) if x else "", _c(t.get("r")) if x else "", t.get("quality") or "", t["reason"],
         ])
-    with open(DATA_DIR / BOOKS[kind]["journal"], "w", encoding="utf-8-sig", newline="") as f:
+    with open(path or DATA_DIR / BOOKS[kind]["journal"], "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(JOURNAL_COLS)
         w.writerows(rows)

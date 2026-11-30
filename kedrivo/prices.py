@@ -208,42 +208,18 @@ def points_since(rec, t):
 
 
 def analyze(market, now_s):
-    """Spočítá ukazatele pro každou minci."""
+    """Spočítá ukazatele pro každou minci (výpočet je v indicators.compute – stejný jako ve zpětném testu)."""
     res = {}
     for sym, rec in market["coins"].items():
         price = rec["current"].get("price")
         m5, h1 = series(rec), rec["h1"]
-        if price is None or len(h1) < 20:
-            res[sym] = {"ok": False, "price": price}
-            continue
-        # hodinové zavírací ceny: historie + aktuální cena jako poslední svíčka
-        closes = [p for t, p in h1 if t < now_s - 1800] + [price]
         h_candles = ind.candles_from_points(m5, 3600) if m5 else []
-        if h_candles:
+        if h_candles and price is not None:
             h_candles[-1]["c"] = price
-        d_candles = ind.candles_from_points(h1, 86400)
-        atr_h = ind.atr(h_candles, ATR_PERIOD)
-        if atr_h is None:  # záloha: ATR z hodinových bodů
-            atr_h = ind.atr(ind.candles_from_points(h1[-60:], 3600), ATR_PERIOD)
-        atr_d = ind.atr(d_candles, ATR_PERIOD)
-        # hodinová volatilita: průměrný hodinový pohyb za posledních 14 h vs. za 30 dní
-        moves = [abs(closes[i] / closes[i - 1] - 1) for i in range(1, len(closes))]
-        base = sum(moves) / len(moves) if moves else None
-        recent = sum(moves[-ATR_PERIOD:]) / min(len(moves), ATR_PERIOD) if moves else None
         p1h = ind.price_at(m5, now_s - 3600) if m5 else None
-        res[sym] = {
-            "ok": True,
-            "price": price,
-            "change1h": (price / p1h - 1) * 100 if p1h else None,
-            "change24h": rec["current"].get("change24h"),
-            "sma50": ind.sma(closes, SMA_PERIOD),
-            "rsi": ind.rsi(closes[-200:], RSI_PERIOD),
-            "atr_h": atr_h,
-            "atr_h_pct": atr_h / price * 100 if atr_h else None,
-            "atr_d": atr_d,
-            "atr_d_pct": atr_d / price * 100 if atr_d else None,
-            "move_h_pct": recent * 100 if recent else None,
-            "move_h_base_pct": base * 100 if base else None,
-            "stale": rec.get("stale", False),
-        }
+        r = ind.compute(h1, price, now_s, h_candles, p1h, rec["current"].get("change24h"),
+                        SMA_PERIOD, RSI_PERIOD, ATR_PERIOD)
+        if r.get("ok"):
+            r["stale"] = rec.get("stale", False)
+        res[sym] = r
     return res

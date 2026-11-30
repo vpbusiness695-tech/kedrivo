@@ -77,18 +77,21 @@ def run(now=None):
                 trade_events.append((kind, t, evs))
 
     # 4) riziko a limity
-    limits = {"papir": risk.account_limits(books["papir"], now, "papír"),
-              "moje": risk.account_limits(books["moje"], now, "moje")}
+    limits = _limits(books, now)
     mrisk = risk.market_risk(ind, sent, now, mev, extra)
     print(f"Riziko: {mrisk['label']} ({mrisk['score']}/100); F&G {extra['fng'] and extra['fng']['value']}")
 
     # 5) návrhy – verze 4: dávkování podle šance (kalibrace z papírového účtu)
     calib_state = storage.load("kalibrace.json", {})
-    calib, calib_events = sizing.calibrate(books["papir"], calib_state)
+    # grafové pásma se kalibrují z účtu „Papír – jen graf“, ostatní z hlavního papíru
+    calib, calib_events = sizing.calibrate(
+        {"closed": books["papir"]["closed"] + books["papir_graf"]["closed"]}, calib_state)
     guard = sizing.guard_active(books["papir"], limits["papir"])
     ev = signals.evaluate(ind, sent, mrisk, now, limits["moje"]["capital"], books["papir"],
                           limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"], table=calib, guard=guard)
     used = news_reuse.load()
+    # verze 5: návrhy „jen z grafu“ obchoduje jen papírový účet „Papír – jen graf“, mně se nenavrhují
+    graf_valid, news_valid = signals.split_chart_only(ev, cfg.CHART_ONLY_FOR_ME)
     # verze 3: korelace a celkové riziko mého účtu (každý návrh zvlášť vůči otevřeným obchodům)
     mine, dropped = [], []
     for s in ev["suggestions"]:
@@ -119,25 +122,16 @@ def run(now=None):
 
     # 6) nové papírové obchody (stejná pravidla; blokuje trh a limity papíru; korelace a celkové riziko)
     opened = []
-    if have_prices and not ev["market_blocks"] and not limits["papir"]["blocks"]:
-        cap_p = limits["papir"]["capital"]
-        scale = cap_p / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
-        for s in ev["valid"]:
-            if s["coin"] not in PAPER_COINS:
-                continue
-            bp = books["papir"]
-            if len(bp["open"]) >= limits["papir"]["open_max"]:
-                break
-            if news_reuse.used_by(used, "papir", s, now):
-                continue
-            ps = signals._rescale(s, scale)
-            ps, _ = signals.apply_portfolio(ps, bp["open"], cap_p)
-            if ps:
-                t_new = trades.new_trade(bp, ps, now, "papir")
-                news_reuse.register(used, "papir", ps, t_new["id"], now)
+    if have_prices:
+        for kind, valid in (("papir", news_valid), ("papir_graf", graf_valid)):
+            scale = limits[kind]["capital"] / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
+            for ps in signals.paper_entries(books[kind], valid, limits[kind], ev["market_blocks"],
+                                            scale, now, used if kind == "papir" else None):
+                t_new = trades.new_trade(books[kind], ps, now, kind)
+                if kind == "papir":
+                    news_reuse.register(used, "papir", ps, t_new["id"], now)
                 opened.append(t_new)
-    limits = {"papir": risk.account_limits(books["papir"], now, "papír"),
-              "moje": risk.account_limits(books["moje"], now, "moje")}
+    limits = _limits(books, now)
 
     day0 = risk._day_start(now)
     stats = {k: trades.stats(b, now, day0) for k, b in books.items()}
@@ -201,6 +195,12 @@ def run(now=None):
         print("Varování:", *warnings, sep="\n  ")
     print("Hotovo.")
     return 0
+
+
+def _limits(books, now):
+    return {"papir": risk.account_limits(books["papir"], now, "papír"),
+            "moje": risk.account_limits(books["moje"], now, "moje"),
+            "papir_graf": risk.account_limits(books["papir_graf"], now, "papír graf")}
 
 
 def _candles(books, now, warnings):

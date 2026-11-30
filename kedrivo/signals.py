@@ -88,13 +88,22 @@ def candidate(sym, direction, i, sent, mrisk, now_s):
         sent_pts *= cs["n"] / MIN_NEWS_COUNT  # málo zpráv = slabý důkaz
     chart_only = abs(cs["score"]) < SENTIMENT_DEADZONE and strong is None
     if chart_only:
-        sent_pts = 0.0
-        comps["shoda zpráv a trendu"] = round(min(comps["shoda zpráv a trendu"], 15.0), 1)
-    comps["síla sentimentu"] = round(sent_pts, 1)
-    comps["RSI"] = round(_rsi_points(rsi, sign), 1)
-    comps["zisk : riziko"] = 5.0 if TP2_R >= 2 else 5 * TP2_R / 2
-    comps["riziko trhu"] = {"green": 10.0, "yellow": 5.0, "red": 0.0}[mrisk["level"]]
-    comps["volatilita"] = round(_vol_points(i.get("atr_h_pct")), 1)
+        # verze 5: návrh „jen z grafu“ má vlastní skóre 0–100 jen z grafových složek (dřív strop 35 bodů
+        # → takový návrh nemohl nikdy vzniknout). Klíče zůstávají stejné kvůli tabulkám na webu:
+        # trend (vzdálenost od 50h průměru v ATR) 40, sentiment 0, RSI 20, zisk:riziko 10, riziko trhu 15,
+        # volatilita 15.
+        comps["shoda zpráv a trendu"] = round(40 * _clamp(dist / 2.0), 1) if trend_ok else 0.0
+        comps["síla sentimentu"] = 0.0
+        comps["RSI"] = round(_rsi_points(rsi, sign) * 2, 1)
+        comps["zisk : riziko"] = 10.0 if TP2_R >= 2 else 10 * TP2_R / 2
+        comps["riziko trhu"] = {"green": 15.0, "yellow": 7.5, "red": 0.0}[mrisk["level"]]
+        comps["volatilita"] = round(_vol_points(i.get("atr_h_pct")) * 1.5, 1)
+    else:
+        comps["síla sentimentu"] = round(sent_pts, 1)
+        comps["RSI"] = round(_rsi_points(rsi, sign), 1)
+        comps["zisk : riziko"] = 5.0 if TP2_R >= 2 else 5 * TP2_R / 2
+        comps["riziko trhu"] = {"green": 10.0, "yellow": 5.0, "red": 0.0}[mrisk["level"]]
+        comps["volatilita"] = round(_vol_points(i.get("atr_h_pct")), 1)
     quality = round(sum(comps.values()))
     signal_type = "graf" if chart_only else "zpravy"
     min_q = MIN_QUALITY_CHART_ONLY if chart_only else MIN_QUALITY
@@ -302,3 +311,49 @@ def apply_portfolio(s, open_trades, capital):
         "notional_after": round(notional_now + out["notional"], 2),
     }
     return out, None
+
+
+def paper_entries(book, valid, limits_p, market_blocks, scale, now_s, used=None, coins=None):
+    """Které platné návrhy otevře papírový účet (verze 5: společné pro živý běh i zpětný test).
+
+    Stejná pravidla jako dřív v __main__: blokace trhu a limity papíru, max. počet otevřených obchodů,
+    jedna zpráva = jeden obchod, korelace a celkové riziko (apply_portfolio). Vrací upravené návrhy
+    v pořadí, v jakém se mají otevřít; obchody nevytváří (živý běh hned, backtest na další svíčce).
+    """
+    from . import news_reuse
+    from .config import PAPER_COINS
+    coins = PAPER_COINS if coins is None else coins
+    if market_blocks or limits_p["blocks"]:
+        return []
+    out = []
+    open_now = list(book["open"])
+    for s in valid:
+        if s["coin"] not in coins:
+            continue
+        if len(open_now) >= limits_p["open_max"]:
+            break
+        if used is not None and news_reuse.used_by(used, "papir", s, now_s):
+            continue
+        ps = _rescale(s, scale)
+        ps, _ = apply_portfolio(ps, open_now, limits_p["capital"])
+        if ps:
+            out.append(ps)
+            open_now.append({**ps, "qty_open": ps["qty"]})
+    return out
+
+
+def split_chart_only(ev, for_me=False):
+    """Verze 5: návrhy „jen z grafu“ jdou na samostatný papírový účet, mně jen když for_me.
+
+    Vrací (grafové platné návrhy, ostatní platné návrhy) a upraví ev["suggestions"] a ev["per_coin"].
+    """
+    graf = [s for s in ev["valid"] if s.get("signal_type") == "graf"]
+    news = [s for s in ev["valid"] if s.get("signal_type") != "graf"]
+    if not for_me:
+        for s in [x for x in ev["suggestions"] if x.get("signal_type") == "graf"]:
+            pc = ev["per_coin"].get(s["coin"])
+            if pc and pc.get("suggestion") is s:
+                pc["suggestion"] = None
+                pc["status"] = f"{s['direction']} jen z grafu (skóre {s['quality']}) → obchoduje „Papír – jen graf“"
+        ev["suggestions"] = [x for x in ev["suggestions"] if x.get("signal_type") != "graf"]
+    return graf, news

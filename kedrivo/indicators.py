@@ -79,3 +79,38 @@ def price_at(points, t):
         else:
             break
     return best if best is not None else (points[0][1] if points else None)
+
+
+def compute(h1, price, now_s, h_candles=None, p1h=None, change24h=None,
+            sma_period=50, rsi_period=14, atr_period=14):
+    """Ukazatele jedné mince z hodinové řady – čistý výpočet bez sítě a souborů (verze 5).
+
+    Volá ho živý program (prices.analyze) i zpětný test (scripts/backtest.py), aby počítaly stejně.
+    h1: [[ts, zavírací cena], ...] hodinové body; price: aktuální cena; h_candles: hodinové svíčky
+    [{t,o,h,l,c}] (pro ATR; když chybí, ATR se počítá z hodinových bodů); p1h: cena před hodinou.
+    """
+    if price is None or len(h1) < 20:
+        return {"ok": False, "price": price}
+    closes = [p for t, p in h1 if t < now_s - 1800] + [price]
+    d_candles = candles_from_points(h1, 86400)
+    atr_h = atr(h_candles, atr_period) if h_candles else None
+    if atr_h is None:  # záloha: ATR z hodinových bodů
+        atr_h = atr(candles_from_points(h1[-60:], 3600), atr_period)
+    atr_d = atr(d_candles, atr_period)
+    moves = [abs(closes[i] / closes[i - 1] - 1) for i in range(1, len(closes))]
+    base = sum(moves) / len(moves) if moves else None
+    recent = sum(moves[-atr_period:]) / min(len(moves), atr_period) if moves else None
+    return {
+        "ok": True,
+        "price": price,
+        "change1h": (price / p1h - 1) * 100 if p1h else None,
+        "change24h": change24h,
+        "sma50": sma(closes, sma_period),
+        "rsi": rsi(closes[-200:], rsi_period),
+        "atr_h": atr_h,
+        "atr_h_pct": atr_h / price * 100 if atr_h else None,
+        "atr_d": atr_d,
+        "atr_d_pct": atr_d / price * 100 if atr_d else None,
+        "move_h_pct": recent * 100 if recent else None,
+        "move_h_base_pct": base * 100 if base else None,
+    }
