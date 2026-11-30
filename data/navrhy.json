@@ -693,24 +693,24 @@
   "11": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 82,
+   "quality": 81,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 16.6,
-    "RSI": 10.0,
+    "RSI": 9.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 17",
-   "entry": 43.04,
-   "sl": 43.524666911254336,
-   "tp1": 42.312999633118494,
-   "tp2": 42.07066617749133,
-   "tp": 42.07066617749133,
-   "sl_dist": 0.4846669112543349,
-   "qty": 18.064704275773494,
-   "notional": 777.5048720292912,
+   "entry": 42.79,
+   "sl": 43.27543784952364,
+   "tp1": 42.06184322571454,
+   "tp2": 41.819124300952716,
+   "tp": 41.819124300952716,
+   "sl_dist": 0.4854378495236418,
+   "qty": 18.050751367326125,
+   "notional": 772.3916510078849,
    "risk_usd": 9.85,
    "profit_tp1": 7.387499999999999,
    "profit_full": 17.237499999999997,
@@ -718,12 +718,12 @@
    "size_factor": 0.25,
    "reasons": [
     "sentiment LTC −0,47 (3 zpráv za 24 h)",
-    "trend: cena 43,01 $ pod 50h průměrem 43,52 $ (−1,18 %)",
-    "RSI 14: 42",
-    "ATR 14 h: 0,3122 $ (0,73 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 42,79 $ pod 50h průměrem 43,52 $ (−1,68 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,3236 $ (0,76 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 43,01 $ pod 50h průměrem 43,52 $; RSI 14: 42",
+   "reason_short": "„Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지“; sentiment LTC −0,47 (3 zpráv za 24 h); trend: cena 42,79 $ pod 50h průměrem 43,52 $; RSI 14: 37",
    "news": [
     {
      "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
@@ -740,15 +740,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,52 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,55 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,28 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,52 $.",
    "ts": 1796059250,
-   "valid_until": 1796070062,
+   "valid_until": 1796070593,
    "paper": true,
    "trend_ok": true,
-   "sma50": 43.552648,
-   "rsi": 42.13443893307999,
+   "sma50": 43.519768000000006,
+   "rsi": 37.49890495635413,
    "signal_type": "zpravy",
-   "atr": 0.3231112741695566,
+   "atr": 0.3236252330157612,
    "base_risk_usd": 39.4,
    "normal_risk_usd": 39.4,
    "market_factor": 1.0,
@@ -781,7 +781,7 @@
     ],
     "risk_after_pct": 2.02,
     "risk_limit_pct": 4.0,
-    "notional_after": 3537.59
+    "notional_after": 3508.88
    },
    "id": "11",
    "status": "novy",
@@ -790,9 +790,9 @@
     97,
     117
    ],
-   "checked_ts": 1796062862,
+   "checked_ts": 1796063393,
    "text": "🎯 <b>Nejlepší obchod teď: LTC SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 17\n\nVstup: <b>43,01 $</b>\nStop-loss: <b>43,48 $</b> (1,5 × ATR)\nCíl 1: <b>42,31 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42,07 $</b> (2R)\nVelikost: <b>25 % (skóre 80+, zatím neověřeno – 0/50 obchodů; korelace s ETH short, XRP short)</b>\nPozice: 18,62578 LTC ≈ 801,09 $\nRiziko: <b>9,85 $</b> · zisk při cíli 1: 7,39 $ · při cíli 2 celkem: <b>17,24 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzN1eXFlbFV1YkNUUVJNYU41TjFXQ3dQRjAwbV9yN09XQnFWRGRDSncwZ09Wb1JhVzFVQ29iMUZRNHRfa0xxSmxDbjRKQXJ5WGZWZUJYNlZrbGpqY1hDMnA2ZXBPMG96ZE5TcjBrOXlWNWpkTklBdzhiVjJxdVVGOWVqV0l6Y285SFAxX0NkMlhlNlpJaVNwR25yLTRWci1paWk5Rk5NMmtnZ0RGdy0xSUgtWHI4OEN3RHBsTDgwalpWTjFOX1E?oc=5\">Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이</a> (Google News: litecoin, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEVpeDNkS3FmTEJLX3VsckR3Z0NwZ1JLSTJZVWNGc0d0eVNkVnpZdmdnU3VvNmVoMlNhWUhMRFVIT2o5OUd0YTNCRWtjbUxrLWJzVmV3clo1TXljU1E1cVpfSDJPQ3UxWE9GZll0TEJ3QkxfWm1LN3VSdlhvbEtYVjNyUjRwNS1NR2c?oc=5\">Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. - Pluang</a> (Google News: litecoin, −0,42)\n• sentiment LTC −0,47 (3 zpráv za 24 h)\n• trend: cena 43,01 $ pod 50h průměrem 43,52 $ (−1,18 %)\n• RSI 14: 42\n• ATR 14 h: 0,3122 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 43,48 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,52 $.\n⏳ Platí do 21:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796059808
+   "updated_ts": 1796063393
   },
   "12": {
    "coin": "SOL",
@@ -996,11 +996,11 @@
   "14": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 74,
+   "quality": 73,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 9.2,
+    "RSI": 8.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -1021,12 +1021,12 @@
    "size_factor": 0.25,
    "reasons": [
     "sentiment BTC +0,04 (113 zpráv za 24 h)",
-    "trend: cena 58 553 $ pod 50h průměrem 59 494 $ (−1,58 %)",
-    "RSI 14: 37",
-    "ATR 14 h: 426,15 $ (0,73 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 58 459 $ pod 50h průměrem 59 492 $ (−1,74 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 430,56 $ (0,74 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC +0,04 (113 zpráv za 24 h); trend: cena 58 553 $ pod 50h průměrem 59 494 $; RSI 14: 37",
+   "reason_short": "„Bitcoin ETFs near $6B in outflows before November’s final session“; sentiment BTC +0,04 (113 zpráv za 24 h); trend: cena 58 459 $ pod 50h průměrem 59 492 $; RSI 14: 36",
    "news": [
     {
      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
@@ -1045,7 +1045,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 59 219 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 494 $.",
    "ts": 1796059808,
-   "valid_until": 1796070062,
+   "valid_until": 1796070593,
    "paper": true,
    "trend_ok": true,
    "sma50": 59494.03599999999,
@@ -1084,7 +1084,7 @@
     ],
     "risk_after_pct": 2.02,
     "risk_limit_pct": 4.0,
-    "notional_after": 3535.7
+    "notional_after": 3527.31
    },
    "id": "14",
    "status": "novy",
@@ -1093,7 +1093,7 @@
     103,
     118
    ],
-   "checked_ts": 1796062862,
+   "checked_ts": 1796063393,
    "text": "🥈 <b>BTC SHORT</b> · skóre 74\nVstup 58 553 $ · SL 59 192 $ · cíl 1 57 594 $ · cíl 2 57 275 $\nRiziko 9,85 $ · celý návrh na webu v sekci Návrhy",
    "updated_ts": 1796062265
   },
