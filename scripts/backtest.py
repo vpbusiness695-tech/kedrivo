@@ -505,7 +505,9 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
             s2 = simulate(candles, funding, fng, record=False)
             r2 = evaluate_run(s2, candles)
         v2 = r2["overeni"]
-        ok_r = (v2["avg_r"] or -9) > (base_v["avg_r"] or -9)
+        r_new = -9.0 if v2["avg_r"] is None else v2["avg_r"]      # pozor: 0,0 R je platná hodnota
+        r_base = -9.0 if base_v["avg_r"] is None else base_v["avg_r"]
+        ok_r = r_new > r_base
         ok_dd = v2["max_dd_pct"] <= base_v["max_dd_pct"] * (1 + cfg.RULE_MAX_DD_WORSE) + 1e-9
         res["rule_variants"].append({
             "code": code, "flag": flag, "name": name, "enabled_now": bool(getattr(cfg, flag)),

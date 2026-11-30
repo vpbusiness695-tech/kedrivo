@@ -149,3 +149,15 @@ Data se ukládají každých 10 minut (přes 140 commitů denně) a repozitář 
   krok 2 po přepnutí Pages smaže data z main; každou neděli záloha (artefakt 90 dní) a jeden čistý commit.
 - **B7** kontrola tajemství: v souborech ani v historii commitů nejsou tokeny, klíče ani hesla; e-mail majitele je
   jen v metadatech commitů sloučených přes GitHub (viz PLAN.md, sekce Soukromí).
+
+## Výsledek zpětného testu pravidel (30. 11. 2026, ověřovací 4 měsíce)
+| Pravidlo | Obchodů | Průměr R | Max. propad | Smí se zapnout |
+|---|---|---|---|---|
+| Současné nastavení | 503 | −0,06 | 43,3 % | – |
+| A1 posuvný stop | 521 | −0,02 | 36,7 % | ano |
+| A2 denní trend | 409 | −0,05 | 46,0 % | ano |
+| A3 BTC vůdce | 510 | 0,00 | 31,3 % | ano |
+| A4 potvrzení ceny | 379 | −0,07 | 40,4 % | ne |
+
+Podle zadání zůstávají všechna pravidla vypnutá; rozhodnutí o zapnutí je na majiteli (žádné z nich ale
+nedostane systém do zisku – nejlepší A3 je na nule).
