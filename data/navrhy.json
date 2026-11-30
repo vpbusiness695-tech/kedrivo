@@ -1,5 +1,5 @@
 {
- "next_id": 4,
+ "next_id": 5,
  "items": {
   "1": {
    "coin": "SOL",
@@ -55,9 +55,10 @@
    "status": "novy",
    "auto": true,
    "messages": [
-    5
+    5,
+    24
    ],
-   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>74</b>/100\nProč vyhrál: síla sentimentu 27, shoda zpráv a trendu 12\n\nVstup: <b>70,91 $</b>\nStop-loss: <b>71,69 $</b> (1,5 × ATR)\nCíl 1: <b>69,73 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>69,34 $</b> (2R)\nVelikost: 25,50546 SOL ≈ 1 808,59 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5\">BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk</a> (Google News: bitcoin, −0,54)\n• sentiment SOL −0,47 (2 zpráv za 24 h)\n• trend: cena 70,91 $ pod 50h průměrem 71,00 $ (−0,13 %)\n• RSI 14: 44\n• ATR 14 h: 0,5228 $ (0,74 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 71,69 $ nebo se hodinová svíčka uzavře nad 50h průměrem 71,00 $.\n⏳ Platí do 15:27 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: BTC short se skóre 68\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nejlepší obchod teď: SOL SHORT 📉</b> · skóre <b>76</b>/100\nProč vyhrál: síla sentimentu 27, shoda zpráv a trendu 14\n\nVstup: <b>70,87 $</b>\nStop-loss: <b>71,69 $</b> (1,5 × ATR)\nCíl 1: <b>69,64 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>69,22 $</b> (2R)\nVelikost: 24,29917 SOL ≈ 1 722,08 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5\">BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk</a> (Google News: bitcoin, −0,54)\n• sentiment SOL −0,47 (2 zpráv za 24 h)\n• trend: cena 70,87 $ pod 50h průměrem 71,04 $ (−0,24 %)\n• RSI 14: 44\n• ATR 14 h: 0,5487 $ (0,77 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 71,69 $ nebo se hodinová svíčka uzavře nad 50h průměrem 71,04 $.\n⏳ Platí do 16:43 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: BTC short se skóre 66\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "2": {
    "coin": "BTC",
@@ -181,6 +182,71 @@
     18
    ],
    "text": "🎯 <b>Nejlepší obchod teď: BNB LONG 📈</b> · skóre <b>77</b>/100\nProč vyhrál: síla sentimentu 35, shoda zpráv a trendu 11\n\nVstup: <b>552,26 $</b>\nStop-loss: <b>547,88 $</b> (1,5 × ATR)\nCíl 1: <b>558,83 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>561,01 $</b> (2R)\nVelikost: 4,56904 BNB ≈ 2 523,30 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDh2U3A4emdjbmhzMG9peXpweW9lQVZPaVVBUE5oWTNDVjZYZVV2TjdSWGw1d3JjR3pNMFZyaUlmaEtzSzlmbHNCaElPemNBNm50SzN6eHpFZ2lfcWd2VkRIWURXVm9LOWViamlLOVpwQkhTTHoxV2piNTBlckpJUXlvcW90SEk?oc=5\">USDC and USD1 lead crypto inflows; BNB sees not... - Pluang</a> (Google News: ethereum, +0,72)\n• sentiment BNB +0,72 (1 zpráv za 24 h)\n• trend: cena 552,26 $ nad 50h průměrem 552,12 $ (+0,03 %)\n• RSI 14: 48\n• ATR 14 h: 2,918 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 547,88 $ nebo se hodinová svíčka uzavře pod 50h průměrem 552,12 $.\n⏳ Platí do 16:00 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: SOL short se skóre 58 – cena je nad 50h průměrem, skóre kvality 58 &lt; 60\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "4": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 63,
+   "components": {
+    "shoda zpráv a trendu": 13.3,
+    "síla sentimentu": 14.8,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 15, shoda zpráv a trendu 13",
+   "entry": 0.935757,
+   "sl": 0.9460527252334743,
+   "tp1": 0.9203134121497885,
+   "tp2": 0.9151655495330513,
+   "tp": 0.9151655495330513,
+   "sl_dist": 0.01029572523347434,
+   "qty": 1942.5537829014993,
+   "notional": 1817.7583002265583,
+   "risk_usd": 20.0,
+   "profit_tp1": 15.0,
+   "profit_full": 35.0,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP −0,08 (7 zpráv za 24 h)",
+    "trend: cena 0,9358 $ pod 50h průměrem 0,9375 $ (−0,18 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 0,0069 $ (0,73 %)",
+    "riziko trhu: 🟢 Nízké (23/100)"
+   ],
+   "reason_short": "„Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks furth“; sentiment XRP −0,08 (7 zpráv za 24 h); trend: cena 0,9358 $ pod 50h průměrem 0,9375 $; RSI 14: 47",
+   "news": [
+    {
+     "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.891,
+     "count": 1
+    },
+    {
+     "title": "Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdRQVBxMEZCRmlJSExGQWpwX291MUo4VU9PdVdNajd0Ml93bm90anpDRzNHRzRjYTZLR21GbC1SNUlyanVsTzh2VndNUGdNMzNGeXBHVVRoMFloZy1ib1Rha2x4VzFUTk5iVWdINHo3em84RWhneTBRRWRkZkQ2NmtXMkhKaXkzaGJ5UQ?oc=5",
+     "source": "Google News: Fed rate",
+     "score": -0.834,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9461 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9375 $.",
+   "ts": 1796046233,
+   "valid_until": 1796053433,
+   "paper": false,
+   "trend_ok": true,
+   "sma50": 0.9374688999999999,
+   "rsi": 46.81241724331135,
+   "id": "4",
+   "status": "novy",
+   "auto": true,
+   "messages": [
+    26
+   ],
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>63</b>/100\nProč vyhrál: síla sentimentu 15, shoda zpráv a trendu 13\n\nVstup: <b>0,9358 $</b>\nStop-loss: <b>0,9461 $</b> (1,5 × ATR)\nCíl 1: <b>0,9203 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,9152 $</b> (2R)\nVelikost: 1 942,55378 XRP ≈ 1 817,76 $\nRiziko: <b>20,00 $</b> · zisk při cíli 1: 15,00 $ · při cíli 2 celkem: <b>35,00 $</b>\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5\">Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com</a> (Google News: ethereum, −0,89)\n📰 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdRQVBxMEZCRmlJSExGQWpwX291MUo4VU9PdVdNajd0Ml93bm90anpDRzNHRzRjYTZLR21GbC1SNUlyanVsTzh2VndNUGdNMzNGeXBHVVRoMFloZy1ib1Rha2x4VzFUTk5iVWdINHo3em84RWhneTBRRWRkZkQ2NmtXMkhKaXkzaGJ5UQ?oc=5\">Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. - Pluang</a> (Google News: Fed rate, −0,83)\n• sentiment XRP −0,08 (7 zpráv za 24 h)\n• trend: cena 0,9358 $ pod 50h průměrem 0,9375 $ (−0,18 %)\n• RSI 14: 47\n• ATR 14 h: 0,0069 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,9461 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9375 $.\n⏳ Platí do 16:43 (2 h).\n📊 Historická úspěšnost: zatím málo dat (0 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: SOL short se skóre 76\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
