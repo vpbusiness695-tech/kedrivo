@@ -172,16 +172,6 @@
    "first_seen": 1796038689,
    "id": "28ba82f0fcb5b2a6"
   },
-  "201a8598655310f3": {
-   "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-   "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-   "summary": "",
-   "published": 1795874400,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "201a8598655310f3"
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -7450,7 +7440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "21d16dd6fc39c3a9": {
    "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
@@ -8800,7 +8790,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bcb33e9a7cb62142": {
    "title": "Nasdaq 100: Can Buyers Extend the Rebound as Fed and AI Risks Linger? - FXEmpire",
@@ -8836,7 +8826,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5412bb5576aa1f26": {
    "title": "Gold edges higher but remains on track for third straight monthly loss By Investing.com - Investing.com South Africa",
@@ -8953,7 +8943,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ecd071d41db5c7f3": {
    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
@@ -9012,7 +9002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "b1c251037c1f3532": {
    "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
@@ -9429,7 +9419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4dd5f001da2c0971": {
    "title": "Strive adds 48 Bitcoin, lifting treasury to 43,452 BTC - Crypto Briefing",
@@ -10204,7 +10194,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0babe67ca636fa19": {
    "title": "Federal Reserve rate debate puts inflation stance in focus - Traders Union",
@@ -10330,6 +10320,547 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "3feac5eb963c0ddc": {
+   "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+   "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Core Scientific drew $925 million from the facility to fund data center development, with another $200 million available subject to conditions.",
+   "published": 1796046964,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "3feac5eb963c0ddc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be6fca2fe2765fc8": {
+   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+   "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+   "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
+   "published": 1796045879,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "be6fca2fe2765fc8",
+   "score": 0.336,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bcb4a4a7cdbd3610": {
+   "title": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVXVNaUtlWWlMcTJkQzE3SVZqZ29KUXdkb2M4UzRMQjlBdjRZM2xLTUFSdXVINDJLOFBNOU5YMzRCTzhLVUY1SXJocHlYby1RUkV6d0phYnJEQXM3WkZuUkdSOGpRQWRyeXdHUTRJZjBPODNDMHJPQTdxTGU?oc=5",
+   "summary": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow Barron's",
+   "published": 1796046540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "bcb4a4a7cdbd3610",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a5e12968c8adde6": {
+   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MCSI Stock Indexes - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlZZWVRFMzFSaDhCaE96NjRTYTZTS2Vuak1TTHJaLWRSWnVFVjh5UkQ0dktRX204aUJnanRhS1B1ZkpJRl9YN3RUQnlIYzhGb0VkNzZoM1JPXzkwOWZ2d2M2U04zcFRJTmdObDZ3X3lDMEZGa2ljWDFXMnlHWUZ0NmNYcWh2YWJCWmxsUlZGRjFCS1FTal9N?oc=5",
+   "summary": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MCSI Stock Indexes Yahoo Finance",
+   "published": 1796045879,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "6a5e12968c8adde6",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bfd15d42bd82c18f": {
+   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14b1Q0UWVLR3pSVzBfa1dOUmV6WW9jaUZlQ216anlXd3V5eS1lX0tQaVVaYWtMTFNJYU9sS1dVM0VSa2RxcVpGNWk3UWhGVlJiR1I1QzFNcTg?oc=5",
+   "summary": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion Cryptonews.net",
+   "published": 1796045252,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "bfd15d42bd82c18f",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "802ab35372c1c937": {
+   "title": "Super League Enterprise purchases eight bitcoin as treasury asset - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDVhQ1lWT0VkV2dnUTlvbXNfWG1LQ0g4TkM5NHVJY1BSZ0V2RGdHdkZOWFhIZDZLRHllM1dQOVZuVEJkdnhzaElxZVZxVTBKUHVRcnV1Y1NHRDMxVjNPTm9IZml5cWlZSmZMeExNTnltRTNyWFlzVFlndkRzUGFDclBwbDdHRGdhVVZWZDVDMHFZOGJTd2ZiVVZOa1BQeUN6SGQ0UXN0UWJFWnEwa0psc3ltR21iNnpGTmw4Ml9R?oc=5",
+   "summary": "Super League Enterprise purchases eight bitcoin as treasury asset Investing.com",
+   "published": 1796047169,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "802ab35372c1c937",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3f3b9107fa390ad": {
+   "title": "Bitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BUTMwVGhpV2NDeE1EcUltQ0RleHFRQmFTa29YZEd2ajFBdWV5aTRMbkdMSDRHRUtYTXNpdHBaQXNJODR0MzUzT2gyQUlkUnBaTmlYRXNvNDF1Z3B6N0J3cDY1ZUc?oc=5",
+   "summary": "Bitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level Binance",
+   "published": 1796045165,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "c3f3b9107fa390ad",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a07d57bf0087fbba": {
+   "title": "Coinbase CEO: Case for Bitcoin As Strong as Ever - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVAwVDJzX0N6Y2RyTDMyTFZzT2NPNEVyd2o3NU5RZUFRM0pINzdNNERHeHEzSDVnOHFENlhPbHVPZUc4YmI2OF9TT1ZJeWZFNlJlRTdqMVFIUjl1d1FIclZHTXpQTGpmUzBIaWcwcVZROE5uZ0RYTGtJSDd4RGprNVpWMUFNSTZDTjdnWHZGcTVtOHdSams2aGE5WnJqa0JxSkxpZ0ZEamI?oc=5",
+   "summary": "Coinbase CEO: Case for Bitcoin As Strong as Ever TradingView",
+   "published": 1796034613,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "a07d57bf0087fbba",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a7b3e33f2ea7d50": {
+   "title": "Silvia sells 124 Bitcoin to fund a share buyback as its treasury shrinks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tUlBDaHR2NHFGTzAxTjVHOFozUkMxeFhtVnVyWXBSWV9tVFc1RkgtSENCbVliSkpJeDN6VFo3RmsxYjFfbG93eHZJZk4zWldwQjVUSmdZYm5VcERVUlpMaENHV05FYmV2Q3J2SDVWTzZnenE4?oc=5",
+   "summary": "Silvia sells 124 Bitcoin to fund a share buyback as its treasury shrinks Crypto Briefing",
+   "published": 1796046634,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "8a7b3e33f2ea7d50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2fc5987471e7ee0": {
+   "title": "Binance Empties Remaining Bitcoin From SAFU, Replaces It With $500 Million in USDC - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JNGZNRkwwQzNzcFA5R3FKVURWQjhXSVRNbHhJYUJWT0FabGRnb0lFY2xBSFdpMTBPZ0NIcHQwRzRVa3Z0X0dtMk9DNmo3RVlVSWJGcQ?oc=5",
+   "summary": "Binance Empties Remaining Bitcoin From SAFU, Replaces It With $500 Million in USDC bloomingbit",
+   "published": 1796045604,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "b2fc5987471e7ee0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "450e0dccdd84beff": {
+   "title": "Strategy Buys 1,195 More Bitcoin - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lYXVMSnJuQVVWOG45YXZfc0pSSHBheU45emFrQVlCdEJEb1NCclBodE40d1pfMnNyS3JZcXhLT0RHSEhfUnNyeE04eHZWQl9QQ0YxdA?oc=5",
+   "summary": "Strategy Buys 1,195 More Bitcoin bloomingbit",
+   "published": 1796043595,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "450e0dccdd84beff",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99a8949aa48cfc7f": {
+   "title": "Ethereum (ETH) Weekly Forecast: ETH Risks a 40% Drop If It Losses the 1.5K Support - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZmFBM0NNWWpVS1UySDAza3dYTVpNX2ZOWUNyTDA1RThKM0NPdl9hU3RRbzI5LUliQzdLTjFCWGJyWkZMbGRvc3l3V3h0S0xERWhZRDF2OHFQQWV5MXUtU1o2VEg0TUhPT3JmNWFsVHJXMUFVRkNUYmV0UXMxZDdEbWhMU2d1N2xFcTIxR2Z3cjgzTjkxUTVPUkVRajFWV093bGFRUWlVZGtlVmRTT0lBR09oVUdNWVJsMm14dEVGLU9LaFZDcGk1Zw?oc=5",
+   "summary": "Ethereum (ETH) Weekly Forecast: ETH Risks a 40% Drop If It Losses the 1.5K Support FXEmpire",
+   "published": 1796046609,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "99a8949aa48cfc7f",
+   "score": -0.809,
+   "words": [
+    "drop",
+    "losses"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49aad940b42f1591": {
+   "title": "BitMine adds 7,640 ETH, pushing its stash to 6.09 million - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lREVhTmFMSms2LVBOenZfQlpfdGt2OGFvUGhBbDFBSzRIbFpMYVIxaGNzZm1PbUVOYnZDbkpISnlfbHBXdnMzUHJ6eUppQ2FnTEJEbk8xTFZLQ0ZPc0ZRdEtSMUhjNTZ4aGhJWFAzeDFNSVIzWHVN?oc=5",
+   "summary": "BitMine adds 7,640 ETH, pushing its stash to 6.09 million Crypto Briefing",
+   "published": 1796046165,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "49aad940b42f1591",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01ed8da777d81ab6": {
+   "title": "BitMine reports $10.9 billion in crypto and other holdings as of November 30 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZMVd6RF8tQl9sVjlVM3dQMFJYZmRFcTd1RG16TTQwVHNmYmxoRVVxbVNFZXk4STE1NXotN0ZsVm94ankyQU5JbWlCNVZDNzZ6ZU5qRXFXX2pGdw?oc=5",
+   "summary": "BitMine reports $10.9 billion in crypto and other holdings as of November 30 Cryptonews.net",
+   "published": 1796046958,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "01ed8da777d81ab6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a639a5b8dbf7b70": {
+   "title": "Bitcoin Reclaims $60,000 as AI Stock Rally Revives Risk Appetite - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sc2xCZFlHYnl0XzVxM3JFOTFQcWJvR3BZMXVPTml2WmVyZWlyVzVrYm5TSWVDbGE2UFdGRHZ5RW1EM1RCRldlbXJGcmdvY19NZFdYRlpBZHVaOWladDlHcDJLS3VCMXVSaE8tQ2hPTDZKYWpwYnc?oc=5",
+   "summary": "Bitcoin Reclaims $60,000 as AI Stock Rally Revives Risk Appetite BigGo Finance",
+   "published": 1796022360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "1a639a5b8dbf7b70",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b3f1a22b140a639": {
+   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPWW9sVUtGanFpS0VnOFVERVVaQnJtX3FadXpPaHBoWXkzVjl6S3dYc0VFQWJVREFlU1EtcnlOcVl4VXJxZVk5dHVmWkxWcGJfeEFPeDMyNHpKTEdhbHc1bl8xNlh4LUU2UkJtTFNWUkwzWUZJZzJLZDMxY2ZBcU8wakR4cFFUZ0EtRHhac3VZZ0xnTHZCd05ROHNhQ2sySVVKOU4wajJUV2luOFAtVll0ZWkwR2VvY19EaVB0OVF4ZGZFU2o2elJYQTJ1d0NKSnhuOGZzQUtzaWljTjc2NDBUaXVzWGtfWU96UGpoRWNfVzZQcExQU2p0Qkh2YVNNcTVqME9ULWJJT0hLR0VoWEVicmMwa1VsdW5vVU56N253OHNFd0JGUzgtRFByRkFYZlBKcjdnNWNJQWRCU2NTVWVIcEdPckRMTzlNU2JGNGlSTVBLbFXSAdgCQVVfeXFMT3BqUmRockNzR2puM2lEZ1p3MU9CblpIRGFqaEdGWG14bkZGR0EwQlVRTi1HUUpmSG9HUjdrcnQ1UG43VDdibzV1Q0RIdnNQR2xyT21tUzRyeGF4ZHp1UVh2Skd5cXVNdll0ampDcHFvX1ZWX2dJQVVud3dFSVhOSmJDXzNPQ2REZkQyenlWaFJiMTJTMWpCYmEwWEdlNTEwbi1fa041MXdkNHpvNk5kb3F1TjhTdUZkaEpveGF3XzE0Wkt0aEZLOGptTHZxQ2E4dHZZZGRIUmY2Y2xiblBOTDBtVi1wVWlHWHJqalZmM19FUXFlbHA0dDVWaGVZZVBaLXB4enlOcl82eFZyWWlaN25ROHlQQ2lqV3NkNUd1cGNBR19tNVliandJcHNXSTBLbHhhVHZQZ3FsNTIwU210QV81RjV1S01BNUhHQTZQMGZrVzgzM0hJXzk?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion The Manila Times",
+   "published": 1796046422,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "0b3f1a22b140a639",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b952201b88db499f": {
+   "title": "Anthropic's cryptography breakthrough won't imp... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNjhIS1RpRGZ1SmxiSjBYTHkwaVVQZDFoRFJQWjY1TnU0UlRYOTJLSHh1aWRSUXB2QjRvWmNUSC1feTBMQnEzMFRMQWxmRXVnbFJLZTJ0el8tQ0JGa3JlczBNMVdQSWl1OVVSa2VoNXA4MnNBWDRfc3VkNlg0anZaRFV3TElXbjNkRkRyNVI0a1BrdjRiN3IxRjA4bzRpOUNKX2NyMmtzVmEtVV9UN1E?oc=5",
+   "summary": "Anthropic's cryptography breakthrough won't imp... Pluang",
+   "published": 1796047042,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "b952201b88db499f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0053510f3fde9814": {
+   "title": "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT3lwdkFlZWpxXzI0VWJ6VnAwRG5ROHRaLXJMWVVWMzNrckYydG1RYnItT09aa1gyNmNJZ0Rpdmw3azNPanpZeThXbDJ6ZWJnZnIzM0huMlRLdzFVck1oUWo0ZGJUN1VLLTl4Zi1qS1BtWi1WWTY3M2l5b01MYnlWcm5FZjNZSW4xZWwzWmVJb1N5aTNTSzFBTFNmNS15UVlxVjViMDJ2dU1GZ2dfa2JyTnZfRXBobmp2?oc=5",
+   "summary": "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision TradingKey",
+   "published": 1796045559,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "0053510f3fde9814",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42ec9f01d06425c6": {
+   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion – Company Announcement - FT.com - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzcxVFdIdnNQczFHMjNHVHBRejlIQUxYYnlXalhNaVoxc3h6VzNvbmd4djN5QTd5ZWJGTUZERm9VUFJnbGdVa3UtWmhiSHhRZ0VIY0NFUHlQTWoxY3k2NDVoSkxrQ0lPTEF1T0VHQXhRVzlFS0VyblBUbktlb25BYmIwTkJCWVdNaGZNdkZDVVo4ckJYcFE?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion – Company Announcement - FT.com Financial Times",
+   "published": 1796045400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "42ec9f01d06425c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "924ba9704d7999b2": {
+   "title": "Bitcoin ETF Outflows, USDC Seizure, WLFI Crash & Monero Delisting - StealthEX",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtVbTlCWDhNTFVuazJwNEx1MUQ3VzFzaGRXZlhYTURKN2RUbTZ6MXExNHpYczZLdmR1SGlEbDZyR0g2QkFiSkNKaDdPSGoyN3M4cEJzVzZsajRhQTE0QmhLWHRpcWhFWTR6ZHlIY0JXMGFLYmROamxHUlF2eHNJX19nbS1INjNPMFkzY3VZUE5CQQ?oc=5",
+   "summary": "Bitcoin ETF Outflows, USDC Seizure, WLFI Crash & Monero Delisting StealthEX",
+   "published": 1796046525,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796047245,
+   "id": "924ba9704d7999b2",
+   "score": -0.999,
+   "words": [
+    "crash",
+    "delisting",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7f3730993ff03a10": {
+   "title": "Nvidia Stock Edges Lower Ahead of Jensen Huang’s Congressional Hearings - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDlSSk1nc1c3WTFGWVk4QllTcVYyODBnZjNJaGtaMWRLYlFRcktVcGZWNTF1MXo4elJIOUxHLU1pMWJ6NVdSbjJJdG1lRnpLMFNkMlVra3hDRVlTMGxYWXJkRFdnWWJNamI0UHFza2c5Y2FadDlfbldDZ0ZrR2hCTDZZVnJjaHRvdXVzTU5KeDZfdmVQLXlER013QXVDVm9MTTYyUnNUZUhBNmpBMlN5T2tvSTdJbk54bjVrdmdrcDE?oc=5",
+   "summary": "Nvidia Stock Edges Lower Ahead of Jensen Huang’s Congressional Hearings Benzinga",
+   "published": 1796046023,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796047245,
+   "id": "7f3730993ff03a10",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a7435247db67862": {
+   "title": "Vera Rubin Already Hit $20B in One Quarter—Here’s How It Unlocks Nvidia in 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0I2ZkhUZVdkaGtocGtfMXpyTzlTMVFacTlEcUdyQUxQMUZkeGJyNUtzOEh3XzUycFNvU0syNTd3OWFFZFprTUtpajZ1RGRSeXBTYnZLMGtEcTRWM0FteWdBcUVTUlFzUUUxdHdqTXFtc0Q5Wm9XSFpEd2o4SXRrU3JoY295UC1tZFFrcXFTNTQxU1A3TnMzTnVMckNFYkFVMnlBTE1xVWFIWDJlWkVaczVnVEZ5Rk1VM050RXd3?oc=5",
+   "summary": "Vera Rubin Already Hit $20B in One Quarter—Here’s How It Unlocks Nvidia in 2027 24/7 Wall St.",
+   "published": 1796046300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796047245,
+   "id": "0a7435247db67862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68a554583bd24b39": {
+   "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWjJYWDNTenFieTJFX252eVhYMkV2YjhNeko3a2pocEFoNWNZamFvXzV2M0kzbGJjdUgxMFNnZ1ZxQ1k5RWlyRjNWNHF2X0g3VzY1Q2tWVTRzdDFGai1Gd3lvTTdGd1pNRDdMa3B2MldnX2I1MUxHZWdmNjh3dkhsNWtMWVhMVkEwT0JSYl9jaUpfbWZiaW9pNUNMS1pKb3Q3bEUtaDJzT3k?oc=5",
+   "summary": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027 The Motley Fool",
+   "published": 1796046302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796047245,
+   "id": "68a554583bd24b39",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80b41a62680a1d8e": {
+   "title": "US Dollar: Year-end strength underpinned by Fed hike bets - MUFG - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWczZG84MUJiN3NGWW9tUC03bWhwQjVnb2ZpWjR6Nmh6UENVbHNDM0F3T1d2RHJJRWZHZzVmQ1NEcEptZnhmWWRkTUwxalZ0Yzh5cTAwcEhaeklxVnVvRG1PMnV4aUl0ZlpwNHh2MUNSSkFsN0lvRkxDc3BDTmhobU1lSkJCRWpoSTU0V2pUWFRIRFllSUZvbVNXd1NiNnFrQWYwZnZZb3VuX2xUcHNSdk14WElvMFpXb1pFR0lid28?oc=5",
+   "summary": "US Dollar: Year-end strength underpinned by Fed hike bets - MUFG www.tmgm.com",
+   "published": 1796046947,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796047245,
+   "id": "80b41a62680a1d8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "73ab8f3bb64de583": {
+   "title": "Dollar nears 20-month peak; US data, stocks in focus - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
+   "summary": "Dollar nears 20-month peak; US data, stocks in focus Reuters",
+   "published": 1796003040,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796047245,
+   "id": "73ab8f3bb64de583",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "893383c892dabb07": {
+   "title": "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZURQZ0ZPUzBkQVk3cnFRbkNjdU9lNUlMVVR2SWZINzg1RTZiOE5nektWNmxCTVlEbUd6NWVhQVdxV2VsdS1YTHpkempnMDZWenpHdXIxZDZyNkdqLVEzUHp6TUF1dzFNYjFWamxCSS1VbGkxMmYyUHdKekcwZl81a0l6X1drUFBHQ0FwVW9kVnBwdkRBZHNfUURVQXA5dlF5U0JRekhnWFFobjJIbXlvWExXbVA?oc=5",
+   "summary": "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus FXStreet",
+   "published": 1796046847,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796047245,
+   "id": "893383c892dabb07",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21809d177b8959fd": {
+   "title": "Gold gains ground but interest rate bets set it up for third monthly decline - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MTVhnQ1A1SGVqU2k5emY4eUV0bHVmaEdRYWthdHNoWks0dzRqUV95TWdJb2VhWFJoNlI4TGZVYjBrZXVxclMxMXlhYlJGaWpI?oc=5",
+   "summary": "Gold gains ground but interest rate bets set it up for third monthly decline The Edge Malaysia",
+   "published": 1796002524,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796047245,
+   "id": "21809d177b8959fd",
+   "score": 0.291,
+   "words": [
+    "decline",
+    "gains",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b323feb85991869e": {
+   "title": "TFLO ETF offers 3.7% yield, expected to rise wi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0RsS0xSalZhREVMaml4dmR5NmhpTlJhSTJ2MzJlY3FNd0pTZWlJbjRHanNIaUVHM3E4ekxSVnhwLUt3Q2M0OFBEYXpaMGNEZUstcngyNnR0NXRYUkotdFRzNEtOTHdMTGNCckNnaU5OSTdyRHVaN1RLb21raVVjYU5tOC1vYl90RUNCUGYta3k4cTFSUW8zdWxtTk1aczl4NGc?oc=5",
+   "summary": "TFLO ETF offers 3.7% yield, expected to rise wi... Pluang",
+   "published": 1796045713,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796047245,
+   "id": "b323feb85991869e",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
