@@ -102,7 +102,7 @@ def build(ctx):
         "coins": coins, "blocks": ev["blocks"],
         "candidates": [{"coin": c["coin"], "direction": c["direction"], "quality": c["quality"],
                         "components": c["components"], "failed": c["failed"],
-                        "valid": c["rules_ok"] and c["quality"] >= MIN_QUALITY} for c in ev["candidates"]],
+                        "valid": c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)} for c in ev["candidates"]],
         "suggestions_active": active,
         "sentiment": {k: sent[k] for k in ("overall", "n", "pos_share", "neg_share")},
         "extra": {"fng": ctx["extra"].get("fng"), "liq": ctx["extra"].get("liq"), "funding": ctx["extra"].get("funding")},

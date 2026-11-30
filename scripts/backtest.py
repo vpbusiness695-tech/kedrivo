@@ -445,6 +445,15 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
     if not candles:
         raise SystemExit("Žádná data – spusť bez --no-download.")
     gaps = {s: find_gaps(c) for s, c in candles.items()}
+    # OKX dává historii fundingu jen ~3 měsíce zpět – starší obchody funding nemají (nic se nevymýšlí);
+    # uložená data se každý týden doplňují, takže pokrytí roste.
+    f_start = [min(f) for f in funding.values() if f]
+    c_start = min(c[0][0] for c in candles.values())
+    if not f_start:
+        warnings.append("Historie fundingu chybí – výsledky jsou bez fundingu.")
+    elif min(f_start) > c_start + 86400:
+        warnings.append(f"Funding z OKX je jen od {fmt_dt(min(f_start))} (OKX dává ~3 měsíce zpět); "
+                        "obchody před tímto datem jsou bez fundingu.")
     log(f"Simulace ({len(candles)} mincí) …")
     sim = simulate(candles, funding, fng)
     res = evaluate_run(sim, candles)

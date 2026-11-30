@@ -65,3 +65,10 @@ Platí spolu s předchozími soubory (`kedrivo.md` … `kedrivo-v4.md`). Impleme
   stavem účtu na hranici.
 - **Spouštění:** `python -m scripts.backtest` (ručně), workflow „Kedrivo – zpětný test“ každou neděli v 1:17 UTC
   a ručně s volitelnou mřížkou (`SL_ATR_MULT=1.0,1.5,2.0`).
+- **Výsledek prvního běhu a samostatný papírový účet:** na ověřovacích datech grafové návrhy nevydělávají
+  (503 obchodů, úspěšnost 43 %, průměr −0,06 R, profit factor 0,85; vývoj −0,18 R). Proto se mně nenavrhují
+  (`CHART_ONLY_FOR_ME = False`) a obchoduje je jen nový papírový účet **„Papír – jen graf“** (`data/papir_graf.json`,
+  deník `denik_papir_graf.csv`) – živý protějšek zpětného testu. Hlavní papírový účet dál obchoduje jen návrhy se
+  zprávami. Kalibrace dávkování grafových pásem se počítá z účtu „Papír – jen graf“.
+- **Funding:** OKX dává historii fundingu jen ~3 měsíce zpět; starší obchody v backtestu funding nemají
+  (napsáno ve výsledcích), uložená data se týdně doplňují.

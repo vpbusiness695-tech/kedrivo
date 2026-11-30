@@ -340,3 +340,20 @@ def paper_entries(book, valid, limits_p, market_blocks, scale, now_s, used=None,
             out.append(ps)
             open_now.append({**ps, "qty_open": ps["qty"]})
     return out
+
+
+def split_chart_only(ev, for_me=False):
+    """Verze 5: návrhy „jen z grafu“ jdou na samostatný papírový účet, mně jen když for_me.
+
+    Vrací (grafové platné návrhy, ostatní platné návrhy) a upraví ev["suggestions"] a ev["per_coin"].
+    """
+    graf = [s for s in ev["valid"] if s.get("signal_type") == "graf"]
+    news = [s for s in ev["valid"] if s.get("signal_type") != "graf"]
+    if not for_me:
+        for s in [x for x in ev["suggestions"] if x.get("signal_type") == "graf"]:
+            pc = ev["per_coin"].get(s["coin"])
+            if pc and pc.get("suggestion") is s:
+                pc["suggestion"] = None
+                pc["status"] = f"{s['direction']} jen z grafu (skóre {s['quality']}) → obchoduje „Papír – jen graf“"
+        ev["suggestions"] = [x for x in ev["suggestions"] if x.get("signal_type") != "graf"]
+    return graf, news

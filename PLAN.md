@@ -38,6 +38,9 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 ### 1.4 Deník a hodnocení
 - Každé rozhodnutí přes tlačítka (✅ Beru / ❌ Neberu + důvod), aby se dalo vyhodnotit.
 - **Týdně (neděle, týdenní report):** projít stránku Výsledky – papír vs. můj účet vs. odmítnuté. 10 minut, bez změn pravidel.
+- **Papír – jen graf (v5):** návrhy „jen z grafu“ (bez zpráv) se mi nenavrhují – zpětný test na ověření −0,06 R.
+  Obchoduje je jen samostatný papírový účet; když se naživo i ve zpětném testu ukáže kladné průměrné R,
+  můžu je zapnout pro sebe (`CHART_ONLY_FOR_ME`, nová CONFIG_VERSION).
 - **Zpětný test (v5):** v neděli v noci se pravidla přehrají na posledních 12 měsících (jen návrhy „jen z grafu“).
   Rozhoduje část **ověření** (poslední 4 měsíce). Pravidlo se mění jen když ho ověření podpoří – a i pak podle 1.5.
 - **Po 30 uzavřených papírových obchodech (první velké hodnocení):**

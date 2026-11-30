@@ -95,6 +95,8 @@
   if (window.LightweightCharts) {
     const el = document.getElementById("eq");
     const ch = K.lwc(el, el.clientHeight);
+    const dayFmt = (t) => new Date(t * 1000).toLocaleDateString("cs-CZ", { timeZone: "Europe/Prague", day: "numeric", month: "numeric" });
+    ch.applyOptions({ timeScale: { timeVisible: false, tickMarkFormatter: dayFmt } });
     const pts = (arr) => { const m = new Map(); arr.forEach(([t, val]) => m.set(t, val)); return [...m].sort((a, b) => a[0] - b[0]).map(([time, value]) => ({ time, value })); };
     const dev = B.equity.filter((x) => x[2] === "vyvoj").map((x) => [x[0], x[1]]);
     const val = B.equity.filter((x) => x[2] === "overeni").map((x) => [x[0], x[1]]);
@@ -107,6 +109,7 @@
     ch.timeScale().fitContent();
     const el2 = document.getElementById("dd");
     const ch2 = K.lwc(el2, el2.clientHeight);
+    ch2.applyOptions({ timeScale: { timeVisible: false, tickMarkFormatter: dayFmt } });
     const s2 = ch2.addAreaSeries({ lineColor: "#e0574f", topColor: "rgba(224,87,79,0)", bottomColor: "rgba(224,87,79,.25)", lineWidth: 1,
       invertFilledArea: true, priceFormat: { type: "custom", formatter: (x) => K.num(x, 1) + " %" } });
     s2.setData(pts(B.drawdown || []));

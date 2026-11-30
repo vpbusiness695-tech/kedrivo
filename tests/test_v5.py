@@ -118,3 +118,15 @@ def test_chart_only_can_reach_threshold():
     sent = {"coins": {"BTC": {"score": 0.0, "n": 0}}, "events": []}
     c = signals.candidate("BTC", "long", i, sent, {"level": "green"}, 0)
     assert c["signal_type"] == "graf" and c["quality"] >= 70 and c["rules_ok"]
+
+
+def test_chart_only_goes_to_separate_paper_not_to_me():
+    g = {"coin": "BTC", "direction": "long", "signal_type": "graf", "quality": 80}
+    n = {"coin": "ETH", "direction": "short", "signal_type": "zpravy", "quality": 75}
+    ev = {"valid": [g, n], "suggestions": [g, n], "per_coin": {"BTC": {"suggestion": g, "status": "x"}}}
+    graf, news = signals.split_chart_only(ev, for_me=False)
+    assert graf == [g] and news == [n]
+    assert ev["suggestions"] == [n]
+    assert ev["per_coin"]["BTC"]["suggestion"] is None and "Papír – jen graf" in ev["per_coin"]["BTC"]["status"]
+    from kedrivo import trades as tr
+    assert "papir_graf" in tr.BOOKS

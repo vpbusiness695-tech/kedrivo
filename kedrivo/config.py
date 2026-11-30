@@ -9,8 +9,9 @@ from pathlib import Path
 # Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
 CONFIG_CHANGES = [
     ("30. 11. 2026", "v5.0", "návrh „jen z grafu“ má vlastní skóre 0–100 z grafových složek (trend 40, RSI 20, "
-                             "volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 beze změny",
-     "kedrivo-v5.md – dřív měl strop 35 bodů a nemohl nikdy vzniknout; potřebuje ho zpětný test"),
+                             "volatilita 15, riziko trhu 15, zisk:riziko 10), práh 70 beze změny; obchoduje ho jen "
+                             "samostatný papírový účet „Papír – jen graf“, mně se nenavrhuje",
+     "kedrivo-v5.md – dřív měl strop 35 bodů a nemohl nikdy vzniknout; zpětný test: na ověření −0,06 R"),
     ("30. 11. 2026", "v4.0", "dávkování podle šance (faktor kvality), strop 3 % na obchod, poplatky, skluz, "
                              "funding, časový stop 24 h, kontrola pozdního vstupu, jedna zpráva = jeden obchod",
      "kedrivo-v4.md"),
@@ -116,6 +117,8 @@ SUGGESTION_COOLDOWN_H = 2      # stejná mince a směr se znovu navrhne až po v
 MIN_NEWS_COUNT = 5             # sentiment mince se plně počítá až od 5 zpráv za 24 h
 SENTIMENT_DEADZONE = 0.10      # |sentiment| pod 0,10 = žádný signál ze zpráv
 MIN_QUALITY_CHART_ONLY = 70    # návrh „jen graf“ potřebuje vyšší skóre
+CHART_ONLY_FOR_ME = False      # verze 5: návrhy „jen z grafu“ mně do Telegramu NEchodí – obchoduje je jen
+                               # samostatný papírový účet „Papír – jen graf“ (zpětný test: −0,06 R) (lze změnit)
 INCIDENT_WEIGHT = 0.3          # zpráva o hacku protokolu/mostu/peněženky váží pro minci jen 30 %
 
 # --- Návrhy na webu (verze 3) ---------------------------------------------
@@ -175,7 +178,7 @@ TRADING_PARAMS = [
     "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR",
     "MAX_TOTAL_RISK", "MAX_NOTIONAL_MULT", "MIN_SIZE_SHARE", "SMA_PERIOD", "RSI_PERIOD", "ATR_PERIOD",
     "RSI_OVERBOUGHT", "RSI_OVERSOLD", "SL_ATR_MULT", "TP1_R", "TP2_R", "TP1_EXIT_SHARE", "MIN_QUALITY",
-    "MIN_QUALITY_CHART_ONLY", "SENTIMENT_SIGNAL", "STRONG_NEWS", "MIN_NEWS_COUNT", "SENTIMENT_DEADZONE",
+    "MIN_QUALITY_CHART_ONLY", "CHART_ONLY_FOR_ME", "SENTIMENT_SIGNAL", "STRONG_NEWS", "MIN_NEWS_COUNT", "SENTIMENT_DEADZONE",
     "QUALITY_BUCKETS", "QUALITY_SIZE_TABLE", "CALIBRATION_MIN_N", "KELLY_FRACTION", "QUALITY_FACTOR_MIN",
     "QUALITY_FACTOR_MAX", "CALIBRATION_WINDOW", "DRAWDOWN_NO_UPSIZE", "FEE_RATE", "SLIPPAGE_RATE",
     "APPLY_FUNDING", "MAX_HOLD_H", "MAX_ENTRY_DRIFT_R", "NEWS_REUSE_H",

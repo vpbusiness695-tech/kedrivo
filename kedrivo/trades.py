@@ -24,6 +24,8 @@ BOOKS = {
     "papir": {"file": "papir.json", "journal": "denik_papir.csv", "nazev": "Papírové obchody"},
     "moje": {"file": "moje_obchody.json", "journal": "denik_moje.csv", "nazev": "Moje obchody"},
     "odmitnute": {"file": "odmitnute.json", "journal": "denik_odmitnute.csv", "nazev": "Odmítnuté návrhy"},
+    # verze 5: samostatný papírový účet jen pro návrhy „jen z grafu“ (živý protějšek zpětného testu)
+    "papir_graf": {"file": "papir_graf.json", "journal": "denik_papir_graf.csv", "nazev": "Papír – jen graf"},
 }
 EQUITY_KEEP_S = 400 * 24 * 3600
 
