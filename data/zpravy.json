@@ -26878,6 +26878,69 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "a9fab5b6637c7662": {
+   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+   "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+   "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
+   "published": 1796070362,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796070685,
+   "id": "a9fab5b6637c7662",
+   "score": -0.74,
+   "words": [
+    "crashes",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cb0363b9a7394e92": {
+   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTBfWFZWblUyZTFNUC03dk5ydHIzZ2ZKYVUxMG5BWXBZMTJXTl9CSl9SNi1qMnBkNk5TN1poN1BVWG5qeUlINkozVUxQNXNYeUY4TVljY0U1eFlya3JqS0hzTndWQm9jU0ZLWWdEUzlzV2MwQ0xXSkpTV0MxSk5Odg?oc=5",
+   "summary": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November Decrypt",
+   "published": 1796070362,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796070685,
+   "id": "cb0363b9a7394e92",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "60a862ed4278fca1": {
+   "title": "Hedera, Chainlink and Avalanche Price Predictions for December 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFhtd3hrT3pkZTJwcDZ1d3BxWkU4MGVKR2Y1dmF4b015d2dyd3hfczE2Z1ZRYnRhTUZjYVR6YV9mTnM5T0tVOEFKMDVPUFdXeEU3anl6dnFIVmppY25OOVh5QU04MG9rYTFuanQtMHg1MlBHdzRKOHNGYi10WTM5ZTNZbFRkb0NaVVBkc2dsdm9LbjhVYUxBVVJ5M3JRVTNjejZadDVqWW9UZUg5Qkg4LVhOMm1ZdDdmYmRCYnprdEoxMzA?oc=5",
+   "summary": "Hedera, Chainlink and Avalanche Price Predictions for December 2026 24/7 Wall St.",
+   "published": 1796069940,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796070685,
+   "id": "60a862ed4278fca1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
