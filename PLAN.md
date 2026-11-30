@@ -100,6 +100,10 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 3. První velké hodnocení (sekce 1.4) a rozhodnutí, co vypnout.
 4. Zvážit vrstvu 2 sentimentu (jazykový model jen pro vybrané články) – až po hodnocení, jestli zprávy vůbec pomáhají.
 5. Úklid projektu (sekce 2.3).
+6. **Hodinový vs. denní graf** (zpětný test od 30. 11. 2026): na stejných 12 měsících prodělal hodinový graf
+   87,6 % účtu (propad 89,6 %), denní skončil na +0,3 % (propad 17,6 %, ~128 obchodů/rok místo ~1 460, náklady 6 % hrubého
+   zisku místo 21 % na ověření). Denní graf ale zatím nevydělává (ověření −0,4 %). Rozhodnutí, jestli na denní přejít,
+   je na mně – živý běh se zatím nemění.
 
 ## 4. Změny pravidel (záznam)
 | Datum | Změna | Proč | Na základě |

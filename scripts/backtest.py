@@ -44,6 +44,10 @@ DEV_MONTHS, VAL_MONTHS = 8, 4
 H1_WINDOW = 24 * 30            # hodinová řada pro ukazatele (jako naživo: ~30 dní)
 MIN_HISTORY = 60               # hodin historie, než se mince začne obchodovat
 RELIABLE_N = 30
+DAY = 86400
+D1_WINDOW = 200                # denní svíčky pro ukazatele v denní variantě (~200 dní)
+DAILY_MAX_HOLD_H = 240         # denní varianta: časový stop 10 dní (hodinová má 24 h)
+DAILY_MIN_HOURS = 20           # den se použije, jen když má aspoň 20 hodinových svíček z 24
 SENT_NEUTRAL = {"overall": 0.0, "n": 0, "events": [], "pos_share": 0.0, "neg_share": 0.0}
 
 
@@ -266,14 +270,17 @@ def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
 
 
 def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=None, end=None,
-             signal_fn=None, record=True):
+             signal_fn=None, record=True, bar=HOUR):
     """Simulace hodinu po hodině.
 
     candles: {mince: [(ts_začátku, o, h, l, c, objem), ...]}
     funding: {mince: {ts: sazba}}; fng: {den_ts: hodnota}
     signal_fn(ind_all, close_ts, book, fng) → (seznam návrhů k otevření, ev, mrisk); výchozí = jako naživo.
+    bar: délka svíčky v sekundách (HOUR = jako naživo, DAY = denní varianta; svíčky z to_daily).
     Vrací dict: book, log signálů, časová osa.
     """
+    daily = bar >= DAY
+    window = D1_WINDOW if daily else H1_WINDOW
     signal_fn = signal_fn or default_signals
     funding = funding or {}
     idx = {s: {c[0]: i for i, c in enumerate(rows)} for s, rows in candles.items()}
@@ -291,7 +298,7 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
         return f.get(ts)
 
     for T in timeline:
-        close_ts = T + HOUR
+        close_ts = T + bar
         # 1) vstupy naplánované na otevření této svíčky (signál z konce předchozí hodiny)
         for ps in pending:
             i = idx.get(ps["coin"], {}).get(T)
@@ -333,13 +340,18 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
             i = idx[sym].get(T)
             if i is None or i < MIN_HISTORY:
                 continue
-            lo_i = max(0, i - H1_WINDOW)
-            h1 = [[r[0] + HOUR, r[4]] for r in rows[lo_i:i]]  # body = zavírací cena na konci hodiny
+            lo_i = max(0, i - window)
+            h1 = [[r[0] + bar, r[4]] for r in rows[lo_i:i]]  # body = zavírací cena na konci svíčky
             hc = [{"t": r[0], "o": r[1], "h": r[2], "l": r[3], "c": r[4]} for r in rows[max(0, i - 40):i + 1]]
             price = rows[i][4]
-            p1h = rows[i - 1][4] if rows[i - 1][0] == T - HOUR else None
+            # denní varianta: „změna za hodinu“ nemá smysl (riziko trhu by denní pohyb bralo jako hodinový)
+            p1h = None if daily else (rows[i - 1][4] if rows[i - 1][0] == T - HOUR else None)
             r = indicators.compute(h1, price, close_ts, hc, p1h, None,
                                    signals_sma(), cfg.RSI_PERIOD, cfg.ATR_PERIOD)
+            if r.get("ok") and daily and r.get("atr_h_pct"):
+                # ATR je tu denní (stop-loss se počítá z něj); body za volatilitu a riziko trhu jsou ale
+                # nastavené na hodinové ATR → převod na hodinový ekvivalent (÷ √24)
+                r["atr_h_pct"] = r["atr_h_pct"] / 24 ** 0.5
             if r.get("ok"):
                 ind_all[sym] = r
                 h1_all[sym] = h1 + [[close_ts, price]]
@@ -352,12 +364,29 @@ def simulate(candles, funding=None, fng=None, capital=cfg.START_CAPITAL, start=N
             if record:
                 for s in ev.get("valid", []):
                     log.append((close_ts, s["coin"], s["direction"], s["quality"], round(s["entry"], 8)))
-        # 4) křivka kapitálu (každou hodinu)
+        # 4) křivka kapitálu (každou svíčku)
         eq = capital + sum(t["pnl"] for t in book["closed"]) + sum(t.get("unrealized", 0) for t in book["open"])
         book["equity"].append([close_ts, round(eq, 2)])
     book.pop("_calib_state", None)
     book.pop("_a4", None)
     return {"book": book, "log": log, "timeline": timeline}
+
+
+def to_daily(candles):
+    """Hodinové svíčky → denní (UTC 00:00–24:00). Neúplné dny (méně než DAILY_MIN_HOURS hodin) se vynechají."""
+    out = {}
+    for sym, rows in candles.items():
+        days = {}
+        for r in rows:
+            days.setdefault(r[0] // DAY * DAY, []).append(r)
+        lst = []
+        for d in sorted(days):
+            hs = sorted(days[d])
+            if len(hs) < DAILY_MIN_HOURS:
+                continue
+            lst.append((d, hs[0][1], max(h[2] for h in hs), min(h[3] for h in hs), hs[-1][4], sum(h[5] for h in hs)))
+        out[sym] = lst
+    return out
 
 
 def signals_sma():
@@ -366,9 +395,9 @@ def signals_sma():
 
 # ============================================================ vyhodnocení
 
-def _sub_book(book, t0, t1, start_cap):
+def _sub_book(book, t0, t1, start_cap, bar=HOUR):
     closed = [t for t in book["closed"] if t0 <= t["entry_ts"] < t1]
-    eq = [e for e in book["equity"] if t0 <= e[0] < t1 + HOUR]
+    eq = [e for e in book["equity"] if t0 <= e[0] < t1 + bar]
     return {"start_capital": start_cap, "open": [], "closed": closed, "equity": eq}
 
 
@@ -385,8 +414,15 @@ def _verdict(st):
     n = st["n"]
     if n < RELIABLE_N:
         return f"Málo obchodů na ověřovacích datech ({n}), nelze rozhodnout."
-    word = "vydělávají" if (st["avg_r"] or 0) > 0 else "nevydělávají"
-    return f"Pravidla na ověřovacích datech {word} ({n} obchodů, průměr {num(st['avg_r'], 2, True)} R)."
+    r_pos, usd_pos = (st["avg_r"] or 0) > 0, (st["pnl_total"] or 0) > 0
+    word = "vydělávají" if r_pos and usd_pos else "nevydělávají"
+    txt = (f"Pravidla na ověřovacích datech {word} ({n} obchodů, průměr {num(st['avg_r'], 2, True)} R, "
+           f"výsledek {num(st['pnl_total'], 2, True)} $).")
+    if r_pos != usd_pos:
+        # průměrné R počítá každý obchod stejně; limit celkového rizika ale zmenšuje obchody otevřené
+        # vedle jiných → rozhodují dolary
+        txt += " Průměrné R a dolary nesouhlasí, protože obchody mají různou velikost; rozhoduje výsledek v dolarech."
+    return txt
 
 
 def _slim(st):
@@ -394,19 +430,19 @@ def _slim(st):
     return {k: v for k, v in st.items() if k not in drop}
 
 
-def evaluate_run(sim, candles):
+def evaluate_run(sim, candles, bar=HOUR):
     book = sim["book"]
     tl = sim["timeline"]
     if not tl:
         return {"error": "žádná data"}
-    t_start, t_end = tl[0], tl[-1] + HOUR
+    t_start, t_end = tl[0], tl[-1] + bar
     split = t_end - VAL_MONTHS * 30.5 * 86400
-    split = int(split // HOUR * HOUR)
+    split = int(split // bar * bar)
     eq_at_split = next((v for ts, v in book["equity"] if ts >= split), book["start_capital"])
     parts = {"vyvoj": (t_start, split, book["start_capital"]), "overeni": (split, t_end, eq_at_split)}
     out = {"period": {"start": t_start, "split": split, "end": t_end}}
     for name, (a, b, cap) in parts.items():
-        sb = _sub_book(book, a, b, cap)
+        sb = _sub_book(book, a, b, cap, bar)
         st = results.book_results(sb)
         st["btc_hold"] = _btc_hold(candles, a, b, cap)
         st["pnl_vs_btc"] = None if not st["btc_hold"] else round(st["pnl_total"] - st["btc_hold"]["pnl"], 2)
@@ -416,11 +452,12 @@ def evaluate_run(sim, candles):
     out["celkem"] = _slim(full)
     out["celkem"]["btc_hold"] = _btc_hold(candles, t_start, t_end, book["start_capital"])
     # křivka: každý 4. bod (hodinová řada za rok je zbytečně dlouhá), s označením části
-    out["equity"] = [[ts, v, "vyvoj" if ts < split + HOUR else "overeni"] for ts, v in book["equity"][::4]]
-    out["drawdown"] = results.drawdown_series(book["equity"][::4], book["start_capital"])
-    btc = [r for r in candles.get("BTC", []) if t_start <= r[0] < t_end][::4]
+    step = 4 if bar == HOUR else 1
+    out["equity"] = [[ts, v, "vyvoj" if ts < split + bar else "overeni"] for ts, v in book["equity"][::step]]
+    out["drawdown"] = results.drawdown_series(book["equity"][::step], book["start_capital"])
+    btc = [r for r in candles.get("BTC", []) if t_start <= r[0] < t_end][::step]
     if btc:
-        out["btc_curve"] = [[r[0] + HOUR, round(book["start_capital"] * r[4] / btc[0][4], 2)] for r in btc]
+        out["btc_curve"] = [[r[0] + bar, round(book["start_capital"] * r[4] / btc[0][4], 2)] for r in btc]
     out["verdict"] = _verdict(out["overeni"])
     # úspěšnost podle pásma skóre (pro stránku Dávkování – jen pro porovnání, do kalibrace se nemíchá)
     groups = {}
@@ -516,6 +553,8 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
         })
         log(f"  {code} {name}: ověření {v2['n']} obch., průměr {v2['avg_r']} R, max. propad {v2['max_dd_pct']} %"
             f" → {'smí se zapnout' if res['rule_variants'][-1]['allowed'] else 'nezapínat'}")
+    # denní varianta (manuál: méně obchodů, nižší náklady) – stejná pravidla na denních svíčkách
+    res["denni"] = run_daily(candles, funding, fng, log)
     trades.write_journal("backtest", sim["book"], path=BT_DIR / "obchody.csv")
     (BT_DIR / "vysledky.json").write_text(json.dumps(res, ensure_ascii=False, indent=0, separators=(",", ":")),
                                           encoding="utf-8")
@@ -523,6 +562,34 @@ def run(download=True, grid=None, notify_tg=False, months=12, log=print):
     if notify_tg:
         _notify(res)
     return res
+
+
+def run_daily(candles, funding, fng, log=print):
+    """Stejná pravidla a funkce jako hodinová verze, jen na denních svíčkách; časový stop 10 dní.
+
+    Jen pro porovnání na stránce Zpětný test – živý běh se nemění.
+    """
+    dc = to_daily(candles)
+    if not any(len(r) > MIN_HISTORY for r in dc.values()):
+        return {"error": "málo denních svíček"}
+    with patched({"MAX_HOLD_H": DAILY_MAX_HOLD_H}):
+        sim = simulate(dc, funding, fng, bar=DAY)
+        r = evaluate_run(sim, dc, bar=DAY)
+    days = max(1, (r["period"]["end"] - r["period"]["start"]) / DAY)
+    out = {k: r[k] for k in ("period", "equity", "drawdown", "btc_curve", "verdict") if k in r}
+    out.update({"overeni": _brief(r["overeni"]) | {"costs": r["overeni"].get("costs"),
+                                                    "avg_hold_h": r["overeni"].get("avg_hold_h"),
+                                                    "exits": r["overeni"].get("exits")},
+                "vyvoj": _brief(r["vyvoj"]) | {"costs": r["vyvoj"].get("costs")},
+                "celkem": _brief(r["celkem"]) | {"costs": r["celkem"].get("costs")},
+                "btc_hold": r["overeni"].get("btc_hold"),
+                "trades_per_year": round(r["celkem"]["n"] / days * 365),
+                "min_history_days": MIN_HISTORY, "max_hold_days": DAILY_MAX_HOLD_H // 24,
+                "sma_days": cfg.SMA_PERIOD})
+    v = r["overeni"]
+    log(f"  Denní graf: ověření {v['n']} obch., průměr {v['avg_r']} R, max. propad {v['max_dd_pct']} %, "
+        f"~{out['trades_per_year']} obchodů/rok")
+    return out
 
 
 def _brief(st):

@@ -20,6 +20,7 @@
 <script src="backtest-data.js"></script>
 <script src="vendor/lightweight-charts.standalone.production.js"></script>
 <title>Kedrivo – zpětný test</title>
+<style>table.cmp th,table.cmp td{padding:9px 10px;white-space:nowrap}table.cmp td:first-child{white-space:normal}</style>
 </head>
 <body>
 <div id="hdr"></div>
@@ -37,7 +38,8 @@
   const pf = (x) => x === null || x === undefined ? "–" : x === "∞" ? "∞" : K.num(x, 2);
   const ar = (x) => x === null || x === undefined ? "–" : K.num(x, 2, true) + " R";
   const v = B.overeni;
-  const good = v.n >= 30 && (v.avg_r || 0) > 0, bad = v.n >= 30 && !((v.avg_r || 0) > 0);
+  const earns = (st) => (st.avg_r || 0) > 0 && (st.pnl_total || 0) > 0;
+  const good = v.n >= 30 && earns(v), bad = v.n >= 30 && !earns(v);
   let part = "overeni";
 
   function statCol(k) {
@@ -80,6 +82,35 @@
       <td class="r num ${x.better_r ? "pos" : "neg"}">${ar(x.overeni.avg_r)}</td><td class="r num ${x.dd_ok ? "" : "neg"}">${K.num(x.overeni.max_dd_pct, 1)} %</td><td class="r num">${wr(x.overeni.winrate)}</td>
       <td>${x.allowed ? '<span class="badge green">ano – splňuje podmínky</span>' : '<span class="badge">ne</span>'}</td></tr>`).join("")}
     </tbody></table></div><p class="hint">Podmínka: lepší průměrné R na ověření, max. propad horší nejvýš o 20 %, aspoň 30 obchodů. Zapnutí = jedno pravidlo, nová CONFIG_VERSION (PLAN.md).</p>` : "";
+  const D = B.denni && B.denni.overeni ? B.denni : null;
+  function dailyHtml() {
+    if (!D) return "";
+    const years = Math.max(1 / 12, (B.period.end - B.period.start) / 86400 / 365);
+    const hPerYear = Math.round(B.celkem.n / years);
+    const share = (c) => c && c.share_of_gross_pct !== null && c.share_of_gross_pct !== undefined && (c.gross || 0) > 0 ? K.num(c.share_of_gross_pct, 0) + " %" : "–";
+    const row = (name, f) => `<tr><td>${name}</td><td class="r num">${f(B, "h")}</td><td class="r num">${f(D, "d")}</td></tr>`;
+    const money = (st) => `<span class="${K.cls(st.pnl_total)}">${K.usd(st.pnl_total, true)}<br><small>${K.pct(st.pnl_pct, 1)}</small></span>`;
+    return `<h2>Hodinový vs. denní graf</h2>
+      <div class="notice ${earns(D.overeni) && D.overeni.n >= 30 ? "ok" : "warn"}" style="margin:0 0 12px"><b>Denní graf: ${K.esc(D.verdict)}</b></div>
+      <div class="card"><div class="label">Křivka účtu za celé období – hodinový a denní graf a držení BTC</div><div class="chartbox" id="eqd"></div>
+        <div class="legend" style="margin-top:8px"><span><b style="color:#4c8dff">━</b> hodinový (teď naživo)</span><span><b style="color:#f0a030">━</b> denní</span><span><b style="color:#8a94a3">━</b> držení BTC</span></div></div>
+      <div class="card flush tablewrap"><table class="cmp"><thead><tr><th></th><th class="r">Hodinový</th><th class="r">Denní</th></tr></thead><tbody>
+      ${row("Obchodů za rok", (x, k) => k === "h" ? hPerYear : x.trades_per_year)}
+      ${row("<b>Ověření</b>: výsledek", (x) => money(x.overeni))}
+      ${row("obchodů", (x) => x.overeni.n)}
+      ${row("úspěšnost", (x) => wr(x.overeni.winrate))}
+      ${row("průměrné R", (x) => ar(x.overeni.avg_r))}
+      ${row("profit factor", (x) => pf(x.overeni.profit_factor))}
+      ${row("max. propad", (x) => K.num(x.overeni.max_dd_pct, 1) + " %")}
+      ${row("<b>Celý rok</b>: výsledek", (x) => money(x.celkem))}
+      ${row("max. propad", (x) => K.num(x.celkem.max_dd_pct, 1) + " %")}
+      ${row("náklady", (x) => K.usd((x.celkem.costs || {}).total || 0))}
+      ${row("náklady z hrubého zisku", (x) => share(x.overeni.costs))}
+      </tbody></table></div>
+      <p class="hint">Denní varianta: stejná pravidla a stejný kód, jen na denních svíčkách (UTC). Průměr ${D.sma_days} dní, stop-loss z denního ATR,
+      vstup na otevření dalšího dne, časový stop ${D.max_hold_days} dní, stejné poplatky, skluz a limity rizika. Jen pro porovnání – naživo běží hodinový graf.
+      Průměrné R a dolary se můžou lišit: limit celkového rizika zmenšuje obchody otevřené vedle jiných, proto rozhoduje výsledek v dolarech.</p>`;
+  }
   const gapTotal = Object.values(B.gaps || {}).reduce((a, g) => a + (g.pocet || 0), 0);
   const gaps = `<h2>Kvalita dat</h2><div class="card"><div class="kv"><span>Období</span><b>${K.day(B.period.start)} – ${K.day(B.period.end)} (hranice vývoj/ověření ${K.day(B.period.split)})</b></div>
     <div class="kv"><span>Chybějící hodiny (nic se nedoplňuje)</span><b>${gapTotal}</b></div>
@@ -92,6 +123,7 @@
       <div class="legend" style="margin-top:8px"><span><b style="color:#4c8dff">━</b> vývoj</span><span><b style="color:#23a979">━</b> ověření</span><span><b style="color:#8a94a3">━</b> držení BTC</span></div>
       <div class="label" style="margin-top:14px">Propad od maxima (%)</div><div class="chartbox sm" id="dd"></div></div>
     <h2>Výsledky</h2><div class="grid cols-3">${statCol("overeni")}${statCol("vyvoj")}${statCol("celkem")}</div>
+    ${dailyHtml()}
     <h2>Co funguje a co ne</h2><div id="bd"></div>
     ${rulesHtml}${variants}${gaps}
     <p class="foot-note">Výsledky zpětného testu se nemíchají do kalibrace dávkování – ta se počítá jen z živých papírových obchodů.</p>`;
@@ -122,6 +154,19 @@
       invertFilledArea: true, priceFormat: { type: "custom", formatter: (x) => K.num(x, 1) + " %" } });
     s2.setData(pts(B.drawdown || []));
     ch2.timeScale().fitContent();
+    const el3 = document.getElementById("eqd");
+    if (el3 && D) {
+      const ch3 = K.lwc(el3, el3.clientHeight);
+      ch3.applyOptions({ timeScale: { timeVisible: false, tickMarkFormatter: dayFmt } });
+      // jeden bod za den (poslední hodnota dne), aby se celý rok vešel i na mobil
+      const daily = (arr) => { const m = new Map(); arr.forEach(([t, val]) => m.set(Math.floor(t / 86400) * 86400, val)); return [...m]; };
+      [[daily(B.equity.map((x) => [x[0], x[1]])), "#4c8dff"], [daily(D.equity.map((x) => [x[0], x[1]])), "#f0a030"], [daily(B.btc_curve || []), "#8a94a3"]].forEach(([p, color]) => {
+        if (p.length < 2) return;
+        const s = ch3.addLineSeries({ color, lineWidth: 2, priceFormat: { type: "price", precision: 0, minMove: 1 } });
+        s.setData(pts(p));
+      });
+      ch3.timeScale().fitContent();
+    }
   }
 })();
 </script>
