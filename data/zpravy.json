@@ -28343,6 +28343,64 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "5c77d0fd38c31768": {
+   "title": "Moscow and SPB Set Dec. 1 Start for Spot Crypto Trading",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/moscow-and-spb-set-dec-1-start-for-spot-crypto-trading",
+   "summary": "Both exchanges plan to offer bitcoin, ether and USDT. Investors will get access as brokers connect, and non-qualified residents face a 300,000-ruble annual purchase cap per broker.",
+   "published": 1796075888,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796076086,
+   "id": "5c77d0fd38c31768",
+   "score": 0.149,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "573bd511caa3f89c": {
+   "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+   "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+   "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+   "published": 1796075400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796076086,
+   "id": "573bd511caa3f89c",
+   "score": 0.336,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44a5fa16b965ef9a": {
+   "title": "6 Reasons Why Nvidia Stock Could Stage a Major Comeback in 2027 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wTWUwanhfX1FtY0ZfTjdPcElFb2xJV2tjVjl1dlJEbEVmRmw5bkZ6Wm5fSFdXb2lnTzlXYW5yQVpoeGVBWDBxWXhnN1hxWDcyN0dUSWkwbU02b01mYks4RXIzY2dpRFMwS1E?oc=5",
+   "summary": "6 Reasons Why Nvidia Stock Could Stage a Major Comeback in 2027 BeInCrypto",
+   "published": 1796064720,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796076086,
+   "id": "44a5fa16b965ef9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

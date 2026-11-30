@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796065869,
    "until": 1796073069,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
@@ -40,6 +42,19 @@
    "until": 1796082660,
    "status": null,
    "trades": []
+  },
+  "AVAX-long": {
+   "coin": "AVAX",
+   "direction": "long",
+   "since": 1796076086,
+   "until": 1796083286,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     7
+    ]
+   ]
   }
  }
 }
