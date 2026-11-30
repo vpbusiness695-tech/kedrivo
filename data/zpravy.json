@@ -2146,7 +2146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3da6064926f79b3e": {
    "title": "Cathie Wood calls Bitcoin antifragile as AI hacking fears grow - Cryptonews.net",
@@ -4467,7 +4467,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3232fd4eebceaf14": {
    "title": "GOP senator rails against Dem whose family sold Nvidia stock just before scandal and pleaded ignorance - The Independent",
@@ -25079,6 +25079,287 @@
    "kind": "trhy",
    "first_seen": 1796065869,
    "id": "49747cccaf6531ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba7d3667a323a327": {
+   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
+   "link": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
+   "summary": "▶ Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796063593,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "ba7d3667a323a327",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c8fda16973f663e": {
+   "title": "Sequent Publishes Proof for Vyper’s Compiler Model",
+   "link": "https://thedefiant.io/news/security/sequent-publishes-proof-for-vyper-s-compiler-model",
+   "summary": "The proof connects specified results from Vyper’s source model to Ethereum bytecode produced by a compiler model. It does not verify the Python compiler itself.",
+   "published": 1796066177,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "8c8fda16973f663e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02ed016470537f61": {
+   "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
+   "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+   "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
+   "published": 1796066340,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796066468,
+   "id": "02ed016470537f61",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7b31b14778b96df": {
+   "title": "Matt Dines: Bitcoin And The “Dollar Squeeze” - Bitcoin’s 2027 Outlook - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXNYamN5a3dNRmF0UC1FaDZMM3Q2QXpNUlV4Nnh0ZkxEV0dxYVBnakJtb2NHS2tlWmp3TkxfclZvd2xEby1acHVTMVJLdWhrc3lCTUF4SWVtVktOOWlTZ1RHWTh6UTNjOEctQk1LYnNlTXR0Z0JsUGFqSnluT3lWZ05wbXh3UEVZU3RadVlac1F5ME9JTHpoejlKX2VEdlE?oc=5",
+   "summary": "Matt Dines: Bitcoin And The “Dollar Squeeze” - Bitcoin’s 2027 Outlook Bitcoin Magazine",
+   "published": 1796063593,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "a7b31b14778b96df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c5cc0a8a449a767": {
+   "title": "BlackRock Moves $400M in Bitcoin, Ether to Coinbase as ETF Withdrawals Hit Record - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncWxmTWU0Rkk4TDFjT3hxa3l3am0zWlhKZVo2b254VUM2cXI1MG1lVnFQalVfUXdHel9CS25jQzBzZlNaaDQ1RHZUaEotUWNhXzlmbEo2TjlYWlpKZHZyNGNLcktPUGphOTJ6ell4Vm04ejMxZkE?oc=5",
+   "summary": "BlackRock Moves $400M in Bitcoin, Ether to Coinbase as ETF Withdrawals Hit Record BigGo Finance",
+   "published": 1796065500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "8c5cc0a8a449a767",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8f8b7fb5c5dc8d0f": {
+   "title": "Foxconn Faces $15M Bitcoin Ransom Claim From New Extortion Group WhiteArmor - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iaHJrYlBlQlVGd2I4anRnS1l0SWRGc2U5UGN6QXJfMWtzT1NsZzhWR2Z2MUp0Z0hWUXVtbmxoZW5Cek43aExjbjFjcTU5WlJoRVliVnVIZTJic0tuQ1k0VXlhemduOEdQcEJ1OWFzUlRJeVo0VWc?oc=5",
+   "summary": "Foxconn Faces $15M Bitcoin Ransom Claim From New Extortion Group WhiteArmor BigGo Finance",
+   "published": 1796064900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "8f8b7fb5c5dc8d0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "205e7c948bece7b8": {
+   "title": "WisdomTree Receives $5.14M in BTC and ETH from Flow Traders - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVIzS1NERDZGWU5xQV9ScldxYV9rNnRlZFJ1UlkzTVVyTHJtWHdzLVN1RzlkR2FLRWVBZVpWXzhBN0tJSkUyZVc0LWRoRDVyaFA1RVJDMm1zcUstakZHT3dGRl92Yk5NRjRiSEoyY0pUTHFsa3hpWUJiN1ZwLXRBd1hsNWZsVnN1aGhxZm1Td1RjeC1MR2Jj?oc=5",
+   "summary": "WisdomTree Receives $5.14M in BTC and ETH from Flow Traders KuCoin",
+   "published": 1796065631,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "205e7c948bece7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8517b772f347621c": {
+   "title": "Solana's weekly stablecoin transfers nearly dou... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRU1SZEo1VlpmaFFldEpybDg3bERkZ2w5emM4VUlhaHZ3ZThHRnRqd0xsY0xNT0dMbGYxLTJHNVpYN014ZVVfTUMxSzhtQVN3TWZvYWZaNjBaaGJ3LW4tdWd5eHZQbEVYNktYMFNiNzJwVm9oa3RiNTN1aFdFUk42UVdlakRta1RHaFdib242eEJ3UTBpSWN0MDRRRnBaLUdX?oc=5",
+   "summary": "Solana's weekly stablecoin transfers nearly dou... Pluang",
+   "published": 1796042661,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "8517b772f347621c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e4d967c8fcc1b58": {
+   "title": "DeFi Development Corp. adds 4,308 SOL, raising reserves to 2.63M SOL, second-largest public Solana treasury. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1RfTXliZWI2U2pSb0pvTTZLNGJVQlpPS25KODZGVXJ6bl9ERmhoT3NyeFhGaWhldVpqanVpdW9pbkwySFkwVkFQVE4tUHAyalc4R1U2ejZSVElqazlCNFh6V3Y1ekVEZndXcFBkeDR5ME4taVREVHRzVDVSZmdjdlNUSVI2d3RGVFRXcGhWLXBKV3daeUhXbHV3TzgzRi1kbUYxQ3JUYw?oc=5",
+   "summary": "DeFi Development Corp. adds 4,308 SOL, raising reserves to 2.63M SOL, second-largest public Solana treasury. Pluang",
+   "published": 1796065117,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "7e4d967c8fcc1b58",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bc99ce3e1050a35": {
+   "title": "Bitcoin and Altcoins: Market Overview (November 30, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1Vlb3BlMDZTNnRHa053cHYtM1JpN2ZNVzFyRkRPQUlLOUVNYUdaOFRIUlhDd0FDSFpzUU80bzZGZThxVUh1WkRLSFBZTEJCLXJ6R2NxUTBIZUVnZHNmS3A1V1RoUzFpbW1fT0U1eWlBMGVHUS1SUjdZQXV0ZzZFQU1Ua2poMjhTWHFEaEdlajYxXy1HOVpR?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (November 30, 2026) Koin Bülteni",
+   "published": 1796019300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "3bc99ce3e1050a35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90aa613ac55c8874": {
+   "title": "ADA peaked before each of its last 7 hard forks - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RV0prUkhsTXFvWlM1azVheTdvWjFoRjNUQ1psS1Z4aEs0RWxLNHlEMmFhMkdLdDZoc1Nz?oc=5",
+   "summary": "ADA peaked before each of its last 7 hard forks Howl.Link",
+   "published": 1796060706,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "90aa613ac55c8874",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ba88a9995572965": {
+   "title": "On Cryptography - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pQ3RBQ0FTNDFWZmxFd0FETnJGbUxNc0xNWnhobENiVENURlVJeW9WNWZxYnVVM1BEM0ww?oc=5",
+   "summary": "On Cryptography Howl.Link",
+   "published": 1796058623,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796066468,
+   "id": "0ba88a9995572965",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b918c050f1f813e2": {
+   "title": "Tom Lee Sees Nvidia Stock at Cisco’s 1997 Moment: Could Another 10X Rally Be Ahead? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzJHamkxSWZtYTRTWU96eVYwNlBqOWdMZTlkdXMxbmc4LVpHaXJnUGZ6bmplbXI0NFdtNVU5NXNuT0JaRWJCQjd5Z2t2ejlrOFQwMGNLQ0R5ZTliZzdaUTdJaXhLRENhcTF6N3B2b3Y3ZGdNbl9Fa1VjZnJYUkpGLUZwWkplWm9fNnFLN2kycGlpNG5KcGgxeWZWTQ?oc=5",
+   "summary": "Tom Lee Sees Nvidia Stock at Cisco’s 1997 Moment: Could Another 10X Rally Be Ahead? Benzinga",
+   "published": 1796065628,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796066468,
+   "id": "b918c050f1f813e2",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90ddc73956ec50d9": {
+   "title": "Prediction: Nvidia Will Beat the S&P 500 Again in 2027. Here’s the Math - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaG5EVEdOS0xXUDJQbDc2enZxTUVBNkk1Vkx1aWdHeXJFcUw4N1UydkIwM2xYeTIzd09MWUZ5Yjg5cWw5MFpYdV9tZThHdmo5bWExQnRzOFhFdUoyOExDbUd5MlpGaTJZeUVycmVqVG84S2VzeW95c1pHN0JoTjNWQnU1UGxxNEV0UldPN19GVTBKOEhQYnNIRUNUcFA2ajYyUGljeEFHZVVUaklOT1Q0?oc=5",
+   "summary": "Prediction: Nvidia Will Beat the S&P 500 Again in 2027. Here’s the Math The Motley Fool",
+   "published": 1796064782,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796066468,
+   "id": "90ddc73956ec50d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "000de65a0313fa55": {
+   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - GV Wire",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVE9OLXhKa2gwVEVuRDZZSFJxSjUwZDhtWWdaS1Fub1lVS0R2cFNtMkhSWkZSa0NabmN3eHpMYjNPcUF0RGRZX1lIQlpSOENXbVUza0hVdlhFUHF1a0tDOC1pZTBIRzFmXzYzbXhLcGVRd25mcllZQktvaUdqWXQwcUduX1hqVTRkVTFRUG1QdkhHZw?oc=5",
+   "summary": "Trump Family’s Ties to Nvidia Draw Questions and Criticism GV Wire",
+   "published": 1796065562,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796066468,
+   "id": "000de65a0313fa55",
    "score": 0.0,
    "words": [],
    "coins": [],
