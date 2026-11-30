@@ -7576,7 +7576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6d5021bb43ac2564": {
    "title": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto - BigGo Finance",
@@ -15437,7 +15437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7ecd12b709214a7e": {
    "title": "Ripple's XRPL Lending System Clears Vote, Set for Dec. 11 - CoinMarketCap",
@@ -15532,7 +15532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "06be919ded8863ab": {
    "title": "XRP News: Ripple-Proposed XRPL Lending Protocol Secures Validator Approval, Targets Dec. 11 Launch - CoinGape",
@@ -19199,7 +19199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19394,7 +19394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -22230,7 +22230,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7d463e9851557fea": {
    "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
@@ -23924,7 +23924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1ee54e892fa2197": {
    "title": "XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue? - TradingView",
@@ -27388,7 +27388,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "194e401541393b0b": {
    "title": "Researchers say Claude AI model research poses no threat to Bitcoin and Ethereum — CoinDesk - UA.NEWS",
@@ -27589,6 +27589,291 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "0aa60e46066031d3": {
+   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+   "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
+   "published": 1796072917,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "0aa60e46066031d3",
+   "score": -0.149,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "952c2560c611730a": {
+   "title": "Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier",
+   "link": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
+   "summary": "▶ Bitcoin Magazine Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796070636,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "952c2560c611730a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb4b471d0b5ce372": {
+   "title": "Bitcoin Notches Eight Straight Weekly Losses, Longest Slide Since 2022 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rU1FsRHh4LWs4eGpaY1VnWG1Pb2MtMktDSXd2dWNsa0tzMkRWSlg4eFU1UWd4WnlzUVBBZWtSd1l2QmxiOHlWWHNyam13SlRUeGV1QUhOejBOZGlrQ2xFWUsxLWZyY3d2bjdDZE9UaWhVb1k0T3c?oc=5",
+   "summary": "Bitcoin Notches Eight Straight Weekly Losses, Longest Slide Since 2022 BigGo Finance",
+   "published": 1796072100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "eb4b471d0b5ce372",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efa4bec0b54e66c8": {
+   "title": "Ethereum Price Forecast: BitMine faces $10B loss as ETH ETFs outflows top $3B - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnI3Nkh3bGhTdGd0a1pNajdtbDZrZlRVY19vNTFvZ3c4V0FFR1BUbVhmNXhoRi1mQ1A1dTdYVmN6SlZSQVRiWHFGSzNSVlpGYXhkRnhjdk5kb1RKWTl6R2tNY2J4QzJsVE8tSDJsb19qUGs5bV9QZFNMMkZSaXRNdTNKajlfOE1xSlgyWDVCR2w0LV8zWGlPcFpRUHlKUVFLSTdfN0c5WHNuY3JoeHRwd3h4bW9mMmFWaTBQVlhKTDFwMGhhQXgyS1ZrQW1RVnc?oc=5",
+   "summary": "Ethereum Price Forecast: BitMine faces $10B loss as ETH ETFs outflows top $3B FXStreet",
+   "published": 1796071690,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "efa4bec0b54e66c8",
+   "score": -0.874,
+   "words": [
+    "loss",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cfe0687cfdba60ec": {
+   "title": "ASTER Price Prediction: Can Aster Hold $0.50 After Its Latest 5% Decline? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXNuV1kzbUJhdTEyRkUwMk53bU1MOHVZcWlIWlNOYUV4Z2dCREs2S2s5QVFEVlJnSjBNUkRPZWpLRG1jaVI5YjY5Wk1OOVNmdlpWalZwY3RiQ0NTWEl5eDlnZW5LNTVQX1pOUUl3XzZiQVpDVFdKcFlId1o1ZGxnRnE1OUdSdkIxdGE5SHg0NGVTeXhNRi1rVmNtWUhUbmEyYkpqNmU3NDJaT28?oc=5",
+   "summary": "ASTER Price Prediction: Can Aster Hold $0.50 After Its Latest 5% Decline? CryptoRank",
+   "published": 1796073061,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "cfe0687cfdba60ec",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce51f5f80ba7cbd3": {
+   "title": "XRP Ledger Tokenized Funds Jump 10x to $3.2 Billion as Credit Strategies Dominate - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLd1V1SkFwZUZLeTN2N0x0eENYOU9vNmdfTVhaM0FZNjRpLTRnbXBieVVUQndQSWxNbFU4b3BPcXYybVlrN1l2aHBCdHdSZnNiTFAyVS0zNmQtZzA5TjlqM2hXVmhFQVl5WnVRRVJiX0R3T25TLWc?oc=5",
+   "summary": "XRP Ledger Tokenized Funds Jump 10x to $3.2 Billion as Credit Strategies Dominate BigGo Finance",
+   "published": 1796072100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "ce51f5f80ba7cbd3",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ec38e5b07c1e150": {
+   "title": "Nasdaq index (Derivatives) Price Today | Live IXIC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zTlNHNGJXYXE2MzROVkVJRTZyT25pZzZDWFFLdWJNTjhwUmxLMXM1REZZRTk1aXREaUF3YVFxZk9qR1liYVpEXzBIdllRYmRRNG9WLWhoZUk4eTYyalpWbDZKWmhJU2RjeEQ2Tg?oc=5",
+   "summary": "Nasdaq index (Derivatives) Price Today | Live IXIC Price, Chart & Market Data Binance",
+   "published": 1795989060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "1ec38e5b07c1e150",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "238a913809e7f0f3": {
+   "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
+   "summary": "Teller price today, DEBIT to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796004065,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "238a913809e7f0f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "eaa0de6dc66ecf40": {
+   "title": "[Coin Market Update] Bitcoin at $59,000 …Supply and demand pressures persist due to net outflows from ETFs - 뉴스웍스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00OEtwTnVlRjFha1JqR2RBZW5LQVFZNTkzbHVQLTh1cFhIUTI5STVYeTBDTnF4ZmhrRG5sVGxWR3RxUjBJNGlPRE9URlhpYUJpdl9wOHJRcC1tM0llOEFmUUFENlZ4NzdyYk5xQg?oc=5",
+   "summary": "[Coin Market Update] Bitcoin at $59,000 …Supply and demand pressures persist due to net outflows from ETFs 뉴스웍스",
+   "published": 1796029472,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "eaa0de6dc66ecf40",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "453e1b4998d13ebc": {
+   "title": "Binance Expands Exchange Offerings: Access to Over 1,000 Hong Kong Stocks and Funds - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWJQZkhEaTRGVU5STThhM3VJeHFjd2phOGdMQ2doR3JpbW0xZk13b1hyY01MUEZYOGh5OGJZY0I5OVJoWUNGMUhMSmg0X1VPalppT3BuNGFzb0VneGJHNDUtOVRRS2tLVzRzTEs5dU5XQ0VwYzN2X3pXNFpBNlZ0OXAzNWdxTzVBR1Q0UjdzUHZwNVpPZml6elNpMW91T0hKM1Q1UG1udmY5dmx6RWx4TldORXkzclNPTFV2Zw?oc=5",
+   "summary": "Binance Expands Exchange Offerings: Access to Over 1,000 Hong Kong Stocks and Funds Koin Bülteni",
+   "published": 1796036712,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "453e1b4998d13ebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "333732d80524594d": {
+   "title": "What Could 10,000, 50,000 and 100,000 Dogecoin Be Worth by 2035? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcVEyR3hEWnNHbTdXTnJVcTE3M3h4TTJUMTZiVENBYkhsWGNFOHMtSm12MEt1UDJxSWxYNDBEbUt3NjhOWEoyVzhGNklKcjk2Y210RlBJR3pza1lrVGlENWpMOXBMZzdudHRmX05HcU9Xb0xtUGNJTkMxdW84R1oxUVh5SnlGQnRWUDloTXFRc21EOElhZllNRm9GUWszc1BpWUxQazUwa24xMXppZUlHNzdhemtCMWlRbnc?oc=5",
+   "summary": "What Could 10,000, 50,000 and 100,000 Dogecoin Be Worth by 2035? 24/7 Wall St.",
+   "published": 1796073060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "333732d80524594d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3fec9b7ac851c6c4": {
+   "title": "Aster Price Prediction: Does the Buyback and Burn Matter Now? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFZIZUpXMmEzMGdrNjd4Tkl3X1F1RUNNX2NvX3otUFdoSUx2d2Znd3lGa0dlSUF0a1d1dHg0RjhKM0F6X2tucEpsRHRjWEZKQUhwcG5kWjFtSjg1VzNTOURHbWtIZm15YTVGczlMbGdEZkx5Y2gxVVk1VUNZNFpLSHBhSUplYm8y?oc=5",
+   "summary": "Aster Price Prediction: Does the Buyback and Burn Matter Now? CoinGabbar",
+   "published": 1796029020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796073527,
+   "id": "3fec9b7ac851c6c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f89591ef42629080": {
+   "title": "WLFI crash may spark Democratic probe and stall US crypto rules - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnA2S3N5c0ZvSjZ3SnJlQTNnX3AzU294c2JsSHE1Y3ZFRElqaDk1eG40c05weDR3SGtJRmdtR1ZzaVI4WmxEMGlabGtWTEpWYzBGUk8tYlViYVN6T2lBZHlMLU5CTkhQTXZSTFpBLW1VQjZFYk1hVV9uMExMV25RaVNsT1VhSzBmcDRVbWVTbmhiS1FMYWhNcTZ3?oc=5",
+   "summary": "WLFI crash may spark Democratic probe and stall US crypto rules Cryptopolitan",
+   "published": 1796072125,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796073527,
+   "id": "f89591ef42629080",
+   "score": -0.984,
+   "words": [
+    "crash",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "011d676371484f00": {
+   "title": "Nvidia Stock Could Be Better Off Without Jensen Huang - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmFvSGVURDVVYm5NdURYUGk4WXRoLWZrNUlBTFlRa05JTnRJZ0NCNGhtb1lJalNZNlBRQmFKX1dkZUZWVFVPaGpjWG5mNEVrdUtvZ21KR1dpaVV3LWtNaGFNMVRSR0xEUU5HdGdvV2lfbzRpVDNhNV9PSndUS3FHMlBuM05xS0FkVGd4UnJGS3VIbkp6dnJYX3VPalA5MExSN3NKME1B?oc=5",
+   "summary": "Nvidia Stock Could Be Better Off Without Jensen Huang Forbes",
+   "published": 1796072403,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796073527,
+   "id": "011d676371484f00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6dd725a49409a10": {
+   "title": "104.60: US Dollar climbs further as markets factor in more Fed tightening - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHpSTW9zRmZ5eWtFWnZQNEFDSWZJSy1JUW5zMGFuaU9jajR0bVdjaEpnbVNqMUZaWFBMYS15TTN1SDVvZTJTNkJrZkJBdlhRVFJveS1lVEhNVl9LcHRqcUgxTlhoX0dtT3NHZG9MVmdxOHZCcFJKUlJtbXB6ajdZMlJrMDFPSXM5VDhabE5NTE1tZUFaREdvZUNMd0hfNG9QZ1pOemwtWjQ4TTg5aWVmX2ZQYjI3SG1WUUlDQmQxbGZDVjRsSmNRZHBnSzRRQ2dadzJKaHdkcWM?oc=5",
+   "summary": "104.60: US Dollar climbs further as markets factor in more Fed tightening www.tmgm.com",
+   "published": 1796061654,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796073527,
+   "id": "f6dd725a49409a10",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 20.0,
    "notional": 1826.4,
    "entry_ts": 1796047245,
-   "checked": 1796073071,
+   "checked": 1796073527,
    "reason": "„Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia“; sentiment ETH −0,04 (23 zpráv za 24 h); trend: cena 1 640 $ pod 50h průměrem 1 652 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.03,
-   "last_price": 1640.01,
+   "unrealized": 1.05,
+   "last_price": 1639.1,
    "sign": -1,
    "kind": "papir",
    "quality_factor": 1.0,
@@ -33,62 +33,6 @@
    "fees": 0.0,
    "slippage": 0.0,
    "funding": 0.0
-  },
-  {
-   "id": 6,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 58188,
-   "sl": 58840.43027594859,
-   "sl_initial": 58840.43027594859,
-   "tp1": 57209.35458607712,
-   "tp2": 56883.13944810282,
-   "tp": 56883.13944810282,
-   "qty": 0.013663712915620567,
-   "qty_open": 0.013663712915620567,
-   "risk_usd": 10.03,
-   "notional": 795.06,
-   "entry_ts": 1796071262,
-   "checked": 1796073071,
-   "reason": "„Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance“; sentiment BTC +0,00 (126 zpráv za 24 h); trend: cena 58 188 $ pod 50h průměrem 59 398 $; RSI 14: 35",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.31,
-   "last_price": 58755.3,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
-   "fees": 0.397532,
-   "slippage": 0.159013,
-   "funding": 0.0,
-   "funding_ts": 1796071262,
-   "trailing": false,
-   "atr": 434.95351729905946,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "potvrzeno"
-    }
-   },
-   "base_risk_usd": 10.03
   }
  ],
  "closed": [
@@ -264,6 +208,68 @@
    "gross_pnl": 6.63,
    "pnl": 5.53,
    "r": 0.56
+  },
+  {
+   "id": 6,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 58188,
+   "sl": 58840.43027594859,
+   "sl_initial": 58840.43027594859,
+   "tp1": 57209.35458607712,
+   "tp2": 56883.13944810282,
+   "tp": 56883.13944810282,
+   "qty": 0.013663712915620567,
+   "qty_open": 0.0,
+   "risk_usd": 10.03,
+   "notional": 795.06,
+   "entry_ts": 1796071262,
+   "checked": 1796073071,
+   "reason": "„Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance“; sentiment BTC +0,00 (126 zpráv za 24 h); trend: cena 58 188 $ pod 50h průměrem 59 398 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 58755.3,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
+   "fees": 0.799521,
+   "slippage": 0.319809,
+   "funding": 0.0,
+   "funding_ts": 1796071262,
+   "trailing": false,
+   "atr": 434.95351729905946,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "potvrzeno"
+    }
+   },
+   "base_risk_usd": 10.03,
+   "exit": 58840.43027594859,
+   "exit_ts": 1796073180,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.91,
+   "pnl": -10.03,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -305,14 +311,14 @@
   ],
   [
    1796071262,
-   2004.04
+   2003.34
   ]
  ],
  "next_id": 7,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796073071,
-  2004.04
+  1796073527,
+  2003.34
  ]
 }

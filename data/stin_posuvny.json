@@ -1,6 +1,7 @@
 {
  "start_capital": 2000.0,
- "open": [
+ "open": [],
+ "closed": [
   {
    "id": 1,
    "coin": "BTC",
@@ -12,7 +13,7 @@
    "tp2": 56883.13944810282,
    "tp": 56883.13944810282,
    "qty": 0.013663712915620567,
-   "qty_open": 0.013663712915620567,
+   "qty_open": 0.0,
    "risk_usd": 10.03,
    "notional": 795.06,
    "entry_ts": 1796071262,
@@ -23,7 +24,7 @@
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.31,
+   "unrealized": 0.0,
    "last_price": 58755.3,
    "sign": -1,
    "kind": "stin",
@@ -35,8 +36,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
-   "fees": 0.397532,
-   "slippage": 0.159013,
+   "fees": 0.799521,
+   "slippage": 0.319809,
    "funding": 0.0,
    "funding_ts": 1796071262,
    "trailing": true,
@@ -56,10 +57,15 @@
     }
    },
    "base_risk_usd": 10.03,
-   "orig": "papir:6"
+   "orig": "papir:6",
+   "exit": 58840.43027594859,
+   "exit_ts": 1796073180,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.91,
+   "pnl": -10.03,
+   "r": -1.0
   }
  ],
- "closed": [],
  "equity": [
   [
    1796065869,
@@ -67,14 +73,14 @@
   ],
   [
    1796070056,
-   1991.69
+   1989.97
   ]
  ],
  "next_id": 2,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796073071,
-  1991.69
+  1796073527,
+  1989.97
  ]
 }

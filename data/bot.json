@@ -1,7 +1,11 @@
 {
- "offset": 930148384,
+ "offset": 930148386,
  "commands_hash": "b97987125f53",
  "keyboard_sent": true,
  "ten_min_summary": true,
- "username": "kedrivo_vp_bot"
+ "username": "kedrivo_vp_bot",
+ "await_reason": {
+  "sid": "16",
+  "until": 1796095127
+ }
 }
