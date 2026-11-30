@@ -15,9 +15,9 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 - Ne v okně ±30 min kolem makro událostí (Fed, CPI, zaměstnanost) a ne při 🔴 riziku trhu.
 
 ### 1.2 Kolik riskuji
-- 1 % kapitálu na obchod (při 🟡 riziku 0,5 %).
-- Součet otevřeného rizika max 2 % kapitálu. Další obchod stejným směrem = poloviční velikost.
-- Denní limit ztráty 3 %, týdenní 6 %. Po 3 ztrátách v řadě 24 h pauza.
+- 2 % kapitálu na obchod (při 🟡 riziku 1 %).
+- Součet otevřeného rizika max 4 % kapitálu, hodnota pozic max 3 × kapitál. Další obchod stejným směrem = poloviční velikost.
+- Denní limit ztráty 6 %, týdenní 12 %. Po 3 ztrátách v řadě 24 h pauza.
 
 ### 1.3 Jak obchod vedu
 - Stop-loss zadám na burze hned při vstupu. Nikdy ho neposouvám dál od ceny.
@@ -74,6 +74,7 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 | Datum | Změna | Proč | Na základě |
 |---|---|---|---|
 | 30. 11. 2026 | Korelace (½ velikost), celkové riziko max 2 %, přísnější zprávy, 10 mincí | BTC a ETH short současně = dvojnásobné riziko; návrhy stály na slabých zprávách | rozbor prvních 3 h provozu |
+| 30. 11. 2026 | Riziko na obchod 2 % (z 1 %), denní limit 6 %, týdenní 12 %, celkové riziko 4 %, hodnota pozic 3 × kapitál | moje rozhodnutí: vyšší riziko na obchod | – |
 
 ## 5. Historie verzí
 - **v1** – zprávy, sentiment, riziko, papírové obchody BTC/ETH, dashboard.

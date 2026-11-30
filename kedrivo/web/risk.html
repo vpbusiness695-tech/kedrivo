@@ -34,8 +34,8 @@
     const l = D.limits[k];
     const row = (n, used, t) => `<div class="limit"><div class="t"><span>${n}</span><span class="num t2">${t}</span></div>${bar(used)}</div>`;
     return `<div class="card"><div class="label">${name}</div>
-      ${row("Denní limit ztráty 3 %", l.day_used_pct, K.usd(Math.min(0, l.pnl_day)) + " z −" + K.usd(l.day_limit))}
-      ${row("Týdenní limit ztráty 6 %", l.week_used_pct, K.usd(Math.min(0, l.pnl_week)) + " z −" + K.usd(l.week_limit))}
+      ${row("Denní limit ztráty " + K.num(D.rules.daily_limit * 100, 0) + " %", l.day_used_pct, K.usd(Math.min(0, l.pnl_day)) + " z −" + K.usd(l.day_limit))}
+      ${row("Týdenní limit ztráty " + K.num(D.rules.weekly_limit * 100, 0) + " %", l.week_used_pct, K.usd(Math.min(0, l.pnl_week)) + " z −" + K.usd(l.week_limit))}
       ${row("Ztráty v řadě (pauza 24 h po 3)", l.pause_until ? 100 : l.streak / l.streak_max * 100, l.pause_until ? "pauza do " + K.dt(l.pause_until) : l.streak + " / " + l.streak_max)}
       ${row("Otevřené obchody", l.open / l.open_max * 100, l.open + " / " + l.open_max)}
       <div style="margin-top:8px">${l.blocks.length ? '<span class="badge red">' + K.esc(l.blocks.join("; ")) + "</span>" : '<span class="badge green">Limity v pořádku</span>'}</div></div>`;
@@ -81,7 +81,7 @@
     <h2>Velikost pozic</h2>
     <div class="card flush tablewrap"><table><thead><tr><th>Mince</th><th class="r">Cena</th><th class="r">ATR 14 h</th><th class="r">Vzdálenost SL</th><th class="r">Riziko</th><th class="r">Velikost</th><th class="r">Hodnota pozice</th></tr></thead>
       <tbody>${sizing}</tbody></table></div>
-    <p class="hint">Pozice = (kapitál × 1 %) ÷ vzdálenost ke stop-lossu. Stop-loss = 1,5 × ATR, cíl 1 = 1,5R (polovina pozice), cíl 2 = 2R.</p>`;
+    <p class="hint">Pozice = (kapitál × ${K.num(D.rules.risk_per_trade * 100, 0)} %) ÷ vzdálenost ke stop-lossu. Stop-loss = 1,5 × ATR, cíl 1 = 1,5R (polovina pozice), cíl 2 = 2R.</p>`;
 })();
 </script>
 </body>

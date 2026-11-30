@@ -19,14 +19,14 @@ Provoz (GitHub Actions + GitHub Pages) popisuje soubor **kedrivo-github.md**. Zm
 | Parametr | Hodnota |
 |---|---|
 | Startovní kapitál | 2 000 (stejně jako denik_obchodu.xlsx) |
-| Riziko na obchod | 1 % kapitálu |
-| Velikost pozice | (kapitál × 1 %) ÷ vzdálenost ke stop-lossu |
+| Riziko na obchod | 2 % kapitálu (od 30. 11. 2026, dřív 1 %) |
+| Velikost pozice | (kapitál × 2 %) ÷ vzdálenost ke stop-lossu |
 | Každý obchod má stop-loss | povinně, jinak se neotevře |
 | Poměr zisk : riziko | minimálně 2 : 1 (cíl 2 = 2R) |
 | Cíl 1 | 1,5R – zavře se polovina pozice a stop-loss jde na vstup (break-even) |
 | Max. otevřených obchodů | 2 současně |
-| Denní limit ztráty | 3 % kapitálu, pak do dalšího dne stop (výchozí hodnota, lze změnit) |
-| Týdenní limit ztráty | 6 % kapitálu, pak pauza a varování (výchozí hodnota, lze změnit) |
+| Denní limit ztráty | 6 % kapitálu, pak do dalšího dne stop (výchozí hodnota, lze změnit) |
+| Týdenní limit ztráty | 12 % kapitálu, pak pauza a varování (výchozí hodnota, lze změnit) |
 | Po 3 ztrátách v řadě | pauza 24 h (ochrana proti „vracení“ ztrát) |
 
 **Úroveň rizika trhu** (zobrazuje se na dashboardu i v Telegramu):

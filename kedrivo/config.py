@@ -30,19 +30,19 @@ MAP_COINS = ["BTC", "ETH", "SOL", "XRP", "BNB"]  # velké větve myšlenkové ma
 
 # --- Účet a pravidla rizika (kedrivo.md, sekce 3) -----------------------
 START_CAPITAL = 2000.0
-RISK_PER_TRADE = 0.01          # 1 % kapitálu na obchod
+RISK_PER_TRADE = 0.02          # 2 % kapitálu na obchod (lze změnit; 30. 11. 2026 zvýšeno z 1 %)
 MIN_REWARD_RISK = 2.0          # poměr zisk : riziko minimálně 2 : 1
 MAX_OPEN_TRADES = 4            # verze 3: víc mincí; celkové riziko hlídá MAX_TOTAL_RISK
-DAILY_LOSS_LIMIT = 0.03        # 3 % kapitálu (lze změnit)
-WEEKLY_LOSS_LIMIT = 0.06       # 6 % kapitálu (lze změnit)
+DAILY_LOSS_LIMIT = 0.06        # 6 % kapitálu (lze změnit; dřív 3 %)
+WEEKLY_LOSS_LIMIT = 0.12       # 12 % kapitálu (lze změnit; dřív 6 %)
 LOSS_STREAK = 3                # po 3 ztrátách v řadě ...
 LOSS_STREAK_PAUSE_H = 24       # ... pauza 24 h
 YELLOW_SIZE_FACTOR = 0.5       # při středním riziku poloviční pozice
 
 # --- Korelace a celkové riziko (verze 3) -----------------------------------
 CORRELATED_SIZE_FACTOR = 0.5   # každý další obchod stejným směrem má poloviční velikost (lze změnit)
-MAX_TOTAL_RISK = 0.02          # součet rizika otevřených obchodů max 2 % kapitálu (lze změnit)
-MAX_NOTIONAL_MULT = 1.5        # součet hodnoty pozic max 1,5 × kapitál (lze změnit)
+MAX_TOTAL_RISK = 0.04          # součet rizika otevřených obchodů max 4 % kapitálu (lze změnit; dřív 2 %)
+MAX_NOTIONAL_MULT = 3.0        # součet hodnoty pozic max 3 × kapitál (lze změnit; dřív 1,5×)
 MIN_SIZE_SHARE = 0.25          # menší než 25 % normální velikosti → návrh se nedá
 
 # --- Taktika (sekce 5, verze 2) -------------------------------------------
