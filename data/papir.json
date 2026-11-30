@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 7,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 6.46,
-   "sl": 6.46,
-   "sl_initial": 6.385576202250986,
-   "tp1": 6.571635696623521,
-   "tp2": 6.608847595498028,
-   "tp": 6.608847595498028,
-   "qty": 240.03754375036786,
-   "qty_open": 120.01877187518393,
-   "risk_usd": 20.02,
-   "notional": 1550.64,
-   "entry_ts": 1796076086,
-   "checked": 1796080259,
-   "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
-   "quality": 63,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.4,
-   "unrealized": 25.68,
-   "last_price": 6.576,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Avalanche targets institutional finance with to... - Pluang",
-   "fees": 1.169681,
-   "slippage": 0.467873,
-   "funding": 0.0,
-   "funding_ts": 1796076086,
-   "trailing": false,
-   "atr": 0.049615865166009285,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 40.04,
-   "tp1_ts": 1796079900
-  },
-  {
    "id": 9,
    "coin": "XRP",
    "direction": "long",
@@ -73,15 +16,15 @@
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796080259,
+   "checked": 1796080859,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.14,
-   "last_price": 0.943,
+   "unrealized": 0.9,
+   "last_price": 0.9442,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -451,6 +394,69 @@
    "gross_pnl": -8.83,
    "pnl": -10.01,
    "r": -1.0
+  },
+  {
+   "id": 7,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 6.46,
+   "sl": 6.46,
+   "sl_initial": 6.385576202250986,
+   "tp1": 6.571635696623521,
+   "tp2": 6.608847595498028,
+   "tp": 6.608847595498028,
+   "qty": 240.03754375036786,
+   "qty_open": 0.0,
+   "risk_usd": 20.02,
+   "notional": 1550.64,
+   "entry_ts": 1796076086,
+   "checked": 1796080259,
+   "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.4,
+   "unrealized": 0.0,
+   "last_price": 6.576,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche targets institutional finance with to... - Pluang",
+   "fees": 1.566274,
+   "slippage": 0.62651,
+   "funding": 0.0,
+   "funding_ts": 1796076086,
+   "trailing": false,
+   "atr": 0.049615865166009285,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.04,
+   "tp1_ts": 1796079900,
+   "exit": 6.608847595498028,
+   "exit_ts": 1796080560,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 31.26,
+   "pnl": 29.07,
+   "r": 1.45
   }
  ],
  "equity": [
@@ -500,14 +506,14 @@
   ],
   [
    1796079058,
-   1997.82
+   2002.25
   ]
  ],
  "next_id": 10,
  "streak_reset": 1796079900,
  "pause_until": 1796166300,
  "equity_last": [
-  1796080259,
-  1997.82
+  1796080859,
+  2002.25
  ]
 }

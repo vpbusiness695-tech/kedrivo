@@ -6,7 +6,7 @@
    "coin": "AVAX",
    "direction": "long",
    "entry": 6.46,
-   "sl": 6.513576202250986,
+   "sl": 6.545576202250986,
    "sl_initial": 6.385576202250986,
    "tp1": 6.571635696623521,
    "tp2": 6.608847595498028,
@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 1550.64,
    "entry_ts": 1796076086,
-   "checked": 1796080259,
+   "checked": 1796080859,
    "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.4,
-   "unrealized": 25.68,
-   "last_price": 6.576,
+   "unrealized": 27.96,
+   "last_price": 6.595,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 40.04,
    "orig": "papir:7",
    "tp1_ts": 1796079900,
-   "trail_best": 6.588
+   "trail_best": 6.62
   },
   {
    "id": 4,
@@ -75,15 +75,15 @@
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796080259,
+   "checked": 1796080859,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.14,
-   "last_price": 0.943,
+   "unrealized": 0.9,
+   "last_price": 0.9442,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -261,14 +261,14 @@
   ],
   [
    1796078458,
-   2005.5
+   2008.82
   ]
  ],
  "next_id": 5,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796080259,
-  2005.5
+  1796080859,
+  2008.82
  ]
 }

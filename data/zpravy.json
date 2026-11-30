@@ -4311,7 +4311,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8d57c2b60fda96a8": {
    "title": "Stocks bounce in risk-heavy week, Nvidia back in spotlight - Reuters",
@@ -13014,7 +13014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "92d93bdb51736c56": {
    "title": "California teacher pension fund vulnerable to stock market’s Nvidia-fueled AI turmoil - Lake County News,California",
@@ -23541,7 +23541,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "88b7227d3a7b55fc": {
    "title": "Chainlink price: Strategic reserve adds 452,134 LINK in November - ad-hoc-news.de",
@@ -30154,6 +30154,192 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "4f8eabd04c2e228d": {
+   "title": "U.S. Senate committee advances CFTC nominees to final vote",
+   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+   "summary": "",
+   "published": 1796080471,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "4f8eabd04c2e228d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ef1d239c0b47957": {
+   "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemFUc19FMTFDQWJDakhCQ0RnaVVvREZCdGVxdC1sNnpxNnVVak8tNDI2ZWZGbXlVc0JKVTF6N0RRd1l2UWx1ci1tbFRTUDk5cDEyeHNQTDBEY0tUcUtNbW93Q1hJVjhxMWktZmgzY0FJQXlFaFpOZkZKVDVlWTRucXlUWnc3amFYT1BVUEdBQVB5di1jeGFQeXJtdFhMQzN6RTVZcVdCLXA4aHdGUkp5RWU1QTF2S3MtVnJ6Nk5jaHJncEhZdzFpUEpSSGZ5TDl3Ml9GREpTWHpyVGNQR3BQRVluMWlZVzlS?oc=5",
+   "summary": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger Forbes",
+   "published": 1796079189,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "2ef1d239c0b47957",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a2322ef0f6eeaa7": {
+   "title": "Bitcoin Ends Worst Month in Four Years -- WSJ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5",
+   "summary": "Bitcoin Ends Worst Month in Four Years -- WSJ Moomoo",
+   "published": 1796080520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "6a2322ef0f6eeaa7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05215a58492a83d7": {
+   "title": "'Patient buyers' waiting to buy Bitcoin's encryption fear, analyst says - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0lhcmI5TWtPc25FWEgtbEF3MUotMG4xQTJnSzhINnY5WFpoVF9GX1VGLVo5ZVRzanFGLWszaURPZEJ4MzJkeXlrejJhTjVnOGYyMGhmTjliY3hPc0JQa3FIVHo3OFNHYk43UlRLTFhFZEx2NnZDUDJ0MEtPZUJadHNYZ3NfeS1xN1plc2Y5eTdWUGhSZkNSYzJFS3FESXRTNHc?oc=5",
+   "summary": "'Patient buyers' waiting to buy Bitcoin's encryption fear, analyst says Yahoo Finance",
+   "published": 1796079000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "05215a58492a83d7",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41da666d0ce4f5d3": {
+   "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29hYTRhMDNEMVpIRjA0ekZTSmNKUE5Sd01sdmR2QWJKWGo5el94alNnaThWU0ktVDR4dnlKQy1LZjNOSnIzOFBCMUdiYzRnYkM1eTFsd3ZoRG52RWNKZXU1X1RkV0NqVTk1dHZraXN1em85WFRPdTN1eEdIa3d5V1ZOSXhRVjlSRU5DVmhsRk9RWG43ckVQV2owYmZWY1J2dE9mb0lDZ1lFMGVKTmNoRnF4U3JRdWt4NlZFTl9keE8?oc=5",
+   "summary": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? 24/7 Wall St.",
+   "published": 1796080140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "41da666d0ce4f5d3",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f69ddfdfdfc85a2e": {
+   "title": "$10,000 in Bitcoin 5 years ago is still worth $10,000, but you actually lost money - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOUxkV1VUbUZQQlJwS2hGb3pmdnJiWGtBNExxbk9CN0h5VVZPdVRuVlN5eE5pS3pWN1RFT1NnZkVCN3JyWlZKOWRyZi1oVzQxUEVIeHhmLXI?oc=5",
+   "summary": "$10,000 in Bitcoin 5 years ago is still worth $10,000, but you actually lost money Cryptonews.net",
+   "published": 1796078852,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "f69ddfdfdfc85a2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7a080a001d04522": {
+   "title": "Anthropic (antcoin.fun) Price (ANT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QZkFEaUJFanNrNzlzWHByRFZGMkxTcV9rZEJZVnoyRGFFd2NpYUhuR1lKU0FrQTV4RUtFdHpOd2NSSWdtWm4xZUJwX3ljbS1wOE1iZkhMaTBUUTlQVDVTYmMwNUQ?oc=5",
+   "summary": "Anthropic (antcoin.fun) Price (ANT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796046480,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796080859,
+   "id": "a7a080a001d04522",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c8f43a79c974668": {
+   "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEFKQkNKa1FXMVVzRWpLcnJHREI3bmY5Tlhqb25lOWxraHpPY3laOGJubUJ6ZXUxY0RId0JnUTB1VzZneFhlLW1FNkpRQl9HcXhkM2diNmdtbFozLTFFamw5TWE5YjVDVEx0WndBLXMySFJXNWNXN05iT0JUMWhSMFF1QkJTWFhpVzh1RVFMSk9EUDdUY2N3R2c2M1c3d3gtV2huRTBOX3lZQXczMWpMNTQtZDJWaEtfekU4dk5KV0RtcVctYlRNbWpwMFNJd1gx?oc=5",
+   "summary": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. The Motley Fool",
+   "published": 1796078702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796080859,
+   "id": "2c8f43a79c974668",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30847015e8cf4995": {
+   "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb003c3VraGozMWtYQnVvdFJ6Q3IxcFdUc1ZwNE0yWFo4Q3BrcVIxVTNTekNnMUdib0ZnQ1lOekhqaEJxdHR4WVZqVVp2SXEwUmNMS1FMQ1pXTTYxU1FESV9GeHgyaUVjTnM0OTdOWTAtRUx4TXdQZzh6akpNb3AtYnpaWmdtOGl3MVFWUktlU0FZbDBXQUcxdEZRdw?oc=5",
+   "summary": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year Yahoo Finance",
+   "published": 1796033702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796080859,
+   "id": "30847015e8cf4995",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d5ca0ebe79565b21": {
+   "title": "Gold and Silver crash? Mark Thornton says the Fed will blink - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1FRcnZidVBsaWFJemZESk9meU80RGZhWllManFVbkFMWFJET2JncFpGOURtU2tpVWJ1S2JfMkFoQ2pkNDU5VWJnTFAzamlra0wwbW9PM3JMVlpQTkptdi1ZYmUyY0RuYzBOSFNxV0JWQ0xKcXI2Ylg4OHhFLUtsVWstUGNxU1k2STRMOEFnVlhteVlrNElPWUNwa01uQmstNmEyU1ZhOTlhQQ?oc=5",
+   "summary": "Gold and Silver crash? Mark Thornton says the Fed will blink FXStreet",
+   "published": 1796079796,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796080859,
+   "id": "d5ca0ebe79565b21",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
