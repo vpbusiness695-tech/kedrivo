@@ -19189,7 +19189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19384,7 +19384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -27733,7 +27733,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "eaa0de6dc66ecf40": {
    "title": "[Coin Market Update] Bitcoin at $59,000 …Supply and demand pressures persist due to net outflows from ETFs - 뉴스웍스",
@@ -29710,7 +29710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -30340,6 +30340,42 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "c49adc8bd8693a12": {
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "summary": "",
+   "published": 1796081367,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796081468,
+   "id": "c49adc8bd8693a12",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c1e0d72d1905a74": {
+   "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+   "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+   "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+   "published": 1796081162,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796081468,
+   "id": "2c1e0d72d1905a74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }

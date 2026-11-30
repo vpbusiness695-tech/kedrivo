@@ -16,15 +16,15 @@
    "risk_usd": 29.05,
    "notional": 2301.52,
    "entry_ts": 1796075460,
-   "checked": 1796080859,
+   "checked": 1796081468,
    "reason": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,33 (17 zpráv za 24 h); trend: cena 71,37 $ nad 50h průměrem 71,11 $; RSI 14: 57",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": "17",
    "tp1_hit": true,
    "partial_pnl": 19.39,
-   "unrealized": 36.85,
-   "last_price": 72.39,
+   "unrealized": 37.34,
+   "last_price": 72.42,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -497,14 +497,14 @@
   ],
   [
    1796079058,
-   1946.65
+   1947.14
   ]
  ],
  "next_id": 11,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796080859,
-  1946.65
+  1796081468,
+  1947.14
  ]
 }
