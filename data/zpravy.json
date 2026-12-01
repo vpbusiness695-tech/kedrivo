@@ -2564,7 +2564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c034c396d3d6c194": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Gain, but ‘Extreme Fear’ Persists: Analyst Explains Why BTC on the ‘Verg - Benzinga",
@@ -32542,7 +32542,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "81d3c40efe55d7e2": {
    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
@@ -32729,7 +32729,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "52c5cf9006cd6d44": {
    "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly - SMH.com.au",
@@ -36854,7 +36854,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8442d928c7af5d4d": {
    "title": "Stock Indices Settle Higher on Tech Stock Strength - TradingView",
@@ -37031,7 +37031,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f41029e7e823cf1": {
    "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
@@ -37317,6 +37317,176 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 4
+  },
+  "cf0badc5c1f784b4": {
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "summary": "",
+   "published": 1796106942,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "cf0badc5c1f784b4",
+   "score": 0.462,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5961017e7275118": {
+   "title": "Bitcoin reclaims $60,000 and ZEC jumps 10% after Anthropic's encryption findings - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYldyWUFrWlZ4ckpva3JLdXp6S1NOZmRKT29objNTUDhlNlhLcFBhLVcyMVlPS3Z0cEVaQklTRDExVkZOdW9YVVJaeUp2ZVdWLWpuMWh0bVZlVEU5YWxRX3FhOGhGUmlQS0J4c3VDZWdEbC1xZ2NxNERGYmltdDNBWVg2WEtSSXJPbjd2N3ZESlFZMTMwSUJxQTdTRWJBNDBhVUM2MXJNOFVCR1lvaHlpLWpGdkNPV2FnQUJKdDJrdVo4Q2d5MVl2LU93bkJ0UQ?oc=5",
+   "summary": "Bitcoin reclaims $60,000 and ZEC jumps 10% after Anthropic's encryption findings CoinDesk",
+   "published": 1796106942,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "a5961017e7275118",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a04406ce0be1f9d7": {
+   "title": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcEJJUThoOVRFa1Bsa3l6SEJlZkdOVFVUbUhHajA4SWxXQy1rSDVfelJ1TFAtVjJOTUpSVVZwSWxpbmF0N0ZpR0dGdkhlZ0JUS0VSdHRwdjZCS0JWcnprQllKNTZzV0RtVEJSV1Nxc1J0a0w1b3k1TGxSczU3NnBKb09OejRpb29Bb3g2WFk3R0FXejNjT2ZMbUxLYTlWcmMzYXdz?oc=5",
+   "summary": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming? investingLive",
+   "published": 1796106526,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "a04406ce0be1f9d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0106500f7023018c": {
+   "title": "Google Sets 2029 Quantum Deadline as Ethereum and Solana Move First - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGwxMjR5ZHF0amZwaHEwQnZ2MDJpLUF6R0k3eFBpbzBoWlFCNUFVa2Z6NVROQmRpbEpfcXZwaDNiSjZ5aEpRYXFTT0hILUVUNV9Ba3BpTGRpaDhvbVgydHZSdVQ3YWplamk2WS16anI5UmhKWkhUdnpmdFdjdEpvUEgxSFBXemF5WVlodVJjdER5TDJMcGF2dW0yVHQ3UTUzQXVrOVBlRFc5QWpYdEE?oc=5",
+   "summary": "Google Sets 2029 Quantum Deadline as Ethereum and Solana Move First CoinMarketCap",
+   "published": 1796087849,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "0106500f7023018c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a9fd8a1b25459ce": {
+   "title": "ChatGPT sets XRP price for Q1 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jbk8zOW5IU0Jra3hIcWFaRlRwRThWbW5IT3dodzFBaF93eEJVbDJLUGJOQkNjellzOGFvdXJuTWEwbjNxbHJOMllyOVFsd0xXa0lWWEpOV1k1d2c?oc=5",
+   "summary": "ChatGPT sets XRP price for Q1 2027 Cryptonews.net",
+   "published": 1796078308,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "8a9fd8a1b25459ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88e11bbdc13b4c11": {
+   "title": "BlockDAG Update: Can BDAG Recover $0.00001798 After the Post? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQk5oV0dySnF0R0VOSHdnZ0l0c05Ndnl3Q09nMEEzYlFOVTlzeEZzdnJhaFluUmg0ZENTTlZqZjQyRnB1QXNGSDVDTlhGTEdSeTZzYmFCOHVKT2xLWHhBWGtvUGFlNDhaWXhqS0FMRGFNd3ZMN2V5MXNCaHA2YkxxeHBYRkJwdlRxWENteA?oc=5",
+   "summary": "BlockDAG Update: Can BDAG Recover $0.00001798 After the Post? CoinGabbar",
+   "published": 1796106000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "88e11bbdc13b4c11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45cc77dd28042cde": {
+   "title": "Cardano Holds Above $0.150 as MiCA Tool, Derivatives Improve - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TaEpFdkM3WUlmRlhqSmcyM2NJSGItb0R4TTRkRlRmQUZjTzhkR2tuMWdaRmgxRXc2UFJESWVhalJncDZzVHZPSnBDSGN4QU9YUmlwRms2amF3UQ?oc=5",
+   "summary": "Cardano Holds Above $0.150 as MiCA Tool, Derivatives Improve www.tokenpost.com",
+   "published": 1796105884,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796107256,
+   "id": "45cc77dd28042cde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "719093bfce582cfe": {
+   "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUJDZHpuUlFZdFE4NDRMby1PZFJsZVc4RVV3bGlLYUtTZlBDODNWRWlXM0tNWlh3eU55T2o4dnp5Ylh2b25XMk9YdHJpOUdUM3FqUl9DUEdGbUNTZkJRSXpTeE1wcUlOVlF1ZzdWaUdRcTlZeVk1UnJod0xZOVNKRkVXX0JXczBqYzR5czk5a0V2VWM?oc=5",
+   "summary": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now Yahoo Finance",
+   "published": 1796104200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796107256,
+   "id": "719093bfce582cfe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "983ec0ab14756f90": {
+   "title": "Dollar wobbles near 20-month high before US labour data - Idaho Statesman",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOG9yWmdXS01VNEJPU2p2MmpTa0JPRlhsM2Ixajhna1N4YkxFVWlheEdyOEhFVGV2cTJaLTVZamlvRjFJUGZMbzVITDBFOUFCcmhGdTdvbHVIREpkeXBXazl1UFJfS1lUT25JcTNYWlZIS3Z1ZnZlQ2hISnVwQzRmMlA4YWxCUQ?oc=5",
+   "summary": "Dollar wobbles near 20-month high before US labour data Idaho Statesman",
+   "published": 1796087940,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796107256,
+   "id": "983ec0ab14756f90",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 4
   }
  }
