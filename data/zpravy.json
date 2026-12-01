@@ -333,16 +333,6 @@
    "first_seen": 1796038689,
    "id": "17d2f58902d6a413"
   },
-  "d20049a72aa2d474": {
-   "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-   "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-   "published": 1795948680,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "d20049a72aa2d474"
-  },
   "35a7da76e6cc2113": {
    "title": "LayerZero developing hash-based prover to add second post-quantum path",
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
@@ -11108,7 +11098,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4f5298cb40cd2102": {
    "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
@@ -22777,7 +22767,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6306dc317a806769": {
    "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Zacks Investment Research",
@@ -29878,7 +29868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0ca78a6b0d5a2897": {
    "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
@@ -34103,7 +34093,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d2c989a75c699f5a": {
    "title": "Strategy Bitcoin Purchase Has a Twist This Time, BTC Eyes $60K - CoinGabbar",
@@ -35006,7 +34996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c15a560f24446a9a": {
    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
@@ -35025,7 +35015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "963e8eff93c39471": {
    "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Yahoo Finance",
@@ -39544,7 +39534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5e220fb3c5c85cb5": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
@@ -40329,7 +40319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f3212bda82960b13": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 - CryptoSlate",
@@ -42569,7 +42559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d6cd28a515bafd49": {
    "title": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington - Barron's",
@@ -42720,7 +42710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dfc10131d1d51447": {
    "title": "BlackRock AI Bitcoin: Mitchnick Warns of Capital Pressure - Coinpedia",
@@ -42782,6 +42772,301 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "c1b5dc6c8bd300c6": {
+   "title": "Bitcoin Lifted by Improved Risk Appetite, Could Rise Further -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUJ6alI5V05VUE5Nck9Hd2lnbnJkcU9KNXpYMUdCZjFHQVJFSmlxakI4d05LdEJqWlhDd2MxMXVWcTRLS0VlZkZiWTYwdE5tUXBEX18yakVURmlfMHRNZ0o4SFNKeHYzbkVKUEtXcE9XVk5jWXljclpncGxEelRvcWZwaFEzaUlCbHA2bUpmZUpGa1FreWtpTk52Vm9sSE9zaXRXSVR2SGJjeXloS3ZB?oc=5",
+   "summary": "Bitcoin Lifted by Improved Risk Appetite, Could Rise Further -- Market Talk Moomoo",
+   "published": 1796121500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "c1b5dc6c8bd300c6",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed6b27e220fdc5e4": {
+   "title": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaNlBGc3ZRNmtVcHM0N3ZmaW02akZLby15OU93VHNZTXdaMWpNd1NGQXpvNGJodDFwYnBrQUJsbC0weHE5Z0FUMTlGVzBfV2VuUk85SzhJeFk0QmE4OU9SREd2SXVCSG1za3ZldXlJZkw1NURQN21MOS16TjE?oc=5",
+   "summary": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales CCN.com",
+   "published": 1796121269,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "ed6b27e220fdc5e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "5c9d79f58b75e066": {
+   "title": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXk4UVc3NkdFemFIWHRaVlFrT1ViRzdpT0JSU2lhLXlQZFRYZ0MxSTRoOEhCNjdjS08zakgzRXh2elJrRFZFYW1QZnFyWlBjM05BTE94cnFaOXpfVEI3QzVlZ05BZndmRE9saWhzN0o3NlgwOTRXTXlsSVREOG51NU5mTkNUT0JKMkp5Y0g0bUZKX042?oc=5",
+   "summary": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch CryptoPotato",
+   "published": 1796119800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "5c9d79f58b75e066",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7a0b7bd360d2592": {
+   "title": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUkyMDlRUF9uNnlnMk9kU2dOVGtSdG9UbENCYUVQMlRaeDB1MUFXSjhMMGpyckRndWl6bm9EQjEybm1ldVN1Yjk1aWNHNzM2WlFsUWxoaHBHN19hbjNJRUdwSkdudTZlVDhyc2hRbFU0Y2hxNWVuaWdvRU0wMGsxR1JudVhGeW5GQTg1azFRUG9NQXVCYTRqcWNkdmNQT3lfVEtORFd2NTE4eDdEZEdNMTdVZkJrU3J5ZWxLTGdn?oc=5",
+   "summary": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption CryptoSlate",
+   "published": 1796120421,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "a7a0b7bd360d2592",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0eaec5997c8a013": {
+   "title": "12 ERC proposals by Finch founder Gary Yang merged into the Ethereum official repository - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOajhWNWFNNXhKV0pRZ2VuWWkzc1BpRWgxQkdjbndaTTlIUkRiTmMwbnlMOWZycmJzS3ZibHlEeVVtUG10WE1DZEVKT1JOeFBCc05CdVpEcWVEZ1VlTjNRWWVZTlpYZU1MZDlhVmR1QUhTXzB4RWtVX3MxUHlZazM4YTN6bzFXSUp6eURLOU5yenRoNkpDb2tpeUU3ajBSaWR6Y2IxN3I0c3NuUnJQVi1Qa1V0cnpCRy13UkE?oc=5",
+   "summary": "12 ERC proposals by Finch founder Gary Yang merged into the Ethereum official repository KuCoin",
+   "published": 1796120299,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "c0eaec5997c8a013",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54ceafdbe5c07fcb": {
+   "title": "Binance Hacker Moves $55.73 Million in Ethereum-Based Funds, Uses THORChain - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zQnBRY1IyZU12bGdHTWtCRXZrMW1qMHdIT3lLRGVnMU1rRmQwX0lvdUE2YmZ5WG1sa0VubFF5WEQ0alpxSDlyc0kyaWcwT0tjMERyZA?oc=5",
+   "summary": "Binance Hacker Moves $55.73 Million in Ethereum-Based Funds, Uses THORChain bloomingbit",
+   "published": 1796121218,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "54ceafdbe5c07fcb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c47c5abe39d7aee8": {
+   "title": "Ethereum Foundation Makes AI and Quantum Threats a Top Priority - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazUyeTdpVVlhdDFWaFlnaTdtcXR0OXM3ZnFpa21aVW9sS3NrQmZzUkdWeVpJdDRxZm5sQkZkY1plOV9qM2xQaWx6V2NONW11anYtZlB1Um95dGN5NEhuZU9kdUV0MGxBNGp4RjBRUjdiUXJieWlIYUdsRXBySXNBRnNDQ2hndE9kekpLZXNtd01udjQwZFE?oc=5",
+   "summary": "Ethereum Foundation Makes AI and Quantum Threats a Top Priority KuCoin",
+   "published": 1796117520,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "c47c5abe39d7aee8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19573d7afe11988e": {
+   "title": "Binance Withdraws $53.3 Million of SOL From Staking Pool in Biggest Move in Six Months - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRngtb3NPdXhmQlp5dE44LU9nc3JibDBKbEpaS3pVaEk1cHJ1ZmZGNzhIQmo2MFUwYzY3ODRVR19MWGpFUW4zSWFQZlFROXJsMlJhYg?oc=5",
+   "summary": "Binance Withdraws $53.3 Million of SOL From Staking Pool in Biggest Move in Six Months bloomingbit",
+   "published": 1796121396,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "19573d7afe11988e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f81ce0d518f9398f": {
+   "title": "Solana Tokenized Equity Holders Hit All-Time High of 2.2M, Up 26.9% in 30 days - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXJpSnY3Y25ZajBjLTctTXJrejRsMk1OUmVLYzl0cUFnRW96UlVVSHpYc0VUY2Z2TVFMYXJVTGdUb3laN0VlNWtrNUxaNlFhRVJjdmVXa3p2TWNmRjhVbnl2bFpHS0tWbnpXZnN5WkM5MmJIRmtUenotdG1xWEtXOFlaZHRxZw?oc=5",
+   "summary": "Solana Tokenized Equity Holders Hit All-Time High of 2.2M, Up 26.9% in 30 days Cryptopolitan",
+   "published": 1796100216,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "f81ce0d518f9398f",
+   "score": 0.938,
+   "words": [
+    "all-time high",
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ce9e0456d9cc2da5": {
+   "title": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains? - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHlYajBUaUFPclY1R0tNcFZOVGlqbmwzb1VnTFBmUFI4a2dIRVZxaGttOXBrVktPc0RlS1ZBcGdqMWQ1WHBTUUY4MlZtV2gyMGFGMFZIM2J1NkRyV2pQQ29qU0Mzb1k2Wk53TWNkOGZSOEREbzFRam5tSXpyc2QwZGQxVExPUG5mS3BVbW40YTd1NFVNTG9oUXk0cw?oc=5",
+   "summary": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains? AMBCrypto",
+   "published": 1796086826,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "ce9e0456d9cc2da5",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e746ba691c4408a": {
+   "title": "XRP Back Below $1 as Bulls Map a 2027 Payday and a $7-$10 Target - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40SzBweW5XRWg0QzA2cmVuSTBRWFAzR25KTDNqcVpNWkdDOUVReWQ1Z2VCbmRDRlFOYXJhdEFjT2Zpa0ViSmtoc2sxRnF6bGVqUGlyUjdyWUEwRTNya1U0VE5DVG56c0J1azNxUFdxenpyV3ZRdmc?oc=5",
+   "summary": "XRP Back Below $1 as Bulls Map a 2027 Payday and a $7-$10 Target finance.biggo.com",
+   "published": 1796121461,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "8e746ba691c4408a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "835f224c6efc06c0": {
+   "title": "XRP Price Prediction December 2026: Will December Fix the Worst November Ever? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmJxcHRkRDQzaDVkXzEyc1E5MVd4SWJGOVdlbnJkMWFaQnM2U1dyV05CS1RzM0ZKVngtbE8wV1ByUHg3Wlg1cWRQeFVDRjYzc3JmVGg0d05KODJtLW1jSWI3Unh2RTB3ZDdCX29DYzY2ZWxFMUVhUkVEbnpWZVUyM1p1cEFmcC1fc2VBcmpILVRsYjk2MVdxMWgyWFFCeGZyVmdN?oc=5",
+   "summary": "XRP Price Prediction December 2026: Will December Fix the Worst November Ever? CoinGabbar",
+   "published": 1796119800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "835f224c6efc06c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2924990c13a00d87": {
+   "title": "Liquid Hacker CoinJoin: 598.5 BTC Reportedly Mixed in Major New Twist - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmg2enM2WWNTd0VfLV9yTkg0NjFMN0RnUVBySVZuNFUtOTVpTmowUy1uQjVDRHRVRUdSRUU2eU1mUUVvZTd5TTdSNFVQYUhMenoxSDRValFDTkU1b1NSdlVwYW1CWjhvRkxCeGFhUmxibGpFUDVxaW9tOTdlcFdCLVl5Z0NGTWN4TmpN?oc=5",
+   "summary": "Liquid Hacker CoinJoin: 598.5 BTC Reportedly Mixed in Major New Twist CoinGabbar",
+   "published": 1796120100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796121654,
+   "id": "2924990c13a00d87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1423cee2423e1515": {
+   "title": "FDIC Chair Urges Congress to Clarify Agency Role in Uninsured Stablecoin Bank Failures - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGhXcE1EQnk5TFY3Q3YzMzVqa0FaTHUyYUpfd2s2M2VYZHFwcFB4VFVuQ3plYUVKcVM0MlZoVWl4RnMzSHVoN25Uc3EwckNNSlE3dk8tMlpkQV9QNlkxTjZ3UkVzeWFrM1hac0dEdW01dU1HRTZFNzhhTjZwUDVCT29uU3ZSWlp1VEJoSHdGNjhVNHpsekVIa0txeGViRVJyalpNMndiX1BQVGpPWi1KajBUNjdRY1dDYjFnMmVsRU43SlRfZjNjX2lhd1QzaUUtRmJEQXkxeXF2T256bXdyU2lPVQ?oc=5",
+   "summary": "FDIC Chair Urges Congress to Clarify Agency Role in Uninsured Stablecoin Bank Failures TradingView",
+   "published": 1796086740,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796121654,
+   "id": "1423cee2423e1515",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23de8305c469bd0c": {
+   "title": "Sberbank Launches Crypto Wallet for 100 Million Customers - Serrari Group",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFdrMVpJZXU0NGtYaWpyRVY4TXZZUWNhUXg1ckZuSkNObFJrM2EyN2R0VUhKOFRpX3NHQ1Y2Q2hkcTFMdWJ2ZkR6MVJmN0lRYld2R3l3N1RkOHEyVFhjV0hHcFdna0ZSWkRkbWIzN0lkbmlyMTFqbU5SZmx5OEFmaEkxVUt2Yjl4cHhJ?oc=5",
+   "summary": "Sberbank Launches Crypto Wallet for 100 Million Customers Serrari Group",
+   "published": 1796112804,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796121654,
+   "id": "23de8305c469bd0c",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
