@@ -8607,7 +8607,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bcb33e9a7cb62142": {
    "title": "Nasdaq 100: Can Buyers Extend the Rebound as Fed and AI Risks Linger? - FXEmpire",
@@ -18799,7 +18799,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19ecf67cc1c26fdc": {
    "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com",
@@ -31005,7 +31005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -32007,7 +32007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32199,7 +32199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d54065618c16b38e": {
    "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
@@ -32271,7 +32271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -32367,6 +32367,235 @@
    "macro": false,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "4a425ecf48afb4f5": {
+   "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5",
+   "summary": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796057708,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "4a425ecf48afb4f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "213463ea28c6b25c": {
+   "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QbWZZODNWaUJXRTg0MmE1XzNOSDR4VTZUem93Qk1INDg0dmYzZFYxS2g5WEd4QjlnemJ4cTFCb016RmZrRi1WSUU1U0xHY0Iwc0YtelBnNFlEcG1PMndtNmptdTkwWW9wZl8zeEV1emU0MjU1?oc=5",
+   "summary": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 Businesskorea",
+   "published": 1796085602,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "213463ea28c6b25c",
+   "score": -0.834,
+   "words": [
+    "drop",
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d775aa550f18b69d": {
+   "title": "Bitcoin Plunges 24% in November; $5.8 Billion Flees ETFs as $350 Billion in Market Value Evaporates - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGTnl1QUhUVWRzMFNNUWtqZGc0SXJxVVVhM3NmTHFITWV6MHpIaUN0WGpWZGVqYmVpQ2NXWTRMLVV0MXJscjBHWDV6YzAwZUtYSUppeWxna0FYa1JSZnJkaC1GQmpaSmVHd0NSNXFIRTYwYWxrd1E?oc=5",
+   "summary": "Bitcoin Plunges 24% in November; $5.8 Billion Flees ETFs as $350 Billion in Market Value Evaporates BigGo Finance",
+   "published": 1796085300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "d775aa550f18b69d",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16326e9afd7b0ae0": {
+   "title": "Weekly Recap: Equiniti deal and tokenization expands to Aptos, Ethereum - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHpuNDBWN05GSGtjV3lTN1VIU2VXakZwQmVwUjRibGF1SWFJc1JjOEtNMU9LdVUzbmpWd0ZCNFZ2MmFGRXJwOFVyakQ4RGRCNW5UdHlIREJ0SEtvTU5JTDBhUk5iTWhVd0JtZXQ4YUxxX3NPdnJpTG1jS1lfYmRPREsxWE1PbllRSDRwZUlibndidnV5LXJxYkxQdWJ6R0MxRzl2WDJLUTk1RG1CWmNGN19pODNRb2FRRUt3cndXOHk5cGQtTGpZTFBOVQ?oc=5",
+   "summary": "Weekly Recap: Equiniti deal and tokenization expands to Aptos, Ethereum TradingView",
+   "published": 1796036400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "16326e9afd7b0ae0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b6cb0328b79b550": {
+   "title": "Solana's on-chain activity surges with record s... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2RxQmMzYmg0YU1GYVJEZnpsQ0ZXbE1Vel85Z3VVNWt4dEU1c1dIUG05ajRCOGwyeXVZalg2Y1FSZC0xS2Y4VXpVeFprMmEyeFZhYllIR2k3ODFxY2JXUUJ5NjFnSW9zMW9VRWpXZ0t5NDZOS0Y3NVYxbzJPZVpQRFlqRVcxT1FieXdOOGI0WlBqUnlzclBwR1pXZFl2SmR2NlNr?oc=5",
+   "summary": "Solana's on-chain activity surges with record s... Pluang",
+   "published": 1796088453,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "8b6cb0328b79b550",
+   "score": 0.929,
+   "words": [
+    "record",
+    "surges"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ede12fafea380947": {
+   "title": "Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTThrS1ZzYVhBSm5JeDhWYjJ5REpEZzF3QWlJaHd6RWU5ejNVQjI0cVVSNndmLU5XcVBJZVlDYmI5S2IxT0h1ZXRYS2o4VmlXX1AtM1lQLXhWaUN0aENlQlY1cUtjY0lVR3hXZXNETUVuM2tKMExuLWxQSlhWcUVYUHhVN1FpVW1lU2U0MWVETWxfQWZhcUE?oc=5",
+   "summary": "Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. Pluang",
+   "published": 1796088453,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "ede12fafea380947",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "278ee8d8178f20ed": {
+   "title": "Anza releases Activation Update detailing Solan... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUlwZ1VyUzlXdlVJUnNmcW9GeDJQLXZlUUFZdHJoUDBibUZTdzRvRlVQM1o3dC1DcXZQYjQtMUNpYXVGY182ejNBRWYyRWFEX05iUGxuNnpHN2xCUGo2aExSUUtsS0g2cDNubnduSVUxYURQcGZaOHg0elYzSEk0ZVN5dVNJUmJzencxcDdJaw?oc=5",
+   "summary": "Anza releases Activation Update detailing Solan... Pluang",
+   "published": 1796087767,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "278ee8d8178f20ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9774bae40f1af6a2": {
+   "title": "Crypto exchanges held over 90% of Bitcoin and E... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzl5WHZKV2oyd1AxU3BLSFJ5WWRHZUl0Mkw5Qy1ydDdZZjdvd2Y5N0JvdUNhd0FqNDROVWNzbWo5OGY4OU1CU2VYbnBRN0lNN1BicFNRWi12b1dUTWRlczhBNjQ2dWJWbGxtb2I3a0JKdG52SzFJUTNrX3ZoNjJVSE9WUUlmSUFsVjdOcElFenRSaWE5RXNvUTliNENZNF9hcDBSOG0xZVU?oc=5",
+   "summary": "Crypto exchanges held over 90% of Bitcoin and E... Pluang",
+   "published": 1796088947,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "9774bae40f1af6a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16c5ddfef6a0f3d8": {
+   "title": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBidTlSUGlCLVNwN3YtMDg3NFN0YXhfTExQeVZ6d1VVUkx3bEtmZ2I3T3NvZS1ZaUNKX3FIcllIb3lDUXk0R3p5Z0p3TjJPeHZoaTZZZFZTYw?oc=5",
+   "summary": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval Cryptonews.net",
+   "published": 1796021914,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796089254,
+   "id": "16c5ddfef6a0f3d8",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "650a21ab7f78c9f7": {
+   "title": "Dollar hovers near 20-month high ahead of US labour data - WTAQ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmpua0RKZEsxMzJ4RWVCQ0hjTG5aaDE4Q3ZtSE0yYTYyVlhTLUNDMTQyMmh4NTBTOV9WaktYOWVKQkN6U21VZEZadl9zQlgzblBEMWFBaTFOUGlYSlk4NTVReGd0aW5wZERCelRFWHZzblVBMTBfMEJhdkVHVlZiV1FnTHN4T0ZQLURmVjRR?oc=5",
+   "summary": "Dollar hovers near 20-month high ahead of US labour data WTAQ",
+   "published": 1796089087,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089254,
+   "id": "650a21ab7f78c9f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81d3c40efe55d7e2": {
+   "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWg5eTF1dTNFYk5pcVJTREltTVdIT2hmM1RvZVl0T2xhRFgzZXhCZUROdmNpWGdDVVpPOWtkNFg1XzZrYWxSSEZwOFd1aGtlQy1hZ2JDSVFHZ3pKR1c0a2pGaUpPNV9aSWhPRXo3SGVsMEZ0azFiOTgzUWhGbmdXVU9yNWc4RWY2NTRTV0NJTG81UkJEVzFnUm0wT29jOURBcEVjZzhxbEZBcFln0gGyAUFVX3lxTE83NDFJdWZJbHFkd1B5ZVRMMk1xSDVNWkRhdU5rWWQ5cDR5eWE4RHFveFFRRHJRUTlia0ZVRGFTZ0VBWXNzbkU5M1UybGEybW9jTlRIc2lLc3A1ZmxINFYwLXNsM3JnaEdXQzFiWXVFOGI2TEJIdXdhNElkYndIRXVDSEN5aXBPTmhUaE92OC1kdHJFSmZCUkNGaDMya2Nibk5ibDFsaVNpcHdoVFZxZXNXN0E?oc=5",
+   "summary": "Global Central Banks Hike Interest Rates Amid High Energy Prices Crude Oil Prices Today | OilPrice.com",
+   "published": 1796086800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089254,
+   "id": "81d3c40efe55d7e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a4b889b7339ad05": {
+   "title": "FX Market Summary: 3.3% Core PCE, Fed Hike Bets Lift Dollar - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGVzZzVfQjFGdU9DdzNYYl9CTmZyMmd1Q0M3U0RIS2xGdGxwV0FNUmtKcHFDOVlRRkxTRE00WTI5LXZzWlEya2Rvd3JJZ2dJdmQtWFBObDJWTGtKcDVrY3pxOWR1VG5pMWJLSXZ4OTd2a2lJcWdWTkZPaEladC1wN3hFcXFLRE1aSThYZXJMR1F5OVNMenFrdUxmSXYxT0tqTWtDdml2QzBORkV6SFhOUnd0d3VSLXE2MFlzZw?oc=5",
+   "summary": "FX Market Summary: 3.3% Core PCE, Fed Hike Bets Lift Dollar FinanceFeeds",
+   "published": 1796069595,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089254,
+   "id": "9a4b889b7339ad05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
