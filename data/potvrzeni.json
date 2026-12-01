@@ -102,6 +102,30 @@
    "until": 1796163058,
    "status": null,
    "trades": []
+  },
+  "SOL-short": {
+   "coin": "SOL",
+   "direction": "short",
+   "since": 1796164854,
+   "until": 1796172054,
+   "status": null,
+   "trades": []
+  },
+  "XRP-short": {
+   "coin": "XRP",
+   "direction": "short",
+   "since": 1796164854,
+   "until": 1796172054,
+   "status": null,
+   "trades": []
+  },
+  "ADA-short": {
+   "coin": "ADA",
+   "direction": "short",
+   "since": 1796164854,
+   "until": 1796172054,
+   "status": null,
+   "trades": []
   }
  }
 }

@@ -82,25 +82,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a545a9a1315f32eb": {
-   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-   "summary": "",
-   "published": 1795991820,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "a545a9a1315f32eb",
-   "score": -0.38,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3272,25 +3253,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b64fb5d963701f2c": {
-   "title": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGZVT1lEYlBGWWJudGpqVVFURlVQM2tqaFJwQ2lhYWphb2x3NVJXa0tXTkVwcjRQMFY3QnQtajhRd09HWHdlUm9XdzlwMVZrdk12VGsxb3pSNk5fU0hpVlB3dUpidVhKNGJhRlFaRWwtVE1NX1F2bUQzOWNSSlNNUm9SRU5UemRaQlE2TmJNZkNMQ1lrVDZlU3F6QTFRNkdTSmltOE53?oc=5",
-   "summary": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF Bitcoin News",
-   "published": 1795992000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "b64fb5d963701f2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a4102386dc5c252b": {
    "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUpVY0xtcjdCcFNTZFE5emRXQW5jWXQyM3VEU0xFWnVRdzVVVkNDZjJQU0V1NzA0d1ZIMjRpbjdhVEt6eWdqSkgwMG91Z2lGUkRjaGM1V0xKREVNejFaSzBWVHVFRGtacmJrZldQbWdMVlFiSXVIZmlnUlRiUlB6ZVNHeUFSenNtVEZxcUZLZVp3NzlFVUxfNjc3OERoY2NPLWt1VnNsU05CREhUeFV2UzI0TkFKWjl5aElSWm5ZT2VQWlZBTkZ3ZDhQSm1uS3Niamc?oc=5",
@@ -5193,23 +5155,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "972e4849c6905430": {
-   "title": "Telegram's Pavel Durov Faces Another Government Clash - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEVTlPV0t4VzNJM3NTWjZkT0dOVDFiMnVndWhIbVVwN1p4MTBPdDhheHRYam51bTdlWlMwTEVPQXVwODlSb25DQ3JOR2w2dzdfdHZKSEdmNHktbzM2QWEyQUhTUy1lanRKTDFBOUpB?oc=5",
-   "summary": "Telegram's Pavel Durov Faces Another Government Clash BeInCrypto",
-   "published": 1795991725,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "972e4849c6905430",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -27305,7 +27250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "074705a30af361e8": {
    "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
@@ -29923,7 +29868,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fc376424d3af484b": {
    "title": "SBI DigiTrust becomes first Japanese validator on Chiliz Chain - Crypto Briefing",
@@ -30137,7 +30082,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "0a38ed451b188a30": {
    "title": "Solana’s $300B valuation bet: Can tokenized stocks deliver Hougan’s five-year target? - Cryptonews.net",
@@ -30347,7 +30292,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0c7ebc4e9d34df7f": {
    "title": "XRP price at Nov 30, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -36519,7 +36464,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "5322b69f072b7cd2": {
    "title": "Ethereum Price Rebounds Toward $1,700 as Whales Add 18,600 ETH Amid Extreme Fear - The Crypto Times",
@@ -44049,7 +43994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "87e59b1f5c87a43c": {
    "title": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato",
@@ -44233,7 +44178,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "14590f1acb713dbf": {
    "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
@@ -44557,7 +44502,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f5a57bd315b88983": {
    "title": "Ringgit closes lower against US dollar as markets brace for possible Fed rate hike - Malay Mail",
@@ -45917,7 +45862,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7cdfa623f5aca788": {
    "title": "What three Fed hikes by March 2027 would mean for Gold - FXStreet",
@@ -49739,7 +49684,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca79bb96c3701f7a": {
    "title": "Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT",
@@ -51603,7 +51548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0397b9937dde37a2": {
    "title": "Dogecoin price on Dec 1, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -51663,7 +51608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cef1740820fee751": {
    "title": "Jensen Huang Publicly Admits to Multiple Affairs for the First Time - Business Insider",
@@ -54567,7 +54512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ec8712810ca6af83": {
    "title": "Blockchain Association Policy Summit Puts the CFTC, OCC and Congress in One Room as Crypto Market Structure Stalls - https://genfinity.io/",
@@ -60817,6 +60762,177 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "386ee25aa5c7f8d8": {
+   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+   "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+   "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+   "published": 1796164563,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "386ee25aa5c7f8d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c18aa8cc0f39990e": {
+   "title": "What Could $500 Each in Litecoin, Bitcoin Cash and Chainlink Be Worth by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ0ttXy05QmdTZVVHWkFUYWR5bHFXU3NRN0hoaFllUU9VYnE3YkNOV3VSUlNYMVV2TURKMmw0SWpkWEJCeFQ1YlgtNnBhWUxZbjRvb2c5bW93VXlnU0pYWGNGbTV5VDlneVpRcEQ2aEt1aXR1TGdoMmZKUlI2VGVZSDQyM1l1MUNMaTRDaU13Z2h5QXl4NUNqdmVWbEhkQTc2ajZnUXdIaUpSUjZTWHhuZFhacEpCSkU1cVVBQ3ZOQzNHNUFfTE9lWHVqazJtX0E?oc=5",
+   "summary": "What Could $500 Each in Litecoin, Bitcoin Cash and Chainlink Be Worth by 2028? 24/7 Wall St.",
+   "published": 1796164260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "c18aa8cc0f39990e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LINK",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "497b67c930077daa": {
+   "title": "Ethereum RUB (ETH-RUB) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SRTRPMjFxWlhwSVZBU3hBSTU0bE03a1ZDcGtFeWVSVVN4SVBWNzBrUF9ES3dvQTdQQW5VYXBGWVpjbUZrM0FRb1pmbUc5YXY1QUtIVVlXUkx2blBhdHE1aVJROUMzZw?oc=5",
+   "summary": "Ethereum RUB (ETH-RUB) Seasonal returns chart Yahoo Finance UK",
+   "published": 1796153578,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "497b67c930077daa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dba5ecff55adf2bd": {
+   "title": "Could XRP Ledger Lending Lift XRP Above $1 by Year-End? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVEJGbVNudXdZY3FnLXpEN2d4MVdrUDVqSVZrSmI0SnFNTmh6UW0yUFBXa1lpeGJYbTZKMHBfcjJ3Yk1MT294aU1BRElRWkRGRHRnVTMzRXdsQy1mOUNhYXQ0bkNKZ1BERU9MSlVEaWFzSWgxa3RGWV9CcUdsVG9SWmNJNlpzai1aM2VhSUJYRVZIZEJ4WVI2QUF3?oc=5",
+   "summary": "Could XRP Ledger Lending Lift XRP Above $1 by Year-End? Yahoo Finance",
+   "published": 1796141005,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "dba5ecff55adf2bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9331bbba043da012": {
+   "title": "XRP’s New ATH Is “Inevitable,” Analyst Declares as Years of Accumulation Set Stage for Explosive $10 Rally— Here’s Why - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONDA4VTduRDJMRk02d2hJdDNRYVY1RlhCTngxQkFQOXpFX3RpRU5qUFJGcEN2enp1RDNoS0VuQkFweGJ5UFFjU09lV3AtSHFUeWxhNndiSUtHbnZ2WFRUQWE2UTV3Y2REQXE4S2VrdDNRYzFDY1FSYTZLMmhFaWRxazlpZkFoWmppRWlESnVoX0dvY2tENFV0WjVEcmU3eGcwd2dSQ01reDF2N1llRHlVRHhHSkI2aHJBQjFZdkRNWHFqcEN5RXpNcXdiUkZlS0RTNVRlSUxtOXh6ZHlRVFlNRGJPZw?oc=5",
+   "summary": "XRP’s New ATH Is “Inevitable,” Analyst Declares as Years of Accumulation Set Stage for Explosive $10 Rally— Here’s Why CryptoRank",
+   "published": 1796163986,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "9331bbba043da012",
+   "score": 0.992,
+   "words": [
+    "accumulation",
+    "ath",
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e56d5427c19412e": {
+   "title": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zLWhzelpvZUhLMTRSalZMSDVmOHZaTjJaSnR5WnBKeHJJb3BjSUYtZUY0TE1GV291RlRHZEZBc2JUY3RrMUVKWS1WMXlEUUNBdGNoMW14RUlhZw?oc=5",
+   "summary": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) Bybit",
+   "published": 1796083200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796164854,
+   "id": "8e56d5427c19412e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c053f46fee70668b": {
+   "title": "US Senate Banking Panel Unanimously Advances 2 SEC Nominees Picked by Trump - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aa0x0cmMzeHN5Uk84QUhBWGdpOEFhdnRnMXI2ZE9VRzR5MkhQUW1WazR0d1NfYnVjSkU4WFl0Y1lHMmZtREZKOVpiYVBTRG9UQjdCRw?oc=5",
+   "summary": "US Senate Banking Panel Unanimously Advances 2 SEC Nominees Picked by Trump bloomingbit",
+   "published": 1796158252,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796164854,
+   "id": "c053f46fee70668b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ffa746c2c3db4a72": {
+   "title": "As the Fed gets set to hike rates, auto loan delinquencies are at record highs - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTN6NWVCcDFvUkM2WlBkZ09VQk5PQ19INGZTUFA1Wk4tXzhQZWtqeTJucWdHTVJNS3ROUExwaTAzSElpUXphSjhlcHJjY3pUZWVNNDlRZlplWUJRWGpXQ1p5TUFqTGZCeXRmR3RsUjd1MzE3aVJUMnYzcF95ZERDOGxmMVVMbDJ2Z044Tk9FWDRWcG9teG9SVDVCSnlCN2lYcFJ3LVJleEh6NFlaSUFqeEdmVnk2ZE5oaGlyREVPaUxnUQ?oc=5",
+   "summary": "As the Fed gets set to hike rates, auto loan delinquencies are at record highs FXStreet",
+   "published": 1796164152,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796164854,
+   "id": "ffa746c2c3db4a72",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2aa6e9cfd9ecfba1": {
+   "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5",
+   "summary": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists Yahoo Finance",
+   "published": 1796127715,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796164854,
+   "id": "2aa6e9cfd9ecfba1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
