@@ -16,15 +16,15 @@
    "risk_usd": 40.38,
    "notional": 2918.15,
    "entry_ts": 1796084460,
-   "checked": 1796086254,
+   "checked": 1796086886,
    "reason": "„Cardano partners launch free open-source tool t... - Pluang“; sentiment ADA −0,04 (15 zpráv za 24 h); trend: cena 0,1470 $ nad 50h průměrem 0,1439 $; RSI 14: 65",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.42,
-   "last_price": 0.1471,
+   "unrealized": -1.57,
+   "last_price": 0.147,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -177,6 +177,10 @@
   [
    1796083285,
    2019.24
+  ],
+  [
+   1796086886,
+   2017.25
   ]
  ],
  "next_id": 4,

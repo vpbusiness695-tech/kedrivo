@@ -5202,7 +5202,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1e71cf4d7022a4e1": {
    "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - Yahoo Finance",
@@ -12970,7 +12970,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ed690c717f3f048c": {
    "title": "Nvidia Stock: Congress and GTC Collide This Week - The Globe and Mail",
@@ -31899,6 +31899,65 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "28883c3b34545333": {
+   "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+   "link": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
+   "summary": "On Thanksgiving Sunday, CME’s 100-ounce silver futures were available while Hyperliquid’s own order book helped set the mark used for margin and liquidation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796086242,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796086886,
+   "id": "28883c3b34545333",
+   "score": -0.291,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa16e62f51f21303": {
+   "title": "Stablecoins on Solana drop $1.81B in November a... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdElsd0ZVLUhweEg3cnZ4bEpLeHJWMndUS2h1eG93Z1kycHV3SWxsOXdtTnFYUkpUZ2paLUtydEFJUVRGcFpJWjBLS3drb0h1dlp1Q09ZLVk1ODFlWG9mSkZ2MnZVRG9tbWJoZGlnS0c4NmpQb3pNX0EySXZqSnc3Y1M2cklUaXVVTlE?oc=5",
+   "summary": "Stablecoins on Solana drop $1.81B in November a... Pluang",
+   "published": 1796082326,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796086886,
+   "id": "fa16e62f51f21303",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e1ce10ee342de64": {
+   "title": "Key Developments This Week for Bitcoin and Crypto Investors - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1llMGZhYWFOUVdwcHNiallqbTVUN2g0VkVGc1REekVuZEdKMHFsT3Vha2JBdkhQZkg5M3BaanE4MU5BWG9mdDM0WmhSbE1GV0N0UHRweXE1Wno4R191SzAtd2JrLXVwQWkwMXZYRDB6dXJjR0xsWjRKR1c1MzBIS20zSURvb0xyNGFVMDVWREJaOGJtSGtlUGExeVhxR3pMUzE4?oc=5",
+   "summary": "Key Developments This Week for Bitcoin and Crypto Investors Koin Bülteni",
+   "published": 1796033535,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796086886,
+   "id": "7e1ce10ee342de64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
