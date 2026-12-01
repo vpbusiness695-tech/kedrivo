@@ -2,58 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 8,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.059208,
-   "sl": 0.05843991471805275,
-   "sl_initial": 0.05843991471805275,
-   "tp1": 0.060360127922920864,
-   "tp2": 0.06074417056389449,
-   "tp": 0.06074417056389449,
-   "qty": 12326.459853122558,
-   "qty_open": 12326.459853122558,
-   "risk_usd": 10.48,
-   "notional": 729.83,
-   "entry_ts": 1796106676,
-   "checked": 1796135481,
-   "reason": "„Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap“; sentiment DOGE −0,05 (14 zpráv za 24 h); trend: cena 0,0592 $ nad 50h průměrem 0,0583 $; RSI 14: 52",
-   "quality": 95,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -6.83,
-   "last_price": 0.0587,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
-   "fees": 0.364913,
-   "slippage": 0.145965,
-   "funding": 0.054141,
-   "funding_ts": 1796112000,
-   "trailing": false,
-   "atr": 0.0005120568546314958,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.7 ATR"
-    }
-   },
-   "base_risk_usd": 10.48
-  },
-  {
    "id": 13,
    "coin": "LTC",
    "direction": "short",
@@ -68,15 +16,15 @@
    "risk_usd": 42.57,
    "notional": 3449.77,
    "entry_ts": 1796131871,
-   "checked": 1796135481,
+   "checked": 1796136050,
    "reason": "sentiment; sentiment LTC +0,02 (0 zpráv za 24 h); trend: cena 43,20 $ pod 50h průměrem 43,46 $; RSI 14: 39",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 23.94,
-   "last_price": 42.87,
+   "unrealized": 19.94,
+   "last_price": 42.92,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -725,6 +673,64 @@
    "gross_pnl": -9.34,
    "pnl": -10.69,
    "r": -1.0
+  },
+  {
+   "id": 8,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.059208,
+   "sl": 0.05843991471805275,
+   "sl_initial": 0.05843991471805275,
+   "tp1": 0.060360127922920864,
+   "tp2": 0.06074417056389449,
+   "tp": 0.06074417056389449,
+   "qty": 12326.459853122558,
+   "qty_open": 0.0,
+   "risk_usd": 10.48,
+   "notional": 729.83,
+   "entry_ts": 1796106676,
+   "checked": 1796135481,
+   "reason": "„Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap“; sentiment DOGE −0,05 (14 zpráv za 24 h); trend: cena 0,0592 $ nad 50h průměrem 0,0583 $; RSI 14: 52",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.0587,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
+   "fees": 0.725092,
+   "slippage": 0.290036,
+   "funding": 0.054141,
+   "funding_ts": 1796112000,
+   "trailing": false,
+   "atr": 0.0005120568546314958,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.7 ATR"
+    }
+   },
+   "base_risk_usd": 10.48,
+   "exit": 0.05843991471805275,
+   "exit_ts": 1796135940,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.47,
+   "pnl": -10.54,
+   "r": -1.01
   }
  ],
  "equity": [
@@ -806,14 +812,14 @@
   ],
   [
    1796134260,
-   2134.68
+   2126.97
   ]
  ],
  "next_id": 14,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796135481,
-  2134.68
+  1796136050,
+  2126.97
  ]
 }

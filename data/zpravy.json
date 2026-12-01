@@ -11841,7 +11841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "96a8277931c39a95": {
    "title": "BitMine Immersion holds $10.9B in crypto, mostl... - Pluang",
@@ -25083,7 +25083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3b6305a17998ca27": {
    "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take. - Yahoo Finance",
@@ -29793,7 +29793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d70aad8e78c23e0e": {
    "title": "US Senate Agriculture Committee Advances 2 CFTC Nominees, Sending Picks to Full Senate - bloomingbit",
@@ -48974,7 +48974,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c15f02c3277aea87": {
    "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - Yahoo Finance",
@@ -49636,7 +49636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "803346d3f79b8772": {
    "title": "Bitget Wallet integrates Solana trading rewards program into mobile app - Crypto Briefing",
@@ -49825,7 +49825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7b627ae45e820b2": {
    "title": "Ethereum Researcher Says Anthropic's AI Finding Vindicates Bitcoin's Bet on Hashes - Moomoo",
@@ -50330,7 +50330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1ce288389a8a3e73": {
    "title": "Bitcoin falls back below $61,000 after a morning rebound",
@@ -50558,6 +50558,427 @@
    "words": [
     "up"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9eb2d40d31b98b63": {
+   "title": "The Bitcoin Pivot and ProBridge Announce Strategic Partnership - CU Today",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDdyYjVuZ3FWeWtFMUd3amR0Tm56ZklzTUM5SVFPUjFOVGxFN3NSSFdfXzdVVEJQcE5YUi01RlJpVENOSWdNS3lpaFlNZ3dwUzRaMEgybDQ0OG5uREdHTlJobTVlY3ZfZGZPSzA2cENENE5wb2lVcThVdWg4SlMtMDZ0TVVwY1FiM1VMemNfU01RckZfcElER3AwdWo4ZlVN?oc=5",
+   "summary": "The Bitcoin Pivot and ProBridge Announce Strategic Partnership CU Today",
+   "published": 1796134845,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "9eb2d40d31b98b63",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "decb172d1bbd9c9b": {
+   "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85T0Y4OXhMVGpkeG1XcTlwbDJtdjdpYklQNFBxUU95QzhLczEyTlR3aV9odFJpdmNxTHExTUEzZ3V0dnMxc0hOS1VTUUNQMzF3SkVJcHNldFVKWlBLNElWWHhvMlhkcGxKZGZhbFUtQkMxbnF2Y3c?oc=5",
+   "summary": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites Bitcoin Magazine",
+   "published": 1796135566,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "decb172d1bbd9c9b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6db5141fad8a0dd3": {
+   "title": "Bitcoin Bounces Off of Lows and Back Over $60k -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVpYM3B6cFVabUwxVGNMaDk4eHBPTWhXYTBxam5pa3VoQ091dFlmSVk2aV8wWHRMYkdhS3lQcXExX3AtaE5xalpyUGp0QTBEUXB6cUQ3b2NuNlFmSTlxMXFOVlBaSGxsTWFYeUpUMDVfSFZBcmFhWVFwdlZ1Y2VyWmN1T2J1ZktaaVBZdkFmVkhTdTJtVXFCZnNPbGE?oc=5",
+   "summary": "Bitcoin Bounces Off of Lows and Back Over $60k -- Market Talk Moomoo",
+   "published": 1796135939,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "6db5141fad8a0dd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9c831357a6d0720": {
+   "title": "Bitcoin Close to Bottom, 2027 Will Bring 'Fantastic' Opportunities: Standard Chartered - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbEhCdmF3OE5aU2JuUkNoQ0RZZUR5Mm9ZMTduXzdMWGZ4d1FVUDdxSDg2N0JfbXBuNEhLOXR3Zk9Sc3VRNUlKeWZuSHBVRDE2cG5SZE1mQ2JpNDdJX3ZxNUt0ZEdmTHZvMElGSC12VFFzX0FpdXg4d180OFJlRTcyTV9ndllmU09aTV93UFNybElYcFE4d1owUTBHZ1ZpbnFPQ2xhZE43cE1TbkJoRlRoYkNaN2tUaTFENTZpZnRBSFdBMU5ENEE4enhzVUxPNGhaOVdtMm1fZWJObEgy?oc=5",
+   "summary": "Bitcoin Close to Bottom, 2027 Will Bring 'Fantastic' Opportunities: Standard Chartered Benzinga",
+   "published": 1796135647,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "b9c831357a6d0720",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1606d6dab0492a36": {
+   "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc0psVzJzUU9iR1lQM1JkSFhBYlNUaGRKdjRyblhBQUt6VXRsWnc4ZlIxZllSODgzU0RXa19lVjZYVnZudVFmTzJQeXNfQmpvLXNUbEJpUGVsVERuTE8wNjJkS1lodVdaZDR3WFdRV1I2bVBzcnFlZ1NJMEhJQjlOU2RQTTFnNVZseDFsMXdiYTZVelExUXFEb25qa3JPVWlrRkg1R2JXaS1Yb05ZMEFuNFhSWkFnTlJ4dEdaNktaWU5VWHFjSFM0Umg2SmJ5aDU1UUlXNlAzLURWSFF5Y2NFdQ?oc=5",
+   "summary": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million The Block",
+   "published": 1796134740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "1606d6dab0492a36",
+   "score": 0.588,
+   "words": [
+    "rise",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e2d4da4c8c77822d": {
+   "title": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG1SUjdjUHFWZ0lPTUJhVzFpOXZDSUl4OFE5a1F1Y3hjVzJPTTROZTBpajU1dE1OLUVTNWRUUWw3WXF2QlRkRWROaWlWTUNHZjBkRHNrd0l6YVlzbFktNnZyYkpBeEZWTlBCM1BwNjZWZjE3SHNJWFVxcnFydEc0LTV3NlQwTHVxT25DbnFValU0cW9QblJqWW1WX1dTSHU2Smc?oc=5",
+   "summary": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease Investor's Business Daily",
+   "published": 1796135160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "e2d4da4c8c77822d",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb395328b2e7a708": {
+   "title": "MARA Sold Bitcoin to Help Buy a $1.5 Billion Power Company. What Shareholders Actually Got. - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1QtVEVDbkJvMVhRaEM0TjFpSnVUaE1YMkVBTVE3NTBlUllDTVBIQy1lRFNidHVrdjRwUmZjWU5MbXJWdmwyT04wUkwwTzJyTURtX2Q1QmFBSXBwakIyVVJTYXV1dDFyVDRCcG5EbzFXc2loTlFaNjZQdjRmLTNxbmhYaWRlWHcwb19fMHBpc0NoRFNnSE54WGJVZEt6YnMxVWxpMTJWQmotNGlLLWw3dDRGSUVNM0tRN0tpeDh4anFwX0ZWS2dCbWFING4?oc=5",
+   "summary": "MARA Sold Bitcoin to Help Buy a $1.5 Billion Power Company. What Shareholders Actually Got. 24/7 Wall St.",
+   "published": 1796135640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "bb395328b2e7a708",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49ef9175ed1dde8b": {
+   "title": "Bitcoin’s 23% Slide Signals More Year-End Risk, Bloomberg Strategist Warns - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGa3NYelZiZHNRY3pzclBVRE1CalFQWklaRGxvX0VFRmZSVlVFbUVYcXI0dVhWS3lRbnV2eUI3V2MwMndWc0NCNjZibTJmTHRPXzZWcUI0NENrZ2NLV1Btb1l0WU80N3d3QzRxMl9MTTV4STlkRE83N1ltRVhrUQ?oc=5",
+   "summary": "Bitcoin’s 23% Slide Signals More Year-End Risk, Bloomberg Strategist Warns CCN.com",
+   "published": 1796135726,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "49ef9175ed1dde8b",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3a3aeb38df53ee5": {
+   "title": "Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdnNuOV9FNUJ1ZTVheXJRMlI5TnVlT2hWbzgwN2RRaTlNaEcxd083T1BiOUNWMXNlbjRYMlFjbU8wSjEyOUtaQ3RWWEFxdVVsU3JFV29XTFF1THlaTWgySV9vaU0yYmg5UndaeXdPWmJBSl9fLWxMT3FTdFk3ZEZFc3lzNVBUZWZQZGZMZWctaFJXLTZNMTdTRnBUMVJhclNHaTJWOEotRThwLXNUZjV6SjZWNUNmQnhDSUQ3eGxONVJWaFlMNElBdUZlZw?oc=5",
+   "summary": "Wintermute warns Bitcoin risks a drop below $60,000 as demand fades TradingView",
+   "published": 1796134170,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "c3a3aeb38df53ee5",
+   "score": -0.809,
+   "words": [
+    "drop",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba00ed66ff5aa3e1": {
+   "title": "Fireblocks cuts quantum-safe Bitcoin transaction costs to about $3 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3JjZ29xNFZsSXpYeHhuR1JTdXVDZ2w5SFNqZTM5dFJ2SXdjYmkwWDBzWU43N0prdF9ENGtQclZ2R1NBQjdmRTltbFRxWDJpNl9JeHc0b3NIRFlDTTB1RGFGd0lWSkdpNVd5X3JMWmQyZ1FPMmpLa2dZbkxvczlNRVhDMmhPdWlGQ1hsdTFyU0FXN3paaEVOaF92SXQ2c1BMN3dZLWpHZmpxWVJ0ay1RdUpsWDVDYlJBU3Z2S1JFbHZROEprN2h3WXpn?oc=5",
+   "summary": "Fireblocks cuts quantum-safe Bitcoin transaction costs to about $3 TradingView",
+   "published": 1796134148,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "ba00ed66ff5aa3e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad4d19bea090d9ec": {
+   "title": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDl6Yl9kRzVOa242MU9pV2JwLVJMQkdTN2hLLWNMZnpwZVBfRENoTDNEWmdST0htYk95ai1DT3R6SHRhV09nejZHd01BOERCdDJDS0pEQXdkQ21GRFpWMGdVc0dWS3J0SmJJd1dBUEtPOUF0OWFHeVB1RTNWdEtkQ1BLcm4xdG54VFp2WFJSY2pRWVhQTWUwbVJDQmxyZGh2bHAzY3UwYlBRcTdQMklONnF5Q3Bublc2cDJjTnlCemhBTEU?oc=5",
+   "summary": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists CryptoRank",
+   "published": 1796135648,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "ad4d19bea090d9ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "784c58236d05be12": {
+   "title": "BNB Chain Reaches $6.48 Billion in RWA as Stellar (XLM) and XRP Ledger Grow Even Faster - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHdiM3hrRzUtdl9hUmdudFFVMDc0cjVWcjVXQlAwXzlrcGtZWjFQUklhUEJqdnM0a2Z0d000ZUFzZ3U1Y0Q3bmZoUEpNZGJ5eFF6SENrS3ZqYURJMDVhSi1ZeDZJRmR4QVZhSGRGemRiTnJYeVR1Q3l6eWpKRW9MZmRRQXhBR05aSWY2T0JSZURiSjZ6VzNCdldlYWFkU0lzNkJZTVVBbE9KeExsa0tEaWsxS3JHZ01iUkh1Qjd4bUk4bUFIYTAyZk5HakkxQlJDd0hIdGJYZW1BZw?oc=5",
+   "summary": "BNB Chain Reaches $6.48 Billion in RWA as Stellar (XLM) and XRP Ledger Grow Even Faster TradingView",
+   "published": 1796133440,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "784c58236d05be12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "569046b407a29113": {
+   "title": "Technical signals remain cautious for Binance Coin despite CZ Binance confidence boost - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGZJdHBXTnVTbUl5cTJrWXZ1TGNXaU5ZMTQ0YUF3bmlDRHh4MDdZNUNCVnRJTG1UTF95X1pZQWV6Q242Rm1GYW5PT3VCVERnQjN2ZmpVSTQtY2F1R09fRl94UU9DVnIydDlzc013enRXQUFkQjJoYkpRU3poMlBDdUsxWkZuemRZX0NoVWFJc0hMUWJkYnhxYWdyRVhrMWZMc0E?oc=5",
+   "summary": "Technical signals remain cautious for Binance Coin despite CZ Binance confidence boost Traders Union",
+   "published": 1796135552,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "569046b407a29113",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56f26732cd41398b": {
+   "title": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR21jOTFHMWNMQkpFbDZHRjd5VXppOHo2M25GWmVpeEJkOE1SYmdUZWc1eGFsbDV4ZlFCcmZtdGx2X01GampvbnY2RXVYalp5b09GX3lleEtBcWhhcy1OWFZnMmlpOXpRdUxNdjliNTRuY3c1TjFMT0VRZHY5SDRqVmQzZ2tval9WY3FiOWtxTzB5ZXFTREhaS3JNTkppR3BFVGdTblFxQVNhMlIwZmtxNG9OZDRuNFBNUHR1bmZtZW9FYUllNnhxT0dTYw?oc=5",
+   "summary": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision CryptoRank",
+   "published": 1796051989,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "56f26732cd41398b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "355945f38f65df7d": {
+   "title": "Cheapest Crypto to Send: 8 Low-Fee Coins Compared - CoinDCX",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUpidEdLTWk4OEctdDloTS1yQTZ5QUFIaHpOeC1kRm5tRV9oal9mRDBxQnNOOGtnRndMZURUc2hkLTV6djBnTGpBMmlNb3FscEE0TEx1V3JwQl9ZdlJkTFZNWFZNTzA3bGJWSWxJNnVZajQ5S2JpZ056am16QndUaw?oc=5",
+   "summary": "Cheapest Crypto to Send: 8 Low-Fee Coins Compared CoinDCX",
+   "published": 1796126124,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "355945f38f65df7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e9ada1c6caee7b8": {
+   "title": "Uphold Acquires German Finance Firm to Target European Banks - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkg3ZjVFRVFKMXllbFdoZWpFcGJ6ZVZqWnhFck9seUhpOUtCSVN5Q01jLVhMTkhZd3VhcnpUdWQ0c3dDZHA0TVZvUnpiZENGRUlJYzY4Ql91UERmRXFpMXJBN2tTV2dmdS02RVdBR0xBYzRGOFllNGFRbHlaeGdUa1Yyc3JmMVhrQ185dHE2eWprVlBsSUYtUEJGdXEtMFFf?oc=5",
+   "summary": "Uphold Acquires German Finance Firm to Target European Banks Koin Bülteni",
+   "published": 1796131667,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796136050,
+   "id": "1e9ada1c6caee7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "028c773b40832b0f": {
+   "title": "Cayman-Domiciled Tokenized Assets Reach $1.556 Billion - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBTTU5Nm9ILTQyZzZPRGRrVHd1V1FpZVp2Uk9PVXB3ejBVdTlENm5nTm1KSXVkU3llZnA3TE56SnFydGZuakktcTlmY3Y0eTJpWGExZEN4UnU?oc=5",
+   "summary": "Cayman-Domiciled Tokenized Assets Reach $1.556 Billion www.tokenpost.com",
+   "published": 1796132510,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796136050,
+   "id": "028c773b40832b0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8935d09837037607": {
+   "title": "Quantum Computing Stock Jumps on Nvidia Deal - Schaeffer's Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVo3Tmh3Mm54eVM3ejlRcEV5UzFzcDBod3BjRVN4ZmtfTWZVQlVxUWxmMEtnejBvcG9FVHlTMTRBVDJfOGI3eG9iNmVBOUJnVWNwRDZGajEwbzJEY0diS1lIQ0VaMFNWR0ZfVDZoWHhyVlRnOHh1NlZzcXREQkZMdWoxbHVNN2FfcE9vZkdwUEJGSjJjQjB5Q0tRZGNkbjRDX1ZuekZR?oc=5",
+   "summary": "Quantum Computing Stock Jumps on Nvidia Deal Schaeffer's Investment Research",
+   "published": 1796134484,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796136050,
+   "id": "8935d09837037607",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87412f2d3316d2d7": {
+   "title": "Will Nvidia's Stock Take Off Before the End of 2026? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMy1tdnhORWtOa3c5TlJuRG1HandnQ3hFNkJMR2h4b0ZDMVZnODcyNmQ2b29xcU1MVktINVhyUzdDRmU0QkIwVVhVakw3YjY0c0NYSVpKcmRoQS0xRzVjMWhqc3RuVlR6Z3dndUp1R19TT1JialBvUUhISzltRmhyY1lmcm9DMmdIcDZjdTB1UDFHMno3UkE?oc=5",
+   "summary": "Will Nvidia's Stock Take Off Before the End of 2026? Yahoo Finance",
+   "published": 1796133962,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796136050,
+   "id": "87412f2d3316d2d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e0f0467caada4e47": {
+   "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3F1eTBfY3ZueGM5SjZsRGZzYjVuUzdWZjJBN09yQ25yb2Y4Rno4WmlfWmtXTXhmbENuaWM0MGtQdjRMZGdvTlZ0Y0hRLWI3aHJVT0w5ZVhLb0ZHUEZ2RUJpS2lmbzNhYWdZSXc5VnE5NVd3aC1zSmozWEFPNVpMQ2ZLVE94UUZlT3hWV3Z2ZmVpSmVNNUxwbEtMU2JQbmNPQ2hyN2UxTTg0S2d5R2VRLVhXbHVQY1VuUW9WM20zMldTNkp6M1R3Sk1mUFY?oc=5",
+   "summary": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC Yahoo Finance",
+   "published": 1796135729,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796136050,
+   "id": "e0f0467caada4e47",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a81ff9f09c022d47": {
+   "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG9mZmtVeTVSN1VQNHB4LWxFS3IxODR1YTFJSGlsSV9Sa2NJaEpmWGxaM3lXbmhGTlNKWG5KSmRSaUdtTDZmaGZPdWhxT0EzTl9LY2ZxdDNUNnlGRHZRZERiQ1ZwVjg3UG04dDlQRzJta09hRkpuaHRQRjBicTRJY0RlVHFEbng4R05jSFFMTWRjWFU?oc=5",
+   "summary": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges Yahoo Finance",
+   "published": 1796134549,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796136050,
+   "id": "a81ff9f09c022d47",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b581b66068efb725": {
+   "title": "Can Trump Save the Stock Market While the Fed Keeps Raising Interest Rates? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNDhTNG1sN1NnQzJQYkZPZ1NOSG1ZT1FoSnl0OGZHQkNaN3RyVVdQdnRYYjE3eGNQRGYzOFlhaHUyOXlvTERMY21IOWd5ZS1kSllDRFNQWEN1eHhlYkJ1MzVEbkNTWE1udzY0akc5SGR5bE5TSWRmRFNpYzAzaUw3cEZPQlo3WFpfYnExOTBvaVkyVEpmc29jNW9mc19WTS1iemxDOA?oc=5",
+   "summary": "Can Trump Save the Stock Market While the Fed Keeps Raising Interest Rates? Coinpaper",
+   "published": 1796134692,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796136050,
+   "id": "b581b66068efb725",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
