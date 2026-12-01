@@ -5550,26 +5550,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "6a88397c8a748abe": {
-   "title": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5",
-   "summary": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount Stocks Down Under",
-   "published": 1795969830,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "6a88397c8a748abe",
-   "score": -0.891,
-   "words": [
-    "down",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "7acec7b8ff9e344c": {
    "title": "Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets - Tempo.co English",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkZPWmM0alJtdXVQdTRXdXpyaUpZWXlGQTZhaFNmT1FUaXZSUHAyTWxua2NTMkw0T1ZnbnN0OGhnMTB3czZTN1BNTU9FS1JVLVpHblQyTWhuSXNUYVpZME9PM0xhdUpZTHI5WV8xOFQ0UWZxenNseGlscVpxdk1iRGI0MV9MMVlpcmphRU1MZ3N5bFk?oc=5",
@@ -21252,7 +21232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "04c23c25d36365b4": {
    "title": "Market expert analyzes Nvidia, Anthropic stock performance - Fox Business",
@@ -21890,7 +21870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "876178247ca33728": {
    "title": "Cardano price: Hoskinson predicts congressional scrutiny of crypto dealings - ad-hoc-news.de",
@@ -22511,7 +22491,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c3be6f6d33efed89": {
    "title": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -26344,7 +26324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6685137a073e69cb": {
    "title": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares - TradingView",
@@ -27597,7 +27577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8dd217a535f5ea10": {
    "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows - The Motley Fool",
@@ -30013,7 +29993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cda5485c32616995": {
    "title": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang",
@@ -36876,7 +36856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "8be3a85512efab8c": {
    "title": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? - Bitcoin News",
@@ -37899,7 +37879,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -38604,7 +38584,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -40166,7 +40146,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aa4af50e91a37945": {
    "title": "Binance Wallet to Discontinue Support for Zeta - Binance",
@@ -41107,7 +41087,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41124,7 +41104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -41699,7 +41679,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42742,7 +42722,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -44025,7 +44005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -44409,7 +44389,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f81fdbb6cd0fc6ce": {
    "title": "Rich In Nvidia? The Tax Is The Cheap Part - Yahoo Finance",
@@ -44824,7 +44804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -45123,7 +45103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4d4d23f2346f7caf": {
    "title": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46061,7 +46041,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2718eeb904ac25fa": {
    "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
@@ -47166,7 +47146,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "615974007858206f": {
    "title": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today - Yahoo Finance",
@@ -47664,7 +47644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2777d6eea1811367": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - Cryptonews.net",
@@ -48889,7 +48869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6f40ed8ee96755a2": {
    "title": "Nina Rong Announces Decision to Step Down at BNB Chain",
@@ -50214,7 +50194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "768d39cc2ee2fc9f": {
    "title": "Cardano founder plans to link SelûneCraft game to Midnight’s proof system; multiplayer features are not yet launched. - Pluang",
@@ -51493,7 +51473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6b55209255fc7b61": {
    "title": "Binance Withdrawal Issue: Update on Service Recovery - The Cryptonomist",
@@ -53235,7 +53215,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "be344655eed33a51": {
    "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Idaho State Journal",
@@ -53255,7 +53235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ce6a9759d799ff39": {
    "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
@@ -54010,7 +53990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ea168a036276b240": {
    "title": "Nvidia CEO faces congressional grilling after affair with alleged spy - Al Jazeera",
@@ -54066,6 +54046,149 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "bffd899372f59ada": {
+   "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+   "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
+   "published": 1796142559,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "bffd899372f59ada",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60d70c9f709d70a9": {
+   "title": "Inside The Community Racing to Port GTA 6 to PC",
+   "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+   "summary": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
+   "published": 1796142216,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "60d70c9f709d70a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "950dbf86370d5e04": {
+   "title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3",
+   "link": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin",
+   "summary": "Bitcoin Magazine Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 Fireblocks released open-source research it says makes quantum-resistant bitcoin transactions about 20 times cheaper, with no change to Bitcoin's consensus rules, using MARA's Slipstream to get them mined. This post Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 first appeared on Bitcoin M",
+   "published": 1796142300,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "950dbf86370d5e04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bc6db6e28c7be0f7": {
+   "title": "Waymo Picks AMD Chips for Its Robotaxi Driving System",
+   "link": "https://thedefiant.io/frontier/ai/waymo-picks-amd-chips-for-its-robotaxi-driving-system",
+   "summary": "Under a multiyear deal, AMD’s embedded processors will help Waymo’s vehicles interpret sensor data, plan their path and control the car.",
+   "published": 1796142068,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "bc6db6e28c7be0f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a602d8fba2d41472": {
+   "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkVrM2xVTzZqajMtNkExUElwMS1ZQks0VkNYUXNFVm9jdW9wbW1yT0U0eGVSa1NlSVpvNFp6bkxtU3NGTnlsQWN2WGNhMExjUnlUYzc4Ymk5R3gzYVAzcldEeTJhQ0k2MzVuV25Ca29jVHZYV0tVUzl0a0NvSk1MZFc3TkdaUjlkUVNTM0pvbHBWYU9TdTlFLUxaNDZGMXFyc3c?oc=5",
+   "summary": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders The Defiant",
+   "published": 1796141845,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "a602d8fba2d41472",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b2ee9d238f9c35e7": {
+   "title": "Binance Executive Moved Money Tied to Drug Traffickers, New York Times - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDlPVDl2TnVGQWg4Um1XT0lvMUdzLXc2LVI0WVM3MU9iRVV0bDZkYVhuSlFtdFFDVFZUU1ZTZWc2NGFEcjE3cy1BSU81WF9OeWJzU3hyYlowOWM4ci1FTC0wa1AyajVuWC1ubUtHVUF1ZHRoazRQT1pjRzBxdnB0SUpmMm1xb29pd21NRC0xbU1rM0w4VWc?oc=5",
+   "summary": "Binance Executive Moved Money Tied to Drug Traffickers, New York Times CoinGape",
+   "published": 1796132278,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796142676,
+   "id": "b2ee9d238f9c35e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbb236dda5546253": {
+   "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLTdDVWE4NlRkUExvN2wxaWNPbDRBLVRla2NsVzFUWnllX0M5dXNKZHBBaVI0UDhlZWF3QldKWi1iUE5vVFI5MHI0UlNVTDBCWjM2UnE4MVpIX3BEdVNuNmg4dWtPVnB1V2s2QWFsX1dSeEFEMlVZUk5iYll1Ung5QWpxa1lYZWJRWkJrQUUtVUlJeWpqM2ZqZnRfR2F3a1M5ZjJyeG5PWkpWNkFIQ05GcGNZNWRQNGwwcmUtWGExS3Fhams4cmVhUGNhM0QtOU9OdUltMTFzQUpwazVSY21iMVpXVlZyZGt4R0p1cmp4Q1ZKUQ?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) The Globe and Mail",
+   "published": 1796127481,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796142676,
+   "id": "fbb236dda5546253",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "174cfbe4f0ad710f": {
+   "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82VEd3dDZiRjRvMi1iZDdqSHlSWEhJbjA5ZHpaeVlZc3AyM19VWWlRUmJVT2s3cE9pU29rZFZfU2NhN2RwWWxtUWhEZmlXdWxmc3VaR2Q5d1FjZjdxTGxGLWhwaU5ZMzM5M0hUcEJB?oc=5",
+   "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off Sun Sentinel",
+   "published": 1796137664,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796142676,
+   "id": "174cfbe4f0ad710f",
+   "score": -0.588,
+   "words": [
+    "rise",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
