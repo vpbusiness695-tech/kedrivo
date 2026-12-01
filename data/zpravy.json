@@ -1651,7 +1651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ae1f334fc4d35bd": {
    "title": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
@@ -4502,7 +4502,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5da3fb39d85f7bdb": {
    "title": "Moreno calls on Khanna to sell stocks, bonds, equities, business interests ‘immediately’ - The Hill",
@@ -22899,7 +22899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -27883,7 +27883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -30197,7 +30197,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -32300,7 +32300,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -32317,7 +32317,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f55eb7acfba99c10": {
    "title": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects - bloomingbit",
@@ -34453,7 +34453,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -35016,7 +35016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c15a560f24446a9a": {
    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
@@ -35035,7 +35035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "963e8eff93c39471": {
    "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Yahoo Finance",
@@ -35921,7 +35921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eeee4ae9784437ba": {
    "title": "Bitcoin, Ethereum Price Hit New 2026 Lows as Big Tech, AI Sell-Off - CoinMarketCap",
@@ -37061,7 +37061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7d0c09f0164177ae": {
    "title": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 - Moomoo",
@@ -37536,7 +37536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9082872524ab12f3": {
    "title": "CoinDesk’s Money Reimagined - CoinDesk",
@@ -37644,7 +37644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a2bc6a1920ac9c98": {
    "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
@@ -38724,7 +38724,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -39429,7 +39429,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -39554,7 +39554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5e220fb3c5c85cb5": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
@@ -39573,7 +39573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5df151ebe028e7ef": {
    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price - Cryptonews.net",
@@ -40220,6 +40220,273 @@
    "id": "acbea881479cab4b",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "34f93201c79c16fb": {
+   "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum",
+   "link": "https://thedefiant.io/news/blockchains/zilliqa-begins-preparing-to-move-zil-to-ethereum",
+   "summary": "Zilliqa expects its final hard fork on Dec. 18. ZIL held in smart contracts must be moved before the fork to count in the snapshot, with Ethereum claims expected around Jan. 4.",
+   "published": 1796114747,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "34f93201c79c16fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5dccb6ec08f7e62e": {
+   "title": "South Korea’s Exports Double as Chip Exports Hit Record",
+   "link": "https://thedefiant.io/frontier/ai/south-korea-s-exports-double-as-chip-exports-hit-record",
+   "summary": "Semiconductors made up more than half of November’s $121.64 billion in exports, preliminary figures show. The trade ministry said AI data centers helped keep memory demand and prices high.",
+   "published": 1796114646,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "5dccb6ec08f7e62e",
+   "score": 0.358,
+   "words": [
+    "record",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b5cbe3100974868c": {
+   "title": "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading",
+   "link": "https://bitcoinist.com/binance-china-tokenized-ai-stocks-crypto-margin-trading/",
+   "summary": "Binance scheduled three Hong Kong-listed bStocks for crypto margin collateral on December 1. The expansion links equity valuations to crypto account risk and raises questions about off-hours pricing and retail margin restrictions.",
+   "published": 1796114675,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "b5cbe3100974868c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58de2d9f95acc3f3": {
+   "title": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlNJVnRHVklUbGFCYjQyc3U4dVJXODRTdHEzejJmQklrNlplelVNSUtfRGxHbFdNVXQ3ZklLZ1hjVEpPOWQ4UnFwclpNOFZpOUFzcmYtUlhnb3llMmtzMDFhSEFzMjZfZEM0RnFvMjM0R2dHR0J1LWczemVaR2ZGZC15QVhyWHN6Q21FY0xHczhZcHRvTDVIUlpPMA?oc=5",
+   "summary": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin Yahoo Finance",
+   "published": 1796100540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "58de2d9f95acc3f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c6967ecbed560ac1": {
+   "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVYyMVpSNTRnTF9FdlA1Xzl3enVrZ0EwVmlJdmc5M0U2MEIzMGU5cVVxSy1RS1NzOTFuQnA0TmlIejRsRnpsOUs0elR2NWF3Y21hbmhuMExHNF8zMFNwcDNGdzlIeFg5M0tNUzZjTVlETC1qR29IbkJKX2Q5V1R6c2h0djZid09qSk8wdG5lcGFoU1RtR3YtYTkyb2Q?oc=5",
+   "summary": "Bitcoin rises above $60k after falling on Anthropic cryptography fears Yahoo Finance",
+   "published": 1796106660,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "c6967ecbed560ac1",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ce6a822448cce8ec": {
+   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0VNX1JQTUhrZjhxRVVLN2llanplWE5lRW4waE91UHdUbTRNOGNoT0ktbHEybEM3UWJiQ2pXc05SdHFfb214eldkcmJjWjhTYkx1MGk1SjBUQjFzQ1RNU0VudXB3ZVgwM1k4Y2dTRmh2dHVvTGdvdFJXeXFteHlhOW5lMlUyTEJzREtOTG1NTEEtcGF4ZnBjaldrWWZLWGlqSnpGOU0wQ1d0MzJLb0NHZVFwWlo5aFFfWGhPSnFTWTQ3c2xZR1BaZTFB?oc=5",
+   "summary": "Trump Media borrows $450M against Bitcoin to repay convertible debt TradingView",
+   "published": 1796113507,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "ce6a822448cce8ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f3212bda82960b13": {
+   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmdBYlZqQmpqeFVYQVlNUXVuUGppck90LTR5bVE2ZDJPb080d0t3dXBLSXFzdDcxWTRRZW1aU0pNLU9YZkg0UWstQ09PZHZ3eHRVQkpfMGtlUlJuTFljQ3YxRndockYyQUM4TjVQeFUxazZWdmJIaEhCaUx4dlZja3NwOERrdDcxZlRTejJPcHB3eFM3NzBaMW9lalk0aTItQ05yaVlNV1VJYkhJcElPcS11T2ZONlpVa2gzLQ?oc=5",
+   "summary": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 CryptoSlate",
+   "published": 1796113214,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "f3212bda82960b13",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c54845b345408c1a": {
+   "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3ZtNnpZemhCQ0JXOVNTai1RMDJVX0h5UUlsUzNZRDhCZ05hQVpVN0pZeTBvZlRkaUxES2xVMVpxOXpXbzI3YXlkbzh4WnJLblVuU0UyRGlmWkV6TVVJRGhEcXBrdW9KSkFCWVE5NEtTZUJHeHBFNVNiYjI3dGNKc3J1NWVKYUlqV1dpMWJMNW4?oc=5",
+   "summary": "Zilliqa Begins Preparing to Move ZIL to Ethereum The Defiant",
+   "published": 1796114894,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "c54845b345408c1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d21050b7537023c7": {
+   "title": "Zilliqa begins ZIL migration to Ethereum, final layer-1 hard fork expected on December 18 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14Z3JVTzQxRk9FYnpuMHJ3RVEzQms0ZlYtZk1xSHpfaG1wZnhUQm8waWNMVjRKS1h0Wk9HWjJnZU9EM0h0RWF5bGJpMTVsVmI3X2xVLVJsc09EZjh1RmJUQWhNMFdEbzJ3Wl8wY1YzTVR4UzZkWmhKTERB?oc=5",
+   "summary": "Zilliqa begins ZIL migration to Ethereum, final layer-1 hard fork expected on December 18 Crypto News",
+   "published": 1796114700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "d21050b7537023c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f049585c62af99fc": {
+   "title": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHFLWE1idFluV1pGaFowZ0p4VDN0d1F0a21RRnZSbDVuX2ZSZTAydktaMFBnbXBKd1ZNalYzMk9qZTlrcnVOcnFyZTlGWHNjc29sc1ptdXJLRVR2elJELTZwVzJVSVZtME1VX0E4MmFhd3NwN1B0SUoxcGlaUGlTU2NaYmV3TjFpcHh2a1ROQdIBlAFBVV95cUxPQWVFOUhxcXd0VlZtNHM0aVlYUjBydXBKelg0MG5hYW5mbGs0bENTSGQtcjFuXzFfYXdUV3I0UWJ2b2Y5Q1NBNndaeC1pTU5UZU9rVGtJcGxiSnZPbFRjbXhITWUyVkh4TW5GYk1rR29vQjMzeFVIM0FMMm81ZHIxR1ZyclRlelpfY2FyMkE0cFZPa3BR?oc=5",
+   "summary": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments Coinpedia",
+   "published": 1796114039,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "f049585c62af99fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e490d1827e9390f": {
+   "title": "XRP fell 24% in November, its worst November on... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1RlZUhGbUNrZkdDc0ZCT0V6VGxhS1ZZcVJXT2kxNkFKYXZRQzh2WllGc3VJQjVtaDhtZlRTS0h4cUUzb2g2aXQ4c0VSX0JiaFp5ei1raktrVEhYZDhhR1VUMC1GX3hDdGozMExLWDlkeHJiREk1TFFxdjNhRy1qV3RxWWhNcUhWVHFsdWZLdUt1RFE?oc=5",
+   "summary": "XRP fell 24% in November, its worst November on... Pluang",
+   "published": 1796112678,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "1e490d1827e9390f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a0e83b0f9995d87": {
+   "title": "Dogecoin: Tests 6-Year Trendline at $0.055 - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yWGF3OHFKbW1XWmI0NlRYb2trLUcwMk12LVczMGFYMjdac3VRN3FSRXJYUXJ4aHVJcksxcWNxWXlXeEQycU90VURKWjRqUDZrcHdzQkNSX291N0h2b1FCbnhkNDFKMDdSQ2dNQXpYS3VxeWFPcWFCd0tObw?oc=5",
+   "summary": "Dogecoin: Tests 6-Year Trendline at $0.055 Blockchain News",
+   "published": 1796084220,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796115073,
+   "id": "5a0e83b0f9995d87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ceb371e106824f6": {
+   "title": "Crypto.com Exchange and OG.com Partner with Haruko to Bring Regulated Prediction Markets to Institutional Traders - Crypto.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnpWUVdiWW1DYlV0czgwcDVxVWVNdmdEV29UMEVEdUQ1VnpLcWpTYTMxbzlvT2dIcnRxYVlmbjk4d1hSVzI1RUN1OVowal9EMTBDWXYtb2liNDFrTUxDUVFMaXlCd2xOTDZaeWE0NXhraUd0MWFSVUp3aHU0bXA4UGEwX043Z3ViMGdVZ1V3ZDhkWi1Xc2tVTVhvcm96WXdGZDNxbXRBRW5vN0FGdnk4OTAySDJOX1I5TU9XNHhvVmNxcmJ0a0NJamJBYjllSXpaWEtHUGQ3SjJYMWFNdWRCYVBoRQ?oc=5",
+   "summary": "Crypto.com Exchange and OG.com Partner with Haruko to Bring Regulated Prediction Markets to Institutional Traders Crypto.com",
+   "published": 1796109013,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796115073,
+   "id": "7ceb371e106824f6",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef792c179ca8280a": {
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+   "published": 1796113652,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796115073,
+   "id": "ef792c179ca8280a",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
