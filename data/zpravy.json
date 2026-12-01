@@ -15682,7 +15682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2ec8eee1d84d996f": {
    "title": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash? - CryptoRank",
@@ -23004,7 +23004,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1532c4cb6069bf84": {
    "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
@@ -35198,7 +35198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "40aec615e6dcf7b4": {
    "title": "Strategy’s Bitcoin Holdings Hit 852,500. Buyback Could Save $28M a Year - TradingView",
@@ -35410,6 +35410,64 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "dd8aff13192cf90b": {
+   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSVdYNzVhdWxuT2NjZlRULXAyczdvYWwzMkdCbXdpZHRWNXJFZnpqWWRmUW5rdEFHWnFHTmVfQWJucXRLNzFtLUJ6OFpULVlicUFzY0tHdWEtdTlFUHpEMGwwNmRjb3IyaXpvN29pWENNWWw2NzJiM3ZNdkNVNHRBTmRReWU3N1htYWU4Vm96eVFZRU9XRWpJdldNd1ZxdWlOdmpxemNHa3lpTmxCQTkyc1FhWTRSc3pLRU44MVVNamZxYnJwQUp1NTJLbFRWV29pY3B6Vg?oc=5",
+   "summary": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant TradingView",
+   "published": 1796099400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796100655,
+   "id": "dd8aff13192cf90b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "232637558d398580": {
+   "title": "DeFi Development extends SOL buying streak to 12 weeks - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHZuNUU2ZFlKX3hKMXh0cFF1NTlFRkk3QTNJaGhhaldXaWhaRFI1VkhuX0ZES05ydVg4ZGc2RWc5MVQzVTVNVXZJcVc5UGdjdEJkMTVRb2p2REdacmxxa19LZXV3SU9NWGE4aXdxeHFhbjlQQjhUTVZOTERQWkdidUlWQlQ1Nmk5YzdIS3ZoYWY?oc=5",
+   "summary": "DeFi Development extends SOL buying streak to 12 weeks grafa.com",
+   "published": 1796092366,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796100655,
+   "id": "232637558d398580",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e5a9ec2b154684a": {
+   "title": "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to buy the dip or stay away? - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGVyZEQxam82bm83eGNoRVJXU3pHWVVYMU9yOW91ZUZLTmMzRmNaaWYzSEhpSEdFd0pvalZLT3haZW43MHhkWDhaekZQWVJjVDJiZzI5aE8yc3MxUmRXZkpNSG5ueWE1cllaU0tHYk9CNTN4THRxbUdXdEV6MlFCRDk1VWsyRjBjYUFjWjhrZW5LUFRjX0VmekZJMmZuVmdQeTZUTjVB?oc=5",
+   "summary": "Gold Trading Alert: Rate hike expectations help the U.S. dollar hit a 20-month high, while gold posts its third consecutive monthly decline. Is it time to buy the dip or stay away? 富途牛牛",
+   "published": 1796083104,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796100655,
+   "id": "6e5a9ec2b154684a",
+   "score": -0.938,
+   "words": [
+    "decline",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
