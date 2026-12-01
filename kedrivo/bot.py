@@ -345,22 +345,31 @@ def cmd_hlasite(ctx, args):
 
 
 def cmd_alarm(ctx, args):
-    if len(args) != 2 or args[0].upper() not in COINS:
-        notify.send("Použití: <code>/alarm BTC 90000</code> (mince: " + ", ".join(COINS) + ")")
+    """/alarm SOL 69 · /alarm SOL -5% · /alarm SOL -5% koupit 4000 Kč (poznámka = signál, přijde i e-mailem)."""
+    usage = ("Použití: <code>/alarm BTC 90000</code> nebo v procentech <code>/alarm SOL -5%</code>, "
+             "s poznámkou <code>/alarm SOL -5% koupit</code> (mince: " + ", ".join(COINS) + ")")
+    if len(args) < 2 or args[0].upper() not in COINS:
+        notify.send(usage)
         return
     sym = args[0].upper()
-    try:
-        level = float(args[1].replace(" ", "").replace(",", "."))
-    except ValueError:
-        notify.send("Cena musí být číslo, např. <code>/alarm ETH 2500</code>")
-        return
+    lvl_txt, rest = args[1], args[2:]
+    if rest and rest[0] == "%":  # „-5 %“ s mezerou
+        lvl_txt, rest = lvl_txt + "%", rest[1:]
     cur = ctx["ind"].get(sym, {}).get("price")
     if cur is None:
         notify.send("Aktuální cenu teď nemám, zkus to za chvíli.")
         return
-    al = alarms_mod.add(ctx["alarms"], sym, level, cur, ctx["now"])
-    notify.send(f"🔔 Alarm č. {al['id']}: {sym} {al['dir']} {price(level)} (teď {price(cur)}). "
-                "Kontroluji každých 10 minut.")
+    try:
+        level, pct = alarms_mod.parse_level(lvl_txt, cur)
+    except ValueError:
+        notify.send("Cena musí být číslo nebo procenta, např. <code>/alarm ETH 2500</code> nebo <code>/alarm SOL -5%</code>")
+        return
+    note = " ".join(rest).strip() or None
+    al = alarms_mod.add(ctx["alarms"], sym, level, cur, ctx["now"], note=note, pct=pct)
+    pct_txt = f" ({pct:+.1f} %)".replace(".", ",") if pct is not None else ""
+    note_txt = f"\n📝 {notify.e(note)}" if note else ""
+    notify.send(f"🔔 Alarm č. {al['id']}: {sym} {al['dir']} {price(level)}{pct_txt} (teď {price(cur)}). "
+                f"Kontroluji každých 10 minut.{note_txt}")
 
 
 def cmd_alarmy(ctx, args):

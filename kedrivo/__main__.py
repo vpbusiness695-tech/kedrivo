@@ -436,9 +436,13 @@ def alerts(ctx, sent, gap, hl):
 
     # cenové alarmy (Telegram se zvukem, bez e-mailu)
     for a in alarms.check(ctx["alarms"], ctx["market"], now):
-        notify.important(sent, f"alarm-{a['id']}-{a['created']}",
-                         f"🔔 <b>Cenový alarm č. {a['id']}: {a['coin']} {'nad' if a['dir'] == 'nad' else 'pod'} {price(a['level'])}</b>\n"
-                         f"Aktuální cena {price(a.get('hit_price'))}.", email=False)
+        note = a.get("note")
+        head = "🚨 Signál" if note else "🔔 Cenový alarm"
+        text = (f"{head} č. {a['id']}: <b>{a['coin']} {'nad' if a['dir'] == 'nad' else 'pod'} {price(a['level'])}</b>\n"
+                f"Aktuální cena {price(a.get('hit_price'))} (při zadání {price(a.get('price_at_create'))}).")
+        if note:
+            text += f"\n📝 {notify.e(note)}\nKedrivo nic nekupuje – nákup uděláš sám."
+        notify.important(sent, f"alarm-{a['id']}-{a['created']}", text, email=bool(note))
 
 
 def summaries(ctx, state):
