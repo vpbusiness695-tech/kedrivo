@@ -304,25 +304,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "804eac7ea06ec41d": {
-   "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-   "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
-   "published": 1795981987,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "804eac7ea06ec41d",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1134560857db5cb3": {
    "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
    "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
@@ -2730,27 +2711,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c1d6ddf999056a5": {
-   "title": "Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVBFWTVyUVhKY0ZLdXRnY19PWVFiTGs5ekFKRWFYd0lSQUlkZ3NHeXdDdG5MUDNCSWt4aC1taTBmTnVJT01fYzFvbk50UnE0OEVIX09hRVE5WXZIUzVUUHdfY1RsdFFkZy1NdVpySzZNTkw3SlZpNUdGUnhXX3Z4S055UF9nb0lQNGZWQ1Zxbk1EVWs?oc=5",
-   "summary": "Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum Tekedia",
-   "published": 1795982093,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "9c1d6ddf999056a5",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e632698f599e3b76": {
    "title": "TradeFlow issues $10M commodity note on Ethereu... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2p2N2VOdlhHODB0b3hLblR3UHBFZFdjLTdVbF9ManNNdGJhTi1ZaEI3eWZpbXZ5QzFLcVJjRDhjYTdqMUI1NE80OWlWbFpfU0xLR2ZhTE5GS1VJR1kzZEpENk83OW1mYWpnUENaUnM0RXBISThVR2RIQVZsdFVsUGo2ZkFMdVo0dFd5RGtpLU9GX1BtaTNhRFRHdTJsUkhxZ0FnUXZB?oc=5",
@@ -4705,23 +4665,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "53be872f0e2da473": {
-   "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2Q3blJORENUTVFrWG0wb1dySVJOVWYxOWJabGhXTERDdmJtS1EwallVcjM3NWJ6c1VDempSRFlIMTVsb2FlenRLTXBsazVSXzQzWDFtN080LU9XdDFqWjQ1d29BbXY1UG40N0U0SlYxWi1TSUZ1SUtXVmZKc0lEVkdkNEoxMEZnaURRTVc2VmR0cTFJQjNz?oc=5",
-   "summary": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path Yahoo Finance",
-   "published": 1795982400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "53be872f0e2da473",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "86ff89de4e6c19d3": {
    "title": "Gold slips from one-week high, pressured by Fed bets and strong USD - FXStreet",
@@ -14829,23 +14772,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "6730dfcc45ba4ee3": {
-   "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GRFdZOE1VOHBuNEtoQ0lzNkpfNUZ4U0YwWWhSODI1eW5hTHJaZ3B5TGgza3JNdnNMX2JWSnhvalhqRlVWNHJsRHRrMnd4Qy03aVBVdEJmS2NadXFzQUE?oc=5",
-   "summary": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data Binance",
-   "published": 1795981920,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "6730dfcc45ba4ee3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "89cd5feb719efcce": {
    "title": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials - The Market Periodical",
@@ -25088,7 +25014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f2178f6869849cd9": {
    "title": "World Liberty Sells Ether as Dolomite’s USD1 Pool Stays Nearly Dry",
@@ -26955,7 +26881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5376f86c1a31a416": {
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - Cryptonews.net",
@@ -27624,7 +27550,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b0de5bbe674a478c": {
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
@@ -29667,7 +29593,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c1bb6c76f7be7074": {
    "title": "Anthropic's Claude Discovers Major Cryptography Breakthrough, but Researchers Say Bitcoin and Ethereum Are Safe - Moomoo",
@@ -31505,7 +31431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "05e68d57ee245628": {
    "title": "Cardano is Trading 13.96% Above Our Price Prediction for Dec 05, 2026 - CoinCodex",
@@ -45817,7 +45743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2d684731312bf965": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - Mitrade",
@@ -57789,7 +57715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "c79d0d9bfbb6fa96": {
    "title": "Glass House Stock Doubles as Co-Founder Takes Over as CEO - Yahoo Finance",
@@ -58120,7 +58046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "97bbe5dfb59a6660": {
    "title": "OP Labs Proposes Linking OP Mainnet and Unichain - The Defiant",
@@ -58290,6 +58216,200 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "fe939cfeb728fdca": {
+   "title": "Sky’s stUSDS Has $122 Million Available for Withdrawals",
+   "link": "https://thedefiant.io/news/defi/sky-s-stusds-has-122-million-available-for-withdrawals",
+   "summary": "Sky’s app showed 42.43% of the pool lent out on Tuesday. Automated rate updates are back on, but no new SKY-backed debt can be drawn.",
+   "published": 1796154955,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "fe939cfeb728fdca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca8e5d80cafde496": {
+   "title": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3A4NkcyQmJQZWVvWk5yQVFvbFNpMEFnOThXZEtYb0tIZC1SdFNzSlplcTl6VjgtSEpXYkh5TGlMQVhTZjUzRXc4WGlqSFFEYzQ1eXplTmdMalZYZ1RKQUtsRUhXTFQ5aFA1WVZ5TWVWcDBaaUxLbWdjWlZMT28xQU5iWkFRcEhUOWxSOUx6ZW9Jb19aNW0zYW5CUGJDNXViX1E?oc=5",
+   "summary": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? Yahoo Finance",
+   "published": 1796151600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "ca8e5d80cafde496",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebba2c1ecd9f3c99": {
+   "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BWHJTdlU4dElfWWhtMkRVN04zcEJXUVdneTlhNFNLcFQ4bTVrZVRnbXJIbGwtX2MyOXdxWFFWWGJyS09uaVptUVRXdG03RURjdDFuQlVNV1E4OEE3M2hiTGV2S2pyTURRTmJMSXFDeVM3Ry1BNVM4?oc=5",
+   "summary": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says Bitcoin Magazine",
+   "published": 1796154508,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "ebba2c1ecd9f3c99",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "863f84bd57ec08ca": {
+   "title": "$13.9B in Bitcoin (BTC) Still Held in Hot Wallets by Crypto Exchanges Despite Cold Storage Shift - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0d1VTJrS1U3bzB3akdscnh4Ym1WblAxbC1nc2xwSlJwWjNOTDByVVBPVXhOYzJ2WHlNeXBmQjI4VXF0cG9uT3F5QWVIVl9UNC1hZVFKS3pIVUF2NGUteTRQZlBOcHJ5UlhzWElvLVhOS3BuaWl1eTVnbmZNV09XNXdkb2Z2ckhtV2pscVVqTm9qbV9fSmY5S1RkZUZFa29PTHpiTkhRSG9fVnB5VzJzSUh1cTNQaEZOWVFTSjdLWDZoSUJTNWxGNWJybUdRbWFZdlQ1RUtGYlFSdw?oc=5",
+   "summary": "$13.9B in Bitcoin (BTC) Still Held in Hot Wallets by Crypto Exchanges Despite Cold Storage Shift Crowdfund Insider",
+   "published": 1796154922,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "863f84bd57ec08ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5eff2644553aa45": {
+   "title": "Hut 8 serves ‘removal notice’ to Trump-linked American Bitcoin - Protos | Informed crypto news",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlsSmc5dThHYnFKZTdPNzJtSWVhbWVWMFFoMDNINEVqZUd4bnVKWGRURFB6bFpIRXFXYTJlWDRSUF92NkVGdFdZNVpVV2tWczJUQU9jQ2I0dlRQZUw5WGZtUjUxcmUxN2RfNTkxQUY1NE5tRmdRcW5PVGZoWkE4OGhNTUtNek0?oc=5",
+   "summary": "Hut 8 serves ‘removal notice’ to Trump-linked American Bitcoin Protos | Informed crypto news",
+   "published": 1796152852,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "b5eff2644553aa45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f217f279bb5b92ba": {
+   "title": "Crypto news: Bitcoin back at $61,000, Ether up 4% - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6dll1RFNITnFaUVhYTlduOU5oQmlTVW03WEF5UjVIcFlJMDJ4T2NHUHE2eUltZG1oMDZoalNKcVdyQjh1T0J2X2Z3aEx3SFBONDBSLVVIeFJ1Z1U4Z1lhSDFwMERhWW5LMXl2MHNfN1NLTjEzb29tYw?oc=5",
+   "summary": "Crypto news: Bitcoin back at $61,000, Ether up 4% CryptoTicker.io",
+   "published": 1796142977,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "f217f279bb5b92ba",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcdcea1a02188c6c": {
+   "title": "Strata Markets launches srnOPAL on Pendle with Plume incentives - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05YWJrNFdZd0NtV0hLaXQ4RkVWd0JfT0ltakR3ZmxybnhQbUF2WnIxWG1ncEE5N3VBVVlPTzFWV3ppTnJFY2JPZDl0VHFLY2h0aFBlMFZqZGl0S0hmTGZfMmFkY1VVWGVBQXFxRGMzVkE?oc=5",
+   "summary": "Strata Markets launches srnOPAL on Pendle with Plume incentives Crypto Briefing",
+   "published": 1796154516,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "dcdcea1a02188c6c",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "955b8a3ad34fe0fd": {
+   "title": "Nasdaq 100: Gains 135% Since ChatGPT Launch - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGw2T0Q5ZExOcHJFRE5KZTF3Q1pheGVFakl4enZ0X2tDbTh4bGZmamNfS0NJNWdxR1ozc01kNEJ5YjBvZW5jQzhhSWJzYm1HN1B1MzFjZGlzay13alRvNGZyQlVuLUVzbEp6TnN0ZHg1VXZrWWpzM25rNVp3TE1oUQ?oc=5",
+   "summary": "Nasdaq 100: Gains 135% Since ChatGPT Launch Blockchain News",
+   "published": 1796124600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796155279,
+   "id": "955b8a3ad34fe0fd",
+   "score": 0.751,
+   "words": [
+    "gains",
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea667dc02de3a6b8": {
+   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTI2YXZqd3RkdUZPaXRYZ200V3ppU2Z4VjdxN2lTZ0lMWkpvUTJUcUo2TWdZeS1tMjNrazd2emNKODNqRW5QTGc5X1piNjJGV3ZXUk5kOUw2eGNZRzd6ZzBpZ3Vjay1ZWi0tM0VVcGxHSHlVUXFFTy00TXhuTHJBYm15U0RoTWl3eE5QWkdMcFYyUk1na00tbA?oc=5",
+   "summary": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? Yahoo Finance",
+   "published": 1796153969,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796155279,
+   "id": "ea667dc02de3a6b8",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a042b9e0270e6b59": {
+   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWswQTY4ejRUWE9QTXpNeW1QWUlkSTNMM2g1SWdyMnlNbEVlQVl4OFlvU2NmLWc0UzFUQ3RxRHgwaHpjXzJJRlJ0QnNfVDlnN0xIaW5pa21TWjYzNVd2Q3c4Mk94dXdwazZ4c2dNcEJENWNqMVZuZUJCV09mUWJHSHkxSEotSUhrMXk0QUN1WmU5VXR1Q1VZa0JOWkRIVEtJN0NweENjb2Y2ZF9jdVdGX0ZOR0xFWmNaa2hBcG5vODFFTXN1cVdvTk1VVGctc3M4eEhkZGZyeDJVbVk?oc=5",
+   "summary": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? The Globe and Mail",
+   "published": 1796154023,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796155279,
+   "id": "a042b9e0270e6b59",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
