@@ -5450,23 +5450,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "a3a7fc10d2bd888c": {
-   "title": "Korean crypto exchanges seek legal advice on proposed ownership cap - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE04UGtidVBFaEV0d0FNc1k5ZjNyOExHRFVtRk9PUjhvZXowbEJDWnpZcnFZblF5eDM3OEtZVko5QlY5RGgzcFlQazFrWEREa2FSVVczVFhxRXJDSDAyaGFRX0NLUlVGc21odkY1Y0YzX3RzOEdSLW1XVGJLTmh1NdIBlAFBVV95cUxPMHZkZTk2akd1dTJpalgzV3lYU3I4UkpwTC1FZHhvR3BhM3FKMzl3R1JlRW1WRS0yZGpoRDN1RXZOV2VmeVUwQmhTRU5VUFVudlRBYjJLQ3p6ZWlIaG5jYTNQWDkwMjIwTWNrSnZ1WnlDczFsWGRCSFZ5WU05YmhHWmtOVzZNZ2RrY3l0Mlh4RTB1cEV3?oc=5",
-   "summary": "Korean crypto exchanges seek legal advice on proposed ownership cap Chosunbiz",
-   "published": 1795986000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "a3a7fc10d2bd888c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8d5227c110dc1f5f": {
    "title": "Web3.0 & AI Issues: Major Trend Forecast for 2027 - Iolite（アイオライト）",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFJkbGNKX0IzeHNIY1RqR01QcDFQbkJoaVFlbWVOdVJ0c3VQZU1haklPaU5zNVV2SmtDTElkVHBrSEhvSHp5T2FtUEFnMDlZNEtWcW1vTEpLdWZYWVZpYm5oWk55TU50SjJ2SFNMUWpOR2lNNlh5VHJJaEwtTHBlMkZVME9BVmtY?oc=5",
@@ -17830,23 +17813,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "3c11ca3bba41fea1": {
-   "title": "Nevis plans a $1B crypto-focused tax-free zone excluding traditional banks - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTZCQVlXajgtMHk3cGl2OFZaS0xnaEdvQWJOeDJ2Zlp2TlVSWXBTQTFTal9qX0xfWF94YXVLakk0MUVzek5CWENieU5BZ1dpTFRXWmFVUDVFWTJ5NjloOUl0UERIUExCdkZUbkFBMzJMQ3Zhdl9laHRVS3pGQ3IyNElsT0I?oc=5",
-   "summary": "Nevis plans a $1B crypto-focused tax-free zone excluding traditional banks Pluang",
-   "published": 1795985641,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "3c11ca3bba41fea1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4abf5a77a426aee0": {
    "title": "Chainlink CCIP to Drop 11 Blockchains: Why Demand Matters - Bitcoinist.com",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04VVNzRV96STIyZ2NxOUdDYm9YZFBJcVlPR2l4NUZad3Myb013OEp1aTUyaHY0WTh0MzRIUGk0Vi1VRTdDbkhsS1ZiMFhBcnRjQ1ZkeW9ZZkNNRGlWRTh3YURNY9IBaEFVX3lxTE0wNGVPVzVlOW1pbkJrYXNqc0dfYzB3a29DZ2dkNXRldWdxd2VlNVctbmJzQzVpOVJIVXlsR21OTER1NmpRTzRkbnlnTDRRdnlLLXN0eEpkZXdFcVkxY0ZINXdmMDd0MERJ?oc=5",
@@ -26028,7 +25994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a940b767de5117fe": {
    "title": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain - Yahoo! Finance Canada",
@@ -27412,7 +27378,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7ca9949ce0d88217": {
    "title": "ETH price range on Nov 30, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -53683,7 +53649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b2d5be2dc5aa489e": {
    "title": "Cardano’s push to reduce reliance on Haskell faces a critical test with Dijkstra - CryptoSlate",
@@ -54882,7 +54848,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f60202a48ea06006": {
    "title": "US job openings rise to 7.7M in October, signalling labour market resilience - TradingView",
@@ -59327,6 +59293,210 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7677c5f0e38ac7fe": {
+   "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
+   "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+   "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
+   "published": 1796158645,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "7677c5f0e38ac7fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abc03a04c7a89a0d": {
+   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796158499,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "abc03a04c7a89a0d",
+   "score": 0.124,
+   "words": [
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7a3fd83d7f245714": {
+   "title": "Uphold Acquires DLT Finance to Give Banks and Brokers a Regulated Path to Bring Any Asset Onchain",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/uphold-acquires-dlt-finance-regulated-path-bring-any-asset-onchain",
+   "summary": "Uphold has completed the acquisition of DLT Finance, a Bafin-licensed German firm, adding nine MiFID investment-firm licenses and MiCA authorization to give banks, brokers and fintechs a regulated path to tokenized markets.",
+   "published": 1796158695,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "7a3fd83d7f245714",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbcaa1ffd1177ac5": {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "published": 1796158800,
+   "source": "Federal Reserve",
+   "kind": "makro",
+   "first_seen": 1796158886,
+   "id": "cbcaa1ffd1177ac5",
+   "score": 0.716,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b561da7dd7d4b6dc": {
+   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TYmp0N21LMUZWWU9selk3bGo4MHR4MTNaZ3NlVDNoMDVWRnF1UEtxZVpOYmdjQl9mNmw0R0o4VmpuZ3BIWHNQV0VoLVZIblBoN0EtQ1p0V3NrRnlsTzB4TmRvTFJ2LVNHcWZnTXVXb1lQRDZXaVlHYTMxYw?oc=5",
+   "summary": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% Bitcoin Magazine",
+   "published": 1796158499,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "b561da7dd7d4b6dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "82df35f31c353389": {
+   "title": "Polymarket traders put Solana’s chance of reaching $60 by end-2026 at 34%. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkpsRTdWNDFzTWtET1I4alpNc1E5UGNpNmlIRHRXYThfTTBVcnlKMTgtMjJSZ2c3M1RxMVlYd1pQZ29ZM08yN0hNUklaWllrSEtjNUx3T3liejYwa2VpYVR1VHZxNDRSMlJmLXR6OEt5Ul9jNnhCLXk2ZDNkanhXdW1tS1M3RGVVOUdLUGVVQWp5cVl2X0xiVGl6WQ?oc=5",
+   "summary": "Polymarket traders put Solana’s chance of reaching $60 by end-2026 at 34%. Pluang",
+   "published": 1796155540,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "82df35f31c353389",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f2e147d82af104d": {
+   "title": "Gemini Neon Predicts Which Could Gain More in 2027: XRP or Zcash - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVdKYUtHcUZ2TnpTb0lSUE4xNE43Z3pxTjlDdGZzNlgzWEV2c0NpNjFWdjRvTV90MGhzdFdBRkMySV90b29QbGxwZWMyak1seUVCOHNCZjdWeUJJX25zRWFtdkFPNXlIRmcwV1o5UkY2a21talB1ODlENlEtbUZEN2VqYTN2NkI1N1lyWl9fcU5XQzlRaEZNQjJaLUZBbmJkN09aczl0aWd2ZHV1bWhvdnpPMU5ndHY0c0pUdlpsNA?oc=5",
+   "summary": "Gemini Neon Predicts Which Could Gain More in 2027: XRP or Zcash 24/7 Wall St.",
+   "published": 1796158140,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796158886,
+   "id": "8f2e147d82af104d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ef1f2a1deecb429": {
+   "title": "Why Wealthy Investors Want More Crypto Regulation - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmh4TXFUWkZ0WmFYN2tGWVZsRFBmLVhVX1dRdTE3bHU4UFZnWTNVNnRvME5mZ1JvTURDNEZDaFI1QUxBLUxjRnZpRU83cm1ubWZsUmhZVXVwYkM1cXc4emNlMHRsS183X3JPUE5lS0FYOFRyVGlrcWF0ZThHYzBfRmpiZEtGa01wd2F4RGxvZnIzUWRmMFUyZ2ZYUTdIUjgwNkdnV1N4ZURVaDYwVUhFMHRWWQ?oc=5",
+   "summary": "Why Wealthy Investors Want More Crypto Regulation ETF Database",
+   "published": 1796158058,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796158886,
+   "id": "7ef1f2a1deecb429",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86fd3ed9d1e1b8d3": {
+   "title": "WLFI crash may spark Democratic probe and stall US crypto rules - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nYV94U2JYdFc2Vkxqam1wSzFYbWc2YkZ2ampfRW9PZFRzTGk0TXJQRE0ySERYeE41RmNIamlzVEV3QjNCdXh3cUE0TV95VnJvaHZYQnhB?oc=5",
+   "summary": "WLFI crash may spark Democratic probe and stall US crypto rules Cryptonews.net",
+   "published": 1796074352,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796158886,
+   "id": "86fd3ed9d1e1b8d3",
+   "score": -0.984,
+   "words": [
+    "crash",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8823cedee8d63af8": {
+   "title": "How the S&P 500's biggest stocks have changed over time: A look at the index in 2026 vs. 2001 - Chase.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWszVUlCeGFXejdPRUJ1aGxmT1lvQVhQdjRIQW1TQXhWQXAxVUx2RjgtUnpvR1JOazZkWnZTc2JXTjhrRi0yNzBMeWxocEJCQjlhWVRGaGJqZGdYcUo3QnFOUXhhMjZMNHBZSXBrcDFaWFlzSzQxaFl6dTBSMGFiWVZ5TUk1WTh2RjlzVEVBT0NKQnp1dTVza29mVEtpWS1XU0w4R3VKQQ?oc=5",
+   "summary": "How the S&P 500's biggest stocks have changed over time: A look at the index in 2026 vs. 2001 Chase.com",
+   "published": 1796150716,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796158886,
+   "id": "8823cedee8d63af8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c72026823f9184b": {
+   "title": "December Rate Hike By The Fed Would Be A ‘Big Mistake,’ Says Apollo’s Chief Economist - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzZVTFFLM05RaU5CQURZalU0WGJKWDY4VEl0T3RFdi03a3lnOGZTTWFEMm1JODhVdTY1RmtlUnItQzFhZS1yaklPRUswdjlGM2REMlBwY3d2U3N2RjZTVU0zYjFwSHpkOWtsRlE3YXlmODU0ankwVTZ2aGs4eGl4WWkwWXBKXzNtMUpsNy1PeGZJeG85V0E?oc=5",
+   "summary": "December Rate Hike By The Fed Would Be A ‘Big Mistake,’ Says Apollo’s Chief Economist Yahoo Finance",
+   "published": 1796145474,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796158886,
+   "id": "9c72026823f9184b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
