@@ -4264,7 +4264,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "316c794bc09a3f6d": {
    "title": "Stock Futures Rise As AI Shares Extend Recovery—But Nvidia Dips Ahead Of CEO Congressional Testimony - Forbes",
@@ -7388,7 +7388,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82ee1bf02f9f532f": {
    "title": "What diesel prices can tell Bitcoin traders before the Fed meets - CryptoSlate",
@@ -8080,7 +8080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "20dbc2c80805d403": {
    "title": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron. - The Motley Fool",
@@ -11051,7 +11051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3375375caeea1245": {
    "title": "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
@@ -12897,7 +12897,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f7f8a13dea0ed373": {
    "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - The Globe and Mail",
@@ -18854,7 +18854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -30767,7 +30767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3e86ff5543fb152d": {
    "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
@@ -31692,7 +31692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d7fda79c9601881f": {
    "title": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold - 디지털투데이",
@@ -32041,7 +32041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4a5f489d8186ce2d": {
    "title": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum - www.tmgm.com",
@@ -34928,7 +34928,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4f3b3d6c7d5cc6e4": {
    "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36466,7 +36466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7f4297987ba9a8c0": {
    "title": "XRP Ledger Tokenized Fund Market Grows More Than 10-Fold in a Year, Led by Credit Funds - TradingView",
@@ -42682,6 +42682,106 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "79556d6c6f54683a": {
+   "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+   "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+   "summary": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
+   "published": 1796120931,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796121068,
+   "id": "79556d6c6f54683a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ca0338c24b74879": {
+   "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
+   "link": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
+   "summary": "BitMine’s annual report warns that AI could weaken Ethereum’s cryptography on conventional computers, a risk for its $10 billion ETH treasury. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796120421,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796121068,
+   "id": "1ca0338c24b74879",
+   "score": 0.314,
+   "words": [
+    "adoption",
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfc10131d1d51447": {
+   "title": "BlackRock AI Bitcoin: Mitchnick Warns of Capital Pressure - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkFzZlNkZkhFWG9ZeEJ6Z1ppM2NxQ09veDR3cjJQYkYtS0hScnlzR2JQTzJhenViTDd3TU9YcWo0aE50bnFKSkNHcmtmbExDMkdKdWtmUFFCN2x5Y3NlV2JRckw3czA1WlRpSHVwdkhLdklDdWFxTFh4Y1NfNjhNZGNrS2JlQUMtM3k0TtIBkgFBVV95cUxPTEQtTE1BSGFDbnRZVGYxUzlOYmt6TmZ0a2l3LXVGUXY0cnZFaUtmYXBHaXdyZ2Y1bmZFU2ROTzc2WjBhVkVvT3ZnR211TXpTaW9XNVB5QVBJcWdac3pUOHB4Yng4c1RBTEhSem51aDJPQ1plZkxPUUNtaVR0Mk1IbFEwaWtub0FEQUVOczBoMkROQQ?oc=5",
+   "summary": "BlackRock AI Bitcoin: Mitchnick Warns of Capital Pressure Coinpedia",
+   "published": 1796119718,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796121068,
+   "id": "dfc10131d1d51447",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60418452773dd8c4": {
+   "title": "Ripple Completes Its Final Major Move of 2026: One Billion XRP Unlocked - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rUEppTFVvYXZibG9jZU1GeXNLaWh6NWNqZVc1STc0WTBxUEQwTUMwUnRxUUQtb1V2NFVsellvZ1VYOERiQUhlTmZlRHh6U0lmdWtlZHRESElxZXFCdXhvWVFSZ2RVSDNYWFg0Rkc0cDU4dDI3STBsTnBfOFlFdFE?oc=5",
+   "summary": "Ripple Completes Its Final Major Move of 2026: One Billion XRP Unlocked Kriptofoni",
+   "published": 1796110887,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796121068,
+   "id": "60418452773dd8c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9937e699fcdf793b": {
+   "title": "XRP and XLM recovery accelerates as selling pressure eases: Ripple and Stellar outlook - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcGh1bTktVTRDdFBUU0RuZU95U09yM2xVeldSYzNwZUlvZS16ODc1emRsSWlQUjBXUTA4WkRRTld2MFV1OVZYRFctU2VWN01KTjR4M0pEbUNuWTVraU5wOHZqamNEYl8wVGJEc1dCX29fSVI3V1ViVlhZNFNUcE1KSkkzYmlvc0FFaXdOZDd1dTlkNFN1UE9ZWkk0WmM2R1plT1g4REYxSHRGYlVZdHRqdVFHX29ublo1MkV0S3plekZGOGxtTlBBdU1yLW1IUlVEc2VvVTRKd3RCZFhrcWVrYUM1S0N0dHJK?oc=5",
+   "summary": "XRP and XLM recovery accelerates as selling pressure eases: Ripple and Stellar outlook www.tmgm.com",
+   "published": 1796103618,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796121068,
+   "id": "9937e699fcdf793b",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
