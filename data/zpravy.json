@@ -380,29 +380,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "55759c869e099db6": {
-   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-   "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-   "published": 1795971662,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "55759c869e099db6",
-   "score": -0.336,
-   "words": [
-    "outflow",
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca99e20137446554": {
    "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
    "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
@@ -5260,23 +5237,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "6a97f3f3f6926f8d": {
-   "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-   "summary": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation Bloomberg.com",
-   "published": 1795971254,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "6a97f3f3f6926f8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fab08582f79b5483": {
    "title": "EUR/USD Remains Near March 2025 Lows as Fed Decision Approaches - Forex Factory",
@@ -17072,27 +17032,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1d02b9f4949d292": {
-   "title": "Charles Hoskinson Calls Midnight His Magnum Opus as ADA Sinks 40% Since October - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWVCaWEtX2RyZ2F5al9HX0s3M2NFV0RNU29JN0hEVy16amNldU9NYkNLYmlBU1A1d21sd0RwbUdhZ1lkaXFJTlBRaElhQnBJWnZ1a0pDR0dYcmhCaVcwQ3RhUDdiZ0swX3Nla2U4dm1lOVlOSDRyTE42dmxqazVfSTdfRnlLOEl5NUw0YkZvdGpMMmt2NHZkdlpVcjVWNnkxUUViUzFQc2FlRmFmM01TZENR?oc=5",
-   "summary": "Charles Hoskinson Calls Midnight His Magnum Opus as ADA Sinks 40% Since October CryptoDaily",
-   "published": 1795971600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "d1d02b9f4949d292",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9b497296898862e6": {
    "title": "Hoskinson Crypto Paper Scare: Cryptic Hash Hint, ADA Price Today - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUJ2SVM0c0NhUXZycTFzampLR0J0ODNBckl2ZXBaMDB1VUNLM3plYU1CNXFIOWpEM0R0WnY2MndaT2hrQUVQQjdKQ05pR1REQjBteFJ2SEhyVzlGeWxBR2lGZU9BTDR4RXZuVzlmTUw5TF9iYS15emU3dkpBSXJwYzd5ZWdhVXZsa3dYSXZhb0dyQ1hRa21tUklR?oc=5",
@@ -22000,7 +21939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -24905,7 +24844,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1014c04ffb9861fc": {
    "title": "Strategy Speeds Up Bitcoin Buying, This Time Using Cash on Hand - Koin Bülteni",
@@ -31057,7 +30996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -31321,7 +31260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -33977,7 +33916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "0484ecbb35eb577e": {
    "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -34578,7 +34517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -35417,7 +35356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -40920,7 +40859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -41029,7 +40968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -43149,7 +43088,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -43696,7 +43635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "9a2febdc81b96862": {
    "title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
@@ -44992,7 +44931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 8
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -48046,7 +47985,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "12fa1ee17929bf96": {
    "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
@@ -49287,7 +49226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "bdedb27664e8fe9f": {
    "title": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists - CryptoPotato",
@@ -49733,7 +49672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "29374975858c6ce1": {
    "title": "What Is Ouroboros Leios? Cardano's Scaling Upgrade Explained - CoinGabbar",
@@ -52257,7 +52196,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d60bcd5dfddae971": {
    "title": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today - CryptoRank",
@@ -52518,7 +52457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "db96c21d7682e6c5": {
    "title": "Cardano Foundation launches free EU MiCA whitep... - Pluang",
@@ -53840,7 +53779,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ff304e912dd792b9": {
    "title": "Cardano Founder Plans Midnight Integration for SelûneCraft Game - www.tokenpost.com",
@@ -54308,7 +54247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2304de49aa01db7b": {
    "title": "XRP Futures Volume Drops 12% in November: What's Going On? - Benzinga",
@@ -54441,6 +54380,199 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "048bee184f557757": {
+   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+   "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+   "summary": "",
+   "published": 1796143853,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "048bee184f557757",
+   "score": 0.664,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d3c70898924124d": {
+   "title": "Gate Bitcoin reserves rise 20% as hot-wallet balances fall 25.5% - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lMG9na3JWQ1ZUTzdrcWNCblctQTVQQmtlUXJVV094SDA3NHJKa0lESU82c3MxcUI2djhicUd3SjFsUWphYjlQYm9vT3RYbmZPVEJ4UkNyYzlQRzRXZ25HZWhDRUIzU0hiYTVJakp4enJiZFBoMDBkZ1Q2MA?oc=5",
+   "summary": "Gate Bitcoin reserves rise 20% as hot-wallet balances fall 25.5% Crypto Briefing",
+   "published": 1796141861,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "8d3c70898924124d",
+   "score": 0.0,
+   "words": [
+    "fall",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ad20ea0b8651f6b": {
+   "title": "Bitcoin's SHA-256 Under Scrutiny as AI Cryptanalysis Speeds Up - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81LS1UbllnZkdmV1dqRnJoOVRuc0thcXc1WFFZS0RlQXEtNUNyQmRGRV9icUEyTmhfb0xtWlB6b1Y1X0F0TzF0VFhlZV9zNVhVLVhCZHBiMG1IV0QxRFNHMWJVZ3Ffc1Q2eG1laFhxWVl2TkE4cnc?oc=5",
+   "summary": "Bitcoin's SHA-256 Under Scrutiny as AI Cryptanalysis Speeds Up BigGo Finance",
+   "published": 1796141100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "0ad20ea0b8651f6b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bb94d8a522094a7": {
+   "title": "Coinbase says Anthropic's quantum research doesn't break bitcoin or ethereum (COIN:NASDAQ) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLW80STJvQjRQNW1XWDVweE02NXBVV3ZSeUdKUUlOTGotbldpeHA1dzdid0ROUkVsQUM0d09XODR0dTRQdkpVME1WSjdqa0ZaZThobnM5ME9vcG5iOWszRW9zcFZhdTBQVVdfQUVBaEIxM3QwRExxZ2twbktaOXA5Zi1XRkFUb1AtQjZiMUZyTEpNR0dkWVV0bUZvOFpMcjJiOE9zUHd5WWhhQ0R5SzBHVWRR?oc=5",
+   "summary": "Coinbase says Anthropic's quantum research doesn't break bitcoin or ethereum (COIN:NASDAQ) Seeking Alpha",
+   "published": 1796141669,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "0bb94d8a522094a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c0893de9917411d": {
+   "title": "Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUl3RmFwZllQeURlNTlIa2hsRm1LZHNzbU9uYUw3Y2VBYTg4ZkotU1RmLTQ2WnB0LXhzYjhMb3JXQTR6RmlBcy1NRld5S0RjMWNnM3ctdWZwc2xnM0JQMnF0RGoxWkEyRFhpVXhjS2Zsc1g4ckV4TVNPTHpRRjdGSWlSR2dRbTJndVpTWlltNW9EZHcyNk5IX3I0azlTUVlsZnVLSU0xRm8xS0hCLXJWRk1vOFFwNTRzVF84emFLSW5WTGQyaFpDeVZnMGM?oc=5",
+   "summary": "Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral 24/7 Wall St.",
+   "published": 1796141220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "1c0893de9917411d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd332600c9b624bf": {
+   "title": "BNB Standard Corporation Tokenized bStocks Price Today | Live BNCB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzFOTjRxam5wV0lRWG1oeFRGTjhJREs4ZEdhYWlDTlQ0aDBETm9ybnBNM1p5MzZSRGx6QV9oa1pLQktHQmhZSUlGUldBMXZCaEZtdi0tWFlSZTh6WjgyOGZIb3BCX0FiT253c3N3U0pwaGhrZXhvcU11dks1MW5ZYzJ0YXA?oc=5",
+   "summary": "BNB Standard Corporation Tokenized bStocks Price Today | Live BNCB Price, Chart & Market Data Binance",
+   "published": 1796102280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "fd332600c9b624bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "40a44a37b4523952": {
+   "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SU0VhaFhvZU5zY1dsR3BVMkltbmw1OVlqVndOYVNBRzZ3RVI0MVNDVm9vb0hLTnRjTEJlMjduWl9fUS1oZjdYelJvUGpKNEQ5ZWJTX0dWc0xFalduaU84?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) Bybit",
+   "published": 1796083200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796144493,
+   "id": "40a44a37b4523952",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "190bbb0b067f2348": {
+   "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXJfd29NQU01a0R3cHpkMUczcFJQNTZzbTRsRXZWa1E1dDNPellRZWFHOUtzSEFKdDNaZFdaNUVEektzalFkVTdHRjhyVUZnUE1ueTJXSGFKdEZMbFA0VXZNckRFVGpLeVJMdC1ZQW1nMjFxYXQyMjlERDYxWjVaTWVMVnAyZDDSAYwBQVVfeXFMTXRtR1Z2R0k0QjM5SHJCTFB1ZkN2V1pQVjNPYVhCeGtpb3JTc1hqd09CWFBNV3N2bDNfVFVQUm0xOGc5NGNyU3U2dUZha1FlMFgxb0FmWUpBdFk2QUZEOWJaRllEZ1YyVGhrX2FLZXdhcGJlZzN3blFZQmdOLVVZVEF2WmhEVEZXOXVtbmM?oc=5",
+   "summary": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert CNBC",
+   "published": 1796142976,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796144493,
+   "id": "190bbb0b067f2348",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee18a9dba18560f3": {
+   "title": "AI stocks rebound, yields rise ahead of jobs data - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+   "summary": "AI stocks rebound, yields rise ahead of jobs data Reuters",
+   "published": 1796139919,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796144493,
+   "id": "ee18a9dba18560f3",
+   "score": 0.834,
+   "words": [
+    "rebound",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4baeeca6cb26d2fd": {
+   "title": "Watch Bond Traders Eye Jobs for Fed Rate-Hike Path Clues - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQy0ydURVVElGTjZldW1GanpUMWJXcXIxUkRmUHEyOE1YbWRtVWF2SkVsa2lGelhJUV9PQ0VwQ19oZTZ3SGd2UXJPSHM4SlRwMkMzTGlxRmJLRXFFeU12aGY4MkVjWmFBejdRem1Rai0xbTdUQTBwbEk0UnBoY0h6ZWloZHVHTUVHTkRrb3dLakpRUmE2QjF2TjJTTi03clpmcEMtd1JPSEE?oc=5",
+   "summary": "Watch Bond Traders Eye Jobs for Fed Rate-Hike Path Clues Bloomberg.com",
+   "published": 1796083200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796144493,
+   "id": "4baeeca6cb26d2fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
