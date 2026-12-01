@@ -24440,7 +24440,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "18f4ed7c8b17383f": {
    "title": "Solana's Yakovenko Proposes Quantum 'Bunker Mode' to Shield Staked SOL - BigGo Finance",
@@ -25705,7 +25705,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "464fff1c160f943f": {
    "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
@@ -27663,7 +27663,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b0de5bbe674a478c": {
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
@@ -27702,7 +27702,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6db7bc23fab39c03": {
    "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
@@ -29706,7 +29706,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c1bb6c76f7be7074": {
    "title": "Anthropic's Claude Discovers Major Cryptography Breakthrough, but Researchers Say Bitcoin and Ethereum Are Safe - Moomoo",
@@ -30916,7 +30916,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fc376424d3af484b": {
    "title": "SBI DigiTrust becomes first Japanese validator on Chiliz Chain - Crypto Briefing",
@@ -31340,7 +31340,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0c7ebc4e9d34df7f": {
    "title": "XRP price at Nov 30, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -54810,7 +54810,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b44da38bd0165c21": {
    "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut - Yahoo Finance",
@@ -56314,7 +56314,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "24940615b0edf21c": {
    "title": "Cerebras stock soars 19% on Nvidia AI inference partnership - CNBC",
@@ -56388,7 +56388,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eb3b3382080b31dd": {
    "title": "Nvidia: Buy, Sell, or Hold Into 2027? - The Motley Fool",
@@ -56911,7 +56911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "289ac6bf7c1c4246": {
    "title": "Japan’s Fintertech Launches First XRP-Backed Yen Loan Service - bloomingbit",
@@ -57866,6 +57866,281 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1814421da69582a4": {
+   "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+   "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
+   "published": 1796153208,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "1814421da69582a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "744c3d0ae08d47b1": {
+   "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+   "summary": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
+   "published": 1796153880,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "744c3d0ae08d47b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6299044e3caa31fe": {
+   "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+   "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
+   "published": 1796153763,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "6299044e3caa31fe",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac9f5fe2cf3b52cf": {
+   "title": "OP Labs Proposes Linking OP Mainnet and Unichain",
+   "link": "https://thedefiant.io/news/blockchains/op-labs-proposes-linking-op-mainnet-and-unichain",
+   "summary": "Upgrade 22 would let the two Layer 2s exchange messages directly. Users who have proved but not finalized withdrawals would have to prove them again after the migration.",
+   "published": 1796153925,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "ac9f5fe2cf3b52cf",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69f7cbc509d45d13": {
+   "title": "TerraFirma Raises $290M to Scale Robotic Construction",
+   "link": "https://thedefiant.io/frontier/technology/terrafirma-raises-290m-to-scale-robotic-construction",
+   "summary": "Felicis led the Series B at a $2.9 billion valuation. The Austin startup sells site preparation, not the robotic machines that do the work.",
+   "published": 1796153891,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "69f7cbc509d45d13",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cafd3e7998f02df": {
+   "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+   "summary": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal Bloomberg",
+   "published": 1796152301,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "7cafd3e7998f02df",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f12f2a5c1d6252a6": {
+   "title": "Bitcoin whales reduce holdings as retail capitulation builds - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXJURmVheFpyQjlXam40V2RaOGxRYVhlenpMaXFWRDJ2SzhSZWY1VlpLTjRSVHY0ZUE1ZTVsMklmQThmdVRCZmlHYjVlejgzNV9tekRKblRLYXByb3pUNWpKVUwyTVVRbU1GVm02dVhuOUhLX1FFcnl3c1Qyc2llN1NSMklyZFRhTWlDMVBwRllHaTZsb0dFdFp5OTFwOGZoRmhwUEJ6SFpwUkdmc2VSZlZZY2FCVW9EaTl5LU9PSW1yajA?oc=5",
+   "summary": "Bitcoin whales reduce holdings as retail capitulation builds TradingView",
+   "published": 1796152479,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "f12f2a5c1d6252a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f478fb6eb80754e": {
+   "title": "XRP Investors Pull Over $106 Million From Binance in 30 Days Despite Market Selloff - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPai02QWtwLVRXZlNiQlJNeGIzRm9mNjgtN2ZHSi1MendEM3hjT2xHVG5YUTJJMThhWDJTMkJYVF9waFhnWjRSSDA5VldsaExKQ0wxd19qTy1OLWpzTTJMWDFDMlJsUnFwTmpiWkJrWVYxUkhWQV9pVE01ODRWV0NGR0EzUUxNZTRzLTRkXzY1UUxQSm1CZ2Z4dXFkV2F3M1pZeF9VNzFydVZ3WTUxWEU0?oc=5",
+   "summary": "XRP Investors Pull Over $106 Million From Binance in 30 Days Despite Market Selloff Coinpedia",
+   "published": 1796150394,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "4f478fb6eb80754e",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c7f6140845f0a15": {
+   "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuSDBMeEpkUHl0WVBWcC1mNVNPQnRkdnpVczZVX2RvclJJaVBRcVF5d0Vqb0tBUkJ4WmtQZnlHb21jbWFaeGs1OXkyZE9FWk1f?oc=5",
+   "summary": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796120280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "1c7f6140845f0a15",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de6dca89a4b7286e": {
+   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
+   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
+   "published": 1796142680,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "de6dca89a4b7286e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea3fffaf62e7f811": {
+   "title": "Three US spot Avalanche funds saw no net flows for 11 sessions as AVAX fell about 25% from Nov. 12 to Nov. 30. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU1GeUd0Y2FmLVl2ZHNhSWJqMzlNOWxaaFRINmkzN2FxTEloN2Z6U0VaRXpLWk5pVUh5UmdNQUlnNGlzdWlTUFJkVUxIWWgxZnd3NU9kaWtBVFdrdnMzbHBNOFpMaDhfR1hBb2JzbW9iSVNOS2tXY0tsY3AtY1NpNjY4Nm10aV9DQXlLZmNpTGZJbkx1REhZ?oc=5",
+   "summary": "Three US spot Avalanche funds saw no net flows for 11 sessions as AVAX fell about 25% from Nov. 12 to Nov. 30. Pluang",
+   "published": 1796153573,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "ea3fffaf62e7f811",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94d52c1f61255506": {
+   "title": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0VfZi13OS1YaDdhWkdMTzRud1NDak1KRWhNaFpyLUpHOU0yMXp4V1pUdzI2QnctZXZvTXB0NFNySWFvcTIyOFFHZ0FOU1FDOGJFQUVtb2hBYWxPRmFVRXM5RXdGdjZsdFQwUG9rdml5ZHVPM3htTUxHeFNPUDVlQWVhRWRValhWckJPYlg2NkxIdXdzaUdLMjBKRlhfUUhNRlVPN29xWW5GT1hsZEhyUDdMVzBoN01a?oc=5",
+   "summary": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals Houston Press",
+   "published": 1796153083,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796154068,
+   "id": "94d52c1f61255506",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f504724f37be7ec3": {
+   "title": "Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNF9td2J0NlhqTnVsbndtRURfQWFBVnlnMjNzamxELU5xa1RWUVB6eEkxYjNhejFUTHRmbFozZkctTUlvSVl6bDQwc1VvZ3NnUUs0MHM3Q1pxRXV2ODN1aFVKWkZnSm5pNXRuaEJxSUZBR3IzMUt0MHh1RGR5ay1kUGY3VHhJdDkxNTRVeDdxNnI5SXE4M2FkbnJ0Ql8wdy1rS1BmN0VVckhSYjk5Qnl6UWJwMU16WEk2Nng2ME9GZ0xQLWZ2bWc?oc=5",
+   "summary": "Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million 24/7 Wall St.",
+   "published": 1796152320,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796154068,
+   "id": "f504724f37be7ec3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d853e33a2d96ab9d": {
+   "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnQtd3R6ajR0MzR1b3VNRk9xQlVFejNiU3BhelhQTXhodDlGRm91cUdSbE9YdVhWRFIybGNJYkM3V3Q3Mm9HZ2Q2X3ZKNVdGczRtOEpYYUlESEZjNGNtMGg1VzNzOEdEU2xsMzdzSHpHbldFSXNnVXk0eXFlZ0xQQ2JZRl9qbWM?oc=5",
+   "summary": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring Barron's",
+   "published": 1796153040,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796154068,
+   "id": "d853e33a2d96ab9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17391a7dc899c6fa": {
+   "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMkNEVGphdmtUZTBKcmRLVllXUG54TlBYdlFfTi1tTUZJTnJWNGpnTUtfYThWWWFsc244cWFfNXJNa0JZVkZ1N2Q2X3A3WmZ4NEtkczZKaTM5TVptbUZvSHMtSFlpLXo5S0VNVHlaWDFUcGpSVkVya2xNVkRkaEFLT3JuTTVicENqVXFTbHpfbFA5TzR0RHRJV0N0T1NvV2VydlZRdEZ6Q1RXVXpFalZRQ3ZXbTc1Q2IzTzA5Q05ha3RKc2EzNTV4UHY2LXhrMENTdC1fWmV0WTR6RWw3MTZ2LUY2Vms0MVhTQnQ1WmZBVHRqMWgxc1libHpKd1ZQMnBHZnM2RnoyazVtWXM?oc=5",
+   "summary": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. The Globe and Mail",
+   "published": 1796147416,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796154068,
+   "id": "17391a7dc899c6fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
