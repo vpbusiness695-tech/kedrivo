@@ -135,23 +135,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5c019c9fe6cb1c77": {
-   "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-   "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-   "summary": "",
-   "published": 1795956237,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "5c019c9fe6cb1c77",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3169,25 +3152,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5068ba5c06a49ff1": {
-   "title": "Tether Burns 4 Billion USDT from Ethereum Treasury - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEdOS1FzMmVzZ2tIVzU5TXNOSW1WeEk1LXBWUXV1SXhWaUtvUXhOTmFKWUdoV1VsTm40SnlSUGR1MFVFVExZTUYyMnpWRnBrOFE0VlBwOU1hVkEwUE5naU1jR29SOU03V20zdG56aGl2WE5vZXZRc21VeDVsQ19IZEN1M05ab01SVHQzcg?oc=5",
-   "summary": "Tether Burns 4 Billion USDT from Ethereum Treasury KuCoin",
-   "published": 1795956245,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "5068ba5c06a49ff1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "63b55e74b125413c": {
    "title": "Ethena’s USDe stablecoin supply on Ethereum hits $3.25B, ranking third globally after USDT and USDC. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3dHZkE3R2FCT1RfdFA3RGZ6dXlLSTFYbnA1QjhmU09IR2t6UVVTNzhvd2trbEZESS1hQjFXOVFid0tGVXlLdlZWY1lzb0NHaEEzbXhKZDJoZ3FSWWJCOTBVVGNJeVJKWjZTYkRtb2tZcmZod3BDM0gtT244NVNyMV9sNTllWnpRVEM4cko5blk5UQ?oc=5",
@@ -5069,23 +5033,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "d997c388cccda506": {
-   "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFYxaVZKZE9HdFJ0QmdCMnJiS2NTVHIxd0ZpMEEwRmw3NDdULWN2ZlNjbFc2Wm5FSVRDcnU1dC1yaEJpSktUSHI1MGZGYkdkMHA4eGJUeDB1eGZjdFdFVzk5X3ROVEtwRVlOWndHSWxVbEMteVJUallLcm5rZXhncGx3LVZxNTFmdC1DbmZZazlhaU5sWHlKQw?oc=5",
-   "summary": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030 The Motley Fool",
-   "published": 1795956300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "d997c388cccda506",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a36388a270c58fad": {
    "title": "Morning in New York: Chipmakers Gain Ground Without a Flagship - Oninvest",
@@ -15158,7 +15105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "04d2aba4d79eda94": {
    "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Crypto Briefing",
@@ -20105,7 +20052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d6bd4dd787cb83e0": {
    "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant - Benzinga",
@@ -23195,7 +23142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c3be6f6d33efed89": {
    "title": "XRP price at Nov 30, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -27028,7 +26975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6685137a073e69cb": {
    "title": "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares - TradingView",
@@ -28281,7 +28228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8dd217a535f5ea10": {
    "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows - The Motley Fool",
@@ -29139,7 +29086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e1a2948c7f09b47a": {
    "title": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days - Bitcoin News",
@@ -46133,7 +46080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a8df1622773ab16": {
    "title": "Binance reportedly sends $6.5B freezing order to 23,500 Bitcoin addresses - Crypto News",
@@ -46811,6 +46758,386 @@
    "id": "94a05e2be312c057",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14590f1acb713dbf": {
+   "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+   "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+   "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, that could further fuel uncertainty, experts say",
+   "published": 1796129100,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796129462,
+   "id": "14590f1acb713dbf",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f90e911e36995d64": {
+   "title": "Strategy keeps buying Bitcoin as the corporate treasury model stalls - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXzZtSzd6MXVXbDBhRUN0Wk5KYXNHZWVrd21UeFZxME1oZlBJQjhOTkpQUkM2LW5BNVNlSl81SVFJQTZnSnJSMVFyY2d6cjZ6SUtLclRpbXVXRmpzUEZ4bmRQVDdlQkdxblJkZjU2VThYb1AySmRQbXY4MVhmYTBQWHJnZ3FFdHl5N0ZIUmhyWlMzY2ZnVng3ZHZucEdfcEt4bFBDVWRJazh5MXl5Tm9pdkZCR3ZLRS1VVy0zT0l5R1ZaeWR3djNmVWd1SXZjUQ?oc=5",
+   "summary": "Strategy keeps buying Bitcoin as the corporate treasury model stalls TradingView",
+   "published": 1796127980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "f90e911e36995d64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d786a7d39dd4967": {
+   "title": "Tether co-leads Debifi round to bring multisig bitcoin loans to banks - Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjVsanJPQ3NYX1hBczJULTNSUGlCTVktdWk3d1VRamR6ZUlVWTdvRUdlM2Z0MnRKQ1ZUZGNvd2d1cGh1QW1HT0VvbXhqQVI3VnhwS1BlY0pjNUxFZnRlNFM0eWx4a2JMRnpaR2dtbkRITF9laHRxYWNLa2hleWNhSE1wNjl3Q0NIUXMyaWFtNUpvZVdVTlZFVjRiUWZpa01FcTYxMXZR?oc=5",
+   "summary": "Tether co-leads Debifi round to bring multisig bitcoin loans to banks Dealroom",
+   "published": 1796128862,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "3d786a7d39dd4967",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68a5b7d07e25bf3d": {
+   "title": "Coinbase CEO Says Bitcoin Can Hit $400,000 by 2030 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc05hY2hJQVN3U3VuUXRqMnhlcEFxYm52UXUxWWxhVnZMRmRnTjh2T2tBOE1pVGdYZzlWTjlHaTM0V1lqNi1PZnRxZjRIUFR2cHBZOXAtZmRXdnBqTzdOem1NR0NKb1AwV25KOWo1SFd1cWU3Nno1UjlHUFItdnViYm96bDFxT3dTQk9hN3RpRnB4dl9kb1hCN1ZBZWZBN19XdWlzUHlOMkpDZHFPNTl3?oc=5",
+   "summary": "Coinbase CEO Says Bitcoin Can Hit $400,000 by 2030 Benzinga",
+   "published": 1796129107,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "68a5b7d07e25bf3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de5e57765634fea0": {
+   "title": "A Bitcoin Miner Becomes a Net Lease Landlord With the Bill Due First - Globest",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbENrOWZDNUIwLWNRMHM3QldMcHNkT18wVFl5OTZMR1oydHVOQWRhdzAzdWJCMkpiSTVLZzdoS2dFcGZVS3lTd3RkX2QxNmUwLTVVa0ViNlN1ZFV3akxrTXBiSVVUQWNoR3JuamJpc2M0UVd0TTU0Ry1PSGQzVDk5WXg5c0NjRDVtaGZaX2podm1TN0NGWl80MkJYakhkTkVIUlE?oc=5",
+   "summary": "A Bitcoin Miner Becomes a Net Lease Landlord With the Bill Due First Globest",
+   "published": 1796123568,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "de5e57765634fea0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15444356df6f3d65": {
+   "title": "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzJic0ZFQ0ZKbmM4Y0l1UVQtaGtDcm51QVBJSm96OVRkS2dJbFpZYU40SmNIVDVQUjNVb2lRZ1JMZnhlbG9tVTUyT0J6QTFuMF9vbFRGU0FmamVTLTBuV085X2w2WE9wUnJtUlNYaU9pbXNBUi1NaFV1NDVPSm5TUVlqYjVqdDlmaW41cjVpelUxelo0NGI4MXZuS3lPUUpoMVY2b2t2ckFPbGxzY1NHODEyOGV1a1VoX1NPRW5kOWFTQQ?oc=5",
+   "summary": "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers RG.org",
+   "published": 1796128793,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "15444356df6f3d65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e02b9d20d686769": {
+   "title": "Key facts: ETHUSD puts near high; wallets top 215M, ETH flows diverge - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcm95a0E1bTdVMzRCM2Nuam9EYi1uNUZoVU1fYzBhZGpkRGxhT3Q3SUdxZDlBZ09kVzhuYlZlaEFaUHgyaTdEazNZT0tNOUNIWTg1Vk1EUklJWF9EMWl6VF8zSXdBOE5ON3liUUUwdVpVUHlDM1VCQjNHRzRLNmRIclQ4Z1BHUWV2UzJhQ3luTXhmdGtlV1VTQzBEb3c3dDZXUjNOWTNsUnJlWjRiNGVWSFNrd3pjME52cTBDekU1dEJNSFNPNTdV?oc=5",
+   "summary": "Key facts: ETHUSD puts near high; wallets top 215M, ETH flows diverge TradingView",
+   "published": 1796126400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "5e02b9d20d686769",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77e5b08cc0e9eb6f": {
+   "title": "Solana tops monthly app revenue with $85.6M in November - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LU3c1TDl4N2RBS1puTEFkS0RKWl9MRmlJVlF4SkxSaGNBUndKOG9wUzFBa2t4UzM1ZVZNaG80X1dFRHNyVkdTWVc1WWk1UXZCRHB1UER1WkJFSkV3N3liUWF0SDlLb1FFMWhsTktPcDdLZTFzWHhv?oc=5",
+   "summary": "Solana tops monthly app revenue with $85.6M in November Crypto Briefing",
+   "published": 1796128999,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "77e5b08cc0e9eb6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d7b42e7262be0d2": {
+   "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVTdqcDY3SFR0UWxyTXlJM2U1cm1kNXlLVWJrOUJfUHoya1YxVDJmZ21zYXRaM284NUtETWxJRjNnQS11QV83SlpiUnJHY29YemtZaEs4QTNkTWhDYmUxS0U3cFhiN0dtRHpqdWNFenBseHEwOGlwbVNLYlZhSUJQVVdWNA?oc=5",
+   "summary": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price BeInCrypto",
+   "published": 1796122800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "4d7b42e7262be0d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c1f14d5aa813b16": {
+   "title": "Solana price is recovering, but why smart money isn't convinced - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kRFhEOHNpTUpuOWo3dE5PZ0pvaXlKX3NsNkhKT05oVV9odGRlWUpaVDdIQVhPbUpQVy1WQjROeHJDeUN5MFc5S2ZiTkpxcWxVS3Jyc3Y3aTRMUGs?oc=5",
+   "summary": "Solana price is recovering, but why smart money isn't convinced Cryptonews.net",
+   "published": 1796125402,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "1c1f14d5aa813b16",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c3c43a6841c9ba2": {
+   "title": "HANA Price Prediction: Can Bulls Defend the $0.01850 Breakout? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOakNnekFKRVpoWC11aGt5YUplTHpodXdsVjhrRnhuOWdzNmpwZ0hXNHlBbTBPQWZ0MUw0Tkc2Y1Nxa3V0NnM4Y0dSLVN1eHA0UnhOcjAxY3FhVXVmbUxXb3h1S2hNWXAwOTJSSjU3TEhQYnhOQ2pVc3VtWnpHdEprU0RsaWdDdWc?oc=5",
+   "summary": "HANA Price Prediction: Can Bulls Defend the $0.01850 Breakout? CoinGabbar",
+   "published": 1796128020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "8c3c43a6841c9ba2",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d106d35da07275b6": {
+   "title": "Zilliqa Migrates ZIL to Ethereum: Contract Holders Must Act by Dec 18 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nWEhMMGtjQnpBM3NGYnYtNGFScWIzY2ZJZUlZOGhHTlR1UkxLU3NnNGw3bk0xZFNEMHFOS2pXQ3BMRllDeHE4SVFaUTBKRjU4Tlo4MFRIQzhtOE5IR3Y3c2JVUmpLRlc4U1ppUk8tV1lnLUJSdDROQ1EwMnlJdU0?oc=5",
+   "summary": "Zilliqa Migrates ZIL to Ethereum: Contract Holders Must Act by Dec 18 CoinGabbar",
+   "published": 1796128680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "d106d35da07275b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "397ac7c4098eb82d": {
+   "title": "Chainlink Price Prediction: Can Reserve News Push LINK to $9.426? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0JYNnNkdWx5anNuejdFN3BjU1RkZmtSY1ExcE0zbU1qc29ucEpZOTh0NE52d0FobTdxSDRDSDc4UEplNGJTdVRic3JlM2NaNHlreTdVMDl4V2gyYi16bXV6UTdSd3RWbkZjYS1JMkltTVE4LVk1NHVPRWU0U2M2ZHVzdTNIWEpxZ3VnTA?oc=5",
+   "summary": "Chainlink Price Prediction: Can Reserve News Push LINK to $9.426? CoinGabbar",
+   "published": 1796128560,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796129462,
+   "id": "397ac7c4098eb82d",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6521eb9777b33c27": {
+   "title": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Yb1c2VE9VclFYOU00cXdrSHdOeERyY19XUUhFeE51d2RpR3A4S0VPV0swcklhcXB4Q2dtcHVyRXplRHlpbTA5NE9JUlpOckZPWmhRVkd1NWM2R3llNXdnNzBRb25yZ1BXY0ZwQWh0NjhmMHplQ2pDYg?oc=5",
+   "summary": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement Barron's",
+   "published": 1796129040,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796129462,
+   "id": "6521eb9777b33c27",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae2bdbbebed0fdcf": {
+   "title": "US bond yields jump on Fed rate hike bets - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzQ5RHFPdVlhN0w1cUM1T0R3Tm45QUY5YWxJWHFqNjg1WnBNd20xcHVCck5hZzNvN1NpVDVCUEZld3NJTVlJQ1Z3VzRzMlVXZWhKTncyUHpqbElVX25QX0xQcENiYlB0VEx0WWZSZVRpaG9WdG1uOW9pZWJEVUJKNEtyZlIwTzVSOEt0M1daNA?oc=5",
+   "summary": "US bond yields jump on Fed rate hike bets Breakingthenews.net",
+   "published": 1796128920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "ae2bdbbebed0fdcf",
+   "score": -0.422,
+   "words": [
+    "jump",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2a6a45b4dd1b598d": {
+   "title": "Stocks Steady Up As The Fed And AI Jitters Collide - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2ZJMjh3RHBGNTJaZVgyU3NXdlUyY0hmZmRKeU9vektBMGNrRGdlZThpSEdEZHNRamVGcUhBN3p0dldvXzdnREx2c3hFejZRTm1uak9GQ0xFMTFMQzJ5QkNwZHI0aHR3YWZjMnBQR2c2Z244VV9UblFSOHJjQk5TSWVPSEJjZw?oc=5",
+   "summary": "Stocks Steady Up As The Fed And AI Jitters Collide Finimize",
+   "published": 1796127243,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "2a6a45b4dd1b598d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6259487c2a5fa22": {
+   "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGxmUnJEUDNobTlBUk8yNDBGalRfemYzeWlIV25RVnhjcjgxODg3VEp2VXE3bWRVRVJtNWo4dlJZZm15SC1wVGdtT2FmY0liRkJhd2dQVDRITXVWMmZ4OVhlZnNCbF9iUTVqRkxySkgybk4yUi1CYzdnbmZyd3loQTc0VQ?oc=5",
+   "summary": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists AOL.com",
+   "published": 1796127715,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "f6259487c2a5fa22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f5a57bd315b88983": {
+   "title": "Ringgit closes lower against US dollar as markets brace for possible Fed rate hike - Malay Mail",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbk0yQ0FhUFVhVUNtWEpUWFRSMFVkNXBzRDhNeFRqcVZDb2NzQTdhOU92MGpMX3FOb1ctOGgwNEVZaHBjNHk1OE13RFNIY0FTZ3g0eExwRGZRUm01R0tiT2VTQkVaQUprZlZVb2JOcUM4V1hqTTJLUEpPN0swUUVQWEYtbWJNQ29CV0MzRGxhX2I0R1FhY0VPTnVlSWZMY05nSEFhS2txNFpKd25kYVc1dEdlZnhkcDhyTUh1SFhmVlZCamZqTm5TcFlJc1V3NWVQWG5z0gHYAUFVX3lxTE5BOGFHQ1R3d1dBdzhTWVNYcDRSc1paLW0zeEhlRG51NGZWR0dFdTFKTnJFVW8xSm14blpJdHhSNEc1c3pPT1VkVFd0QlV0dm1JRnQtY196V21ZYlR0Sk1YZGZWSnUwUHpPT2pFaVQtUEtyRmdNQ3ljRjkwRHl4TEVCb0FwMXNGbGtPTEdZRHV0aW92TGk1TTJxNl9HTjlyVEZoOGFnaEQ2NExUX3haMVUtbnRzVVdTNWJuM0NCTDdxcVN4SVpRUlYwZ2tXUjF0LUVxOFJOZldNNw?oc=5",
+   "summary": "Ringgit closes lower against US dollar as markets brace for possible Fed rate hike Malay Mail",
+   "published": 1796123700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "f5a57bd315b88983",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e6f066530fdbef30": {
+   "title": "Ringgit Slips to 4.1320 Per Dollar as Traders Await Fed Decision and US Jobs Data - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yWEpIbk1iZEJVZzdyQWZzT0NiZTk3TFpFZUh0eW9EaXRBcGlDTHg5NkVoTXFvSGw5eUZLVGRKRWdEVnhPOC1TUTZzaW04ZVREZktaRkR3N0g0TkRrVHVBUjJwR1dmcE4zcU1HQTF0UzZXQ3RZRFE?oc=5",
+   "summary": "Ringgit Slips to 4.1320 Per Dollar as Traders Await Fed Decision and US Jobs Data BigGo Finance",
+   "published": 1796128560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "e6f066530fdbef30",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad25f4d589ea72b1": {
+   "title": "Global shares rise, dollar eases ahead of Fed rates bet - The Canberra Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmZzZWdweXY2M1k4aVdGX1lLQW4tMjRTQjkyNV9FZXRzTHJ4REdWM3NJd1RKMHVkQzgzSnhlX3dYblZnTmk4WDhuT2NHVmQ1ck96YlM3ejF3WVlrOWswT0FsZ0EzTnk3N2VicWxzN01OSk9CMmJ5cU42anhxNi1RbVl6VlZDamF6Z0w0Q0lxWlp0ZWpUUFNTa0QyQXJwSmtFRHhOZg?oc=5",
+   "summary": "Global shares rise, dollar eases ahead of Fed rates bet The Canberra Times",
+   "published": 1796122819,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796129462,
+   "id": "ad25f4d589ea72b1",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
