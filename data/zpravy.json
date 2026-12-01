@@ -3211,27 +3211,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f3de95c2ddc52d4e": {
-   "title": "Ethereum whale unlocks $18M after 4 years amid ongoing market weakness and ETF outflows - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTd6QkJKVHBOVmZ6cnU3cnJFUjVUcmk3V1BKQk9jLWxSaDMyRHk5bVExQUdqYXBHd1pkMDFUUnMtNkdrbmktajZIOXdQWnoxQ05CVnhfbUktenZjRUZ2VjhVd1lCWXZGa2EyVjlydEo1TjZqUGJsbnVHSk9IQzZCdWQ3aU1QS1c3R0tKN1M3YUY1UVB3UzUzTDA0alR0LUJ0RGc?oc=5",
-   "summary": "Ethereum whale unlocks $18M after 4 years amid ongoing market weakness and ETF outflows Pluang",
-   "published": 1795961278,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "f3de95c2ddc52d4e",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "69f1a43fad9d5f0e": {
    "title": "Bitcoin struggles as Tether's USDT supply on Et... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0U2U3pNMDRMcnJTMWtWYjJOZGNJLUk4c0dCcHNwQ2txZWZjcHFxc0VnMnVvUERXcnNyYVZLVlZneW1Ud1V2OUlObXdwa2ZnbTJ4LU53eUtRR1h4OTE3LVkzT0pDYnNHaUtHenlmUmVjc3lyeXFhajJEdWZOWlpSWkd6NEZyMm1MX3JWcExfOGp5cUJqOVhV?oc=5",
@@ -5625,26 +5604,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c8964d10a5840d78": {
-   "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
-   "summary": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines Crypto Briefing",
-   "published": 1795961127,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "c8964d10a5840d78",
-   "score": -0.938,
-   "words": [
-    "declines",
-    "rate hike"
-   ],
-   "coins": [],
    "macro": true,
    "crypto": true,
    "big": true,
@@ -26348,7 +26307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7927a55b41cda15": {
    "title": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns - TradingView",
@@ -30426,7 +30385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -31428,7 +31387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -31620,7 +31579,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "d54065618c16b38e": {
    "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
@@ -31692,7 +31651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -31807,7 +31766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "213463ea28c6b25c": {
    "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
@@ -32076,7 +32035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -34348,7 +34307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "0484ecbb35eb577e": {
    "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -34367,7 +34326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -34949,7 +34908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -35788,7 +35747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -39471,7 +39430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "ce16112bd94a3917": {
    "title": "META_TITLE_QUOTE - Yahoo Finance",
@@ -40612,7 +40571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -40838,7 +40797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ced6e16b44fd216": {
    "title": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price - CryptoRank",
@@ -41291,7 +41250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -41992,7 +41951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a50151f5391b895": {
    "title": "Maxi Doge Price Prediction 2027–2030: Could MAXI Hit New Highs? - CoinGabbar",
@@ -42159,7 +42118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1ca0338c24b74879": {
    "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
@@ -42598,7 +42557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "870e1a67a41616a3": {
    "title": "Ripple–Yapı Kredi Custody Deal: Can XRP Benefit? - WEEX",
@@ -43520,7 +43479,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -44067,7 +44026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "9a2febdc81b96862": {
    "title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
@@ -44301,7 +44260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -45363,7 +45322,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 2
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -45763,7 +45722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 6
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -47286,7 +47245,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "6f68349dab8db724": {
    "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading - Bitcoin Magazine",
@@ -47940,7 +47899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2777d6eea1811367": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - Cryptonews.net",
@@ -48620,7 +48579,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "02a5b491617ec195": {
    "title": "Why Is Crypto Market Up Today: Is This The Start Of Santa Rally 2026? - CoinGabbar",
@@ -49127,7 +49086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e76d5a9ee9b39bca": {
    "title": "Anthropic will test a two-week wait before new AI helps build more powerful models",
@@ -49379,6 +49338,469 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c46d7a54a351a4e8": {
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "summary": "",
+   "published": 1796133947,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "c46d7a54a351a4e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "21bc7205e2be507b": {
+   "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+   "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+   "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
+   "published": 1796133663,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "21bc7205e2be507b",
+   "score": -0.273,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2dcd50acbf7496d9": {
+   "title": "Nvidia’s Huang Disputes Chip Diversion in Prepared House Remarks",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-disputes-chip-diversion-in-prepared-house-remarks",
+   "summary": "In a statement prepared for a closed-door deposition, Huang wrote that he did not believe Alice Huang was a spy during his interactions with her.",
+   "published": 1796134082,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "2dcd50acbf7496d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b24d25c910a4df4": {
+   "title": "Current price of Bitcoin for Dec. 1, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xS0JJcnVkOEFPRUlXUHlZVFlrZnVoY01PTWttUmFXQTNvRlFMVFV4Z0lDOEtKa3pzWV9aU19qNm15bHZMeXc4NUphUXVSVWxDNEtzN2ctWkduWWM0Q3ZTS3lFTS1BOWc?oc=5",
+   "summary": "Current price of Bitcoin for Dec. 1, 2026 Fortune",
+   "published": 1796115727,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "0b24d25c910a4df4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "767c7065e89a0c9c": {
+   "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - 1470 & 100.3 WMBD",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnh3aHk5cDBGOHg4Rnpoc3hEUXRiSm1CV2JqbFJIMnAxWXJiVGw2dmJSNTZfOHY0Rk9nSHViV3pld0ptb3NRWThNM3RpUEJoNUg2U1N1T2pnQS0zeXoxc05icGZzTXFISjRKNWZqUUcxTWJjRUhZcGdwLUROMERnaGtqQi1GVDBsT0ljYzJJY040dGRXSUwwbGhlYkcwWmFKWXc?oc=5",
+   "summary": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal 1470 & 100.3 WMBD",
+   "published": 1796133650,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "767c7065e89a0c9c",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e9c4f97163541d3c": {
+   "title": "Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNnRMb3NzRXFEakZYVG43U1FQc21OMVFTdnpMWTZ1VlZpRmFiVld2bE1EejE0VzgxV3kya2FfYmZfdVhYRUJaQTJYQWp0emJqNzJpTmpfQ1pkNlpEZ0NEaVFxZExPZEdEbGdUTmI4WVpXWHlNaVFxcEQ2ZlhwNUNhaE5kVU9obkhkSU9hVEdKdTZNdw?oc=5",
+   "summary": "Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed Yahoo Finance",
+   "published": 1796131935,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "e9c4f97163541d3c",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "da38510a0bb1ae14": {
+   "title": "Strategy Stock Bounces as Bitcoin Shakes Off Worst Month Since 2022 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRWc0M3ZmMmdERG42RXY1ZHlCb0NfSVB3eGJXSWd6Xzh1NHFqZTNxQ2FSdzNZSjRHcEJhYjNUc1RqUjBhZ2dFLXZQWmZlLUR2Sm55Ynlhc3pWaWdFcnZHNW5PYVdNZG1PZ1dKT3oydkEzTnFIam5uazVWWWtuNm5kT2tyS0hYVnMwREh6WjhHM2ZjVnNTV29uTHFiSGJfX0VhaDVqSi02QjNneV84N1ZEMzZhTFBXQzMyb2Q0X19MblRDVDZpdXow?oc=5",
+   "summary": "Strategy Stock Bounces as Bitcoin Shakes Off Worst Month Since 2022 Benzinga",
+   "published": 1796133358,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "da38510a0bb1ae14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c21647519c8ca361": {
+   "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research - The Block",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakJJc1V2THhaRHNINE8yZHZHems1OTJiNHozUVkwOGM4VDBkLVhPMXBXOHZqSko4Yko0a1gzcTlJeUNGTGh0cVlmZVloTVlwVE9xYkxvOTBfNzAtQjJ1bmxsUUhDelJ3elIwMGxoamFYSFVBWWhnUGNhaDVIXzVIS2h0TmI5eF9vZ1dsSTREZThqQmdWenZ1SzhqNnhLaWhnbExOUHJDVkk1d2pVUFhsY1RR?oc=5",
+   "summary": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research The Block",
+   "published": 1796133600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "c21647519c8ca361",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6046b4b225415bac": {
+   "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVkMxME1VanZsWTZFRkw1UkM4MlJCLUZjbElfdUFxc0YxX01HWVJkeE8zLXpRNHc4d3pnTXlyUTRoTVRGY2lLMmhDT01TbkxQaWdXQ2gxb2xiNWVvcTZjQzROTkwxdWxpc2Y2YkZMd2pxYlJvb19ZZ0hQdngtYVhMWTVPTlRrc25kZm50UlJHMA?oc=5",
+   "summary": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade Decrypt",
+   "published": 1796133663,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "6046b4b225415bac",
+   "score": -0.397,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4782f4567ff33523": {
+   "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObHJvYWtiN2dBX3dvU3pJZzhSZUdVUFU3SVExOHRwbElCeTdLdFpjZXlJWFpnNWZPRXhFZ2tvNHpnYzVDaDR1Z0ptQ2tCbGJDQ3VFcUY1X3BTSldkR21lTHk5bnNYQkN4MXE0bmFEUUp0SExKUHpIZGZjNHcyZWYzUExtMzVYaTlsNklCSm5ycXhEZGNpeHFvb1U1ZTVXVW5IUHFGRlFNVEVZb1FaRzg3WlJfLTExeVBuNGRZeGJ5VE1LUFdfNnEtNHhlU29wQUZ6MWxmclpPZXRCeGJuU0o2LXJYbTE3OW1PbHFmTDJFWGtEZGlMRHVLRHVR?oc=5",
+   "summary": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal The Lufkin Daily News",
+   "published": 1796130096,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "4782f4567ff33523",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a75c0fca91a4adb1": {
+   "title": "Current price of Ethereum for December 1, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3dU1EdDNOWXVhalhLMFpzOUY5alU5alB1aTR1MWJoaU9tX3p6NEVqaTlXVFR2bTh2ZFJyVmkyZEg1RTBXN3BfOVYtN05odm8yY2cyNDRpWDZiMWtDbmdFX0Y0MklNUktj?oc=5",
+   "summary": "Current price of Ethereum for December 1, 2026 Fortune",
+   "published": 1796126499,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "a75c0fca91a4adb1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "39ce7f61fc715764": {
+   "title": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1RtY1VMcW1uVFlpdVlaTll2ODVEeFVENHlNV2dwOGJOd2MyNThnOTdWVEZ6ZGFnM2Nmb3h5WnhZRXZnSzBxVnYtLVZUZkJPbjdvR2xsLWdBOXdoemt2N1ZiZnVqYUlPZllrVUlBc0NBRXNoYlJVOVZfU01kRUhxRlF5M3FCOUYyME5lcHZoVEI4bFNVcTM4?oc=5",
+   "summary": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? Coinpaper",
+   "published": 1796133791,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "39ce7f61fc715764",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0d848a08074169d4": {
+   "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdDlQYmdzVVZ2ZkYtdW1nc0RmamREamZhR3M4ZnNEYVJlakphZEtvNGVMcmhybjNTTVU2T1o4M2piZWdZSjRRVGp5SVpBanoxeFRCRUpRLUpLUQ?oc=5",
+   "summary": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning Cryptonews.net",
+   "published": 1796134085,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "0d848a08074169d4",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7bd13c1b4d0a18e4": {
+   "title": "Ethereum ETH (ETH-BTC) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MLVY3Z295d3VtLWpxcXN2ZmF4b1NqSmFDS2h6QkZmMTdSWFQ2OTFFV0JYN3RMS3FTVmJWT2s2QkJtYW9OTG5qVl9feXJsSzNsS0wwb0ln?oc=5",
+   "summary": "Ethereum ETH (ETH-BTC) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796065125,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "7bd13c1b4d0a18e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "bdedb27664e8fe9f": {
+   "title": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSk5LNnIzNGx0bXp0LWkxWGpNT3haMU1FYk5mRUNQdVVLSmtIanplZmFmZHM0U2ViZE1Cck1ZbElUb1FfNkY4UHJrR0dWbmdDSFpZZnNGQVNoLWFRTUlxUGNTQUVaS0d3S1lXaG52RDU4Znh6NEtKalBOeHVHTkpYUUFtRHlvb3Y2RERnMkZPZlRyYjJyZlN5Q0xiV2dKN0pERjFYMkVOMm42Vy1QZHBsaDFsNA?oc=5",
+   "summary": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists CryptoPotato",
+   "published": 1796133780,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "bdedb27664e8fe9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "803346d3f79b8772": {
+   "title": "Bitget Wallet integrates Solana trading rewards program into mobile app - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JM1dsNDRFak44NW5nclFPWTl2ZGdUVF82SW9RSXdJQ0RmdUJqN05QckQ2Njh2YjZ0OEZWZVRUVXlQaXZwY0lQSVdHcnc0Rl9qTER6dXNzMzlYeEZmeGd2ejRzaUd3VW8wQkZfSjlxREVUZw?oc=5",
+   "summary": "Bitget Wallet integrates Solana trading rewards program into mobile app Crypto Briefing",
+   "published": 1796133609,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "803346d3f79b8772",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dde2349dbb69c9d": {
+   "title": "How crypto developer made $2 million in 2 days from launching tokens - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MOHYtWW0zWmxyNU9XNHpaWlFZTUJvc0hndGE5eEJPc0V3RFNIZXBJTTlOSVEtY0pGQW0zR3NtSjZoT1l6V1BRR3VwOVUtVDFubHpWeGtKaVJQZw?oc=5",
+   "summary": "How crypto developer made $2 million in 2 days from launching tokens Cryptonews.net",
+   "published": 1796133594,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "7dde2349dbb69c9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26bdd76e3a5399d4": {
+   "title": "Solana traded at $73.74 as recovery neared hour... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE9ldTRudjhOY19tX3FsV3JqaVlWVXZHSzFlNnhCd2p1d2I1YWt0UWxiQ3BZeFdmRkZPTmcwbnJSVTF4LW11TkNIdHE4UjI3NVhVSHdiaEpaV0hFd3ZEZVRRZ3NaMFVGSUhLZ3JVZjllZC1qT2JNeVQ3dlVHd2NMWHoxM3dwUG1qRDEzSndXeTlzYXI4?oc=5",
+   "summary": "Solana traded at $73.74 as recovery neared hour... Pluang",
+   "published": 1796133036,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "26bdd76e3a5399d4",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06f06b68377c4656": {
+   "title": "Hoskinson Touts Sony Exchange Listing as Proof Midnight Growth Lifts Cardano's ADA - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vYndXMGVNMVNCekM1ZHJoSXBWOXBqRFVtS1hneVNHS2RXVFFCNWlFdlpBcUJlWWtzeW9XQUE2YmgxM1BYb1JvT0xOelZVWHdTX29PUDNkSEt1VFFSRGZaaGlnU1VhVlQ5TjJTRElPSVRLZjQ0RFE?oc=5",
+   "summary": "Hoskinson Touts Sony Exchange Listing as Proof Midnight Growth Lifts Cardano's ADA BigGo Finance",
+   "published": 1796111700,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "06f06b68377c4656",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b85e4af92d2e606": {
+   "title": "V Reversals And Head And Shoulders: Which Entry Is Better? | Market Maker Playbook 23 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41RDJPV1hfcDlxdEhaWkpIeTdKSzd0LWNwX2JFOVAxakVwZjhoOTZlVHdybjdHM1pJR0xJ?oc=5",
+   "summary": "V Reversals And Head And Shoulders: Which Entry Is Better? | Market Maker Playbook 23 Howl.Link",
+   "published": 1796130024,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "8b85e4af92d2e606",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fee31ccec04769a0": {
+   "title": "Chainlink (LINK) vs. Quant (QNT): Which Crypto Could Benefit More From the Banking Revolution? - CaptainAltcoin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlRPVEZ1UEhfTm9CWHh4R0oxNlE5ejJVenZGenVNeno3XzNrcTJSOHdGMHJTakgtWEFWNzk3TTlJcUtEajBhdV9XaDJSMWxKTWUzSGJidGpKbjlYSmtvSU85VTRocmRnSVB0aVlLMnkyY1lpUnFFckl6TzZhZHdvbHhrQlRfcE9ZVkNlUlRlMEdBaVZPdjNTWG4tR2VQb0tIWEc2WjBtclJxVndZeVp5M2toS2piZw?oc=5",
+   "summary": "Chainlink (LINK) vs. Quant (QNT): Which Crypto Could Benefit More From the Banking Revolution? CaptainAltcoin",
+   "published": 1796133716,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796134260,
+   "id": "fee31ccec04769a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4be26eff1f939951": {
+   "title": "WisdomTree Wins FCA Crypto Registration Ahead of UK’s 2027 Rules - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTZBRG9lOWZIN2xvUGdyY2ZrdWN6ZVg4VUtOY2VZbW12RXUzNmlqTU1ZdWdqTkpZNWFfamNQR2xoOFR3QWlmZll1Qks4MVhsaV9oUEEzSEkxYmFuNG03S3M3RGVlUFVQRFd4cmhTckQ3REw4aGJUTzE2UHlTclk3ZG1VUnViWUNmc2xIZ0NYeHhLX0g5NGfSAZsBQVVfeXFMT1RjYjA2cm54bmFsaGt4M0xNQ1VBeXdFZTlSY0p0WTJvOTJIM01OYjBpLUV0Z09vLWp2NXBMdEpjZWVyb0owb3l5UU1mSXFaemx2MzhuOXRLbjhSdjFRQ1M2VlVaVlpUUTNfc0NvVkJMMFBVVW9tVzBTR2JsRFBQTzNZM0ViVEFyQ01mVTVUYkhpMzRMNVpzeU4xU1k?oc=5",
+   "summary": "WisdomTree Wins FCA Crypto Registration Ahead of UK’s 2027 Rules Coinpedia",
+   "published": 1796129545,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796134260,
+   "id": "4be26eff1f939951",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "191dfc9c4b8c2e9a": {
+   "title": "Lindsay Fraser Praises CFTC Nominees Anonick and Rowland - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2w0RFVwdV9La3VteGxLTzJpQVpETDFIRjFXUUdxUFdrYkN5dHlPRTVpV242U1EwQU9YMFZ5TWVpZlA5TkpaTzByUWFmbFlWZ2pnLVM2d3k4dm5kTnBBZGdsYm0tM2R3UVRNMW1wS3FZV2RNdFM3bm13ejdiUnV2dHpOWGM5dkdB?oc=5",
+   "summary": "Lindsay Fraser Praises CFTC Nominees Anonick and Rowland Coinfomania",
+   "published": 1796133314,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796134260,
+   "id": "191dfc9c4b8c2e9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac2a234e1d8cceab": {
+   "title": "HouseAgGOP Announces CFTC Commissioner Nominations, Key - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzJka3FGM3RCcFM1LW4tcmUwS2oybE9mcFJWQjRDMW9xZTkwM2J1R3poNlA3OWhuOWJnd0wxbi1TXzhlaGczS2RQbzFlbDVCc1pDSFc1NFRWY1E4by1TVXhxTDExeml1MW0zQnMtalNLX2VCZkZIVFd0Y3ppb0wxYTJDd01LUQ?oc=5",
+   "summary": "HouseAgGOP Announces CFTC Commissioner Nominations, Key Coinfomania",
+   "published": 1796132594,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796134260,
+   "id": "ac2a234e1d8cceab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
