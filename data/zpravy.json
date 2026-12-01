@@ -1205,25 +1205,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "04ce2c8ca7aeacc9": {
-   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG51TUNTWGRKcXVLWTlLeC1seHVQV2ZDdWtIY2hOZldIQTBNQ1RPanl6VnNaNXhXWWxsbzFYT09RRFF2NmRQNnh1ZTdyRTlKQ0tEeE15UmxfSG1fUk1ITmJCOFFYMDJySFBrdVRTMGRyakNiNXlsS0IyN0hRVkdHd01GOG9vU1RSZ0N1Y0pGNkd1S25JbnlUV0txdXdnWmFkUTdXOEJIa9IBrAFBVV95cUxNYVZ3YXFYbnRaMlJKWEE5MFk1OWVURmlDTjZHOXIwTTA4VHlvVnZOd2lHT2pUTFhkWDFpSGF3M211dEhXc1lydjdSLTRURDJqRjRRd0MxYWQwU0RzVS03UW5KUmJrM2ZQN1EwMk5pTUNwNk5QS3drUUNjNU1aeGFzSHFUSHJNVDZEZnpUUFhrY0JSUGtuOFpucVpNcEVnMHZZaGFFdUthUWYzcTNZ?oc=5",
-   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends ABC News - Breaking News, Latest News and Videos",
-   "published": 1795977754,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "04ce2c8ca7aeacc9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0c3749ae8e029a22": {
    "title": "Worst November since 2018: Three things to know in Bitcoin this week - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXR3U1lURlZ0VkJGOHdHUDNrZ1JxUUItOHZaSHRGdkFaMXpWVEdyU2hyWG5fcXY4UVVzaUpoaGpTM2NHX0pzREhyRjlJU0p3ek1nRTNVREVSNEhvdHQxR0J2X3hTTE0yYm00WVZacFVod2s1TU0xUkJDMDJUb0Npa1NNbzJ0MDFva1lSQUUtekdkbXBzUnJSQ1VJY2M1MVBpNE5wVlVHY0p4MEpZRGFVS0JpbV9mV0NsU2tzSkVCeVhxb2FYYWVqbE16WQ?oc=5",
@@ -19373,26 +19354,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "874ff606ca379c67": {
-   "title": "Litecoin flips Bitcoin in the next year or two. litecoin:nat - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50dUprdjVkS2xQN3lGbllrX05ZT2ozaUcta3kxUVRTT3ktODM4cGFHZ1dPck9yN1ZxTXhUWGFkWHVUd0tjSTdpSl9GLUxuQi02dU81R2QzdC04TkNYa2tlc0RwLW1HYXhRLWloZENUYWE?oc=5",
-   "summary": "Litecoin flips Bitcoin in the next year or two. litecoin:nat KuCoin",
-   "published": 1795977733,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796057456,
-   "id": "874ff606ca379c67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "632278cd19287c06": {
    "title": "Russia Sets Crypto Curbs for 'Unfriendly' Nonresidents - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUxOQmNtLTdQblNGNEt4VzNOWUxQMXFoX25YWW5YNGxwM3VWQ0YwRjlOTDBOLUFNZkVLV3RIbEVac01VNlR6RUVHaTdiX3hmVThBd21vcTZjajJRWDM3VF9aWlhiSF9RRDZIRlZQaGZURlBkbHU1anpVNkk2OV9peVFqNXNmMjdMblJyMVFvN2ZIbVdQMmtIVkNB?oc=5",
@@ -26604,7 +26565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -28082,7 +28043,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -28464,7 +28425,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "59cd9bb73c43133b": {
    "title": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD - Traders Union",
@@ -30472,7 +30433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -30797,7 +30758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -31162,7 +31123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -31181,7 +31142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -31395,7 +31356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -31605,7 +31566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -32402,7 +32363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -33472,7 +33433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -34054,7 +34015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -37280,7 +37241,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -40396,7 +40357,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -40488,7 +40449,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40505,7 +40466,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -41080,7 +41041,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42123,7 +42084,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -42523,7 +42484,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f04b7447dc487775": {
    "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
@@ -42625,7 +42586,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -43172,7 +43133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9a2febdc81b96862": {
    "title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
@@ -43406,7 +43367,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -44205,7 +44166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -44468,7 +44429,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -44504,7 +44465,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4d4d23f2346f7caf": {
    "title": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44868,7 +44829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -48120,7 +48081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c15f02c3277aea87": {
    "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - Yahoo Finance",
@@ -48763,7 +48724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "bdedb27664e8fe9f": {
    "title": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists - CryptoPotato",
@@ -50076,7 +50037,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e0f0467caada4e47": {
    "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC - Yahoo Finance",
@@ -52235,7 +52196,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7e7d819f0c474877": {
    "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
@@ -53316,7 +53277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ff304e912dd792b9": {
    "title": "Cardano Founder Plans Midnight Integration for SelûneCraft Game - www.tokenpost.com",
@@ -54237,7 +54198,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a9a10ebc2c44a428": {
    "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - The Motley Fool",
@@ -54375,7 +54336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "8498a42f6c580e8e": {
    "title": "Polymarket traders put a 34% chance on Solana f... - Pluang",
@@ -54612,7 +54573,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -54899,7 +54860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "95bc95f461d8948d": {
    "title": "PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga",
@@ -55980,7 +55941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ebd75ac8901001b4": {
    "title": "Claude's New Breakthrough Could Cost Ethereum Years of Development - BeInCrypto",
@@ -56081,7 +56042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "28c5d6a9c6b60eb3": {
    "title": "Nvidia CEO denies giving secrets to suspected spy; Trump defends him - The Detroit News",
@@ -56784,7 +56745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3b46a7d660ee75d7": {
    "title": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal - BeInCrypto",
@@ -56957,7 +56918,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "438a9463db5eea26": {
    "title": "The Fed’s next meeting could end this selloff - Curzio Research",
@@ -57011,6 +56972,298 @@
    "score": -0.834,
    "words": [
     "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e9773758f43812ab": {
+   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+   "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
+   "published": 1796151001,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "e9773758f43812ab",
+   "score": -0.947,
+   "words": [
+    "hack",
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "137b94df9f455e41": {
+   "title": "Trump Dumps Bitcoin to Save Trump Media Merger - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2I2b0pBU1h5LUcybDdkTkN2MHRJTUlCLUVHVmVnbjlMTGdWVFZpc1ZLLVd6VTdEZVk1Q2RyNElyZ1pDa25HZmpaNy14SHplLWFIY3Z3bmFZM3pwWF9KcTVHeXktel9VOUNEb19NOUl1OXQ4d1NWb1o3TzNGcUlpUU54Y3dyODJpQUI2MUIxUExYbEdfQm1taVltNA?oc=5",
+   "summary": "Trump Dumps Bitcoin to Save Trump Media Merger Yahoo Finance",
+   "published": 1796149708,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "137b94df9f455e41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e618b75f4cb118aa": {
+   "title": "Official Trump Memecoin Jumps 40%, Outpacing Bitcoin - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSWszSkV4NDg1eEJXeFV5b2dHTHhGXy1zcDZVY2MxYU00ZEFjSkMyaW1tOGNmTS1pcWprMi1ra1I2eG9KSWZDQ0lfOUd0eXBJWDI1OTFpNnhPQ0xqQmhoN0xwaFZyaXVxTzVlVVNxYVpGNWNidmFxaXUyaGtBWjZoSDZhSlJxcV9JT0VSX1ZR?oc=5",
+   "summary": "Official Trump Memecoin Jumps 40%, Outpacing Bitcoin The Defiant",
+   "published": 1796140996,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "e618b75f4cb118aa",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "52846186b547219f": {
+   "title": "Why Bitcoin Is Bouncing Back Today - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUVhaGdQcDRibFlxdUs5TjdxbWtFZENGOXBXdlZLcUlMWjZNVWRmUTg4VU8tUVg4V0tiOFl1VW43NVNLRXhfZ29pakhlYnVHS2pCUzBsYkxPX0RZQ3JQdFo2cnBOLTVtdGdhRFItaUJYNW8xYnlMajNrVkFvVHFzQ3l1a3JhREdtbi1WUEJ1bkp0Q0RKNjl2cjJpUGdsTFRfVTJtSUpJRHd1cUo3cE91amFhdV9LblR0NHlB?oc=5",
+   "summary": "Why Bitcoin Is Bouncing Back Today The Globe and Mail",
+   "published": 1796149753,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "52846186b547219f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ad22cb36e87a1ac9": {
+   "title": "Zilliqa Sets Dec 18 Shutdown of Its Own Blockchain as ZIL Moves to Ethereum - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wT09QdHQ4UDBIT2s1UEdIdEhmSVFTekZGQTI5U3M2aTJzR1N2Ul9JTnh2X3VwNUlkT1M3b0FwX1dBZ1NzTGtQb29vUk9adW9LR3hSS1NFaTBHd3ZQRmVjeWJIdmxsdlF1WFUtRzM4QkZfOWFKZFE?oc=5",
+   "summary": "Zilliqa Sets Dec 18 Shutdown of Its Own Blockchain as ZIL Moves to Ethereum BigGo Finance",
+   "published": 1796144100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "ad22cb36e87a1ac9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbe64bec3e96e928": {
+   "title": "NEAR Protocol (NEAR) Jumps 10% Daily: Further Gains Ahead? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2FrV1puNDNaNEZwNmRzQjUxejBCNjd2NlFtRGJGcDJ6Q3VBNjYxai1HaGtHQkJnbWhzdGQtYkJwTklMS3pyYlRLVHJoeTRpcUNabl9xTUF6M1JuWGloWDV0R082c2pCaWZvT1FRcEFUWi1GaGRoUkQxQ3YwUzBHM181YTNPUS1vMVQ2WUcwZVU1VU5FblE?oc=5",
+   "summary": "NEAR Protocol (NEAR) Jumps 10% Daily: Further Gains Ahead? CryptoRank",
+   "published": 1796147089,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "dbe64bec3e96e928",
+   "score": 0.874,
+   "words": [
+    "gains",
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c6fb5c5c2996136": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQVEcyOXhOZmtoMks3bGRQRl9xQXpwbldTekNieUF3QUR1RDM0X2ttWTRvOEtMTExyYldYTUkyR0VPd2JVMG94YVduaE9fYTZ5aFdSeFpGSTVYck1zRUVoZzNORzBiLVczcHc2VUtWc1J3akxMdDRmSTN2cVJJdzhRVlgtQjVIaTRwcWFuRk80OXd0V19acjlBRExBZ18wME5vRnNkLVRocjgwQV9TTmtPdFJiTV85LXZ5VDE1QWQzdlVrbmJtYms0RWRYeGFNelhENkhXak9Ia2MyODlCUE9QZ0FOTTBvWTR3RVRWQ3hSZ3ZaRjRWd2ZYOWc2OWZjcHBzQ3djZXVTd0ZsWEdRNHpNYkRZYjhOZVRoa1kyM29MSQ?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1796147040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "7c6fb5c5c2996136",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "64c0db6e8958f64a": {
+   "title": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb19pTWxlR0VNRExiVzNwbzEzV2ZDNURBS2JCd0tLN3Bjb2ZUT0w3aXRldndxLV9CUDJGLTFCd044QjVka2xpTjZpcGN0VTZ5MmNXTHJyS1VNY0REbjZEZFRCczlXemZvQmRTeFJWNEVmbDhhaHRZbkl4N2ZOQW9WbGw2bVpxNkJKYldhY2NYYU5Md9IBlwFBVV95cUxNZTJ5VE5CQW53eDdDQ251YVdXS01IY2NadVBWdm02ZnB5LVY0czRXY2FDRVg5RWZ0aGNvRFRSS04yTlNLTV9BVENReE9xOTA3NWNwU2FRdlg3SnJONHd0REZ6M1hiY3pSVkdGeEdCd2dWYmJLWlJoWXptWDd2VFpjRnlDZHRzZmdNN2EyUzlxOVJadGU3dG9J?oc=5",
+   "summary": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch Coinpedia",
+   "published": 1796149977,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "64c0db6e8958f64a",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a70c3a42e1bc479": {
+   "title": "XRP Investors Pull Over $106 Million From Binance in 30 Days Despite Market Selloff - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPai02QWtwLVRXZlNiQlJNeGIzRm9mNjgtN2ZHSi1MendEM3hjT2xHVG5YUTJJMThhWDJTMkJYVF9waFhnWjRSSDA5VldsaExKQ0wxd19qTy1OLWpzTTJMWDFDMlJsUnFwTmpiWkJrWVYxUkhWQV9pVE01ODRWV0NGR0EzUUxNZTRzLTRkXzY1UUxQSm1CZ2Z4dXFkV2F3M1pZeF9VNzFydVZ3WTUxWEU00gG0AUFVX3lxTE0zY3Z5N05Vd1J1eHRQTUVuU2g1dU13UUZyNl9RemFHaUVvdURDa1hReWpJVGo0T0pvOW9EWlcwakNtN1FxeU9MMFU5UGZSdHI4QkNUWnRNS0NuMk14ZnlXQ0YwRTFyWXd0aER3czduT3UtYmstOWo5akFHYlJZSEJnUHhCZ2xsM3poaE1SWTE2ckgtY0tLWlZEZUVsTmd1b2JOSmItaE1sMHQtT21jSEtvQ1JVZg?oc=5",
+   "summary": "XRP Investors Pull Over $106 Million From Binance in 30 Days Despite Market Selloff Coinpedia",
+   "published": 1796150394,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "4a70c3a42e1bc479",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "289ac6bf7c1c4246": {
+   "title": "Japan’s Fintertech Launches First XRP-Backed Yen Loan Service - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nX0JnWkJKaVBNcnQ3UXBXYWpweU1ZTlhaUVh3cG44NjB1UGc1OXk4WVFsblpPdnctVmF3MTRpYmhhYzF6QnB1VnBXX0JyX1FzOTFiRg?oc=5",
+   "summary": "Japan’s Fintertech Launches First XRP-Backed Yen Loan Service bloomingbit",
+   "published": 1796149458,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796151061,
+   "id": "289ac6bf7c1c4246",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20e618772e5bbe2d": {
+   "title": "BankThink Crypto will continue its rapid expansion, even under a new Congress - American Banker",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDJQVHMzM2NkUlZZTThQQWFGcEFFeWxzdFBxMGlTam1SZ1F6d0lVZFZ0emlwTEUycFJPdkJSeEZINDgtMDh3RGJycUJ3UUxyUHMwaG9heHZMbWNhTkhRbUdmWnlaQjBKdUdPQjRUOUpiZEZ5Y3BQaHNPV0k4WjlRQmdFN2J6VTVyY21mc29WekJEYVlGSE1fV24tT3JidHpONU11NTlEd1g?oc=5",
+   "summary": "BankThink Crypto will continue its rapid expansion, even under a new Congress American Banker",
+   "published": 1796128200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796151061,
+   "id": "20e618772e5bbe2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9c7c193536d6b63": {
+   "title": "Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXRvaWJ3YlhJdnRTRGdwaHFzdFdtSWU5R3pxbFBPVFA0WmktbWxOMlNia3hENU1UWHJMVlpxbTlBRHRncjVIcnhDQXEtR2MzZFZGZ0pYaWZrNjlGMzZYMFVud1RFcUhRRXdaRnFpVEQya1hNeDVzbXA3UzUxbHJpeVZNcHQwaV9obkNhelJQbEJZY1hTVEhhOTB0T3JiOEN1S2VPOFFHZnhjZEdDOHNXMTViN2VfU2laMTNKcFlyWF9udkU?oc=5",
+   "summary": "Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner. The Motley Fool",
+   "published": 1796148782,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796151061,
+   "id": "d9c7c193536d6b63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5e5bf0e2e00ef03": {
+   "title": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaG1DSFlHMkJpSDB1ZmZ3REVaYm5IZGVjUjg3NjRJa0FoX1hoOEMzeUdoMUtuUnF1ZkZRMmo4Y3o2TVlLcnBPLVdLY1VMMnFNUGNsb2VLdXJCcXVFdnpkQ0UtUF9MVGktVVBRU01ZYUtNQ1NYamNwcTVVWFA5QkpjYnE3a01zODc4ZXhibkdJSm1xazZSZzJ4UFdEV0hESWc1bkFpMHlIWUFYRDU2MlltVmdrSmVmZUtfSUlka2RITXNNTTB0LTlLeHQ5TzdfRnVCSXZSeVBUWkZGRllXdnBkNlV2d1ZRUEVJQUE?oc=5",
+   "summary": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? The Globe and Mail",
+   "published": 1796150293,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796151061,
+   "id": "c5e5bf0e2e00ef03",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "98d4601c03b80200": {
+   "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNWN4YjM1NWlsTENnbkxQTGNsS0VYZGpabXZ5dnFldURfT3RmWGdqZWp1a0tLQ3dyYnhZaXY3ejF4WXlpZHBiSjMyd3JNMkFIMEplcWpaLV9CczFyNmtGcm1Sb1VHQzQ4VXdaVk5jWHdTZXM1ckFwNVVxWU5nOGZ3bk5SMkxPWW1wSEJQQzlmYzQtWjRLLXlVVzFKTVlfRjAxTDFVc2NseWFzOVlIaWVMZnVlcFZTSFpRWFo1Sy1TNkFpazFvZ3d6RFpHQml5QkdO?oc=5",
+   "summary": "Will Nvidia's Stock Take Off Before the End of 2026? The Globe and Mail",
+   "published": 1796135043,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796151061,
+   "id": "98d4601c03b80200",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6d8be2f5be61be5b": {
+   "title": "Stock Futures Rise to Start December, but Traders See a 95% Chance of a Fed Rate Hike - InsuranceNewsNet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR1RKUXVCUzd5QWVianBOREpSRTVRRDJFZjUwS3U5a2JRSTFybU5PSktrQzVqVDJ5X1NQZ3ZYb1ZTZENGeU5GWHFmYmZ4MDR1enp4NWszMkdpcENSVFVxM0o5dl9nclp3dGVUbUVraEE0bkpiNVdtcjN3ZTFzeXB2VFFlcEpBUU1IcnBlSHFZU2w1a1drYzd2TGkxcGxyZG9CYVRzSE9sVUlzVFMzOERvY1VxRi1XNmxna2hWWVNB?oc=5",
+   "summary": "Stock Futures Rise to Start December, but Traders See a 95% Chance of a Fed Rate Hike InsuranceNewsNet",
+   "published": 1796129092,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796151061,
+   "id": "6d8be2f5be61be5b",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
    ],
    "coins": [],
    "macro": true,

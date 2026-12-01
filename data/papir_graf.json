@@ -1,59 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 13,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 43.2,
-   "sl": 43.67221585447164,
-   "sl_initial": 43.67221585447164,
-   "tp1": 42.49167621829255,
-   "tp2": 42.25556829105673,
-   "tp": 42.25556829105673,
-   "qty": 79.855706124917,
-   "qty_open": 79.855706124917,
-   "risk_usd": 42.57,
-   "notional": 3449.77,
-   "entry_ts": 1796131871,
-   "checked": 1796150452,
-   "reason": "sentiment; sentiment LTC +0,02 (0 zpráv za 24 h); trend: cena 43,20 $ pod 50h průměrem 43,46 $; RSI 14: 39",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -19.0,
-   "last_price": 43.41,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": null,
-   "news_title": null,
-   "fees": 1.724883,
-   "slippage": 0.689953,
-   "funding": -0.189051,
-   "funding_ts": 1796140800,
-   "trailing": false,
-   "atr": 0.31481056964775733,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.1 ATR"
-    }
-   },
-   "base_risk_usd": 42.57
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -731,6 +678,64 @@
    "gross_pnl": -9.47,
    "pnl": -10.54,
    "r": -1.01
+  },
+  {
+   "id": 13,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 43.2,
+   "sl": 43.67221585447164,
+   "sl_initial": 43.67221585447164,
+   "tp1": 42.49167621829255,
+   "tp2": 42.25556829105673,
+   "tp": 42.25556829105673,
+   "qty": 79.855706124917,
+   "qty_open": 0.0,
+   "risk_usd": 42.57,
+   "notional": 3449.77,
+   "entry_ts": 1796131871,
+   "checked": 1796150452,
+   "reason": "sentiment; sentiment LTC +0,02 (0 zpráv za 24 h); trend: cena 43,20 $ pod 50h průměrem 43,46 $; RSI 14: 39",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43.41,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 3.468621,
+   "slippage": 1.387448,
+   "funding": -0.189051,
+   "funding_ts": 1796140800,
+   "trailing": false,
+   "atr": 0.31481056964775733,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    }
+   },
+   "base_risk_usd": 42.57,
+   "exit": 43.67221585447164,
+   "exit_ts": 1796150880,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -37.71,
+   "pnl": -42.38,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -828,14 +833,14 @@
   ],
   [
    1796149263,
-   2088.03
+   2064.65
   ]
  ],
  "next_id": 14,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796150452,
-  2088.03
+  1796151061,
+  2064.65
  ]
 }
