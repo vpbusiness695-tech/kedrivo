@@ -13157,7 +13157,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d57bb3156afaefab": {
    "title": "Rand weakens despite S&P upgrade as firm dollar keeps pressure on emerging markets - thenational.co.za",
@@ -25236,7 +25236,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5bc8482ec4f8a4d9": {
    "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
@@ -26273,7 +26273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27873,7 +27873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -30187,7 +30187,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -34443,7 +34443,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -35735,7 +35735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3acd5d34d332f1fa": {
    "title": "Crypto Market Cap Falls 0.92% to $2.11 Trillion as Bitcoin Gains - www.tokenpost.com",
@@ -38469,7 +38469,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1255ad2ecf3c2beb": {
    "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Kitco",
@@ -38714,7 +38714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -39419,7 +39419,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -40753,7 +40753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6610f97a98ec255a": {
    "title": "Bitcoin Heads For Worst Monthly Loss Since 2022 As ETF Outflows Hit $5.8 Billion - Sada Elbalad English",
@@ -40981,7 +40981,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aa4af50e91a37945": {
    "title": "Binance Wallet to Discontinue Support for Zeta - Binance",
@@ -41508,7 +41508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc561aa7b1db0238": {
    "title": "Is seller exhaustion finally setting in? - FXStreet",
@@ -41922,7 +41922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41939,7 +41939,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -41993,7 +41993,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75e09e383b86379a": {
    "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
@@ -42030,6 +42030,320 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "de98eff17c9479a2": {
+   "title": "Solana’s Agave 4.5 Deprecates Six Account-Scan Calls",
+   "link": "https://thedefiant.io/news/infrastructure/solana-s-agave-4-5-deprecates-six-account-scan-calls",
+   "summary": "The calls still work in 4.5. Anza is telling RPC operators to move clients to indexers before the planned removal in Agave 5.0.",
+   "published": 1796119398,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "de98eff17c9479a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fe13e25c657d9f1": {
+   "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+   "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+   "summary": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
+   "published": 1796119380,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796119859,
+   "id": "6fe13e25c657d9f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2262e6ca99a2269e": {
+   "title": "Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2NEaFZWY2NPNmpmbzFPNkFBVWd5WDR1Q3M0Qk1mOTdKRHBDQTBsVjJ2LTBhUnVjYng4VlhWYk5idGcxVkppZUlDYk9NRjdGRTE0OGdwSUtQa1kzdXNzNnJGS3pVc3B6bVRQYXg2UUd0NG00ZnRDQUQ1Mm85RS1YbTNIcUoyVGk4UTN5MTVPakN5aHZUTkp3M0tXc09DREJXcE9FRDBB?oc=5",
+   "summary": "Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case Yahoo Finance",
+   "published": 1796117835,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "2262e6ca99a2269e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d2dd2e57dfdb511c": {
+   "title": "Trump Media Raises $450 Million Secured by Bitcoin - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JdEUwM0JZTWFfMmktb3dENEtZSFZ3eTk5V2VyemVOYVlfbHFEQWV5VElxU0swM3VRUmF6MDdLY0RRbHJ6M0JjQUZOcDRlUkFmT0Y3bHd4ajRVbU50ZkFLT2RPaFhRM1VQZV9yaXZ4Tkh5dm0wOGtrM3I4Qmstdw?oc=5",
+   "summary": "Trump Media Raises $450 Million Secured by Bitcoin ForkLog",
+   "published": 1796117520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "d2dd2e57dfdb511c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5ea5d9deeee4f4f": {
+   "title": "How TBC Turns UTXO into On-Chain Products After Solana Bids Farewell to Beta - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUDRsS2JXNDN6dEUyeUQ0b01EY081U0xvY3YxYjMySVpIRDlpVTRqLXpvay1nLWNCS2Jfamt5cHVhX1ZkdzRIMEx5bEdNbHJhY2Nxel9WeDI5MElIdEtKTzN1RXVVSVNxVXZLQ1FkLVg2NmpER3VpOGFkRjdfMy1sVHpiSUdpREp5bGN4NU1VTkNqVmx6c0stYjJ2VVZGSlBGT3lxRWMzMzY0QTRqYWRLalNyNndZSWlfTlh4dk1pMGhvYThTeVl5UjA3YXJ5R1E?oc=5",
+   "summary": "How TBC Turns UTXO into On-Chain Products After Solana Bids Farewell to Beta WEEX",
+   "published": 1796111914,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "d5ea5d9deeee4f4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebfbd1bed5bf8517": {
+   "title": "How Does Ripple's Lending System Bring Interest Payments to the XRP Ledger? - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlg1bXdRWHB0VmU2NEhYUHoxRXI2azBXTXQ5QTk2Q0JCdkQ4OW0xVHVDVjcxOXFfeU5VRXFJbEF3UzMzcE5CTTZXeE5BcnhBbW1kenJzM1U4VzI0NEtEdmgwck9qb2RGajRKdEQ2aEdLazZfaEhJMnNYeTZPWlFHdnJGQnVwclFZd1ZTMklDZWdIT0pZVm5pb2hKbjhPNkI1VGVqMW5CSmU?oc=5",
+   "summary": "How Does Ripple's Lending System Bring Interest Payments to the XRP Ledger? KuCoin",
+   "published": 1796117040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "ebfbd1bed5bf8517",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82e2288ca4b1111b": {
+   "title": "XRP Price Forecast: Bulls Tests Key Resistance but ETF Outflows and Exchange Inflows Cap Upside - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVFiRGh1cmsyUEpxZHRlX2JfSlNlLVI2dEdJR1ljNDZEb0R2eWxCLVJxYVN5QWVBbFNKaUU2bmxUQVJfaVlORU9pVUdVNEZTazlMXzlwbkNjMGZZYXR6ZHNtaTktNlVFYVhMaDMwdFNBOV9jZVlwbkZKdkNDc1hVOXVrLWpwVWprcVBnS3owOG94ZVNEdFByRlphcjc4NGZ3SWtuZ2ZrWGc3MVVXeE44N0ZHdzhBanYtdGdWc0ZzaXBYUQ?oc=5",
+   "summary": "XRP Price Forecast: Bulls Tests Key Resistance but ETF Outflows and Exchange Inflows Cap Upside CoinGape",
+   "published": 1796118006,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "82e2288ca4b1111b",
+   "score": 0.0,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5073b9d786afd0e": {
+   "title": "Kamirai Price (KAMIRAI/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NM3BLenZnX2ZxVzV3Wi1MYW1QWE5tTWIySk43cHVDbUdydEVVMHp0SVZqUDVxVE5OeHNvanRTaFNZd3lYUTQ4RWFmUXJUYy1XMVE?oc=5",
+   "summary": "Kamirai Price (KAMIRAI/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796038440,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "f5073b9d786afd0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "e87a9bac53e9e868": {
+   "title": "\"DYPE\" price data - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RbV9xY1BvQlFVWUM2LUU4V3FwdnB3LXFJeUh4RE1pdVliQUVhWHhvblEtS0lLN0JkQk1udkRtRTl4NmlEdEl3VllyNjg?oc=5",
+   "summary": "\"DYPE\" price data CryptoDaily",
+   "published": 1796102825,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "e87a9bac53e9e868",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a2b034f4407e8615": {
+   "title": "\"Chainlink\" price data - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NVVpVRDMtSGswYUdpUWZzenhRam02cmtscmtYbXBhd0dkRDRzcTRlX3BuOWVkSDZvejUxZ0pZQ1BlWVNZSEY4ODlCa2J1SlYwczVJ?oc=5",
+   "summary": "\"Chainlink\" price data CryptoDaily",
+   "published": 1796112054,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796119859,
+   "id": "a2b034f4407e8615",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "64dfd8f4b19666f3": {
+   "title": "Binance gets preliminary nod to set up Asia hub in Bhutan - internationalfinance.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDliNGZoWmJGZ2wtcDBoRF9YZERkODNHaFFZVmxsVHZ2M0xxUjlEbnpMb3pSMEp4V0I4akdoUFpoc2FkSXdNRjIyN2huVFZVZnFULUdfVmdWTV8wZmF5LW1CYVJ5b1VUZjNOZ0xYOFlNa3U1R1kwQVVjbHVVTklyaXBjRmRiQUlvN2ZNcEtxRkdWOUU5eEYzWVNaOXV4MGFCUEE?oc=5",
+   "summary": "Binance gets preliminary nod to set up Asia hub in Bhutan internationalfinance.com",
+   "published": 1796113326,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796119859,
+   "id": "64dfd8f4b19666f3",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df63f7af25e771a9": {
+   "title": "OpenAI Proposes Global Limits on Superintelligent AI Development - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EXzZYTmJHMkNGSFVhel96cnBJT1lWcjBGdm5LdjU0NElRRVg1bjludnVDT3lGazV4VllKZE9NdzFNcFNacFE5VDc2VDlzQ0loQjVaZA?oc=5",
+   "summary": "OpenAI Proposes Global Limits on Superintelligent AI Development bloomingbit",
+   "published": 1796066350,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796119859,
+   "id": "df63f7af25e771a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40071a3e4d27c0fa": {
+   "title": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkZmWWZTSy1Pc3ZjV2NFenNHa0U1ME9ONDZPWXBfLU03bUcxUWtCbko0SC0xRkYwTTFVMldVR3pLQnU3YmJiNzhSY1FabE5SeXZjQjVzbVc3UjBZRHdSb041M3BjdkF1YVRFQW1CTU1IUk1qSTJHMGI2TGFhX2ZMTHhsdGhiUV80VEdIZjRJWlZ0UHZVZ2c?oc=5",
+   "summary": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington Barron's",
+   "published": 1796119140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796119859,
+   "id": "40071a3e4d27c0fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "016cafe7a335e206": {
+   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkeHJSbkZBTW93MXhSOFNMV2RqQUNWS3Y2SlBaTUNJM0F3LWdlZ1EtazV3ZHBqSmRPOVhNTlVqbG9acjlSS2NzWlBhZXMyeHJpWWFoN0s1MkZ4Rk0?oc=5",
+   "summary": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company BBC",
+   "published": 1796116790,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796119859,
+   "id": "016cafe7a335e206",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bba3b21931161b01": {
+   "title": "The Fed Shouldn't Raise Interest Rates? Get a Grip - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5",
+   "summary": "The Fed Shouldn't Raise Interest Rates? Get a Grip Bloomberg.com",
+   "published": 1796119206,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796119859,
+   "id": "bba3b21931161b01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50034bf73e308b72": {
+   "title": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2k2d1Z6OGhGTlhWRVBMU1FVbF9GTDFEYkFEckxReVRIRTJfdHVhRFdXY0F6N3N1aEdhYmdoNDUtd0tuZExRdnJiejRad0I2Q0JnVVl1eGhPNnJvOEE5MTFuSnYwTDkyOV9ZekVaTUtIOGZ5bkxuN3VwNlVOU2pRWXhWcUc1aHRKX01nQ3RkZVFZN0NEX3FjVjhVem5lVHQwdXpmdXhtbzNRcjRJcmVEQ0x3?oc=5",
+   "summary": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% WSJ",
+   "published": 1796119200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796119859,
+   "id": "50034bf73e308b72",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c74f33629ab695fc": {
+   "title": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWNfMkNJdFJsVjFQUTd2V3EyR2lMMTFkcEJIc0RlaGdsLVBXa0FQaTRHNTBjZFdaV3NsNVZ0c3o0VkZFdF85THhUR3k1TXVHQ1dtUjJSNGtSVTVZM0NwYng3c3lZTEpISTVQU3BoZkFzc0lFYURBNjJlNHJXUXVYdWlTV25IMGFjd0Z5emdveVowREdWQ0dGTGNMMTB6N2pGTGdwaDlvazRKMmxEMGN3QUl1WnRrUF9iWTV0T0R5ekxDVTc0N3c?oc=5",
+   "summary": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats www.tmgm.com",
+   "published": 1796113629,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796119859,
+   "id": "c74f33629ab695fc",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
