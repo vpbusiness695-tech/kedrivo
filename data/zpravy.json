@@ -19119,7 +19119,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19314,7 +19314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -29640,7 +29640,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -30217,7 +30217,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -34473,7 +34473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -36163,6 +36163,177 @@
    "id": "3d7c4807a8e9604b",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85469dafc7a927ce": {
+   "title": "Strategy's Biggest Buyer Is Its Own Preferred Stock - Blockhead",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbl91S0NCWHp2MUFCbGZ0RDQzZE52X1NpYWlyR3ppRExRSGt6VHhsN2RZcnpHeC1rVTRZOVlVYzZJNGk1VDNxTVRlMFRVdFo1cVV4REdzeU94WGpDSEF1LXh1VngyeHpnU081bGtmOWxyMlN5azVnUDZKaFdLelRaaDFiSkZMdnQ4enZjdzlhOEY?oc=5",
+   "summary": "Strategy's Biggest Buyer Is Its Own Preferred Stock Blockhead",
+   "published": 1796102142,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "85469dafc7a927ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b9639fc9b0712be": {
+   "title": "Bitcoin, Ether Post Second-Worst November Returns on Record; December Rebound Hard to Bet On - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNkxkcFQ1eHkta1k0bXJhRVhIb1JQeXJyVmVJNFlKVFk3R0VrdDBLa29XUWxfcm1iMkFHWjNWVXZPc3U4V3RZNE1hV3ZhOFpPeGYwOQ?oc=5",
+   "summary": "Bitcoin, Ether Post Second-Worst November Returns on Record; December Rebound Hard to Bet On bloomingbit",
+   "published": 1796101267,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "8b9639fc9b0712be",
+   "score": 0.834,
+   "words": [
+    "rebound",
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18a39af44d8d4104": {
+   "title": "Bitmine lifts Ethereum holdings to 6.09 million - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZEM2NTRudW04TFZtS09idVBneUUwZFI1U2J2UktzOGlvUWxzZWhyc3hzSXFKM1BhZDJvcmdHZlVEVjlLYnk0RjJ5OER3aXF2dFB0azI3M3AtNHdzVXpxcmw5b0dBWXJmd2p6YWktbmYwck5hLVF1S2k5SFMxTkxUR1ZNTUp0S3NnRDh6UmZhME9FenZ4OUJoOGFtYjgzTHRqY1BOX1RCMzFsUzBybEprNg?oc=5",
+   "summary": "Bitmine lifts Ethereum holdings to 6.09 million grafa.com",
+   "published": 1796102858,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "18a39af44d8d4104",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58af625d4a7c8443": {
+   "title": "Solana Price Forecast: Weak ETF demand caps corrective rebound - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUptTkFQc0VYaXJ3QjFFMFJQWEtGdUt0dXFHQnloZkpwdDIwWEhRNU90MTI0T3FkNXpuSjFzejBLc0xaMTlXcVRRREYxX0xtdG5OWDhpVTFiYnM1THotY2dwU0NtUk5KSzFnTFVGaTBPYWREd0FqUWNMWGdDemRTVFhTb2IzVEs3bDEwS3RiOVVjTTJiNGpGMEZneHFudk5nOXJOLVBHNE0yUTI2SGk3TnRyazl2NVh4QzZYZGQtN1RnemVYRWc?oc=5",
+   "summary": "Solana Price Forecast: Weak ETF demand caps corrective rebound www.tmgm.com",
+   "published": 1796017309,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "58af625d4a7c8443",
+   "score": 0.291,
+   "words": [
+    "rebound",
+    "weak"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "674d1977a7844b1a": {
+   "title": "apM Fashion price today, APM to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mZUtSMlhJMlJHdURVYkNBNlRGdmYyLWp0RjdLOTV0RE9ZUElZb0x3WWQxRWZmTXJyaVBtc0VabXpkTUM1dGdFaWlrR2xFOXZXOVlRbUViVWVtNXlnOWc?oc=5",
+   "summary": "apM Fashion price today, APM to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796097410,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "674d1977a7844b1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5efba62419b0af25": {
+   "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW5Lc3BSNXBnQmF5TjRFR0h3ZWFVRzBHNUNDRlNTeEVqQlFFOEJ6UmUzdVpBYlF0aUo0QlpubG1MUWVGd3Z5OWRJWVJmSVVhWDdiSW9FVjY3czRnSENrS05wZjJzUk5DbGJ5YUFncjA1T2R3VUFSOWxMV3BieXQwdS1kRUFzZFpQRGgwZ0NGdE8?oc=5",
+   "summary": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796028180,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "5efba62419b0af25",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f57de7cb2862776c": {
+   "title": "Is RIVER Price Prediction Turning Bullish After a 131% Surge? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHo2TVpCM0lxM1ctbmhfQTBGRWN2UXlrQ0dhRWN2UWV3Tkt0VlhFTHpsSVJYSnVuMzJPRzBGZFdKNDdjTmpqd3FpSkhNM3Y4dVRYS21rallEMDBLMS1UTzNIcTFQekRpcmRSX3JUNjB5Q2RZZ2JLZXhwS0N1bWR3YkpCSkdVQkZxSWNj?oc=5",
+   "summary": "Is RIVER Price Prediction Turning Bullish After a 131% Surge? CoinGabbar",
+   "published": 1796101500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "f57de7cb2862776c",
+   "score": 0.97,
+   "words": [
+    "bullish",
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a2dd7edda8e6204": {
+   "title": "Wall Street Is Opening the Altcoin Floodgates — Will Investors Follow? - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGNULTR0bXhfVnk1ZHBKekJSa1VxZWNRMW16dkFWaFVfM21aMzZHaXJMM3RGTGdrd2w3cUtVOEw1Z1RzZFJsNzFWaVBJNVU5VUswTlZ4SG9CQ0IwNVdLLVdta0dSckRzaGJHT1Q1Z19hNVBTai04MHNLa0ZZMWlzMldmRTQwUlFmX0pMOFZOTjVzY196dU4tb2Fn?oc=5",
+   "summary": "Wall Street Is Opening the Altcoin Floodgates — Will Investors Follow? CoinMarketCap",
+   "published": 1796044263,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796103078,
+   "id": "6a2dd7edda8e6204",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cab0cda2fa9d10ae": {
+   "title": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do' - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3hSa3gyd0pTcGcyM1RxeVJ5SUpuRFlxLW81SXpCbEVKRXZOUjgtcXpVY09RSlBYVC05dUZGUFo1NW56MzI5NTZlSXVHNzFXNzE3MzZYXzd0VzU5WVZtV05Ccm1yazBqamVzNGJ1ZzF5eHRYTEpuRjBOTDlYeHlCbHVKbmxobW50c0JFdDZnakNuSXltV1ZrM0ZYNEV0UENGY05vSg?oc=5",
+   "summary": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do' Yahoo Finance",
+   "published": 1796094420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796103078,
+   "id": "cab0cda2fa9d10ae",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
