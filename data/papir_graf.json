@@ -16,15 +16,15 @@
    "risk_usd": 40.38,
    "notional": 2918.15,
    "entry_ts": 1796084460,
-   "checked": 1796087460,
+   "checked": 1796088061,
    "reason": "„Cardano partners launch free open-source tool t... - Pluang“; sentiment ADA −0,04 (15 zpráv za 24 h); trend: cena 0,1470 $ nad 50h průměrem 0,1439 $; RSI 14: 65",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.36,
-   "last_price": 0.1475,
+   "unrealized": 4.39,
+   "last_price": 0.1473,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 40.38
+  },
+  {
+   "id": 4,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1658.17,
+   "sl": 1640.5620804900454,
+   "sl_initial": 1640.5620804900454,
+   "tp1": 1684.581879264932,
+   "tp2": 1693.3858390199093,
+   "tp": 1693.3858390199093,
+   "qty": 1.0136148816832347,
+   "qty_open": 1.0136148816832347,
+   "risk_usd": 20.19,
+   "notional": 1680.75,
+   "entry_ts": 1796088061,
+   "checked": 1796088061,
+   "reason": "„Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times“; sentiment ETH −0,07 (48 zpráv za 24 h); trend: cena 1 658 $ nad 50h průměrem 1 652 $; RSI 14: 56",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.18,
+   "last_price": 1658.17,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times",
+   "fees": 0.840373,
+   "slippage": 0.336149,
+   "funding": 0.0,
+   "funding_ts": 1796088061,
+   "trailing": false,
+   "atr": 11.738613006636403,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    }
+   },
+   "base_risk_usd": 20.19
   }
  ],
  "closed": [
@@ -180,14 +232,14 @@
   ],
   [
    1796086886,
-   2027.18
+   2022.03
   ]
  ],
- "next_id": 4,
+ "next_id": 5,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796087460,
-  2027.18
+  1796088061,
+  2022.03
  ]
 }

@@ -1038,16 +1038,6 @@
    "first_seen": 1796038689,
    "id": "a5fb019645f9d1f3"
   },
-  "deb443f8b7967552": {
-   "title": "SKY Erases Its Three-Hour Rally on Coinbase and Gate",
-   "link": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
-   "summary": "Sky’s governance token fell about 11% in 24 hours on Coinbase, more than Ethena’s token or bitcoin. Sky’s lending app still showed no cash available for direct withdrawals.",
-   "published": 1795914884,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "deb443f8b7967552"
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -3627,7 +3617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ade5884f0c2a907c": {
    "title": "Ethereum post-quantum upgrade revises validator rewards - The Cryptonomist",
@@ -9444,7 +9434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "affc504711272e77": {
    "title": "Major Whale Move on Ethereum: $50 Million Long Position - Kriptofoni",
@@ -15143,7 +15133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -15339,7 +15329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "835f5dd12749231a": {
    "title": "XRP price at Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
@@ -15358,7 +15348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "9a96c7dde1fa4a29": {
    "title": "$9B drop in November futures trading: Ripple Price Forecast as XRP stalls - www.tmgm.com",
@@ -15653,7 +15643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -16495,7 +16485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "6985463499b296b5": {
    "title": "Gemini AI Predicts Dogecoin Bull Run and $1.15 DOGE Peak - Cryptonews",
@@ -18944,7 +18934,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -19535,7 +19525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -20819,7 +20809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "bf501dc96061d121": {
    "title": "Dogecoin Hits Four-Year Low Near $0.05 - Wisevoter",
@@ -21654,7 +21644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -23885,7 +23875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "6d0785873168fa94": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
@@ -24058,7 +24048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25083,7 +25073,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "02ed016470537f61": {
    "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
@@ -25427,7 +25417,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -26305,7 +26295,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26685,7 +26675,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "eaa174026143c10c": {
    "title": "Avalanche targets institutional finance with to... - Pluang",
@@ -29829,7 +29819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "771d883e48547d8c": {
    "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -30857,7 +30847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3e86ff5543fb152d": {
    "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
@@ -31055,7 +31045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -31782,7 +31772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d7fda79c9601881f": {
    "title": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold - 디지털투데이",
@@ -32057,7 +32047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32113,6 +32103,196 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "6f95a0efb6e3bc6c": {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - Daily Camera",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56SkVmMFVxUUdpNTdRU0M4dW1iN3N4a3hjVXhBWjdjaW5HS0NhbDZUVXNIV3RDUkNHMHBaUXhoMTY0ejVNTGxQeHpXbnZNZG9haVN2c000bkZUMHJNSlllNGxCeVRUZw?oc=5",
+   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends Daily Camera",
+   "published": 1796080519,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "6f95a0efb6e3bc6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4a5f489d8186ce2d": {
+   "title": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGRkNS11RHFpX0ZXMHZKM1FDTzF5UTFXcDNTQmJQcHIxdEtqa2NHcnVLaVNZWFhMUFUzVEhEcVZlTkNHVlBXMUs4NXZmRFJpYUVTbU10NTZQTVkxMzFPdTVrVEMzMjRrc0RCR09SSFItZTItRDBYZUd1QThwUnJBd3JOQjIwN0REekp2d2ZWajg1ZHRaVlFWQmRKZzBFYVFvek92ajhLTUhHYnB2ZzB3WmVDdVlPTkdpbE9DSTkyODhzVkIyVnFpVDBuUDU0NVV0aGVR?oc=5",
+   "summary": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum www.tmgm.com",
+   "published": 1796087339,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "4a5f489d8186ce2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6f3a2a1125281ea": {
+   "title": "Sequent Publishes Proof for Vyper’s Compiler Model - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWW5zU1JQWGtuVWJvako2dDg2bTdjd1V5LUktNFhBRTNwZlBLQU9LdUVHOUhZU24xWUNsU1lXdkxyMDJlVHlkN0h0S1pNQnRxOFNiSnJycms3NTIxWktLeVE4VHFRQWRRQkVpTWRvU3hhUkhKUjI4TEtUTEY3X0ZCaXFCeXowd0YtbkRQWTZ4QQ?oc=5",
+   "summary": "Sequent Publishes Proof for Vyper’s Compiler Model The Defiant",
+   "published": 1796069874,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "a6f3a2a1125281ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "42e0d33f81c7fc1d": {
+   "title": "BlackRock’s Bitcoin and Ethereum ETFs Lose Nearly $6B in November - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOelhsNm1aTHNoTDNfOXZENXhEN2R2OUs4SGFJckk2Z2R4R25UNTI2em03WHJqbmFIa0hZTXUzalNObldLd2dORkh6SjExZFNwbEMxVFZOOEM1WnExRlhSUTk3RDNpV29xSUZqSkFZX2s3VVdCekNqZ29hTkNuU2FNY3dHS0R4S05uc3U3eHdGWEt0R2dQTFV4TkYtekM2VzcwTGVuWA?oc=5",
+   "summary": "BlackRock’s Bitcoin and Ethereum ETFs Lose Nearly $6B in November The Crypto Times",
+   "published": 1796061767,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "42e0d33f81c7fc1d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d5726ac3318204ab": {
+   "title": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdDhpdkJTa2hsUjdfSWlvc0RENmF1TFNUZzcySTNaUG9MMnpQUUR1NndmSEhkZFdvTG1oTkNROWJyNlpMU3c2R1d1X2Y5Nm4wVUhFMWNrMTRJaWRvUGl6YmpBdEY0RkRNZFpTRE1XUnRTYXQzckstNUNrQXNJbV92Y2ZsOHhzTHVGZ0xra1laUGotZW5uR0lfT1g1WFQycFdXS1BpNFdYNzltV3lt?oc=5",
+   "summary": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High The Crypto Times",
+   "published": 1796062890,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "d5726ac3318204ab",
+   "score": 0.874,
+   "words": [
+    "record high"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9ef4d8f6f52b1c0a": {
+   "title": "BitMine Closes In on 5% of Ethereum Supply With 7,640 ETH Purchase - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDc4YWJSTTFZblZ2SUtfd3Y3ZDBsT19kWi0xT0lLMGNyS1cyd1VrR1FIaVk1YzkwRl9LakxBbXlCZEdGRGpDakJfN185R3gza1BjVTFjdUhOTUtkZXoxeWNka2lhRTY0V1ZIcFBiMWpvYnAzelhHclVZLVJWd3kzX0FGNXRldVVhNk1GUnpDRUpzUzdTUGVXT1hDUFVKZ3dQcXFBbnVB?oc=5",
+   "summary": "BitMine Closes In on 5% of Ethereum Supply With 7,640 ETH Purchase The Crypto Times",
+   "published": 1796050118,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "9ef4d8f6f52b1c0a",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1e68a92191c7419": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TNjJhMXpxRzBJR1ozdGJZT0N6aU1tUnVqUkQxWC05Vi1uRFFDS2syVDVfVmZBNDJtZ1pxMS1CRlhKRGxfQ2ZDN2hPTEV3eFVCNGFsZkp3?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796058535,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "f1e68a92191c7419",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d54065618c16b38e": {
+   "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2VYMkxkdEFYekRzeTJUM053ckxiWW5MZGdYdkVsMjYzNUxERkJINEJWVUR3RE4zWmpLS2pnb1J0UllWN0o4d1F4bFU0RDB0NDRXZ1NfaV9PRVBSWnR3c28zUFZyeHZDOTRCRTVpTXpLdUt1ZmwxQTBPNlFnOGcyUUZnS0NGNlpFTW5zcVhCeVY?oc=5",
+   "summary": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 Binance",
+   "published": 1796006321,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796088061,
+   "id": "d54065618c16b38e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dab6f88544b25e1": {
+   "title": "AI Rally Boomerangs on Bond Market: Two-Year Treasury Yield Nears 4.76% as Traders Bet on Three More Fed Hikes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZ2xRZ3BRVkN1Zi1mdllsVmVWTGpVYXVYZVFDWGVwOG8yeXN6LV9MdW1WZlM3ZXdvTVVreDJXNzBfZ2dPTWdvMlNJSUNGQklZdXd0OGRXWGxNX3R0V3FUdTM3TEhhZENMTTQ2SUVoVUpuUnZUR1E?oc=5",
+   "summary": "AI Rally Boomerangs on Bond Market: Two-Year Treasury Yield Nears 4.76% as Traders Bet on Three More Fed Hikes BigGo Finance",
+   "published": 1796087160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796088061,
+   "id": "0dab6f88544b25e1",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b22162732a81031": {
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+   "published": 1796087545,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796088061,
+   "id": "2b22162732a81031",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
