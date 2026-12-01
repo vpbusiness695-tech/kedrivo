@@ -978,16 +978,6 @@
    "first_seen": 1796038689,
    "id": "44d8420d623fe766"
   },
-  "b7565e78ac234b7e": {
-   "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
-   "summary": "Eligible users will be able to buy more than 1,000 stocks and ETFs with USDC, Binance says. The offering is not open to the Hong Kong public.",
-   "published": 1795932716,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "b7565e78ac234b7e"
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -5917,7 +5907,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d42fa345d9c1d75d": {
    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows - FXEmpire",
@@ -14432,7 +14422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b6b95ead9f76e98c": {
    "title": "Solana (SOL) Sees 3.06% Technical Bounce Amid Market Recovery - CoinMarketCap",
@@ -37055,6 +37045,161 @@
    "score": -0.537,
    "words": [
     "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d0e9a39bc7d8881": {
+   "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
+   "summary": "",
+   "published": 1796104863,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796106058,
+   "id": "2d0e9a39bc7d8881",
+   "score": 0.336,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d0c09f0164177ae": {
+   "title": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZzc3c0t6RGVvaWNuY0xQWjBQY281TWc5STN6TFJKMERxVHBIUFZDNnNPbHduZXdyNF9VN1AtamtZVVp4M2FXRzJXWDJqMFdybXpRRjl6Q3FsNkJ1TFY4R2IxOU9VQUhFWFljOGszT0NaUHBGSEVRQnJqbkdLZ2dOTUJrZW9BQXgtUTJzN3V5UlVOMVZRbXRYblJLTGhpc3kyd1NCUWJUYUVqQQ?oc=5",
+   "summary": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 Moomoo",
+   "published": 1796096261,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796106058,
+   "id": "7d0c09f0164177ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "058216b3f1ca4381": {
+   "title": "Ethereum technical analysis: Short-term bullish setup with resistance at $1,732 in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3N0ekMyTU5qdlRZWFBja3g5MXlvTlJnd2dwVXVBWDZrUnpZTVpRUE9VZEJsZGNQVTNfX2pIY05oeUVyamFvMDlmWERHakdoWHczSGI0VlFYaF9LcUZrRnZSWWpDcHVKa010QXFlVXM2aXpxdW9KeGhKUjBWcFQyN3YtRlMzOGdGSUxSVHNuMVpDR1MwZ0cyNUZNOU9PZlRzdFhR?oc=5",
+   "summary": "Ethereum technical analysis: Short-term bullish setup with resistance at $1,732 in focus Traders Union",
+   "published": 1796105913,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796106058,
+   "id": "058216b3f1ca4381",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8708097c1cea1d3b": {
+   "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01 - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEZBX0p1b08yZjJRMmVCVGJZX2d0NGtXM01zejVQLUFEV2Fja2tOSWRHN2ZyWjdURWk1RnFZbzBkSWw3X01TVlVKT3d2U2xuRDFKNURSU3dZdHNfYS1ZMl9ZeHZ4OGlRSHJnaGs2MkNGUHF0bExnQ2ZmT2lUUzZUbWowZWVlaFd0b0tpRi14cG0?oc=5",
+   "summary": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01 Binance",
+   "published": 1796045925,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796106058,
+   "id": "8708097c1cea1d3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b8c98c9de7cd869": {
+   "title": "Dogecoin price: Coinbase Derivatives files CFTC program covering DOGE contracts - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc19QZHZ2RHdsRERoSHR4T3BGQkZPeW5QLXYtS1daSjRnUzNVSzJXb3JoQVEwU3FXMnBMc0Z1c3J4eWh5dmM4LXVnVzVZMkVZWmh3SzRtZTh4dU12MVF6Y0dwZEcwLWdRRGc5SE83QzJwelhxVFdvQlpKTGdUaWVKVmNOQ1lYcmFBeW1BUkpydkdub0kwNkpmVWN2QXYwYkMyZnk4ekU4TnZsSGRyNFFxbmpiM2tNSWRJZjZlUkxnYTd5Qm5ocy1UZXRtRWx2V1ZxVE5hdE1uUQ?oc=5",
+   "summary": "Dogecoin price: Coinbase Derivatives files CFTC program covering DOGE contracts ad-hoc-news.de",
+   "published": 1796105099,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796106058,
+   "id": "2b8c98c9de7cd869",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4977f56eafd997a": {
+   "title": "Gold falls 6.3% in November as US interest rate fears undermine recovery - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1paVNWa0ctR3ZySVV4VHFqZEhfSmJMYkRMN1FsUDVJbzR1NGpoM1Bua1BzSnpqWmU3aGczTVQ2OERhUnZ2QXZOWlhJOU1ZaFFSUHZ0WTNjeXBjYWRuaFRHN2U2cldQTmk5ZkJIRWZ2SmpldXVSaURTTmNTcmY?oc=5",
+   "summary": "Gold falls 6.3% in November as US interest rate fears undermine recovery Yahoo Finance Australia",
+   "published": 1796091540,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796106058,
+   "id": "e4977f56eafd997a",
+   "score": 0.0,
+   "words": [
+    "falls",
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e5d9c09db048b3c": {
+   "title": "Gold rebounds amid a modest USD pullback from 20-month top; upside seems limited - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1dxRjVjME5tQ3NBT3RHN0xtaWRzZy1JQ2RpYkYzRkYyTUpoNnpzUXVaQkpEZWNOMDA3OUl5QTJxWlBScXN4UGVqZ3AtU2N6SjgteXRsY1lXNERSZHR3Ti1SU1ZxeURFOGhZeEpGQXBWLWx2c0M0ZVdPcTNWa2FESWhiUGo5blhmN1I2TS1iazc4ZDl0VHJHblozMVJJa001aGVxbFF1X3dXTklydEN4T0RZVzNIYmVYUks1bWFhRQ?oc=5",
+   "summary": "Gold rebounds amid a modest USD pullback from 20-month top; upside seems limited FXStreet",
+   "published": 1796099648,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796106058,
+   "id": "2e5d9c09db048b3c",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44a010fd64ce45d3": {
+   "title": "Global Stocks Start December Higher as Traders Weigh Fed Hike Odds, Nvidia Testimony - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsU01Ia0h3TklKd2RGT09HRGxrYksxN21CRUVyUjh4aHhYTm4taXlVWDlDYS12TXc1NkxxSExMZ1VKYUhKZDBGdzR2T1ctVEtOVGFCWFhPUm1QaGFOTjRsZmlnb21VdmlvRUEyU3NfV3pkWnRVMlE?oc=5",
+   "summary": "Global Stocks Start December Higher as Traders Weigh Fed Hike Odds, Nvidia Testimony BigGo Finance",
+   "published": 1796105220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796106058,
+   "id": "44a010fd64ce45d3",
+   "score": 0.221,
+   "words": [
+    "higher"
    ],
    "coins": [],
    "macro": true,
