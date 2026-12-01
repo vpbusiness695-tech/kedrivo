@@ -988,16 +988,6 @@
    "first_seen": 1796038689,
    "id": "b7565e78ac234b7e"
   },
-  "99ffcf0fe5b17e2f": {
-   "title": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
-   "link": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
-   "summary": "The PancakeSwap pool was left with about 76 USDT after the second sale. Blockaid attributed the initial mint to a privileged governance account.",
-   "published": 1795929087,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "99ffcf0fe5b17e2f"
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -10085,7 +10075,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5e5018522172300c": {
    "title": "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
@@ -26069,7 +26059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "26e85936169738a9": {
    "title": "Buy Tron in Malaysia | How to Buy TRX with Credit & Debit Card - Changelly",
@@ -30037,7 +30027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3379db3d5a525479": {
    "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -30191,7 +30181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f69ddfdfdfc85a2e": {
    "title": "$10,000 in Bitcoin 5 years ago is still worth $10,000, but you actually lost money - Cryptonews.net",
@@ -33304,7 +33294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "05e68d57ee245628": {
    "title": "Cardano is Trading 13.96% Above Our Price Prediction for Dec 05, 2026 - CoinCodex",
@@ -33401,7 +33391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "68b964319e47a88e": {
    "title": "Polygon Sets Salvador Testnet Fork for POL Recovery",
@@ -35737,7 +35727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4a973c59a0490e08": {
    "title": "XRP price at Dec 1, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -35854,6 +35844,330 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ed7a707f8c0721a9": {
+   "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
+   "link": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
+   "summary": "The reported stake is equal to about 52% of CoinGecko’s circulating-supply estimate, but that doesn’t mean the lockup took that many tokens off the market.",
+   "published": 1796101924,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "ed7a707f8c0721a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94e66caf007d10b8": {
+   "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSURMcURQdl9VRTE1N2pvZDBWRWRqdHFfQ0hycWk3MVV4WHMzRGV4OVZBY1lBQVhhcWhrUDhZa2lQODFIMnVwWnZMNW5JYW5KT1k4SEY4VFlSRWxtaUlLemtUQTlwV3RGcXg2UDZ2eTU5UHJWMW9UV3hHcllFSWJ6dGVINVhwV0hXb1NXOHZBYmIxWVhGd3AyZkJDVi0zUWhsQkRqWW42aDhoZDNFUmpV?oc=5",
+   "summary": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows The Block",
+   "published": 1796101680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "94e66caf007d10b8",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d55ace7ab169c4e": {
+   "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWFZSVU0V0ktdXN2VGg1dUNUSW4tUWhWMHNZZVpSdVlGWlVkTUlIbWU1WVJqTHY4RFlwSGxfRElyYVdVSmxyRGY2Y1pGWDFUcUt2NmlfRFRNX0pLRFFRTnhiX1h6X210UXlYMGxhUDRrVTZtSVhtb2V0czBqRm9wQlZkMEVvMmdodWhpejM3SXRBT3FhT1pCcWZ3?oc=5",
+   "summary": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? Yahoo Finance",
+   "published": 1796080165,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "3d55ace7ab169c4e",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e0f5ae3ab479ee50": {
+   "title": "Bitcoin Price Prediction: As Long as $55,000 Holds, BTC Bulls Are Back - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXBremEtMFVhaUN1SHdHb0o5MHhFajJxMVBLV3pPS1BOY2FxUnk5M2FBV0ZucnJYN0hIaWVEQ3FLNTVUYklNeThBTV9jVEJnX1JIWXFWWk1kOGkzR0JPNnNZRFNfNFJxX3JJOXQ3T3Q1Zjc1dDVIVXIyaWdFN3BoRXZNMFBIaXcxNDNQVWllRHN2T0NKdGJFSV9B0gGfAUFVX3lxTE9fQkNia2ZoSGRlNkdrREcyZHZIaUN3RTk5QzIwMnpaTWJPSk9DekpQaF9DYjRuQ2R3bGwyYnNSaHdHWjFJeFd6eE9LMFlCVjJRam4zeXM5M3Vsb0Q5cjVGWWQ2TlpRSUdMc2VkalZaLTJTMTFURlNEYmRudWd5V25zZWRBdDZDVEJJN2M0QmFMbnNrMmVwZFRQbmxLZlFYYw?oc=5",
+   "summary": "Bitcoin Price Prediction: As Long as $55,000 Holds, BTC Bulls Are Back Coinpedia",
+   "published": 1796101059,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "e0f5ae3ab479ee50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a763ddd0a4837029": {
+   "title": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUmRIZzRrN3ZXekdUTnlQTHc1Vlp2dk1BVUJoRU1oQWRpZE1fTkEtNTBCMXNCV2FmeFRCbU5VNGpxckJzT21xWEZSZjhac19HQVdsRzF1aE5ELThQRVBWQWZhWTVrZ2RPUnVFcEVtYw?oc=5",
+   "summary": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin BeInCrypto",
+   "published": 1796100540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "a763ddd0a4837029",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eeee4ae9784437ba": {
+   "title": "Bitcoin, Ethereum Price Hit New 2026 Lows as Big Tech, AI Sell-Off - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVN3d2pxZWhLTk1SYkhvQlFpVVVsVkgwWFNxMHBzVlBlS1hhQ2RRd2FvR0dxeE9zY2trZE8zOF9JZnpQcV84YVNmOENyTTQ0aDhTejFueDQ1Y3cyTENvZmxjTDBlM040UDZ3a1dfTFVrdVlrWDczTWFBWUdiUzJIVnFjdS00Ykkzc3Y0Vg?oc=5",
+   "summary": "Bitcoin, Ethereum Price Hit New 2026 Lows as Big Tech, AI Sell-Off CoinMarketCap",
+   "published": 1796073182,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "eeee4ae9784437ba",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62d62c5fdb438aa6": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVGtKV2kzX0MycnBTZm4zLThWbXFnSjUtWUh3QmFGU0J5UE5nWmYyWVE2N2F2djZ3emFhVkJsa3BITy1HQ0hxd2FkZzNjckNiRndZVkJTRUZGLVBEQkh4QVFfbmlrZzNsaVgtazBxNjE1ZFJYMG82S1ZiTlhwdGxBOGZhV3Z6ZU1HdzBIWnkzdjNnZnNjNlBtZEU3YW5Dby1EaXZ0MzRJczVOanBybG9zUUR6WlpGaWR2c1puMGhfM1AtVjdncWVKYldXbmRBNE5ITUhlbFQ5UVFRZGpfbkln?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback www.tmgm.com",
+   "published": 1796102374,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "62d62c5fdb438aa6",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2072e9ea23c4e119": {
+   "title": "Circle Mints 1.5 Billion USDC on Solana in Six Transactions Over 24 Hours - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcUlUblVYU2xBdmJPMTRwelQ0SDk1djhPcWZWRG42RDhGUVE0Mm0xT3R4UXI1VUwzc2gyWDgtaHNQczhfdHpVRnZQdzFlMzlsaXZvclVzWTRaV0FMOUM4Mi1hX2J0V3lmUHRmQ08wNFZ6RFgwcWVXbzl1Zkl1Mm9IVTBGcjc0eHNlX0VhN2dpNHFOSHhGdTNCY0ZVT0VGYV9OSGI0OFpKMU9zSkk5ME1WR2lfSy1WcUdBSVozWFp5WUh6LW53LThWY05ESmdCWXNfbXc?oc=5",
+   "summary": "Circle Mints 1.5 Billion USDC on Solana in Six Transactions Over 24 Hours TradingView",
+   "published": 1796060843,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "2072e9ea23c4e119",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13f8bbe71e3749e4": {
+   "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUpsUE1LczZXSGwta2p3Q3czU25yYmpOUmQ2a2ZEcTJmZmxQTjJYQm9nakx4SzZLc0d0eFFPa2NSLTQ1WkJCOE9jZ05Fd3NxeXhXYjNXWDBTWEJTWWZRLVhRVHJFd0UteC1IQzRPNENIbVpOYzFBTTJWUUNpVVJqVk1DYVBKRmRscVdEWWdB?oc=5",
+   "summary": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains CryptoPotato",
+   "published": 1796101980,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "13f8bbe71e3749e4",
+   "score": -0.422,
+   "words": [
+    "all-time high",
+    "gains"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1af9bbe462a3b5e5": {
+   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeC1WZFFOMVlLV1hnSGd0OFJyTkpZOF90aWhoNV9rX2pKOHlVTlVOUVVnUk83UjBtTF9nMGx6aTU3TEN6TnkwWWxzWkpObm1TS2V3OGxJNmxXZw?oc=5",
+   "summary": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger Cryptonews.net",
+   "published": 1796032380,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "1af9bbe462a3b5e5",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5414325fd627b7d": {
+   "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUZlNfdDFtcWZaZGQ2UlFMMHg1QjhMYmM4UDBrZzlEUm1mVURXN3ZjckZzR2VWU0s4UnNycW8xTnNDV19veUJ5azU4Y0x0QWNZMWpQeQ?oc=5",
+   "summary": "Ripple’s native lending system set to go live on the XRP Ledger December 11 Cryptonews.net",
+   "published": 1796033849,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "c5414325fd627b7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbe756a49a29140e": {
+   "title": "AI broke Bitcoin encryption? Ripple ex-CTO joke stirs community - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3NjWUJvejl4cWpnaWhxa3RnUndQMHUyeXVyWThZcHJJS2lOeHZhbk11akdJWVU1UmNTbENhS1liNEhkTnBzbzJHZWpkY0N3T1FCSE1Reml4alFybW10QjJ0b0hxaWxFeGllRUU0WHhNSmhfbHVFVEVUVTdLelRNZmpCanlnSW1RR3J0aEludmhzektaWnFJN0ZhcThhLUJHTVdmNm9wVF9VS2taMUE?oc=5",
+   "summary": "AI broke Bitcoin encryption? Ripple ex-CTO joke stirs community 디지털투데이",
+   "published": 1796100514,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "cbe756a49a29140e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17aeabe1d2c62541": {
+   "title": "Solana News: What Is the Quantum Plan and Where Is SOL Price? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdDhhTUtKdlA2NTlVczRkRzR3UWd6a1doR1JVVGdjbTA1bDJCRFNRMFJrYjZCdFRzUFZaMGtqOXMtd3o0aXlvVWtYM2xqQmRHVUJYekNQVENuZEJocnh5enQ1eWFIZDdjRURpMy1NeEY2c3EtNHhXSWtYc0d3U0xndWx2Zw?oc=5",
+   "summary": "Solana News: What Is the Quantum Plan and Where Is SOL Price? CoinGabbar",
+   "published": 1796101800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "17aeabe1d2c62541",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f165b67ad6fc15b8": {
+   "title": "XRP, Cardano and Solana Rise as Selling Pressure Eases - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qbVQ3OTdSd0lWcHl5Xzd3Ti1UTlZaOGNFSmxzd2ZfN0ViVWhXVndzTlhELUo2T29CSVZtc1pJQkJfdXJCcGFvTjltLTBpdU5ZUnh0NWlIN2Z0QQ?oc=5",
+   "summary": "XRP, Cardano and Solana Rise as Selling Pressure Eases www.tokenpost.com",
+   "published": 1796102075,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796102460,
+   "id": "f165b67ad6fc15b8",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8dea5d5e23ca4a01": {
+   "title": "Cardano Foundation Launches Free Whitepaper Creation Tool to Support EU Crypto Asset Regulation (MiCA) Compliance - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSlR3Y1dSQTBVd0tHa1p1M1dhajVodnd2V004VEZIc0M5N0JxTTM0NUh4NzBaY2VxQU5LQTU0QzVnMUN2NkVfdmQyY1p1bko3cW05ZEFNMURiTlMxRm5wVG5wLTIxLUJZaXhNSTN2ZG5GZTRMaWVHNl9mZkZaNjVqQ1M2VWZPTFZqRXBqUm1IaTlCcDNaLWF6UlVyYjRHV1lIeFgzLXljaHFNdEJUa1NWd1N4aU4tQ1N5RnJ0S25FeEJlRmdIWVdXRHdpNFV3SS1NWnVwbnE0VmJ6Q2dndWNFZll3WERmYmNORjlkRFlhbzVvSWtjMUUwYmMweEZVdw?oc=5",
+   "summary": "Cardano Foundation Launches Free Whitepaper Creation Tool to Support EU Crypto Asset Regulation (MiCA) Compliance WEEX",
+   "published": 1796100491,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796102460,
+   "id": "8dea5d5e23ca4a01",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d7c4807a8e9604b": {
+   "title": "Rep. Ro Khanna disclosed 4,787 stock trades since early 2025, most in Congress: Report - KATU",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWHB2Z3ZnQ3RZZUdQYW5STXY4b3BhdU9yZHZldEhnckZGMURnUjhmR3BtNmxqSGhra0tKbzZiN183ZlpBU3pvSHJUYU5kQV9JeGdfUWdRYWZpQUxsb1FYTkprQlJNa2VIUkNWMVlpM2NaWTVBSFlLdHpZUFg0a05MdmhFSFR0TDlLcG8zdko0d2VoNV9PaTQ2SVo2ZTNvN29OWGlzeWRGTUR1d1ZweVl2ZXpiaFVMZlYxampJVkF5X3VzbHFSR0s4bGI3NGN5TVFZeVVuRjM5YzlwWHFobDJsLURaWQ?oc=5",
+   "summary": "Rep. Ro Khanna disclosed 4,787 stock trades since early 2025, most in Congress: Report KATU",
+   "published": 1796101425,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796102460,
+   "id": "3d7c4807a8e9604b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
