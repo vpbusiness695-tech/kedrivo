@@ -5399,25 +5399,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "def81dd07cef85c1": {
-   "title": "Kuwait Seizes 362 Bitcoin Mining Machines From Five Homes - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQeTJOVWUtS1l5V1RJUGpKZVJrQ0ZwX0dOLXFqMm1zT0VyaVB1eFdxNmJxSC16LUotMkhIeUZ2SjZKTGx1dUdiWXk1NFFuVnVnQmdLZEMwQk1LVms?oc=5",
-   "summary": "Kuwait Seizes 362 Bitcoin Mining Machines From Five Homes TOKENPOST",
-   "published": 1795988836,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "def81dd07cef85c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a428027eb540eee9": {
    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPblo1SkFINnZkOE1DNG8tUkxGcDIweFBFNW5vM184clo5eXA4cllfZkt2QzcyNjNEMjBQam1pbGxtX2FwUzluUDFGSHNkNDZDdm1zc2FMRVI0MW5OTGtyX2l5N1czY2dQMURFbjdrNlJLQ2lEYUMzS3hoOUpxcmtfQlo4VUx2QnlTc3owLVl3R3ZWM1VpSmVSMU5sTHZ4bkdRWmNhTG44Uzc5SDlEQWFtRW1yWDZmb1BGRGVoT0ZQUEtQNVdrdkRydlNZMXI4TTJFSEVDbjFlYzVfZ0dlazItMWFrMU14VkpTQVQ1d3BmWVl4TmhEOTFDOHRVOFFtcWpFR2xBTUR3?oc=5",
@@ -13560,25 +13541,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7425850aaafab8c3": {
-   "title": "Could $10,000 in XRP Today Make You a Millionaire by 2040? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWEQ1T0RIanFQRWNfNXA4ZXhOY2VSU1cySGFaT1Y1NG5tTEZyalRkR0RSejdhVVdqRjk3RlVpRzdudi1nakxXVXdPMTZrOEtULTBTeUFMWU9KRktEYWRmQ29yMTI3RGh1ZmE5ZHFrYTZDWkUtcmdUN1RGNkZ6SDQ1ZGdKSkdkcERheUNEWHREb3A?oc=5",
-   "summary": "Could $10,000 in XRP Today Make You a Millionaire by 2040? Yahoo Finance",
-   "published": 1795988472,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "7425850aaafab8c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20ba6688a65cb4eb": {
    "title": "XRP Is ‘at the Heart of Everything’ Ripple Does, Says CEO Brad Garlinghouse - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Jd0htbkRNeFg4eFhXcWl3dklhM0hkMGtjSlYybTBxbnlOWVVvdHAwRVBBV2NLbzRON0NSTDNkUExERFJkUFkzSU0xeUk0cWVya2JlLWZhZzVQLTZqYzc1MC1seXdaeVg3cGoxd25vMDNRZDktcFpPMEk2a08?oc=5",
@@ -13777,25 +13739,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0067b8f56876d4ee": {
-   "title": "Could $10,000 in XRP Today Make You a Millionaire by 2040? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXoxX3ljR0NGOS1lcWFDNVQtR0M0ZVE5amM0ZUk2QU5ncUwxMG5lTzhXc2RnUVhhVlh5clpOT3hVb0dEWXg4cFlKQnBvSS0xNkZnZ3pxRmhuN2pudEpNbGwweUhiT21yUjVUbkZzRG5QRXI4UzdTd21fbVdmZXZoYU83TkhTc3YwZXNtR2ZKcUhlMjRIdGpLZ091c1FvRU1uUERnblFZbXdwbEhWWUNUeTB6N0U?oc=5",
-   "summary": "Could $10,000 in XRP Today Make You a Millionaire by 2040? 24/7 Wall St.",
-   "published": 1795988460,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0067b8f56876d4ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8a040e3e0041bd0f": {
    "title": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In - CryptoRank",
@@ -39460,7 +39403,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -40035,7 +39978,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41580,7 +41523,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -42361,7 +42304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -46098,7 +46041,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a096871e4f654b3": {
    "title": "Nvidia’s New Compliance Chief Will Report to Jensen Huang - Yahoo Finance",
@@ -52994,7 +52937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -57274,7 +57217,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -60081,6 +60024,155 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "29e5f575adb06347": {
+   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+   "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+   "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+   "published": 1796161563,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796161858,
+   "id": "29e5f575adb06347",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45b5374e8afcaf96": {
+   "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+   "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+   "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+   "published": 1796161620,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796161858,
+   "id": "45b5374e8afcaf96",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d45ce1c68db4aae": {
+   "title": "Coinbase Says Anthropic Quantum Findings Leave Bitcoin, Ethereum Security Intact - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2l0VXNTYjROTl9PNTlvRFdRN256ejlQdmR6VEREWThQWVJsZ1lsbW84Wmp1N2xjb25Jd1F3UklsU29CNEh2cHVHbm9IdlBKR0RpZjc5dnFLbDIwVkVkS2psS2Zod3VwczM0V3NaejZDM18zTDNHdEpmdWxsb05sUGdSQ19mZzM2NW5sWU9ONi1aSVRhcDFHQ1lRNFloVjQ3bTc5Y0hrNk84S0c0Q2lnNHZqc0Q3VkZfV0tuOWxqOTI?oc=5",
+   "summary": "Coinbase Says Anthropic Quantum Findings Leave Bitcoin, Ethereum Security Intact PYMNTS.com",
+   "published": 1796161619,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796161858,
+   "id": "7d45ce1c68db4aae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef8a4f38bb14bfab": {
+   "title": "Perps roundup: Ethereum, Marvell, Zcash and Advanced Micro Devices gain - Kalshi News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYUDJJZk5hMmJKZjJlZTRGem1WYmc4MDNTczh2SDUycHlpWlZIaG50dzF3Y3lhU3lPczFjUnRHUWhpdHFZb19Kb0paQzcwdC15MUdyUDZWNzgyamswNEJpVkEyLVhYd2NMel9TUkhB?oc=5",
+   "summary": "Perps roundup: Ethereum, Marvell, Zcash and Advanced Micro Devices gain Kalshi News",
+   "published": 1796161564,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796161858,
+   "id": "ef8a4f38bb14bfab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e72be0dcb4d68ed5": {
+   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bF9ZMzA2UXR1VjdXbnk3SlpSYXZhZnVuTVd1djJMbHVHVEFkcGRsNnh6Z0xiSDJTNW5SenVHczk4NlNvOGZTaEs4V2plYS1pS1lxXw?oc=5",
+   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
+   "published": 1796095551,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796161858,
+   "id": "e72be0dcb4d68ed5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c23fdd7803aa0de1": {
+   "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGdkVV9SSHJlX1V6MXhjVjFuRTFmRkp0WkJpbUxEdENQcWlPa21nakgxd1NuUVNUMmIzb2xwajZXbnZGUzZORWpyajdNSGY0SG9TdlZ5cU5fcnN6ZHRWUFVIZVB5dGlWMzBmZkNPVXRnMV9LY2dfOTBZTmVNZVhwLXVGTGRiMzRpd0dKZUVXelBNOUpBbDBsQ1huX200WnRJcjA1V0tybU0yVUtLZ1ZqV1ByMGN3YTFTUzB5WUJuMVFndw?oc=5",
+   "summary": "Cerebras stock soars more than 17% on news of team-up with Nvidia Yahoo Finance",
+   "published": 1796160327,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161858,
+   "id": "c23fdd7803aa0de1",
+   "score": 0.834,
+   "words": [
+    "soars"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c812f3a839b08592": {
+   "title": "A $13.3 Billion Red Flag for Nvidia Stock - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjRJbEhLbExvWUFFV2c0anlZYW96RnRGR2xuMUxOMHZRQi1CZm1KdFFDNWVhVnotR2UwbmxsUEtoeFJ2akZ5Mk00eHRSZzBBaXE0dVJ0OTNGWlRsNUtSbVlfRWQ3VThqdGE2ZVVrcGNzUXdUZVFsU0Zlbk9XMGU4NjZqQVhLQXF0cm1EcQ?oc=5",
+   "summary": "A $13.3 Billion Red Flag for Nvidia Stock Barchart.com",
+   "published": 1796161385,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161858,
+   "id": "c812f3a839b08592",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc09f492f2da88fe": {
+   "title": "What is the Federal Reserve? A former Fed official explains - University of Rochester",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhreWFud1lNY0FJTTVXOG16bjcyUnd2RHBFcHVtWE92VEtpazdMbzFhdGJKWTFiZldLeHpDc2F2RWlLcks3SXltQnBZUW1zaTNYdzZWaHNveWdESDhhSl9kV05ZRzBpemRaV3NlZ1lPYU9YQ3I5LUJmbzZDdGljYl9peWgtMnBPT0RoZlFGcHE5YTJtVnBtZ2NuNVFSMWdMcjNDUEVXZEY4YnBX?oc=5",
+   "summary": "What is the Federal Reserve? A former Fed official explains University of Rochester",
+   "published": 1796161569,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796161858,
+   "id": "cc09f492f2da88fe",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
