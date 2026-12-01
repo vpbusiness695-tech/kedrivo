@@ -5360,7 +5360,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "327ef5a8bfe6fb82": {
    "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
@@ -13804,7 +13804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d862b814a4c0649c": {
    "title": "Bitcoin’s death cross looms as options traders pile into protection - Crypto Briefing",
@@ -16051,7 +16051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16104,7 +16104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -22246,7 +22246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c8d556524caac097": {
    "title": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET - Crypto Briefing",
@@ -23452,7 +23452,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a5121493e2932c37": {
    "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23469,7 +23469,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "86eb518fa28461e9": {
    "title": "Binance Stablecoin License Seeks Philippine SEC Approval - The Cryptonomist",
@@ -24115,7 +24115,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -29567,7 +29567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1586cf4c29730041": {
    "title": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? - 24/7 Wall St.",
@@ -29683,7 +29683,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -29951,7 +29951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "047edc527d62a03a": {
    "title": "5 Key Crypto Market Trends Before Christmas 2026 - KuCoin",
@@ -30834,6 +30834,187 @@
    "id": "c16a63800d58e1d9",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5d7cea07648f2e8": {
+   "title": "Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends - PBS",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVTBuOXZqYjl4clhvcjJxQ1A2OTI1MEx6WlNSVFNpWVM3LUk2M1lhZk41cUNUWUtQVl9xLWVvV2UycmJ5RmdtQWtBLURXeGpLaXN6T3BKVzRhdmItbHhiN2VVanQ5NHo2YmtYVjZpeFQ4NEp1M214MWZKSkZYNjdVemNmeVRJZlhsTTJYT3FEeE9yaW1ITkt5VWJDV3EwZXVndnE5dTFsQXlCLWdScFZuX1c0NXZNUWhtNUNwTHFMZDdwdi1KVjBlMWVPQTJOc1RpSTNvb0lJUGfSAd4BQVVfeXFMUFBnVHVha0tXakQzSmhfYl9USGZzZkdLSkFxalAxRkFXTlJ4QjlpU2h5cHBkLTNvdmJTV0MzLWttMEQ5ZU9tLWRTbm1JcDJUTlpXRENvUWlVMU1hUkRoVWp6WFdoR0V6N2tLbDl0b1YtNHhTLUdicW1QODhpTjhfLTNSWC1qdm04dUVNRnJUZEtkNVFqUEpHWkRDbFdxYkhCWTJmb0p6Z01tWmNleWlCNHVJWE5FQjNWbDVDM0xST0FDUE1ZUTVndkZFLVplT1ZHcTA3RWR1dWVQVjFWYm9B?oc=5",
+   "summary": "Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends PBS",
+   "published": 1796069420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "a5d7cea07648f2e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3e86ff5543fb152d": {
+   "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUhpOGY5d0ZaUVI0czFzLXVBbE9zSHlzV0FTMFlxSi10b0xta2YybUlrRHRZWTlMZ3p5Z2hid1RoTTQ1cjRLbXQ5Tm9ZQnJvMGozODlzSGN5YWswbjh6WGxPM3ZsNzdkTUplQXlJNDhfR00zSXJmWjR2aHdyeWQwYURMNEd1OEJYNkFMLUpEc1ZaRE81cDg5Nl9TdEk5OEVEQmc?oc=5",
+   "summary": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC Yahoo Finance",
+   "published": 1796054410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "3e86ff5543fb152d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a019c167bbc20fb4": {
+   "title": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2REVjE0TzVDV0h4RlJGRVhGd2tPelhEX0Rkd3pNQ2VOV3B4bUw0UjAzOS11cU9BREwwOWhjUFVSUWd3NmxzTkFjcGctNUoxdnhUM1pmdWNuY0JUaTUzVUZFT2J1M2V6VzA2Sk1GSTlPT1h0dmhlLUo3ckUybWVxa0hRTHA3U0c0THFPNGNfTXh2S2pBWm5lLWkyWGVsRlAyUTMzTFJsUGdONklodmxBUVBSTnc0bzBVUGt2cnE3UVlUWGswZERjcThvcFpuNGZC?oc=5",
+   "summary": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange Crowdfund Insider",
+   "published": 1796082683,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "a019c167bbc20fb4",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f85a018068152893": {
+   "title": "Bitget Wallet Becomes Official Mobile Partner for Solana's Frontier Traders Program - FF News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3Q0TFNfZTJyaVhvU1hMY3F6NXBIMzBaV2ZIWlFFY2Nla29OY1Q4SUVJbThLWmhhSEdvbkUzTXc1UGNXMlU0UE85N1ZNeHh6TFBSSlFWb0NKbEphN0lVNDFQQWVLSEZDZEFpYWpDSF9EY2ZfM0VnVmRnVE5vVUpzMGZ3ZkJQTDBQSjBxbFM5aGxOSHJUWFIwQUVwYTB6azhRY0FBMFRn?oc=5",
+   "summary": "Bitget Wallet Becomes Official Mobile Partner for Solana's Frontier Traders Program FF News",
+   "published": 1796083474,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "f85a018068152893",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cda5485c32616995": {
+   "title": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3pvZ21HVDR5elJjYUo3Z2NkaUl6a0ZvaC0xX1lVTmp2Z0dBNVBfa21nSmxHTXRNd2NhU1FQeDQ4NTdmWDVoTzN3VFFlWmdzX1VRYUxwS0dkQUxRVWwzMFY0bEF5bmhoRk1LR0xtNFlORGd3Sy1pQU5jLVA2SkMyMmUwbUI2SWw1ME9qRw?oc=5",
+   "summary": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. Pluang",
+   "published": 1796082765,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "cda5485c32616995",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67e89c700a3c981b": {
+   "title": "Egyptian Pound Price Today | Live EGP Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaE9XczRhSGpmenUtMGtYZHBnWkpkOHJTMy1JdVo1YkY4dFhHcDZjaHBBREFBb2lmcGJpYWQ5c1IzR2dLN3M0XzkwamRJaUVhQzZzYVhYUWVmWXNmRDhn?oc=5",
+   "summary": "Egyptian Pound Price Today | Live EGP Price, Chart & Market Data Binance",
+   "published": 1796007420,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "67e89c700a3c981b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "b6433d0790511f0c": {
+   "title": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFdEhpWFhqYzZ3X2RRRlpYWEdzeHdvckxUOU55Y3EySkdkRFNQMV9BWjJEaWotZHpqekpKRXB2TFlnOWJObWhVMzNpV2NrNm1PRGlYWkpMMWs4Zw?oc=5",
+   "summary": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% www.tokenpost.com",
+   "published": 1796072737,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "b6433d0790511f0c",
+   "score": -0.834,
+   "words": [
+    "drops",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16c4585f7c780482": {
+   "title": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWhXUHpBN1FYcHRaMzJoQ1Z0R242LTRwUHFsdkRoSWVjbnVXRi1VSHlOY25pTXAzWEt5X2RjMUUwbjhOYUktZ0dwYnJybTFQRXpxMWI3NWpLVDlWbk5QTHppdnBJSzVTMlczMEJmYnYxdXQ0bEk0dmJRX0FPQVE0dVg3RXEtakM5RGZTU3NYMWQxZmhzUDF4X0Nlalotc0RqVEhKd1hSU1ZBemJvelhCTU1kcnh4ZWJPTjdWTkJoMA?oc=5",
+   "summary": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb Business Upturn",
+   "published": 1796079300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796083862,
+   "id": "16c4585f7c780482",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c5c8016e215bde2f": {
+   "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTVaWlF5b2JQLUpGbXlpRnJ2dWF1aXlSQXBhRUdIaHplaEI2ancxRnBoUEdyZWZ5YkE3NnBaYy1GNzlwWXcwZm1MX1BNNF9JWFBmZ0lnTmJPUEFOdFM5SmNwQXk3VVMzSnpfMFlXcHVySXZfSXcwX1VTSGhIbjJHSU0yMU9mZUpwYUlXbTJHLVRBWGVSemtoVk5OTDd0bnhGaUtOQzAzVUpTVllEX1NHUFpkb0Y?oc=5",
+   "summary": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery Bloomberg.com",
+   "published": 1796083320,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796083862,
+   "id": "c5c8016e215bde2f",
+   "score": 0.0,
+   "words": [
+    "drop",
+    "recovery"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
