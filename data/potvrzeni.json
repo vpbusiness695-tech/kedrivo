@@ -29,8 +29,10 @@
    "direction": "long",
    "since": 1796157666,
    "until": 1796164866,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
@@ -60,12 +62,10 @@
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
-   "since": 1796124060,
-   "until": 1796131260,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796126400,
-   "confirm_price": 564.87
+   "since": 1796166088,
+   "until": 1796173288,
+   "status": null,
+   "trades": []
   },
   "BTC-long": {
    "coin": "BTC",
@@ -92,16 +92,20 @@
    "direction": "long",
    "since": 1796157666,
    "until": 1796164866,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
    "since": 1796155858,
    "until": 1796163058,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
