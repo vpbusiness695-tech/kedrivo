@@ -1,4 +1,8 @@
-"""Cenové alarmy: /alarm BTC 90000 → upozorní, až cena hranici překročí."""
+"""Cenové alarmy: /alarm BTC 90000 → upozorní, až cena hranici překročí.
+
+Od 1. 12. 2026 i v procentech od aktuální ceny (/alarm SOL -5%) a s poznámkou
+(/alarm SOL -5% koupit 4000 Kč) – alarm s poznámkou je „signál“ a přijde i e-mailem.
+"""
 from . import storage
 
 FILE = "alarmy.json"
@@ -13,10 +17,25 @@ def save(a):
     storage.save(FILE, a)
 
 
-def add(a, coin, level, cur_price, now_s):
+def parse_level(text, cur_price):
+    """„69,5“ → 69.5; „-5%“ / „+10 %“ → cena o tolik procent od aktuální. Vrací (hranice, procenta nebo None)."""
+    t = text.replace(" ", "").replace(",", ".")
+    if t.endswith("%"):
+        pct = float(t[:-1])
+        if pct == 0:
+            raise ValueError("0 %")
+        return cur_price * (1 + pct / 100), pct
+    return float(t), None
+
+
+def add(a, coin, level, cur_price, now_s, note=None, pct=None):
     direction = "nad" if level > cur_price else "pod"
     al = {"id": a["next_id"], "coin": coin, "level": level, "dir": direction,
           "created": now_s, "price_at_create": cur_price}
+    if note:
+        al["note"] = note[:200]
+    if pct is not None:
+        al["pct"] = pct
     a["next_id"] += 1
     a["active"].append(al)
     return al

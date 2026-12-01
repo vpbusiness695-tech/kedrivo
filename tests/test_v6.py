@@ -209,3 +209,33 @@ def test_b4_btc_hold():
     h = insights.btc_hold(book, [[NOW - H, 100.0], [NOW, 100.0], [NOW + H, 110.0]], NOW + H, 110.0)
     assert h["hold_pnl"] == pytest.approx(200.0) and h["account_pnl"] == pytest.approx(100.0)
     assert h["diff_pct"] == pytest.approx(-5.0)
+
+
+def test_alarm_percent_and_note():
+    from kedrivo import alarms
+    lvl, pct = alarms.parse_level("-5%", 80.0)
+    assert lvl == pytest.approx(76.0) and pct == -5
+    assert alarms.parse_level("69,5", 80.0) == (69.5, None)
+    a = {"next_id": 1, "active": [], "done": []}
+    al = alarms.add(a, "SOL", lvl, 80.0, NOW, note="koupit 4000 Kč", pct=pct)
+    assert al["dir"] == "pod" and al["note"] == "koupit 4000 Kč"
+    market = {"coins": {"SOL": {"current": {"price": 75.9}, "points": []}}}
+    import kedrivo.prices as pr
+    orig = pr.points_since
+    pr.points_since = lambda rec, since: []
+    try:
+        hit = alarms.check(a, market, NOW + 600)
+    finally:
+        pr.points_since = orig
+    assert hit and hit[0]["note"] == "koupit 4000 Kč" and not a["active"]
+
+
+def test_cmd_alarm_percent(monkeypatch):
+    from kedrivo import bot
+    sent = []
+    monkeypatch.setattr(bot.notify, "send", lambda text, **kw: sent.append(text))
+    ctx = {"ind": {"SOL": {"price": 100.0}}, "alarms": {"next_id": 1, "active": [], "done": []}, "now": NOW}
+    bot.cmd_alarm(ctx, ["SOL", "-5", "%", "koupit", "4000", "Kč"])
+    al = ctx["alarms"]["active"][0]
+    assert al["level"] == pytest.approx(95.0) and al["note"] == "koupit 4000 Kč"
+    assert "−5" in sent[0] or "-5" in sent[0]

@@ -369,7 +369,8 @@ def alarmy(a):
         return "🔔 Žádné aktivní alarmy. Přidáš: <code>/alarm BTC 90000</code>"
     lines = ["<b>🔔 Aktivní cenové alarmy</b>"]
     for al in a["active"]:
-        lines.append(f"{al['id']}. {al['coin']} {al['dir']} {price(al['level'])} (zadáno při {price(al['price_at_create'])})")
+        note = f" – 📝 {e(al['note'])}" if al.get("note") else ""
+        lines.append(f"{al['id']}. {al['coin']} {al['dir']} {price(al['level'])} (zadáno při {price(al['price_at_create'])}){note}")
     return "\n".join(lines)
 
 
@@ -386,7 +387,7 @@ def pomoc():
         "/vysledky – papír vs. moje vs. odmítnuté",
         "/ticho, /hlasite – vypne/zapne tiché 10minutové souhrny",
         "/kalendar – makro události na 7 dní",
-        "/alarm BTC 90000 · /alarmy · /zrus_alarm 1 – cenové alarmy",
+        "/alarm BTC 90000 · /alarm SOL -5% koupit · /alarmy · /zrus_alarm 1 – cenové alarmy a signály",
         "/zavri 3 61000 – ručně uzavřít můj obchod č. 3 za danou cenu",
         "/rano – ranní přehled · /tyden – týdenní report",
         "/kalibrace – dávkování podle šance (pásma skóre)",
