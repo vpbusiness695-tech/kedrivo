@@ -23773,7 +23773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fc1184a92a49b9bc": {
    "title": "Ripple USD (RLUSD) rises to 6th largest stablec... - Pluang",
@@ -23886,7 +23886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -26752,7 +26752,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dc56f93f70e042bc": {
    "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
@@ -27331,7 +27331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -28809,7 +28809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -31199,7 +31199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -31889,7 +31889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -32122,7 +32122,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -32332,7 +32332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -33129,7 +33129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -40649,7 +40649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "963dc86edb88751e": {
    "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - BeInCrypto",
@@ -43293,7 +43293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f7bc49b202afe7ae": {
    "title": "Bitcoin Holds Above $60K as Spot ETF Outflows Stretch to Ninth Straight Session - BigGo Finance",
@@ -43474,7 +43474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2de20f59e10c7914": {
    "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy - TradingView",
@@ -44365,7 +44365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bb72ab3fc708eee7": {
    "title": "Bitcoin Near $60,000 Is Just One More Red Week Away From Tying 2022 Record - Cryptonews.net",
@@ -46892,7 +46892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9144926913cefa16": {
    "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day - Howl.Link",
@@ -47080,7 +47080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "843caa7f94684615": {
    "title": "Putin Calls for Crypto Tax Rules to Take Effect Jan. 1",
@@ -47137,7 +47137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c1628c4b85dc7c3f": {
    "title": "Trump-Backed American Bitcoin Pays For Flexibility - Finimize",
@@ -49936,7 +49936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29374975858c6ce1": {
    "title": "What Is Ouroboros Leios? Cardano's Scaling Upgrade Explained - CoinGabbar",
@@ -51041,7 +51041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3b471c84c9e50ac0": {
    "title": "Decoding the death of Dogecoin: Will DOGE survive its 90% crash? - www.tmgm.com",
@@ -52587,6 +52587,303 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "d034f336c2a58183": {
+   "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+   "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+   "summary": "",
+   "published": 1796139483,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "d034f336c2a58183",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b39a71f2b8ee300": {
+   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
+   "link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
+   "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list. This post Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 first appeared on Bitcoin Magazine and is written by Mic",
+   "published": 1796139635,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "4b39a71f2b8ee300",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9b1536e3b164e32": {
+   "title": "Crypto Today: Short-term rebound in focus for Bitcoin, Ethereum and XRP - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQUFSS1BKM0lFYWRvdzdJR09uS2h3b0xWeDFpcXRaYTVmTmhvVGNkdTlvUHRQYklmRGNDQzhyS1k5cWd3UlV3R3gxX2ZZLTh0ZDVlNDd4R1dDZTU2cHdPWlc2TXRfeUt3TXktSFRNMzZvT0toVWNKdVJQR1BCUXNHWFRRNUs4djRUZnBIUHA3aXNReFJmbUhBal9CcUtqQUVEWm9tNU93RkVodzl0UlhMMnRtcGpKVVZiampLSVZEaDVOdw?oc=5",
+   "summary": "Crypto Today: Short-term rebound in focus for Bitcoin, Ethereum and XRP www.tmgm.com",
+   "published": 1796132821,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "e9b1536e3b164e32",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d5e333bf48c60a58": {
+   "title": "WASTED Price, WASTED Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXNScGxta2xYdi0ybWFEdlA5Q25ONlhPNzQ2M25BdVNKV1NFVnI4V1ZsOHNCQkhuUVZvc2FrcHFlbnNvTzBWQTdXaDY1S1I2bk5adXlQTV9KWWxOb1BaZWg2R0tCMU5kR25ibWp5RWRmMWJlMnVrMjctcGt2QkFtM0FyY0JmOEI2cjQxZGtSOXJYdUhmcHJqSl9XYw?oc=5",
+   "summary": "WASTED Price, WASTED Price, Live Charts, and Marketcap - Coinbase Brazil Coinbase",
+   "published": 1796127152,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "d5e333bf48c60a58",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bff6d52b03605661": {
+   "title": "Stellar Eyes $1 as XRP Catalyst Puts Long-Term Support to the Test at $0.12 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFFXWGxweWFJb1RsVXhScFdTWC1xSGtqWnYySnhfQUtnS0oxeHVsUzdsN3R5dldwYXZaVFpyRlRrR2l4S0dLcW9LR0FHa3dPeG41S3JUbnFreFY5R291YUotaEJuMERYRUNnLXN6TGdfcTVHcC1mQ09OSmpIR0s0T0NSV1hNYzNkLVRscGpUakEzUlBtVGRQdHVFN0ZoUjZ4Q3N1OEtjVnpNaHZfdVNLZw?oc=5",
+   "summary": "Stellar Eyes $1 as XRP Catalyst Puts Long-Term Support to the Test at $0.12 CryptoRank",
+   "published": 1796139190,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "bff6d52b03605661",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e647fbd24e281bb0": {
+   "title": "XRP Holders Get One-Signature DeFi Deposits in Xaman as Firelight Cover Vault Goes Live - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHYtcTRDam0zano4b1VoTHEwQTdvclozMXp0WkRzTWpBcmNBTmdZakJEZDhpdk4tdXdIOFU1ckxndnQ2bTJhd0l4ZWRiTkJFbTlGRUQzLWRGQm5XSm5NX1JHazZKWnBzY0ZIMTBEYlUyNkxMUVZnZ1V1Zmx1eUtManRSM2xHSFg5dDlQdkpORC01YVRXX2IwcXJ4M0VJaDRTTkJMQ0Y5LXdlV3l6S2pmeGhoUDM0OF9kbHZJcUg5dmYxLTg?oc=5",
+   "summary": "XRP Holders Get One-Signature DeFi Deposits in Xaman as Firelight Cover Vault Goes Live CryptoRank",
+   "published": 1796137243,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "e647fbd24e281bb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "abea9a5ab439f42b": {
+   "title": "Convert 1 BNB (Binance Coin) to QAR (Qatari Rial) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPVzQ2Yy01UWZFLTRSbVVVZnFwSkxkSDV5ZlNPYUppUHpROF84RmNnRVRCM3ZCOS1uaDRWc0NPU3FheW5PVkU0alU2MnNIblJvbE40Wm1GZ3VfQQ?oc=5",
+   "summary": "Convert 1 BNB (Binance Coin) to QAR (Qatari Rial) Bybit",
+   "published": 1796083200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "abea9a5ab439f42b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db96c21d7682e6c5": {
+   "title": "Cardano Foundation launches free EU MiCA whitep... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUkhpb3I3OEZBWFhQSWVpZ0ZxckNYSFVndzktYXBLRlFGWFMwb293dzkydV9CdG9oNUhKbFFvT1VzU3lvLWxSX2pjZnJpX0VsQjdvQnVKeC1fQldOUlp6ZWVkNVFPaW82WnZRMEcyLS0zQzZCVXozaTBwRVVvLUNFcmJSUkdJMUlIOGdUOEd3?oc=5",
+   "summary": "Cardano Foundation launches free EU MiCA whitep... Pluang",
+   "published": 1796139186,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "db96c21d7682e6c5",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69ea88fe407dd31e": {
+   "title": "Japan Tax Free began offering consumption tax r... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHd2VTRkOXJERU15Vjhaa1VCcEtSYlExc3pBci1BUVJKajRJRV9JZUpGN0dFTEFBS194YnhhYldFR2tYV2hUQ2ZVVVM5OHcyb1VKZ3BZX3B3Z1F0Y2pzUFdVVnRmMVlTNDM4bS14WEhrVnJCWGlaVzM4YTNGdWhfS09jdDNKbFlINi12c1BRMHZvQkE?oc=5",
+   "summary": "Japan Tax Free began offering consumption tax r... Pluang",
+   "published": 1796138823,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "69ea88fe407dd31e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0aa894d29a6bf5e": {
+   "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQanJ3TmNFa1ROV2h6Q0Q4WDl6SElCRWVmcE5PYU5ET01fZkQwSF9rc2R0eldkd1YzeUVYQld1TFg4ZFFaR3ZFMVRlM01DUHB3dzdLS1F6U0dpTzVRX1U5Y0M3cDIzTmFPd09XcW5rcnh6NEVIMHh2dDhYUmwyMVJiUi0tQ1hwOGxSdThyQ2ZUTG40NlRkcDl0cTRPSHhlRTFVdGV4ZXRRUnlWenVTMVVJVl8xdmFTaUc2REgyT2g2b054WThndU5SSjUwV25zZ2ZXOFh5cDVZSzY4MTcxZFBCWQ?oc=5",
+   "summary": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games DailyCoin",
+   "published": 1796138024,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796139652,
+   "id": "e0aa894d29a6bf5e",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1fa4e470f5f3470": {
+   "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUm5QdlhNZUVBeFk3RlRpTE9mTkszSEZlU1BXLWp0ajRYTHVUeWxMcDZKWm1sN1REZFNzclRWdURySml2dFBSZURNQjZWaXVUdzhhYnVmem53YzZQSmVzaGJUOGdxTi1MNnE0aDhPYVVEVWZUNk1mTE9DelJXMTJmWQ?oc=5",
+   "summary": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading CryptoRank",
+   "published": 1796139030,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796139652,
+   "id": "e1fa4e470f5f3470",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "31c66b2d9608a902": {
+   "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2J6YUszMm1UU1liX3BjRzhGblpOSUp2WGpBanJLUkNELXp3eGxHbnNoVWpEYUtIalpCSFhBMm14WDU4RHNMY1lmNlo4eVh1VW1fUnFwZG5GZFNiQ1FGY3l2Q1VERFpCVWtTVXRaaXRkanNDS2o3bFo2aVltZ2FXYnN4cERielBvc2pCajFqeGtMOWlUQmVTRGNuZUxMaXlQV3pJc2ktY0hzazdTNHc?oc=5",
+   "summary": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. The Motley Fool",
+   "published": 1796138102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139652,
+   "id": "31c66b2d9608a902",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90df5a84ef49d08e": {
+   "title": "Bernstein Sees Bargains in Chip Rout, Puts Nvidia on Top of 5-Stock List - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54YkJkb29IT2dlN1ZfclJabFBpQmU5YWhMaGdRemV0OW02aGtFcmNLSTdFQlJXeWRvR1k5TTc2ajRIVU1QY3RjeWdzNVROYUhLMUl6bXdqN2JXU0tqalBZYkJGeUZJbG1Xd0M3N2dZTkNOeGpBckE?oc=5",
+   "summary": "Bernstein Sees Bargains in Chip Rout, Puts Nvidia on Top of 5-Stock List BigGo Finance",
+   "published": 1796131500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139652,
+   "id": "90df5a84ef49d08e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f388cb9e22e7f6b6": {
+   "title": "US manufacturing, job data boost December Fed rate hike expectations - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3V1b2VCY0V3anNBWGs3Q2NtNkE4MW5ReHJXRGphcGdhQ3BtZDRSUGZIY0RpTkUyNmM5U3JxdEk3NE5HdDFJY1dpbVhNZUh1ajBIU1VZVU5LQXAyLTk1ZWZ3WDlzOGxzOTVYcmJsTTVFZ3RqUUZXVW9PbmdRU0F6TzdNQVgwVlZJcHhSd1BUQW1mSHZQQXlKeURuTQ?oc=5",
+   "summary": "US manufacturing, job data boost December Fed rate hike expectations Crypto Briefing",
+   "published": 1796139478,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796139652,
+   "id": "f388cb9e22e7f6b6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "355910ac70a25666": {
+   "title": "Both parties are wrong about capping interest rates - Seattle Red",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjg1WWNNVmFWbEFwTlNfcnI1M09jbGNyenJLeG8ybG4xZ3hYRk5TcmRvWFh0VnJzQzA3Ml9STGlEM2UxMXlUaW9HdWx1b1ZDVXJkbm1LNXpOWEd3ZmR1dGNSWU50OG5kOGdEcWZRTDhFNlJ3S0N0VG5wOWVCa2g5cF9FYlBKdW84NktBQnA5VDJRQjBWSGh0M1RPR0dlZjk1V24tNWhkR2dTbk1UX3dKbUNQM3c?oc=5",
+   "summary": "Both parties are wrong about capping interest rates Seattle Red",
+   "published": 1796133616,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796139652,
+   "id": "355910ac70a25666",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d11e597c783a52c4": {
+   "title": "US Job Openings Hit A 2-1/2-Year High In October - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmI3WVRTUGJnYkN5R2x3bno0dGVYZEMzT3pyNjFlMmJYRllUbHBmcTB2bGdHMHhkNmFLSHVycUZSRUpIQ2tMWWp1Z0pOUTFCN0J6MWE3UTJtWHNDRDAzekhRMHk4ZXBzOVQtNEtiY0ZfM2NzVlBPN3BYNjE0cVZ6cmZR?oc=5",
+   "summary": "US Job Openings Hit A 2-1/2-Year High In October Finimize",
+   "published": 1796137460,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796139652,
+   "id": "d11e597c783a52c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
