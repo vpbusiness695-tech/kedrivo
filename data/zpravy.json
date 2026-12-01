@@ -13733,28 +13733,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "299bda2dde318fc3": {
-   "title": "Aon Settles Its First Crypto Insurance Premiums on Solana, Signaling Growing Institutional Adoption - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2dsbVgzSWVuUnE4S0poekM3X0JLWU0wcjJDYlZ0Mk1ma0VrY0VtdGQxeUZaanV1YUs1ZEwxTkN2T0hCeDNFR2E0YjE4bnZ6ZmtnX29UQ1VTbzZaVzl4M0hCeElfR2V1RlBmQ0hGVWpOM0EtbENUN2hpNjhwN09TSnBORWxWMXFPLVdfRlh2RWFXYzlKaFBBUTVYZ1VmNFdoSHM0RnF6Vzk4YVc5Q21xdFU2OTZZT2FydVBZTkw3NzM?oc=5",
-   "summary": "Aon Settles Its First Crypto Insurance Premiums on Solana, Signaling Growing Institutional Adoption Tekedia",
-   "published": 1795969914,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "299bda2dde318fc3",
-   "score": 0.809,
-   "words": [
-    "adoption",
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7a7cb7ccd45e560d": {
    "title": "Stablecoin transfers on Solana nearly double to 114M weekly as wallet users hit 8.3M in October 2026 - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmJEN0NMeEV0Tk9sZ1J4S1V0bkR3QUpDSTN3N1FlbXFWalg1YngtU3I5OG1jT3ZVMDloN1FqYVZZMlAtTXN2YlNONVcyVmtiOWNwTHZqU2RrcDZYNnBLeGhvV0NPMFd3Z2tSalhCM3N5dnAyaVI4Q3RUUXl6S1g4VVphZ1dPRjIwTF9UcHlTc2FlWG9pb2o2RkV0QjFfMVJ0aVlKSnJodDc?oc=5",
@@ -19969,7 +19947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8e4ee8d2453163ae": {
    "title": "Russia Restricts Crypto Purchases by Some Foreigners for Six Months - www.tokenpost.com",
@@ -20767,7 +20745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e49e576770eb2905": {
    "title": "XRP Faces $1 Test as Analyst Warns Token Could Mirror Cardano's Slide - BigGo Finance",
@@ -21120,7 +21098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "afcc825f4ed9be39": {
    "title": "Ripple’s RLUSD vs Trump’s USD1: Which Stablecoin Is Safer for 2027? - 24/7 Wall St.",
@@ -21378,7 +21356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4efbdeb770b3ab22": {
    "title": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow - MarketForces Africa",
@@ -21832,7 +21810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "46f9cd230922f6b5": {
    "title": "XRP wallets are safe from AI-driven RSA crack r... - Pluang",
@@ -22510,7 +22488,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23133,7 +23111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -23777,7 +23755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "15ca4c1ea2784ea2": {
    "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
@@ -24502,7 +24480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -25380,7 +25358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26501,7 +26479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -27184,7 +27162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4cea5e42059f2767": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -27879,7 +27857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5376f86c1a31a416": {
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - Cryptonews.net",
@@ -27957,7 +27935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -28741,7 +28719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -30189,7 +30167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "b2a1e56dcd31ce17": {
    "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31151,7 +31129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "30f8e497af2b3058": {
    "title": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin",
@@ -32244,7 +32222,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "8b86051c79ed5ac5": {
    "title": "Binance’s GTA Surprise: New Tokenized Asset Goes Live Today - Kriptofoni",
@@ -33229,7 +33207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "cf66319620699d04": {
    "title": "XRP Ledger AI Agent Payments Top 16.4 Million as Services Pass 5,500 - Bitcoin News",
@@ -34228,7 +34206,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "ebdbaa1e3e259ce5": {
    "title": "Cardano Price Today: ADA to IDR = Rp2,786 - Pluang",
@@ -34419,7 +34397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "4f0d7898425a945c": {
    "title": "XRP futures overheating cools as short-term speculation and leverage ease - 디지털투데이",
@@ -34881,7 +34859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -35570,7 +35548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "9151648a1e1fad32": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -37225,7 +37203,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "f9677bdb4f82a33d": {
    "title": "Top Altcoins Price Forecast: Bullish recovery signals for Ripple, Cardano and Solana - www.tmgm.com",
@@ -37458,7 +37436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -40110,7 +40088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -41662,7 +41640,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42955,7 +42933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "ec3724ba1d8c02e9": {
    "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
@@ -44687,7 +44665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "b3e740ff4c1c5acf": {
    "title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 1 December - FXStreet",
@@ -46741,7 +46719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2d684731312bf965": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - Mitrade",
@@ -47588,7 +47566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "5eb27261fe000564": {
    "title": "XRP Price Forecast: Bulls Tests Key Resistance but ETF Outflows and Exchange Inflows Cap Upside - Cryptonews.net",
@@ -48615,7 +48593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "cad911221837718d": {
    "title": "Bybit Marks Eighth Anniversary Amid Expansion Into Traditional Finance - DailyCoin",
@@ -49708,7 +49686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "a27989a74ed8aa95": {
    "title": "Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research - TradingView",
@@ -51253,7 +51231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "de42071a96454cb9": {
    "title": "Bitcoin Reclaims $60,000 as Zcash Rises 10% Among Altcoins - Koin Bülteni",
@@ -51851,7 +51829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 29
   },
   "2d97ee48cd72c71f": {
    "title": "XRP price at Dec 1, 2026 at 10am EST Prediction Market - Robinhood",
@@ -51870,7 +51848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 29
   },
   "2ec96cdcd0c0f80e": {
    "title": "Ripple’s RLUSD stablecoin surpasses Trump-linked USD1 in supply - Crypto Briefing",
@@ -53500,7 +53478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 29
   },
   "cfe076736d5f9c9c": {
    "title": "Dogecoin (DOGE) OI Rebounds as Price Moves to a Strong December Start - U.Today",
@@ -53862,7 +53840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "394e3d767b354474": {
    "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -54189,6 +54167,101 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "0b0a746388c1b32a": {
+   "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
+   "link": "https://cryptoslate.com/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went/",
+   "summary": "By Rick Cramer, Head of Analytics at SimpleSwap In the third quarter of 2026, the crypto market grew 39.6%, while stablecoin supply rose 0.6% to $300.3 billion, according to CoinGecko. Supply changes only when stablecoins are issued or redeemed, so a flat number says little about what holders did with them. Swap data shows what… Read the full story on CryptoSlate Understand the crypto stories that",
+   "published": 1796142649,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796143256,
+   "id": "0b0a746388c1b32a",
+   "score": 0.604,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c8fc33debffeeac": {
+   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+   "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+   "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
+   "published": 1796143140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796143256,
+   "id": "1c8fc33debffeeac",
+   "score": 0.8,
+   "words": [
+    "bullish",
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe58c6bc55a2356b": {
+   "title": "Moscow and SPB Exchanges Go Live With Spot Bitcoin and Ethereum on Traditional Brokerage Infrastructure - Finance Magnates",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2tweEZUT2padVgxcVV1ZElFN2dCdDRqSUVwUkdOSEJVc092LTd0Q0ZlMVpKallIUDFzcXh5VjQzN3B2akhuY3lOWDd3MndCZ08tbTJnRUJMN2ItRTlhcXdtMkd2dHBsaEpIa1J6bVhINE9hTjF3eDRXa0EydGNBZDlRRmJrd19oakpyeDRRU0IzSDg3bG5tY0dPMEt4NUltRk1wSnpNMnM4TFAwUjBVdDZYYU9leXZHZkxfbjNrZ2lXOTRMWk9TQm5XVGxhX0JPZlRGLTNnR1lMNzFVZF9iWW5yS0dGZw?oc=5",
+   "summary": "Moscow and SPB Exchanges Go Live With Spot Bitcoin and Ethereum on Traditional Brokerage Infrastructure Finance Magnates",
+   "published": 1796141160,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796143256,
+   "id": "fe58c6bc55a2356b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce9d990e43523198": {
+   "title": "Dogecoin price on Dec 1, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHFNVjJrcHB5NHFMRTBzOEM4dDR2cUlYdEhGdlBQbFpCTWVuLTVUWXN4cDBYUllTemxwQXQ5MTBaRDVyazlHbzBNOXBERlBZYlpPZmRJeXV5TVBvNzlfNzVGal95RThvdk5zcGZ6a3NjMXUtaldia3lrMWJncVUxamRSSmJBZG9kaU4tbmQ3YUktcjNIekItXzA5Vlpzak9ERm1GbDROOWtndDJDcklZZ0gzS0M?oc=5",
+   "summary": "Dogecoin price on Dec 1, 2026 at 10am EST Crypto Prediction Market Robinhood",
+   "published": 1796134291,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796143256,
+   "id": "ce9d990e43523198",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 29
+  },
+  "391738b6c5a57f99": {
+   "title": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTF2ajlFOG52NmlFa2xGRngxXzhWYlBuYkhDM0hXeUJqaXRNVVJlNWlZNHM5b1A0Zm82SU5iNGxHQXVJQVBmeU95WlBCMjQ5UVpBSjg5Z0EzMmNycTFnZzZNaG04aHpSd1d6RHF1UWFJd09aQW9iNWFkUXhDUnFZb2JVVEtkZFdWMUVJeGFIWmJ6clByWExXX3ZkQXJDTk5BTm91MjZXNzFvWE9BemVrVWI4WQ?oc=5",
+   "summary": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies Houston Press",
+   "published": 1796142091,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796143256,
+   "id": "391738b6c5a57f99",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
