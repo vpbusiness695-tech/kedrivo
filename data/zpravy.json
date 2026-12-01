@@ -2443,23 +2443,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "03ed8b69c0c2cf03": {
-   "title": "What Is the Best Crypto to Buy With $50 a Week in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHhRR014dTk4Q3VTTkxfYjlLSnhrbXhtbGZtRUUxN1NmQXdmR1RUeWFDQUpjVXJuRWh6RDJNd3JwWnMtQWp6V2RNcEYwdThjTENyenNMUGlwNkZ4LTNVYlNjLVppYUVwUl9iMDRfOFp3bHhpNWxrZF9DWTlzTDNsX1NRcWs2VWVuRlZoeGdseDM0RVp2TDZfWjJfTnJFUzl2Z21sNURFSjU2NDI3alViTmFB?oc=5",
-   "summary": "What Is the Best Crypto to Buy With $50 a Week in 2027? 24/7 Wall St.",
-   "published": 1795989480,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "03ed8b69c0c2cf03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "683abd8f28a9e0de": {
    "title": "What Is Optimism (OP)? The Layer 2 Governance Token - Phemex",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FcGJYMUpzUlBSOFRlVXYzOXQyT2oydzA4VU1PSjM1SUgyazZFa3pPcVRwTm5mMk91U2VsdnY3aGdDVk52OFAyeXpZYWwwZ3kyWnRUdG0xek1sdw?oc=5",
@@ -16708,25 +16691,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0400a30562c6639d": {
-   "title": "Baby Doge Coin Price Today | Live 1MBABYDOGE Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44bEJzZnhjTkRKNnd4N2FONGRfOFV3NU4yUmZkRHBKc01HbHNvT0VrVWczMk95QXk4b1h3TVZJU1lfU3cxVkJjT0JZU0lvRzZFbjFlWjR0UGVmUUVwejg4?oc=5",
-   "summary": "Baby Doge Coin Price Today | Live 1MBABYDOGE Price, Chart & Market Data Binance",
-   "published": 1795989540,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055869,
-   "id": "0400a30562c6639d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fec7008547e5cca2": {
    "title": "Gram (prev. Toncoin) to IDR Today | 1 Gram (prev. Toncoin) to PHP IDR | GRAM / IDR Live Rate - Binance",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xWjQxMkFZQ2FQa1lrVUdrNHlGcWR0b3V5c3FKeUJDQ0l5U0d6TGNUT3prSS02S1ozSEI2eWhfOUdmeWJMUUZZTTh1ZnBWQjFxSVJlbXFacw?oc=5",
@@ -25064,23 +25028,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1ec38e5b07c1e150": {
-   "title": "Nasdaq index (Derivatives) Price Today | Live IXIC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zTlNHNGJXYXE2MzROVkVJRTZyT25pZzZDWFFLdWJNTjhwUmxLMXM1REZZRTk1aXREaUF3YVFxZk9qR1liYVpEXzBIdllRYmRRNG9WLWhoZUk4eTYyalpWbDZKWmhJU2RjeEQ2Tg?oc=5",
-   "summary": "Nasdaq index (Derivatives) Price Today | Live IXIC Price, Chart & Market Data Binance",
-   "published": 1795989060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796073527,
-   "id": "1ec38e5b07c1e150",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "238a913809e7f0f3": {
    "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
@@ -60171,6 +60118,87 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ac16f89eeae0dea": {
+   "title": "Binance uses Bitcoin itself to serve North Korean hackers with a $6.5 billion court order",
+   "link": "https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/",
+   "summary": "Binance has used the Bitcoin (BTC) blockchain to deliver legal notices to suspected North Korean hackers holding approximately $1.3 billion in BTC. On Dec. 1, Galaxy Research head Alex Thorn reported that Binance had sent notices of a worldwide freezing injunction to 23,444 Bitcoin addresses as part of its efforts to recover assets stolen in… Read the full story on CryptoSlate Understand the crypt",
+   "published": 1796161810,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796162488,
+   "id": "6ac16f89eeae0dea",
+   "score": -0.501,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4abfe0d69b27942": {
+   "title": "XRP ETFs lose their $600 million inflow streak as XRP suffers its worst November in history",
+   "link": "https://cryptoslate.com/xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history/",
+   "summary": "Franklin alone finished positive in CryptoETF.today’s five-fund estimate, with three different funds posting inflows late in the month. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796158256,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796162488,
+   "id": "a4abfe0d69b27942",
+   "score": 0.664,
+   "words": [
+    "inflow",
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae353f610d64747c": {
+   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+   "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+   "published": 1796162280,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796162488,
+   "id": "ae353f610d64747c",
+   "score": 0.075,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bed56b18d50eaad6": {
+   "title": "Top RWA Tokens This Week: QNT, ONDO, Stellar and Chainlink - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XQTdNb1dSYk9SMGVyM0UzdEhOYXp5VGVXa3NMYUEtOXJOWmdWaTJCNFhSZW1FY09qZ0lxWmpBZ2xTMjZPbGFwa04zVDBmVUlHYzJMWUtWZVQ0aDZoS0VrY0p3Skh4WVJXdnhFMDNHU3JIYTEtN3Jz?oc=5",
+   "summary": "Top RWA Tokens This Week: QNT, ONDO, Stellar and Chainlink Altcoin Buzz",
+   "published": 1796145182,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796162488,
+   "id": "bed56b18d50eaad6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
