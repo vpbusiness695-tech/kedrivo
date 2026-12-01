@@ -34051,7 +34051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "102fa945378b1c5c": {
    "title": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion - finance.biggo.com",
@@ -34199,6 +34199,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "a1a922f91a725451": {
+   "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
+   "link": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
+   "summary": "The exchange marked the work complete at 10:00 UTC and separately disclosed restrictions on two public settlement history methods. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796095846,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796095873,
+   "id": "a1a922f91a725451",
+   "score": 0.197,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "384fa5e4a5cc2ab9": {
+   "title": "Cryptographers Urge Quantum-Safe Shift Despite Claude Finding",
+   "link": "https://thedefiant.io/news/security/cryptographers-urge-quantum-safe-shift-despite-claude-finding",
+   "summary": "An independent review found Anthropic’s quantum method too costly to break ML-KEM or ML-DSA at their current settings and urged developers to build in ways to swap algorithms.",
+   "published": 1796095672,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796095873,
+   "id": "384fa5e4a5cc2ab9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c08b90cb75af58c": {
+   "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlFnUFFJOUljM21iRXpGUTNzVzJFTTJqRU1HZ3VaN1VRMTczWlJ5d1c5TDJYbW91Q3haal8wS0JYaGswc194RTdUeUZRd0J2cHZNVkhlNFdjMmtEZlA4V25QZlo1anZRcmlQLXJCYjIyYnlFSUo3Mk42U0NRWXVpek1DRkEzeXZvSWg2RGNDMFg4b0Q1QmJDa0dsWExUYkRweUtCTkQ0LW1lQm92dDhuY0I1UHE2NFVW?oc=5",
+   "summary": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure Benzinga",
+   "published": 1796095070,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796095873,
+   "id": "6c08b90cb75af58c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8c0997206b50f90": {
+   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeGRHWFVjMVRkRWdaQlVFYlVHS3BWeHhkQjZVU0gtTXR4LVVZZzFMdUJuZTZGb1pZZzJMbGI2NW1acFI5X3dFWUtfaXNLNUVteWRwWU9pa2lsNncwNjZTUlZUM0RlU0poRWlFVGdjOHl1TDNVN0Y0Y0oxTGpIT1E0cXktUmFmLWhvV01Wb2gwUEg3WU5vQWIzM0Zhb1h2eWlvNUotSlF3dzFXdnpOWkFZRzRCREs0TEg3a2p1el9RMGdwRnFQejZmQjJwMVBtV1MxcnJHSDJtd1lwMTVVVGctZTRsSGQ0RGFvdnhrWG9EZVhtN1VFc2hGbVB6NA?oc=5",
+   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO The Globe and Mail",
+   "published": 1796095209,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796095873,
+   "id": "d8c0997206b50f90",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e99dede7aae688e4": {
+   "title": "TREASURY WRAP: T-NOTE FUTURES (Z6) SETTLE 1+ TICKS LOWER AT 106-19+ - Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGRLTFhkQWZHcjhhc2FXZ1UwNERvRlZOeWV3VUg2TnNyOVhuZGFGaXF2Ti1nRVFLaHNHUS1RbEt0WVlCMk9ZZ3E3TXJqc1ZPNnNHblVKQzEyVHAzbmhlVkI1LTQ1a1NFVmI2M3VKR210VkkxcWNjQXZGMzNWUGJqQWlVWTNGeUp0QWhBdWtVek1wM1VGWVpKdXVOQllJNVE?oc=5",
+   "summary": "TREASURY WRAP: T-NOTE FUTURES (Z6) SETTLE 1+ TICKS LOWER AT 106-19+ Newsquawk",
+   "published": 1796072100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796095873,
+   "id": "e99dede7aae688e4",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
