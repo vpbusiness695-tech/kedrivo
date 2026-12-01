@@ -914,27 +914,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f1b68fad99be0909": {
-   "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-   "summary": "",
-   "published": 1795986729,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "f1b68fad99be0909",
-   "score": -0.336,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2bbfa26bc9b5bd69": {
    "title": "Piero Cipollone: Interview with The Asian Banker",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
@@ -5449,27 +5428,6 @@
     "delay"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "772f137a4d7ac83a": {
-   "title": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDJSekNzWHAwaG9lQTVEWjFOZ1RZSGRGSHZOSG9mb3FPSEtPMExWcS1nX3VCS3dVM3ZyQ2ZYZFdQZnZCdVQ2Qy1LV0FmajdZYUhSWUtod3dSR1JMcWZPZzRFSGJDV2lUSWpoeHVfaS1ENWFub1Bub3RwcVI1TUJsUWt5T0dpdlNLdERoUm16MXFvamZXUlEtSW9UbTB3c3JBVGpKSmtfS2NYUG5rVjI2VXJR?oc=5",
-   "summary": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater Bitcoin News",
-   "published": 1795987231,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "772f137a4d7ac83a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -12813,25 +12771,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e72be0dcb4d68ed5": {
-   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bF9ZMzA2UXR1VjdXbnk3SlpSYXZhZnVuTVd1djJMbHVHVEFkcGRsNnh6Z0xiSDJTNW5SenVHczk4NlNvOGZTaEs4V2plYS1pS1lxXw?oc=5",
-   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
-   "published": 1795986720,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "e72be0dcb4d68ed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3664be73b7e6b42b": {
    "title": "Solana Price Forecast: Corrective recovery held back by weak ETF demand - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYi1lUmJpY2NrV1hpWkJXeHlXT1M1RXM1V1o5QjhDTS1nZUl3T0cyblJZUnVTS0JiVFJkRlYxenBGX2hxel9xWElqQk56a0dQSVNpRUlhMFhTOE96YVR0VjFEa1RQODdYTXV6N3Nmam9qUWJZMkxFbVV2X1JRYlhrQ29WaFliR0ttejhHbEtTSXVUM05TaHUtbVlsLWdFdFVVMUctVGo2ZVUwZUtscG9Gd2V4TUJnbjRIYWRmcjdLQ0ROaDVHRnlr?oc=5",
@@ -14109,28 +14048,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e6e678f1f9b4ee87": {
-   "title": "XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkZjOHJuQVNoU25HRE5IMXVSNTYtR2lWVnFoNVFtMHFMOFZpQUhHUE84ZzBXYnEzYXdkTHFqWDE4dEw0NUNieVBMbUtoQjMyUnFIVXI2eUFRWTFIamJNNHB6SXg4MWNJbnhRVnBLcWZSTzN3djYtS0NaRU01VzhtaDRkWnluTFdXWUZtV2owS0x2dndCTFczQTJzMkZlbURoNDNtejNRQVNORC03OUctMElETkxiVGZKV1l3?oc=5",
-   "summary": "XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion Benzinga",
-   "published": 1795987207,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "e6e678f1f9b4ee87",
-   "score": 0.874,
-   "words": [
-    "inflows",
-    "rise"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "99ff6aed137e0f07": {
    "title": "XRP Price Prediction for 2030: Expert Opinions and Market Insights - OneBullEx",
@@ -33966,7 +33883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37167,7 +37084,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -43353,7 +43270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48854,7 +48771,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6bd64ec1bdc34f9d": {
    "title": "Aschenbrenner's AI Timeline Holds Up, But Fed Rate Hikes Threaten The Buildout Behind It - Seeking Alpha",
@@ -52428,7 +52345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "394e3d767b354474": {
    "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -56806,7 +56723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cc4dba4fd51d3289": {
    "title": "Dogecoin price on Dec 1, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -56825,7 +56742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c27fa264fbb743f1": {
    "title": "Blockfrost will shut down Cardano services in s... - Pluang",
@@ -58112,7 +58029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a8c13e9de6a7debe": {
    "title": "BNB’s price could target $600, but what if altcoin markets outperform BTC? - AMBCrypto",
@@ -58172,7 +58089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ae011684ce97ca32": {
    "title": "XRP’s $5-6 Price Bid Resurfaces: Japan Opens Yen Loans - DailyCoin",
@@ -58531,7 +58448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1bba60ed71ff5b2d": {
    "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Motley Fool",
@@ -59482,7 +59399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c9501e9db2ba9695": {
    "title": "Polymarket traders see a 34% chance Solana falls to $60 by end-2026, while Bitwise’s 2031 base case is $385. - Pluang",
@@ -59540,6 +59457,272 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "343a4a4ad06e455d": {
+   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
+   "link": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
+   "summary": "▶ Bitcoin Magazine Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand. This post Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” first appeared on Bitcoi",
+   "published": 1796158801,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "343a4a4ad06e455d",
+   "score": 0.762,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1f9719a3966c91e": {
+   "title": "CME Group Targets Dec. 21 for Anthropic Stock Futures",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/cme-group-targets-dec-21-for-anthropic-stock-futures",
+   "summary": "The 100-share and 10-share contracts are pending regulatory review. Onchain perpetuals and tokenized products already offer exposure to ANT.",
+   "published": 1796159619,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "c1f9719a3966c91e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cfe51ae853163f2": {
+   "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
+   "link": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+   "summary": "Here’s why the closely watched legislation matters to investors.",
+   "published": 1796159580,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796160056,
+   "id": "0cfe51ae853163f2",
+   "score": 0.149,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52975b7fe6d3a83a": {
+   "title": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUHk0RjZLOU5XSmw4Wjlfczh2R2Nkem5XOGdSeGFfanh0dTRrRWEyeGw3Q1NzM0dVVUJHdzFfLXBzVzRURjlDbDlGeWRfSGFfaFRNRXNQelN6Z3hLVm5hMDVjNXgzbUE0alpRWjdBQ1c3OTQwTERvWlpUc3BxS1BfdC1JSlE0QllrS2F4MkIxUkl3V2pOdEVOcjVrNXhiTWxsUUFDczVhZ2lMbUZ3eUs2Zy1CNDNWUFBmRE1HZUNvZ0I2MkU0TF8wOS1B?oc=5",
+   "summary": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says Benzinga",
+   "published": 1796158806,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "52975b7fe6d3a83a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e33e68a36222c3b": {
+   "title": "\"You're talking ~$10 trillion in the in the retirement 401k market...there's a fixed supply, but there's not a fixed amount of capital that can go into these.\" - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeng4MUo1SUpmaTBxU0FGS1Q4TWhLTkVidF9HUzhRdVcycXZXNEZHRDFmRWV1d2l2dG5OSkVCeGoyU2tmZGg5eTQ2Y0d4Skp3UmE2RmdteVhLWFBfTHlvak5kM2JDYi14dk5KVlJROUkzNnFwQ0U1dnFjWGUyZkw0VGRvSlZjUXRReEtpcVcxZUxhdWp5UHNkWHN3aWhzRFN6dVhxZ1dPX2E0LXRs?oc=5",
+   "summary": "\"You're talking ~$10 trillion in the in the retirement 401k market...there's a fixed supply, but there's not a fixed amount of capital that can go into these.\" Moomoo",
+   "published": 1796159874,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "3e33e68a36222c3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea4d8e6947009524": {
+   "title": "Russia rules out Bitcoin for reserves as crypto trading opens - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xWFpMOUJGUV9sOUZUZkd4clA5cGtnRUdFRjhOTXVSSUp0a2JmMnczS0tHRV8wR3Bld2xacmN4aXFLbDJFRC00aUVhTFhCNXVtcE8wSGtiUzZYaHo5bTAzekJVbGpDUUhONmVfVW9hVnp1bVFu?oc=5",
+   "summary": "Russia rules out Bitcoin for reserves as crypto trading opens Crypto News",
+   "published": 1796157000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "ea4d8e6947009524",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6c7d130bf1b8b063": {
+   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUE2RUc2bzFOQ3BTdGZiNk8zUWpWWU5zV3VFQy1aVjktVi04eTJhZHUzOURXSmxuY1pYa0VDN2NoQU5POEpxbGgzSFJndFF4eHJzdmZGWFpBM083N29jUktaNHZ6QkUwQTdNRjYzRnNITjk2dS1MX3FhY2l6ZG5Fd01OWERqUUoxREFYcjFjWktDTWItN0dENkRVTFNNZ0tsQWlDMjE1Zi1INjU0YTA1eU84emJZWDIwTHpLLVFGVkFNNFdu?oc=5",
+   "summary": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” Bitcoin Magazine",
+   "published": 1796158801,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "6c7d130bf1b8b063",
+   "score": 0.635,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "074c5f04840a1221": {
+   "title": "XRP price at Dec 1, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlNXOGlRWmhsNENFNDJkQVJjc3A3SGxKNjFQS1diYlZVcVhlS2VKX1BVS2ZEV1VsZjF5eHdlTUQ4cWxmN0hXZ3k1elJJeVZWWEllNUZpVFptbnl3SXdyLXM4QXAxUk9sT2dmb1dPcF9uU25tRjVOT0l0emZjaEJ4UnhtVmJfQlV1YjVIQk9nOEVLU3J3MGZmLURXd2xNSE1xNnZ1eC0wTGpMTllT?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 4pm EST Crypto Prediction Market Robinhood",
+   "published": 1796155643,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "074c5f04840a1221",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "fc22114047b06b38": {
+   "title": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUhKUlBXYjFGWUJKVFpSb1dqNTFLeXdSOE9nZHp6NzJqaTNhMnZvNlJNcXpXT19zOVVUSTk5YlFJUHBDbURySjZ1djFFa1MySEdzMEc1ZHp5Ni01WTJUT3AwZmx4Z3ZMYUVweGRHZTlWSXQ5NVVrRFYtYllUMWRsNGJlcWx2NDYxazZWb2J1Y25wRWdJMXVjOFB0cklrcVEwTzFvOFhfVG1LdkRxYTJKYS1ybw?oc=5",
+   "summary": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? CryptoRank",
+   "published": 1796083079,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "fc22114047b06b38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ff9aaea3a6fbec3": {
+   "title": "3 Cryptos Under 20 Cents That Could Double in 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVlIX0pwVDJPUzBQcjR1Z21JTUpaS2ZqRlQyUWEyMEpYMXFMdlJmM0lqUHNVOHBGVFNjTE0ydFU4b05MRm5xTHVwLVRMRWJ3cC1HLTZmUU5wc0gzbi02TkpYWUtPcmJZbFFRQ2d6MVZwSm43RW1vZ0F6em9tZUJLTzEwQlVuWk1uZHZSeFRHclRKQWhPSVlEYUpHV0ZqMXFQUTJzVlRWbU91bnh6eVFsS29ZOVVWRExKS0locmFLT3A3dURBOXlwWENTVm5jQkxDSm1SX1hTbTRMZUJy?oc=5",
+   "summary": "3 Cryptos Under 20 Cents That Could Double in 2027 24/7 Wall St.",
+   "published": 1796159820,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "2ff9aaea3a6fbec3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47a3078de55d0d30": {
+   "title": "The Litecoin Foundation urged users to stop usi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3RJZXhPVm5Pam1ONHd6QWV6NF9fZk9leVFFU25YcTZaRDVGeW94LXYtV1VmMkJFeUhTdHprX2ljbHBoMXdkVGozQ1g5WEFJTkZ4UkJJZ2ZORkRfNVdqNThpTVh1SkppOXRMTGVEMER1SHN5cXpKTDgyM3gxRVF3QkI5djE0a2twNEpIYWltQ1B5anM?oc=5",
+   "summary": "The Litecoin Foundation urged users to stop usi... Pluang",
+   "published": 1796159317,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796160056,
+   "id": "47a3078de55d0d30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b79b188d0016cedb": {
+   "title": "Nvidia agrees to $290 million settlement in shareholder suit over crypto mining - DL News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEpUR3daV0VMS0hVQjl0TUVXem9WNW4yQVUwcG5vZGdjUU82M0VpaklFYnh1UllOaUJtU0czWUgyeGpjR2RtbDJwYkFKMjhVUll6MXRoQ2ZTNV8zU2hHeEJJcUNONFljbWptSm90d0RVRmJnX25vVzJvS1NGY0VrUU9PekhCV3Vva0NXNlVpLVozeEk1SlhOcFAzckpEOUtJM3AteHBCZWZiQk1VRFdpaFhhelJ5VDhqRmNjaU9jM1pCalk?oc=5",
+   "summary": "Nvidia agrees to $290 million settlement in shareholder suit over crypto mining DL News",
+   "published": 1796152153,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796160056,
+   "id": "b79b188d0016cedb",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "981d7f62bb6463c8": {
+   "title": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzVsdWZKY0FhSDR0R0l4WVBqcVAtNHVLY21FckxKRWhqT0FxMDV0TkRTNE9JZ3FmUFdIdFRoc2c4dDJsS3l0a2trQUdBWGdON2I1VFJIOHV3Z0ZnODdXNmJabWZibkFhN093UDBwY1FtZS1pWmU2ZGcwaklVbGN6ejRLS2RDcW83SktjWWxn?oc=5",
+   "summary": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally Yahoo Finance",
+   "published": 1796134815,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796160056,
+   "id": "981d7f62bb6463c8",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "495d9b2b332c8232": {
+   "title": "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXFlai1rWDV4VHNIWHlhMUxINURPNmFRMi1xdW9pakhoaC1WdkRpbThRc3FXNFNaT0NQakJodDRFZ21QdC0weVlYc1lBbDUxdnVrM1VVNHB2RnBObVp5Q0U4V1VSWHRFbmVlQl9KQzVyQ2xydDNDdW1CWnR0VG9zbF9MZ0NuYWtpNV9kQmM0NmtpNENUdTV2SmZ0bnlxTjJHTGxXQld5R2hEYUNuaEZ0ZlFUbjNNbFJkWGM0cnN6UDhZSEdHcEY2RWVWU1MzZ1p5U3pSX1FB?oc=5",
+   "summary": "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY Foreign Policy Journal",
+   "published": 1796159580,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796160056,
+   "id": "495d9b2b332c8232",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
