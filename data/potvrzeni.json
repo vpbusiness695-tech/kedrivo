@@ -58,8 +58,10 @@
    "direction": "long",
    "since": 1796135481,
    "until": 1796142681,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796137200,
+   "confirm_price": 0.956
   },
   "BNB-long": {
    "coin": "BNB",
@@ -76,16 +78,20 @@
    "direction": "long",
    "since": 1796128862,
    "until": 1796136062,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
    "since": 1796136657,
    "until": 1796143857,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796137200,
+   "confirm_price": 0.1509
   }
  }
 }
