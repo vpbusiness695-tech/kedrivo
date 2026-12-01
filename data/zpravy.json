@@ -34881,7 +34881,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ca050529b2bd3fc5": {
    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
@@ -35727,7 +35727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4a973c59a0490e08": {
    "title": "XRP price at Dec 1, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -35843,7 +35843,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ed7a707f8c0721a9": {
    "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
@@ -35986,7 +35986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2072e9ea23c4e119": {
    "title": "Circle Mints 1.5 Billion USDC on Solana in Six Transactions Over 24 Hours - TradingView",
@@ -36027,7 +36027,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1af9bbe462a3b5e5": {
    "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger - Cryptonews.net",
@@ -36588,6 +36588,232 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "0bb01f95a88b6c7a": {
+   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+   "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+   "summary": "",
+   "published": 1796103699,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "0bb01f95a88b6c7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8301a80e084428ff": {
+   "title": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVllSmtHb1NUXzRLODhFOUxOdzZaUGFsdnQwaF9XTDZPdVY3OHc5Z01oNG91anJtXzJiQ3ZuYmNEM2JJTUNObVduUzBXVVZ1RDRZX3dLU041dEg2bWdSYi1BbnQ2QXBHT2w0VmsyUXNaWExENU1Wc3I3MS14Y0NsSkFKUlNFZ2NHZENyWGY5WG1iYy1HLVZ0Z2xDUUd3WU1qMWl3ankxOXFjblNnRjVB?oc=5",
+   "summary": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade Bloomberg.com",
+   "published": 1796103000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "8301a80e084428ff",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e95aaefb5be9b391": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYi1qTVdZRWwzWGs1eWJmQ09CYll2c2U5S2RnRWo0cHQtdVM1UkY1LVpPSjZMaWZxNHlpNU1hTTJDa21PRTZJVWNXYWZSSVdZSmlueWQwLUo4U2NrbmRTZXhkelhTUUVJQXFBdWN3VG9xblRNYjRCemNxanI3MGtMVkh0WkNJdHQ1em81Ukh0VFlGYldXa2FBWFNkeGM4VlBoR1ZGZEhqM1NZVWVZalBhTnM0RDF1cTVZMHFaUTNzNWl2UGVWNm1oR1dwaTZJZ20zbnA4WDdzdw?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback FXStreet",
+   "published": 1796100572,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "e95aaefb5be9b391",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "334ca3b38c77ea66": {
+   "title": "Solana Price Forecast: Weak ETF demand caps corrective rebound - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1hqVGludlFxdjJHWkRLMU1ZUTZiYVJPdzFyMUJrSkxBZnNOUVlFWUlEeTR5YkdUZ00zeU85c2d5b3FWUkJHOGdQVzEzWDZsdDI0dHFZMjdzeFZrN3VJRFg0dDFmaXNqMVZRZG01d1VKSWZxNFdIYVBMTTZCeHV4NFkxbHlpc0k0WFpJU05aWFlqWk0yb0RYSE9ia2pDMW05Ni1pUWFlUDVHcWUyeHVfMldwNzFLMHFvX2RJMUU1aGlfdU5hS29xMk5B?oc=5",
+   "summary": "Solana Price Forecast: Weak ETF demand caps corrective rebound www.tmgm.com",
+   "published": 1796019075,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "334ca3b38c77ea66",
+   "score": 0.291,
+   "words": [
+    "rebound",
+    "weak"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "33c6f96e21b022dc": {
+   "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakg5Tk55ZmZnYTA0ZVNHakx4enRrQUZRUHd4U3hPelE0eXBwYldiaTFSU1hJanIyODRucEpIQjRwNV9yaWFscU0zYXRQR0ZGbE5pbzEwamtzTjhfVjFsaUhBeXlNR2UtRzRsRU1DSlA2REtXTkMxX29hWGV0RDl1NTNCUm1lM1p2LUx3aGF0Q2lvZms3cXRHNjBFdklSdw?oc=5",
+   "summary": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains CryptoRank",
+   "published": 1796104026,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "33c6f96e21b022dc",
+   "score": -0.422,
+   "words": [
+    "all-time high",
+    "gains"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "4e97533856909520": {
+   "title": "USD1 Pool Withdrawals Stall: How Trump-Backed Firm Reduced Its Debt - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGpXWmxLNnVpZGtXNDBCcGVjT3JzR1BsdXEyMno3WkN1cTdEcFIwTFA1NzZqbzR0V3JHSFNwT2JPYVFlSVN5RWV3TERGQUJ5YlhwUHRWTjZHRElsVUs0czMwalpyR2JLbWFVNEIxTTc1dlpVc2JJemYtRmw2YVNCREZfQ0pWMHhiWFJPdFZ4U0ZsSEluWGFvUlN1SC1hODg2d2xEV00xQUw?oc=5",
+   "summary": "USD1 Pool Withdrawals Stall: How Trump-Backed Firm Reduced Its Debt Koin Bülteni",
+   "published": 1796058447,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796104267,
+   "id": "4e97533856909520",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d4d025ac7326110": {
+   "title": "WLFI fallout could disrupt US crypto regulation - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMMVN6YmRRTDV2MFFSRm5OWXJvQkhLNWFQTUx6VVc5YW9kZ3BiNGFRM281dm1rMjFhUGluczI2a1YwZEhJUm9KV3VWdVYxM2ZQUGdxdHY5dGpxMUk4YS1YV0lxcnlOakhJMTYxSXhwWjZzZF9qMS1j?oc=5",
+   "summary": "WLFI fallout could disrupt US crypto regulation Crypto News",
+   "published": 1796103120,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796104267,
+   "id": "4d4d025ac7326110",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a5e403f8520959c": {
+   "title": "Bank of Russia Closes Crypto to Unfriendly Countries Until June - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fWEs4Wm5RTk1reklSTllEUlFxNjhOQXBCVTFIVFBqU2pXLThBb1JmdEt6OVRpb3l6R01kLXlVU3ZhdUd6emJ4RjhJdVFkalR4ZEI0OTUwTS1fNGpLc2tYV3hGMUI4UzBsblhmNDdneXBVQy04?oc=5",
+   "summary": "Bank of Russia Closes Crypto to Unfriendly Countries Until June BeInCrypto",
+   "published": 1796085304,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796104267,
+   "id": "8a5e403f8520959c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20fe038de9ffbbc0": {
+   "title": "China’s Gambling Rules Put Crypto Payment Channels Under Pressure - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55cE9iY3pHRkd6S05ja3VSalZCbERlN0VQS3d3VFVBSjFEWi1yVmtUaThkdV9wZURsZnZOY3hRMGl6TG16VWJPZHdpWFlmTXNsTmVmMGxfdGVBSVk?oc=5",
+   "summary": "China’s Gambling Rules Put Crypto Payment Channels Under Pressure www.tokenpost.com",
+   "published": 1796102350,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796104267,
+   "id": "20fe038de9ffbbc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef770fdf9f642018": {
+   "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHR4VHJnWUpMdk9vSDRva3dJLW1jRlJyeXlEd1llOFlJS2o4amxPMTk2YWZwdnV1dXdxX1pxOGtqem1WY3Nwbnp3UFBMdmY2UlRWWUJjNHJWT3ZLTUFXb3hSTnlKZVJGcVE3QmxndVUycGxlNkIzOWkwYWp3TEluczNQa0ppQmRzREVCMVEtMVFlT0xYZ2lnREI1RnFmbnVwbi14S0s4YkFHTG5tc0x4ZUg1R0hHZjFJbW5wdHFuQ3NOUVl6cTFBTXNuSENVRnhKVTJtZEZxUkxHU3RXU0sySkhENW5UR3pjU3NJa3c5WkM5alR3VE93?oc=5",
+   "summary": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. The Globe and Mail",
+   "published": 1796100036,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796104267,
+   "id": "ef770fdf9f642018",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e2e8ef5d7c460845": {
+   "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
+   "summary": "Treasury Yields Snapshot: November 27, 2026 Advisor Perspectives",
+   "published": 1796101247,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796104267,
+   "id": "e2e8ef5d7c460845",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb15725191906d3c": {
+   "title": "United States Dollar Index holds near 104.40, retaining gains ahead of Job Openings and PMI data - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVkJjTTY5V3lHRGxuMWt1TDQzODdUeHp2U3dyWDE0dkhKSng2U0tSVm43b0RuMnVhUHFJUDBfSmZ6eVppaFBETE9FRUtOSGxodlpjSFh1QnZXTmpZNWNTMnBObDRRaUhVaDJIRHJFYlNVSjdnQVowajE3RTg2bTR1cnRIVWh2ekRKLVVLbUREeEF4QTN2d1BTQVRZNWRHZ3lQeENlRFE1Zm1pVHM1T21MYTZGMm1OYmNDZmtBaVpxWHFWbzNxSDhxMVB6ZVRvaGhpTzlYTmhKbVV2cFJHb2U2SW1Gbk1fdDFB?oc=5",
+   "summary": "United States Dollar Index holds near 104.40, retaining gains ahead of Job Openings and PMI data www.tmgm.com",
+   "published": 1796103218,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796104267,
+   "id": "cb15725191906d3c",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
