@@ -18799,7 +18799,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "19ecf67cc1c26fdc": {
    "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com",
@@ -22929,7 +22929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -26313,7 +26313,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -29633,7 +29633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -31081,7 +31081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -31118,7 +31118,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "de64d5e3a79eed4a": {
    "title": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options - CoinGabbar",
@@ -32330,7 +32330,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -34051,7 +34051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "102fa945378b1c5c": {
    "title": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion - finance.biggo.com",
@@ -34272,7 +34272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e99dede7aae688e4": {
    "title": "TREASURY WRAP: T-NOTE FUTURES (Z6) SETTLE 1+ TICKS LOWER AT 106-19+ - Newsquawk",
@@ -34483,7 +34483,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -34571,6 +34571,156 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "9b4e099c947fe1cf": {
+   "title": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
+   "link": "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
+   "summary": "Key takeaways 92.8% of identified Bitcoin exchange balances were in cold storage on November 4, 2026. About 213,000 BTC remained in hot wallets; the report estimates 230,000 BTC outside cold storage overall. Bitcoinist calculations suggest the non-cold balance fell roughly 68% from the start of 2020 despite growth in the tracked reserve base. Internal wallet […]",
+   "published": 1796096575,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796097053,
+   "id": "9b4e099c947fe1cf",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "267eb7a17da76742": {
+   "title": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBVjlUTklKbTdrS3BaaEhNTDcyTlFJM2sydWZpM1FJQWY3MkUwVHFXdGtvWmNheTMzTkxyMUZHblltcFByMWtNT2pnYUZNeElCNlAtMzMySGVsejBKYXlBdi1QTF95cElGcF9pOVJfZkhxUQ?oc=5",
+   "summary": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? BeInCrypto",
+   "published": 1796083320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796097053,
+   "id": "267eb7a17da76742",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b2305695cac233b": {
+   "title": "Solana Storage Cost-Cutting Plan May Launch Before Next Monthly Update, Lowering Account Costs 49.3% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVHlKLXl6TV8zanNpSllNTTBwZ29WNXB6Z21zM1lZb1otMUJTMDM5RnNKTl9tdUxLM0xrd3JEakVGcFUtVzN6dmhwRkVvTDljdnFYLWlYZkVmV05qQzBQZDRDc2NBME92QUs4VW9XeHphd1l6RV96V094QXh3dWd6ekhDQjQ0VjBIUk02VzJsVzZ1aUZxQ2hRaE55MC1PU0xfWEc0M1B2R0NINDMtTnkxX25lUkVSR0toblNha2JwQXJhN3JRZklOSUZUN2RLeXVPbzdxa3NsQ0Q2cHRVRHhyMV8zTm1odldxSmR2UklPdDl6R0k?oc=5",
+   "summary": "Solana Storage Cost-Cutting Plan May Launch Before Next Monthly Update, Lowering Account Costs 49.3% TradingView",
+   "published": 1796086260,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796097053,
+   "id": "8b2305695cac233b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b7b909653fed43c": {
+   "title": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2xNNmFpdi10RjNpcTY3LXJpRUZ2XzMyTVQwLXM3MGRMYlpRQUI4NDdjOWRWM3Z4UWJXTEVUbmRvTC14NUtCMGZZZGlxRmhSNS1EYVJtQ0ZTNzhWR3pxQkxGWGI3LXdTcFpCWU9JMW1FT2NzYk51MmxxQXp6d2dOODhyRTBHUUFJU25YSUdXV3IwY0VIcjVtd3JYanhEVDZIblJxZXN2endMZW5YT2NUMVpLQlJpS1kxTVgtU2QwV0d2R0lWRUlGSmsydTRwTGZHc0J5WTJjWHdmU2lnbl9Z?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades FXStreet",
+   "published": 1796096627,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796097053,
+   "id": "2b7b909653fed43c",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08cc2aa7022ef56b": {
+   "title": "Applovin Corp Tokenized bStocks Price (APPB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NTRWWl8zTDY2UDMzMGJrbWd0dWliSzR2UEl1TFg4aWplczFuMkN6OHVvMG5SeTRuMUdaTTJUTVRRRll0ZGNaamFtcWd6TUd6VnNObFJZT0NTMUNrV3pMcWsxTlZVWWR4YzZ0UjZFM1FQUQ?oc=5",
+   "summary": "Applovin Corp Tokenized bStocks Price (APPB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796015040,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796097053,
+   "id": "08cc2aa7022ef56b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8098c12193e5a02a": {
+   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSnU2ZmZINWtaY1ljVHdlQzlPNjNsVEpYbVFzVFdlMkZfY3VXOFQwemZjQ3hndXNsU3ZxUnlOMlB3VXpOU3pZSXd0THJuNVlLaWd5OWdRM0prZWZrb01aMVZqT0t2clp0cnhDZGp4WkVPbFphY0x5SjlONGQ3X1g4SThYWU0tUkZJNy1FUTNDX0l5UXdpNzVDX2dGMzZ1blo1UnBUd1Jxd3dUaEJ3QXE1Mkw3XzlKTllYYldoWDFpWV9tQjZaek1iUGFQMlJpMDU3NmJTVTg4VVhTWkUyYnJLYXNBOURMdC1UQVhsTkstd0J4ZUhGNGQwNXJ3?oc=5",
+   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO The Globe and Mail",
+   "published": 1796096169,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796097053,
+   "id": "8098c12193e5a02a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "49d43131e87ce12d": {
+   "title": "Is Nvidia Stock A Buy Right Now Before Jensen Huang’s Testimony? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHQtMUJrTmhLZHZaZ2dOWUZLd29JenM3RXN2LUJXcHl4MFRuVjlSbXV5M1VEb3Z1cUM0V0hCQUlGbVVGdjN0RTFXNWhuYS1mVlhCN3Q5QmplNHBWUFEzcEVZc0pHaFdJVVFQOExDVUY4dWpsU0dLeGZjdS1FQ1c3ak1XUzJ5MzdsUXV3VGxUOVZ0QnBoLTFMdDdOeEE3c3RQZUNuWtIBqgFBVV95cUxNWEZMUE5ucnBVc3pfMEZqeVhZVjFuMU9pMllfdmdGd0lSaGdWTTVhSG1FU280eHRaZ3NaZVJjS2ZYdndpSURYMlNNZlFvZzNRLUdEZTA2MjhHaDZzVDMyR3lFSUxtRnVXYUdKZXZfUzNBNXFiTVZPS0NxeFFVRFFKcWVqdWh1MHYxSFBqZkpiQ193U3B6ZXp3ZXZyd2s3UHFIY0tWbFhKVzRzUQ?oc=5",
+   "summary": "Is Nvidia Stock A Buy Right Now Before Jensen Huang’s Testimony? Coinpedia",
+   "published": 1796095367,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796097053,
+   "id": "49d43131e87ce12d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bb6b9c387fb6cf5": {
+   "title": "Current HELOC Rates - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HbzJLajNPZUxJUk9sUjk3Tmg0YWVia29XWlF6ajdfR1FoZjBPTW5KUWxoX3Z2Y3lFdngzQXV3WkhkdU5malNSVmxaUjdZclhTTV9Qd3UtVWxMRTVuMEdKS3lmTUxkTnoxRy02RQ?oc=5",
+   "summary": "Current HELOC Rates Forbes",
+   "published": 1796044200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796097053,
+   "id": "3bb6b9c387fb6cf5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
