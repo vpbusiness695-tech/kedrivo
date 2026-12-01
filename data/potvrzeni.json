@@ -68,8 +68,10 @@
    "direction": "long",
    "since": 1796112661,
    "until": 1796119861,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796119200,
+   "confirm_price": 564.33
   },
   "BTC-long": {
    "coin": "BTC",
