@@ -8571,7 +8571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1b3e090496df5d7f": {
    "title": "P = NP Speculation Rattles Bitcoin Fans, but Experts Say the Network Is Still Safe - BeInCrypto",
@@ -10435,7 +10435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c69c4d0a8889027b": {
    "title": "Dolomite USD1 Liquidity Falls to 46K Tokens After 25M Withdrawn - Bitcoin Foundation",
@@ -11713,7 +11713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "95bc24c382d92077": {
    "title": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027 - Yahoo Finance",
@@ -29164,7 +29164,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -35789,7 +35789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38268,7 +38268,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -38973,7 +38973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -38990,7 +38990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -40307,7 +40307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6610f97a98ec255a": {
    "title": "Bitcoin Heads For Worst Monthly Loss Since 2022 As ETF Outflows Hit $5.8 Billion - Sada Elbalad English",
@@ -40535,7 +40535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "aa4af50e91a37945": {
    "title": "Binance Wallet to Discontinue Support for Zeta - Binance",
@@ -40705,7 +40705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -41493,7 +41493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -42068,7 +42068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42085,7 +42085,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a50151f5391b895": {
    "title": "Maxi Doge Price Prediction 2027–2030: Could MAXI Hit New Highs? - CoinGabbar",
@@ -43111,7 +43111,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -43613,7 +43613,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -43796,7 +43796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c6aa8b1eeb63b5af": {
    "title": "Crypto Analyst CW8900: U.S. Hedge Funds Cut Bitcoin Shorts and Add Longs - TradingView",
@@ -44394,7 +44394,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -45176,7 +45176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45193,7 +45193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -45492,7 +45492,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4d4d23f2346f7caf": {
    "title": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47819,7 +47819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "37d10b892ebc6df3": {
    "title": "Strategy and Coinbase Rally as Bitcoin Reclaims $61,000 - TradingView",
@@ -47860,7 +47860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7796c3d778f815bf": {
    "title": "Zilliqa to abandon its own blockchain and migrate ZIL to Ethereum - Traders Union",
@@ -48033,7 +48033,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2777d6eea1811367": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - Cryptonews.net",
@@ -48237,7 +48237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b9907b1800f560c6": {
    "title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
@@ -48511,6 +48511,321 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "12fa1ee17929bf96": {
+   "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+   "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
+   "published": 1796131800,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "12fa1ee17929bf96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8363a72195a327f4": {
+   "title": "Bitcoin Sheds More Than $350 Billion In Worst Month Since 2022 - CU Today",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEZQa21ZOTA4bHA4RDh6MnF5OXUxeHg1VGNVa0JuSnZCMmNzbG15dGRENnZLanAzX3lBaVNvSWE1TUtKOWp5eEFGZjd2dGwzV01POTA1MWNMNzItNEJ5SEFfSFdwenZXWGU4X0lCMEZQOERtSXl1X244OXpWUEpjQ1dRTEliSVE0LTY1RDBsM1JlOHFfWnlGemR3QVE2eEk?oc=5",
+   "summary": "Bitcoin Sheds More Than $350 Billion In Worst Month Since 2022 CU Today",
+   "published": 1796131866,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "8363a72195a327f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bd799722bff6ba6": {
+   "title": "Sustained Bitcoin Recovery Hinges on Renewed Demand -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMGdnWmRSLVpaYW93RG1LaG4zSFR4eElNY1BBTklCUFpvaUxxREN1MjdHZ1BBeGV2cnMyanpKX0o5cmxVTzVyNGJIRmx1SnZ0UkY5SXBXb1FwWDl4UzJ4RUd1T1BXRTBYME5YZDM3SGR0R2VvRm9VbVRzM2hSSTNEODhodEU0amxvd0Zxal90WGdreEJjd0FDX3g3QkluSG5RdXJoRllxT3Ridk0?oc=5",
+   "summary": "Sustained Bitcoin Recovery Hinges on Renewed Demand -- Market Talk Moomoo",
+   "published": 1796131850,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "3bd799722bff6ba6",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0949044a1800162": {
+   "title": "Why Anthony Pompliano Is 'Excited' About Bitcoin Plunging 23% in November - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVldGdWpqcjhzcjhtcGpIM3pvZXJIa3VCOXNISXV5UzR3aTN3b3RRamRydWl3YWlEZ2lTbjRQSTVoc25PYlhyOVUya3VaNGJYUTcyMnBpT1UwZ3ZpTGtTeWZtMVVGa2Q4anUxbDh6SkRQMnVoZTFDeWtXckp4NENKeXpnS1lQZVRCSDNHa3RudlRFaVZwNHhNZFJoNnRoNkZrZE45VlFkMFhXZXprdERRS0ZFUW5vRTVPM0xmUDZJQldGYUdIanlDVHd4MFA?oc=5",
+   "summary": "Why Anthony Pompliano Is 'Excited' About Bitcoin Plunging 23% in November Benzinga",
+   "published": 1796131826,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "f0949044a1800162",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e1bf6274a3b7ae4": {
+   "title": "Bitcoin ETFs Bleed $5 Billion. BlackRock Says There’s Still a Queue for IBIT - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWc4WnhoemdESFE4QmRFZV9Eb2RWUkVHcWlFMndYSTAwaXJhTlRqV0FGeWs0bFZOLWtDXzlwdHk4cUR4cVZ3UW83OEliZDZ4bG1YM2ZhOE1aRlU1YlhjWEV6X2ZYMnR6SW5mbkhJYjlOUm1RWWxHQU1JT0pJTlItdlJwbTZiT0dMUGQyYnJqeFRaTldTV1MzODFZVWhudnQxcU9wZjB6ZGVaaEhabzNQMXdfc0NjS1EwcnlreG90UU91SVlmc215Y0poTU53UQ?oc=5",
+   "summary": "Bitcoin ETFs Bleed $5 Billion. BlackRock Says There’s Still a Queue for IBIT Benzinga",
+   "published": 1796131851,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "5e1bf6274a3b7ae4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "543b5fcf0809e87a": {
+   "title": "Ethereum researcher says Anthropic AI vindicates Bitcoin's hash strategy - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcDI3WXVseWhtRjVlYU9tZzB1RGxSY2ZqREpYRnprYmVQWDltLUpMc2xDSlJoaFp5OXZOT0YwX0xwbHRBNFpOVkxjVU11MjFkQWc2SjNSOGJTeW5BRDlfWUtJMGtKZmczZDN3NjFickJDejdZRzY5MkpVY1AxQmlBX3B5My0zUmplQVhrQ0ExbjFOTXdwZ0FBbXFsUGthOHhCWkNkVlV3MTJvU1FsY1FMQ3JhSDZEZWVYZVFndzY1WHVlZjVtV2hUajBFWnVVYjNFX29n?oc=5",
+   "summary": "Ethereum researcher says Anthropic AI vindicates Bitcoin's hash strategy TradingView",
+   "published": 1796130029,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "543b5fcf0809e87a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "78b620a9e0b4be8b": {
+   "title": "American Bitcoin can monetize Hut 8 site interests for up to $460M - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVZqcEtSTldHa2tMRVE2UlZqTi1fTnFJbkFmdHBnbUp0clNpV0ZTOTVaZDM5NndtbWJQUzZzd24zZnpBNTB2Q1F0R2k5VXFWbVhJMk1ZYUpYR2pQcWhqa1JXVXlIYkg0TVZRUUxsLWRSZXFaQWJZMm1xOWVBbDBseVYyUVlZaXQ1ZllrVktfZmJZVVNLanBzNDFCSFBlY2pSWFdYbnU3TzM1SWw4dUNPOHZJOTlfYjRVU2JRZV8zdzc0QnZnb1Bn?oc=5",
+   "summary": "American Bitcoin can monetize Hut 8 site interests for up to $460M TradingView",
+   "published": 1796129004,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "78b620a9e0b4be8b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ae71fabfe9b8b89": {
+   "title": "EthSystems Shows Atomic Bank FX Settlement on Ethereum - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONjlBaU9EcGRrWG5XLVAzU21FNi0wYzV1ZEVhakppc3ZXcTR0WXRJSUM5N3FkY25FQU9LN2JoSkEyakdqSW85VG1jcUwxX1ZCRjdHVzFnYVZBZw?oc=5",
+   "summary": "EthSystems Shows Atomic Bank FX Settlement on Ethereum Cryptonews.net",
+   "published": 1796132285,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "0ae71fabfe9b8b89",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e610913fa29ff74f": {
+   "title": "Ethereum Whale Accumulation Meets Record Put Demand as December Opens Near $1,650 - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94ai1FNnB5Ri00SXpsU2hTU0JJVlg5VUFkb2Z5RnVhek02Z29YT0pzVlg4LW8zcmhCcGhCNmR0UjhMT01tNURTTHBfamRjTzZ3RDByU1VKSXp1RE9sS3BsbFNGUUszU3JnY191ZHliWFpPeGU5NXc?oc=5",
+   "summary": "Ethereum Whale Accumulation Meets Record Put Demand as December Opens Near $1,650 finance.biggo.com",
+   "published": 1796132100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "e610913fa29ff74f",
+   "score": 0.782,
+   "words": [
+    "accumulation",
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fc9edae0ace3e6c": {
+   "title": "Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkR3QzVnQzVWb2MzX1EtTnJ1bTJjRWFkN0YxM1hkWEhYZHBjNGR3Tm54YThLMkktWmdyZC1iMnZ3dlM5Vk5ZQl9yLUFIYmEwdWlaMnFsTjk1MVA1b2FwN2xwVHZxak14NDJTM1NELVJ3ZXN5VGo4TDNleldFOE1zOEZkZGhKcW9SYkdVN0xGOTM?oc=5",
+   "summary": "Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed CCN.com",
+   "published": 1796132114,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "4fc9edae0ace3e6c",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02a5b491617ec195": {
+   "title": "Why Is Crypto Market Up Today: Is This The Start Of Santa Rally 2026? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFN6YUlOLTBNdnRJZEhhVm14cVpuSmN4OFRLMEZyV3c4QnZCVWk3R19xYjdvd29TeDhnbVhVcHVDWHdvaUk0b2g3SEplaFp2NEpEOHd6RUs0MWNKQll3MjkzQm1sMVo4NFBfcERZdjNBV1VFcFZIQmEzMENHYWxtVEt3?oc=5",
+   "summary": "Why Is Crypto Market Up Today: Is This The Start Of Santa Rally 2026? CoinGabbar",
+   "published": 1796130840,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "02a5b491617ec195",
+   "score": 0.855,
+   "words": [
+    "rally",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62fd6c97f43b7c86": {
+   "title": "South Korea Crypto News: China Gambling Law Sparks Crackdown Fear? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNXZ2MHJ1bnB1Qjd2Ynl6MTg4bXk1MW1iVTFpd2RLQXk5QVBRREFoVWM4cnAtWU9zZXBBZzh2d2dUSkN1X3ZnOVZsMXcwQm9sSWtiX2NleURZelA2MzVDZ1JHTFhabndqbWpkamVvRnphU3l2enF3Z1g1NThXcUJmQTRzaUdCUmhYVVVLajJsb0NvUQ?oc=5",
+   "summary": "South Korea Crypto News: China Gambling Law Sparks Crackdown Fear? CoinGabbar",
+   "published": 1796123700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "62fd6c97f43b7c86",
+   "score": -0.96,
+   "words": [
+    "crackdown",
+    "fear"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dcc6447ce184c09": {
+   "title": "Convert 1 OMR (Omani Rial) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMW1wLUkxNEk1UnF4ODdfSzhMSmRjcWZjMjNWUjMwVkJ6a3phVmhGaGNSYmRSWkM1cVRwcVJLd1AwdmItVXBPNjNJQl9ZUkZMLWt1QTVySWlIazQ?oc=5",
+   "summary": "Convert 1 OMR (Omani Rial) to AVAX (Avalanche) Bybit",
+   "published": 1796123640,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796132455,
+   "id": "3dcc6447ce184c09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61d958e0dce1d464": {
+   "title": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tUDVUT0VRTjUya2pRbC1xRzhHdEltTWNzTlBCSk91R3ZBVDhoNDJzQ3dwZi1TRERkMlh0a3R3Y0VsUjZYLVFyelU5Q0tZYlBYMVlsY2NEWGlGUndlSTFJWV9heVNvTGtGWS1wMExZWmNUdw?oc=5",
+   "summary": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year Bitcoin Magazine",
+   "published": 1796131659,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796132455,
+   "id": "61d958e0dce1d464",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bbb1b90f1a1aa0f": {
+   "title": "Putin Asks Russia to Accelerate Crypto Rules Ahead of New Year - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdEVqN2t2MkpXek9sQ0QyNGI0U1cyWXA2TEtfUGN4Z3pzM0psV3NqdlhNWlgyeUFiYzZiOFJFMTdnVnlIcHd2RVNVQ0JwTkdLTVliRkloZ1BfU2M?oc=5",
+   "summary": "Putin Asks Russia to Accelerate Crypto Rules Ahead of New Year www.tokenpost.com",
+   "published": 1796130113,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796132455,
+   "id": "0bbb1b90f1a1aa0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d5f4695c284f7fb": {
+   "title": "'Fateful 48 hours': Fed rate decision, chip earnings and quadruple witching converge Dec. 10-11 - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jcjhVNHZ1SGNJRVRoaldzdnI1bWVxS09USWlRS2xWTzNoOWVQYmZpby1vcTBWTlF2UUZkSHRnSUcxbnNiOVhwUVFKN3RUUzd0S214VGJEWQ?oc=5",
+   "summary": "'Fateful 48 hours': Fed rate decision, chip earnings and quadruple witching converge Dec. 10-11 헤럴드경제",
+   "published": 1796121600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796132455,
+   "id": "6d5f4695c284f7fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
