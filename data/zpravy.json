@@ -3343,26 +3343,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bde2e9059b484d5b": {
-   "title": "XRP and Ethereum long positions dip slightly; S... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGdTM244S2pLTWJIRVBwLTBVeUkza2Z4SlZlRDBSWmp1WEI5WlQ2dkdNbW9KaHl5OFdMNE4zVC12cDRzbkwybTNYOGNHeFJQeDRTemtXb2xmc01DRk9scmFqZjVKVER6dW1XQXVVUVdZeFpkTUhMNXpvN1BkMVViM20xaklvYXJTSXlPT2hn?oc=5",
-   "summary": "XRP and Ethereum long positions dip slightly; S... Pluang",
-   "published": 1795955975,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "bde2e9059b484d5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "22d88dfd291e15c2": {
    "title": "Ethereum and Bitcoin prices may rise post-Anthr... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjdBS2VVZjNZX2hMam9zN3JuNm1ZdkgwVVNtRldUenpBaXg5MmpNZU02SnNXZGlJWVNFVGlESmYwcTNSRS1KRHNzbjBQMlZpMjdZbGZPeEd5Y0FFd3hsOFdyTVhuaVVUcmNzVmJ2SmZHUkhDcHRYWTFJbFEtWWF0V3JCUHA5SUlUSWcyVXdzM0RJa2g2Vjc5bTZfeDA?oc=5",
@@ -12699,7 +12679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a81dc219eae1db70": {
    "title": "A UK bill could help recover stablecoins from self-hosted wallets - CryptoSlate",
@@ -29096,7 +29076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9092ba5a64488e22": {
    "title": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia",
@@ -29649,7 +29629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a9d0a443baaf1449": {
    "title": "1D NetFlow: -7,558 $Bitcoin (BTC.CC)$ (-$450.22M)🔴 7D NetFlow: -28,906 $Bitcoin (BTC.CC)$ (-$1.72B)🔴 - Moomoo",
@@ -29907,7 +29887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "074705a30af361e8": {
    "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
@@ -30076,7 +30056,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -33748,7 +33728,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3161a76ad6e9df06": {
    "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analyst Flags Clear 'Weakness' in BTC - TradingView",
@@ -34740,7 +34720,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca050529b2bd3fc5": {
    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
@@ -35702,7 +35682,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ed7a707f8c0721a9": {
    "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
@@ -36636,7 +36616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e2e8ef5d7c460845": {
    "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
@@ -37523,7 +37503,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2bc6a1920ac9c98": {
    "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
@@ -37736,7 +37716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6dab85ed853a720e": {
    "title": "Cosmos Hub Emergency Patch: December 1 Restart Raises 3 Key Questions - CoinGabbar",
@@ -40452,7 +40432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a72c8660533d018f": {
    "title": "Russia’s Sberbank and Moscow Exchange Launch Bitcoin and Ethereum Trading - CoinGape",
@@ -40815,7 +40795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "c6a2a6f250034acf": {
    "title": "XRP price at Dec 1, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -41040,7 +41020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -41340,7 +41320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bac8c1fb6d25919b": {
    "title": "FX Daily: The Dollar's Rate Advantage Bites Again — Yen Bears Eye 160 - The Dark Side Of The Boom",
@@ -41738,7 +41718,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3dccb954ac2308c2": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -41811,7 +41791,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42420,7 +42400,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a50151f5391b895": {
    "title": "Maxi Doge Price Prediction 2027–2030: Could MAXI Hit New Highs? - CoinGabbar",
@@ -43948,7 +43928,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -44858,7 +44838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b78a480d4834899c": {
    "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
@@ -44917,7 +44897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "74a519028328531c": {
    "title": "American Bitcoin Can Receive Up to $460.7 Million in Site Buyout - Securities.io",
@@ -45113,7 +45093,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f81fdbb6cd0fc6ce": {
    "title": "Rich In Nvidia? The Tax Is The Cheap Part - Yahoo Finance",
@@ -45272,7 +45252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a12fb24dd07a9b73": {
    "title": "Strategy Spends More on STRC Buybacks Than on Bitcoin - The Defiant",
@@ -45430,7 +45410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1294758583f984ec": {
    "title": "Is this a trend shift or a bull trap? - FXStreet",
@@ -46407,6 +46387,428 @@
    "kind": "makro",
    "first_seen": 1796128268,
    "id": "27e7977a04668e72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fdc9c39db2c3d3c": {
+   "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+   "summary": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
+   "published": 1796128443,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "1fdc9c39db2c3d3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b0540230d0fa213": {
+   "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+   "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+   "summary": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows.",
+   "published": 1796128411,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "6b0540230d0fa213",
+   "score": -0.336,
+   "words": [
+    "drop",
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "624a28e2bfcb41ce": {
+   "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXFhT2xRa3dDYkdYOWw4anZlWUExVFNFakVFcjdvZW9QdF9BSUdhVGM4ek1JMmtDZUxRd0VJTy15dm5FVlM2bGZVckpyeWtycEk0TnoydzN6cFdzQ0E3SWVIWGRPLWtHOWt0aGt5NFdsLUZxZDJWX1hlRkJDMHNPOVRCSnVydy14OEZvc0MwOVBNdmp4X0V2M2VWVVJGdw?oc=5",
+   "summary": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K Yahoo Finance",
+   "published": 1796125850,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "624a28e2bfcb41ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a6f1e7b9089e4bb6": {
+   "title": "Bitcoin flirts with $60,000 after worst month since June 2022 - The Block",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlZ6ellkT050Vlc0MlFkTFljRlBtY2NVUkNUX09WTHYxcGY0OUJUV3VXNjQtcjdmTWhSLTBpblI1WlFvWm85ajg1dzNYbk9yM0Z2TWpMdjdfZE9VVUpCcjBjT3VKWTVRdU1GQ3IzTFU3ZnY3Nnk1STM1enJaT0J4QnFyVElUS0VrdDJyVTdQQnNvQ3lXSmFPajVTdlRVXy1SWV9MVVI3Yy1JTnZCVEdlS0VQVFc?oc=5",
+   "summary": "Bitcoin flirts with $60,000 after worst month since June 2022 The Block",
+   "published": 1796128380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "a6f1e7b9089e4bb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f758e6e9522456da": {
+   "title": "Bitcoin investor’s Nevis project would bar traditional banks - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2hCYVNvemFUV25BWEFLTGJvMG43ZW9STGtCc0xzR1plNlNWRjZuWjg2amp6Q3BTUVFGX1hybVB5VlNXeFJHOWN0STg0bjBpZjZXd2N2dnV6T0ducWo3OW1ROERDR1AzS3V5MVdQQ2FEZjFXbTJWcDY2SkRQNGhwX09XQkZUb3A3dHBVWC0yWlpJOHFWcEctNmZqd25TS0ZKTF9JamdKaFZlY0d3TXpBZEFTZVJfR3dsTldr?oc=5",
+   "summary": "Bitcoin investor’s Nevis project would bar traditional banks CoinDesk",
+   "published": 1796128152,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "f758e6e9522456da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bea318119a5415e7": {
+   "title": "Bitcoin Climbs After Dodging Threat From Anthropic Breakthrough -- WSJ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVF6S3NfT0dmLV9pMlRWWENDaEM2SjJuR2c1WEoxanJjVm0zaDVGZ2tyZC0tVW5oZVVKZVYtN0o3ODE4MDRSSmJJX0Z4TGRGUkhKOXJZNlJiajVacUhyLVNWOVZXZTlqUGlIWm8zYjdnOF9WQXBJcXc0eUVKNUNJTWo2ZmtiRXJFX3d3MGhUdGtYV3pKQ2otc0RYWV9SVlJpR0d3dVlTZkVnd2FLbi1jSA?oc=5",
+   "summary": "Bitcoin Climbs After Dodging Threat From Anthropic Breakthrough -- WSJ Moomoo",
+   "published": 1796128363,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "bea318119a5415e7",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bacf28d7cb58191": {
+   "title": "Bitcoin long liquidations wipe out more than 9% of open interest in 30 days - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajd6YXFCNURWOVlOUFRzMGEtOTVBMGRwRnZ2cDZxb05rV2trSWozWFZCejZidU01Y3RHbzZMVkRDTVpIakN4TWN2WTAxWUdYZjZfOWNPZTQxQm84NlhHWHdHR0Z5ZGszYTVlZGRROEFXdko2QjFzOXpqQVQ4UXJ6OXZ2aG02STlybVo3a2FuN3dheWJwY0J1cHEwWkdjQTJkeFluX2drUWtfZlJTRTdpQTJKd05BQ0E2bzEtUjVWUEJyYjFfZndwa1dMRkEzWTBEWkk2V0hn?oc=5",
+   "summary": "Bitcoin long liquidations wipe out more than 9% of open interest in 30 days TradingView",
+   "published": 1796127256,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "4bacf28d7cb58191",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "578948cd138cc9e6": {
+   "title": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubW5XQ05UbXgzYVhMeEo3eTJJNGI1TmRaTXgzZnNZTmFBcGEwckpyblJ5UnE5aFlZNTJua3F5dnBKcWM5TnFFbE96Y0c2R2JIQzBaYmFlN2s?oc=5",
+   "summary": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns Cryptonews.net",
+   "published": 1796126596,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "578948cd138cc9e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "da647d77aa0c83c7": {
+   "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaDR5clJBaTA2N09jN1RxVDhIRWpZTXhFZ201cDNBaEhlNUVhbERYZHNhQXpORFRzNWhQSTZhdmJva1RzZEtwT0I4TGZBTE1ONW5ySlE1TzlKbkF3eHdUdlJVSTlFOUw4a3JaWkR2aElpdmI1SlY5UzFtOVVMcjk2aXZBM0M5R2tiT2c2Ty1ZQndxZ19OQVBCX01qaEI1YV85Si1GRTV4azJMTF9UUnNXTk1USlNmekNDY2ZnSmlocDBlS29NcV9MODRoVEw?oc=5",
+   "summary": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 TradingView",
+   "published": 1796125875,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "da647d77aa0c83c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be6c82e4e0c176a9": {
+   "title": "Ethereum Tops 215 Million Addresses Holding ETH as Price Falls 26% in November - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkcwSlVmV256Zkh1U2Z3dDZ4TDV1dldvVTlLVWFRYlNZNms1RkF0VzJwcnUtckkzdkVXaUU2dFlWS0lTV2k2aThYVVZGSnRWNnlvcUE2b0FPcnp1YUVZXzR4MHJZU0xYUTNwTlZ1emdfMVN2akg0T3lRNkZ2cFpLaU53OEhhdkk?oc=5",
+   "summary": "Ethereum Tops 215 Million Addresses Holding ETH as Price Falls 26% in November CCN.com",
+   "published": 1796128505,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "be6c82e4e0c176a9",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b7b194aac50b5dc": {
+   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOaHBKWk0yUm15aUVQOUY4Q3JqdEVaZGd5TklIZ1k5VnJ2eHY5ZGlTOVhKbDZvSFFjdWt1UVRuT1hHR2h6WWk5Q3FxSEd3ajUwOVRXYzczWWxUS2Q0R1JLbDhSbDkxdw?oc=5",
+   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Company Profile & Facts - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796115710,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "5b7b194aac50b5dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e68a8773f686cbab": {
+   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPckJxUzljbFd2amZWS2FrX2xFX1J3WkctbE5LQ0pXY180OFdRMmdtbWZfWDQ2ODZFbHlQcmxNZUJGSzM3cTNmLVFoY2VZYVhsNW45MDVoMG5ucmo1eU5jM0FlVWNzaGJ3RklrcHh0enBHT2ZpWGc4MWdRVUhSdTdRang5TkdWdmc0ZVgwaDFibFJvQjhmVDhYVXJyMVNycW5TeHlMQ0VZVkJSMVNUTXVsNEVpakZ1ZHBJSUYyMl9VU0V0dkhhOENtSHBUbUQtOUhFamJVN0Q1OFRDN3FiYVhCakRFTlJZdWVya2FjaUg4TmdQNGRWYUFrMnVXRXJULThUT0hMdGprTzRPd3hXdFpoMEM5VXhFMmRza3M3OXBDRUJXcUpUTERXQlFIUnZRLW8yWF84U214N3JPYkRHUUxQb3pXcElORTg?oc=5",
+   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
+   "published": 1796078720,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "e68a8773f686cbab",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "87e59b1f5c87a43c": {
+   "title": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTBhZGpETkRZT1hTOEtTMi1KdkJXMkJidXBlS0hHRTM5V2xwWXNMcjhaWExDa0Z6Tk5qTWo4Y3ozdHdIcW5GLWpVcXNiMlNIR29KR1I1TzFxbmRYTGdWUDZwblpoOF9mLUJJUlBwNUtUd1JsM09TUEZnVC1xaEFpTzJIVWlZQmtIeXJzcDJmT2FJR0dVZkE?oc=5",
+   "summary": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? CryptoPotato",
+   "published": 1796128200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "87e59b1f5c87a43c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94e0142d78fcc5e4": {
+   "title": "Key facts: XRP ETFs See $6.98M Inflows; XRPUSD One-Hour Death Cross - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejhPYTdLN1pyV00zeEQ0R1ZiS0RlMUxoMk1TX0JWa3ZTMWkycW9lNTB6WldNYmt0MEVNYW1hd0VaRnZTRjVoOFNKY1Q3cjJpYS16T2tXdmNRM3YtU09IcDAydW9URmk5RHh2MFBseDg0cHJIX1ZJX2ZTcnYzeDlFOGhVNUdzVEo3Sm91UUd6MndtYXlkOHlKdGo5VHFTWEhhMTg5QlBROUUwVjJjdWhfTDJpMThqT3BBNmpMT3FZZV9fY2tP?oc=5",
+   "summary": "Key facts: XRP ETFs See $6.98M Inflows; XRPUSD One-Hour Death Cross TradingView",
+   "published": 1796126400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "94e0142d78fcc5e4",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1068019660e7f3be": {
+   "title": "Dogecoin Price Prediction: Can DOGE Hold HTF Demand Amid Extreme Fear? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFg1RjNCbGtZVmw1Y2JVWFExV2tmbWFtMGI3YjFLZ2Q0UWVncEtxb0VVOUF5c2N1bjFyVTV0Z3A5TW90aGRDd2U0Szl4U290SU9HTUZZYzBLV29Ob1VkY1ZaUXFSVUpBMUhjRUFMYS1PMHAyb0Q5ckZwcDlzM3BlRHpLVDU2UQ?oc=5",
+   "summary": "Dogecoin Price Prediction: Can DOGE Hold HTF Demand Amid Extreme Fear? CoinGabbar",
+   "published": 1796127900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "1068019660e7f3be",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "936c826e840d11d5": {
+   "title": "Sirius Network KYC: Could Verification Timing Move SRT's Price? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOF9Va2pad1FmNW9FQ2ZQUW9mQTY1V04wSFgwWndXVzR2cnRFZExBVVRFQlJJQk5iS2pVV19JSmY4alY5TV9fSGM5cTFWN1VuMDhobkcwSmk4a3dPeEcwNTFrd2l4c0QyUXdBWGt0SUxmV01uRnlCUjIzVnNlcExkaGw5ZzNDZw?oc=5",
+   "summary": "Sirius Network KYC: Could Verification Timing Move SRT's Price? CoinGabbar",
+   "published": 1796127600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796128862,
+   "id": "936c826e840d11d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c3cedd3c494c2ec": {
+   "title": "22% VAT to Apply to Covered Moscow Exchange USDT Trades in December - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkpsRkZDOG5qSURYalg1TkVPMng3UGNKaHhrNWY0Z1lzZy1Cb3hXRFF0YVlLemtEZWhBaUVnZFhndW5JZlN6c2phejhnSDBqMFJtbzQ3MFZZdFRrMWNlZ09QdThKemJON1lDd1gxc2hrczB4SWMwZ1kxQXFSVDFuUWtrcnpBLXhzT3hkVUFOWEx2RGxDNGp3Q05ENWNMbEk5UHQ4TXkwV0c5bFlUMl9PNFhjYw?oc=5",
+   "summary": "22% VAT to Apply to Covered Moscow Exchange USDT Trades in December Bitcoin Foundation",
+   "published": 1796113533,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796128862,
+   "id": "4c3cedd3c494c2ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8556f8e7b7942a6": {
+   "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSUJoaU9GLUJFeE5HQWhSZjlHVWwyazVsZXg0VWxFajZ6dnp4OGVoNnZuUGpSTXZmdHdCSnVvZFFGd0d3N29RWGYxLThiMEs2TGtrd3BnSWUwalk3UUp4RXJVTnhVM2Y1SnhROFdfZjF0bHQzYXZGNmhWbHZVQ1VVdHpCcWZyOGZQZmdVamFXRzJQZ2NOZ0hsTUF2bUJobUNTZzV0eUt1aGJyc0lHX1gyZmdpczlPYW5BY0N1TGxNLTIxQUw3MFNrdUNFTWZWSndhb09WblNJVkJocG1WTWhjc3NjcnNqeHJkaDZzOWxvOVJhejhN?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) The Globe and Mail",
+   "published": 1796127173,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128862,
+   "id": "d8556f8e7b7942a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2718eeb904ac25fa": {
+   "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3lTelo5WWJ3LTVyN3dveWp3NXdBaHpuX0NUYzl1YWtGLWJrME5zdXktRWhnUnRwMmczT25fWk10NzRyODN5V25FdE1NdGJtTnRaRDgxTldHcFcxMDVSOEZfYWRYMUZQTkxocEZUUnNiZi1wVC01RU1VRktZU0lTZQ?oc=5",
+   "summary": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers Barron's",
+   "published": 1796128440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128862,
+   "id": "2718eeb904ac25fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa745fd66c1aad9e": {
+   "title": "Nvidia Is Down 37% From Its High. History Says This Is What Happens Next. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2dZanVZODNpOWhva2NMRDM5aWIwRHBDd0RuZ2tNdjlQYnZidE9yRWc0TUNKSmgyLVVrekgyc01HWGhrOWhVeERFd0EyLTNfTlpSbk5pRkpOblVuUk0teUhBSWZHemlZYzVwQW9GVl9VOHMwTmhIYWVmTDF6anlOcmxXTThHSGswbDMxdmxTdGd1S05UT200WUU4R2tWMnBQY3NDV3UzeW9ERDRQTFVMN29jbw?oc=5",
+   "summary": "Nvidia Is Down 37% From Its High. History Says This Is What Happens Next. The Motley Fool",
+   "published": 1796128382,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128862,
+   "id": "fa745fd66c1aad9e",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2e20cd79c3993bd7": {
+   "title": "Trump Administration Weighs Taking Nvidia Stake, Report Says - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGdONmhmcElUdFRxTUc5ZG82alZULW1ELUgzYjk1d1JWZHl4cEVvNHk0ajdVSVY3TzlmTXpLVDRDQjFGdmh4b1J2V2JpZUdCcDYyUWtHN1I3NVVFbFVKODlVUEhGRUN2cTR4UWlOY2lrLVk5dlIxWERidkNOeUtDV2hvXzdGbGhvdEpOYWkzaUtjbFhNaThxenAySEtWX1dQYlJNUw?oc=5",
+   "summary": "Trump Administration Weighs Taking Nvidia Stake, Report Says Yahoo Finance",
+   "published": 1796120499,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128862,
+   "id": "2e20cd79c3993bd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94a05e2be312c057": {
+   "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5",
+   "summary": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists Reuters",
+   "published": 1796127731,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796128862,
+   "id": "94a05e2be312c057",
    "score": 0.0,
    "words": [],
    "coins": [],
