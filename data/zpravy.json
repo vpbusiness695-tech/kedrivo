@@ -15348,7 +15348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4ac478af40bcd90c": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - Yahoo Finance",
@@ -28349,7 +28349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d1709eabb68c6574": {
    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
@@ -28431,7 +28431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3cb36b130dbd99e4": {
    "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo Finance",
@@ -29517,7 +29517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1586cf4c29730041": {
    "title": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? - 24/7 Wall St.",
@@ -33324,6 +33324,84 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "78cebd94459eae77": {
+   "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
+   "link": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
+   "summary": "Bitcoin Magazine Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan Trump Media repaid all $883.5 million of its convertible notes with about $450 million in new bitcoin-secured financing plus cash, and its interim CEO said the company will look to convert unencumbered bitcoin to cash. This post Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan first appeared on Bitc",
+   "published": 1796092200,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796092276,
+   "id": "78cebd94459eae77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2af9967380ae3d76": {
+   "title": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? - Daily Gate City",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVDBqSWpxN1MyX1pvSFgzcWcwNGk5TmRuMWYtOVZwaHNHRVR1S1NIZlhqQ0JtWm5HTklFeFBZYWI0T3VDZVBBdWVrdVhsbzZ0MFBRLVFOV3dyMkxHemQ5Qlk1UVBsNlhuWkVkTlJxWFhiUjUyT2p4Sm8walotWGdfODJqbXhjdUxfQXVtTmRJZkM2TGFSbkRYNGtlejZMUFFvR3c2OGk3ZWptejhoOWNwNGJ2X0t2ZzVGTm9EclU4ZERvbC1CRlZWUnpUQ2kwN2JNbzh1Y2hPdDhZNWdsaWVKMjFWSldsekNJWnhndUZRRF9OWmRHSXRaRXB3dDVSWnBRSWhqejRR?oc=5",
+   "summary": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? Daily Gate City",
+   "published": 1796076299,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796092276,
+   "id": "2af9967380ae3d76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bd23f384d11a2b32": {
+   "title": "Bitcoin Base USD (BTC38552-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqNnVQb2VWcXJaMUc5V2FsbkhfMFNtSFVLT0dtbmlDdG1MdVdKaFFrVk01aWpVSG4wbnJoMUVUWTE3eFlwTGNLdDF6WmVEOFQ0SmRJS1hDWXJjM2sxTTVmU0JRaGlGZEdHd25NbQ?oc=5",
+   "summary": "Bitcoin Base USD (BTC38552-USD) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796081166,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796092276,
+   "id": "bd23f384d11a2b32",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "267d59c9e86d410b": {
+   "title": "XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDZaYTNzajJDeWI2R1B2SlRicjlHeFl0SnZFR085bjVxUnFxOXVEN0lhZmJTS1lsV1dxSXAwdjFIaWhGNFlsNHFPb0lrQUdMaGxxU3AydmNzQUJOU0xWRW1tNnN1ZHNZR1V4WU1hQ2lkWmw4ay1fRUwySFVzNmFrdk1EUndkdnpQU20tQ09GeDVKREk1d3p6ZXZmZFlrZjhyZmlB?oc=5",
+   "summary": "XRP Ledger’s native lending protocol reportedly set for December 11 launch Crypto Briefing",
+   "published": 1796091286,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796092276,
+   "id": "267d59c9e86d410b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
