@@ -6,25 +6,25 @@
    "coin": "XRP",
    "direction": "long",
    "entry": 0.942499,
-   "sl": 0.9322875121085064,
+   "sl": 0.942499,
    "sl_initial": 0.9322875121085064,
    "tp1": 0.9578162318372405,
    "tp2": 0.9629219757829873,
    "tp": 0.9629219757829873,
    "qty": 860.0823452211938,
-   "qty_open": 860.0823452211938,
+   "qty_open": 430.0411726105969,
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796094079,
+   "checked": 1796094655,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 9.44,
-   "last_price": 0.9542,
+   "tp1_hit": true,
+   "partial_pnl": 6.59,
+   "unrealized": 11.66,
+   "last_price": 0.9564,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: dogecoin",
    "news_title": "XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar",
-   "fees": 0.405313,
-   "slippage": 0.162125,
+   "fees": 0.611263,
+   "slippage": 0.244505,
    "funding": 0.054929,
    "funding_ts": 1796083200,
    "trailing": false,
@@ -55,7 +55,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 9.91
+   "base_risk_usd": 9.91,
+   "tp1_ts": 1796094420
   }
  ],
  "closed": [
@@ -519,6 +520,10 @@
   [
    1796091052,
    2010.79
+  ],
+  [
+   1796094655,
+   2013.01
   ]
  ],
  "next_id": 10,

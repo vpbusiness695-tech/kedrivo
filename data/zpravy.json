@@ -9538,7 +9538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "f6d38c8af64b3b2a": {
    "title": "CoinDesk Live at Binance Blockchain Week Day 2 | CoinDesk Videos - CoinDesk",
@@ -9614,7 +9614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b81ded3cfe3489d6": {
    "title": "Ethereum price Today at 2:15 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -9633,7 +9633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "537ace9691d361fd": {
    "title": "Bitmine Buys 7,640 More Ether, Pushing Holdings Above 6.09 Million ETH - bloomingbit",
@@ -11920,7 +11920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "5e54eb8b35266112": {
    "title": "Russia Extends Foreign-Exchange and Crypto Limits Through Dec. 7 - www.tokenpost.com",
@@ -18548,7 +18548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ea656d9a0d2dc286": {
    "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
@@ -19250,7 +19250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c725d614de325977": {
    "title": "Franklin Templeton Adds HYPE to Crypto Index ETF Dec. 1 - www.tokenpost.com",
@@ -32829,7 +32829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7c94386ae0844980": {
    "title": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC - BigGo Finance",
@@ -33585,7 +33585,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "59cada1d5d784fff": {
    "title": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh - BigGo Finance",
@@ -33857,7 +33857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5700534662a59187": {
    "title": "ADA/USD (ADAUSD) Price Today | Quotes & News - Moomoo",
@@ -33877,6 +33877,215 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
+  },
+  "55706023a4954f5f": {
+   "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
+   "link": "https://thedefiant.io/converge/regulation/moscow-exchange-s-december-usdt-trades-face-22-vat",
+   "summary": "The clearinghouse will add the tax to covered USDT trades. Sales of bitcoin and ether, also on the launch lineup, fall outside VAT.",
+   "published": 1796094167,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "55706023a4954f5f",
+   "score": -0.025,
+   "words": [
+    "fall",
+    "launch"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3161a76ad6e9df06": {
+   "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analyst Flags Clear 'Weakness' in BTC - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS28xZ3JyRmdUd2ZKb2VKU1VVc0NBaG1JV1dMTHpvXzJNN0FPbzhCTm1FYkFaQXVwZUM5OHF0SG5HbExnUUIyYUFmZ3FmVmRYdnJuTzFsaURrRTRBcENlWkJaWUI5ZWRDV2VMZ1RTX0hmWEVJd3U5a1NPdjMtUFo2TlpTNkJSRnFZRjZGbkJLM2Q5T3E2OFBSRmZXRFZYUFZ2UVhqRU9aaTdhY2Z6MXFOdUt5endia0x2SXU4Y1dyNERfMUNKeXI5OTVsVWVtU0tiM3k5T2g1X3NoZWxEcVdQQXlOU2pyaTRvWWRJOXZkOTJqS1Zxa2RfZzM3a2JFOFJYaWlKcmtPUS1fcGlEdUpqd1RZWGlfZw?oc=5",
+   "summary": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analyst Flags Clear 'Weakness' in BTC TradingView",
+   "published": 1796089740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "3161a76ad6e9df06",
+   "score": -0.482,
+   "words": [
+    "bearish",
+    "institutional"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1008ff800dca5a9e": {
+   "title": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UdUstZVQzcEhTMmdNMXg3eGNXQ1ZyWElLak1aVlAtWUdmLXF5M1Vzek1Qc1RIOVlTWkszcG1DNUpEdzZTdlZCU3lidUNxOUJlbFdTb3diblpVVkE?oc=5",
+   "summary": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform Cryptonews.net",
+   "published": 1796030323,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "1008ff800dca5a9e",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b100690dfcbd441a": {
+   "title": "Bitcoin Regains $60,000 as US Tech Rebound Lifts Risk Appetite - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BLTdvejNrU3MyMlduaWY0d2Y0SmtWYlRGeTd6Ny1CVHF2a3lwTkZCTW5HLU96TDBZcnRPUkFNdjVMT1dUcmg1NEN1R1lwQnBaMUVNdA?oc=5",
+   "summary": "Bitcoin Regains $60,000 as US Tech Rebound Lifts Risk Appetite bloomingbit",
+   "published": 1796091569,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "b100690dfcbd441a",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51e5fbe45c946394": {
+   "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0Zka1ExREVpQWtuakRGVXlaMVpKdzJGUU0xVXJYb28ybGlnTVVVNm5BX3VCc0sxV21OdnB4aE5yRkRjR0NJX19sdGNwLUI0WGdBNTV4STVLUU1TaDBVeVNUbU9tY3ByR1dINDNfZGNpT0RpaU9lYjdqS0Z6REVvWDc2RnJtME9WdlZDS3NlaXJpa2J5Z3FoSzN0WldMczZuY280RGZVQVFoYnp3U0kyT0pHbTA4Smo1ZHE0?oc=5",
+   "summary": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record TradingView",
+   "published": 1796092260,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "51e5fbe45c946394",
+   "score": 0.221,
+   "words": [
+    "down",
+    "record"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b3ce45dd32108bd4": {
+   "title": "Bitcoin falls 23% due to ETF outflows, interest rate worries, tech sell-off, Binance hack, and leverage liquidations. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjR1d1hDZHNDWi1fRzBQa1BnQUs2UVFfaDJaNTFWQThDc194cE0zUEE2b0ZSd0pmeWI0NnhzNzlMeXk2YUxpaTBQa1VzZDFEbTN6dklHVnZqcVd2d19hcTVILUh6UUotU3lmY0hYNTVlS3dETUMxYWdMSXNBbWN2eDZJbXVVQ3dURXZZ?oc=5",
+   "summary": "Bitcoin falls 23% due to ETF outflows, interest rate worries, tech sell-off, Binance hack, and leverage liquidations. Pluang",
+   "published": 1796094494,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796094655,
+   "id": "b3ce45dd32108bd4",
+   "score": -1.0,
+   "words": [
+    "falls",
+    "hack",
+    "liquidations",
+    "outflows",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e792f61ba39e690c": {
+   "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5",
+   "summary": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices Yahoo Finance",
+   "published": 1796092860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796094655,
+   "id": "e792f61ba39e690c",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de6e7420a6246aeb": {
+   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
+   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO The Motley Fool",
+   "published": 1796094000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796094655,
+   "id": "de6e7420a6246aeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "102fa945378b1c5c": {
+   "title": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PWmlLWUd6Y3MwQU1KS2dwckRXTmRLWlJJOGpuSVFGWmRWaGdXNUxWZGFsM19fS3RsS0FuWUpHYTJvUjZfMVdBcnVhLWNpel9sMFhHWk1iaFU4MjBpYy1hWHp0NlptVUlSMTFGQnNOeTdhVjBvalE?oc=5",
+   "summary": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion finance.biggo.com",
+   "published": 1796094300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796094655,
+   "id": "102fa945378b1c5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22e69fc658a347b0": {
+   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - SRN News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3dYMmpkVEtFbnRoWUFUaDJCM3Jpb0hhb1RzcnpmS3JNZ0NPNGwzSHJyVHdTYlZmRHJlRjJuOEVnX3g5aFJ5bVNaNzZNMklvYXc2ejVybFVncVhpZWFZdDJQazk5Wmc2S0lGY1ZBVmk4NUJOM1BxTko5LXo1dklsYnkxQXdVakE?oc=5",
+   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus SRN News",
+   "published": 1796094137,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796094655,
+   "id": "22e69fc658a347b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
