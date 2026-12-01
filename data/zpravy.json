@@ -19129,7 +19129,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19324,7 +19324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -21082,7 +21082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -21938,7 +21938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6b8a36e8f8d3b86": {
    "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
@@ -21957,7 +21957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -24633,7 +24633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -28078,7 +28078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -29556,7 +29556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -29650,7 +29650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -31946,7 +31946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -32636,7 +32636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -32784,6 +32784,205 @@
    ],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10388ac73493e25a": {
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
+   "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
+   "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed Coinbase CEO Brian Armstrong said bitcoin has \"probably seen the bottom\" of its four-year cycle and could reach $400,000 or more by 2030, repeating a call he first made when the price was near $77,000. This post Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed first appeared on Bitcoin Magazine and is w",
+   "published": 1796090474,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "10388ac73493e25a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "588c3c843b276e85": {
+   "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1MRlJoMG0tNTFjZ0lBUkVzRzBQOU9wU1gtVHJ6ZlhyaWJjZk9ZaEdrR09VQTFOXzVzZ09yTGJ5Z1dxNHZfT0s4YUJsbTl4UVg5c2FDOUpkWlY5OGY5MmlDRVAwTE1xUVBnTlMxcUx1UXlYVExPX3U5NlR2TnBUM1JubHhlWDJSLVhsUVdibktNeHlUNzhVa0JLd2NtaUliVWNzNk5PbGlPWW8?oc=5",
+   "summary": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys Benzinga",
+   "published": 1796089777,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "588c3c843b276e85",
+   "score": -0.482,
+   "words": [
+    "bearish",
+    "institutional"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c94386ae0844980": {
+   "title": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdTOHEtWXJCbkRMTW52VEpES2pIUmpPT2RZalBreXZ6NXN3d0xqWGd0N3cwRVEyRkZSSm5CYVZBSktXLXhmZDYtZWxSeW54bmEyS3FYZ0JnenptRmxGSl8zSFVzMHJLeEJ0UmE5X3lQcnRTQ3c?oc=5",
+   "summary": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC BigGo Finance",
+   "published": 1796089500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "7c94386ae0844980",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bf19473253a74cd": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUDl3WUE3d1E1SUJIZ2ZFdzNuVW1NNzMzTDVzdDQ2dExOc3VlcWJoaS1SVVotcTNnRXlhQkxYYUFmX0tXYThENGppV1RnNjZMREFhOHFKWkZtbmEzS3ZXZ0FlQVZqSlRIZ1ZmMVM1Q2NpZExhMjlrMENqdXdWc1FWaDhKLThNVFl5Yl8yMHAyOGlpVWdyVTFhTWxBLXZoYk5yZHNKR2NZNjBVYkZ6M0NhWjBvbnJ6SkhscldiRkNaVkJEc0JFaVJfakR3M0Nmb1dWUm9XMm83SDJiUHU3bFdaUnZSYjluRFpXYksyb0pubmFfeHJwLURHYnNvMHA3eU5QTFdnZHNBZGZuZDZjRTJOU0JEQm5iTXpaOGZJ?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796087060,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "1bf19473253a74cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "bf3ab41e3029deb7": {
+   "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iR1dUMV9HbUJHS0hkSnlDUkZnSFRKelRPYUs2OUJZSnp5OXR6Z1hIWFBWSjM3MU9CSTVtVDNoZ1Y2bGFwTEF2TE1RM2RFdnUxTnVTRnJpSHpNTk9CZzFST0JRV3h4NF9NckhNTDg3SUFVUTNSWVE?oc=5",
+   "summary": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack BigGo Finance",
+   "published": 1796085174,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "bf3ab41e3029deb7",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0a38ed451b188a30": {
+   "title": "Solana’s $300B valuation bet: Can tokenized stocks deliver Hougan’s five-year target? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WT2laWU9KeEZRRURzU3BaYzEtWnZvNDR2RmU5bDNLbGFyS0JONlU3REJSblVaOUdwWW9wZVNROVo1OVl4Zlo4N0JWclBhWFo2OU9UWnotRUVUYWc?oc=5",
+   "summary": "Solana’s $300B valuation bet: Can tokenized stocks deliver Hougan’s five-year target? Cryptonews.net",
+   "published": 1796007180,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "0a38ed451b188a30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "631d597e74fe6a72": {
+   "title": "Binance Launches Pay Later Credit Backed by Crypto - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0RjQXAzS0l6Z3RlZy1BU0VkWGhSWmJBeVVBZVVfZlhZclNNMnZreDhaS2ZLZHF6bjRGemowSjViekYzSC1jb1NhUmhtWmU3SWNoODBkMlF3QUkydi1XajZ4TVB3NXV0eEk3aDh1YUtWMzd3bmJuSEFPaTV3YWdzVm8wQUJXQjg?oc=5",
+   "summary": "Binance Launches Pay Later Credit Backed by Crypto CoinMarketCap",
+   "published": 1796085836,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "631d597e74fe6a72",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85c2b7d00535f197": {
+   "title": "Chainlink to Deactivate CCIP for 11 Chains in Latest Review, LINK Price Reacts - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVpJRWZIWjRYSVdLYXZyRGtabnFYNjRHQzBYaDB6UmJBU2tyZVVVMmQzZ2wzRENyaUtLNXdOTVAydEdobHNELS0xQXR2Wm40TUc1WUpQWG1pR3QwZmxEMUc0ZkNyNUJWeGx0N1FlaFVjV2JrWk13RWcxSkVPMmdla1J3Yk5aWFRDeFVjMXVBY3JmSGVxU3FpbXpoekdhR0h6THhZSDZoUjkwR1pCeUpqRkNXSGhSU2pIaXFkd2p30gHDAUFVX3lxTE9UbUhlemE0YWc5azV2WWMwVS1xMlpMQ201N1NJekZQT3NtVnM5SU9UZXFYdXQ2WmdDU1pnOWNnWWFyYmFYaVNtU1VDWHdCR2JsZ1JiQ0xPRHE2YnNGZW1xcXdITEZraVVHOTgwMHRzS0tFT0FDREUzNDFEZVhodXJOX1N4YWVBSUdqaXVKZlFjWHVvWS1zQnhwb21ocjR3OFlPS0o0VVpiVU1pajZ2ZDQ5TFhLT3RqUGhNTWdqR1c5V1VlZw?oc=5",
+   "summary": "Chainlink to Deactivate CCIP for 11 Chains in Latest Review, LINK Price Reacts The Coin Republic",
+   "published": 1796042721,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796090481,
+   "id": "85c2b7d00535f197",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a13bea298f5daf86": {
+   "title": "Russia Opens Its Crypto Market With 6 Big Changes - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUmZZYkZIX09tdUl2RTBRNXdNUjVmbHpDQ01wRXpYUjRVMk00OVlOZVV2ZnpwZFlBYWd0X0c0RzlldzdmZDBCRl9QVy1NV3p0cVM1X1Vja0NfNFZ0U3dFdkdVLURZRVY5REdwZw?oc=5",
+   "summary": "Russia Opens Its Crypto Market With 6 Big Changes BeInCrypto",
+   "published": 1796057464,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796090481,
+   "id": "a13bea298f5daf86",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f24472c39c4a9f9": {
+   "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
+   "summary": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise FXEmpire",
+   "published": 1796049882,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796090481,
+   "id": "2f24472c39c4a9f9",
+   "score": -0.422,
+   "words": [
+    "bearish",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
