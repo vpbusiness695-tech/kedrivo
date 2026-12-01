@@ -998,46 +998,6 @@
    "first_seen": 1796038689,
    "id": "99ffcf0fe5b17e2f"
   },
-  "0bf677df8b7f40d9": {
-   "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
-   "summary": "The move would put overnight stock quotes and trades on the consolidated tape. Clearing is already available, but the exchanges still depend on the data feeds being ready.",
-   "published": 1795915686,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "0bf677df8b7f40d9"
-  },
-  "eb41648f6f901aea": {
-   "title": "FT Reports Russian Investor’s Multibillion-Dollar Tether Stake",
-   "link": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
-   "summary": "Vitaly Bezrodnykh invested in Tether, the privately held group behind the USDT stablecoin, around 2017, the Financial Times reported.",
-   "published": 1795915662,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "eb41648f6f901aea"
-  },
-  "2288ede8641e219a": {
-   "title": "US Army Seeks Power Bids, With Data Centers Optional",
-   "link": "https://thedefiant.io/frontier/ai/us-army-seeks-power-bids-with-data-centers-optional",
-   "summary": "Developers can bid for 25-year leases at installations including Fort Bragg and Fort Hood, but any data center proposal must include power generation.",
-   "published": 1795915642,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "2288ede8641e219a"
-  },
-  "a5fb019645f9d1f3": {
-   "title": "Bedrock uniBTC’s Reported TVL Halves on DefiLlama",
-   "link": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
-   "summary": "Ethereum accounted for about 88% of the recorded decline. An onchain vault token burn does not establish a loss of Bitcoin backing.",
-   "published": 1795915626,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "a5fb019645f9d1f3"
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -16041,7 +16001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16318,7 +16278,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -24105,7 +24065,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -26353,7 +26313,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27953,7 +27913,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -29673,7 +29633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -30944,7 +30904,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b6433d0790511f0c": {
    "title": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% - www.tokenpost.com",
@@ -31045,7 +31005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -31121,7 +31081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -31158,7 +31118,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "de64d5e3a79eed4a": {
    "title": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options - CoinGabbar",
@@ -32047,7 +32007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32239,7 +32199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d54065618c16b38e": {
    "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
@@ -32292,6 +32252,121 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "89a7ab9e9a810cc8": {
+   "title": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TaE0xc0V3dUJaMVprb2VoSHNTaHRNSFdMWkMzTWctV0xIdXZKeVdBcjN4S1dhSjdVb3p6Nl9vd2JRaXJza1ZyOVJVUHpKbTNJRnZ3UG5n?oc=5",
+   "summary": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796066332,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088671,
+   "id": "89a7ab9e9a810cc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "db583bf223b1606e": {
+   "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFc0Z28zMTVrOEVYa1hoY041V1p2NVZ6d2x4TlpSc3Q2MktjbURtWWVDM2laR2gwREJSN0Q5dlZzSEwyRnZIWHBJUHBFQlU2bXJzSG1fbkFzRURRTG9VVVRhMFBNRGpXSGJRVHRsME5pVVJjdlZDT1l2U2c1RGVoeExxMTNoNDNZdVVzV0NmclA2enBDU2lKUll3Z3B3Q2N2djFoTGJ2MmRUVGdkR1FWVzliRkNXcjVNaGZuN3d3Qmp2TFE1Sjg4?oc=5",
+   "summary": "Anthropic AI research: Are Bitcoin and Ethereum at risk? FXStreet",
+   "published": 1796086874,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796088671,
+   "id": "db583bf223b1606e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df966cd674413a9e": {
+   "title": "Bitcoin rebounds near $60,000 as Zcash jumps 11... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVdmWVo3OVVwU1p3MmdGR08zMlZ2d0JMUVRGaWJhT3EybjJHSXhUeXhQUnFKeWYwSUIwa3FJanRhcm9ndGJNVnFaOU53Nl9hWVJBWlhEUzNyeU50Z0tQWF8yaWJ1eTB4MHF5YzVVNkVscURUQk5UUjNEdE1aWmR1R0lpa1czM1Awaks0bUVLMmdJMmQw?oc=5",
+   "summary": "Bitcoin rebounds near $60,000 as Zcash jumps 11... Pluang",
+   "published": 1796086178,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796088671,
+   "id": "df966cd674413a9e",
+   "score": 0.905,
+   "words": [
+    "jumps",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a68e251a4b491963": {
+   "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
+   "summary": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796046420,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796088671,
+   "id": "a68e251a4b491963",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7533b5df8addc46c": {
+   "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81d2tGNWR0dWVxTU9POUJUajJpOGVFR0pLb2Zrc1dtVTdUbDhsMjloX0R2SGpqTlBwN1N6Qk9rdmszQTJzanJLa2I1NFpBcF9pQlZERXZ5OWlJYTBENWl3VS1BUkx3TDdsY0E5dUNR?oc=5",
+   "summary": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796042125,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796088671,
+   "id": "7533b5df8addc46c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f55eb7acfba99c10": {
+   "title": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85SWM5ZjNuSUtfVFB5LVJxOGRfQjFScFZYQ3BkNFczTU80dkhfSGlNTXlCamNmWkdOWU9fNGlWRXQyVnoxUkllcGt6SWJwRnQzZ21OUQ?oc=5",
+   "summary": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects bloomingbit",
+   "published": 1796087766,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796088671,
+   "id": "f55eb7acfba99c10",
+   "score": -0.984,
+   "words": [
+    "crash",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
