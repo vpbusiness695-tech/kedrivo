@@ -6600,23 +6600,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "7110c6f7eb4d727e": {
-   "title": "The SEC’s custody proposal could leave some client crypto unstaked - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzdBVzlBc0JXMEFzX2FQWlBNSExOeEFxc2loMVJvZDZ3VHE4VUlaWlFXM3RVNXZnWUNDNUEybmgtMENEeWdXN0VJclVBOHFvbmlaYmhTaWxEU1Ruc0hDUm9hcTVCM3M3NXp1Q2tNTldYd0piQWthX0t1ZGtNaUh4dFJxMGxBa2FlUFEtQUgzNVZ0ZmJ6?oc=5",
-   "summary": "The SEC’s custody proposal could leave some client crypto unstaked CryptoSlate",
-   "published": 1795954852,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "7110c6f7eb4d727e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a3a7fc10d2bd888c": {
    "title": "Korean crypto exchanges seek legal advice on proposed ownership cap - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObE04UGtidVBFaEV0d0FNc1k5ZjNyOExHRFVtRk9PUjhvZXowbEJDWnpZcnFZblF5eDM3OEtZVko5QlY5RGgzcFlQazFrWEREa2FSVVczVFhxRXJDSDAyaGFRX0NLUlVGc21odkY1Y0YzX3RzOEdSLW1XVGJLTmh1NdIBlAFBVV95cUxPMHZkZTk2akd1dTJpalgzV3lYU3I4UkpwTC1FZHhvR3BhM3FKMzl3R1JlRW1WRS0yZGpoRDN1RXZOV2VmeVUwQmhTRU5VUFVudlRBYjJLQ3p6ZWlIaG5jYTNQWDkwMjIwTWNrSnZ1WnlDczFsWGRCSFZ5WU05YmhHWmtOVzZNZ2RrY3l0Mlh4RTB1cEV3?oc=5",
@@ -14980,7 +14963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ab9f9d2c7477901e": {
    "title": "XRP (XRP) Weekly Forecast: Sub-Par Performance Ahead as XRP Enters Capitulation Phase - FXEmpire",
@@ -15195,7 +15178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "04d2aba4d79eda94": {
    "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Crypto Briefing",
@@ -29155,7 +29138,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "007cc1f91d599030": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Cryptonews.net",
@@ -29516,7 +29499,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -30871,7 +30854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -32065,7 +32048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d54065618c16b38e": {
    "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
@@ -32252,7 +32235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "213463ea28c6b25c": {
    "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
@@ -32521,7 +32504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -34793,7 +34776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0484ecbb35eb577e": {
    "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -34851,7 +34834,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bdac88e01f0a9fb1": {
    "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
@@ -35394,7 +35377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -36141,7 +36124,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38620,7 +38603,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -39325,7 +39308,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -39342,7 +39325,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -39916,7 +39899,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ce16112bd94a3917": {
    "title": "META_TITLE_QUOTE - Yahoo Finance",
@@ -40659,7 +40642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6610f97a98ec255a": {
    "title": "Bitcoin Heads For Worst Monthly Loss Since 2022 As ETF Outflows Hit $5.8 Billion - Sada Elbalad English",
@@ -40887,7 +40870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "aa4af50e91a37945": {
    "title": "Binance Wallet to Discontinue Support for Zeta - Binance",
@@ -41057,7 +41040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -41845,7 +41828,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -43270,7 +43253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fb25c841faf0f3c2": {
    "title": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
@@ -43463,7 +43446,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -43965,7 +43948,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -44512,7 +44495,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9a2febdc81b96862": {
    "title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
@@ -44746,7 +44729,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -45528,7 +45511,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45545,7 +45528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -45755,6 +45738,278 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "9ac471366f363603": {
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "summary": "",
+   "published": 1796127109,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "9ac471366f363603",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afd489384ba72dcc": {
+   "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+   "summary": "On the heels of a rough November, investors might be hoping for a better month to round off the year.",
+   "published": 1796127300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796127661,
+   "id": "afd489384ba72dcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e928e0f109f46d40": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WRC0tbXdpM2xvcUhIWi1HMFIwbjJCVUs0VXkweUhCV2pSbTBVYkNwYnFGd0drLWJiaTV0OTAxOFZsWWNOSkFrNDU4MHhtcXFkR1BpYXBB?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796095643,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "e928e0f109f46d40",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "b5233ed628257473": {
+   "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdjRXQVctdThheThqNkQzX3YxN1IySnItMEZtS3JaZ2RfVVpDRWFSRXJQU3ZqNUJzTEJPWGhVOWk2SzlwcmRuRW5rdW4wSEFvMFFYbmFsTy16M1ZGcHVBQXNia1FlWmJBNmx4aVZHeXpRSGdzLWpkSDM0Y2hWZ1FkUGJTdmlYYTFkWXRrTXJvcS1KcWpDYzhzdzh6SHduNlVRN3B5X0pYWFR0bk90ZEZDUVFGVml2dGFj?oc=5",
+   "summary": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain TradingView",
+   "published": 1796119800,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "b5233ed628257473",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e69d0ba811f5436": {
+   "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00bU52dUdVaXVXdFZxYzJwX0FGSUlwSlVlS1VJNXNXVGRQZmZuSVBuT1NlSjU5b0RpZ3FucFV4bnd5SnNrb2NTT1FxWXRhZ2h0WmlN?oc=5",
+   "summary": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796073120,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "6e69d0ba811f5436",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4d4d23f2346f7caf": {
+   "title": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vSFN0TURZRm92TnMzeHJXcXEzcV9DcUp2R3dvektCVWRLTjJaU3gwYmllRmEwOVZFbzZnNzVDLVFxLUMyUWpldVYxazVqZHgzWFE?oc=5",
+   "summary": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796050260,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "4d4d23f2346f7caf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "47a506f8faec5bd9": {
+   "title": "Dogecoin price: December outlook weighs Bitcoin, supply and fund activity - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc2VFcWwtRi00cGhaeEpubjZqVXlfUHZLOXRHWnZFN2xWbE02VTluU1hWdGNnMHFNcU5OS1lNOVJ6cXo5dDF1RVVGZEhxSFNuNmI5cWJjM0V0bjQ5WUw5d0k1UjZmelBfQ2xidjF0djlxR0IyMWhKMm4zQUtVY2dXSHNEd0hlV0d5cnBQUWFyQ0Z1ZFJQbUFyWEg4b1ZSVm1FVGhRYzJCLWhra2I3NHFucGRGNVd6aDhmelFDeDJEN0drd2lGcFpoS09GVDFDUQ?oc=5",
+   "summary": "Dogecoin price: December outlook weighs Bitcoin, supply and fund activity ad-hoc-news.de",
+   "published": 1796126966,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "47a506f8faec5bd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a458b5bf9a49274": {
+   "title": "Credit Union of Texas Partners with BankSocial to Launch CUTX UNLOC Crypto-Backed Loans, Powered by the DABL(TM) Platform - ACCESS Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWHVUMFNkOERkWFZrLWhRM2JPVkM5WEFpWWVmZENtcDdDb2ppcXdQaVk2dWJ1c0hQakpoNUNUaGYyODBNb2NFX2t6ZUF1VzJJNHFpR2huRG5VWjlYUTcyUmpyLVVHVE9kNXY4UjFneUl4c0Vqd0hoeFdpUVVhOWFQODl1bnctdDVlSjhQQnlweWx3aFVVNW9Fb2d2cm00NXduSHNvTmtheTVFcDlLSUlGRlprbGNNYXEtSEo1UEhFb2Q4dlRhbmRndXNOY2x2UGRMRU9FaHQ1enlXczQ1XzFxZkRXcw?oc=5",
+   "summary": "Credit Union of Texas Partners with BankSocial to Launch CUTX UNLOC Crypto-Backed Loans, Powered by the DABL(TM) Platform ACCESS Newswire",
+   "published": 1796126400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "5a458b5bf9a49274",
+   "score": 0.678,
+   "words": [
+    "launch",
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e44c829b40e160b": {
+   "title": "Data-extortion group claims 12 GB Foxconn data,... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXhkb0NqLWFUXzN6Y0U0bmJ5MFRuQ0o5Q09nSFpKSlljckNYTmhiMmd5UFdzVTVZOEVuZVNPZHdyMjlRSE5uZWZkVXM4QmdaenBDdUdfR21TbmpLcUtlc19qZWEyZDJSNldVQzZ3cnFSaW5DVnNfREV5RXN2SFVTNzRDSV9ZRmJzd0ltMlhpV25NWkYwejRzV29FTQ?oc=5",
+   "summary": "Data-extortion group claims 12 GB Foxconn data,... Pluang",
+   "published": 1796054752,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "7e44c829b40e160b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33df03e59dd8da9f": {
+   "title": "Ripple Releases 900 Million XRP in Three Massive Transactions - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjVTRjJ6aEpOVzJjd0hzMXhSTnRwR0FKV1JDcHVVckZadlg1RGxyRExraTVrUjMzSWZ4RWFjazh6R0p4NVY1Z2c3RXE2alBRMGc5TWw5VHRRSXY0OEUxT29BU05IQ0NyUlFhdnNxVGZEYjVMbnJVNU9oN2RpZC1OWG5QNNIBiAFBVV95cUxPcy1JT3U4UENkZnB3LURUYjRUbFd4ZmNZVU5RT3BLZ1ktSXNhZW5fSXlZbEhONDFmRDRzNmtETHktSV9zNTc0dG9QdDk4ZnY1dUgzUjBnb0s2ZFBNZ3JYQ1VyMTdSMVZnMDlMcXE0VjN0SGd4T2ljVDVNdmpFZDBFTUtoNVlkZ0tx?oc=5",
+   "summary": "Ripple Releases 900 Million XRP in Three Massive Transactions U.Today",
+   "published": 1796109275,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "33df03e59dd8da9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ef87482c98adb52": {
+   "title": "PEPE Whale Moves After Three Years: What Remains of Its $28 Million Profit? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1JFR245Nmx1TDlMNE5obW9kUWppa0owRnNYRS1ESXhGYUYta3pXaEZGNTBBSXZHXzBGN2MxVUgwRWJVcnRmcldxdk5pY0VYRVkxS3kxY1RQdktSbVVBZGVDdUo2VTk2T0xQbDVhX3VIWlc1bjBwVnJJbkdYS21jY2lDRk9oaGNCY013QnJULWxBTzhLemJyM1VDSUR0NlZzNmdGXzdDekJ0OUlTYW1EQg?oc=5",
+   "summary": "PEPE Whale Moves After Three Years: What Remains of Its $28 Million Profit? Koin Bülteni",
+   "published": 1796097120,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796127661,
+   "id": "6ef87482c98adb52",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c0dfb815efd8512": {
+   "title": "WisdomTree Gains UK Registration as a Crypto Provider - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOWno1ekJqYUVuaHNtUlBnUUltTkI2bXgtcVFyV3I1SlFjRldEc1UxeEdEVEl1MWVydzVtcDk4bDg3YWJLelV5NUlIenlZTXVlZXhybWxaWEhPbGM?oc=5",
+   "summary": "WisdomTree Gains UK Registration as a Crypto Provider www.tokenpost.com",
+   "published": 1796119178,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796127661,
+   "id": "2c0dfb815efd8512",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "060e8dd935f531fc": {
+   "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5",
+   "summary": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market Barron's",
+   "published": 1796126940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796127661,
+   "id": "060e8dd935f531fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0339b12fb64bdb62": {
+   "title": "Why is NVIDIA stock surging today? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVJPcWdnNFI0MnhQb0FEbWh2bXlxNS1ZOFVQSG9Md3NJZWMtQWdfbFROaGw2VnlzZ2hrUVZBaVVHdjdhRTFNRy1MejI2WFh4N0ZUci0xWl9waWozVklGZmMwQXlZTk9WZ25lZ21nX0w4V0VPdUtzOXBiUGpkRzRjRC0yeGhVcmNxdmtlMmJqUGd1TDZnY0Y3Mi1LNA?oc=5",
+   "summary": "Why is NVIDIA stock surging today? Investing.com",
+   "published": 1796127467,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796127661,
+   "id": "0339b12fb64bdb62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed5500565c611c94": {
+   "title": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus - DD News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjhEMjNJeEx2ckRNZnFTcEFOSFpQTjhwY21Pc0dEOGJ3dGNBVk5UZjkwYzBNbVFyNVpKUjBjNFAxa2E2ZlZ1SU9KcnlnaWM0ZTRkVVpDaXphaGJDMjUzNjB6YWpCR29yWjl3U2xjMUhhbk45MkxWaWMzTmN4RFBaSFM3SFhydzhxS05kT095dG9fVWQzc1ZCNllVZXFqWDhzVkwxajF3?oc=5",
+   "summary": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus DD News",
+   "published": 1796116642,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796127661,
+   "id": "ed5500565c611c94",
+   "score": -0.751,
+   "words": [
+    "higher",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
