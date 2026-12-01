@@ -3606,25 +3606,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b3303e781d695e2d": {
-   "title": "Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSzBmVkNrNV9ja2Rfb05pNk1meG1FbWd4Y3huRFMxQVQ2alJYaFBMdUNIQnJVd1RxZ1BRRVVJOC0yakxVMWdhem1uZTR1b1VONnczcmZSWVkwMnBKX0hxb3VKSS1uWjRnT21VWEF3ZWY1ZG9FLWlRLVBkQS1NWHlfUFNxYVZoMnFvcXRxcmVqcWszcTlvejhiTVlveGg3X3Vxd3pOa1NacUtlUENMUHhwV0xvdWpPUVVZSHZZRVpiSWNfYlpXeUNyQ29aWWprRkhsUXlRNA?oc=5",
-   "summary": "Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point CNBC",
-   "published": 1795988035,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "b3303e781d695e2d",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "30960d4d69bf10bf": {
    "title": "Forget the Nvidia/Jensen Huang Saga: The Bond Market Has Been Sounding a Warning About the AI Trade for Months - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUZ6eGptVU9Kd2ZLOS1vbDVRNnZ2dlM4TmNhc1NVYWRfYmxRczVxSnNFQ1pxUm54SzVmcVo0NEtSWXJFLTZNQkJ1Qlc3UHF0cmZUQUlfTUdjR2VPNkpMbno4SHVxNzlwQUZRb19Yc1RWV0tzV05uMkRfOWhzZVB5WVZ2ek5fQmN5ZXp5cjgwTGtCVE50MWhDNVlOUQ?oc=5",
@@ -5355,25 +5336,6 @@
    "id": "8d5227c110dc1f5f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4182d66b8232b9a7": {
-   "title": "Binance Bhutan Hub: Exchange Wins In-Principle Nod for Asia Base in Gelephu - theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EcUw2NTYyZi0xSDN5aGJMN3VuU3dORmFJOExZVElwY09IeGxjenVhcU1STnhxdlZjSGpBejIyUW42MGZCOWl2dE03WlVnMlRUQ0FabmNTYXE3QkYtWHF4dWRvRldfLXJGblZReU91czlnLWNZdUV3bkRDTkI?oc=5",
-   "summary": "Binance Bhutan Hub: Exchange Wins In-Principle Nod for Asia Base in Gelephu theopenpress.in",
-   "published": 1795988032,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "4182d66b8232b9a7",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -28387,7 +28349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cda5485c32616995": {
    "title": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang",
@@ -52528,7 +52490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b2ee9d238f9c35e7": {
    "title": "Binance Executive Moved Money Tied to Drug Traffickers, New York Times - CoinGape",
@@ -54380,7 +54342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cd35c6de2994c794": {
    "title": "Comicbook HQ launched a Solana-based Doctor Doo... - Pluang",
@@ -55835,7 +55797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "c28c545e435ae2a7": {
    "title": "Rip Cars brings LEGO mystery packs to Solana with Bricks - Crypto News",
@@ -58242,7 +58204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "27431af777894b5c": {
    "title": "NEAR Protocol vs Solana: Which Blockchain Delivers More for Developers? - OneBullEx",
@@ -58520,7 +58482,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5647983348780ce7": {
    "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
@@ -58840,7 +58802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c569cc5c50e54ce2": {
    "title": "Coinbase Says Anthropic’s Quantum Research Does Not Affect Bitcoin and Ethereum - Cryptonews.net",
@@ -58901,7 +58863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d7831e9f34c35172": {
    "title": "OpenZeppelin Defender Workflows Can Now Run on Chainlink Runtime Environment (CRE) - Cryptonews.net",
@@ -59863,6 +59825,262 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "519d03cb3831a2b4": {
+   "title": "Frozen USD1 From Binance Hack Moves to Binance-Tagged Wallet",
+   "link": "https://thedefiant.io/news/hacks/frozen-usd1-from-binance-hack-moves-to-binance-tagged-wallet",
+   "summary": "Ethereum records show an administrator moved 27.82 million previously frozen USD1. An Abu Dhabi court order lists the same balance but does not establish that Tuesday’s transfer was made under it.",
+   "published": 1796161102,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "519d03cb3831a2b4",
+   "score": -0.973,
+   "words": [
+    "frozen",
+    "hack",
+    "lists"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2a9e180f7a3e0a50": {
+   "title": "Gold vs Bitcoin: which asset offers better value after the selloff - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSS1UODhGTmpEN0UtS2o0RVZhdUJyZzRMcHBabjlqRVRSOU5KMmpIZWxGbE5kWTBfOFpXYU9Tc09yQmt6VWRqVXdGQWs0TXpYTWNVV29KcDlCem1UcElDa2VoU1NsdWlzR0VTR09pd1Fyd3o2NDFIY0JNM3QtWGZYQkNWcnVFYnJMVjhYbHkwdkVzNGVsODNtdTRqU1FXUDA?oc=5",
+   "summary": "Gold vs Bitcoin: which asset offers better value after the selloff Yahoo Finance",
+   "published": 1796158488,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "2a9e180f7a3e0a50",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfb416a17775de99": {
+   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODZfZC1jVHFtQzYyallGSHJSZmVoRDcwbkFNS0JMUkh0SFlXRmpRM2ZveVVUVFZYeDlzY1pmYXV4X2hCcnRqb0dIZnpyOWJCZG14c2JaQlkxSnhCVTdHWnhZOW5SZTVQN0RHaG02SnFvZ3l0aHNmNVlrLU9DUnNrM2pFWTNPb0FxbDVGUlB5bGxCaXpxMXo2VFFOcV95ZUtzSldUaFo2OTRlQk95ZWo5LXBTekV0RDRTZzZfN01LVWo2aEpwS2dWRy1sMldIbk90S25abHZTT0hEYWtXSXEyTkdob0lMWVcwS0xhMmJ1RHFJZFowZ0ZFSElKXy1zRVQ1TGc?oc=5",
+   "summary": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? The Globe and Mail",
+   "published": 1796156971,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "cfb416a17775de99",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2c4755767c58b6bf": {
+   "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
+   "summary": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked Cryptonews.net",
+   "published": 1796160777,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "2c4755767c58b6bf",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9db26106508d0f5c": {
+   "title": "How Nexo's crypto-backed credit lines work | CoinDesk Videos - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yd0hZR0F6Z2F4Y3g5NHZDVUx4Q0xMNFNCbElteHl0dzJRaFZFV2tTRURBZWNTSkY2R2JPaG5rZDNKN1VTQXFnRTlmcV9IUmR4R0RiaWNKM0RKalprVkVPSUhoTUZMVHdVMDV1Vjk0RzlYQlBfY09BVndaSHQ?oc=5",
+   "summary": "How Nexo's crypto-backed credit lines work | CoinDesk Videos CoinDesk",
+   "published": 1796157873,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "9db26106508d0f5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e398406e20e4b646": {
+   "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzlXNmprcWpPcUY4TGQtUGxUZHN4ZWhjYmZJckh5SlRrZVVkcV9tejlneTZhTVpxSUd6VXFSbkItTWlZTFRFcWR6RXhUZW16OHhYODVQYmZpRXd1VllsZ0doNFdXck9FejUxM0ZjNllmYjF2X2tTeThrU2ZHWTVoQkZTMmw0RzlGUW5SM1ROclVaZl92bHR5djNlWVlyX3BoSjQ5MmRoUXhBbXk2aVlZUHF0alJPUVZTa1JaemZqNWhEZDhBUUdwMlZ5cHZkNUc5cW1MbzhJRm5Ka2c?oc=5",
+   "summary": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders GlobeNewswire",
+   "published": 1796145283,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "e398406e20e4b646",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f558ac9eee97491e": {
+   "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU2Rla1dvZmY5Y1JfZUVMVnlEZ0NXN0VUNEhwOVZieWJvWkE3NGE0bG1ENlRzODloVTlNWDdTOXJkOGppT0hXVlVaeDd5N21WeXNid0pUY2dCWTZqM0hxamMtc2lkN19aT2o3RjdUQXNXNXZLMzFnalhyMEF2RjVIQmdIT2dpTjBJZ1RzWWNYQ2FjbDQwZ2Mxa19ITGh3cGlNMk45dVVzeFVQYWlOSkl1YzVrRWhBejRoQzk5am1Ub2d2LXgyM2tMU3hhZFNNRUpSWDcyX2lBRThNNUdkQUdVWE1n0gHiAUFVX3lxTE5TZGVrV29mZjljUl9lRUxWeURnQ1c3RVQ0SHA5VmJ5Ym9aQTc0YTRsbUQ2VHM4OWhVOU1YN1M5cmQ4amlPSFdWVVp4N3k3bVZ5c2J3SlRjZ0JZNmozSHFqYy1zaWQ3X1pPajdGN1RBc1c1dkszMWdqWHIwQXZGNUhCZ0hPZ2lOMElnVHNZY1hDYWNsNDBnYzFrX0hMaHdwaU0yTjl1VXN4VVBhaU5KSXVjNWtFaEF6NGhDOTlqbVRvZ3YteDIza0xTeGFkU01FSlJYNzJfaUFFOE01R2RBR1VYTWc?oc=5",
+   "summary": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders The Manila Times",
+   "published": 1796146550,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "f558ac9eee97491e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "cfc2321e8a436641": {
+   "title": "EthenaPay Card Spending on Avalanche Reaches November Record - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NRGdkd0ltMC02U2c1ZklxZzdLWWtFQkN0bFNmU1ZlYWhyZDNuOGt6czNPTFpnWERMdXU3MUVyZGZnekxmM3JDWjNGdDRDZkx2b1BCWDJSakE?oc=5",
+   "summary": "EthenaPay Card Spending on Avalanche Reaches November Record www.tokenpost.com",
+   "published": 1796158324,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796161254,
+   "id": "cfc2321e8a436641",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3bb10b5056329b45": {
+   "title": "Barr Looks to SEC, CFTC to Advance Crypto Regulation - MeriTalk",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX1gzUWdUcHlXeUpoX2FLb2JXVmZRUmwtTjAxTDhtbW03Qnh0R2xwb04xMFRPTjR6a3FXZGpNMlA0dTJBMTRManFWTmNoOVNkVEpMeXRQQTdsX1VjX2RLdkpyalhSeG00Ni1WbHdZSS1IdzZOU2pzOElWTVo2LUZ5R2NySDZ0YU00dkZyUDNKMA?oc=5",
+   "summary": "Barr Looks to SEC, CFTC to Advance Crypto Regulation MeriTalk",
+   "published": 1796160661,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796161254,
+   "id": "3bb10b5056329b45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f23c60a4bb3bf55": {
+   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdElILUdDUHRRdmY4ODQyNWFWX2FvZk1IMnR5YjcyRUFESEMycVNQZmtnMXdVRmFJWHhINjRQbC1md2pkS2o5YVdud3NuT0RXVzlUUFlPeng0cHB4NjJZZnhtQnlsLUZSUHdEc1RGYXpYYXBLWW5fSERnTlkzcGx1N2h3SnNJVzlNdF9HanFHX2JqMG5sUmRDZlFCZ2RFdWR6dVhOTkZRYTZPcnZYMHQwUkZUanFNNThRZ2QzOWtnOXdiVGsybVl1ME1DWEpUWFp1WjAxUzZQaHlHSklOMnJFR2xFTVpqZmJNTklz?oc=5",
+   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. The Motley Fool",
+   "published": 1796160662,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161254,
+   "id": "8f23c60a4bb3bf55",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1846f652d5c9f254": {
+   "title": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTFhMai11NWdWT3k3VTZCc1Z1cVAxRlhGYlpVX095TUg5RWVUVEJRNWRQeFRGTVFOelRxZFhDc3JaUlFaM0N1c0hNcXczQ3pyVUxGYy1QTGNhTWk0dlJ2QjRPOVMwdWExY2pSd3ZiTzZsVmVPb3QyWGg0aU5IWnRSOFlmYThRYldhWTh5RnJCYlh2aDQ1VlpFdDVuRFZVMWl4aWpZczNxcl8td0RROUxvS2l5THhYT0NfNUdkTmVmRWVnYW9mU0h3LWNoc3hnZ0Z4dzhSSlJrM3gyREEtTUpvNU1aVURNYUFPeW90NU44NE1PWnFFOHE1QjAwakhONnFlQ0RJ?oc=5",
+   "summary": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f Benzinga",
+   "published": 1796160858,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161254,
+   "id": "1846f652d5c9f254",
+   "score": 0.291,
+   "words": [
+    "declines",
+    "gains",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8917b5fd7a7e0224": {
+   "title": "Ro Khanna's Nvidia stock trades draw scrutiny - moneywise.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazM2STJQcG5CLV82enFpRHpEcno2azdUUVduVnhPNUxRd3NtSmFKdnNwTXh4X1E0eTdWWEoxaC14YWhwdUx0U2VSTDFkc3lVQUFjUnMzU0ZSb3lHX3AtcHAtWXQ2V1Q2bnI2QzdQdWROQlM4MERYQUZaTFR2ZnZLSjRncVB5VXNJdzNoMHhSSzJ2MWxQ?oc=5",
+   "summary": "Ro Khanna's Nvidia stock trades draw scrutiny moneywise.com",
+   "published": 1796161108,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161254,
+   "id": "8917b5fd7a7e0224",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfab7331bdef8086": {
+   "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREdabUxBeW9DVll3WjV3WGtWa0xhRnBTOTJ6c1NVLWhpME8zdUx6SWd1Q1FSZUhsR3FhMDN0YjRuaE1RTUhPanRNUVd0RGthQ2EwUEVyUmh4TW5CLVhMUnEtWXhsT2hyZVdfejBkMkJiNEFMZlhQTm5vZ0lEekRBc05tTHNnVUZLbkVHN2phdw?oc=5",
+   "summary": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer. Yahoo Finance",
+   "published": 1796156102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796161254,
+   "id": "bfab7331bdef8086",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
