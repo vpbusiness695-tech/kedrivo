@@ -4378,7 +4378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -7713,7 +7713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d9a675f762422ff2": {
    "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months - Yahoo Finance",
@@ -11098,7 +11098,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4f5298cb40cd2102": {
    "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
@@ -13128,7 +13128,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3c249991a9f067f5": {
    "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com",
@@ -13666,7 +13666,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d2a3ff62cc8ef46": {
    "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
@@ -15043,7 +15043,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -19435,7 +19435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -21554,7 +21554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -23335,7 +23335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23958,7 +23958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25327,7 +25327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -26205,7 +26205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26585,7 +26585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "eaa174026143c10c": {
    "title": "Avalanche targets institutional finance with to... - Pluang",
@@ -27326,7 +27326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28782,7 +28782,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -29566,7 +29566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -31014,7 +31014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "b2a1e56dcd31ce17": {
    "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31976,7 +31976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "30f8e497af2b3058": {
    "title": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin",
@@ -33069,7 +33069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "8b86051c79ed5ac5": {
    "title": "Binance’s GTA Surprise: New Tokenized Asset Goes Live Today - Kriptofoni",
@@ -33691,7 +33691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "7ddb10edabab677e": {
    "title": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms - CoinCodex",
@@ -34054,7 +34054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "cf66319620699d04": {
    "title": "XRP Ledger AI Agent Payments Top 16.4 Million as Services Pass 5,500 - Bitcoin News",
@@ -35053,7 +35053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "ebdbaa1e3e259ce5": {
    "title": "Cardano Price Today: ADA to IDR = Rp2,786 - Pluang",
@@ -35244,7 +35244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "4f0d7898425a945c": {
    "title": "XRP futures overheating cools as short-term speculation and leverage ease - 디지털투데이",
@@ -35706,7 +35706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -36395,7 +36395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "9151648a1e1fad32": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -38050,7 +38050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "f9677bdb4f82a33d": {
    "title": "Top Altcoins Price Forecast: Bullish recovery signals for Ripple, Cardano and Solana - www.tmgm.com",
@@ -38283,7 +38283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -38704,7 +38704,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -40935,7 +40935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -41141,7 +41141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -41912,7 +41912,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41929,7 +41929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -42487,7 +42487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 26
+   "cluster_size": 24
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42504,7 +42504,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43106,7 +43106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5be25a936a548a67": {
    "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - Yahoo Finance",
@@ -43240,7 +43240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3e112701e2d8dfc5": {
    "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
@@ -43442,6 +43442,185 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ba5fb3a50419b19": {
+   "title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBScEdWVnd4T2FBT0FDNC1Ib0NsVTJVOWV2VUQ5eHNEOWZHTENPREExOVFDcE1velZ4bTgzNld3Z1h1NDg3X1laUHI3ejRicWZJMExYbFBGcmVaMloweUpvTW0wcGh1cUVqLVlzQjRvRjF4d2lrMlE?oc=5",
+   "summary": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App Bitcoin Magazine",
+   "published": 1796123053,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "2ba5fb3a50419b19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74f54e2996481cb0": {
+   "title": "Bitcoin risks another sell-off near $60K as buying demand dries up, Wintermute warns - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGtDM01QZkJ3NXFXYjEtN2J6YXBaUlhCLUVkVjBPZF8wZ1pSV1ZxYUNxbVBhakx1cnRoWmdSODhCbFhHMGJ2azJjOXlFWTdRcUI0T1ZaTFFLam4xQlRaX0NzNmw2SHdua3ZMM09nbkc3Y0k?oc=5",
+   "summary": "Bitcoin risks another sell-off near $60K as buying demand dries up, Wintermute warns Crypto News",
+   "published": 1796122706,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "74f54e2996481cb0",
+   "score": -0.891,
+   "words": [
+    "sell-off",
+    "up",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb4b5405d52c7b79": {
+   "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZFROMnltdnpRdmozNWt5MU1kM2F3dGFoSGZhbnlBVlA4U2tPWHljRzBTdTdacEZRSUpkak9RdFZvRXljOXdMa3ZQZUREWXdfZEUzU0htR2JfWnlzVE44WkZmQlJtRjlRanV3bGw0QVJVR1dQWmtTejUzLWhMQzBLa2tRaUsyNmZHY0EwZ0hQdXlkMUZzZ09rcjViY1BXX2tTVjRUdW9pd1IzQlBQZ19VcTJMdkh5cFMwaVo5WTRmbF9XZ1RBMmhYbWNLS1dRcVk?oc=5",
+   "summary": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 TradingView",
+   "published": 1796121606,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "eb4b5405d52c7b79",
+   "score": 0.291,
+   "words": [
+    "loss",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "61a5d6fe519f9e51": {
+   "title": "Record Monthly Outflow from Spot Bitcoin ETFs - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tZ3RCeE1XRmNHNzlWTmdkcHJGbzVqY0J3TGxic0V4eEhRUnRsODNJOGRvOE9XdlBaX3gtbGh6RW82aElwNVJwVUFDNndkdUd5c290QzdfZ0UyMTVmakF2dWw3akdmcTRYcS1WaU5HU0tacVU1ZUxjQg?oc=5",
+   "summary": "Record Monthly Outflow from Spot Bitcoin ETFs ForkLog",
+   "published": 1796122200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "61a5d6fe519f9e51",
+   "score": -0.291,
+   "words": [
+    "outflow",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "234057998f3df5d2": {
+   "title": "Universal High Income Price (UHI/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSEY5SjVmTXZWZ1dKbXp0T2NTRmlZSUVuYWc5MVJVNExScUx5SW1FSWRTX2JkcVRBTkJYWUxXV0pWX2NsUEhMVjE3REZNZW43bGFFZmcxaDN2NFFLSWRCOWlKVkg?oc=5",
+   "summary": "Universal High Income Price (UHI/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796066940,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "234057998f3df5d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9ca3643e7807cc3c": {
+   "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2ZHcThVWkxiYUI2cXhhNlYxeVBWeHFla0lwcjFoQlhxV1oxS0tRWE4wd1NDTzVjcS1IR1NjS3RfbkJ3S24yU0ZVbGdqTktrd2VmbjZpNGJtZXktOERGSjM4YmJrNi0xVk1saHJxT0VvSTZJX0NDR3o4SUFubUhuWnBySEY1MGpyTmxCcGkyM19SVlJyMEc2blp6MmhuZFRZdERSYmtwMDhZaEtMUFRr?oc=5",
+   "summary": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? CoinGape",
+   "published": 1796123004,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796123458,
+   "id": "9ca3643e7807cc3c",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8537caa4a80b1fff": {
+   "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that? - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
+   "summary": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that? MarketWatch",
+   "published": 1796122800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796123458,
+   "id": "8537caa4a80b1fff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4788361c5e84d6b1": {
+   "title": "Best high-yield savings interest rates today, Tuesday, December 1, 2026: Earn up to 4.4% APY - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVnowLVM3V01Tak9IQVJ3bEhjUVZUbTZGMWtpQXlvY2xDdTlyNnAyUmZTc0hpc0V0UGNKbVlJNGxPQkl6REVZSU1xZERJVEdoOWduZkhFaGpUMmN0cHJaYVhlZE9qRDZXa3B2U0NqVDgybWRRVlhJMEpYdmNOMUMyZlo2cXFRTmRnLXVqMjZwUjdaU2c4N3d0X2JmMWFWX01SRlVSM1JPdnNsRzd4NFB6SWdlWDE4WS00OG5wQVgteWx5MV90RWppSlpUT1NiUXdUMEg2QTZzOE1RNEI2dmoydWFZSEVUM0xLNlZPLTFvT3FDdw?oc=5",
+   "summary": "Best high-yield savings interest rates today, Tuesday, December 1, 2026: Earn up to 4.4% APY Yahoo Finance",
+   "published": 1796122800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796123458,
+   "id": "4788361c5e84d6b1",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3e944a7f4ed9de1": {
+   "title": "Top CD rates today, Dec. 1, 2026: Lock in up to up to 5.10% - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUTNoVmtHX0w3dTQ1R2hadU82aHd1TXlfcWRlOG9aS0N5RGpPREJGbGJDUTFRUUF4WnpmUzNHRmlFc3V1Y0Nmbm91UmtycUZHMU5KLXMxWnk?oc=5",
+   "summary": "Top CD rates today, Dec. 1, 2026: Lock in up to up to 5.10% Fortune",
+   "published": 1796122860,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796123458,
+   "id": "a3e944a7f4ed9de1",
+   "score": 0.422,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
