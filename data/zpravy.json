@@ -1903,7 +1903,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a598946eb711f3b7": {
    "title": "Bitcoin Rebounds Above $60K as Binance's CZ Says Market May Be Nearing a Bottom - BigGo Finance",
@@ -4378,7 +4378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6c0aa2133a98b539": {
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -7713,7 +7713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d9a675f762422ff2": {
    "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months - Yahoo Finance",
@@ -8216,7 +8216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ad30bd50f287c1ea": {
    "title": "Nvidia Could Have a Record Year in 2027. That Doesn’t Mean NVDA Stock Will. - Barchart.com",
@@ -9469,7 +9469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ab8de3fa6a651a45": {
    "title": "Ethereum price on 30 Nov at 6:05 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -11041,7 +11041,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3375375caeea1245": {
    "title": "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
@@ -12887,7 +12887,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f7f8a13dea0ed373": {
    "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - The Globe and Mail",
@@ -13128,7 +13128,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3c249991a9f067f5": {
    "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com",
@@ -41367,7 +41367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6ced6e16b44fd216": {
    "title": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price - CryptoRank",
@@ -43065,6 +43065,160 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08a384c8dc41ab18": {
+   "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+   "link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+   "summary": "",
+   "published": 1796122007,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "08a384c8dc41ab18",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "548c221165da48f0": {
+   "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.",
+   "published": 1796121606,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "548c221165da48f0",
+   "score": 0.422,
+   "words": [
+    "loss",
+    "rebound",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5be25a936a548a67": {
+   "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2V2SnVfLU82Ui1kY3RkeGhqdy13WEk3NURVbVZleXZ4ZkxrWkJrajRlRmgwN1F4WG9fdWs2NV85SEhmZ1M0WGZwSmVDY3dCYTFQNGRMNXEtNXk1MHpRX01GUGZUMkw2dXJLMzBtVGdnTDYyREJIRzAzekRpMXFVYlVMWlVRNTdTOWgtaGlyc2lDdXc2MFBkUERSV3MxSGp0dlE?oc=5",
+   "summary": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning Yahoo Finance",
+   "published": 1796117353,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "5be25a936a548a67",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "870e1a67a41616a3": {
+   "title": "Ripple–Yapı Kredi Custody Deal: Can XRP Benefit? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTZSTVI2YXBPUFRJYXFtbWhXV25jUVZCaVlLUGxYUzVfT3l1UW1ranZLVjBsVlZ5ZnZwLWNJcGwyYmJwaXlRRzFyWk8zQ0lDWWNBMzRmUGM4WkxpVmJEdmsyQ0lGQnpUSF91SWJ3WEFBVFFvNUp4QXg2eWg2Q2FXa3FSUzVMMTlKdXUxdlNkZlV1OS1lRklsTkNDazBnLVJUZjZwQjUwM0hBaEpqUUFHaldPOUloS214N3Y2MHFpS0VOZmpt?oc=5",
+   "summary": "Ripple–Yapı Kredi Custody Deal: Can XRP Benefit? WEEX",
+   "published": 1796117867,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "870e1a67a41616a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "048b452bde6b977a": {
+   "title": "Binance Makes AI Expansion Move With Three New Spot and Margin Listings - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EZ1ZUelZrWmV5LWpadG5DWmNNTElRTUozU2t4emZoaWZhZ0VEbDNfMURXZm9IWDV4TkVkQjJTbEJkNWk0UGZubmkzVFlxS2lYblZFYmIySGQxV3N3akZGdF9YZXFZdG14NkdWRWFhRFBubDZM?oc=5",
+   "summary": "Binance Makes AI Expansion Move With Three New Spot and Margin Listings Kriptofoni",
+   "published": 1796112732,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "048b452bde6b977a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0aeea1ad7ed8e763": {
+   "title": "Cardano’s ADA Stays Below Trend Levels as Dijkstra Upgrade Nears - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByNVpHd3hISlluZEZKaDgxUzh0OU96ek55bk5xUnRJR0Zpem5UclhVaC11RjQ3YzQ2Y1NLSzNsUUlqaHJ4bFdHa3NEb3RCbWpuVFZOU3g4dS1PZw?oc=5",
+   "summary": "Cardano’s ADA Stays Below Trend Levels as Dijkstra Upgrade Nears www.tokenpost.com",
+   "published": 1796121982,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "0aeea1ad7ed8e763",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53fbacbb60623279": {
+   "title": "Uniswap (UNI) Gains 3.43% Amid Flat Crypto Market - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSUcycEl3SmpHNko3S1V5N1RLX3J5eHlZaU92MlJxbGt6ZDhJemtRTHhMTnBRUkRuelhrUGlZdWlJVzNMOXFfUTc0Y3UwcktSNm55QUVQeHFjZ29DRHp2VnljYXJFUm5lVjNMNG9neUo?oc=5",
+   "summary": "Uniswap (UNI) Gains 3.43% Amid Flat Crypto Market CoinMarketCap",
+   "published": 1796083560,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796122261,
+   "id": "53fbacbb60623279",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b6b58a53049b702": {
+   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPakZKWDFnRkIwdVZFUnNfYk1xUzdaQmhhcjJoWGx6d0k3ZVhyZk42WXE1TmRZMUFUUFRjdzlSWWR6NHJ6NHUtS1loeHVBU2hTYlBsTHVXV3NDYkpMa2I1MG9icWFjeHdzYTc3RVpCelVNWFdZNFlDbWdhRUxuSnpSUGg4RzB1MTQ5cko1OFFUYU1VU0JKaW4xRTFBSUlMSVBEQzcyMDB1RUVNUW1URE5zU0IxT3VMM0RHMG1ZOEpKZ0ZULVBxZFNmT3hVWkY4RmxSTXpHRjhCY0JiYWVrRnNtZDM2c01hazlhYV9PdHpCb2tMbEVOOWw0?oc=5",
+   "summary": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. The Motley Fool",
+   "published": 1796120102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796122261,
+   "id": "2b6b58a53049b702",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
