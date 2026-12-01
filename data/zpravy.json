@@ -21546,7 +21546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b86564cf69ff95c0": {
    "title": "AI Is Forcing Ethereum To Rethink Its Security Roadmap - Forbes",
@@ -22947,7 +22947,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3847a79514a0737d": {
    "title": "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China - Fox Business",
@@ -26293,7 +26293,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -26729,7 +26729,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "28eb724d4763a6e9": {
    "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Yahoo Finance Singapore",
@@ -27462,7 +27462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ce4be23dd27b4b64": {
    "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
@@ -27893,7 +27893,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -30207,7 +30207,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -32310,7 +32310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -32327,7 +32327,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f55eb7acfba99c10": {
    "title": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects - bloomingbit",
@@ -33360,7 +33360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "267d59c9e86d410b": {
    "title": "XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing",
@@ -34463,7 +34463,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -35755,7 +35755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3acd5d34d332f1fa": {
    "title": "Crypto Market Cap Falls 0.92% to $2.11 Trillion as Bitcoin Gains - www.tokenpost.com",
@@ -36594,7 +36594,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8301a80e084428ff": {
    "title": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade - Bloomberg.com",
@@ -36997,7 +36997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5c0083eb610e9e17": {
    "title": "Investigations into Trump-linked crypto firm ma... - Pluang",
@@ -37654,7 +37654,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a2bc6a1920ac9c98": {
    "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
@@ -38275,7 +38275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a14ab1fcae0b5b92": {
    "title": "Trump Media Completes $883.5 Million Note Repurchase With Bitcoin-Backed Financing - citybiz",
@@ -38368,7 +38368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8fe3fef9a91d98c5": {
    "title": "Cardano (ADA) trades above $0.150 with new EU c... - Pluang",
@@ -38549,6 +38549,347 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "2cb76ad8e6aa69bf": {
+   "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
+   "link": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
+   "summary": "EasyEquities said every payment provider must pass a test transaction before withdrawals can resume. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796110246,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "2cb76ad8e6aa69bf",
+   "score": -0.716,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a986ee2d2df2353": {
+   "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQel9DY2lvOW4zcmtyOURPQVBYdmdhZlNJWm9vV1VLUk5aSThuRDVlcnlQYWVxaVNXZ3Vfbzhkak9hYTZvcnV2czFmeVAwcXZ1Sl85aGlQdVN6anNEdVBkajZ0MVhvNTlTNUx4SEl3cFdMZUY5TXdyMWFlVS0yMzI0d3NHYUxDNzBKME5IRU1nVkJyUW5sc2NzVQ?oc=5",
+   "summary": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K CCN.com",
+   "published": 1796110469,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "3a986ee2d2df2353",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b7fa5df3d703745": {
+   "title": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRm1aazVtaVVkRkduczFnNjl6T0RWbmNXVlFwb3JhUGdBNnRqNnRUbjdQOXBCazFUUXFMWlV1TjFqcjRIUjhSaWhnZERYNVlpb3FvMkUxOWVvMURWSW1IVFhqUFNkd01NZ1FCVzFveXBzejU3UkpIU1ZQVVJRTjYtRlFjVjFGTTUxcFI0U01YeXdORzE5YkJydEVrVVFrVF9IVjlLWndUMFJMdmkyWDc3NERMVXJLNXowelBhcDZvaU85UFNOcVpjQ1J3T1pieTRnbEFSbi1feWNPWm9OUTAwTQ?oc=5",
+   "summary": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash TradingView",
+   "published": 1796108640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "6b7fa5df3d703745",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "20f16f1ca824997b": {
+   "title": "Ethereum USD (ETH-USD) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91TzMyTzV1UVJHLW9BbmgxVGZNNm9rdExERDdsOUxlb1ZnQ25PRlM5SUNsSHNEelUzb3B3XzdYQkVsTklidjY3X1Q0SkFmeDh0ekhhYy1qdlBYXzdrU3lkLXE1RmdlZw?oc=5",
+   "summary": "Ethereum USD (ETH-USD) stock price, news, quote and history Yahoo Finance Australia",
+   "published": 1796087445,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "20f16f1ca824997b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c871d21a0c9c70eb": {
+   "title": "Ethereum Foundation Researcher: Anthropic's Cryptographic Breakthrough Could Accelerate Blockchain Migration to Quantum… - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVVLUWR6ZXhjanptdEU3MExUZkJINHVxbDVBOUJtQVRydEhPZWFjLS05OXgxX2dkU3FnMTI5am1vZFVHeE1GckZLcnEwSy14cjEyVEVac1piS3ZlNWdQZ0d2eGVadnliSHNtSjZzS2haVEQ0bmwtT2xMZUliN05yV2tlR0JlYjBUdkdOelVycGx0QmtoRHUySFl0blRNZ3Rqb0tzRkpSa201cFU5QWJLeWthWDRWSFA4eGc2N3FB?oc=5",
+   "summary": "Ethereum Foundation Researcher: Anthropic's Cryptographic Breakthrough Could Accelerate Blockchain Migration to Quantum… 深潮TechFlow",
+   "published": 1796103783,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "c871d21a0c9c70eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "950aa2d7f1e3612a": {
+   "title": "ZEC news: Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFVKLVk3dm12QmZNdUVwOEN0M2U5ZkpETHRQMUVoblFzSERIRmVoNTZBQk4tajRPYU5mVmpQNXBZTVVDOEM2N2lxeGtpeFRIb1o1ZEVFX0xNTHFvOUlHdS1hakYwdzN0blNfUGFEbk82RENPN0F4eXpMaFZlRVFCeDVaQVdfT1JOa05GSzM2WVRwamFwV2ZYbURtU2M1OVJnUmxpY2h5aF9NWU4yWXlrNGl1Unp6dkxoQ1Y5Yw?oc=5",
+   "summary": "ZEC news: Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first CoinDesk",
+   "published": 1796103699,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "950aa2d7f1e3612a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "df65bf879ccf77b0": {
+   "title": "CryptoQuant finds $13.9 billion in Bitcoin outside cold storage - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0xwVURFbEROTkxmOUJiWTNLQlBDRC1iOEVGSWxWMThzY2d5eENLRVk1NTQ0N3EzUmNaZGh5cUFUeElZN2RISmdMV0U4WE55MUdRdHpoUW9RNUU5aGtiVWxtTmpER1VMOTNFd2Q2MEpBNkthR2xjV1NNZDlGZDBNQ0lZMWlsclFWZXBCMktlUjlCel8yYWM5MnJyZw?oc=5",
+   "summary": "CryptoQuant finds $13.9 billion in Bitcoin outside cold storage grafa.com",
+   "published": 1796104426,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "df65bf879ccf77b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad1e6a731b243759": {
+   "title": "CI Ethereum Series P (0P0001M330.TO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRDQ1eEcwUUZSdmFnQXA4UEQ1UXJGWGxfYW5ZWTFJbFViVk41eGdrRHdHbEM4M2NYbkRWVkZVY1hvdjBvVEw5RUp3bHc0T2o5dXQyT0JiWktFcXJuRmFCWi1rZXl3RC00bmwzNDVR?oc=5",
+   "summary": "CI Ethereum Series P (0P0001M330.TO) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796050890,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "ad1e6a731b243759",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2bef0e2b50734a78": {
+   "title": "Altcoins Shed $408 Billion in Two Months; Correction May Extend Through Year-End - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xVC03UWR5YzA5emxiS1BfWV8wQTl5V0twb2x1MlpZczk0M1NjS2pZNzFWUVdrcEM5MHV5cmU5azIwSFB2TUFCOVhHbDk4a2VPSzR6dA?oc=5",
+   "summary": "Altcoins Shed $408 Billion in Two Months; Correction May Extend Through Year-End bloomingbit",
+   "published": 1796108493,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "2bef0e2b50734a78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dbe90cb84e1760a": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796074882,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "5dbe90cb84e1760a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e86d53d23ee4dd4": {
+   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
+   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
+   "published": 1796025540,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "9e86d53d23ee4dd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0c6396e132623114": {
+   "title": "Ethereum Price Forecast: ETF Outflows Top $3B, Bitmine Buys 7,640 ETH - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVlhb3pGazZZMlhib1VfTFY3dEwwX2ozQnVrUWtQU2FsLWticC1oMjY2dkhGcEdGRU5xeGsyVTR2Rzl6NmFLT0pJaEdySXg1TnFBMGR5UmRoS1R6TU1NTGRoRWpVNnVtVGJYSFdGRnhOTTJFR1lSVDdDNzdLbDVpRHpVZUVERVNNWXVZeFR1UDQ2QQ?oc=5",
+   "summary": "Ethereum Price Forecast: ETF Outflows Top $3B, Bitmine Buys 7,640 ETH CoinGabbar",
+   "published": 1796110020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "0c6396e132623114",
+   "score": -0.358,
+   "words": [
+    "buys",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0c05bf6ba3c8f88c": {
+   "title": "NEAR Protocol Price Prediction: Is $3.43 the Next Breakout Test? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVhaUDdER3Zvb0tuYWRxaXd0RGZYNFFDNVdLdkdRSWtfaFc0TktzRVpfMkhMaFRmRzhqeWdlQTh5eGZxbjdrNnpsNUdtMVBodDJJYzdvUWRWaGxXWExiZHo4aFgtZ29pMlBMeGRuR1ZyVU1ob3A4M01HOEJTbnZ6SHFBMm9WYmdK?oc=5",
+   "summary": "NEAR Protocol Price Prediction: Is $3.43 the Next Breakout Test? CoinGabbar",
+   "published": 1796107140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "0c05bf6ba3c8f88c",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "781a6493f6bc9e2c": {
+   "title": "Cardano Price Forecast: MiCA tool and derivatives metrics lift sentiment as rebound holds - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ2w1WHZBaGNubmt4Sk5zY0ZFWWhwQTVldW44TTNuVU5rZXNmQ2RjbTNEaGlnODRHWmxxZTZ3RG9PdFZNSnhOQ1lBU3UtZUxPODgySTNMWk5LVFFsXzZ6MFA5amFJa1A2ejRrM0czd0dYOXdramk1UFFZcjRTQTJPYzdDT0NyN0YzTWhJWUp3U2M3VVBVY2dhVzEzcmphSEVLMTRFWVEzNXRnWVZvUngxVVU0akE0ZnlseHpWZTcyUS1SMjlRZERxRTEyV0xNRm1vT200dFJzRlNXVlR3R0ZJaHpyWjFKWllkaHNVY1V1WQ?oc=5",
+   "summary": "Cardano Price Forecast: MiCA tool and derivatives metrics lift sentiment as rebound holds www.tmgm.com",
+   "published": 1796110201,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "781a6493f6bc9e2c",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "43aba0b8097901c5": {
+   "title": "Cardano’s ADA rose 4.08% to about $0.15 but rem... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlvV0xfeGM3RFczQTI4MVlKQThNdHdGdS1tZTVmZnFoRmJNWVdlaHU1WmJ5d3ZfeV9QMVNCVjBuVGpKVldhMFRXdWZPbmFhekxYQzMtZ2YzcFExZzBuU1VBNjZubzF0MExWUmtSTVVMQlUzUGZaNEhyQXozN05wVFc0XzI0NmsxaF9GUw?oc=5",
+   "summary": "Cardano’s ADA rose 4.08% to about $0.15 but rem... Pluang",
+   "published": 1796110509,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "43aba0b8097901c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1137dc478959afcc": {
+   "title": "Cardano (ADA) forecast to hit $20 per coin in c... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX0tZakRKSElmenBCczNtclZtamZFYkxpSFRKTFlDR1I3OUZxRDBoY2Fka0lJeXVwVUlCS1h0Rk1BdzFjTGNOYzVWS051NnVlLWhTN3hRYUJHNFRiZmpPRE1fWUJNMHc2RkRoSWlFeWJHLTd2VHhiRk9RTmVZUThmd3QxOFlUeGh1?oc=5",
+   "summary": "Cardano (ADA) forecast to hit $20 per coin in c... Pluang",
+   "published": 1796086345,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796110858,
+   "id": "1137dc478959afcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caf0b443eb8d4239": {
+   "title": "Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0ZCUk9HS2RDaFFrLW5zMGYyWmNSZU93NVdaRlpidjdkbWxFNnpNUU13aUVLLUhBRUFxY0FaQUw0d3JpanJiZFVpZ3E4WUkwS3dydHRhWGNlTkNia0ljMDVocWNOQVc1SnJPc1ZKaXF2ZU54dEw3U20zS0pYMVdXdnFaM0NDMDV4UG5MeHl2NUNFcUg4Mi1Gby13?oc=5",
+   "summary": "Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming Yahoo Finance",
+   "published": 1796085000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796110858,
+   "id": "caf0b443eb8d4239",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1524bd9ea1c03cc": {
+   "title": "EURUSD: Euro Sinks to 20-Month Low as Dollar Strength and Fiscal Woes Weigh - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0hCSnM1VW1WbDRGUnhQMTFPYXpHcEtXTzFabjZNRU9XYVBXY0FLN1dNNmVURlB0SmtxZENlMklxTm1DVllmdWw4UVVFVEZCckdnV096RWVpdHQzSk01U09mRjRBR2hoQ1VSTWRoYTRPWVhWWmlTcWJNckdNVGl6TUdJNGl6NWYweXNua052MXlqUDFKUmlQZHlmSnRDUTY4SVJYN2xMWUc2Y25Uc1hMdjFBRER4THFKQzJqY29iYkV3akVjcXdHazdsSzctYVpYcFE?oc=5",
+   "summary": "EURUSD: Euro Sinks to 20-Month Low as Dollar Strength and Fiscal Woes Weigh TradingView",
+   "published": 1796108820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796110858,
+   "id": "c1524bd9ea1c03cc",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
