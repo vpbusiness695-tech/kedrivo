@@ -1061,25 +1061,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ffc9529500e12798": {
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "summary": "“Retirement is a financial status, not an age.”",
-   "published": 1795967100,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "ffc9529500e12798",
-   "score": -0.149,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f929ba246486546c": {
    "title": "Bitcoin steadies above $60k but set for deep November losses",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
@@ -5659,23 +5640,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "5966b9cb519c7e20": {
-   "title": "How the Fed Sets Rates: EFFR, IORB, ON RRP and SOFR - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWV8zYXM2TE1EMzRlUk5DNkZfekFPbU5BdGoyUnhFZWRQUy1rYzk4NDFyQV85Si1uYzFtekxFX3lObDh5RVpfT3Z5STZ0ZGZmWU5ma0JFMmM2aFVMOTczY1RRcTdKM1JqOEdtRG5VTTN5UlpCTmp2d2pYUWxqWTBqaVNFTFVCMU5hTUhEM2g5bjRrTGc?oc=5",
-   "summary": "How the Fed Sets Rates: EFFR, IORB, ON RRP and SOFR MLQ.ai",
-   "published": 1795967309,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "5966b9cb519c7e20",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "7acec7b8ff9e344c": {
@@ -12839,7 +12803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2874b2218af6a7a0": {
    "title": "DeepSigma Files Form D for Token Offering Targeting Accredited U.S. Investors - TradingView",
@@ -13276,7 +13240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1e9d3bce9686f129": {
    "title": "Could Solana’s Market Value Pass XRP’s by 2030? - 24/7 Wall St.",
@@ -22842,7 +22806,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "38502b77cabbd657": {
    "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
@@ -29987,7 +29951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "27d732ac7af08535": {
    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
@@ -46638,7 +46602,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b8002d2021b3a97": {
    "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
@@ -49779,7 +49743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "7d94495fac162267": {
    "title": "Bitget Wallet integrates Solana trading rewards program into mobile app - Cryptonews.net",
@@ -51531,7 +51495,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e244a57a3b2a5f41": {
    "title": "What Anthropic’s quantum research means for crypto - Coinbase",
@@ -52624,7 +52588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e9b1536e3b164e32": {
    "title": "Crypto Today: Short-term rebound in focus for Bitcoin, Ethereum and XRP - www.tmgm.com",
@@ -52880,6 +52844,236 @@
    "id": "d11e597c783a52c4",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be88f2cee5a2ba6b": {
+   "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+   "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+   "summary": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
+   "published": 1796139842,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "be88f2cee5a2ba6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c0a9991caf7b5f0": {
+   "title": "Cerebras Shares Jump 27.5% After NVIDIA Partnership",
+   "link": "https://thedefiant.io/frontier/markets/cerebras-shares-jump-27-5-after-nvidia-partnership",
+   "summary": "The stock far outpaced a semiconductor benchmark in morning trading but remained about 31% below its $185 IPO price.",
+   "published": 1796140122,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "7c0a9991caf7b5f0",
+   "score": 0.716,
+   "words": [
+    "jump",
+    "partnership"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba93114727dcd3dc": {
+   "title": "Morpho Midnight Lets Borrowers Back One Loan With a Basket",
+   "link": "https://thedefiant.io/news/defi/morpho-midnight-lets-borrowers-back-one-loan-with-a-basket",
+   "summary": "Borrowers can pledge up to 16 assets for one fixed-rate loan. Lenders take on exposure to every collateral asset the market allows.",
+   "published": 1796139855,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "ba93114727dcd3dc",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83d077bb827f99d3": {
+   "title": "Official Trump Memecoin Jumps 40%, Outpacing Bitcoin",
+   "link": "https://thedefiant.io/news/markets/official-trump-memecoin-jumps-40-outpacing-bitcoin",
+   "summary": "Trading volume rose by about half, but the memecoin was still down 44% over 30 days.",
+   "published": 1796139796,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "83d077bb827f99d3",
+   "score": 0.401,
+   "words": [
+    "down",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e7d819f0c474877": {
+   "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+   "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+   "summary": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
+   "published": 1796139900,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796140253,
+   "id": "7e7d819f0c474877",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65ee98d695dad983": {
+   "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN0k1RkloQWVicUJQNDVVdHk0SjBMbmEzQjhRbWxGX3p0b3gxOW5yTW43Q001N1I1YmtJV1pEYnk3TmJDeFBYT1NsTXA2S1kwYjBhVHRHaUo4ZlZ5MzRwb1A0ZWpwRnlXXzN3VGRnWnQ3ZEU5MmJRYjc5bEliX1BNZ2c4cEFZc1RfbW12M3BnaEJyVWdnYzZzelh0X3hsUjdyeXVvb0xxY2VJbTZremVQQlFRaUZoMlV0V3QtYUdVRTB1b1RlQmxN?oc=5",
+   "summary": "Bitcoin's bear market is now the longest ever — and by far the shallowest Yahoo Finance",
+   "published": 1796139663,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "65ee98d695dad983",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70f5d8da50b9a01a": {
+   "title": "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGxSSnpxcmtoU0hCRTdScFJGLVYyaE5XTXA5YzdYd05rTmhYbDE5OW9xWXoxbm55RVpXTmhwVUpaSGpwTTFBdVV4cG9JdWJzcWR1Z3RXbzgwXzEzMk9wVlhWUmEtdTNoLUNZSDJ1YUFPWkFPLTRNTlpDQ2lrOEhrNGJYOGxhakVSREVDZS1ZLU9rT1JXNmZJcjJ1TVdFUEU?oc=5",
+   "summary": "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” Yahoo Finance",
+   "published": 1796135609,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "70f5d8da50b9a01a",
+   "score": 0.96,
+   "words": [
+    "rebounds",
+    "soars"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a860dc58b7811881": {
+   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xdTdqTGM4aGsxVllzcW9Nb05ucGdBZDU3RHBpV1ZDcjdzYVl1dWVIMWVnMHdYRFpoT2FYUkZrMDZERzY2ay0xLWdCVVNBa3p6MllnRUh2a0N2UXplSmRRQU5pbzdLVEhjMDZKS21OWUFJdUtRal93?oc=5",
+   "summary": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 Bitcoin Magazine",
+   "published": 1796139773,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "a860dc58b7811881",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5f3e781cf8c92567": {
+   "title": "Trump-Backed World Liberty Financial Offloads $8.4M in ETH, SOL to Bolster USD1 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NbFRvb2dNb3NHNlROcWEyWHM0U295X1ltNy0zclY5ZlBuUDdRdDJaX3NXOGJIX01sNWhpemQ1d213aE5jNWl4bVJHUHhSbUhVT2E2b3ItWmc0YjNEX2ZNOUl5QXpxRzAzSllnY3lPTy1jWjl6Unc?oc=5",
+   "summary": "Trump-Backed World Liberty Financial Offloads $8.4M in ETH, SOL to Bolster USD1 BigGo Finance",
+   "published": 1796111760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796140253,
+   "id": "5f3e781cf8c92567",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cea8efd5934663be": {
+   "title": "Khanna stock trading scrutiny complicates 2028 prospects - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlNzWV90dkZhb1RNYUZiMkNINWF0VDc2cV81bm5ZTWRHQVpUTkZMZ3BPQlIyRWFacl9Tck5QRTRocU9VWWZuZ1VHakswbW5lTmo4ZmxzWlI5eXg5R3Q4LVdHallDQW01R3k3YjZGUXFzc1dIaVZFSkQ1WU9qeEY2MF9pU0F1ZmxhWVI3TQ?oc=5",
+   "summary": "Khanna stock trading scrutiny complicates 2028 prospects The Hill",
+   "published": 1796081580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140253,
+   "id": "cea8efd5934663be",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a70d5492b4b3faac": {
+   "title": "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZTRraFZ0WlJJQ2tCb3VZbUNwd29wdDVHNko4eFRBejJQTy1UbV85My00S0h2bnRzeHRHS3k3RFFaY2RHTnJpZzhIdnhDZTN5dEdRRzFwV1BXd0YxYWFicWF6aGxCOXBFazdRNy1Hai1VbHNLY0g2TEpzOTFKRGFJOFZfSVRVZnc5LUFNd1Z2bWZfYmdMbHMzdXZHNGV1RnhYTmdfMV9Vazh2YUxkSVkzdlEtZ1Q3MHkwLUVWcm5pR3F0YjJCYjZXaXpWQTQ2Q193S2ZOdHRWeFVTZWpLOEdWMUJJOGlKaDd0OWVWOEJHMS1wczBFUjhsN0Vzd2hSQVRBT0R4aERNdWVXc2tUNmVQbURBLVdETVhyb0R3LQ?oc=5",
+   "summary": "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9 24/7 Wall St.",
+   "published": 1796140020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796140253,
+   "id": "a70d5492b4b3faac",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3fa66f0b8c9953a2": {
+   "title": "Job openings rose in October to highest level in more than two years",
+   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "published": 1796139307,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796140253,
+   "id": "3fa66f0b8c9953a2",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
