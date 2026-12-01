@@ -11807,7 +11807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "27dda25fa006eb0c": {
    "title": "Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - TradingView",
@@ -15762,7 +15762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c72851763c6652ea": {
    "title": "XRP Ledger lending protocol clears validator vote threshold - grafa.com",
@@ -26293,7 +26293,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27893,7 +27893,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -30207,7 +30207,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -30393,7 +30393,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d70aad8e78c23e0e": {
    "title": "US Senate Agriculture Committee Advances 2 CFTC Nominees, Sending Picks to Full Senate - bloomingbit",
@@ -32310,7 +32310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -32327,7 +32327,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f55eb7acfba99c10": {
    "title": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects - bloomingbit",
@@ -34463,7 +34463,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -34965,7 +34965,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bdac88e01f0a9fb1": {
    "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
@@ -37071,7 +37071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7d0c09f0164177ae": {
    "title": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 - Moomoo",
@@ -37488,6 +37488,268 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "e26b689560f25015": {
+   "title": "Aave Raises EtherFi’s WETH Cap, but Liquidity Lags",
+   "link": "https://thedefiant.io/news/defi/aave-raises-etherfi-s-weth-cap-but-liquidity-lags",
+   "summary": "The shared pool could cover about 31% of the EtherFi market’s unused borrowing room at a Dec. 1 reading.",
+   "published": 1796107315,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "e26b689560f25015",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bc01f523ca5440a": {
+   "title": "Liquid Hack Funds Enter Mixers; 290 BTC Remains Unspent",
+   "link": "https://thedefiant.io/news/hacks/liquid-hack-funds-enter-mixers-290-btc-remains-unspent",
+   "summary": "SideSwap says 288.5 BTC entered Wasabi-style coinjoins. Bitcoin records show a separate 290.03 BTC remains unspent and can be traced directly to the September hack.",
+   "published": 1796107301,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "6bc01f523ca5440a",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c44368d7bc5402fb": {
+   "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDlZTlZfVW5CejFSUWxxa0JoN0dHM2lucGtIa1RJMjFsS01uLUt2eTBSdzZzOGxndGEyQW1mMDBINXphY1N1Q05aMU1CVjJSTzdkc2tOZFNGMUJISFFlQ0FQR01nY2drMTdIbTIzQzh4VjdXUXYxUFBJd2RCOHE1MXlxT2xueER6bTlEejJ3bzlNZFlCelpPcFR4X3lrNlRhTjlmMWtNTE5NTXlfTWdJNk1jZS1zV2cwdV8yRHJndHFkTzJDb09r?oc=5",
+   "summary": "Bitcoin rises above $60k after falling on Anthropic cryptography fears Investing.com",
+   "published": 1796105003,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "c44368d7bc5402fb",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9082872524ab12f3": {
+   "title": "CoinDesk’s Money Reimagined - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tQUowSV9ITnVnMFBZTWxObDc3cFJWd2hBZEhnZ1o0ZEx0UHNOU1N1WmVzT2hWemZBTlBzT1RYWkZlWVRqMjhCMHdQTUJuT3RleUsxTU94RnpLRU41RHk2NzVqeGs0SlpyRDNQVlpzNUYtdDlLMHFj?oc=5",
+   "summary": "CoinDesk’s Money Reimagined CoinDesk",
+   "published": 1796099940,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "9082872524ab12f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "596ba6da56c5662e": {
+   "title": "Gato The Cat Price, GATO Price, Live Charts, and Marketcap - Coinbase Argentina - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFdwQmVNLTBaZ094Y0stR1BUQVdRaEFmSWc3YW54XzFTMzJpbzdZR0NZUHB1c0F1Nms4bUVKUVZCdl9FelpzN2ZJYXJuRVphazFQTTJKZjR4c2c4ZnU5NkUwei16VGZZWDJSSUhPSFJoMXlxYkkwTmhwQ1REa1pSZ0xYMy1pSU9OVVFieVphaDBhM09MbnlhQnZITHl6OUZvaVp3?oc=5",
+   "summary": "Gato The Cat Price, GATO Price, Live Charts, and Marketcap - Coinbase Argentina Coinbase",
+   "published": 1796103290,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "596ba6da56c5662e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4cebdc5c47e9ca8e": {
+   "title": "SOL holds gains as upward price move is confirmed - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmRIcmRIUklEcmNINlIxOXN0VzV1VE5KQ0gtRDBjSFQtWTlpYmFUb2tjWFBHY2VpRzVaWXFlbldQcG1EdzBNcVdPR2paclVXTWVwMTRCT3I1MEhLcmwyR094QzdNcjVCZ0VycHhJd3c1RmplcHE4Ny12czg5akFxaFdwUTM4ZTF4emsxODJONEFSWnItUldKYkdPRXlhQQ?oc=5",
+   "summary": "SOL holds gains as upward price move is confirmed Traders Union",
+   "published": 1796107229,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "4cebdc5c47e9ca8e",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cf4f425f5d8284b": {
+   "title": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV1NGNWtLbjNQUTBTVFQ3TE9CbHQySmpoTnhuZ3NfSjZfZXlLc2lWWTN3REpnTXVSMEJiOXFaMEN0WWhtblh1QXUycGo1TzZoZUNzejhXRFRmTWdoS0lQRUNFQTRHZ1pPT3hNbGhzdG5rRzhJRW5EZXdDZ1RlazlZakxjemJQU3FiQVVoWHpTOU1xUHhkbS15MlFTcnNuOVpMVXM5OU01bTJqRWhnLU1Lb3NpN3ZVcnlBZG8yR01sbmlnMFEzVUFWZFgyY0E4bFBESU9XQUVn?oc=5",
+   "summary": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price TradingView",
+   "published": 1796030935,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "8cf4f425f5d8284b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2636292af4aa33c1": {
+   "title": "Binance Wallet Plans $1M in Rewards for Tokenized Asset Vaults - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95NWFTckt1M21KbEU4dFVIcGE4enItUHZxS0tTY1VFQksyS1prMzhDSUFFZFpwT1gxbTBoa2VWSl9lTUxCdThYd2FjWTdaUjVjZjVycW83dw?oc=5",
+   "summary": "Binance Wallet Plans $1M in Rewards for Tokenized Asset Vaults Cryptonews.net",
+   "published": 1796103153,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "2636292af4aa33c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddee7613cfa21a2d": {
+   "title": "Celestica Tokenized Stock (Ondo) Price Today | CLSon to ZAR Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XWDAtQzFfdGNzakJmalBUMVN1elcyZ0FQTFduMEFmYkpuWHJfNzlCZkJ5RC1uUjdKNWt0akFtLThUSjhMNml0VzdLZEp1YVlMbGNsVGUzcVFYRjFldUcwUm9WQ2l6TVpsYTNsb3pwTDloWjZM?oc=5",
+   "summary": "Celestica Tokenized Stock (Ondo) Price Today | CLSon to ZAR Live Price, Market Cap & Chart Binance",
+   "published": 1796045760,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "ddee7613cfa21a2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a2bc6a1920ac9c98": {
+   "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqT2lyc091Q2t0SVdBMy1NdS05dXBDZXl3VUo2d1dodXVpLWVhUGxRS3hfWno4bGJoVXVaLWJLR2lYZi1fbVJqbmc4RVBFU3o2RWg4Uy1aTmxvdXgwbFJyN19NWnlUOTBCT0M5eDUxOFpNTFl6aENjMQ?oc=5",
+   "summary": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears CoinGabbar",
+   "published": 1796099400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "a2bc6a1920ac9c98",
+   "score": -0.996,
+   "words": [
+    "crash",
+    "drop",
+    "liquidation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2685e2bff9846f93": {
+   "title": "LayerZero Price Prediction: Can the $1.042 Support Level Hold Today? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnllOF9JNEg3bS0yUEttTFB3ZEFzVkFNei1xbFRVd19nQjJFX3RtbTV1N1dqbW4yUjRfYVE5TGV5NjJUVGd4bUstZVVabVZ6X1dqRjJGejM5MEtmR2pVejY2dVlvYjVXOFp3NXdZOEpma3pUQWJzOEM5SVV6UXhFVGpR?oc=5",
+   "summary": "LayerZero Price Prediction: Can the $1.042 Support Level Hold Today? CoinGabbar",
+   "published": 1796043420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "2685e2bff9846f93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c81980466d833370": {
+   "title": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3dTQlNMS0RyeUFuVkw1d1ZGTDFHdWVLWHJseDctQWozRG5pOG41MVRzRDVJYTFoRHJPV1psbnVzUEpPRXFwVXJ4UmVMaGFXb0hqQVY4eXhkdUt0Q1pfeDlHcW5mdnBrUUdXcEhTdjJBR1dxZXF6dmFEN2p3ZktCZ01WdHNWY21QNEZpSVZ5T3hoc1BO?oc=5",
+   "summary": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? Coin Edition",
+   "published": 1796107207,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796107854,
+   "id": "c81980466d833370",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8be3a85512efab8c": {
+   "title": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVdldktvb2F5WnF3VTNwT2VhNE00OHJ5dW4yMTdySlpzb0xfUjJhTGpBampxY3U4UTlqa2tGYWlsSDJSSUhraktqaDRYQy10c2RrWWg2YXVxaDhBbC1uZkVmMWFTWHdybnlSUDM2NklxYURNSUF0WkxPZ1g3Zk8ySTdqZ1RmR1FwQ05iMjRRdlFZTE1QV2JRZmUwZ09JZlZaZENjRkZfa0pIN3M2OXY0ZzNFYTZ0RW42M0JRbjRCVQ?oc=5",
+   "summary": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? Bitcoin News",
+   "published": 1796095800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796107854,
+   "id": "8be3a85512efab8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34b26b0c03f461ec": {
+   "title": "Today's High-Yield Savings Rates for November 30, 2026: Up to 5.00% - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjFERmZEQTBqLUJlVnRPUEtScUxVR0FlRGpmN1gwSm9CX3pFNWZMLThzRUVEZGN5SUJ6aGd4NFpraE43S2pQVWNKNFJYS2FjbzV3WlE3TmZ0Skc3dWduVXBTSFRWU0dBaWE1WDdoT1hYai1XdGk1ZjFmbzVDZmFNZlB1T1NPWXJFVkI2TDhGY0ZmVkpoLXFSNFR3?oc=5",
+   "summary": "Today's High-Yield Savings Rates for November 30, 2026: Up to 5.00% WSJ",
+   "published": 1796032800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796107854,
+   "id": "34b26b0c03f461ec",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
