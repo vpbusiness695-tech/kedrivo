@@ -9729,7 +9729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9c1fde5b9de9ced7": {
    "title": "Russia’s Central Bank Suspends Crypto Purchases for Some Nonresidents - www.tokenpost.com",
@@ -13128,7 +13128,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3c249991a9f067f5": {
    "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com",
@@ -15043,7 +15043,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -19435,7 +19435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -21554,7 +21554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -23335,7 +23335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23958,7 +23958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25327,7 +25327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -26205,7 +26205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26585,7 +26585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "eaa174026143c10c": {
    "title": "Avalanche targets institutional finance with to... - Pluang",
@@ -27326,7 +27326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28782,7 +28782,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -28992,7 +28992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "588582f22413db11": {
    "title": "Tesla's Bitcoin holding loses 98% of last quarter's gain - Yahoo Finance Singapore",
@@ -29566,7 +29566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -31014,7 +31014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "b2a1e56dcd31ce17": {
    "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31976,7 +31976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "30f8e497af2b3058": {
    "title": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin",
@@ -33069,7 +33069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "8b86051c79ed5ac5": {
    "title": "Binance’s GTA Surprise: New Tokenized Asset Goes Live Today - Kriptofoni",
@@ -33691,7 +33691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "7ddb10edabab677e": {
    "title": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms - CoinCodex",
@@ -34054,7 +34054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "cf66319620699d04": {
    "title": "XRP Ledger AI Agent Payments Top 16.4 Million as Services Pass 5,500 - Bitcoin News",
@@ -35053,7 +35053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "ebdbaa1e3e259ce5": {
    "title": "Cardano Price Today: ADA to IDR = Rp2,786 - Pluang",
@@ -35244,7 +35244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "4f0d7898425a945c": {
    "title": "XRP futures overheating cools as short-term speculation and leverage ease - 디지털투데이",
@@ -35706,7 +35706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -36395,7 +36395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "9151648a1e1fad32": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -38050,7 +38050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "f9677bdb4f82a33d": {
    "title": "Top Altcoins Price Forecast: Bullish recovery signals for Ripple, Cardano and Solana - www.tmgm.com",
@@ -38283,7 +38283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -40935,7 +40935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -42406,7 +42406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b93a2f17569346ae": {
    "title": "A fake warrant, a real sheriff’s number and a $7,500 trip to a Bitcoin kiosk - WMAR 2 News Baltimore",
@@ -42487,7 +42487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43618,6 +43618,350 @@
    "score": 0.422,
    "words": [
     "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f72c307e53bb24d6": {
+   "title": "Japan Plans to Keep Crypto ETFs Out of NISA: Nikkei",
+   "link": "https://thedefiant.io/converge/regulation/japan-plans-to-keep-crypto-etfs-out-of-nisa-nikkei",
+   "summary": "Japan is targeting 2028 for crypto ETFs, Nikkei reports, but retail investors would have to buy them outside the country’s tax-free investment accounts.",
+   "published": 1796123716,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "f72c307e53bb24d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca8ebf90b47abebd": {
+   "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+   "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+   "summary": "Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
+   "published": 1796123460,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796124060,
+   "id": "ca8ebf90b47abebd",
+   "score": -0.762,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "361d6c91162b5880": {
+   "title": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDV4Z0FLVVRVSXRmbzhYV1I1MnRIUk1LbTNEc1lMQWNLZ2d5ZWxqUmxreFQwcmJNbVhLakY0aE5wN1Q3NU9ZQ2pONWNvUmdJeXVGcHdhX05oTnF2dUxXUWxmX1BqNWNuUFVnd1NYSU10MXVLS29RR2lScEc2eThZbWFPczkxRk8xYmc?oc=5",
+   "summary": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown Barron's",
+   "published": 1796123460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "361d6c91162b5880",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9d25ab21db4c394": {
+   "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE5WbW1odmYwNnFsaUxHU1hhNl9MenRlLUtqb09QWHgwYlhsVURTLWNvaGV5WTlMcldfQTNLdXpGeTZHVU9mMllNZHRaT3BaYVdiUmtVb0paVEZXZ3FSVkRQbzVpbS10OHN4b0tBTWpFblJtMmpiN2pwOEdMUFRMNm5XcUhpeUY0QWFzQ2hsOUZiRzVyckdxTHJsSQ?oc=5",
+   "summary": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key Yahoo Finance",
+   "published": 1796104920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "e9d25ab21db4c394",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc614d425c957a86": {
+   "title": "Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzJqWDdrYmhSXzFkRXVtUzRPN2pXY2paUUhfNVFOdHFrQzByNGdyNUlMM2l4Rk90Sy1RWkYyeW5WLTljQk41RlktdGlkRm1YNllnSmwyLW1CRVJUYlhxYktNbTJXRFp3WjY4bFZlUDJOSGtzTWFSc3Zoa1ctNmtka1ppYmNxWng3dndYVm1iOWJtTURxQmRtYWM2c3FjVm1tdllUSF81bjNpcFJJdlpjZy1CZlN3VFE?oc=5",
+   "summary": "Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 unchainedcrypto.com",
+   "published": 1796122800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "fc614d425c957a86",
+   "score": -0.149,
+   "words": [
+    "drop",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0af2b12eee130d3e": {
+   "title": "Trump Media Clears $883.5M Debt With $450M Bitcoin-Backed Loan - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDExWDFFVXNhMkhhS01hVmlMVUpjT2V4NFZyN3Z1WWpLT0UyUXZrOGNuV1RRZXNNZGItMTRSbF9laWNUWlVyTWhyLXBxTHZsc19MbDZWVXJoZFZmaG9yUURXZ0s1bVZnSDJFNmF4bmFITWdBc0FSWWFJU0l0VXdJclJtMEVRVW4ycmk5V2ZwOC1fd9IBlwFBVV95cUxOVUkxOG1zaF9zaXM3TmZJay15SWVMS282MUJJU0VYejk4UmhMYXhTeWROdmNQSzU5Ymo4M252dTAzRkV3cmVNWVdZNm1aRkluUjVlZmN0eFVwX0k1S1lDU1IzaGtuOHZFci1YODlIQkl5U3Z2ZlNVZlpvZHJGZHUwZVQ0VjFPVF9FSEJVcVQ2MVpEWlBSVDVn?oc=5",
+   "summary": "Trump Media Clears $883.5M Debt With $450M Bitcoin-Backed Loan Coinpedia",
+   "published": 1796113974,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "0af2b12eee130d3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "56a596fb96279b35": {
+   "title": "USDD Launches 1% Stability Fee Promo for ETH & WBTC Vaults and Debuts New wstETH Vault - markets.businessinsider.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeC1rRUhqUkN6RUhSejBQQUZuNWszR1JTZzZDcWx1WkZHaFVYR0pGYjZUaC1kZ211WUpMaVNoX2l2bUdMMkFZVUx2X09XLXh3VW43Q2VEdFhaRUQyYVFFN1dNQi1aMmVDRm1YVTVVV3UydS1MYUdRRjl3Ulo3Q19pU19WcWlfQjR0MU50UGlqWGtoVlNMZHFXWnNFMlY2MWg5T0tfMDJGdFlaSG5ycm5xTW1fS256ZU9RNFNuUDQ4dGVja0NBaE9xckRJSGpEU2RlVVFBZ2llMGZLUQ?oc=5",
+   "summary": "USDD Launches 1% Stability Fee Promo for ETH & WBTC Vaults and Debuts New wstETH Vault markets.businessinsider.com",
+   "published": 1796123947,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "56a596fb96279b35",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e91ef1e81f562bfe": {
+   "title": "XRP price at Dec 1, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXE5UTFEMlNsYmZZSHFZemx1UHlrZS02WDBJWHgyZThmNXdxVHJKSXoydGlxUzBmMTFLZnNOWnhvMHBBX1l5NnpDQ3FJX3lpRzd0alZlS3dWRlpkVGJlSVV1RHcwQlVBVFdRb3M5MzJCeGdEMWlVZUV5ZllmbF9fcEs3RWR1MzNzSk9PREFQN1hsZkNBN3g5NGJrU3BwbENQczJ1dllLTE40bHFD?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 7am EST Crypto Prediction Market Robinhood",
+   "published": 1796123798,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "e91ef1e81f562bfe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 25
+  },
+  "ec3724ba1d8c02e9": {
+   "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XWGlKaEpUdkxVZTJ6d3B6cWlmWXpKdVR3clhXZVRWTE9rQnhtNTVQVV9Bc2tUSG5HZnRxMUxnNTJFeEFVa0lYcHFFeUtodDZJdUVNTUJQdmxwR2p5Y3JvV2NZbjEtYTFUdjllWlRn?oc=5",
+   "summary": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 BeInCrypto",
+   "published": 1796117353,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "ec3724ba1d8c02e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd8f56ce7c9040e5": {
+   "title": "Janction Price Prediction: Is Spot Demand Missing for JCT Now? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGQ4V25uV2swZkY2ckh2VDViaE9fVXZHcHZrNlc3SHBxaE4wUWxCaVl3UFhwQUMtMmV0QjkzZGhBQkxBcVNMRTBqOUt6VXY3VGx0TTdhWXFhMjA3SG43ZmFNSzZ1QzRSRWZGZlZaRllPNng4WFF4OGNGeUx1dzM2NkN3aXV5MF9NOERZMWVR?oc=5",
+   "summary": "Janction Price Prediction: Is Spot Demand Missing for JCT Now? CoinGabbar",
+   "published": 1796122980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "bd8f56ce7c9040e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1aca5d814598e390": {
+   "title": "Cardano (ADA/USDT) – Trading Setup & Price Prediction 📊 Market Analysis | Entry, Support & Resista - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCTWxQTWQ3WkdPWmxLZnVTODRIVllaWVc0Mk5veWdMSHFwSlR1Q3Etc2xBdGxzelZpSm1QNFVjQXUwMXBUYnJPbm1DR0prQzN4dWRnOGxWcUdENG8tVWZaMmdKUWo?oc=5",
+   "summary": "Cardano (ADA/USDT) – Trading Setup & Price Prediction 📊 Market Analysis | Entry, Support & Resista Binance",
+   "published": 1796086548,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796124060,
+   "id": "1aca5d814598e390",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c4b67b43b17bdaf": {
+   "title": "WisdomTree Gains FCA Crypto-Asset Registration Approval in UK - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xeXh2eGNCZDdpa1ZPWTVydEtfSE1lanFFYTNDZ3c2UzNaMktyTGxiSU5sZGE4SldaQi1xVVptcjU5dndTWFlaZHcwaWFYMHJxaFpHdw?oc=5",
+   "summary": "WisdomTree Gains FCA Crypto-Asset Registration Approval in UK bloomingbit",
+   "published": 1796123692,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796124060,
+   "id": "2c4b67b43b17bdaf",
+   "score": 0.874,
+   "words": [
+    "approval",
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44beaa2589745ab4": {
+   "title": "Prediction Market Ban for US Officials: Crow-Levin Bill - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDRvWXU2Y19FTWk2bUtrUFE5NjBYekFUSGNTSlc5YmFnRUdPeGpqLTNmM1N1d2s2NkQ0R3VvbW5hWXIwTW9VLVpuQ0lJRlhKV0FwQlZYN3VmdkhkTmFEQ1ZvODJJcXQxV0Jxc19IQzZpRjh0djh5ZHA2WXVreHFnUXJtVkdmanRxVnAySFJSZ0JJSG45RGk0eXM4S1VCVTNhWWpETkQwUXdGMmY2Tkg3WkhDY0pzbkdtcDJOWURzN3ZtUXc?oc=5",
+   "summary": "Prediction Market Ban for US Officials: Crow-Levin Bill Bitcoin Foundation",
+   "published": 1796113533,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796124060,
+   "id": "44beaa2589745ab4",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1372d951a03c38a8": {
+   "title": "Japan Plans to Keep Crypto ETFs Out of NISA: Nikkei - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEJGUXlQOU9Dd3NYaGpGOGZjTHRRMHBYT185dmVudC14RE9GdGNCWC1yODl3SVFQeG15Q1VQODBJQmJSOVNLSXhROFNvX01IRVFRTVdyeUNXOE1UbnFzTDNKUzJtcTBxNjduZnhNbGNXaVd5SjB2M3k1cm8xd2dSUF9XWGJWd1V5SG5QMm11cktYMHlTNG5r?oc=5",
+   "summary": "Japan Plans to Keep Crypto ETFs Out of NISA: Nikkei The Defiant",
+   "published": 1796123890,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796124060,
+   "id": "1372d951a03c38a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "83844cf76d2aecef": {
+   "title": "Crypto Wallet Types Explained: Who Holds Your Keys, Whether They Stay Online and How You Recover Them - CoinLaw",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02UDRVZ0FvcElMUnBtZVRINk9OYm11YUpwdVkwTjFvejEzd204bER4NTloOUJ6M25pdnJyU2lQaXBTaVM3eG5HU09NS3FTRnZ2RFo5a1RB?oc=5",
+   "summary": "Crypto Wallet Types Explained: Who Holds Your Keys, Whether They Stay Online and How You Recover Them CoinLaw",
+   "published": 1796088678,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796124060,
+   "id": "83844cf76d2aecef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0699bcec4831bb32": {
+   "title": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5",
+   "summary": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space Benzinga",
+   "published": 1796122365,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796124060,
+   "id": "0699bcec4831bb32",
+   "score": 0.891,
+   "words": [
+    "surges",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46d73fc5ed6d1e3d": {
+   "title": "Nvidia Stock: Is It a No-Brainer Buy at $150? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnB2b3VHTE5FZ2d4bS01VG0zaGoxanNhSkdacF9pTmZqNWpNSGNJbEduVUdqTG52WlUyZkZmdFI0MmRIdldKN0xtanh3R2hnbUpOUzZSaGc4WDh3TVJPZ2lieXFKZkZReHZnZV9HUnF3aTUxMWpDaG42Mm02M2xMVHBacnA1TDJtRTlxNUhR?oc=5",
+   "summary": "Nvidia Stock: Is It a No-Brainer Buy at $150? The Motley Fool",
+   "published": 1796122802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796124060,
+   "id": "46d73fc5ed6d1e3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f04b7447dc487775": {
+   "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
+   "summary": "Gold recoups losses as dollar rally pauses ahead of US jobs data Reuters",
+   "published": 1796100660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796124060,
+   "id": "f04b7447dc487775",
+   "score": 0.482,
+   "words": [
+    "losses",
+    "rally"
    ],
    "coins": [],
    "macro": false,
