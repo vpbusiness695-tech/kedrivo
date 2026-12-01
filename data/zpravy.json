@@ -8188,7 +8188,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ba88558c10c395b2": {
    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
@@ -9770,7 +9770,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c6c125da2220990b": {
    "title": "Broadcom Stock Is Down 30% and Is a Beneficiary of Nvidia's Fall. Here's What I'm Doing With the Stock. - Yahoo Finance",
@@ -9807,7 +9807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "6d00290ae4e2dc7b": {
    "title": "Tom Lee Says 2027 Has The ‘Best Odds Of A Double-Digit Gain’ For S&P 500 Since 2023, Sees 20% Rally Next Year - TradingView",
@@ -10002,7 +10002,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "be6fca2fe2765fc8": {
    "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -13279,7 +13279,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "dda66d7c9060f157": {
    "title": "AI Rebound Lifts US Stocks as Fed Rate Hike Expectations Support Dollar and Treasury Yields - kalkine.com",
@@ -14534,7 +14534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "693d39a91df73d6b": {
    "title": "Solana could hit $300B valuation in 5 years if tokenized stock trading grows significantly. - Pluang",
@@ -20778,7 +20778,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "646facb5cffca731": {
    "title": "Dollar eyes third straight monthly gain as hawkish Fed risks loom - Investing.com",
@@ -27348,7 +27348,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "dc56f93f70e042bc": {
    "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
@@ -27967,7 +27967,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5bc16811c47172b6": {
    "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Motley Fool",
@@ -30262,7 +30262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d70aad8e78c23e0e": {
    "title": "US Senate Agriculture Committee Advances 2 CFTC Nominees, Sending Picks to Full Senate - bloomingbit",
@@ -40275,7 +40275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f049585c62af99fc": {
    "title": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments - Coinpedia",
@@ -40508,7 +40508,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "98eae52a61fea660": {
    "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
@@ -41110,7 +41110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "48c0ca25e3e36719": {
    "title": "Bond Traders Are Betting on More Fed Rate Hikes Beyond December - Moomoo",
@@ -41323,7 +41323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8de53d0e07348b06": {
    "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
@@ -41559,7 +41559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "99f0aa53dab6ad77": {
    "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations -- Update - marketscreener.com",
@@ -46010,6 +46010,409 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "af1cceb10a0e0521": {
+   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+   "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+   "summary": "",
+   "published": 1796128152,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "af1cceb10a0e0521",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a849891d5c8c5a6": {
+   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+   "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+   "summary": "",
+   "published": 1796127756,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "9a849891d5c8c5a6",
+   "score": 0.716,
+   "words": [
+    "accumulation",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65cc48d0281c7626": {
+   "title": "Trump Media Taps $450M Bitcoin Loan to Clear $883.5M Debt - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSDNuTk5udlVoSjJuQWhfa2Zfeld2b3dESDM3LXRYckRQM05sQm00VEJvMzNDeURYWWw1LXZ5d04zWW5VN1VaTWxLejdXWW1GSTdnSzJnWDJ4NklnSjliRmR3?oc=5",
+   "summary": "Trump Media Taps $450M Bitcoin Loan to Clear $883.5M Debt Bitbo",
+   "published": 1796126700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "65cc48d0281c7626",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83c5849538ad5cd9": {
+   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZElyU0EzU216M3RsWkZ1VVR1eXM2ZTYzTEZyX1BlQ0dHMWJjOVp6NkJwbVBOc1ZCNHVfUHo0YkFfVjBtYmNQSm1uUUpvVnRwTm1GQ29JenVReEI1bVZLdy02cmFGVW1UMjRmbUZnMDdiN2tWTHZDWlUzLXhsTkVpTFlaMDBQZXJpazRQWkFoTlJDV29OcGpqN05Vd3lDRGphT1dFZmFYRldaWm9CbFpNVXBvd0puYk9kX2c?oc=5",
+   "summary": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily CoinDesk",
+   "published": 1796127756,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "83c5849538ad5cd9",
+   "score": 0.874,
+   "words": [
+    "accumulation",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2e5549155d50e23e": {
+   "title": "Bitcoin forecast: Can $57,600 hold after November’s 22.9% slump? - www.ig.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS012RkRfc3dweTVscE1SVFJQZWRiZTRvVEtfRGFBTXcxMDJ6ZEVQdWpwTVN4TEF6a0NsWGtpaFlaVVBJV3poVWQtQkhGOWpOVzhHOTJxdEJyQXdYcENFbUpQaHNwSU80VVl2bVJaMTMwbm9IR2JsTzduOWt0SWdHanBfQm5UeUlwMnA4MEZkXzdsZEdVZ0xqMkJ2WWhjd0U?oc=5",
+   "summary": "Bitcoin forecast: Can $57,600 hold after November’s 22.9% slump? www.ig.com",
+   "published": 1796127498,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "2e5549155d50e23e",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2dd208efbe5fcb33": {
+   "title": "Bitcoin Slips Back to $60,000s Even as Nasdaq Surges…Wintermute Says \"New Buying Interest Has Vanished\" - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxbnN3NGlPMVFKUDNiVHVEVVp0bDN1SENiRHBoOVp4U2RRQ0dXTUtXbEMtMDEtOVdBdGx6NWJsVGZUTE9EdUNQVVZIb2JwbWRTanA1VmpYRXlxcjFXeExWRGxUdDBVbGpFUkRoaGhzcVR1dzhTcVE?oc=5",
+   "summary": "Bitcoin Slips Back to $60,000s Even as Nasdaq Surges…Wintermute Says \"New Buying Interest Has Vanished\" BigGo Finance",
+   "published": 1796126160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "2dd208efbe5fcb33",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa881f1b2c40787e": {
+   "title": "Strategy keeps buying Bitcoin as the corporate treasury model stalls - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81ZWxkU1VYUFZMXzc0S2pweW9QeWkwX2p6TGlKWWN2Zy1DMUVqaW5EYWt2cmg5LVdCekxiSjhqOE93ZzBMWEFnRENCSXpXT0h1X3Y0R1ctVGlkNmlBZXRtSzRHMXpaWFVlUnRYdklMWEtIUFRsX3lfOWtrMDJzUQ?oc=5",
+   "summary": "Strategy keeps buying Bitcoin as the corporate treasury model stalls Crypto Briefing",
+   "published": 1796127980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "aa881f1b2c40787e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a8df1622773ab16": {
+   "title": "Binance reportedly sends $6.5B freezing order to 23,500 Bitcoin addresses - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16b0FyVVJlbHVNbFRTOF9xWUp5bkJIY25QTFdtREdQRHZDSFFNV0xRTEJIVEc5bFRUbDZXZ2hzMGlRZGl0RG85MFdoMndqQzBOZlBUTnJKcTR6cW1DSXFnRy1YSGQ2Z0M3SWpoWXBXSHd4bjZvM3ZfYkt0Q01CQQ?oc=5",
+   "summary": "Binance reportedly sends $6.5B freezing order to 23,500 Bitcoin addresses Crypto News",
+   "published": 1796127874,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "5a8df1622773ab16",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cd9231e7039a207": {
+   "title": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDZUSDYzYVZoODV3ejRGUzY4M3V0cFNoS2xjZWpJeHY5c282clJ5dU85T0p4T2lFRnVZQU9IRTlDTG9XLWNJSzVGU2R1ZHVCczI1WHd3?oc=5",
+   "summary": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796107140,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "0cd9231e7039a207",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72abace0660bb70c": {
+   "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMkJ1QUNKNWlUaG5zeE1EemFSRVhGemdneWRycmZsOUNMZFVvNWtwSk1OMnFGSHRsWHZ4dWxadkZVM3F5bWM4M1E0N1lpTE5xWV83eEd5azNUcElQeF8xRVpyQ2xDUWdFQWFkazdqbi1nVEwzejVFY2E1T2xvRnlORjB3ck12V0gtYVRleWgzTXhYRUVjd0tMajdlY3pQSDJjOE9RMzNHY01nT3huSGJucmk5OTJuNE1vdDhJUHM1Ti10RTJ5LWRpTXU5NFpZRGVieWNJeURsZnNldw?oc=5",
+   "summary": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 TradingView",
+   "published": 1796110740,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "72abace0660bb70c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b78c12d5da9e6037": {
+   "title": "Futures traders: Dogecoin dollar-margined long positions slip 0.19 points - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44SHdkMURDWXRxNG14QllCbmlaTXdMc2lpLWVlLU1QX2VwdGU2M3VGMXdFZ1Rma185VUlCd1J6VXRRUHZNUVZlNFdxak5HSzlOYWhiTDM0TW1QZw?oc=5",
+   "summary": "Futures traders: Dogecoin dollar-margined long positions slip 0.19 points www.tokenpost.com",
+   "published": 1796126684,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "b78c12d5da9e6037",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f78d0497f71aa922": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 1, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0NKbm0xU3NjZDk5c0cwVnJnLUlsNTFMYlpzRmxtRDFUWndtSDNVQmh6U0JwNE1iZTliaW9hTmg5YXlXWUVhcFVLMjBVWUlhUzhXbC0xZ1ZVa0RDV0QwRktHLXNTeFZGcE8yTWlxWWhZYjZDRnZnRWp0NC1rX2NpYlNmSGYyZjJuVWJKdFg3MmV6aDhDaVE?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 1, 2026) Koin Bülteni",
+   "published": 1796107564,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "f78d0497f71aa922",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "652cdb2cde00004f": {
+   "title": "Chainlink ends CCIP support for 11 blockchains on Nov. 30, according to Chainlink - Criptonizando",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFJPaDZ2RVhHUFY5ekZjR3JVVDhwNUc0Y1REdm51LVYwRXFNRGdpalRvc0Rsc0F0WUUyQTA0cWVGLUh3ektrRGtNWjQ4bzdWZTlHZXVDNnlVWXpxb2ZCWVRna3Z3Nk80ZnhwNXFzRUhKSjJwLWhGczJvZzZKcVB4VVZhQQ?oc=5",
+   "summary": "Chainlink ends CCIP support for 11 blockchains on Nov. 30, according to Chainlink Criptonizando",
+   "published": 1796049636,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "652cdb2cde00004f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "42c98df69a8d8336": {
+   "title": "New U.S. Proposal Would Ban Prediction Market Trading by Top Officials, Including the President - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWE8zd3FXOWJCRm9EMURpM05FLTdzZFExczlaWlhrNU9lMEs3Mmw2RmFSNzVWd3NFazZzY2RHYlBlQU1keHFDbW4yVVR4UmZEVDdqVDhVdkdtR0JCTEw5YmhvSVJNbnh0WWVSMDA4dHVEN0dsTEJxdmZySk91RG0zQ3hPbVJxRmxBcGFtTFVpU0JBTzJLWFd5ZXlwNTAwX1AzSDhOY1YxdldubWlZdXBsMmlvOGg2T29Dd3F6eGJLejRFUXhLSUJ4US1zNTQ?oc=5",
+   "summary": "New U.S. Proposal Would Ban Prediction Market Trading by Top Officials, Including the President Koin Bülteni",
+   "published": 1796106599,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796128268,
+   "id": "42c98df69a8d8336",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "40a778a5968452c4": {
+   "title": "Digital Chamber Launches CLARITY Act Rulemaking Tracker - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMi1nRXY0QzA4RlNjM2ZSZjMxZ052aTZfd1BQZVBkUDNnTWxIQjBoQTdiZWlFMmFJcGxQdjh1ZFV3dkg0VWYtSUMwX0xORE9qUWxqUUc2aHdYc1k?oc=5",
+   "summary": "Digital Chamber Launches CLARITY Act Rulemaking Tracker www.tokenpost.com",
+   "published": 1796127180,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796128268,
+   "id": "40a778a5968452c4",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "12c773ff878a3536": {
+   "title": "Digital Chamber Launches Clarity Act Rulemaking Tracker - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTFllc3hsVnVDQTRSeDlWblhyS0ZlQVZSczVZSDQ3VDMyd0V1eXJBZzE2NzZ0YzF4Rk1QaHBHSnlwRU85WDJRNzRab0Y4UGVPVHFPYVB5QUwtQkdWYnFpNVdZVjNLVlMwWW9DT1o4TkNpUkJ2UGNNMHhXWElNVXJUY0lyUWdFcGM?oc=5",
+   "summary": "Digital Chamber Launches Clarity Act Rulemaking Tracker Coinfomania",
+   "published": 1796127014,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796128268,
+   "id": "12c773ff878a3536",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8b00b043749bb9c7": {
+   "title": "Nvidia Rises In Premarket After Report Says Trump Is 'Seriously' Considering U.S. Government Stake - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMWNqV1cxcEZVQU04LWh2c3lFLVFvSGdNbXRkTl9DTjFnaDgxN2U5NkpIc2NoVVBVLUZETmM2Q1o4WlVUQjNjWktzalF1RkU4emVyS185NDIwcEFMNE1Ha1gwTm1QZElDazZ2cGtXRGxmVUJ4ZkVLN2E3a0Ixc2VBTUtBQzY3XzFZclVfekpGRnA2UU92WlNVcDlrdzZaeGMtNXA3QmZDRklQMjNHVzdieUU3dHgtZGFUQ2NWVFZMNy1WQWljMnpnVlpYNE9vbkFkMTFjNVJyMA?oc=5",
+   "summary": "Nvidia Rises In Premarket After Report Says Trump Is 'Seriously' Considering U.S. Government Stake Forbes",
+   "published": 1796126095,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128268,
+   "id": "8b00b043749bb9c7",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98d791408d34d415": {
+   "title": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTZ0N09UQUkySXF0Zy12by0tQlU1aFVsN3BsX0tMS0NJbHVBZEpGTlIzbjhUOTZjRjhFazVFbDVIYUl0Tm8ydHBKTG1EQks1SThSSnV3eGVSVm4waTBRbC1WOEJoTnp6R1BScjFudkFMNWlwR3RPZmlSQVRHbEFIUkx6OFBMTWpFUUFOWEFyUWJ3STZ1dUotMEFET1U5bDQ?oc=5",
+   "summary": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance Yahoo Finance",
+   "published": 1796125277,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128268,
+   "id": "98d791408d34d415",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "346a869601910c3e": {
+   "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZktmYkRwaWRIWGxIaG5zV1Z3aGFnQnJIakxRYkRFMDZma0xUQzk1dFBMSnlmTjhrLVVlYUZ1RlNhaU1HV3d6VDZFTEZocGZkdjNFazQtdkpTc3lHYmk4YndmVjdDSUVBOG1ncWd6ZUhEaGw5WlRhV09WTEJiXzJBbUwweVMyQUlwaWZZMTVmT3NtVVRZb0l6SlE3cEFZQTh3a1liWEJhQW5razhtT3BpN3NTYmE0NXQxdXlWakpRci13NjJjaDFvcVF6TWN5eDZzMUE0S1pnTkJZZw?oc=5",
+   "summary": "Prediction: This Is Where Nvidia Stock Will Go From Here The Globe and Mail",
+   "published": 1796116761,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796128268,
+   "id": "346a869601910c3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "fb241d5cc0284370": {
+   "title": "Morning Call Sheet: AI rebound, consumer resilience and Fed rate outlook - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW05R05WUk9OYkItUzkzWkd3QWdXTG52MHNVa2ljb1hrWlZPSXU2c216Y1dKSWlPaG1Wd0ZTSGpvYWpjbnhrbm5mSXdhWUp6cEdhZmlzV2kyZjJKN0FVRTJNT1A3RXVTMlZvc29qcWp0RlFPay1WYkl1cHRwVVZ1bDdZa0xiRW8za18tTVItODFjOTVXdFBEcUJZc3BGS0UtaFR5NWFMSzVFcWhNc1hOSnhnQQ?oc=5",
+   "summary": "Morning Call Sheet: AI rebound, consumer resilience and Fed rate outlook CNBC",
+   "published": 1796126705,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796128268,
+   "id": "fb241d5cc0284370",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27e7977a04668e72": {
+   "title": "Wall Street Sees The Fed Back In Hike Mode In 2027 - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb29XaXRjNmVSQXlFbHRYU292dUNub3RoVU9NQmkxUG56ek0xZV9Jcm10SUh2SVZ0dkN4aTdNSVhrUDFxVEVwQXdOWkVVNkc1T3ptTEptU24xTVVOS09KRGdoTDNmTGdLWERKbGUzbEhwcy1LNkxUOXVVaGhzR2h5VW51NlRzQQ?oc=5",
+   "summary": "Wall Street Sees The Fed Back In Hike Mode In 2027 Finimize",
+   "published": 1796126695,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796128268,
+   "id": "27e7977a04668e72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
