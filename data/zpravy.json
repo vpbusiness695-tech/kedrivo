@@ -1015,7 +1015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "70f66d8ca9ac643a": {
    "title": "Chainlink Drops Support for 11 Blockchains Today. What Went Wrong?",
@@ -2238,7 +2238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1f575435abc0c3ed": {
    "title": "'Big Short' Investor Steve Eisman Reveals That He Owns A 'Token Amount' Of Bitcoin – But Says Crypto Has ‘No Thesis’ - TradingView",
@@ -14997,7 +14997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "264706282672514a": {
    "title": "XRP Escrow Unlock: Ripple’s Final 1 Billion of 2026 - Bitcoin Foundation",
@@ -16001,7 +16001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16278,7 +16278,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -26069,7 +26069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "26e85936169738a9": {
    "title": "Buy Tron in Malaysia | How to Buy TRX with Credit & Debit Card - Changelly",
@@ -26296,7 +26296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "61eb6ba97be69d6b": {
    "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -30904,7 +30904,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b6433d0790511f0c": {
    "title": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% - www.tokenpost.com",
@@ -31081,7 +31081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -33172,6 +33172,156 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "024a1d702741407b": {
+   "title": "Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems",
+   "link": "https://cryptoslate.com/anthropics-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems/",
+   "summary": "The Research Entrance Exam tested how far AI agents could improve working code when a grader checked the results on unseen data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796091007,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "024a1d702741407b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a258133bee4a0123": {
+   "title": "Strive CEO Would Rather Sell Bitcoin Than Issue Shares: Why Is He Still Buying? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzaVpaVDFUenlhbFJLT0RTcmhNVmJQdUR0Sm9GbjF6T3Qzdk9fcVVwWmdsS09YZmRSV0NGWl9UcnZXQ3o3ZWJEVWpFNkJ6ano5d1h2Ml9yckg1LVB3LVREVDBjd2ZPZW1TYVdubHZn?oc=5",
+   "summary": "Strive CEO Would Rather Sell Bitcoin Than Issue Shares: Why Is He Still Buying? BeInCrypto",
+   "published": 1796083320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "a258133bee4a0123",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cffb198a3af8e2d": {
+   "title": "Ripple’s RLUSD Approaches $3 Billion: Why Is XRP Still Trading Below $1? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORE1qbEtLZzAteGJEX2lTQ280bi03WExhSUZ0LVJfZ2o2b3pKWGZWRXJPZjF0RjI5ZDJwa1JnY3pTR0owUXBWeThVWXdIakJCRVRkZUdFa180XzRaaVlDLV9XZVpjX1gxTjBYaDI2NkZ5OGlIMmFUeXd6cGFiVHEyVUkwTEVKQ1dXSzhxZDZ0NjYtUW5IRS1GaTN0aEY5LUNkSmowZ0pQblB2UQ?oc=5",
+   "summary": "Ripple’s RLUSD Approaches $3 Billion: Why Is XRP Still Trading Below $1? CryptoRank",
+   "published": 1796083080,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "3cffb198a3af8e2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65645de8aaf03307": {
+   "title": "Claude’s AES Attack: 1 Week to Find, Bitcoin Safe - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0RuN2ZNVWRLdTFmVmhpNHduWEUxUlVaLWswXzFMLTlJQkdkeDR2R1hPLWtULWdPYXd2YmZMb1UybFoxLW9ScWNnczFxQ3V3Xzd3NE9iejdPLVI0WlBTUUJzejA0MWtwblBxeGlfajd5dXBvQmg4YUNLNkg1ZWtyU1pB?oc=5",
+   "summary": "Claude’s AES Attack: 1 Week to Find, Bitcoin Safe shattered.io",
+   "published": 1796091545,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "65645de8aaf03307",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75293ee3c95a17c6": {
+   "title": "Stablecoins quietly power everyday payments and remittances across Latin America - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbG5ES3M2UmN3ZlV5OGN0S2E3V1c3eTlSSjNOVkxRXy1tUXlaajhNWWNwS0NFLWtFRGdjVmVEQ29sRlplcUFtNEptbGdxSGxoRmIxcm8xcFliOTJnWENNM2lNNkctYVh6VzJwSzdvcjdiU240VFNWaXFkLWtfUDVDdXRmOEdSZTlhaWRndkhJOWxrZ002VzFTS1BacXM5VElxM1RCTVpvVjByMHczOTh6SXJ4cXNWM2xSZEdoYlZDLVNCSmcyaUE?oc=5",
+   "summary": "Stablecoins quietly power everyday payments and remittances across Latin America CoinDesk",
+   "published": 1796051291,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "75293ee3c95a17c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9775b550a8b87300": {
+   "title": "‘Big Christmas’ Ahead for Ripple’s XRP? Pundit Drops Bold Holiday Hint That Has Bulls Buzzing - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdSZmJQRC1hTERYeHVuSXpsa3BZcGVzWUR2VVEwVXMwZVVnSmh4NnNEM3BuaGNWeW9hcHFpYlY4UDVrSmQxYzJmeFBZQWRlMEhOakkzRUVCcXlLLTZkTmV3WWlWVzRMeENoVTNZYTVFeVNIcTNVSUpTVFo3LURjTnRZbTJOcTA1dEUwWl9XV2hxc1h0NjM5eHRVdHRIdzA0RWJ0b2tOR2JkZFcxVkVmVkFoTlpTWUE5bEJSMGRjMVlmVWl4NVE?oc=5",
+   "summary": "‘Big Christmas’ Ahead for Ripple’s XRP? Pundit Drops Bold Holiday Hint That Has Bulls Buzzing CryptoRank",
+   "published": 1796083078,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "9775b550a8b87300",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b726402fccf9cd42": {
+   "title": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVNkOEhSTGJLQWdqeHkyT2pqdlpaVHZTR3p5UFVHMHFhNnk0V0laS0JBY3FjTXdjNG5hNzRUajl1aExiak83bnpDdjM4OUhaSW1Oel9mYnRiVkRXdGdsc0RXNWdSSG15WTZ5NXFnZ2ZPZW9NTXBoQTBPak5zbFMyRGVacm44ZG5uZ3JuTXdpRUZwcC1hWXFPWjBiQTdTdk1r?oc=5",
+   "summary": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? CryptoRank",
+   "published": 1796077822,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "b726402fccf9cd42",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "05e68d57ee245628": {
+   "title": "Cardano is Trading 13.96% Above Our Price Prediction for Dec 05, 2026 - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13eERTdzFYUC03WktGMk0xX3MwOEVMZURBR0UzWEFFMzN6QUJ1TVIxTDNfQndTSXI4V203NWFFWnAtRS1IdHhGSnRwbEZmV0ZmbkdGNDBmWUU5WXJteWFHc2UyRDZtZWN0YUNNT0s3Zlozd19RZWRSTTc5ZHc?oc=5",
+   "summary": "Cardano is Trading 13.96% Above Our Price Prediction for Dec 05, 2026 CoinCodex",
+   "published": 1796090700,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796091659,
+   "id": "05e68d57ee245628",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
