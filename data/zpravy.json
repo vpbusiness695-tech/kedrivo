@@ -15626,27 +15626,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dd81a0ea499e61d5": {
-   "title": "Chainlink CCIP cuts 11 chains as LINK slides in November - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHY4Q3p6bkRONU5qT1V3Y0t6MWRKQTNtUkZxSXhlTnhGdkFyUHRyckdCSE92Ml9DZTlVZUs2VEc0UXI5VWE3cTQ3em5lOFZJdURhUWEydXVlRThiaDJwQVFKUkdrV3BsZzFleDNFVGZyY0RhWnYxXzE5dUk5UGtoT2p4VDB4ZHhs?oc=5",
-   "summary": "Chainlink CCIP cuts 11 chains as LINK slides in November CryptoTicker.io",
-   "published": 1795994216,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "dd81a0ea499e61d5",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e8de038f39ec7a80": {
    "title": "Fidelity Expands U.S. Retail Crypto Platform to Eight Assets - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EZVh6a2RINXM0eXBHRW9Gd0c2Z2l1V1l3S0FibTcyOXl5Rjl6WG0weE1ZNGNYWGJmMDM3TGZaM2NCMXpOR2Z6RVZNSmJ0OGpUbzFRRjZxMFo?oc=5",
@@ -38609,7 +38588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5c1cf9e26c82f1a0": {
    "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect - Al Jazeera",
@@ -60031,7 +60010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "6848d530c0d940a1": {
    "title": "XRP Price Slumps in November as Binance Reserves Fall by 112M - Coin Edition",
@@ -60411,7 +60390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "5406ffd067f2f501": {
    "title": "SEC Charges Morgan Stanley with Swap Reporting Violations, No Penalty Imposed - Blockchain News",
@@ -60751,7 +60730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "793362d6494dc725": {
    "title": "Dogecoin Slides 23% in November: What's Going On? - Cryptonews.net",
@@ -60988,7 +60967,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "693352ac5880c943": {
    "title": "Chainlink to PKR (LINK/PKR) Today | 1 LINK to PKR Live Rate & Calculator - Binance",
@@ -61007,7 +60986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "46a33a38487732b0": {
    "title": "Nvidia Stock At $153: Can Congress Sink It? - Yahoo Finance",
@@ -61062,6 +61041,201 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "4578057df5abc5a9": {
+   "title": "Bitcoin needs to break a 13-year historical pattern to deliver a December rally",
+   "link": "https://cryptoslate.com/bitcoin-needs-to-break-a-13-year-historical-pattern-to-deliver-a-december-rally/",
+   "summary": "Bitcoin enters December facing conflicting historical signals after suffering its steepest monthly decline since June 2022, falling 23.1% in November. According to CoinGlass data, Bitcoin is trading near $60,000 after eight consecutive weekly losses. The downturn erased much of its third-quarter recovery and pushed Bitcoin below its 200-week moving average. The sell-off has also created… Read the ",
+   "published": 1796166610,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "4578057df5abc5a9",
+   "score": 0.173,
+   "words": [
+    "decline",
+    "losses",
+    "rally",
+    "recovery",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94c6f4dfe3ce0778": {
+   "title": "Warren Buffett, Who Built Berkshire Hathaway, Dies at 96",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/warren-buffett-who-built-berkshire-hathaway-dies-at-96",
+   "summary": "Greg Abel had already taken over as CEO in January, and Buffett’s son Howard succeeded him as board chair in September.",
+   "published": 1796166688,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "94c6f4dfe3ce0778",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "06b6bc01c8fbfc00": {
+   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+   "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+   "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+   "published": 1796166960,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796167250,
+   "id": "06b6bc01c8fbfc00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "58d267653105c160": {
+   "title": "Shariah Bitcoin ETF Lists on Bursa Malaysia in World First - FinanceX Magazine",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1VJMlIwbG16cTlvOGNNQ1M2T3U2TjNlYXJVdUNlY1ptSWxpMXlTYmlnV3FvSTVVeG1oU0xxWGV2ZkJvLU5UVGZjSXNIUWRyYkV4V3VlOFdCblNSX2NsYXFkYzl4VTJ3cV95SlZHWmNNcW96cVFHblJsSXNWalpmQ2JrOXZUZ3N2X29yM3piYVFXbzFvUFY4cHp4RmE?oc=5",
+   "summary": "Shariah Bitcoin ETF Lists on Bursa Malaysia in World First FinanceX Magazine",
+   "published": 1796162953,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "58d267653105c160",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "665ed647d9ac02aa": {
+   "title": "Burza v Abú Zabí zařadí ETF Grayscale na Bitcoin a Ethereum 9. prosince. - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLU5HSGhFOXlHQnd3c3p6VnhkMWswQkZVSW9xVGxzck1xVWdxVnB3OHJ6OENYaTN2R1lwN2xzTjRhazE3dXY2LURyZWFZRzUwNllOQW1vU2ZNNmJ5MmhWNkFVRHQxVVFUY2FaOERQMS1JUlRsMHRpVzlFNEU3X25EVktqQjByZzE2Y0g1cDU4SzBXTDQ?oc=5",
+   "summary": "Burza v Abú Zabí zařadí ETF Grayscale na Bitcoin a Ethereum 9. prosince. CoinMarketCap",
+   "published": 1796159548,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "665ed647d9ac02aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06ea7410ff0154e8": {
+   "title": "Ethereum to CAD (ETH/CAD) Today | 1 ETH to CAD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15SjgwbDNSc3p4ZVVjYlV1cms0dTZJNmhtVm1MVFhoZUllVGExTnFvQUJzakFjSjdkd095dUVMX0RIUldPWkJ6eTJDT3dESkpxN0YwM09hRHlJYlhD?oc=5",
+   "summary": "Ethereum to CAD (ETH/CAD) Today | 1 ETH to CAD Live Rate & Calculator Binance",
+   "published": 1796159695,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "06ea7410ff0154e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "76529249be04dab3": {
+   "title": "Vitalik Buterin: Ethereum Founder, Net Worth & Story - CoinDCX",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tOFluak9UX1BUOXhTRDEyQlB1QlVTZ29ZajhIWGwxYzkxdTNaMXlOWFNvQVAxZWtqNDI5UUh1amZyR3YzSGxVX3RvOUc0WldaMTVxZDM4bk91R082VWNrMVNMTG9hTF9UWmpJNjZpWQ?oc=5",
+   "summary": "Vitalik Buterin: Ethereum Founder, Net Worth & Story CoinDCX",
+   "published": 1796133024,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "76529249be04dab3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cbef52ea0fa6817": {
+   "title": "Dogecoin: Retesting Triangle on 4H Chart - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CQkJLcTZMeXB3aG9WbXVNNEV3ZXQ4N255eFVsLVVVQTNQMzV3MGNlUXlzWUg4RmctVTNzWG1iYXR2bzE3M3RnYU4xWmdNNEJFaHNvczAxWnpJTDUyMWNReG9hWXRITTNMVkFHQXA5LWNMTXZaOHY0LUlR?oc=5",
+   "summary": "Dogecoin: Retesting Triangle on 4H Chart Blockchain News",
+   "published": 1796136360,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "9cbef52ea0fa6817",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8827993b46a3722": {
+   "title": "Chainlink to CAD (LINK/CAD) Today | 1 LINK to CAD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tOUlkZk9nY3dfbVIxamtWTUpJYlJxMldSbTAxWnd3MGI4NDhVeVU2NEtNNGlkbFk2S2NoeTAxSnItdjJnYXI2XzZ6ZWVQVnNQbG81a3B5eENfVWVDZWc?oc=5",
+   "summary": "Chainlink to CAD (LINK/CAD) Today | 1 LINK to CAD Live Rate & Calculator Binance",
+   "published": 1796159698,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "c8827993b46a3722",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "db4fa0bd8c446b61": {
+   "title": "New Solana Infrastructure for Tokenized Stock Trading: Coming to Six Apps - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1JYRmpmTTJvU1RrcTBlRVZabW80MkNFdzlrejRwZEdqdEx1NUFnb2VjVlhsT2NTeFpZWjlEX21VZHktU21oZzF1TG5MU2Y4UGtrZDE2SXJZeVdieUxEU1N5cUQ2dG9XQTlHdXlrNFpzOVlTQUFucUdpOGFtcFlrN0JtMXl1OVQ1Q3FnMDZZcDljMXN3Mk90Yi1sMUg3MlZlNTNLUVBGUGdnNjNDYU9XOA?oc=5",
+   "summary": "New Solana Infrastructure for Tokenized Stock Trading: Coming to Six Apps Koin Bülteni",
+   "published": 1796137323,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796167250,
+   "id": "db4fa0bd8c446b61",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
