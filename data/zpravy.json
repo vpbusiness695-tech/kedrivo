@@ -31977,7 +31977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32108,7 +32108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d5726ac3318204ab": {
    "title": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times",
@@ -32241,7 +32241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -32625,7 +32625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -34581,7 +34581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8b2305695cac233b": {
    "title": "Solana Storage Cost-Cutting Plan May Launch Before Next Monthly Update, Lowering Account Costs 49.3% - TradingView",
@@ -34897,7 +34897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "0484ecbb35eb577e": {
    "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -34916,7 +34916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -35498,7 +35498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -36337,7 +36337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -37328,7 +37328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a5961017e7275118": {
    "title": "Bitcoin reclaims $60,000 and ZEC jumps 10% after Anthropic's encryption findings - CoinDesk",
@@ -38578,7 +38578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b7fa5df3d703745": {
    "title": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash - TradingView",
@@ -39518,7 +39518,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9af218d2bc3e9bd": {
    "title": "Dollar wobbles near 20-month high before US labour data - 1470 & 100.3 WMBD",
@@ -39902,6 +39902,329 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "118b880ef0cae249": {
+   "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalkzNFphTlVMVzdDeFNNR296TENoYW5XSlN6TEEyMUh3ekoyZHpHdnpBNWJVa1BqSmhKeUFzejJISkpBRGViY2hKTm9TdzJnbmVlaXJuWWNqNVJlZS1QNE1EdUcyanBqZEI0XzVqM0pyeWo5THFEeXNLc1FkTExEUjBaTkZ2NVVKSG9NZjUxZ1NqdVhxZWJj?oc=5",
+   "summary": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K Yahoo Finance",
+   "published": 1796110320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "118b880ef0cae249",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2fdde77ad0e7d24b": {
+   "title": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmFzSVFoMGJwOHdQR3lsb21rRm9qNUNQLVItVmxWcXJMR1hhd2M0S0w5bFZoSE9ZREYwM2pnTi1hdEU2YWpLOGUwaUZzVnRDSktqS0NGT043SXBuZTlmVWdWMFA3bTg5Qjh1N093MzdXLTRkaHZsWXVsOFZmbGUtWFZXZUtNbXIwbktNaHhBb3gtX0l2V1lVaG9KbDY5LUpSdng5clFtYw?oc=5",
+   "summary": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? Yahoo Finance",
+   "published": 1796094000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "2fdde77ad0e7d24b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c7a61dd6c753a39": {
+   "title": "Bitcoin Reclaims $60,000, Zcash Jumps 10% as Anthropic's Encryption Scare Proves Theoretical - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdU9xWThoREFxMG1rYW5BMzZwbUU0NFlydExfOHBvek5RSXkwaEJfaGdNUjRjc1NxX2JFa3cySUdvanlIVWMtbDkwOC05M1RReUF1SVc2MTV0RUcxaW9pMUJjaUxIT2k2UWlHWWxKQmhlanFJMmZ1S3FqOUxyczV0ODJvZjZJbHRiVlZ2clVaYWZLMUZYTEp5X3BNRHB3cUU0clhTdkJJMGJUWGM?oc=5",
+   "summary": "Bitcoin Reclaims $60,000, Zcash Jumps 10% as Anthropic's Encryption Scare Proves Theoretical Moomoo",
+   "published": 1796107152,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "2c7a61dd6c753a39",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ae81835440a86e4": {
+   "title": "H100’s new Bitcoin strategy: BTC Treasury and Active BTC Pool - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3RaVnFvcDlvaWhPR3JYUDkzWlg4ajFCVHZZcDJJaU1mWWt3SHRVeHE1bzlxN3dKQWRUcFhPUnFiUXJicmliUXIwLWIwZlBEazVqUDhoUDhkdTdaMndfMDJWb0pnSnJVbTlfMnVBZFlXc2N3R2ZVX1pqSDZwWkZGZGZBNGdRS1MwX0Vrd0xTU3lTajFJS2FyTWRQTWF5TmZSQ0NHa0lzWGw3VnZpRFh1Q2Fxa3lxSVdnZVpPa3BUdERodE9C?oc=5",
+   "summary": "H100’s new Bitcoin strategy: BTC Treasury and Active BTC Pool TradingView",
+   "published": 1796112000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "0ae81835440a86e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "469aec510c197440": {
+   "title": "Ethereum BTC (ETH-BTC) interactive price chart – Yahoo Finance - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWEVTMnVfZTNFdkF5cEhybk1VN3lyeFRIeHhSdXE4SDd2UHc4d3F2S3FIaU9hVGpmUkRTZXI4TF9yd3ExS0FkZm56QzJtNzNxeVNuWkdZM2xOUUplc2c?oc=5",
+   "summary": "Ethereum BTC (ETH-BTC) interactive price chart – Yahoo Finance Yahoo Finance Singapore",
+   "published": 1796086737,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "469aec510c197440",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21c964abb0e9e944": {
+   "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWSUhfS3laSG5ENTdwa2FGVWpIOGFwT1dOUEVJSjNKcGdCZXVEakNfT3k4c2tkUzZQbFY0VjJVX0VibktPWHdpU1FscFNwOVN5YlJVMElR?oc=5",
+   "summary": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796062997,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "21c964abb0e9e944",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "ce16112bd94a3917": {
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RSkcxTENVTzl6ZjRpa2pLSlNaMHdFRWx1QktTN2tLb3RZQWtoR0R2RGFWWWJUR0hZcmtzWjE1dVNtNDBzbXAxY3d0ME9jZw?oc=5",
+   "summary": "META_TITLE_QUOTE Yahoo Finance",
+   "published": 1796092851,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "ce16112bd94a3917",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f424b31362b54f0": {
+   "title": "XRP and XLM Extend Bounce as Derivatives Mood Firms - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmhiOWdaaG9aZ2FMUEs0ZllhajhGSVBZTVpGNUY2bW5IckVqMzFmOGxuVldSc1JoUDFGZFdQM1FCTHV3ZXhmSS1idFFfRE5rbFpWcGN5czdhT2NqdWpqSThENVdIRklQNVE1d3FHUHBRVENsdjVRY0tpbWRVeGNRQzlOSFV5YmhZVzBrUG1CZnUyNXFDYzFn?oc=5",
+   "summary": "XRP and XLM Extend Bounce as Derivatives Mood Firms TradingPedia",
+   "published": 1796113140,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "1f424b31362b54f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fd42a9dfa6c8bb0": {
+   "title": "Following Ripple’s XRP from escrow to the wallets that hold it - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkNkdlNZZ3hEUlpGSmNUY3Zpc3FvLW5leF81aW53eFEwVUhtV3k4QkZLOFNqRWgyeTg4RlJNbWhFdGtFX1lWNWo3QTl0bVJHVHFqSkhUNEVGYmxIU2JQZjZqb0kwUkRRbmhjLWxwcEhuQVU1S1NHVTl0aWx3NTI5d2oyZlBmUk1aZkE?oc=5",
+   "summary": "Following Ripple’s XRP from escrow to the wallets that hold it Crypto News",
+   "published": 1796114215,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "6fd42a9dfa6c8bb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "969c1694c3ba5209": {
+   "title": "Ethereum News Today: ETFs Bleed, Bitmine Buys, ETH Holds Near $1.7K? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzNYMDczMjFQM3d5UVlwdlZTRDVVTGtfMElWMXNkVFI2dW1hUDZOYS1zNm1SSDNLSnhRVHhNLVRoaElXcHJ4dGVVLWdzR3AyenFlV0NWLUkxVnk0Slk0dW1Ia3ZmRnZTaW5aX0FGVEo1S3VxYlltdlhMSDJTWWV4LXA2Q1N5cGdMNks2VGt5Q1R6b1U0akdIRw?oc=5",
+   "summary": "Ethereum News Today: ETFs Bleed, Bitmine Buys, ETH Holds Near $1.7K? CoinGabbar",
+   "published": 1796113800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "969c1694c3ba5209",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8c858978cc553cc": {
+   "title": "ADA Posts a +4.02% Move With Turnover at 0.95x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UnRjWlQzdHZaOVZEemEzVE4zSHZma3dUMGcxWk1fSlFuXzIyM1VsTkVndnJCRldrS0xlcXU3MFU4OTE1NHV5Z0QzeG9GOUR4bDZKbk5FaFFXdk92MTN5UUF6QWhVMEZiMjFYVUxJUEI?oc=5",
+   "summary": "ADA Posts a +4.02% Move With Turnover at 0.95x Median in CMC Data CoinMarketCap",
+   "published": 1796110380,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "c8c858978cc553cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed42225334a3b5de": {
+   "title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkNEbmlHYTlBVkVpRmt2dEpMYWRIVTJ0LTFOd3dLbTNHUjhHU3NsWWFrWEZrSGduR0EyY0xaMTMwZ3pxS0dwVlhIUHJ4TGxWSngzVkphQ3hJN1RhRUlDaUtKalZ4cDUtN0tTX0ZDZ1p0aFNKcEVuMlRQYVNXTjBoeHNqVi0wcVZHUm1aRDlvbXRyOU5lTjB5MGxZOFQtVDdqVURmV19MWGdzS3BNeUFQbQ?oc=5",
+   "summary": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow CryptoDaily",
+   "published": 1796112000,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "ed42225334a3b5de",
+   "score": 0.751,
+   "words": [
+    "outflow",
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6828013f93cdd6cd": {
+   "title": "Social Security Benefits Rules Get Plainer Names: What Changes - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHZZV3dIVkhZSkNGRVNmNGJYMzFoTno1OEZpb1Jra29zS0Z4Q1FueXpEYlI0ak5UdW9YQkJsaFFTbnYzM1JKOHEtY1k1cXc3M25LdEd4eFgwQXZWWjRDcHRJd29wSVlwSG0yb2JhMjl4R3dwVXJPZmFWYVdxWHRaRXJZM0hLUQ?oc=5",
+   "summary": "Social Security Benefits Rules Get Plainer Names: What Changes DailyCoin",
+   "published": 1796113639,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796114476,
+   "id": "6828013f93cdd6cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6472e1e25f41ab43": {
+   "title": "Zacks Investment Ideas feature highlights: Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjcta1BkYmZvaDlleHNvcXVfVW9KOFhZMnZDR0Z6S0VSd0tfWHZ0U0xrMF94X1k4ZlZxMEZwLXZac3VfRWE3ODFEdHFWeVFVYS1zM1Z5dTVsQnJBX2JHMlFmUEszblUwVnR4UFVpV1BnTFFSc29KNFJCUGE2SklQOEJDOG04WVpYcUJIcUpHU1BNRGJoQXJzVjQ2eXdMY3h1UHNxZlhuNy1FUQ?oc=5",
+   "summary": "Zacks Investment Ideas feature highlights: Nvidia Yahoo Finance",
+   "published": 1796107020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796114476,
+   "id": "6472e1e25f41ab43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d20657e8ad03960": {
+   "title": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbks4Q3JXV1N5SmJIM29uZ3h1WF9NekZNLW41S2pFOXg5TEx6a0MyZlV6YnhvQ1FwT2R0T09iTk1sdUtFOWNEeW1TWUllMkRWRUNJR2Z5RmZYazdRTmdld09YSVBkYWt4ZHY2bVFBZS12X1JQbEk5QkotakUtT05mMy16a2NBOE8xd2NB?oc=5",
+   "summary": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today Yahoo Finance UK",
+   "published": 1796109300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796114476,
+   "id": "6d20657e8ad03960",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "46ca1caf953d3a9a": {
+   "title": "Compare Today's Mortgage Interest Rates - NerdWallet",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
+   "summary": "Compare Today's Mortgage Interest Rates NerdWallet",
+   "published": 1796108474,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796114476,
+   "id": "46ca1caf953d3a9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "acbea881479cab4b": {
+   "title": "Dollar hovers near 20-month high ahead of U.S. labor data - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
+   "summary": "Dollar hovers near 20-month high ahead of U.S. labor data CNBC",
+   "published": 1796100900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796114476,
+   "id": "acbea881479cab4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
