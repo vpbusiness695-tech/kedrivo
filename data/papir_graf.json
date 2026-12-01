@@ -16,7 +16,7 @@
    "risk_usd": 10.48,
    "notional": 729.83,
    "entry_ts": 1796106676,
-   "checked": 1796125864,
+   "checked": 1796126480,
    "reason": "„Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap“; sentiment DOGE −0,05 (14 zpráv za 24 h); trend: cena 0,0592 $ nad 50h průměrem 0,0583 $; RSI 14: 52",
    "quality": 95,
    "trend_ok": true,
@@ -54,58 +54,6 @@
    "base_risk_usd": 10.48
   },
   {
-   "id": 10,
-   "coin": "LINK",
-   "direction": "long",
-   "entry": 9.38,
-   "sl": 9.27813961629318,
-   "sl_initial": 9.27813961629318,
-   "tp1": 9.532790575560233,
-   "tp2": 9.583720767413643,
-   "tp": 9.583720767413643,
-   "qty": 92.22807397350547,
-   "qty_open": 92.22807397350547,
-   "risk_usd": 10.6,
-   "notional": 865.1,
-   "entry_ts": 1796116257,
-   "checked": 1796125864,
-   "reason": "„LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDa“; sentiment LINK +0,09 (9 zpráv za 24 h); trend: cena 9,380 $ nad 50h průměrem 9,166 $; RSI 14: 65",
-   "quality": 93,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.74,
-   "last_price": 9.281,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
-   "fees": 0.43255,
-   "slippage": 0.17302,
-   "funding": 0.0,
-   "funding_ts": 1796116257,
-   "trailing": false,
-   "atr": 0.06790692247121405,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.3 ATR"
-    }
-   },
-   "base_risk_usd": 10.6
-  },
-  {
    "id": 11,
    "coin": "LTC",
    "direction": "long",
@@ -120,15 +68,15 @@
    "risk_usd": 10.75,
    "notional": 833.25,
    "entry_ts": 1796117849,
-   "checked": 1796125864,
+   "checked": 1796126480,
    "reason": "sentiment; sentiment LTC −0,02 (0 zpráv za 24 h); trend: cena 43,69 $ nad 50h průměrem 43,46 $; RSI 14: 52",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.2,
-   "last_price": 43.71,
+   "unrealized": 0.18,
+   "last_price": 43.73,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -156,6 +104,58 @@
     }
    },
    "base_risk_usd": 10.75
+  },
+  {
+   "id": 12,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1708.45,
+   "sl": 1692.0333317129755,
+   "sl_initial": 1692.0333317129755,
+   "tp1": 1733.0750024305369,
+   "tp2": 1741.2833365740494,
+   "tp": 1741.2833365740494,
+   "qty": 0.5689762320486822,
+   "qty_open": 0.5689762320486822,
+   "risk_usd": 10.7,
+   "notional": 972.07,
+   "entry_ts": 1796126480,
+   "checked": 1796126480,
+   "reason": "„Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap“; sentiment ETH +0,09 (59 zpráv za 24 h); trend: cena 1 708 $ nad 50h průměrem 1 666 $; RSI 14: 69",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.68,
+   "last_price": 1708.45,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap",
+   "fees": 0.486034,
+   "slippage": 0.194413,
+   "funding": 0.0,
+   "funding_ts": 1796126480,
+   "trailing": false,
+   "atr": 10.94444552468307,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.5 ATR"
+    }
+   },
+   "base_risk_usd": 10.7
   }
  ],
  "closed": [
@@ -603,6 +603,64 @@
    "gross_pnl": 32.48,
    "pnl": 29.81,
    "r": 1.41
+  },
+  {
+   "id": 10,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 9.38,
+   "sl": 9.27813961629318,
+   "sl_initial": 9.27813961629318,
+   "tp1": 9.532790575560233,
+   "tp2": 9.583720767413643,
+   "tp": 9.583720767413643,
+   "qty": 92.22807397350547,
+   "qty_open": 0.0,
+   "risk_usd": 10.6,
+   "notional": 865.1,
+   "entry_ts": 1796116257,
+   "checked": 1796125864,
+   "reason": "„LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDa“; sentiment LINK +0,09 (9 zpráv za 24 h); trend: cena 9,380 $ nad 50h průměrem 9,166 $; RSI 14: 65",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 9.281,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
+   "fees": 0.860402,
+   "slippage": 0.344161,
+   "funding": 0.0,
+   "funding_ts": 1796116257,
+   "trailing": false,
+   "atr": 0.06790692247121405,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.3 ATR"
+    }
+   },
+   "base_risk_usd": 10.6,
+   "exit": 9.27813961629318,
+   "exit_ts": 1796126040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.39,
+   "pnl": -10.59,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -672,14 +730,14 @@
   ],
   [
    1796122889,
-   2141.58
+   2140.43
   ]
  ],
- "next_id": 12,
+ "next_id": 13,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796125864,
-  2141.58
+  1796126480,
+  2140.43
  ]
 }

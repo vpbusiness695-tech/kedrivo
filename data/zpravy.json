@@ -37530,7 +37530,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4cebdc5c47e9ca8e": {
    "title": "SOL holds gains as upward price move is confirmed - Traders Union",
@@ -39162,7 +39162,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6f56a9d7f26f6525": {
    "title": "Unlock DAO Vote Hands Over Upgrade Control on Base",
@@ -41326,7 +41326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "963dc86edb88751e": {
    "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - BeInCrypto",
@@ -42812,7 +42812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a7a0b7bd360d2592": {
    "title": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption - CryptoSlate",
@@ -43368,7 +43368,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cde2fa027a105ea8": {
    "title": "Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb - Yahoo Finance",
@@ -43970,7 +43970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f7bc49b202afe7ae": {
    "title": "Bitcoin Holds Above $60K as Spot ETF Outflows Stretch to Ninth Straight Session - BigGo Finance",
@@ -44151,7 +44151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2de20f59e10c7914": {
    "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy - TradingView",
@@ -44674,7 +44674,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "964306239403a422": {
    "title": "Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments - investingLive",
@@ -44731,7 +44731,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a5c43d3fbb3a3200": {
    "title": "Solana Price Bearish Daily Trend Faces $73.88 Breakout Test - The Cryptonomist",
@@ -44919,6 +44919,422 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "bb1011a91dace2ec": {
+   "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+   "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+   "summary": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
+   "published": 1796125850,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "bb1011a91dace2ec",
+   "score": -0.149,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b78a480d4834899c": {
+   "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe",
+   "summary": "The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.",
+   "published": 1796126401,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "b78a480d4834899c",
+   "score": 0.572,
+   "words": [
+    "buys",
+    "integration",
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35008a57b018552d": {
+   "title": "Strategy Spends More on STRC Buybacks Than on Bitcoin",
+   "link": "https://thedefiant.io/news/cefi/strategy-spends-more-on-strc-buybacks-than-on-bitcoin",
+   "summary": "The bitcoin treasury company had $893.3 million left in its $4 billion preferred-stock repurchase program as of Nov. 29.",
+   "published": 1796126314,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "35008a57b018552d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e5dd686d2876dea": {
+   "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWZtcFNnT0tjdHBwMG5vUWxSRy1TMXlPNXNiZlNCWkwzV2xuVDJMblRSZVI5Y0sxbi1KNUFsX2tZbXlIWlBaOV9iT2VzR2ZMTFpqZ1d4WWpOMUhrTy0yOHk0OUhxSW9ybFVrSGZvajZMLW5NZ2RLRGZnVWJZbmlwZmVDVWlzcVEwZUVueFlCMA?oc=5",
+   "summary": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K Decrypt",
+   "published": 1796125850,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "8e5dd686d2876dea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74a519028328531c": {
+   "title": "American Bitcoin Can Receive Up to $460.7 Million in Site Buyout - Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUxfTTJUMlNUbms1VF9qcWhKYll6OGswWVBrbFRmd2NPSzlMSktucnpHOTRrQ01BbEU5SzEtbHUwUmNNRDNqVHN4UGZzZHJham9GZExRMkJadlFDUk10ZnpEa3RfYjlnazc3WFBhcHRiM1pDSlNpcjVvTmNrenJJZDF2SFlwLWJTc1RYeWF6eUdLSXpv?oc=5",
+   "summary": "American Bitcoin Can Receive Up to $460.7 Million in Site Buyout Securities.io",
+   "published": 1796125916,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "74a519028328531c",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a21e49370cbd6f9c": {
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHRWWVg5MTlyUEZ6alB0OTdPRWJtWXQxX0VUbGRQV1pTbi1IS3NtUnlrbHdWWVdLQWNOaFFLODcxaVFvU1FRUFhqN1lXeWtRNUI3S3NfbjZZWGJKaW44b1NSVjYwZnZFRjNQUF9uejZCYjRxYUQ2dmR1aEN6c3cxVzNNRmctWE1iUFlBNm9WUGpRd0RqSjBpbEVrNWlOWUNJaTJMYnoxeFBLMDRpWGVjSHF1LVp4alVQeFVNZnJYUmg?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery www.tmgm.com",
+   "published": 1796121634,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "a21e49370cbd6f9c",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bb72ab3fc708eee7": {
+   "title": "Bitcoin Near $60,000 Is Just One More Red Week Away From Tying 2022 Record - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nRmFtSEtCZHB6YWs0MW1lVExqY29WOGdZd1JJTUFSVTF6QVN3RXFPV0VQZUo3QkIwd245dTdNWDdnREk1VlVoYmdqdkpfRUhTbllQMVg5Y1Q?oc=5",
+   "summary": "Bitcoin Near $60,000 Is Just One More Red Week Away From Tying 2022 Record Cryptonews.net",
+   "published": 1796125983,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "bb72ab3fc708eee7",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb216facd7c14af7": {
+   "title": "Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTER4eC1BN1NOWjh0SGt1ek90V3BlVkZNVzFVSjhGWlZkNXBsRXYwYjBEbUdOUkNxNWR5NkRkSFF2YzRPNzBHUzBWcWFsTUhTZ3liUVhmdnI5U3pOWG1ERURzbFVHRmxnV2p3RFAzcUVqYkc1bDhzVVBNMEZibFI5M0pEOThFMUtNNHVWQTRreF9ESTNDNHBTWDlZdWNJbXZkMDN0T3JXdUh5UGZ6ZGRkRnp6SVh1Vmk5Nlk3dTJVVzhGMVNZb3dCR1pSbUVPakE2cFNwZ2VR?oc=5",
+   "summary": "Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ Benzinga",
+   "published": 1796125634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "eb216facd7c14af7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bed56fd3fe7bafa3": {
+   "title": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMi1zaWl5X0hZRUc4SFN4TTdzZEt2WmtBaWtHOGFGM1c5OFJfbTBKNnJLakJNWmhsR2tJOTJKWlk5UVNEOF9PMzZ1My1LTGNrRExSeVI1T05BNmF1am1CWFdtSjhtckNuMHdNbmxNLVFuMksyYU5ZT0xqWFpYLUktUS0wNW9aa1NMQzlXOHZGMHNnd29jYll5ZTlKb1JwcmVDU3lmSQ?oc=5",
+   "summary": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch CryptoRank",
+   "published": 1796121624,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "bed56fd3fe7bafa3",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0f9ff24a8f6c79c": {
+   "title": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB), and Pepe (PEPE) - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0Z2FMQlJFSmZUY2t4TUdNVFFleXlEN2pOeHRIU1UxRm1MaGRhZTRzVEdJTGFrSlIwYjBhTl9RV2JHQVBhVXJZd1lOQTdheEM3X1VZR1NVdG1Ncms?oc=5",
+   "summary": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB), and Pepe (PEPE) Cryptonews.net",
+   "published": 1796125995,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "c0f9ff24a8f6c79c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2310e4a7b22a462d": {
+   "title": "Tikcoin Global Listing: Can TIK Price Hold After 12 December? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2FvTkx4RGFzczlzT0hBOVE1NFY5NFk4S3MtbDNmVVZBUV82M3EyRW1XMmk0N183aDNJdnVxbnRvcy1JbGtuMXBiNjRPRGUxaUhkRmJYaWljN1lWTVFGUGZibjREOWdmNXpxZTVmUDNfUjFYSGZxQ2M3bVhoVC04cQ?oc=5",
+   "summary": "Tikcoin Global Listing: Can TIK Price Hold After 12 December? CoinGabbar",
+   "published": 1796124600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "2310e4a7b22a462d",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45daadf27cd4e3d3": {
+   "title": "Midnight Crypto Could Chase $5 on Japan's BIG Opening! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDaXVxUmRUYUlQcFBBUjlnR3pEeWxPOUwwY0Rma21IUW1mZGpaNHJKTE9vcGR0Z1kyd3VF?oc=5",
+   "summary": "Midnight Crypto Could Chase $5 on Japan's BIG Opening! | Cardano Feed Howl.Link",
+   "published": 1796122822,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796126480,
+   "id": "45daadf27cd4e3d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d2bf17abbadc403": {
+   "title": "Nvidia Stock: Is It a No-Brainer Buy at $150? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0kzMlZRek1iQW9oa2gxRG1mazFlSEVPSjZFQkVTS3JLaVU4cmFsZk5XS2RjOUp1NE9jMHRNMUFIdzE0WGk2NUN5a3JUelJGOU9MQWFWT0NFUzJtRVNWNTB3cWFqb1N1M2pyaGtqd2RDdFJ1YVlULUtHVkpzc3p1aHdIZUFyLXR6dnc4S2ZOMzYzVS1fUjdB?oc=5",
+   "summary": "Nvidia Stock: Is It a No-Brainer Buy at $150? Yahoo Finance",
+   "published": 1796124002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "6d2bf17abbadc403",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "398dc10772c0cef9": {
+   "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX19TZEdHZHFBUlc0ZVVURFBxMHZuMjhpY2F4ZENRVGJJeHNSZm9NUTZtZ0tncGZyUldsRkJmTlpPSFBoVDRwVXFMUU5GVFJaSUZhX2lHYWI2a0RUZFdXNlYySzZ2YWpYRHM3MzJuWnVFalpDNjc5MWVja0dMLUJRQi1MYk5jb3lUNnhvaG0wRHlvNmxzcTBmWkNyTkNWMnZaRG1KRUhyUlhzanBfSkpCLW9GbFYxakxZMXc?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) The Motley Fool",
+   "published": 1796125921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "398dc10772c0cef9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f81fdbb6cd0fc6ce": {
+   "title": "Rich In Nvidia? The Tax Is The Cheap Part - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWjBOMDh2eXludWZ1bk9ETWU0a2VxWEZrbEoxRjM4Y3BJT0VobUd3RFVEM040YVhHaGN5SDd5czNtMUtRZG5jZ3k1X1RKQV9xdkxLamg4c3BxYWEtSC1RWDJVb0JrY0RvQjc1V3dWZDVjWWpjcEdXcVZldU9Sb0ZuNGRwXzZTRGZlMDd1blBIekQ4c0I4a0E?oc=5",
+   "summary": "Rich In Nvidia? The Tax Is The Cheap Part Yahoo Finance",
+   "published": 1796123098,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "f81fdbb6cd0fc6ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ecc1bbd9c942e5b": {
+   "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmNMNVJRcU1IakloNEZEQ0JQVHA3aVpSQjFYb3kxVmpLcmNfSVVpN2Q4eUpFbDl5M2lNZlRYLVhsN2JhcDlaV0xfVXM1QlhHRm9PM2I4anlldlgwakdKYWlqWXp5MmNFQ1B2TVhiS1J5alpsSjJOLWNwelBEc2M4S3RxV1lic2V5cVJtd29FUnhQTVBtT01RQTltMDIyRmxaZjJCR2ZJeng1d09SLTIwRjcwTjdXdXhBQWRLUkt6R01aVDNJaGNtaktpbzFPU2RxTlE?oc=5",
+   "summary": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event Yahoo Finance",
+   "published": 1796125788,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "0ecc1bbd9c942e5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fe66a9846dbf2cc": {
+   "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX3BDbW9Sb3d4MXAtOVpPNzJWWnhFWXEyVXQxZkh5UWl5ckdLdGk1RTFvVmlOMlgzNE50TWdFM2NOZ0stQ1hDZHJjX0xXQWtlSmZXemI0WWJoTVItOWxhVlpRSzNKdzg2aW1DUmduQ01nQ0x2UDltTkdrajY3WGFZQ2NFMk9hUlMxVHhILWRrTVZWR3c5engyWlpFR0thVXd6a0d0d2pRX082VnZ2dEtuSU92bl8wVzV0LUEwdkpkTko0RDVZTi1PNWYtdXJJSEsxb1p0bGFqcDhHTVdWUzd0RFlHcw?oc=5",
+   "summary": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher marketscreener.com",
+   "published": 1796124759,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "9fe66a9846dbf2cc",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33f41f76608cb21d": {
+   "title": "Nvidia Stock Premarket Today - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMHlHNkdsYkpoN0RUT0dqaWVkR2xHN3luRVpERzNLQ0JwZ2R3TUVpNk9uRHMtNmNWUVNRRXctUFRTSGtLR2ZrREJpajJIZkF4aXF3ajlvZjRMZnlGa2ZJU2V5ZmRIaFNOal9CUjd4azlKcXVYMEJz?oc=5",
+   "summary": "Nvidia Stock Premarket Today Coinpedia",
+   "published": 1796121739,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "33f41f76608cb21d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d5b8f8ca5895bb58": {
+   "title": "Nvidia Stock: Is It a No-Brainer Buy at $150? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXBCZ2VBaHphQXpIZGsxdk0tcjhQRTRSSmRkYTNGSTFDcVZ5YXRmUWhSb0lXR0hZWHNUQ3VkWFhVYWRQWG5fa2xyeW03bDNaSk9wU0tFWGlUMERJRWdwSjc2ZHBhSVNDdlB0NzNpRUxMck4zNkNTMjUtbkpYVXcybzd4WlM0ZHdPSkc1djN5UVhOcUZDWDhBOGZoREYtbVJxNHNXcXRNNy1NWkg0bVh4ZVFDZlNvMUZYQmhUMkZHZ2NpVkxWSDNF?oc=5",
+   "summary": "Nvidia Stock: Is It a No-Brainer Buy at $150? The Globe and Mail",
+   "published": 1796124252,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "d5b8f8ca5895bb58",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e39fc787728c9fb": {
+   "title": "Nvidia Helps SpaceX Put AI Data Centers In Orbit - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWhjNklYclVidlRaZDV6RXBkZXg0dS15MGlfZ2t4QjlZUWs0S2VEUnc5c0xUbnpPRjJwZUEwZElTbGotMDZDM2NFMmFCT01YaUZJWkxhYkNaV1lEdnpSSElzeDEwWFFRQWRsN25taDJXd21sM1dwWHpZUVJRZ0d5WE1fYw?oc=5",
+   "summary": "Nvidia Helps SpaceX Put AI Data Centers In Orbit Barron's",
+   "published": 1796126100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "3e39fc787728c9fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7cf3806a2bf505b": {
+   "title": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTAyakZINzZGRlZwZDlZQVRsd2tkS3AxMGZhRHJNalYzcHRnZEdUdEkzTTY2RE9VdzhLbU9rYWtNOWVlTDZLb0xwMGI5eEVKSEJ4aWJTRWZMRms2QkxLQXJqLWF3QXFkQlpiektkT2lYTC1wbDZUenVDSXJHVk12NW5yVE5KOUxGSGlyTnZMOEtVZmJlbzJSc1cyMFpNUjRsVGViVUxFd1BBb3htRlBxcDk5Sm9IM3FHbXVCQWd6ZHZ5ZE9hU0dUMw?oc=5",
+   "summary": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today The Motley Fool",
+   "published": 1796125022,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796126480,
+   "id": "b7cf3806a2bf505b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f8504aea5d0581f": {
+   "title": "Peso weakens as hawkish Fed bets lift dollar - BusinessWorld Online",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdkplNjZKY0VHQ09hWDNPcjRmSkhvdHVRM2QxOFQxdmFSd2dMVk1kbVlmUXI2aURhVHE3aVNQQkZteUpLZzk5UmFLakZFSVlueENOSngwWC1yMkkySzJXalVHdU8yQ2xlb2ozSjljWnBMZ05EcHBrd2xzRnM2ejZrd3ZmTmRwaWJnaHBxNzRGemV1WVItUHF4ZVJCVlVvNjR1VHUtajdlYw?oc=5",
+   "summary": "Peso weakens as hawkish Fed bets lift dollar BusinessWorld Online",
+   "published": 1796125936,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796126480,
+   "id": "4f8504aea5d0581f",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
