@@ -745,7 +745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "79d5afaf9dcd4d4b": {
    "title": "598.5 BTC From Liquid’s September Hack Moves Again",
@@ -21132,7 +21132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -22007,7 +22007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -23435,7 +23435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -24683,7 +24683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -25538,7 +25538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "940c7aaf6e2d1661": {
    "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
@@ -25865,7 +25865,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "22559ec5692d7f1d": {
    "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? - 24/7 Wall St.",
@@ -27426,7 +27426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28128,7 +28128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -28882,7 +28882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -29606,7 +29606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -29666,7 +29666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -31055,7 +31055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -31114,7 +31114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b2a1e56dcd31ce17": {
    "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31482,7 +31482,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "330a19e71e499c6e": {
    "title": "Stocks end rough November on a positive note - Virginia Business",
@@ -31958,6 +31958,161 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "9968224e6251e140": {
+   "title": "FDIC Chief Seeks GENIUS Act Fix for Issuer Failures",
+   "link": "https://thedefiant.io/converge/regulation/fdic-chief-seeks-genius-act-fix-for-issuer-failures",
+   "summary": "Travis Hill says it’s unclear who would pay to wind down an uninsured national bank approved to issue stablecoins under the GENIUS Act. He wants to keep the Deposit Insurance Fund off limits.",
+   "published": 1796087408,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "9968224e6251e140",
+   "score": 0.221,
+   "words": [
+    "approved",
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6c03d0d34d37a29": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQMDJJdEdsX1BGeTNfNUZFS0lMNnRVWmRObjh5U0V5QWpYaDBWSHNzVklNdlBOb09ZOE5oaTdDWHc1bGhNUWhBSURnbjBVMnlBbWdFR2ljcE1nZ2h4YWVNNDZMX05oS3NaUXZTWk4tdWFTckQxbjhvTlJaSGZKVnJyQzVYMXZzT1RDU1QwdGgyUExXaGxaaEphQlNxZzJzVVJvWFd2Uzh6SmJBR1dzOXhyaG9uM3p4OTdBZWZqRndMMVQ3UXRPTVBQeDQxUmdzOTVpb1RRNmpUZmZaTWczbzhhZk9rcElPeXRnb3FKZW9jVXh0azRKMzQyTmNsS3JGdHpBSXZSU01na3p4TkRaeXVvdl80MG0xT0tuRmx5Yl9kQ1UtNGQ3VWhKQmZ1OERzQQ?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1796083558,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "e6c03d0d34d37a29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "7bcb527a5051bc96": {
+   "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQThjYVpZTW44dlQ0WXRRb1dnb08wd2ZVU1JsT0lKUGExRWYwMzFoLUZXUVhsZkk2T1NWWGdlczhpZ0pldzZlUzZxUFJ4RXR3RHJmNDFhQ3duYUdvRVJFYmRjeExfV0FoOEg0QXhBQ3F2a3BIWWYzMml2RGVtV1dKYUlfNU9DUFc2VFNrd2xHeWRXMGkzRGlOUnQ4c2R2Zw?oc=5",
+   "summary": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows Yahoo Finance",
+   "published": 1796067530,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "7bcb527a5051bc96",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9165223fd74469ec": {
+   "title": "Strategy Buys Another 1,195 Bitcoin, Shrugs Off Bear Market Fears With $4.5 Cash Reserves - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMEJaVHJ5dU5lRlFyWVBwYUZZX0pTejhud2xjU0xpQ1Nyd2hwYzRwZ2FLLVFobWFLbmhTQ3RUNzV1SWY0cTd6UHBEVWxseWp6VDVUR0tERWpzclpxUXEwTFRlSTJYSUtOWklVb3daclU3eFpvTW1xQ0d2bzNLTXJ4d1h3YVFWUmVDWk9RNDhSbVhLUVVXU1Y3WHNmZV9qN0tNcFE5a3VVb1NJS2ZWSG85YVpnb21Ha0FZU3RsOHltNXgxZw?oc=5",
+   "summary": "Strategy Buys Another 1,195 Bitcoin, Shrugs Off Bear Market Fears With $4.5 Cash Reserves CryptoRank",
+   "published": 1796079786,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "9165223fd74469ec",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aaed23b2770fdefc": {
+   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTkdNZ19pUTVnTnJlZTVDXzFHdERONTI0OHN6Wm1IcmxmRjhLYXhwdTB1ZllRdVhkWlE0SmkxdHVzZGp3WkFFY1lOWExjbE1UY2twMml3?oc=5",
+   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796064524,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "aaed23b2770fdefc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "55fa796d15d74bec": {
+   "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZW5udGJSSmt3T2h0Mm1ua0ZFdTMxUE1nMW1wOWNUTnRHRTJ3YjFmN3UzclM0Tk1mTFdma2lWdTdaS0VxLXZwbU5hdThoUXg0YWtIcE9fa0l1ay1zb3BUc2lOMDNDanltQTBJb3BCX1psRHFNajRhM0VEVmx6UzVPajBIVzZEQ2xUbmx4UEIxd1VzbnRQUENoT3ZVVlRURGZrYWZqM3ZzNE1TUEdMOEE?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market Robinhood",
+   "published": 1796087038,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "55fa796d15d74bec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "30f8e497af2b3058": {
+   "title": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVBIcWpBbEc3aUN1eHVkM2dCMWNfMFptT0tYREJzeUdrRUZhTVpzMDdpVkJZZTk1VFlaLTRGTF9TTV9sWW4wWHdqSW00d3o4cVd5anZRWVFnN0J0ZGZLUlhEMEtUd0FtbE15RGJPTUh5Q0NDMTNBaVhDSmRFTmRGMUhUejZERTY4eXdrQmgyelFTNUhRenVsdy1sTDlXVC1jOW1OR09GM0U?oc=5",
+   "summary": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth KuCoin",
+   "published": 1796086631,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796087460,
+   "id": "30f8e497af2b3058",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3eaeffd5be93c802": {
+   "title": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVFJNGFrNU5CVFNaN01rNVpkYV9WOWhaMnNBdDRPb2JkdlFxQVVjLXFDS21ZQUZTVjR6bTRGSHBhQ3Fpd2ZyeFVxaXEzUGtIanhLeWhRd0RWTlBfdElzaFIydjVEclg0bnpoTlhKR2tqZm5qbzNiVEN6NGtSSDEycnY4Z21ORFpIQlBOV3k5OGxyeEdsVjNIdE9JTF9sZw?oc=5",
+   "summary": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. Yahoo Finance",
+   "published": 1796084700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796087460,
+   "id": "3eaeffd5be93c802",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796086886,
+   "checked": 1796087460,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.23,
-   "last_price": 0.9383,
+   "unrealized": -2.6,
+   "last_price": 0.9402,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -514,14 +514,14 @@
   ],
   [
    1796086886,
-   1997.12
+   1998.75
   ]
  ],
  "next_id": 10,
  "streak_reset": 1796079900,
  "pause_until": 1796166300,
  "equity_last": [
-  1796086254,
-  1996.86
+  1796087460,
+  1998.75
  ]
 }
