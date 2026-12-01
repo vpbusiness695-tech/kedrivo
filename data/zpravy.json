@@ -8633,7 +8633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a27770b3ddb9216d": {
    "title": "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
@@ -11852,7 +11852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b2ff9ed256ffe5ae": {
    "title": "Bitmine Acquires 7,640 ETH - ForkLog",
@@ -19099,7 +19099,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1b45526091a1fb60": {
    "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -19294,7 +19294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "75a52c2419ff58a3": {
    "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
@@ -21052,7 +21052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -21927,7 +21927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -24603,7 +24603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -27883,7 +27883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -28048,7 +28048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -29526,7 +29526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -29620,7 +29620,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -31916,7 +31916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -32532,7 +32532,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "81d3c40efe55d7e2": {
    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
@@ -32606,7 +32606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -32719,7 +32719,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "52c5cf9006cd6d44": {
    "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly - SMH.com.au",
@@ -32839,7 +32839,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -33049,7 +33049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -33846,7 +33846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -36245,7 +36245,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36844,7 +36844,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8442d928c7af5d4d": {
    "title": "Stock Indices Settle Higher on Tech Stock Strength - TradingView",
@@ -37477,7 +37477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e26b689560f25015": {
    "title": "Aave Raises EtherFi’s WETH Cap, but Liquidity Lags",
@@ -37644,7 +37644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a2bc6a1920ac9c98": {
    "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
@@ -39372,7 +39372,170 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "73169c2780b07b6d": {
+   "title": "Bitcoin holds above $59,263 support amid neutral momentum and potential for breakout - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnJuRGtReEV4SmJfU2trVVVuSlBwNXlyeWVSdVJPU1dHWDNvV0FPWnFwczYxRkVIVXJTR3JuMEVNSnZrMG5jc0lmUUd6WjhtTl85dXdKWUZLdGpvSlJ5YzlQQTNCVkQ3MFRNS01tck04N1A1Z1VTeDZnbVQzVk15emRjMXllUGpoSmdobzd1SHp5akZpVld2R3B5X3huT0NxMTd3?oc=5",
+   "summary": "Bitcoin holds above $59,263 support amid neutral momentum and potential for breakout Traders Union",
+   "published": 1796105246,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796113257,
+   "id": "73169c2780b07b6d",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "b1b4c65ea9198177": {
+   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZnlka045S3Q5d0czR2xIU291WTROMm9rTnlNWHZ0S1l1RVpkODlaZUQyVEMxdlY5YTdtakZfQzBrYUYzUW1OeGNZYUlTREVtOVZxbFBBLS0yYWowNVZSZG0yMmk5NkN3M1VpY3QwSnRqVDZ6ZUsySXpFcklxMlp2V3UzbUs4Zk00b0pOMlZHVFRaQk9VX0JTOG9pUzZ6TG9YcDZlMmxibjFyd1dNdWFCb3JKTmswNGhpdHZxYVIwVk02Y0VJYVpRVXJrTi1JYlNEQ2hHMVMyNGx5S3dsRkJMX2N1ZkVQXzYwbFJNOGJ3dmE5U1dJcVpHOGxkTGlWVml0d2hYYlJKbEF6UXJRVkY2Qmk5M3BaNXR5LU1mQVNn?oc=5",
+   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
+   "published": 1796031899,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796113257,
+   "id": "b1b4c65ea9198177",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "4e1135dc77f13108": {
+   "title": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdjFvUnNFSTBMXzFkWlF3eERoaGotdTc0WUFaMU9wbi1wWmNmQzlHNWt1T19wNnlWODNUMzdaNHFhd2dvXy15blhXMDlvb0t2WV9ITHdwZVRkNmtMakln?oc=5",
+   "summary": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data Binance",
+   "published": 1796063297,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796113257,
+   "id": "4e1135dc77f13108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3286ac1597211e8b": {
+   "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LSWNMQnpBVjI4b2Y2QXVLN3liTGN4NmFNbnlTNTAycWNjMWVRMkhHMW5OVzVTdmVsR1M3TXZBX0FfRU1YTmJvR0J3VkVMRTFFN1A2cDN2MA?oc=5",
+   "summary": "DAPPOS price today, DOS to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796108265,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796113257,
+   "id": "3286ac1597211e8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "5329d494ed9f1ed4": {
+   "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96WEZxazIyaDdscHB2MzZMN3hzV3JIbUpyZU9lY1haNW00MlJxY00wUFEySGZQVGFTYUZld3hGcF9KRlFaaTFGNG9OcnFhUk44eXEyQVlTbUp1U0Z1cFhnLUVkWkI2SWN3SzNrMTNZbUtuMmc?oc=5",
+   "summary": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms Kriptofoni",
+   "published": 1796100054,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796113257,
+   "id": "5329d494ed9f1ed4",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7295d357d02597c4": {
+   "title": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1kzaURTbW1tWWEwbGZ2UkdVZ01IenkyYUJxczY0azRzbDA1TENyQUt3UmIteDZ4c1dNc245Z2tSM0FWTmszMzRPTXBvSG0zUmRnS0cxdVhLcnluUWVGanFaOGVoUXpOZzF3b1NfQUNTdGw4Z0pWZkRPVjU4aUQ5R1Q5cVVVLTdKdkZVSHZZU1RNeDNP?oc=5",
+   "summary": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress Yahoo Finance",
+   "published": 1796101560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796113257,
+   "id": "7295d357d02597c4",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a1e97877453b1a9": {
+   "title": "COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1ZHRUxSZ3RGdm1VblFDUDBoR2xuZGlPWmlzRjM2Tm1aNEp3V3VRb2ZzWHdxU0VYem85QWtuV0NuMUJUWGdlMnNnUWxLQ2FuUml3Vk9yQi1pUXFGdzR6c3BTMk44V04yM1MwTjBTWFRXdmUzUkpDQjVLM095ak13RnBhM3RQbE9YRU1fdHV3cWJ6UlVFNEpqWUJ0bnJScmJtclo2R1VqcGJqQm5OS3NqdGNoNkJjOWNjaXc?oc=5",
+   "summary": "COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea Reuters",
+   "published": 1796108400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796113257,
+   "id": "8a1e97877453b1a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f0e5bea397cc8199": {
+   "title": "Dollar hovers near 20-month high ahead of US labour data - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1dHZzlFUmZoRnhGOU9DOERsMW1WOTRvd180a2lUdXZoU0VSdWxnN08zVlFraHgyMTdWSGFKeU1PbWlUZWYtX3l5Y2dQREhyR0xXMEZqbUplZFV0bFVwNGZFWXpPY2hDT0g1Tng2dnZYVGpsMklZSFdleUhrYlhyRE9UWWhnX05JbFhpRC1R?oc=5",
+   "summary": "Dollar hovers near 20-month high ahead of US labour data The Mighty 790 KFGO",
+   "published": 1796091652,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796113257,
+   "id": "f0e5bea397cc8199",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9af218d2bc3e9bd": {
+   "title": "Dollar wobbles near 20-month high before US labour data - 1470 & 100.3 WMBD",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYzFRaUptSGxYZThuUnBaTFpDVXNEb3ZIUXRxMm1Xc1lkam5uX0JmeGt0UTV1ZHFPNGJZWV9NRnB6NkhQNF82SEppVV9aNFJzbmRueG1tVEFvMDdtLXZFSjVTRFRWc1NBUmVWUUl3ejdlQTIxNmtuUWY3Y2MyUzdSSHl4cHpwN1dodjhRNFFzdi1yUlp6?oc=5",
+   "summary": "Dollar wobbles near 20-month high before US labour data 1470 & 100.3 WMBD",
+   "published": 1796090752,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796113257,
+   "id": "d9af218d2bc3e9bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
