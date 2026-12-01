@@ -800,28 +800,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "de155b2eb7562ecb": {
-   "title": "Bitcoin Heads for Its Worst Month Since June 2022",
-   "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
-   "summary": "Bitcoin was down 22.7% in November as of Sunday afternoon. Only six completed months in Coinbase Exchange data going back to 2015 had steeper losses.",
-   "published": 1795974438,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "de155b2eb7562ecb",
-   "score": -0.245,
-   "words": [
-    "down",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -5476,25 +5454,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d151064d8deedc8a": {
-   "title": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5",
-   "summary": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq cwibc.co.id",
-   "published": 1795974540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "d151064d8deedc8a",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "83af737f642efe97": {
    "title": "OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1 - CNA",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWpaMGprVWsxR2l3MzNna1FaUU10NlBtNG5sRE93QV9JdjZHOUstcjRUQUFvdF9hcE05cDU1OHFFSVNaQkltV3BLc3NqZ1FFbm5hRFU3SVEyY3RrWnNQZUdtNE5MMnVqMWx1OWFHR0VRVl9lLXBjVWlGbmNocmUtd3dVUlVuX3J6T3ZDRm5GaEphZzltQlpuSnVOa1BVWnRRYnJr?oc=5",
@@ -7025,23 +6984,6 @@
    "kind": "makro",
    "first_seen": 1796041672,
    "id": "2f4ab61ceba26b84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "466e52e7e9dfcac0": {
-   "title": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq - bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEMldUTDB3MGFxdzdqanFUbGxfdTJoY0FMWm92d1VreFJ1c2V5WFpCVTZ6Zno2dTMwRXpXVUhpRkg3SkJXQmpobnMxUWhlU3ZGOEVUWTRvQ0VhMGQtdkRnRUZJcGhMQQ?oc=5",
-   "summary": "Fed Rate Uncertainty Pressures S&P 500 and Nasdaq bsinews.id",
-   "published": 1795974420,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796041672,
-   "id": "466e52e7e9dfcac0",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -13545,25 +13487,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5730d89249e90663": {
-   "title": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake' - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTkc2dFRHZWpqbWM1UkNvTnpCN0dDcXJjUjRTdllVNWVxZU1KS3R3Wm5TMHFDT0kwOXp1ZExqWUlIWXlZRk9hcGFuTjRSbFU1MEZpcnFSVmU4QQ?oc=5",
-   "summary": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake' Cryptonews.net",
-   "published": 1795974369,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "5730d89249e90663",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "609778ba15aa3dfd": {
    "title": "DeFi Development Corp. grows Solana treasury to 2.63M SOL with 12 weeks of gains - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLTRXc1BxUk5WMzZJSlF1bHhVVVR5QXNUZTBmMFNzR2lrMTh2MFQ2d1NraHFwNmhPN1FsLUN5V1NrOGVqTFZFX0FTa2RoUEc3Wkl5OU16QXVOMHRnYVNYLVQ4LUJaV0NxSjlfVDFLeTU2ZUo0dWlnVG5ja3dtb2xpSnVDSXRVZEs3VFY3cEM5Q01yNUJZUmNlMTlnNEJCNW5obENKeHo0aVY?oc=5",
@@ -14899,25 +14822,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2e2bfb288d3de80b": {
-   "title": "XRP News Today: Ripple Says Privacy Is the Last Barrier for Banks - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNSGltemtkTURTbXdvVVZhd2tqcTBMX1dUZG5nSlJwU3Rpc2wyNUNlcHRocVEyOExGdXFOaEZMdXR2ZjNaRksyamZsUU9pVk1vdXR1eHU1NUZlZw?oc=5",
-   "summary": "XRP News Today: Ripple Says Privacy Is the Last Barrier for Banks Cryptonews.net",
-   "published": 1795974369,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "2e2bfb288d3de80b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef45dd06af9f6d4a": {
    "title": "What Could $250 Each in XRP, Hedera and Chainlink Be Worth in 5 Years? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1F5Uk9rZDVhLVduWHRINlFwZlFYaTZBa1VCVzBzb0lqQ1hCY2FZUXY5dzdrVi0wZnc2T3JDN0ppZVVCc3hlVkZWajgzTDBycXVuZXNKX0RQZjc0Y3E5b01sclFSejRTUDJwOHJkYzBsa201MXdtODR2aW9iR2ZDRjBtUS1DOHI5a0Y1RkdmTzViUmoxRE5yM05lQjFnNWx2Q0pwZUc3M0E2eU5HeGNIMzhhMWwtOFB1a0U5NU9aUEdvRmw4?oc=5",
@@ -15412,27 +15316,6 @@
    "id": "6985463499b296b5",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e8992f92e7786b4": {
-   "title": "Dogecoin Price Prediction: Can DOGE Recover Without Institutional Demand? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUg3QVBiZDVWNGNNUHBoNTR3aE1Ub3ZjNkFlVjV3R3NXb3JrMWdwT3VkbUxsTWl0ZkRhd2ZmYjlPbklza3Y2UDlsSmxOczJWdzM4dEgyY2NjMzNGemM4eTJiQjA5VDRjVHlwdVBVdzV4eEFjenhraU1ELXdvdzQzSHQ5S3g5RU8yZXdFT1UxVzJHLVNhRkllZXpqc3RPWmx4SEN6T1ByNFROODhjMmc?oc=5",
-   "summary": "Dogecoin Price Prediction: Can DOGE Recover Without Institutional Demand? CryptoRank",
-   "published": 1795974492,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0e8992f92e7786b4",
-   "score": -0.257,
-   "words": [
-    "institutional"
-   ],
    "coins": [
     "DOGE"
    ],
@@ -17996,23 +17879,6 @@
    "kind": "krypto",
    "first_seen": 1796055869,
    "id": "655e23aed57a806b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "1b45526091a1fb60": {
-   "title": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10LUhHUThScExXR3FXRnZpQ19zRWh6SjRCMUhSOUtmOV9XTHRIeEF4bTl1Q2tRU2libWV0VDJYaVZibVVkNGppU0ZrSjZpUXVtb2NMeHN4My1CTWZ5Mm14OW82SzNGTC1s?oc=5",
-   "summary": "SK hynix Inc (Derivatives) Price (000660/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1795974120,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055869,
-   "id": "1b45526091a1fb60",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -29661,7 +29527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cda5485c32616995": {
    "title": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang",
@@ -44144,7 +44010,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3e39fc787728c9fb": {
    "title": "Nvidia Helps SpaceX Put AI Data Centers In Orbit - Barron's",
@@ -53802,7 +53668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2ee9d238f9c35e7": {
    "title": "Binance Executive Moved Money Tied to Drug Traffickers, New York Times - CoinGape",
@@ -54991,7 +54857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fb91dfe3b22bc2ea": {
    "title": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains - Bloomberg.com",
@@ -55399,7 +55265,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "732366fddc807d36": {
    "title": "Nvidia Stock Rises 3.2% as Trump Considers U.S. Government Stake - TradingView",
@@ -55456,6 +55322,430 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "1e7869d2a998bb9d": {
+   "title": "52 Week Lows; Last Bidder Standing",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+   "summary": "52-Week Lows Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, down from $3.18 trillion a year ago, representing a 31% drawdown. Bitcoin, the largest asset in the class, now accounts for $1.2 trillion. This sell-off comes after crypto briefly recovered over the summer period, during which total market capitalization rose […]",
+   "published": 1796144084,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "1e7869d2a998bb9d",
+   "score": -0.422,
+   "words": [
+    "down",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40c06ce8ae461f28": {
+   "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3k5Z3JqZGt6cXZCYnlCYnpOaTRkODhHNGVMTVg3X2dyOTJQN1hCdUI2UGctQlFDNmVxTHNnME93VTk3aEd0QV9TM25ITHEyWlJ4LTRTaDlJdDZvZzladjF1WExsNUt6bFZwNVBnZXNEZWdnNmxON2pRWVZjb1pkUk5zbDR3Y3Z2cGlSNDFTTDBzWDYyOEFTWVVfc19DU21pbG5zVG42TjVYQ2xiTm16YjlBMUJjdw?oc=5",
+   "summary": "Claude AI Predicts When Bitcoin Could Get Back to $100,000 24/7 Wall St.",
+   "published": 1796146620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "40c06ce8ae461f28",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27e11291105ece8b": {
+   "title": "Forget AI Stocks. This Cryptocurrency Could Make You Rich. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjl1U01kSkVPUnVBZFBrZ3UxTkRuXzRWcUd0UDFiZEZrMGJKanJzRkg1QXVjSjNHSXF3ampnT0d0M256azFjODBMLWk0RmR3QnE2WjZkYmxmRGVoSWYzSktpa2dFTEhLN2M1OTZUOU9YY1labFpoX2hrZHhBX0hSeU1veHlZMXdGUFdIZUFTM1VObFdUQVBDLV93dm80TVd3?oc=5",
+   "summary": "Forget AI Stocks. This Cryptocurrency Could Make You Rich. The Motley Fool",
+   "published": 1796146501,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "27e11291105ece8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29470939b71c1556": {
+   "title": "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2NFMUJBZS1mbjBfb3hvd09SZmkwdVNJUkRad1lGUWxFUzhmZUtjOWJFd3o1NVJERWdBOVNva1hhRXZFWnpDM0t0d3I2SHNDZndzTWRvOVg0TFU0cXh3Zm5TNjA4ci1zNkVQdE1xaG1NdElpX2JlbVdJbHdsNEVTQ2pWRGdLWVVpcGg2V3JZNEtkNU5yWjhBOU9DQ2NnVUk0bl9wVTBOaUpMbTF4WXNtdjVLd1JKT1BrSHlXdE9hcGZFQQ?oc=5",
+   "summary": "Bitcoin demand falls to lowest level since 2022 bear market TradingView",
+   "published": 1796146034,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "29470939b71c1556",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e75df6afc9788aa9": {
+   "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - 101 WIXX",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDI1ajVHWlZuQzU3dEFCZWpaXzRWRm4yR2ozRlpVdlU4Z0ZnLVRMNXVvYkwyb3lQdEFIZUFpdWtjN3NoUlk0OXJ4RDl0NVRCX25XMjc4aV9TTTIzallTTE0tZjZ6MW1neXZURjVWYW9XUFBPQlJmRkQ4NlliR20tcmRKVzV3MDVZVURPQ3I1QUJ6bjBhbXlVRVRvNA?oc=5",
+   "summary": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal 101 WIXX",
+   "published": 1796134261,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "e75df6afc9788aa9",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5dd330b48fbbe11": {
+   "title": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RUTFFSExOa09qbXZMSE4xWEk2ODRuSkg4bjlXQ3N3Ni0zdUVyTjV6cXNlN0xRT0l6QUhVZ1IwNC1PNkF5R093UEQ4SFV0M3Q3YlpLcHpocjB4dURsSTdWcHdBRzhIZnpmdzZFZllhajRycGF5OVRoSg?oc=5",
+   "summary": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool Crypto Briefing",
+   "published": 1796147209,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "e5dd330b48fbbe11",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "371839dae06a0680": {
+   "title": "Comicbook HQ launches Doctor Doom gacha machine on Solana - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RQjFWMEd6aGJBd3JlX0h1Q3AtcElHZVAwbnpTVFVzNHg0T0cxbEN5c2pCdmlxa3daRGVjM2txMGJaYkpjeHppNm51R05idXB2NHg4?oc=5",
+   "summary": "Comicbook HQ launches Doctor Doom gacha machine on Solana Cryptonews.net",
+   "published": 1796147008,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "371839dae06a0680",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78c3572b089192af": {
+   "title": "Securitize COO makes the case for tokenized stocks that actually pay dividends - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQlJLbFdOdFNIUnh3UHBRR3JVZmljb3lHNnl4TGZpVmlaU2NZcnp5ZHVIVU5RX1BMWXN1WEhmV2o2bXlCZWl2UGhTcHRwZG1wNy1OazJtR1Zpb1BlMS16eWNvQnBPZjN6R1dyaFV2ZVlMSjZYOHRhZg?oc=5",
+   "summary": "Securitize COO makes the case for tokenized stocks that actually pay dividends Crypto Briefing",
+   "published": 1796145050,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "78c3572b089192af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5be16b7944cc7971": {
+   "title": "Wanchain Enabled Unwrapping on Litecoin, Dogecoin and Solana Routes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNFJkSVBOazU2SEk2ZW5IR2tPdE14R0dwcU9KRDB3R3R4WWZ6S0xQV1l4bUlhRld6ZTNNanFoOHF1TXNPc01zQmpfSmlBbFNTcHM0M0JJRXFNdGdGTkp0LU05Q0VjLTNLQnEtMnRiZVRPeHh6TzJ2VWpqR3NyeVFLb1pPUllGb0ZXTTVYaXpOUXdZcUhXYkQ4azVqZGR1RjlBY2lJcTNBXzNIQ3k1MG93ems4bTktX2RlR0ZNX2pNZm9kQQ?oc=5",
+   "summary": "Wanchain Enabled Unwrapping on Litecoin, Dogecoin and Solana Routes TradingView",
+   "published": 1796145561,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "5be16b7944cc7971",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "DOGE",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f67a16bb87d35db": {
+   "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMUMwblprV2tUcGdtSGNHRTg5WXFvM2UzMDlHV0VEc3hJMDR3cWJ0SG1rNEJNZlByWnZtanprRGFfOFdFc3Jpa1Y3Rks4elhTUXhVZ2JFaHBNMTcyMG9qS1FvQTVJSHN2UXZ3c0pMRzNNMG5yNHNsUFBNZ1A1WldXUE5PdGFwd1ZaM2dKV2Z3bGJiWTdnd1F4V2pWVlhYYmxFVWJzWmJMTWlHZXhIOHFKaEFSRzVXMWdveE5ZOXdIdkpzMmpoQzdmX0xzRW44N0diNk1ZSm5hY0RQZk9v0gHiAUFVX3lxTE5TZGVrV29mZjljUl9lRUxWeURnQ1c3RVQ0SHA5VmJ5Ym9aQTc0YTRsbUQ2VHM4OWhVOU1YN1M5cmQ4amlPSFdWVVp4N3k3bVZ5c2J3SlRjZ0JZNmozSHFqYy1zaWQ3X1pPajdGN1RBc1c1dkszMWdqWHIwQXZGNUhCZ0hPZ2lOMElnVHNZY1hDYWNsNDBnYzFrX0hMaHdwaU0yTjl1VXN4VVBhaU5KSXVjNWtFaEF6NGhDOTlqbVRvZ3YteDIza0xTeGFkU01FSlJYNzJfaUFFOE01R2RBR1VYTWc?oc=5",
+   "summary": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders The Manila Times",
+   "published": 1796146550,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "7f67a16bb87d35db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cd35c6de2994c794": {
+   "title": "Comicbook HQ launched a Solana-based Doctor Doo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGxza0pVdDZaQ3ptcmpvN3lhTWlLdDd3R09OUkVkcnNtYXdxSmI5dXpkeEotNm9xRnl5RUZUYWxUR2dkMHJEUURDMVdXai1CTlNsM0EtM09ISHJOVElqdHBoM0E5T3YyM3R0M1R4eVhld2JGZF9FdThuRjUzX3VWRERpbkFCS1I1Zm9Hb0RSZmpldw?oc=5",
+   "summary": "Comicbook HQ launched a Solana-based Doctor Doo... Pluang",
+   "published": 1796146264,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "cd35c6de2994c794",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbecdc214afe6e14": {
+   "title": "XRP Ledger Delays Lending Protocol Activation After Formal Verification Finds Issues - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFZ2VWlnX1hiaUFqbXk1eG1TMjQ5WkthajlyM1hSSjQ2Uldud0lOQmtaS0tTWmsxNnVCN0UxNHJSbjZoNExJaUdoQjh1YWM3RGc5V3RaOG5PRXFQb1pJckZ3TV9FTzZ1QVZLVG5TcWRvOG9sd3FpdzVZNm5yZUc1OHVtcm5hZWNqX0tfamtzX1N5TF9RNHJHWTRlc0d4eWlVT0JLV0NJZzl1QQ?oc=5",
+   "summary": "XRP Ledger Delays Lending Protocol Activation After Formal Verification Finds Issues CoinGape",
+   "published": 1796146605,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "cbecdc214afe6e14",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95c9944fecb8fd3e": {
+   "title": "Dogecoin price: Kraken adds DOGE/ USDT spot pair - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUswRUgxUHptVUlXMWZQdWI1ZERVbHJveElHSUNQTExWTkRYS3NRbXdhUy11OXVZTXBFbFlRZnMzRno4Q2RtWG9kX2R5d0tPeV9SaEJhZTRsZDBoSGFRRHFfSWNpTlN6bldNMXp0UmYwcXBGQ0Z0MXR0UWNaWXlNVThrMXN0VHczdVpwYVZOcDNMbTlEYVFONmpiSC1BcmFvN1dKZEVOdUd2M1Q2?oc=5",
+   "summary": "Dogecoin price: Kraken adds DOGE/ USDT spot pair ad-hoc-news.de",
+   "published": 1796146522,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "95c9944fecb8fd3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c06f9e0b9ec26b36": {
+   "title": "Cardano price: Governance Hour examines Mesh SDK funding proposal - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXQ0Tm9uT1UzZThfZ0NubVlmTWNTNGF3WHdLTWEzR01MOExhc2VsU0M4LWtMVDQ1ZnNZanpURGl5NlRrSWkzX2U1QmphUzRsdXMzZkVuYWVYTXA0WEFiWWFCdHBkeUd6elRTY3B6UGJ5RU5ZdngwN0FXUEFYcjQ2STYxd3BCT24xRmdYRm9xZ0FBODQweXh0WWJnY3dBUHk2Y2lOS0wtaTVMaTA2UVhVUGkwMnYzOGRBYXVzVkhXRGdGUnFG?oc=5",
+   "summary": "Cardano price: Governance Hour examines Mesh SDK funding proposal ad-hoc-news.de",
+   "published": 1796146412,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "c06f9e0b9ec26b36",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c71e9680651e5a7d": {
+   "title": "Cosmos Hub Halts for Security Patch; ATOM Withdrawals Suspended on Gemini - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalF0VTJYdXpOQXhSVXpNdlBTMndnZTJYRDJGNjB0N1ZjeGJKV1lkQXhJYW9nTWNkVTVxVDB5YXB1WTRDSWd1ZW53dXgxLTBwTHZ1V2h2S1NPbGtZOUV4MTR3d1NjMzZaQm5IQ1BpRzNEOXptWDREY21Wa2kyc1pTS3M0WFlRa3NyM29JSzd6Zm1MRTl1elY2cnIxTzcybGJBTFpCV180dFVpYzdJczhZVg?oc=5",
+   "summary": "Cosmos Hub Halts for Security Patch; ATOM Withdrawals Suspended on Gemini Koin Bülteni",
+   "published": 1796113469,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796147458,
+   "id": "c71e9680651e5a7d",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfd139b6241d9884": {
+   "title": "Jordan sets 90% cold storage rule for bank crypto custody - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzU3NybzhJbXA3NUpYTjZOSFV2anlmd3hsdGZsTVRqNlJfeGE2N1dJaUF5bVZuOHlwMy0zSlEwMlZEQmdyc0ZBeTFSYVJQV2I0T2NTMHBWTGFVWUg1ZFJVSk1JMA?oc=5",
+   "summary": "Jordan sets 90% cold storage rule for bank crypto custody Crypto News",
+   "published": 1796143234,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796147458,
+   "id": "dfd139b6241d9884",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16dbc355e25618ae": {
+   "title": "Stocks climb as post-Nvidia tech rebound holds - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81X2VkZ1hJU0pVbDNJbmpWcjRVb2hqbnB5Um5LYXBTNVViWkROTndjaUd3QU9IUFlPdVcxQUZkdjkyTGg4dGowdERpRXZZZ19GWTRoNG5fdUhqSGhtcmdzRnh3QWxqUU53MUN2azRsZXJaa0F3?oc=5",
+   "summary": "Stocks climb as post-Nvidia tech rebound holds AFP.com",
+   "published": 1796144620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796147458,
+   "id": "16dbc355e25618ae",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f0a9ee45e8983c02": {
+   "title": "Why Nvidia Stock Jumped Today - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXRoQ2lfU3BSVXJpa25uSkRja2pQN3R2WHhxa0YwV0FXSk9OUndMZ2JQMDBoNWp0M2hmTldncy05ek43bVRmbmRxTWNWeHoxUlViSjdTbWEwN0cxMTlpUERMeHg2ZldIS0FBS3NsS21CZU0zajdWQ3BSNXFrZ1lxNm5LRTFoTmtqd2xvS1BLbXNMc1ZuelV2djFLMU9Dc1dxMlZvd3FjZmdvR0hvSEFIS1Z6Z3A?oc=5",
+   "summary": "Why Nvidia Stock Jumped Today The Globe and Mail",
+   "published": 1796144322,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796147458,
+   "id": "f0a9ee45e8983c02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f05fe191c85db5c6": {
+   "title": "Mortgage rates edge lower ahead of expected Fed rate hike - HousingWire",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xZU5IaVlBM3gxQnFNY2xLRUFmUDFiYU1MNy1DalNUNjdfOXY4X0pncTBSM3NtSFg5OTE0WkFTMGhQNWVLcS1lU3pNTERNNG5ra1JQdnZBSFgxbVlsVm9nd2owX0pneEhSbzVjZmRreUZjNmcxbVE?oc=5",
+   "summary": "Mortgage rates edge lower ahead of expected Fed rate hike HousingWire",
+   "published": 1796146308,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796147458,
+   "id": "f05fe191c85db5c6",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f0435301b27fa5f9": {
+   "title": "10-year Treasury yield pushes back above 5% - Mortgage Professional America",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUlVFbnphb29NNll5NlZTZldyR2xIcHhpU3psd3BUSTRYMDlnUC1yWDJaeC1wQzdkOWQyWWNGM190bUpKamRTa1ZCM1YxbEd2T3NLeHcyaW5IQXhUb3huQUhCcVVsM1I3ajJjV18wajBlZUZFVGhkazVMOVMza0JqUC1za0xIZ0hvLXpwNWp4Z0tZRjRKTEFHT3lYV3c2Wmd3cVdXMlJvelR3Qmg2TUE?oc=5",
+   "summary": "10-year Treasury yield pushes back above 5% Mortgage Professional America",
+   "published": 1796147002,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796147458,
+   "id": "f0435301b27fa5f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f1b602cad216bc8": {
+   "title": "December Rate Hike By The Fed Would Be A ‘Big Mistake,’ Says Apollo’s Chief Economist - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTFlQaHk2UXZ6STdMbVIydFR0bnUzRG9YZ3NQTUVCdm9ocjJCckx4Qk1PeHNLZUYybTZReUJXcVZwQ1cwZjBnZ2JBeWxNQkpfcF9oZWJkX3RpTXNPaV9LcW1udGNpcHBTdDlSNXNhcEprT0Zrc2FWYXZhRVBWY1pXYlNrRU1uVnRaUmU2X0VJTHFQaFREZ0Y2RmREaUlJRXMzYkgzNHBub0NURFBVTTdQRjFvS2FtQWJOdy1IWHk0a2FHNnFhOU53QjA0ckp0ci1pbTdsWkJld010MVk?oc=5",
+   "summary": "December Rate Hike By The Fed Would Be A ‘Big Mistake,’ Says Apollo’s Chief Economist TradingView",
+   "published": 1796145474,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796147458,
+   "id": "5f1b602cad216bc8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f60202a48ea06006": {
+   "title": "US job openings rise to 7.7M in October, signalling labour market resilience - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQU1qdFhieC1FY3p6ZWtxUTZ4TzhTaUM1Q2hWTkVOS2RCZE9xbk9Xa0J5elNlSkRHMkJ0dndzMFMyTTZqRHFfRXFwb0w0aUhMSFJjOW5STFhkb2dpb2RqRjFld2JBYXJGS2c4c0l4RG01RF9SZy1MWmdfQkR0bVNfX2ZhUGRpUzdXcVo0eUw2T0loSk16ZzhmTXM5RXJDc1RzeXFXM2tKSkpmQW1zUzRyMEFlTkRSX0RZOER6MHRudmZDekgxdUlFM0lOSXo?oc=5",
+   "summary": "US job openings rise to 7.7M in October, signalling labour market resilience TradingView",
+   "published": 1796140923,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796147458,
+   "id": "f60202a48ea06006",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
