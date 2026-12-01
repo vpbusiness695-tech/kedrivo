@@ -12541,7 +12541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3e98a365e0d72a9e": {
    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street - The Globe and Mail",
@@ -37111,7 +37111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8be3a85512efab8c": {
    "title": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? - Bitcoin News",
@@ -40590,7 +40590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b740e2d54df441c6": {
    "title": "South Korea FIU to Tighten Curbs on Unregistered Crypto Businesses, Targeting Mini Apps and Referrals - bloomingbit",
@@ -49302,7 +49302,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5bbf0a460e887005": {
    "title": "Donald Trump-backed USD1’s recovery masks a $105 million liquidity crisis on Dolomite - CryptoSlate",
@@ -50307,6 +50307,259 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c59d1f308cc4b98": {
+   "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites",
+   "link": "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8",
+   "summary": "Bitcoin Magazine American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites American Bitcoin will receive up to about $460 million from majority owner Hut 8 to move its miners off four sites, as Hut 8 signs a $7.2 billion AI data center lease. This post American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites first appeared on Bitcoin Magazine and is written by Micah Zimmerma",
+   "published": 1796135100,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "2c59d1f308cc4b98",
+   "score": 0.358,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ce288389a8a3e73": {
+   "title": "Bitcoin falls back below $61,000 after a morning rebound",
+   "link": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+   "summary": "US spot Bitcoin ETFs logged a ninth straight session of withdrawals on Monday, and Friday brings the November jobs report. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796135412,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "1ce288389a8a3e73",
+   "score": 0.1,
+   "words": [
+    "falls",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b51fa31cd35d291": {
+   "title": "20 Solana Meme Coins, One Wallet and a Reported $2 Million Profit",
+   "link": "https://bitcoinist.com/solana-meme-coins-2-million-wallet-profit/",
+   "summary": "Lookonchain says a creator made more than $2 million from 20 token launches. A closer look at the wallet’s coins reveals why high trading volume and successful launches can hide weak demand.",
+   "published": 1796135008,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "9b51fa31cd35d291",
+   "score": 0.1,
+   "words": [
+    "launches",
+    "weak"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b72a86d1187eada": {
+   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
+   "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "summary": "Nvidia CEO Jensen Huang was facing scrutiny Tuesday from four House lawmakers in a much-anticipated closed-door interview.",
+   "published": 1796135280,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796135481,
+   "id": "6b72a86d1187eada",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97cbd1b32e254af3": {
+   "title": "Cayman Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation",
+   "link": "https://www.investing.com/news/cryptocurrency-news/cayman-surpasses-us15bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation-5058835",
+   "summary": "",
+   "published": 1796134040,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796135481,
+   "id": "97cbd1b32e254af3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9fb35a8af917b9fc": {
+   "title": "Crypto Commentator Warns Most XRP Holders Will Bail Before the Breakout - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUjJEVzFQRVVnaUlkc0ROS000QlNaU2R4dS1kNzdiLTdUUEtUaktLMUxOZFBPYTFmYmZVd3BxV3VmXzNQdG9GN09EYjJUVEoxaV93RmJ3U0JlSzFvdm5QYmg3RDdVS0hleU1SU2l3SEFOdXRva2c?oc=5",
+   "summary": "Crypto Commentator Warns Most XRP Holders Will Bail Before the Breakout BigGo Finance",
+   "published": 1796135280,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "9fb35a8af917b9fc",
+   "score": 0.358,
+   "words": [
+    "breakout",
+    "warns"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebca6299aedb1888": {
+   "title": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoU2lqUU9vRExwYUpTeDhpeEhSV2hXOUlxeTBWQkZLd2tKbnRPU3dwTWhRNjc2THBIMDhnZ0dSODhNR3lSOS1MdndtN3V3cWk1VWxKWFI1RWdHQTA?oc=5",
+   "summary": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? Cryptonews.net",
+   "published": 1796135265,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "ebca6299aedb1888",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "768d39cc2ee2fc9f": {
+   "title": "Cardano founder plans to link SelûneCraft game to Midnight’s proof system; multiplayer features are not yet launched. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3c0TlpIcXUwVENIbTAwUXJVZmVOWG5VdExISFJXMWptSkhGR0xrWTJIUXJwWVhjXzkzdnhJQXlmUXpoREtQYjlUUTNEcW5kZ1Zob2hWdjZxS0dVUlNweURpMWU5bGZEMTdEYlAxSGNKY3FFelc0czNyTURkelVWNEpsU0JMakRO?oc=5",
+   "summary": "Cardano founder plans to link SelûneCraft game to Midnight’s proof system; multiplayer features are not yet launched. Pluang",
+   "published": 1796134960,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "768d39cc2ee2fc9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "273d87a774498a72": {
+   "title": "Cardano Price Prediction: Can ADA Reach $0.19? The MiCA Push Must First Clear $0.157 - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3BPN1ROZmpGWHdnN0tRZmgzMFROMXNGS1dHZ2swNTA0TTNlTldyMVdoNXVaR183RHcwamVKcWk2TEV5WHYtUVNVZS1zcGdaalZOWkxNWTRlRG5Rd1ZySTFqS3lkUU84RlhqM0Y4RzR3dDVoV2FGX1N2cHA4SHBWTWlTSmxnTXJIYlJYQ3pENVJRXzNqcy1DOV9id0NZWHpYVTJHWVB2ZVZaYjhKVVpBbnVxa0Y?oc=5",
+   "summary": "Cardano Price Prediction: Can ADA Reach $0.19? The MiCA Push Must First Clear $0.157 CryptoDaily",
+   "published": 1796133892,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "273d87a774498a72",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04816af7a144247e": {
+   "title": "Stellar’s US Rich-List Remains Broad At The Base - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfTlhoUE1NRjVSZHFTeUdrMHRIZ1dGenluMmRSMkdNMzNIOWlZWjJGVi15TURLWE91NmpCUzZQMi1KZENEaW5TMGhPMVFXdGJ6UWNjRUtZREN0cmRGeExpUjNHWVBKYURWZkNmUklURVNxODg0ME5US1p3?oc=5",
+   "summary": "Stellar’s US Rich-List Remains Broad At The Base DailyCoin",
+   "published": 1796134800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "04816af7a144247e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19b1af49262750aa": {
+   "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNF96UGR2YkY5UlQtdXhKcHlIaFBaaXp1YkdLY0JrRzFtdGoxY2xtWUl3X2NqX25kOHc4d0pHRW14WXdNc1FTV0YtcWZNY2RSaF85bGVrTGxqMzA?oc=5",
+   "summary": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? Cryptonews.net",
+   "published": 1796135284,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796135481,
+   "id": "19b1af49262750aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7586045524a5c690": {
+   "title": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3lBbncwY3ozeDJnRlFSWEhONjlYS1lYc1diWVhsajRKdGQ1cGNEWnJRckllRi14MTJTaVpEdDA1QWVZN29zRFhCSXpYMDQ5WkRSZ3NQZEtFd3llMXRKMk9XbGpIVWVsaUd6cTRqODRydVQwY1NQM0JxcC1lX04zZFJ4WUI2ZE5WTjk0WkNDQXEyc1F4MlVPeS1wRFlpOUNoMm1Lam1VdmpfMVdCd2pXOGhReUQ2X1N3ZThtVFU3SkkyZlFHY3VNb0tGd09iQVlTSlMtR19MNHlMeGpBRGc?oc=5",
+   "summary": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally 24/7 Wall St.",
+   "published": 1796134800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796135481,
+   "id": "7586045524a5c690",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bd64ec1bdc34f9d": {
+   "title": "Aschenbrenner's AI Timeline Holds Up, But Fed Rate Hikes Threaten The Buildout Behind It - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSU5NWURkbTJQWXR4aExYNzRtYkJzaFRRWWZIdlNIRE1nbER5SVhkSjFwREQzQXNTTmNXdFNTQ0kwODBsUU45ZnZCRjVWN3dTUjM5enFRdi13bFdYYVpqaW9NaTB0b0xiSkNaVWZOalVVRWxMZlhkeGlyREJUQzZMdXAyVVR4bUY2ZHJYNnJmbUhtQnU0RjM4Z1YxanF0c0dkNGJYS0hHdFI0dDY2RTdfSlB2UzRjQXZFZXlsM041UQ?oc=5",
+   "summary": "Aschenbrenner's AI Timeline Holds Up, But Fed Rate Hikes Threaten The Buildout Behind It Seeking Alpha",
+   "published": 1796134800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796135481,
+   "id": "6bd64ec1bdc34f9d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
