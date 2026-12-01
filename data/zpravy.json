@@ -946,23 +946,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3b1d5c3b8f8f272b": {
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-   "published": 1795978800,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "3b1d5c3b8f8f272b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f929ba246486546c": {
    "title": "Bitcoin steadies above $60k but set for deep November losses",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
@@ -24207,7 +24190,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "74eb36eb5820c4f0": {
    "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - The Globe and Mail",
@@ -30758,7 +30741,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -31142,7 +31125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -32685,7 +32668,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a1a922f91a725451": {
    "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
@@ -34015,7 +33998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ebb30ac95314e43f": {
    "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
@@ -37241,7 +37224,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -40357,7 +40340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -40449,7 +40432,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40466,7 +40449,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -41041,7 +41024,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42084,7 +42067,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -43133,7 +43116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9a2febdc81b96862": {
    "title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
@@ -43367,7 +43350,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -44166,7 +44149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -44465,7 +44448,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "4d4d23f2346f7caf": {
    "title": "Aligned Price (ALIGN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47006,7 +46989,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2777d6eea1811367": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - Cryptonews.net",
@@ -48100,7 +48083,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5d14c4d60435d199": {
    "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
@@ -51406,7 +51389,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "79a9a87bf8ba413d": {
    "title": "Traders Now See the Fed Hiking Rates in December and Again in January - 24/7 Wall St.",
@@ -54000,7 +53983,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -54573,7 +54556,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -56427,7 +56410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e2c97c7eff6e99ef": {
    "title": "Dogecoin Futures Open Interest Climbs Toward $800 Million as Price Rebounds - BigGo Finance",
@@ -57269,6 +57252,101 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "907432703c8428cd": {
+   "title": "Meta Opens US Orders for Its $299 Muse Charm AI Device",
+   "link": "https://thedefiant.io/frontier/ai/meta-opens-us-orders-for-its-299-muse-charm-ai-device",
+   "summary": "US buyers can ask Muse to order the pocket-sized device in the app. The purchase includes a year of Verizon 5G data at no extra charge.",
+   "published": 1796151437,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796151689,
+   "id": "907432703c8428cd",
+   "score": 0.149,
+   "words": [
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5a3d3abfca0def0": {
+   "title": "Variational Opens VAR Airdrop Registration in Omni",
+   "link": "https://thedefiant.io/news/tokens/variational-opens-var-airdrop-registration-in-omni",
+   "summary": "Eligible users must register and sign by 7 p.m. ET on Feb. 26, 2027, to keep any allocation. An earlier cutoff will determine who gets VAR at launch.",
+   "published": 1796151275,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796151689,
+   "id": "d5a3d3abfca0def0",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e423e51eb5bc6b6": {
+   "title": "The Ethereum Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGRVZkE5eUZ6NlJzOG9YMk9fRGgybkE2RGRvMFo5U2dxOGRBbGRxbjl4SjRsRTNVVlVDYWRlS1ctdGtjSWwySllHRHI4VGJNd3dneVlkS1ZvbEpEdC1DUTVfYjN0eVllZHBkc0pLcWRQaDRfdjlEQS13cUo5U01HY09QZWliQ1Yzc2g3N2JEcUJLSXFTa2ptMUI0OWFKRU12LUpSdWVsbWJGMFNRckk5V25vOS13OVU?oc=5",
+   "summary": "The Ethereum Price That Would Signal the Sell-Off Is Over 24/7 Wall St.",
+   "published": 1796151180,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796151689,
+   "id": "0e423e51eb5bc6b6",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "21857972a12caa43": {
+   "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVEV6Um9EcVctWG9MZldOd0I0WEJHcld0RWtqelhtZldPUWZrV09WM2hyU2I2LTNJVFI1NXMxRndfb2ptR2hLSGdWajFNbElWMnhVYnA1bkNjVTVJTDRTNExCbXAya0pYMkJFTkJlalRMSFJTVi1LTmlBa0ZTQ2l2aUhjMGFoWUVwSXZWV3ZwbGxmcndMYUFoeDUxRzVBZw?oc=5",
+   "summary": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries Zacks Investment Research",
+   "published": 1796128427,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796151689,
+   "id": "21857972a12caa43",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "8a17a43e90cb33ee": {
+   "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEpza1ZpU1B5d3pMOXNZUDhpOEkyQTNjby12cjVxdjdZbEFxa2JoaWJHRWJDU2laR0NPTEYybUR5eXI5T1ZoZEJRSjk3WndmSlVkb2NzaXBWSm1vYkZqUENKbUxOWm9lRllJN2VzTmEwWm1nUE9aSmxCUUtJWmpNdGlSVzltYTF1MWswbEgzTU4zUXpBT004a21lSWdRM004MktMNVA0dkdwVXh1VnRROEdqTHN5UQ?oc=5",
+   "summary": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases Bloomberg",
+   "published": 1796150950,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796151689,
+   "id": "8a17a43e90cb33ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
