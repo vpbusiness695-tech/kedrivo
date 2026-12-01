@@ -25453,7 +25453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f7927a55b41cda15": {
    "title": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns - TradingView",
@@ -26384,7 +26384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ee930a48155908d8": {
    "title": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy - Benzinga",
@@ -29394,7 +29394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cda5485c32616995": {
    "title": "Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang",
@@ -40315,7 +40315,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2500788edc894b14": {
    "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
@@ -40525,7 +40525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a970037655acdfad": {
    "title": "Binance co-founder and co-CEO Yi He has expressed optimism about India's evolving cryptocurrency regulatory landscape, saying increased engagement between policymakers and the industry was encouraging the world's largest crypto exchange to deepe - Instagram",
@@ -42523,7 +42523,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f04b7447dc487775": {
    "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
@@ -46450,7 +46450,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0d2eb0ff1e27a232": {
    "title": "Wintermute Sees Bitcoin Stuck Near $60K as ETF Outflows and Shrinking Stablecoin Supply Sap Demand - finance.biggo.com",
@@ -48722,7 +48722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0d848a08074169d4": {
    "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - Cryptonews.net",
@@ -53535,7 +53535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b2ee9d238f9c35e7": {
    "title": "Binance Executive Moved Money Tied to Drug Traffickers, New York Times - CoinGape",
@@ -54237,7 +54237,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a9a10ebc2c44a428": {
    "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - The Motley Fool",
@@ -55387,7 +55387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cd35c6de2994c794": {
    "title": "Comicbook HQ launched a Solana-based Doctor Doo... - Pluang",
@@ -55980,7 +55980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ebd75ac8901001b4": {
    "title": "Claude's New Breakthrough Could Cost Ethereum Years of Development - BeInCrypto",
@@ -56081,7 +56081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "28c5d6a9c6b60eb3": {
    "title": "Nvidia CEO denies giving secrets to suspected spy; Trump defends him - The Detroit News",
@@ -56708,6 +56708,314 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "55ae84980774dc01": {
+   "title": "DTCC Built a Privacy Layer With Prividium’s Help",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-built-a-privacy-layer-with-prividium-s-help",
+   "summary": "The chief technology officer of DTCC Digital Assets described the work on its private Besu network. Separately, Matter Labs says it is contributing Prividium to a Brazilian project to simulate fund trading.",
+   "published": 1796150195,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "55ae84980774dc01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db41dd26f7e57f8a": {
+   "title": "American Bitcoin’s $460 Million Hut 8 Deal Starts With Just $25 Million",
+   "link": "https://bitcoinist.com/american-bitcoin-hut-8-460-million-deal/",
+   "summary": "American Bitcoin’s deal with Hut 8 could deliver up to $460.7 million, but only $25 million is unconditional. Contractual offsets and a large equipment relocation will determine how much capital the miner can deploy.",
+   "published": 1796149779,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "db41dd26f7e57f8a",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c100bc80ec743433": {
+   "title": "American Bitcoin Corp. Secures $460M Deal with Hut 8 to Monetize Site Interests - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3ZGb1p0c3ByWDd3MjF3VHpUalg0Sm5Xdmh3TDN5OUtTRThtZ2FuVldScVNJSTdkTkJlVVA2bzF6QWszb2F1QUxiOExlNFhnM1U1Yk11WkJSbHRXRTZjOGUzX0hSajFxdnd0MDNURTFxSEpiUWo2eUVEcGcwd2ZmbHNkN3FBMGZ3N0l4cGIxY1QzTWluSEJpN0JBeWdnTnN3OG11T2tRRG9lWi1fU1NzTGRpbw?oc=5",
+   "summary": "American Bitcoin Corp. Secures $460M Deal with Hut 8 to Monetize Site Interests FF News",
+   "published": 1796150081,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "c100bc80ec743433",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "600f3913b594d5c2": {
+   "title": "Why Bitcoin Is Bouncing Back Today - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVcyY2FfMzZLM3BoSDZhMTk5VWs2S0gxTENlLTBzQXdHQlpXSTA3dmdnYXpJc1JlTDRkQzVrUGtwakNPYThPVGprZnFSZGxWSkM1VXJwOHUtLWVkZktXLXNnejRXRVFORUZaZVRSQmVnOEtZZFR6MVJPcGlhWlNsS1lqVzNnSldDa3RkR3M5NTY3Z2cyeVhfMzdFN01kMHk1cUdJbnZyQzVOaldPR0xlVUdRZTVrWEM2TDM0?oc=5",
+   "summary": "Why Bitcoin Is Bouncing Back Today The Globe and Mail",
+   "published": 1796149869,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "600f3913b594d5c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3b46a7d660ee75d7": {
+   "title": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PUTYxdmYwdXQ5aVllbjRhdW9RYW5XckpVb3lmdXpTeGI3RzM2WTBBVnJ2cWJMRm8zZWZQVjJGZnR1VmFRcmVXSXA5c0tUMXBEMU9KZkRwbUpEb3BTWkVkR05ydkhOdTkzNW85UVNTTllPaW5kelFqTkZWSWNTQQ?oc=5",
+   "summary": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal BeInCrypto",
+   "published": 1796146089,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "3b46a7d660ee75d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7517abb9839d0e62": {
+   "title": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0tBQmNaLXJoN3JESFV1eDV3ZzlfUkowYkp5NXdWRW1fRlZ6Smh4N1lfQXRzbkZ1RVQySHBlaHR3eXRKQmpodFNpdXRNeE9haDhFbTVJRUhHdldETlVZMEN1dXUtS1E0andjNmVHQnFMT3R6WXIzcHgtZ0tGeDRCWXp5MHVxd1pYSThHaW5ieXBxMHhlOFdmWUJ4VEhxUlZNZ2tFeQ?oc=5",
+   "summary": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? CryptoRank",
+   "published": 1796147093,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "7517abb9839d0e62",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "51e6e034c935367e": {
+   "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - markets.businessinsider.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORElnQ0UzNUFPRGlvMkotbVZPOVJiT2Z3YWZhQjFqZmQtYWRCNkdka0dtUVNBTjI2R2NpM0gwOFVOQTNYUnV0UDhmbVg4cVJHajRzMFpZNGFsTFg2TGdURlJoNVBIcGhFWTlhOVhFVjBkMjRGSkFpc3gzX0tnOGNGc3JCQlRTN1M5dFRoSEZMeGpDZ3IyMFd2NS0wU2tJalgyT2Y5T19uWFFDbnkzOThtN2tESE1za1J0ZGhOZDRYbHc3QTJuOEFSTHNB?oc=5",
+   "summary": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders markets.businessinsider.com",
+   "published": 1796149255,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "51e6e034c935367e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c28c545e435ae2a7": {
+   "title": "Rip Cars brings LEGO mystery packs to Solana with Bricks - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rOFNRS2RTaXlHekFOSnV0Yk1GY2U5NDhtdTdFZlJkdUt3ZG5mOTVLT3dNYXVVWHRxbm5YTjNkNFdtNDZGTVlsdURLdFUzYUlUYlhF?oc=5",
+   "summary": "Rip Cars brings LEGO mystery packs to Solana with Bricks Crypto News",
+   "published": 1796149424,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "c28c545e435ae2a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4998ad01f5fa1cdc": {
+   "title": "Jupiter Tops Solana Ecosystem Rankings With $1.56 Billion in Weekly Trading Volume - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtYU1OMWp6bFhkTDdRU20wU3hlUGJYRE14NTFZbHM5bzZrZWNKR2xUZFBXbDRXazA5OVVZZ19USnRudVRDMHItQUlhVzFzME94YkpoeUpsc3pOTDNjeVhwR0VQMVpTbk1iUGRqOGVyemI3M3ZkYmxnNkVFMA?oc=5",
+   "summary": "Jupiter Tops Solana Ecosystem Rankings With $1.56 Billion in Weekly Trading Volume Kriptofoni",
+   "published": 1796138400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "4998ad01f5fa1cdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b943ee1afbff4483": {
+   "title": "ADA went from today's price to $2 in 142 days once | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwSk9NY1g1MVRRM1pFU3EzMEpUMl9OUU9TM0xSUjRKcFE2UWk0RlNuWHpVSEpzTjR4ZVVN?oc=5",
+   "summary": "ADA went from today's price to $2 in 142 days once | Cardano Feed Howl.Link",
+   "published": 1796147128,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "b943ee1afbff4483",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f4b1ba054d7cc63": {
+   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1796083200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796150452,
+   "id": "8f4b1ba054d7cc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c3626cdf5b487c7": {
+   "title": "WisdomTree Wins UK Regulatory Approval to Operate as a Registered Crypto Provider - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWC1GRGJTZ1VLbWJ4OHhQeXpYMXFpOVVMdEg2V0ZyQ3ZiZjFPWk5SM3ZhMmJGdDEwcXp0eXktaTdaX3B3MmpJckVuY3BqdEROeFNtTGttYTdpdnB0Njd1cjNsdmsxU1RiODE5T21WWHhuUFpZcmpGczBkN2Voall1LXlfZ3lvbmExVEJBVDV2bElwVGVDQk0yM3ZEdFpoR1IxNDQyRTdMZ2pwRzUzU2c?oc=5",
+   "summary": "WisdomTree Wins UK Regulatory Approval to Operate as a Registered Crypto Provider Moomoo",
+   "published": 1796145028,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796150452,
+   "id": "9c3626cdf5b487c7",
+   "score": 0.905,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dcda1285375b19a3": {
+   "title": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUDB4LXRyX0lXRU5HRm03aDhFMmtuWWJrN2tDRWQxVlNyZ1dHenc2R0t0YkpwaV9ya2NMb2pYQlUzMC1RR0hrbkYtX1pTcTR2bHUwRFV6eGVYU2ViUzhrVVVFcGlCNGdxaDNiYm1pUUJIU05peEM3RFFSUDExWVNzUFVPV2o5clV3ZmZyQnppdDRJaGpxcEpKZ0w4RkZEMTZJbDF1ZUpBempUM2JCZDRydVJYOVV1RE1sSm9ZdW50ZFJmSzltRHRwWUNWeFNMUzBCeUxlRFFXNWZzc2VKeFBUNk5sYkdQV19KSlM3Ug?oc=5",
+   "summary": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? The Globe and Mail",
+   "published": 1796149397,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796150452,
+   "id": "dcda1285375b19a3",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "438a9463db5eea26": {
+   "title": "The Fed’s next meeting could end this selloff - Curzio Research",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXAyaldXVVBGTGdwR2NvdTFTYXFPZWNUMlR3dFR4NGJfS2EzMjVmWWJtU2hLMHN3Q2xFYjNxLUFNTldXT0duNTJodlR0Rzl5M1lQZ0pocG14SE1jN2FUWVFuRHlZa3pOTExWRGY4Y0pZNEhzSDE2MjFSRDdhVkV1ZmIzWQ?oc=5",
+   "summary": "The Fed’s next meeting could end this selloff Curzio Research",
+   "published": 1796149785,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796150452,
+   "id": "438a9463db5eea26",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8f60fb1f79e1e6f": {
+   "title": "US Job Openings Surge to 7.739 Million in October, Highest in Nearly Two and a Half Years; Layoffs Hit Bottom, Paving the Way for Another Fed Rate Hike - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44cU5UQzdnUlVUZ3lqVFotNnlWM0FrMFRMNzZpVDAwMm1IdlAzdDlQUVVWSEdUS2F2a1dZTmRmYmxCaTZ2R3F6S2lJVF9GMVlIM3l0V2llOVYtcnlyX2dZajN3STUzc252ODY4eDk3RzJXMzBXSGc?oc=5",
+   "summary": "US Job Openings Surge to 7.739 Million in October, Highest in Nearly Two and a Half Years; Layoffs Hit Bottom, Paving the Way for Another Fed Rate Hike BigGo Finance",
+   "published": 1796142300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796150452,
+   "id": "c8f60fb1f79e1e6f",
+   "score": -0.537,
+   "words": [
+    "layoffs",
+    "rate hike",
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ab24f86b1e965c61": {
+   "title": "Fed Could Be Making Big Mistake with Another Rate Hike, Says Apollo Expert - Apollo Global Management (NY - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTl90eG52UWk3Tjk5SHU4UXptLWJrdFRRckxMRnNrRE52RzZNOTBtTGZJMmNzWlc4ZXRFU09MOTIxUF80T0o0eHE3a0VuSHBXYTdRQkFrRW9qV1ZMbnNKR0Y5eDFVNU1oOEM0amNDNlRFaXk4YjBaODNZNmppMW5UdlJ2WFZ0Q1daTkIwMm1TTFNKaDJ2Uk1UcE85cjAteUxQVnhERVQ2NzZNUWpKMVB5d1d4alE5QUpGSHJRMy1vejk3WV8xYmlwMlBndUI4NnMyV3ZxOE9mVmVYYVBNVzJfdw?oc=5",
+   "summary": "Fed Could Be Making Big Mistake with Another Rate Hike, Says Apollo Expert - Apollo Global Management (NY Benzinga",
+   "published": 1796149971,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796150452,
+   "id": "ab24f86b1e965c61",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
