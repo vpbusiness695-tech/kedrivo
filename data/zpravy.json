@@ -27780,7 +27780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "3fec9b7ac851c6c4": {
    "title": "Aster Price Prediction: Does the Buyback and Burn Matter Now? - CoinGabbar",
@@ -30047,7 +30047,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "463ab7f13d4c6260": {
    "title": "What's behind Bitcoin's worst month in four years? - www.marketplace.org",
@@ -30778,6 +30778,60 @@
    "kind": "trhy",
    "first_seen": 1796082653,
    "id": "e2a152b090bcb87d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27d732ac7af08535": {
+   "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+   "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+   "published": 1796082845,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796083285,
+   "id": "27d732ac7af08535",
+   "score": -0.932,
+   "words": [
+    "exploit",
+    "halt"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6f6552eb69317461": {
+   "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC05bDB2dHBFMkhuRW1IcTNTSWx3WnNYYVlEcGl4VDJhZmlGaU9CanVxU3FCN1oyNGFaUzZuV1piZ09QSXA2MFFuVGQ3R0RrME56QmhvRkdmN0dWSE5lUllEZk44S3c3cl8zUmdVN2toWFNvZXJKZzN6SGk0dDVaZnc5LXVZNHYtS3NDYjVMNA?oc=5",
+   "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs Yahoo Finance",
+   "published": 1796079055,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796083285,
+   "id": "6f6552eb69317461",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c16a63800d58e1d9": {
+   "title": "Trump and Warren agree credit card rates are too high. Their 10 percent solution could reshape borrowing - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DYS1GTnE1NTZHMVVucmt0THFscjBkVnJBQjJubGtDREVBQWVWUnFxVUZTSk91T1EzSi15cUFTNWdXR0JlUmYyNWlaNy1iWnQzV2NoQTBDYTFVckk5YzM1TW1iZjk0ckZ6d3EtR2ROWk1hN1dJOVFTblFWUm8?oc=5",
+   "summary": "Trump and Warren agree credit card rates are too high. Their 10 percent solution could reshape borrowing The Hill",
+   "published": 1796036400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796083285,
+   "id": "c16a63800d58e1d9",
    "score": 0.0,
    "words": [],
    "coins": [],
