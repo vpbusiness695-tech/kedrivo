@@ -11846,7 +11846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "54f17d84b2c93d01": {
    "title": "BitMine reports $10.9 billion in crypto and other holdings as of November 30 - Crypto Briefing",
@@ -34719,6 +34719,104 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4de3461dce1e90c9": {
+   "title": "What if a Client Pays in Bitcoin, and Then the Value Drops? Crypto Concerns for Small Firms - CPA Practice Advisor",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcGVnYklDQWJWckYta3VfYkpLcXlNb0RZNDJ5RzZ4NGk2aWFGbnh3MnUwRlJtUkluUlk3VHpLNGEzU1RxNWtLN3lXZGlhNzRTV2Y4M283V2NrNUF0THY0WjNpM2kxTWh2Wk55N2hWTzQtYUFlSGE1X0hvTnoyUlB1NnVHMFFMZzdBaWFXYzRqVU1nd2d6RTdVY0ZPMTAtYWhzN2pOeDZTWnBNZzRfLWVrWHNlWUh0SU93TmRaTjR0cGFCMXBZYjFFTm5RSXJER2xxeE5aaUxXSDZZTms?oc=5",
+   "summary": "What if a Client Pays in Bitcoin, and Then the Value Drops? Crypto Concerns for Small Firms CPA Practice Advisor",
+   "published": 1796097205,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796097690,
+   "id": "4de3461dce1e90c9",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2235edf18dc7e7bd": {
+   "title": "Bitcoin and gold investors have never seen a year like this - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnFvblpmRzY3M3c0ZXExc1ZZLTJIMjVvckhuSUNGY1BqTHlXYlBrc0JtZmZGeGRydjJhNWo3UlNVUHpRUG5vcEcwREZZaEszNEdWT3o2Tkg2OWlfcktIa1Mwall1d0lYTHRfVWwzQlpRZ3JZbmQ0VDNGZjNMdDZqWGp2enktWS1zTXl6MVcxUlp6Q2pYTHpPWE16X19HYkU?oc=5",
+   "summary": "Bitcoin and gold investors have never seen a year like this Yahoo Finance",
+   "published": 1796074080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796097690,
+   "id": "2235edf18dc7e7bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6054df5593699d89": {
+   "title": "Cango's EPS Beat Rests On A Bitcoin Fair-Value Gain As Revenue Shrinks For A Fourth Straight Quarter - Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTdTVWdxanBNUUJrTEpjeXg5WTVBek9hakpadlROd0pOSC1FN1RVZE14ZHhwNnhMajV1cEw0bDJrcXVuLW1ZMmwzb1Y1aVJQM0VRYW5nOC0zQ2pxSjRPaFdkVDJ5ZmVNZG93aUs1RTVVVHRqTjdkcElyNmlmOEFXek5Hb2tCMlNBelVidmduSzFMOHVQV2J5VDQ4eDBQX1VxRU5LYkhxcEtFdU14Tk9vaDlEYVVMZkVLN3F5dlRmWS1sOFVuaDJTV1ln?oc=5",
+   "summary": "Cango's EPS Beat Rests On A Bitcoin Fair-Value Gain As Revenue Shrinks For A Fourth Straight Quarter Finviz",
+   "published": 1796097076,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796097690,
+   "id": "6054df5593699d89",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0fd01f968a4c778d": {
+   "title": "Solana (SOL) price rises 2.20% to $73.74 with $1.39M short liquidations in one hour - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSktYckNBU1pERVVBSGMzX2g3UnFKTVlmZ2J4QlpfcWxHSDRuU1NpTEhUSklieWYtVXRBMEFmcUdPV044TFVTM1RpYWF3YVpBVy10UU9meU9JcGNWa3ZEdTNXTHNzQ3lvTDNqYTJBb2JLbkg0WmdQN0t6eVd5VU9Ob0o5MS1YX00tRXVEcWFMNDVMc1NaekVpaUpVUDQ0UE45S3NuTHhqV2FxSlZF?oc=5",
+   "summary": "Solana (SOL) price rises 2.20% to $73.74 with $1.39M short liquidations in one hour Pluang",
+   "published": 1796095213,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796097690,
+   "id": "0fd01f968a4c778d",
+   "score": -0.482,
+   "words": [
+    "liquidations",
+    "rises"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "68f6859ddde948f5": {
+   "title": "Below $3,650: Gold retreats as US Dollar firms and Fed rate-hike bets weigh - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLW85U3BBRXZTeW1Cek9JY184WWI5em5kbUlEeHlERmIzelRQZmZMWEhERy1ucVppV3FUOW85LWczMUpKR3Q2RENGRmMxTjRjSGNhc1dZdTFmSU9Ra29HR2VvTDB4bUZjZXgwbTFQVzNlQVJQQi1lUEtOSE5ZNHpQNndvc05PbDlKbkU5VFJrdFVJaGFKN1NHZ3BCbnZ3ajhNR1FqR1BydjAwVVhqUHl4TTNWbUN3UGtQSXBYMzNyMzk5Zkg2ZVBJY0NWeWZiUGVvTjhr?oc=5",
+   "summary": "Below $3,650: Gold retreats as US Dollar firms and Fed rate-hike bets weigh www.tmgm.com",
+   "published": 1796088042,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796097690,
+   "id": "68f6859ddde948f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
