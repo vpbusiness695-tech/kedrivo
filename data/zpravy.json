@@ -26097,7 +26097,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "aa0261caf6520fd0": {
    "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
@@ -26365,7 +26365,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5365bd1629bbcc0f": {
    "title": "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike - 24/7 Wall St.",
@@ -40619,7 +40619,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "98eae52a61fea660": {
    "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
@@ -40753,7 +40753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6610f97a98ec255a": {
    "title": "Bitcoin Heads For Worst Monthly Loss Since 2022 As ETF Outflows Hit $5.8 Billion - Sada Elbalad English",
@@ -41093,6 +41093,152 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "6d3d41f6d4d09cb5": {
+   "title": "SBI Solana Global Launch: What Japan's Tokenization Means for SOL - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5WQUMtUEoyNDVxYW1INFZBU0FaQlMxM3pIMHp1QnliYzNlTldHbzVuOE9vQ0VpN1VQRUhaa0ZkWUxjSGRKWjgxUnVFX0s0bHB1SjVSa250WXNON3ZiSmdTdTM0VV9qaUlJQUtlZDdPbVp1TVZSWTg1WGJ6bEEwWEhjSEZCUVhnajE0XzA3TERBczZUMlpBOFIyb3R3czQ5eHEzaHpORDV5b2FMNTg0bk0wdWhITjhRdzRIQldMbVV5dw?oc=5",
+   "summary": "SBI Solana Global Launch: What Japan's Tokenization Means for SOL WEEX",
+   "published": 1796107039,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796117471,
+   "id": "6d3d41f6d4d09cb5",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e8b2ef1caed8e3b": {
+   "title": "What do you own when you buy a share in Evernorth’s XRP treasury? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkhONnNHNERLc3FVcUpzTXRCR2pUcl9QQzJIZmJZWUtrbDhLSmd3a0lRd3U4QkNWb21zcHNFLU8ydHpUSXVHSnNqNGZHb3psZlJYY1ZkeU5vMzlFRE93Q0Zxa0xLd2VyT09kWXNlUXRvTFlSODhXby1QMnBpd3VhcFVHMmV6NFM5cXUtcQ?oc=5",
+   "summary": "What do you own when you buy a share in Evernorth’s XRP treasury? Crypto News",
+   "published": 1796116684,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796117471,
+   "id": "8e8b2ef1caed8e3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0cbda8982d06b1b": {
+   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
+   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796054467,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796117471,
+   "id": "e0cbda8982d06b1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26e37719d9201735": {
+   "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFNFYndjazhFN0tyaHlYa2hvaFZCRzR4ZTdPTmUxV0xzNUU5aVpxODlSUHh3X1hidFlFYlJtVWxpMXpfdl9lY2RiQU1OdWF3UV9ONmlESHA5N2RNblN3bGRMU1F1V0VxbUNSdjZ2ZTFCQW9RaFhrSV9UdWczME1BejFsNmRZR1hKOFk2UElOZk50NzIzcVV5c194SXRBNWxMYXBVQ08xclYxZVJBTjhtczc0VFVpdWtU?oc=5",
+   "summary": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? Coin Edition",
+   "published": 1796115600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796117471,
+   "id": "26e37719d9201735",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b740e2d54df441c6": {
+   "title": "South Korea FIU to Tighten Curbs on Unregistered Crypto Businesses, Targeting Mini Apps and Referrals - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1maHBjTWtnUk5MaUR6blh5WFBRaVk3UmRvYlNsVVI0dTl1THhrS2pDWndQMFQtT21QZnRwWEpPMzdmR05TcU1oZ014Z0x5YTA5elhxYw?oc=5",
+   "summary": "South Korea FIU to Tighten Curbs on Unregistered Crypto Businesses, Targeting Mini Apps and Referrals bloomingbit",
+   "published": 1796098169,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796117471,
+   "id": "b740e2d54df441c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb379e6751b3408c": {
+   "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUxubEtZZUx4YjZYVGFwRmpoTFB3bmVnS3ZEWHRKckZwWnNtczdTa2lmS0h0a3Q4bzN3LWRRajBnTDZCRFhQd0FDRWE5OXpfZGZHeGU5NkZqNFZ3Vk9lTlFuQlVTOW5QYTBCeUN6bTRpWXJUZ0pFMXF4bVZKRUVaWXVpdFAyOW5DNmF0SDRsblNUME1yZ0hPYWtEM2JNOW1DVDh0TTJqak5pZU55enVaR0EybnQ4bExiR1VTSkVkQ1pJeDJySmVhZzJyYmNpNTVwUDcyREd0UjhCUEE?oc=5",
+   "summary": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions The Motley Fool",
+   "published": 1796115962,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796117471,
+   "id": "cb379e6751b3408c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94448f4d4544935f": {
+   "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5",
+   "summary": "Prediction: This Is Where Nvidia Stock Will Go From Here Yahoo Finance",
+   "published": 1796116502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796117471,
+   "id": "94448f4d4544935f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "48c0ca25e3e36719": {
+   "title": "Bond Traders Are Betting on More Fed Rate Hikes Beyond December - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0ZISEh6bm1SNEIzTVQ3enpXX2RBdmhSYVp5bzRXVnc4Y2pnQUxwdlBHNGVBR1g5QkpDWDNVb0U3MzZ4NDIweUVQck9xZ0RRRTRqOHpRNjItUkRNRmRzcVlsV0o3SXgwODR2bThCYk1iV1ZpZVhzbl9KbUxJUGJ2MGgwQlZ0LWx1YUJ5QnRSUjhoZzhkYnh6YmMzQzJKYVU?oc=5",
+   "summary": "Bond Traders Are Betting on More Fed Rate Hikes Beyond December Moomoo",
+   "published": 1796069545,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796117471,
+   "id": "48c0ca25e3e36719",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
