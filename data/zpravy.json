@@ -8767,7 +8767,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d201d0e00535975f": {
    "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
@@ -36416,7 +36416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6da93a540273aad5": {
    "title": "ETH price range on Dec 1, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -36881,6 +36881,183 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9194766db9925594": {
+   "title": "Tether USDT Launches on Zero With Tech Behind $120 Billion in Transfers",
+   "link": "https://bitcoinist.com/tether-usdt-cross-chain-upgrade-zero/",
+   "summary": "Tether’s USDT arrives on Zero with USDT0 technology built into the stablecoin. The launch changes how developers access liquidity, but transfer costs and real-world adoption still need to be tested.",
+   "published": 1796105051,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "9194766db9925594",
+   "score": 0.555,
+   "words": [
+    "adoption",
+    "launch",
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1e5c0583afad325": {
+   "title": "Trump Media plans Bitcoin sales after securing $450M BTC-backed financing - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGRLTTdpQ3lvNkpuRFN6Vk42YTJkOTBiWVE4OTBSUXNSckd3RDQzdTVoNVUtdml5cEdGLUYxUzZxelkwNnF2cmNDbHduYWVtT1d6dk83dlNKQzl3dnlHMEthOEZmT2FmZDFzLW1KbnE0UjU4NWt1ajhXcDd2Xzk2b0tQZFdRMTVzWlh0cVhiNF95T2xLejdlZw?oc=5",
+   "summary": "Trump Media plans Bitcoin sales after securing $450M BTC-backed financing Crypto News",
+   "published": 1796105040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "b1e5c0583afad325",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20996cd9da24a038": {
+   "title": "Wintermute Issues Critical Bitcoin Warning: A Break Below $55,100 Could Change the Outlook - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMzZpRjdvNjVzU3NxaHQ5Y2d5emdaTkZUSUx6bTBscVV2MEhLMnpxVEhtZXZTRXhlTWlxcENqLUJrdmhhbUJseEIxUmpxckdTT3ZuQWhlNXgtcmhYTWxDV2FFbWN6aUlYN2czbDQ2Z2s?oc=5",
+   "summary": "Wintermute Issues Critical Bitcoin Warning: A Break Below $55,100 Could Change the Outlook Kriptofoni",
+   "published": 1796101680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "20996cd9da24a038",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "992f70621e763990": {
+   "title": "Bitcoin Recovers to $60,000 as \"AI Cracked Encryption\" Rumor Proves False - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZUVljR1Vwd2M5LUtpVXJzSWRUZ3JSWHNSQlJUOURpYjlSQkxLS0taT1pWTzRFaUFiWC01eDdFQ3phYk5PX0c1ajZtNUFPWWtzVEdIeTh3czdSZE41a1hXN2pSZFRudlFzVHpkNEVNV0FVZHdjbnc?oc=5",
+   "summary": "Bitcoin Recovers to $60,000 as \"AI Cracked Encryption\" Rumor Proves False BigGo Finance",
+   "published": 1796103360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "992f70621e763990",
+   "score": 0.635,
+   "words": [
+    "recovers"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1af1621aa61dd28e": {
+   "title": "US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OcEsta2M1TnJjckdSNjRlQ2NXTlkxcURnTHBoMDRHRTN2dGVTSmdOdEhiZE5oa1BCQnY3MlRfMURZT1IzS2c3RjRBM2dQNzF3X01wTkdzUjl0dHI0bXNzXzR6NkVkeHlDUUNyTklMMnRVQmtjelE?oc=5",
+   "summary": "US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions BigGo Finance",
+   "published": 1796104560,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "1af1621aa61dd28e",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ea88c9de41c11c7": {
+   "title": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONXdTRFJFaU0xeHNBY1B6cWZORW51VTBFWlF1LXJqTW9lN1h3MmNQZUxvUDlFak8yRjFnd2JWb2l6ejVQNEFUdHJNdS1lT2tmZFNnUXpSYUt3ZmxvSkFmQXd5a1ZqOW5PY2tTeHNncVlMbnRDbnJ1bkRmRXBRcnIxRERvT3pLTEJuUkxNeWdFb3F1SzFlelZVX2pnN3JZc3ltMDlQMEhlMzlmdnV1M2VXaVZQSFdnWVNiLTZaQ1ByemttZ2xndkRIbnRNTTNkbkUzY2x3aU5pX2hfZ2tkQkFFTzRLbw?oc=5",
+   "summary": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment FXStreet",
+   "published": 1796104772,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796105463,
+   "id": "8ea88c9de41c11c7",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c0083eb610e9e17": {
+   "title": "Investigations into Trump-linked crypto firm ma... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lXy1JXzY1ZjlaZGJCZzNCUHpudnNhZmFNcXdaclVGOVBmdWMwTTBkcXNjMXBRN3EtZEh3ZkdxMEZ4U0luYjYyWjF4dVJKLWM0WTFDMlN3bHZKMkdyelh4S2lMbG9MZE1EQkhqNFRzckNIOXR6RTYyVTZoX09uVE0?oc=5",
+   "summary": "Investigations into Trump-linked crypto firm ma... Pluang",
+   "published": 1796104486,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796105463,
+   "id": "5c0083eb610e9e17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ba1eca6859e4b6e": {
+   "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXVEMU5FY1UzUUJ5cVVaTTBrbDlzZFNsUng5Qm9tTEstdjdKUzE3RU9YX2dKYzVTVzJnMlFmQkVpdHNXR25jSXF1c3lVSVdIeTVYNzV4RnVKVkI1MUJhWm5nTFpxQ1BzZ3R2RVh4RF8waHhuNGFRVVN3TmE2RndLX0hDSHVQNDlFNlFwOGJWLUM5SzZRME5PellFVmluT0pQMUJxM014VkNlbktWX2p1R01BaGFaU1hybDhQWnlka2lIN2d6aHFtbA?oc=5",
+   "summary": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now The Motley Fool",
+   "published": 1796103002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796105463,
+   "id": "0ba1eca6859e4b6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f41029e7e823cf1": {
+   "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXo0Q3VGd090cUVQeVRwaWpaU3BvcEdIOXdOTS1MaHYyZWRsUUo0cVFlZUxkb04xLTNpUzQ2VmdjM2JJcll1Zk1hVDZYMk1SMnVnbFktdDE5QlVqelBGTWdkQkR6NTk5YXVrellPalo1ZTYwZlhrd3MwUGZFUGlwZkRtM2FyQVdab1NmMEZ2TldOeHJBWUJtTnFhcDB1dncwUWpSU2FVdzUwWUlRNmdkVHN5SVl2Q18tVWI0UU1SRTBtZkVfMVlfZjhyZGg5em1HUlUtTDZB0gHbAUFVX3lxTE5Fajl1cGRqWFNWbVB1dWtjSEZuelV3SU41LU1tdUNJeDRjeHpfcGRlRVF5aWZCOU9qMEFSYWpfQ1ZYY2k0X1VtY3VjSGVLcW9OVWxPWER2dHZyRWxQWlVmXzJGb0NESUY4Nndnc015eTRvQkl5SWtKcTluNVhSNGk4S3JLai1XUzlHZnZxRWVTWHQ1Ukh1UGxaSmRzeGZjYU41b2VFejRuMHF4V19OWXoxcGJkOWhNRlZVTE00cHBtdDZ6MUlBLV9rd2RxTlM2WlVoXzFINUoyejhtcw?oc=5",
+   "summary": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed Business Standard",
+   "published": 1796104156,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796105463,
+   "id": "3f41029e7e823cf1",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
