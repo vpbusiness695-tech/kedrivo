@@ -5499,23 +5499,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "22f195de11eb550b": {
-   "title": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oR0tKSzY5cVd2eDR0RmZ4MVB2MUJ3aUdjRHl3TGNJY2JSSENSbHJObHlYS2luRnB4TzhoeXcyNldKQzdwNkpRVU1GSzBrNmkwSE1NSE9oU2Q5VlJrUVpLS0YyejJiaG1yc1cxRFktZHp0RnNhWml0Xw?oc=5",
-   "summary": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns Yahoo Finance UK",
-   "published": 1795967520,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "22f195de11eb550b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b9fff4a6c7b969e5": {
    "title": "US dollar nears 20-month high, supported by AI stocks - IDNFinancials",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnUwYjRKNGhudnQwSkhXaWxORTJNTlVMNFZLanpSYlBTbFl4VnpqQnJBQ1U2Rklncmthc204ZGNvU3Rpd2xvc2VNcU9rdmZpMjJ5RUVuRGlybDRkMlFDVnhycWlyM0FqaXk2NnlETzIyQnFFOFAwLXlUX01FSkpGRzhVVTZqMDZHZ21YYUZqYW9YX21rRGdmYw?oc=5",
@@ -20238,7 +20221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "de29581ef0027495": {
    "title": "Ethereum Price Slides To $1,630 Amid Ongoing ETF Withdrawals - MarketForces Africa",
@@ -24616,7 +24599,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "59d58ff0461ae453": {
    "title": "How Is Crypto TVL Really Built? Crypto News - Zippy Robot Project - Howl.Link",
@@ -46150,7 +46133,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fa745fd66c1aad9e": {
    "title": "Nvidia Is Down 37% From Its High. History Says This Is What Happens Next. - The Motley Fool",
@@ -50014,7 +49997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "876f2c7f58b5cd3d": {
    "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2% - Yahoo Finance",
@@ -52514,7 +52497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a3bcf8930e4690a7": {
    "title": "Seagate and memory ETF beat Nvidia in November - Opening Bell Daily",
@@ -52742,7 +52725,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e1fa4e470f5f3470": {
    "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading - CryptoRank",
@@ -53079,6 +53062,272 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "f746d905c62441f4": {
+   "title": "Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule",
+   "link": "https://bitcoinmagazine.com/news/jordan-central-bank-bitcoin-custody-rules",
+   "summary": "Bitcoin Magazine Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule The Central Bank of Jordan published rules letting licensed banks hold bitcoin and other virtual assets for clients, with at least 90% in cold storage and private keys kept inside Jordan. This post Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule",
+   "published": 1796140287,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "f746d905c62441f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5258268f97dc5b8": {
+   "title": "Sky depositors withdraw 54 million USDS as debt repayments add liquidity",
+   "link": "https://cryptoslate.com/sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity/",
+   "summary": "Four repayments cut 69.4 million USDS of debt, and a later dashboard showed a roughly 22 million USDS gap between vault deposits and loans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796140230,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "e5258268f97dc5b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18262c078e8fc34f": {
+   "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
+   "link": "https://www.investing.com/news/cryptocurrency-news/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games-5059127",
+   "summary": "",
+   "published": 1796139499,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "18262c078e8fc34f",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d7bdc6f8fa511a0a": {
+   "title": "Bitcoin Rebounds Towards $61k -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZEVBeTJjVGJkN2liN2wxRUxJd09yLXFiVE84ZzliR2IxeTJhMDV6RmpuU1VqUndoVXVHb3BieW5TdHRHMGlXWWZMN3YxT0FTX2FzUi1KdXZHeGtIRDJWOFdKdXpzYzBKNDZTUzhCWjdnVWNzTnhiZmp5d0NGUkJjekM1cUFPVERiS2tnSQ?oc=5",
+   "summary": "Bitcoin Rebounds Towards $61k -- Market Talk Moomoo",
+   "published": 1796140282,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "d7bdc6f8fa511a0a",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d16f89a4a10576ab": {
+   "title": "Fireblocks Open-Sources Quantum-Safe Bitcoin Format, Cutting Transaction Cost to About $3 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xYWx0eFZZQ1FxbVZjSWktNnpsVHBQOWM1RGJEOXpfUXlPV253c1dGSHVNSWUxQXNzeWRTaFVWLUtsR0M2TWhxdFYzUThNNnF2ZUhBbUdVVlIxRnhubXVrbzR5UjJ2U0d1V1JPa2s0dUMtOU56OWc?oc=5",
+   "summary": "Fireblocks Open-Sources Quantum-Safe Bitcoin Format, Cutting Transaction Cost to About $3 BigGo Finance",
+   "published": 1796136900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "d16f89a4a10576ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3eaffe8616c648af": {
+   "title": "Fireblocks Unveils Post-Quantum Bitcoin, Making Quantum-Resistant and \"Post-AI\" Transactions 20x More Cost-Efficient - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNV29XNUpjY1JDc0hrMkVPenhVZGdRQjNPT2RBR3JOdmVqQ1NUaU1uX19XMm0zMTFtQVJfQTRYQW1qZTc5T1FXWE5WYTdBQ2hSa3ZNdlE0Z0o3YUticWlacUhWVGlicGRBMTU0cVRTMWFETW1LeVVjbG10WnVLc1NNdkZ2d0ZGTXA4dGVwZzRHd09uSXYwME5VRkpYQnpyRWF0MTVJSFJoQ0dKS2JzOTQyamtVSUdaYTczUWFLWXkxU1NjaGswNVp4Wlp6REcwaWplUXBubFZYamFNdnhRaWlnTnlaUnU5cWtab3c3c0lvaVNxZ0RrQkpWV2REVjRuUQ?oc=5",
+   "summary": "Fireblocks Unveils Post-Quantum Bitcoin, Making Quantum-Resistant and \"Post-AI\" Transactions 20x More Cost-Efficient PR Newswire",
+   "published": 1796133600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "3eaffe8616c648af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c33c243f218e693a": {
+   "title": "Crypto-linked stocks bounce as Bitcoin tops $60,000, but ETF outflows signal fragility - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcER6ajh4Zlk4SEFXZmo1NHNueHpMc2FtSF9DSmRSMUFiVlNSQjFXR0kwYmVkTjBvMzNqbGNianNMTDR0QWU4S2JueV9kQXhwQXVhYXBUNTYwVVJwb3VEbVpkOV8wNmtMNGJqLUtaR0VvSlhEdlZ6QmM2di1wRHJGNnctQmp0VUtzLUZtYVVyaXM5Qjd4aG5TdmZRRGxPVkZVR0VfUU9hQnRiVEItb3hCZDQ5a09uRW5faEJ3VlAzNmlzVS04Nk5Gek05b1NwUlZWcTJiQk05VGNzWWVo?oc=5",
+   "summary": "Crypto-linked stocks bounce as Bitcoin tops $60,000, but ETF outflows signal fragility Investing.com",
+   "published": 1796138267,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "c33c243f218e693a",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "976246f8a61ecd48": {
+   "title": "Algorand expands into EVM ecosystem with Solidity support - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vaENIWHNKdDIwLUJpQ1RRSUNyd2RvQWdlN0h0Wm1INDE2QUVLckM5SmhlQ3NlNjMzV2FsQ1hiZWtzNkhZNmNVblZFZlh3NEFrU0NfUWdHZmFqUQ?oc=5",
+   "summary": "Algorand expands into EVM ecosystem with Solidity support Cryptonews.net",
+   "published": 1796140587,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "976246f8a61ecd48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9eb8101344e9633c": {
+   "title": "Bitcoin Reclaims $61K Despite Brutal $6.2B ETF Outflows - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOFVjMFFPTUVQWG9kM1NsM1FoMXAwWTlYQmVpcFliRzdyMUdpRHlTNDd5SDAzbzJXZmVKTUktWm14dnRkZ3Zxb0hRZVVZX2xLSTRJOEZPU25EanVDbjd6bFZuTFpWWHk0YWtiZDdPNm9TN0RFWG9JYzA4QkxyRTV0dnRPaVY1c19Gemh3?oc=5",
+   "summary": "Bitcoin Reclaims $61K Despite Brutal $6.2B ETF Outflows DailyCoin",
+   "published": 1796139000,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796140831,
+   "id": "9eb8101344e9633c",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e217394ca76e4b6f": {
+   "title": "Dan Ives Is Raising His Nvidia Stock Price Target Now That Jensen Huang Is Back. Does His Thesis Have Meat on Its Bones? - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3JfbWU0VjZ2ZUJLcG9XdzNGbE5sbE9RdkpoUDFpQVlmNVowWXV4b2VzNUhDWmpEekVFSG1fNFJSS1hzZHAxekExNUpYN3lLd2tFNUJLVlA3TFZuc1VWRE9RZzJnanl5T3ZoMlUzV2J3aTNReEF0cktuVjJSUm9FbTk5RUZtTHlRd1VDMjRkUG9sQ2xkMkRuVnZmQl81SUJkSTEtY0VwVXExRG1kQWl5b2pYQWphek9DaUxXN0tOTGFlcHlNR29TY3RXbTg5UURsUzhJVTdaZlZ1OWJsR0dicVR5RnhWS0laSXdWYWJNcXlBTmMz?oc=5",
+   "summary": "Dan Ives Is Raising His Nvidia Stock Price Target Now That Jensen Huang Is Back. Does His Thesis Have Meat on Its Bones? Barchart.com",
+   "published": 1796139971,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "e217394ca76e4b6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78f9ff8879bf9170": {
+   "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2tCd2pSZmlacFRfQm81ekpLa3RvYXVleTE4NlJjWTNhRndKQU9IQzdmVDc4S0pUZVZac0tubzZYb1hjRGZDbGt2alR1ZFdmV1lOSndzU3JnY1J0b1VvdnVtdUZocUdmUTg1dEZRSmVHTGJUVGVlaVJYNllUS0JDYXJvU1RVZXE3S0tQWkstcmhVSWhJXzYxMUc3cDRvOVBVR0lsR3Z4OGg5bHBSUVV5TnMwVHljSjlsbmsxVVIxdTdWcmFaXzIySXF4SnJ5Y1JxYUE5YUdnSVNCdmVyd3c2RkNWaw?oc=5",
+   "summary": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now The Globe and Mail",
+   "published": 1796137357,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "78f9ff8879bf9170",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9c5a013ed1ce0d82": {
+   "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Pittsburgh Post-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRW1XYjRsQy1yWXBDRmh1T0VWZUZTa2Z6WkRZblkzSlpsajlHTWhveVpic0FfcUJQMHdzSEdjOS1uUE1nWnhwYXJOSWtDT1lTcGZCUllzUkFaTXhGUE9iX2ltWGdHdTk3Q2dlaFA5NGgzYVRXODUzNi1XdjhZTUE1MmJLSkhYYWktZmZZS3VBbEVrYkktWXVwTjZLT2ZmQ0lEbVo4TUR6ZWZFSW9YLTJBaE1IeVN6bTRf?oc=5",
+   "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off Pittsburgh Post-Gazette",
+   "published": 1796140380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "9c5a013ed1ce0d82",
+   "score": -0.588,
+   "words": [
+    "rise",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be344655eed33a51": {
+   "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYjQ4eUFlR1JScXRBQVBhNEtZMThGRHBmNWFlUWlYWjh2dmU4eTFvNk5sZmVvZy1seXB3QmJTZFllZ18yemw2ZTR1Y0FUWXRvb3hUWU10ejBkUTBuU3pqSVpPblFfd1Z0RlRURmthc0RsZzBXdEozSUo0WHhydjZ3RHJocEJHWjh2TkNvdHhMV2RndFB6VmROWjAyVGdEVENzX3R1M2VPYWg0UTBTbk9mMGkxbkRyVU1SVTJoMUZGWG9TWU94SjRhUjVrUFdiZE5MTk1WVmdQb0FRNVY2S0Z2ZDZfRmRQM00xSnlyU1ZaaHlyX1hLZ0dsZU9B?oc=5",
+   "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off Idaho State Journal",
+   "published": 1796138216,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "be344655eed33a51",
+   "score": -0.588,
+   "words": [
+    "rise",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce6a9759d799ff39": {
+   "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHlrVmdtYjV0aGVWYml3aU9TLS1hUE1tcXJ1c2UwRHcwemEwOERPTkRwWWp4WU8yME5EQVFPb2g3RGV0UEUwNDBnc0d2WVRlVlZXaHo2eVBuNVJYdExmRjRnRUhCTmJMYnpxQnAyclJGWWpZQmt6TlRhalk3aWVwTlBaTWM4QW5HQmY1Nm9YOF9ZNUZBanJodUNkQzBLZw?oc=5",
+   "summary": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers Barron's",
+   "published": 1796128440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796140831,
+   "id": "ce6a9759d799ff39",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
