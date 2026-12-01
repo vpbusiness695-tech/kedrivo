@@ -1027,16 +1027,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6ecb9898a0d9f770": {
-   "title": "How Transparent Is Crypto.com’s Proof Of Reserves? New Questions Emerge",
-   "link": "https://bitcoinist.com/crypto-com-proof-of-reserves-scrutiny/",
-   "summary": "Key takeaways Galaxy Digital’s Alex Thorn reportedly questioned why Crypto.com still points customers to a proof-of-reserves report from December 2022. The Mazars report covered nine assets as of December 7, 2022, showing reserve ratios of 102% for BTC, 101% for ETH and 106% for USDT. It was an agreed-upon procedures engagement, not a full audit, […]",
-   "published": 1795942703,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "6ecb9898a0d9f770"
-  },
   "ba435ed71a19432a": {
    "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
@@ -12890,7 +12880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ed690c717f3f048c": {
    "title": "Nvidia Stock: Congress and GTC Collide This Week - The Globe and Mail",
@@ -21927,7 +21917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -24603,7 +24593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -28048,7 +28038,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -29526,7 +29516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -31916,7 +31906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -32606,7 +32596,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -32839,7 +32829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -33049,7 +33039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -33846,7 +33836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -35620,7 +35610,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "598f16abc6ad5a42": {
    "title": "Bitcoin Re-enters Historical Bottom Zone As More Than Half Of Supply Sits At A Loss, Glassnode Warns Of Long Wait - Yahoo Finance",
@@ -35862,7 +35852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3d55ace7ab169c4e": {
    "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - Yahoo Finance",
@@ -38010,7 +38000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cf1f035e40c4ee53": {
    "title": "ADX Says Units Of Grayscale Ethereum Staking ETF Will Be Listed On ADX On Dec 9 - TradingView",
@@ -39000,7 +38990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "124223d081f574d6": {
    "title": "Franklin Crypto Index ETF Plans to Add Hyperliquid’s HYPE Token - www.tokenpost.com",
@@ -39321,7 +39311,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47194c1f9963c1eb": {
    "title": "Current refi mortgage rates report for Dec. 1, 2026 - Fortune",
@@ -39338,7 +39328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "26cec0c014770ce2": {
    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
@@ -39412,7 +39402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "4e1135dc77f13108": {
    "title": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data - Binance",
@@ -40492,6 +40482,180 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "e24c0276f337796f": {
+   "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+   "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
+   "published": 1796114980,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796115692,
+   "id": "e24c0276f337796f",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "51bf327a9a6191dd": {
+   "title": "Bitcoin Cold Storage on Exchanges Surpasses 90% - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xN0ljRktqLTl0cGh5a0lROEZ3OFNRNE13NjJNUlU3SkZ6aW5uaDhYTUJKckVaZ1d2NmtKbmk3Rnc0aEoyMXRhR21oMjJEeXRvNDRSTUtTZ0ppZ05YeGEzck5weVBPODNaS1N5Tm9jRE8xRWI4Y2tCVXJR?oc=5",
+   "summary": "Bitcoin Cold Storage on Exchanges Surpasses 90% ForkLog",
+   "published": 1796111880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115692,
+   "id": "51bf327a9a6191dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "222d529cf6173545": {
+   "title": "AI Capital Inflows Drive $5.8 Billion Monthly Outflow from Bitcoin ETFs - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDFYbHRmeW1fYVhKbHhKbl9IY0JBaVRCMzJOTnlQYzRFYVA0UFN5VkdVYVlKT1FhcDJVVTNrMWNxVGtuWUlpX0ttU19zN21EMXdUeS1GRXZpZE5vOXhLemhrZVFXNW5pRFVZcFpISDNtRFhLdXg5OWNJRW9rek1kV0F4VUNtY29hT2xiTGwteHIxajR1SzlqVFd4aDFSVmhfTkM0?oc=5",
+   "summary": "AI Capital Inflows Drive $5.8 Billion Monthly Outflow from Bitcoin ETFs Moomoo",
+   "published": 1796115003,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796115692,
+   "id": "222d529cf6173545",
+   "score": 0.149,
+   "words": [
+    "inflows",
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8200942272e772ab": {
+   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxSWRQVEpGUEhwUTM1eDlqN0x5V1VYQndQMkRlc1J1a1VBZ1FxckcwZ0RCY1YweURORkkyYzlwQjJrbzlPcktfaDA1RFVQV2VneGVtRGw5d0VMd184emw0dHVLY2Z1Z1U?oc=5",
+   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Yahoo! Finance Canada",
+   "published": 1796105921,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796115692,
+   "id": "8200942272e772ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a72c8660533d018f": {
+   "title": "Russia’s Sberbank and Moscow Exchange Launch Bitcoin and Ethereum Trading - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlJmOUhMWTFGcXhVVFh4U3VaY1B0bmlMeWtiMXU1MUY4cmJPY1p6bmdUX1BuRWtWUW1UUzkxSlpHdkIzc3hSMWxLZXU5c3A5NTFCUTNaV0MwZGhGMUpNTDd2LWo2bWFoNHNGWnB0QlpYNGRDajRxbjhRTXRYa2pNby0yZ0c2bWVzbmlUNk91S2J3OFgzdUtnVUpR?oc=5",
+   "summary": "Russia’s Sberbank and Moscow Exchange Launch Bitcoin and Ethereum Trading CoinGape",
+   "published": 1796115003,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796115692,
+   "id": "a72c8660533d018f",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc3596e096bc73bb": {
+   "title": "Nvidia Stock At $153: Can Congress Sink It? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2VTVjRDSml1b25lZTJnMWxUZjZRLU9xbmplR19udGtzdUhibEthZ25jSk83NEgtRmxpQlhzb2lfbmRYdVRUbU9SaE5SQ2pkTzMzN1ZiZ3NzelNrN0FPQXJyb1laTUNWUkQ1d2RYcDBCVnVKRk43dlhBTzN4YWhIU0hBQURSTVJsRGY2RGdtamszNi02TWZrZEpUVlhYZzlzcm4w?oc=5",
+   "summary": "Nvidia Stock At $153: Can Congress Sink It? Trefis",
+   "published": 1796113382,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796115692,
+   "id": "bc3596e096bc73bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "856ab7411e3c80fb": {
+   "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGlOZUc3SGRVQy1KMnh6NjFicGxuSVNEZURtZDh4V3duN1dBTlB3UXRXSmpReGpmdmpyRlFvQzFyWUliaGVNR0M0VzVMLUFQa1BYVkZBMjNadV9YTGFzNS01Znh3LUFQUlJ0OFI3VVlWZEdPU2ctLU9VS3V6TTI3aEJCMmd3bzZmNXdPUnJPQzVrbXlERGszVGN6YURTT2M?oc=5",
+   "summary": "Prediction: This Is Where Nvidia Stock Will Go From Here The Motley Fool",
+   "published": 1796115302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796115692,
+   "id": "856ab7411e3c80fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98eae52a61fea660": {
+   "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wXzdZQjZOZXJUdEFYVERuR0RpUHB2YkJTVWkwRTQyaHQ5ZDUtOWxteGZEMlB4N3pWLV9oRVUtdExGWkt6U2xySlZqdlo2VUpYQ292OF9jSTc4d0FPUmtha0JsZnItNWk0ZXk4RmlB?oc=5",
+   "summary": "Mortgage rates Tuesday, Dec. 1, 2026 Fortune",
+   "published": 1796112060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796115692,
+   "id": "98eae52a61fea660",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "92c73e3574b4016e": {
+   "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
+   "summary": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data Bloomberg.com",
+   "published": 1796076649,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796115692,
+   "id": "92c73e3574b4016e",
+   "score": 0.635,
+   "words": [
+    "recovers"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
