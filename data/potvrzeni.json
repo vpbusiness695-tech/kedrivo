@@ -56,12 +56,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1796088061,
-   "until": 1796095261,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796094000,
-   "confirm_price": 0.9531
+   "since": 1796124676,
+   "until": 1796131876,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",

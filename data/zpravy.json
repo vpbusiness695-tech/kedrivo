@@ -323,16 +323,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "17d2f58902d6a413": {
-   "title": "AI agents can already move money — who is accountable when they get it wrong?",
-   "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
-   "published": 1795951800,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "17d2f58902d6a413"
-  },
   "35a7da76e6cc2113": {
    "title": "LayerZero developing hash-based prover to add second post-quantum path",
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
@@ -947,16 +937,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44d8420d623fe766": {
-   "title": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
-   "summary": "Funds that hold every stock in the affected indexes to fully replicate them will need to drop Strategy shares. The rebalance does not require Strategy to sell bitcoin.",
-   "published": 1795951279,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "44d8420d623fe766"
   },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
@@ -7783,7 +7763,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c0de7327dc056e86": {
    "title": "Nvidia stock price prediction: Rebound hinges on reclaiming $150 amid chip export scrutiny - Traders Union",
@@ -9837,7 +9817,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0aca0b05e545dae2": {
    "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months. - The Motley Fool",
@@ -15064,7 +15044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ab9f9d2c7477901e": {
    "title": "XRP (XRP) Weekly Forecast: Sub-Par Performance Ahead as XRP Enters Capitulation Phase - FXEmpire",
@@ -15279,7 +15259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "04d2aba4d79eda94": {
    "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Crypto Briefing",
@@ -15515,7 +15495,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "abbc7f7d7db668c8": {
    "title": "Which Big Banks Actually Use XRP Right Now? - 24/7 Wall St.",
@@ -21053,7 +21033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "02b66f23a7243f27": {
    "title": "USDC Treasury在Solana链上新增铸造2.5亿枚USDC - TradingView",
@@ -24312,7 +24292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a832a309a23d734f": {
    "title": "JUST IN: 🇺🇸 Bitcoin treasury companies Strategy and Metaplanet will be removed from MSCI’s equity indexes after today’s market close. - Moomoo",
@@ -24855,7 +24835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cc2a2bd52a288402": {
    "title": "Chainlink CCIP to Stop Serving 11 Blockchains on Nov. 30 - KuCoin",
@@ -29260,7 +29240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e1a2948c7f09b47a": {
    "title": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days - Bitcoin News",
@@ -29600,7 +29580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -36225,7 +36205,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -39426,7 +39406,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -41029,7 +41009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4ced44902fe4e670": {
    "title": "TikCoin Listing: December 12 Target, but When Does 30% Unlock Begin? - CoinGabbar",
@@ -41141,7 +41121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -41346,7 +41326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "963dc86edb88751e": {
    "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - BeInCrypto",
@@ -41537,7 +41517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ac7bd941748f824": {
    "title": "INK Phase 2: Can PancakeSwap Absorb the Next Token Supply? - CoinGabbar",
@@ -41698,7 +41678,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6c288fdb92caa8fe": {
    "title": "Bitcoin Slips to $59,000 on First Day of December as Fed Rate-Hike Jitters Cloud 'Santa Rally' Prospects - BigGo Finance",
@@ -41929,7 +41909,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -43968,6 +43948,165 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "55d162dea0b586ef": {
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP target a short-term rebound - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGR6WDh4RjV2dXIzMlJ1bXhKTURhQ0UzZGlwOHpvUzM1UjNfaVJrTEpNUkVIOXdjanRRSlQ5T09xdjRBNXVURFhBS21mNzdRNWF2TnR3NlpiYVVDYVBkTnRiVXpyUHlWZlRjaE9GVVR0bWJyekxQQUFWcnUybWNJeDFLa0ZkZ0phdlBaU3JQTkwzeHQ0VlRZb3Y1eEJUalNkV0VMRGd5Q3BRU0pIYkdma0Q1VGFLbXJfZTNKaHRXcmNrZkRX?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, XRP target a short-term rebound www.tmgm.com",
+   "published": 1796124161,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "55d162dea0b586ef",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f7bc49b202afe7ae": {
+   "title": "Bitcoin Holds Above $60K as Spot ETF Outflows Stretch to Ninth Straight Session - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Id0VrMDRrN3h2NHNvb0lGY0E2VDFNMkJQRU1tUmtRaUpQX2xQVUw3NmQ2SEwwdE1LcFV6VEV6MTBIdkEtQjRRY3h3Q0ZxaEY3RG9MWW9oQVNxc1hoWlI1NndnNU85NUs3SnpFaXcxWWctTTlIdHc?oc=5",
+   "summary": "Bitcoin Holds Above $60K as Spot ETF Outflows Stretch to Ninth Straight Session BigGo Finance",
+   "published": 1796123160,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "f7bc49b202afe7ae",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "79c4af2dfb2b3a3c": {
+   "title": "Ripple Price Forecast: XRP stalls amid $9B drop in futures trading in November - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdjJpaUw5dGZpX0piMkowblJpdGZrR2d5dG1PSHlMSC1VVk44WkE0QkFjR3JDSG1qemdnTW13SkUydUgzMVF5bmMwa0VNUUNJNjFGcWh0NDlJeHc3dERRQ08zbTFOVnNPOGlfUmxtM0ZJWmxoMWhqb2k2clVZeU5UVjNaV092YnM0anVtY1kwNlFpek1DQXdQSGRZcF9VcEMwRlZkTXZaXzNqeVFMOHRob3JkWTk0ZXQ5MlNabHQxZjBjNS1YN3A1UHFkNWVBUFlNd3lkcDlZMGQ1QQ?oc=5",
+   "summary": "Ripple Price Forecast: XRP stalls amid $9B drop in futures trading in November www.tmgm.com",
+   "published": 1796040955,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "79c4af2dfb2b3a3c",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7ae5bc2d74f34cf8": {
+   "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tZEUxRGh0czc2T19GbDRCWEV0YV9sdVoxc094ZTdOc0lJSHV6eE1hOHExQXFwSTh4V0NFdzJmMWZ5Rmd5a1V0d0xFYnl2bHVRT0ZVOWF0Ry1rUVZsRDFjR2lfWFhSMGMtT21RQg?oc=5",
+   "summary": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796101902,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "7ae5bc2d74f34cf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "73b91d566afb1765": {
+   "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTVUODgzTjZNWmJWeTRUaUo5bEl0SjhIYnNualI0UFNiNFpHTmxKMWs2NW4zTTZRc2paNGNqdVZKOEZyTUk4MUl6U09UdHZIRXlYMFVCYkZXdXM5UkdkX1hXS3hnMmswcWh2U2p4RHVxVVZaM1l4WjdVOUVTTGtlZEhVU2hVU3ZWXzQ5dTZUWHM5U2xjSlFURlFlNHhmY1owOEw0cEtXeG1QMW9mNHhWbFpqQ1g0N09NbG9kcw?oc=5",
+   "summary": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump TradingView",
+   "published": 1796115313,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "73b91d566afb1765",
+   "score": 0.149,
+   "words": [
+    "falls",
+    "jump"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9c486a0a3de33943": {
+   "title": "Hedera Price Prediction: Can Buyers Reclaim $0.05342 Resistance? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbE5UTTFSZ2ZoYUJpcldQTGh1ckEtbXNPZzVpdXVicHZFbXJlTHBLXzBLc2ZReERDR2xLOVk0WHdiYUtuRWZHUFF2dXRJUjFFeVduMWFnZGV3dmJLNkZlU1lWdlktamQ5cklCdjNKS0JSZHZzVTBvSGFHRy0zT0wtM0J4MHZLV1k?oc=5",
+   "summary": "Hedera Price Prediction: Can Buyers Reclaim $0.05342 Resistance? CoinGabbar",
+   "published": 1796123460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "9c486a0a3de33943",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc96a66d1c208b49": {
+   "title": "ADA Price in USD: Understanding Cardano's Value and Where to Follow the Market - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRklmV09UanVIRDVaR1VvU3k4N0NISnJIR0M0MHU1WGhFSlZvNkpwR29Yb05YZFBHYUlZV3JEb0wwbDJSSV9yRGtENXEyZDQ1ck9zS2JrZWJERy1rVURwMlFRRkJBLU5YRTlqRkQzcWhlYWtxVXhpYWg0VUxWMmt5RGdRei1aMC01Vk03dk4xZ0R1UHl6VnpXT1JTb05xbFlVX0tuTVhMeFJac0RDT2FXRVBBNno2c09KOVE?oc=5",
+   "summary": "ADA Price in USD: Understanding Cardano's Value and Where to Follow the Market Kalkine Media",
+   "published": 1796104620,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796124676,
+   "id": "fc96a66d1c208b49",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47d88c33f56966d2": {
+   "title": "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWUlndzVkaElJaVdFbTFqcVpMTHJ5NWlkeGJGcTF6Z3lsaHpIeEgzcWxyUDBIOW9GYnhqdE1fUXZia3hoaU5jRE5EUTJPTjRzalRTTlQ0Zlk2TnpxYWlWakI3THkxa3lvamwwaVpOWWdwRWlScUwtNzYwbVVyRTBrVkF3SzRIZmQ1dWhoZ00zeEptaERwelh5NW54YWxvbUZ0WjRMRjNaN08yLU9HRGd0dWxpNDJ0VVlUV1FBc1daRkZtUHQ3QzR6c2RzZDVjRjNE?oc=5",
+   "summary": "US Dollar hits fresh yearly highs on Fed rate hike expectations - MUFG www.tmgm.com",
+   "published": 1796124159,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796124676,
+   "id": "47d88c33f56966d2",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
