@@ -1080,23 +1080,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "60114b342daed946": {
-   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-   "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-   "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-   "published": 1795965300,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "60114b342daed946",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f929ba246486546c": {
    "title": "Bitcoin steadies above $60k but set for deep November losses",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
@@ -23335,7 +23318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -26769,7 +26752,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ce4be23dd27b4b64": {
    "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
@@ -30094,7 +30077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3e86ff5543fb152d": {
    "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
@@ -31019,7 +31002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d7fda79c9601881f": {
    "title": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold - 디지털투데이",
@@ -31368,7 +31351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4a5f489d8186ce2d": {
    "title": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum - www.tmgm.com",
@@ -37933,7 +37916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c871d21a0c9c70eb": {
    "title": "Ethereum Foundation Researcher: Anthropic's Cryptographic Breakthrough Could Accelerate Blockchain Migration to Quantum… - 深潮TechFlow",
@@ -40402,7 +40385,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "94bdadcd5c8ecaad": {
    "title": "Current refi mortgage rates report for Dec. 1, 2026 - Fortune",
@@ -43017,7 +43000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e9d25ab21db4c394": {
    "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key - Yahoo Finance",
@@ -45428,7 +45411,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ed5500565c611c94": {
    "title": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus - DD News",
@@ -48813,7 +48796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "576c164d6fb3e9d0": {
    "title": "Four Pillars Weekly: South Korea Accelerates Crypto Regulation, Sky Withdrawal Crisis Exposes DeFi Governance Vulnerabi… - 深潮TechFlow",
@@ -48900,7 +48883,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5d14c4d60435d199": {
    "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
@@ -50932,7 +50915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "288761cdbdd9f33f": {
    "title": "Bitcoin ETF Outflows Hit A Record $6.2 Billion In November - Yahoo Finance",
@@ -51396,7 +51379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c825ba2a54f6e0e9": {
    "title": "Dogecoin price on Dec 1, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -51780,6 +51763,467 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "ca79bb96c3701f7a": {
+   "title": "Nvidia CEO Was Due to See Alice Huang After Inquiry: NYT",
+   "link": "https://thedefiant.io/frontier/technology/nvidia-ceo-was-due-to-see-alice-huang-after-inquiry-nyt",
+   "summary": "The Times did not establish whether the meeting took place. Jensen Huang is due to testify publicly Thursday at a Senate hearing on US export controls.",
+   "published": 1796138176,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "ca79bb96c3701f7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e947a4d67a9aad07": {
+   "title": "World Liberty Closes WLFI-Backed Loan on Dolomite",
+   "link": "https://thedefiant.io/news/defi/world-liberty-closes-wlfi-backed-loan-on-dolomite",
+   "summary": "World Liberty withdrew 4.99 billion WLFI after an internal transfer cleared the loan. Another company account on Dolomite ended the transaction owing USD1.",
+   "published": 1796137910,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "e947a4d67a9aad07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b16d96c75f201b2c": {
+   "title": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
+   "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+   "summary": "The Trump administration has taken stakes in U.S. companies like Intel and MP Materials viewed as critical to U.S. technological dominance.",
+   "published": 1796137800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796138454,
+   "id": "b16d96c75f201b2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68e36ed3229a1320": {
+   "title": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0lPUnpuT2ZFUVZrX2pVZFA3WWoyZ2l3R0xUUzdZczBVR09YUk5faUpqNVZSSVBNUWxqUVdYN3hOYTZKVV9GbmVETXQydzFBWEZyejJ0amFTbXNtbEx3N2lyM0ZyemlDb0tsNjU3TXgwdkRFcEhla2VmUk5BdDJwM3hMdEJyRjNIUVVRVENxeFZFZUFBRlJubjZHZ0o?oc=5",
+   "summary": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites Yahoo Finance",
+   "published": 1796135940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "68e36ed3229a1320",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7226b40902845ff": {
+   "title": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXRKZnRvS0hBRUw4S2czb1piR3lGYUpGNzAxY29WYjhRZ2VxcmZWWlZaTXQ2SXJTMEJORTNDdFFBczdmQkc3ek84QmluVENJOWVqZzRnVFF3SmllZnJaZDZESXdTZGJuRDlhQ2h6M3diRkNyNUtCM3ZJdUJuN2JOaEJiNlNYdk9STjhDSFNOb3VPbV8ybHV6VGVHN2Z0Y0VCSDVCdEpzbw?oc=5",
+   "summary": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown Barron's",
+   "published": 1796123460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "b7226b40902845ff",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85705c3e7157a1a7": {
+   "title": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdVc5YWI3cVQ5dmZ0eExsdy1uVTN0TzlLMk04MVNzREhMQ01KX2Nla3R1TTUzVlh2ai1IY29Ycm96YzVBR3lUaFBhLVJVMUhRS3hYYk1wQ0l4eXVMYUx2d0NvSC1YelgtMnFzSENha1pPa2tlZzdHVEdQaGFwTjFJM0d0SFVoRGJaZ2poTjRDajkweVNjRTNLcTJKWVdYaHBXMEo3ZURUN19peDVnTE5ONFgtOXhrRXA3cmdCekd0SXRrWHlHOVhmZ0hhSQ?oc=5",
+   "summary": "Bitcoin Bears, AppLovin Bulls: These ETFs Delivered 100%+ Gains in November Benzinga",
+   "published": 1796136487,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "85705c3e7157a1a7",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b5c19387db4a1aa": {
+   "title": "Why is American Bitcoin stock surging today? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeW9nd2xwcUlTejZibWlDU0FGdlV4UlNxcUJrSTBqam4zOW5QVTN0YTRqbnpKWnRWOXg4cG93MmN0NFJITkpYaWwxNE10Z3l2TW9OclVCSEZWWTU4R2tEdUlxMFZ0UlRZOU1zZnFkcHhwN2pXeVgzVnlaTWFrSEhERzlfMmFFRW1pTVNwMS1YWEdWXy1aQUd4WHhCSXl1Vks1cGV2eTFvVXg?oc=5",
+   "summary": "Why is American Bitcoin stock surging today? Investing.com",
+   "published": 1796137365,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "8b5c19387db4a1aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c54f2bba2e3bee4d": {
+   "title": "MoonPay's DFlow launches API to expand tokenized stock trading on Solana - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2l5ZGlpeGZnUlhDd0FJOFZuaTZGRUFldWpwNEhaSHEtZEpURHJfUzVEdVJzbUhFalhibkRSREZDVVBocGoxblZxX1NzeERNTGJqbjhUbTJQOGNqMTlEa3ZQM2lBcGtWaFNCSjFaZ2pZZVctTS11SzVCUF9pRDJVNGgtTExFWWVVYktTcGptM09qaHZNQl94Q0NoRVI3MVItVERr?oc=5",
+   "summary": "MoonPay's DFlow launches API to expand tokenized stock trading on Solana The Block",
+   "published": 1796136360,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "c54f2bba2e3bee4d",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "21484f5aa3f2bb88": {
+   "title": "DFlow launches equities API to deepen tokenized stock liquidity on Solana - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ldVNPMWxsWWJpMzRHeDFsZUd4QXdwVHY4QlNjWFJlUlRORWh0NDJiczBNMXRBeGlQWDBDZ2ZYLW1INTZLaVFBSzFGLWdVNDF3QU4xVmpYMUQ5UExyS1ZrcmlfZlVObHZOMGhQcUFhdU41enN2Y0NUNHRB?oc=5",
+   "summary": "DFlow launches equities API to deepen tokenized stock liquidity on Solana Crypto Briefing",
+   "published": 1796136659,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "21484f5aa3f2bb88",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b97bd0731a385637": {
+   "title": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWXo4NnZySXdQa3hmdklsNkVZWEtHRTEzYUlaaWRWSndpam9GMmpubnhZVmxzNDZEa0YwaVJPZjVWOGZGVXNITU5fOWFjRVU0TWxvZXpMTllpUTg?oc=5",
+   "summary": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? Cryptonews.net",
+   "published": 1796137980,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "b97bd0731a385637",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f31f3640bf8b33a4": {
+   "title": "MoonPay's DFlow launches Solana equities API for tokenized stock trading expansion - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFpzV3ViX2RWRjRZSFRKSXRDRVVtR3hYU0Q2elBydmJlbVJiRThGZWlvVmYtZmN0cEVQZDhza2pBcHp1d2FCNnp2TFF1aXI0QmIwcEZKOXBkN1N0NEdpNGNqRV9YTHQxQmtUbERnU3RXdTNtY1FlcHhNbmtfYjcwRGZHcHdkRXRHeGI3cTBpN2pRNnE1RXVOMDNZSkJPNnpWLWtuZ1gydjY?oc=5",
+   "summary": "MoonPay's DFlow launches Solana equities API for tokenized stock trading expansion Traders Union",
+   "published": 1796136996,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "f31f3640bf8b33a4",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ab4fb7567811405c": {
+   "title": "XRP price at Dec 1, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHJPV3J1dWJUUld1eXBFQnRlMDluRXZRYklrU2I0M0I4bERlZXRrRElBZ3JsUFNqaGYwRlRRMmpSTnduYXVoMGRkSUJzcjhnVE9RLWhBSVJqbk4zY0YxSEZOdFFvdDR6MDZmWmtoS0g0S1RzMURiMzhpd2FGdW5taDdJUEowdDZLVmlvVVB2OUVQVW9OdWxKd0NwVzNfOENTYVJZVW1aV3ptTi05V2c?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 11am EST Crypto Prediction Market Robinhood",
+   "published": 1796137785,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "ab4fb7567811405c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2d97ee48cd72c71f": {
+   "title": "XRP price at Dec 1, 2026 at 10am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXVBdWJLXzM5YXZfT2xYV2lqLWR1QzFSMmFZSDAwcTRld0dya0ZxaVhfSWJNbWRJaE12NlJXTXlFNEQxWVhnb2xObmlZYzY4ZzZmUzVlREduR3NFWk03UHY3YnNmd2w5STlvZ05KOTFwNXF1dEstU2lSQnhrS19tUmdLcmszMTZCaHZ4el9qN2FUa191WVl3Ul90ZlNBSGl2X3JIMTdqRHlTWlMwR3c?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 10am EST Prediction Market Robinhood",
+   "published": 1796134292,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "2d97ee48cd72c71f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2ec96cdcd0c0f80e": {
+   "title": "Ripple’s RLUSD stablecoin surpasses Trump-linked USD1 in supply - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdzlTY1ZSRGZEUTBvcUl6UE9xbU10RzlLUVplbjgyd3dJbTlULVM0S2RxdDBVbTZoZTJzalNINkJxR25MZ053aVpGZHdobjVqWGhydnB2VjB0UVNzY01ja1FOejhaNTg4dzlScjMxX2I2OWxEYUk0SnlmWmMzLS1hUm1hVlZhbGhDQ3NheEt4c2dPZUQz?oc=5",
+   "summary": "Ripple’s RLUSD stablecoin surpasses Trump-linked USD1 in supply Crypto Briefing",
+   "published": 1796138153,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "2ec96cdcd0c0f80e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85c4c181cccfd347": {
+   "title": "XRP Price Prediction December 2026: Can XRP Reclaim $1 as Tokenization Hits $3.2 Billion? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PeUh3aUp5VWh1MENTZDFBNWFja0Y0ZS1xWXZoYk9saEhUeGQtYlZoYUh6V1dhOVBWcWhxdzZxQ3VUM1hEak5HSkdzNmNoU0tKTHluUW9oelRVNGM?oc=5",
+   "summary": "XRP Price Prediction December 2026: Can XRP Reclaim $1 as Tokenization Hits $3.2 Billion? Cryptonews.net",
+   "published": 1796137982,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "85c4c181cccfd347",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1161d2fe18d795b2": {
+   "title": "Most big cryptocurrencies rise as Cardano climbs - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUGUtWWlzZlVCdDA0RUlVaEhZQldhV2hhdkYtQ25Nekx1RGNKUnE4VmlkMU9hTGkzQTd3WHFxd1Nta0doMG11U2ktaGZ2LWdvY21CdzhkTTJOVGtoWjdibUtpRDdBMXpBY3RWaG1vb1dDc0ZFYjlManctbU10SHZHelViVUFkLVU4WUs2ZDAzdmlsN0pDSnVCbkZUVDlTY2N1eVkwbXd6cFNFMGJU?oc=5",
+   "summary": "Most big cryptocurrencies rise as Cardano climbs MarketWatch",
+   "published": 1796137200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796138454,
+   "id": "1161d2fe18d795b2",
+   "score": 0.834,
+   "words": [
+    "climbs",
+    "rise"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b253e911d55484cd": {
+   "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU3pBdGY0NWJMSWFUTFRDUGx3RklNQlNENWdlQjBiNG9meUo5andqSHFER0lkNlhEaFVwOXpLYWZseVJ1YVZsU2Q4RzBWT1RoeUhTM19YaFljM2ZHcm5yMHYxTlc?oc=5",
+   "summary": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights Investing News Network",
+   "published": 1796072700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796138454,
+   "id": "b253e911d55484cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4d99c990d0ec60c": {
+   "title": "Nvidia stock leads tech sector higher as Congress questions Jensen Huang: AlphaCheck - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM2szVUhBUlhOZzJMQ1RQZnF4Z2p3Z1dHV0drSWlBTDdsZXFvVUJWV241cU1PbVlXN2lud0p1MUR4eEEwd2ZWN1FjR1pKV0RfUUQtRU5FWEoxblI2ZElqZ1p2dHpsUjlIV1pybTJYLUpUbnE4LXRqX1B1NFBBVVZhdGhfZXpWTG5maUhOSXUwakM1RG1oRHZfaXdxQXVDZFA4S1AwZFF6NkhtZ1Jhby1VT2pjNDltVTJ1U2FHM3ZkSXEwUUlTaXM0NHdB?oc=5",
+   "summary": "Nvidia stock leads tech sector higher as Congress questions Jensen Huang: AlphaCheck Yahoo Finance",
+   "published": 1796136520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796138454,
+   "id": "c4d99c990d0ec60c",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08fcd44974e175da": {
+   "title": "‘Absolutely CRAZY!’: Joe BLASTS Trump family’s $80M Nvidia stock ties - MS NOW",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQlNDYUlncUx1cHpuOFhWV1ZNbmZBVnJzQ0h3QzZuMlp4UXhQcklKNWlVR2xOeFlxMmE1aUJ6VE9uQjNwQThUS1pINUxnSkRFQ0UyMmhTdDg1LUFLME1KTjhkeTJwcU05QVZocjduaTJOT09oOXdhR3ZSR19PN0JnbDZVeFJpT2JSMVdmMkljdnZWVkJSZTVraDNUcllZcm1ma1ZIYzcwWFVPajJvZ3RvcDFfM1N4QQ?oc=5",
+   "summary": "‘Absolutely CRAZY!’: Joe BLASTS Trump family’s $80M Nvidia stock ties MS NOW",
+   "published": 1796137289,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796138454,
+   "id": "08fcd44974e175da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ccfb901bdd55d5f": {
+   "title": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5",
+   "summary": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex Bloomberg.com",
+   "published": 1796136320,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796138454,
+   "id": "1ccfb901bdd55d5f",
+   "score": 0.978,
+   "words": [
+    "rally",
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7e8c7acf93b4885": {
+   "title": "Prediction: An Early Santa Claus Rally Will Begin After Dec. 3 (Hint: Nvidia Will Be the Catalyst) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOGh0ZUh4SkhCZzdOU2FrQjJFQUVqRkRmSjRJSGRsck1Kdng4eDBmNFBrdTBEa2gxblZSLU5SM0hJMUlGNXN1TGpjWEJUQ3hTYWZrNExJa1ZWVjFsQlltcnVxd0VDUTdHZFVHeF9ESU5SVkpEVTNvRXU1cG90U0h1OFJhSHcwOFhnN0dUTDVGLVAtdk8waExpTE5RTGszazdOMEs1dlQwXzRhcUFtU3UxS2xoMlVJQlhfT2t1aUJfYkI5VEJBSHFWTTE1a1BXZWhJOWc?oc=5",
+   "summary": "Prediction: An Early Santa Claus Rally Will Begin After Dec. 3 (Hint: Nvidia Will Be the Catalyst) The Motley Fool",
+   "published": 1796137202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796138454,
+   "id": "c7e8c7acf93b4885",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19272e2ea2fcc049": {
+   "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkNncGNlR2lmSFNlbE4wcFlaNGFYMXhZMGdySU9SSEtYdE05QVpKQUxWZW0zS2hua0FPNmxib2htaUF5d3dzMjVsUl9XdkxxclQ5QlBRMmNONVhkeHR4TEN4QU5FcmhXRnNtcm1UeXdBbjBuc1Y3UWRuSUYtbkZhQXVmdGxsejdKT1RfbWtzNnV1Y0FaR2o2U2laT3VlZ2VfMkZMVjdFdklPSkFsUkFScGJ3?oc=5",
+   "summary": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries TradingView",
+   "published": 1796126400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796138454,
+   "id": "19272e2ea2fcc049",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "79a9a87bf8ba413d": {
+   "title": "Traders Now See the Fed Hiking Rates in December and Again in January - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnFxWlM3RzVSWmNleTJIcFJfSUhKVzh6R3gwNGtta0V1Zm01bGVyOVB0Y0NadUJBSnJYQlp4OW0zVzlMLUhFZ2FWd1BxeFRJMVlJNWE2Zkh6ZVJiNTdDd05SNUoxd1hYVWpNSHhjQW8xeEpXbGtmcEVuTXhzU3lyaFpUOV83NEg2OTVZaDV4QmJzSXg1M0RfOTY4bVFUaEdEWGQyTzhpOGYxNU9ZdTVYUk1IOA?oc=5",
+   "summary": "Traders Now See the Fed Hiking Rates in December and Again in January 24/7 Wall St.",
+   "published": 1796137680,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796138454,
+   "id": "79a9a87bf8ba413d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c79fc9413bcfa97": {
+   "title": "US Factory Activity Held Near Four-Year Highs In November - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0NObVo4SzZrc1UwZU9TTG5jSlE4cDJ0TW0wZFFLcjlOZG1jLTc1SUtTNUV1M2hyRzBfR0FMenpBNHEwSFdkU3htRVFSR2N0TXlKRDliSjBweDFoY0VlaFhpQ0QyRFA5TzYxUGdaSVQ0M09DeXJRWXhfMXYwNE5mQ3VXM2szMHJUNEdRbGVuYw?oc=5",
+   "summary": "US Factory Activity Held Near Four-Year Highs In November Finimize",
+   "published": 1796137380,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796138454,
+   "id": "5c79fc9413bcfa97",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
