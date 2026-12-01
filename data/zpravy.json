@@ -343,16 +343,6 @@
    "first_seen": 1796038689,
    "id": "d20049a72aa2d474"
   },
-  "06d8862e289779d6": {
-   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-   "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-   "published": 1795938900,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "06d8862e289779d6"
-  },
   "35a7da76e6cc2113": {
    "title": "LayerZero developing hash-based prover to add second post-quantum path",
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
@@ -1280,7 +1270,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "55b5be59b1bd7114": {
    "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg.com",
@@ -3686,7 +3676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d2d32040f1da1f67": {
    "title": "Coinbase CEO sees regulatory progress, adoption boosting crypto industry - Crypto Briefing",
@@ -8302,7 +8292,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "50e8d0ec74df7896": {
    "title": "US Dollar: Jobs data to sustain Fed hike bets – ING | FXStreet - شبكة تواصل الإخبارية",
@@ -8643,7 +8633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a27770b3ddb9216d": {
    "title": "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
@@ -9256,7 +9246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "77223010b584a4fa": {
    "title": "Hackers Move Remaining Liquid Bitcoin Through CoinJoin - ForkLog",
@@ -11862,7 +11852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b2ff9ed256ffe5ae": {
    "title": "Bitmine Acquires 7,640 ETH - ForkLog",
@@ -23179,7 +23169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7f7b83185e800edf": {
    "title": "Cardano Founder Says Roadmap Complete as ADA Sits 65% Below Year-Ago Levels - finance.biggo.com",
@@ -24159,7 +24149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60cba47634b60307": {
    "title": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). - Yahoo Finance",
@@ -26293,7 +26283,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27893,7 +27883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -30207,7 +30197,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -32310,7 +32300,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -32327,7 +32317,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f55eb7acfba99c10": {
    "title": "TD Cowen Says WLFI Crash May Trigger Democratic Probe, Clouding CLARITY Act Prospects - bloomingbit",
@@ -34235,7 +34225,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d8c0997206b50f90": {
    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
@@ -34463,7 +34453,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -34965,7 +34955,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bdac88e01f0a9fb1": {
    "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
@@ -35064,7 +35054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "15b7cae9a36a0eb9": {
    "title": "XRP price at Nov 30, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -35755,7 +35745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3acd5d34d332f1fa": {
    "title": "Crypto Market Cap Falls 0.92% to $2.11 Trillion as Bitcoin Gains - www.tokenpost.com",
@@ -37654,7 +37644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a2bc6a1920ac9c98": {
    "title": "WLFI Token Crash: 66% Weekly Drop Sparks Debt and Liquidation Fears - CoinGabbar",
@@ -38734,7 +38724,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -39066,6 +39056,152 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "d8e25340424e7ada": {
+   "title": "Piero Cipollone: Interview with The Banker",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "summary": "",
+   "published": 1796112000,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796112078,
+   "id": "d8e25340424e7ada",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c12f11a01f67ceb": {
+   "title": "Trump Media uses $450M Bitcoin-backed loan to pay off debt, eyes selling Bitcoin for cash - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVF3U2lpQ21xZlNJbU1LZUhmXzRVWlBWeERnQThybTFmNFBBQUw1ZVAyQzF3dVFyQklwY0pFbElrLTZPV19vUEY0R0ZxWXZQZS1fSHp0enNITGlQVFRCNmppNmRteDJiYzRDeDNWcVh0YV9zTTBXam03Tkw5U3BpeENTdXlNbmc0WEx1cUZQQy10a0prOWpWaE91UnNWN1FMRnB1b0k4ci1PQ1JXbU1oLUJub0dEM3dnd0l0b3k5dXYyY21xc2Fj?oc=5",
+   "summary": "Trump Media uses $450M Bitcoin-backed loan to pay off debt, eyes selling Bitcoin for cash Anadolu Ajansı",
+   "published": 1796111886,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796112078,
+   "id": "8c12f11a01f67ceb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b2ad07a38e6743a": {
+   "title": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVVFVRTVBYV85ZXpUNDkwZEk1RXdYUm9pZ293V0l2cjlQLVc2U2JvNlhMWHVCa1EyQnpxcElRR0M0WTZSUlRYRXExOVQ4cUdnaERaTndtVmF2bVNYdDg5d1hoYmlLSjBKUDZYRmlkUXJTUkozbzBZT1pLbWx4OGEyaTIySW9weHhkUXZXcGpVcHRoY0xfUzVZYk5BNA?oc=5",
+   "summary": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings Benzinga",
+   "published": 1796111773,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796112078,
+   "id": "7b2ad07a38e6743a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e12f12a428610a2": {
+   "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUktMUVVlaHdodGx5MDVwX3dPNG5RaUpyLVFPTzdoZUtZdVh5Unh0T2ljYkZvVVJFWTZ2QTJWMkp2QlJVM1JtNDZjVlFUbElIa1lQWHpBVGdxZXN2YlkxWnBUdVNJRHNXWElLOHpUcHZ1SzM3QUUzUTYyQkJzcE5hME5EdTFRZUM0YXdGSkJ3TkI?oc=5",
+   "summary": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure Yahoo Finance Singapore",
+   "published": 1796095020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796112078,
+   "id": "7e12f12a428610a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "448a5e2fa644dfc4": {
+   "title": "XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvaWVKZVBWMXo2Mm5mbUpKX1Nwa2RSNGdINTl4c0tBRkdXQkdaSllGR0dyb2dZY2dkMXV2c0pkdGxJVi1FTDZ4WjZ4c3I4bmk4Rm5TTg?oc=5",
+   "summary": "XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow bloomingbit",
+   "published": 1796111590,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796112078,
+   "id": "448a5e2fa644dfc4",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de82e03582601e6b": {
+   "title": "Nvidia Stock Still Worth Buying Despite Current Noise -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcll1d2E2b2NtS3ZNVkx4UnBZQ0haTll4R0RfcTVKMWxwcTJNN2Fob2JOY2pJeHM5WEI0MmlBOFhiYmtYbi15aGVvb2NEMUcyellJSm5fRmpWMU9iMktPT2lNTXNiSWc5bkhRZGNFZm9NVjBCQnFNWVpoendrWHFMZkdNZFhmTVZjbUZ1ZWRLS3ZpMlREakdMMXlQRVdqWGYyUUQ4c3VXcnU4TW1sU3c?oc=5",
+   "summary": "Nvidia Stock Still Worth Buying Despite Current Noise -- Market Talk Moomoo",
+   "published": 1796111820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796112078,
+   "id": "de82e03582601e6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bcbb7a9af1295b2": {
+   "title": "£10,000 invested in Nvidia shares a fortnight ago is now worth… - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWlZUXdoTVQ2OUhWYWpkMDFlZ0N4bzJQbmZiM3BiSF9tTmVLTGkwRmIzMzl3NGlhM2twd1k2ajRod3hhRmFIT3Q2dGZIOUJ3WDNPSi1pSlpvdDJoQmR2cUVJdm9NTUVyLXdyRmFnUzZOeGpaUmV5VG1ZQTFpYzdpSllfS1Q?oc=5",
+   "summary": "£10,000 invested in Nvidia shares a fortnight ago is now worth… Yahoo Finance UK",
+   "published": 1796108400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796112078,
+   "id": "0bcbb7a9af1295b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2a51db21b1ac32d8": {
+   "title": "Rich In Nvidia? The Tax Is The Cheap Part - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHhPbjZwYmdsVUZfRzJkc3p3d1FCTTdmU3JDc3c5amZCTlFtOFMxTzNKSnY0eUhfOUJDREFJWTM1U290SDZmRHhCcVBNQUtxUnRLdUpzZnY0SWhteTJSUFlIVHo3Y0dVeHlrU2VBcmVlOG9CejBrVGtaSW4yOHk1T3ZVVkxGRlhoVDcxemFSc0Y0VTNhRkxJUFB2aGw4WktlVDc4?oc=5",
+   "summary": "Rich In Nvidia? The Tax Is The Cheap Part Trefis",
+   "published": 1796110069,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796112078,
+   "id": "2a51db21b1ac32d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
