@@ -15492,46 +15492,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2e012861881d4f4d": {
-   "title": "Chainlink to end support for 11 blockchains' CC... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPajZsYV9Gd1puUEJoamJ6NXUtV3FScHJsc0lidXdQbjBkSmhxR2daVnhNR2FvclJzMTlhdXJkN250MzFjTVJlZUdMVG8zX3RsRWE4cXNWU2RoQ0VVRGlSSElia3NTUTV1RkQ1RjFIWEVsMnRMOFdTNzZYUzJFd2pjaGpZTmFIUjRxclA1T3Bxbmwxa2M0bVppaklEOXhLZ2VqOHc?oc=5",
-   "summary": "Chainlink to end support for 11 blockchains' CC... Pluang",
-   "published": 1795995342,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "2e012861881d4f4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "875dd73101e92c1d": {
-   "title": "Chainlink shuts down CCIP support for 11 small ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmFJZUlnSHRkb2poUTNWcHdkZi1vVmRhRHVhZy1OaVYxUWplVU1DWHpxeEpTR0hPdG5JMTFVdDQxaUIxZVdLcmlsekc3M1drVEFZbWo3ZThNN2VsUEV0ZTJrSXBZT050RzUzWjhIcmhHdzRkMzJHT3JMTU11dnBXNl85T3hoTEJDa3QwN0JWMDc4VlFB?oc=5",
-   "summary": "Chainlink shuts down CCIP support for 11 small ... Pluang",
-   "published": 1795995341,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "875dd73101e92c1d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "847598c33e7c8609": {
    "title": "Chainlink (LINK) Price Prediction: Bearish structure holds as sellers press LINK below key averages - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWVHQkZ3M1VnZVF2ZU5pN2JJSlFGQ09hdzI1Q2xtejM5N2ZwWmgtOWhfZ0RYcFhpMnZGek5UUUpobFVobUJja0lMNWhRUGw0emxZZVNXSVRJVjVteG00aEp6d2xDUlRmb3FLV2FsdzM3Rk0zX05kaFZHVlhLdW50T092MlBnakJOYXk5MWJzNjZwVU9uRlltWTZ4ZFF3TjlDU2c?oc=5",
@@ -27363,7 +27323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c64561003a3e8573": {
    "title": "Anthropic’s Claude-assisted paper targets lattice cryptography, not Bitcoin or Ethereum - PrimeXBT",
@@ -51440,7 +51400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3581af7cb9724bff": {
    "title": "Improving Economic Outlook Buoys Bitcoin -- Market Talk - Moomoo",
@@ -54561,7 +54521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "34b0c94c92f61164": {
    "title": "XRP Ledger lending feature delayed as validator support drops - Crypto Briefing",
@@ -58182,7 +58142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "91edd32c97b1755d": {
    "title": "EthenaPay card spending on Avalanche climbs 43% to a record $4.46 million in November - Crypto Briefing",
@@ -60074,7 +60034,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d31d7a40cddcf9a4": {
    "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
@@ -61236,6 +61196,105 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00ddc8429bf916d5": {
+   "title": "Bitcoin's Long-Term Holders Show Little Panic Despite 50% Price Decline - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00N3dVU3BGbUhGY2x5b3hMR2d4MW1vSGZieEFqLWtoaTFzV01ldFBtTmx6RDNpOVZEX3k4?oc=5",
+   "summary": "Bitcoin's Long-Term Holders Show Little Panic Despite 50% Price Decline - TalkMarkets Howl.Link",
+   "published": 1796164200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796168454,
+   "id": "00ddc8429bf916d5",
+   "score": -0.929,
+   "words": [
+    "decline",
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "62efcf9f682d9713": {
+   "title": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUy1mcHgzVmFKTFV1TVF2ZDRVYUYwa3BQbXNzb3Nub0s2WVR6cWZ2c3l2dVBvZkFvZ3pKMFVlYVB5Yl9iWG9yYjlwWW5kYktTNk5sLWpicnhkS2J1ajB1V3RVTHdVQUJKQXZFLU8ybFRncnMzc0I0THZPcjBwTi03NTBhOXlTOFBfSDhsOGNSd1hlcWxzZ09aeW1sdkZJdnYt0gHcAUFVX3lxTE1odnVfQjhwMEVHdVJxWlJQYzlrc01VT01Ub3d2OTk2OTMzcnhuU1VzRjZvak9XZDlIcTFUei00Qkh0ZHo0dUh3TUQzdU5vN0xSenJYWWtaZDBLbnhwWWgzYmgyQnBLcEphOEhTLVNudk9oaTdnWE5hakJKbmQ5ZWVzamFLVXpDOHJJdl9xd0dNRTV1SVBIVGlhVFJnMWpUZmJnTko0YUZ6a0RubVJ1LTVwdXV5bXBQbDFMcnFCT1AzM2J3bXNvMURjY2ZxOVZNZmltX1N6ckQ5NWp3WTU?oc=5",
+   "summary": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind Coinpedia",
+   "published": 1796151065,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796168454,
+   "id": "62efcf9f682d9713",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e029ab1d96abf5a1": {
+   "title": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYm1NRl9LTS0tUjh0cFBzbnVPRThuVlJMV1R1eElkcXk4eC1lZGhqbDR3N1Nyb0pDaTZlYzdDaWFydjlaZkpGbTFPR1oxemdPS2dXRlJaTTlWQm9EaEJCdzBKdm05MVU2RXVFV1dBcjVoUWJLU09IUHNUeXRjYkc3T21xY3FGWEZHUE5jTmlqQjEzRmljZ0dn?oc=5",
+   "summary": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT grafa.com",
+   "published": 1796167622,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796168454,
+   "id": "e029ab1d96abf5a1",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caa71beb010dcdc7": {
+   "title": "NVIDIA Stock And 2 U.S. Growth Picks Facing The Next Fed Rate Move - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGwtc3p2TklacTVDbk1CTHJzZjYycmFVYkZzYy13ZE9fV1RoRHR5YnVRcWU2SXl4b3BUNHp3bHNlU2FnUlNsaW5FOFdXQ3AwbENWR2pHUnIybUN4VnlNNjhjX2ZmYUJCWm1zY0Y1LTNYQ1VRVlBzSVVwN3M2bEhvYnRxcUg4VHNCa0M2c29iY3dVc25FTWpMcmw0cU9fSlpFQlFfb2Z2LXBGVGZUMXBTMTJLWjI4UW8xQXk0eXhRX0Nrd2RoYUxJTXVn0gHPAUFVX3lxTFAtOHN5TU5maS1JWVVyaXp6OXBaX042WThvU3o2WE9wdEU2R3Zka3FnRWNXZS00QmlCQlZCckZXdElHTEdhQXNfc0xtcjhaLVpvREtZckN4cTdJa1VSa0N4TjZheDU5OHVLMzNzWmtHNDVmeVZjU0h0SlZ1eGp6SkhOU0FCdEx0blhfdHNIc21SRXVPUEdrdGlCVHkzQ20ySWNzSmNvWUxQaHN2SjhWT1NSTHVZOWYtb0Y4VkZmQWR3V1I1d1FUNUVuREZSUFppbw?oc=5",
+   "summary": "NVIDIA Stock And 2 U.S. Growth Picks Facing The Next Fed Rate Move Simply Wall St",
+   "published": 1796167047,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796168454,
+   "id": "caa71beb010dcdc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "110cba141bec216c": {
+   "title": "US Treasury yields, oil prices surge amid stronger economic outlook - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5",
+   "summary": "US Treasury yields, oil prices surge amid stronger economic outlook Crypto Briefing",
+   "published": 1796165269,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796168454,
+   "id": "110cba141bec216c",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
