@@ -2159,7 +2159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e06ad7d97aedca73": {
    "title": "Bitcoin Price Forecast: BTC struggles to find direction after eight-week losing streak - FXStreet",
@@ -3028,7 +3028,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bc42b4a7236114da": {
    "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out - CryptoSlate",
@@ -38122,6 +38122,139 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e816cb62f4ef0f3f": {
+   "title": "A Solana update can cut off one supply feed while servers still look healthy - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1X01GekNFaDNNM3dhdHFxZ2RlSEVEMFlPZnY1REhrdURsbzdoS2htLTl1bGtoZGQwcnlDUS12WC1kQmJLSGlWY0xKTnFjWDZ0QTBVZzZGcVo2Zw?oc=5",
+   "summary": "A Solana update can cut off one supply feed while servers still look healthy Cryptonews.net",
+   "published": 1796075011,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796109659,
+   "id": "e816cb62f4ef0f3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cb95d22e4001f1e": {
+   "title": "Stablecoin Supply Drops 5.4% to $279.26B as Liquidity Contracts - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmtNam1aOUUtbVB1dUFPU1NkampvOERzY1Q1dENWeGNEbnl0SDlKeTRXUVBOQ0UwNXdHNjJfeHNDMXI3STVkaHF6TmRzdE01WGhUelFnd1ZuX0swOWtlVkowNGoxZlVSakpXd29Fei0xQWpkeUlDUVpZZUVwVGotcDJxcExmcFdrUXdIWXRWdmhBM1lTSndlODRHSzZDM0RGQzR6VVdHY9IBpwFBVV95cUxNYmtNam1aOUUtbVB1dUFPU1NkampvOERzY1Q1dENWeGNEbnl0SDlKeTRXUVBOQ0UwNXdHNjJfeHNDMXI3STVkaHF6TmRzdE01WGhUelFnd1ZuX0swOWtlVkowNGoxZlVSakpXd29Fei0xQWpkeUlDUVpZZUVwVGotcDJxcExmcFdrUXdIWXRWdmhBM1lTSndlODRHSzZDM0RGQzR6VVdHYw?oc=5",
+   "summary": "Stablecoin Supply Drops 5.4% to $279.26B as Liquidity Contracts Coinpedia",
+   "published": 1796106809,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796109659,
+   "id": "2cb95d22e4001f1e",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "382405519262d31b": {
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01 - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWVncmllM3BfMDhJVlNVcjBGR2Y5Z3MzYzNHdUxZWjhoNU54ZDZmOGpvUmxUZm96cGZvN2lPTy1pUXdSVnNJZUVSbVRfRDRZbWhPSEZNZWVaWDk5TDZlZHJ1MERlWFY2MFFvTVNBMWg0QlVhRlZzeGRTaVVrS3E5S1BNX01lOVlOeld5OVptSzM?oc=5",
+   "summary": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01 Binance",
+   "published": 1796092734,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796109659,
+   "id": "382405519262d31b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0525e56bb3153ed7": {
+   "title": "Dogecoin (DOGE) Price Prediction: Bounce Holds, But Futures Flow Still Leans Defensive - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2tpN1kycWM0WkNYeFlkWDlMU19qWUtsS3VxNGNzcDg0VnFTcS1WZzVUNW56NVY3cmFvdjNWRGJFWHR1VGdRelBCelBuQ0pqbGQzWWhWb1FaR0ZpT3J5blBPWGhHVGhFWTdLcWVZelVhU2ZOMk5QTnVzNFRBN29OR0Q0VndEMnZnSmdnTmREaXZIX3R3cFl2N0RNZw?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Bounce Holds, But Futures Flow Still Leans Defensive Blockchain News",
+   "published": 1796109045,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796109659,
+   "id": "0525e56bb3153ed7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a9c1031cf377ba3": {
+   "title": "Krystal Hack Report: $310K Drained, Krystal to Cover the Loss - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wVWdZQk54eUpDR2lxMHo4SzN3X0dGR3dmdGlpWUJ4bjUwNklhRUhKa3U4dnU2dHJTMDVRb3dTNnJzcmJoVkJxLTBYakFGY0dBUk9Cb2dKZU1GZnNyN2c?oc=5",
+   "summary": "Krystal Hack Report: $310K Drained, Krystal to Cover the Loss CoinGabbar",
+   "published": 1796040720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796109659,
+   "id": "5a9c1031cf377ba3",
+   "score": -0.999,
+   "words": [
+    "drained",
+    "hack",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "343544d29bfb1ad7": {
+   "title": "South Korea Tax Agency Seeks to Run $995,000 System to Step Up Crypto Tax-Evasion Tracking - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DNnk4d2dGVF9rWWVHaVdzQU52S2x6dTdGZ0FOWFdockNtVUtHNkNEYzVKWm1KWTZacVFEQ0o4Y3Z0Ml9Dalhpb0oxcU1fdjVQemNMMA?oc=5",
+   "summary": "South Korea Tax Agency Seeks to Run $995,000 System to Step Up Crypto Tax-Evasion Tracking bloomingbit",
+   "published": 1796108932,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796109659,
+   "id": "343544d29bfb1ad7",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1599ef466b0efd8": {
+   "title": "Federal Reserve rate outlook revives debate over market impact and inflation path - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSElRemgzS0htM25QTk1Ta0pSZmdfTlZvZ1lvcWdZZkFHdldSak1naUhyQ3ctdXNJMi1jRzVyc2h2U3lScGRMWGRIcUpjRmFOVG1RU1dSMDhra1lvOTdual9jcGkwV21STTNSYzBpdWxhT3hYV0ZjUUFBZ2hYWW1jZVVMVDdzaUlrSS1FOHRPZFJrVktuTnczSUM4SVc?oc=5",
+   "summary": "Federal Reserve rate outlook revives debate over market impact and inflation path Traders Union",
+   "published": 1796109098,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796109659,
+   "id": "d1599ef466b0efd8",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
