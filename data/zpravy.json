@@ -12287,26 +12287,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e9d3bce9686f129": {
-   "title": "Could Solana’s Market Value Pass XRP’s by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0NBZ1ByclFRVnNsMzZKVHlyZHdpN05YQk9DVEd0SmVvUElQYk1BOVl0UGlKN2xqQ24wTzBLWnpCS2NTa2QzY1ZiYm5vOFdMbFRjM0JaTmljTk9rX2dGUnNZQjhIQ09TTlVtcnU3S3ZoQ0RKaUVCSkRGcWNnVmgxMXpxTEktemJObGh2NmVoY1JxY2RJLTg2SzFqV1E1WVluSnlrM0xB?oc=5",
-   "summary": "Could Solana’s Market Value Pass XRP’s by 2030? 24/7 Wall St.",
-   "published": 1795990620,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "1e9d3bce9686f129",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b32c1f46676a44b9": {
    "title": "Fidelity expands to eight cryptocurrencies; SBI Solana Global commences full-scale operations in Japan - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVprQ0xyc2RubUMxNzNMeFJlbTR4eDBrMEg5SUFfY0lHbUZEQWdfNmQzTlhYdTlURHJ0NVg0REVkVnVPV0RtY0hNTzBSbFZpdUdNRG1URjkySDN3SGpkN1FBUVMyT0U4S3hsaXVvNGxBeDFLZVl2aDZjaGppZ0ktUERkR2Z4OWJqZF81M2FjSEQtVnlGUm9tTFZzeWk2YnFSVlE0UFpUMWZ1Y21vQVBkWXVMbXRjeFJEOGRJ?oc=5",
@@ -16103,23 +16083,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58fc45151c27a562": {
-   "title": "Crypto Analysis: Is Confidence Still Struggling to Return? - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXhob1M3dWllUUl1alh5OTJta2M0VUVCRThIV0pRMUZVdEZXWURnUi1kTHNFUU5PMXNLU2VTNzRnVUxOc2trODVyVk9XdEk5ajBlZXNyNFUzSGx1RmZzZHdmU2duelNya0xpQVEtSjl0RDZHMzB4QnB4RDlJLXRtdUFOZDZ6X0dTRmtSTlBFRHF2dU1tUUtCcG94cUhDSHo1cmMzR1VYVQ?oc=5",
-   "summary": "Crypto Analysis: Is Confidence Still Struggling to Return? StoneX",
-   "published": 1795990713,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "58fc45151c27a562",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -27135,7 +27098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a9d0a443baaf1449": {
    "title": "1D NetFlow: -7,558 $Bitcoin (BTC.CC)$ (-$450.22M)🔴 7D NetFlow: -28,906 $Bitcoin (BTC.CC)$ (-$1.72B)🔴 - Moomoo",
@@ -27393,7 +27356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "074705a30af361e8": {
    "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
@@ -44137,7 +44100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "87e59b1f5c87a43c": {
    "title": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato",
@@ -44951,7 +44914,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2d684731312bf965": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - Mitrade",
@@ -59879,7 +59842,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1846f652d5c9f254": {
    "title": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f - Benzinga",
@@ -60524,6 +60487,145 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e42ed20995ab81d1": {
+   "title": "Binance admits delay in firing executive over suspicious transfers",
+   "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+   "published": 1796163181,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796163655,
+   "id": "e42ed20995ab81d1",
+   "score": -0.291,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a5676824d170337": {
+   "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3p2OHg4d0Z4d200UTBWU254cEM1T3FUS1NjNnZZWGFZdEs5aVlpRnVjOERoUXljSHBLeWs2MGFRelA4MHBoWE1fVTFFeXZMcjNNVGdnS0gxVW94TFNGOUpSS1VTaDVZdFBIWkdCdzJlRldNZnB5U2Zsd2xRT1JCeFJMU1BoVXhYSDE2YTE2czVOdW5rZHpaOUlEMWxpMlpSQk40T3o1TzVFZU9hN2ludU5LVUllczFSa0ZMT3loRl9vZ0hGS2FMVHdKSVBXRlExTy1sc3ZpVEUxOHhka0ZEV3JTTnpSME5PbnFHWVFuN1dkWUpzbmo3MXpXQTVtYUhZREFv?oc=5",
+   "summary": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? The Motley Fool",
+   "published": 1796162965,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796163655,
+   "id": "0a5676824d170337",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c92393c38709d603": {
+   "title": "Bitcoin's long-term holders show little panic despite 50% price decline - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEtyU1IwZWV3Znd0TzFjV1dGWW9wNE9rUXNrckY0STlkbTNlX081WjZtbng2TzdtY2hrTmpmR3BhY2tlRzhsLURieXQ1b1RJVjVrdmVwY1p5VVJmb0duRVFDdEFLX09lM1hQQ1lwanZDa3FJaWthbFl4YVRWR1U5ZGQ5SE9aYkxNMGUtdFcxeVFaeUxQSDlvZ3U1WXlyYUpaRjFvVktsTGpLYm12VW1xMWQ2T2l2T0JYVko4NVhObFZ4TS1Dc0tjUg?oc=5",
+   "summary": "Bitcoin's long-term holders show little panic despite 50% price decline FXStreet",
+   "published": 1796159469,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796163655,
+   "id": "c92393c38709d603",
+   "score": -0.929,
+   "words": [
+    "decline",
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d31d7a40cddcf9a4": {
+   "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdHBqbGVpdm5UUGpWWHF3b1M1a0J2clNKRlc4bTJKSnFFcnBSN0JzSVpSeHE5S0JhWWNRWUR3dFNja2JGZGp5SmhiSzdPNXlLVkw1WFlRd0hxZw?oc=5",
+   "summary": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana Cryptonews.net",
+   "published": 1796130100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796163655,
+   "id": "d31d7a40cddcf9a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "827db6a8dedc378d": {
+   "title": "Convert 0.001 LTC (Litecoin) to UAH (Ukrainian Hryvnia) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQ2N3emlxNzZ2cExXbmdLWXdwdTRCbGVjVDRpZEg5Ylh3UmxHeUNaWGtuczhrc1FYbzdRc2dOcXpta3dSVVNjU1Mya1k4N0hqSGNvUFRRQ3phU250T1RF?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to UAH (Ukrainian Hryvnia) Bybit",
+   "published": 1796083200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796163655,
+   "id": "827db6a8dedc378d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64d3b6e69ea2fe3f": {
+   "title": "Coinbase swipes Peloton CAO - CFO Dive",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlJhRjNINzVScm1VVFhSZ3dVQU1hYTU4Z2t2Z0wtMnNIM3JsV1hSZndVN2VqOWZ5S0RaZTJVaC0wTFdhb1lVdFVPcWRUcDlYR2NzMTBnbTFMbmh5T0lzYVA4a1JodFgzWXFJazZ1ZTdJOTVZUzM2eVV3ZkVobF9RbHE2d2ZKYkVWaVVGOQ?oc=5",
+   "summary": "Coinbase swipes Peloton CAO CFO Dive",
+   "published": 1796162298,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796163655,
+   "id": "64d3b6e69ea2fe3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "278741eac86e7760": {
+   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNk1RbFU2QnlHdll2M25OWFFLSkJlYXk3WWNNbmNVeUlMS1hxRk03ajZXc3A2R0tOMVE0WkVhTUpJaUxYcnZpRll1c2x3MExKRnlqZ1VjM3UxU3ZKWGI0QW84T2NuZFIwM2NkNTAtMUxrSFZFaFpDT2dGVW1acUtKaEtTalBlZEwtTTdrWVY2RE1OUEJBZjBRVWhLX1Q5bEJWNXNiSHdNSXR2WWZ4cnVzQzV0UjBPRFJPY0w5dVFsNUxPU0hTWjBPMm0zZWNvYmxRbUxTd0k4RnRMVkdsUEhkLXBvTk52anJvNVFvSnNCWml5UllZMXlaU0ZZa0JLdnpZWmtFWlNnWG1mek1DVkRyOW93XzhuUUE3UW0ydVFJUFQ1dw?oc=5",
+   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. The Globe and Mail",
+   "published": 1796161970,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796163655,
+   "id": "278741eac86e7760",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
