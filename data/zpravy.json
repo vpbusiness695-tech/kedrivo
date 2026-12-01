@@ -2815,7 +2815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "80d5643408ad6a7b": {
    "title": "Ethereum posts upward price move while overbought conditions may cap further gains - Traders Union",
@@ -31005,7 +31005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d2e5a1a33e997847": {
    "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
@@ -32007,7 +32007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32199,7 +32199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d54065618c16b38e": {
    "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30 - Binance",
@@ -32271,7 +32271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -32386,7 +32386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "213463ea28c6b25c": {
    "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
@@ -32655,7 +32655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -34483,7 +34483,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -34909,6 +34909,125 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "1e9f9ff77edd5eda": {
+   "title": "Bitcoin BTC (BTC-INR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRanhpS0pNTU1GT2Qtd01pRVg0T19tNUsxQmJDNU5JRkNmMXJDbXZqRFpmNExxaW1hcm40MWtUUG5tNzdCT2ZGa2FJbEh1clo0WDF0b29n?oc=5",
+   "summary": "Bitcoin BTC (BTC-INR) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796081322,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796098859,
+   "id": "1e9f9ff77edd5eda",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "0484ecbb35eb577e": {
+   "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTEhsN2dRYTFyRFpMWlZOWnp6bHVtT2U1cUdQZkxfWG9MeFZ3OVpNSU8tZXdZSGtiajV6V1hHSy1nc2psdjc1bXFFak10OFV5ODdSVGFR?oc=5",
+   "summary": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796077811,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796098859,
+   "id": "0484ecbb35eb577e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "589cf513d53310f2": {
+   "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQUh6SnloWlJBN096RTZyT1UxY0doQ0lJUk1KampDQ0YzSVJKeVAyRnA5dHNQT0ZsUmFQb1hJUllvRzdKa0xNWktIWkhoeHJxUXRKMmJtSTZQYVg0eG03eFpkRWt5MUFqTjBoY096YTFDaXRlWlRaSTEtanJIV3p1R0dmSi1HRzI0WTB1aWt2Qi1OWnJydFZOMk1xNktUYk9EVUNGb0l2ZE1oZ3h3WkZaMWc0bWFkYTNkbU9wLXI4WEVpYzg3d1JQUWxsbXZwd1E2U2RfVVRZTVl6bmE0ZHNMTWtwSTI1UnpUREtJ?oc=5",
+   "summary": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum www.tmgm.com",
+   "published": 1796098769,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796098859,
+   "id": "589cf513d53310f2",
+   "score": 0.834,
+   "words": [
+    "gains",
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f3b3d6c7d5cc6e4": {
+   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZbnlWeTRqeE8tc2VsbUlzS29JRlVkYjJkZUw0cHFWUWptNFpFelpWQWhpR2hRb0FJWTdESjFfY1NnSmpwaFBLSC16WHRHQktEX2RleA?oc=5",
+   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796047800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796098859,
+   "id": "4f3b3d6c7d5cc6e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bdac88e01f0a9fb1": {
+   "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JSnRfYTcyRWtxRVduRGMwR2xLRmtWVDU4X04wcVMtbjlFemdMX2U2UE14dFF6ZV9QaVMwN1JQOVYtUTJUd0o4QnRCYWJrR1RZWUNTZkVTcnZaNzN4WGhzc1JxZkdZZE55N0dLQTR3THY?oc=5",
+   "summary": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout CoinMarketCap",
+   "published": 1796094300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796098859,
+   "id": "bdac88e01f0a9fb1",
+   "score": 0.975,
+   "words": [
+    "breakout",
+    "rebound",
+    "rises"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d48dda0ba3cdbcf9": {
+   "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
+   "summary": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue KuCoin",
+   "published": 1796095631,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796098859,
+   "id": "d48dda0ba3cdbcf9",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
