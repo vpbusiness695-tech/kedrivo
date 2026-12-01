@@ -29798,7 +29798,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b356c9a5ef874b98": {
    "title": "Solana Co-Founder Reveals All 16 Rust Percolator Versions Drained in 24 Hours - KuCoin",
@@ -29819,7 +29819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "df0170fe5a57b14e": {
    "title": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. - Pluang",
@@ -34851,7 +34851,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ca050529b2bd3fc5": {
    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
@@ -35813,7 +35813,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ed7a707f8c0721a9": {
    "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
@@ -36747,7 +36747,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e2e8ef5d7c460845": {
    "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
@@ -40619,7 +40619,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "98eae52a61fea660": {
    "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
@@ -40886,7 +40886,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2096e96fc6ce1e74": {
    "title": "Ethereum Post-Quantum Rules Drawn - Cryptonews.net",
@@ -41221,7 +41221,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "48c0ca25e3e36719": {
    "title": "Bond Traders Are Betting on More Fed Rate Hikes Beyond December - Moomoo",
@@ -41239,6 +41239,236 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "c2f622c0831a7a91": {
+   "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
+   "link": "https://cryptoslate.com/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain/",
+   "summary": "The token keeps the USDT name on Zero, with USDT0 technology connecting it to supported networks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796117402,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "c2f622c0831a7a91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "faee89641883f62a": {
+   "title": "Crypto Bitcoin / US Dollar BTC/USD Chart Daily - Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83S3BsMmJMT1A2MzlQdjdxQ2ZzanZVdWhONENHUFgwUnc1M0RFaExKZGdtT2ZfbWxaeUpQai1QVm5QdFV1UER0THB3?oc=5",
+   "summary": "Crypto Bitcoin / US Dollar BTC/USD Chart Daily Finviz",
+   "published": 1796113249,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "faee89641883f62a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2f871f9f51e46db": {
+   "title": "Tom Lee Expects Crypto to Recover in 2027, but Polymarket Bettors See a Longer Road to $100,000 Bitcoin - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYzhveWY2dXY4SzJKN1RYX0MwdWRjRHBTRTJ3Z1dBSVJCWVJnTjZtRTE2TnIwdHVVd2l2TmJmcnlEaGlnWUNSYTRhSWVMRDBuWmdkMWZfellNalVyRG5Zdm9DM0xfZzQ3LTAwektRSHl4bzZBc0Y4UTIwdGlGNTA1X1k3NXREMnlOMEFSWWxXY1Z6MjdndVAyOWJuM0E4eXNjRXRpMC0tTjhRd2JvQXhVQ1RsQ0tDejFidklEX0JQZkRpenZtcHpOMm5SZWdObHExNW1ucGZKOWNlYm1vVDFuRXlkUjVOZmpZczJvZHR4SEhKc1NvVXVHS0RrOA?oc=5",
+   "summary": "Tom Lee Expects Crypto to Recover in 2027, but Polymarket Bettors See a Longer Road to $100,000 Bitcoin Benzinga",
+   "published": 1796117345,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "f2f871f9f51e46db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9272548d6b9bda1": {
+   "title": "Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZEFNbzBOUGhYV2tRWERUTHdBRk84MDAtTVE2aHRRaUc1eS1NVmVvWGxBcmdZVzFkRFZxZ00xY3htX2dXSnpwa05rWkQwbHlIOHJhdzNLa3dXRW81Mlc2ejYxS3U5ZnFWaFBpQ3QxX3NSamVKdVVCZ3pyRXZHSnM2SzlNUW5JdXBMZ1FnYXo4MFMtSzFKUmdNRW5STHczWDUydnExMEliQ0JzWWRwTnNTTk4ycmY1NTgtbTFySFRtQkJtYVhlUjdUM19rTFZzYTNJM1BFN0U2VlVaTDZ0cnpQX0k4amF5S1pFZnFFR1Nvc2xnUm5kT2NsZElFbnVTazQ?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion www.tmgm.com",
+   "published": 1796117180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "b9272548d6b9bda1",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "f5796004edc8efd3": {
+   "title": "Gold, Bitcoin, and Oil: Navigating the December Fed gauntlet after a bruising November - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSFBuYmViTWpfaFRPbU1TTXQ0ZFYyUnlfSHVISWRORjhPbVhPZms2VWZfd1NDRnp5cTd1Vmd3Vk5ZTDBKSC14SnB4WWh5RWlWM3I0d1FUa3BmbTFKajR3eDFrVFppcGNIa082bFRRZ1F3d2pVNDVtck85TGFfdzVTVENxdGNHSEhoRUx5allOT285QnpMbGdvUHpVUkVTVHhnMlp6QnRHbzY3MmI0TTJpV3RGeUo0U2lfbnd1dUliZnp6c0JnRWhwVkRB?oc=5",
+   "summary": "Gold, Bitcoin, and Oil: Navigating the December Fed gauntlet after a bruising November FXStreet",
+   "published": 1796117046,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "f5796004edc8efd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7f24dff1c7e8b3f": {
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0xpM0dfQWp6Mlh4OFoxWTZBUVBTejg4Z0N2QVNnbTQyT00xZ0M1WEdtdTVFUlExZUFtT0dDZWdaZTlWYVVLa3ZfRU5TMWdnR0lvYWhkUGlCSkFTSVJVa2xKNmFIc19tM2wwSW9GV05iSkJlZGNKSjhKTDNtc3VIYUdoaEtuNnRCNE1yNEJ3MG9VRkpYTTlpNkdvNDhuOXQ1Zk0zVTBWenRGQk5LQlRYeFRocHB2eUNjZEVSanBLUUhSSG02?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery www.tmgm.com",
+   "published": 1796117786,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "f7f24dff1c7e8b3f",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "963dc86edb88751e": {
+   "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vbVltLVZjRzkzamw2U2c1aEtxZzZpV183Ylg4RXdJenpvMWJibmxXZFRyeTZFMWxLbHczektwd3NLbWhZcU9QamptYWxGOVdmc3dpV0Z6OWRteTJCM2dOd0ZHcThMY3JMRmFqS0RVSWdJd3c?oc=5",
+   "summary": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning BeInCrypto",
+   "published": 1796114490,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "963dc86edb88751e",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ced6e16b44fd216": {
+   "title": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53YzItWDdaZWJjcmxHS2IxekZ1Q2ROamNxRVFwNUJVSVlmUVZKSi10WWFrRzZSU2dBV0pwY0RqVV9acWUxRndtS1dUcldIWXV2WWZwRUNHT1dYMWdUWDdZeWExYTV5OUlXejg0TGJGbWNhdnFyazJVZw?oc=5",
+   "summary": "Ripple’s Final 1 Billion XRP Unlock of 2026: Why 300 Million Matters For XRP price CryptoRank",
+   "published": 1796083078,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "6ced6e16b44fd216",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f3cec06eaf3a5c0": {
+   "title": "Dogecoin Gains 2.31% to $0.0590 in Latest Market Update - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40V3RaOWlRZjhQSTFGdWJSUk5yMnJSUWRwVjFFVHA0VEFidDJIYmpfR3NZd1JOMk9xTV80T1gzZWtQeFJBd2dyeHVjcG5mQzJUaVVHOTBoc2F5QQ?oc=5",
+   "summary": "Dogecoin Gains 2.31% to $0.0590 in Latest Market Update www.tokenpost.com",
+   "published": 1796114752,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796117849,
+   "id": "3f3cec06eaf3a5c0",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af64bdd85a1dbd1c": {
+   "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQUdRUnpCX0tQbmNLYjRpbVNuTDFIT1dOb0lHMDBYNXlzMWdEOVMzeHRfYWxTalRBb1dqNnNXa2FtREJwTjlBM1ZEZms4OGJnNkFYc1JrRENKUmthSzNaenI2YV9wdHdpYjlUMWtkMTl3MHQxS0hoTXNNMHNVY2VxWjZScllIZUxCbGRFbjByelRHaVB1MVkzbVB5SlV3eC11M2lHUHI4MF95TW9oWlBxS3hkd3lJZ3lJUWYwMU51Z0F5RTgzdWpvYjJLZUhaU2NVajA1eXpRNXBYUQ?oc=5",
+   "summary": "Prediction: This Is Where Nvidia Stock Will Go From Here The Globe and Mail",
+   "published": 1796117086,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796117849,
+   "id": "af64bdd85a1dbd1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8de53d0e07348b06": {
+   "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUWlpTXJMTDBEOER1Yjl4S0hTYjV4aFNpVUlxSjhYNjZEeG9rYm9BSDFuZ2I5dVZhenliMWxGU3lQRGloVVdHakR4eEdNNXhsU2ZMNGdDMlJleW53YTZMWHlrNFJOTDRVck9UN1ZSRlp2N2lndE9EaWRYUnhEN1EtTC1PT1VuV1pCS0ljclR1VmhYNXdhVjVjRUhfeEFCbFhnTW5pNVprMEQ2LXZCSjhiQTEtcDAyVUNGX0U5SHpmaWdZNHo2djNwV0VrX2FaN0ZoQmJfbTRsa2RQbllaZ1Q0Z3kzSV83VzZzTDhpa3ZaYkpCbjJoR1V5aQ?oc=5",
+   "summary": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. The Globe and Mail",
+   "published": 1796099105,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796117849,
+   "id": "8de53d0e07348b06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bac8c1fb6d25919b": {
+   "title": "FX Daily: The Dollar's Rate Advantage Bites Again — Yen Bears Eye 160 - The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXVrN0JBZHViQjU3RWdudFlZbEVhNXBwblljYnFFeDlZODc0LVRjdFZtdktyMy1ZOEcyVjN0OC1mMnN4VVd4bFE1UDZsUHp6Q0xuaGtWbEt2SmFsMWpxTGwtZVRVbHJkRUF5QmYyZENHdURlcUIxYzFwMzNHWnN1ellsbGNjUQ?oc=5",
+   "summary": "FX Daily: The Dollar's Rate Advantage Bites Again — Yen Bears Eye 160 The Dark Side Of The Boom",
+   "published": 1796115650,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796117849,
+   "id": "bac8c1fb6d25919b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
