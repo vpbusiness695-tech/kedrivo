@@ -38020,7 +38020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf1f035e40c4ee53": {
    "title": "ADX Says Units Of Grayscale Ethereum Staking ETF Will Be Listed On ADX On Dec 9 - TradingView",
@@ -38889,6 +38889,183 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "33706555c98cfb1b": {
+   "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1JObGhiZDVmSlBTd0VIRy0yX1pxa2VxakJkbFEwR0gxOF9LMlpwYkxzSDZvQTI0UG5xdFBydlZRaFg4TlVPckpzMHJ0SnlpYmRYT2pUaTZKbFJlYS1oOEZ1cXZWd205QW1pN0RZcVJYV0FnbkE1RURkdnAzZ0ZHRGw4T2RzY2owSDhpVmxiYlFqZw?oc=5",
+   "summary": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst CryptoPotato",
+   "published": 1796110320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "33706555c98cfb1b",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2a843ed2cc7c26c2": {
+   "title": "Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXJoeWttemkxdGV2N1cwZUVWbjRTWVVLWGNILXhXSzYwYkxfMEM2Y29OV2lEY1FELVBuNF8zUlVadjN1Qjg1VUpjN2d0ZzJCcFhkTXJ5SG9VT2FTbTRIaHJWRGRtMVBIZUtvUy1QZnlGbVNHR2pReHlDeHZZM2h2UkVsdXdNOEJCUndlQTZMbnQ?oc=5",
+   "summary": "Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades Crypto News",
+   "published": 1796111280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "2a843ed2cc7c26c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "241ec3a9e65999e2": {
+   "title": "Anthropic Publishes Lattice Cryptography Papers Touching ML-KEM Foundations; Bitcoin Briefly Dips Below $58,000 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FdFAxXzRrUlNDcDg0eXhGSzdKa2txVzNjNEthTC1xZmtuRHYzUFdJMnVqZmwzdGhzQ1I3cnI2bi1xN2FCLXBqQ3V2eUVZQTY0ajN5T3RzVk9YX1JLQ25RQ05Td0lHV1FzbU1FUEtObk03V19xTlE?oc=5",
+   "summary": "Anthropic Publishes Lattice Cryptography Papers Touching ML-KEM Foundations; Bitcoin Briefly Dips Below $58,000 BigGo Finance",
+   "published": 1796110560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "241ec3a9e65999e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f04c185610d2b23": {
+   "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0pVc3BKTDNYOUtSdk9KTjQ4Q1RnczcwQ01WUlUyN21VczRvRV8tZHMwNXRqZFA4ZTl4NFBqZ01pdjhWLXI3RnRwN2FXQ1hGNkZlNFpyVFRTaV9aRHB4eXJyN0d1cDdRblVoWDZJUjZiam9MT01mSGVqNDR3eGdZZGFiUk1EcEkwcmNXXzBmOWwtbFFuS3pqbHJoYjNFRTBObUE?oc=5",
+   "summary": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst CryptoRank",
+   "published": 1796111129,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "7f04c185610d2b23",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8ca7672c2a113a6": {
+   "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVwX3hkMGxKemh2YUVPampYZ1hJV2xGY1g0ZlJfNjlHWGpiRk04aVB4TTVzSHVCZ1VwR1pxd25lYUM1bzNidjU5UlVhWEpFdHE3VElXTkZJWGZCZnBPZzdKUlZGSDNOaWtZLXBLZ1lWaUN3RnhlVi1pTGJGU051NmtBR0EzbVpLWkJRVFQxS3dyZ283WTd4TUZINXVYS3ZUX1NJeDhZWkpYWWhfbXd4bUJBRHo4WWZGd3dINjNYejNFZE3SAcgBQVVfeXFMTXVQUlQxT3BaQWNkMlFtb0xIZnNqYWxDVXVwa2V3ZHVVVlVIMC1hUGFhV0pLdXlOSTUtX1BNQ2RaX29RT3VEU2xTa0plQjRRQWRjSnYxM3RyY1c0T1VzemkwQ1NyM0FFVXhCaDNxUlBCZ3ExSVFtOXhya0N5eExQbkoxXy1CZk9WRGtXRzNURDhtOEdHSmV3WHY0VG45OTdJRDh0MzMwQ2xNcEs5b2N5SGh6bktndVMxX05nVEJEbFhtOTdjdkw0dTI?oc=5",
+   "summary": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? Coinpedia",
+   "published": 1796110953,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "a8ca7672c2a113a6",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06b06e795edb9606": {
+   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Performance History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DZUJwX1lHc1NsWEVnT21MVklVTWczZFRYc1R6Q2ptV1A1V3JGMnRMYjJ0UE5LODFYRGpORWdQWGpzb0NFeUFPay1MZ2dFczc3NUlfQXZCWUEtSDJudUZDRVQwTGNHclVrbU1j?oc=5",
+   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Performance History Yahoo! Finance Canada",
+   "published": 1796098931,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "06b06e795edb9606",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "124223d081f574d6": {
+   "title": "Franklin Crypto Index ETF Plans to Add Hyperliquid’s HYPE Token - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JeXVDY3lZNGtmUGxqWHV6eVN1TkdXdjRzWldvbW5ZaW5OWmdrMXFHRmpXVmdjWGJiSnRuS3NZTVkwLUJBS0JkUm9BZzlnTlhtMWlYVDlvaHhjUQ?oc=5",
+   "summary": "Franklin Crypto Index ETF Plans to Add Hyperliquid’s HYPE Token www.tokenpost.com",
+   "published": 1796104338,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "124223d081f574d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "297b65c5fad95091": {
+   "title": "Cosmos Hub Inflation Hits 12.7%: Is an ATOM Supply Fix Coming? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanY4OTUydV9LRTR2R3BJUmNGNFp2SnZpdkNLQ0tyZ2R1OGRNcUV5bHdqS19jakdEZDBKWmNRLTVTWGZMdDgyams5VVRDQWV1Y2pHMmYzMkktNXZHRGg4dnhKMEFGblR0bDF6MVdtVUNXSEYtanUtOURINU04RWVkY0pWZXNSSnUta1Q2c3Z0TQ?oc=5",
+   "summary": "Cosmos Hub Inflation Hits 12.7%: Is an ATOM Supply Fix Coming? CoinGabbar",
+   "published": 1796111100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796111459,
+   "id": "297b65c5fad95091",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58e2de0f5993448c": {
+   "title": "Silver Rebounds to $43.58 an Ounce as Strong Dollar and Fed Rate Hike Bets Cap Gains - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkT1lNdFRXMHlFd1lMVllpTjIxVVZXN29tZUJPeXZUcUo2cWoya01INlI3S1Vsc3J2Z1A3OTZHZEo1WThoSHdXRm9JZ205Sk96b3NHM010Q0pQMXpxSEwzY29uMklxR3RpbzByUnc5M1g2Qlo4c3c?oc=5",
+   "summary": "Silver Rebounds to $43.58 an Ounce as Strong Dollar and Fed Rate Hike Bets Cap Gains BigGo Finance",
+   "published": 1796110560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796111459,
+   "id": "58e2de0f5993448c",
+   "score": 0.482,
+   "words": [
+    "gains",
+    "rate hike",
+    "rebounds",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
