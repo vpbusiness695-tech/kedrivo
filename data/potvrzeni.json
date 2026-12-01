@@ -80,6 +80,14 @@
    "trades": [],
    "confirm_ts": 1796083200,
    "confirm_price": 59616.0
+  },
+  "ADA-long": {
+   "coin": "ADA",
+   "direction": "long",
+   "since": 1796106676,
+   "until": 1796113876,
+   "status": null,
+   "trades": []
   }
  }
 }

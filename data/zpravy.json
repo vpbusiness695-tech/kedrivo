@@ -8623,7 +8623,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5412bb5576aa1f26": {
    "title": "Gold edges higher but remains on track for third straight monthly loss By Investing.com - Investing.com South Africa",
@@ -10581,7 +10581,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "73ab8f3bb64de583": {
    "title": "Dollar nears 20-month peak; US data, stocks in focus - Reuters",
@@ -18817,7 +18817,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "91051a5b38e34970": {
    "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - AOL.com",
@@ -37206,6 +37206,118 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "230fc238c75c3fcb": {
+   "title": "House Democrats seek broader prediction market ban for top officials",
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+   "summary": "It would also require officials to disclose all prediction market trades and certify that they did not engage in prohibited trades.",
+   "published": 1796106062,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796106676,
+   "id": "230fc238c75c3fcb",
+   "score": -0.762,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "059b305b77c5b615": {
+   "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
+   "link": "https://cryptoslate.com/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity/",
+   "summary": "The Nov. 30 reading put the shared pool’s available funds at the equivalent of about 14,500 WETH. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796106007,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796106676,
+   "id": "059b305b77c5b615",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7de275667c91d63": {
+   "title": "Google Says Gemini 4 Helped Solve a 69-Year-Old Math Problem",
+   "link": "https://thedefiant.io/frontier/ai/google-says-gemini-4-helped-solve-a-69-year-old-math-problem",
+   "summary": "The researchers say eight shrunken copies can cover any convex 3D solid, down from a proven upper bound of 14. They released a machine-checkable proof alongside the preprint.",
+   "published": 1796106639,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796106676,
+   "id": "a7de275667c91d63",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "add46fb1495bb1d8": {
+   "title": "Trump Media Offloads Bitcoin, Borrows $450 Million to Retire $883.5 Million in Convertible Notes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKbTBNTTBZUWNBY3hVU2RZN3h5ZzRRcXU1Q1ZoYmRROHpnM0lRcm1UWkM3bUQxam1rVjlQUTVwdTNSUmxTczRxUlN2Qm9EanBMOS01MlN3VFdhNDlhbmlBTUZ6RTlKbmdTOU94cGQ5MWZwTHZPdmc?oc=5",
+   "summary": "Trump Media Offloads Bitcoin, Borrows $450 Million to Retire $883.5 Million in Convertible Notes BigGo Finance",
+   "published": 1796105160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796106676,
+   "id": "add46fb1495bb1d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0eeaf9cfcc99ac30": {
+   "title": "Buterin Backs ETH as Store of Value Over Fee Burns - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcldQM1hPWnF6Y2t3ckU0NFRvUVNvRnJnWWptRmkyMnFnOHhYLS1lRXhjRmRhdmx0YXo1R2VoekxMY2JUbmROTlVQX1l0eDktM2xySFhpMC1FME9DNXVuSFd0R01zVVBFejF4cENYR0l1VEZ2RFVUdWs0UUVya0VBRlVFVVRkdmJFS0RwM01MWQ?oc=5",
+   "summary": "Buterin Backs ETH as Store of Value Over Fee Burns CoinMarketCap",
+   "published": 1796095240,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796106676,
+   "id": "0eeaf9cfcc99ac30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bff2973189c1868": {
+   "title": "Japanese Yen weakens as Fed rate hike bets support US Dollar - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkg4bmNqTmFRbkcyZDJsUUVjY0JaaC1NekZSOHA0dTNJbVh4UV8xcEdTX3lLMXhOTW0xZ3Y0aVVDVHhnM2dEcEtNbXhOREJ5U2lFN0U1ZTRQSThIeVh3Y19CNjQyWXM5ZjBxa2RsUVEyQ2FJNnRNdEhHV29Ea2VuU3JYbUhmZkQ4RURSeWJrZF9URzFROVNCMGRHamI0R0QtTmFHYzlB?oc=5",
+   "summary": "Japanese Yen weakens as Fed rate hike bets support US Dollar FXStreet",
+   "published": 1796106370,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796106676,
+   "id": "1bff2973189c1868",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
