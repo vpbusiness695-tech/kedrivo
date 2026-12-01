@@ -2806,23 +2806,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f13628601f6b646": {
-   "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdnlQODdvS2JXdTI0YURyaEJBeU4tNktKWDdQNlBOUWQ2RUNYSDNpaVBwR0RZUTYwVHhzSVpGWl9hWTVXY2w4QUwxaDFEcS14b0tOUndRRzVkZw?oc=5",
-   "summary": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day Cryptonews.net",
-   "published": 1795972269,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "8f13628601f6b646",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5876500645798282": {
    "title": "Ethereum proposes new validator incentives ahea... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmV0MGlKcHcxREtJVm5YLUVlcV95SExTSDJ6QTJLVlM3S01FN2Zrc2xOS0JoUW1lNGJkRlFMYW1qMGNEQ29EN0tVaUdHdXZuaUY0MnRCc3J5RUJSd2pQemxkUUFqWDBDcTVVOGhDLTVUazhsU0k1Y0dKREJyZEllcGNfQTFVT2ZSbGZUNERhTUVOTjQ?oc=5",
@@ -20129,25 +20112,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "281dc279ba184d7c": {
-   "title": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQ3V0dHBVd3M1dEFSTUY4LXAzWG5lRkZSbXVxUnVOQk8xLVhadVJKbl84RUlXWGtRZWY3YlNJYWlkU040ZDJsSVlRMF95WE85WXlTTjNOUTRTTDA?oc=5",
-   "summary": "Every Major Crypto Is Down More Than 20% in November. The Spread Is 7.1 Points Cryptonews.net",
-   "published": 1795972269,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796058087,
-   "id": "281dc279ba184d7c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "08859652b6b10419": {
    "title": "All 16 Rust versions of Solana's Percolator wer... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnRnUTFfVXdfNzZGZzB5TUE1S1RlOGh1a1BCYV83RXNuRkxwQXNfd2RFYURjRzRIaE9KM2tEc292QVFqSW5LR2oyUWxkZmRpd2NBX0cyWXc1MEwwN2dTN0RoYkxMb2dRQlUtbm1kSm1hVURCVzEyTlgzYWJXYnJrcHQ3aVA4M3EtM1FsY2ltOHV1MEZyaHdqQXduWFJ3QUxq?oc=5",
@@ -22075,7 +22039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3ebddd91e83b572e": {
    "title": "World Liberty-Linked Wallets Sell $8.4 Million in WETH and SOL - www.tokenpost.com",
@@ -23434,7 +23398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7f73a8779ce80fef": {
    "title": "Ripple's RLUSD stablecoin surpasses PayPal's PY... - Pluang",
@@ -23566,7 +23530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -27011,7 +26975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -28489,7 +28453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -30879,7 +30843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -31569,7 +31533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -31802,7 +31766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -32012,7 +31976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -32809,7 +32773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -39078,7 +39042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ed42225334a3b5de": {
    "title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
@@ -41451,7 +41415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "18e07400896ef552": {
    "title": "XRP price at Dec 1, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -53815,7 +53779,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2294b2aabcf2909f": {
    "title": "Nvidia's Huang says he did not share 'sensitive' information with suspected Chinese spy - Reuters",
@@ -54519,7 +54483,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c911d325043c1c08": {
    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
@@ -54555,7 +54519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1afd4836e741ad5f": {
    "title": "Important Pi Network News and PI Price Update: December 1 - CryptoRank",
@@ -54662,6 +54626,252 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "541b921bae731626": {
+   "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+   "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
+   "published": 1796144956,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "541b921bae731626",
+   "score": -0.05,
+   "words": [
+    "approval",
+    "denied"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ecdffe50bfc8dc96": {
+   "title": "Google DeepMind Releases CellGemma for Drug Screening",
+   "link": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening",
+   "summary": "Google says researchers can run the open-weights model on a single modern workstation GPU. Its cancer experiment used lab-grown cells, not patients.",
+   "published": 1796145206,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "ecdffe50bfc8dc96",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6844a970c395e4d": {
+   "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDdLa193bTNsTUVod28xVUZMaVlkejFwYVpmYnliemE0OE9ESVc2aU1nOGNzbWstbzV3M1h5T0FfV05lMFJsaHdWRXlDbGpvR0FXTTBvbHB5UnJpM19FcXc4cXBmZG9vaXljLXN2Q253MmxkQ2ZwQVVubUt4QXdhNQ?oc=5",
+   "summary": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats Fortune",
+   "published": 1796144340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "a6844a970c395e4d",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2dfa42f1e9762cdc": {
+   "title": "Gate Bitcoin Reserves Rise 20.3% as Hot Wallets Shrink - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1RPcUpDaDE2X0tWam5UUkdBcnViUXA0S1YwZml1ckNCR1lsOGFITGxtSk9GZTJLOVJFVGswWDhoOE5MTmV3S1YzVlZFYVhDSXQ0dnNucEh5Tkt1TlBOb2lJMnRaekxFNXVoYm1vbzltVGdPUW8tNWNtdlhpU2lsNTdMN0FCNEdV0gGOAUFVX3lxTE40RWtnZllialNNRmFpN3E4MGd5RUZ1Q1JnMmx2SkpCS2pJZ2xkMVY5emVha3FaWExHZlZMYThMa0pQZUJOQVFoSE9RenY0emY0ZFlHbEJibkFUcTRWdnNhaF9rTmduMTJOclp4T3AwRGNITWVfb1k1d1FiV3A0RzlrSDZCRXo4YkdWeWx3UUE?oc=5",
+   "summary": "Gate Bitcoin Reserves Rise 20.3% as Hot Wallets Shrink Coinpedia",
+   "published": 1796143277,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "2dfa42f1e9762cdc",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7df6205ae546d54e": {
+   "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHo0Q3hyMEU5ZGgwTVpoZEhFX3JYMFNCN1o4WXFLczZ5WERaRkJZTGU2ZVdCWE1wZ2xYUEtGRUJxXzEyS1JpWThjUXJ0X3puMGZvZWthZ3BwMmxsS29OUXdUVUdvNDBvUzFBaHRaZXFPLXktanAxTnpqbnc4OEZtWi1oeGVTUVVBS1ptUFNPTVpEcHhZWGZGSQ?oc=5",
+   "summary": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November CryptoPotato",
+   "published": 1796144580,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "7df6205ae546d54e",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b87ea3ee74afb030": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPUVAtV2hzb2VlUDU0Q0RfajFMQXotR3JKaHdMNlJDQ25tS1pVQmQxWVhWS2RveEFTZUNTRjJteUtQX1JyZGtEcUk5b0stUklwVHNRcEdBaFRmUnFWTVB3cmx5d3JxekplcElBcVFQOXlNc0pSb2kwOXcwSm1DTElOWTFVZTU4N1lDT0xPem0tYmthR1VKdk9rVUpSLU9WOU8xMVoxeTlqRnV6dU1fSG5LYXFnbS1CQ0Q3cS1zZFhRcThHNm5xTGhYcXBvS3lJakNVZWNycFpTVHpDOTcxTkVJWnhFX2hEUElJSnFGTUdoaF9VS3EyTlZkREh0R21qOWJkMjJUQzYyOFRTR3hSMFkyQ2FDZGtadE9KT3I2ZXZVaTJ2dlA2MktaaWZpODl3TEg1WWJybFk2VzVkUTVDcWdBc0t4anFXeWd6bmwwY2NpQTAzbmNYQlYyN3BTaEF1Yi14RXY5ZWx3VDFkcVk5dVZyUUl3?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796114640,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "b87ea3ee74afb030",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "8498a42f6c580e8e": {
+   "title": "Polymarket traders put a 34% chance on Solana f... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUgtUjZON2lQT3ZkWXh2SEV3TER2QnBPOWh0ZDFoVlE5M2w5RDVleTNnS0pnd0swYkQtX2dBYnN3WkxPc2dmazZpclNWcDNrLVl4UkNEM3VZeUlrV0ptWHRPNjc0bFFlaVFLUDZaZGQ0ZWdncmhtVnNQRHZKSnctQlRpbHZ5STFBUzZiN3ZlWQ?oc=5",
+   "summary": "Polymarket traders put a 34% chance on Solana f... Pluang",
+   "published": 1796139423,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "8498a42f6c580e8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2d5be2dc5aa489e": {
+   "title": "Cardano’s push to reduce reliance on Haskell faces a critical test with Dijkstra - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0FwTzN1bnExa0xfLUtyS1J5bFoyQmx6ZWJQTDBwRzJnam5waGMzaVZkNWQ4SF8tNjcxMll2d0dBLW9hUG1fVEJXRDAxcVJialBja2FiUTF6V1R5cldBVktkYndiQVpfOS1CRm5VdktBUFR4bHJ5RWVCWXZuUXE5em56V3l0VDNhMW1lR0E4TG1lRVF4QnVYblI3cC1CMlRYRWtLbWdOWQ?oc=5",
+   "summary": "Cardano’s push to reduce reliance on Haskell faces a critical test with Dijkstra CryptoSlate",
+   "published": 1796144450,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "b2d5be2dc5aa489e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4d4c24e0066f4246": {
+   "title": "Crypto Hacks Hit $268.8M in November as 64 Incidents Hit Industry - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hRVRtZE14dlhZRkFOMzB6dnVIdVZ1dTE1TTZsbVpvNHJqa2xiU05uYmlXc0J4Zjlfdk13?oc=5",
+   "summary": "Crypto Hacks Hit $268.8M in November as 64 Incidents Hit Industry Howl.Link",
+   "published": 1796142473,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "4d4c24e0066f4246",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "362d5b1807a8a958": {
+   "title": "AVAX Posts a +4.49% Move With Turnover at 1.26x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGQTZJa3pUOVUxamplRkgtRTRSM0ZCZXBLWFdRNWY0M1BRX0hENXlmTE1OZzVjbjFSazNmNTlpUTNQNWp3aFJLcW9Mb2JsR0t4eTBoMk0zNjUxVjFsS2h1TF9ERDk0NE05cGt4WmhuU3M?oc=5",
+   "summary": "AVAX Posts a +4.49% Move With Turnover at 1.26x Median in CMC Data CoinMarketCap",
+   "published": 1796140980,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796145660,
+   "id": "362d5b1807a8a958",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf13369350f82134": {
+   "title": "Bank Crypto Custody Rules: SAB 121 Repeal and 5 OCC Charters - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Scy15Rk1ETE9Yb2tTOC1jcURiakRnZmx3RV83OGlsNUMtbmxONnFuN09UUDdEa1lYa0JEanRBbW1FQXpNN2JBWDd1ZUNzRVlYamlrRTJOcTUtUy1fX3VhM1V5MHh5ZWFScGgzbzBTNHR3U0p5X0tlQmI4OTc?oc=5",
+   "summary": "Bank Crypto Custody Rules: SAB 121 Repeal and 5 OCC Charters FinanceFeeds",
+   "published": 1796142433,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796145660,
+   "id": "cf13369350f82134",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "134d7aa8146b0f2d": {
+   "title": "Nvidia CEO faces congressional grilling after affair with alleged spy - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWxWY1dGM29YQzNxZHppZDBSN2ZYRU1kODJrcDY0a0ZtSFJfanB4b1BmOVF3Y3FqVFBrU3FlWkZlaUZDTGVhZWw2NU1JemRtRzAxbURMT0NSNEM0NWV6dWRCY3BDbzF1c3BlSFVuVEcwdThDWGcxeGVEeHJIcUhRNWRZc2E0YnBXc2tFRnJmSzk2c3dRRGh3Vm16UzNjRjJLbjFpeS1faTkxeWVrWERvZE93X1pkYk9F0gG4AUFVX3lxTE1lbFZjV0Yzb1hDM3FkemlkMFI3ZlhFTWQ4MmtwNjRrRm1IUl9qcHhvUGY5UXdjcWpUUGtTcWVaRmVpRkNMZWFlbDY1TUl6ZG1HMDFtRExPQ1I0QzQ1ZXp1ZEJjcENvMXVzcGVIVW5URzB1OENYZzF4ZUR4ckhxSFE1ZFlzYTRicFdza0VGcmZLOTZzd1FEaHdWbXpTM2NGMktuMWl5LV9pOTF5ZWtYRG9kT3dfWmRiT0U?oc=5",
+   "summary": "Nvidia CEO faces congressional grilling after affair with alleged spy Al Jazeera",
+   "published": 1796141338,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796145660,
+   "id": "134d7aa8146b0f2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d911e54148be79f4": {
+   "title": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3Q1N2dJazZfTlRiOWhtUzdyRHByYkRRWFBCWnlyMHp6U21IMV9Lc1A1MkpnSHJldEVzT2dYSTR1dUdIcG44S1V0Vm9yZVp3NGxILWFyWGhRclhOSGZOaWQtQTUzY2dLaE5xOHRpcVFwRWJDWEx1c0JjSGFCTUsxZUtmV0g4cXR0TENNajZyTUVxWW9MUmdzaGg3ZGhLNXlPS2JtUUl3?oc=5",
+   "summary": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues marketscreener.com",
+   "published": 1796144627,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796145660,
+   "id": "d911e54148be79f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
