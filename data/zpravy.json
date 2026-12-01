@@ -15260,7 +15260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "38b882f9910a4562": {
    "title": "XRP price at Nov 30, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -32552,7 +32552,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "81d3c40efe55d7e2": {
    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
@@ -32739,7 +32739,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "52c5cf9006cd6d44": {
    "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly - SMH.com.au",
@@ -36808,6 +36808,76 @@
    "score": 0.537,
    "words": [
     "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1df5fe8fd9c04357": {
+   "title": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTBERmh0Y3c3N0NGUmtjd09VekstSjJydHg0XzNGekV3bjQxNXZuRmppdFRFVjZKS3hTRm1RMDFPZVJUTGtINzhzTVpOMm5PaUNFM3dPdE9KZnVKalE3ZVBFT0QyRGcyTnBVZFdrLTBaV1pKTS0zckJwV0QyNzlUdHFkUHo1TVRreExHcWVzZE5EZ3M?oc=5",
+   "summary": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath Yahoo Finance",
+   "published": 1796099160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796104885,
+   "id": "1df5fe8fd9c04357",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9755433e317a8236": {
+   "title": "Average Savings Account Interest Rate For November 2026 - Bankrate",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MZ3JnTjlqTXlLRUlCWmRtdm1ZTVJ4bzRwRUVLR2wxZ0dPaWFlVE5zRTJVWDZ4dEpwamdRNGFuSEJnMWN4Zlp6dmVKZmZ2amRiNkt1N2M3bWZHZ0dwMzEzMGZJOGtBSVktb0l6Sm0xZlI5eTNHbnF0d3plSC0?oc=5",
+   "summary": "Average Savings Account Interest Rate For November 2026 Bankrate",
+   "published": 1796099551,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796104885,
+   "id": "9755433e317a8236",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b0c2dbe229fa624": {
+   "title": "Dollar hovers near 20-month high ahead of US labour data - WTVB",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVZ2NEk3SzJ4cnpmaDA0dWt0OE9wM2Q1V2I0U2xoVXRLVWZFQkdvYThJV2lkNW9WR1Fxb0JzeHhtbkVpcVA5dzRmNTU0NUZEajZPY1pEeXZ0NVpRWUZSMndkempKS0hnSTY5OHRoendMUlJsSEFKVnEtLVB2M09nbDFVQlhfNVFLa19kei10WFE?oc=5",
+   "summary": "Dollar hovers near 20-month high ahead of US labour data WTVB",
+   "published": 1796089255,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796104885,
+   "id": "5b0c2dbe229fa624",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8442d928c7af5d4d": {
+   "title": "Stock Indices Settle Higher on Tech Stock Strength - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczlWSzlFeWpxM3EzVGs2TjV6ZldoLWNCZFlLU2hDM1JyS29KakQ3bm9aaFJ1eTF4Z2VfRXdmUmlYZnAxMXozWnhGTkF0cURwSUZVZ3dSUXVOM09zWVRiSl9YeUExeXZXelh2OUdWVkZsTWVDakRyTm5FLUpUQkFEVjlzTDhPWjh3SzN6ZjZDUEptQzhYS3RQSlU0Y3ZvSmUzZTdtZXMzb0ltZXYzcnc?oc=5",
+   "summary": "Stock Indices Settle Higher on Tech Stock Strength TradingView",
+   "published": 1796074635,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796104885,
+   "id": "8442d928c7af5d4d",
+   "score": 0.221,
+   "words": [
+    "higher"
    ],
    "coins": [],
    "macro": false,
