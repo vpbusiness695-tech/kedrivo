@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 3,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.146976,
+   "sl": 0.1451468789017162,
+   "sl_initial": 0.1451468789017162,
+   "tp1": 0.1497196816474257,
+   "tp2": 0.1506342421965676,
+   "tp": 0.1506342421965676,
+   "qty": 19854.572563041154,
+   "qty_open": 19854.572563041154,
+   "risk_usd": 40.38,
+   "notional": 2918.15,
+   "entry_ts": 1796084460,
+   "checked": 1796084460,
+   "reason": "„Cardano partners launch free open-source tool t... - Pluang“; sentiment ADA −0,04 (15 zpráv za 24 h); trend: cena 0,1470 $ nad 50h průměrem 0,1439 $; RSI 14: 65",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.04,
+   "last_price": 0.146976,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano partners launch free open-source tool t... - Pluang",
+   "fees": 1.459073,
+   "slippage": 0.583629,
+   "funding": 0.0,
+   "funding_ts": 1796084460,
+   "trailing": false,
+   "atr": 0.00121941406552253,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.5 ATR"
+    }
+   },
+   "base_risk_usd": 40.38
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -123,14 +176,14 @@
   ],
   [
    1796083285,
-   2018.82
+   2016.78
   ]
  ],
- "next_id": 3,
+ "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796083862,
-  2018.82
+  1796084460,
+  2016.78
  ]
 }

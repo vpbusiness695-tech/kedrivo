@@ -16328,7 +16328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -22979,7 +22979,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -23435,7 +23435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -26363,7 +26363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27346,7 +27346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "07f20459137bc255": {
    "title": "Ethereum Price Forecast: What Lies Ahead as ETH ETF Outflows Exceed $3B and BitMine Faces a $10B Loss? - www.tmgm.com",
@@ -27426,7 +27426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28745,7 +28745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "690853420d0f64ff": {
    "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom - Bitcoin Magazine",
@@ -28882,7 +28882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -29666,7 +29666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -30277,7 +30277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -31015,6 +31015,378 @@
     "drop",
     "recovery"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d92f3ec8d07fd2d": {
+   "title": "Bloomberg: Nvidia Blackwell Rack Backed Shanghai Loan",
+   "link": "https://thedefiant.io/frontier/ai/bloomberg-nvidia-blackwell-rack-backed-shanghai-loan",
+   "summary": "Gigabyte says it shipped the rack to Malaysia under an export license. How it reached China remains unclear as Nvidia CEO Jensen Huang prepares to testify on US export controls.",
+   "published": 1796084316,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "9d92f3ec8d07fd2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b94e2cd8049e5a2": {
+   "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yOVM0ZTRBWjRWRW9KcFF1czB4bV9VbHNOYnZqSTRlXzk2SHBHTEo5RnIzR0xkNklES1Z6ZnZZSTRhM2tjZEFnQ3VEd1BCUDFPcFRBSlhB?oc=5",
+   "summary": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796057661,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "8b94e2cd8049e5a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2e5a1a33e997847": {
+   "title": "Bitcoin Update: Is Demand Still Disappearing? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmZLeEhZTzVPVkJfRXNlVDhmbFdadmxVVlloeWdKLTZvVTV5RG1mbzRrbXB2M3pXNC1Fa3d4OXVCQkU2WEJVTDZwSEtzU1NhbTUzS2lPRlVMYmM5R2JNM2w0c2J1TTlnUTdlOFR1Sk0xU2xmSlJLWWVmZmJxNklmeUpmc1hzZV9hU29ILTFGMGxEZ29n?oc=5",
+   "summary": "Bitcoin Update: Is Demand Still Disappearing? FOREX.com",
+   "published": 1796081553,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "d2e5a1a33e997847",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eb8d5867d2aeb5e9": {
+   "title": "Bitcoin will go up again. Here is why 👇 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaE9aQldRQmlQNWhjdFdKbmlDNzVNRDhFN2ZYRG5vZzdBcVlaTE5RbVRqeUhHcXNEWXJVNEVBOE01eTJUQ1p5WjdKS1ZJT1FRaHdNdnpDX01hUWhuT3NvdTh0UXA5S0NXRzhQVURRemtPd0FzWS02UHpBNG5UeGE4SW5SUVh5RHBCUkRPdy1hcGh6NElY?oc=5",
+   "summary": "Bitcoin will go up again. Here is why 👇 Moomoo",
+   "published": 1796084022,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "eb8d5867d2aeb5e9",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35a94ec2fbc16069": {
+   "title": "XRP price at Nov 30, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVp2WUtISXJXVGVFZ2N4N3lob21XNlA4VnhUWi1objJFakpfRnlqNlcwUUdleG9EUnktT3RJRnBuekFqemVXak00N1dvMmNrbmZsVHVSclcyZmJpRjJoWWhtX3o5NFgzUVJvZmxxZ3hmZ19vNkRFLW1UYVBPanlBQnBBaXYyaE91aUdFUkFWeWRFUzFYdU5nVThwN3B1MW9YUVM0ejRvMGhUTENKeGc?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 8pm EST Crypto Prediction Market Robinhood",
+   "published": 1796083549,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "35a94ec2fbc16069",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b2a1e56dcd31ce17": {
+   "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WMzNCR2lGMTdVOXNCNzRQYlM5Y2xZZjRfc0FNSnQza1ZMLURDcjdIdkJvMXp6UF9BS25WMkh3X29YSFhXRWdkcnJweUd4Ymw5ZkQxMVV3V284NUNJMTNrLWlfSkQ5MmJEQTVoUDNRakx1Slk4UlJTcHBjbFp1WjA?oc=5",
+   "summary": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796039160,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "b2a1e56dcd31ce17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "506898ef529f7915": {
+   "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVhxNC1GUVpZQjFQRi1lcDFmUmI5QnB2NW9HM0pnSHAzS2E3V0xFVEZyU1hGTnZnaDA4a2hTQm5wbHdCZXNNSDl2UFlxRnNEZXh5SlVSUzJ3bUxTVUNneXhIekdDa00zN08wMlBDZU5TaXQwMDJoVmdhSFBZYV9PQ0tuc2o4VUtweW9LTF9nTUg5Y011WlJlT1BUVklZcFY4dXF6dTQtNlk?oc=5",
+   "summary": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months Benzinga",
+   "published": 1796018653,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "506898ef529f7915",
+   "score": -0.984,
+   "words": [
+    "hack",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e8d5537f729afc90": {
+   "title": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45MnpHeDQ2RnFwY1JEYmFnUFdrRVdGQ2M0N2pwX3VBMXZrd0toM2xUMUJsZFRUWVRpNjBSUE9fVDNXR2JYeE85SGs3M24wT3lBbzBqUXVicGVLN3ZjSXJBdmZCbkdkZllmdzV4R3RMWWt4akk?oc=5",
+   "summary": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796014860,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "e8d5537f729afc90",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "de64d5e3a79eed4a": {
+   "title": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTDZWeERXbU0tbHk0cWtTOHhIeExhRTBzeDdNWlZzTHp4SHFkeHYtby1GRGYwamYyQ01GeEhPZF9hRnVacW5kQnVfTXNkMlNJWTM2eHNFdno1dlVQNkZTUGZjSEs3UFphZFJBMkVtclVxRV82?oc=5",
+   "summary": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options CoinGabbar",
+   "published": 1796037300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "de64d5e3a79eed4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b7c45f89c72168f": {
+   "title": "How to Stake ZBCN on Zebec SuperApp and Earn Staking Rewards - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzBDXzByRGd3c09aallRSVFzTTc3SXBTYjA0SEJ5SXFLdTBrVUFzQ0ZoMzczSlhLd2x2TG1tbWN0V0xNZFlOcERmR2c5clo1Z2Y3NFpsSTlSVE5XbUowaUdieTB5Ymxza2dBcGlLLW0wdDFIN0V2QjRmM1VUYzZUOTFoRGIyM1c1ckdGTnoxanoxQTU4?oc=5",
+   "summary": "How to Stake ZBCN on Zebec SuperApp and Earn Staking Rewards CoinGabbar",
+   "published": 1796043600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "9b7c45f89c72168f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54ea75788dea0d7b": {
+   "title": "What Happens When a Crypto Exchange Suspends Withdrawals? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85NXJmc2lkREFCb1o1TzdzdGlJWXo0bWRQblotWW9jWnFXb1B2ajFMT1YwU3VRQktyUkhLREs1djBnNk5ueUxJZGZuR1ZoR0FwNjBDWFVZWGZicjZ4YUtOS01ERnJWZHpjaHlBX3VWMHBkY3ZO?oc=5",
+   "summary": "What Happens When a Crypto Exchange Suspends Withdrawals? CoinGabbar",
+   "published": 1796026920,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "54ea75788dea0d7b",
+   "score": -0.809,
+   "words": [
+    "suspends"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "952afd0b33924efa": {
+   "title": "Is Bitcoin in December Historically a Good Month for Investors? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVdaM3BQbHJJZWxBOUF3SV90Rkx3aGIxZWFLYzlXd1hEdl9pS2ZTOGFjRXRIdnpsSUd3MDM1WjRrQ29Hb2xBWnQyeWdfRWFuTVJ5b1FHSVNJZXExQ3dlT1NCVEhIMjRrTFVFamRwU3JodHI2cnBENDRPaEtUOWMyM3VPRnNKOVl0UXBj?oc=5",
+   "summary": "Is Bitcoin in December Historically a Good Month for Investors? CoinGabbar",
+   "published": 1796020680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "952afd0b33924efa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53f55079a5427777": {
+   "title": "Cardano (ADA) Gains 3.1% on Ecosystem Progress, Security Reassurance - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUHhhbzUwNHgzM1M3Vm1QaGU4VkRPODJzcWFteEpTSFFYMzNSTDhvcXZCT21qX0xGbkhESVNUcEhlOW9lNEdvd21IeVNLNFBsazV0ZlhlMVlRZThJM0N2MEpBRGpUZUF2Sng2VV9pZzc?oc=5",
+   "summary": "Cardano (ADA) Gains 3.1% on Ecosystem Progress, Security Reassurance CoinMarketCap",
+   "published": 1796079931,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "53f55079a5427777",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cb24578e76dc22f": {
+   "title": "Hoskinson Is Thinking $10 Billion for Midnight. Can It Be Done? - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10d1hCTldyR1FCdmEzM0RIalBCTWtfRkRlSE5SZzRqclpPaW84eEdOaHhmVWh1VVFTN1ZjN2lCNFkybWxUbmRsOERoUnlqX1ZxT2NYVmNXTEdwWUhCajB3aUoyb0s?oc=5",
+   "summary": "Hoskinson Is Thinking $10 Billion for Midnight. Can It Be Done? Binance",
+   "published": 1796024691,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "3cb24578e76dc22f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c5ece381b55ef9c": {
+   "title": "Cardano vs Solana: Which Chain Has the Stronger 2027 Roadmap - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdWX0MycDMyUVFhNEJjdnA5eVBWTUlRd1VFMEVvUkF3NERoQU4xR2phUzdKTzFNSFRNdlRQVmNPRm1UclQ2R0ZzR3RxM0dpQm15VTZqSDVxcFM0VE9sRHJDZXB2MFZjR3I5ZVFuQXFWNV9SemhUZnB0SXN2UlNhZElWSQ?oc=5",
+   "summary": "Cardano vs Solana: Which Chain Has the Stronger 2027 Roadmap CoinGabbar",
+   "published": 1796036280,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "6c5ece381b55ef9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a7df2b79b9a1854": {
+   "title": "Avalanche Real World Assets Explained: The Next Chapter for AVAX - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3dQOXprWjFDWUZkV0QyZmJMV1F1OGVWOTBfZlFZa1YzR0k5bXNqZFZISTJSbG9OenFNSThfYnlIWVZzcjlCcXpPZ2twTGw4d0dzUkZUbXo3OWZBNURmNVgtTWFEV1cweEhMRk9fNlVGZXR3b25vWWwtUUpaQ2swOGpVQS12dw?oc=5",
+   "summary": "Avalanche Real World Assets Explained: The Next Chapter for AVAX CoinGabbar",
+   "published": 1796029020,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "3a7df2b79b9a1854",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03b26b9b647b837c": {
+   "title": "Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkJsb0RjMnhSWFpVaUJ4WGF4UE9ibVk1a1U4WDJwMlFla0VPdkRISXJ6MGxsTHFncEdWRlBLVUZVcTJDSk8wdE1fTXI1RHhmLUVjaUY5QmJJYlVtLWZ3Y1NlVFpYeTZOZVdRc3l0WUpQaTI2c2dxUXJiNElMSURzeXNWNWVfNW1EZG9HaEdINW55X0RWdDZOdnpmZWJOTFRJb2ctNlF5a0NFd0lpcmNoZG1oTVZqQVdHMWxTWXU4OXpyWWxIb1HSAcsBQVVfeXFMT0hidDQteXczNnRmT3dITHg4SXB6cnZOWEVhZ2tqbUdrQmg5WFlycXdMWWNKMHlXYXo0dTdnNmg1MUgyS25kbzBGV3FxTEJxZTYzWmwyUk5NVFJ0OTRFdVBCaTVNVXpBaHdieV9IOXVXM3BURllrLUFyRXdaR0FyQXo2WGZmQlhOZTJ2MkozT1VnMmhWTjMtOHFTVjZid3pVNEhQd1lmb1RuXzdzdTZCa29oNlR1em9tcHN1dzM5b0JfMDVvYU1jdklPTzQ?oc=5",
+   "summary": "Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market U.Today",
+   "published": 1796083630,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "03b26b9b647b837c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa64e7e135ec71c7": {
+   "title": "Upcoming Crypto ETFs in 2027: Chainlink, Altcoin Funds, and More - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CalBTMFRNd283Rm94N05PeTRSRUlJU3dISGJWZS1SNTNaTzJwcFMzZ2FUR0VPajU4c2R6LVVkYkg5OGRKNG9Wc01kTUNoeWJScmo4YzhQVDEzeFN5UThvOEFyV2JNSzNzTVF4aVRFWG9tS2VRRjVOZUVR?oc=5",
+   "summary": "Upcoming Crypto ETFs in 2027: Chainlink, Altcoin Funds, and More CoinGabbar",
+   "published": 1796027220,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "aa64e7e135ec71c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d12d156ddd3cecd1": {
+   "title": "Bankr, Behind More Than $5 Billion in Token Trading Volume, Opens Its Launch Infrastructure to Developers - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY0lQajBDVHRDcHE3ZWdkb2Q3Q2hYaW1wbjA1bVp2ZUJYMDBMTnhXcGhQcUxENHdsZE5JbVdya0ZPbWw0M3ZqT3dfQV9odEl2eGZlSmJROTFMaVg3RzdRU0ZxMUN6MXdsUWQybDFIcUcyMUhENkwxeWdNcEpuYno2ODJBVFpZblpYSVhNbzB5WTRwbFBCWVRLdmhTbHNGUy1uLUcybEVhdUtTRmxsa2dHaG8zeEwyUUpGNXlrelRhYzVpWVlsYVZjZkFYV0Q0UDhJbmVQSkVDdw?oc=5",
+   "summary": "Bankr, Behind More Than $5 Billion in Token Trading Volume, Opens Its Launch Infrastructure to Developers DailyCoin",
+   "published": 1796059869,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796084460,
+   "id": "d12d156ddd3cecd1",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8563c799e8acc1fb": {
+   "title": "Trump Bought Nvidia Stock as Sons Invested in AI Firms - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkU2enBoX3NWbmRDT1BWRFZCbWxZV3NvUmFmVmNleGdKX2pUUG5xMENNZElWd3RPUlQwRURlemZnN2c1V0hqMEZycXBaRndEZWhHY0lucVlYQTNacEg5RTRmXzNvZHhLQkNINzA1eFRVcFJaQUV2YzhhWDRnLU9BTzdvTF8?oc=5",
+   "summary": "Trump Bought Nvidia Stock as Sons Invested in AI Firms 조선일보",
+   "published": 1796083873,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796084460,
+   "id": "8563c799e8acc1fb",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
