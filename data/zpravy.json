@@ -7712,7 +7712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f17ec1ecb0d5fb90": {
    "title": "BFF Bank Capital Crisis: Plan to Sell BFF Polska Subsidiary - The Cryptonomist",
@@ -9394,7 +9394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "affc504711272e77": {
    "title": "Major Whale Move on Ethereum: $50 Million Long Position - Kriptofoni",
@@ -15093,7 +15093,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -15289,7 +15289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "835f5dd12749231a": {
    "title": "XRP price at Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
@@ -15308,7 +15308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "9a96c7dde1fa4a29": {
    "title": "$9B drop in November futures trading: Ripple Price Forecast as XRP stalls - www.tmgm.com",
@@ -15603,7 +15603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -16445,7 +16445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6985463499b296b5": {
    "title": "Gemini AI Predicts Dogecoin Bull Run and $1.15 DOGE Peak - Cryptonews",
@@ -19485,7 +19485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "fca5d1850f34b92a": {
    "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
@@ -20769,7 +20769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "bf501dc96061d121": {
    "title": "Dogecoin Hits Four-Year Low Near $0.05 - Wisevoter",
@@ -21604,7 +21604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -23835,7 +23835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6d0785873168fa94": {
    "title": "What Could 5,000, 10,000 and 25,000 XRP Be Worth by 2035? - 24/7 Wall St.",
@@ -24008,7 +24008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25377,7 +25377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -26255,7 +26255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -26635,7 +26635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "eaa174026143c10c": {
    "title": "Avalanche targets institutional finance with to... - Pluang",
@@ -33621,6 +33621,180 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adeefccf19853345": {
+   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
+   "link": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
+   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bitcoin. This post Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC first appeared on Bitcoin Magazine and",
+   "published": 1796093400,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "adeefccf19853345",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01454212fd0e07f4": {
+   "title": "Cursor Becomes Grok Build After SpaceX Acquisition",
+   "link": "https://thedefiant.io/frontier/ai/cursor-becomes-grok-build-after-spacex-acquisition",
+   "summary": "The desktop app keeps its editor and third-party models, while the terminal app adopts Cursor’s software for running coding agents.",
+   "published": 1796092909,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "01454212fd0e07f4",
+   "score": 0.245,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0cb9836896e2a2c": {
+   "title": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures",
+   "link": "https://thedefiant.io/news/security/anthropic-s-quantum-papers-don-t-break-bitcoin-signatures",
+   "summary": "Research using unreleased Claude technology yielded a theoretical result that bears on two post-quantum standards, not the signatures Bitcoin and Ethereum use.",
+   "published": 1796092881,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "c0cb9836896e2a2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a2557fdd498ad50d": {
+   "title": "Bitcoin Rises Alongside Rebound in Wall Street AI Stocks -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGc5dC1UQl9ubml5dURJWHJDck9Ea2tVN1dVc2taMW12T0kydnQ3NE9EbHg0UHdOVy1fQXZqaTZBVEYwRkU1TUQxZ1k3UE1vbVdzUks2dEE3UUpYQ2JWYnRYMnhZTWF6ZGplLXM1Nk1vamtKZ0VSMWRHV1ZUTTRkTk9mNEwwNFNBU3EzMFhKWFh6b0xITkhfUUJEeE84RTZ3SmtNQ0RLSEJHdEU?oc=5",
+   "summary": "Bitcoin Rises Alongside Rebound in Wall Street AI Stocks -- Market Talk Moomoo",
+   "published": 1796093204,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "a2557fdd498ad50d",
+   "score": 0.855,
+   "words": [
+    "rebound",
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15f9ffbe6bb6686f": {
+   "title": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamRaeUNDNlJPUlYyVFg3ZmJTNWYzOGpWS2R1cEx1bTVPdE9YR0dmRnExVHJNX3hkekdnYUFMZ09UWnNQQ04wTVJnemM2Tkdib21lMTMtN3hxWV9tVkpJRWhGSWpfc3pWblBrN0ppUC1ic3Z3NzdtbkpTd05WUUpWV3pRVnF2OU5HYnNmWnVaRVRLd1RfV1FLSg?oc=5",
+   "summary": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures The Defiant",
+   "published": 1796093309,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "15f9ffbe6bb6686f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "94ca0bd0cd4329eb": {
+   "title": "XRP price at Nov 30, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVlDWDdmSHcyUzVQUURGd3dTZUVLWmNNMlFTVm5sVFBHUU0yeldGaE1ScXQyNmpGODVxeXNXR2lQYlktR25QZGJ1Wjl2d0UyeVRVV19pYm1oUF92c0ozOVEwTGlXMmVOVmtWaDRvcllkRWtHVG5LYmw2bktrRThvSDUwTTQyNnRpdnlNLUlvZUo5SzFybTZXdTk3NnluQmxKZnMweHJLdUppV1M4TXc?oc=5",
+   "summary": "XRP price at Nov 30, 2026 at 8am EST Crypto Prediction Market Robinhood",
+   "published": 1796040336,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "94ca0bd0cd4329eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "7ddb10edabab677e": {
+   "title": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjBXdU9SZDM0QVA3VWlxcTdkZ0dIdDhyNjYtWGRwWTBIaENIVXllN01CSnplUEk1R09lLTZ1SWNUQ1gwLW5ZZ3VLdm43NkkyWVJ4TFpnMnFRYjdJU1N5bXpJMy1SeVliNDVlbmpNMm5adXl3ckV1Y21YbWNyRk52MHpvY081V0tqWEVOdk91US1ZVWQwYVFTVFJ4SW5Rdw?oc=5",
+   "summary": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms CoinCodex",
+   "published": 1796049000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796093460,
+   "id": "7ddb10edabab677e",
+   "score": -0.221,
+   "words": [
+    "buys",
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64c7752c008423f5": {
+   "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODE2d0JOYlo4cXBYa3ZpQVhZbW10THBNUUtCNk9vclBEcGVLOVdxYVQwMEpTbzdzUVo0V1ZybkFKR3VvUTdnZnNVZkhVYUFxcThRbk5sT1VHTHlOMlBfTTBMdFVlU0pWQXVSWFR4TEcwcWVxVVowY1pPb2VtTFRkZHB1T0VpOFRQSlEtYjBuNG0?oc=5",
+   "summary": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon Yahoo Finance",
+   "published": 1796073780,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796093460,
+   "id": "64c7752c008423f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3162efdf8c1b00ab": {
+   "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWxLNFJaS190eUI5Z3VvampWbUlwdWpGRnA1OG9hbFIxWUdIcVZsODJ3Q01yaFd1VnFVTVBrVW1VdHB0RTVKSGpScFpfbGJUQXNrbGttV25PQjlPZWs3aE44TnpvUEpFT2RVNnRIajJoeGQ2YUFwQU10OWdEYlh1UjRBVFkwYUZMcURKWU5ZbDI1YVNkS2dTRkNidmFOU0IxV095MlJsSGFCcHVVcGNiOF9oYnc1V3d4Nm1BWFhJSQ?oc=5",
+   "summary": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers Reuters",
+   "published": 1796077917,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796093460,
+   "id": "3162efdf8c1b00ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
