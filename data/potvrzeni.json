@@ -19,12 +19,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796077667,
-   "until": 1796084867,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796163059,
+   "until": 1796170259,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
