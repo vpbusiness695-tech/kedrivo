@@ -23024,7 +23024,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9000cc210e099844": {
    "title": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. - Pluang",
@@ -43894,7 +43894,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3e39fc787728c9fb": {
    "title": "Nvidia Helps SpaceX Put AI Data Centers In Orbit - Barron's",
@@ -51307,7 +51307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "85c4c181cccfd347": {
    "title": "XRP Price Prediction December 2026: Can XRP Reclaim $1 as Tokenization Hits $3.2 Billion? - Cryptonews.net",
@@ -54271,7 +54271,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "541b921bae731626": {
    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -54722,7 +54722,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d0ff6253e1d6c078": {
    "title": "Stocks climb as post-Nvidia tech rebound holds - Yahoo Finance",
@@ -55149,7 +55149,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "732366fddc807d36": {
    "title": "Nvidia Stock Rises 3.2% as Trump Considers U.S. Government Stake - TradingView",
@@ -55554,7 +55554,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f05fe191c85db5c6": {
    "title": "Mortgage rates edge lower ahead of expected Fed rate hike - HousingWire",
@@ -56188,6 +56188,192 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d042e43d3a7d0fea": {
+   "title": "Blockfrost to End Cardano Mainnet API Access Jan. 31",
+   "link": "https://thedefiant.io/news/infrastructure/blockfrost-to-end-cardano-mainnet-api-access-jan-31",
+   "summary": "The Preview testnet cutoff comes first on Dec. 15. Blockfrost is steering developers to Demeter for Cardano access and to Filebase for file hosting.",
+   "published": 1796149259,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "d042e43d3a7d0fea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "050359eec0968e2a": {
+   "title": "AWS Starts Renting Out Nvidia’s Vera Rubin AI Chips",
+   "link": "https://thedefiant.io/frontier/ai/aws-starts-renting-out-nvidia-s-vera-rubin-ai-chips",
+   "summary": "The EC2 rollout starts with 72-GPU racks in Northern Virginia and eight-GPU instances in Oregon.",
+   "published": 1796149139,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "050359eec0968e2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6032184db3864a0": {
+   "title": "Bitcoin bounces against gold as silver’s November hammer faces a test - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUNROEYtSU04WWJOSDFyRW1Ud2pOTkNRanFKc0h0bWxsMW5zS1dtdlByaXJiQm82SzVuOU5GZ2w0OG9fU19jZk4xcEpHLTZvZWItTGlXcERZZmVTWmdwT2x2S25mX1QwVGJEbFB3M0pBcWNWWGdGR3NUdUVUYnBLOHFnT0dPRnVMa1RJOVVUeUpGal9PUlV6UXZJMnZkVDJ6WWN4Nmd6aw?oc=5",
+   "summary": "Bitcoin bounces against gold as silver’s November hammer faces a test Kitco",
+   "published": 1796143862,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "a6032184db3864a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cd4819b9bf6f924": {
+   "title": "Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1IwT201MEJKanBEZ2s3bVdwNFhHek9zZ29mNVJVR2dZbkhnME9SOWVMX0xsaWdieUVLUkRjUTEwWkJGY2ZTOEthRy1YQ0ZTNm5IamJ0NGdyZGdSUFhxRW8wT2VBcjN5T1JNYlI4RW16WWFkY29ZSmRPYm5lQ0RWaHE0dVVyaGZ2dE1HWDAtdXg0NXduYjI2Qzkwa1FZYkhwZUVnd3FwRGpmdXh0UFVBd0xHZXg4Z3V5dTFOMmZxM1VpNkk?oc=5",
+   "summary": "Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns Benzinga",
+   "published": 1796148907,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "0cd4819b9bf6f924",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bbf8d6d3310f121": {
+   "title": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUy1mcHgzVmFKTFV1TVF2ZDRVYUYwa3BQbXNzb3Nub0s2WVR6cWZ2c3l2dVBvZkFvZ3pKMFVlYVB5Yl9iWG9yYjlwWW5kYktTNk5sLWpicnhkS2J1ajB1V3RVTHdVQUJKQXZFLU8ybFRncnMzc0I0THZPcjBwTi03NTBhOXlTOFBfSDhsOGNSd1hlcWxzZ09aeW1sdkZJdnYt0gGmAUFVX3lxTE9DdnFIYzJDUElCbGkwZXRmSWN5LW95STRrbVpKVGJtVXRtSmFsZHFqdk5UWmZuU3dsUFlKR0lCTmJYZnRVVzJHSXFIRzh2NjMyb0hMX19OdjdwR0F0Q3AzbXVqNGJfY25hLWdIbXdHc0k0WHk3NkttYXRXXzNGWkp2NkFab0ZOWUtIcmtUOGtiaF9CeFRBUzJXX2tFbWJjYndpUGRRVUE?oc=5",
+   "summary": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind Coinpedia",
+   "published": 1796148241,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "8bbf8d6d3310f121",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34b0c94c92f61164": {
+   "title": "XRP Ledger lending feature delayed as validator support drops - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmhfSkw0UFlpRG95UEFLMm5VYlhpUFNDbEFtMlB3emczQ2R4b0w3ak8zZEU2NGhSZ2I2NjdDQ2ZnSWFpVmstTS13YXN4U3RFSEh6NFhMUGhuV0phX2Z3NTBTWGtTYUt6MVB0SnRpeHJ4YTBZUEhra1RKc182dEptNmJQNEp0aXlsc1JDb0c3M1pqdnc?oc=5",
+   "summary": "XRP Ledger lending feature delayed as validator support drops Crypto Briefing",
+   "published": 1796148988,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "34b0c94c92f61164",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb74a6f07c140156": {
+   "title": "Blockfrost to close Cardano mainnet API on Jan. 31, 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hLVI3eWQxLV9xemxCOGJ5Ti1mWHlsWlpBMTkwd29xZjJKU2dwN0c5NmRMNE1DdHg4YmJqdVdEanVIUU1WNlJKWWxzNjNWWDUxMHh4d3ZBOVRnMlhCbTBmUkhnM0tZbVpGaVZKWQ?oc=5",
+   "summary": "Blockfrost to close Cardano mainnet API on Jan. 31, 2027 Crypto News",
+   "published": 1796148605,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796149263,
+   "id": "fb74a6f07c140156",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d28e47daa2429066": {
+   "title": "Why Nvidia Stock Jumped Today - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUxTc2tkby1US0xYdmsxNGdxQVNlSHRBTGFLRmpQcVBnR21NMnpLc1gySjJSMWNzMExieFF4RWNmdzRkUUYwVXcwYW9FRFpWV282TE10YkN3Ny1fU0RKMkRrRVBYVEpwS0Y1b3h6Z3J3RmpnWVBYbGRWbGNjemdvSFY4RlJEMEZmckZKcXRDQjhTbzM1RVgweHdSTXVBSklqTmpzV3FFREJSS2d3Rlk5VG90QzdFRFE?oc=5",
+   "summary": "Why Nvidia Stock Jumped Today The Globe and Mail",
+   "published": 1796144383,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149263,
+   "id": "d28e47daa2429066",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "92d58792d4b54201": {
+   "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2RzeU9LNVRRMV9FSFRoSUxBWW93TUtZbGtDU1ZxY2xpdkk0SERsdm5TSkl1TVZZZ1VsR21BLTRmaW9EdGZsUmdRVEJjYWFnZzdvbXBmLWhKZlROUUpzb0hWdkZhM2E0SUlCSnpaeFFSR1NqY1RJcnJ6bnRtRUthMWhaOWozY0I2SDV2ZWs0bjA4T0RtNUc0WjN3?oc=5",
+   "summary": "Nvidia and Micron Both Look Cheap. Only 1 Is. Yahoo Finance",
+   "published": 1796143801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149263,
+   "id": "92d58792d4b54201",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f215af9cecfd2921": {
+   "title": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGdyWkxRWmlKS0RRcHFqa2w4aXBCTlRzc29oUFhWWnc1VmpKSU1rN21qLTdmZ21iOF8tVF9vV0NvVVpoWGtPaDhJdnhoSGRWSlJFZFdSRzNSb3gyOVFLNnpZNW52aFlDVDYtZFdRYjJOWFVPM2xwMTN1YXE2T3BpVGJDdHZlRE9QQk5kRGlKYTlJc0RMd1E?oc=5",
+   "summary": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? Yahoo Finance",
+   "published": 1796146262,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149263,
+   "id": "f215af9cecfd2921",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
