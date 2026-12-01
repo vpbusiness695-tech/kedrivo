@@ -4539,23 +4539,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "48e546b69240e489": {
-   "title": "Nvidia Stock Forms Death Cross Ahead of GTC, Jensen Huang Testimony - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDhTdlNkaVZTenEtaXN4QkFfVENnWEdaNlZlNUt1VU1sM1ZaOVo3SVNYUVlLcTNBR2duZmNnSW1FdWZzdTZ6dFhRR1o3QVh1MVR0ZUNMR1BnamJGenNKMERma2hqS1FoOHZTaTE3b0FKUTlWckVTR0l3UFFHa3VmdGFpemVyTHVaNU1RZzRlLVRhWW1GTmZoVzg1aE1PWExhTEZMbjliUFZSVWc0Vmw2Tg?oc=5",
-   "summary": "Nvidia Stock Forms Death Cross Ahead of GTC, Jensen Huang Testimony Benzinga",
-   "published": 1795966207,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "48e546b69240e489",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5a528525159d6c57": {
    "title": "What Jensen Huang's Return Means for Nvidia Investors - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZW0tMnphdXVKODk0Nzg1engxYjZzUERzbVgtYWJZZkFQczdxN1Jzd1JxdXRJUVpUVXJmM3J6bE5OUzR2VGEzQ2pPYmF3SG81SkhkREVCeUNRMHVoTDRlMXJUQTBRWE1CMEdMZURFb3NZSWF5eGtsTWRRcWhhQmhxX2JSem5MQ3hkVzRtdHFobEFvajkzMW1pSU5KV0J1V2c?oc=5",
@@ -18126,7 +18109,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6e327cd09a1b6b3a": {
    "title": "Donald Trump-backed USD1’s recovery masks a $105 million liquidity crisis on Dolomite",
@@ -22859,7 +22842,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "38502b77cabbd657": {
    "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
@@ -24669,7 +24652,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "59d58ff0461ae453": {
    "title": "How Is Crypto TVL Really Built? Crypto News - Zippy Robot Project - Howl.Link",
@@ -28920,7 +28903,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bcee7deda8757ccb": {
    "title": "Binance Expands Into Hong Kong Stocks With 1,000+ Equities and ETFs - Coin Edition",
@@ -35545,7 +35528,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38024,7 +38007,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -38729,7 +38712,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -38746,7 +38729,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -40291,7 +40274,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "aa4af50e91a37945": {
    "title": "Binance Wallet to Discontinue Support for Zeta - Binance",
@@ -41249,7 +41232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -41824,7 +41807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42674,7 +42657,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "fb25c841faf0f3c2": {
    "title": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
@@ -42867,7 +42850,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -43369,7 +43352,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -44150,7 +44133,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -44932,7 +44915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44949,7 +44932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -50067,7 +50050,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "876f2c7f58b5cd3d": {
    "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2% - Yahoo Finance",
@@ -51079,7 +51062,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9e36dc55f3cacdf9": {
    "title": "Convert 1 DOGE (Dogecoin) to SGD (Singapore Dollar) - Bybit",
@@ -51618,7 +51601,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6b55209255fc7b61": {
    "title": "Binance Withdrawal Issue: Update on Service Recovery - The Cryptonomist",
@@ -51956,7 +51939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f31f3640bf8b33a4": {
    "title": "MoonPay's DFlow launches Solana equities API for tokenized stock trading expansion - Traders Union",
@@ -52223,6 +52206,387 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "85193a52b81cb0a4": {
+   "title": "Ripple’s RLUSD Pulls Ahead as USD1 Supply Shrinks",
+   "link": "https://thedefiant.io/news/tokens/ripple-s-rlusd-pulls-ahead-as-usd1-supply-shrinks",
+   "summary": "World Liberty Financial’s stablecoin lost 258 million tokens in one day, with Ethereum and Solana accounting for most of the drop.",
+   "published": 1796138786,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "85193a52b81cb0a4",
+   "score": -0.197,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "efa8ab3cf6ab4288": {
+   "title": "Bloom Energy Jumps After Report of SpaceX Fuel Cell Plan",
+   "link": "https://thedefiant.io/frontier/infrastructure/bloom-energy-jumps-after-report-of-spacex-fuel-cell-plan",
+   "summary": "SpaceX’s Texas air permit filing lists about 4.3 gigawatts of Bloom fuel cells for its Starmind project, but does not confirm a purchase agreement.",
+   "published": 1796138751,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "efa8ab3cf6ab4288",
+   "score": 0.497,
+   "words": [
+    "jumps",
+    "lists",
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea5d154b8fc13d0b": {
+   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+   "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+   "summary": "Shares of the chip maker remain well below their IPO price.",
+   "published": 1796138640,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "ea5d154b8fc13d0b",
+   "score": 0.834,
+   "words": [
+    "partnership",
+    "soars"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1d3fe73ab871bc8": {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+   "published": 1796138400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "c1d3fe73ab871bc8",
+   "score": 0.291,
+   "words": [
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "563ab0d79b866e1d": {
+   "title": "Over Half of Top 200 Altcoins Beat Bitcoin Over 90 Days, Real Vision's Coutts Says Signal Isn't Bullish - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMTRGX1Nkb1NvLTlnSHlCcHFVanFhRHJRX3cwNl9ONkNsLTJEWGkyak52dWpPdDhsWXNSOG8tNnNjMXBsV0pEX25nWHpzQ3JBdFRCSmpXOWM1YmdzTnNONWpFV25XTDZjdVYxUjVscU84bnQxNlE?oc=5",
+   "summary": "Over Half of Top 200 Altcoins Beat Bitcoin Over 90 Days, Real Vision's Coutts Says Signal Isn't Bullish BigGo Finance",
+   "published": 1796137500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "563ab0d79b866e1d",
+   "score": -0.558,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "faa3538891ce0e21": {
+   "title": "Glamsterdam Hoodi Testnet Reschedule - ethereum.org",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SaUdWV0RGU2JHakloY1ZpZVlTVXB4Z0Z2WC1kMVV6amFaSzhGUjZWQ1dDelU5NGxFaGgzUnRfcFF5NUVJQWlEcnlCczJBTTE4akkxMVAzSktVcS1tdHhhS1VuRGhTQTdjS3haaU5uTlgwTFE?oc=5",
+   "summary": "Glamsterdam Hoodi Testnet Reschedule ethereum.org",
+   "published": 1796138386,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "faa3538891ce0e21",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "503fdb88945f8096": {
+   "title": "Ripple’s RLUSD Pulls Ahead as USD1 Supply Shrinks - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmNqQUwwYlBqaVNpUlp6VHNpaThqcElnWVMtY1pEV1VHWmJQMHZISThwU0lJN3dUR3psV2tKcjZEUEZKMEpsUjQ2UDFna3lUSWRFX1hqYWpoQm5aQnJhSjJKdllvSWQ1dkM3Y1FqbjFCUDY1RlNXbVRQWEFFWXJfSDJUbV82Q2RlV2hv?oc=5",
+   "summary": "Ripple’s RLUSD Pulls Ahead as USD1 Supply Shrinks The Defiant",
+   "published": 1796138891,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "503fdb88945f8096",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5b5abc2d8677966c": {
+   "title": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczMxYUxpUHd3NzgySHdHUFRPUjQyandDQjFObE5wQTRNTmhDZ3Z2b29YWmNNYUVSZW9LM3FfcEdsUl9wOTFLTklVY0tZaG0zYkdOUzRLWVhUeFV3OFdDUUtwVVRPUFhQMTBEWDFpNWNYcmdBUWJKWHJrR3RfOXpyb1g1aTRrMndiNjQtQkNyMHpxVEw3NzIwa25jUFI3Z0toWnhEVXEzblV4bUNmQTNBN2VWbWU0NU9FWmUwUXJjRlJYdFdibTgwaXRfSHp4QdIB0wFBVV95cUxNcHFzdTJDd1FPZG9jVFdsVlJpaWlKQS1JWjVGWDFqWVJ5S3hpX3RTcGxYelBhS2JRRzIwTXJBeXM5S0ltR2Vsbl9xcmFhZXBvMDJfdUs1RGswX1JYU251WlQ3WU9icl9JQVNnVGtlTXExeW1yeWdNTTdqZjJvN01CeG1lQTFMaHJHWmdnY1BfNzhyZVBIaWVwNUMyakhjSW1ZaVNEcERSTHRYUXRkbkFJTmkwbVV5SkhFZ1FNQ1pXaTZVRVdKay03eTY2Z2xXanpScmZj?oc=5",
+   "summary": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? Coinpedia",
+   "published": 1796135000,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "5b5abc2d8677966c",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "16d64a8726a5b1ae": {
+   "title": "OFFICIAL TRUMP price today, TRUMP to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qS295djdtaHNudEZrc1hXWU5WeVM1cWQ2RTBRWnJ0OFNiZExQVXllbThpa0ZEMXZ1V1JKRlhzd0lMTXFZejR1RGoxVTFNb05hSVNmM2sxbFM3N25TMUtTbzFB?oc=5",
+   "summary": "OFFICIAL TRUMP price today, TRUMP to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796073426,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "16d64a8726a5b1ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ebe6e5babc88adde": {
+   "title": "Meteora and Pump.fun gain Solana tokenized-stoc... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUDFaOW9PY2dVMmlGbTh3QmhBZzZNY1kybGJDZnhUOGhTREF4aFpRZU00S0xTLUZYUkVVa1dBSXhaRGtOdWZMaXhQa2t4WTZRSjcyaWlLb1F2YVRqU19GbEdZejkxZmRiNDM2T2xMX2Y2LWpXUkI4QTVDd0w4all4SGM1clJxZ1V6dVVmXzhvRy11MnpmV3doYkZ3?oc=5",
+   "summary": "Meteora and Pump.fun gain Solana tokenized-stoc... Pluang",
+   "published": 1796136288,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "ebe6e5babc88adde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8612d427e1764565": {
+   "title": "Bitget Wallet is adding Solana’s Frontier Trade... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1I3NW1JekNGdkNSSnJFOW0xSGVNckQzbGZjX05YMDcwNDdWaHlMOV92SzB3TFhaOWhnd1d1dWN0S0Z3MVRFZUhJWkhUVnZVVlJFb0JOVURCb2VxZUtrNFFPSDVEbTl1S3FaSGlYZXpBeTVqaHBhR1VsTkJ5bHNic1hZbUxUaC03U3ltRQ?oc=5",
+   "summary": "Bitget Wallet is adding Solana’s Frontier Trade... Pluang",
+   "published": 1796135926,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "8612d427e1764565",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34b35858e1a29576": {
+   "title": "Ripple’s RLUSD stablecoin widens lead over Trump-backed USD1 by $280M - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2QUMyM2ZhWFprRk5XZEVQdWE1RWlJOENINV9aRkV6YVRqZ3puZjZ2c2xkTXdxc18zQVhoN194MVNRV21ZMllCcUJkOXROMGlCNW40UkNJOXNBT0EtdzJKTWpKODNUeUdVT0h1Vlhtcw?oc=5",
+   "summary": "Ripple’s RLUSD stablecoin widens lead over Trump-backed USD1 by $280M Crypto Briefing",
+   "published": 1796138536,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "34b35858e1a29576",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "319277453330ce5d": {
+   "title": "Anubis Chain Price (SWEETS/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9McXJpamw4ZjNBX1BySjVYV3NNNVVfcmgtTFFaNWQ1enhCcGtuRHdMMXRGQzZrV1NCT0o0VF91akV1ZWd6TEhMam9oUWxkbmRwNVZqaDJOajJSNXBO?oc=5",
+   "summary": "Anubis Chain Price (SWEETS/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796064060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "319277453330ce5d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d60bcd5dfddae971": {
+   "title": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUVYUWNwLUg4Z3BYV3FOSlhuOFZYc1FDbjdXbTFTWFlmdDdGMmlya1N2WV92SFRMY0psc01QbElXRU5IM3ctdHdxTHhIb0c0cGlVc0plXzRmZEZTOGxPcmVhSkY2VmRuNDNNc3pwNzJ2Y0xfeldCeGJDNkhXY2ZTQS1wZGptekk5c1lDT3l0X09LbVFOQ0ZrVTh4THE3OXBO?oc=5",
+   "summary": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today CryptoRank",
+   "published": 1796135296,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796139084,
+   "id": "d60bcd5dfddae971",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "789b544361008176": {
+   "title": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsQjlqMjBSUmJucjNUX0MxR2dCWk5vSjFFa0gtM29yNmwxc2lMTEZsRUNlQjFTRlExSnZB?oc=5",
+   "summary": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data Howl.Link",
+   "published": 1796138127,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "789b544361008176",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a097fbbaa363981": {
+   "title": "Nvidia CFO Kress Says Stock Repurchase Plan Still in Place - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzl4MmthVmVKV3BBRXZmdlM0Zzl2Vnc0TEp1aFZTc1pBUWVfejAzdzNkM3hVN1Z0T0JvTU5IczJ0LThrWE9oNllJVnlSbTNoaE4xX2lSbU1VRHQ3QjB2WFR5TEhQX000cFljR20yLVZkdEQtbFZrOTQ3aFJFMmtJaGtWVjg2aTBuQ3BVQjNsenpxZHQ5cl9VbWt0ZWlZbFJzZ0lVTmdSc2Fkdk5nQzJWZA?oc=5",
+   "summary": "Nvidia CFO Kress Says Stock Repurchase Plan Still in Place marketscreener.com",
+   "published": 1796137628,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "5a097fbbaa363981",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88a581961c2bdf40": {
+   "title": "Is Nvidia the best Stocks and Shares ISA buy of 2026? - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdUhJeFZlWWtKenRsMFAxV2tRZDhBNkZ1dldZTloySXc2VE1XTUFaRjhRSTBXdlJRVUY5Qmp6aUJzckdMNlRDX096TmR3UFRIQzhJdkNrRDgybDJVdmlpY0JMNXVCMXgyeXBoNmdUTUVZeUVnN3o1ZGFIS0p4SFlRSTFNT1E?oc=5",
+   "summary": "Is Nvidia the best Stocks and Shares ISA buy of 2026? Yahoo Finance UK",
+   "published": 1796132584,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "88a581961c2bdf40",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "573071294821345d": {
+   "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLUI2RlQ5bmswejFzQ25BemZwU2UzM1J1X0VhZXlKWVZ2T0g0aExkMFRsa1dDLUtxWDN6MFlONkhiZW9OU1EyNy1HWmRKdVFPSEJya3lJMEd3Yk9yamg0bnJSSEE3RGxwbUR5bElGUkx6cGxkeENTaE1vVVdaYTg5NFprTS14NTdQYTFnTjJJVlJRSmh0OXpLdk5ZQUtDZVhXNHl5SlJoY2ZnR05yR1MzclFmWE14S0Y3VGc4NjVDYlFRSlMzbEJlZHRsSGFReHV2NmFnZUJjd3I2aXl2ZVctblZ6Yw?oc=5",
+   "summary": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now The Globe and Mail",
+   "published": 1796138492,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "573071294821345d",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3bcf8930e4690a7": {
+   "title": "Seagate and memory ETF beat Nvidia in November - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEVSSktTOWQ0XzNyaE9ubXdSbmFwRUQtYmxubVdrM3lnaV8wdjhUdkhKS0xGYTEwN0JyRllIdmJmZ2puRWZHZ3ZURUhScVNNcDhsaUtTUy16eElwTDRTNUdGYW5pNnM2RjBxaTBLRGxLemNhaUZTOHZoYzZVZEpGNlVoMTc4VEJSNWFHaVFQcnU?oc=5",
+   "summary": "Seagate and memory ETF beat Nvidia in November Opening Bell Daily",
+   "published": 1796129242,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796139084,
+   "id": "a3bcf8930e4690a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2ac1e7e3008b5d6": {
+   "title": "BREAKING NEWS: Yen drops to 160 vs. dollar amid speculation of Fed rate hike - Japan Wire by Kyodo News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pcllqcDZPaWRaajE1Nkc0YU9SLXg3bkJ4ZkhtbkNCZi0ydTgyRDJ1Nmt3WDROMzhzWUZFMlhxQ3d4ZVE0V1kwajdReDJjQkhReFBseGkzQ3FkUQ?oc=5",
+   "summary": "BREAKING NEWS: Yen drops to 160 vs. dollar amid speculation of Fed rate hike Japan Wire by Kyodo News",
+   "published": 1796138036,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796139084,
+   "id": "b2ac1e7e3008b5d6",
+   "score": -0.947,
+   "words": [
+    "drops",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
