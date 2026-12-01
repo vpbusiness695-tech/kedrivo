@@ -1,6 +1,175 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 10,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 42.81,
+   "sl": 43.27780593304998,
+   "sl_initial": 43.27780593304998,
+   "tp1": 42.108291100425035,
+   "tp2": 41.87438813390004,
+   "tp": 41.87438813390004,
+   "qty": 76.33419562256243,
+   "qty_open": 76.33419562256243,
+   "risk_usd": 40.31,
+   "notional": 3267.87,
+   "entry_ts": 1796166650,
+   "checked": 1796166650,
+   "reason": "„Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant“; sentiment LTC −0,46 (2 zpráv za 24 h); trend: cena 42,81 $ pod 50h průměrem 43,50 $; RSI 14: 35",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.29,
+   "last_price": 42.81,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
+   "fees": 1.633933,
+   "slippage": 0.653573,
+   "funding": 0.0,
+   "funding_ts": 1796166650,
+   "trailing": false,
+   "atr": 0.3118706220333201,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.31
+  },
+  {
+   "id": 11,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 72.43,
+   "sl": 73.18319902966523,
+   "sl_initial": 73.18319902966523,
+   "tp1": 71.30020145550216,
+   "tp2": 70.92360194066956,
+   "tp": 70.92360194066956,
+   "qty": 23.569329574263183,
+   "qty_open": 23.569329574263183,
+   "risk_usd": 20.15,
+   "notional": 1707.13,
+   "entry_ts": 1796166650,
+   "checked": 1796166650,
+   "reason": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,23 (29 zpráv za 24 h); trend: cena 72,43 $ pod 50h průměrem 73,14 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.19,
+   "last_price": 72.43,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
+   "fees": 0.853563,
+   "slippage": 0.341425,
+   "funding": 0.0,
+   "funding_ts": 1796166650,
+   "trailing": false,
+   "atr": 0.5021326864434856,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.15
+  },
+  {
+   "id": 12,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 59681,
+   "sl": 60227.64164033252,
+   "sl_initial": 60227.64164033252,
+   "tp1": 58861.037539501216,
+   "tp2": 58587.71671933495,
+   "tp": 58587.71671933495,
+   "qty": 0.015981218758783236,
+   "qty_open": 0.015981218758783236,
+   "risk_usd": 10.08,
+   "notional": 953.78,
+   "entry_ts": 1796166650,
+   "checked": 1796166650,
+   "reason": "„Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Co“; sentiment BTC +0,04 (141 zpráv za 24 h); trend: cena 59 681 $ pod 50h průměrem 60 431 $; RSI 14: 34",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.67,
+   "last_price": 59681,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition",
+   "fees": 0.476888,
+   "slippage": 0.190755,
+   "funding": 0.0,
+   "funding_ts": 1796166650,
+   "trailing": false,
+   "atr": 364.42776022168215,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.08
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -600,14 +769,14 @@
   ],
   [
    1796164854,
-   2015.48
+   2011.33
   ]
  ],
- "next_id": 10,
+ "next_id": 13,
  "streak_reset": 1796079900,
  "pause_until": 1796166300,
  "equity_last": [
-  1796166088,
-  2015.48
+  1796166650,
+  2011.33
  ]
 }

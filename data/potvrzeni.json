@@ -14,7 +14,12 @@
    "since": 1796161254,
    "until": 1796168454,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     10
+    ]
+   ]
   },
   "BTC-short": {
    "coin": "BTC",
@@ -22,7 +27,12 @@
    "since": 1796163059,
    "until": 1796170259,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     12
+    ]
+   ]
   },
   "SOL-long": {
    "coin": "SOL",
@@ -113,7 +123,12 @@
    "since": 1796164854,
    "until": 1796172054,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     11
+    ]
+   ]
   },
   "XRP-short": {
    "coin": "XRP",

@@ -1,5 +1,5 @@
 {
- "next_id": 19,
+ "next_id": 26,
  "items": {
   "1": {
    "coin": "SOL",
@@ -1546,6 +1546,765 @@
    "closed_ts": 1796076666,
    "tracked": true,
    "trade_id": 10
+  },
+  "19": {
+   "coin": "LTC",
+   "direction": "short",
+   "quality": 73,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.8,
+    "RSI": 6.8,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 11",
+   "entry": 42.81,
+   "sl": 43.27780593304998,
+   "tp1": 42.108291100425035,
+   "tp2": 41.87438813390004,
+   "tp": 41.87438813390004,
+   "sl_dist": 0.4678059330499802,
+   "qty": 73.10241117792728,
+   "notional": 3129.514222527067,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment LTC −0,46 (2 zpráv za 24 h)",
+    "trend: cena 42,81 $ pod 50h průměrem 43,50 $ (−1,58 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 0,3119 $ (0,73 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant“; sentiment LTC −0,46 (2 zpráv za 24 h); trend: cena 42,81 $ pod 50h průměrem 43,50 $; RSI 14: 35",
+   "news": [
+    {
+     "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHdTWXZZNjBzTXJoNk9pbENHWS1SM1dmRVVKLTh5MDByTVVwVjI4Y0hhNzY5Szd1XzlENkV6b1BVRHJXOWIwX1RlOHZXV2swbVY4QjlBOGswUVVwaXlfWG14bTZwM1BtUDFRcW1aLVl1V29QdDVmbm84al92TU1VMEZjdzllZGNmR25MeU80REtVNjQ?oc=5",
+     "source": "Google News: litecoin",
+     "score": -0.34,
+     "count": 2
+    },
+    {
+     "title": "Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOTVFU3VDby1MRlJpakhualJFMkNoX3FPUzE5SndkSzl6aGlEQkFtNVJQVmx1a2NVYUl4cGlkc0ZWNmRYRHBoOWhTb2R4TDhodHItbm5Ua25RUEk?oc=5",
+     "source": "Google News: litecoin",
+     "score": -0.482,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,28 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,50 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 43.49621,
+   "rsi": 35.049165178126,
+   "signal_type": "zpravy",
+   "atr": 0.3118706220333201,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 5,
+    "winrate": 40.0,
+    "winrate_low": 14.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 5/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3129.51
+   },
+   "id": "19",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    435
+   ],
+   "checked_ts": 1796166650,
+   "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>42,81 $</b>\nStop-loss: <b>43,28 $</b> (1,5 × ATR)\nCíl 1: <b>42,11 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,87 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 5/50 obchodů)</b>\nPozice: 73,10241 LTC ≈ 3 129,51 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHdTWXZZNjBzTXJoNk9pbENHWS1SM1dmRVVKLTh5MDByTVVwVjI4Y0hhNzY5Szd1XzlENkV6b1BVRHJXOWIwX1RlOHZXV2swbVY4QjlBOGswUVVwaXlfWG14bTZwM1BtUDFRcW1aLVl1V29QdDVmbm84al92TU1VMEZjdzllZGNmR25MeU80REtVNjQ?oc=5\">Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant</a> (Google News: litecoin, −0,34, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOTVFU3VDby1MRlJpakhualJFMkNoX3FPUzE5SndkSzl6aGlEQkFtNVJQVmx1a2NVYUl4cGlkc0ZWNmRYRHBoOWhTb2R4TDhodHItbm5Ua25RUEk?oc=5\">Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com</a> (Google News: litecoin, −0,48)\n• sentiment LTC −0,46 (2 zpráv za 24 h)\n• trend: cena 42,81 $ pod 50h průměrem 43,50 $ (−1,58 %)\n• RSI 14: 35\n• ATR 14 h: 0,3119 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 43,28 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,50 $.\n⏳ Platí do 02:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "20": {
+   "coin": "SOL",
+   "direction": "short",
+   "quality": 71,
+   "components": {
+    "shoda zpráv a trendu": 28.9,
+    "síla sentimentu": 10.0,
+    "RSI": 7.1,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 29, síla sentimentu 10",
+   "entry": 72.43,
+   "sl": 73.18319902966523,
+   "tp1": 71.30020145550216,
+   "tp2": 70.92360194066956,
+   "tp": 70.92360194066956,
+   "sl_dist": 0.7531990296652284,
+   "qty": 45.14293515962856,
+   "notional": 3269.7027936118966,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment SOL +0,23 (29 zpráv za 24 h)",
+    "trend: cena 72,43 $ pod 50h průměrem 73,14 $ (−0,97 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 0,5021 $ (0,69 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,23 (29 zpráv za 24 h); trend: cena 72,43 $ pod 50h průměrem 73,14 $; RSI 14: 35",
+   "news": [
+    {
+     "title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZqS3k5WEVmLXUyU1N2OHpLdmZ3UDJRY282aHBreC1hVndMVFEtTXVOSldBMU5WMXVGRWFlQTRHZjBXaXJiN3kwa0tPVlZtUVVqdThSU3lBc2wtcU9fOG4tMzNDdUFBQmJQcGNTZXVwSm96cFpkbmcyMXRlYmJIUkhCZ2htcjliSUtEam9ocEY?oc=5",
+     "source": "Google News: solana",
+     "score": -0.929,
+     "count": 1
+    },
+    {
+     "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
+     "source": "Google News: solana",
+     "score": -0.809,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 73,18 $ nebo se hodinová svíčka uzavře nad 50h průměrem 73,14 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 73.142626,
+   "rsi": 35.36918638207443,
+   "signal_type": "zpravy",
+   "atr": 0.5021326864434856,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 5,
+    "winrate": 40.0,
+    "winrate_low": 14.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 5/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3269.7
+   },
+   "id": "20",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
+  },
+  "21": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 70,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.0,
+    "RSI": 5.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 59681,
+   "sl": 60227.64164033252,
+   "tp1": 58861.037539501216,
+   "tp2": 58587.71671933495,
+   "tp": 58587.71671933495,
+   "sl_dist": 546.6416403325233,
+   "qty": 0.06121846783349964,
+   "notional": 3653.5793787710923,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC +0,04 (141 zpráv za 24 h)",
+    "trend: cena 59 681 $ pod 50h průměrem 60 431 $ (−1,24 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 364,43 $ (0,61 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Co“; sentiment BTC +0,04 (141 zpráv za 24 h); trend: cena 59 681 $ pod 50h průměrem 60 431 $; RSI 14: 34",
+   "news": [
+    {
+     "title": "Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdXSGFqeEdoT0JtRTJTT3AwWGpvdllxdjFUX2ZtSnZoendYbVVZN25Dd3ZvOU9RaW9uVkp1OGtwZXQ1di11a1h2VkpzLU5ROENEUDBqTWUyZk8xbS0zbklyOU1FODh2ODZfSkEyclpLbUFQcWRONjVvMkw2YWFTTkFaX1pSRlB4QzU0ZTBPVjI1TU9IVUY4dFRGWWZ6UzRqTllvc1Y0TTRLUVA0LWhvYjNod0JoZk1HeU1CaW1WdWRSX0E?oc=5",
+     "source": "Google News: BNB",
+     "score": -0.954,
+     "count": 1
+    },
+    {
+     "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack - The Block",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9qcUhtWmxpelItNlpycTI5YS1SSXJ2Wk55a2FqQWVVNmYzbDQ5SUk1UU9naVdXLVBJZlNEZjFKczFIYk03X1JnTWV2WUVMZjhlVmtxUkR0ZWp5XzNUSjFDMnBkWVViQU1mNS1RNHRJemhGY1NLUFc2Y2F2ZWM3UmFWbTV6aXlraEtXM1JXTlBTdE9Ub1Z4Q1dFZkNPbFBKS21qaUFIWFVpSmZRQVI1Rk9MZUN2ejFFVVRiWFlhVUFEaEVnZEFJc1Y2NnkzMFE?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.95,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 60 228 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60 431 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 60431.358,
+   "rsi": 33.936212788474805,
+   "signal_type": "zpravy",
+   "atr": 364.42776022168215,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 5,
+    "winrate": 40.0,
+    "winrate_low": 14.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 5/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3653.58
+   },
+   "id": "21",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
+  },
+  "22": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 70,
+   "components": {
+    "shoda zpráv a trendu": 22.7,
+    "síla sentimentu": 12.6,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 23, síla sentimentu 13",
+   "entry": 0.946123,
+   "sl": 0.9548459297240955,
+   "tp1": 0.9330386054138569,
+   "tp2": 0.928677140551809,
+   "tp": 0.928677140551809,
+   "sl_dist": 0.008722929724095479,
+   "qty": 3839.7160597834927,
+   "notional": 3632.8436776305375,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP −0,04 (40 zpráv za 24 h)",
+    "trend: cena 0,9461 $ pod 50h průměrem 0,9517 $ (−0,58 %)",
+    "RSI 14: 40",
+    "ATR 14 h: 0,0058 $ (0,61 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment XRP −0,04 (40 zpráv za 24 h); trend: cena 0,9461 $ pod 50h průměrem 0,9517 $; RSI 14: 40",
+   "news": [
+    {
+     "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
+     "source": "Google News: solana",
+     "score": -0.809,
+     "count": 1
+    },
+    {
+     "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.809,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9548 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9517 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.9516730800000001,
+   "rsi": 39.72585653571934,
+   "signal_type": "zpravy",
+   "atr": 0.0058152864827303195,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 5,
+    "winrate": 40.0,
+    "winrate_low": 14.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 5/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3632.84
+   },
+   "id": "22",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
+  },
+  "23": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 69,
+   "components": {
+    "shoda zpráv a trendu": 21.9,
+    "síla sentimentu": 12.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 22, síla sentimentu 12",
+   "entry": 564.87,
+   "sl": 559.761858024329,
+   "tp1": 572.5322129635066,
+   "tp2": 575.0862839513421,
+   "tp": 575.0862839513421,
+   "sl_dist": 5.108141975671069,
+   "qty": 3.274002015039603,
+   "notional": 1849.3855182354207,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BNB +0,35 (3 zpráv za 24 h)",
+    "trend: cena 564,87 $ nad 50h průměrem 561,83 $ (+0,54 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 3,405 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,35 (3 zpráv za 24 h); trend: cena 564,87 $ nad 50h průměrem 561,83 $; RSI 14: 52",
+   "news": [
+    {
+     "title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3IydWctdzN6V2ZzMjIwMndkOGVSc0l0R2VzRlcta21wY0RBVExHaHlqTGhOcnVqelI4alVzYjlQaS1XMTAwamU5TnFDZTlfRjQ2N3p1LS04czdQRHVCNFZPSmRfcjc1c09DZHJ4NnBJUVpCbHFaX1RPeXlpNDUwOVNfd01hc0hCMkVtTWowaGl4MUJFWE84WmJiMkpfNW9mTm1OaWJsemhOOHRiWnFBQg?oc=5",
+     "source": "Google News: dogecoin",
+     "score": 0.537,
+     "count": 1
+    },
+    {
+     "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0Zka1ExREVpQWtuakRGVXlaMVpKdzJGUU0xVXJYb28ybGlnTVVVNm5BX3VCc0sxV21OdnB4aE5yRkRjR0NJX19sdGNwLUI0WGdBNTV4STVLUU1TaDBVeVNUbU9tY3ByR1dINDNfZGNpT0RpaU9lYjdqS0Z6REVvWDc2RnJtME9WdlZDS3NlaXJpa2J5Z3FoSzN0WldMczZuY280RGZVQVFoYnp3U0kyT0pHbTA4Smo1ZHE0?oc=5",
+     "source": "Google News: BNB",
+     "score": 0.221,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 559,76 $ nebo se hodinová svíčka uzavře pod 50h průměrem 561,83 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 561.83178,
+   "rsi": 51.5363096615511,
+   "signal_type": "zpravy",
+   "atr": 3.405427983780713,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 4,
+    "winrate": 50.0,
+    "winrate_low": 18.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 4/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.9 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1849.39
+   },
+   "id": "23",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
+  },
+  "24": {
+   "coin": "ETH",
+   "direction": "short",
+   "quality": 68,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.3,
+    "RSI": 3.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 1660.37,
+   "sl": 1678.1722696962358,
+   "tp1": 1633.6665954556458,
+   "tp2": 1624.7654606075278,
+   "tp": 1624.7654606075278,
+   "sl_dist": 17.80226969623606,
+   "qty": 0.958402159228134,
+   "notional": 1591.3021931176168,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH −0,01 (42 zpráv za 24 h)",
+    "trend: cena 1 660 $ pod 50h průměrem 1 689 $ (−1,67 %)",
+    "RSI 14: 32",
+    "ATR 14 h: 11,87 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment ETH −0,01 (42 zpráv za 24 h); trend: cena 1 660 $ pod 50h průměrem 1 689 $; RSI 14: 32",
+   "news": [
+    {
+     "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
+     "source": "Google News: solana",
+     "score": -0.809,
+     "count": 1
+    },
+    {
+     "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.809,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 678 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 689 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1688.6364,
+   "rsi": 31.60428012830927,
+   "signal_type": "zpravy",
+   "atr": 11.868179797490706,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 4,
+    "winrate": 50.0,
+    "winrate_low": 18.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 4/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1591.3
+   },
+   "id": "24",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
+  },
+  "25": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 61,
+   "components": {
+    "shoda zpráv a trendu": 20.6,
+    "síla sentimentu": 10.0,
+    "RSI": 5.8,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 21, síla sentimentu 10",
+   "entry": 0.148312,
+   "sl": 0.1501073175046484,
+   "tp1": 0.14561902374302743,
+   "tp2": 0.14472136499070323,
+   "tp": 0.14472136499070323,
+   "sl_dist": 0.0017953175046483837,
+   "qty": 9630.47290975071,
+   "notional": 1428.3146981909472,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA +0,15 (17 zpráv za 24 h)",
+    "trend: cena 0,1483 $ pod 50h průměrem 0,1493 $ (−0,64 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 0,0012 $ (0,81 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,15 (17 zpráv za 24 h); trend: cena 0,1483 $ pod 50h průměrem 0,1493 $; RSI 14: 34",
+   "news": [
+    {
+     "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.809,
+     "count": 3
+    },
+    {
+     "title": "Blockfrost will shut down Cardano services in s... - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM0lUclZkNzVzZ1N3SGxNbklzdF81b29wYW9wdmtEejVCUVRjX1V1WUhKX1ZmRlJMNG9lZ0dIb1ZLZTBtdW9yUzVsR29wZlBVQXdvSy05ZWhEb3lGeXVhUmYxdUxxWTBKUFlCbDBzelVfSnkwMmoyaVk2Mm4yZDhsOVNZRlJwNENocUlMTjhmdXVzaEE?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.221,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1501 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1493 $.",
+   "ts": 1796166650,
+   "valid_until": 1796173850,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.1492615,
+   "rsi": 34.152527262602135,
+   "signal_type": "zpravy",
+   "atr": 0.0011968783364322557,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 4,
+    "winrate": 50.0,
+    "winrate_low": 18.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 4/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1428.31
+   },
+   "id": "25",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796166650
   }
  }
 }
