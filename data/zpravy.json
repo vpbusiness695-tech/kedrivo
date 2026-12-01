@@ -5172,7 +5172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "d997c388cccda506": {
    "title": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030 - The Motley Fool",
@@ -7730,7 +7730,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "530b506bc464358a": {
    "title": "Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
@@ -9854,7 +9854,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "5b63190765465aa5": {
    "title": "Nvidia Is Reserving Memory Years Ahead. Here's What That Means for Micron. - Yahoo Finance",
@@ -20396,7 +20396,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "9d957103bc4a7088": {
    "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
@@ -23295,7 +23295,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "14757dcc81cbff3f": {
    "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo Finance",
@@ -28442,7 +28442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3ad17492aedf19b3": {
    "title": "Solana’s rent reduction could go live on mainnet soon - Crypto Briefing",
@@ -34433,7 +34433,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b6ba3ce993e7b935": {
    "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
@@ -34935,7 +34935,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bdac88e01f0a9fb1": {
    "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
@@ -34996,7 +34996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c15a560f24446a9a": {
    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
@@ -35015,7 +35015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "963e8eff93c39471": {
    "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Yahoo Finance",
@@ -39534,7 +39534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5e220fb3c5c85cb5": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
@@ -40319,7 +40319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f3212bda82960b13": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 - CryptoSlate",
@@ -42521,7 +42521,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9a50151f5391b895": {
    "title": "Maxi Doge Price Prediction 2027–2030: Could MAXI Hit New Highs? - CoinGabbar",
@@ -42811,7 +42811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5c9d79f58b75e066": {
    "title": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch - CryptoPotato",
@@ -43218,6 +43218,230 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d93d57e14b138c4": {
+   "title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
+   "link": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
+   "summary": "Bitcoin Magazine Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App Sberbank customers can now open a crypto wallet in the bank's app, with bitcoin, ether and USDT trading rolling out from Dec. 1. T-Bank launched its own wallet the same day. This post Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796122800,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "8d93d57e14b138c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e112701e2d8dfc5": {
+   "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+   "summary": "As the market rallies, the central bank is more likely to prioritize its inflation problem",
+   "published": 1796122200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796122889,
+   "id": "3e112701e2d8dfc5",
+   "score": 0.782,
+   "words": [
+    "rallies",
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2bb4e11b9e3920e": {
+   "title": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1ZvR09KUjVEa2xyV29jMDRMcVRoSHhiNkJEX3A3Z21FNHFzckFIVkk2SjBIZTRFSTdVcldPbThhZHV3bnh3MTJlakdBTFpTNFg4RVhhMzZDVy1DN25tVjcxUTI3VGdldUVtT3Z0Y3RXbzJWR0FMU3laVVJBRF82VXdFY29jbVdoZkVVdzB3c1lEYmJnUlRONE11MFdTdw?oc=5",
+   "summary": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales Yahoo Finance",
+   "published": 1796121135,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "b2bb4e11b9e3920e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "688cfe1850355eea": {
+   "title": "Solana (SOL) Price Prediction: Bears Still Have the Tape as Solana Tests Key Support - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbW5EY1lVZXE1dEpJNk9xTWItMW9CNVpWRUVrUnJMaEVra2FiU3M2LXc3UmppcVFuUC1kUGY4TXA1TDBFUzAtZUNCOFpLc2tNYjZtRDNpVEFBZWFqTDlmb1VQTHp3S05URUt3dk1qMHdDcDBQamcxQTBuNmV5bXRnLTRJUXdjOHJlVmRIbV9OcW4?oc=5",
+   "summary": "Solana (SOL) Price Prediction: Bears Still Have the Tape as Solana Tests Key Support blockchain.news",
+   "published": 1796108865,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "688cfe1850355eea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91bb4811969a2948": {
+   "title": "Solana Rebounds to $73.07 as Key Resistance Limits Recovery - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CR0dZNEtsMktsbGgyTXFyVkp3VTI2MF9jeVBEYkVMS2Uwc3d1Z1NFWnZCWkpERHF6bEdac0RlWTdZMXlTZlotODNiN2k3ZnNwc2I5MTllaU1nUQ?oc=5",
+   "summary": "Solana Rebounds to $73.07 as Key Resistance Limits Recovery www.tokenpost.com",
+   "published": 1796109262,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "91bb4811969a2948",
+   "score": 0.874,
+   "words": [
+    "rebounds",
+    "recovery"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9332ef03c2c96e01": {
+   "title": "Blackberry Tokenized bStocks to CHF (BBB/CHF) Today | 1 BBB to CHF Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HbmMxblZlSGl6WFNlRk5KdnpKb3VxTzdVUjBLeE9lVllaNGJ1SDVwZ2ZZN3JXNmNXd2MwT2lxUU13M1dBOXduNEZMdl9aekJVcVBaNF8xR0pkNm1Jem9zQ3gzQk5PRFpsdHZPcEdqeVFaTEZrVS1V?oc=5",
+   "summary": "Blackberry Tokenized bStocks to CHF (BBB/CHF) Today | 1 BBB to CHF Live Rate & Calculator Binance",
+   "published": 1796117035,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "9332ef03c2c96e01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a62a66b0b240499e": {
+   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85NE02OUFubk5lXzBTRE9rVVN4UkU0ZVBydlB5NVNnbHdKZGE2Nk1FOFh4Wk5jdEM5UGI1ZmRVZGpiN0JENzdzdVhnY3lzelJKX2lieFdMa28?oc=5",
+   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796055900,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796122889,
+   "id": "a62a66b0b240499e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "fb25c841faf0f3c2": {
+   "title": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZndEUUV0cXEwVnV4LU1fSUFUUzhfTGhfTEo5clRCRUNiVmRmcHRiamViZVMtRm5yUWpnUWpjemJPZ2VVOWtuWFJFaUFNZ0l1YmwyblphSk9TaFNhUjA0SkZqd05LZS02QVd2dXFvcG44cFp0MEk3aV8xOV9rMU5sX0dDbnZXQ3ZHdVQwYngwREZzYUQ2SHlCMndwNA?oc=5",
+   "summary": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
+   "published": 1796120283,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796122889,
+   "id": "fb25c841faf0f3c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7906167edd4ac656": {
+   "title": "Nvidia Stock Premarket Today - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMHlHNkdsYkpoN0RUT0dqaWVkR2xHN3luRVpERzNLQ0JwZ2R3TUVpNk9uRHMtNmNWUVNRRXctUFRTSGtLR2ZrREJpajJIZkF4aXF3ajlvZjRMZnlGa2ZJU2V5ZmRIaFNOal9CUjd4azlKcXVYMEJz0gF8QVVfeXFMT1ExdXJOakNZSC1mcTNzYWc1TC1FaHFNOXV0YkFzSlJIYWxndmJzZWFnTURncXREbTI1aDA2dnNjRENCdHA3OVEyMHZLdFBxTlRTdzdickRsMkdYZ0ZyT2ZkaE9MQTRRZnlEVUVGb1Y5TERlYzNJbHdta1BNbw?oc=5",
+   "summary": "Nvidia Stock Premarket Today Coinpedia",
+   "published": 1796121739,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796122889,
+   "id": "7906167edd4ac656",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cde2fa027a105ea8": {
+   "title": "Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV21TenZxWGNHampNVXE4MTNmU2hpZ2ZNa2tjV3duUXV1ZUxzZzFuNXZpSUg4UW56Zlo0bmNBUGprX0JKTy13LUw2NDM2bGQ2Vy1WWGkzMnAyVVk5WlYtNFNTTDVUbnVYdncxVy1VZ2JSbEZrYXJXUm1BZEFqSDlhdGYzMWEwclZBLUhpRTVqWUpBRllibTVKOQ?oc=5",
+   "summary": "Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb Yahoo Finance",
+   "published": 1796120672,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796122889,
+   "id": "cde2fa027a105ea8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23534cdffc4c021f": {
+   "title": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVluNllpRHlOdGlTUHZLYlNscDA1djliNTl6d1FwbUhDN1RvcWhzRVkzYnZhOEdnZmJyMVpZLXNnbFh4VlpCTDE4eVM5WUpSaTl6Tmc0X3VneU13d01ETWVQYWJTNlVpTV9fVVI2bUJfM2xsemt0VjRFUldkRVQ1eXhKWUtIV1FQMVE?oc=5",
+   "summary": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery Yahoo Finance UK",
+   "published": 1796120803,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796122889,
+   "id": "23534cdffc4c021f",
+   "score": 0.782,
+   "words": [
+    "recovery",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c62900390e5b7636": {
+   "title": "Eurozone inflation at 3.7% in November, lower than expectations - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVzhtcFAyc3dSMVdrRnhac2FhMGlNLWI0MWlqVVhOM0hDMHBOT210NVRiME9vcFlYenFJNXVsRFFfUWl6WkoyU05CQkZKWVVTeTNZNTBlVmxpYXVGSUpjeWxRcFJxNG04eGQySm91dW1Ec0ctd0QwYTM5MTExRVVQeWhpOGlyX0dPc0NicEJiUDJ3dDM1TVB0akwxaW1KZ09DQzNr?oc=5",
+   "summary": "Eurozone inflation at 3.7% in November, lower than expectations Anadolu Ajansı",
+   "published": 1796122536,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796122889,
+   "id": "c62900390e5b7636",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
