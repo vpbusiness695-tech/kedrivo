@@ -5662,7 +5662,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0a1ef4ec16cd65af": {
    "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
@@ -21082,7 +21082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c47c3afc418153b2": {
    "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia",
@@ -21957,7 +21957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "93f20e85b7359d28": {
    "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing",
@@ -24633,7 +24633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "611ba90acb37e0ab": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
@@ -25758,7 +25758,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1f48da3687f21ea": {
    "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
@@ -26200,7 +26200,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "18f4ed7c8b17383f": {
    "title": "Solana's Yakovenko Proposes Quantum 'Bunker Mode' to Shield Staked SOL - BigGo Finance",
@@ -26809,7 +26809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cb0363b9a7394e92": {
    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt",
@@ -26830,7 +26830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "60a862ed4278fca1": {
    "title": "Hedera, Chainlink and Avalanche Price Predictions for December 2026 - 24/7 Wall St.",
@@ -27139,7 +27139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "baea9f70d378babf": {
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk",
@@ -28078,7 +28078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
@@ -29462,7 +29462,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6db7bc23fab39c03": {
    "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
@@ -29556,7 +29556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -31946,7 +31946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -32562,7 +32562,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81d3c40efe55d7e2": {
    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
@@ -32595,6 +32595,195 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4384ea734f8aa04a": {
+   "title": "Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMlZJcEJjbHVOVVVCRm1EV1NESE1YUUlzOHAySDhyUlZXVFZLUUZGSTRHXzBjUUtKSlZxUk9RSmVoX1VSUlZjNzVFRW1wMXNYaEFWaHEyRXpqRUt5UkNYeWhydzhyRDdDX3JOZEY3Q3pYTFBzYUE?oc=5",
+   "summary": "Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 BigGo Finance",
+   "published": 1796084700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796089855,
+   "id": "4384ea734f8aa04a",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "69593a365f0a16e9": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQczV0dmpUQ1ZFeXUwdFNhNW9Mbmlvd2xMNjVQR1JTWHhQc3VjTXdHbXY2RWNJdHdrenhGZlRXcVBJempFRjU0c1dxcVpsRll2S2pHbHdXaC1iN0piRHdRRW9QSmRidWVaejJSeEh0bm5XdEdUeXpDeTNmdk50ODZibmZsQkw2cURXNkQ2bkNtVVN6V0RaYVRsb2x2YUl4NFczbzRkdHJWaVNZTkd4YXVRSHlwcVJIaGRwUlcwN3lBX1hWWXU2VXd4eExPQm9MaXJZOU1iNldvMGVtVVRoNzRNVEF5eElVMC1mT2JJWG5VZzhQN3Q1Wk03eFBmMW9zZGJYbHh1UlVURFB4c1NENnNIVzh4YmJabVpaeGFjaVVuRWs2VkFKVURuclZWTHR2Z0paUVAteHExUnlrYVhyV1dWWnpYVTRLWDVDUnhPQ1JDbE5ZOTJmcU56TFVvTXpvbDlmUjEzbGU1b2Y5WHJIWkxJ?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796084892,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796089855,
+   "id": "69593a365f0a16e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "e381b07e18720231": {
+   "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDU2NlVTZ5RWpaNFQ5a2JTbm9TZ3I4VkZ0YXhXUF9xOGNlT29EVDVKSXFqRzlRUTFaSmdiaFB4NnlTYkcyaUkxYVVhNFo0X0Q4eXVwbk13?oc=5",
+   "summary": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796066691,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089855,
+   "id": "e381b07e18720231",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d1ed49b00f4490f": {
+   "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0xkV24xcHZHZnd3WVlpTnQzQnRoenMtNl9VQkFVOERseUczeXV6QjFzOWRZRHFwT0xoblpJQXY3NTgtWW9CM3Q3dE1wNUhMSWRWb0VuX255Sl9WUDZLQ1JTQWZ5aURfWEhCQU1naU5aU1FITzlqVFp4Y2xZY01kNjctNjFEVlc5OGgzOQ?oc=5",
+   "summary": "Mercado Bitcoin restores trading after $49 million hack grafa.com",
+   "published": 1796083174,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089855,
+   "id": "9d1ed49b00f4490f",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 4
+  },
+  "fc376424d3af484b": {
+   "title": "SBI DigiTrust becomes first Japanese validator on Chiliz Chain - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DS0pVRjd2OXdzYXVkRmsyMXlfV2I2TUQ4enNXTzZuSFdjWGl0eWNITE05VlYyRi1rbC1GdGJtNFBnREUwdlNLbzZ4aW1XQjUwMjBhN2FVYlhpd0JRME1FQTdkSmlzRlE5ZVZxZ2NEV21WaGRjN2xuYmd3UDlMZw?oc=5",
+   "summary": "SBI DigiTrust becomes first Japanese validator on Chiliz Chain Crypto Briefing",
+   "published": 1796034464,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796089855,
+   "id": "fc376424d3af484b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f12cc0a9d86dbde0": {
+   "title": "Binance Joins UK’s IWF to Crack Down on Wallets Linked to Child Sexual Abuse Material - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jeFNRcm02LTZyVW5tTHRuRU5iVFFFakJYT25wNkwyZDNJeWVVZ3psUzE1eGJEczNaWGYtNnhWN0ZScEpSRHF3OElHYURpWGRwMGREOQ?oc=5",
+   "summary": "Binance Joins UK’s IWF to Crack Down on Wallets Linked to Child Sexual Abuse Material bloomingbit",
+   "published": 1796066060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796089855,
+   "id": "f12cc0a9d86dbde0",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91ab2224366ada3b": {
+   "title": "Moscow Exchange Opens Regulated Trading in Bitcoin, Ether and USDT - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdVU2SmxERmpTMmhCd3UxajZKTlpFWWthc3RqcWl1SUVzeDFIMlh6RW9PTXEyREpqU2VuS1NueEpoemJid0FFMlVwYVl2OGRvWTBSRXlpcW1rcGc?oc=5",
+   "summary": "Moscow Exchange Opens Regulated Trading in Bitcoin, Ether and USDT www.tokenpost.com",
+   "published": 1796089020,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796089855,
+   "id": "91ab2224366ada3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5eedac376637cc42": {
+   "title": "Dollar hovers near 20-month high ahead of US labour data - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVFqdHluRmFQVC01S2hGLU56MTJxdV9ZOS15ZEsyMmJvS3Q3X2F1OHZodm56SE5YNlhKZTBZM0VRcTlac2JzaWl4WDkta3FhWXVjTU5xdzBLb3hDUVlYMVlocm1fZ1VuTk81cWgwUlFCRk5tYVpZYnAtTF9TSnFLZXcxMm9NY0x1LVoyREh3?oc=5",
+   "summary": "Dollar hovers near 20-month high ahead of US labour data KELO-AM",
+   "published": 1796089550,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089855,
+   "id": "5eedac376637cc42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "52c5cf9006cd6d44": {
+   "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTjVwLTlDYVV2MUpDMUZYRDJsWTR0VGxGLUxVNVRCTFp3dFhYU1VyMng1UldvTDE5MTJ2bkVtWTY0cTR3TjJqalNlNUNMcnItLUtoakhyVDlkdW01cE1MaHV1NENXTTJXZmtoYm93S0hRNzhuaC13RHR4ZkVCdVBwVzFyQWZFQlJISFZySWFSVlFTQUlscjZmSkhhVE1hTzVLQ1B3cVhvMWdTVW9uM1FRdWFvMmtnNkJHOTVhNFZ1Y1ZqakJiN0ltQWVvcEFkb0k?oc=5",
+   "summary": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly SMH.com.au",
+   "published": 1796087321,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089855,
+   "id": "52c5cf9006cd6d44",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "624a1fcfe1fe071a": {
+   "title": "Dollar shortage raises pressure for more Fed rate hikes; will bitcoin be shaken too - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU1LRENtby1GcTRHMEVlQzc0TFZVVkMzRk1Ed2xXc0EwMU5NUi1Bc3k0SGJSRy1pR0V4TC00RzhEUXctYTh5ZFp1Q2c5ZEh1Z091Ml9UWWdOMVVTRUt1Qkt5ZmNtc2phYWJPZFB3WDJwM1FiZUYweVN0WHN2dDdqMmRLNWZjWXI0ZkxXNVhaMmZlOFJlcWZHWURVZTlJSFU1R2lFTDZfcFdfTXM5UXZDRllVckw5T1FPcW9lVEZORGJMQllYT2Q0?oc=5",
+   "summary": "Dollar shortage raises pressure for more Fed rate hikes; will bitcoin be shaken too 디지털투데이",
+   "published": 1796086026,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796089855,
+   "id": "624a1fcfe1fe071a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
