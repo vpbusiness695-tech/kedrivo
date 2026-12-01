@@ -118,23 +118,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "654976fea8e0b50b": {
-   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-   "summary": "",
-   "published": 1795976825,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "654976fea8e0b50b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -30550,7 +30533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -30814,7 +30797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
@@ -31198,7 +31181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -33489,7 +33472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -37189,7 +37172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c871d21a0c9c70eb": {
    "title": "Ethereum Foundation Researcher: Anthropic's Cryptographic Breakthrough Could Accelerate Blockchain Migration to Quantum… - 深潮TechFlow",
@@ -37297,7 +37280,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -39658,7 +39641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "94bdadcd5c8ecaad": {
    "title": "Current refi mortgage rates report for Dec. 1, 2026 - Fortune",
@@ -40413,7 +40396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -41097,7 +41080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43423,7 +43406,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -44222,7 +44205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9b5bb50ccc752654": {
    "title": "Anza Activation Update Launches: What Solana Mainnet Activates Next? - CoinGabbar",
@@ -44485,7 +44468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -44885,7 +44868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -48780,7 +48763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "bdedb27664e8fe9f": {
    "title": "Ethereum Technical Analysis: Short-Term Momentum Improves, But Broader Downtrend Persists - CryptoPotato",
@@ -52633,7 +52616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "be344655eed33a51": {
    "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Idaho State Journal",
@@ -52653,7 +52636,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ce6a9759d799ff39": {
    "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
@@ -53408,7 +53391,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ea168a036276b240": {
    "title": "Nvidia CEO faces congressional grilling after affair with alleged spy - Al Jazeera",
@@ -53606,7 +53589,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0b0a746388c1b32a": {
    "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
@@ -54629,7 +54612,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -54876,7 +54859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a896103b84373f3": {
    "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November - CryptoRank",
@@ -55113,7 +55096,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "b44da38bd0165c21": {
    "title": "Nvidia Stocks Rise 3.25% as Nemotron 4 Open Models Debut - Yahoo Finance",
@@ -55205,7 +55188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1e7869d2a998bb9d": {
    "title": "52 Week Lows; Last Bidder Standing",
@@ -55936,7 +55919,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "17481b82de2b3dd2": {
    "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
@@ -56206,7 +56189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "050359eec0968e2a": {
    "title": "AWS Starts Renting Out Nvidia’s Vera Rubin AI Chips",
@@ -56374,6 +56357,358 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "722aaabc16121810": {
+   "title": "Bitcoin fees nearly tripled in November but miners barely benefited",
+   "link": "https://cryptoslate.com/bitcoin-fees-nearly-tripled-in-november-but-miners-barely-benefited/",
+   "summary": "Fees rose 19.6% per block, but November’s smaller block count held the monthly gain to 6.50 BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796149252,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "722aaabc16121810",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b402bbd2c4837dbd": {
+   "title": "AWS Puts DuckDB at the Center of Its Analytics Overhaul",
+   "link": "https://thedefiant.io/frontier/technology/aws-puts-duckdb-at-the-center-of-its-analytics-overhaul",
+   "summary": "Athena’s new engine can run small queries on one server and split eligible larger jobs across several. AWS plans to bring DuckDB to EMR and Redshift next.",
+   "published": 1796149803,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "b402bbd2c4837dbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d256ad5d34af482": {
+   "title": "US Seeks to Limit Soldier’s Defense in Polymarket Case",
+   "link": "https://thedefiant.io/news/regulation/us-seeks-to-limit-soldier-s-defense-in-polymarket-case",
+   "summary": "Gannon Ken Van Dyke’s lawyers say evidence about other service members’ trades could help jurors assess his intent in the Maduro bets case.",
+   "published": 1796149722,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "7d256ad5d34af482",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "128f661976c0a40c": {
+   "title": "What it’s like to study abroad — 40 years after graduating from college",
+   "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+   "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
+   "published": 1796149320,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "128f661976c0a40c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e340d93b87469fa": {
+   "title": "To clear debt, Trump Media borrows $450M against Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLVdoMkFxVmlUWkMxUzlhRmdWSHNadmM1cGh2dFFjN2xIek5HXzZISTBFVmdhQWhNN0VXLUZRSDRYTVp3ZFI4eGF0YmNvMzVFME15OGtfTkJHckxrMmxSLTRfS1RRM2ExRkw5NlhwMExTLUVaYVI5bG5FeTBscUt4YjZHUU5va0d0OFJoN05ycV9WaFg5QVQ2VHNKQQ?oc=5",
+   "summary": "To clear debt, Trump Media borrows $450M against Bitcoin Yahoo Finance",
+   "published": 1796148198,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "0e340d93b87469fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "454d723e35423ba7": {
+   "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5",
+   "summary": "The XRP Price That Would Signal the Sell-Off Is Over 24/7 Wall St.",
+   "published": 1796149620,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "454d723e35423ba7",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2c97c7eff6e99ef": {
+   "title": "Dogecoin Futures Open Interest Climbs Toward $800 Million as Price Rebounds - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3UWhhbTQ0eDdrNWtVV3NlU0d4V20tWkgzWExBZEE1S1BOSE9wRWZDaE9Dams0R3dmbkhPbjdZei1oNm5TWkF6MWtqNnpxSUh6aGxsUG00UEpKeWlvcjE0am9SNFVNQURDQnFidlplV0MzOUpfcHc?oc=5",
+   "summary": "Dogecoin Futures Open Interest Climbs Toward $800 Million as Price Rebounds BigGo Finance",
+   "published": 1796148300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "e2c97c7eff6e99ef",
+   "score": 0.905,
+   "words": [
+    "climbs",
+    "rebounds"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb667f86cee7e9e1": {
+   "title": "End of an Era for Dogecoin as December 31 Corporate Rebranding Deadline Approaches - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdV9ZLXZEM29oREVXMURQYmNnWFBrQ0xFVW0wNV93RnZPUGhfOWwtM3hxRHloZWZUVHBOYzFWRHA4T19GMTBoREszSi1kcmtJVXFEMW9fNmExazFMd1R0bl9tcDZMLXJBOUtjWmkzUDVRSnQ3MzBTX0I2ekIzUDRhc3ln?oc=5",
+   "summary": "End of an Era for Dogecoin as December 31 Corporate Rebranding Deadline Approaches Kriptofoni",
+   "published": 1796145180,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "bb667f86cee7e9e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e533cd3b11de51a7": {
+   "title": "Blockfrost to End Cardano Mainnet API Access Jan. 31 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXQzdTduaDNScFR1X1N6WV9lcDBPVVJqbktxdzJOOS1SV2dlcjBncDk4X2pYcU1GSTFFTlQwTEVRenVSYS1mbkRPZENXQlFXc1N4Ynpod1Rnd25ueW5Dc2NDbHduVFJkb2VRNTlHYjNrYlNiQzNQYjZST2ltVWFsMG14d3l3OVhseHlUUmpEV1p5eERURGt6OQ?oc=5",
+   "summary": "Blockfrost to End Cardano Mainnet API Access Jan. 31 The Defiant",
+   "published": 1796149682,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "e533cd3b11de51a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "afbbae6734bc52ad": {
+   "title": "Blockfrost Will Shut Cardano Mainnet API on Jan. 31, 2027 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Sc25uT0VOaFpGbl9samZWaklTYllfU01aMDdjM0FXNU9HVkFKSDRWMm13bFY3ektDOGo5MVBVcWNnRGFFcjBUOU1XU1lJUjF1TnFPM2RkMTFRSlE?oc=5",
+   "summary": "Blockfrost Will Shut Cardano Mainnet API on Jan. 31, 2027 www.tokenpost.com",
+   "published": 1796148987,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "afbbae6734bc52ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e6e95cfaf55f2cd": {
+   "title": "Avalanche ETFs Face 11-Day Stagnation as Investor Demand Remains Weak - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Fa0lFRnV5dDk2OE9KWGJ0cUFhVDFMRnhHMjF0VS1ZOU83bmtxT1N5RFJ5RUs2T0ltbDZVeGRwWnA2Z0M3a1pYRVRxYWM2RGxZZVhmc1hsNnV6eFJRYTc2T0lBNGZnMW00LW5qbm5jQlh2aWphbEE?oc=5",
+   "summary": "Avalanche ETFs Face 11-Day Stagnation as Investor Demand Remains Weak Kriptofoni",
+   "published": 1796142000,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796149884,
+   "id": "9e6e95cfaf55f2cd",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed913f3aa7594871": {
+   "title": "Nvidia's CFO has a message for battered neoclouds: The world needs you - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTNaZWUwc3ZXN0VKYXNPa1FreHpsNDlfbUVzV3RQUlZ1eTFDMmdJeVVtb2psSEJoRXhIQmh4eGtEZDU4S1pFY3AzRTE4NlRqWDUxSVhqVC1vMkY4a09mVWdNZldabzliaEhsVzJ5ZjNCaldPUkwtVm1UQXJrcGw1cF9kNElJV0lfUUpz?oc=5",
+   "summary": "Nvidia's CFO has a message for battered neoclouds: The world needs you Business Insider",
+   "published": 1796148420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "ed913f3aa7594871",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "257477499fbb65aa": {
+   "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnVRN1pud1ZWMWRFTXJ4ZnhLVnZIM203WEpXU1hXZGp5UDVVYTgwVXgxVFB4X1BubEpualp6N3NKTzVSNDJTM201ZnlMR3U3akVSUXdtYjE5eTE5RFlMc0sxUTRabTBfWnNzWGNnZm13aElVMExuZWJGTmN5U0M3czJDRExldTZGdXhpN2lhZlVhdEh6V19j?oc=5",
+   "summary": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. Yahoo Finance",
+   "published": 1796147403,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "257477499fbb65aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "24940615b0edf21c": {
+   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5",
+   "summary": "Cerebras stock soars 19% on Nvidia AI inference partnership CNBC",
+   "published": 1796149406,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "24940615b0edf21c",
+   "score": 0.947,
+   "words": [
+    "partnership",
+    "soars"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c6e98bdefec9395": {
+   "title": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUS14QlVzWm5BOWN4RVhobENvLUd4UUU2Tzl5V3JPUzB2T3dudmxqZ3Z4YVcyYkVFOFNaNDJpTEhfRzBlaXZ2ZjJMc2FVSGRwaVU4blZ4RjdRR2FsLXJxeXZ4RmNDNUROQlo4QkxLaDY4Y2M3YmtidmlZeHBtSDQ2OG5iQlRyQ0pkX2VGNm1sbE1YVW0waTJ1LTR3eWZnc3ZaNEpVTWZLRnZWNEM5NzlTUEtkdTRCSnJRWXh5alJJVmxVbkpoc205SUl0VkhFTEJ2TUFjeHVudTFFblhJMkcxeTExUWFHdw?oc=5",
+   "summary": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers Yahoo Finance",
+   "published": 1796148653,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "2c6e98bdefec9395",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f67251c41bcecb9c": {
+   "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Inquirer.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXp6RlQzLVpmSnhnRURsRkF4Sm9jUlV2c1RhVTJqNE9jZXJTZE1mYTNJN1o2MlF4NzU0RUI3dU9kaEdnd1N5Q2hSZ3NPTm5hMFYxOS1HWmZzUnB6TUJlMHZ6ZFliMmZzSWRzdmFWMzdWTkFLTjVKdnZqcng1X0dNY1lHRU1EOFVESG1SZw?oc=5",
+   "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off Inquirer.com",
+   "published": 1796141628,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "f67251c41bcecb9c",
+   "score": -0.588,
+   "words": [
+    "rise",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "09383bcff73a1c6f": {
+   "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS1JpNXNHQjhQcGtNT3FkbThYMkNaRzhaU1VaeVlGR2FIWkRmMDRGeE9HakNmM3AxTlBTUGxVQXBMb25TbTVIVG5vamNDV0JtWHFsQnhJZ2NJYWtWd0g2N2Zha2J4WlU3ZE9LZG51TUNnLTdPMzJzNW1nSXR1ZGlsbGcySFczQ19ZcTYwVk9tdDBVRXlxX0Q5UlJXaGtLajdaX1ZIZnFCaHNBVFFoMjNTRmk1M0k3UUtCSTlJUUhITFFiQmNKRDUwZ1QyRWlCdWdKTm13eXZPZnc0M0lGSVlES0RUaENJU2NQUlZXVGVybG9WQThlTkJzRlRUQnJaXzVGN1NkVDlvSUxsVjhL?oc=5",
+   "summary": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. The Globe and Mail",
+   "published": 1796147453,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "09383bcff73a1c6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eb3b3382080b31dd": {
+   "title": "Nvidia: Buy, Sell, or Hold Into 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUdSNElrZjUyRU9DWUl1dWhEWHlkZDBNekUxcVc1bFpLN212Ti1oLUNvNjNkblE2U0xjbERBR0hQNkxvY2JBZzNucmZwY0RUeE94c0NHYzZDaVY1VGN6MjFFU0NMeUVGb1haUjdaSHVxV1dmaWNwTWQ4ckhZWWh5OURn?oc=5",
+   "summary": "Nvidia: Buy, Sell, or Hold Into 2027? The Motley Fool",
+   "published": 1796146921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796149884,
+   "id": "eb3b3382080b31dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f983250c2f3687aa": {
+   "title": "Australian Dollar regains ground despite rising US yields - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRtcTdCbUtlaHV5aGtHVDdlOTd0dlhrRzJyQ0FiV2N4U0l1QTJ5QUVXYmFpQWV0TFBSd1JOdWJfWndCXzJNSTlTQm5PU1RQSnAzQy1IMFBqMnJsd0V4MDktVVhmdG1mSUlsZTVtRDdTWFdGRW8xUldiOXZiWFJqaFF2WmRHaER0UzAwbER1ZnpQWnJSWW9UWnVjTHM5MUgzRXlMRE9yMm9vVnlVN1FfT2hjVWltZm1Yamc?oc=5",
+   "summary": "Australian Dollar regains ground despite rising US yields FXStreet",
+   "published": 1796149459,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796149884,
+   "id": "f983250c2f3687aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
