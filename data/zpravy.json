@@ -2664,28 +2664,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8e5c58b8eac66e08": {
-   "title": "Ethereum Whale Exits 11,106 ETH Stake as $25M Loss Estimate Faces Questions - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlVKTHFVWnozbWNUekM0Sm9MVlpaM0QyV1ZoalRaNjEtQkp6cjRiM1NNNGpya09UeVhBbWFjYWlERmdiRjVwMjZRZVo1YnUyVVB5WU02eG8tQ09IQjdqbGhkU1VMcjNMWGJQdDFsTFJuRWNiRUtDcDNKRE1JN3ZseGJvcm1lZFczR3lybk9ET095VHVlVG9lZEhkMjd0aTJfaUQ2Q2I4NVJJNjlvNGE2cmhsLXA0bk9IaFow?oc=5",
-   "summary": "Ethereum Whale Exits 11,106 ETH Stake as $25M Loss Estimate Faces Questions Bitcoin Foundation",
-   "published": 1795957814,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "8e5c58b8eac66e08",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e830b060e9442564": {
    "title": "Ethereum Classic weekly forecast: Resistance near the 20-day average caps recovery attempts - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWp1S3RMWGZrSDBBb0tXR1hGb0N4VzJ5VkgyQ3AxNXRRb1pGb2NBRGF2a281SkJRQ3dKYzdBemZtN0p2b1ZTanlZcU5ZZS1zSFFDUkVwQld4NjVQSnhvbnlsSnZCV3NOalZYVTFQSmwtOUhVTE5wQU5sMXRWUlluelBfTDJFQldYNFNyNGhfeDRxTC1iMjlwZndLSWtEemI0RHMzWDV3?oc=5",
@@ -3731,23 +3709,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cead7cd03afcdcc4": {
-   "title": "China to Shift Digital Identity to Blockchain in March 2027 - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEZmQzY0M3VjTE1BX3F5QlZweC16TWd3TVRSXy00MFVvN0VhWUlJX1Vmem05X3NZRFc0aHM5YTM2bzdtWnZyZ0E0Rl9ra1NmcngtT2VsczdHdlYyaE1YOFp1QjFEdldIMWV4a3lSODBJR1BWc2ttLWQxcGV2OXkyaEtRUTBRZzVqWEZLa0o2dXJFUkFOY0E?oc=5",
-   "summary": "China to Shift Digital Identity to Blockchain in March 2027 Cointribune",
-   "published": 1795957500,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "cead7cd03afcdcc4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8464,7 +8425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ecd071d41db5c7f3": {
    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
@@ -8839,7 +8800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a185e6d6642c9a16": {
    "title": "MicroStrategy Buys the Most Bitcoin Since September: What Changed? - BeInCrypto",
@@ -9939,7 +9900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "802ab35372c1c937": {
    "title": "Super League Enterprise purchases eight bitcoin as treasury asset - Investing.com",
@@ -13401,7 +13362,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "181d0e70eecf9c93": {
    "title": "Best high-yield savings interest rates today, Monday, November 30, 2026: Earn up to 4.4% APY - Yahoo Finance",
@@ -14797,7 +14758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "8cb0f6bfc5baf24c": {
    "title": "Ripple Price Forecast: XRP remains stalled as November futures trading falls $9B - www.tmgm.com",
@@ -21308,7 +21269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "3a1cfaefcb7beef7": {
    "title": "Ripple targets $900 million revenue run rate while XRP keeps sliding - TradingView",
@@ -23089,7 +23050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -23712,7 +23673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "de09212090504313": {
    "title": "Solana Price Prediction for December 2026 - 24/7 Wall St.",
@@ -25081,7 +25042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "ec4ee9bac182498e": {
    "title": "90% crash: Can Dogecoin (DOGE) survive its collapse? - www.tmgm.com",
@@ -25959,7 +25920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "9247434f9c279d56": {
    "title": "Ripple's On-Chain Lending Clears Validator Hurdle, Setting Up Dec. 11 Launch on XRP Ledger - BigGo Finance",
@@ -27080,7 +27041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "fc8799399a0d0c1a": {
    "title": "Could XRP’s Market Value Reach $500 Billion by 2035? - Yahoo Finance",
@@ -28536,7 +28497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "a1b35ffe0e5ccf85": {
    "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
@@ -29320,7 +29281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "cd98980a156228be": {
    "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
@@ -30768,7 +30729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "b2a1e56dcd31ce17": {
    "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31730,7 +31691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "30f8e497af2b3058": {
    "title": "XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin",
@@ -32823,7 +32784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "8b86051c79ed5ac5": {
    "title": "Binance’s GTA Surprise: New Tokenized Asset Goes Live Today - Kriptofoni",
@@ -33808,7 +33769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "cf66319620699d04": {
    "title": "XRP Ledger AI Agent Payments Top 16.4 Million as Services Pass 5,500 - Bitcoin News",
@@ -34807,7 +34768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "ebdbaa1e3e259ce5": {
    "title": "Cardano Price Today: ADA to IDR = Rp2,786 - Pluang",
@@ -34998,7 +34959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "4f0d7898425a945c": {
    "title": "XRP futures overheating cools as short-term speculation and leverage ease - 디지털투데이",
@@ -35460,7 +35421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -36149,7 +36110,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "9151648a1e1fad32": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -37804,7 +37765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "f9677bdb4f82a33d": {
    "title": "Top Altcoins Price Forecast: Bullish recovery signals for Ripple, Cardano and Solana - www.tmgm.com",
@@ -38037,7 +37998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -39368,7 +39329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "09c4f3a962870473": {
    "title": "Claude’s Cryptography Research Published, What Did Experts Say About Bitcoin and Ethereum? - Cryptonews.net",
@@ -40689,7 +40650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -42241,7 +42202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43534,7 +43495,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "ec3724ba1d8c02e9": {
    "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
@@ -44968,7 +44929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f81fdbb6cd0fc6ce": {
    "title": "Rich In Nvidia? The Tax Is The Cheap Part - Yahoo Finance",
@@ -45002,7 +44963,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9fe66a9846dbf2cc": {
    "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher - marketscreener.com",
@@ -45089,7 +45050,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4f8504aea5d0581f": {
    "title": "Peso weakens as hawkish Fed bets lift dollar - BusinessWorld Online",
@@ -45266,7 +45227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 23
   },
   "b3e740ff4c1c5acf": {
    "title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 1 December - FXStreet",
@@ -46620,7 +46581,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2718eeb904ac25fa": {
    "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
@@ -47489,6 +47450,365 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "935db40fb0f350d9": {
+   "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+   "link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+   "summary": "Symbiotic has launched Merkle Adapter, a system that allows asset managers to run multi-market investment strategies inside a single vault.",
+   "published": 1796130302,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "935db40fb0f350d9",
+   "score": 0.462,
+   "words": [
+    "institutional",
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08f28b15f2d73256": {
+   "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading",
+   "link": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
+   "summary": "Bitcoin Magazine Moscow Exchange Opens Russia’s First Legal Bitcoin Trading Moscow Exchange and SPB Exchange opened bitcoin, ether and USDT trading on Tuesday, with Alfa-Capital making Moscow's first bitcoin purchase 18 minutes into the session. This post Moscow Exchange Opens Russia’s First Legal Bitcoin Trading first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796130159,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "08f28b15f2d73256",
+   "score": 0.149,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "843caa7f94684615": {
+   "title": "Putin Calls for Crypto Tax Rules to Take Effect Jan. 1",
+   "link": "https://thedefiant.io/converge/regulation/putin-calls-for-crypto-tax-rules-to-take-effect-jan-1",
+   "summary": "Moscow Exchange began spot trading on Dec. 1 under a law already in force. Putin called for tax and liability rules to support a wider range of crypto products.",
+   "published": 1796130495,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "843caa7f94684615",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "694381c86f8b3f4f": {
+   "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
+   "summary": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal Reuters",
+   "published": 1796130115,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "694381c86f8b3f4f",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f68349dab8db724": {
+   "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PSU8zZm10OEtvVnAxbENjUU9VQVpCTC0yV2hoYjRuUjFTSnp1U3k5VnBxdnVJZEhteDlIeWFmbkZIVmNCWnZrNnpvU2lZRDhndU5lRkhHU25ZS1ZzVlczbTZZdUNWU2dlWjlpVGxzZDhPODZZR2JqM2Jn?oc=5",
+   "summary": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading Bitcoin Magazine",
+   "published": 1796130159,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "6f68349dab8db724",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1628c4b85dc7c3f": {
+   "title": "Trump-Backed American Bitcoin Pays For Flexibility - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmJkSzZCS3ltRHV5ak5rZWxidlZRblFlY0syNFE5SkxyNFpYWFpFS0FyRmxQZ3dtNEpuMzN6U2ROdExNQUFRNDk2cVpJbldBLTBaVmVQVWNfeElmWEdqcmdtS0pwWjAxSFJVbS1xOVd2eEJwcmFVS2xpZ1JZOVJUNmVTNE1SUQ?oc=5",
+   "summary": "Trump-Backed American Bitcoin Pays For Flexibility Finimize",
+   "published": 1796130232,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "c1628c4b85dc7c3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "172da811d4d42a88": {
+   "title": "American Bitcoin strikes up to $460M mining site deal with Hut 8 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaW56RWdleFVsaE9lN2tPZWREWGFUQ1EtcHNJM1VjMHpkbEdValgza3dVTUhQM21jN3AwdUtlRExoaUFxOUUzM2tZRnR0Tmg1QWVEZUFZd0NaWmhqUlBHSmNyZ0l5NmdnNHdILU5kU2VEWVdoR3c?oc=5",
+   "summary": "American Bitcoin strikes up to $460M mining site deal with Hut 8 Crypto News",
+   "published": 1796130265,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "172da811d4d42a88",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d2eb0ff1e27a232": {
+   "title": "Wintermute Sees Bitcoin Stuck Near $60K as ETF Outflows and Shrinking Stablecoin Supply Sap Demand - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3b2lkY1Q3ak5ZRUd2WlJZMDRoMFRUN0xqVkp3LU50aEhsVEgtV2lXbU5uMnNxQ1FZc3FQcHdFM3hCRDZSRnNINmtVdm9OQW9oOWdKaHZvVXNDSmVwTTNuSXREbkZ3NGlXajBzRW9mSDFENEY5b3c?oc=5",
+   "summary": "Wintermute Sees Bitcoin Stuck Near $60K as ETF Outflows and Shrinking Stablecoin Supply Sap Demand finance.biggo.com",
+   "published": 1796130300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796130656,
+   "id": "0d2eb0ff1e27a232",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6ecb718781377a62": {
+   "title": "Uphold buys Germany’s DLT Finance in high-eight-figure deal - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnI1RThtTmVOS2ZZVFVQOUttRHJHNWs3bHdjRXY5Sm85OTNZdHV6YU1OYTlRUW05WWJEOV9RMjlGbWZjM2FYWG80cTVCOGVRSGd3Q1dSQlFUc0lKMUZzTlIwUlk4UDBQTXlZTjd5eF9abVg2bS02SmdZS2YtNEVnd3d5dndwOENLM3hCRlRvUGpDcGJ4OE9kVG5QZTNxTnVRRzduVFJtZDhzMjZhQmp6Wmxpb2NObTBIZGNsX3RRWjZkUQ?oc=5",
+   "summary": "Uphold buys Germany’s DLT Finance in high-eight-figure deal CoinDesk",
+   "published": 1796130000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796130656,
+   "id": "6ecb718781377a62",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26d355ae08a5f5f0": {
+   "title": "TD Cowen Warns That WLFI Probe Could Delay US Crypto Rules - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQm5vR3lvRUkzejhSb3BEZTlLWDVyZWcwaVhpcGc2elZvcG9TRGozTkptV2UwRWI4V3U3azNwMi1xanJDOGRUSGJTcktNUW9ESER6alpXd3FhNjl1Tks1WEhzblJMZmhIaElvVFhuMU43Z1d4OGlLWXBuOFljZXFvTktHT0pTUFdmVW43a2R6dzFfd3ZLNURjeVc2MjTSAaoBQVVfeXFMTWtvMHpmcUJULXQtZ3N3RkpwN1cxYWpDQ0hZYmVjcmw0dlRsYnp3UDhqZkdMM2pOS1AtbEE2NEhIU2NNQXV2UFhQb3FOSXNrUmlDUXN6ZWtDMDFHSUpfNUFsYWxGTGFfSGlPZ3Zmb2ZleWY1RkxyY09oT0ZPMDh1WmFXbWRVOXh2Y3Q2VlRLVE1NV0kzblBTdzdKd3E4ZGN6LXpMS2JPc0p4S1E?oc=5",
+   "summary": "TD Cowen Warns That WLFI Probe Could Delay US Crypto Rules Analytics Insight",
+   "published": 1796128200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796130656,
+   "id": "26d355ae08a5f5f0",
+   "score": -0.938,
+   "words": [
+    "delay",
+    "probe",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c45268316ebe57e7": {
+   "title": "WLFI Collapse Leaves Crypto Regulators Stuck Between Congress and the White House - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUtNZ0FVdXZVLXVLdVhDTHdxOEdtdDFVQzZLU1VJRlp3ejQyWXF3Sl9Uc0ZYWnd0TEdTMkp6T2xreGYzai1Ddm9pdHQzbVk5cmVxYldOZ1VnaFc4Ym1TZUZ3ZkNDUW1VVFFRYXNmOUJhSFM5a1FHVGNTOGlhTk9yR3dsOTdBY2RjSHdDYkdzYnFHZzl0dFFBdFE5MU1SZkNhOHNKN0lpYnE?oc=5",
+   "summary": "WLFI Collapse Leaves Crypto Regulators Stuck Between Congress and the White House Blockonomi",
+   "published": 1796128302,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796130656,
+   "id": "c45268316ebe57e7",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "29cf21fc791cf788": {
+   "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHlaVGh2R0hLRTRpR1lqSUJtZ2s4a3hTOFVMVkc1aDlUVVdmRjNMeTFqWmhkWlVxLTR4TGEwdExDSkp3elF6VFktMFUtV1Q3c29oN3JpNWhzTzZJa0l5RUU3aTlEN2wxZ3dLZ2J6WU5XX0xrRlZwc2JzY2ZtQU9lZ3d0UzBkRkVmdWhmNzZLeE5KQmNxQWhlSmtkTWNWUQ?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) Yahoo Finance",
+   "published": 1796127121,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "29cf21fc791cf788",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "615974007858206f": {
+   "title": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaEdTd2hfWlZxankzeWR2RURnZlRXb193Mm95akQtczZ4WFRFOXU3TDZWcFRaaURTekdlLTVJX0NHa0I2aUNuMVVtdWVBTXVzR0dYMlc1YlVGU1BNb0pQWnh5ay1ZQ2FkUFdvSVZrNjVBQ2NVMkJXaENNOS1odUU1dmF2TVFSendOSjFkcHFfc0dNOEhiSlNV?oc=5",
+   "summary": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today Yahoo Finance",
+   "published": 1796126222,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "615974007858206f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e861069d521dbb2": {
+   "title": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1UtTzl1M184RDAzZVVWVElFNmhvUXYyN3cyS2dDRVVBaHp2eFR6MVpnYy05VHNFc2RNS0tCNk1PbGxBYnZyZHFDZkpkSUtER0NxV09PdklSVDRZOGJZZUo2WUJHWXM0aEJiYjY5V3Q4V1B0NU1CMGRyWHp1WjA2Y1V3YXdpdHdaTmhwSmZ0M3o0SEVrSDRJ?oc=5",
+   "summary": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington Yahoo Finance",
+   "published": 1796128189,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "1e861069d521dbb2",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cdf12ee21f4f08e6": {
+   "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5",
+   "summary": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX Yahoo Finance",
+   "published": 1796129817,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "cdf12ee21f4f08e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db50b7dbac057682": {
+   "title": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWY3UkxDVUY1SDVVX3hhc0VBck8wT1Ywem5Fdk52ZDQwc3d5aGRDc1Y3SnpxNDVoR25ZMC01b1Q1LS0xWWx4X1VLZVU1OXN4V3BJRTQ2SDhTSF9NeW1zNmN5MXVJVTRybEswcld4NkFJMmZNNXhJYkVwMVZrcUxVQzdkdGNfNEZtaG5yaC1Vd2ZpM2UyNTA3SlJ4bnJORVprSnFEOA?oc=5",
+   "summary": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% Yahoo Finance",
+   "published": 1796128737,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "db50b7dbac057682",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb329883bcc01e96": {
+   "title": "Trump Floats Idea of U.S. Government Taking Stake in Nvidia; White House Says It's 'Seriously Under Review' - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xT1hSWnM3YmF2OTdrNjJIWDl4NDR6bkpoNXc0VDZQX0V6Q3BtdGFfT2ExT3dYNTVMRXczM0tOSko0eTVRZi1kUWxrTGNtcGljYnd0MjdmWWVMQ1JFNVBTbm9aY19NN3oyUEE2VWJVazlNU05ZUVE?oc=5",
+   "summary": "Trump Floats Idea of U.S. Government Taking Stake in Nvidia; White House Says It's 'Seriously Under Review' BigGo Finance",
+   "published": 1796122560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796130656,
+   "id": "fb329883bcc01e96",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47e4f6f43a6061f0": {
+   "title": "Why is the Yen falling if a BoJ rate hike is practically confirmed for December? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeE1xM2hCLUxCcXBLNElnTUl5YjRmSDlPS0piVFRURGktNFg5cENTeDU2aWRyeEJwMlVIYmYxcDFTcTlhZ214MEloeUg4bWhYdTZkZnlyMWdNNU0tQmhaQ05EWjN3QjVCUC1hUThfMjVvVkFjSGFhb0Z2N19DOGt0eHlicVVyWUFVUTBxclI1OHJpSFRET3o1cXAwbmVSYXJrUll2ZkJuVV9iY3FRMmo3ZVpwVVQxY0JjYWoxSThR?oc=5",
+   "summary": "Why is the Yen falling if a BoJ rate hike is practically confirmed for December? FXStreet",
+   "published": 1796130416,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796130656,
+   "id": "47e4f6f43a6061f0",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2935f21c3676bcdf": {
+   "title": "The Fed Isn’t Done Raising Rates—These 3 Dividend Stocks Actually Win When They Do - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlpxTmw0aUdGOVNQVEVTM1hWVkJSVkNGMUFUMTlYNkJkSUFiaC16QkdpVk5aRjdTbVU5SHJScDNPc3dpS244M1Y5eHc2RU85TXFuT1FIWVJPOGtLdmtRWm1VbXl2V0JrSUhJX1k2eDRyTm9iLWJMbnlKWU1vNU9NdWROd2xkUEtWSWp6RFJwOExhaXlRMG9RNE5vUnZKRG1hR1JDRU8yRC1lU21LX3lBdFZXODY5YmxXTDVzNG1xSlAyanc?oc=5",
+   "summary": "The Fed Isn’t Done Raising Rates—These 3 Dividend Stocks Actually Win When They Do 24/7 Wall St.",
+   "published": 1796129700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796130656,
+   "id": "2935f21c3676bcdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
