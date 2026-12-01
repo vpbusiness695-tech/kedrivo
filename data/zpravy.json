@@ -16328,7 +16328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -26363,7 +26363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -26920,7 +26920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "21c7e010db78b8d6": {
    "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
@@ -27209,7 +27209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "76c8f11ff84f6b94": {
    "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Yahoo Finance Singapore",
@@ -28824,7 +28824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b3decba714ca7d8b": {
    "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
@@ -31131,7 +31131,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -31168,7 +31168,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "de64d5e3a79eed4a": {
    "title": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options - CoinGabbar",
@@ -31517,6 +31517,198 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "c1bb6c76f7be7074": {
+   "title": "Anthropic's Claude Discovers Major Cryptography Breakthrough, but Researchers Say Bitcoin and Ethereum Are Safe - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEl5cGV6em51TmZzaTFjN3lIOTlSTlliY1FnZ25pemltNkN1d0xOeFA0aUdyOGpEaUpoV2huZ25VMlA4bnRSa0NOQ1dPVVRyYU9sUW1hd1pqcHVqelRORHF5UFY0dFVNaHJVQ3k1Rkw5SjBXZFV2UktTeXJxU1dyVFJXT1p1QUxmRjBHNVVwREt6d0NrZWdLam9SR1JHWmNiSnFzQjFHRm1hRnNhY0F1clhZc3MwYlZGUmdJUU94dF9PQQ?oc=5",
+   "summary": "Anthropic's Claude Discovers Major Cryptography Breakthrough, but Researchers Say Bitcoin and Ethereum Are Safe Moomoo",
+   "published": 1796071363,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "c1bb6c76f7be7074",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "aba3a92fd7ad69d9": {
+   "title": "XRP price prediction: RLUSD grows, the XRP Ledger barely - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUEVvcHF1b3phUG0zdllDWVBoLUhUaUo0VC1nbmF6SWxLdEptYkVmQnlldGd0R2d4NEtHYXRtazk4czdCVmdST3kwel9pb2tGSVRBbkNsWmI4RDR2dnMxNEdaN25sdWdOYTNQQ0ZmTjhLemRtSmhtWndqU1VPSm9YWm1NUHRLSWM?oc=5",
+   "summary": "XRP price prediction: RLUSD grows, the XRP Ledger barely CryptoTicker.io",
+   "published": 1796051912,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "aba3a92fd7ad69d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fe3bced2cf60f8b": {
+   "title": "Ripple (XRP) Price Prediction 2026, 2027-2030: Will XRP Reach $5? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCbmNqZmxDdjI3SWRjLUF4c2VOWlo2WUtrY2pzVmpVa1ZPVUtLXzM4SUNyakFZSk82Nl83TGZscHRwSTNmTUhYXzNkOWlCckRzR0JOc254NDRSWjBSWTAwXzcwMlU5R1Zxdy1ic3NNcXE0U0lRMFHSAXtBVV95cUxObmdraDBISUR6MVBnQXlJa3pENEdqaEJsSVEwbXNoaWxSbEI2ODlpNmVYQnlNQThKTy1sam5DTVlSc1pwTmM5NzhjV2FVSHlRWGJtYmFVSGp4UlB6OGpnZkhTRkdiZU1SeUhxUHNReUJtdUNJOEZSbDJrWkU?oc=5",
+   "summary": "Ripple (XRP) Price Prediction 2026, 2027-2030: Will XRP Reach $5? Coinpedia",
+   "published": 1796016767,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "7fe3bced2cf60f8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8760ab113942be80": {
+   "title": "Ripple XRP Escrow Unlock December 2026 Supply Impact - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSl9MbmdiS2FZaDM4Ry1RNFlXS1l5WktScFEtSXF2NGpNNUZ1eWlwXzM5aC10dWFaYWlVUlpkUkRWMHNfSktDTG85UHRZeEtKVlU2b2pKMUliYmFUZWw0ckFsclFPc0VfbmQ5R3F6MVg?oc=5",
+   "summary": "Ripple XRP Escrow Unlock December 2026 Supply Impact The Cryptonomist",
+   "published": 1796033916,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "8760ab113942be80",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4430add4c8012dfb": {
+   "title": "Ripple's Schwartz Says 80%+ Support Can't Force All XRP Ledger Nodes - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbE10V2lKN21pVjFqaUJrcUh6djNoaXNGT1BhNzRHRTdiSmJ2dnZHUlhZNDNUV1pYaVlma25RUjRWMzN2c0ktOTF3U3lnUHRXdzRXSTc5YTBNQQ?oc=5",
+   "summary": "Ripple's Schwartz Says 80%+ Support Can't Force All XRP Ledger Nodes Cryptonews.net",
+   "published": 1796014377,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "4430add4c8012dfb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35d62a37247238d9": {
+   "title": "DigiTap Launch Outlook: Could TAP Price Rise After Presale Ends? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUlxeTNfaXc0QkxJUDlzV1dza21KeTl2ZUwwTV9nYk1aRmtaQmJYWDd5RHcwZGYtTHpJRWw4d0lGSmpqTnNOTmxNNHZCYk9hcVdKSXg3M0FsZktHTUFzQUFzSGFoWlhtNmRuRDBkcE1LazBEUWtFckZXSW52SkgxNmVwVFd2YWJEM3J2YQ?oc=5",
+   "summary": "DigiTap Launch Outlook: Could TAP Price Rise After Presale Ends? CoinGabbar",
+   "published": 1796041500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "35d62a37247238d9",
+   "score": 0.678,
+   "words": [
+    "launch",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e9fca0fb76709ab": {
+   "title": "Convert 1 LINK (Chainlink) to KES (Kenyan Shilling) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nbjRIRDBsWkpUR1RKY0doMjBpX0paNDFVMzByVHhEYVh3ZWJfQkE1LXA1Z3dReEdCTHB1QmFSSGVKaEk4ZWFxcU82VXF6M2s1dnNtaWZ6NHNjekE?oc=5",
+   "summary": "Convert 1 LINK (Chainlink) to KES (Kenyan Shilling) Bybit",
+   "published": 1796051580,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796085665,
+   "id": "2e9fca0fb76709ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7971fbb574cd073": {
+   "title": "WLFI plunge aftershock: Democratic probe shakes U.S. crypto legislation - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1hNbXBaRm0tbndtLXF4YXF0RFNfYTJVNkJxUDdhR19SYUtsazN3aWpJX3dwREpCb0diS0V2d1cxSmJLS0VQeDdmVExMMkdpYWFoWkZjS21KNHAxNFk5UDFqTDh5ZXpJNmwyOTdhSnNQbWlpcC0yZkRUZW1HZHIyUTdaTTVmTlkyQ0NHTW9IaFpHRWJaZE5tZFFEbkJpUWUzSm9yNlFNalBYOU1xMHhKZUdqRmU?oc=5",
+   "summary": "WLFI plunge aftershock: Democratic probe shakes U.S. crypto legislation 디지털투데이",
+   "published": 1796083835,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796085665,
+   "id": "d7971fbb574cd073",
+   "score": -0.97,
+   "words": [
+    "plunge",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23075978ee7db940": {
+   "title": "UK Crypto Regulation Explained: What Changes on October 25, 2027 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUpaaXZoSlFpVmlMR2xTMk9FTEhmM0diZ1RLeF9TZDFKQnFaZGk1SkpJYlo3QTl6azNBTjlVdnRnWUMzbkpRblZiQTBQWlpOa3JHNFlHOE9BenU2SWVhY0dXQUM3UFZEMlNzMzhqVS1ZdW15ZjJtM290OUhBa0dCNDdn?oc=5",
+   "summary": "UK Crypto Regulation Explained: What Changes on October 25, 2027 CoinGabbar",
+   "published": 1796033760,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796085665,
+   "id": "23075978ee7db940",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0aa38e542281138": {
+   "title": "Gold on track for 6.3% November loss as US dollar climbs - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qWUFmd09XS2JpNmJpdlluY0laMDBwVGFxWnJEYzZ0Q0dMRTQ1NHU1TnA0aXFJR2RUOW5EbkN5dFJDN3VXMTFHSk5rRXJsZWUtVFJibEw5UWg1UnU1QU1QdTNGN25ISUZ5Z3Zaa0FFa2JNVDAtSWc?oc=5",
+   "summary": "Gold on track for 6.3% November loss as US dollar climbs Nation Thailand",
+   "published": 1796084460,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796085665,
+   "id": "b0aa38e542281138",
+   "score": 0.291,
+   "words": [
+    "climbs",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
