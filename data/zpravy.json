@@ -8389,7 +8389,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba88558c10c395b2": {
    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
@@ -16051,7 +16051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "15a78301ecb5f408": {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1 - TradingView",
@@ -16104,7 +16104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -16328,7 +16328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -18944,7 +18944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "99e01a54d8285ba5": {
    "title": "Large cryptocurrencies mixed as Bitcoin declines - MarketWatch",
@@ -22979,7 +22979,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "32bf9498a3c8f6e3": {
    "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
@@ -24115,7 +24115,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -26363,7 +26363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3752155d8e9453b9": {
    "title": "Avalanche Shows Promising Focus On 3 Pillars For Growth - TronWeekly",
@@ -27963,7 +27963,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b7284c7239136c35": {
    "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
@@ -29683,7 +29683,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -29738,7 +29738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a114747ae6480593": {
    "title": "Midnight Network launches private NFT minting a... - Pluang",
@@ -29829,7 +29829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "771d883e48547d8c": {
    "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -30277,7 +30277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -30857,7 +30857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3e86ff5543fb152d": {
    "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
@@ -30954,7 +30954,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b6433d0790511f0c": {
    "title": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% - www.tokenpost.com",
@@ -31131,7 +31131,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -31168,7 +31168,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "de64d5e3a79eed4a": {
    "title": "Best Crypto to Hold in a Bear Market: 6 Lower-Risk Options - CoinGabbar",
@@ -31709,6 +31709,196 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1ceee798d80a767c": {
+   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+   "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
+   "published": 1796085447,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "1ceee798d80a767c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74e8baa19e4aa175": {
+   "title": "Glassnode Flags Bitcoin Bottom Zone, but 2 Past Bottoms Lasted Months - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waGlSV0pMNVltVFY1TzBMZDhKa3Bwdml5X0FLQU1jMWJQOXo4Qm9uNE9PcnNsNGQ2czd4ckJsaXRaZ044NFc5ekFQTzduUGd2VUF3MVp6VVVNQmMzSkktRGNDRV8zQ3lqVHd3bA?oc=5",
+   "summary": "Glassnode Flags Bitcoin Bottom Zone, but 2 Past Bottoms Lasted Months BeInCrypto",
+   "published": 1796083320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "74e8baa19e4aa175",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdc5c20db12407db": {
+   "title": "On the Chain: Bitcoin struggles below US$60,000 after worst month in four years - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcVgzb0ZOZTZBV3AzMDlYa0p1bWxJbmw4dGFFQV9wRzBvc3lDMV8tcG41VnNXUHF1eUUtZmc4VTFyWFJiM1FIXzM2dkx3cnc2Ti1PR1hfdFZicWZYZjlEVUpvSlk4YlRfOTF5Z1AtVk9kVXpkVUlXMklNOUpzTlFFcC0zaXBzcms2MDJiV3hncHRiQnhCMGRhbzRxaUZLSHRmZzRuZ3EwNXcteFIyaWFFNmtRVXZLOFZEaGNOWXFvSFlJYkUtaFl1UktNaTJEcVVScUZVZkc2YUJIV2ZTVV85WTdFbw?oc=5",
+   "summary": "On the Chain: Bitcoin struggles below US$60,000 after worst month in four years Proactive financial news",
+   "published": 1796083620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "bdc5c20db12407db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55a06e73e2cae8af": {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - San Diego Union-Tribune",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12Z3hrbl9yaFZXZ0htZzViRTlfZks3ZjFnc0cyZXlxUFAtSTluajFQUVIzWDdNSFhWbFNESExJSzdiY1NydnVabVllSlJXRnpxZUdiNGh4cnpXaDU2OGRWR1BtU1dWWEY3NVAxZVVqVEZyalVt?oc=5",
+   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends San Diego Union-Tribune",
+   "published": 1796080734,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "55a06e73e2cae8af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d7fda79c9601881f": {
+   "title": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzNoME9TUGRmM09Pd0Mtc1d3Mmd4ZHVNbFFNT25zYm5WaHAwRlZNSzd0T2FpMFFhU2lYaEdYZTBhSlMzR3Vvd2cyVkFXT0lyZ1VwQXIzSGZqdnZtN1FFQVJQeE9Id3NHeG9YeE8wekNsMy0zeGg1RVBGTXptaW9XTE9vajBKOWlLWDlWVUlIcGZqQnNZbldzM3FGbHJXOE44bTV3LUN1THp0WWNVNW93VG1xRU95N1B5Qm0tQ05QM0FSQ25SNldKQQ?oc=5",
+   "summary": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold 디지털투데이",
+   "published": 1796083814,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "d7fda79c9601881f",
+   "score": 0.149,
+   "words": [
+    "frozen",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1693db24f27c26b": {
+   "title": "Dogecoin Slides 23% in November: What's Going On? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV2NxMGNQMHE4OW8wYXVTdEFHNVpaWXNnNWV6ZHZrZFlnZHRRMHZsbVJUWnYyeVlWNjQwYkNqY2lDS2VrYktkNWVsbDJkWFU1TFRoRjE2QjgtdzE1QzROMzdNSlFsVXAtTHJaUFFxVkNRYTFYY3lZb2RZSkJ4UkZTUkJLX1d3cTItS01tSENGcU5CTWJEcHRXSWtJUWxlSGwxOGJqY3M0Wk0?oc=5",
+   "summary": "Dogecoin Slides 23% in November: What's Going On? TradingView",
+   "published": 1796078705,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "f1693db24f27c26b",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bc4e960410d08894": {
+   "title": "Selune and Moonbit - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oamxOTGoyZGRNS1V0anE0ZGZNLWR1aGNWZmt0YVRmeF9VN3ZUaUFxVzdlVzlnZlZGTGV3?oc=5",
+   "summary": "Selune and Moonbit Howl.Link",
+   "published": 1796083047,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796086254,
+   "id": "bc4e960410d08894",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5214fcd50d3a1a0": {
+   "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JNFJhNGJNanN6OHZ3TlU4MHJiQ3ZXUHBKcllXY2Z0d3pEemRmQkFCaEprX3MtUlJvekFPQXEwLTljREYzU0haNldHZUEtLURJT2EteUdVZFlteV9ia1V0bEVrZk1GT045U1pyMlNEbWhXMUFBSVF5bXZyT1gzc28?oc=5",
+   "summary": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus Yahoo Finance Singapore",
+   "published": 1796084760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796086254,
+   "id": "e5214fcd50d3a1a0",
+   "score": -0.075,
+   "words": [
+    "losses",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b7f0c4d24e2ea11": {
+   "title": "Stocks Push Higher as Market Sentiment Improves - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVYtUFFXUDBvX3dzVkNmcV9aWUhEUnYyUXRCcWk2YjFZTkVpOU9PQ1NzdlBaUTVjSHNzYS1EdlZHcEZYZEVDT0pzZWhKWWQzc0tteWkxSkFtUU5pQnVoY0lpRnpLc0hQNmN5c1VlSGpjN3pmcFNUcXZ6ZVNIaFpkeFFWU1JWYVBpdXQ2bHpjRjZ4RDFHNWFTekVqbjNVZ0F5Q2xEaDRvWkVpdw?oc=5",
+   "summary": "Stocks Push Higher as Market Sentiment Improves TradingView",
+   "published": 1796054965,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796086254,
+   "id": "5b7f0c4d24e2ea11",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "462adeaa8ffbaeae": {
+   "title": "US Dollar: Jobs data to sustain Fed hike bets - ING - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWd3T3RnSnVzbkxkWVkzaW4xYjBBUkozeVVzN1Noc1FOcHBKYzZoY29oRkFSMFEtY0pJdmREaEVsTWhPQU5tVEZpbkRUU1JZVjBINnVCSnVhOHR4aEpiWHpuc0lwQmJFekxxbVBZUTgtNlB1cGZweEVLOF9QTFp1MjZuaEtuYmRfSWJRdUozWEdqbmt5SHc?oc=5",
+   "summary": "US Dollar: Jobs data to sustain Fed hike bets - ING FXStreet",
+   "published": 1796041411,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796086254,
+   "id": "462adeaa8ffbaeae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
