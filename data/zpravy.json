@@ -29445,7 +29445,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c1bb6c76f7be7074": {
    "title": "Anthropic's Claude Discovers Major Cryptography Breakthrough, but Researchers Say Bitcoin and Ethereum Are Safe - Moomoo",
@@ -32906,7 +32906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0484ecbb35eb577e": {
    "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -32925,7 +32925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -34346,7 +34346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -39849,7 +39849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -39958,7 +39958,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -42078,7 +42078,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -42859,7 +42859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -43921,7 +43921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -44321,7 +44321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -53492,7 +53492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -56371,7 +56371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c3626cdf5b487c7": {
    "title": "WisdomTree Wins UK Regulatory Approval to Operate as a Registered Crypto Provider - Moomoo",
@@ -57472,7 +57472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba848304cc574d4f": {
    "title": "SNB researchers explore a wholesale CBDC on Ethereum - Ledger Insights",
@@ -58569,6 +58569,288 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99ad641cce85c64c": {
+   "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+   "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+   "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+   "published": 1796156162,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "99ad641cce85c64c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "142adfb32ded2f5b": {
+   "title": "JAN3’s A1 Lab Takes Over Tether’s PearPass Password Manager",
+   "link": "https://bitcoinmagazine.com/news/jan3-a1-lab-pearpass-tether",
+   "summary": "Bitcoin Magazine JAN3’s A1 Lab Takes Over Tether’s PearPass Password Manager JAN3's A1 Lab is taking over Tether's open-source PearPass password manager, with a redesigned app due in Q1 2027 and versions for AI agents and businesses to follow. This post JAN3’s A1 Lab Takes Over Tether’s PearPass Password Manager first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796156100,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "142adfb32ded2f5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3f333bd01127af6": {
+   "title": "George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset",
+   "link": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
+   "summary": "▶ Bitcoin Magazine George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset George Selgin doesn't expect Bitcoin to replace the dollar or become key bank collateral, but he says it has found its place. This post George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796154037,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "b3f333bd01127af6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5557fa4a31df9c0": {
+   "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+   "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+   "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+   "published": 1796155860,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796156461,
+   "id": "d5557fa4a31df9c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "214932dbd8e81126": {
+   "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXVhVGphb205bkQzSlJfQWlJRDd4NTNQandPb1R3dC1pT2xaVVZBZ3BVNVJFTzZMSlZ4MFpEaF9ZcnBLeTNnVUw4Ull0ajJaaVUzNlRlMlBQeUU0NW1ITE9IQXp6UG1oajFWZFhvWkdfYzd1S2pNR0ZPYnpJWnprb3lqeFJKSEJ4aExTSlVOYVB0LV9sMUUxVW16dlk?oc=5",
+   "summary": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. Yahoo Finance",
+   "published": 1796154421,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "214932dbd8e81126",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8905b0583ab9e76": {
+   "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmoyUDIzU05pWGZSM2RNZTdxNFhCWXllX3c1WXhodkRFYnlPS1dqZGRhaVlJVWpkWEFObFczN29sdzk3X015RXFUTDFUNm9JX0xzUzZxb0R0NE9uU0oyZFF4MDdUa21Yc2R2dngzU2ZJZ29KRktpMGpSTGtDNmMtckVVcW1RaEpoWWZITzdXZ0VxUFFBa08tQTlnYTBOaE5DOEVYTU5iY1FzcG92V2VRUXlUMnlLbGNBSWc?oc=5",
+   "summary": "What Bitcoin Did the Month After Each of Its 5 Worst Months 24/7 Wall St.",
+   "published": 1796155980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "d8905b0583ab9e76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08d29d1fefa72799": {
+   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGxGcUk5b2xSOXAtTGY2WEZSbklQRFNSdXZncjBybXpjU3V1V1VLZzhuWWVyT0RWNlZSNUNnMGx3MVJEaGxYQUszTkpXTF9nTkpEVk1uc29EN1dRSWlUX3JxOEJ2MUw5OW4tT3BRYzM0R3VHZlRUN2FpTjV3S2RNS0tjb1I0Z1RPSmp6R2ljc0RPVmFOVXZkWGR5SXp0VXpwdmJPQnNhVW9SYXlsQmFhMUdNdzFEc3V4TER0YjdYakJsMTZHN3Jn?oc=5",
+   "summary": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? The Motley Fool",
+   "published": 1796155381,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "08d29d1fefa72799",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27431af777894b5c": {
+   "title": "NEAR Protocol vs Solana: Which Blockchain Delivers More for Developers? - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXVSdURDX0w5S09RLVoxVUhtSHVuMnBmN2QtWFcyV3g5bUYwZWJQRG9ETG1XYmhELTE5WGl6SHlINkxBcnlKdkY1RXJYMmN1REJFb25ZOU9QS3FSRUJuamk2b0EycldqYmRVZTFKdEpPMlNuNDNkUkgxajd6NzRxUjU5S0RYODh0WG5WZnZrUmllS0hYNVZz?oc=5",
+   "summary": "NEAR Protocol vs Solana: Which Blockchain Delivers More for Developers? OneBullEx",
+   "published": 1796126005,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "27431af777894b5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1e3c81f0619086c": {
+   "title": "Binance Coin (BNB) Outperforms Average Altcoin Market Despite Bitcoin Link - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yWmR2c09Wb19oa0JFd1RHZlAwcVNhY1pqVmJBLUFPLUFVQ2FfNnJnN3hKV29xX09ubHczZUdDZzJIN0NTdDRsSGQxSU5LS0JXYjFBeWJGaDNmdw?oc=5",
+   "summary": "Binance Coin (BNB) Outperforms Average Altcoin Market Despite Bitcoin Link www.tokenpost.com",
+   "published": 1796155518,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "f1e3c81f0619086c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a10613f9bb176eaa": {
+   "title": "Dogecoin: Nearly 800 million dollars on futures contracts, the market wakes up - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVKcUhJVGZLYXFTY2d6a0J2ZlNwejZObFJkT0h4LVAybThiYUpuRDVMN2R1NE1rQTgzQ2NQamhTVjcxb0gwMkU3MENSY0UtZDJJRWJpQkd0YlpSZzduMXhtb3JVZkxDLV9rZ3BITUh3bVA2NFpUTEhJNG82UlM2R25DbWZzYjcwM3VTb0J3eXZtQ25fV243UHFmdE4yYmZrdXc?oc=5",
+   "summary": "Dogecoin: Nearly 800 million dollars on futures contracts, the market wakes up Cointribune",
+   "published": 1796155834,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "a10613f9bb176eaa",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de5c5139860300bd": {
+   "title": "Avalanche ETFs Post Zero Net Flows for 11 Sessions - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmxPdGhuckpjdGFpQXBaOTh1Tlpmb0owX3pSYjJpeUxrM2FjaXJVTG9XVXZodnd1cGliUWxFWUoxRFM0RE90R28wQkczcERQOERzUFNXQnRlYk5BU2Zrc05yZ1FscnNyMXlPZ0RMcEdKVDUyMkc1MktJdlp5ZEkzUzVDVERSQVl2WkpGRnRB?oc=5",
+   "summary": "Avalanche ETFs Post Zero Net Flows for 11 Sessions Wisevoter",
+   "published": 1796155837,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "de5c5139860300bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b490a3c4783c8869": {
+   "title": "Convert 10 USD (United States Dollar) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zREVpa2FrMXNlYXNtb0E0SE9EbDB5eVY0aVdhYlNmOWN5T0VobWZJbVAzdkVPRHVxT0dYbmNHbGs0RUtwb2Y5aHpaODdGeklSak1kTzJhaUZoTTA?oc=5",
+   "summary": "Convert 10 USD (United States Dollar) to LTC (Litecoin) Bybit",
+   "published": 1796083200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796156461,
+   "id": "b490a3c4783c8869",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e9d033913a8c3d83": {
+   "title": "Russia Keeps Bitcoin Out of National Reserves as Crypto Trading Opens - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQQU9EVTV2TFNCLV9aVU9nZGxfUFdrN0NhR1lMSnpJSUpQOTNfMndhZEVDTE05WDNUc0V6ekdlS3JhcGozaFJqeDhFTjVWNEgxMnhqTHVqc3U2R0U?oc=5",
+   "summary": "Russia Keeps Bitcoin Out of National Reserves as Crypto Trading Opens www.tokenpost.com",
+   "published": 1796154548,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796156461,
+   "id": "e9d033913a8c3d83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bba60ed71ff5b2d": {
+   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkp6QW8taUhkY0JPaDFXeDBWYTE2cnVfR0Q5SEs1N29vYVFJMHJaVlNvbjFfcTJsQXRrMzVHNE12UkhyWG9TR1RhX1FZc1RUbmFqNFFCbEw2SWJtWk82ZGFwdTYwTDVKdmhNbDNZTGVNTnE1UUJGTlcyRmpoa3RySFBOQ0VDTFp4RUlkQUdiUGhucmpZVWtBelN5TGxTZ2VDUGZVVDdCTjdNY3c?oc=5",
+   "summary": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? The Motley Fool",
+   "published": 1796155802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796156461,
+   "id": "1bba60ed71ff5b2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "accc4bfda83495d9": {
+   "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXBQX3lFQ1A5WlpLZWhmUnpYVm9Wdmd4UUdCbzhpRThUdmFHeHV1LTRPdklQRHllUVJyMDE0THRLNHE3dDhqOHY1T0VlR0F3cFR2bWVXcERZSFd2NTFkRGRsVVNYV2d2aGNwR0FTTHdQNU5ZM1k0c2JsUk5lazJfeHMyaC0xcV9LLXZxend3NTktaC1KNmx3TlljN19QRVBGMzlTQVBUaG5XalFZR1o0TE5EV05odjBuWExpdjd1TW04d0wyRjZWTmE3NDhzaHFpU2laejdUQQ?oc=5",
+   "summary": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders. Yahoo Finance",
+   "published": 1796155200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796156461,
+   "id": "accc4bfda83495d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
