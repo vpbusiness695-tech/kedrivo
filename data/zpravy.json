@@ -8328,7 +8328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "36c2edc4d8fa9338": {
    "title": "DeFi Basics",
@@ -9911,7 +9911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "559190624740c991": {
    "title": "Nvidia vs. Broadcom: Which AI Chip Stock Is the Better Buy for 2027? - The Globe and Mail",
@@ -10325,7 +10325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99a8949aa48cfc7f": {
    "title": "Ethereum (ETH) Weekly Forecast: ETH Risks a 40% Drop If It Losses the 1.5K Support - FXEmpire",
@@ -35016,7 +35016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c15a560f24446a9a": {
    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
@@ -35035,7 +35035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "963e8eff93c39471": {
    "title": "Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure - Yahoo Finance",
@@ -39536,6 +39536,372 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "176500070f9fef30": {
+   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+   "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations.",
+   "published": 1796113507,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "176500070f9fef30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5e220fb3c5c85cb5": {
+   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
+   "link": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
+   "summary": "Halogen’s fund is due to list Dec. 2, with 100-unit lots on the exchange and 50,000-unit blocks for redemptions through the participating dealer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796113214,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "5e220fb3c5c85cb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5df151ebe028e7ef": {
+   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QVFtcDdpekV3NGhrTW1ySDdReHl2V1M1V1lYVnhFM3JDNkdvUzdxYWxGeDlZQ0F2S0JpZlg4bHJNRExodUhicjVNdnVHTF9XNDJMRWpQcUI?oc=5",
+   "summary": "Strategy’s MSCI index exit may weigh on bitcoin’s price Cryptonews.net",
+   "published": 1796113410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "5df151ebe028e7ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f924f5afef044421": {
+   "title": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQXpMYXB3SkhKTG85bWZWVFFVOThLeEx4ejN5MkFFYUNwcHh1WGJlUng2R25CUE1fNEh4aEZXYWpGblViUm16eHphWXFqeC00NmZHZWViQS10MWpFbFcwSzZ0cEwzd2QtY3VLdnFmVQ?oc=5",
+   "summary": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? BeInCrypto",
+   "published": 1796100592,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "f924f5afef044421",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8fb3ec414c68fef": {
+   "title": "El Salvador Buys 1 More Bitcoin, Bringing Holdings to 7,351 BTC - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoWVlNMUdvb0NlRVpxZEpTMlBTWXRZN0dBTHdyZUhTOWFjd0NwTDBIMjRkaEpwZERRdzVpY0wxei0xenlkMEV0dml6QnlnNmJuZW9hYQ?oc=5",
+   "summary": "El Salvador Buys 1 More Bitcoin, Bringing Holdings to 7,351 BTC bloomingbit",
+   "published": 1796113061,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "c8fb3ec414c68fef",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "09c4f3a962870473": {
+   "title": "Claude’s Cryptography Research Published, What Did Experts Say About Bitcoin and Ethereum? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10bG85QmJhbXV4aEs3Q0Z2b1pzZFlaSzYxNGtJMFp5ZzFYQVh0YnhzNXNJSURLT3NmZDBjZW5vWHAtbWVCNTByNUZoLUFQcDBQLVZCVzVlaFB3TFk1?oc=5",
+   "summary": "Claude’s Cryptography Research Published, What Did Experts Say About Bitcoin and Ethereum? Cryptonews.net",
+   "published": 1796113409,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "09c4f3a962870473",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1858fa5eaa886a99": {
+   "title": "Ethereum price prediction: Death cross deepens fears of selloff toward $1,400 - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2hCN2wtRVZPcWhNWjBlZXY4dF9UQThzZWVrS3EzOXdfQTdIOGpjbWRkaFlDbUJjY2pPWTlvRlhLa1BoWVZPRmE0N0I4SDhuTnFaWmFhbVUzUE9RVmN3dGFpS1FSaV9Wb0pjUzJRWFlpSHp4ZVI4YUh2TjJBNDlxd2llbnhPejg5bHRDX3VlZXo0djg?oc=5",
+   "summary": "Ethereum price prediction: Death cross deepens fears of selloff toward $1,400 Traders Union",
+   "published": 1796112836,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "1858fa5eaa886a99",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39ac4d2facb8e62e": {
+   "title": "Global Exchanges Keep 93% of Bitcoin in Cold Wallets — Upbit Alone Holds 40% in Hot Wallets, the Biggest Risk - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRXlTRUpzUGlMV1lteEJmdEUtWFhqcllEVUxLZW1rRS1XQy1jSFQ5NFJ0ZXFXYkRuc05UWUUzdFdhNGs5RkNCUGxmX005SmFDTlV5SkdaRlVHcTJtdHNVVmgyeGd4QXJpTnJhTVdHbk9HTUtKM3c?oc=5",
+   "summary": "Global Exchanges Keep 93% of Bitcoin in Cold Wallets — Upbit Alone Holds 40% in Hot Wallets, the Biggest Risk BigGo Finance",
+   "published": 1796091900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "39ac4d2facb8e62e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fd6937333d1c827": {
+   "title": "Solana price prediction: $1.8bn in stablecoins gone - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzR3VXFDdHhYcl80eE9SSUhUNWpTRzJzR05oWkNHUTUxUWVqN1dYbnRzWGZMYVctRGFpald2Q1FrYkJITUlJajNKRUVXQ0pyb24tdDJCUzhqa29aMVBzNHJHZVhPdE5IbDNrckRtRzBmNnVuM0ZrQWNxUWpqNjlFb3AxbnRRcEUtMnBIVExpbGk0WjQ?oc=5",
+   "summary": "Solana price prediction: $1.8bn in stablecoins gone CryptoTicker.io",
+   "published": 1796081208,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "9fd6937333d1c827",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd202531e6c126e5": {
+   "title": "Circle Mints $1.5B in USDC on Solana as 2026 Total Reaches $110.51B - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFI2UEw0Nl9CMzhXNllPQjJnenJlNU51eWNvNHk0YUFvSS1YVTV1NzNUS1cxODc3Ry0wZ1JZTGc5NF9sNVhqM1JiX0lGQ2doMTlBTl9mUC03c3VlWHQ0QzhNaEFIa2UyZDFadUs2UzY5c25ndlo2RjlxSHVhQlo2c3VHdGt4YmhGa1F2OHhjOVphT3BXajE5UE00MDNqRGk1MHpfMjgzbw?oc=5",
+   "summary": "Circle Mints $1.5B in USDC on Solana as 2026 Total Reaches $110.51B The Crypto Times",
+   "published": 1796070004,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "dd202531e6c126e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfdaea4d0601cb9f": {
+   "title": "Solana rose 1.5% to $73.07 but stayed below key moving averages as derivatives data showed heavier selling. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GclRrdHRPdTJkVUozOUEwenNla0RaeXVYazhJaUx0a0RNc2wtT2FMOVZ4MWlfMGpuNEZYS2wyTmpidkRFQTIwY2dXZjBuU1dyRDB4ZFc5N01vWVBQSVNWTmlnc2pYNjg3OVVtZF9xT2N6YlJuRGdEMXFR?oc=5",
+   "summary": "Solana rose 1.5% to $73.07 but stayed below key moving averages as derivatives data showed heavier selling. Pluang",
+   "published": 1796113401,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "dfdaea4d0601cb9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb33cc996cb33467": {
+   "title": "Solana Price Prediction as DeFi Development Adds Another 4,308 SOL - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOEdlUHljMnpvUGFNbFFHUjhEN0FzYUo0aExaNkJqNjB6VEdFaWFVb292Y1k0dlNfQ0ljNW5MSlk5dHQ4V2ZlU1NaNUxmQXlGdXpEdnZETkM4SlpfREY3TGhoOFBhSTFoNGhxVlQ5QUpLWWJpdmUtRVZ1WUppb3ZqSWJIRGV5UThleG1JV09FNGVNRDNSSEllc0NVUlI2Rm81LVlOZzRrWFUwcmtMOFHSAbMBQVVfeXFMUDFMUWZTVnI2WW9TZmJ3MnpFdHBTY3Z4WFk4dDFseHlDd0NmR1phZ3dKRl9QeXRvcXBXazFzT0dKbkU4UzdCTzVHSVdZbFR0ZE9kMHQxR1hBMWo0bFI5cC1IOGhnRnlNOXlqVUU3SHlLaWxEeEcxZFF3c3Q2emxzQm1SV2FabVZOVGRKTTJWRFhVRTRzUTlaRU84Uk55eUtkTUNiNDhxZ1ZiTUdOUEdTY3VhUVE?oc=5",
+   "summary": "Solana Price Prediction as DeFi Development Adds Another 4,308 SOL The Coin Republic",
+   "published": 1796080229,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "eb33cc996cb33467",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae7eec962ddf39ab": {
+   "title": "Binance’s Major Expansion: Over 1,000 Stocks and ETFs Set to Launch Tomorrow - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzM0xXU1RtTE0zUkZWQkZIQ2Fqa0M2VkxoQXhJQ09tT0gxX3dONmNSMmJiVlpLM3NXMXkweEVyaHA4elh2NXRmdXh5eWp6S3hpMFdzRVJOY1lSbGEydzF2TjVPOG5IMEF6ems1ZA?oc=5",
+   "summary": "Binance’s Major Expansion: Over 1,000 Stocks and ETFs Set to Launch Tomorrow Kriptofoni",
+   "published": 1796040240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "ae7eec962ddf39ab",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "907b1ec82444b6e2": {
+   "title": "Top Tokenized Stock Issuers Compared - Coingecko",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoRHFXWnFsbnlZV0tEdHJoNi1kOThKUjMxdVFNbEtYSXRleWtCbFcwTC1ob1J4UzlEY0ZKWURpQ3JDRGx4M2hYQnlGM1VRNHhPRzFNeVpVVlEwTERQUFZvbHVWN3JPanNYZEEwbUllRkJKUDhSa2hz?oc=5",
+   "summary": "Top Tokenized Stock Issuers Compared Coingecko",
+   "published": 1796113249,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "907b1ec82444b6e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "119031cbbd9f90d1": {
+   "title": "Lido 2027 Budget Update: Foundations Seek $34.9M Baseline - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWpsWm9uYlR5X3k0QTYtclhMMTlpMkktc3JvekpHbWMyVXFPSjUwWUhDZ1BrN3ZwemRCY2MtYlp4N0Z2dXNFX3pscEhpSWoyNF8tS1hYNlNjRlJWbHZFdER6LVUtMjhHN202THFMSGJHbkxKUGJpOHVkM0NWYzd0NzlJX3YybVhaQktueWN3?oc=5",
+   "summary": "Lido 2027 Budget Update: Foundations Seek $34.9M Baseline CoinGabbar",
+   "published": 1796112600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "119031cbbd9f90d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c1c37c5ea87e0e2": {
+   "title": "Pi Network News: ETP Crashes PI Price, But OpenPay Remain Positive - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmxiVzZob3lFRk5pdDhLdFRUQWZLc2RsTGJNTElmamNqT2VuemxJQmctUkZYaTVBMmtxVm5nY2lKcHczZEhVM0tidHJQVlBQTE9JSFhXQ3lEQXdpQzVpTXQtbFBMcFJ2cTVFTGtTV2ppNkx6TWNDbF9SV2k3cjg4NmNyeHR5SXI4TjFJ?oc=5",
+   "summary": "Pi Network News: ETP Crashes PI Price, But OpenPay Remain Positive CoinGabbar",
+   "published": 1796112900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "0c1c37c5ea87e0e2",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a81e5c051afd4778": {
+   "title": "Chainlink Reserve added 452,134 LINK in Novembe... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS04tSGZBeFA2V2dhVnM1ajQweW8xVlM2M1diNDc5SmFEMFhSYnVxOUc3T2RqLVVIaHFySktVMFFYN0Y1MHE3ZnlHY2x1MGFPNjJ2bUdFZmFSaFlRbzUtckx2ZDVtdnJXNGRCenhNOGlyRE05QS1MM3A5cHNhZmoxaE9Tb3pwSnllekVJ?oc=5",
+   "summary": "Chainlink Reserve added 452,134 LINK in Novembe... Pluang",
+   "published": 1796113774,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "a81e5c051afd4778",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "798d287a6544d2fd": {
+   "title": "Chainlink added 452,134 LINK to its reserve in ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcEhwQndsZzhQdS1DLUQ2QUY0VlJzZXIxTjNhLUdlMXVBS0F5di1vUjVFbEI4RkYxcG02MFpPYXVMLWNYRExOVm5fNWpSNVRFMzNqX2NxaHZ0dXM2TEtmU1J3OUFEVnZ1YlNKNXJjdjJ0Um5KQVpvOTVDalJCdGFpWjN1YnVmSlRTQmc?oc=5",
+   "summary": "Chainlink added 452,134 LINK to its reserve in ... Pluang",
+   "published": 1796113775,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796113878,
+   "id": "798d287a6544d2fd",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bfc7828ba5831ec0": {
+   "title": "CFTC Retail Crypto Leverage Plan Tests Offshore Venues - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QY1NWQllVNi1KVFJDdmpyQV9wSURSTjFvbEpKQ2FTdWNvajVUQWdtWWtCQ2JqME5tVjNCdS1lOEEwcS1LeV9OV1JXdWN2YVBSYUtab19kMGRIUndpU1NDbWtjLTRLT2plb1dpdFFVV1FSc3VVZlhtemtwZ0lXY3c?oc=5",
+   "summary": "CFTC Retail Crypto Leverage Plan Tests Offshore Venues FinanceFeeds",
+   "published": 1796113770,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796113878,
+   "id": "bfc7828ba5831ec0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
