@@ -30227,7 +30227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2c8f43a79c974668": {
    "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
@@ -32330,7 +32330,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7533b5df8addc46c": {
    "title": "Blackberry Tokenized bStocks Price (BBB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -33380,7 +33380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "267d59c9e86d410b": {
    "title": "XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing",
@@ -34291,6 +34291,286 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "91e3f32671eb322a": {
+   "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenhFclB4VkZuazV0Nm9YYUhWTWFoU21WcXVScEE1ek1DNUVZeXhjNjJyU1M0OFBCQm5QNE94UGNGSnpXNzY1VmtnbzdTbmJHTGpiNzBUeGV0NVNXSl9rTEMtNDFJLTNfdzVPTjg4eFBFUzIxYWU5S0FPc1Y5b19fZXdJOEFOVlhoOGlueWJOUTQ1QlJQOFBaRUdJZ0pUZzFaNDhQa2lua3JjUThSam5sM2dFQnNqQmVmb0xYdVcwc1dHZw?oc=5",
+   "summary": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours TradingView",
+   "published": 1796094540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "91e3f32671eb322a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f5a429eb00fc1df": {
+   "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTJENzJhdE1xVlhMaThtekc4akV5NjA5TWxxdEx0NnFvcGxCMm9ZWWlCM19xRE9US3g0OVptQlhzNnpRb3pITlVqWTNRQkRWVUV2Y1o2ZTV0RFhtVkd4NEdSVTVUaDNYVEcyNVhhclpUTUNqaENmSWc5Tk1MQnNRZ1piaWZlWnBsMk1PMk9SX1hlUEJCaVpaQWVpUDRralJrbkF0XzlTdktBdnVNOTdEWEVPRFE2TjhnVHo1OXd1cmgyUQ?oc=5",
+   "summary": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows TradingView",
+   "published": 1796093640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "9f5a429eb00fc1df",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d232aa57d3dcc143": {
+   "title": "Bitcoin’s Quantum-Safe Upgrade Faces New Questions After Anthropic’s Lattice Cryptography Research - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNkk5MVBhOTVzcW9FeWk0UHY3dzd0djloMFFvMjFZV0p1N29ObEM4c3hzSkNvbzBLUUtZZFZNZnJfUUZPbnNqTmpIZmxhS1FOWjJ1YmJuUWdMc1pDVy1fRFR2U2p0QWJ2UHZXM0xWSHJYT1llUVNudHJ1endLYlRyMWJaeHlsNjRkWWFmS29XZG1aV0pfSFpadjU4VjBKMEI3dG5FaTRyTmJGZzVQUC1EcVJqWk9KczJFY0ZCLUg1WV9KNFhyeEM1azdaM1pmeXVXVHNiUFBSUzB6VEdyYTNjcXJqLXNVbmhwS2NhckF4RXI?oc=5",
+   "summary": "Bitcoin’s Quantum-Safe Upgrade Faces New Questions After Anthropic’s Lattice Cryptography Research TradingView",
+   "published": 1796094900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "d232aa57d3dcc143",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4db22b56e16d4518": {
+   "title": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1vazh1cnh1a3Zwd3JHRndjM1Y2Q2RzVUtFVFdtTV9OMWNSU2M1NGJvN0dRTWliRm1uazVoTGZpODJGUUtJVkFTczliVktZVHdwZWx5WkxxdzhUbjJ1YkpNYWlSOGotamRaWmFuVUI3OWtPakV2bTkxLWhYU28tVHpOYmlOei10dkJqeXJhdmNSVmZmQnpnUWZsRG1LeVRpTTZWeFBtNjhsaUh10gGyAUFVX3lxTE85VjJ2eUhoZjhkZUhjZWFHb1Y1QlZadUZYcUt5SmJFckw3TjlXRl85SnRLZldFYzBMOEZBdmxCSUx0VHZRT0N3NVAwZW5rMkp5aTB2WVdKUEM3OVRLejlTY1VscWtQQlI1dnplbjg1UmJaR2FJQnpWYTQzaHZNVDBhQ3ZjdDRuclZpRllmdExQT2V3WVB2UjJaTktDOUhZY0VqenRxaXpHbmMxMUpIZHBuYkE?oc=5",
+   "summary": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC Coinpedia",
+   "published": 1796096069,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "4db22b56e16d4518",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ff4c5e86a02d52d": {
+   "title": "Anthony Pompliano Says He Bought More Bitcoin Over the Weekend, Citing Negative Sentiment as a Market Signal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNExjZnAxTmNmbkt5RUJRenpvNGRTU1dqQ3ZQQlJzbUxsN25JUHh6VVZFMnpCNXlscW9nV0xZZ1lZZmNHX0hJQlBxZ1Q4WHdqYzlobEJoRkw0czEtUEJtWTZrVVVoVVp4LW1FeElRa1JyYkNSZU9vMk54NTRXck5pbml6eng2TFplNjBwUk1rQVEtZFhUMTRxbThBN2NWQ0tWUFVWdldRVW9ZX0xTQm5lckxOMDFBeldySEtUczdJVlhhT2NoZ2xLbHpUNU1iZlJyVHJnbnFzUC1KRWNOVlpjVkJUcmRKdkVhckVrLThyUExiVldvdnVLbUJrQVUtU2M?oc=5",
+   "summary": "Anthony Pompliano Says He Bought More Bitcoin Over the Weekend, Citing Negative Sentiment as a Market Signal TradingView",
+   "published": 1796091000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "4ff4c5e86a02d52d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2452df3b2786b11": {
+   "title": "Ethereum Foundation Researcher Urges Blockchains to Adopt Hash Signatures and Reduce Elliptic-Curve Reliance - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSXJ3eUVzS0hfQ3VnLWVsQWlCMzZsVTRZUHlSNnlTTzFyWXRxbU1qY0ZLMzFjb3pUSjNYWWZpdEJRdGtvU2lPVnhhTlQ4Y1RNN2p0X3hXXzJ4eV9UZFlKOExsQ010MjdneDJoUHdTWV91dkJ0U09STExQWmJKNVdBU0wtWFpEd3BjRXJUV3N5MkFPdDhpRWw2dXNQZXRtRHRZMmZvOVNGV1NvY2VhT0ZLMlI0UWNvZDF6bk9kaHJtcjc3b3pGUXdtN0FxNE8zSWNhWUl5RjhjVTA4WTZOYWE0N3U3aF93dGRCX0YxQU1FX2phNElsRzhQc0cyTGtGQUhu?oc=5",
+   "summary": "Ethereum Foundation Researcher Urges Blockchains to Adopt Hash Signatures and Reduce Elliptic-Curve Reliance TradingView",
+   "published": 1796088060,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "d2452df3b2786b11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f8506d3e6a043bd": {
+   "title": "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeE5QVDQ3YlE0dTh3Y3BpNV83TFBYVzRmOGJxcEhGdW1qQnpFN21BejMwU1VoYzFzTW04QlpxaVBtVkZ2RFo5eFVXRU43QTltbUNaME9DWjI3Mk9RZXpZX3lKeVZKTXBHdlh1M0pic0NaZXYtNjh1Um9XVy1sQ014dmxHdHo1UXpHM1BjT1cxX2RueVlxSl9Cd3ZuWDZNc21oT2xOQkdPcG9ScU5maXhKRUhFbVVmWXZna20yNXlJR1k1Ni1wQjJxVXJDRjJ1aWxkWjFNOHhTYVBhQTlFSmJjYlloaUZhNkRiZkE?oc=5",
+   "summary": "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure TradingView",
+   "published": 1796093820,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "8f8506d3e6a043bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "871e2a38a5b00901": {
+   "title": "Ethereum Foundation researcher suggests transitioning blockchain to hash-based signatures and reducing reliance on elliptic curves. - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkRDMElLSjhWdDNVOFNRMlJCbVBEYnFPZmVHVFQ3S2VUNjZKRUFvUlR2VHNjR1JSYXEydlZvSk96TUs1OVdpN0xJMG1OV1ExdzlDTDhZQzBZNDl6RW96UnRESVBqZjhEZGhlLWVsTnUwZE1BcmRXODhrQWVUUkxkY3ZRTVhsTklBdW9JMkl5X0dLem1Dd085STVsM0FkeHZMSnZBRkp4TU9rQm9kRVQ4TDAtdTBXQ0gzUm41WUtGSlQ5bDJST0wxUlRoUUlfcmRINmNpVWM4NFdJemxK?oc=5",
+   "summary": "Ethereum Foundation researcher suggests transitioning blockchain to hash-based signatures and reducing reliance on elliptic curves. KuCoin",
+   "published": 1796090231,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "871e2a38a5b00901",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3a0006e25b725a6": {
+   "title": "Ethereum Researcher: \"AI Could Undermine Cryptocurrency Security Systems as Early as Next Year\" - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS1NjenUzbjdwTVJzbUlCbGVLaXF4bDA1RG4taU5XMHUtRTlwcmNhcWRmbWZNNW4yQmtrdEpIV3NBVU5sZVdpRWRDRHhkV2d6NGxSQnVRQlJmMnJ4S3B3X25ibXh4NmJuNEdmOFg4WmVVd0dEMTJ3R0RGd19POWNhVkVWemJ2eThKT08tOVdleFBicnYyRnpkV1hFNzE5NmdHeVNLMVY4dVdnQzVjWkNSODFnNmZyVXgxUnVvbjNKUzhrTWd5VzV5WWdPekdzTzQ2WGt1aDRPeVZnb0Z5WmxUTktCLW0?oc=5",
+   "summary": "Ethereum Researcher: \"AI Could Undermine Cryptocurrency Security Systems as Early as Next Year\" WEEX",
+   "published": 1796092557,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "a3a0006e25b725a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8838bb2c0fed40b6": {
+   "title": "Astera Labs Tokenized bStocks Price (ALABB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ObzNYZEtSTWZPODZXelBmMlhyRUFNSXVvcGdzWDRNX1pNVTdDdGROb25ucHFfWXJRZ3RZdjg5M2Qxa1V2Y05VS3VPYlJjaTQyUG1Sc1NUVVcwMHlieDZKTm1vekRkalFVbW9uZGxTYw?oc=5",
+   "summary": "Astera Labs Tokenized bStocks Price (ALABB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796047535,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "8838bb2c0fed40b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b6ba3ce993e7b935": {
+   "title": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkNTX2s4d1lxTklKaVJDb0lfR2tnbVZHR2gxNllwQ2oyVV9uLVNxcVFXOWFuNzNkYk1kT0VUbko5cHpENGFOcktUMk5od1ZLTXhsVXJZUXNHaFpKM1RSMFFxME43M282N3BQbWUtaXRsRjYzNk1kY0lsWll6OWZNYVl1TFFvZi13eE9Tc3lBdGJlTzJjUFhjUlMwcU1kQ2JYY1h4dlhLNXNCQ3dUVUE?oc=5",
+   "summary": "UBS Upgrades Goldman Sachs Stock to Buy, Citing Stronger Growth Prospects CoinCodex",
+   "published": 1796052660,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796096463,
+   "id": "b6ba3ce993e7b935",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84e50ac14d49d1ee": {
+   "title": "Brazil’s Tighter Crypto Rules Coincide With Exchange Exits - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWmo1aDl6NWt5Sl9sdzQ3ektCWDhTUWNZZGstYTd6QzR6WXNKMFBDZ09GZXVkZEozemxLNlhXODVyOHRoZklOUWNsUS1icmJHRXQ1VFh1SGhCczA?oc=5",
+   "summary": "Brazil’s Tighter Crypto Rules Coincide With Exchange Exits www.tokenpost.com",
+   "published": 1796094780,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796096463,
+   "id": "84e50ac14d49d1ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31d7954e213ba186": {
+   "title": "South Korea Plans Revisions to Crypto Reporting Handbook - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxRU9nd3RsQjlzZ2JEaGVUb1ZNVHBMZlFvYVZNRFRUMi1RU1R1OE5raWVmTmV2b1VhNThQaGd2ZzYzY1M4UW9Pb2FjZXNidE5IQ012Zm5VTlRjd2s?oc=5",
+   "summary": "South Korea Plans Revisions to Crypto Reporting Handbook www.tokenpost.com",
+   "published": 1796095380,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796096463,
+   "id": "31d7954e213ba186",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5c17ec3b1b09d72": {
+   "title": "South Korea’s FIU Considers Tighter Rules for Unregistered Crypto Businesses - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qaUR0Q0xFVnNSREc0WTlfLUpLS2g0Y0RPSVBmMDlDTVJxdWYyN3ZzeGo0X0ItbXlwSEVOMVFyZzRMcHdSZlZHX2hRZnpGS2ZlekFMU1FKd1hKN1E?oc=5",
+   "summary": "South Korea’s FIU Considers Tighter Rules for Unregistered Crypto Businesses www.tokenpost.com",
+   "published": 1796095020,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796096463,
+   "id": "f5c17ec3b1b09d72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aee5b0cc1a6eb1b5": {
+   "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India - Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
+   "summary": "US Federal Reserve Rate Hike Raises FII Selling Risks India Multibagg AI",
+   "published": 1796094038,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796096463,
+   "id": "aee5b0cc1a6eb1b5",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
