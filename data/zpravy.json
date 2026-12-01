@@ -2532,27 +2532,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fed6fa3dfb184c9b": {
-   "title": "Which Top 10 Crypto Has Held Up Best Since Bitcoin Peaked? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGVoMzhZTkx1UTlkSW5NeTk3bjE4VDM0Um52eUdSN1NXaTRZWV9hZy1HVjBNZTFkazFoWV94SzlkVFJYUzIwb0Fnei00a3VId1dpOTJUa0NJNkNxaHFielBBVXh6WWRkMlljdGQtWFpzUU84UEt1UDhMaDZiS3NqdGtPcXpIWHE0NzAtdmRCU3g4OG10aE5lcVRvLTB2ejRwZ2NrZVdCd3ZQYTdYVno4alBHdzVmNWs?oc=5",
-   "summary": "Which Top 10 Crypto Has Held Up Best Since Bitcoin Peaked? 24/7 Wall St.",
-   "published": 1795984440,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "fed6fa3dfb184c9b",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ede698f07d663348": {
    "title": "Bitcoin Reclaims US$60,000 As Crypto Market Stages Cautious Recovery - BusinessToday Malaysia",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUN5QmpxMEJfV1dXTkhkZDBud3JIb0lBNFJxTV9ielpNTS1aaEJXbXBMbDNHVjJrTlFCX1JrNkc3SUpYQ3J4UGJkS014VDRlZVh3eDg1WTFPbEY2OEtxbHJGOHd1OFlYc1JzcFBtZ1ROZDlkSEkyWXMtUlE0anh2Uk40VlpPMHhGblRZQjg0Y0xNSUhKa2VydWRPc1VHODUyNGYwX21ESUtmcjVzeUdrZQ?oc=5",
@@ -3321,23 +3300,6 @@
    "words": [
     "rise"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56446232e2d2e81f": {
-   "title": "Nevis Weighs Proposed $1 Billion Tax-Free Crypto Zone - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aVEw4a0pFQjlpXzJvdVg3SUdrSV8wZDFDb2ZjRFFnd2RZWkxNdjRTZzNoQm4xTTk2VnM2bmZGdW5pYjBhWGJTdnBLSGI2ZjNCUzNZY0dUVFg5eFE?oc=5",
-   "summary": "Nevis Weighs Proposed $1 Billion Tax-Free Crypto Zone TOKENPOST",
-   "published": 1795984824,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "56446232e2d2e81f",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -17226,23 +17188,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "8de03eb422ca979b": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xVzZBNlBjUHJndUFsNW5qZmlVSkp4amZzMnpGM2F3cWF6ZDV3ZE1IaEFtcm5UZDBTT3lQdTJBSzVSNVUzSUc1MllKRDE0QnpjcmkzUnRGYVRCVlpwTDBfWjczUQ?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1795984380,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055869,
-   "id": "8de03eb422ca979b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "af5e7224a96878f3": {
    "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
    "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsQnEtWVR0ZGJEX3M1RjhXekNTVzdzOEJBdEZQd0thVUJ4UFA4VkJoekxYLWpNTldQY1E?oc=5",
@@ -26697,7 +26642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b3decba714ca7d8b": {
    "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
@@ -29409,7 +29354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "aba3a92fd7ad69d9": {
    "title": "XRP price prediction: RLUSD grows, the XRP Ledger barely - CryptoTicker.io",
@@ -34198,7 +34143,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5efba62419b0af25": {
    "title": "Take-Two Interactive Software, Inc Tokenized bStocks Price (TTWOB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36737,7 +36682,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "781a6493f6bc9e2c": {
    "title": "Cardano Price Forecast: MiCA tool and derivatives metrics lift sentiment as rebound holds - www.tmgm.com",
@@ -37399,7 +37344,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5329d494ed9f1ed4": {
    "title": "End of an Era for Binance-Delisted Altcoin as Contentos Shuts Down Two Platforms - Kriptofoni",
@@ -39851,7 +39796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "3bb519072a1228e3": {
    "title": "Top Trader2(@Square-Creator-add9f03540eb7)'s insights - Binance",
@@ -43585,7 +43530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48831,7 +48776,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a440415e13eac2d": {
    "title": "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet",
@@ -51056,7 +51001,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ebe6e5babc88adde": {
    "title": "Meteora and Pump.fun gain Solana tokenized-stoc... - Pluang",
@@ -54161,7 +54106,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ab37c2e8e570fc6a": {
    "title": "The retail crowd is on the wrong side of the Euro until the Fed stops hiking - FXStreet",
@@ -58028,7 +57973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ca8e5d80cafde496": {
    "title": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? - Yahoo Finance",
@@ -58925,6 +58870,305 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5647983348780ce7": {
+   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+   "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
+   "published": 1796156600,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "5647983348780ce7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5de6c585870effa8": {
+   "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+   "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+   "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
+   "published": 1796157163,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "5de6c585870effa8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cd61f237ca341dba": {
+   "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+   "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+   "summary": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
+   "published": 1796157363,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "cd61f237ca341dba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1011cf5457b9c0e": {
+   "title": "US job openings hit a 30-month high as hiring falls ahead of the Fed’s December decision",
+   "link": "https://cryptoslate.com/us-job-openings-hit-a-30-month-high-as-hiring-falls-ahead-of-the-feds-december-decision/",
+   "summary": "Finance and insurance accounted for most of October’s increase, while the U.S. hiring rate held at 3.4%. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796157029,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "c1011cf5457b9c0e",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07e4c39366f337a3": {
+   "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw",
+   "link": "https://thedefiant.io/news/security/litecoin-foundation-warns-of-electrum-ltc-wallet-flaw",
+   "summary": "The Foundation urged users to stop using outdated wallets and leave suspicious pending payments alone. The maintained fork lists 4.8.3.1 as its latest release.",
+   "published": 1796157612,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "07e4c39366f337a3",
+   "score": -0.197,
+   "words": [
+    "lists",
+    "warns"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0fc9cc514484cb6": {
+   "title": "Hut 8 Gets Option to Reclaim Sites in Up to $461M Deal",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/hut-8-gets-option-to-reclaim-sites-in-up-to-461m-deal",
+   "summary": "American Bitcoin keeps its machines and can hire other hosts, but only $25 million is unconditional. Its shares rose 42% in afternoon trading.",
+   "published": 1796157536,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "d0fc9cc514484cb6",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd1b0f593f470484": {
+   "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+   "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+   "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+   "published": 1796157480,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796157666,
+   "id": "fd1b0f593f470484",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f29a29043e9a1dd": {
+   "title": "Rip Cars launched Bricks on Solana, offering to... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOXhNR1lIZ0Y4VVdwYUhmU05ubXdod2ZoQV9JMFhfUFRWNkRmWjBKMDlmSkRJeVZqd0lSZTE2ZldXeUd2ZWJoSXBUdHVOZklVRUJEd3llZ00tOXFuYW41eGM3MW04dzlVWGdaZlJxZmxPTUFYdzJPQ3BObXYxYjJYY3NWZGVZSFZXVmdnQk9JUQ?oc=5",
+   "summary": "Rip Cars launched Bricks on Solana, offering to... Pluang",
+   "published": 1796152514,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "8f29a29043e9a1dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2f91842048b2f48": {
+   "title": "XRPL lending launch off as validators pull votes - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzl2ZEVRVUQ4LVQzUm5IQTRoLXFZVGFabUtWVUdZcW02cU9ONFJFQVo3a1VXalhEMlo0MjNIWGotdHdTVV83alAwR1pxWDFGMklOV19sTzJqV29CU0t4d0YycGVXOFNiSnpaTWhSakZ3M2o0YVRFQ0NyZktJTUNjUFZjbw?oc=5",
+   "summary": "XRPL lending launch off as validators pull votes Cryptonews",
+   "published": 1796157414,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "b2f91842048b2f48",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d531af0c4118d935": {
+   "title": "Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ZGJaU1Z1bE9vOHo3VTBiTjc3M1RxdVZlTkJuU2M0ZjhtN2VOaDN6ZG04UlRJblM4TnBoNkFIS3V4UE9jaGxQckpROUFEbjVqSXRtM3Iya0ZMUQ?oc=5",
+   "summary": "Dogecoin Rebounds as Futures Open Interest Jumps 4.27% www.tokenpost.com",
+   "published": 1796156076,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "d531af0c4118d935",
+   "score": 0.905,
+   "words": [
+    "jumps",
+    "rebounds"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce505a8d220eefcc": {
+   "title": "Pudgy Penguins Price Prediction: Is a Triangle Breakout Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblZMMFJVTGsxdVltTnJvcHJLUDh6dzc0OXF3aWRCT3VyUnZhcTlvR19HYWFCQk9EaXI1TWNFX2ZuZ0VYekZjTkVUZDhsLV9WeVM2N3dBc1NhazltOU5qMW9kSUNYNGc1a25aTjhyR3YwMVVIdXFaQm4zVzd3MTdqRjFRYTA?oc=5",
+   "summary": "Pudgy Penguins Price Prediction: Is a Triangle Breakout Next? CoinGabbar",
+   "published": 1796156771,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796157666,
+   "id": "ce505a8d220eefcc",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7f596d15cbd412f2": {
+   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnpFemJtcDNMOHZSYVBKU0pWaWRYalV6TXZVT2xTWV9OM1Y4OF85ZkpmaW1XUG90dkhCSHBhN3h0ejM0MkUzbWhPNko5WGdGTXJoTkxqYkZROGtqSklpdklVWV9ub3RYSG9fUHdCaV9zU2MyOTNUQ1pYWnU5MUdNMGR5cXBBdXBvMWxNTFVOSWNfLVFDMGFaX0ZxRTFLRVNBd05iSkVVVGlaaXo3MDUwYUdsS25tczdJQ1NQWHpxSGRGTC1qcGdnMTJSUklwSVRB?oc=5",
+   "summary": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? TradingView",
+   "published": 1796156600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796157666,
+   "id": "7f596d15cbd412f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e1960d042967fb0": {
+   "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmo2V0htRVM0c2FIdFA0Rm5IZm5HaUVjMV9teUhkOWtwRkVvWllRU1hndjd4Q1VqNGJzRzZQbVg3LXlhWW9udEM3VV9KYkpSamk5WXdoQzlCMHJIVkI3bGNYRlpzZGxONVJuX1RSSDg5QVY0TzNwd0xXTVVtR0ZCQmlYQWdNcW5XTVFZWWo3aFhIOTBETkR4ZWU4Wkg4dEs0UEhFZGVsZGMxYUQtdjhWTnA5SnVNRlkxQlltLUlCa3d3UnZfbHRLNEZB?oc=5",
+   "summary": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote The Block",
+   "published": 1796157120,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796157666,
+   "id": "9e1960d042967fb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bc29dd7302cc07e6": {
+   "title": "Fed’s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027 - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGR4U0JsRmE5d3diM01tSC1SdmFacERFaDdSS0t0eklCNnoyVTNPMkdfd3Rra3I2eE5hXzZXQW9kaXlVNk1KT2xNUnE1VnBDdlFwcy1xQXppbEtXZWFCanpBNHhVYTI2eVhPb3dPSk5IeTJUTWhWUDMzN3lUTXRpN3FmQmtxS3hDU19sSGlHMkJSUDJMYVRxdFc5VHlDVWZ3em9XemhJaEZrREhMVlpJbFJvV1hlelJQQ3c?oc=5",
+   "summary": "Fed’s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027 Investing.com",
+   "published": 1796156622,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796157666,
+   "id": "bc29dd7302cc07e6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3c0f6396ae614354": {
+   "title": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUkJvZGZOTUMyVnhhZmFvM011TFlXNnh3eUppUnhXM1pNb29qck5tOHBlSy02cVBMYXljYlJQS1lOVzRlVnRoZGlqZ3Vva3lkUFhlSl9pQkgtaDBmZmcyQUxvdW5jYXN6UE42Y2E4UkZVeVg3WHRueUZ3NEF4LVFJSm56TktjRjA1LWdEUllSNFZvTW5yVlFQQmtTZ1N5QldITHJsVDRzU3hpQnFrN1BZaXpPSXFKOThQZWlB?oc=5",
+   "summary": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days 24/7 Wall St.",
+   "published": 1796156220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796157666,
+   "id": "3c0f6396ae614354",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0bc391fce52d359": {
+   "title": "Federal Reserve: AI risks complicate rate hike outlook - BNY - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2pLNXN6VnBLSnlhWTR0RE5kTURsOXNSU3BienNBRGl3NkJzY2E5bUhMSDBuX1RWMEhLWTNBc2ZzUXpNR2NPTFVtaGN0czRiT0VIRjBKU21kY2JJWFFNUmNnXzZIb1d1SjBmSGx6QlgtcEM3UURoMGFrVGpwNENETmVnZ2k5NkNJSTcxRlkwQlk3YTA5ZGRCRmN2eG15V3JnMVE?oc=5",
+   "summary": "Federal Reserve: AI risks complicate rate hike outlook - BNY FXStreet",
+   "published": 1796134427,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796157666,
+   "id": "e0bc391fce52d359",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
