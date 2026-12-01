@@ -25984,7 +25984,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8574df5e885070b7": {
    "title": "Why Broadcom Stock Popped Today - Yahoo Finance",
@@ -27515,7 +27515,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "464fff1c160f943f": {
    "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
@@ -29473,7 +29473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b0de5bbe674a478c": {
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
@@ -31392,6 +31392,131 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "2f6784fecb412055": {
+   "title": "Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit",
+   "link": "https://thedefiant.io/frontier/ai/apple-seeks-to-expand-its-openai-trade-secrets-lawsuit",
+   "summary": "Apple alleges that OpenAI, io Products and two former Apple employees misappropriated at least 481 trade secrets in all. OpenAI consented to the filing without admitting any allegations.",
+   "published": 1796084617,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796085074,
+   "id": "2f6784fecb412055",
+   "score": -0.635,
+   "words": [
+    "lawsuit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1e723790b597da73": {
+   "title": "Malaysia Clears the Halogen Shariah Bitcoin ETF to List on Bursa Malaysia on December 2, Opening a Spot Bitcoin Fund to Islamic-Finance Capital - HedgeCo.Net",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQ0RNTF9XdWxUclNuVTB2NVEyOXlGNUJSbkMxNzctUE9qOUJ1WEZ5Mk1SWWxSUVR3VXFISk85YkZqUC1Qb2hGM2I4ejlYdFFfUDctZU1uZjJTNUkyYmtReDNjaC14RFd6SDI5aVIyX3MyV2tPTHdDVlZyY1lWRkZfRnRZQlFGaGF4aHhJckl3NWpkTE9QYjBKc0F1TVRBdEpvY1lnOFAzMUFDdlVEOVM5QVUzdXMxSm5xWXFuWVphVFVQcVZiWFNFNlZteHNacC1EX2NhYXF6azRTN2tpSmJseVA5Q3JLcUE1RzJITUR5TEpCU0lPVW9WekZnZ2JobkpjMGdvY3Z3bWVybEFs?oc=5",
+   "summary": "Malaysia Clears the Halogen Shariah Bitcoin ETF to List on Bursa Malaysia on December 2, Opening a Spot Bitcoin Fund to Islamic-Finance Capital HedgeCo.Net",
+   "published": 1796075100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796085074,
+   "id": "1e723790b597da73",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1d75a2e60ba60db": {
+   "title": "December sees major Solana token unlocks, led b... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaGF1Q1FydTFyd19vbnA2ekdsanhlS1RpMjdfNjNhdWZmWnY0QnBKMk9ydkNrQ0pzX2RfR2RZSUt0a1FKR1pBVkhvc0xvMWozXzhpUkRfY0VoQzJrVDNqVjFSbDhjZ2Y4bmI5SlMzdWhiei1hcUMxaGJiTHF4UzRyUnpTTVRMVnBETFF1QVZoTVp4NzA?oc=5",
+   "summary": "December sees major Solana token unlocks, led b... Pluang",
+   "published": 1796069708,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796085074,
+   "id": "d1d75a2e60ba60db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b01140c79bc3dfa9": {
+   "title": "Polymarket, Kalshi Volumes Hit $150B as Regulators Scrutinize Prediction Market ETFs - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdm1uN1BKYlpuVjhHbW1CUDR0d3VRellDWmxxNjZleFhpWFBFbDFDSDAzR2s0cFdoUUJndHBmTXBxd3NOLWdrNkhyMlkyQTZ3RHVOck9kX18zMTNLT2dYcjFXNkhkY1VTMzBxMms0dHAyZEpOOWY2YW9zUE95STZpbVpkOFlNb1pFdVU5cWR4bFRFQ2x4M1pXY2VXa3B5Z1pqX3FPTFdBcnFjYkRDWTU5N0ZVc1pjcnl5blE?oc=5",
+   "summary": "Polymarket, Kalshi Volumes Hit $150B as Regulators Scrutinize Prediction Market ETFs CoinMarketCap",
+   "published": 1796028292,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796085074,
+   "id": "b01140c79bc3dfa9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1955064a140f027": {
+   "title": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdU4tTXFrMEllYzNtZ2hvenJOZjd2elV6cDBqdTBhc05tTjcyUEJjX28wMU0tYmtMVVFBSEx1TlRmb0ZJeFN2NHA1OGFvY2YxbzAwNXNJOXZjaGUzc2E0R2czZHg2NzU4RjBqYlBNc1psUi1hVmpabjRiT0xiQzhaS1ZpMi1LUUlxYVFLajBVQWFpajNrcTVhNVBsZEFZOGVkVTd0XzZROUE2LThNUU1DNGk2WjdtYkhLY3FUQ1ZPT0RUWnRNZVF4TFpjM3M2cHRmX1d0WF9BVGNzWjAx?oc=5",
+   "summary": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. The Motley Fool",
+   "published": 1796083500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796085074,
+   "id": "e1955064a140f027",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "330a19e71e499c6e": {
+   "title": "Stocks end rough November on a positive note - Virginia Business",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWo5dkduXzlXNUJTRzZ1MTVmQ0oxVjhlUnFBS0V2cmpkUHlQN01xOTBVYXozcEdkS0lkampYUjRlNkxKSzIwaGpnSFByUzdLd3hGaVV3TjRaNzdFcjRVNkVOb093Y2drc2FJVmUxN0JrVE85Zkx4Ri1waFVFbFZLeDJBOWVsQQ?oc=5",
+   "summary": "Stocks end rough November on a positive note Virginia Business",
+   "published": 1796081010,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796085074,
+   "id": "330a19e71e499c6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc1dee8584e2e8b8": {
+   "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSl8tMjJYNnppNktFamkxclhDcTQ2WFhhNVZpN1pXeVdPdFlBZW5TWVYweDZ6NktZVHhmUHhFYUlTX0FiMkNfcEZ2VnB5WlI0aFNzZjZDdmhOZ1pQWVE5cTRKWTV3clJiR3NwalJ1d3pBRGdqTWVBdU1KcjVXZzA2XzY3aXRPOHlzTGE4TVo4bkdhNXFZSm9SYUYzZ1JQeHZBbmtqV3I3ZGxNYWRTSzNZWjlfa2ctV2pSRVJBWXZmbXpmeUZhOXhONmFDMEZOWUVTT2JDa2sxVkRuUVMw?oc=5",
+   "summary": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? The Globe and Mail",
+   "published": 1796070091,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796085074,
+   "id": "fc1dee8584e2e8b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }

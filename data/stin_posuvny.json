@@ -2,65 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 2,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 6.46,
-   "sl": 6.545576202250986,
-   "sl_initial": 6.385576202250986,
-   "tp1": 6.571635696623521,
-   "tp2": 6.608847595498028,
-   "tp": 6.608847595498028,
-   "qty": 240.03754375036786,
-   "qty_open": 120.01877187518393,
-   "risk_usd": 20.02,
-   "notional": 1550.64,
-   "entry_ts": 1796076086,
-   "checked": 1796084460,
-   "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
-   "quality": 63,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.4,
-   "unrealized": 22.84,
-   "last_price": 6.552,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Avalanche targets institutional finance with to... - Pluang",
-   "fees": 1.169681,
-   "slippage": 0.467873,
-   "funding": -0.032994,
-   "funding_ts": 1796083200,
-   "trailing": true,
-   "atr": 0.049615865166009285,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 40.04,
-   "orig": "papir:7",
-   "tp1_ts": 1796079900,
-   "trail_best": 6.62
-  },
-  {
    "id": 4,
    "coin": "XRP",
    "direction": "long",
@@ -75,15 +16,15 @@
    "risk_usd": 9.91,
    "notional": 810.63,
    "entry_ts": 1796077259,
-   "checked": 1796084460,
+   "checked": 1796085074,
    "reason": "„XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar“; sentiment XRP +0,20 (45 zpráv za 24 h); trend: cena 0,9425 $ nad 50h průměrem 0,9348 $; RSI 14: 62",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.58,
-   "last_price": 0.9379,
+   "unrealized": -5.44,
+   "last_price": 0.9369,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -132,15 +73,15 @@
    "risk_usd": 40.38,
    "notional": 2918.15,
    "entry_ts": 1796084460,
-   "checked": 1796084460,
+   "checked": 1796085074,
    "reason": "„Cardano partners launch free open-source tool t... - Pluang“; sentiment ADA −0,04 (15 zpráv za 24 h); trend: cena 0,1470 $ nad 50h průměrem 0,1439 $; RSI 14: 65",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.04,
-   "last_price": 0.146976,
+   "unrealized": -13.48,
+   "last_price": 0.1464,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -297,6 +238,71 @@
    "gross_pnl": -8.83,
    "pnl": -10.01,
    "r": -1.0
+  },
+  {
+   "id": 2,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 6.46,
+   "sl": 6.545576202250986,
+   "sl_initial": 6.385576202250986,
+   "tp1": 6.571635696623521,
+   "tp2": 6.608847595498028,
+   "tp": 6.608847595498028,
+   "qty": 240.03754375036786,
+   "qty_open": 0.0,
+   "risk_usd": 20.02,
+   "notional": 1550.64,
+   "entry_ts": 1796076086,
+   "checked": 1796084460,
+   "reason": "„Avalanche targets institutional finance with to... - Pluang“; sentiment AVAX +0,36 (1 zpráv za 24 h); trend: cena 6,460 $ nad 50h průměrem 6,407 $; RSI 14: 57",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.4,
+   "unrealized": 0.0,
+   "last_price": 6.552,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche targets institutional finance with to... - Pluang",
+   "fees": 1.562477,
+   "slippage": 0.624991,
+   "funding": -0.032994,
+   "funding_ts": 1796083200,
+   "trailing": true,
+   "atr": 0.049615865166009285,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.04,
+   "orig": "papir:7",
+   "tp1_ts": 1796079900,
+   "trail_best": 6.62,
+   "exit": 6.545576202250986,
+   "exit_ts": 1796084580,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 23.67,
+   "pnl": 21.52,
+   "r": 1.07
   }
  ],
  "equity": [
@@ -318,14 +324,14 @@
   ],
   [
    1796082060,
-   1996.18
+   1982.56
   ]
  ],
  "next_id": 6,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796084460,
-  1996.18
+  1796085074,
+  1982.56
  ]
 }
