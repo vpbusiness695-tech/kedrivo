@@ -16278,7 +16278,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6a811123a27fc395": {
    "title": "RIV Coin Price (RIV/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -28349,7 +28349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d1709eabb68c6574": {
    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
@@ -28431,7 +28431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3cb36b130dbd99e4": {
    "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks - Yahoo Finance",
@@ -30904,7 +30904,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b6433d0790511f0c": {
    "title": "Crypto Market Cap Falls 3.90% to $2.04 Trillion as Bitcoin Drops 2.42% - www.tokenpost.com",
@@ -31081,7 +31081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "506898ef529f7915": {
    "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months - Benzinga",
@@ -33342,7 +33342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2af9967380ae3d76": {
    "title": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? - Daily Gate City",
@@ -33402,6 +33402,228 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "68b964319e47a88e": {
+   "title": "Polygon Sets Salvador Testnet Fork for POL Recovery",
+   "link": "https://thedefiant.io/news/blockchains/polygon-sets-salvador-testnet-fork-for-pol-recovery",
+   "summary": "Bor’s release notes target Dec. 10 for mainnet. The fork would let anyone trigger the return of native POL from five blocked addresses without choosing where it goes.",
+   "published": 1796092341,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "68b964319e47a88e",
+   "score": 0.38,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83dfb64fec2b2888": {
+   "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QbWJSLXEzOW45RUh0OUxBbWlDakFFSy1WWWhjYXJYampvUHMxbzZUVk5fMTFsVGN6SE9oS2ItYnpKZXMzVk5sQnNKMXlPejVWeC1WWUM2T2Jrb2NmVDVqN3Y2T21yQ21Pdkx5ak9CTXlERWdKYnpLU3NQOA?oc=5",
+   "summary": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan Bitcoin Magazine",
+   "published": 1796092431,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "83dfb64fec2b2888",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9aa992f52bd7efaf": {
+   "title": "Unidentified wallet withdrew 6,736 ETH worth $1... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1pkSlB5Qm55a1BnWUVpNXJYeEs1QVd6NHVvVE1QS1RLeTZodTlrZXFMamVBd3lNSXVnMTlQSnFGdWtNZmhtM2Q3QzdJbmlDangtUjdkM3liRV9hOG1CZGRsMU1PQjdMRUJHZFFGb1p1QWNXaG1NNHB5Uzk5bkZldnROZjNPamdiVjBV?oc=5",
+   "summary": "Unidentified wallet withdrew 6,736 ETH worth $1... Pluang",
+   "published": 1796091961,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "9aa992f52bd7efaf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf2cc8843eeca545": {
+   "title": "Bitcoin Defends $60,000 Level, But November Still Brings 22% Plunge and Record Spot ETF Outflows - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aldNbE9HdzRaNTVWcUJjX2c3VEk4UUtHeHFiaHp1QmZra1FWQTE3Y0RGT2xaRDl0Wl8tNEdFRVBRVWpkX3lVU2VNQm9ZUnBvVmxqbUJSNU0wX2hGMEtNMmZoLWVyNGh3QjVldEFJMmQ2STNYc3c?oc=5",
+   "summary": "Bitcoin Defends $60,000 Level, But November Still Brings 22% Plunge and Record Spot ETF Outflows BigGo Finance",
+   "published": 1796025900,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "bf2cc8843eeca545",
+   "score": -0.947,
+   "words": [
+    "outflows",
+    "plunge",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c9664db13b1572ea": {
+   "title": "Global X DRAM ETF Tokenized Stock (Reality) Price Today in Australia | rDRAM to AUD Live Price & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc3QybWYwaW9WMXFnMUc0eFRWT0M2U1hDVGFyX0Z4NjFsMjNFV0ZXUnpJUXhoclpPOEFjU20xQWl5UGw4cHMzeGtRZkUtanBBY3JHekdPVVJGQ2tQQ3k4VkNMMkxYbGVZSlV0TGFQRVM1OHg2SmdfeTBwa1B4UGhJT09ZYw?oc=5",
+   "summary": "Global X DRAM ETF Tokenized Stock (Reality) Price Today in Australia | rDRAM to AUD Live Price & Chart Binance",
+   "published": 1796035500,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "c9664db13b1572ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ecbc1c22e49e3825": {
+   "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUxrN25wQ01kOXBXN2pla1Q0ZklLSHhfSWNnLWd2c3BBV0F0MjVZdnA1Z0hWLXEyVy1uTnNpT3llREhRN1JOUkV1T0w1SS13N3lSWEZmeXVOX0ZlaEdDdl9RZnNCbjQwcWNIblc1R1BjTFIxTEgtREFvVFpuUUJLSmh1OWVhWEJvNEQw?oc=5",
+   "summary": "24 Hour Crypto Recap: Here’s What Happened in the Market Coin Edition",
+   "published": 1796023112,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796092858,
+   "id": "ecbc1c22e49e3825",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "981ef3ddf19c7d4b": {
+   "title": "Mexico’s New Crypto Rules Require 10-Year Transaction Record Retention - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nODJadVlKVFZNQnpzTV9hY21QdklqWGcyT2wtdmN3dmM3Q1pQMWhUVDAtS21sR3NqbENOelhVZXpOUjZSV1pIX2VfSHB1TVY1dV8wSUZwbzFlNWs?oc=5",
+   "summary": "Mexico’s New Crypto Rules Require 10-Year Transaction Record Retention www.tokenpost.com",
+   "published": 1796091780,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796092858,
+   "id": "981ef3ddf19c7d4b",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3398af2bb488d178": {
+   "title": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXhFZDN6T3g1VXc2VUJocFoweG5IemZ0ZXBBRzN4MHpSTUhPNjdLUkFDeDBEY1Jmbi12c05KRTJQN2ZZdU9pWGVPcGRzdENFZTVqeHhqd2FhOTBIWG1zM3dsbF9ZNk8zM05WYUhMU0pZVWhWQzdLbDE0VmV5SEx2TUJ2ZTZTUG9TYlUtREs1cGk4Wkc2dlE?oc=5",
+   "summary": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock Yahoo Finance",
+   "published": 1796090940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796092858,
+   "id": "3398af2bb488d178",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1795819e5e81e1a": {
+   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRfVjNaYXlOcWhfUEdCTnpHdHl2RU1WUzEwVnhPSzkwdk8xcmdkNGxWNmplWF9IcHZDOW1zUFFGVDZQUEYzZk1OdFNpMEdkR2hqWk9OZDFNcXNkLVNTYU5peVBidnhEYnBvUmpuMERVZ1V1MnpnbU9WcVRGbi1BcTd0aWJ0UG5ac2o1Wk1FM1lqbVZhZDEwaU1XOWk2bGxwQ01fSk1FVmJweVNpQ2o4eDhUUnN5YWN3eGRXVA?oc=5",
+   "summary": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. The Motley Fool",
+   "published": 1796091300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796092858,
+   "id": "a1795819e5e81e1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8b3f070f40c1b72": {
+   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - WTAQ",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOG5sZ1B3NXliSzJIYWlhcjhCWGo3cWhISHpVbGNUTEVjd2I3TF9KN0thQy1XUnhlMnloNktidnQ5R2pVZlVYVmdTRl9xQk9pUDJsVUtQVFp0X3A5a09LUVpDaFp4NzBwdlgyQnQyU2VtMzNTM1BWaFNTNDJhNTBlZ3h5bWVTeVJ0ZUwyRm03WTJkUQ?oc=5",
+   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus WTAQ",
+   "published": 1796092014,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796092858,
+   "id": "d8b3f070f40c1b72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59cada1d5d784fff": {
+   "title": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IX0d4TkVheUpQcFBFSWFzaHViSmFtMWlLeDNueE44bGhoZFVJMmNJQktsQms3a0k3c3FhWkZmZEh5R3kxOERVM3dmNF9wMUR6RXVRZ24yTXEwckVDQktkR2pzdGQxcVdPZDIyb2pwekNpdlRhaFE?oc=5",
+   "summary": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh BigGo Finance",
+   "published": 1796090700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796092858,
+   "id": "59cada1d5d784fff",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8823e748fcd31444": {
+   "title": "Silver falls 16 per cent as Fed rate fears weigh - The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJ0cUlVRkh2aVlwbG02VkRHR1FvUi1hVk9NYmVHN3RReEEtcDB4SWRqTUQwUlJpOUZoNlJpQ0xIcS1ETHUzREp2V0YyWUpmVVJmLVl2cTZ6bk5sZzJuemplWXFtVUF5Zzh5RzlOOVBtNTg4M3ZmZjVNVFRjXzZWVjBVMXNzZGp0OGpldFpaTlp3b0I4Q1hkMGtxRW52WXNyYThweNIBsgFBVV95cUxOVUxqSnE0OGVLMXA0dFVldlZBV3lBU0h1UVJSYldIR0lZc2xnSVk1bHI4REpnbk92NjlGdktYMFFoNmZSTkhjTjhjbDRaSmRDV0JwNXB2aUdTbHZZT2FRcUtZUnVwd1dZOTY0U1lnNGYydmlsSTIyS2J3b19pdWwzalQ0QXl1OFMxUkk5SHRERURMTkFGc19Ra1JZWXU2T1BObE94MDhHQ2xHdGgyaUwyZEl3?oc=5",
+   "summary": "Silver falls 16 per cent as Fed rate fears weigh The New Indian Express",
+   "published": 1796092082,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796092858,
+   "id": "8823e748fcd31444",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
