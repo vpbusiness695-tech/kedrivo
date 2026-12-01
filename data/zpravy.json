@@ -658,23 +658,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "28020e74c88a5d3e": {
-   "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
-   "link": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
-   "summary": "The 21-member group includes organizers of a private MIT workshop. Its website does not identify a break, and Coinbase says it sees no immediate, practical threat.",
-   "published": 1795992185,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "28020e74c88a5d3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -3972,25 +3955,6 @@
    "id": "2dc4e908bde94e5d",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1e71cf4d7022a4e1": {
-   "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmdja1NJSDl0RTh1Tlh6UnVkWGhEVWhoNDV1bHBBZmh0QUd3ZHpQS29TOGpHRnhIX2UtbjBGa1NLMmRFVVlaN1N6X2dMTHBnMktKejdGQks0enpDdlBQX3Y2bGl6U3BqckdQU1VlODJ2NExHLWRvNGFndjdZR0RFd19IOWNDcmtTZlR6UDB6anVTaS0taHBF?oc=5",
-   "summary": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead Yahoo Finance",
-   "published": 1795992295,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "1e71cf4d7022a4e1",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -39556,7 +39520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c74f33629ab695fc": {
    "title": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats - www.tmgm.com",
@@ -39893,7 +39857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c41db6b5722fed0b": {
    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -40579,7 +40543,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a62a66b0b240499e": {
    "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60651,7 +60615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "321ab79a2c4da6a4": {
    "title": "XRP to VND (XRP/VND) Today | 1 XRP to VND Live Rate & Calculator - Binance",
@@ -60670,7 +60634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5406ffd067f2f501": {
    "title": "SEC Charges Morgan Stanley with Swap Reporting Violations, No Penalty Imposed - Blockchain News",
@@ -60933,6 +60897,177 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "9be6a87f28af1bfa": {
+   "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeTJadXpnWmp6d2g0NVpXbGtmRzF2VGVhbWFPVThQZzJ2YXdzeWd5QkdENGxmMHctNEpQVWtOY0l6RllJcFZoQ19NUkJyRzlYMHVLTnJrNTZwVmxuQjlOVzQ0WlZjTWFJdWhLV2tibDJlYTZVQl9qS2pHellnSWZ4UXBVSUFqRXMtTWJZb21UOA?oc=5",
+   "summary": "USDC Treasury mints 250M USDC on Solana, boosting liquidity Crypto Briefing",
+   "published": 1796165269,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "9be6a87f28af1bfa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69a90354b115b7a1": {
+   "title": "Rip Cars launches LEGO mystery packs on Solana - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZOVpKeWxyU0ROVmtxRG9pc080alMzV0tQQUtMNVk0SVR5ZVpYQ3VhbHZXYjZVYTlWVVFVOG1UcmNjLWllOGVUQWlvZkUxYmhmQkZWeTZBRVNSbFlz?oc=5",
+   "summary": "Rip Cars launches LEGO mystery packs on Solana Cryptonews.net",
+   "published": 1796160174,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "69a90354b115b7a1",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8c94869b725e4ed": {
+   "title": "XRP Shows Opposite Weekly and Monthly Returns at $0.96 in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnb0E2ZkJRclJBc2RXcVhMSjdiWEx0TXhlTnFCS2hhTHZTWDJ0WTV3NmN1c0JYRnZGQnB0bUtkOXd2WnlaRnEwZ01xdG0zSzFFdHFlNVlBZjJfTVRIbHlGSnpleDM3TFRka0Y1THQ0Sm0?oc=5",
+   "summary": "XRP Shows Opposite Weekly and Monthly Returns at $0.96 in CMC Data CoinMarketCap",
+   "published": 1796155380,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "e8c94869b725e4ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b0f7f81378c38a2": {
+   "title": "Bitcoin to USD (BTC/USD) Today | 1 BTC to USD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zbDNidXBabUlFTnozN2xVbVJiT2xYcHFfRmk2ZHE5RkZDV21Jb1IyVlhWODVHMFplQzgzSElMaHR0Z3JoQXo5aUtXMTFIV2lmUEdmTlZ0YU1zbTg?oc=5",
+   "summary": "Bitcoin to USD (BTC/USD) Today | 1 BTC to USD Live Rate & Calculator Binance",
+   "published": 1796159696,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "1b0f7f81378c38a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "793362d6494dc725": {
+   "title": "Dogecoin Slides 23% in November: What's Going On? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ed3BvMnZpVW1oUndKeVREYnZtZGpEbl9rclJHeGlrcXFtUjhnV1NPSWFCWFZ4ZkJHTWd3c21TU25PakV0aXlBN1A3SktuaEFEQUh6UHZVZWRaS2s?oc=5",
+   "summary": "Dogecoin Slides 23% in November: What's Going On? Cryptonews.net",
+   "published": 1796079976,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "793362d6494dc725",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ed442cf097cd6de": {
+   "title": "Chainlink: KOL Eyes Daily 21-MA Break for Entry - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3hnWlhha2xlUnBoSHNpSS1mcV9BRGlfYTRuUDVfQnVFbnoyejhwV1BXc1VIOF9jX3pyVW9Wd0RHaGtzVTRGeE5LNF9nOHRLSlpvOGxBRUFPekFJWTJHNnczS1VodVdDdVZFNEdmMkVtQ1RSY1U4REk2U1Npa3lkZnZR?oc=5",
+   "summary": "Chainlink: KOL Eyes Daily 21-MA Break for Entry Blockchain News",
+   "published": 1796134500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796165457,
+   "id": "9ed442cf097cd6de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eff44cb49f920052": {
+   "title": "Russia Crypto Investments Reach 3.7 Trillion Rubles As XRP Payment Interest Resurfaces - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HQzVUakp2cWpLMkdYRTJRQ1lyV1p2Y2ZFVkExbUFYV0doTnd2TU9tbTlhMjViVy04WndWRDFiZjZLS2t6bXFkSmQ1TlpibUtCRGFkaWRTRmtJano4TUY5WFJLREswQk1IcWFBZWJGemc4ejgwcVhsaDBpazI?oc=5",
+   "summary": "Russia Crypto Investments Reach 3.7 Trillion Rubles As XRP Payment Interest Resurfaces TronWeekly",
+   "published": 1796141901,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796165457,
+   "id": "eff44cb49f920052",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "319ce8b655550261": {
+   "title": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2tFX2lUNU95NDVPVnFQdnhCZjNrbEJ5dnhTWHJraktrcEJqU3VIUHd4ZXJjd2YyMGVSQ2JBTWxlU2h5QVI5aVl0b2JBMmEzSG1pcXNOUndrRFBxRENsbldndmJkcHJPd0VyMDktTGRTVWZkdmZVa0k4dHAtYmx3NjBUeGNSZy1TYzY1V1pjcXRCbG1XakQ3Q2phaXFlVktHLXh3MlpMNjQ?oc=5",
+   "summary": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most Yahoo Finance",
+   "published": 1796162400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796165457,
+   "id": "319ce8b655550261",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f30804890854b401": {
+   "title": "Today's Mortgage Rates: December 1, 2026 - MONEY",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
+   "summary": "Today's Mortgage Rates: December 1, 2026 MONEY",
+   "published": 1796128020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796165457,
+   "id": "f30804890854b401",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
