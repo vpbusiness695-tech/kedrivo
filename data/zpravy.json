@@ -5630,45 +5630,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0b6159f15dc5e9b6": {
-   "title": "Binance wins in-principle approval for Bhutan Asia hub - Coinspeaker",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmZ6RUhIQ1hONWpvRGVDTjFkbUNRV013bTNjUTNLdjdJSnZUM01BaTY5NmRRcUM2U3VCWnMtdlp1WThGU3JOblhPM244N1lqektPMFBRcXJsVzFCekVwc1RRWS01MHdDY05DYjVYLU9TVWN2ZGx2MFZ6SHpmN3h5bmNibE7SAYQBQVVfeXFMTXZmekVISENYTjVqb0RlQ04xZG1DUVdNd20zY1EzS3Y3SUp2VDNNQWk2OTZkUXFDNlN1QlpzLXZadVk4RlNyTm5YTzNuODdZanpLTzBQUXFybFcxQnpFcHNUUVktNTB3Q2NOQ2I1WC1PU1VjdmRsdjBWekh6Zjd4eW5jYmxO?oc=5",
-   "summary": "Binance wins in-principle approval for Bhutan Asia hub Coinspeaker",
-   "published": 1795981578,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "0b6159f15dc5e9b6",
-   "score": 0.905,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ec73b21bc1f4a2db": {
-   "title": "Binance secures conditional approval to build regulated Asia hub in Bhutan - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11bnJDQjNDZjNISFBpeHdfUzJ5ZTFQeHlVNU5NaXlTTDhsTmFSOEhwUktORkJqcnZtNWxuS01Kb19KTTBldDIwdjc2U01MMzdpMHBCM0tuQzdiYTA?oc=5",
-   "summary": "Binance secures conditional approval to build regulated Asia hub in Bhutan Holder.io",
-   "published": 1795981566,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "ec73b21bc1f4a2db",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4182d66b8232b9a7": {
    "title": "Binance Bhutan Hub: Exchange Wins In-Principle Nod for Asia Base in Gelephu - theopenpress.in",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EcUw2NTYyZi0xSDN5aGJMN3VuU3dORmFJOExZVElwY09IeGxjenVhcU1STnhxdlZjSGpBejIyUW42MGZCOWl2dE03WlVnMlRUQ0FabmNTYXE3QkYtWHF4dWRvRldfLXJGblZReU91czlnLWNZdUV3bkRDTkI?oc=5",
@@ -27796,7 +27757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -30186,7 +30147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "7bcb527a5051bc96": {
    "title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
@@ -30876,7 +30837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e381b07e18720231": {
    "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -31109,7 +31070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "bf3ab41e3029deb7": {
    "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
@@ -31319,7 +31280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "bf9d52e97440d801": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -32116,7 +32077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -42237,7 +42198,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f04b7447dc487775": {
    "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
@@ -43591,7 +43552,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "3e39fc787728c9fb": {
    "title": "Nvidia Helps SpaceX Put AI Data Centers In Orbit - Barron's",
@@ -53951,7 +53912,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a9a10ebc2c44a428": {
    "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - The Motley Fool",
@@ -54089,7 +54050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "8498a42f6c580e8e": {
    "title": "Polymarket traders put a 34% chance on Solana f... - Pluang",
@@ -54613,7 +54574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "95bc95f461d8948d": {
    "title": "PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga",
@@ -54846,7 +54807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "732366fddc807d36": {
    "title": "Nvidia Stock Rises 3.2% as Trump Considers U.S. Government Stake - TradingView",
@@ -55251,7 +55212,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f05fe191c85db5c6": {
    "title": "Mortgage rates edge lower ahead of expected Fed rate hike - HousingWire",
@@ -55795,7 +55756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "28c5d6a9c6b60eb3": {
    "title": "Nvidia CEO denies giving secrets to suspected spy; Trump defends him - The Detroit News",
@@ -56036,7 +55997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "92d58792d4b54201": {
    "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - Yahoo Finance",
@@ -56180,7 +56141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e2c97c7eff6e99ef": {
    "title": "Dogecoin Futures Open Interest Climbs Toward $800 Million as Price Rebounds - BigGo Finance",
@@ -56671,7 +56632,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "438a9463db5eea26": {
    "title": "The Fed’s next meeting could end this selloff - Curzio Research",
@@ -56869,7 +56830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "64c0db6e8958f64a": {
    "title": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch - Coinpedia",
@@ -56985,7 +56946,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "98d4601c03b80200": {
    "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Globe and Mail",
@@ -57081,7 +57042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "21857972a12caa43": {
    "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries - Zacks Investment Research",
@@ -57493,7 +57454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0a632bd035b4a849": {
    "title": "GMX on Solana Leads All Venues in Open Interest - Howl.Link",
@@ -57940,7 +57901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "69f7cbc509d45d13": {
    "title": "TerraFirma Raises $290M to Scale Robotic Construction",
@@ -58141,6 +58102,194 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "a380479c3171d0f1": {
+   "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
+   "link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
+   "summary": "Bitcoin Magazine Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says Russian Finance Minister Anton Siluanov said crypto is too volatile for the country's gold and foreign currency reserves, calling it a lottery, on the same day bitcoin began trading on Moscow Exchange. This post Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says first appeared on Bitcoin",
+   "published": 1796154341,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "a380479c3171d0f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97bbe5dfb59a6660": {
+   "title": "OP Labs Proposes Linking OP Mainnet and Unichain - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnhOZEItMm91YXROdXpOTWZaaFlWUG4wUllRaDViZVRBc0JxWldBSVEzejFiMEJxUzlyRTFReW1hblp5NVhibGtCeDhCRDZzMVBnSklaVHNScnBQNkFRTHVpY0x4QWtMWHFNWWJMMUNnZXo4T2NwRFd4U3VQSHU0cjQ3bXZ4Rk1kU2pDeTdvTEI?oc=5",
+   "summary": "OP Labs Proposes Linking OP Mainnet and Unichain The Defiant",
+   "published": 1796154630,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "97bbe5dfb59a6660",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c48c1bf7c83d55db": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWUQwQmlMVC1RZkZZcWdyVkFockVyTnFHYm5KbGFmdzhWMUZpWGpORjJNRDYzSFFFbEpJZmdNcjA5N0lzNHNMNXktQlprbVd6ZnYzTHo0VTFkUGFEdDdycVI5YnhBdXdYcjMtT05Wc2pGNXVscDNHbVZSMXVobFdkVzhReUI4cFhTM1dDUU13OHlUZ0hUcWFCeXF2eWNsbE1ZclhKMzYwSk9zamI0REQzX0x1NmxNQnNJS090WXdUeWR2dGlpMFBrRS12UWphT1F3TjhORHRDV084SnhqeW9TbDBFaGdWZGRmTnhfbFNPRmMwSFEzNnR5Y1hGVEV5dmg1d29BTEMtZU1KSVFRcjc5b1VEcDRZOUhjV2FTbmExOUZQUQ?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1796147040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "c48c1bf7c83d55db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "cd58b9632d67a5a9": {
+   "title": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRWdfMnVoVUlSTWRpTm5LaUhYTjFMNTVBMGY1OTdTcGVzTFZ3RkhXUFhySi10OFZPU1R4ZGgtZkFuVE1OX1VJeW5rV1dEaUpqWVpZcE1QblhxQUxWYlViQzZhWTVPZ2lQQVduemI1MDlsTW9vd0FvRXFFRmxFMmNWUnVGaVVyUkl1RFEtTldRVjZMUFpYZkcyWVk3SG9yVTh6Y2oyYU5uNTRkYXZyNDRpV2RiZTAtUGEwdWxodUJqTENtN2QxdEdTdjhDLS0?oc=5",
+   "summary": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook FXEmpire",
+   "published": 1796154263,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "cd58b9632d67a5a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "141b9cd5868ee7cf": {
+   "title": "Remittix Presale: Is RTX Trading After the Countdown Extension? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemZGWUdJR1RIMV9JdnpxZnduUmU4U0lhZHZ6SzRObGVVa3hhV1dvTWIzT3ZPQTFmbkttcXZIYXhZSTBmVFJ0aVh1b1JtVDg4RWtCbTd2TE4yUGVzWXBmX1IyZ2szMzNuTXN5eDV2UDdRQ05Vam01MHY3bFp6elhfYTdTZG4weHhlUWtfLUhFdWs?oc=5",
+   "summary": "Remittix Presale: Is RTX Trading After the Countdown Extension? CoinGabbar",
+   "published": 1796120520,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "141b9cd5868ee7cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8450a2c9b6aaa3f0": {
+   "title": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDh5LWRZVGxaR1lXSE1SeDJhRFdmX3pQUWpZY0dIQ2lMbk1oUndjOWdDeDhYaTQtNkYzWFNfZ2lhUzlZQzJnaXhpREVWVVo3SmlNNll1NXR0S3Rwc2F4SUV5OXY1c3B5Y3h1UjlkSFNyQWxoUHk3VUZuZXVZU05ZRXJoaWUwWkhOcTlDZ1RxY25raUdoaTBnWDhLcDI5cWpUbDhvNGhlekdFc3RpN0FVby1CM1ZXTHNvQVlfVDUzLWY3ZGNwQUhz?oc=5",
+   "summary": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over 24/7 Wall St.",
+   "published": 1796154420,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "8450a2c9b6aaa3f0",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "515ffc31b2162013": {
+   "title": "Chainlink: KOL Flags Utility Growth as Extremely Bullish - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0JOQ3FBZlZ0TUpZUmxLb0E3dzNRdHpRdzcyTUZwX1l0Z3dVRnJCQVBOTXE5MlRvRUpOdXMtMnJYVmtpcGJUZTRGN05RMW1iVmZUMGhDYmlXRzUxeFJrbFR5UVdaNUNCTGxWUFZpTG5hMWpwY082VU16VDlFQXNMLUVQUFc4SVJrd1BSWU1hcw?oc=5",
+   "summary": "Chainlink: KOL Flags Utility Growth as Extremely Bullish Blockchain News",
+   "published": 1796124600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796154662,
+   "id": "515ffc31b2162013",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88e86016a4d54dea": {
+   "title": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? - Eastern Progress",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZUJlVGpTUl9QQlVUbnlhTmdDVERQcVdrb2lHTEExLVAtUmZqVS1PaHQ4T2hqaHdqdTNsVGpKbWFuYzZfNHpHV1dYeURfREhJQkJrSnhtUDNaM3BsSkRfLWo2aFY4N3R5cmpfX0ZqOThWSW9LMWhtb05rTE9Bd1VFcXItc1E0Q0NfMUxIeXg4SkJqYWZqanItNE5EYThpdzJDNmhERTdTUVdwcU5GVlpaNkhUVk1SaWNSWTE0YnVseUlrbTJ6eXBCVDR2V2hPeDgyOUNPeUprcw?oc=5",
+   "summary": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? Eastern Progress",
+   "published": 1796149202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796154662,
+   "id": "88e86016a4d54dea",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1c0f3a0bce988e82": {
+   "title": "NVIDIA Stock Prediction After NVIDIA Unveils Vera Rubin NVL72 With SpaceX - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pemVtX1ZXMnhBdncwSmk1anRBMExYSFdDX3h1ZnI4RXFWZHotVWtBVlJDcno2ejkwS2l5LWpGdnJ6d3c5LWJRMk4tc05VYXFHRl9YNG5HVEQ?oc=5",
+   "summary": "NVIDIA Stock Prediction After NVIDIA Unveils Vera Rubin NVL72 With SpaceX Cryptonews.net",
+   "published": 1796141293,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796154662,
+   "id": "1c0f3a0bce988e82",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "960bb592f6ee6400": {
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "published": 1796153092,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796154662,
+   "id": "960bb592f6ee6400",
+   "score": -0.716,
+   "words": [
+    "crackdown"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
