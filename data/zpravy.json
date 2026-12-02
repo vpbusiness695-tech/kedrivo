@@ -2913,23 +2913,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "57e0d8b7f32ed12f": {
-   "title": "Destiny Plans Approximately $1 Billion Special Economic Zone in Nevis - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYWhhZzJXVHpkRVNYQWNkeDVUQWx6TzFmVkVyUzlQWS1zVURFRnVtZ0lMUFFKUDFsSkY2RU1MWnpPdk83Z1lvVG5kZmVOWnpNZDQ3eW1vcGhOYVE?oc=5",
-   "summary": "Destiny Plans Approximately $1 Billion Special Economic Zone in Nevis TOKENPOST",
-   "published": 1796001840,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "57e0d8b7f32ed12f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a9072b3778cab196": {
    "title": "Kalshi Prediction Market Legal Status Faces US State Court Challenges - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeV9oVVY5Ul8tZ3VYWWdOOWxrMkJhSlNCMWhseGt3TUFyOXN1c1BBazg4S2tLMVl2b0NldjNHdWVpT2dMUEk0WTdNV0NXdXp1bmVhUHhFaElTNjhla1NSRlRJOFoxb0N5bmNWa2t2N3h3UUVUXzYxUGNlZFJrdzNfLXNB?oc=5",
@@ -3847,26 +3830,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "42609fe4b0960501": {
-   "title": "BOJ chief signals strong chance of December rate hike - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
-   "summary": "BOJ chief signals strong chance of December rate hike Reuters",
-   "published": 1796001960,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "42609fe4b0960501",
-   "score": -0.678,
-   "words": [
-    "rate hike",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "07ade5c0fb176e0f": {
@@ -12137,27 +12100,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6e571df695dc7c40": {
-   "title": "Solana (SOL) rises 2.01% in an hour, hitting $7... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUJQTUxrc090cHBXZGw2bDhmdnhaQTVVVnp4OHJYd0hyNHZTVmVJWjVrcWJXZWtaUjY2RGRBaTdkeVRPV3JrTzZWclVHUXpKSnJZT1FfalFSazlLell5N0hLNUZKOGgxeEgtMHRxbTlEZEFSanJUWWVVVEs2cERQazY2b0poSmJZOENTUUFPMkRFdS1iaGs5enZR?oc=5",
-   "summary": "Solana (SOL) rises 2.01% in an hour, hitting $7... Pluang",
-   "published": 1796001901,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "6e571df695dc7c40",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cbb27edb874d366d": {
    "title": "Solana (SOL) trades at $72 with mixed momentum amid light spot volume and heavier futures selling. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelJtYk15cV9YOHVubm96dk9BaVJFNTVVYnJPWFVmRHVuQ054YVVkRmZtTHh6QURZMlA0MFp1TGZYNmdLdHRUX1pxREd3VERIVkJzVk1SVTBGNW80R05Oa1o0UExyV0Y1N3dSLTE4R2RNV3NKY2VYUmE4c0tIWm43OFY4OE50aEZjWnFfdnZwaVpqNzFwS25KT3FnTE1mdUR6elE?oc=5",
@@ -12193,27 +12135,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0344ae73bcfb6b92": {
-   "title": "Solana holder's unrealized profit drops from $1... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjRRZmI1QXFiOE1sbERMZ2paZzV2aS1zSWxKT2IxcHhpRE9oYjJoNlZFMGItbENhQ2tGVmRfdEwzQmFmeDEwSnNLQVFBeXM0VWQyNG84aGNBZG5adW5PMS1yZHNZcUh1LUhsQWxsZ2FoMTRSYjg3ZWZTUld2eTMwc3haNl9lajMtWXJ0bjdyRFVyOVRQ?oc=5",
-   "summary": "Solana holder's unrealized profit drops from $1... Pluang",
-   "published": 1796001908,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0344ae73bcfb6b92",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8f1e00c9dc7dacb1": {
    "title": "ZetaChain migration: Coinbase halt and snapshot in December - CryptoTicker.io",
@@ -13134,40 +13055,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0f949695749475b9": {
-   "title": "Crypto.com - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByN1VDV1BxazNvSktfS3FsUW55OVdWdDBDelVDZUFtUGl3UlR6cHJodE41Ni1oaDVwWkR3WTVPODgtNUxiWjlYUVEySmZlY09pX3U0TGwwT0pKNVJNQUw3UUUwMS00UXc?oc=5",
-   "summary": "Crypto.com Blockworks",
-   "published": 1796001917,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0f949695749475b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796001900,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "843fac16a47e36b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "d755bc47abe2bb26": {
    "title": "Binance's emergency fund received $500M USDC be... - Pluang",
@@ -14424,25 +14311,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "280f367868faa9db": {
-   "title": "$ADA treasury voters stay tough 🗳️ Two new asks: 2,317,500 - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05RElGM1lkR011OTBIMjFaQUNmM193QkJvSU1TZGlpUlJFdzVDaXNLeWhZUEk0RmxJdk1FUUNDdkFjakI3OE92U3VIc2d6UURBRE1uUGVQazhDRFJKRXBjeTF0MlRWdWM2LXotS2xMM09NZw?oc=5",
-   "summary": "$ADA treasury voters stay tough 🗳️ Two new asks: 2,317,500 KuCoin",
-   "published": 1796001681,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "280f367868faa9db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bcf64d7ceb49e34b": {
    "title": "Did Ai Just Figure Out How To Hack Crypto!?! Elon Musk Reveals Inside Info!! SK IS THE BULL SIGNAL!! - Howl.Link",
@@ -18023,25 +17891,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "910573f027196a08": {
-   "title": "XRP price at Nov 29, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEtDRmhuUVdpWXZkYjFSc3VjOGRTc0tHZmd4WC1tcWxUenVqMnBCU0w4dzFuS3UzZWhQbkRIS2xxWGtWdURMUUFMYmhmaWtRMDZjSndYcHNhOUNqaHltSUx0d01JYlRNUk1USG1OcE9feXlIbE1lSWFGN2xfLU9uQUNwN2owalJUZ0pvd1E4RWkzZ3hId1BhT1V1dUVoZHJHLTVEN3BzWm42Q05keUE?oc=5",
-   "summary": "XRP price at Nov 29, 2026 at 9pm EST Crypto Prediction Market Robinhood",
-   "published": 1796001513,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796059250,
-   "id": "910573f027196a08",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
   },
   "e2f519a62d995496": {
    "title": "Charles Hoskinson Warns of the 'Mother of All Investigations' as ADA Sits Near $0.14 - CryptoDaily",
@@ -35340,7 +35189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "d9af218d2bc3e9bd": {
    "title": "Dollar wobbles near 20-month high before US labour data - 1470 & 100.3 WMBD",
@@ -35357,7 +35206,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "176500070f9fef30": {
    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
@@ -36046,7 +35895,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "34f93201c79c16fb": {
    "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum",
@@ -38346,7 +38195,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40672,7 +40521,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -51878,7 +51727,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -55585,7 +55434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -58485,7 +58334,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c23fdd7803aa0de1": {
    "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
@@ -60654,7 +60503,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -61403,7 +61252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "4dce05a9a74a32f7": {
    "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
@@ -61576,7 +61425,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5e353cb19790aa4a": {
    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -61594,6 +61443,59 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "492e1e3d15a1fcb0": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1796100161,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796175073,
+   "id": "492e1e3d15a1fcb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "c200d98c236f67ca": {
+   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
+   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796089800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796175073,
+   "id": "c200d98c236f67ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "351258d627933e5f": {
+   "title": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnJpRXRSczVMYm1ybHRMUXVZRGNoYzlVNGUxUTBfd19WdTcwMVZxb1VuX1hZUjdhSEFueWJtTTh0U1kyZUhwa2U0MWhTU2hFZFdHeFVwUWJtWTRZeURvU1dkdTRpYzB1R05ZSG5Mb0w1UFhBNnhrR0VXMF9ZdkdEVEF5RFJsUjNob2VZb1RnaU43NF81eVU5cV9vZ2pYQVk2MVZfcnV0dDJtTEF6LTRFaDltTUtfdDROZ1oxZTBkdGtneFRJNFgw?oc=5",
+   "summary": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause 24/7 Wall St.",
+   "published": 1796173762,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796175073,
+   "id": "351258d627933e5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
