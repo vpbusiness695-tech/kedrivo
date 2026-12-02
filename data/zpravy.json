@@ -22,23 +22,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "559f6e86deab4cdb": {
-   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-   "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-   "summary": "",
-   "published": 1796032786,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "559f6e86deab4cdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -76,25 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "d488600f3f742f89": {
-   "title": "French Senate advances 2027 budget with higher proposed crypto fines",
-   "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
-   "published": 1796032599,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "d488600f3f742f89",
-   "score": 0.149,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1134560857db5cb3": {
    "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
@@ -266,42 +230,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e03957c12c67a6f2": {
-   "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
-   "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
-   "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
-   "published": 1796032860,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "e03957c12c67a6f2",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bbfa26bc9b5bd69": {
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "summary": "",
-   "published": 1796032800,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "2bbfa26bc9b5bd69",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "55b5be59b1bd7114": {
    "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaV82OXJqTlVrc2EtOEJGMWZnN200cVdJR0JSeXhrbjRBLWs3eV9jZDI2UkNMa2RFZzV3U2w4WnJ2LTNCc1UwTWZIM3JFRk5lOVoxc21vXzkweUtmOFJsSUpUb3VKSHpkY1ptWURhREdvUFkxX18zdFZRdHlEa3JuUDRqRzBMQ0xWN0UydWJRR2xkWXVVMXZQMHAzRVNUdXhjU2Rsajg5STFiMjFCNnJ0OTBFYjc?oc=5",
@@ -320,25 +248,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4bf87238fc9ef8ff": {
-   "title": "MiCA and Bitcoin Payments: What European Merchants Need to Know - finchannel",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVc1WVJWbmpRb3pqd1lEcVBfaWEyc1IzYllSbjJ4cjZaQzFKVXFZQ1lkbThadTRDSTFmdldnV3cydVAyemdMZ3pWS1hEbXR5UGp4ZXY0MENDUXBSWUJPb1NldEdiV2VKeDRROTBqZXgzNG1oVGNkUUNMckwyQzZGdzNuUHlEaGVNal9IYnhEVVVQNHNWRDY3ajNtZ2VENURCZjhxSlR2QkgzaVNK?oc=5",
-   "summary": "MiCA and Bitcoin Payments: What European Merchants Need to Know finchannel",
-   "published": 1796032625,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "4bf87238fc9ef8ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0c3749ae8e029a22": {
    "title": "Worst November since 2018: Three things to know in Bitcoin this week - TradingView",
@@ -400,27 +309,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a09323e602b0cafa": {
-   "title": "Bitcoin hovers near $60,000 as bearish sentiment refuses to leave - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnRRbTBOYzMyNGYzeGtlcjNiQ3pZRFYxYW1CdExpSmFfT3NMb2xJbWhBOUE5cjNza05PWl9VYUZ5d2E5Qk5XTzZ4RmxkTXhpdVJtMXpXZW9ldnNILUN0YXB3MXdIYjJrRHNQRVlRTXRjZjVHVE1Qd3FvZjg3ZVplSVBmZVdGTms2Z2lZT0E4YlB3M3RkOHB2OXIzLUY3Rmw5MUdZTmphZzRpUXV6aFJqQUNOS0xEanlBaTliUk1ob1QtamxhV2lHcA?oc=5",
-   "summary": "Bitcoin hovers near $60,000 as bearish sentiment refuses to leave TradingView",
-   "published": 1796032369,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "a09323e602b0cafa",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3dc55cdf136628be": {
    "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch - CryptoPotato",
@@ -687,25 +575,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b04bcb266dcde1e6": {
-   "title": "Jensen Huang’s US Congressional Hearing Nears, Raising Downside Pressure on Bitcoin - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WNGVBang0YTVleS1VbkczeUNjYlNYT19tejZfNGpUQXNFT1FzVGpXcHZBSjhFcW5fMUJFSnZjcFNfci02ZVhIckdjOGh3bjZlekNJQw?oc=5",
-   "summary": "Jensen Huang’s US Congressional Hearing Nears, Raising Downside Pressure on Bitcoin bloomingbit",
-   "published": 1796032314,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "b04bcb266dcde1e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6603c6762cc02916": {
    "title": "Is Bitcoin Nearing the Bottom? Binance Founder CZ Makes a Striking Statement After $60,000! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPM3ZVb0pkRGFtTDBDWlNhSkk4V0pDck5pNW9jbHhFcDFuaTZ6QkhpYy1GTEs1eGhCUU1oSGtNWFFDckprZWNGdEo3RGFwVUhjUlhKUUM4UFY?oc=5",
@@ -801,25 +670,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56b4fcedb28b34fa": {
-   "title": "Binance ETH Short Squeeze Fizzles as $549M in Aggressive Buying Fails to Lift Price - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HaEFXbmVyU000MVFsLXhnLUhMbjZiWWctQlFydnlFa2x3ZjdFU2pKTlVIRldKaWhvV1NEMWxWRDBQVEdDU2hsellWa2o4ZFVORUFEWlBxemxndmsxSTdVZmJSSGwtYnB1VW9NMjhjdU1qWXQteGc?oc=5",
-   "summary": "Binance ETH Short Squeeze Fizzles as $549M in Aggressive Buying Fails to Lift Price BigGo Finance",
-   "published": 1796032560,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "56b4fcedb28b34fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1064,44 +914,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6f1d92b7cf5d8ed8": {
-   "title": "Switzerland Approves 57 Crypto Tax Partners as France Rejects Wallet Disclosure Rules - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzNOaXozbk5zaXRBM2pBTTFnOFp4TG1KbTFFczRhX3JndncycVFwVWRRbFlYaklsR0Ytcms1dnZZUHdKR0NHdm1VbmNRaFkyU0ZIb1hjeTh2Q0REaFJndWJWeW5SeXpVM0NoT2JmQ2ExRVBiU1VZR24yLWMzaU40aXVXd3ZCZW5ZUjgzVXpfcFpUN0JNb0Q1cW5tRjQ1cmR6dkZ2WDVJWlk1OWpZZk41QTR0Rk1zY2dnVVZCX3d1SDLSAc4BQVVfeXFMUFRpem9Ia0czVVJsUXRhNmVodjg2QjBDYVJ3QkNVaXotMXJFT1JsUVBsUi1uLUNrbE9vclVadWRrZ2xZZVVGWVZpTjZjQzVFR2tod2pFcjJtNFYwWjFuSkNHYkJfdUVNM1A2M3dDZmlvdUxoRTBEMU1hVkdzdEVPeUNJTUZFUXJyck43R1ZKaGJnY1BxTmxFcFFwREVfZWNzQ1JjWTk5Mm9BMkM0TFo5NU96X3VoSGhwYkJXSEs3alNxeXZCVHZfTC1Vd2hvTXc?oc=5",
-   "summary": "Switzerland Approves 57 Crypto Tax Partners as France Rejects Wallet Disclosure Rules Analytics Insight",
-   "published": 1796032798,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "6f1d92b7cf5d8ed8",
-   "score": 0.422,
-   "words": [
-    "approves",
-    "partners",
-    "rejects"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a4102386dc5c252b": {
-   "title": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUpVY0xtcjdCcFNTZFE5emRXQW5jWXQyM3VEU0xFWnVRdzVVVkNDZjJQU0V1NzA0d1ZIMjRpbjdhVEt6eWdqSkgwMG91Z2lGUkRjaGM1V0xKREVNejFaSzBWVHVFRGtacmJrZldQbWdMVlFiSXVIZmlnUlRiUlB6ZVNHeUFSenNtVEZxcUZLZVp3NzlFVUxfNjc3OERoY2NPLWt1VnNsU05CREhUeFV2UzI0TkFKWjl5aElSWm5ZT2VQWlZBTkZ3ZDhQSm1uS3Niamc?oc=5",
-   "summary": "After Jensen Huang's Return as CEO, Here's My Prediction for Nvidia Stock by the End of the Year The Motley Fool",
-   "published": 1796032502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "a4102386dc5c252b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "76fa09a34b43c475": {
    "title": "Trump Is Bullish on Nvidia and Huang. Why the Shares Are Still Struggling. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pdVAySm9hblJGNzR4dUZYMnJtMnZzbnI4YkhmVmxyaVVLVVZuZ0pkaV9qY01sX09tbmNqTUp4VzVVWnhtNEZXVHFhamJQMjBveUNhWWxNX290dVROODNjc0lNTENFd0h0NldWTjNlX3FRU1E4WVdzQTV5alA?oc=5",
@@ -1264,25 +1076,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a1845d809fa4c796": {
-   "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5",
-   "summary": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus WSJ",
-   "published": 1796032800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "a1845d809fa4c796",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d66824ef6fbeff7": {
    "title": "Stocks bounce in risk-heavy week, Nvidia back in spotlight - Euronext Markets: Real-time Stock Market Data | live",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGJ2blo3aGo5QXM2NjJvbVBxd2NwZ2NTUy1qdWc3WFRjOGJkR3BLUDh1Q2dmUVhGWWlXaVQ4TDcxdUYwczRtVEoxeG5vY01WaDh1M0J4b1lLd0dQaDd0TU5oUHctb0FUNHd5MTlXaUttUkdOdEtLOEo1ME9VZWRrUEJGS2VLWWRaR1RqY2NtdURaYlctQnFMazBBdw?oc=5",
@@ -1326,23 +1119,6 @@
    "kind": "trhy",
    "first_seen": 1796038689,
    "id": "b18976b3498424ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "889479bfa64ba57a": {
-   "title": "The Bank of Nvidia - The American Prospect",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkxDUEpxcm9HVGJDZFNVTUd3VWE5TUR6RVFFQ2xzX3Nwb2ZDNi02QU40bnRYSDdhMHQwUndhdjdFSDNLbm5DNkt5c3RzTGlBSVRodndndUQxM3RaVlJMc1ZweDdwdENUYm9mdlFySG9kQm1XQ09RUVIzS0VaNXpyR3hqQWpPbkVFX0RLRkhtbng4eWdPM2Yw?oc=5",
-   "summary": "The Bank of Nvidia The American Prospect",
-   "published": 1796032800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "889479bfa64ba57a",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1549,23 +1325,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "fab08582f79b5483": {
-   "title": "EUR/USD Remains Near March 2025 Lows as Fed Decision Approaches - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTZhN1ZheTN0ZTBKLTFQVVVXWW5NdzRCQnR6TEVER3JOZUVxMEtmWjB0RU5vN2tHMTBiN2dIaEcwYlVEcEpFaV9NZTljb0kweFY2TjV3LVFNU09GQ05CYkwyaGZva0hDcGJ2VkhSTVZsWmhTMGhTVHdtT0tobl9qNnl2UnhsS1BKSHpZWdIBkgFBVV95cUxOdi1RakxrV19RUVg1dF9McWdxS1U1aWRYZi1EdlkwTFJaVVg1SmNwcjJjYkdyOG1Qc3o4bFBLTTFIYTY4T2NNTXFwLU04dGxoRndCb3phc1dmUEllM2EzVFF0UXp4VGxIZW1iTk5CWEhWNlBxRnZxOTd5MlJYcXV5ckJqU3FuaFlIendoLXNPZXpadw?oc=5",
-   "summary": "EUR/USD Remains Near March 2025 Lows as Fed Decision Approaches Forex Factory",
-   "published": 1796032740,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "fab08582f79b5483",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "eb50225ba2195e19": {
    "title": "USD strengthens on expectations of Fed interest rate hikes and AI stocks. - Vietnam.vn",
@@ -7790,25 +7549,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1ed9400d86fbd970": {
-   "title": "Solana’s DeFi TVL in stablecoins and tokenized assets grows 48.7x to $2.27 billion - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQZFpydEh4VkstTzg4ajJ2R2Z4SFgycVlFZWNaUVU1elMxU1hFYVNNRjhULVZQai01QkdWYzRWX3dReDM0QVpoN1BhdklXOFpHVnJQeGVDMXhjSFNiVnlNRURvenN6cU9XTDg0b2lITEdvZWlscmM1V1Z3ZXA?oc=5",
-   "summary": "Solana’s DeFi TVL in stablecoins and tokenized assets grows 48.7x to $2.27 billion Crypto Briefing",
-   "published": 1796032847,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "1ed9400d86fbd970",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ff106ec123feccf": {
    "title": "Plume brings nOPAL vault to Binance Wallet with FX-hedged card receivables - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LX1hSVS1lUUl0VjE2alBRaTJVOWRQbjhuQi1mT2E2Qk1sNVlZTENES2RwaDM2eTZlOGRtZ25YeF9fNDV2dnR3LXBhbkxSanA2VElVUkZOTzFXWGs5ZEJWZFNzOWl3ZnNXOEJFYg?oc=5",
@@ -9745,23 +9485,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "655e23aed57a806b": {
-   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
-   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796032658,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055869,
-   "id": "655e23aed57a806b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "b9562ce8cb5a423f": {
    "title": "Pi Network Price Prediction: Can PI Reclaim $0.05 and Reverse Trend? - CoinGabbar",
@@ -24994,27 +24717,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "1af9bbe462a3b5e5": {
-   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeC1WZFFOMVlLV1hnSGd0OFJyTkpZOF90aWhoNV9rX2pKOHlVTlVOUVVnUk83UjBtTF9nMGx6aTU3TEN6TnkwWWxzWkpObm1TS2V3OGxJNmxXZw?oc=5",
-   "summary": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger Cryptonews.net",
-   "published": 1796032380,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "1af9bbe462a3b5e5",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c5414325fd627b7d": {
    "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUZlNfdDFtcWZaZGQ2UlFMMHg1QjhMYmM4UDBrZzlEUm1mVURXN3ZjckZzR2VWU0s4UnNycW8xTnNDV19veUJ5azU4Y0x0QWNZMWpQeQ?oc=5",
@@ -26624,25 +26326,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34b26b0c03f461ec": {
-   "title": "Today's High-Yield Savings Rates for November 30, 2026: Up to 5.00% - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjFERmZEQTBqLUJlVnRPUEtScUxVR0FlRGpmN1gwSm9CX3pFNWZMLThzRUVEZGN5SUJ6aGd4NFpraE43S2pQVWNKNFJYS2FjbzV3WlE3TmZ0Skc3dWduVXBTSFRWU0dBaWE1WDdoT1hYai1XdGk1ZjFmbzVDZmFNZlB1T1NPWXJFVkI2TDhGY0ZmVkpoLXFSNFR3?oc=5",
-   "summary": "Today's High-Yield Savings Rates for November 30, 2026: Up to 5.00% WSJ",
-   "published": 1796032800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796107854,
-   "id": "34b26b0c03f461ec",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -47249,7 +46932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "dcda1285375b19a3": {
    "title": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? - The Globe and Mail",
@@ -52748,7 +52431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "db5651408fbaf676": {
    "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
@@ -58432,7 +58115,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dcf714c1cfca874c": {
    "title": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -61924,7 +61607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8eb1e050d702dd3c": {
    "title": "CFTC names Coinbase, Goldman, CME for 24/7 roundtable - Cryptonews",
@@ -62889,7 +62572,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "077412be72783e24": {
    "title": "CONK to BNB Price today: Live rate CONK in Binance Coin (Rank: #8837) - Holder.io",
@@ -63242,6 +62925,229 @@
    "kind": "trhy",
    "first_seen": 1796205063,
    "id": "73026f697450fd07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78beea1806c9ac6b": {
+   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+   "published": 1796205107,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "78beea1806c9ac6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a74cc89c27171e8a": {
+   "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+   "link": "https://cryptoslate.com/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-on-wall-street/",
+   "summary": "Its Nov. 30 filing seeks a bank capital change that could make eligible tokens cheaper for some futures brokers to accept as margin. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796205021,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "a74cc89c27171e8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef62e53042010b94": {
+   "title": "Record 215 Million Ethereum Wallets, ETH Price Under Pressure - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHNCdkhDNnNkY0prd3BEdjQ1ZVRBTWRERlo0cEVZV3BvQXRtQkdSWnVqTloxeGc0dEdlUjV1VnU1cjdydzFqZ3EzRkYyRHhfWnlWUXFYZFFmNTR0Tjd0TlpiSWVzV1FnWlc0eUQ4b1hKRUVZREtBT0QzWjBjUkZ0ZmRNcDhNX2k4cF9hZ2hwVlJCZ29iM3Jxa3JYNVNwRjJJREtodGNPNmJxUHpHYnVFT3ZzT21kVnZTX0E?oc=5",
+   "summary": "Record 215 Million Ethereum Wallets, ETH Price Under Pressure WEEX",
+   "published": 1796202584,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "ef62e53042010b94",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea5ee15588cfead2": {
+   "title": "XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2t5bjFfX1hHN0d2b0ZoUF8zdEtXSFlxcHUtNDdKWDJnaFNiVDdqRzNnc2Y3ZFVxVkdjeXRscTdRME1vLXAzWmVuYWZQcC1fLXUxei1FcEswMV9MRFQ0TVFWeXkxUjNIYkxOanJZdGRBM25qeXBtLTlDOFY2S2FtZ293a0tERGQ3VlQtWDU2UXZzUnZoR1VMZFNEcjdHaVc5Y0E?oc=5",
+   "summary": "XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price CryptoPotato",
+   "published": 1796205180,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "ea5ee15588cfead2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d5f660333a8c980": {
+   "title": "Binance Coin weekly forecast: Sellers keep pressure as token stalls near key resistance - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGhEbG1XVk1SR0U0dXdjclA1TjhDOFlZaVhNVS0zMmY2T2t6Q1RpUzBnV2p6a1Robm84cG83aS05cENTQlRnZGtBWUdJQlRWR2J0RVZmdzY2TDRPa1hTQlJ5c0kwWG9NNHY0cUt4SnR0bnJrM2NfRVBnQjFZU2RIU0xIekZoUTZzc3RtdnFOQ244RnVIR21xN0Z2TW13Mms?oc=5",
+   "summary": "Binance Coin weekly forecast: Sellers keep pressure as token stalls near key resistance Traders Union",
+   "published": 1796204966,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "9d5f660333a8c980",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b915bd79d2ab84c": {
+   "title": "Convert 1 RSONY to BNB ‒ Real-Time Sony Group Tokenized Stock (Reality) Conversion (Rank: #10072) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yVHhCTVA4VFN0dG1Camc3NXdxMFpVUHUwaUdmYlMxd3paZEt4VWFRQ2hZRWEtU256WW1IMHRVRHFUODVPNDdIMm55cVVoUFcwd2pUeHlQR28?oc=5",
+   "summary": "Convert 1 RSONY to BNB ‒ Real-Time Sony Group Tokenized Stock (Reality) Conversion (Rank: #10072) Holder.io",
+   "published": 1796197962,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "6b915bd79d2ab84c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d0c09d7d1f98e0c0": {
+   "title": "REMUS to BNB Price today: Live rate Official Fomo Mascot in Binance Coin (Rank: #9574) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzaDZYSm1RYUlld0cyeFB2Ny1pV2FNbFctWDloOTJXQzBNbWt0SmJRTVdHTWVPUnF2bHZhRTdUTFhRWjRsZGs1Vk1EWkFnY0pHSDd3?oc=5",
+   "summary": "REMUS to BNB Price today: Live rate Official Fomo Mascot in Binance Coin (Rank: #9574) Holder.io",
+   "published": 1796144054,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796205685,
+   "id": "d0c09d7d1f98e0c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "047236c316d4357a": {
+   "title": "India Delimitation Bill 2026: Could Crypto and Fintech Policy Feel the Impact? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR19KQWcxRUhHZ0VqS21yZUVmenlld29kMG1HX2NpSC12aUUtV05nZGZ5RUZvVktBN2MwaTF1YlU0aU1wWkxMaEM2bDN6d2ZRaDhZNi1peWY3bXZBSUVuSkU0LWltOWQ4aGhGMldzQmFVV3NVRnZqWWtUenZLMm5vRXU2dmtkOTA1VFFnN0t3SnV3bjJfcWdLOUU5WkNoX2NfVnFZ?oc=5",
+   "summary": "India Delimitation Bill 2026: Could Crypto and Fintech Policy Feel the Impact? Coin Edition",
+   "published": 1796200116,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796205685,
+   "id": "047236c316d4357a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a7ca2565e7acf17": {
+   "title": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUxabjI0LTBYNkpvT3VHaHp3SzBBSkt3cHZkU3plSWhXdnhXN1ZUZy1IOTZXc3gtdkQwbjRaajE4Z0lZdFkyN1lIcUoxVkh0eWVaZloxN3YzcGdBWE4tdDFrYWVZRzRJTVNWSDh5VVFreWZHZzBNek9ZOHF3b05WbEJES1FrUmNmQ25B?oc=5",
+   "summary": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple Bitcoin News",
+   "published": 1796204616,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796205685,
+   "id": "6a7ca2565e7acf17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01b9961fef4fc3de": {
+   "title": "Fireblocks Seeks OCC Approval to Become a National Trust Bank - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOExlTnhFa0REWVBCTXRvNjhrZmJmOUdxdmlFby1USVBJV3JlLVNVNDFEWjh6MTc4elF1QnJzNHBSSmNudm9peVJ0X0xUM3h5N1Q5QWxEVW8xbzA?oc=5",
+   "summary": "Fireblocks Seeks OCC Approval to Become a National Trust Bank TOKENPOST",
+   "published": 1796153608,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796205685,
+   "id": "01b9961fef4fc3de",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eef455885bc829a7": {
+   "title": "Eurozone Inflation Slows and Leaves the Euro Exposed to Fed Hike Bets - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDhnWGlsZ2tPaHdkNFNoNGY0MnA0SXpDUEJ6eWJuVEphemNQY3R2N0NkY3BwZk15MV9Cekt3Q3JCSHRRbmd5RDdJbURiTlVwVUxqbFdKX2dqWUI2MU01Z2U3SEZvamlxNUFHSVA5ZEVlNTJ3Q1ZLRzJBMUtHNE5nMmxCRlc5QjJkVmxoaFVrNVIwMHJxeE04eEdIY1M4OXJoTGNaWlJldGU3S252?oc=5",
+   "summary": "Eurozone Inflation Slows and Leaves the Euro Exposed to Fed Hike Bets StoneX",
+   "published": 1796157137,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796205685,
+   "id": "eef455885bc829a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbd93491d01a7213": {
+   "title": "Trump Blinks as Big, Bad Bond Market Bares its Teeth: McGeever - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVJkUmZZZ3R3RmtzNkIwYnpHdmd2dVVNSVBlS3RpWGNhcjFTYXZXbk42QmJPdHBDOTRYNnJRVkt6WEp5ZlBEd0w4ZGwybHo4QTVtVXk3YUpIdmVvaThNdnNZTXNJNlpIYTk3ODQ1LWVvMGxNaDZaLUNBZGJjMURXTURrZW1hRjJRcm9kMFNDbldkVlpLY2c?oc=5",
+   "summary": "Trump Blinks as Big, Bad Bond Market Bares its Teeth: McGeever EnergyNow.com",
+   "published": 1796141929,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796205685,
+   "id": "dbd93491d01a7213",
    "score": 0.0,
    "words": [],
    "coins": [],
