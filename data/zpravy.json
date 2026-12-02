@@ -1,60 +1,5 @@
 {
  "articles": {
-  "cf3d72bdc47664cf": {
-   "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-   "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-   "summary": "",
-   "published": 1796054027,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796054482,
-   "id": "cf3d72bdc47664cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7fe23f6121098875": {
-   "title": "Coinbase Security Chief Plays Down Quantum Claims",
-   "link": "https://thedefiant.io/news/security/coinbase-security-chief-plays-down-quantum-claims",
-   "summary": "Jeff Lunglhofer said an unconfirmed Anthropic result could affect plans for quantum-resistant cryptography but poses no immediate threat to blockchains.",
-   "published": 1796053985,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796054482,
-   "id": "7fe23f6121098875",
-   "score": -0.149,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba7ec83f47921c72": {
-   "title": "New Regulations for Bitcoin (BTC) and Cryptocurrencies from China! Starting January 1, 2027! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zT185VjR0UlU1eEM4SmQzNFNNZlA4RW9sUFg5Zi1EYVJRdFBjNjRTY3dlTksyd3hGNjlMeFRJcWFRcDFIUmUyemRFZHNXMTZnUXhIWnJ3?oc=5",
-   "summary": "New Regulations for Bitcoin (BTC) and Cryptocurrencies from China! Starting January 1, 2027! Cryptonews.net",
-   "published": 1796053976,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796054482,
-   "id": "ba7ec83f47921c72",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d2a3ff62cc8ef46": {
    "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
    "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
@@ -69,46 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e476460d7afe3568": {
-   "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFBXQ2Ztb3pTWTJKZXNjUTBsVllBcWZibXJwVXo1d001ZWZtSElDTWRXSHZqZ2FzaVNpM2lsVTZTUHBfTnRZY2pQZ25MN0c2S29pYzM5dU9hTXFvU09qajRTb0o2OU0xZ09OekJIQzZqRzhJT2JtcllRRXVBLUZMSmxIRXVtSEtBU09wMEs3TzJoRDNHQXc?oc=5",
-   "summary": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC unchainedcrypto.com",
-   "published": 1796054400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "e476460d7afe3568",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d862b814a4c0649c": {
-   "title": "Bitcoin’s death cross looms as options traders pile into protection - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XaDlQRGw0a2ZwalBTbExHcG4yZ19HWGhEM25TcjhLOXYtMW54V243Z0ZvSTNNY1NmVllZaERvcXp3SEt3N0tsN1NzcXlYd2FLYThRMEN0NDdYbG1PVnR5aEtyZkpLZVgwRVJQWGtJTnJNcW4yRmlCdA?oc=5",
-   "summary": "Bitcoin’s death cross looms as options traders pile into protection Crypto Briefing",
-   "published": 1796054238,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "d862b814a4c0649c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -130,158 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "100d0ac5b2521eb1": {
-   "title": "Ethereum Surpasses 215M Holders as Prices Have Gotten Cheaper - Santiment",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2FERE54NVZaRm83SFZUZ2RPd3Fnd0gyOWFWVVQxYTNKUnE5Rk9zcVBrVmttVjFPSlByWVJLOEhrVy04eGhiZUhzZUdkc2RPZGVjcm4xOXFBdjB5d0dvcXFkbEtmMWZHSV8wWF9pVG5sMGFlNTRJQ0JxSi13dldQa3FEVjF1bE1JQVowUTRWbGtPWGRQZ2ZJQzBGN1g3YnlVX0gxVTJJZ3RNUGM?oc=5",
-   "summary": "Ethereum Surpasses 215M Holders as Prices Have Gotten Cheaper Santiment",
-   "published": 1796054308,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "100d0ac5b2521eb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ed6787a2f1f4768": {
-   "title": "Ethereum passes 215 million non-empty wallets as ETH price lags - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub3h5ZGFYM3NkREhFb0JNRjZJNnoxUzg1V2xXU1J6UEhBM3RoUGFiVkRSTTdnNkdxeGxYZHJta25uYll6SlZ5N0wwSFd5Rm9OamdOTTB2a3FvaEpvVVRvMl9IVXFHSGtKczQwV3lYSGpSTllN?oc=5",
-   "summary": "Ethereum passes 215 million non-empty wallets as ETH price lags Crypto Briefing",
-   "published": 1796054110,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0ed6787a2f1f4768",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f9a243a6cf7a3962": {
-   "title": "Sberbank Opens Crypto Wallet to 100 Million Customers as Russia's First Big-Bank Gateway - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2VlFxOXdoMkVOMHZWN0hyR05qWl9PX2lPOU9QNlpfTU4ySklZdGZOX1c2YXhTRkVPd1BrMFFvQl9WcEhyZG92aGx0Szl1REZYRkVjTE41M2I0c0Q1RTcycFFfVzcwc1h1M2gtN0Q3NXVjclMxY2c?oc=5",
-   "summary": "Sberbank Opens Crypto Wallet to 100 Million Customers as Russia's First Big-Bank Gateway BigGo Finance",
-   "published": 1796054100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "f9a243a6cf7a3962",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aaf84a7ed8395683": {
-   "title": "DeFi Development extends Solana buying streak with 4,308 SOL treasury addition - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTNYeXZHOHRZLTRTb1pxZlBXTWQ5a1d1VUpZUFBXTnlYZ3NQaDgxZ0FmbnVqMlI4MDZCdkpnOG9XZnZpQnNhSTJlOVNtMWp2Qlo3WW40dnF6MjRCbHBjX0U0RGJPb0IzVFZUeE1BWFR5VWJoTVlVdDRWNnM5Um43aFd6X2Voak51UHZKR19PRWg0c2k3aG9Kcy13?oc=5",
-   "summary": "DeFi Development extends Solana buying streak with 4,308 SOL treasury addition Traders Union",
-   "published": 1796054271,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "aaf84a7ed8395683",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "199e8e4b95d40473": {
-   "title": "Lido's share of staked ETH falls to 21.9% as ne... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWl2MzJqV1lKb2cweE9mTmFwTy00c21HSHN0aEkyWUFoRVJRWjJETHBuUklNUEU4Y2ZqNHJHaDl6eC0yQnZBTEM1alVOUjVJUG5kVzlObDRCekpBU01uLXZ3S2lIRHB1OVNNX1FTZUNDVVhBcWV1b2FIRGZLWWdXQUdyeFRsMjh0VllCa2ZfeUVkdw?oc=5",
-   "summary": "Lido's share of staked ETH falls to 21.9% as ne... Pluang",
-   "published": 1796054151,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "199e8e4b95d40473",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "880181a4f3c7a873": {
-   "title": "Dogecoin Price Prediction for December 2026 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEtnME1GQy1ydi1FMHJBQlp6T1llNmFoRnIybU9CcGxteG1hc2JoX09VTDFpN0NUZDBOMmY5R09MZzY5QktUMWpiNFdDLS1zbTNDZ1ljMkZsSlRYNmlwb3N6SFRtZnNaVnpCTnZxVUU2Y2xRenhYSVZqV0tYQko5cnhRMHExMV9vMmJuTWpiTUxCaXg5dThUWjB0Umg2WDBqZnhwNQ?oc=5",
-   "summary": "Dogecoin Price Prediction for December 2026 24/7 Wall St.",
-   "published": 1796054460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "880181a4f3c7a873",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "9a17154796d74926": {
-   "title": "Cardano completes original roadmap, plans upgra... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0RndkZVU2c5VDJBR29QbnFaWUlIbklLVjVEM3NxWWZHamNyczQ4TDBoRDRrMzlkT2wtU0pmOWNUUXdGa1BJRWxyUWFLY0IyMFlHWDRtNW1pWGxoVDVxMnVWWDdIaFIyckp2OC04ZF92UGM1YTJYeDlDQW9qU0pLQ3Z6SDB5STgyZkhTLWVxcWNjby1SZTRWTUxwaE1pSU9MQ3V0VzROYkVRQQ?oc=5",
-   "summary": "Cardano completes original roadmap, plans upgra... Pluang",
-   "published": 1796054031,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "9a17154796d74926",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef66a2a164d37e7d": {
-   "title": "XRP’s $1 Bounce Keeps Failing: Sellers Defend The Line - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQYUFPdXRVa2tVVWY5R2R4ajFrR2NFSHdLbkdBR2RoNGR3Qy1yS3liTzg3OEVMSTlZOFJHdmdfQlExTjZZVGR2ZHliU291R190Wi1RQkN4VjBuVnctY2dCZW9wRDFhR25JUHE4MGpNb0g3R2dyb3l3U0FqSFRZUmc?oc=5",
-   "summary": "XRP’s $1 Bounce Keeps Failing: Sellers Defend The Line DailyCoin",
-   "published": 1796054340,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "ef66a2a164d37e7d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6b58744fc9468667": {
    "title": "Russia Freezes Crypto Buying for 'Unfriendly' Non-Residents - OneSafe",
@@ -371,25 +124,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "19ecf67cc1c26fdc": {
-   "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHJXcGdZdF9aVFlIbzN4SkFpc1Nsb09FTmluNlFOWWFLeWlya05UdzVjZ19YWGhOOXB6ZkRKNjNqYnVqR0VQX3RwcXJIQVJoZ0NXalQ1U3FMTV9tSXdoSVV6YjVTVW9pREFVQ1QzVW5jLW9DaDlXVFJ1ZjhkODZFZ1NlWGtpdGl2TXR2anFQTm1CSmk4M1JUTjA0bHNIRFJFRkhDX0ZmcGlaall2ZGJXSHhCVQ?oc=5",
-   "summary": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting Bloomberg.com",
-   "published": 1796054471,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796055049,
-   "id": "19ecf67cc1c26fdc",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e327cd09a1b6b3a": {
    "title": "Donald Trump-backed USD1’s recovery masks a $105 million liquidity crisis on Dolomite",
    "link": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
@@ -444,23 +178,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a29bea4a804d745": {
-   "title": "Trump Says Nvidia Has 2 New Chips Coming That Will Make Blackwell Obsolete - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWtJY0ZmMFQ1aEpSNXFwRzdPV1doRHpGdFlBbjlPekVKWElmeGd5STFxcmlMSTJqZGFKSXhXQkN1a1JDM0JZLWo5cU94V0UzendpQ3JEWlpxX3ZacEt0Ty1YMUJra0pjX1RsZ05TajNnaS1CLXRXUnNTVWlkZHhiUUtWaHVWU0ZENzVlZUI2Zw?oc=5",
-   "summary": "Trump Says Nvidia Has 2 New Chips Coming That Will Make Blackwell Obsolete Yahoo Finance",
-   "published": 1796053928,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796055869,
-   "id": "6a29bea4a804d745",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1193,23 +910,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8e4ee8d2453163ae": {
-   "title": "Russia Restricts Crypto Purchases by Some Foreigners for Six Months - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YVV9rdUxZRF9PYUFDY2hJbzRXLThzUjlfZWZLSW5NUk0zcWJUN2ladGJkZ0tsMjZ4bzd1WC1SeTZBUkJLV2k4U2x0SS1JT1FBOVJmVnBpeDF4TlU?oc=5",
-   "summary": "Russia Restricts Crypto Purchases by Some Foreigners for Six Months www.tokenpost.com",
-   "published": 1796054356,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796057456,
-   "id": "8e4ee8d2453163ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "42fc26ab8a341c51": {
    "title": "Nvidia Stock Is Getting Crushed. These 2 Numbers Say the Business Is Fine. - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGZPLWZDVWtlcnBUaUdTdXU4eC1tOTBiUndaRC1YaDBKaEN4QXNfX3Q5SE04XzhyTWI2MGdldzJ2aTZlQVhnQWkwcDlKUTF5c1pnQlJuUXBfRTZ1OXQ2UVFUWV9wdlVqM2pIUFpES2RpdXdBNzlqY0V6OE5XYURtNVZYbFJUdVRlRFdoal8yN0FFLU9KZlh3bkF0Zw?oc=5",
@@ -1226,23 +926,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "c187313c5cc0fb88": {
-   "title": "NVIDIA Upgraded, Five Below Downgraded: Updated Rankings on Top Blue-Chip Stocks - InvestorPlace",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUjYwSjZJSHQ2MzZxX1dFMkZVOTZjblIyY2lVYTZ4aXVfTHdkUUtFSm1OZjJtay1FUldRTzlJcW9JOF9oNEdCbVIwYnVWbVJmZVZYeUZPSUlQRDU1Z0ppUXVUQ0dscFF0YmVGYVNtQTJuc3B1YlVmZnpaajdUV1QybTNLSW1faXk5QjRj?oc=5",
-   "summary": "NVIDIA Upgraded, Five Below Downgraded: Updated Rankings on Top Blue-Chip Stocks InvestorPlace",
-   "published": 1796054381,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796057456,
-   "id": "c187313c5cc0fb88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7436f2d3652b8ea5": {
    "title": "Nvidia Strengthens Export Controls Before Congressional Grilling - Investor's Business Daily",
@@ -1573,28 +1256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b69e49034f1215e0": {
-   "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFVJQUJlOTdMV1duZVdQQzhuQ1R4bTVvbmdKLVBzQzIyMHE1cnJsY0g0VjlXcEJxdHZlbzUyc3A0dU9tRDI3SDk4TkhaRHJXazY0b2VVVzZUR25rVE5YbElMQzRKMUx3NE44elRLejMzeTJkSTBUQm1VWWdZaXNxWWhiSXF2NVhhZDhsR25ZbzFhbV8wcVc2a0hRcHBrVHczaE5XNFpQU2Q?oc=5",
-   "summary": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag CryptoPotato",
-   "published": 1796054400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796058569,
-   "id": "b69e49034f1215e0",
-   "score": -0.782,
-   "words": [
-    "loses",
-    "weak"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b86564cf69ff95c0": {
    "title": "AI Is Forcing Ethereum To Rethink Its Security Roadmap - Forbes",
@@ -2770,25 +2431,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5ebb1b996e61a218": {
-   "title": "Bitcoin: Boom or Bust - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ydGtxaEdsV2RRYUdSVlBGWWs4ZVlJdkxDNE5OenNrRnFsa3FZWmhvbUtZZUFBWURNRFVVckJyU2d2dEE2TUI2dzZTYVVpaVlnc2ZXeQ?oc=5",
-   "summary": "Bitcoin: Boom or Bust CNBC",
-   "published": 1796054436,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796062265,
-   "id": "5ebb1b996e61a218",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1e09ce20d87176a7": {
    "title": "A $36 Billion Black Hole for Crypto Firms With No Easy Way Out - Bloomberg",
@@ -9429,27 +9071,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "3e86ff5543fb152d": {
-   "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUhpOGY5d0ZaUVI0czFzLXVBbE9zSHlzV0FTMFlxSi10b0xta2YybUlrRHRZWTlMZ3p5Z2hid1RoTTQ1cjRLbXQ5Tm9ZQnJvMGozODlzSGN5YWswbjh6WGxPM3ZsNzdkTUplQXlJNDhfR00zSXJmWjR2aHdyeWQwYURMNEd1OEJYNkFMLUpEc1ZaRE81cDg5Nl9TdEk5OEVEQmc?oc=5",
-   "summary": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC Yahoo Finance",
-   "published": 1796054410,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796083862,
-   "id": "3e86ff5543fb152d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a019c167bbc20fb4": {
    "title": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange - Crowdfund Insider",
@@ -18565,25 +18186,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796054467,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796117471,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "26e37719d9201735": {
    "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Coin Edition",
@@ -29038,27 +28640,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3b471c84c9e50ac0": {
-   "title": "Decoding the death of Dogecoin: Will DOGE survive its 90% crash? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDNMVUg0YkxuWHBiRFJJV1RCbXdSQmFhcGF1MVdhSzhNcTU5YzlzR2gyY0ZCb1VQSURwVDlVbEl0ZTcxd2g0WUJCYUhYdmJHVzVPTWxITlFfUlBlTDJ3enJLcTNTU3FhWm9zanRGbF95Rko4ZXRiUXhyZ0xiSlBaOTN4RFFCb3RhcUllVHNTSU9tX2NjNlNkM1NGSGNkQ1M4bWRNNVIybVZCN0RLWDBMZHdndUdmNm5HbDNLZk1ubjZxV0taSnlybzNB?oc=5",
-   "summary": "Decoding the death of Dogecoin: Will DOGE survive its 90% crash? www.tmgm.com",
-   "published": 1796054087,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796136657,
-   "id": "3b471c84c9e50ac0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "9e36dc55f3cacdf9": {
    "title": "Convert 1 DOGE (Dogecoin) to SGD (Singapore Dollar) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dThzSnp4NHFpUEFiMTFCc2xpZFRqaXZ0Sndza0ZYei04QnhDY1ZzT0tkVmp1MFVkNzZhMWpoSFRVY3RYbkV4NDBVYzRYVmxOUWpYbEp5Wk1uS2s?oc=5",
@@ -33910,7 +33491,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1e7869d2a998bb9d": {
    "title": "52 Week Lows; Last Bidder Standing",
@@ -34641,7 +34222,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "17481b82de2b3dd2": {
    "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
@@ -35379,7 +34960,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "09383bcff73a1c6f": {
    "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. - The Globe and Mail",
@@ -58899,7 +58480,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ee77a05ffcce93e9": {
    "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
@@ -62160,7 +61741,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bd29fadb3e451ddc": {
    "title": "Weak altcoin rotation and WLFI’s debt concerns ... - Pluang",
@@ -63137,6 +62718,226 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "9fff2ec8716d270a": {
+   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+   "summary": "",
+   "published": 1796227200,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "9fff2ec8716d270a",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "504bfe0d1e70b637": {
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "summary": "",
+   "published": 1796226778,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "504bfe0d1e70b637",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5e932c3fc77a601": {
+   "title": "SEC Registration Takes Effect for USDM1 Bond Offering",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/sec-registration-takes-effect-for-usdm1-bond-offering",
+   "summary": "The Marshall Islands can now offer up to $30 million in new onchain bonds in the US under a program that began offshore.",
+   "published": 1796226662,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "c5e932c3fc77a601",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58ff50f879457e91": {
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
+   "published": 1796226900,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796227292,
+   "id": "58ff50f879457e91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b80a6c8cbaeeb00": {
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "summary": "",
+   "published": 1796227200,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796227292,
+   "id": "1b80a6c8cbaeeb00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09e1ea63a6494500": {
+   "title": "Metaplanet Opens a Second Bitcoin Company in America After Japan Discounted Its Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3dNYTF2bkhNOWJ4VFZHRk4wdmJPc3dCRE9acjVuN1hHSnVpdmRfT2VGSEI0TjA1OXZiSjlfWGs4Wk5iZk1QX1c5S3M3MUd3TG9XSU44LUZIUVUyOXFVQWhRcGNYS1M4MVRGWkpSQVZBX19zZTd2cHFua1FkWTFxU3BVbnk2YVpoQUh0RWNqd0Q3NzV2OTlvY1NIMUpvOTlaRXVabHU0Zw?oc=5",
+   "summary": "Metaplanet Opens a Second Bitcoin Company in America After Japan Discounted Its Stock Yahoo Finance",
+   "published": 1796224295,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "09e1ea63a6494500",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2066e96bd8db023c": {
+   "title": "Bitwise CIO says Bitcoin generates most of its gains independently of tech stocks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZFVCSEx3WHFsSEJyeGFMS0luSTcxbU4tMWtHX0F5ZF9aRVpsMzBBcXNDTVduU185bmtaaEJuQm9TRXctOEZpSmVvamVDcGZhZE9jWWRralFJdHZVSUdwTDEzU01Pa09HRmRTNE1Na1lHQWVBQkFWVmZIN0Q?oc=5",
+   "summary": "Bitwise CIO says Bitcoin generates most of its gains independently of tech stocks Crypto Briefing",
+   "published": 1796226515,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "2066e96bd8db023c",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d5ccb2dfdbc9df0": {
+   "title": "Where Will Ethereum Be in 3 Years? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDMzYjNDa1dMUUN1SHExQThrRG43d0FYTlFmNnNCNWRHX25qUjBCM01jRmc0cGxmNS1BY1ZoR0laU3RRRDc1Z044SG8td1V1SFF3WThBVFNFLXRaYWRkRmhlcllWaUlXdi04blRHNzVSQUh5c1A0dWtSNEYwUGFPT0V3?oc=5",
+   "summary": "Where Will Ethereum Be in 3 Years? The Motley Fool",
+   "published": 1796226301,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "3d5ccb2dfdbc9df0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b68a7c621a7cb2b8": {
+   "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlhCb3N2NmpxVHh1LWlzVW43bWlqbmtBTGlfMlZzUTdTaEJGRUZpRHRNUzUwcmhxWkI1NGdyZUJpSzdsM2xGeUpqOVowOC1QYmlDS3p1RzAwNHNHRXlTMGg1WTNfbDVlQV9MYmQ5dk5qMjYyU0hrX2xyM2tRV0NNZHZONHZRUHo4WjRFWUFVOUtTcEh3TUlESDIwRkc3cGFDSGx2RnYzQ2ZaQng1ejZLcF9feUFadkhkOHhfcGtsSU5nbWh3U1Q3MjR4R0hvZw?oc=5",
+   "summary": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs CoinDesk",
+   "published": 1796220000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "b68a7c621a7cb2b8",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7880cbf26b77a5ae": {
+   "title": "Solana to Close Incubator Cohort 6 Applications on December 4 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2t2UmpEVWZwTE9Lc1VQbWp4Z0hZVFZsemJvUGZNY1M4ZFU2elBWYnBDaVhJekFoMVBmRW9GMm5NUjJsMjV0ZEdrQlI1cE9Ba2dnTEhTTVJGTUtXRFY4N0pwX0o1VFJUT3kxXzltOXdyX0dQVUxaMUcyWjEtcXhnY2dYOVRFS3dCcDlPVHltQjgxcTBJSXpxTlNJbGJYbHFxR25HeDRROV9DV0VUN2FfYzZwc1pnREJmdmFz?oc=5",
+   "summary": "Solana to Close Incubator Cohort 6 Applications on December 4 TradingView",
+   "published": 1796226278,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "7880cbf26b77a5ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e909c34f373fed87": {
+   "title": "XRPL Lending Network Adds Credit Market Tools - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrNzVZRjNVNjdqZVpTcl9oRmNFLVpab21qc3oxMnFTV3hGbzNYSktfdHlWR1FCT0FwWEw4cEZMSGYzUXVleEIxTS12YWIxaXpZQ2VCMA?oc=5",
+   "summary": "XRPL Lending Network Adds Credit Market Tools Cryptonews.net",
+   "published": 1796225882,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796227292,
+   "id": "e909c34f373fed87",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "058c8e82569df435": {
+   "title": "Nearly two-thirds of EU-licensed stablecoins show little or no market activity: EBA - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTZoWko5Nk5LWG5oeTZnd0FWSWd0OEJBNUFoSFhpa1hfdzZ5YVAwZFA5UFhTcmNYMjA5WXdLaHdQZjc1Z2FPRVc1a2hfMk1hTWVmUzhTRzZCLXpubjFWM2R4aVNjclRjVjhBbDdVRmtBN3dYNl9DZVFDaWdfcXpOOFg0ZWd3SWZYQkVodER6SXhnaEpVakppQVQzb0xQTEoyTUEyVzk3NTQwUGdadFhSZktGNU5UYThtVE14dzN0LTBfcHc?oc=5",
+   "summary": "Nearly two-thirds of EU-licensed stablecoins show little or no market activity: EBA CoinDesk",
+   "published": 1796226778,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796227292,
+   "id": "058c8e82569df435",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
