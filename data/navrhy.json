@@ -1,5 +1,5 @@
 {
- "next_id": 27,
+ "next_id": 28,
  "items": {
   "1": {
    "coin": "SOL",
@@ -1890,37 +1890,37 @@
   "22": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 67,
+   "quality": 65,
    "components": {
-    "shoda zpráv a trendu": 22.1,
-    "síla sentimentu": 10.0,
+    "shoda zpráv a trendu": 19.2,
+    "síla sentimentu": 11.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 22, síla sentimentu 10",
-   "entry": 0.945809,
-   "sl": 0.9535179263109174,
-   "tp1": 0.934245610533624,
-   "tp2": 0.9303911473781654,
-   "tp": 0.9303911473781654,
-   "sl_dist": 0.007708926310917322,
-   "qty": 2135.4866135575444,
-   "notional": 2019.7624584822474,
+   "why": "shoda zpráv a trendu 19, síla sentimentu 11",
+   "entry": 0.94859,
+   "sl": 0.9560599339897782,
+   "tp1": 0.9373850990153328,
+   "tp2": 0.9336501320204438,
+   "tp": 0.9336501320204438,
+   "sl_dist": 0.00746993398977815,
+   "qty": 2192.557733762605,
+   "notional": 2079.8383406698695,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment XRP +0,03 (41 zpráv za 24 h)",
-    "trend: cena 0,9476 $ pod 50h průměrem 0,9521 $ (−0,47 %)",
-    "RSI 14: 48",
-    "ATR 14 h: 0,0050 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "sentiment XRP −0,02 (43 zpráv za 24 h)",
+    "trend: cena 0,9486 $ pod 50h průměrem 0,9520 $ (−0,36 %)",
+    "RSI 14: 50",
+    "ATR 14 h: 0,0050 $ (0,52 %)",
+    "riziko trhu: 🟢 Nízké (20/100)"
    ],
-   "reason_short": "„XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinped“; sentiment XRP +0,03 (41 zpráv za 24 h); trend: cena 0,9476 $ pod 50h průměrem 0,9521 $; RSI 14: 48",
+   "reason_short": "„XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinped“; sentiment XRP −0,02 (43 zpráv za 24 h); trend: cena 0,9486 $ pod 50h průměrem 0,9520 $; RSI 14: 50",
    "news": [
     {
      "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -1937,15 +1937,15 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9535 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9523 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9561 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9520 $.",
    "ts": 1796166650,
-   "valid_until": 1796194885,
+   "valid_until": 1796195458,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.95230606,
-   "rsi": 45.053482810702775,
+   "sma50": 0.95202514,
+   "rsi": 49.69364094762019,
    "signal_type": "zpravy",
-   "atr": 0.005139284207278215,
+   "atr": 0.0049799559931854335,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -1987,7 +1987,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2078.06
+    "notional_after": 2079.84
    },
    "id": "22",
    "status": "novy",
@@ -1995,9 +1995,9 @@
    "messages": [
     450
    ],
-   "checked_ts": 1796187685,
+   "checked_ts": 1796188258,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 21, síla sentimentu 13\n\nVstup: <b>0,9467 $</b>\nStop-loss: <b>0,9558 $</b> (1,5 × ATR)\nCíl 1: <b>0,9331 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,9285 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 1 850,32098 XRP ≈ 1 751,79 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5\">November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net</a> (Google News: solana, −0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5\">The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.</a> (Google News: XRP, −0,81, 3× zdroje)\n• sentiment XRP −0,05 (39 zpráv za 24 h)\n• trend: cena 0,9467 $ pod 50h průměrem 0,9519 $ (−0,54 %)\n• RSI 14: 40\n• ATR 14 h: 0,0061 $ (0,64 %)\n• riziko trhu: 🟢 Nízké (22/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,9558 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9519 $.\n⏳ Platí do 02:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796184658
+   "updated_ts": 1796188258
   },
   "23": {
    "coin": "BNB",
@@ -2344,9 +2344,9 @@
   "26": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 72,
+   "quality": 73,
    "components": {
-    "shoda zpráv a trendu": 22.9,
+    "shoda zpráv a trendu": 23.3,
     "síla sentimentu": 14.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
@@ -2369,12 +2369,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,41 (3 zpráv za 24 h)",
-    "trend: cena 567,19 $ nad 50h průměrem 564,29 $ (+0,51 %)",
+    "trend: cena 567,28 $ nad 50h průměrem 564,29 $ (+0,53 %)",
     "RSI 14: 56",
     "ATR 14 h: 2,992 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "riziko trhu: 🟢 Nízké (20/100)"
    ],
-   "reason_short": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 567,19 $ nad 50h průměrem 564,29 $; RSI 14: 56",
+   "reason_short": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 567,28 $ nad 50h průměrem 564,29 $; RSI 14: 56",
    "news": [
     {
      "title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
@@ -2393,7 +2393,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 562,46 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,28 $.",
    "ts": 1796183455,
-   "valid_until": 1796194885,
+   "valid_until": 1796195458,
    "paper": true,
    "trend_ok": true,
    "sma50": 564.28426,
@@ -2441,7 +2441,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4147.89
+    "notional_after": 4148.44
    },
    "id": "26",
    "status": "novy",
@@ -2449,9 +2449,120 @@
    "messages": [
     494
    ],
-   "checked_ts": 1796187685,
+   "checked_ts": 1796188258,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 14, shoda zpráv a trendu 13\n\nVstup: <b>564,94 $</b>\nStop-loss: <b>560,24 $</b> (1,5 × ATR)\nCíl 1: <b>571,99 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>574,34 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 3,51787 BNB ≈ 1 987,39 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3IydWctdzN6V2ZzMjIwMndkOGVSc0l0R2VzRlcta21wY0RBVExHaHlqTGhOcnVqelI4alVzYjlQaS1XMTAwamU5TnFDZTlfRjQ2N3p1LS04czdQRHVCNFZPSmRfcjc1c09DZHJ4NnBJUVpCbHFaX1RPeXlpNDUwOVNfd01hc0hCMkVtTWowaGl4MUJFWE84WmJiMkpfNW9mTm1OaWJsemhOOHRiWnFBQg?oc=5\">Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn</a> (Google News: dogecoin, +0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzVmZmw5V1FvZFRZd1hZTzVlLW5BME1IU1BZMFU1SkNvV2FCdXF1Z3JjYXFXNEN1Tk9DN2NfMXJScV9GbXVoZThlS2l2MXpadVIySlJnUGVNOTRmU3MyaHliSHJQcUNHOFNYNV9ISUljMG11aEtBUmFMeGhFTXIyRQ?oc=5\">BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features - TronWeekly</a> (Google News: BNB, +0,54)\n• sentiment BNB +0,41 (3 zpráv za 24 h)\n• trend: cena 564,94 $ nad 50h průměrem 564,15 $ (+0,14 %)\n• RSI 14: 50\n• ATR 14 h: 3,133 $ (0,55 %)\n• riziko trhu: 🟢 Nízké (20/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 560,24 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,15 $.\n⏳ Platí do 06:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (3 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 94\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796186459
+  },
+  "27": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 75,
+   "components": {
+    "shoda zpráv a trendu": 28.9,
+    "síla sentimentu": 10.9,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 29, síla sentimentu 11",
+   "entry": 0.148435,
+   "sl": 0.15003170212953332,
+   "tp1": 0.14603994680570004,
+   "tp2": 0.14524159574093337,
+   "tp": 0.14524159574093337,
+   "sl_dist": 0.0015967021295333155,
+   "qty": 21379.255553812043,
+   "notional": 3173.429798130091,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA −0,01 (18 zpráv za 24 h)",
+    "trend: cena 0,1484 $ pod 50h průměrem 0,1499 $ (−1,01 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 0,0011 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (20/100)"
+   ],
+   "reason_short": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA −0,01 (18 zpráv za 24 h); trend: cena 0,1484 $ pod 50h průměrem 0,1499 $; RSI 14: 47",
+   "news": [
+    {
+     "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.809,
+     "count": 3
+    },
+    {
+     "title": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlREZ2JTeloxNHR4dGxWX0VIMHg4SldNQkdKLWJLRDBvVWYxWjEwT0hHWDUyNkE2cUliMWRzY204a3NfSGVBWFdXem50NHcwOHVoaTl3eHcza3VhUFZIV1pya2FSTGFSSXdwMTlHbmJlMjhNXzloWm5TbmtabWtweW5FbVFRMWRjVktjdmQ0QlNtX1E?oc=5",
+     "source": "Google News: dogecoin",
+     "score": -0.929,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1500 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1499 $.",
+   "ts": 1796188258,
+   "valid_until": 1796195458,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.14994562,
+   "rsi": 46.75677033989932,
+   "signal_type": "zpravy",
+   "atr": 0.0010644680863555436,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 7,
+    "winrate": 28.6,
+    "winrate_low": 10.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 7/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3173.43
+   },
+   "id": "27",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    505
+   ],
+   "checked_ts": 1796188258,
+   "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 29, síla sentimentu 11\n\nVstup: <b>0,1484 $</b>\nStop-loss: <b>0,1500 $</b> (1,5 × ATR)\nCíl 1: <b>0,1460 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1452 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 7/50 obchodů)</b>\nPozice: 21 379,25555 ADA ≈ 3 173,43 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5\">The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.</a> (Google News: XRP, −0,81, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlREZ2JTeloxNHR4dGxWX0VIMHg4SldNQkdKLWJLRDBvVWYxWjEwT0hHWDUyNkE2cUliMWRzY204a3NfSGVBWFdXem50NHcwOHVoaTl3eHcza3VhUFZIV1pya2FSTGFSSXdwMTlHbmJlMjhNXzloWm5TbmtabWtweW5FbVFRMWRjVktjdmQ0QlNtX1E?oc=5\">Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar</a> (Google News: dogecoin, −0,93)\n• sentiment ADA −0,01 (18 zpráv za 24 h)\n• trend: cena 0,1484 $ pod 50h průměrem 0,1499 $ (−1,01 %)\n• RSI 14: 47\n• ATR 14 h: 0,0011 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (20/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1500 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1499 $.\n⏳ Platí do 08:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 8×, úspěšnost 25 %, průměr −0,46R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
