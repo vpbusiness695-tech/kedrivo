@@ -1,41 +1,5 @@
 {
  "articles": {
-  "4f8eabd04c2e228d": {
-   "title": "U.S. Senate committee advances CFTC nominees to final vote",
-   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-   "summary": "",
-   "published": 1796080471,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796080859,
-   "id": "4f8eabd04c2e228d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6a2322ef0f6eeaa7": {
-   "title": "Bitcoin Ends Worst Month in Four Years -- WSJ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5",
-   "summary": "Bitcoin Ends Worst Month in Four Years -- WSJ Moomoo",
-   "published": 1796080520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080859,
-   "id": "6a2322ef0f6eeaa7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c49adc8bd8693a12": {
    "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
    "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
@@ -710,25 +674,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "55a06e73e2cae8af": {
-   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - San Diego Union-Tribune",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12Z3hrbl9yaFZXZ0htZzViRTlfZks3ZjFnc0cyZXlxUFAtSTluajFQUVIzWDdNSFhWbFNESExJSzdiY1NydnVabVllSlJXRnpxZUdiNGh4cnpXaDU2OGRWR1BtU1dWWEY3NVAxZVVqVEZyalVt?oc=5",
-   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends San Diego Union-Tribune",
-   "published": 1796080734,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796086254,
-   "id": "55a06e73e2cae8af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d7fda79c9601881f": {
    "title": "Ripple RLUSD burns more than 100 million tokens again; frozen supply surges 134-fold - 디지털투데이",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzNoME9TUGRmM09Pd0Mtc1d3Mmd4ZHVNbFFNT25zYm5WaHAwRlZNSzd0T2FpMFFhU2lYaEdYZTBhSlMzR3Vvd2cyVkFXT0lyZ1VwQXIzSGZqdnZtN1FFQVJQeE9Id3NHeG9YeE8wekNsMy0zeGg1RVBGTXptaW9XTE9vajBKOWlLWDlWVUlIcGZqQnNZbldzM3FGbHJXOE44bTV3LUN1THp0WWNVNW93VG1xRU95N1B5Qm0tQ05QM0FSQ25SNldKQQ?oc=5",
@@ -921,25 +866,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6f95a0efb6e3bc6c": {
-   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - Daily Camera",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56SkVmMFVxUUdpNTdRU0M4dW1iN3N4a3hjVXhBWjdjaW5HS0NhbDZUVXNIV3RDUkNHMHBaUXhoMTY0ejVNTGxQeHpXbnZNZG9haVN2c000bkZUMHJNSlllNGxCeVRUZw?oc=5",
-   "summary": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends Daily Camera",
-   "published": 1796080519,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796088061,
-   "id": "6f95a0efb6e3bc6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4a5f489d8186ce2d": {
    "title": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum - www.tmgm.com",
@@ -31378,7 +31304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -32788,7 +32714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "476465aa0df4048c": {
    "title": "Pons Price (PONS/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -33620,7 +33546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "f49d1965c9f91624": {
    "title": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing - CoinGabbar",
@@ -34545,7 +34471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "590a56968cbc076c": {
    "title": "Binance Coin Price Today: BNB to IDR = Rp10.44M - Pluang",
@@ -34583,7 +34509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "4acc6ab544508a8d": {
    "title": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? - CoinGabbar",
@@ -35366,7 +35292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0974d8222818b232": {
    "title": "Ripple, XRPL Validators Delay Lending Protocol Launch After Final Verification Finds Issues - bloomingbit",
@@ -35611,7 +35537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "b5b050071f3d3785": {
    "title": "Evernorth’s XRPN share does not hold a fixed amount of XRP - Cryptonews.net",
@@ -36620,7 +36546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "fc43f0263f5c3ef4": {
    "title": "Dogecoin price: House of Doge faces December 31 name-change deadline - ad-hoc-news.de",
@@ -37771,7 +37697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "5df593ad8580791f": {
    "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - TradingView",
@@ -38964,7 +38890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0be4470b593e1377": {
    "title": "Dogecoin Price (DOGE): Live Chart, Market Cap & Forecast - The Market Periodical",
@@ -39939,7 +39865,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "fe8b0017ccf27ae8": {
    "title": "XRP price at Dec 2, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -39958,7 +39884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "81428dded6902326": {
    "title": "XRP Profit-Taking Hits Five-Week High as Spot ETF Flows Turn Negative - BigGo Finance",
@@ -41671,7 +41597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "625982db5690456c": {
    "title": "A flaw in older Electrum-LTC wallets can redire... - Pluang",
@@ -42401,7 +42327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "c223213c4a1facd0": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -42686,7 +42612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "a386b1554d937e1f": {
    "title": "IBIT to BNB Price today: Live rate iShares Bitcoin Trust ETF (Dinari Tokenized ETF) in Binance Coin (Rank: #9573) - Holder.io",
@@ -43116,7 +43042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0178c819a3a3a7eb": {
    "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - Yahoo Finance",
@@ -44476,7 +44402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "7596164873800b25": {
    "title": "Convert 1 POSM to LTC ‒ Real-Time Possum Conversion (Rank: #9635) - Holder.io",
@@ -46523,7 +46449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "9182527605d5a8a6": {
    "title": "FATF US Crypto Rating Is Out: How Did America Score on Virtual Assets? - CoinGabbar",
@@ -48643,7 +48569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "28803c54c6d95285": {
    "title": "XRP faces Fed rate decision and XRP Ledger lending protocol delay - PrimeXBT",
@@ -51045,7 +50971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52004,7 +51930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0892d4294352e0bc": {
    "title": "XRP Whale Wallets Drive 95% of Ledger Transfers as Retail Accounts Dwindle 34% - finance.biggo.com",
@@ -55097,7 +55023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "d53a4db115c2b818": {
    "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - AOL.com",
@@ -57202,7 +57128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "deefe515b5500671": {
    "title": "Tokenized Openworld shares have traded about 11... - Pluang",
@@ -57913,7 +57839,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "33b728d43bf96a3e": {
    "title": "DTCC plans to expand its securities tokenizatio... - Pluang",
@@ -57949,7 +57875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "13fc5f13bdadc68c": {
    "title": "XRP Holds $0.95 as Profit-Taking Surges and Lending Rollout Stalls - BigGo Finance",
@@ -60971,7 +60897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "c205b09db9d36dda": {
    "title": "Brave’s debit card waitlist tops 320,000 sign-ups - Crypto Briefing",
@@ -61455,7 +61381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "6cd460bb9e73f79e": {
    "title": "Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000 - U.Today",
@@ -62413,7 +62339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "4c02fd7b43e088bd": {
    "title": "ADAUSDT-PERP (Cardano) Price Today: ₮0.147 - Pluang",
@@ -62472,7 +62398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "690853420d0f64ff": {
    "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom - Bitcoin Magazine",
@@ -62592,7 +62518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "e12206aeb88c7d86": {
    "title": "Could XRP Reach $5 by 2031? - 24/7 Wall St.",
@@ -62936,7 +62862,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "09acae5fac3e93e7": {
    "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography - Bitcoin Magazine",
@@ -63210,7 +63136,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f2aa937c8aef28a8": {
    "title": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain - FXStreet",
@@ -63292,7 +63218,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "ecd8ede212981e75": {
    "title": "XRP price at Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -63311,7 +63237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 32
   },
   "0276067fe44f0516": {
    "title": "Basecat Price (BASECAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63420,6 +63346,161 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "87b20831bafa97e6": {
+   "title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin",
+   "link": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
+   "summary": "▶ Bitcoin Magazine Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin DTCC, BlackRock and Nasdaq are all moving assets on-chain. This post Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796249370,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "87b20831bafa97e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ef93ba6b9e711ff": {
+   "title": "LayerZero’s ATLAS Trading Engine Goes Live After Two-Day Delay",
+   "link": "https://thedefiant.io/news/blockchains/layerzero-s-atlas-trading-engine-goes-live-after-two-day-delay",
+   "summary": "Based’s ATLAS app shows a private beta screen, while the social trading app Globe has announced a phased rollout.",
+   "published": 1796253204,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "5ef93ba6b9e711ff",
+   "score": -0.291,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dea041d2ad6bc943": {
+   "title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1Nfd092Yk9fT0VrUEhKVG0wb3ZZUVE3YUNJN0d1WmMwdnRvaVVQbWVkMzZyR19HZHdqZTRsWEFIUl9RWmlnR2lkNEcwb3VGSFVxa3RPZWk3WS1lQmdvQ0tGVm9qeVkwc1F2SlBCRmNNd3huZlVNOERxcVQ3a3lQdzFPaFVIYUNPOExrMks2SV83U3BTRS00Rm43QWVEWXBWZ0w0WUFKbGdEWDQ?oc=5",
+   "summary": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin Bitcoin Magazine",
+   "published": 1796249370,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "dea041d2ad6bc943",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "af73bfde690314f5": {
+   "title": "ETH price range on Dec 2, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHJEbjdRRGxXclpLbWF3b3h5b2FVUldwNDc5ejhsNXNTRk9Yemd6bmVoUk85dlVXekhuekVXR1hQUHVPWUNHNzZiLXhzenRsd2xERE91dkEtQ0cyY1l6T2hhbHQ3Y1ByejFhOUxlWGh5aXk3T1Z0Tjloc21UbUNjQXFZVzVwak81WURad1NIc3JKQUIwSUxJZG14a3hwcldYVzBhSnZ1YzBIdlllTXZRUUVNRlQ?oc=5",
+   "summary": "ETH price range on Dec 2, 2026 at 6pm EST Crypto Prediction Market Robinhood",
+   "published": 1796249157,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "af73bfde690314f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 32
+  },
+  "385ad0a80ac95cd7": {
+   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMkxLRGI3MnZ4MXlqRWlFaUtHOWVOclVoLVZOMFFDVjBscE5LQkNIOUNnbGVXQWVBT3VBRzA5eXBhZGRReDhnMEQtLTAzeWR6VEVZRUxSUTZ6cU9tQi1IbXRQeThTVmJhMmtwRGRpa1EweV8xLVp6NzBZR1REejNRcDJKenBWdEtQNW83WXBPakFGUlVQR1l2T0htUmw3UWx5TDdTQk4weUxTYlc4ZkwwRV83bEYxSVQ0UjJaZnZxY2hTN3BaWXc2V3dxOGVaczRpa0pFdmtXSFVkNnlBUUk4NDYtSkcwekI0aXp4T19qcVgyYUV6dFZNdUkxWHpVQ2FLVlJNTThaejVjS0hzb1dUSTJ6OTFDSEZVd2ktekd3?oc=5",
+   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Globe and Mail",
+   "published": 1796251272,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "385ad0a80ac95cd7",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0daf015bfc9fd7f2": {
+   "title": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCOFdIdWlwSDJSQllyWjllV1EzZnNGamoyWFktY2FiWi1ON0w5aFh0TjhwYTlLMmlvdFZ0TW9tUnYtM1pYWVAxSFl2WEpuUzZybzFjcHU2a3FyNDUtYlJsbDBZU1JELWxiZEhHZXV1cUo?oc=5",
+   "summary": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security Crypto Briefing",
+   "published": 1796253299,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796253660,
+   "id": "0daf015bfc9fd7f2",
+   "score": 0.905,
+   "words": [
+    "approved",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8685a7eeb2abcdd": {
+   "title": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVNIcUpwQUVRZEtCamVPXzRCaUZ0WDh2blYwSWl6SGsyVkRYSzBzb0JzYndBbXRrTmxxMnNQMDBZZk1oY250WFJjS0FGTmdUUGxfenRpdFNlUTlpcGVRUHpXWTVUUkEyNjg4MHRGbGFfWl9YWjdmdFltQ1lYQ3JVOHpUWWE4LVB1ZHFhYy10cEZMT1ZLbGgxVFZSVks2SW8wbDZ1V3dkZkI?oc=5",
+   "summary": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) Seeking Alpha",
+   "published": 1796252046,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796253660,
+   "id": "b8685a7eeb2abcdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a12498b0f93b0309": {
+   "title": "Hong Kong home sales inch up, but set to slow again over rate-hike fears - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEZRWG1ZSy00OW1ZbENzdk1CUmN4QjRNQkk4VmVSU1BiRW9hX1pnQ0YxTUhOUU1uTWRGdk9ORm5PX29ORlBxaUVGMWZHMnhlTThjUk5NOTBCOEtLcVBBMUdvajNkWmhmUWIyRFp2OFNLS2Q1akpQVmVXLWVNNTRfTjVVai1JazZOX3YyTWUyWllWRlE1M3BCQVJiZ3U5ZEhHcWlxc3JWWndjbzg?oc=5",
+   "summary": "Hong Kong home sales inch up, but set to slow again over rate-hike fears South China Morning Post",
+   "published": 1796252412,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796253660,
+   "id": "a12498b0f93b0309",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

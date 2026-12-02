@@ -112,12 +112,10 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796225479,
-   "until": 1796232679,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796227200,
-   "confirm_price": 72.25
+   "since": 1796253660,
+   "until": 1796260860,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
