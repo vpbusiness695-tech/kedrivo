@@ -1,48 +1,5 @@
 {
  "articles": {
-  "a9fab5b6637c7662": {
-   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-   "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-   "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
-   "published": 1796070362,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796070685,
-   "id": "a9fab5b6637c7662",
-   "score": -0.74,
-   "words": [
-    "crashes",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "cb0363b9a7394e92": {
-   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTBfWFZWblUyZTFNUC03dk5ydHIzZ2ZKYVUxMG5BWXBZMTJXTl9CSl9SNi1qMnBkNk5TN1poN1BVWG5qeUlINkozVUxQNXNYeUY4TVljY0U1eFlya3JqS0hzTndWQm9jU0ZLWWdEUzlzV2MwQ0xXSkpTV0MxSk5Odg?oc=5",
-   "summary": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November Decrypt",
-   "published": 1796070362,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796070685,
-   "id": "cb0363b9a7394e92",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "539f08d68fd999ff": {
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
    "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
@@ -93,69 +50,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6b9c02b912eb0230": {
-   "title": "Ethereum Price Prediction: Could ETH Fall Below $1,500 in December? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzR6dXIyWE10R0VyTVE5S0I1dWVmUkdnNzJnT2oxWjR5RS1YZXRPUE1OMFZpY1ZCcGVIWlZMQ3BmT3pXMDAxbTdHMDJmNUJ4ME9NQlc5RkFYSTg5clRpTnppV0R1UHZ2b3NiQWpiYUJjaXRoLV9hTTNVN2stQTlUMm94cE1Ja21EeTU5VmZISjVIaUlFSUVZ?oc=5",
-   "summary": "Ethereum Price Prediction: Could ETH Fall Below $1,500 in December? Coinpaper",
-   "published": 1796070468,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796071262,
-   "id": "6b9c02b912eb0230",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "7921242ccb7e8db8": {
-   "title": "XRP price slides near $0.92 despite $1.8B inflo... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzZxWWkybWs3bHVlaXprMXBnTFBobWVWUkV5eGRhS0xwRWZsN0FVbEtsVTJwdjRldnhOUzJKN0FRSmEtV0J4RUpnNVNHcG1IQ09kYkRtYWF1M3FrTnA3clFWdGZqOFFjb3Zid3pHTjNLZl9IdHRMbFN2MU1MMm00N3R1UE9TMW5KZFZZZWFQbGQ?oc=5",
-   "summary": "XRP price slides near $0.92 despite $1.8B inflo... Pluang",
-   "published": 1796070533,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796071262,
-   "id": "7921242ccb7e8db8",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2277a13aedecc471": {
-   "title": "Cardano's DJED Stablecoin Shuts Down on 31 December - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemRCMmZ2VThjMkh5MEdqQVY2ZUxGeVFPck9zdmZWY0RWYzk5MFRFZVp4dUpEM2lJemN6aURBV3JEenlIR085ZmVYZDlYVXVxQV9saDFnSEoxMU5rb1BIcmo4VUZwYWpTbExGYXJwbTJybEFIT1hmeC12bHhtWjV6c3RXN3A?oc=5",
-   "summary": "Cardano's DJED Stablecoin Shuts Down on 31 December Altcoin Buzz",
-   "published": 1796070254,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796071262,
-   "id": "2277a13aedecc471",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -233,27 +127,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8d4e46ac7ed3094b": {
-   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajlfeDYzLVBQZElKTU1aRFVuMEwyQ3NxNXVJZ0xLaHZXemlOTE1kTjVPSl91UFhrLU5jLU1YYjRhYmtwTVZRVno2MFZTS3FvNTFHWmdUWXhQSFRhckV1c0VRZXh1ejBMSGNlXzFuVy1yUkhGZzNZZVd1S0ZGcUZ1elVKTnp2MklTWEF1bzhvRlR2QXE1amRTd01HdHY?oc=5",
-   "summary": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November Yahoo Finance",
-   "published": 1796070362,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796071860,
-   "id": "8d4e46ac7ed3094b",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "baea9f70d378babf": {
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk",
@@ -433,23 +306,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ce4be23dd27b4b64": {
-   "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5",
-   "summary": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Motley Fool",
-   "published": 1796070514,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796072486,
-   "id": "ce4be23dd27b4b64",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dc56f93f70e042bc": {
    "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
    "link": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze",
@@ -483,25 +339,6 @@
     "delays"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "952c2560c611730a": {
-   "title": "Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier",
-   "link": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
-   "summary": "▶ Bitcoin Magazine Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796070636,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796073527,
-   "id": "952c2560c611730a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -830,23 +667,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "5bc16811c47172b6": {
-   "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3c3Uzdselp3ZHE2dEp4eURUZHo5TDBHSXY1elFHamJaUG12NkRWQXpSZ1BrZWMxbDRrR2ZvUmYtNTR5QVktTFVCYlFLd1JzTFV0aTRxTmYxZzgya3JKcnNoeGZMaXFiaHpqVmZhZUhRUDMwczEwWFNoaTJHbThiNjNUSUdsVFhmbzVqNnNTajA1UEdyVDVub3JJMEtsWTRMbFU3NV8xZnFIUQ?oc=5",
-   "summary": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? The Motley Fool",
-   "published": 1796070601,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796074870,
-   "id": "5bc16811c47172b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "1b64dfa90fb6ba76": {
    "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
@@ -1520,23 +1340,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "687db9fc34dbfc63": {
-   "title": "Tesla and SpaceX in merger talks amid valuation, regulatory hurdles: CNBC - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHZHNWxNay1jSWZ5REZxNHgxaUlDNGx5dTdib0RfbkpLNHdncUdEdFdnQmFiUzJOZWx2WURYWGJmV3BMenhkanBEMmRScnFfenZ6VjdndTFTV3VrdjduQjRZb0Y1ODJHZHpkVG85MVFoV19fNHJSVzZBcHJUZi1XMUtqTEJqUnRFUnRTcWlmWW14TmRVNzRJWEhEa2dRNGJk?oc=5",
-   "summary": "Tesla and SpaceX in merger talks amid valuation, regulatory hurdles: CNBC Crypto Briefing",
-   "published": 1796070675,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796077667,
-   "id": "687db9fc34dbfc63",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d420e75101782333": {
    "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3hTVlFxdF8xV2RIbS1wSXgxSHp3ZmFuWGxhQzhRczFFNXBBcDA5WWtSWVQ1WWhfWnduaHdMTzFmbEVMaXdYRnRYZ0M3dWhUTjhFek1kNF9TckdISWNISXJKdUxkeWhILW9pc1VfZU9BU2Iza084QVB1WDRhQXRNRjBrd2szcVYtaG12RU54blZqbVJjX1BpMXFaemlweUZNZG50WHBLSi1zNmgtUXhGZXpuQ2lzQ2h3V2NwdWxNTG9NSE80b2VCZkNVWWNESGJjcWNDZWFfMF9NV2VGc0xR?oc=5",
@@ -1866,25 +1669,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44d3a7ace5c8a1d3": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPX1RkNmlEYUg3U1dJQzgtNXFmSml6Z1A5YkptVjRiT0F5b1FWeC1lV2p3VGlvTVZ6a1lIUTVQSlpxUk5rX2o2MGNjNlFPQ3gyTjRheF9MN1ZmWUJZTnQ4T2JMNzJaOG5pWXJDNEVxU0N2NHEwTHZ4V3JDTkdVYjRmTERnZlRXTjJ2WEV4aWJOMml5Q1MyaFZpSWNpX0ZfYkdOUG8zRmRKMTVydUJ3aW5zQzI5dHdJSlZkaENMMHFZdV9EOGFHUV9meFYwRGZPWDZBdUlxSzdTNE5lc3dQOGg0bFkwRndHRmI2UE53M0pneXRIY1dmVzZfVld2RTJ2VVF4U1RRa3c1bGE0TFJ0MG9PREhvY29SUFpmQ0VhUDNHeHA3d0NEcFpKYXRlMmVIUQ?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796070183,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "44d3a7ace5c8a1d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
   },
   "3a317839364bd1f0": {
    "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs - CryptoRank",
@@ -3201,23 +2985,6 @@
    "kind": "trhy",
    "first_seen": 1796085074,
    "id": "330a19e71e499c6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc1dee8584e2e8b8": {
-   "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSl8tMjJYNnppNktFamkxclhDcTQ2WFhhNVZpN1pXeVdPdFlBZW5TWVYweDZ6NktZVHhmUHhFYUlTX0FiMkNfcEZ2VnB5WlI0aFNzZjZDdmhOZ1pQWVE5cTRKWTV3clJiR3NwalJ1d3pBRGdqTWVBdU1KcjVXZzA2XzY3aXRPOHlzTGE4TVo4bkdhNXFZSm9SYUYzZ1JQeHZBbmtqV3I3ZGxNYWRTSzNZWjlfa2ctV2pSRVJBWXZmbXpmeUZhOXhONmFDMEZOWUVTT2JDa2sxVkRuUVMw?oc=5",
-   "summary": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? The Globe and Mail",
-   "published": 1796070091,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796085074,
-   "id": "fc1dee8584e2e8b8",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -12111,25 +11878,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e55f357275487379": {
-   "title": "Ethereum ETH (ETH-CNY) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zV0xueG84M3Z1ZWg1SGgwWVJaZzczc2NaZnduQTFFZzBycmE5alpfZ1lNdnRkMjh0MGRWSkFLZ3E0eEpIeFFTRFU3M09scEF6M1IzOVlB?oc=5",
-   "summary": "Ethereum ETH (ETH-CNY) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796070413,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "e55f357275487379",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "3d96450cecf9a6aa": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
@@ -31322,7 +31070,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "b9e168b01792fd59": {
    "title": "Jensen Huang Just Met With Lawmakers Behind Closed Doors. Should You Buy Nvidia Stock Before Dec. 3? - The Motley Fool",
@@ -48909,7 +48657,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "30a1ef002d226c33": {
    "title": "BankThink It’s time to automate a fix for the interest rate risk that sank SVB - American Banker",
@@ -53589,7 +53337,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0984468b578b732a": {
    "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
@@ -63266,6 +63014,206 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13096b3bec7a1796": {
+   "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+   "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
+   "published": 1796242717,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796243479,
+   "id": "13096b3bec7a1796",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6e1563c19eed43d": {
+   "title": "Ripple CTO: Offline Bitcoin Payments Swap Custodial IOUs, Not Coins on the Chain - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXa00tS3NiN2NURHlmR3dKdk90UzRDMUJkQVlWcjBXU0Q2djRsdXB0bUZaLW9rem1MR0pvVzVIdjRyV3lsc3hqUEVhMWVVVHdKeHNJOHB3OVFLdWFiVHE0UE9CTEJBM3lnTWNOeTljX2hFRjBMcFE?oc=5",
+   "summary": "Ripple CTO: Offline Bitcoin Payments Swap Custodial IOUs, Not Coins on the Chain finance.biggo.com",
+   "published": 1796243100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796243479,
+   "id": "b6e1563c19eed43d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83da2aaa2aececd4": {
+   "title": "Stablecoins covered half of Solana Mobile's See... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY09Ub2prRzN2WHNpRllRODdJa1dkS3pGdW9kZ0Nidjk2SVVSMVF4UndwVkUtQ3hqTmFnZ1MwdURSck1JQkN3SU95ZzFtb2p3czdKSXZMaXJRTnZ2U0k4bE0wNV9vTDVVUVNzR1ZiNkNVeTFibjNBU05MaUs4OERQR3ZxODBlOUc1bDFFTHdLUlc?oc=5",
+   "summary": "Stablecoins covered half of Solana Mobile's See... Pluang",
+   "published": 1796243449,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796243479,
+   "id": "83da2aaa2aececd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7632fa314faa9cff": {
+   "title": "My Honest Opinion of Dogecoin - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaF9GbkZ6eFhVaHFUcjRocGJhNHFoRGdzaC1uMTlQM2FfWTFBZkI5NTlIMGlkcmFlUE1xdWRkdDdWaVRKZ3diUVVRVHh5Z0FHTXBLemRXcVJ2a1FwcDdzb1c3S0x2eDhsX1JrWUJ3b093dHJ0SjBqYUI3Y2xUVFlpYWI2WWFjbjE0WHJjMEpsZ0t6ZXNERm1ZLXpCSDBlNURlQ1VGOUpkUEY2TmUzaG5xRG9PSmI?oc=5",
+   "summary": "My Honest Opinion of Dogecoin The Globe and Mail",
+   "published": 1796242485,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796243479,
+   "id": "7632fa314faa9cff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "840548260b2d7645": {
+   "title": "Cardano API Provider Blockfrost to Shut Down in January 2027 - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclJCbmRFNUU1TWZoT2FYY0wwZUV3Z0lta1lwQVpjWThYa2oySmJLYlNwcHRFVERVNXJCSURRb2xWeWxJNGcyRjhTenEtUnBPU1FpNV85MTJPRHBoOFVQWngzRGl5d1JHb3RzNHFGN3V3bzZobnhmUmRNdmRwUEMyY25zYWlfSFhkUjFOV1YyQnhGZ05CMHdiV3ZqRWlvNWvSAawBQVVfeXFMT0pWT1k4bkY5dDJxT0ZwVUlpT01RejhkS1RFZExPLWxvbndBWFpINmlNYVduZGhMTFA0b2hqZTBGUWFSUTdDa1hhZTVGUGFxamY1SHB0Qm41cmQwamxNQTVZOXFzd21HYkRYUXRrd2lOQ0pVb0s0RHlpckxQOXIydVJnWHFJUE5aQWVtZHBGVTNRN3FPWFE4bjdmOC1kZ0dVUkRvVThhd25VcmpnMw?oc=5",
+   "summary": "Cardano API Provider Blockfrost to Shut Down in January 2027 Analytics Insight",
+   "published": 1796223600,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796243479,
+   "id": "840548260b2d7645",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71fe1ba083900bba": {
+   "title": "The SEC prepares custody rules for tokenized cryptoassets - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlpQLWpPY01laUpSV3JZVVhYSzBoTnMyVW1FR1FZUXo3UmJWOFEtTXkxeHoweXdFV3cyVXl4WVhhWXZLbVVMdXdlZ1dzb2c2ZmZySWtWbUtmQjB6RUFzZkYxWlVGdlJ6QVlQSEgxTGk4cGhMUnlKYTVXck5Gd3FSU0pMNldEUjZSaG5UeVkwM1lsOEw2OEUtX0lmN1pyOHRscFE?oc=5",
+   "summary": "The SEC prepares custody rules for tokenized cryptoassets Observatorio Blockchain",
+   "published": 1796205600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796243479,
+   "id": "71fe1ba083900bba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d0ffdaccf7febd4": {
+   "title": "The Clarity Act seeks to revive in the 2027 Congress - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaEVUamNnZUxjMWpSVU1CMFYxaVhnbG93cUNWaF9YYlVOTHFWTjBySTNlZ3FGRlF1TnVtSFFoSjRjcDl0RENra21lRWNvNlhMTHZIMDVzMDMyajFwUHJJSWoyLUZoT3laV1JRZG1XWGdneDlaSEN6Z3ZaSG5hZ0RsVHlCSDNvd3c?oc=5",
+   "summary": "The Clarity Act seeks to revive in the 2027 Congress Observatorio Blockchain",
+   "published": 1796209200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796243479,
+   "id": "0d0ffdaccf7febd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ce476ae5ed1adb3": {
+   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ESXpITk53V1NqUzJvMnRHRHhTWXhhbS1MOWdmNFJzRGxTU3EzZVU1WUU1RC11RUl1dVNPeGQ5NVFnMmVhM2FaTW01dnB0cktkM0FrWHN3?oc=5",
+   "summary": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? Cryptonews.net",
+   "published": 1796158104,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796243479,
+   "id": "3ce476ae5ed1adb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe16b5dbd7dccb43": {
+   "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnZzUnR1NHJ4TUNZX1FuckRDcXc4M0lvYlU1dDRPVVZ4OEhSdENDSmtIRzZrdnBmNzZ1RFdRTVRWMDZtaXB2cWV2ME9zNTVIUXd0cGFUV0NfNjl3YjFYNEczVmVXUzIzN3doeVd5YnRNX3Fra3pZa0NOQ1hUZDRXcElZdVNvTktGb1pBd1NzTW5YQjFISGxWYzlB?oc=5",
+   "summary": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now Yahoo Finance",
+   "published": 1796222102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796243479,
+   "id": "fe16b5dbd7dccb43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "267489bc65fbd6fd": {
+   "title": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' - Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM2V2dzI3d05VaHluQ0NfZFhnWU85OFl6b0ZMRnQyX3FNM1YyTVNOSmFMUkFBN29PcWlXaDJMUFVoOWdTcjNKQTdFSzdKblU4SGl1R2s2Tlh3bjlXNHdtWDFCZW5jakhwLTRnU010UWwwdDRxanpoTzNmemNhTHQxQmxOZzdlWmxqRlNILVdoMFk4dTBQdDhSZ1RDVnVpMmFoWDNYanJRdDhrRm9CMWttYkpORkpfOFNQR09yN3NaUERDQ0xGQXljTGRoakZIZjVHekxkQ0dYM3E1VFhmQ2o2TWd1VHRkQUFSY3Z2Y0VmaDA4MVRYN3ZQQmQwYnU3REdta0U2eURCOFNTS2FwZDZ4TEZDT3BldFFNa05N?oc=5",
+   "summary": "Robert Reich, former US labor secretary: 'Trump put the stock market and, presumably, his own wealth ahead of national security' Le Monde.fr",
+   "published": 1796232611,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796243479,
+   "id": "267489bc65fbd6fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c60785383a9591f7": {
+   "title": "Nvidia stock trades down, here is why - StockStory",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOV9QdjF6dWxJdEIxV0VWNk9UUjZVaE1XOFJFTzBaXzdVT0R5djNrb2p6SThpbHVNaThURkF0b1dJU0tjZkZNcVJXZU1Xczh2TkJtMmx4QUNkVVltZ09FYWJvWFhvWEhzdnZOWUdDRWwyZC1VWWpvbXM5cXVpanRRVFN1UG1FQUxrSlVQOGU2Q1FiSDBXaGpoUkdQbVNTVXM?oc=5",
+   "summary": "Nvidia stock trades down, here is why StockStory",
+   "published": 1796235882,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796243479,
+   "id": "c60785383a9591f7",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
