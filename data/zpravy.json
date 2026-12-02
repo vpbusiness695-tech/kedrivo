@@ -467,27 +467,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c7a24a65b9f146ff": {
-   "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
-   "link": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
-   "summary": "The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation.",
-   "published": 1796009323,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "c7a24a65b9f146ff",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -609,23 +588,6 @@
    "kind": "trhy",
    "first_seen": 1796038689,
    "id": "2968a855915add1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6bccc7201403dec": {
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-   "published": 1796009400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "c6bccc7201403dec",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -2625,25 +2587,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ee4a124ed17352aa": {
-   "title": "This Week in Crypto Law (November 29, 2026) - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjMzc1FQWENLQmRTMmJJNjk4bElUZ0lmNHRGSWFOVmgyRDJ0ajRsVmU2OEFjQUp4ZjNwOUx0T0ZmRkhidUJVTWpjZDRIc0hwZlp4cERhZjR5UTR4a3NjV1J3b0V0dFQ1QXhSeG9IRnlYNjZ6TEo1MWFQdTM3ckJlWnZ2TnhkTmJWSzZOYXRxclQ?oc=5",
-   "summary": "This Week in Crypto Law (November 29, 2026) Bitcoin News",
-   "published": 1796009400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "ee4a124ed17352aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "45251177e517c5fb": {
    "title": "France’s Senate Passes 2027 Budget Part With Crypto Fine Increase - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94Wk5fQlJObDdfZEY5ZnF4akhkeGlPUEwtNzVjZlRaSzE4TTc5Rk1veE5rRjRTM2dqdmYzSDBuRGZ3WVNFV1VHcmowN1J5TVNlQkVKRjZTeUxobkk?oc=5",
@@ -3850,25 +3793,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "272894038d755607": {
-   "title": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kZnB3R3o5ZTktSkJDMmFfRlVtZEJWcDB2SHdVUU9OcnRmQ0ktVU1jSjNjWk1Bb194UHp1dzdaREdSb3pnbEI3Ny1ONWJsejFUV2kxTVI4a1RVMXZ1d1Qtb1dTaEcycWdlM0NvS1FfZE1MZERYVXc?oc=5",
-   "summary": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test BigGo Finance",
-   "published": 1796009100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "272894038d755607",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0905fe8e2253362": {
    "title": "Taiwan Cooperative Financial Holding on Rates: 70% Chance Taiwan's Central Bank Hikes Half a Code in December, Fed to \"Tighten First, Ease Later\" Next Year - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSXZyLV9TZmxBaHNaYnVpRFlwcHZJNjlzYWY0cVc3d2NTV2Jxdnh5bWR4VUM2MkdoVmF3eHlSRkNPWUxPUmZvOEhRc2c3UlVpektIV2E0ekM0SXpObW1ELTROYmNLUTdkLUQ4T0w3MUxhU2w1NUE?oc=5",
@@ -4025,25 +3949,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "7acec7b8ff9e344c": {
-   "title": "Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets - Tempo.co English",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkZPWmM0alJtdXVQdTRXdXpyaUpZWXlGQTZhaFNmT1FUaXZSUHAyTWxua2NTMkw0T1ZnbnN0OGhnMTB3czZTN1BNTU9FS1JVLVpHblQyTWhuSXNUYVpZME9PM0xhdUpZTHI5WV8xOFQ0UWZxenNseGlscVpxdk1iRGI0MV9MMVlpcmphRU1MZ3N5bFk?oc=5",
-   "summary": "Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets Tempo.co English",
-   "published": 1796009094,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "7acec7b8ff9e344c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "83af737f642efe97": {
@@ -7109,23 +7014,6 @@
    "words": [
     "bearish"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e5018522172300c": {
-   "title": "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByX2pIcXdtY0N6R1FmMVRlY09ESHdCckdJSFlVX1p5azZGUDBVQ3NTV2ozdzBBRWVSN2FSd0E4czF2Z21fNXc2ZnhhREoxUEVVQ1ZPTUJ5TQ?oc=5",
-   "summary": "US Dollar Index (DX-Y.NYB) charts, data and news Yahoo Finance Singapore",
-   "published": 1796009022,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796046233,
-   "id": "5e5018522172300c",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -29338,7 +29226,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "49d43131e87ce12d": {
    "title": "Is Nvidia Stock A Buy Right Now Before Jensen Huang’s Testimony? - Coinpedia",
@@ -36630,7 +36518,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -37205,7 +37093,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38750,7 +38638,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -39531,7 +39419,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -40993,7 +40881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -50164,7 +50052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -50737,7 +50625,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -54444,7 +54332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 3
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -59513,7 +59401,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -60262,7 +60150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "4dce05a9a74a32f7": {
    "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
@@ -60471,7 +60359,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60750,7 +60638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4d9f3998df14ffbd": {
    "title": "XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote - 디지털투데이",
@@ -61294,7 +61182,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "8645f0dd9040610b": {
    "title": "CeFi Leads Mixed Crypto Sector Performance With 1.73% Gain - www.tokenpost.com",
@@ -61438,7 +61326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e8954247232a08a9": {
    "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -61459,7 +61347,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -61478,7 +61366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 5
   },
   "8b7f5ef0df2c940e": {
    "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - Cryptonews.net",
@@ -61665,7 +61553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 3
   },
   "4a0220ab4a1990fc": {
    "title": "Concrete price today, CT to USD live price, marketcap and chart - CoinMarketCap",
@@ -61948,6 +61836,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "13e8e6c607ffbd71": {
+   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
+   "published": 1796112014,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796182283,
+   "id": "13e8e6c607ffbd71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15c86e1ef464996a": {
+   "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2VLVHhOaV93T1pVRUR4d3NvbnpfX1l0MFBUNThUTG9FSFZBNzFMbzZ4bmVTdW5JZmROZHB6OUtTN2F2Nk42M3hobnBfN2xWel9yaWxjMW5RMl9fQ084TkM3UDdRT1FtSmVsdjFDMVVXWlFfSXpRTk1qZXBXVkxuNjdSNUxqRFl4RERWWGVsUUd6M0t3a3NMbFdtVEYzMlBoNlk1Tmt2TjBGRknSAasBQVVfeXFMUFNlS1R4Tmlfd09aVUVEeHdzb256X19ZdDBQVDU4VExvRUhWQTcxTG82eG5lU3VuSWZkTmRwejlLUzdhdjZONjN4aG5wXzdsVnpfcmlsYzFuUTJfX0NPOE5DN1A3UU9RbUplbHYxQzFVV1pRX0l6UU5NamVwV1ZMbjY3UjVMakRZeEREVlhlbFFHejNLd2tzTGxXbVRGMzJQaDZZNU5rdk4wRkZJ?oc=5",
+   "summary": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? Coinpedia",
+   "published": 1796173096,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182283,
+   "id": "15c86e1ef464996a",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "f4834eece43d4ddc": {
+   "title": "Nvidia adds about $250 billion in value ahead of Jensen Huang’s congressional hearing - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qbWwyZWJDQklxMl9fdFk3YVpnNmdLbWVmSmJVeFNTYWF2M0F0OE9hRVF2LU40NGRBemctOTlkSHJXdWJueUpSR1YyeFNVbnVrcnUtN2k3eWs4aXNrLW9mak5GdWZ1TXQ4VXBKOUE5ZkJtZw?oc=5",
+   "summary": "Nvidia adds about $250 billion in value ahead of Jensen Huang’s congressional hearing Crypto Briefing",
+   "published": 1796133410,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796182283,
+   "id": "f4834eece43d4ddc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
