@@ -1,123 +1,5 @@
 {
  "articles": {
-  "20417f6289218e0b": {
-   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
-   "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
-   "summary": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
-   "published": 1796076148,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "20417f6289218e0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "d1709eabb68c6574": {
-   "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
-   "link": "https://cryptoslate.com/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment/",
-   "summary": "Later transfers matched 11 groups of failed attempts by destination and amount, leaving the original mint orders unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796076601,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "d1709eabb68c6574",
-   "score": -0.848,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "2a59e3325b48c1ed": {
-   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQk1YY0tYd3VyNUdnTkVjSl9mTmFBb2JybnJPWENXNGw2dENWUUZYcEVXRTVmN3JrRFpha1RhdXFSVDJoM3F4QmZlQkpPNzFQOFF5UFlMOHpQX184MlFKUzkwbThtelY5X1V3bDdXSklMa2M3TTlUNDhQZjBMc1dXRWh6dzFjWDlWUlIzUHM1ZDhRWHJack5VcGJOZFMzOFJmV0V2YnZSNFBRTnpmZXF0X196a0VzM2xxYUNjeG5naVM4cHJ6TkNySkZ5djRvcElTOVNsd2NPdnBpMG1tR3pJa2NuYw?oc=5",
-   "summary": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide The Block",
-   "published": 1796076120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "2a59e3325b48c1ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "8dd217a535f5ea10": {
-   "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUF9TSnl1dENwNU5lY01jNjZidm1mNll3eVRDQzBPUjdpMEE2c1lzYzI1dmQ4Y1dsQl9tYVdKSEc5RHAzbUtteTlacjRnZjFDc1BSYXpzWFZ1TTdCaWR6SzlRWER0OTdXZXlyYU96bGc3ZFdEVTNfeVpCZjM0UVNlVm1pdzRIY0FmcWhmVXY2NVNnZ1BWWDhJTmhzLTB2bXRYcFNrU01PZF9PMzBPUlN1RHFjOFdCN1JtTVQ1MWh1cE5sNDNUbTVQRHh1bXY5cTI5OFFGNzhPbC1HUVhpVE8xZDRDcTJXR3NkYklLNlBGWGoyTEtSLWVNM0RCb1BxV3J5eXRjTzNjTUtRd0hMcE1USkpn?oc=5",
-   "summary": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows The Motley Fool",
-   "published": 1796076183,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "8dd217a535f5ea10",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ad17492aedf19b3": {
-   "title": "Solana’s rent reduction could go live on mainnet soon - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nRTZ3R0x6RTR1dkRTWERXVnRKZXUwbGIyOXpmT0kweDdVdWJiRnFFSTE2dzNkZUdWa3RNOUJYTXJRdURGU1VrN0M3ODNybWU0bno1MjFXLUM4T3BrLUJSSzNHcy1PSU5kejMxZ3Q3TQ?oc=5",
-   "summary": "Solana’s rent reduction could go live on mainnet soon Crypto Briefing",
-   "published": 1796076225,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "3ad17492aedf19b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9997df053f8e862a": {
-   "title": "DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXYU9CUkZNNG9GNnBhcnVVQ1BVbzJhZDBRQ1dtZHhFYVUtUW1fTTdkSDhDaDZnZHBUdlJ5aUVMTkZiLTJmZmhEUXhCMUdDUnFBVmxhRQ?oc=5",
-   "summary": "DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks bloomingbit",
-   "published": 1796076499,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "9997df053f8e862a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "75c1e8cba5530577": {
    "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
    "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
@@ -190,26 +72,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5376f86c1a31a416": {
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ON2xZUUgxV19IWFpkRE9pZUY0Tlk4bnVnaHpBam5oclFkaGRqeTJuZHZsa09zWDVEV0JyTGlmdTNqOWlSUDk1YVA3T3pkUUZyWmFtdU9IbnUwUQ?oc=5",
-   "summary": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe Cryptonews.net",
-   "published": 1796076452,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "5376f86c1a31a416",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b3decba714ca7d8b": {
    "title": "New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jR0FOcXBGd3lwZ3A5eEh1Uno0SmZvZzFTMXFqMnY1NDNZTk1TcXRPOTkwVFlJNXlBQ1pCX0hDTzNlQUg2LWF5b01qN3dPSlpTV0d6bkktTUU?oc=5",
@@ -228,46 +90,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "a91da01fd335fcb8": {
-   "title": "XRP price at Nov 30, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1ENjZKaDlZczBndDJZcTVNblFobUFmOGJxZFRDRTZfWGNmTzJ0RnU0YkE2eXV5TWlxY19vbjh1Q21jeDViYkU1S09TYVZwZmd3eGlzd01GUGJ5bDFGTVJ1N2JGb1otWEJPaERSOW1oUDVnbW8zX2x4U0NHTmJsSTdYdkxjMmx6VEs3amV6b3RxbUp4ZmhsUTBvVTAySkRXUTZsbkIwNzBtOHN6bWc?oc=5",
-   "summary": "XRP price at Nov 30, 2026 at 6pm EST Crypto Prediction Market Robinhood",
-   "published": 1796076202,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "a91da01fd335fcb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 23
-  },
-  "a1b35ffe0e5ccf85": {
-   "title": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMTZLWXdKS2dtU3ZSN214c3ZDUDZkMmRwVUtBX2c4bU10dTZwdHZiVlZlYWtuTXI4R3BNTENBQXF0WDB4Z3cwbVJGTk1BOHdSTWtmWTJSdm5fenhoNmlrb3RuTm9DNzZweGs3T0xXVEh6bThqVUdXV20zcFdIUjJaNHJGOHhILUpCd0pqUGNUMVU4cDdlbHU1ei1JVHFCVEZFVk1TWVAwZW82NFVpaXMxbm1qdFpFbzhpVkI3Uml5N1VyY09fdjRZUG9SWQ?oc=5",
-   "summary": "XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on Returning Inflows TradingNEWS",
-   "published": 1796076541,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "a1b35ffe0e5ccf85",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "14daa195b56716ed": {
@@ -322,23 +144,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d420e75101782333": {
-   "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3hTVlFxdF8xV2RIbS1wSXgxSHp3ZmFuWGxhQzhRczFFNXBBcDA5WWtSWVQ1WWhfWnduaHdMTzFmbEVMaXdYRnRYZ0M3dWhUTjhFek1kNF9TckdISWNISXJKdUxkeWhILW9pc1VfZU9BU2Iza084QVB1WDRhQXRNRjBrd2szcVYtaG12RU54blZqbVJjX1BpMXFaemlweUZNZG50WHBLSi1zNmgtUXhGZXpuQ2lzQ2h3V2NwdWxNTG9NSE80b2VCZkNVWWNESGJjcWNDZWFfMF9NV2VGc0xR?oc=5",
-   "summary": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. The Motley Fool",
-   "published": 1796076302,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796077667,
-   "id": "d420e75101782333",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ec67177fcc1016b9": {
    "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
@@ -888,25 +693,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "074705a30af361e8": {
-   "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5",
-   "summary": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook www.equiti.com",
-   "published": 1796076516,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796080259,
-   "id": "074705a30af361e8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "2524d1bdd7f45299": {
    "title": "Franklin Templeton says that fiscal spending will outrun any AI slowdown - Investor Strategy News",
@@ -3018,25 +2804,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "2af9967380ae3d76": {
-   "title": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? - Daily Gate City",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVDBqSWpxN1MyX1pvSFgzcWcwNGk5TmRuMWYtOVZwaHNHRVR1S1NIZlhqQ0JtWm5HTklFeFBZYWI0T3VDZVBBdWVrdVhsbzZ0MFBRLVFOV3dyMkxHemQ5Qlk1UVBsNlhuWkVkTlJxWFhiUjUyT2p4Sm8walotWGdfODJqbXhjdUxfQXVtTmRJZkM2TGFSbkRYNGtlejZMUFFvR3c2OGk3ZWptejhoOWNwNGJ2X0t2ZzVGTm9EclU4ZERvbC1CRlZWUnpUQ2kwN2JNbzh1Y2hPdDhZNWdsaWVKMjFWSldsekNJWnhndUZRRF9OWmRHSXRaRXB3dDVSWnBRSWhqejRR?oc=5",
-   "summary": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? Daily Gate City",
-   "published": 1796076299,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796092276,
-   "id": "2af9967380ae3d76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bd23f384d11a2b32": {
    "title": "Bitcoin Base USD (BTC38552-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -9411,25 +9178,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "92c73e3574b4016e": {
-   "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
-   "summary": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data Bloomberg.com",
-   "published": 1796076649,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796115692,
-   "id": "92c73e3574b4016e",
-   "score": 0.635,
-   "words": [
-    "recovers"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5a38d8f75fb36eca": {
    "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
    "link": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
@@ -10263,23 +10011,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32aee17ae563fc09": {
-   "title": "On-Chain Risk Management Underpins Deutsche Bank's Crypto Custody - FinanceX Magazine",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWJkMEdIRlpKSDljd2p3QVo1NjVZMFRadlBDeXVYbkxPY2FyUTc3cmpLRGVMZFJzTkNVTXlDUG9vTmh5U2xwWDAtdk5BSTBKRE5IRG9yREJ0U2w2QlVlTm1JRk4xMkFlbktIVjJQQ2N0RmZ0MkhobjVHcExfZ3c2NG5XYU5qTl83cTU3MUtOQktBZHZfQmVrOW5NWFhpdEJ2UFRsbThn?oc=5",
-   "summary": "On-Chain Risk Management Underpins Deutsche Bank's Crypto Custody FinanceX Magazine",
-   "published": 1796076386,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796118666,
-   "id": "32aee17ae563fc09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -33295,7 +33026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "86598e5dba5cc127": {
    "title": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? - BeInCrypto",
@@ -57248,7 +56979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e4a3cc27a0d6f56f": {
    "title": "Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning - BeInCrypto",
@@ -58442,7 +58173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b42b38cabe84cfdc": {
    "title": "Ripple’s RLUSD Pulls Ahead of Trump-Backed USD1 as Supply Gap Reaches 287 Million - Kriptofoni",
@@ -63810,6 +63541,206 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "f6a72cef1cf7b606": {
+   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+   "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+   "published": 1796249088,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "f6a72cef1cf7b606",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9a1245304584412": {
+   "title": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWFIaTNtWTVuRkxjNTRBZDA4N0JnaFI4WGNleENzOUZINGVaQnRUbW9EUEdhZDBTNnk5OWhsUno4eVgwR0JhcmYxSXc1UVczTnJVdklGNExXMTBLQXJTSk5Oajl2ZVZnOXNZWEdTR293Q3o5XzZxZ0dFa2VYOVdDYUQta2J0d1Y0SHQteU9zdHJ3YUFPM1dHSkh0UUNiVTJxeFlSWmdNekVVbi1IMHVBVW5YLThkMXk4bkl1dnVSejhkeDU4OG40?oc=5",
+   "summary": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await Benzinga",
+   "published": 1796248807,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "e9a1245304584412",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62924a87a896bbbb": {
+   "title": "XRP Gains on Bitcoin as Volatility Drops to Multi-Month Low - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zaWVGSFYwbFB1YW9EUlQtYXFvVW1rV01zSnQ3RHFMejZBOGZkZklhald0RERoN0UtUk0xTVZ5NDZLRy1nWGpoMFZIVWlfNFlqZ0hCLUttSGxwVmM?oc=5",
+   "summary": "XRP Gains on Bitcoin as Volatility Drops to Multi-Month Low Cryptonews.net",
+   "published": 1796249289,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "62924a87a896bbbb",
+   "score": -0.0,
+   "words": [
+    "drops",
+    "gains"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6fee463f7d4ab7cb": {
+   "title": "Bitcoin Price Slips Below $60K as Nvidia CEO Grilling Fuels Market Jitters - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YdFdTbjVCaEY1YjdfbUtxSXRLR2s2NU43bVd4VnpZSWxGMHZmX0twMEVjXzJaLTZlZDVWT3BUdkJkRkZBQW5Kdkl3dmNCWlpkd1hySXJUR0U?oc=5",
+   "summary": "Bitcoin Price Slips Below $60K as Nvidia CEO Grilling Fuels Market Jitters Cryptonews.net",
+   "published": 1796249292,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "6fee463f7d4ab7cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6adda7383938eb3d": {
+   "title": "Ethereum Price Prediction: ETH Eyes $1,750 as $123M Flows In Despite Reddit Skepticism - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kX2YzelJ3MnY4MXEtYWRrQ1dLNGRFa2dqU1B5UmIwbGVCZEFweWpCZ05VMzRhYy1mLVlCc1JvRi1RTHFfNlE3N2xNYnRycUY5Ynh3Ui1GU3lWZw?oc=5",
+   "summary": "Ethereum Price Prediction: ETH Eyes $1,750 as $123M Flows In Despite Reddit Skepticism Cryptonews.net",
+   "published": 1796249288,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "6adda7383938eb3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96d7aef17d3c1bb5": {
+   "title": "Algorand Bets on Ethereum Coders as ALGO Price Fights Death Cross - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaGxqVXJzYWdnVS1Kb0MyT0NPM3dCUXhabkplWFphOWhFU3F4bTBIWTBtYjAxWXJ2eWJRLWJOdEVVR3R2RFJ0bFNGQjZiVGJCOUVhRmQycm5VNWc?oc=5",
+   "summary": "Algorand Bets on Ethereum Coders as ALGO Price Fights Death Cross Cryptonews.net",
+   "published": 1796248365,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "96d7aef17d3c1bb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba66ad2b921d7e4b": {
+   "title": "Solana Treasury Solmate Merges With RockawayX in $2B Deal - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUoyU0NpN3hUd2pJWGltQ3ZoQmVJZExMbGhMREJpYWN3aUY5blB6SEtnY2JNNG82SGV1LW5iMHVJZUQ5Z0VvdkhjR3lTMEJnUjlFeW5KM0FYdlNkLTdhRGpJdHJrTEVzY1pScUl6QVRzMk9NaFZDLW16N1dUek9BY2YyRTFpTkZtS0NLWjZQUWc4Tl82T0w2bkNYa25QbzdrWi1yT3VlRQ?oc=5",
+   "summary": "Solana Treasury Solmate Merges With RockawayX in $2B Deal CoinMarketCap",
+   "published": 1796236277,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "ba66ad2b921d7e4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cda67d7e23d2d6ba": {
+   "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMVUzU0hrNzEtUk9hdnJwXzVLa1RTN0ZYTEpfZE9jeGFxc2RYTjc1LWY2WWl2a290VnljZEZvQmNMck9QMTIwMmlvN25lU2FVMDAzSzFRTWo4LVE5NFZLOWtMcWxWV2F3dXYzdXpzYktCRkdfMzY0emhHa2ZxVzhTYjRfNjhMSFdVeG1UVmpySW8xQlRSUnhhdGd2T0JMRkhfVm5NRzBrQlRGV1B1ck9PSXFRWXpZZmtZU2xFX2ptVmtlQk9hdGx1a0pRX0hZLTBKU1BuSjF2b09RQl85V1Rhc2NrX2xwcVBYYV9zN29XaWFvSTZjdlVUazVRSWVtREVUYWwxd3VZeW02bXlYZk5Nekc4dHh2cmYxY0RV?oc=5",
+   "summary": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? The Globe and Mail",
+   "published": 1796166547,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "cda67d7e23d2d6ba",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef4c19b680c6613f": {
+   "title": "Dogecoin price on Dec 2, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczNUbU54U2kzZkpGTVFidV9fQ3k4U0RHNTM3dDdETGFYX2RSU01KUFZKRGVfMVpoaUJadDZSOFR2Q3k1dGtzby1oTUx1clI2NzFXQnhHUlpaVldFdHFXLS1rd2xPaTR4aUpQWWh0bGVsZ2txZGNFa0tzbU5yN1NrOGdNdWhjYmtDZ1V4a0xrQ01VZ19OeXByU2htQUVOZVhjbV9VbVV0aGpzc3ZrQmZ0SVZJUQ?oc=5",
+   "summary": "Dogecoin price on Dec 2, 2026 at 6pm EST Crypto Prediction Market Robinhood",
+   "published": 1796249161,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "ef4c19b680c6613f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 30
+  },
+  "4c02fd7b43e088bd": {
+   "title": "ADAUSDT-PERP (Cardano) Price Today: ₮0.147 - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13UWdGandEMHNsTHdLTlk3dEl4T0N2cmhaTVIyQ01WcVlqcGNRVkZaSG1GTmlhdnFMdFFSMUkyTlE5Uy1MbXZvSTRCcDJ5cEdlMmJwbjBtTDNtb1JOTjUtZkxEcmNZcUJWSUVBNzlB?oc=5",
+   "summary": "ADAUSDT-PERP (Cardano) Price Today: ₮0.147 Pluang",
+   "published": 1796247572,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796249464,
+   "id": "4c02fd7b43e088bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
