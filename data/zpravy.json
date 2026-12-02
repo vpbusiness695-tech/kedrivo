@@ -233,25 +233,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0f1f8f4b67eaef8f": {
-   "title": "A Solana update can cut off one supply feed while servers still look healthy",
-   "link": "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/",
-   "summary": "The new Agave and Jito builds require full RPC for one supply route, so providers and app teams need to check the server behind it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796023206,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "0f1f8f4b67eaef8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "93749c0170ffad12": {
    "title": "France’s Commercial Paper Market Readies Tokenized Issues",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues",
@@ -1191,27 +1172,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "ecc613dffb02179b": {
-   "title": "Bitcoin Price Forecast: Can BTC find direction after eight consecutive weeks of losses? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTElXb0cwcF8xREdDSE5MRGV5QzZ1VFhta3hGa3Z3YnFNeU1WbXNwclR3NkMtMlEtU0EwUFRzOTlNZUlyUlY3VS1pM0p2N0pWZ25rTWV5OGpmdU53akgtX2pBeXN0UWVfcV9qN01QWWtEUDlKbnVGX1hjYWtjNUNXWWRhUVhKc1htS2JSclA3OHJ3azZUOWliYTdkWGw3R0pucWpNR3ZheDkzeDlab0ROLW9FTWhMX01BdDUzMjRWbnBqQmQzdl9tcnJWNjhkY2pobHljdkxPQ2hDaVdjNjl2T3hnb29MT3ZpRHc?oc=5",
-   "summary": "Bitcoin Price Forecast: Can BTC find direction after eight consecutive weeks of losses? www.tmgm.com",
-   "published": 1796022765,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "ecc613dffb02179b",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "99966ae8a00824dd": {
    "title": "Capital B Buys 7 More Bitcoin, Raising Total Holdings to 3,561 BTC - bloomingbit",
@@ -8070,25 +8030,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "47d8e3f54465e72d": {
-   "title": "Weak Ahead: Fed Rate Risks Meet AI Uncertainty - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNEpQcmJ4Q3BXNTdqSEZFZFVJVUpTOFBaNHdrWFVzVGxJdF9CUnB5ZUxEbmo0U1VUZVlRdzVLcUtuR3MzVllnX2N1MUN3QzlGd0lNTHFJY01IUUtzeGItSkdBUG00amxOel9RRC1fVWJiUlpDdzVpbE5YazRfX0hiX2laWUZ0eDNVVnJLOFNuZVA?oc=5",
-   "summary": "Weak Ahead: Fed Rate Risks Meet AI Uncertainty VT Markets",
-   "published": 1796023056,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796052161,
-   "id": "47d8e3f54465e72d",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7cc7ab96ed30fcdd": {
    "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
    "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
@@ -9363,25 +9304,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d4e4cd05aa5052c": {
-   "title": "A Solana update can cut off one supply feed while servers still look healthy - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkR1NjFadFZsaWQzS0w1OElXN1pwTF9Tb1Mwd0tVN1ZZSVlyVWgwSms1NUFJanB2SXUzbWZTTmRNSW1BQm5rMl9rbVdWTGY1ZGNqN0w0RldTRmlRYjAyTXpoeDVHQjdRVzMtMGU1ckw5UGtkRlBneWNUY3JZWnlVWHhPVEJSeHNQS1p1TjNWcDdtNE5OT1pSNW9zVEhFbzdUVnJZ?oc=5",
-   "summary": "A Solana update can cut off one supply feed while servers still look healthy CryptoSlate",
-   "published": 1796023200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "5d4e4cd05aa5052c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "aaf84a7ed8395683": {
    "title": "DeFi Development extends Solana buying streak with 4,308 SOL treasury addition - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTNYeXZHOHRZLTRTb1pxZlBXTWQ5a1d1VUpZUFBXTnlYZ3NQaDgxZ0FmbnVqMlI4MDZCdkpnOG9XZnZpQnNhSTJlOVNtMWp2Qlo3WW40dnF6MjRCbHBjX0U0RGJPb0IzVFZUeE1BWFR5VWJoTVlVdDRWNnM5Um43aFd6X2Voak51UHZKR19PRWg0c2k3aG9Kcy13?oc=5",
@@ -9558,28 +9480,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "be08812b1680f3c0": {
-   "title": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JTHA3M3RyX2pxa2pUQ1pmbkprNUIxWUNvdnJBY2ZPSG9iUTNNNlRtNHhEaExsV3VxV3RYOG5hc0ZHSHk1XzZ4OV9ZalVMSW1wWldkTU41T3FXclBJelk1TlhHdU9KZ09sNXZScENMdnBuVDlGdzI0aA?oc=5",
-   "summary": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed Crypto Briefing",
-   "published": 1796022892,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "be08812b1680f3c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c1053fcf2c05c655": {
    "title": "XRP Price Prediction: $0.91 Support Divides Analysts - Bitcoin Foundation",
@@ -9831,27 +9731,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e6e2e3066374d17": {
-   "title": "Solana Rebound Meets Derivatives Selling as Spot Volume Stays Thin - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vcWwzMUtIUzdxdUtMTG5SZUJYVlBWZ2JSMGNyQ0xSUHJkS0NYeTN2M3J4NFktNzJNa0tPMUNVaHdDNkYyNGlGSzNpT0tTTmprVE02WEVnNExKQQ?oc=5",
-   "summary": "Solana Rebound Meets Derivatives Selling as Spot Volume Stays Thin www.tokenpost.com",
-   "published": 1796022720,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "3e6e2e3066374d17",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -10733,27 +10612,6 @@
    ],
    "coins": [
     "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5721a94932667ddc": {
-   "title": "Dogecoin Holds Near $0.06 as Rebound Lacks Volume Confirmation - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zNmRVRzNoUl85UHdqM2RlUEZUS1Z0Z2RzRFJhUVphTHlLUmxqR0xiVmR1d1kza0tnejd3WVJjekNxc2Y5bUR6LXBOUmRxTm9LRzJRQ2dmSGFPUQ?oc=5",
-   "summary": "Dogecoin Holds Near $0.06 as Rebound Lacks Volume Confirmation www.tokenpost.com",
-   "published": 1796022778,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "5721a94932667ddc",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
     "DOGE"
    ],
    "macro": false,
@@ -25363,23 +25221,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ecbc1c22e49e3825": {
-   "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLUxrN25wQ01kOXBXN2pla1Q0ZklLSHhfSWNnLWd2c3BBV0F0MjVZdnA1Z0hWLXEyVy1uTnNpT3llREhRN1JOUkV1T0w1SS13N3lSWEZmeXVOX0ZlaEdDdl9RZnNCbjQwcWNIblc1R1BjTFIxTEgtREFvVFpuUUJLSmh1OWVhWEJvNEQw?oc=5",
-   "summary": "24 Hour Crypto Recap: Here’s What Happened in the Market Coin Edition",
-   "published": 1796023112,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796092858,
-   "id": "ecbc1c22e49e3825",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "981ef3ddf19c7d4b": {
    "title": "Mexico’s New Crypto Rules Require 10-Year Transaction Record Retention - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nODJadVlKVFZNQnpzTV9hY21QdklqWGcyT2wtdmN3dmM3Q1pQMWhUVDAtS21sR3NqbENOelhVZXpOUjZSV1pIX2VfSHB1TVY1dV8wSUZwbzFlNWs?oc=5",
@@ -30311,7 +30152,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1255ad2ecf3c2beb": {
    "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Kitco",
@@ -33531,7 +33372,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "564d1eeba7b63578": {
    "title": "US Dollar: Fed rate hike expectations drive fresh yearly highs - MUFG - www.tmgm.com",
@@ -34185,7 +34026,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "acafdf8b1a3a3d59": {
    "title": "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
@@ -34484,7 +34325,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "86dc349f32d9f2a5": {
    "title": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% - WSJ",
@@ -37383,7 +37224,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1294758583f984ec": {
    "title": "Is this a trend shift or a bull trap? - FXStreet",
@@ -61414,7 +61255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "45d5822c9aa3bcc7": {
    "title": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) - Holder.io",
@@ -62083,7 +61924,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b11734f3dd399140": {
    "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
@@ -62658,7 +62499,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a5b13f6f722642d8": {
    "title": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -62675,7 +62516,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6238352a179dfd6c": {
    "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - Mitrade",
@@ -62696,7 +62537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fe54a53caebfe4f3": {
    "title": "Dogecoin: Traders Return as Price Recovers - Binance",
@@ -63088,7 +62929,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a486660a126a6f47": {
    "title": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -63107,7 +62948,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4ade45e792159279": {
    "title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
@@ -63140,6 +62981,294 @@
    "kind": "krypto",
    "first_seen": 1796195456,
    "id": "a8c5969bb7120048",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1347d54bbc8e2515": {
+   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+   "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+   "summary": "",
+   "published": 1796195627,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "1347d54bbc8e2515",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "952ec15c5a6e7777": {
+   "title": "Cryptocurrencies Price Prediction: Cardano, Bitcoin & Solana – Asian Wrap 02 December - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1JEQzl3dTI2S3dPYTEzMEJ4Q0xFQzg2Xzhpd2Jka3RhQXNZeTBaWVRWMjBrUm9aSlFJY3BScG1sU2N1MThMb2ZLdmQ2ckhBZVFVQXFqVWZRTzM4M0RpVU9VcnRPTjFtTWxxNlBXNlhKeXFzVTMyenlIaDJ5M25DWDlSVDZRb1ZCN0hGbEotbENOZk1SZzNFN0FxaFdSNmdvRWR4NnNMTGJNYW8yTm1aMlZjekZkbUtGTGR2V2VCbzF6WXM0SUxUZVd5eVl2SFFCSzlhTlJ3?oc=5",
+   "summary": "Cryptocurrencies Price Prediction: Cardano, Bitcoin & Solana – Asian Wrap 02 December FXStreet",
+   "published": 1796193167,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "952ec15c5a6e7777",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f0bd2f8c3c402d67": {
+   "title": "Ethereum price on December 1, 2026: Live Odds - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2FqMWNKMUd6Y2xUeHlyWGVSYXV5eGFqS3F2b0tEek8wM0l1X2M0WDJLZFJiTTdhcEtQTTRIUU4waTJ6cFpDNTJweWZrNHZCWjREdU1PbEtfRG53TU1xbnFDMVJPcXpyaEJ4UXRDWFYxMTROTVktMTFwY01VenVhWWVkNA?oc=5",
+   "summary": "Ethereum price on December 1, 2026: Live Odds Crypto Briefing",
+   "published": 1796155259,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "f0bd2f8c3c402d67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0353e5d21c55c874": {
+   "title": "XRP Scores Multi-Year Branding Deal With University of Florida Football - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVhkSmlCRFJoWV9hTWp3eGFyYTBmRWE1cGM5RVh3Zk5mWlNhRXU2Ry15S0lQVV9hbEVicXFQSlNMQ0sySkNPTzNFaWlLNWZtaVFOMThWRWlGOU1PQmtjSEswRkFsM2R4eFlBV2ZsQTVIQ2ROYV81X1Jobi1ody0tMmhKaExTbzVVRlVraGM3WW1YS0Y3RVpmd0FR?oc=5",
+   "summary": "XRP Scores Multi-Year Branding Deal With University of Florida Football CoinMarketCap",
+   "published": 1796185192,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "0353e5d21c55c874",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a20c13561707d715": {
+   "title": "Price abrdn Physical Palladium Shares ETF Tokenized Stock (Reality) to Binance Coin - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JRjdtQkl0SVM5MDZwN01ES2lDWmN1OVJqV3NRNmhXWEN6UjRHSDIxdkMzRFNneWlfakZLdlo4LWF3QUlfVklQeS1maTd0eW0w?oc=5",
+   "summary": "Price abrdn Physical Palladium Shares ETF Tokenized Stock (Reality) to Binance Coin Holder.io",
+   "published": 1796170666,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "a20c13561707d715",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ec802cb7cac592e": {
+   "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnNZVjNvV3Z6bUdiakJ5ZFhTb1gyNE1rdElhNlEtbFpoOHhuZU53a2s4S3dBMXVkZ0VWZjhhTHpFVnRVNHVrQnREQUZkblNCanRSWXE3TmdRU1pMdzd2Sm5aT1czX0RTazVwVEE5YTVQSVo2ZXdRaG9yT2plVUkwQXV3ZXBkYW1yQkZDWEh0Z0pocG1NVFpQeWVTVjRiVUNSUlFoWlZEazhHWk11UHBCYUxreWpiV1RlbFVGbk1qdXJRY0V3aDZCZGVPSEhwRmUzdjZTSWZJeUNRM2hObzhxaGNoaW9QbzhMajBlWnpjTGp4RVhVMEFKdEhSQ0Q5NDY0?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling FXStreet",
+   "published": 1796192993,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "1ec802cb7cac592e",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dabee573196d6d97": {
+   "title": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHQ1T21wVWFraTlGU19taTQ0Nk9scUdwdThCTFdLUkMwS1Fqcko3ejA1STJtQkFhRTFCMk45TFNOVHByZmQxN3VJZnFsSzRhc1dlUEZLakQyZnQyYU9VeWJfanJ0SDJTM0pNZldNTFVId2JieXNkcTRiZ3J0TExERzk4djRLZU9fMjRYbGtTYjBvTElEclhkSTVfRzNVanlLZ2ZSQThn?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed blockchain.news",
+   "published": 1796195340,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "dabee573196d6d97",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43e856fafef252f3": {
+   "title": "Remittix Presale: RTX AMA Set for Dec 3, Will RTX Launch Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFZrcTdDYTBjNklwRENNV05VV1EyVWNhU2tRMUt0ZHBWdl9KRFlweFZvdGFPSllJN21fUzFHZUdnNkxOWFhwcFA4WktRRkdiRVQxbUxMbE9VLVFoWEx2dHFvT3k1cHg3dlQ2M2owTkM3VU9OZDVYWkUxd2tibmFqbGRMYlh6NTRZ?oc=5",
+   "summary": "Remittix Presale: RTX AMA Set for Dec 3, Will RTX Launch Next? CoinGabbar",
+   "published": 1796194740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "43e856fafef252f3",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0d82f133f78a93f": {
+   "title": "Strategy Bitcoin Purchase: Saylor Drops Supply Claim as BTC Tests $60K - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3RmbjhHMVdTXzJwV2c4akxtLW9acmJQb0d6RGVKUzhZalNlQzJoSzdsM21zeFg4ZGhjRFRUTmt3d2N5OXJlaDlZT0ctVi1YU2s2RVVpUTE1V3FMQWNobGt0OFF1WHptSktpWHk0VHZ0YVdRdUpDY2l3MFZYOTg2bXN4MWJKNUhVN2UyeGZocEpVS0p3SUNZSg?oc=5",
+   "summary": "Strategy Bitcoin Purchase: Saylor Drops Supply Claim as BTC Tests $60K CoinGabbar",
+   "published": 1796194800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "d0d82f133f78a93f",
+   "score": -0.149,
+   "words": [
+    "drops",
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26568c66c88807a6": {
+   "title": "Cardano Price Forecast: Why history points to a year-end dip for ADA? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRk9BU3dMdkdkWmhTczlhZDJ4OFJsQW93Z3NuUVo5X3BLZzVvY3pRR2tCWjAtbHRvNlhRUThYNHlmNTJpeXlzTzNhajRsVjAxaXAtVk42VEs5X2E0NHprY1I5Q1VfZEFNdVVvQl9VUEttZzM0MVBvbGZxNkFTcEthRHdtRWQ3Znd1ZlJnZ3FQMXZSOGdxTWxzRkFPZW9iX1lJLTVXSTJqX05KelVxbDJZeE9FNUpzUFdKVEViZ2c4LURzMl9XVGV1U3VYamlPM3BTNXFR?oc=5",
+   "summary": "Cardano Price Forecast: Why history points to a year-end dip for ADA? FXStreet",
+   "published": 1796192964,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "26568c66c88807a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd18aaffe54e0045": {
+   "title": "Cardano (ADA) Price Prediction: Price holds near $0.15 as futures lean long while spot flow stays weak - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0FjaVN6aFdCUWFSQk9GdU92NWkySTZ4MFFhdTZxbGg0R1RLbnQ2MWlINS02UVlCd1UyVkE0d2syOTJkSE9NYjB3b1hZZlN1dW1BTnpRRFlSOU9DRlpkdkNJNXJ1cTBhZ1B2UUEtWE8wbDV6clZDanJGZ0JwZURYX1k4eWNoTGFuYUZXZmlVaTZyOW1ocnlrNzc4VQ?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: Price holds near $0.15 as futures lean long while spot flow stays weak Blockchain News",
+   "published": 1796195280,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "cd18aaffe54e0045",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8be95db5a5913b9": {
+   "title": "Convert 1 LIZARDMAX to LTC ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53QUowQ2pRQnZqLV9HcG80RkpWVVZVU2kzX0wzMTRHbG9fUzNiLXlOWmZQaFljZHltZE9DRkRDSGVYWWJXT0FVLUNhbDVpWHZWRkdmX2tsUDEtd1BZWlE?oc=5",
+   "summary": "Convert 1 LIZARDMAX to LTC ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) Holder.io",
+   "published": 1796190751,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796196061,
+   "id": "b8be95db5a5913b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "bb2120c0d21550d5": {
+   "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZS1jVzhCR0xxMUxzakxGVW5wVmcyNERiM3paY014OXpTWWRqM1lISjRaZFNxaHYyZmZVc1NlaDJ2cU52VUFzVnY0NnRncWJlRDRFaGxWQjdTVkFSLW1vaG1pRGpWblpvNE9iZ1JRLXVsNFJobGxhVC1kdXNKN1FJSi1tbF93aUVsQUl3NHlfUm5maF9NRkxuWDRxUXo?oc=5",
+   "summary": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds CoinMarketCap",
+   "published": 1796185192,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796196061,
+   "id": "bb2120c0d21550d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d00e72168e1f9b1d": {
+   "title": "Cerebras Stock Jumps 17% After Nvidia Deal - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWTRDNU94ZEFwemdUZFAyb250Q0EwbkRkd3UtZlZkZlZVQjNPRXlaXzBqUERlLTI1Vi1zU3I0dEJpUHd5cVpBOXVJblU5TkFSemlVQ1c0YTZDbkNxQXpHOEpZNVlsSldtZ3hONllyb09wbjNtdThF?oc=5",
+   "summary": "Cerebras Stock Jumps 17% After Nvidia Deal www.trendingtopics.eu",
+   "published": 1796195272,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796196061,
+   "id": "d00e72168e1f9b1d",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a1ef4ec16cd65af": {
+   "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+   "summary": "Today’s Refinance Mortgage Rates | Rates Chart NerdWallet",
+   "published": 1796188334,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796196061,
+   "id": "0a1ef4ec16cd65af",
    "score": 0.0,
    "words": [],
    "coins": [],
