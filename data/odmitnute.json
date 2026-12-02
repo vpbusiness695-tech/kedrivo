@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1428.31,
    "entry_ts": 1796166650,
-   "checked": 1796197260,
+   "checked": 1796197860,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,15 (17 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1495 $; RSI 14: 35",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "25",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.67,
-   "last_price": 0.1485,
+   "unrealized": -5.56,
+   "last_price": 0.1488,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3983.05,
    "entry_ts": 1796166650,
-   "checked": 1796197260,
+   "checked": 1796197860,
    "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,40 (4 zpráv za 24 h); trend: cena 565,31 $ nad 50h průměrem 563,75 $; RSI 14: 52",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "23",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 13.61,
-   "last_price": 567.66,
+   "unrealized": 19.03,
+   "last_price": 568.43,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -867,14 +867,14 @@
   ],
   [
    1796194891,
-   1885.81
+   1888.34
   ]
  ],
  "next_id": 15,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796197260,
-  1885.81
+  1796197860,
+  1888.34
  ]
 }

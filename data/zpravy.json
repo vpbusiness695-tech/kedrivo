@@ -289,27 +289,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "79d5afaf9dcd4d4b": {
-   "title": "598.5 BTC From Liquid’s September Hack Moves Again",
-   "link": "https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again",
-   "summary": "Bitcoin records trace the funds to the address that kept them after 3,400 BTC was returned. The largest transfer, 578.5 BTC, remains unspent.",
-   "published": 1796024967,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "79d5afaf9dcd4d4b",
-   "score": -0.848,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -713,28 +692,6 @@
    "id": "ff3cc6b390254064",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b34bd304240da943": {
-   "title": "Bitcoin treasury firm Capital B buys more BTC despite €117M in unrealized losses - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZWVkN1JWSTJuZC1JNmxVSTRmbWVwZnhrSVktYmlhVkoySnNsOER0R1BESDJiT2V4WHhLM1NkYkgyd3Z3UUxsQTFjVkR1N19acUtZbkxsNWE0RGNBSVJaRC15TVFfX1NMejNSU2xEcmlCanpMZHI0?oc=5",
-   "summary": "Bitcoin treasury firm Capital B buys more BTC despite €117M in unrealized losses Crypto News",
-   "published": 1796024820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "b34bd304240da943",
-   "score": 0.0,
-   "words": [
-    "buys",
-    "losses"
-   ],
    "coins": [
     "BTC"
    ],
@@ -1174,25 +1131,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6302255aa82eb2ac": {
-   "title": "Bitcoin Braces for a Big Week: Jobs Data, Nvidia Drama, and the Fed in Focus - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUpPbmR2cjZzXzZPUl9XNWwwLVQxSUhPYThuUzNKcThmLXRCX0dwVTI5RUVQbjRnYzY2V2JRS3pzLWtpWmhIeTZQNjJNZGtRNFJNWVlNU1lPNWlLbUs1WHF2OTZvQlJUQlhNbDlLQlBUVHIwNDV4RnRxa1ZzZzRCWE1LTVZ1WWEyRUs1Sk1DUjZCVzlBcnpJdS1BMUp2YzUt?oc=5",
-   "summary": "Bitcoin Braces for a Big Week: Jobs Data, Nvidia Drama, and the Fed in Focus CryptoPotato",
-   "published": 1796024820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "6302255aa82eb2ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "134b2ae52b4d3070": {
    "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus - CryptoSlate",
@@ -2235,25 +2173,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "fd5b5aa72a2580b1": {
-   "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR3AyUVB5aXhCTS1pNEJTR2pIeXZrdE10ek1GLVFYYnRZbXJtR2M2Zm0yLUdwWl9ad1BGT3k2clRNSlN1UTZqbmhLbFptNGhJLWRKWENNUFZQbTYwdnVWajJlT3cyaE9rNkFaMXIwNjlGTUJZci11OUJaLW1aSG5iY1NNUG0zUGIyVlY0dlRzMEY1OWZZSGZpc090bW1ENUVPa0JUVm1abmFBeHNWVTJJcWpPdHZjVjV0R0lDZzhNaDl5aFBGRnFfanVTODkzNmM5cVlKRnFja21ha1hzQU9ObllEc05IUEF0?oc=5",
-   "summary": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT. The Motley Fool",
-   "published": 1796024822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "fd5b5aa72a2580b1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a7c75e6b11f6e432": {
    "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem - ChartMill",
@@ -7952,28 +7871,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4848200497d94a09": {
-   "title": "Bitmine Buys Record 71,179 Ethereum in 2026, Tom Lee Cites War-Time Value - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUlVMG1pamZmMHluVFc1c0pEZWJzcWtENkhOZHRWS2V5LUlHbVZpcEZnYVVGeUJMdlNPQWhuWHBaUnhFSHNRajlhZnBrUDdfcHk0amFtMXl3S2xVV1ktRmZnSG0tWkhxak1NNkdJUThuaEdVWWQyNmt0Z0tVb09vWWlqQ2J6NjF0eExCQWJObUI5eDZoZGstYmVYdWp0VEpXVUtwcEdvWWl1ZEY0ZEhqTDlrcw?oc=5",
-   "summary": "Bitmine Buys Record 71,179 Ethereum in 2026, Tom Lee Cites War-Time Value CoinMarketCap",
-   "published": 1796024839,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796052670,
-   "id": "4848200497d94a09",
-   "score": 0.751,
-   "words": [
-    "buys",
-    "record"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0888e58aadeea0f6": {
    "title": "Ethereum’s November rebound fades as ETH sinks to $1,633 - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVa0tCVlc3RjV6NHdRNXNfa3k4MTlVSVZYSW55cEFUMWVyWloxVjE0cHFrSUtKdGY5a2pfTDFjQUZTODFESVp1a014Z19Sdmo0V29mZmZac1pqNVlGbEZkS1BQc0xpZ1hsaVV1NEtHdw?oc=5",
@@ -10786,25 +10683,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "01a54543720095da": {
-   "title": "Remittix Launch Today: Will RTX List Before the Timer Hits Zero? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91MHUzeVNnM3NzVVpVajVNME5yMU13S3RyVV8zcGpRd0NkbjNMTk5VbmpKb0RRUUFlYmFmTDFIREhvWWlCSE50cWlBMW1meEdETUdZSGFfNS1NSFh6UDFGRWZEa0pZVzdFbGY0OW1qUXdtcVNzemZ6dA?oc=5",
-   "summary": "Remittix Launch Today: Will RTX List Before the Timer Hits Zero? CoinGabbar",
-   "published": 1796024700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "01a54543720095da",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bde5773c374ce177": {
    "title": "Cardano’s Hoskinson Predicts a 2027 Investigation Into Trump’s Crypto Ventures - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpxY2JzbHFSejFlUExxVlRUOHpWSFBodGppMGVKMFdLa1NBbmEtMzJ6M2FLc2dUWERsdjBzZkFQT3JodVN3elM4U2xhMXlIZElzRGdlYzlDZnRZa29GZGFzNzV4eEEzd0oxYlVxb21mczhDSTFzQU5hQUlpN1VlYVE3M3kwSEhXeXNuazNqQWY4eFl6S1c5cmJvTWszYWVqa1N1MUgyclcwQUEzTEFzSEJ0ZzRCMmxuZ050dnZXZ0NmOHVlNENmVzR5TjJBUDct?oc=5",
@@ -11092,27 +10970,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc130c9cff42320d": {
-   "title": "Sssebi Post Warns of Crypto Probe Democrats May Launch in 2027 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UTmxYdVprWUVoNUJRVnltWTJ6S1dhLUwyenNvT1ZtRmZGRVRzXzlSOG1hd0RkZWxVVS1JdlU1SWV1aW9BSjFIci1ESVY0Q0JTUDRFOWZn?oc=5",
-   "summary": "Sssebi Post Warns of Crypto Probe Democrats May Launch in 2027 www.tokenpost.com",
-   "published": 1796024631,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "fc130c9cff42320d",
-   "score": -0.716,
-   "words": [
-    "launch",
-    "probe",
-    "warns"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -22778,23 +22635,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3cb24578e76dc22f": {
-   "title": "Hoskinson Is Thinking $10 Billion for Midnight. Can It Be Done? - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10d1hCTldyR1FCdmEzM0RIalBCTWtfRkRlSE5SZzRqclpPaW84eEdOaHhmVWh1VVFTN1ZjN2lCNFkybWxUbmRsOERoUnlqX1ZxT2NYVmNXTEdwWUhCajB3aUoyb0s?oc=5",
-   "summary": "Hoskinson Is Thinking $10 Billion for Midnight. Can It Be Done? Binance",
-   "published": 1796024691,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796084460,
-   "id": "3cb24578e76dc22f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -37521,7 +37361,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0339b12fb64bdb62": {
    "title": "Why is NVIDIA stock surging today? - Investing.com",
@@ -46073,7 +45913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7870642d5e413dc7": {
    "title": "The Risk Protocol’s RiskOFF BTC, ETH Tokens Post Lower Volatility Than Gold, S&P 500 - bloomingbit",
@@ -57307,7 +57147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "87952ec875e560a9": {
    "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - New Hampshire Union Leader",
@@ -61009,7 +60849,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "45d5822c9aa3bcc7": {
    "title": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) - Holder.io",
@@ -61597,7 +61437,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9acf0990a8418243": {
    "title": "Warren Buffett Received Bitcoin, Tron Six Years Ago, With No Transfer Record - bloomingbit",
@@ -61678,7 +61518,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b11734f3dd399140": {
    "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
@@ -62236,7 +62076,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2959f762207a319": {
    "title": "Convert 1 LIZARDMAX to BUSD ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
@@ -62253,7 +62093,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "a5b13f6f722642d8": {
    "title": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -62270,7 +62110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "6238352a179dfd6c": {
    "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - Mitrade",
@@ -62410,7 +62250,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "71fba814aea64646": {
    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
@@ -62486,7 +62326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "10a9d9f557f3ffc8": {
    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk",
@@ -62683,7 +62523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "a486660a126a6f47": {
    "title": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -62702,7 +62542,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4ade45e792159279": {
    "title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
@@ -62976,7 +62816,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "bb2120c0d21550d5": {
    "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
@@ -63152,7 +62992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "acd353f2a70138ac": {
    "title": "MiCA Deadline Triggers Fraud Wave as Scammers Pose as EU Watchdogs - CoinMarketCap",
@@ -63227,7 +63067,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "0a50ac1da7e789e4": {
    "title": "Convert 1 RSOFI to ETH ‒ Real-Time SoFi Technologies Tokenized Stock (Reality) Conversion (Rank: #7594) - Holder.io",
@@ -63340,7 +63180,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e8552d13717de963": {
    "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - marketscreener.com",
@@ -63360,7 +63200,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "212bdf7d5b085a95": {
    "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
@@ -63395,6 +63235,237 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b77110161a53cecb": {
+   "title": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
+   "link": "https://cryptoslate.com/a-24-million-crypto-fraud-exposes-a-dangerous-misunderstanding-about-fdic-insurance/",
+   "summary": "Brent Kovar’s 12-year prison sentence follows a case in which investigators say he falsely promised federal deposit insurance. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796197203,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "b77110161a53cecb",
+   "score": -0.762,
+   "words": [
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99410503a6264962": {
+   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2NNeWNiZUIzR2d0M2lKcDJzU0RqU3dKb0J2LXZRa0o4d1N6QmdVamFUWjlhOHM2bGJobmtta04yb0F5WFVVUXUxV3M1dDBaUHhKb0ZQZTZnOU9rNGswdGxXaUVCcnZ6NkNXTWZpb0RfSm5RanVXWDB4VV9HZk1MYU43VkRub29FUWhHQ2J1TWxUYTByNE5VMHZhZHpmanZVNVo2MEJn?oc=5",
+   "summary": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. Yahoo Finance",
+   "published": 1796196000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "99410503a6264962",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f132eda1aaa66a9f": {
+   "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wd1FwTlgzbkNFLUVtZWpVUTlmZW9VaHVvTDlhNEVVcVNWWm4xbDRxWmJxR2xBZVNMcEdWYUF5UzlDUlFZOUpMVmctd2pWUE9XVVg2TjYwMVRjQQ?oc=5",
+   "summary": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? Cryptonews.net",
+   "published": 1796132903,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "f132eda1aaa66a9f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d9d263eefbf581f": {
+   "title": "Convert 1 CONVIK to USD ‒ Real-Time convik by Virtuals Conversion (Rank: #8291) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QN09RaHk2UXF6V3lfc05jTWJqbGU4UGhGdnpZZjZUemkxTkxEMnlaalNGWHN2dUVDR2g1WUtoM3BHNzJRSmNCajlLLWdvczVjcy0wVg?oc=5",
+   "summary": "Convert 1 CONVIK to USD ‒ Real-Time convik by Virtuals Conversion (Rank: #8291) Holder.io",
+   "published": 1796190751,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "8d9d263eefbf581f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6954e0fd86f4702f": {
+   "title": "Convert 1 PROMETHEUS to BUSD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vVDJiMWRfNXZvYmJLUGoxY1RUa2tNdlZRLW55NEpMdzFURDYxUEZIakZnT0xFRThMdUxlZEsybTJTUjlHSFZXUEdtanJVV0RjM1ZZNmFJZExocWVHT3JvOA?oc=5",
+   "summary": "Convert 1 PROMETHEUS to BUSD ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
+   "published": 1796165720,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "6954e0fd86f4702f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 10
+  },
+  "696c5054471da4b0": {
+   "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVTJSWVB2c0ZpOTdHaWM5aUFzaS0xR0lPNFVsMDRZYXNzanRUb3pRZFI5eFhzWFZ3LTRGMnR3Yi1ESXlhOFVjbWFtZXRNMnN3eHAxV2p0RFdmRU1ZU2ZBZ1Fmd1JkM2pJeW5SUXljcUp6ODd5Y2VtbHkyVlhaMnlNSUxB?oc=5",
+   "summary": "Cardano’s ADA has fallen about 45% in seven wee... Pluang",
+   "published": 1796197835,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "696c5054471da4b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11f1dc206900c558": {
+   "title": "Chainlink’s LINK Trades at $8.90 Below Key Moving Averages - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUTHlMZ2Zwcndsenc1MWZsRGJySGM0ZHpyZ3BqV01hcFAwWkxOR3RYejdpYWkxVVJRdFJRQUtzTUQtT3hUZ0JPSVQtVm5jb2NHNmJTU0JMUUYwQQ?oc=5",
+   "summary": "Chainlink’s LINK Trades at $8.90 Below Key Moving Averages www.tokenpost.com",
+   "published": 1796196202,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "11f1dc206900c558",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "247288ab2a7e66e4": {
+   "title": "Litecoin Falls to $42.53 as Binance Futures Accounts Favor Longs - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McGFOWlR5YXBKc21HRnowT1ZTQ2otV2dRQ3U5VkpUWXZONnRKYk5YQkFOcmJ4VkRvbTQtd3VNUGVCMTJVYXNReEZRb25HR3FqVW91UjBBUHBhUQ?oc=5",
+   "summary": "Litecoin Falls to $42.53 as Binance Futures Accounts Favor Longs www.tokenpost.com",
+   "published": 1796196930,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796197860,
+   "id": "247288ab2a7e66e4",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27896d497f3e40fd": {
+   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook WSJ",
+   "published": 1796196600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197860,
+   "id": "27896d497f3e40fd",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "801e057a13d545e6": {
+   "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTJkcFQwbWVLNVZHZVJTMngxZDZFdkVON1pLX3paYV9JRGoxMzlBTGd2Y1ZHbno3SWhITGpYV3g0SjltZEVfclQzQkpWRnpjTE5STnFXRnFDNjRueEtmQzY0VDJ1MjZHbU5QSC1uUUJjUFdVUDhpR1BzR1VwLVJjaWtfTmptd0JFUG5SZmpzMnJXNzhrRnJ0dk5KZkN1N2FFVE5wZ20tWnRZNEhmU01mVDI5QUw?oc=5",
+   "summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı",
+   "published": 1796197297,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197860,
+   "id": "801e057a13d545e6",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bacebdae7901c04": {
+   "title": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkFhcF9VMWhSMnJEWUNwTHdON2RIRUlPSVVFUkRHMFVsNDFQdUNuZ1VURnNUdF9MRXZZYnJoT05KQi0zNEVkbzUwd3ZhcWliSko2V0F1SGNsMk5OMTdXLTQydnBaSGNOMTl0ZFd0VlRHNjlFWDh5amNjZHRfSVNzOW90a1lKdklNVGhYcWlHQVFmTVBMTEp5cEMxeGJjQ08waThEcV80dnhhcEhLLXB1dGllcDJ3V3pFaXQwMENFc3paUV9GUnlQMUxZN3UwWFc1LXNiWk1Udw?oc=5",
+   "summary": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface TradingView",
+   "published": 1796197200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197860,
+   "id": "9bacebdae7901c04",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e9574d3921c355b": {
+   "title": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Wichita Eagle",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lNlRJcFVZTkVEdnFMOHh0Q0dOSW5lbkVGaVpVTXFQX2dBdnJFUm41Y3BxRjN3SkpCN2lMc19OcUUtcTkxSVRmWG53ejNrRnpKbm1KU3U4b0NCZXhfR2NpUGFmMWhvY3YzTld4ZFBGVWh6X2xFdmhUd3d5Yw?oc=5",
+   "summary": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar Wichita Eagle",
+   "published": 1796190300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197860,
+   "id": "8e9574d3921c355b",
+   "score": -0.482,
+   "words": [
+    "hawkish",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
