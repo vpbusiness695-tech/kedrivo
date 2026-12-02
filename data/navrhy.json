@@ -1550,16 +1550,16 @@
   "19": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 70,
+   "quality": 73,
    "components": {
-    "shoda zpráv a trendu": 27.6,
+    "shoda zpráv a trendu": 29.9,
     "síla sentimentu": 7.9,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 28, RSI 10",
+   "why": "shoda zpráv a trendu 30, RSI 10",
    "entry": 43.07,
    "sl": 43.50903834957887,
    "tp1": 42.411442475631695,
@@ -1575,12 +1575,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC −0,34 (2 zpráv za 24 h)",
-    "trend: cena 43,04 $ pod 50h průměrem 43,41 $ (−0,85 %)",
-    "RSI 14: 47",
-    "ATR 14 h: 0,2782 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 42,99 $ pod 50h průměrem 43,41 $ (−0,96 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 0,2786 $ (0,65 %)",
+    "riziko trhu: 🟢 Nízké (19/100)"
    ],
-   "reason_short": "„Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com“; sentiment LTC −0,34 (2 zpráv za 24 h); trend: cena 43,04 $ pod 50h průměrem 43,41 $; RSI 14: 47",
+   "reason_short": "„Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com“; sentiment LTC −0,34 (2 zpráv za 24 h); trend: cena 42,99 $ pod 50h průměrem 43,41 $; RSI 14: 45",
    "news": [
     {
      "title": "Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com",
@@ -1599,7 +1599,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43,51 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,43 $.",
    "ts": 1796166650,
-   "valid_until": 1796188256,
+   "valid_until": 1796188858,
    "paper": true,
    "trend_ok": true,
    "sma50": 43.429088,
@@ -1647,7 +1647,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3476.61
+    "notional_after": 3468.95
    },
    "id": "19",
    "status": "novy",
@@ -1655,7 +1655,7 @@
    "messages": [
     435
    ],
-   "checked_ts": 1796181056,
+   "checked_ts": 1796181658,
    "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>42,81 $</b>\nStop-loss: <b>43,28 $</b> (1,5 × ATR)\nCíl 1: <b>42,11 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,87 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 5/50 obchodů)</b>\nPozice: 73,10241 LTC ≈ 3 129,51 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHdTWXZZNjBzTXJoNk9pbENHWS1SM1dmRVVKLTh5MDByTVVwVjI4Y0hhNzY5Szd1XzlENkV6b1BVRHJXOWIwX1RlOHZXV2swbVY4QjlBOGswUVVwaXlfWG14bTZwM1BtUDFRcW1aLVl1V29QdDVmbm84al92TU1VMEZjdzllZGNmR25MeU80REtVNjQ?oc=5\">Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant</a> (Google News: litecoin, −0,34, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOTVFU3VDby1MRlJpakhualJFMkNoX3FPUzE5SndkSzl6aGlEQkFtNVJQVmx1a2NVYUl4cGlkc0ZWNmRYRHBoOWhTb2R4TDhodHItbm5Ua25RUEk?oc=5\">Litecoin Foundation Warns Users to Stop Using Outdated Wallets - www.tokenpost.com</a> (Google News: litecoin, −0,48)\n• sentiment LTC −0,46 (2 zpráv za 24 h)\n• trend: cena 42,81 $ pod 50h průměrem 43,50 $ (−1,58 %)\n• RSI 14: 35\n• ATR 14 h: 0,3119 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 43,28 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43,50 $.\n⏳ Platí do 02:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796179854
   },
@@ -1686,13 +1686,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment SOL +0,24 (26 zpráv za 24 h)",
-    "trend: cena 72,30 $ pod 50h průměrem 73,19 $ (−1,21 %)",
+    "sentiment SOL +0,24 (25 zpráv za 24 h)",
+    "trend: cena 72,29 $ pod 50h průměrem 73,19 $ (−1,22 %)",
     "RSI 14: 39",
     "ATR 14 h: 0,4314 $ (0,60 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "riziko trhu: 🟢 Nízké (19/100)"
    ],
-   "reason_short": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,24 (26 zpráv za 24 h); trend: cena 72,30 $ pod 50h průměrem 73,19 $; RSI 14: 39",
+   "reason_short": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,24 (25 zpráv za 24 h); trend: cena 72,29 $ pod 50h průměrem 73,19 $; RSI 14: 39",
    "news": [
     {
      "title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
@@ -1711,7 +1711,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 73,13 $ nebo se hodinová svíčka uzavře nad 50h průměrem 73,19 $.",
    "ts": 1796166650,
-   "valid_until": 1796188256,
+   "valid_until": 1796188858,
    "paper": true,
    "trend_ok": true,
    "sma50": 73.186596,
@@ -1759,7 +1759,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3727.07
+    "notional_after": 3726.62
    },
    "id": "20",
    "status": "novy",
@@ -1767,44 +1767,44 @@
    "messages": [
     446
    ],
-   "checked_ts": 1796181056,
+   "checked_ts": 1796181658,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 26, síla sentimentu 10\n\nVstup: <b>72,55 $</b>\nStop-loss: <b>73,32 $</b> (1,5 × ATR)\nCíl 1: <b>71,40 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>71,01 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 5/50 obchodů)</b>\nPozice: 44,38967 SOL ≈ 3 220,47 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZqS3k5WEVmLXUyU1N2OHpLdmZ3UDJRY282aHBreC1hVndMVFEtTXVOSldBMU5WMXVGRWFlQTRHZjBXaXJiN3kwa0tPVlZtUVVqdThSU3lBc2wtcU9fOG4tMzNDdUFBQmJQcGNTZXVwSm96cFpkbmcyMXRlYmJIUkhCZ2htcjliSUtEam9ocEY?oc=5\">Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow</a> (Google News: solana, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5\">November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net</a> (Google News: solana, −0,81)\n• sentiment SOL +0,23 (29 zpráv za 24 h)\n• trend: cena 72,55 $ pod 50h průměrem 73,16 $ (−0,83 %)\n• RSI 14: 38\n• ATR 14 h: 0,5117 $ (0,71 %)\n• riziko trhu: 🟢 Nízké (22/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 73,32 $ nebo se hodinová svíčka uzavře nad 50h průměrem 73,16 $.\n⏳ Platí do 02:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796179854
   },
   "21": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 75,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 10.2,
-    "RSI": 10.0,
+    "síla sentimentu": 10.3,
+    "RSI": 8.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 10",
-   "entry": 59857,
-   "sl": 60348.86646299818,
-   "tp1": 59119.20030550274,
-   "tp2": 58873.26707400365,
-   "tp": 58873.26707400365,
-   "sl_dist": 491.86646299817664,
-   "qty": 0.06701786745339741,
-   "notional": 4011.4884921580087,
+   "entry": 59676,
+   "sl": 60162.090002839795,
+   "tp1": 58946.8649957403,
+   "tp2": 58703.81999432041,
+   "tp": 58703.81999432041,
+   "sl_dist": 486.0900028397971,
+   "qty": 0.06772733396548482,
+   "notional": 4041.6963817242718,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,00 (136 zpráv za 24 h)",
-    "trend: cena 59 771 $ pod 50h průměrem 60 481 $ (−1,17 %)",
-    "RSI 14: 40",
-    "ATR 14 h: 314,70 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "sentiment BTC −0,01 (134 zpráv za 24 h)",
+    "trend: cena 59 676 $ pod 50h průměrem 60 479 $ (−1,33 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 324,06 $ (0,54 %)",
+    "riziko trhu: 🟢 Nízké (19/100)"
    ],
-   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment BTC +0,00 (136 zpráv za 24 h); trend: cena 59 771 $ pod 50h průměrem 60 481 $; RSI 14: 40",
+   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment BTC −0,01 (134 zpráv za 24 h); trend: cena 59 676 $ pod 50h průměrem 60 479 $; RSI 14: 37",
    "news": [
     {
      "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
@@ -1821,15 +1821,15 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 60 349 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60 483 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 60 162 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60 479 $.",
    "ts": 1796166650,
-   "valid_until": 1796188256,
+   "valid_until": 1796188858,
    "paper": true,
    "trend_ok": true,
-   "sma50": 60483.087999999996,
-   "rsi": 42.271705142745596,
+   "sma50": 60479.468,
+   "rsi": 36.78197280420645,
    "signal_type": "zpravy",
-   "atr": 327.91097533211774,
+   "atr": 324.06000189319803,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -1871,7 +1871,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4149.41
+    "notional_after": 4041.7
    },
    "id": "21",
    "status": "novy",
@@ -1879,23 +1879,23 @@
    "messages": [
     438
    ],
-   "checked_ts": 1796181056,
+   "checked_ts": 1796181658,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>59 670 $</b>\nStop-loss: <b>60 223 $</b> (1,5 × ATR)\nCíl 1: <b>58 840 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>58 564 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 5/50 obchodů)</b>\nPozice: 0,06059 BTC ≈ 3 615,34 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGdXSGFqeEdoT0JtRTJTT3AwWGpvdllxdjFUX2ZtSnZoendYbVVZN25Dd3ZvOU9RaW9uVkp1OGtwZXQ1di11a1h2VkpzLU5ROENEUDBqTWUyZk8xbS0zbklyOU1FODh2ODZfSkEyclpLbUFQcWRONjVvMkw2YWFTTkFaX1pSRlB4QzU0ZTBPVjI1TU9IVUY4dFRGWWZ6UzRqTllvc1Y0TTRLUVA0LWhvYjNod0JoZk1HeU1CaW1WdWRSX0E?oc=5\">Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition</a> (Google News: BNB, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9qcUhtWmxpelItNlpycTI5YS1SSXJ2Wk55a2FqQWVVNmYzbDQ5SUk1UU9naVdXLVBJZlNEZjFKczFIYk03X1JnTWV2WUVMZjhlVmtxUkR0ZWp5XzNUSjFDMnBkWVViQU1mNS1RNHRJemhGY1NLUFc2Y2F2ZWM3UmFWbTV6aXlraEtXM1JXTlBTdE9Ub1Z4Q1dFZkNPbFBKS21qaUFIWFVpSmZRQVI1Rk9MZUN2ejFFVVRiWFlhVUFEaEVnZEFJc1Y2NnkzMFE?oc=5\">Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack - The Block</a> (Google News: bitcoin, −0,95, 2× zdroje)\n• sentiment BTC +0,05 (143 zpráv za 24 h)\n• trend: cena 59 670 $ pod 50h průměrem 60 431 $ (−1,26 %)\n• RSI 14: 34\n• ATR 14 h: 368,80 $ (0,62 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 60 223 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60 431 $.\n⏳ Platí do 02:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796179854
+   "updated_ts": 1796181658
   },
   "22": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 82,
+   "quality": 83,
    "components": {
-    "shoda zpráv a trendu": 29.2,
+    "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 17.6,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 29, síla sentimentu 18",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
    "entry": 0.946177,
    "sl": 0.9541147961707177,
    "tp1": 0.9342703057439236,
@@ -1911,12 +1911,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment XRP −0,13 (38 zpráv za 24 h)",
-    "trend: cena 0,9454 $ pod 50h průměrem 0,9527 $ (−0,76 %)",
-    "RSI 14: 42",
+    "trend: cena 0,9449 $ pod 50h průměrem 0,9527 $ (−0,82 %)",
+    "RSI 14: 41",
     "ATR 14 h: 0,0050 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "riziko trhu: 🟢 Nízké (19/100)"
    ],
-   "reason_short": "„XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinped“; sentiment XRP −0,13 (38 zpráv za 24 h); trend: cena 0,9454 $ pod 50h průměrem 0,9527 $; RSI 14: 42",
+   "reason_short": "„XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinped“; sentiment XRP −0,13 (38 zpráv za 24 h); trend: cena 0,9449 $ pod 50h průměrem 0,9527 $; RSI 14: 41",
    "news": [
     {
      "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -1935,7 +1935,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,9541 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9525 $.",
    "ts": 1796166650,
-   "valid_until": 1796188256,
+   "valid_until": 1796188858,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.9525468600000001,
@@ -1983,7 +1983,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4125.01
+    "notional_after": 4122.94
    },
    "id": "22",
    "status": "novy",
@@ -1991,7 +1991,7 @@
    "messages": [
     450
    ],
-   "checked_ts": 1796181056,
+   "checked_ts": 1796181658,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 21, síla sentimentu 13\n\nVstup: <b>0,9467 $</b>\nStop-loss: <b>0,9558 $</b> (1,5 × ATR)\nCíl 1: <b>0,9331 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,9285 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 1 850,32098 XRP ≈ 1 751,79 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5\">November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net</a> (Google News: solana, −0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5\">The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.</a> (Google News: XRP, −0,81, 3× zdroje)\n• sentiment XRP −0,05 (39 zpráv za 24 h)\n• trend: cena 0,9467 $ pod 50h průměrem 0,9519 $ (−0,54 %)\n• RSI 14: 40\n• ATR 14 h: 0,0061 $ (0,64 %)\n• riziko trhu: 🟢 Nízké (22/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,9558 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,9519 $.\n⏳ Platí do 02:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796179854
   },
@@ -2110,11 +2110,11 @@
   "24": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 75,
+   "quality": 72,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.3,
-    "RSI": 9.4,
+    "RSI": 6.2,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -2135,12 +2135,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ETH −0,01 (47 zpráv za 24 h)",
-    "trend: cena 1 664 $ pod 50h průměrem 1 689 $ (−1,53 %)",
-    "RSI 14: 37",
-    "ATR 14 h: 10,08 $ (0,61 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 1 661 $ pod 50h průměrem 1 689 $ (−1,69 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 10,06 $ (0,61 %)",
+    "riziko trhu: 🟢 Nízké (19/100)"
    ],
-   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment ETH −0,01 (47 zpráv za 24 h); trend: cena 1 664 $ pod 50h průměrem 1 689 $; RSI 14: 37",
+   "reason_short": "„November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net“; sentiment ETH −0,01 (47 zpráv za 24 h); trend: cena 1 661 $ pod 50h průměrem 1 689 $; RSI 14: 35",
    "news": [
     {
      "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
@@ -2159,7 +2159,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 678 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 689 $.",
    "ts": 1796166650,
-   "valid_until": 1796188256,
+   "valid_until": 1796188858,
    "paper": true,
    "trend_ok": true,
    "sma50": 1688.6364,
@@ -2207,7 +2207,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3676.89
+    "notional_after": 3678.36
    },
    "id": "24",
    "status": "novy",
@@ -2215,7 +2215,7 @@
    "messages": [
     454
    ],
-   "checked_ts": 1796181056,
+   "checked_ts": 1796181658,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>1 662 $</b>\nStop-loss: <b>1 679 $</b> (1,5 × ATR)\nCíl 1: <b>1 636 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 627 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 0,98671 ETH ≈ 1 639,81 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5\">November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net</a> (Google News: solana, −0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUxNS1Y0dW5nZDJMVGZuUjNwUTlUUWp1S0ktdUphdXpURjhJNGp0QXh3T3RwcFdvUTVCa01PRlVsRFJIMUhHajEtV2tuMF9OS3d4U1VVQnBvcFB0aVIzWHJydjV5TDFLaEZSMUZhVzFhQ24xVXB1SDZXcXlmSHRsTUw3X0hIRXNjcWVUczcwQUFUWUNCSkFxd245NWV4c2dWZERVaUdfMW1GdU5sZjFpeg?oc=5\">The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.</a> (Google News: XRP, −0,81, 3× zdroje)\n• sentiment ETH +0,02 (43 zpráv za 24 h)\n• trend: cena 1 662 $ pod 50h průměrem 1 689 $ (−1,63 %)\n• RSI 14: 32\n• ATR 14 h: 11,48 $ (0,69 %)\n• riziko trhu: 🟢 Nízké (19/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 679 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 689 $.\n⏳ Platí do 03:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 6×, úspěšnost 33 %, průměr −0,28R\n🥈 Druhý nejlepší: AVAX short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "25": {

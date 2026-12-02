@@ -2591,23 +2591,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "38c20e459ac8d773": {
-   "title": "Bayern Munich vs Hertha: Regulation Time Team Total - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHF4V0JIMElnUVRrNm5UZ0VESVJWRDNtekZHWEp6TE5vREMzYmNwcDlnUWdnZV9tS1lVb284VkZlNF9JdzlrVVBVaWF6OUJtYV9iSUxkODliZzNObkcxdjBEUlhQa1htM3JEM21PNThWWV9tMWZXVi1QQUpMaV83TTJfbS1LSDhPa3c?oc=5",
-   "summary": "Bayern Munich vs Hertha: Regulation Time Team Total Coinbase",
-   "published": 1796008583,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "38c20e459ac8d773",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba08102eb33e3ecf": {
    "title": "South Korea Digital Asset Basic Act Faces Growing Ruling-Party Rift Over Exchange Ownership Caps - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NSHpoYTRoV0toTENVd0tQX0ljUTlPdEdoWEdfU0tSWXNfN1hlZ0k3Uko0OXdnak1Ib3B4QTAtOTE2N3pQcmFRRHRrSXFqVE5BcTVhbA?oc=5",
@@ -14088,23 +14071,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8de038f39ec7a80": {
-   "title": "Fidelity Expands U.S. Retail Crypto Platform to Eight Assets - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EZVh6a2RINXM0eXBHRW9Gd0c2Z2l1V1l3S0FibTcyOXl5Rjl6WG0weE1ZNGNYWGJmMDM3TGZaM2NCMXpOR2Z6RVZNSmJ0OGpUbzFRRjZxMFo?oc=5",
-   "summary": "Fidelity Expands U.S. Retail Crypto Platform to Eight Assets www.tokenpost.com",
-   "published": 1796008740,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "e8de038f39ec7a80",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -29372,7 +29338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "49d43131e87ce12d": {
    "title": "Is Nvidia Stock A Buy Right Now Before Jensen Huang’s Testimony? - Coinpedia",
@@ -29593,7 +29559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "1e9f9ff77edd5eda": {
    "title": "Bitcoin BTC (BTC-INR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -61753,7 +61719,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "719c5ce7080e0c0a": {
    "title": "XRP price at Dec 1, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -61869,7 +61835,119 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
+  },
+  "8d07aa67b8b5cbdd": {
+   "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+   "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+   "published": 1796177957,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796181658,
+   "id": "8d07aa67b8b5cbdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77d19381704214ed": {
+   "title": "Solana and XRP Lead Crypto Funding Rates at 10.9% Annualized - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzRXo0ZmFRekpRREhOc3BJck5qNl9HdUdyaExQZ2hRZjctOVRORXhPeDFVa3pQd0MyNG5ZWnVSeFFWTndlRUJwUnRyTTNXaWxyMURYOElNVUp3UQ?oc=5",
+   "summary": "Solana and XRP Lead Crypto Funding Rates at 10.9% Annualized TOKENPOST",
+   "published": 1796166352,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796181658,
+   "id": "77d19381704214ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd024a6d60300f6f": {
+   "title": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUGtoN245M2l1cTU0LWV6NFVESHdTelY4WXpsUkQxUHRzbTJvd01aQUwwRGJnN3pCWUhoTlBMeWpXZWtyZV9wQ05NSWVBbXBhdTdlY1N2c0VGSFIyZmVGZV9OMlREeGFjNS1oZXpqVl8?oc=5",
+   "summary": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1796178780,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796181658,
+   "id": "fd024a6d60300f6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e41dd71dadd8341": {
+   "title": "Brazil Police Investigate Former Economy Minister in Crypto Ponzi Case - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpUW1sZ1NzMWpObVFzWDNieUJkUmdUb01NYzRaU1Z4VUw2b1M4eWJ4NHJmdDVfZ3NjWXV5Nlh6bTV1VzVlMnBHUjA4Mm9uRGxDSXNXdjN2a0J6cEU?oc=5",
+   "summary": "Brazil Police Investigate Former Economy Minister in Crypto Ponzi Case www.tokenpost.com",
+   "published": 1796180100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796181658,
+   "id": "4e41dd71dadd8341",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00f807295f259599": {
+   "title": "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSDFzOFpnVjc4ZXhzcV9nelgySW94VzN1UF9KSjNOdllnYVhKQVlwVDJsd2EzVEkyV053QzZ0dXMyZlpzdFRyRlVQRGttM05sMzhQWmc3TFRkM3ZVV052aHQtODJkQjZvYWZNQ1RfN3Iyc3cwV3dHelBxUDY5cmpZWWdKanBLZm9qYUkzRFZNLVFUUWE3WDZpUzBIN1hiMTVLVkVBcHFZNl85ZVJuSUM0YktqWFpyQQ?oc=5",
+   "summary": "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it? investingLive",
+   "published": 1796180989,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796181658,
+   "id": "00f807295f259599",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae4b4496740df70b": {
+   "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcFpiT3hxWGNFTDdoX0tmRFFxYlRlVE1ad1Zya0hEeGZTNy04OVllbTAzMk1EOEVvbFZKbzFLcHFOX0ZRY196VUpzRklEak1pSldaVG5tVW5PckNXYy16dG5SM2Y1ZGdkZlRMc3M1THI3NUJlS3kwa0RKT253bXZIWTAyazkwRFVWR19VVVB3ZzA1NXlkOENPZ1I4b3B1WjVOWlpQcDlvS2hBT1NXTENTVnlIMnJxOFZRWExaYkdsRDNORlloR1ZmS0VTSkU?oc=5",
+   "summary": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations Investing.com UK",
+   "published": 1796179920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796181658,
+   "id": "ae4b4496740df70b",
+   "score": -0.149,
+   "words": [
+    "losses",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
