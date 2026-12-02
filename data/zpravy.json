@@ -117,25 +117,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1796018400,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35a7da76e6cc2113": {
    "title": "LayerZero developing hash-based prover to add second post-quantum path",
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
@@ -900,27 +881,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ca7572a4db2f86d5": {
-   "title": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHBRZjJZcWhvNUNkWjZqQ1Q0UnZCRnE2OVBpa2RicG9nTXZaYlF2eDhLUmZXT1NjWkFURDdpdzBDbU9BQlJKREk3Y0dUN1oyeEhYX2dBSmtpSEFtWDRlblNEc0JEX013V2YweEhqS3gyYXJYakttcGU2M08wS0hfSg?oc=5",
-   "summary": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000 BeInCrypto",
-   "published": 1796018400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "ca7572a4db2f86d5",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "b34bd304240da943": {
    "title": "Bitcoin treasury firm Capital B buys more BTC despite €117M in unrealized losses - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZWVkN1JWSTJuZC1JNmxVSTRmbWVwZnhrSVktYmlhVkoySnNsOER0R1BESDJiT2V4WHhLM1NkYkgyd3Z3UUxsQTFjVkR1N19acUtZbkxsNWE0RGNBSVJaRC15TVFfX1NMejNSU2xEcmlCanpMZHI0?oc=5",
@@ -1274,27 +1234,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "efb715d30da75100": {
-   "title": "Bitcoin price reclaims $60K as analyst eyes $72K rally while 56% of supply remains underwater - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMcFVKQ3BYaXJINlhkZ1prTmZyYzliRThESmc4UTVqcElJMkpTZkIwYVVZazd4bW1iaTd3ci1yRThEaW9XWE5ocDhyYnI5Y29ULUk0ZEFSOXVJUFRTTEZjbE1TY0tYelI3THJPaXRPR0RLZWxJUVB6MDJn?oc=5",
-   "summary": "Bitcoin price reclaims $60K as analyst eyes $72K rally while 56% of supply remains underwater Crypto News",
-   "published": 1796017920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "efb715d30da75100",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "42dac95891e64db1": {
    "title": "SpaceX and Tesla reportedly in merger talks, could form major Bitcoin treasury - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWRGVjFweTM2WUNLM3AybVBCdUJmeW44X2wyUnZuY3Qwa2s1TS1kVGdXdUs3WktxWWtSbDkwTzh5WnNTNEN2VmhhVXRkRkhNVTAtWE5BY3JFUGxXaXgzejlpMDAzcFV4Y25IdTdQRUMtUEpISjJIOGk4YTBURmpuU29JUk9jcE52NldfOThTRXhXMXlMQmdfNFdWc200NlBYRjFQTWVTdk0?oc=5",
@@ -1591,25 +1530,6 @@
    "words": [
     "recovers"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "facd28af910b54b7": {
-   "title": "Strive's Matt Cole Teases Bitcoin Treasury News With Cryptic Chart Post - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95eFJqTHdLTzRBT2NvNFhxZXp4WkdFMVdMdFpSOHBBbFR6bWk0ZFdVS0FZMF9LOE9IMVQ0bzZsX2NlS3BKUU5Wd05ZOHA4UXNvVmI2X0lMV2FkZGRLOU9CNVNFMHd0cWEzWkMtcmpwbmtJb3Q1R1E?oc=5",
-   "summary": "Strive's Matt Cole Teases Bitcoin Treasury News With Cryptic Chart Post BigGo Finance",
-   "published": 1796018160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "facd28af910b54b7",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -2135,25 +2055,6 @@
    "id": "afa741ebf04eed2f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e44dbf3b47605b5f": {
-   "title": "Switzerland picks 57 crypto tax partners for 2028 - CoinGeek",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mb2NGbTk1NGVXS0lVUm9LQnQyNVlVckV6LUhRRzVNM2J2UWRBckdiU0MxYS03VHAwNVItdHBQN21TemRVNnFHOTlZdTJUYnZFSllvWi1CZGdBU1BrR2ktQmROS1FGdS0xY2FBazdBOGZVZGpldlZ4bFR3QQ?oc=5",
-   "summary": "Switzerland picks 57 crypto tax partners for 2028 CoinGeek",
-   "published": 1796018400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "e44dbf3b47605b5f",
-   "score": 0.422,
-   "words": [
-    "partners"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -3011,23 +2912,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dac836efdd82d0fe": {
-   "title": "Affirm: Fed Rate Hikes Are A Headwind, Not A DealBreaker (NASDAQ:AFRM) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdk54RFF4OFY1QktxYUJTeU83bVRhVnRrVXdzR2tacUVFekVXMkdmdFFmd3dzdlJHWXRVNEwwMGMtZW5CdFZsNGU2STVHZ3N5Wk9MTlNoV2FwNmdWcmJvc25fN2lfcTJubnJ6NzNyVGZoVzUxSThiWDVvcVo5V3Z4bUxrRDlBSFkwYk9Nam9iMHo5SkFaNm1NQg?oc=5",
-   "summary": "Affirm: Fed Rate Hikes Are A Headwind, Not A DealBreaker (NASDAQ:AFRM) Seeking Alpha",
-   "published": 1796018164,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "dac836efdd82d0fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "07ade5c0fb176e0f": {
    "title": "Bond traders eye US jobs data for clues on further Fed rate hikes - Hedgeweek",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlZZZ3AyeThvYTBWU1dvSHBrSmhnYzBuZlpMSzdRd01xYmxnMl9wVk4tNnoxY0J3M0pFbFNtRl9WRS1PVGZDelh6WXNVb3NSVnBxc0x5Mjc2Qi1UN0h5M3d6X3RUbWpKVE50SzRxbS12MWxNY3hzdHZEeGRER0hUcFhiSlRsWlJ5VU9OWjQySEN6S2h3Znpr?oc=5",
@@ -3393,25 +3277,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "83af737f642efe97": {
-   "title": "OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1 - CNA",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWpaMGprVWsxR2l3MzNna1FaUU10NlBtNG5sRE93QV9JdjZHOUstcjRUQUFvdF9hcE05cDU1OHFFSVNaQkltV3BLc3NqZ1FFbm5hRFU3SVEyY3RrWnNQZUdtNE5MMnVqMWx1OWFHR0VRVl9lLXBjVWlGbmNocmUtd3dVUlVuX3J6T3ZDRm5GaEphZzltQlpuSnVOa1BVWnRRYnJr?oc=5",
-   "summary": "OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1 CNA",
-   "published": 1796017800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "83af737f642efe97",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: EVAA Protocol (EVAA), World Liberty Financial (WLFI), Euler (EUL), Pudgy Penguins (PENGU), FIGHT (FIGHT), Pons (PONS), Bitcoin (BTC)",
    "link": "https://www.coingecko.com/en/highlights/trending-crypto",
@@ -3561,25 +3426,6 @@
    "id": "46f268fa04fd0687",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "553321054c3ebba9": {
-   "title": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TcXlFbzRvYWFMako4WW1GaS1MeFFZVTR3U2pkdGtEWENHR1ZnTkxKVjRuNVMtbDhndGZDSTN1cE9yZ0g2OGpSa1FvVmtNUXhTb2doQQ?oc=5",
-   "summary": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention bloomingbit",
-   "published": 1796018202,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "553321054c3ebba9",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -10256,26 +10102,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bcdbbd2431eed59b": {
-   "title": "Cryptocurrencies Price Prediction: Solana, Zcash & Bitcoin – Asian Wrap 30 November - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1I2MEQxMUlMM1UwWXhLbnFLX1ZXT2NqNkZXU01pMWJmbGlNdnJXYXRwX29kWVZqdkpOQUVSMF81d2YycjN0a1lwYk04NzhmYnJzSURGYzFYODItX1UxM0tsSm0yUFBNOWdYZzBqOW5wTDNucE5pTWs3VFptV3R2UV96ODhpS1U3T1h1dWROLWVacHI2a2hvRkt5bENRTFk4SWhPVXlVRzlGaHhwdnpHVWhrWU1EdXlVTFVWcjA1WEcybUR5LWh4N3hzdGVCVnlnYjhN?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Solana, Zcash & Bitcoin – Asian Wrap 30 November FXStreet",
-   "published": 1796018225,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "bcdbbd2431eed59b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e699987e0b461d79": {
    "title": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelV6V0RrWkZCeTBIcHpadDdFWlcxeEtZS0FmWWEyX2I2WTJUNk1kcHhkTFVydDlBRjd1UmpzSGJOZHQxSkstQTZjdzljTTNNM0xaSThDdmhLVEtLbXh4ZVhydnJlb2oteFJZUVdaWWhBbEpnd2lLODhPWnVOdURwaGc0TU1ZQQ?oc=5",
@@ -11524,25 +11350,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89cd5feb719efcce": {
-   "title": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYndVN2pvNFlsT0VDUDZXYjI3UWdTcFQxeUVKVkZqT25YUzR2bDNRZk1acHZSc0pHcHdmUVgzaDZlbnV5VUlKdlpxc2FSTmhsWFcyWHVSZlMxbVRlWGR3bWE0akZ3ZW92MUc3c0k2b0J1TDBlbzRhQl9oYWZ0aVI4b2RMbDJMeGZUeEVTSVhyN3hHLWtVMmdnc1pQckd4eGhza2tvcTJTeFRiZ0NYZGp5eTlhT21yV1JSRHFfaHFseC0?oc=5",
-   "summary": "BNB Price Prediction as Chain and Woori Bank Plan Payment Trials The Market Periodical",
-   "published": 1796017880,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "89cd5feb719efcce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -13956,25 +13763,6 @@
    "words": [
     "drops"
    ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c638d2d475caa8c4": {
-   "title": "XRP ETFs drew buyers again while the token stayed below $1 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME9hdXZhbFBZOG9YZ3U1NC1vSkhKbV9KeUNfLVNpUlhwRGZybFFFTU9xWkRHZ1dHc0pUYXRFM0o5UFRFaHVHd200WmdNN0cycHliY2E4bi1wUHRTNXJKY2F3dHFZVXY1X2MwS2J0LS0wdTM0V0Rnay1icG02UU9lRHA2eVo?oc=5",
-   "summary": "XRP ETFs drew buyers again while the token stayed below $1 Crypto News",
-   "published": 1796018400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "c638d2d475caa8c4",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "XRP"
    ],
@@ -31005,7 +30793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9082872524ab12f3": {
    "title": "CoinDesk’s Money Reimagined - CoinDesk",
@@ -33789,7 +33577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ce6a822448cce8ec": {
    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt - TradingView",
@@ -50340,7 +50128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "95c9944fecb8fd3e": {
    "title": "Dogecoin price: Kraken adds DOGE/ USDT spot pair - ad-hoc-news.de",
@@ -62177,7 +61965,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5706a58f2b18961b": {
    "title": "Bitcoin’s quantum defense faces another challenge as researchers rethink how wallets generate addresses",
@@ -63125,6 +62913,180 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d046720a529b0980": {
+   "title": "DFlow connected six Solana apps to institutiona... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXhkZkhVSThlYkM3VV92WFBFRlZDbmN6b2RlcEFSZ2NSRUJsOTh5SVJ5SmhOUkxtU3hBelBMUjJYQl85dzBIckp1TTA4S3ptQ3dGQThseXRnMzQ2bExjYTJJZGdhemFBbUw3c1hzVk1ZVDJCSVNKZEV0Rm1xeHFlYVZsZkJ4VFU2Q1d1cnRzX0R0V29v?oc=5",
+   "summary": "DFlow connected six Solana apps to institutiona... Pluang",
+   "published": 1796190680,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "d046720a529b0980",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afcdf1c9cda496e1": {
+   "title": "XRP Price Stalls Below $1 After Futures Open Interest Falls 51% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHdZUGJfMkQ4WWZvb0VFeTh2MmVUN3QtR1JVTU5jcExMNUJyVGVWZFNZUXVLRy1fLS1zcFY2WWpnRnlTVERvbWt6SDZsRk54clNPRnFmX05uWVVmMmQzSTM1OUtWeGFoMjEtTjYyR0xZZXJsSFN0QVRybUNOckRaN053?oc=5",
+   "summary": "XRP Price Stalls Below $1 After Futures Open Interest Falls 51% CryptoRank",
+   "published": 1796188731,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "afcdf1c9cda496e1",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e6371df13bc3616": {
+   "title": "XRP vs XLM: Which Payments Coin Is Better? - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tTldxNVEtTzNJYndNeEJ0ckJHb3g5VEY4cEk3ZGZpQ2pUUEZMQ1dXMS1fZTlyeFJROWRZZ2dQa3Vtc2JjZ25PU0JtZG80TWEyeTFXdHJkWmxkWnF4RDA2bVBGVFE4Sm45Q2g0?oc=5",
+   "summary": "XRP vs XLM: Which Payments Coin Is Better? Phemex",
+   "published": 1796190247,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "1e6371df13bc3616",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afe22f80d7e2853d": {
+   "title": "XRP Ledger delays lending protocol launch after verification finds issues - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlJ2OE55RGx2b3lla0hYd0V3ZDlGNVBGYkNLRDJ1X0lIZGlmanBXT2RhcGNYYTZURzFEd3gwM09tbk1IRWFRazhjLUdsanlzRXQyZlptSUVubDJpc2NRTml1LUVqaU5hdEc5UjB2b0txNmJhbXZhZWRvWlJHTUlUXzZxT3pidU5KLUdpUW9QS08zMWZZQjlUYjJ3?oc=5",
+   "summary": "XRP Ledger delays lending protocol launch after verification finds issues Crypto News",
+   "published": 1796190900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "afe22f80d7e2853d",
+   "score": -0.075,
+   "words": [
+    "delays",
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1733638270216d1": {
+   "title": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMVBqLWthbHlnbEZnTV9oTmZMMnZ5dndyc2Rjd2loVlgxendSY1hiejhiYnhhX0dfV3BveTBLRGVEMHRFUU44eEdaRGh0dlhZTHNqZlQ1eF9lalJYZVM0T1VmbGhIVmFZU1dFanBKT3ZmQW1QZnc4aVQ4OTVVRWZpTXBIakVaT0FqR2VKdWV1c2VqWm9jNDMycVRDTzBYNm04MXE3RlpUQ3lzMTRPWTF3cHF1V0gyV3EwQ2MtVGxfa3dzbXhIdjFGOGdsSTFFY0tES2RydXhiQ2o5UzFfWGxrTUNZdGhEZ3cwQVRN?oc=5",
+   "summary": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment www.tmgm.com",
+   "published": 1796106434,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "c1733638270216d1",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d98b6d8fc040c571": {
+   "title": "\"SoFi Technologies Tokenized Stock (Robinhood)\" price data - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdE9ERk9CMDkwMkhINmcteHczZ1hfR1pfeC1jb09CODRDTkltVmdwclFzbnZCMFVibTctdThEd2g5R2pVLVRZY1BiREN3UGtxdUlqTkFOdG9VWTFqQWFTWnk1MVU0djdQdkNOWTRlMGRaa2xJd241WldDM3hJR3pfVQ?oc=5",
+   "summary": "\"SoFi Technologies Tokenized Stock (Robinhood)\" price data CryptoDaily",
+   "published": 1796115790,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796191283,
+   "id": "d98b6d8fc040c571",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "842623b648d3bca9": {
+   "title": "Crypto News: WisdomTree Expands UK Presence With FCA Registration Approval - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVhGVzZwekpYTllsNkRQT0R1WjgyQWs3RHJ0NjRFN3B1ZTJfaTZ6NjdmMTg2OV8zS28xREtpR1QxVzAtVXpyNWtwNXEtUGI4TEZtTDhDYUdWcTRWZkE4RVJ5UWNzUHBfV1RyamYxTW5Qcmc0aWF0a0NReVhlaGYxQzFlaVRlTlJENGs2Vi1GU1BsMDM2VV84TWtpeFBfWEV6a1Y0bjJfVG0zLXhFZ3RhRkIydVlPaXl2?oc=5",
+   "summary": "Crypto News: WisdomTree Expands UK Presence With FCA Registration Approval The Market Periodical",
+   "published": 1796180401,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796191283,
+   "id": "842623b648d3bca9",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20f75a37c12f0371": {
+   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0V1d0kwNTNzdjg2NDdHN1pfdEE1R01GcTA4RFl6SE9oSkJ0LUFkWlJXYVV3eVF0dE05Tm5BUU8xa283NG5uNmEyODREal9FMTZSTUpORVVIVVA3elVkUTZrREM2SDlqUkNhcmxBalc1aktYcnNvNGZXaU16c3Z6NDVuZl9vYmR4WEF1NTI0d2hZVEI5TXpYZU9NcGw0OVZ1S1lXMldtOFdiczB0OU82RXZCenNUZkNMQmpIVVlZdU9ud1JUSDJuRFhqbDBuN18xR1AyMFVaTHFNTzdj?oc=5",
+   "summary": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days Los Angeles Times",
+   "published": 1796161740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796191283,
+   "id": "20f75a37c12f0371",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dd4f05a99e389de": {
+   "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QYzE0OU9wbHdXMVNZRjRJT1MybXpiTWVtbVJXQXpjeFlNYThUVWFYVmdKbGd3LXNrVXMtNW05UzNvTGVHR1BicWpaaDhJajZCeWRYMzBTWjFBZWlTbzUxTTFkdlhxdHZyM2ZSVnhQR210cDBuNkQ0N3I2NEQ?oc=5",
+   "summary": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? AOL.com",
+   "published": 1796188020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796191283,
+   "id": "5dd4f05a99e389de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
