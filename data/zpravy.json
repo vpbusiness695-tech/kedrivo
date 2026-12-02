@@ -1,65 +1,5 @@
 {
  "articles": {
-  "5bc8482ec4f8a4d9": {
-   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
-   "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
-   "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
-   "published": 1796067011,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796067084,
-   "id": "5bc8482ec4f8a4d9",
-   "score": 0.782,
-   "words": [
-    "jump",
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "416da4c14c9a3147": {
-   "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXNqa0JuMXJrVVBMQkFISkNIUmNja1hUTzJlWDY5MU5OOWxGZUNTLVQzamdGX2FJYWEzTWZzT0lDX1ZBVmRndVh1MmJjalplLVI3a093QTJSWkhmOUNpbmdPcl85YjY3Wkh1bUx6SS1yNHBSRVJXQl9TT2hGNzZVa2wxdjI4UENidXh2cF9HcFRVQzI4Y01Kby1xakNRbDREbkQtNHUtSlhRNlotZEN0WUNPOGFNaDA3RlYxLTV0ZjV6THR0MjRJV0UxS3BjNjJM?oc=5",
-   "summary": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave 24/7 Wall St.",
-   "published": 1796066580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796067084,
-   "id": "416da4c14c9a3147",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3ac380d3ff4d37eb": {
-   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-   "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network.",
-   "published": 1796066805,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796067561,
-   "id": "3ac380d3ff4d37eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "940c7aaf6e2d1661": {
    "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
    "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
@@ -76,70 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cbb617fd47c3cff0": {
-   "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
-   "link": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test/",
-   "summary": "CryptoQuant found that the 1,000-to-10,000-BTC address group’s unrealized margin fell to 5.7% by Nov. 21, ahead of Friday’s U.S. jobs report. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796067004,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796067561,
-   "id": "cbb617fd47c3cff0",
-   "score": -0.604,
-   "words": [
-    "accumulation",
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "ed3420f3888d1491": {
-   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000 - The Block",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbThKUzlocDJyR3hZR25MS3ZmdWlYOFZzY2lBQ242MjVjM3k3c3VkdDFyUkFwUy0wd1BrYnE5bWFJWnFoX0JZcGNVTHBHMVJiUm5NcTJuZjNVREs5X2MtNXU1bC1ULXE0V21VdnBKWm9ncDdnQ3c2M3R3b01HbThVc1VRSHpNZ3M1Q0tHZTJQeWZ3bW5rTnVNbUcxcS1CTno1Y2pwWDc0Yw?oc=5",
-   "summary": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000 The Block",
-   "published": 1796067000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796067561,
-   "id": "ed3420f3888d1491",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6840a769d9bce081": {
-   "title": "Elon Musk Could Jump Into Bitcoin’s Top 5 With a $1.8 Billion Tesla-SpaceX Merger - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFRROHU5ZDRrbHA2TEVUR3hqVWFLNVNqRUF1QmdkQXZtUGlUN0JlQUhqNzlVWG9kN3hrQ19LcUlQNmtTLWVObEFub1lOcWxUVzhWQmFBOGFyOWtKYWJQXzU1TERhNWVFRk0tZ3I2VkZFekttMHFzNlY4OHFKSjVhODFWbDVUMHVHNk1Db2FFb3hTTUUxMnRUT0tNNkpnSzhW?oc=5",
-   "summary": "Elon Musk Could Jump Into Bitcoin’s Top 5 With a $1.8 Billion Tesla-SpaceX Merger Benzinga",
-   "published": 1796066935,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796067561,
-   "id": "6840a769d9bce081",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -163,23 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f3d396aa05e101a3": {
-   "title": "Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmtmMHZtZnhTQkZua2JoUC0wVDRLUlVIbUJ1M2xhSVhZbk5lS0ZHU3hOMDVLM0hBZ2MyT0JMdF9KenhVZE1CQm5wV0YyNF9WT1BOZHFoSC1lSDhfcUxDVTdoRnU5RUZ2RXdyNGFzTmZXLTg2RF9GcUhOZkhMQUJpNndjakFyQ25COVRicHo2YjNmYlVZNkdUMDVjdVFEVG9LWkFmeFFkRHA5dm12cG1Vc1NUdEFzS3JpWENkZHlMLTBMVUdabUE?oc=5",
-   "summary": "Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town Yahoo Finance",
-   "published": 1796066635,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796067561,
-   "id": "f3d396aa05e101a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "69af5ed5123d9d14": {
    "title": "Mercado Bitcoin Restores Order-Book Trading After Hack",
@@ -239,25 +98,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "02a70905db00accb": {
-   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFB5aG9EVGtsWjkzaEpVbHhJOUt6eUFkancyb2UwdWRGNUs4Z3I1MDZibXZ1cDZMT3hwTGgyVGtBcWg4TVNOZXRFNXczNTZQblI4M0ZhZm5iSlJ3RGVJNTJVM1NITm11Zk42Mzh1U09JN0RPUGtIdVBXdndjUzNqOWJTQ3VBM0Vab1VicjY3SzVidmtMOExfREo2RXBnUHR4UHZ0dzV0ZUtrZmI5N0JTMkdCWXBIV0hZcWpjTVJjUGNzSlVzeE1Oak02YjZwSXM0ZUdJWGIyT0hPQQ?oc=5",
-   "summary": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds TradingView",
-   "published": 1796066805,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796068260,
-   "id": "02a70905db00accb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "22559ec5692d7f1d": {
    "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027? - 24/7 Wall St.",
@@ -354,47 +194,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "9868ef624a974468": {
-   "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtFSjdJRE02R0lVcmZhTEkxeHQ4Z2k0NUpiUnRFdmdYbTRBRjU5a2h4bGgxS0pIMExsMk56TGZWTnJrYkxzTHR5RzE2Y0RjWVhHZUMyS1AtMHEweVp0ekdDSmVmRWRYNHVnWkctSHJMSkh3c0U4V0dUdkJONmdSbUZ1eEF1R0pCd1VOa0QtM3NzQzhZQnB2d21qN242Zw?oc=5",
-   "summary": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave Yahoo Finance",
-   "published": 1796066628,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796068883,
-   "id": "9868ef624a974468",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "74471e13b9a85b55": {
-   "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlBBZXhnWkFldW9VRENsbW9DQ3JhUENXSnFXa3ppLUtoNkJjVXJpWkVnNk9qNkhHb1ZKNVpKV3FpLVV6VnZ0OGRxZmtTc1lJeU9PY3NwMDh1Zzhkb19OVlBxWmItbmJiLTRYV0pNSjl1bFFLdlVaRjM4RGc5WXhMVlk0Z045VjNyd0NUMzZscTQ2bUR6cGdTMmZScHdqLXNrOG1qYnh5bXJpUG85ZkZLNg?oc=5",
-   "summary": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test CryptoSlate",
-   "published": 1796067004,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796068883,
-   "id": "74471e13b9a85b55",
-   "score": -0.782,
-   "words": [
-    "accumulation",
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "9bcb20e77b714125": {
@@ -657,23 +456,6 @@
    "kind": "trhy",
    "first_seen": 1796069462,
    "id": "6b648c415f4e4f50",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0c0bfa981534657": {
-   "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang’s Reinstatement: Report - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVpNQl9TdGdQZGlmZG1JUlVEemY4T2ZNbWI3U1F5cVRDOVJFVWs3cXl3T2ZFeWttTjVBUXNDVzY2SVZSVnFTcHpCOTVLeXo1VTZSdmQxSXR3UGJuWEZBVVNhWU9ZMktNOEVKQ1VLYmJaLXhHU3daRGoyMHdMMlpSNHN3QnZWNWlpdW02YlJEbUs4b0F3S2FCUmJnOVJOTDBz?oc=5",
-   "summary": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang’s Reinstatement: Report Yahoo Finance",
-   "published": 1796066948,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796069462,
-   "id": "e0c0bfa981534657",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1793,25 +1575,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4cea5e42059f2767": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQY29OS0t0WFFLYURnVlp1RVRWcFRYMThITXA3OV9oakpJd3d3QUZkUFRXYWc5VHdFZmhlenllX1dXTGc2VUlGTWt1QzdoQkZpNUJtWTNnSVd0Z3J3TU1xUFRGNEhUNWdHU3I4LVZka1NtQlIxdVNOXzhxcE5zSlo1M2xxeVFqUlYyWEFTQmVZUVZZU0ZkX05ZTmxZekxjd1V2c3ppY3dLNjVBTGpNVlFKNThseUlYRl9wMEk2NlE0SzgzS1N4WXNsY0wwMTU5blZ4OGN2eHpkSHRNcTIyVFRkZlNVT29Va0dqWFM5X1dzQ0tiMDNycVc3aDV5NWF0U1EwSnpkOGs3Z1F2NzNRYlVzbFpNS2JFTk02ckQ5cU8wTkNfTGU0a0g0c2Z6S2lnUnJTWGVReHJWd0pEOVo1UEpVUk9UNUZqVS02OGp0S3pDdmZQZTRyTXgydEMtSXpVRllyYWJDYzNjSC1yYXp5Ync?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796066700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796074870,
-   "id": "4cea5e42059f2767",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 11
-  },
   "eb9a49ff6e332585": {
    "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TR3NzRDNfU0xLOUxLWTJNVEdRY1dXV2VVaDlyYmQwcV8zZHdoRm4wakJUUTJzRUxVR0tFMmlnZ3FtRE5FYVphTlh5dTVubVNBcEtqdUx0WGwtQQ?oc=5",
@@ -2352,27 +2115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "cfc2969956a59dae": {
-   "title": "Bitcoin price falls below $59,000 as Strategy exits the MSCI indices - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVAyVDhRSTdIOF9fLXlXcm9sMmphdHNXU3JmYWVtZTVXanN0dkJ6ZjBsX3Btc0dzRFN2eGFfY3ZRbnhVMkFLcVpUTnhNaFp6ZEdybXlrY0JqVkY0VjMxYnlDZXV1Z2ZMaHBidjRzQ3pCcWpJVHpJbURRbF9wdmJHRDNGSlY?oc=5",
-   "summary": "Bitcoin price falls below $59,000 as Strategy exits the MSCI indices CryptoTicker.io",
-   "published": 1796066555,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "cfc2969956a59dae",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4a01ec12b292e1fb": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Cryptonews.net",
@@ -5156,25 +4898,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 11
-  },
-  "e381b07e18720231": {
-   "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDU2NlVTZ5RWpaNFQ5a2JTbm9TZ3I4VkZ0YXhXUF9xOGNlT29EVDVKSXFqRzlRUTFaSmdiaFB4NnlTYkcyaUkxYVVhNFo0X0Q4eXVwbk13?oc=5",
-   "summary": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796066691,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796089855,
-   "id": "e381b07e18720231",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "9d1ed49b00f4490f": {
    "title": "Mercado Bitcoin restores trading after $49 million hack - grafa.com",
@@ -8465,25 +8188,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7f4297987ba9a8c0": {
-   "title": "XRP Ledger Tokenized Fund Market Grows More Than 10-Fold in a Year, Led by Credit Funds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM3U2RTNsd1Z1MXZYNy1halZaZ3BxRE5SNU1xYjR3N1MyVVFndXdaTVpHemYyYkc0Tk9JZ3d6UmEzS0hYeXRFTExyN1EtQzljRXlOUjJWODV2SGhiY0tzSlFBb0Y2V1VZMFQ5S3Y3VzBQVFBud0RuTEJfYkRvOE5IbVNULWNDOThrUFZ0Tll2dldIZmFpdUdqd2tzWHhaajlrVml4WXhRUkczN0kyVXNYbnJHS0EyRGZhdmRvdUtJS0l3RVc0WGlGUDVKR1ZGeTd1clNnaHhxSVJMY2p2MmZ2MkdMMA?oc=5",
-   "summary": "XRP Ledger Tokenized Fund Market Grows More Than 10-Fold in a Year, Led by Credit Funds TradingView",
-   "published": 1796067052,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "7f4297987ba9a8c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e17dfd7399975c3d": {
    "title": "XTEN Trading Expands to New Platforms: Can 5x Perps Drive Growth? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTczbk05OW5vYUx5eE5WQTBadjlNTkk2TnFEVDREZEd4emRZSFJYRmhMaDkzM1cwNTJCMG0zQ1ZGMzdvQVlXMERhaV9VdVpCMmR0T2ozY0xXUHhPNmRQNWFyZEh3STJ2ck1TVXpuWE1jaXZXdll6bnVYTXdRTFRuVzU4cElXUEU?oc=5",
@@ -8498,23 +8202,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a52c115d2d5e468": {
-   "title": "Army–Navy Crypto Betting: From Deposit to Moneyline Payout - MyBookie",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50bXRBOXczTkhyc3YxdjI0YWh3c1hNZFhEb2lMeXl6d1NRT2ZPRzVPV1hCZUFLdFFQc3hxZ0Y0SFcyMURVeFU5Q2UwbDNKR2hzM1VEdVBWazV3eFZzTnE3TzBmT3pYbE9KQ3c4VXRoVHR0REppdk82OTZB?oc=5",
-   "summary": "Army–Navy Crypto Betting: From Deposit to Moneyline Payout MyBookie",
-   "published": 1796066517,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "7a52c115d2d5e468",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -15093,23 +14780,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "234057998f3df5d2": {
-   "title": "Universal High Income Price (UHI/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSEY5SjVmTXZWZ1dKbXp0T2NTRmlZSUVuYWc5MVJVNExScUx5SW1FSWRTX2JkcVRBTkJYWUxXV0pWX2NsUEhMVjE3REZNZW43bGFFZmcxaDN2NFFLSWRCOWlKVkg?oc=5",
-   "summary": "Universal High Income Price (UHI/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796066940,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796123458,
-   "id": "234057998f3df5d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "9ca3643e7807cc3c": {
    "title": "Can Cardano Price Reach $0.20 in December as DeFi TVL Hits 3 Month High and CME Volumes Surge? - CoinGape",
@@ -31938,7 +31608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d8905b0583ab9e76": {
    "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months - 24/7 Wall St.",
@@ -44800,7 +44470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "278a907e13b7e5af": {
    "title": "Warren Buffett Death Reopens Bitcoin Debate as Berkshire Stock Pulls Back - TradingView",
@@ -56467,7 +56137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "87943a2fa4e6250f": {
    "title": "Meteora launches DLMM Pro beta alongside its Dynamic Liquidity Exchange - Crypto Briefing",
@@ -59693,7 +59363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "31e7ac9f57325ca6": {
    "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks - TradingView",
@@ -60094,7 +59764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "437f04134a402391": {
    "title": "Financial Services Roundup: Market Talk - Moomoo",
@@ -62413,7 +62083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "468d051d9c851adf": {
    "title": "Exploit Pulls 138 Million APE From ApeCoin’s LayerZero Bridge",
@@ -63031,6 +62701,166 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "a0d687c90f3b199d": {
+   "title": "AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjY3a24xdE5NN3ZkMmxtQm1jS3ZWU0pvbUswRno4RU9jOUE4RUFhSXhFcTVobXd4UUdoMVZmNU5GZG96OEFaM3V2VTU4RlVwUVF1U0VVeEFYSzVVOThkX2p0dzNvbHRMUUNtaHhxd2tlMTBTX21wbEFzbWluRm5IbE1DaldJSnhLbGdBM2xMc2dQeGdVRHpsR0x0anZjYWVHejlpWTFnRGVIWXh1Z05iQXF3MXh1N3hI?oc=5",
+   "summary": "AI Cryptography Threat Not Immediate or Widespread, U.S. Says Bitcoin Foundation",
+   "published": 1796239729,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "a0d687c90f3b199d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a142d816211254a2": {
+   "title": "Metaplanet’s U.S. Bitcoin Treasury Firm Superplanet To Debut On Nasdaq Tomorrow - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZUhkdklZUUwwSWFqYXotUl9nYjEzNHJyYXFaRXE1RjBubDVjWVhtQkFlMnJxYVlrb2c1czZDaWRoeWp3RW1tbXMyUHhWSFkzUWtvRVVSb24?oc=5",
+   "summary": "Metaplanet’s U.S. Bitcoin Treasury Firm Superplanet To Debut On Nasdaq Tomorrow Cryptonews.net",
+   "published": 1796239391,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "a142d816211254a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9dba4858afdf0cca": {
+   "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSzRqcDYxb05VVjVfT2c1NlhvM09WVzFjaHI1alpPRlptYkp5cDBtNndiVURUNXRnVXpTbF9PQm52WjZTR2ZCRnNteWxWMkh6dkxWWHZtT3E4dw?oc=5",
+   "summary": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? Cryptonews.net",
+   "published": 1796239390,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "9dba4858afdf0cca",
+   "score": 0.905,
+   "words": [
+    "accumulate",
+    "bullish"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4a92eacb5f297d55": {
+   "title": "Polygon Launches Fast Confirmations for Onchain Apps - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUZXTm9jM1JUR1NQeEZUcGhQTkRYcTdseG9zMmhYNWRRVGpXUVpCdWRqWlozWGRwa3hTRFNlMGttYkZfVWJzbkRLaURBQlFBaUU0aXJSUVJ3ZEpXR204c2x0b1VMN3hmcUd2ck5CMTA0MnhJUnEtc3llTTAyY3pCQlNWQk5ibGtKNEdJUHlyb1RzdE56N2F4dWtn?oc=5",
+   "summary": "Polygon Launches Fast Confirmations for Onchain Apps The Defiant",
+   "published": 1796239291,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "4a92eacb5f297d55",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "687c3a13ac41fc86": {
+   "title": "Solana’s Seeker phone sales see half of payments via stablecoins - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWUk9rWFMtNVczcTFCN0ZTQnh6dWV2R0p3anFTaExfNnpsc2hlM3l3SkNMVmtTQVJHUC1pTnFuamJXZnZOdXZ6YkZvbFNucXZjN3B4NV9tSElqUWFCakF4bzZRUjJaZEVvNXVDRlV4d1hyVjM1bXc?oc=5",
+   "summary": "Solana’s Seeker phone sales see half of payments via stablecoins Crypto Briefing",
+   "published": 1796238694,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "687c3a13ac41fc86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7fc932be7b2402a": {
+   "title": "XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTl9MSFVfcUlsVVNadDdZMEJXMHRPZlMyWV9NRkJnYlhybHl6akxCR3VjRzdaSzUzMXk4Q3pBaE1PVzdtckduVXJGS0YxUUo3R3ptVEZGbEdzTG94V2htSFlSUFhyNTlmVjdYVnZ6RFVqaG5scFcxQ1ctblJCanoyblFsWFJfTHNaLWtRc294MVljN1VMLXBUYzN1SUtqRTV0REdYNlB3MWhsTWR5eS0xZU9TLTRhc3VIcURDTXZJWQ?oc=5",
+   "summary": "XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP FXEmpire",
+   "published": 1796239465,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "d7fc932be7b2402a",
+   "score": 0.291,
+   "words": [
+    "drop",
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "758663ff8a3d4fed": {
+   "title": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars – Can DOGE Reclaim $0.082? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80aWViaXJHLWdOejJKaDd1LV9HVmZVVGxZWHphLVFTdXE5N1FSYkgtT2dnTXYwR1VPRzBDNndrQzVpSzV5YmFvNmZKcEozQUdVeXVQcmNmakZNMEE?oc=5",
+   "summary": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars – Can DOGE Reclaim $0.082? Cryptonews.net",
+   "published": 1796239392,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "758663ff8a3d4fed",
+   "score": 0.834,
+   "words": [
+    "soars"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "06746fe1c213be39": {
+   "title": "Bitcoin’s 28% November Drawdown Revives Spot Trading Volumes - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzctR1pLOTNhWk11b09RczJEZ0hXZ3E2YkpPVkYxV3dYNHJIN285SzhMN1pqOWNXa3c2djFzVFhXaFhxTmlnYk50Q3JTVVJEcUJUSktKZW8xNk5jZVh3cGUzUnZRRTRGNjZfdzJZZWtmemNTR1FmU3BrUkEtcXV4NmlXNExVYUZxU3IwbE9oVnhxOUVZ0gGUAUFVX3lxTFBPNy1HWks5M2FaTXVvT1FzMkRnSFdncTZiSk9WRjFXd1g0ckg3bzlLOEw3Wmo5Y1drdzZ2MXNUWFdoWHFOaWdiTnRDclNVUkRxQlRKS0plbzE2TmNlWHdwZTNSdlFFNEY2Nl93Mllla2Z6Y1NHUWZTcGtSQS1xdXg2aVc0TFVhRnFTcjBsT2hWeHE5RVk?oc=5",
+   "summary": "Bitcoin’s 28% November Drawdown Revives Spot Trading Volumes Coinpedia",
+   "published": 1796231574,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796239871,
+   "id": "06746fe1c213be39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
