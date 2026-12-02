@@ -1,117 +1,5 @@
 {
  "articles": {
-  "b0de5bbe674a478c": {
-   "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-   "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
-   "published": 1796078555,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "b0de5bbe674a478c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6db7bc23fab39c03": {
-   "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-   "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-   "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
-   "published": 1796078763,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "6db7bc23fab39c03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e97e0dd071d8e7a": {
-   "title": "FBI Launches Campaign Against AI-Enabled Cyberattacks",
-   "link": "https://thedefiant.io/frontier/ai/fbi-launches-campaign-against-ai-enabled-cyberattacks",
-   "summary": "Countershift starts with advice on which defenses to automate and who can authorize a response that might interrupt an essential service.",
-   "published": 1796078929,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "6e97e0dd071d8e7a",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef87e34501da51c8": {
-   "title": "Dogecoin Slides 23% in November: What's Going On? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSktEOGZXcmVqaFJvMWkxZEpzVVlCSXpmSm9PVzFCYVAtTkNJSlpHXzdfMzdvZWV5OG13R3dXcTRCN2ZCTUlVM3RSckdqNFlpVDB4S2x6OXY3bThMa01yalVMMlllWTVNSmV2MzN3NE9abkpza2FxcmhlUmFNc0pwdkpUY2JOeThfQ2hISTFRMlZQaktlR01mX1BKSU1RTHRYSzBrTGVMazZEN3c?oc=5",
-   "summary": "Dogecoin Slides 23% in November: What's Going On? Benzinga",
-   "published": 1796078705,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "ef87e34501da51c8",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a114747ae6480593": {
-   "title": "Midnight Network launches private NFT minting a... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTVobkRoRmN4b3dpSGlhVjNwdFd1RVl2OFJRWjFPSGlBcTl0OUFZeF9MeTR1bHF5UFdEenM0ZFNoUHB4MUQzbVg0eEVBaVpYdjhMMFVFWDh6Q1dJaHhYNkYyVFNXbEJVN2pxblRsZ3F2WERneDQ2ZXRFa2IyeWlpWkpjd0Q1MTZPaEVxa3pyOXdyckZ4MmlBdUs1SVdwOERJ?oc=5",
-   "summary": "Midnight Network launches private NFT minting a... Pluang",
-   "published": 1796078601,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "a114747ae6480593",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad0f058f3da2cce3": {
-   "title": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84QzVTT3lsSHB6bUV4MDdURktwVjFoLVMtWUM1MXFkMmc1WmpjSzI1bUcxRHoxcEtzX3Y5eTE5eFR4c000SmE2OFRaQzBRdmJjVGRFRVIwSXNvdw?oc=5",
-   "summary": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours Cryptonews.net",
-   "published": 1796078898,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796079685,
-   "id": "ad0f058f3da2cce3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "df0170fe5a57b14e": {
    "title": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2xQMzNwcjNoRm91UWJrYVEyTDMya3RxN0FvdTlaZUN0eWp2Y3BGLVpBb1lzVWQtWnJ6dldtNEprZ1R0R29zMWtLd1h2YkZWd1prNldfUXRMY1ZNUHNzOFp6TERaZjFUbHpsWmdiMVA1NExTUWxoXzQzZEhtaEZlbHpPd2lPUFlrUU9DSUJwNzdPdm95Z1FSSmw1ZjlBLTRS?oc=5",
@@ -213,27 +101,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3379db3d5a525479": {
-   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSjE2ZFV1eWlDOXZsRkFYSEFfRjNkbUl1aWFFb1BWX29ia240QUlQU0c4LXdQTXhtbUNBZENHcXVnU0dIcWVBZVJaaDV0U2k4Z1hLU0dwTEx1YlFCTVlkRFBfT1J5anpuMlppYXQyTWZkc1lITVRnSVJoTTMzU1YtemRmbnRCX2plZWhGWXdqczhUUnZIVWtyZERKT2k3UGU4RFlnMXBZWGFFZUpROXdKMUljNlB5eEFwaVJMVkJyU0pzSzBvbDFzN09WbDZCZVh2djRtSnNPN3VQMlJXMFhXaDJxY1pLYngyNGRpdHRUcEFSa0N6MmRBekhoRlNsc1pXRldGSE5iY0dkbnJTVjZGWkEtM3hOQWNlS2l2aXlYSjlfTlQwZV80bDU4R0ZlLVIyX3JucGd6Mm43WUZla2hmbE9BZUM?oc=5",
-   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
-   "published": 1796078650,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796080259,
-   "id": "3379db3d5a525479",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "2524d1bdd7f45299": {
    "title": "Franklin Templeton says that fiscal spending will outrun any AI slowdown - Investor Strategy News",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSE5jdWNYN0lkZHFab0FvZFA4ZzNNZlRwaGFzaUV1ZDQ5WmNXMU9IbGNVZ2pUQ2ZMNG5fVWozV2wzbUk3SVBXU0VKc0YzSnNSV2FXejhMdHJ4WTZ5cWNxQjEwaGllYm4wd2dvZFhqc3NCTkpxR1o4aWZCS21DenBkd0dNa2NlREJGX1gtbnFfNnVvSzZzLVRR?oc=5",
@@ -306,27 +173,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05215a58492a83d7": {
-   "title": "'Patient buyers' waiting to buy Bitcoin's encryption fear, analyst says - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0lhcmI5TWtPc25FWEgtbEF3MUotMG4xQTJnSzhINnY5WFpoVF9GX1VGLVo5ZVRzanFGLWszaURPZEJ4MzJkeXlrejJhTjVnOGYyMGhmTjliY3hPc0JQa3FIVHo3OFNHYk43UlRLTFhFZEx2NnZDUDJ0MEtPZUJadHNYZ3NfeS1xN1plc2Y5eTdWUGhSZkNSYzJFS3FESXRTNHc?oc=5",
-   "summary": "'Patient buyers' waiting to buy Bitcoin's encryption fear, analyst says Yahoo Finance",
-   "published": 1796079000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080859,
-   "id": "05215a58492a83d7",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "41da666d0ce4f5d3": {
    "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29hYTRhMDNEMVpIRjA0ekZTSmNKUE5Sd01sdmR2QWJKWGo5el94alNnaThWU0ktVDR4dnlKQy1LZjNOSnIzOFBCMUdiYzRnYkM1eTFsd3ZoRG52RWNKZXU1X1RkV0NqVTk1dHZraXN1em85WFRPdTN1eEdIa3d5V1ZOSXhRVjlSRU5DVmhsRk9RWG43ckVQV2owYmZWY1J2dE9mb0lDZ1lFMGVKTmNoRnF4U3JRdWt4NlZFTl9keE8?oc=5",
@@ -347,42 +193,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f69ddfdfdfc85a2e": {
-   "title": "$10,000 in Bitcoin 5 years ago is still worth $10,000, but you actually lost money - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tOUxkV1VUbUZQQlJwS2hGb3pmdnJiWGtBNExxbk9CN0h5VVZPdVRuVlN5eE5pS3pWN1RFT1NnZkVCN3JyWlZKOWRyZi1oVzQxUEVIeHhmLXI?oc=5",
-   "summary": "$10,000 in Bitcoin 5 years ago is still worth $10,000, but you actually lost money Cryptonews.net",
-   "published": 1796078852,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080859,
-   "id": "f69ddfdfdfc85a2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c8f43a79c974668": {
-   "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEFKQkNKa1FXMVVzRWpLcnJHREI3bmY5Tlhqb25lOWxraHpPY3laOGJubUJ6ZXUxY0RId0JnUTB1VzZneFhlLW1FNkpRQl9HcXhkM2diNmdtbFozLTFFamw5TWE5YjVDVEx0WndBLXMySFJXNWNXN05iT0JUMWhSMFF1QkJTWFhpVzh1RVFMSk9EUDdUY2N3R2c2M1c3d3gtV2huRTBOX3lZQXczMWpMNTQtZDJWaEtfekU4dk5KV0RtcVctYlRNbWpwMFNJd1gx?oc=5",
-   "summary": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know. The Motley Fool",
-   "published": 1796078702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796080859,
-   "id": "2c8f43a79c974668",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d5ca0ebe79565b21": {
    "title": "Gold and Silver crash? Mark Thornton says the Fed will blink - FXStreet",
@@ -457,27 +267,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9ccaa546cc0f0919": {
-   "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmRxSy1UWUVjUXl1VUx0NEFyRnBLdHBTdkwzbFMxNnZheU1zc19vQUlGSkFjZy1sdTlfM1pXT0FxY3pWbkpxM2lxZXNJd3FHQkZxOGVKYkl6MkYyaGpqcnJzTFpjRlpKY2VLMkJESmdqZVhrMXg1cVY1YUVxOG83bkJrY0xrbDRLT1NiT2c2MWVBaEtXVkJEdXpjTDg?oc=5",
-   "summary": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin Yahoo Finance",
-   "published": 1796078940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796082060,
-   "id": "9ccaa546cc0f0919",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9686d55488a3d332": {
    "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features - Decrypt",
@@ -1257,27 +1046,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f1693db24f27c26b": {
-   "title": "Dogecoin Slides 23% in November: What's Going On? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV2NxMGNQMHE4OW8wYXVTdEFHNVpaWXNnNWV6ZHZrZFlnZHRRMHZsbVJUWnYyeVlWNjQwYkNqY2lDS2VrYktkNWVsbDJkWFU1TFRoRjE2QjgtdzE1QzROMzdNSlFsVXAtTHJaUFFxVkNRYTFYY3lZb2RZSkJ4UkZTUkJLX1d3cTItS01tSENGcU5CTWJEcHRXSWtJUWxlSGwxOGJqY3M0Wk0?oc=5",
-   "summary": "Dogecoin Slides 23% in November: What's Going On? TradingView",
-   "published": 1796078705,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796086254,
-   "id": "f1693db24f27c26b",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bc4e960410d08894": {
    "title": "Selune and Moonbit - Howl.Link",
@@ -14332,27 +14100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e68a8773f686cbab": {
-   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPckJxUzljbFd2amZWS2FrX2xFX1J3WkctbE5LQ0pXY180OFdRMmdtbWZfWDQ2ODZFbHlQcmxNZUJGSzM3cTNmLVFoY2VZYVhsNW45MDVoMG5ucmo1eU5jM0FlVWNzaGJ3RklrcHh0enBHT2ZpWGc4MWdRVUhSdTdRang5TkdWdmc0ZVgwaDFibFJvQjhmVDhYVXJyMVNycW5TeHlMQ0VZVkJSMVNUTXVsNEVpakZ1ZHBJSUYyMl9VU0V0dkhhOENtSHBUbUQtOUhFamJVN0Q1OFRDN3FiYVhCakRFTlJZdWVya2FjaUg4TmdQNGRWYUFrMnVXRXJULThUT0hMdGprTzRPd3hXdFpoMEM5VXhFMmRza3M3OXBDRUJXcUpUTERXQlFIUnZRLW8yWF84U214N3JPYkRHUUxQb3pXcElORTg?oc=5",
-   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
-   "published": 1796078720,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796128862,
-   "id": "e68a8773f686cbab",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "87e59b1f5c87a43c": {
    "title": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato",
@@ -30247,25 +29994,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e1042ff2d346871d": {
-   "title": "Solana’s rent reduction could go live on mainnet soon - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRU1VQMDlkTG5SYzdFYXhiMEhvX1dUMi04UE96NEJzLVQtZGlKWWNONUpqSzJiSU5RdHJsejg1ZjJucTgtTHoyUWwtWTJhdXEydUpJUmRuVW9YZw?oc=5",
-   "summary": "Solana’s rent reduction could go live on mainnet soon Cryptonews.net",
-   "published": 1796078901,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "e1042ff2d346871d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b1195fa6f15bd6a": {
    "title": "DFlow will add institutional market-maker liqui... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVJ5cFBBd29fWmdwYmFPYUFSQkQtOWlXaUY2THhuVDlkaEFXb1dxeFBNdUFvLVJnZGdVWmVNbHhhbjlmWTZ3R05ScjQ0RzllQUZTcVFIT2Q1N2xFQ0R1MHh6eFNqMzNIM0N4alE5ZE1RZkM1akFRTF9WWnJwb1RCWm15NHMyUER6TXU1S0dvMXYtbW9aZ19YQ29BRV9STkZ5SEE?oc=5",
@@ -41282,7 +41010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -48172,7 +47900,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8402e3b4ecb94270": {
    "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update - marketscreener.com",
@@ -48364,7 +48092,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "05e4e528693a938e": {
    "title": "Fed to raise interest rates this month and again early next year: Reuters poll - The Daily News | Texas' Oldest Newspaper",
@@ -48771,7 +48499,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8f2c04727fa71341": {
    "title": "Major Bitcoin Movement: 2,000 BTC Deposited to Binance - Coinfomania",
@@ -49755,7 +49483,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5c7b0482fbeccbad": {
    "title": "Dogecoin Price Forecast: DOGE relief rally gains ground as stronger derivatives sentiment counters whale selling - www.tmgm.com",
@@ -56180,7 +55908,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "32abcd874dbdb020": {
    "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock - Yahoo Finance",
@@ -56257,7 +55985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cd2d929b316fd398": {
    "title": "XRP Ledger’s lending delay put a second upgrade on hold",
@@ -57017,7 +56745,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f7a15d427fe473eb": {
    "title": "Perplexity Says AI Agent Failed to Steal Bedrock Keys",
@@ -58200,7 +57928,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -59358,7 +59086,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3ab62c54bdfb2e66": {
    "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
@@ -59556,7 +59284,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0579335e8bd2e307": {
    "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - Nasdaq",
@@ -62938,7 +62666,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a62f5925e05aea38": {
    "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update - Moomoo",
@@ -63198,7 +62926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "690853420d0f64ff": {
    "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom - Bitcoin Magazine",
@@ -63623,6 +63351,235 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c8c6182ee7788ff5": {
+   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+   "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
+   "published": 1796251565,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "c8c6182ee7788ff5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82e0d958bd8d16f": {
+   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcC1ZamhFRWhLQUJTVnBSb0lQWmVhdVpGOWZBaUdLTEFGZjZSQVQ2b1dQUVR2dVlWRTNxa0oyN1lnZlRVYTQzZ1poenJmbEs3SU1EWFR6cUxLalRWdDhjOGZoT2ctVjZiVFZQWnlmVmVGT2g1MG44VHVEaThhX1Zrd0NNRDZLeDJOb2JPNnJpMkpXX1FxRk5BVjZsNWc1Yklpc0pyQmdXU1g4Yk55QXhkcjJGVjRON2tsTkl4ZldvMXI2R2RfeEo2YnktaGhYb3NQak80OUdKVm1UXzV1dDhjdGMzMW52OUFwNmpUbGw0VFRzV1VIRXI4enYwWDlYMWUtNTdMUnJ4QS1TbjI0T1FMbC1lYkR5bnc?oc=5",
+   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Globe and Mail",
+   "published": 1796251038,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "b82e0d958bd8d16f",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "09acae5fac3e93e7": {
+   "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU25PblhGZTl3NG1WYWNMY1ZMT01YYWdzVHRrckd0LWU2SFBJQWpXWm9NSjc1WExLeFp1SjNxcFdXYTFEQ1VjZXF4RHdDd1FlM09wMTF0T1BhLXpVN3Q1cU5fbVUyYnhlUWJxdnBueUZSbFJqVm1peDlVZEdqbG9yVA?oc=5",
+   "summary": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography Bitcoin Magazine",
+   "published": 1796232963,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "09acae5fac3e93e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "530ebc0edb29d2d0": {
+   "title": "RIP Warren Buffett: His Timeless Rules Investors Should Remember - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUEZ5Z0tpd2RTZm9mZkY5a2hMeU5NWFV2bC03d21ybTR2d0ZLZExSNFZkaUlGd0RDX1pRMm56T1FyVXVfT05qblN6amNuSjJ3TXphYnI0b1JXS1N5eHhVWVhtaktFdXBHXzZnZEZHbFpUSDhuQUs2RWJOLWJmQ25MNnFHNzdIZDNiMEROX0ZDZmVEQjhRemxBV3NWbHBOMGlacVlB?oc=5",
+   "summary": "RIP Warren Buffett: His Timeless Rules Investors Should Remember CryptoRank",
+   "published": 1796244728,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "530ebc0edb29d2d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7eb52c6af4949055": {
+   "title": "Kate Miller: New AI-powered meme movement launches on Solana - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTJmOTNHRHk2U2FPejZhOThUUWlGUV80RDdFN0I5bU9qSlBfZDFsSXIzbEpscmZiMkdWT2dhWWcwcEV6VmlrTDBranl3SlZXazJHTm1VMENHaHgzc2R1UE80Z1JjbDJ3bU5UaDA1OVh2TFhaTjhaNFdwSHhSUFVQQXgxYTM1SThV?oc=5",
+   "summary": "Kate Miller: New AI-powered meme movement launches on Solana Traders Union",
+   "published": 1796244917,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "7eb52c6af4949055",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4acdf20e51d1b2f0": {
+   "title": "Crypto News Today: Bitcoin Slips Below $60K in Extreme Fear - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wRE0xVjFRS1VsMzItMkxEWEpITjNld3J6WVJ4MXA4eHdiUWFzMHo3ZVktaExwZWpLenotM0FybE05VWt4bTBoSFBoWnJsZk1hRXdMSW5aazRGNjlGb0Z5WVBua0kxeW84Qnl1SGhQZFY1Z2hoU2Q2OTZR?oc=5",
+   "summary": "Crypto News Today: Bitcoin Slips Below $60K in Extreme Fear CoinMarketCap",
+   "published": 1796247663,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "4acdf20e51d1b2f0",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "baa5c13bdd1a3d93": {
+   "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42SUx0MFI4akpXaV9MM1lJcy11MUllT0lJMU1zN2lkVXdsTHRuLW1CS3AtMVpIdmtFRmpIZ1l6TDQ3NEFEMFRNM2FNX3BHY210bnVVaE1INmcxNUE?oc=5",
+   "summary": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796167320,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "baa5c13bdd1a3d93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "61eb6ba97be69d6b": {
+   "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcFFXZURta3hHRThOa0l5ODFXSnVVd1UtOFQ4ZlpIZnZGXzNoaFVuNnF1MGNlelg3dEwtTXhYMVoySlBEVklRUXVkbkkyTE9R?oc=5",
+   "summary": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796217000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796251854,
+   "id": "61eb6ba97be69d6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "b92b69f266e2a60b": {
+   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
+   "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check AP News",
+   "published": 1796248140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796251854,
+   "id": "b92b69f266e2a60b",
+   "score": -0.075,
+   "words": [
+    "drop",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "32b63504ed344890": {
+   "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0RDdUFNWFJ1R1VSTEd6UXVZdjJLUGx5RHRUczFIeE1ZRG52SU5YOWdCeUR5bGQ4blF1Q2hnLWZGYkw5bFFidFJkLWh0VHZBczhmWkFlVGZFcGxjWHZsM3hZdWtTbG5nVEpfcTBaanZuRC15SnduVWJvMi1GMDVmY2pWbTV0MExhZmhjMjZYYVZvcjNoLXVfcElQS3ZGRWcyalpmb29fcnJaWXpzUU02WmNR?oc=5",
+   "summary": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? The Motley Fool",
+   "published": 1796238541,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796251854,
+   "id": "32b63504ed344890",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee505dbde0ef8007": {
+   "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - InsuranceNewsNet",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkIyRnhqaE83al95MU5MZmdhTzVPVS1ONVpQNDFQWWNJTkJlVW1wSk8xeDlaamNXUllPQUNqdTFDOTVvVVBMN1VtQVJ4d1BUaVgzRXctZkFlbU1UeE93WDgtOWlUekx0Y2dzVlNOWUQzWjVmRHNCVVpweHViT2p3WTBjV3I2UWtaaDFPUHkzNE5fT2RsWXhJWlNaano?oc=5",
+   "summary": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow InsuranceNewsNet",
+   "published": 1796224201,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796251854,
+   "id": "ee505dbde0ef8007",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 4
+  },
+  "1912005548be9860": {
+   "title": "Australian Dollar maintains gains despite divergence in Fed and RBA rate expectations - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd0NnNkVuVUYtSmhsb3RISU5EX0xuNHpuSENEYzJLNmk3aWRrcFc2clZZU3FNM2N1UzFNdjlwWXhLWWRZb0ItOVM1YVZjT3BxcnhYb1F2WG9KeDZSLURtbzAzNkU3amxvUjlUWXRwNm1Ya3ljVmN2M3Mtc1F6aWNtNU41bUdpd1E5MVRLWFliMkh6T3hqZmFtZE10Mzh4WDJNSzhsUnF4YlFhOVJFV0xMc013OWpGOXJyR2UxRk9EQk43OEpOZ1dxMThScmtaSGhFZldNcmE3T0ozS1VXODNV?oc=5",
+   "summary": "Australian Dollar maintains gains despite divergence in Fed and RBA rate expectations www.tmgm.com",
+   "published": 1796239996,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796251854,
+   "id": "1912005548be9860",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
