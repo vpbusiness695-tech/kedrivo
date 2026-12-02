@@ -49537,7 +49537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "70f5d8da50b9a01a": {
    "title": "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - Yahoo Finance",
@@ -61498,6 +61498,101 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "f26d93e6155de7a6": {
+   "title": "Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UMXltQjFpN05zTDN1T2RXaF9ubFQ2TFZRV0VvLXBiYzc1UElJX29ocDRmemlRTWhRQ3I2R1ZtOFBqZ1EtRWFRX1RmdnhEWVdneXN6bE1Vb1ZienFLU1dUZlVYb2d2eElId0ZRVjVNZXgwaEw2V3c?oc=5",
+   "summary": "Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' BigGo Finance",
+   "published": 1796173560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796174226,
+   "id": "f26d93e6155de7a6",
+   "score": -0.978,
+   "words": [
+    "collapses",
+    "fear",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62246e42bfaff747": {
+   "title": "Bitcoin's Bear Market Enters 14th Month, Longest Ever but Shallowest Decline - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tYWd3LWxNQV9OTVI2bGt5VlBadHktdGd5TEhZSUFjaDY1eHUxb2V0NVNIRUp3RW1TdDQtbDhCVElwaE1VcUN6aF9sTE1FUkQzTGhldk1JQmNzd0s3eVprOU5VNlR5dTlhUXdvT2kxWjZkZXB6SHc?oc=5",
+   "summary": "Bitcoin's Bear Market Enters 14th Month, Longest Ever but Shallowest Decline BigGo Finance",
+   "published": 1796173560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796174226,
+   "id": "62246e42bfaff747",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c6098b185d0936f": {
+   "title": "Fidelity’s First Step for Hyperliquid: Delaware Fund Registration Confirmed - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFdITnVod1FCWm9jS3JjLTExckdsa3AxaUdsMXBGc2lCaW9VaHlzRlh4YnJBaERaaEdNSktuSnVoR2NXVnBJTnZZdHdsUHRyZW1ReVA3MEZzVk1ZME1zOUU0cWpHWGxmMzMwaE9wYzZvUEZ2c2NnSGJKMDNEN1p1UTRiVXhnem9JS3lHbjdLMzdLUWVHYXV2QnJhTFBJamlzNHM4NEhFQlJmZEhfR1NVT3Z3?oc=5",
+   "summary": "Fidelity’s First Step for Hyperliquid: Delaware Fund Registration Confirmed Koin Bülteni",
+   "published": 1796144842,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796174226,
+   "id": "8c6098b185d0936f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "800a7ba8ac87eb8c": {
+   "title": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdkRSbXpyM19jcVMtLVIyVkE5US1NaE5SQlU3WkFudjh0U25LWGtVVUl2dF93OGROYkZDNVdHbHVBNVk3OFhKY3NYSVBmVGEzS201eEc3M3NmdjhiZ3dFeVgxSlRnZ19Db3RoODRxSVZkOXFqcGliS1FWcG1LSzlNaWVzci13aXViWE9TUlRNZ2FzNmVJMjE1MEY2cldaSEt3bE9kaGpSX0VRY3pGcmVBaTlKMkxoWm8zV2xPTWlOOTV0NnNNM1VOS290UW83NGt2WjJ3bF9OQ1JCdHpHTTlxYURJUGhyUko4UGduRV9rYlgyQk04aHc?oc=5",
+   "summary": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause 24/7 Wall St.",
+   "published": 1796173824,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796174226,
+   "id": "800a7ba8ac87eb8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e353cb19790aa4a": {
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+   "published": 1796174117,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796174226,
+   "id": "5e353cb19790aa4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
