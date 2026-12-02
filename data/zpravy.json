@@ -1,41 +1,5 @@
 {
  "articles": {
-  "8c8fda16973f663e": {
-   "title": "Sequent Publishes Proof for Vyper’s Compiler Model",
-   "link": "https://thedefiant.io/news/security/sequent-publishes-proof-for-vyper-s-compiler-model",
-   "summary": "The proof connects specified results from Vyper’s source model to Ethereum bytecode produced by a compiler model. It does not verify the Python compiler itself.",
-   "published": 1796066177,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796066468,
-   "id": "8c8fda16973f663e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "02ed016470537f61": {
-   "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
-   "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-   "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
-   "published": 1796066340,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796066468,
-   "id": "02ed016470537f61",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5bc8482ec4f8a4d9": {
    "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
    "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
@@ -137,23 +101,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "df08d329b8a0a7e8": {
-   "title": "Cardinal Turns Real-world Assets Into Yield Markets As Season 2 Kicks Off",
-   "link": "https://www.investing.com/news/cryptocurrency-news/cardinal-turns-realworld-assets-into-yield-markets-as-season-2-kicks-off-5056613",
-   "summary": "",
-   "published": 1796066418,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796067561,
-   "id": "df08d329b8a0a7e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ed3420f3888d1491": {
    "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000 - The Block",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbThKUzlocDJyR3hZR25MS3ZmdWlYOFZzY2lBQ242MjVjM3k3c3VkdDFyUkFwUy0wd1BrYnE5bWFJWnFoX0JZcGNVTHBHMVJiUm5NcTJuZjNVREs5X2MtNXU1bC1ULXE0V21VdnBKWm9ncDdnQ3c2M3R3b01HbThVc1VRSHpNZ3M1Q0tHZTJQeWZ3bW5rTnVNbUcxcS1CTno1Y2pwWDc0Yw?oc=5",
@@ -233,23 +180,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "3b6305a17998ca27": {
-   "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFXRExyQkk5aFlGcGlDbTgxcDlENVJyaWxCTndXcDVYZTEyWTZzdkppZ3BBeUZmcGROOEZaeXVjOFRGdU5lM1RQdTBCQjZkSnFJaFlaMll6M21NLV9MZzhuSzJxYUcyYTJETk5Fb2EyVGxBWTRrTHQ4a2pFbEI0Ui1hS0doWVR5M2dfYjNwdnhydDRXRktF?oc=5",
-   "summary": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take. Yahoo Finance",
-   "published": 1796066402,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796067561,
-   "id": "3b6305a17998ca27",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "69af5ed5123d9d14": {
    "title": "Mercado Bitcoin Restores Order-Book Trading After Hack",
@@ -788,27 +718,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3997401d2c01257d": {
-   "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
-   "summary": "▶ Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796066126,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796070056,
-   "id": "3997401d2c01257d",
-   "score": 0.941,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "400747c6b01ce459": {
    "title": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam",
    "link": "https://thedefiant.io/news/blockchains/ethereum-sets-dec-15-hoodi-test-for-glamsterdam",
@@ -865,27 +774,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "16c7f5736d70b306": {
-   "title": "Bitcoin: Santa Claus Rally, Or Coal For Christmas? - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbU9DeTZXMDVVRDh3TWZFMEhob0RYVUxrakZQdmE0anB6ZERkelVwN2I3dkdBZEFvYV9XSnNlUkhlVWdMajdPdjlCZklGRUJFVF9wTmUxa3pCYkw2c3owOGJJTDRaalB5YlozeE5DaEdrYVFFdTFVYUp3Z0swelAwSXZ1SHNqeHhVcWc?oc=5",
-   "summary": "Bitcoin: Santa Claus Rally, Or Coal For Christmas? Bitcoin Magazine",
-   "published": 1796066126,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796070056,
-   "id": "16c7f5736d70b306",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "410a2eb07184184d": {
    "title": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam - The Defiant",
@@ -1774,25 +1662,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0120f652fc6cf4af": {
-   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeS1mb3AwbFBRZFNIV3RfcklkOEtqODVIYmdVY21iQmE2M2ZhWVRuWG43OVZremJSWlJQSnotRm91aW9obmhHUWFHaFRUM21YaF9VVkhHUWExSndfaXJaV0g0VGJGSDRGemxSNzJpbVdwVDBFSm9xcTlpQXA2eFBfbWRmTEljamtWbzhOR2xQdFd4SVYzTnozZVpxdDdLVGVJb3BN?oc=5",
-   "summary": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook InsuranceNewsNet",
-   "published": 1796066391,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796074272,
-   "id": "0120f652fc6cf4af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5014,25 +4883,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "89a7ab9e9a810cc8": {
-   "title": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TaE0xc0V3dUJaMVprb2VoSHNTaHRNSFdMWkMzTWctV0xIdXZKeVdBcjN4S1dhSjdVb3p6Nl9vd2JRaXJza1ZyOVJVUHpKbTNJRnZ3UG5n?oc=5",
-   "summary": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796066332,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796088671,
-   "id": "89a7ab9e9a810cc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "db583bf223b1606e": {
    "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFc0Z28zMTVrOEVYa1hoY041V1p2NVZ6d2x4TlpSc3Q2MktjbURtWWVDM2laR2gwREJSN0Q5dlZzSEwyRnZIWHBJUHBFQlU2bXJzSG1fbkFzRURRTG9VVVRhMFBNRGpXSGJRVHRsME5pVVJjdlZDT1l2U2c1RGVoeExxMTNoNDNZdVVzV0NmclA2enBDU2lKUll3Z3B3Q2N2djFoTGJ2MmRUVGdkR1FWVzliRkNXcjVNaGZuN3d3Qmp2TFE1Sjg4?oc=5",
@@ -5346,25 +5196,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "f12cc0a9d86dbde0": {
-   "title": "Binance Joins UK’s IWF to Crack Down on Wallets Linked to Child Sexual Abuse Material - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jeFNRcm02LTZyVW5tTHRuRU5iVFFFakJYT25wNkwyZDNJeWVVZ3psUzE1eGJEczNaWGYtNnhWN0ZScEpSRHF3OElHYURpWGRwMGREOQ?oc=5",
-   "summary": "Binance Joins UK’s IWF to Crack Down on Wallets Linked to Child Sexual Abuse Material bloomingbit",
-   "published": 1796066060,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796089855,
-   "id": "f12cc0a9d86dbde0",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "91ab2224366ada3b": {
    "title": "Moscow Exchange Opens Regulated Trading in Bitcoin, Ether and USDT - www.tokenpost.com",
@@ -14022,23 +13853,6 @@
    "words": [
     "up"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df63f7af25e771a9": {
-   "title": "OpenAI Proposes Global Limits on Superintelligent AI Development - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EXzZYTmJHMkNGSFVhel96cnBJT1lWcjBGdm5LdjU0NElRRVg1bjludnVDT3lGazV4VllKZE9NdzFNcFNacFE5VDc2VDlzQ0loQjVaZA?oc=5",
-   "summary": "OpenAI Proposes Global Limits on Superintelligent AI Development bloomingbit",
-   "published": 1796066350,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796119859,
-   "id": "df63f7af25e771a9",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -31704,7 +31518,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a042b9e0270e6b59": {
    "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - The Globe and Mail",
@@ -31723,7 +31537,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "99016cc8e85477b5": {
    "title": "Japan’s ¥500 Million XRP Loans Require ¥1.67 Billion in Collateral",
@@ -32425,7 +32239,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "497f1af8fa1defec": {
    "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer. - The Motley Fool",
@@ -42246,7 +42060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a24dbbfa3a42b108": {
    "title": "Circle Internet Group Tokenized bStocks Price (CRCLB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56765,7 +56579,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "21c082a34c9d3bb3": {
    "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock - The Motley Fool",
@@ -59597,7 +59411,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df7cdd99e48d736d": {
    "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Boston Herald",
@@ -60297,7 +60111,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b118da4ccd10c118": {
    "title": "Why Nvidia Stock Is Down Today - The Motley Fool",
@@ -60742,7 +60556,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d64ec886906d1c3": {
    "title": "Top Scrypt and Multi-Coin PoW Mining Hardware for Institutional Buyers - Warranty, 24-7 Operation, and Beyond Bitcoin - TechBullion",
@@ -63032,6 +62846,190 @@
    "macro": true,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "e789d178c98e79d1": {
+   "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+   "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
+   "published": 1796238807,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "e789d178c98e79d1",
+   "score": -0.149,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05ddc0030fcf179e": {
+   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+   "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+   "summary": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans.",
+   "published": 1796239083,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "05ddc0030fcf179e",
+   "score": -0.874,
+   "words": [
+    "ban",
+    "halt"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "923dd86e92c58fe0": {
+   "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+   "link": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+   "summary": "Amazon’s Zoox and Google’s Waymo also operate in Miami.",
+   "published": 1796239140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796239256,
+   "id": "923dd86e92c58fe0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cdc9642645ed547": {
+   "title": "What Warren Buffett can teach families about estate planning",
+   "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+   "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+   "published": 1796239080,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796239256,
+   "id": "0cdc9642645ed547",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a9379f414939bbe": {
+   "title": "Solana Meme Coin Warren Briefly Tops $3M Market Cap After Buffett’s Death - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CMzlmQl9kNmdBeDdDNUdHVEJPcDNfODhoNEdPclNrLVJFMjU5dXM1Y0tWejRfUkJlS0g5V3JPQkQwb3BmWnoxS1U4M0Eycy1EUDJ4SmthWldwdw?oc=5",
+   "summary": "Solana Meme Coin Warren Briefly Tops $3M Market Cap After Buffett’s Death Cryptonews.net",
+   "published": 1796238819,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "4a9379f414939bbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6bff70060e9a0f67": {
+   "title": "Solana hosts 251 tokenized stocks worth at least $100,000 each - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmp1UFJfdE1ybVB4WFFCVkxPTmRBcm1tV1oyZE95TEVRemRJcnk4MElPMEVHZzhRQTUxd0RybjJ3bUtUN2J3dV8zRTY3TEFjdGpsVkdYcXZnSnEwWThnWDd2SEt0Z3F4RXluOWlrdjk0SDlmSTdiYmxSbU90SnQwNWRGem5xbTQzSmgtTl9FbE1sUG85LVZic0tRdHdabTdPbGtJ?oc=5",
+   "summary": "Solana hosts 251 tokenized stocks worth at least $100,000 each TheStreet",
+   "published": 1796230800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "6bff70060e9a0f67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ccfe3bb56027b25": {
+   "title": "Grayscale’s Chainlink ETF marks one year on US ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkdhclFyQkpaYnFrWVBXQW5qSHZJWnpRYTBUeW9qWjNIT0dBVW1LM1BDeG1XRUtRb1lXS0RUb1FLb21tMzdNNk1wUnY5UmcwMHl4ZjVQUU5oWTU0TkxPdXZJd2s4YjBUODh0QkNJeFROQ0VOZzRnSmhLRXRHVkZ3SDhTak02NFpCVDlEU3NjcG9HYUFpTXdnRTNMc1o?oc=5",
+   "summary": "Grayscale’s Chainlink ETF marks one year on US ... Pluang",
+   "published": 1796238708,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "7ccfe3bb56027b25",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "637be22afd8b701b": {
+   "title": "Financial Services Roundup: Market Talk - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnYzeE13QU9Wd040dkVqc3hXR3J4c2JkdDgxa2llRTc1LVlTT0dQY29Dc2NPQ0pOVk9nM0cyc1BSUUd5ZFlkVVkyTllOdFFaMXJldmwzSjlXcTBTNTNBSkpVeXhJUnBDYi1mREZxdGVMRmcydExUbHUzMHRMcmtWXy13?oc=5",
+   "summary": "Financial Services Roundup: Market Talk WSJ",
+   "published": 1796232360,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796239256,
+   "id": "637be22afd8b701b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "18be6075c1d63731": {
+   "title": "Are Options Traders Betting on a Big Move in NVIDIA Stock? - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmlYZTQwNGxRMTU0Sy1LNGZ2T3AwOGJ4LUlXdC1ON0pjOThscWNxd3RjbjkwQm5fOXVheHVyeEQ5cVZWU0hzSVlmOGU3U3lWbnVWQy13dEo1Z3liREV4LWRVeXU5STkyUTZHdnVuaVBhUmM3WjlfRXFpYWlBYmU3ZWFhTWhHUXNy?oc=5",
+   "summary": "Are Options Traders Betting on a Big Move in NVIDIA Stock? Yahoo! Finance Canada",
+   "published": 1796222160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796239256,
+   "id": "18be6075c1d63731",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a31a9dcce62f552d": {
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0ZjU2d2dFZmenhMR01Ra1lUYzBRM3JNdl9CUERjMmJnb2JRRm5ZUFp6NklqeGN3Y0stUVh5NGQ5Z2JqMDdIeFZHS1g4cVhBRkJNSGVUUmVrb3RZcllESmN3WjV0WENrQm1wT19rUkQyblhKNXBvVldDYVNwTUYwaGtDSHp3eVhjY3g0Nnp3ZGdyRU50MkdfZkFhb0dVbkZP?oc=5",
+   "summary": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects Yahoo Finance",
+   "published": 1796205240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796239256,
+   "id": "a31a9dcce62f552d",
+   "score": 0.782,
+   "words": [
+    "gains",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
