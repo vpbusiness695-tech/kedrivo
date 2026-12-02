@@ -1269,27 +1269,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "289c9d858ed605d2": {
-   "title": "On the Chain: Bitcoin reclaims US$60,000 as November ETF withdrawals hit record US$5.78 billion - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmdsd1BPZ29YMmotNGVrSGpyQWluUVlMZUQxVHg3RldqblVnOVc4Zk9hLTIxWHNIcFJybHFOSnNwakVHX0hENzBMcEx3YkZRa0Q4c0tPSjc0bkN2cHJacHFnbG5zRDlRb2dCTEdvZDloamY5OEgwaTdvSC1lb1hrU09wOA?oc=5",
-   "summary": "On the Chain: Bitcoin reclaims US$60,000 as November ETF withdrawals hit record US$5.78 billion Yahoo Finance Australia",
-   "published": 1796009820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "289c9d858ed605d2",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "41bcb8586ccba947": {
    "title": "Ripple's Schwartz Mocks Claim That AI Cracked Bitcoin's Cryptography - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WkZ3X1RXcFIySG0weTZlVkxINThjdjI4M0xMUXhsSjNBckFrQ21UaVlSSWxrbTRSVmZJeFVoYTBUSno5MGV2NUp4RG1PX2l5QjhMa0FyYk5oMzlad19lMU16OW1ReUd3MUpPdG1kTmdWVkw3enc?oc=5",
@@ -6474,25 +6453,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1163be1fc97f538a": {
-   "title": "Ethereum KRW (ETH-KRW) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fcFBXdXFpSWJvZ1pid24wNzRXc2MwNnFGcUw1TDVZZkFjaTVwU3l0eDdUWUh6cVdpYmR6eGtVWjgzYWRCNlI5c2U1a1FDbWJmRXpZdjRUc2liY0l0S3JrbjRBM08zdw?oc=5",
-   "summary": "Ethereum KRW (ETH-KRW) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796009734,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "1163be1fc97f538a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2b5199b78b9132d1": {
    "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
@@ -40881,7 +40841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -42942,7 +42902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8a6c850f6d4da237": {
    "title": "Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoRank",
@@ -43404,7 +43364,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b81e9d615a3fba89": {
    "title": "Ripple Price Forecast: Weak retail interest puts XRP recovery at risk despite strengthening bullish divergence - www.tmgm.com",
@@ -43952,7 +43912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "90a14ff49d61cfe3": {
    "title": "Binance Lists Take-Two Stock Token for Bitcoin (BTC) Swaps 11 Days After GTA6 Launch - Cryptonews.net",
@@ -54332,7 +54292,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -59325,7 +59285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc8dc1af8227803e": {
    "title": "DFlow launches Solana API for tokenised stock trading - grafa.com",
@@ -59401,7 +59361,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -60638,7 +60598,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4d9f3998df14ffbd": {
    "title": "XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote - 디지털투데이",
@@ -61326,7 +61286,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e8954247232a08a9": {
    "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -61553,7 +61513,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4a0220ab4a1990fc": {
    "title": "Concrete price today, CT to USD live price, marketcap and chart - CoinMarketCap",
@@ -61891,6 +61851,297 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f5f76059ef329b4": {
+   "title": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
+   "link": "https://bitcoinist.com/binance-hack-usd1-transfer-recovery/",
+   "summary": "An Etherscan record shows 27.8 million USD1 moving to a Binance-labeled deposit wallet. Matching incoming transfers help explain the balance, but recovery remains unconfirmed.",
+   "published": 1796182480,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "0f5f76059ef329b4",
+   "score": -0.462,
+   "words": [
+    "hack",
+    "record",
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6e4e4600b7064368": {
+   "title": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmtLZE5DRDE5MVJIaXE5U3BpcGFhaU0yaVlUTTZ1ZjlkY05FNTZLZFlucXEtbWc0eHpDUmM0VmpUSjQ3T3FqbU5KbkxEMWotMVU5TlJ2Z0NmaWxhZEVrWmFCcTZieGJLajBxOFpjMFVaOU1xdHZ0c0QtTmtKZW5pUnlyWFpxQXF1bjRB?oc=5",
+   "summary": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum CoinMarketCap",
+   "published": 1796149916,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "6e4e4600b7064368",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6dbd1261800ef446": {
+   "title": "Ethereum Could Fall to $1,500 Despite Record Network Use, Says CryptoQuant - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRV9LYkNGMDRPZ0NwUFdwZTlYck9wZTZqVGhjSkZMTHlOVV9SZmJHN1NScEZrdkFQcWQzRUpLX0J4My03TFpaNkpRdUhFTHk1d281eHFnY0c2dnhseW8zV0pKMzA5OGZqRTBfb3NYaUhVajRCeDdEb0VYdnJ3WFM2ZmdVNnBhODhBRGxOSkpnZHR5ZjlqV09VMENkSDJPckR3cTZIQlZHekZhM3RnMjU2TU9kdHhrNTE2Y3Y0?oc=5",
+   "summary": "Ethereum Could Fall to $1,500 Despite Record Network Use, Says CryptoQuant CoinMarketCap",
+   "published": 1796157900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "6dbd1261800ef446",
+   "score": -0.0,
+   "words": [
+    "fall",
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "645e9f1c15cafe85": {
+   "title": "Vitalik Buterin Says Obfuscation Could Enable Private On-Chain Voting - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHp6TFRFTENfMG5aU3RyU05weEFYMkxTdWdkNkhMU1BXb1YxZ3h2cERqVzlJOWNhWndlemxTLVlaQTd2MlNneHhZVktqQWJhanlUN0ZqVktiSWVkT3NZTldRbENjZ2tEWVlERTFuSW9JVHB1N0VwN2dnMHp5cGtwZ1Vnb2ZBSXE3aTNTN0hNQXg5emlBd0kw?oc=5",
+   "summary": "Vitalik Buterin Says Obfuscation Could Enable Private On-Chain Voting CoinMarketCap",
+   "published": 1796166897,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "645e9f1c15cafe85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c3b637f42496b0a": {
+   "title": "VanEck Ethereum ETF updates index platform composition, replaces OKX with Bybit - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEdCRGtldmRURkM2QWN5YkxpNFpHUUhLcGdad2JJMTRYNk9IVE9ZaTBUMVBvV3hleEFxTTl2d1FLeFhaelZ1RmJ2eXV5RVFCa0hkVTFwLWNTTHo0cW05SWNGQ2xybWxlN3g2a09EX0k4NmYxbGpjNDR0c0NrOC1OQXM4azE2X2dxanpjMnIxMnNZd29idjZMekVGb0ZYVUhMckpTd1Q1Y2FZcWpNSkxxZlBuTEJteGMxby1GaFVnX3M0dHBhOWQ1Z080aDJYS2JldjlJNXNB?oc=5",
+   "summary": "VanEck Ethereum ETF updates index platform composition, replaces OKX with Bybit Investing.com Nigeria",
+   "published": 1796176257,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "9c3b637f42496b0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9eee9513dbc69dde": {
+   "title": "Anza proposes doubling Solana’s v1 transaction size limit to 8,192 bytes - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNVFUQ3NmcTI3WjBkN0p6QWRmN1ctZUdHSVkxczhpbV9OX2NRbVBjeXNZRkRXY3BOTldVYms2Q1JxSHpkaFZyRU53NjF3Z05UdTloQVRrWXg4UQ?oc=5",
+   "summary": "Anza proposes doubling Solana’s v1 transaction size limit to 8,192 bytes Cryptonews.net",
+   "published": 1796133465,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "9eee9513dbc69dde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4165f0ebbec733eb": {
+   "title": "Ripple Unlocks Its Final 1 Billion XRP of 2026 - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CWGZ4dHFPWUVUb0NvQ3JuRVV6SmdBVVEtdjBtRVBaQUVDNGJ6Q0hxalh2d1NEMzM3a1dCb3N1SUxGMnhJUDMxTEJEb2tkMWR4ck1YTzhqUE1vSlRlOVA1TkJLYlNaaGhKMk16ZWZ2dGxMODFuM2NZak41QV8?oc=5",
+   "summary": "Ripple Unlocks Its Final 1 Billion XRP of 2026 FinanceFeeds",
+   "published": 1796139507,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "4165f0ebbec733eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bd65e6d6ded253a0": {
+   "title": "Ripple Unlocks 900 million XRP From Escrow Accounts - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzB4YndVU3IwdDMzNmJjQmt2NHpBV3F6WnJKYzVybmY5RXpvMGV4RmNDWXJVWkVPVnN4LXhIcW1pVThkWFBRbVNzY3BTZUtWdEFFTnhFczUwNmdjS0d4V3BEOHVfYVN2UE0zUU1ST0tnSklha0RIemZDcFJ5TEVHUEo1WEJiTHNFa0E?oc=5",
+   "summary": "Ripple Unlocks 900 million XRP From Escrow Accounts Cryptopolitan",
+   "published": 1796125265,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "bd65e6d6ded253a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15eef2ed62a1d6ff": {
+   "title": "XRP Price Forecast — XRP-USD ($0.9566) $1.10 Upside Target on ETF Inflows and Escrow Unlock - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05MS01QNzZ2TU1pc3FuMGtXS1JiRk80OUpLTmQ5VlBfTTVrWXVsb3FsMnh0TnZJYm1MZTRYZHByVmxFa3F5STI0RlhqVm1RQUxyTXVQZnpIcGlYTEVVSzlVSzR4NlFSTjRmbThReFhvbTRJQzZUdDdGVFJQYkNwdzFxb2lpZjM5dmJWRjJyQkFJZVhhRnBfZGtCSVduMU9kcnU0bHNkS3ZDSzV3T1BCQ2FlckJwMWJRTXc?oc=5",
+   "summary": "XRP Price Forecast — XRP-USD ($0.9566) $1.10 Upside Target on ETF Inflows and Escrow Unlock TradingNEWS",
+   "published": 1796149337,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "15eef2ed62a1d6ff",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "3b191fd983f34c5a": {
+   "title": "Ripple Unlocks 1 Billion XRP as Asset Registers Its Worst November Ever - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnlHY2Q1WW8wQXVXWHdUUzRBVmdGSW93LVF0RFJKVDcyWGNUZGszZG10ZHN2SkxHQXdEaWtzNWJpV0xoWnpHcmtXN0owWC1vZTFrRzg0VG9reEszeEtPbERnMnJpUWZDQWR1RFFKZmQwT0p5RjdaNC1zei1FMnBBRjZaOW9tRHVnMjZRWjEydTF0cDdudE9lMA?oc=5",
+   "summary": "Ripple Unlocks 1 Billion XRP as Asset Registers Its Worst November Ever Bitcoin News",
+   "published": 1796099400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "3b191fd983f34c5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82de422775718504": {
+   "title": "XRP ETF Price Forecast — XRP ($10.73) $12.30 Upside Target on Third Straight Day of Inflows - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVZXUVY4ODhOYnhIR3YyNUdPQ1FuU3BwcmZQR3dTRWF0TlpmeTZEWmk4STJQTXRHOFFHRVhEamtqLVFpUzdKTC1sSHFrZHJENUNja2hVZkxYdEg3Y05GMDhHc1dSZGZQTnlHOURweGRHNXhkbUc0U1RrdUkyTXppN2hnNnAwSzJ5SUJxQW1qVjF4UmNMWHAtUUgwODdULXBIY2FFM1dsS2owMjNjX29rVjgzTlpYQnRLQmdFM1JjWWtSX2gzRHdKMzd1VGdnc1p0Zjln?oc=5",
+   "summary": "XRP ETF Price Forecast — XRP ($10.73) $12.30 Upside Target on Third Straight Day of Inflows TradingNEWS",
+   "published": 1796161687,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "82de422775718504",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "f9ce3e76c0436cd4": {
+   "title": "XRP books its worst November ever, deeper than 2019’s slide - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oS3JObVNUZlllR2ZXNGY4NUFFVVNjanF2bXEwMlVVdURzS25wOFcyQkdnQjNGRTJHd3VSZ1NwS2NWc3IxVGQycG00N3RDWHZRcXp0Y1VFUTNGei1YdmZZRHk5MlBkdVdaT05aMWlMR1ZjZDFvR0xzb3o2dzM?oc=5",
+   "summary": "XRP books its worst November ever, deeper than 2019’s slide Cryptopolitan",
+   "published": 1796130747,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "f9ce3e76c0436cd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e894e9cae8239bf5": {
+   "title": "Stellar Price Today | Live XLM Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNGtsdGJ1b25iSnpBRnZsWGNfN0VnX0NQdzRtMkJQaTF6X21xRi1uWWxEVGdqZ0h3UFZGM3FnQlNKR2d1VlBKclVYdF8zT09mTjF5Tlp3?oc=5",
+   "summary": "Stellar Price Today | Live XLM Price, Chart & Market Data Binance",
+   "published": 1796159580,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "e894e9cae8239bf5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7d3258454ed0272c": {
+   "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbWtSdkpVcUxIT1ZMZ05najZPaWhhbGo5SURPa0k0OUdoTlpBbndCNTMwbTZ3TmpfajBhR3VyQlJTdmU3NmdmcVdGS1FDSjBBTDlVWlZn?oc=5",
+   "summary": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796144554,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796182756,
+   "id": "7d3258454ed0272c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1ebe325576f4a988": {
+   "title": "Forget NVIDIA, Micron Could Be the AI Stock Winner in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHBWUVozdFNVck1ycWl3OGdwcEdwVmdoblE2Y19TRWVLTHRTQjJFNkNkREljVU5zUmFGSlg5TzBtRk9DbUFZNWxRZVZST0wxdk9ySDdULTJIWEdEQmlNUFE2U051aVFiVU9nQUt3bWxqb1FCbjZNNHBiVHVtSEg4NGhDdk9rUFdKUXBKZXhoMGc3dUxhWVA2RTRn?oc=5",
+   "summary": "Forget NVIDIA, Micron Could Be the AI Stock Winner in 2027 Yahoo Finance",
+   "published": 1796151900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796182756,
+   "id": "1ebe325576f4a988",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }

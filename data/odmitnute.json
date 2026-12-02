@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1428.31,
    "entry_ts": 1796166650,
-   "checked": 1796182283,
+   "checked": 1796182756,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,15 (17 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1495 $; RSI 14: 35",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "25",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.89,
-   "last_price": 0.1473,
+   "unrealized": 11.78,
+   "last_price": 0.147,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,122 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment +0,27), skóre kvality 42 < 60"
+  },
+  {
+   "id": 12,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 72.2,
+   "sl": 72.85649882882682,
+   "sl_initial": 72.85649882882682,
+   "tp1": 71.21525175675978,
+   "tp2": 70.88700234234638,
+   "tp": 70.88700234234638,
+   "qty": 50.92486227609438,
+   "qty_open": 50.92486227609438,
+   "risk_usd": 38.6,
+   "notional": 3676.78,
+   "entry_ts": 1796166650,
+   "checked": 1796166650,
+   "reason": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,24 (25 zpráv za 24 h); trend: cena 72,20 $ pod 50h průměrem 73,18 $; RSI 14: 37",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "20",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.57,
+   "last_price": 72.2,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
+   "fees": 1.838388,
+   "slippage": 0.735355,
+   "funding": 0.0,
+   "funding_ts": 1796166650,
+   "trailing": false,
+   "atr": 0.4376658858845426,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,24), skóre kvality 31 < 60"
+  },
+  {
+   "id": 13,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 565.31,
+   "sl": 560.6192615983729,
+   "sl_initial": 560.6192615983729,
+   "tp1": 572.3461076024406,
+   "tp2": 574.6914768032542,
+   "tp": 574.6914768032542,
+   "qty": 7.045771654080569,
+   "qty_open": 7.045771654080569,
+   "risk_usd": 38.6,
+   "notional": 3983.05,
+   "entry_ts": 1796166650,
+   "checked": 1796166650,
+   "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,40 (4 zpráv za 24 h); trend: cena 565,31 $ nad 50h průměrem 563,75 $; RSI 14: 52",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": "23",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.79,
+   "last_price": 565.31,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
+   "fees": 1.991523,
+   "slippage": 0.796609,
+   "funding": 0.0,
+   "funding_ts": 1796166650,
+   "trailing": false,
+   "atr": 3.127158934418081,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.9 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 45 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
   }
  ],
  "closed": [
@@ -665,14 +781,14 @@
   ],
   [
    1796179854,
-   1960.68
+   1963.57
   ]
  ],
- "next_id": 12,
+ "next_id": 14,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796182283,
-  1960.68
+  1796182756,
+  1963.57
  ]
 }

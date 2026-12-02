@@ -16,7 +16,7 @@
    "risk_usd": 40.31,
    "notional": 3267.87,
    "entry_ts": 1796166650,
-   "checked": 1796182283,
+   "checked": 1796182756,
    "reason": "„Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant“; sentiment LTC −0,46 (2 zpráv za 24 h); trend: cena 42,81 $ pod 50h průměrem 43,50 $; RSI 14: 35",
    "quality": 73,
    "trend_ok": true,
@@ -73,15 +73,15 @@
    "risk_usd": 20.15,
    "notional": 1707.13,
    "entry_ts": 1796166650,
-   "checked": 1796182283,
+   "checked": 1796182756,
    "reason": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,23 (29 zpráv za 24 h); trend: cena 72,43 $ pod 50h průměrem 73,14 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.76,
-   "last_price": 72.18,
+   "unrealized": 4.99,
+   "last_price": 72.17,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -130,15 +130,15 @@
    "risk_usd": 10.08,
    "notional": 953.78,
    "entry_ts": 1796166650,
-   "checked": 1796182283,
+   "checked": 1796182756,
    "reason": "„Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Co“; sentiment BTC +0,04 (141 zpráv za 24 h); trend: cena 59 681 $ pod 50h průměrem 60 431 $; RSI 14: 34",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.66,
-   "last_price": 59685.0,
+   "unrealized": -0.35,
+   "last_price": 59665.5,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -1207,14 +1207,14 @@
   ],
   [
    1796179854,
-   2011.65
+   2012.19
   ]
  ],
  "next_id": 19,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796182283,
-  2011.65
+  1796182756,
+  2012.19
  ]
 }
