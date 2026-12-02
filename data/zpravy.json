@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2c132d2b1d75c483": {
-   "title": "Trump Media locks in $450M bitcoin-backed loan to clear $883.5M debt - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjZXeVFQa05sR3U2SmE3Q09QNTdTVFpDb1ZPWHNfUjZkbUt1SVAyNjctXzZLX0NCcHJvODRCVFB6QnBTeV9fSDEteUhqNEZHNzlMNFZHVjA1U2RWcUhucERHUTExMUJhSmg4TkFWR3lnVjJ6VEplTDlGZEFtQ3lBNlU3NHNyczdzZ0lkNWVsYksteXg4ZVR1cnVOVkRWek1CMkE?oc=5",
-   "summary": "Trump Media locks in $450M bitcoin-backed loan to clear $883.5M debt Dealroom",
-   "published": 1796077376,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796077667,
-   "id": "2c132d2b1d75c483",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "ec67177fcc1016b9": {
    "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
    "link": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
@@ -71,88 +52,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "117d937968de9113": {
-   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-   "published": 1796077740,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796078458,
-   "id": "117d937968de9113",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9092ba5a64488e22": {
-   "title": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRqU213dmE0VWxHWXpZQTZxY005SHdjZy1GdTdtemtVMkxWOGJUam93VjdUUm1qRGdZa3FScmRxMG9yeGNyWk9YeHM0REprTGFoMUtEMUdQazhDY01FR1ktZjlXVHJwUkxxWXlDN1NHbUtyVnI2SmRBMnNGOUtNTXpUN2cwLTlfQm92NWFQLXhMbmtwTjNuLWpn0gGfAUFVX3lxTE42eElRdG0wUnRmRFVzLUN5S2NKZFVnb3cxSEotdUVfcXlTdHBhcW1oWk5UMnFTcy1CY3hlQ3VjT21YOGxpUVZISGZaQVhkNG00X3d0eGEzQVduWkN2a1pfd3UtbXhkU1doUzdVOTk0dm05bEZLc0NrQTRHUnRac2FFNDZ2SkpHQmY5ZWhwbjU3YnctblFfZWI0b3FSZXFkTQ?oc=5",
-   "summary": "Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop Coinpedia",
-   "published": 1796077366,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "9092ba5a64488e22",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78939f86f07836cb": {
-   "title": "Bitcoin faces worst month since 2022 as sell-off deepens - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDkxeVlEZ01NX1JvSm0xODRDT3pXR24tT3IzelNmMk00NTlRWmlQQ240N1hHUWpFQzd1U3A4UkRkSk1JTUV4R0pHcVI4dzEyeXk0RkhiVk11S1VPVmlWNkxfTW1YeldYSFJFRXRydUQxYlJGcHJGSFRCdG5pOE55QzgxWlg5VVB4MXZmMWFEdDV2dVNYOUd4SUJRRl9leWRJTndjQnZOYWRvZHIyYzdueXB6N2RtSDBnT0h5M2xR?oc=5",
-   "summary": "Bitcoin faces worst month since 2022 as sell-off deepens TradingView",
-   "published": 1796077307,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "78939f86f07836cb",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "007cc1f91d599030": {
-   "title": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMi1ZNzBlR2UtYzdSamEtV2FOQ1Jzdl9IZklndzNjLTFlXy1KeV95S0VzQW83VjZpeTNwTERabWVRX3ZYY2JPZ3Bja2FORXpTV2NfR2hadHVBUQ?oc=5",
-   "summary": "XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call Cryptonews.net",
-   "published": 1796077689,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "007cc1f91d599030",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -326,23 +225,6 @@
    "words": [
     "launches"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "134dde6dafa408c2": {
-   "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUFHZWhJLVRSQlNXa19vT3FUZlRZaDlwaDJfNEhpWEMtbUZLY0xNMU83Z2pHLUliY2V2QTNCNGc2OE8tN1U3ZGlPbk15V0xQSy1wSWRMaVJqYzBXRDcwbzhlTVRoUVBELVg5cVBSN0tzejk4Vkk3REZHV0hNMjNWTkVLZkhkamNkcS05OWxyaTZieEllUzh4X3UzbWcySE0?oc=5",
-   "summary": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. Yahoo Finance",
-   "published": 1796077502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796079058,
-   "id": "134dde6dafa408c2",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -2584,25 +2466,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b726402fccf9cd42": {
-   "title": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVNkOEhSTGJLQWdqeHkyT2pqdlpaVHZTR3p5UFVHMHFhNnk0V0laS0JBY3FjTXdjNG5hNzRUajl1aExiak83bnpDdjM4OUhaSW1Oel9mYnRiVkRXdGdsc0RXNWdSSG15WTZ5NXFnZ2ZPZW9NTXBoQTBPak5zbFMyRGVacm44ZG5uZ3JuTXdpRUZwcC1hWXFPWjBiQTdTdk1r?oc=5",
-   "summary": "Can XRP Holders Soon Earn Interest Directly on the XRP Ledger? CryptoRank",
-   "published": 1796077822,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796091659,
-   "id": "b726402fccf9cd42",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "05e68d57ee245628": {
    "title": "Cardano is Trading 13.96% Above Our Price Prediction for Dec 05, 2026 - CoinCodex",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13eERTdzFYUC03WktGMk0xX3MwOEVMZURBR0UzWEFFMzN6QUJ1TVIxTDNfQndTSXI4V203NWFFWnAtRS1IdHhGSnRwbEZmV0ZmbkdGNDBmWUU5WXJteWFHc2UyRDZtZWN0YUNNT0s3Zlozd19RZWRSTTc5ZHc?oc=5",
@@ -3945,25 +3808,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "0484ecbb35eb577e": {
-   "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTEhsN2dRYTFyRFpMWlZOWnp6bHVtT2U1cUdQZkxfWG9MeFZ3OVpNSU8tZXdZSGtiajV6V1hHSy1nc2psdjc1bXFFak10OFV5ODdSVGFR?oc=5",
-   "summary": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796077811,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796098859,
-   "id": "0484ecbb35eb577e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "589cf513d53310f2": {
    "title": "Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com",
@@ -9186,25 +9030,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "2096e96fc6ce1e74": {
-   "title": "Ethereum Post-Quantum Rules Drawn - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPVWx0WFZpc0xuNXFMLXNJcTNRTHJvcXUzNC1IVk1JMmtXSGpndDFyekpHWmJ6WHVoRmcyQ180TVBZTWllUzQzTHd5RnhWRWQzY3lWeXZyTzNnQQ?oc=5",
-   "summary": "Ethereum Post-Quantum Rules Drawn Cryptonews.net",
-   "published": 1796077689,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796116862,
-   "id": "2096e96fc6ce1e74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "920af3800484fda4": {
    "title": "Bitcoin Just Had Its Worst Month Since June 2022 After 23% November Plunge - CryptoRank",
@@ -33628,7 +33453,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c01f77898b6ac586": {
    "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
@@ -56523,7 +56348,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e5ce67f2ba7e9a90": {
    "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Motley Fool",
@@ -59188,7 +59013,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69349c07df0aa359": {
    "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - Yahoo Finance",
@@ -63376,7 +63201,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e9a1245304584412": {
    "title": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await - Benzinga",
@@ -63813,6 +63638,78 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "7f11d2f2f5cef12a": {
+   "title": "Crypto’s next $252 billion opportunity could run into an unexpected obstacle from public companies",
+   "link": "https://cryptoslate.com/cryptos-next-252-billion-opportunity-could-run-into-an-unexpected-obstacle-from-public-companies/",
+   "summary": "Adam Aron wants covered venues to get permission before trading shares tokenized by an unaffiliated party. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796250043,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796250672,
+   "id": "7f11d2f2f5cef12a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9056bcfcc3ef6f02": {
+   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+   "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+   "summary": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+   "published": 1796250060,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796250672,
+   "id": "9056bcfcc3ef6f02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e825a090ee59117c": {
+   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWQ4R1NIRGZsSU9YbDZNb3RiSlpXdnBtYzdpbEtfb1RXY1YtWklKcWNBYk9GenpWa0NLeVBrbUJOQk5xZUNHMHVvTGF1VEVfV29ncHBFWnZ3OWVseUE2SHVRa1cwVjJlcGpGaDN1SHo4OW5FUnRwRXM2NzFkVVVsTnNBQnNHcTd3QWc3cElmeDBLNko5NmNvWlREVXlibTE3cWFRQmVTNVFWaW1lTlBPTmlvWmU3ZFdBZm9mb21iSFk2SFlXZC02VWJ3?oc=5",
+   "summary": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares TradingView",
+   "published": 1796249088,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796250672,
+   "id": "e825a090ee59117c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0654654d7acbbda": {
+   "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1sRlBZWDVjRWtIRFNQb1FxLVNIQ1Rhd3kzU0s4alpLY1MtUVNQSU5waEdWTGRlQnZyVThXMnpVQXNjMlpUQ0IwbndBdmNScDZtZWpLdENVZFVNdVBzaVlDRG1HZy1mdFVKZC1EaXlmTnBDSklBazB5WGVOMzlOYVhLeTJVV2pNLU9BR3dVUGpVdXAxbHc?oc=5",
+   "summary": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? The Motley Fool",
+   "published": 1796250061,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796250672,
+   "id": "c0654654d7acbbda",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
