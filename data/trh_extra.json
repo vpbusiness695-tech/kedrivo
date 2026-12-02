@@ -48,7 +48,7 @@
   "BNB-USDT-SWAP": 0.01
  },
  "ctval_fetched": 1796040791,
- "liq_last_ms": 1796193375205,
+ "liq_last_ms": 1796194458024,
  "liq_buckets": {
   "1796040000": {
    "usd": 5208300,
@@ -266,9 +266,9 @@
    "short": 568
   },
   "1796191200": {
-   "usd": 57100,
+   "usd": 58916,
    "long": 57100,
-   "short": 0
+   "short": 1816
   }
  },
  "funding": {
