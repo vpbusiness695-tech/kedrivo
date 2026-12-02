@@ -1,67 +1,5 @@
 {
  "articles": {
-  "df0170fe5a57b14e": {
-   "title": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2xQMzNwcjNoRm91UWJrYVEyTDMya3RxN0FvdTlaZUN0eWp2Y3BGLVpBb1lzVWQtWnJ6dldtNEprZ1R0R29zMWtLd1h2YkZWd1prNldfUXRMY1ZNUHNzOFp6TERaZjFUbHpsWmdiMVA1NExTUWxoXzQzZEhtaEZlbHpPd2lPUFlrUU9DSUJwNzdPdm95Z1FSSmw1ZjlBLTRS?oc=5",
-   "summary": "Solana co-founder says blockchain scaling hinges on building products that attract heavy user demand. Pluang",
-   "published": 1796079083,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796079685,
-   "id": "df0170fe5a57b14e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "329086c299538ca4": {
-   "title": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnR6MF9wOUlzalh5bnYzV0ZUcHR4UllWOF80NkpFLWpSeDdETUE2NXhObGhXcjRDWllKZ2pUNWRDUjdWVXBpU0FoZl9VOHc2SVNZSE1fNTdjRXV6UUNYZWF5VGpINFo4S09PR1l4Nk5HNXVSRkZ1V0xyREtiM05XN01yNDc4VnZlRmlGOUM0Y0VNdkhVNGhGeVV5elk1Ri10MTRUZVI3MEg0M3VoeElEXzZYSlhCekZwRkQ0anFsc3llUld5?oc=5",
-   "summary": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb Business Upturn",
-   "published": 1796079300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796079685,
-   "id": "329086c299538ca4",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0ca78a6b0d5a2897": {
-   "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
-   "summary": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? Cryptonews.net",
-   "published": 1796079501,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796079685,
-   "id": "0ca78a6b0d5a2897",
-   "score": -0.993,
-   "words": [
-    "crash",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "4b99b962f4a9a028": {
    "title": "Sky Halts New stUSDS Borrowing to Preserve Withdrawals",
    "link": "https://thedefiant.io/news/defi/sky-halts-new-stusds-borrowing-to-preserve-withdrawals",
@@ -132,25 +70,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2ef1d239c0b47957": {
-   "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemFUc19FMTFDQWJDakhCQ0RnaVVvREZCdGVxdC1sNnpxNnVVak8tNDI2ZWZGbXlVc0JKVTF6N0RRd1l2UWx1ci1tbFRTUDk5cDEyeHNQTDBEY0tUcUtNbW93Q1hJVjhxMWktZmgzY0FJQXlFaFpOZkZKVDVlWTRucXlUWnc3amFYT1BVUEdBQVB5di1jeGFQeXJtdFhMQzN6RTVZcVdCLXA4aHdGUkp5RWU1QTF2S3MtVnJ6Nk5jaHJncEhZdzFpUEpSSGZ5TDl3Ml9GREpTWHpyVGNQR3BQRVluMWlZVzlS?oc=5",
-   "summary": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger Forbes",
-   "published": 1796079189,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080859,
-   "id": "2ef1d239c0b47957",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -287,25 +206,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "07906b3cee76394e": {
-   "title": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk1oSmhJVDBUZVZKTnRjaFFKV000UmlJaDJ3SkFQU2tXeExtOXNNWlpZb2NYT3B3LUVZU0pFYndBeVo1dUlUTkthMHlfYjNQSzBYQjdiR1hRSGRWTGQ1RFYzWnUwMkR3QWh5S0pRV1pBWHhCTWJyOV8zdDhpTW1Fd3NSQTVhSWVsSldJdGgxbDI?oc=5",
-   "summary": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain Yahoo Finance",
-   "published": 1796079420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796082060,
-   "id": "07906b3cee76394e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f4ad789580c5df49": {
    "title": "Chainlink Ends CCIP Support For 11 Blockchains On Nov. 30 - TronWeekly",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMVBmLS1aTF9oRlpSb2FXTWRRcWFIZDVPWkxsQnJUWmF0aFZoUTZaSVpHakdFZC1OZ2NScFRhaEF2UFB6dm04V0RRdGFKMmdmckRCcDNGNk9ac0pCd0ltWThvNGNZRmd5TURoSUdXUnVXaFBhcU1kNXNjcFN3LTA?oc=5",
@@ -414,25 +314,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b30761402ce51f11": {
-   "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1Utd2ZsQVRDd2dQeTdubVBPZEpkX1F1OFhzaUwzX2RKcGVyYmZibkF5ME9WZVlzdlRESmZId25LV3lPelJDT2Z1SklaWE9RR1MyM25FLTA2OGtCRjAtSDBvUV9Zb2dKZDBVTW1EUkJCRW5weGRTY0N5Ni05UjFmMzdn?oc=5",
-   "summary": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger Yahoo! Finance Canada",
-   "published": 1796079189,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "b30761402ce51f11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0013e92cefaaa27e": {
    "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
@@ -606,23 +487,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6f6552eb69317461": {
-   "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC05bDB2dHBFMkhuRW1IcTNTSWx3WnNYYVlEcGl4VDJhZmlGaU9CanVxU3FCN1oyNGFaUzZuV1piZ09QSXA2MFFuVGQ3R0RrME56QmhvRkdmN0dWSE5lUllEZk44S3c3cl8zUmdVN2toWFNvZXJKZzN6SGk0dDVaZnc5LXVZNHYtS3NDYjVMNA?oc=5",
-   "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs Yahoo Finance",
-   "published": 1796079055,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796083285,
-   "id": "6f6552eb69317461",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a019c167bbc20fb4": {
    "title": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2REVjE0TzVDV0h4RlJGRVhGd2tPelhEX0Rkd3pNQ2VOV3B4bUw0UjAzOS11cU9BREwwOWhjUFVSUWd3NmxzTkFjcGctNUoxdnhUM1pmdWNuY0JUaTUzVUZFT2J1M2V6VzA2Sk1GSTlPT1h0dmhlLUo3ckUybWVxa0hRTHA3U0c0THFPNGNfTXh2S2pBWm5lLWkyWGVsRlAyUTMzTFJsUGdONklodmxBUVBSTnc0bzBVUGt2cnE3UVlUWGswZERjcThvcFpuNGZC?oc=5",
@@ -681,29 +545,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "16c4585f7c780482": {
-   "title": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWhXUHpBN1FYcHRaMzJoQ1Z0R242LTRwUHFsdkRoSWVjbnVXRi1VSHlOY25pTXAzWEt5X2RjMUUwbjhOYUktZ0dwYnJybTFQRXpxMWI3NWpLVDlWbk5QTHppdnBJSzVTMlczMEJmYnYxdXQ0bEk0dmJRX0FPQVE0dVg3RXEtakM5RGZTU3NYMWQxZmhzUDF4X0Nlalotc0RqVEhKd1hSU1ZBemJvelhCTU1kcnh4ZWJPTjdWTkJoMA?oc=5",
-   "summary": "Crypto Evening Wrap: Bitcoin Slides While Dogecoin and Avalanche Climb Business Upturn",
-   "published": 1796079300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796083862,
-   "id": "16c4585f7c780482",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c5c8016e215bde2f": {
    "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
@@ -3866,26 +3707,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebb30ac95314e43f": {
-   "title": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uWUNURnlSdERxcHBXU0pUd0lFUUs2clFBMzVLRF9WUDNQUGk5ZzFkb0VmaVNhY1hGNmtrUjFwcnZRd2M4OS11Wm5uRi1FREg0TFhHRVBNdVcwbHEtbGJ5cUVRVS1sNWR2RjJpNXk5NmdiOUt5UkE?oc=5",
-   "summary": "Anthropic's Codebreaking Breakthrough Won't Affect Bitcoin or Ethereum, Experts Say BigGo Finance",
-   "published": 1796079300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796101285,
-   "id": "ebb30ac95314e43f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -9478,23 +9299,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1a522e6bacb5ca88": {
-   "title": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Y1k2dElPMFNzTy1vSlliTHhaZXVneDdjOU1VRGtkaXVjUTJpRkdGekpvZ0NBbHozaE10UElEdUhMSU45Y3pyZE9PRHdjUERESVRvR0p0eU1laWkwZ3c?oc=5",
-   "summary": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796079060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "1a522e6bacb5ca88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37268,7 +37072,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 5
   },
   "b11734f3dd399140": {
    "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
@@ -37833,7 +37637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 5
   },
   "a5b13f6f722642d8": {
    "title": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -38263,7 +38067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 5
   },
   "a486660a126a6f47": {
    "title": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -38556,7 +38360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 5
   },
   "bb2120c0d21550d5": {
    "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
@@ -38807,7 +38611,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 5
   },
   "0a50ac1da7e789e4": {
    "title": "Convert 1 RSOFI to ETH ‒ Real-Time SoFi Technologies Tokenized Stock (Reality) Conversion (Rank: #7594) - Holder.io",
@@ -63580,6 +63384,91 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "f6057810c896c58b": {
+   "title": "House Intel Chair Seeks Classified Hearing With Nvidia CEO",
+   "link": "https://thedefiant.io/frontier/regulation/house-intel-chair-seeks-classified-hearing-with-nvidia-ceo",
+   "summary": "Rick Crawford asked Jensen Huang to appear voluntarily on Dec. 9 to discuss Nvidia’s defenses against foreign espionage.",
+   "published": 1796252301,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796252489,
+   "id": "f6057810c896c58b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "655e23aed57a806b": {
+   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
+   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796216373,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796252489,
+   "id": "655e23aed57a806b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5984923302d2427": {
+   "title": "Coinbase swipes Peloton chief accounting officer - Banking Dive",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGM1YXhzZjUxbFZnaFE0bmNNVGdkUFBIYTRXNzdvQzktTGxlblJsN2hnRVhJdHZ4X3BSLTk4X3dUajR3MG9TYk80amJwTDJORmVuTGh2d0hSVWxNazR0a0VxTFF6VlljcnUwR1YwYno3MDNEU24xbDlVS0VKOU5wa1V6TUFHMWFpNk84TFMwSk9iS2VUaU5EN0RCenlqTUhJUG9fakxmY1prU2UtXzU4?oc=5",
+   "summary": "Coinbase swipes Peloton chief accounting officer Banking Dive",
+   "published": 1796248408,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796252489,
+   "id": "f5984923302d2427",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "942d1be14f593caf": {
+   "title": "Nvidia’s Testimony Continues | Markets P.M. for December 2 - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SV2ZLMFNyTUhWcS1BX2NsLWxUZEN0TzJnU2RLWWhERmNINVhwOTVPcUtQNUg2RWRtOWZ6Z0Y2cmF3UWdtMTdHSUthZHFvZFlPbUlreTctM2pYYVZXMVE5VUV4X3ZfSnN3cGpyZ0FkMGdVM2lpZEJWZ0x3?oc=5",
+   "summary": "Nvidia’s Testimony Continues | Markets P.M. for December 2 WSJ",
+   "published": 1796246340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796252489,
+   "id": "942d1be14f593caf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6332433614830b2a": {
+   "title": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXFIS1ZWV3BtajlIM3NhN2cyMi02YldsWHd5emtHMUVOTzhGNkF2MkVkTmpoLUpXd3llNl9saVVEajVhWFRLLVplN2toZnRpVmZWbWEyLVgxVmF4cklDNjRLR1N0ekpnQmFrcnAtVWJxMVYyVk1IT2YzQTBQc0RtVlVZZ0RJaHA5SU5mYllza0l2MjdkSTlVYkQyalRjempDNWRCcG1VLWRXamtiWEtmMFhQUHlfazA2Vk5SNmVyNlFNZw?oc=5",
+   "summary": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) Seeking Alpha",
+   "published": 1796252046,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796252489,
+   "id": "6332433614830b2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
