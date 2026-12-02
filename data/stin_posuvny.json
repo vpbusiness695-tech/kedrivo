@@ -16,15 +16,15 @@
    "risk_usd": 41.29,
    "notional": 4508.66,
    "entry_ts": 1796220666,
-   "checked": 1796224261,
+   "checked": 1796224854,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.63,
-   "last_price": 0.9364,
+   "unrealized": 5.51,
+   "last_price": 0.9358,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 20.18,
    "notional": 1685.29,
    "entry_ts": 1796221258,
-   "checked": 1796224261,
+   "checked": 1796224854,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,02 (12 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1492 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.84,
-   "last_price": 0.1474,
+   "unrealized": 11.25,
+   "last_price": 0.1471,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -1566,14 +1566,14 @@
   ],
   [
    1796222465,
-   1966.2
+   1972.49
   ]
  ],
  "next_id": 24,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796224261,
-  1966.2
+  1796224854,
+  1972.49
  ]
 }
