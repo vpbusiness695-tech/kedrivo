@@ -388,25 +388,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "1efc6efe38f58eca": {
-   "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
-   "link": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
-   "summary": "The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto.",
-   "published": 1796017377,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "1efc6efe38f58eca",
-   "score": -0.664,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -1656,28 +1637,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "30aff3ca2707916b": {
-   "title": "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYUhUSHEzM0hhaGN6dXBrX2FxS0QxZkZjTGh1RnhuYUEwUGMyM3ZFV0Q5Uk83SkdYUHYwQUZHWjRsVmxQVE8yQzBidlBOdEp3ZWFpdDVDLUswWFhIRGlVMmRSM0RJZTdyVGxwd1F2S0NiQ2UzdHdEZkY1WnVuY0tGUE1JNmVSVDBsUFlselE2elo3ZFZ0TU5IUlRzZlBraHl5dVBpWHFQLWs1TkhzRUJsNUVqV1RCRFhBRXNyOHBSSDVzcTRDV1IyR2p6Sk1XdGM0OVRWc2xraw?oc=5",
-   "summary": "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record TradingView",
-   "published": 1796017348,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "30aff3ca2707916b",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92d4ca5ae3c28426": {
    "title": "Can AI Stocks Drive a Bitcoin Rebound While Buyers Accumulate BTC? - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlI0OC0zcXVOdXpSdFBaMVRTQ0Rja1hONHJmUVRHS1BVTFptcTRxLWQybXNDRlhOSEdlRmJEcHVkVV85S29NMVpiMVh5aXZpYU9Ka1MxeEE0dlhQZkt4a3prMHZsTjlzOUFkX2tmS0FHWU1ERmltTXVfRHF3OFE2NFQwOWZnWWdoY3lpU3VwNTd4SUVlM1dPT3djaEQ?oc=5",
@@ -2050,25 +2009,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0c6f13be769c5e7c": {
-   "title": "Ethereum futures volume doubles in 24 hours des... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0VsY2ZaOUwxaVR6OGU5aGJWSGcxRE9UYmxJY2RTWGlNRGZpTEkteTBvaHA0ZWZ0Z0JkZzBOTlBuaTRnQWlZT2RIR3prMXlkNHozbjJaUHZSYWJKMFNRZVRDSnk1MGVFS0ZzZW14aUk5bG5GdDZqckRxV1pjWmlLNjI1YWF3OGFFN0JhRw?oc=5",
-   "summary": "Ethereum futures volume doubles in 24 hours des... Pluang",
-   "published": 1796017528,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "0c6f13be769c5e7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7f307f74cde0961b": {
    "title": "TradeFlow Capital launches $100M capital-protec... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlNFOUdlTkhvWGMxUUM4UXo2djdoUWUxd3ZQNnpCTjBMNW9rcjJyOUF4bG1BRFN6MnAxZjZ2eFlYQ2RsbHBoMjE1VVhISFlMcFlpTk5qU01ZbnBKUk5VcUlXaTVnQzZDQW5mMGhlMlppejBRa2s2YmlLb1JabEJBWWZSVzhFUk1XWWNwb0p6Znd3R0c3dkJ5S3Roa0U5UU9OR25aWjZuSGZBajZsR0Zz?oc=5",
@@ -2078,25 +2018,6 @@
    "kind": "krypto",
    "first_seen": 1796038689,
    "id": "7f307f74cde0961b",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afe43ee21cce8db2": {
-   "title": "Cake Wallet launches Kelex for direct Monero-Bi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1EtYVpzS0EyQjM3bFdtdG1nYmF4MHhURng1VWJOX2lRZzV1Um15WXUyS0M4blo0aWJNSlJtaldfbnBSeGdneUV0Q0R4OWZDUzYyVThOY1lqNF9KWjRlQWZoTzdvSlRJNXdTdU5Bd2o3WUFsb2tFOFdNM01yS1FQSkJoZmhQakg0V0dfdVc4QnRkeFU?oc=5",
-   "summary": "Cake Wallet launches Kelex for direct Monero-Bi... Pluang",
-   "published": 1796017528,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "afe43ee21cce8db2",
    "score": 0.358,
    "words": [
     "launches"
@@ -29778,28 +29699,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "58af625d4a7c8443": {
-   "title": "Solana Price Forecast: Weak ETF demand caps corrective rebound - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUptTkFQc0VYaXJ3QjFFMFJQWEtGdUt0dXFHQnloZkpwdDIwWEhRNU90MTI0T3FkNXpuSjFzejBLc0xaMTlXcVRRREYxX0xtdG5OWDhpVTFiYnM1THotY2dwU0NtUk5KSzFnTFVGaTBPYWREd0FqUWNMWGdDemRTVFhTb2IzVEs3bDEwS3RiOVVjTTJiNGpGMEZneHFudk5nOXJOLVBHNE0yUTI2SGk3TnRyazl2NVh4QzZYZGQtN1RnemVYRWc?oc=5",
-   "summary": "Solana Price Forecast: Weak ETF demand caps corrective rebound www.tmgm.com",
-   "published": 1796017309,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796103078,
-   "id": "58af625d4a7c8443",
-   "score": 0.291,
-   "words": [
-    "rebound",
-    "weak"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "674d1977a7844b1a": {
    "title": "apM Fashion price today, APM to USD live price, marketcap and chart - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mZUtSMlhJMlJHdURVYkNBNlRGdmYyLWp0RjdLOTV0RE9ZUElZb0x3WWQxRWZmTXJyaVBtc0VabXpkTUM1dGdFaWlrR2xFOXZXOVlRbUViVWVtNXlnOWc?oc=5",
@@ -45554,7 +45453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a0a172f3f831933": {
    "title": "Binance Says It Fixed Technical Issue Affecting Withdrawals",
@@ -61684,7 +61583,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b8c2b24699236c48": {
    "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge - CryptoSlate",
@@ -63032,6 +62931,193 @@
    "kind": "trhy",
    "first_seen": 1796190064,
    "id": "5f566e180e7a0870",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abdc4861c939724e": {
+   "title": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFhFdkJVRnhzb2lQQWlScTRnSTdzXzByTE50TlloQzl4RW5XVnRmb2JVbjhBazFCZDJ2T3dCWE9ZQ2pRdTg0YWUxdkRnTkh1aUZpSmh0V3Fqc0d1MVZTbjlUYnJZTkZsZ2h3X2hzalVJMlVDbGd1azB0VjRDV2RqMFozVFlYaDA?oc=5",
+   "summary": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment Yahoo Finance Australia",
+   "published": 1796178600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "abdc4861c939724e",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a4667f7807035418": {
+   "title": "Next Technology Sells 800 Bitcoin to Fund AI Development, Holds 4,534 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc21zMjB6T3BCWDlhelVqcHduNDNhaDBNVml1eXNsZnFlNGVDUHFmQ3hOYjhROGV1YWpWUG96UkNQTFNaUkhSV1prM3ppTVFzZ1R6amxaN1hSZDJ6czM2NWo5LUtBTUg3Qmd6OGEwTEYxZWlCMFlFT3FON0tnSFlZVHRqdXh1cTZGdC1vU0U1WENicDVmeXQ3Y3VmeGRVNHllZkdvUmV1OGlkYUJ6T05mNFFSV0RKTVNDUXdVWGd0NERGcEFFN2lfVzIyOA?oc=5",
+   "summary": "Next Technology Sells 800 Bitcoin to Fund AI Development, Holds 4,534 TradingView",
+   "published": 1796180280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "a4667f7807035418",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c89b5edbe51fc29": {
+   "title": "Who Is Justin Drake? Ethereum Foundation Researcher - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR2dDZzNKM01kOGVDbDN5WHB4Wkx4SHQ1NWQ2RG9lVUV0WC1NdlAyd1p5NTdkVV9DT194MGNCQXU0dWp0X3JFMHl5VGJROU5VWEE4WkpwNW8yUQ?oc=5",
+   "summary": "Who Is Justin Drake? Ethereum Foundation Researcher Phemex",
+   "published": 1796190263,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "2c89b5edbe51fc29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6187f7d6b29d25f0": {
+   "title": "Solana-Based Tokenized Stocks Top $1.2 Billion in Market Value, Up 7.3-Fold in a Year - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUb3FUQWdkOVBDVUNSNVlZVDhTNjhnMkVLVGNSZFpsYUsyRE9XMEVTOThwQVFTa2REOWJLZjlvY19BalRBbjgzV2ZFSmFWa1FqSmtDSQ?oc=5",
+   "summary": "Solana-Based Tokenized Stocks Top $1.2 Billion in Market Value, Up 7.3-Fold in a Year bloomingbit",
+   "published": 1796190073,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "6187f7d6b29d25f0",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81a434abaa747720": {
+   "title": "Convert 1 RGME to USD ‒ Real-Time GameStop Tokenized Stock (Reality) Conversion (Rank: #9104) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41SlJsb3E1TEpGSDN5UTZSTWtZQ1UzX1ZMRWQ4WFJlZjROd1hhTjdqZXNSaG9iUHJEb08yZmZrLVBhYTctTUQyQ3Z4N0F6dHM1NVE?oc=5",
+   "summary": "Convert 1 RGME to USD ‒ Real-Time GameStop Tokenized Stock (Reality) Conversion (Rank: #9104) Holder.io",
+   "published": 1796190257,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "81a434abaa747720",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcf714c1cfca874c": {
+   "title": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RZzRZdFFpRU9Yd2YzY2ppU2lYX212VU5NamhoV3B5aF9TdUxWUUctMkFMeXBjbldlbUpOWGppRDhiNTFRQVZ5eXdETTRveFNxU2haLU92a3ZDUQ?oc=5",
+   "summary": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
+   "published": 1796165720,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "dcf714c1cfca874c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45d5822c9aa3bcc7": {
+   "title": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NRDhRZ1M4eGhqaXdiTTA0NzBvdmFJSDFFMVl5YVhMUVVxUWFiTFZMWDJqdkt1WWpzbEV6d3lEaWNDelo5Z0k2TnB0bGRuV3c?oc=5",
+   "summary": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) Holder.io",
+   "published": 1796165722,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796190584,
+   "id": "45d5822c9aa3bcc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54711bac1ddf1098": {
+   "title": "Revolut Wins UAE Crypto Approval for Broker-Dealer and Exchange Services - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYVMyZ1RCLThmNHRyVGIyb25MeTFDQXNSR2FpYkpueHhjdE03LVRKdWs0cWQyNTZVcWg5dm0wNmxEdHFTNXZtUkRJVXFRa0piYXJZUlV3R2lwOXVEaFJIVldjeGFxel9KOXhzWVVVUkYzZzdmUjBuNXBFZWw4YlVRNHlTczZHcnpFYnA0?oc=5",
+   "summary": "Revolut Wins UAE Crypto Approval for Broker-Dealer and Exchange Services CoinMarketCap",
+   "published": 1796177144,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796190584,
+   "id": "54711bac1ddf1098",
+   "score": 0.905,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9933b6c610b99b4c": {
+   "title": "Who could freeze funds in Midnight apps? Fahmi Syed says builders set the rules - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNzQ3cjZqS2lzQ1FRLV9RRVNFQzJmQTAyX1psSFhkTll1UTIxbmlHc2FZVkZqMFlGRFpGenQwbkZpOWlpV1lOTVF4S196dUpXdURzcVlxR0pnN2tRTGdmU0RKY3QxaWFMSFVkYVlmcWxINkd3MWlqYmFCdm1FM1oxVXl4elZ2VUNiMkNWOUIyWVJ2SWJjT0VaX0ZFUVN4bjJSQnNpdHR3?oc=5",
+   "summary": "Who could freeze funds in Midnight apps? Fahmi Syed says builders set the rules CryptoSlate",
+   "published": 1796136609,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796190584,
+   "id": "9933b6c610b99b4c",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad0e5b645c35a9d3": {
+   "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUJDbHF6SDZNNmlTVEsyWmdVMEVxQ2NXMC1zenhNZjVqeXhpMGp4YTR0TjZmdmwxeG0zcTl4bFhqUXgwN2FfU1NGcFpMelczZFhNaTRuVndhdDhGY3hZcFZ4eEhxemlZSTU1aWVsT19NdWtPQ09XUXM5bmhhamVBZ3lJcVpoSS0wZDJpY0RaVXBCM0RScEZXR0NUM04yZw?oc=5",
+   "summary": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters Yahoo Finance",
+   "published": 1796187240,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796190584,
+   "id": "ad0e5b645c35a9d3",
    "score": 0.0,
    "words": [],
    "coins": [],
