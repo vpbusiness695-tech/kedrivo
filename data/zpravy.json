@@ -1,58 +1,5 @@
 {
  "articles": {
-  "0501c120ab519950": {
-   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-   "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-   "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
-   "published": 1796073962,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796074272,
-   "id": "0501c120ab519950",
-   "score": -0.291,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f3323d96a5e70dc2": {
-   "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
-   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-   "published": 1796074020,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796074272,
-   "id": "f3323d96a5e70dc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7284c7239136c35": {
-   "title": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUW42Q3pQYUZwMjR4M19vbmxIMG0zYnNKeFFCN1NtQTA1cUxNdFNLX1htVGpRRW54bmFzTVYzZ2FmT3JObUNtbzltV1JuLUwxTnRZSndQY2szVzUxNjZiUUppUlJMdUUxUzN3MzN0SXlTTkZIamZDLTRFRnJWUQ?oc=5",
-   "summary": "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying Crypto Briefing",
-   "published": 1796073920,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796074272,
-   "id": "b7284c7239136c35",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e89e313c9919d56": {
    "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
    "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
@@ -464,25 +411,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "650b5bcfc98f6f1f": {
-   "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
-   "link": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
-   "summary": "▶ Bitcoin Magazine $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796074224,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "650b5bcfc98f6f1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6ee1f70fefacd6e8": {
    "title": "Fluid Details Pricing Flaw That Prompted DEX v1 Pause",
    "link": "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause",
@@ -518,44 +446,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d4b1bb539578d2f1": {
-   "title": "Bitcoin has worst month since 2022 - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkhWRTM4TWtMcjdvM2pPVVVmS0prLW1oMm90MU1KR0dvanpZOUUxOVBxLV9nLS1yN0dSUFEwUktxd0x6YVRubUdyOWFrSmdoa3Nsb0l1V2hSU285V3A5SXdNd1NoMVIyX2V3QS15bDZEcmd4ajhVN3hqaFhIc0Fwc3VwUQ?oc=5",
-   "summary": "Bitcoin has worst month since 2022 CNBC",
-   "published": 1796074054,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "d4b1bb539578d2f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "690853420d0f64ff": {
-   "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlZxZEc2SEpnR1EyZ3lJdXBwVWhNN3RVTWx6OHRNcnBSUkRFM2Y4aEVWWWowSGhIcVI0TW5fSkxNMzRLdFdLVU94WXJocUtkdm1FT2xnckVkaUVXSDcxeWM4TlFmbnhHNmRUcHZHLXBMVjJKUV9JRnlfMnJzM2RNN3BqNU5CWFhOa0J1UHdEbFlocDFkTFNPaEVWYTlTQlZURGJIZGotckVDdXA0bGc?oc=5",
-   "summary": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom Bitcoin Magazine",
-   "published": 1796074224,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "690853420d0f64ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4a01ec12b292e1fb": {
    "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Cryptonews.net",
@@ -3844,23 +3734,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "64c7752c008423f5": {
-   "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODE2d0JOYlo4cXBYa3ZpQVhZbW10THBNUUtCNk9vclBEcGVLOVdxYVQwMEpTbzdzUVo0V1ZybkFKR3VvUTdnZnNVZkhVYUFxcThRbk5sT1VHTHlOMlBfTTBMdFVlU0pWQXVSWFR4TEcwcWVxVVowY1pPb2VtTFRkZHB1T0VpOFRQSlEtYjBuNG0?oc=5",
-   "summary": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon Yahoo Finance",
-   "published": 1796073780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796093460,
-   "id": "64c7752c008423f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3162efdf8c1b00ab": {
    "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWxLNFJaS190eUI5Z3VvampWbUlwdWpGRnA1OG9hbFIxWUdIcVZsODJ3Q01yaFd1VnFVTVBrVW1VdHB0RTVKSGpScFpfbGJUQXNrbGttV25PQjlPZWs3aE44TnpvUEpFT2RVNnRIajJoeGQ2YUFwQU10OWdEYlh1UjRBVFkwYUZMcURKWU5ZbDI1YVNkS2dTRkNidmFOU0IxV095MlJsSGFCcHVVcGNiOF9oYnc1V3d4Nm1BWFhJSQ?oc=5",
@@ -4705,25 +4578,6 @@
    "words": [
     "drops"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2235edf18dc7e7bd": {
-   "title": "Bitcoin and gold investors have never seen a year like this - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWnFvblpmRzY3M3c0ZXExc1ZZLTJIMjVvckhuSUNGY1BqTHlXYlBrc0JtZmZGeGRydjJhNWo3UlNVUHpRUG5vcEcwREZZaEszNEdWT3o2Tkg2OWlfcktIa1Mwall1d0lYTHRfVWwzQlpRZ3JZbmQ0VDNGZjNMdDZqWGp2enktWS1zTXl6MVcxUlp6Q2pYTHpPWE16X19HYkU?oc=5",
-   "summary": "Bitcoin and gold investors have never seen a year like this Yahoo Finance",
-   "published": 1796074080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796097690,
-   "id": "2235edf18dc7e7bd",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -32057,7 +31911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0a4300d79733a1af": {
    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
@@ -34077,7 +33931,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "762b9d592fd22d3a": {
    "title": "Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea",
@@ -38779,7 +38633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ef893f910f0ce7c": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -46210,7 +46064,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6efdeb5776be8d46": {
    "title": "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month - Global Banking & Finance Review",
@@ -57508,7 +57362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1fa6ee8c229d3478": {
    "title": "Stacks lets Bitcoin holders stake without giving up custody, with STX taking the risk - Crypto Briefing",
@@ -63327,7 +63181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09d76deb2d502d49": {
    "title": "GameSquare sells 97% of Ethereum holdings for $19.3M - StreetInsider",
@@ -63603,7 +63457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c89d5b171334f731": {
    "title": "Ethereum Price Forecast: Is ETH near a bottom after 40% decline? - FXStreet",
@@ -63741,7 +63595,239 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 2
+  },
+  "238f3c688c89009a": {
+   "title": "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVVkclZpTWt3eUZjREtUNlE3VGpvTFVGcjN1TS0welNqV1p1OHNSXzE1U0d6enBjYndWX0xNY3R3V0w5dDBfNjBXVEZ2em9Edld2Vkp1eTZoWWZ2SThYbmg1RU5CXzBPR3VucEkxaWE1WW9oSC1LRU81ck9ERmE1QmdtX1J4VXNNeWw4U1c2M3JXTDVadjROWlRaNTFzQVotRGdiRE1xRC0tQnBaN3lHaW1LaTN2UkFFdDBXLUxLZmhudWV2RW5wOGszZlZLSHo2ZUNBSXRkX1RHUQ?oc=5",
+   "summary": "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 TradingView",
+   "published": 1796245555,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "238f3c688c89009a",
+   "score": 0.874,
+   "words": [
+    "accumulation",
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "75297b99d865df45": {
+   "title": "Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubjRFR1JRWXoyeUhjdFJvZ2J0ODd5anRYckFnRlZ2WnpjV3FsSXVpaDIzWDh1RjdCM05DVGRjWm1xTFRJRDdUdGJ1RTV5TThkbEprU3JKeTk?oc=5",
+   "summary": "Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder Cryptonews.net",
+   "published": 1796246583,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "75297b99d865df45",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4160efa4533e5706": {
+   "title": "Warren Buffett's Top 5 Lessons for Bitcoin Holders - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEY3haSUllT1Q0UnlzZnV5azg3c2FkSEhlSVl5bkctei1VeXR0ZFFPUEZoRjVFa2tmVWFuS2NiN3lDaEVCUXdyMDBvQXk0Ykw4YVQ2ck91MWE?oc=5",
+   "summary": "Warren Buffett's Top 5 Lessons for Bitcoin Holders Cryptonews.net",
+   "published": 1796246586,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "4160efa4533e5706",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "e7e4d9ad1f87f39f": {
+   "title": "Next Technology Holding Reports Major Bitcoin Sale - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVZtcEpENzJkQ1RpVFBDbHRjd2ZVQzFkNV8wUWZreFU1VnFjeEZpTEdsVUZscjJ0cExDbWtaTDh6TmFHc2JsVlZDVTJ2LUhJVmZHNGRZVXlwaWJwVFlYdXNwTmNyS183cV92MHZKQzdDRDlsLVlaWXY0UWgwWEdIdWdEaS04aVFYdVFUaHM5NHE2cEl4UWxBTTdLMHB4NXl5TEhnNHpXc0dsNG02aFdCYmh3QmVESm5RVk1MZ1BNOVl1TmNGbVdBOC16OA?oc=5",
+   "summary": "Next Technology Holding Reports Major Bitcoin Sale The Globe and Mail",
+   "published": 1796245898,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "e7e4d9ad1f87f39f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0ddcfd652162d8c": {
+   "title": "Bitcoin Struggles To Reclaim $60k On Elevated US Treasury Yields - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FIU0tVRUE5UmJpRmtMb09MeUozcU1CUi1aaXZCU1l0UFFOM1d0M2Yzb1RnSVpYNWE2dzNZaEhLTFVtenJNQ2lESElyTnd3cVliT0hkdnpZcm9fSVVJZVVPUkpTSnc3Mm9WSUtuMmxJd2VsNlRkbnZETWtDOTI5NG5XTUVTZm9Cei1tTkxKSVBTV2lm?oc=5",
+   "summary": "Bitcoin Struggles To Reclaim $60k On Elevated US Treasury Yields MarketForces Africa",
+   "published": 1796242893,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "b0ddcfd652162d8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de90890d2a845566": {
+   "title": "Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXcXZOQTJ0TVRfNkhnOXpyM2pXY2xobnMyeHFjdFdTSjlZYnFUQ2lFNGNuem1SeXRxQllIelBsQUMzalZRSDNsY0VIZTAyQ29GN0tONnBFY0w?oc=5",
+   "summary": "Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says Cryptonews.net",
+   "published": 1796246585,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "de90890d2a845566",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b9e81d88819b90d1": {
+   "title": "Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFRCLVhSempmYnprazZIZm1iUVl0TURKdU5zUm45TVItd2t1T0lUTWJSSTRMZ0RGbVpra3JBa0ZJZ092My1zTldwUEFyeUVpZVgxdmVQbkdub2k0Q1VDS2dZQXpaUVNIVWhNa2p6c1RoZkRaUjNpVGNjM3NKbVg2WFFIZ0tUUGkxX096STdZTjZrd0M0ZExhUmVnT0Y?oc=5",
+   "summary": "Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months Yahoo Finance",
+   "published": 1796245101,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "b9e81d88819b90d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85f373b17079e4f5": {
+   "title": "Dogecoin price: whales sell while traders go long - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQl9WdnF5ejNtdndIYU5PeWcwR3ZzWk9Td18yeHhOS3NyS1RmUTctcnZid1JES1VOMTM3eWdxbVVmZXB4VUtPOWZlZnRvanZsdE9ONWNOMnZLaTlRcDd5RzdiRlpOeXhRTXV1Qzd6UjA4WGlyYUtyUURHQU9IVW5YNlVPQjkydw?oc=5",
+   "summary": "Dogecoin price: whales sell while traders go long CryptoTicker.io",
+   "published": 1796246531,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "85f373b17079e4f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "475e1d3e901acbed": {
+   "title": "Charles Hoskinson teased “a new era for Cardano,” without giving details or a start time for the announcement. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVBNYzQ0ODVsd2YxSE5tYWJNS0VVU3pvdjdreEFEZ2E3aUZhSDR2Y1l3RkFENGNjVjlPX3ZOUndQNzRwbVAtQThHdGhSS3VCQTAyQS1zVGFiVXozOGc2QXQyRjExblZYbzAtZ2FhVFAyNnQxSmFiSDJHTzBnZlBBUXNMNA?oc=5",
+   "summary": "Charles Hoskinson teased “a new era for Cardano,” without giving details or a start time for the announcement. Pluang",
+   "published": 1796246953,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "475e1d3e901acbed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f015b4f3ffa13e1": {
+   "title": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSzFYcURpU0hPY1N3WW1PU0FIN2IyeDd1ekd5WFdHSGRvQUFtZTZaYklzbE9DWGdUVmp1c1VqSEwtUDhKRVY2X2g3d0l3ZDFyOGd6aUpIMldmQTNfQjJF?oc=5",
+   "summary": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) Bybit",
+   "published": 1796169600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796247071,
+   "id": "8f015b4f3ffa13e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82f3e1b3047615fd": {
+   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
+   "summary": "Wall Street ends mixed; Nvidia weighs on Nasdaq Yahoo Finance",
+   "published": 1796246310,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796247071,
+   "id": "82f3e1b3047615fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3c1824d67b31601": {
+   "title": "Gold Rises Nearly 2% As Softer US Jobs Data Eases Rate Hike Concerns - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzljWUxVY1d6dE9wY3hOTWdxaDZpM0FYQWgtai1mYjN2eVVnSEFZQ2xZdldoLVc5ZUU2anM4WElBX0JZQWsxWllTMEZibk5oS0xpSGxLTWxGWjQtN2NxZ0N2ZTc2dHpCUzFIVTgzdFQ4VTZ3MnRlbGhzejBWZWJmblBOOVZXa1R3Vmc0SDQzcHk4TllSdEJrdkFIV2xsb3ZZbTdlNkxDWVljWmktZE1ZcGM1RQ?oc=5",
+   "summary": "Gold Rises Nearly 2% As Softer US Jobs Data Eases Rate Hike Concerns Forbes Middle East",
+   "published": 1796246887,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796247071,
+   "id": "c3c1824d67b31601",
+   "score": -0.588,
+   "words": [
+    "rate hike",
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
