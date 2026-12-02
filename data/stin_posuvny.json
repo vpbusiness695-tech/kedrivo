@@ -16,15 +16,15 @@
    "risk_usd": 41.29,
    "notional": 4508.66,
    "entry_ts": 1796220666,
-   "checked": 1796252489,
+   "checked": 1796253062,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 22.52,
-   "last_price": 0.9323,
+   "unrealized": 23.0,
+   "last_price": 0.9322,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 20.94,
    "notional": 1632.93,
    "entry_ts": 1796248891,
-   "checked": 1796252489,
+   "checked": 1796253062,
    "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,04 (12 zpráv za 24 h); trend: cena 0,1457 $ pod 50h průměrem 0,1481 $; RSI 14: 33",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.61,
-   "last_price": 0.1447,
+   "unrealized": 11.73,
+   "last_price": 0.1446,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -1655,14 +1655,14 @@
   ],
   [
    1796250067,
-   2004.74
+   2006.34
   ]
  ],
  "next_id": 25,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796252489,
-  2004.74
+  1796253062,
+  2006.34
  ]
 }
