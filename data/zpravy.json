@@ -4201,25 +4201,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d0c1676f71c8f9dc": {
-   "title": "Spain's conservative party wins election; Bitco... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1cydXdCMy1yTmpyWFpEQlRmWGhRZjV4Z2tBVktBNjV2bkN2YXAtdllLLTJqakxhNzJoX01hdWhKY0tHQml4Z0tRN0V2SjJJNTd1aDVidGNLUlZ2R0Z6YW56dHJ6NVF2eFhMY25VYXAwNmJpTlVkWWZDbUMtWGtLREJJMHB5YU1NalRnc0l4elM5Wm5rMkg2V0FSbw?oc=5",
-   "summary": "Spain's conservative party wins election; Bitco... Pluang",
-   "published": 1796008071,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "d0c1676f71c8f9dc",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0f720d6093866b7c": {
    "title": "World Liberty Financial Sells ETH and mETH to Repay Debt, Says It Sold No WLFI Tokens - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFJUTkFyNHUwaHRocjJRT004V3BhU081S2xlM1VjNV9EV0F4MWZnbkoxakQyV3RaWVdpOFBQTG91amFfOEtoaUhxczN2Vndpbm5SdVVnbFM5TWZpU3dsaUFRSEtUcDVtR2VpYWxNUG05SGtxcG9XZHBXbWtHUXVfYzhCZHpoWElQbnc?oc=5",
@@ -4413,23 +4394,6 @@
    "kind": "trhy",
    "first_seen": 1796039205,
    "id": "f15bf0a1a22d2319",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f67239365a07d4da": {
-   "title": "Asia shares build a bounce, Nvidia in focus - Merced Sun-Star",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS29aYVFmMmwzR2VRU1JlUUJRVlUyc2lqU0VhVTBMZk5VTWZIYUVFd0dnb3ZFNWxSMnJmcDhtcFE1MGZHUEFxUUw5Z2N2QkZEY2hDZzhlTUhlWVhYUUZYbXoyWVFZU1gyX3Bxd1ZZWXc1UnhLU3pOdWxEejJ0eEFvcUhranQ?oc=5",
-   "summary": "Asia shares build a bounce, Nvidia in focus Merced Sun-Star",
-   "published": 1796007788,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796039205,
-   "id": "f67239365a07d4da",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -6842,25 +6806,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "96d7a915e89f8f1b": {
-   "title": "Ethereum price on 29 Nov at 10:05 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1McUVpUmt4Mmtsb1FGR3FObTMtSElsQ3NITXZrZjlWd0VaYWFXTmFRZkdIb2FLRndIc0x4MU1IMzVfT2RmVVRiWTRIbXJGSjRqVEpqU2d3eDJKM00tZmFLeGhOTDZQUFVYTUVvdFJvN2ZnQXExSEpR?oc=5",
-   "summary": "Ethereum price on 29 Nov at 10:05 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1796007900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "96d7a915e89f8f1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "f4710f8f9eebd587": {
    "title": "Bitmine reports 6.09 million ETH holdings valued at $10.9 billion - StreetInsider",
@@ -15224,29 +15169,6 @@
     "drop"
    ],
    "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7e05449d7b79729a": {
-   "title": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHZycjl6WUNmQ092OXE5UXhqUXFnUzVNWkVFNVNlakZpa3RfMHVhMEVvMENkcHNubGd6dGVVcHJBNFl4NHFTY3l2RUhGdDRRak5zQ1NaZzhwZFhzTkc4ZEJKWnQxS2VnYW1PWmlHRjEzdUhTZUpvbjJJcWRVZ0lvcTV1YUhjU2tiVVNTeHl1LUNlTXFjSGVBV3JHSmF1a3FJS3pWRDVfY0xNamvSAbABQVVfeXFMUFlvbm1HSUVJS1R0Uk5uZmxBRnJONU54T3ZsU25zVGI0U29jOWdYaEpUV0pjV081eGx2ZFFzX3lZVTdGZ0NyQ3VzcVhjdFV0Y09NeGJfS2xySWVZTnVqMmI0YjRpbS0wOGxmMW10TVcyYm01SDdBaVVJQjM0UFFLb2RPM3oyUFVZNktDTHZUMkthRkhzU0xNZXR3cHlpSlRaV1FYeTJvZjVIUnBOS2ZBUTY?oc=5",
-   "summary": "Ripple's Partner SBI Launches Solana Venture in Japan, Fidelity Adds LINK, AAVE and UNI to Its Platform U.Today",
-   "published": 1796008018,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "7e05449d7b79729a",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
     "LINK"
    ],
    "macro": false,
@@ -41662,7 +41584,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d8556f8e7b7942a6": {
    "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - The Globe and Mail",
@@ -50908,7 +50830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0621d4150feab83a": {
    "title": "Why Nvidia Stock Jumped Today - Yahoo Finance",
@@ -61018,7 +60940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 29
   },
   "476465aa0df4048c": {
    "title": "Pons Price (PONS/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61646,7 +61568,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22aa412e5dc89cb6": {
    "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built - Yahoo Finance",
@@ -61831,7 +61753,123 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "719c5ce7080e0c0a": {
+   "title": "XRP price at Dec 1, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWRtZ1FiQkhlYjhCTEE5ZUFfaFY1VGEzaTRjWGxkOHVhdy1KM3JJU1VlbU85RjNObWI0aTd6SjFHMm9lOFhhakpLdS1oV0N6OWlmSy0zdEhOek8xY05XUmx5YkRVaU9rT2JNSXZTWlpaQ0d3aWk0clVVNERuYlZ6Mi1OdDRVMm13MUtTMTNRZUxSTTJORE5xY0t0cFhHeVR0LWFNZVlUZUJ1MExpUEE?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 11pm EST Crypto Prediction Market Robinhood",
+   "published": 1796180610,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796181056,
+   "id": "719c5ce7080e0c0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "f49d1965c9f91624": {
+   "title": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkdpUUo5YnZISlJNQlVEWTFzeFZPckR6eGYxbENoRGhERzdkRTd6QnY0SlhvNWEzSFkxNDcxd0pjMFUxSmYtMmlla1BKV1A5al9RQWhvWUJPaGZyRURmQ0JOQTZSUjlIYjBUR2E2SU5iR29ydktkM0szUy1HRFdnZUltVkQ2V1J5MmpZamNOX2lmWm4x?oc=5",
+   "summary": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing CoinGabbar",
+   "published": 1796119200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796181056,
+   "id": "f49d1965c9f91624",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e46cd47c86978f8": {
+   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXRzNko4YkMyYnZ4YWoxcVVsYkNXa1dQSmEwMXQxYUM3NGNSdjhTLXNVZl83RE5yOVJpUkM1T21iWjlCZzFxRUpkb1U3TFhrRnBwNzlZRnJuLW1mTzZBYUxJakQ1LWRKU0hkQU9XSF9GMWpvT0k3RHVwanBOZ0JxOTFZNG5qZExfdHJRYjE3NjFHa00?oc=5",
+   "summary": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking Yahoo Finance",
+   "published": 1796179140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796181056,
+   "id": "1e46cd47c86978f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ab8a4e9cf5c39441": {
+   "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+   "summary": "Asian stocks bounce while dollar climbs on hawkish Fed bets Reuters",
+   "published": 1796179980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796181056,
+   "id": "ab8a4e9cf5c39441",
+   "score": -0.149,
+   "words": [
+    "climbs",
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3dc0dfd54f70bfd": {
+   "title": "Banks borrow $34B from Fed’s repo facility, marking third consecutive surge - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekRWY2FiUktKN2VDTGxxQjBIVXFFcVdHVmNPQXRiNmVLMUR0Q3lRZVB3RkpMLTREOURMYjh2OV9lM1MtNUowMXI4Tl96eHkzcEh6VmtzTmNzdXVkdmhxT09UX0NwamVSNzhyU3J4OFVMa3VGb0hJQjROTXB0OFZzdjctaW1KdmM3V2pHR2hBWnQ2ODZSeWFleDcxZVJTWGFhM2c?oc=5",
+   "summary": "Banks borrow $34B from Fed’s repo facility, marking third consecutive surge Crypto Briefing",
+   "published": 1796180662,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796181056,
+   "id": "c3dc0dfd54f70bfd",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d67617d3b82f96b5": {
+   "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations - Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTN3WHRaN3RzVURJelo3WDJBUnI3ODFQMmxJZS1hOS1Bazh3Rms2am9EV2NmN1JtZmtadnlHd2MyWDlucWdiTlAteXZyNkd6V3N1MHd0djdZbVF2OGlyMXV2NjBkUjlFQjYwWjRON2dORHhvcXkyWmo3Tkg1YW5Vd1dvcVNkaHZwQjZsUU4tZXNUMHVIa3g1b0tJSDBJNmhzbUpmUmFsUjZ5Z1dfLXhSWmN6R3J5QlJ3SFZscmx6WWVIN3U2N3FlMVI4MWc?oc=5",
+   "summary": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations Investing.com Canada",
+   "published": 1796180120,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796181056,
+   "id": "d67617d3b82f96b5",
+   "score": -0.149,
+   "words": [
+    "losses",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
