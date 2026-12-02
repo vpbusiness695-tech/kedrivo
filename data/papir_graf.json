@@ -16,15 +16,15 @@
    "risk_usd": 41.29,
    "notional": 4508.66,
    "entry_ts": 1796220666,
-   "checked": 1796236856,
+   "checked": 1796237457,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 14.83,
-   "last_price": 0.9339,
+   "unrealized": 10.98,
+   "last_price": 0.9347,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -58,25 +58,25 @@
    "coin": "ADA",
    "direction": "short",
    "entry": 0.148193,
-   "sl": 0.14975930968818085,
+   "sl": 0.148193,
    "sl_initial": 0.14975930968818085,
    "tp1": 0.14584353546772869,
    "tp2": 0.14506038062363827,
    "tp": 0.14506038062363827,
    "qty": 11372.277577359398,
-   "qty_open": 11372.277577359398,
+   "qty_open": 5686.138788679699,
    "risk_usd": 20.18,
    "notional": 1685.29,
    "entry_ts": 1796221258,
-   "checked": 1796236856,
+   "checked": 1796237457,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,02 (12 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1492 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 22.79,
-   "last_price": 0.1461,
+   "tp1_hit": true,
+   "partial_pnl": 13.36,
+   "unrealized": 23.1,
+   "last_price": 0.1462,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -87,8 +87,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: XRP",
    "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
-   "fees": 0.842646,
-   "slippage": 0.337058,
+   "fees": 1.257289,
+   "slippage": 0.502915,
    "funding": -0.167627,
    "funding_ts": 1796227200,
    "trailing": false,
@@ -103,7 +103,8 @@
      "why": "BTC za 4 h -0.5 ATR"
     }
    },
-   "base_risk_usd": 20.18
+   "base_risk_usd": 20.18,
+   "tp1_ts": 1796237340
   }
  ],
  "closed": [
@@ -1026,14 +1027,14 @@
   ],
   [
    1796233863,
-   2102.27
+   2098.73
   ]
  ],
  "next_id": 16,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796236856,
-  2102.27
+  1796237457,
+  2098.73
  ]
 }

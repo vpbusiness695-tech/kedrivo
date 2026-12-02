@@ -1,165 +1,5 @@
 {
  "articles": {
-  "f7dd2298f7836caa": {
-   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-   "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-   "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-   "published": 1796064530,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "f7dd2298f7836caa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "52fe0453eb655744": {
-   "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
-   "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
-   "summary": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH.",
-   "published": 1796064480,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "52fe0453eb655744",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a832a309a23d734f": {
-   "title": "JUST IN: 🇺🇸 Bitcoin treasury companies Strategy and Metaplanet will be removed from MSCI’s equity indexes after today’s market close. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVpyeFdXRkZMZVk0SlNnWlFwMFkwRlQ3dEZscU5xelJTLXdsekF6N2pzY0M0RmN5SkRxYm54dVhKcFhtRE93V2NyUGZ0alZFUjBzQ2FZOEJsVEpLTm45TVYtVlo1QXJTRkJOa0NiM3RMbXM4dUdBVVhNSGZzcWVNWm9rZUlVYnFnY0hsai1LWm0xSEJKWTRxNUg4OFIwZURaNzVzazBQXy1Uemc3dmVSSkMzbDZqTlNBZ3dzUA?oc=5",
-   "summary": "JUST IN: 🇺🇸 Bitcoin treasury companies Strategy and Metaplanet will be removed from MSCI’s equity indexes after today’s market close. Moomoo",
-   "published": 1796064119,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "a832a309a23d734f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6dec0346e38c1de7": {
-   "title": "Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclVKUFBGYUxpSXVqVUdDcUgzaXJ1UXZfLVYwbTZTRjRvU2ZzWE9hM2N3SmNfSS1JSUdmVTdud0FPdU9QN3VRdU1sb2pNcFh0cE9pemlMYWpTYVFFX1BKdmdLMGVlZTVfbTNJWlVJTXFkVm5kMFZUcDV1d0pnVlB6dUVfWjJlbUR3azhVM1U3M3YzXzhodl9IcU44enFFeTZNX3dJRFNWaVZRSFVJeGpaQkFVd210bHg0RS1Cd2JSXzVzal9RQU5N?oc=5",
-   "summary": "Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K FXEmpire",
-   "published": 1796064186,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "6dec0346e38c1de7",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b11bf791f6ca257": {
-   "title": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHRIbmFGalc2RlNhRXlocDV4N1FsZ1ZOLU9SU0RMdEpNLUp5OHh0U3laTjk2VTZXc01MSWgxa1hxSEhUaURCYkpXVHJrNUVlZmUtdDJqcmRpSkw1RXhNb3lUQ0JMNkZfTW0tNGRfRDIxWWtDb0N3ai1zbnM3RUk3QWk4QUNtWFJsNzdGMzFqazI4dw?oc=5",
-   "summary": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity Traders Union",
-   "published": 1796064094,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "8b11bf791f6ca257",
-   "score": -0.149,
-   "words": [
-    "declines",
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a019e7ea9d9ee9e": {
-   "title": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2V4Y29EX2cxeXNnWVVFdF9kemZUNXpjc1NITV9HNlgwa1M0dTFIVkNBcmRacl8yTnd2bTloeHNfSEM2S3N3cEN2aS1LZllzYmQ4Vk1nMEJDYWQxb0ZYWmlKOEF3ZDZxbjlwN19PaW1JRGxPUU03TklwOWl6cUhvemdqTGMydWhMcEtmRTcxQk5fTUFZa1ZHNmhqR3AwZ2RmQ2lDZ0UxLXl1Rkl4SUMwZ2JjQlVzUXdoRXc?oc=5",
-   "summary": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain CoinDesk",
-   "published": 1796064314,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "9a019e7ea9d9ee9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9000cc210e099844": {
-   "title": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSklXVXpKV2prUGhfU09ROGRBTDd0ZWw1WFhBWHc2bmZPcm5yZjE4TXpHUUNGYkczTUdvUDRRdFA3QVBIcEZOZWRxdXE0eHVnajkwS1hoQmRCTHFMVzhka3RfYkF0VzNEVlBkU25vTlpaMXJJeFZRSGIyTnRZOXcyZkZLcTdpa1puV2hOUTV1UzFaNi1u?oc=5",
-   "summary": "World Liberty-linked wallets sold $8.4M in wrapped ether and Solana tokens amid WLFI token trading near $0.013. Pluang",
-   "published": 1796064514,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "9000cc210e099844",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc1184a92a49b9bc": {
-   "title": "Ripple USD (RLUSD) rises to 6th largest stablec... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTVoVnNQUXNOakJHQlFtS3hVY0otNVhYcnpJNjFLbGVEQTNJN2dZcFZ6Z01rUjM3X3JHS2dnVkJybjdtVWNBS0k0SGRoeGFtbGhOcm0yZjg5UURDekF2T0tXOWxqblZiS0thRHJUTVNUVzNRbXIyX3gyRUw2X2xTTF8yT1c4SXJYaG9ZMkFaSS1RRXpZNFc0U3dOU2M?oc=5",
-   "summary": "Ripple USD (RLUSD) rises to 6th largest stablec... Pluang",
-   "published": 1796064268,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "fc1184a92a49b9bc",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9c62543d0dbedb12": {
    "title": "Lighter’s US App Listing Doesn’t Confirm Trading Access",
    "link": "https://thedefiant.io/news/defi/lighter-s-us-app-listing-doesn-t-confirm-trading-access",
@@ -196,26 +36,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1eef2ffd0f93cacb": {
-   "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZTbTAzVm1WdGJ6V3dEZ3VIamdRb2F3d2d3eHFnZ0h5cWNqVzZKdktJQmc3SG9PaUVvTVpOTG16cVRpNllhNXJNWHZieFRrbmlHSHFCSGVFajdQNC01S1ZKYl8wRVdHcnFUZ3RoLXJNZjRTVWZraEdGaGdVMDFtNWZncm5lUTZaVE1Qb05nSnlUdXNTdXJKbUZZMlVpQQ?oc=5",
-   "summary": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? CoinGape",
-   "published": 1796064123,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796065281,
-   "id": "1eef2ffd0f93cacb",
-   "score": -0.993,
-   "words": [
-    "crash",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "e0c22ea3a6aa8323": {
    "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
@@ -305,25 +125,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cc7b111256d9c22d": {
-   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1hEODlfMkx2el9FamtXQmdjVU5VZmlBbEhOYVhpdEc5a3k4UHEtLTBmdHcxYmJ4UWZ5aTlBSm9wYXRIcThSdXU2dUlpSmlPTklkcVBWRjRyVS1zUGpMblMySDZ5aWhnVXlidUtkV09PX2ZySDlERlMwZkFyTFRJODdoZ1ViOE8xclZsNGNR?oc=5",
-   "summary": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile Decrypt",
-   "published": 1796064530,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796065869,
-   "id": "cc7b111256d9c22d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -615,28 +416,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "89a556e74360035d": {
-   "title": "Bitcoin Drops 2% to $58K as Anthropic Leads Tech Stock Rebound - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55R2JhTlpZMlI5OU11T09VS3EyNWYweGJYTVhpTTI1Rmo2SXBKRFM0OXp2T0QtQnB4UG4xRkl1TzFiRHBCUWdsejNWbUg1VVZJbkFvVEJZWGdGRy1PM1E?oc=5",
-   "summary": "Bitcoin Drops 2% to $58K as Anthropic Leads Tech Stock Rebound Bitbo",
-   "published": 1796064600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796067084,
-   "id": "89a556e74360035d",
-   "score": 0.149,
-   "words": [
-    "drops",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "416da4c14c9a3147": {
    "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXNqa0JuMXJrVVBMQkFISkNIUmNja1hUTzJlWDY5MU5OOWxGZUNTLVQzamdGX2FJYWEzTWZzT0lDX1ZBVmRndVh1MmJjalplLVI3a093QTJSWkhmOUNpbmdPcl85YjY3Wkh1bUx6SS1yNHBSRVJXQl9TT2hGNzZVa2wxdjI4UENidXh2cF9HcFRVQzI4Y01Kby1xakNRbDREbkQtNHUtSlhRNlotZEN0WUNPOGFNaDA3RlYxLTV0ZjV6THR0MjRJV0UxS3BjNjJM?oc=5",
@@ -655,23 +434,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "17e0f009542938ef": {
-   "title": "Not Anthropic. Not Nvidia. The $1,100 Industrial Stock That Builds the Data Centers Both of Them Can’t Live Without. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSU9iNUszQlNCekxBckNpcFVGUHFuT3R0ZmlQWVFHYW9HNzhMbGQtY3ZWekFIamFvZ0Jva3ZaSlJCNXhXVjdPT3NJUEVNUnZxY2RlNzkwNU5tcFNhejhVb25NaUVYZmRkR0VMMjBqZ3hLcmF2WENlb1VEQTRDOTZqZ2lBQXlMVFN5b1AwS3hxNXJOYTFYc2JCdTRVMmJkNVRKUm05RzRySzIxZnp2VmlqWEN5dkZsRFJMaVE1Q1NIc0k1S2lLSm1YeHNhTnF2Wi1Hd19UMEJxSHNGX3pSU3djejJWMDJLX0tTYVZyZmVDQQ?oc=5",
-   "summary": "Not Anthropic. Not Nvidia. The $1,100 Industrial Stock That Builds the Data Centers Both of Them Can’t Live Without. The Motley Fool",
-   "published": 1796064301,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796067084,
-   "id": "17e0f009542938ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3ac380d3ff4d37eb": {
    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
@@ -5601,25 +5363,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "aaed23b2770fdefc": {
-   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTkdNZ19pUTVnTnJlZTVDXzFHdERONTI0OHN6Wm1IcmxmRjhLYXhwdTB1ZllRdVhkWlE0SmkxdHVzZGp3WkFFY1lOWExjbE1UY2twMml3?oc=5",
-   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796064524,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796087460,
-   "id": "aaed23b2770fdefc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "55fa796d15d74bec": {
    "title": "XRP price at Nov 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -25482,23 +25225,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "319277453330ce5d": {
-   "title": "Anubis Chain Price (SWEETS/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9McXJpamw4ZjNBX1BySjVYV3NNNVVfcmgtTFFaNWQ1enhCcGtuRHdMMXRGQzZrV1NCT0o0VF91akV1ZWd6TEhMam9oUWxkbmRwNVZqaDJOajJSNXBO?oc=5",
-   "summary": "Anubis Chain Price (SWEETS/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796064060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796139084,
-   "id": "319277453330ce5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "d60bcd5dfddae971": {
    "title": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUVYUWNwLUg4Z3BYV3FOSlhuOFZYc1FDbjdXbTFTWFlmdDdGMmlya1N2WV92SFRMY0psc01QbElXRU5IM3ctdHdxTHhIb0c0cGlVc0plXzRmZEZTOGxPcmVhSkY2VmRuNDNNc3pwNzJ2Y0xfeldCeGJDNkhXY2ZTQS1wZGptekk5c1lDT3l0X09LbVFOQ0ZrVTh4THE3OXBO?oc=5",
@@ -39879,7 +39605,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -46304,7 +46030,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -50629,7 +50355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8639d7ce6256345c": {
    "title": "Litecoin Wallet Flaw Turns 'Bump Fee' Click Into a Theft: Foundation Issues Urgent Alert - BigGo Finance",
@@ -53793,7 +53519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f2c04727fa71341": {
    "title": "Major Bitcoin Movement: 2,000 BTC Deposited to Binance - Coinfomania",
@@ -61165,7 +60891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c91b864fc6c4983b": {
    "title": "What Nvidia’s CEO Whiplash Tells Us About Corporate Governance - Better Markets",
@@ -61534,7 +61260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "44e19b9abb10dd29": {
    "title": "Marvell Stock Plunges 8% Despite Strong Earnings: What’s Behind the Sell-Off? - Coinpedia",
@@ -61788,7 +61514,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e750cba6867f8036": {
    "title": "Cerebras stock soars as Nvidia turns rival into AI partner - Yahoo Finance",
@@ -61983,7 +61709,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5369911ef6af6592": {
    "title": "Is Nvidia a Buy at $157? Here's My Honest Take. - Nasdaq",
@@ -63148,6 +62874,138 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "f7277d53ee76de1a": {
+   "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+   "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
+   "published": 1796237040,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796237457,
+   "id": "f7277d53ee76de1a",
+   "score": 0.604,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f0da90774d26aec": {
+   "title": "BlackRock says institutional Bitcoin ETF adoption keeps growing despite hedge fund exits - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcXpUa2Jjd0hUTlQ2amVCUl9mRzBDLUpNV0kxNFA2YWp4Z2kzbmtfYm5OZzlWd0RhZmlJcTNuRXNldlQzTzBmZGl0NVlpeVA0c2JJZ0NQYXJWZG9va0oxT1NuSDZrbHNuVWRPMkZHM1U3WVQ4ajhIREpBbXpTOGN0ckwyQlA4MHpzMURWVlZfcldValhpejNlV3dHaTBRRW5xZk5LakNRQXpqWHkySEpsV0xHaDZiTVBFTGZYUjlOSmJtUUhsWjdMMFNzSElFbVJBSFJfVk03dE1pZTZUYUc4eDRad01QaDZl?oc=5",
+   "summary": "BlackRock says institutional Bitcoin ETF adoption keeps growing despite hedge fund exits TradingView",
+   "published": 1796236697,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796237457,
+   "id": "9f0da90774d26aec",
+   "score": 0.809,
+   "words": [
+    "adoption",
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a98dbc4c9fc9ae62": {
+   "title": "Amazon releases free AI model aimed at Anthropic | CoinDesk Videos - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1ZSSlI3Ylo4dHdzeUtWUDdHRC1kNUpJTnhSZ1J5Wk1jaHJVWUw3TUZTelAzSWFYYkNEN3NhaThaUGtpenNOdnF5UFlGZEplWVBvYlBPZHZpd19iWHpueDVJRjhBVktTLWp4UzVFZGdJaG5WdFpNdWtodlFYalkwWVZXdm1Vdw?oc=5",
+   "summary": "Amazon releases free AI model aimed at Anthropic | CoinDesk Videos CoinDesk",
+   "published": 1796230132,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796237457,
+   "id": "a98dbc4c9fc9ae62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f3b3d6c7d5cc6e4": {
+   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZbnlWeTRqeE8tc2VsbUlzS29JRlVkYjJkZUw0cHFWUWptNFpFelpWQWhpR2hRb0FJWTdESjFfY1NnSmpwaFBLSC16WHRHQktEX2RleA?oc=5",
+   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796188800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796237457,
+   "id": "4f3b3d6c7d5cc6e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "dc07acb3dc9bbc5a": {
+   "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMXRaOE82bmJtWHJ5bUd6Njk2ZHRaNGQ3WlZkMjd5bFJyRklVT08yYkR6NEt0VTdBd1U3OW5ac0Z1UU9EaTlIWW83ZFNBRkwwcGVfbnhSX1NaSFJjNng4?oc=5",
+   "summary": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) Bybit",
+   "published": 1796169600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796237457,
+   "id": "dc07acb3dc9bbc5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "009c576c038c12b3": {
+   "title": "Grayscale’s LINK ETF marks one year as Bitwise enters the market and Fidelity files for a competing product. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTWxnVExtbWFxaUprcEc1cGN4d0pKRnpCQlFRdjJBYllCc3J4dGFWbTFTbno0UHNCZ253UElZcXZZY3RtbmdYc1BST3JJMVBUWHNCTGloQUZEb3ZZeDRkdGFSR0pqUHJaXzV1UEJVWS0yel9YdHVVX0JQTl9tejQ?oc=5",
+   "summary": "Grayscale’s LINK ETF marks one year as Bitwise enters the market and Fidelity files for a competing product. Pluang",
+   "published": 1796237028,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796237457,
+   "id": "009c576c038c12b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0e55d7ee8e9d2c8": {
+   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM19DRHducUN2OWJtcUI1OVB4SzRFekhHNVJYV3JnUFpEYTBVUFVVYUEzWTlpdXhUeUpmRGJYTzRkNEdXaDgtTnN4NkpkTWpzdjR6QWxyazhuTkh2WEJLb3JPOEdyUXYxcVpCN3pNWjMwSzMwSjVKSWRhSTE2WGRELTZVbGRCdW0xMDFXRDB1N2V4b2ktWG9mSw?oc=5",
+   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. Yahoo Finance",
+   "published": 1796233322,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796237457,
+   "id": "b0e55d7ee8e9d2c8",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
