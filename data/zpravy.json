@@ -1,27 +1,5 @@
 {
  "articles": {
-  "5c77d0fd38c31768": {
-   "title": "Moscow and SPB Set Dec. 1 Start for Spot Crypto Trading",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/moscow-and-spb-set-dec-1-start-for-spot-crypto-trading",
-   "summary": "Both exchanges plan to offer bitcoin, ether and USDT. Investors will get access as brokers connect, and non-qualified residents face a 300,000-ruble annual purchase cap per broker.",
-   "published": 1796075888,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796076086,
-   "id": "5c77d0fd38c31768",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20417f6289218e0b": {
    "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
    "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
@@ -56,27 +34,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8360df771ae29071": {
-   "title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5",
-   "summary": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash Forbes",
-   "published": 1796075487,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "8360df771ae29071",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -141,23 +98,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "12716ee6ba866915": {
-   "title": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWUxOGtZRmFvaFlVeHZJeGZIalFnU3ptWDMzN1IwdnVwZUJxS1hMSGVtY0c1cEZvc0xrRFIwLWd5X3gtc0hzdHZjNFZSaVpBaXRmazdRbnpYQmk5RENFUFlxeWlkYTZKSHoyNmY4eEp0SUx1enpBVURld2p6M0l5VkhyLTV6aXUwcmFqWC11UVFfcDRxSWZycndn?oc=5",
-   "summary": "Best Crypto to Buy in December 2026 24/7 Wall St.",
-   "published": 1796076060,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "12716ee6ba866915",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9997df053f8e862a": {
    "title": "DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks - bloomingbit",
@@ -344,25 +284,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "897dd7aedf24efe8": {
-   "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
-   "summary": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify Investor's Business Daily",
-   "published": 1796076000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796077259,
-   "id": "897dd7aedf24efe8",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3781,23 +3702,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a47bf7da56e74099": {
-   "title": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakFxMklOTXhodlNCZEY2dFdwSlpNTDRDa0RsSW5vT2t0bDRFekdZY1czOUpuUXJKT3NjTVg4Nkxxa3YxYTNhYzJuR284RE1OSXlkTFJlMGNNaWYtRTN0dThIU21fTGVmX1RWMjlDZDJwZHRjLS15dmpkUlN4QWVRaVVRQ01FZHVnLWQ4RG1ab2UtMDF2bkxLcWJndG13TDFON3QxQ3ZQeHZXSW9KQ2tFdmxCNUFCZzNWVmp2UDY2b2xWTGQwRmYySw?oc=5",
-   "summary": "Best Crypto to Buy in December 2026 24/7 Wall St.",
-   "published": 1796076060,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796095258,
-   "id": "a47bf7da56e74099",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d3e66ea311e953c3": {
    "title": "6 Reasons Why Nvidia Stock Could Stage a Major Comeback in 2027 - Mitrade",
@@ -42229,7 +42133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -45713,7 +45617,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "67fb4d2368320760": {
    "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
@@ -46767,7 +46671,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ffcb5dbd16cb4861": {
    "title": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe - Yahoo Tech",
@@ -49718,7 +49622,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f2c04727fa71341": {
    "title": "Major Bitcoin Movement: 2,000 BTC Deposited to Binance - Coinfomania",
@@ -51549,7 +51453,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d0054abbaff07eda": {
    "title": "Could credit card interest rates change soon? What holiday shoppers should know - NBC26",
@@ -53639,7 +53543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "94586a8529d0ac4c": {
    "title": "GameSquare sells 97% of Ethereum holdings for $19.3M By Investing.com - Investing.com Canada",
@@ -57459,7 +57363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "44e19b9abb10dd29": {
    "title": "Marvell Stock Plunges 8% Despite Strong Earnings: What’s Behind the Sell-Off? - Coinpedia",
@@ -59147,7 +59051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -62970,7 +62874,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6e44a6aa5c8ac3bf": {
    "title": "Salesforce Raises Revenue Outlook, Reports Higher AI Use",
@@ -63047,7 +62951,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6c3b7f1e7dd2149f": {
    "title": "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - Crypto Briefing",
@@ -63829,6 +63733,83 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "3583baaebe84c362": {
+   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa05GLXpIblNfZmRUandYYkxRZnRIWC1WSk5OMi1Ba3UzMld6NTY3OXZFUi1VWmg1dm11YTQxTW1vYk44cENXT0VQRzZtVk5XUUVqLWR3Vm1ybHFuTG14QWctcXVMU25mOWZmSzdISUlDVnFCcC12S2xSSU9mZWJoM0JVV2I5b2NQOWcycklHZmllZE92VV9PQUxR?oc=5",
+   "summary": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say Yahoo Finance",
+   "published": 1796246164,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796248891,
+   "id": "3583baaebe84c362",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "ccec3c9ae15c5486": {
+   "title": "Bitcoin Price Prediction: Can BTC Break $61,400 or Will the Triangle Floor at $58,500 Give Way? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4SWpDUzhqcHdRQlVyY1FWRVp0RHlfWE92bUxQUVNkd1piY2hjaTFFbElpcUVVSmotN2Fkb3ZrU0dpaXlVZ1pUREtjNUZvS3RHb0E1cTZvUG4?oc=5",
+   "summary": "Bitcoin Price Prediction: Can BTC Break $61,400 or Will the Triangle Floor at $58,500 Give Way? Cryptonews.net",
+   "published": 1796248365,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796248891,
+   "id": "ccec3c9ae15c5486",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2e4584b866b8a7c": {
+   "title": "Centel Price (CNT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MFp3amZCWTh6VkZ3OFlObTA5R2lHYXNseTV0Z2lIV1g2cHZTcWNSRlZoc00tRzFWSjMzS3p5S29kUFVhOHo1eWk0ZW1CUWw2?oc=5",
+   "summary": "Centel Price (CNT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796214840,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796248891,
+   "id": "d2e4584b866b8a7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a62f5925e05aea38": {
+   "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWJoYkczaG9ONm9qQ2poV1B5U1BBZmVFMXh3OXVvOUVhamZULXFKZVBCd1ZkU2NQMlp6SjJjY3pJUTVLZ28tdEVvTWY2WWppV0tiaDliZlFoNHpCaWg3c3lsc2RKNGwyNTRsd1J0OUhjeVFLZ0w0MVBkV1dvbzZfdWhVb1VUWDRDU2VUdkVxUjVfcVpt?oc=5",
+   "summary": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update Moomoo",
+   "published": 1796244423,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796248891,
+   "id": "a62f5925e05aea38",
+   "score": 0.635,
+   "words": [
+    "rises",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
