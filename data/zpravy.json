@@ -1,84 +1,5 @@
 {
  "articles": {
-  "2e89e313c9919d56": {
-   "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-   "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
-   "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-   "published": 1796074560,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796074870,
-   "id": "2e89e313c9919d56",
-   "score": 0.197,
-   "words": [
-    "launch",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6960bcaf3723c6eb": {
-   "title": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZTdGR2l4Q2dyZmJxbHpwTmtTR1MyY1c0aWstUU1GY3Y2RG9mbV9SY2Y4cUVYX3dPNW1zZU5qWUxCbngtTUhpbGVzb1RKd1Q5bVcwcm1vWGU5UQ?oc=5",
-   "summary": "Ethereum Price Forecast Ahead of December 15 Glamsterdam Test Cryptonews.net",
-   "published": 1796074394,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796074870,
-   "id": "6960bcaf3723c6eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb9a49ff6e332585": {
-   "title": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TR3NzRDNfU0xLOUxLWTJNVEdRY1dXV2VVaDlyYmQwcV8zZHdoRm4wakJUUTJzRUxVR0tFMmlnZ3FtRE5FYVphTlh5dTVubVNBcEtqdUx0WGwtQQ?oc=5",
-   "summary": "Ripple’s XRP escrow unlock releases 1B tokens; net supply impact may be $275M Cryptonews.net",
-   "published": 1796074400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796074870,
-   "id": "eb9a49ff6e332585",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc8993c0feb8d1a0": {
-   "title": "XRP Price Prediction as BoJ Governor Signals December Rate Hike - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HUWdEeHlEaTNGck5SanZtWjlYay1HV1JQWWJ2TzR6YzQzMFpUTUVXTEh2dnBMR1I3ZHMtcDVRX1hZLXlsXzFJMmFFRmpFbF95VjRRVnp3R2hsR0k?oc=5",
-   "summary": "XRP Price Prediction as BoJ Governor Signals December Rate Hike Cryptonews.net",
-   "published": 1796074399,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796074870,
-   "id": "cc8993c0feb8d1a0",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "1b64dfa90fb6ba76": {
    "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
    "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
@@ -560,23 +481,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb869f7882d1c0dd": {
-   "title": "We asked readers if Jensen Huang deserved a second chance as Nvidia's CEO. Most said no. - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTVQR1RCZVVhRmt4S0paMDhsMVBfMjZRV3NfOHpoSWdZOElZMkRBOTZRRW1RbG9iZ1pmQWd2SWhSWThSTkloUnptaUF1emtMb01iYU9EMGNFVEwxbzBTczVUeHk5LU85MFFXa1c3NngtdnRTQUpvcDdOQ0g1NGY4ak5BYmc1YmY1MDBjUXk3a2JrdWlEMnVhemlEb3A?oc=5",
-   "summary": "We asked readers if Jensen Huang deserved a second chance as Nvidia's CEO. Most said no. Business Insider",
-   "published": 1796074560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796077259,
-   "id": "cb869f7882d1c0dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1781,27 +1685,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "155fb74ce85ab83a": {
-   "title": "More Than Half of Bitcoin’s Supply Is at a Loss: How Did Prices Move at Past Bottoms? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVFybWZBanBtaXdQN1JQOGNMSEZrdXlBQUR6UC1UWnhrdTBqUkZtYWthNERPZ0h1ZzhGSnRZc3lEUlJicUNKU2EwbnlPNEM4cFlPRUJTaDhPbENQaHpxZHdaYXZTOHlzNUFwNk5aNkgyZ1doRmZ2UWtMZ3ZWaWdRLW5TZ0x3OUlpWGR4bDhVLThQWFlGYVVBU0l5ZWhWX0sta21uZ3V2cnBBMjBHX2NIRi1uQzh3clIxYTBYb1Fn?oc=5",
-   "summary": "More Than Half of Bitcoin’s Supply Is at a Loss: How Did Prices Move at Past Bottoms? Koin Bülteni",
-   "published": 1796074628,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "155fb74ce85ab83a",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -6354,25 +6237,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "8442d928c7af5d4d": {
-   "title": "Stock Indices Settle Higher on Tech Stock Strength - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczlWSzlFeWpxM3EzVGs2TjV6ZldoLWNCZFlLU2hDM1JyS29KakQ3bm9aaFJ1eTF4Z2VfRXdmUmlYZnAxMXozWnhGTkF0cURwSUZVZ3dSUXVOM09zWVRiSl9YeUExeXZXelh2OUdWVkZsTWVDakRyTm5FLUpUQkFEVjlzTDhPWjh3SzN6ZjZDUEptQzhYS3RQSlU0Y3ZvSmUzZTdtZXMzb0ltZXYzcnc?oc=5",
-   "summary": "Stock Indices Settle Higher on Tech Stock Strength TradingView",
-   "published": 1796074635,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796104885,
-   "id": "8442d928c7af5d4d",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9194766db9925594": {
    "title": "Tether USDT Launches on Zero With Tech Behind $120 Billion in Transfers",
@@ -30245,26 +30109,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "86fd3ed9d1e1b8d3": {
-   "title": "WLFI crash may spark Democratic probe and stall US crypto rules - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nYV94U2JYdFc2Vkxqam1wSzFYbWc2YkZ2ampfRW9PZFRzTGk0TXJQRE0ySERYeE41RmNIamlzVEV3QjNCdXh3cUE0TV95VnJvaHZYQnhB?oc=5",
-   "summary": "WLFI crash may spark Democratic probe and stall US crypto rules Cryptonews.net",
-   "published": 1796074352,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796158886,
-   "id": "86fd3ed9d1e1b8d3",
-   "score": -0.984,
-   "words": [
-    "crash",
-    "probe"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "8823cedee8d63af8": {
    "title": "How the S&P 500's biggest stocks have changed over time: A look at the index in 2026 vs. 2001 - Chase.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWszVUlCeGFXejdPRUJ1aGxmT1lvQVhQdjRIQW1TQXhWQXAxVUx2RjgtUnpvR1JOazZkWnZTc2JXTjhrRi0yNzBMeWxocEJCQjlhWVRGaGJqZGdYcUo3QnFOUXhhMjZMNHBZSXBrcDFaWFlzSzQxaFl6dTBSMGFiWVZ5TUk1WTh2RjlzVEVBT0NKQnp1dTVza29mVEtpWS1XU0w4R3VKQQ?oc=5",
@@ -40377,7 +40221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c5e637d23ef5994b": {
    "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead - TradingView",
@@ -41901,7 +41745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "975332f4d6188d95": {
    "title": "Long-Held Bitcoin Is on the Rise: A Time for Patience - CryptoQuant",
@@ -47516,7 +47360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f5f9dda5997acab7": {
    "title": "Ethereum price prediction: Can U.S. jobs report push ETH out of its trading range? - Traders Union",
@@ -55125,7 +54969,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fe387691fac9a383": {
    "title": "Solana Price Forecast — SOL-USD ($73.42) $78.35 Upside Target on Solana 1.0 and Treasury Buying - TradingNEWS",
@@ -58200,7 +58044,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4141f8aec4c07eec": {
    "title": "B2C2 wins BitLicense for New York OTC crypto trading",
@@ -63556,7 +63400,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ff5f0520f0d56b35": {
    "title": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks - Cryptonews.net",
@@ -63827,6 +63671,142 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 2
+  },
+  "f3cebf9bb4d1386e": {
+   "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "published": 1796247000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796247655,
+   "id": "f3cebf9bb4d1386e",
+   "score": 0.462,
+   "words": [
+    "approve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bf7a9f0317a5de6": {
+   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16UFl2T2pnUHoxZ08tX2ZSbjBpUUdSNVJxTVpuNDlnZGkzZ2xmZzdJSE9KS3VZYnZVN1Y1VXpvLVRMQmtid3hqTk9sQ2ZOQjJ5V2p4WHVscnQ?oc=5",
+   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? Cryptonews.net",
+   "published": 1796245380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247655,
+   "id": "9bf7a9f0317a5de6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "20280efeaf47e171": {
+   "title": "Bitcoin Price Analysis: Has BTC Bottomed at $55K Ahead of a $64K Recovery? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40UlVwNVZUd2F5SVZDQjYyT2w1TEVhZTVDb1ViXzFTTk5WZ04tb2dvcjByazFjdGpibHM2N0NmRDM1bkU2d0FubkNfQVZEYVhlWFN4UXNiVmE?oc=5",
+   "summary": "Bitcoin Price Analysis: Has BTC Bottomed at $55K Ahead of a $64K Recovery? Cryptonews.net",
+   "published": 1796247186,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796247655,
+   "id": "20280efeaf47e171",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21c964abb0e9e944": {
+   "title": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWSUhfS3laSG5ENTdwa2FGVWpIOGFwT1dOUEVJSjNKcGdCZXVEakNfT3k4c2tkUzZQbFY0VjJVX0VibktPWHdpU1FscFNwOVN5YlJVMElR?oc=5",
+   "summary": "Solana SOL (SOL-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796204739,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796247655,
+   "id": "21c964abb0e9e944",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0870e384dfbfcb14": {
+   "title": "Stablecoins paid for half of Solana Seeker phon... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRm5sY3JtTnRxU0MweU9aeWxrc0I1NVFTSHJtQ2hWRFBfMHVLRTJLUDE0anFDSGs2eEpTQjBoODN3UlVLd20xWElMVlRNVDB0R1RDbTExeU9GU1VVMzVhSVNnWWlOU19xdjdrTGtBT1B5VzgwaS1wc1Z5M3Q5QkEtaDRsS3BGcWgxc2hqQ2R3cDFCQWlkVGFlVg?oc=5",
+   "summary": "Stablecoins paid for half of Solana Seeker phon... Pluang",
+   "published": 1796247318,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796247655,
+   "id": "0870e384dfbfcb14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "864796949344bf4c": {
+   "title": "Gemini Neon Predicts Dogecoin’s Price for the End of 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORDdhYWZUM3dndzhtV0FhZHFsVUpVNldJaVEtV0N1Z1BHUUVLTWdHM1huQzNTbHN2QWIyUURsUHZWcjYwU1F6NGR2eUVDTHRZMURTWGFFbGZvM281LXlQbVlXOGVaTFRjNUlRME1RSHF2b0g2WlRlZUNMTUFnOFAxRXU1NFM5Y3p5SC1FbzdncUNmTVdzV1JBdks3QkRNRWlRQi12d3FzTDF4aTdURmlnTm0wSUh4dw?oc=5",
+   "summary": "Gemini Neon Predicts Dogecoin’s Price for the End of 2027 24/7 Wall St.",
+   "published": 1796246940,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796247655,
+   "id": "864796949344bf4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21d7370050ed4277": {
+   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the stock market in check - Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQk1MbDluSzFpaDdJZy1jc214M0pNa2ZLSmV3RUxUcXJVNlk2NjByYWRPQk9DY05hQ1RtcVVYNlRpdEFhS2ppaDJPTUdHcVl1ZmVtQ3ZWOTZWVG9nZlduZW5zRmlPT0ZqWlZBNVYxX1dXOEFFN0V0UHAzLU9zeDZCXzB4a3VJeGJyZDBNWHJOSVpaVzctWEJVdzlBWEpDMjE2WUlrRVpSY2ZlaWxXYWR6V3Y0Mzlrekc3TUJIZg?oc=5",
+   "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the stock market in check Los Angeles Times",
+   "published": 1796247000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796247655,
+   "id": "21d7370050ed4277",
+   "score": -0.075,
+   "words": [
+    "drop",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
   }
  }
