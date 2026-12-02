@@ -16,15 +16,15 @@
    "risk_usd": 19.75,
    "notional": 2133.24,
    "entry_ts": 1796184078,
-   "checked": 1796200272,
+   "checked": 1796200860,
    "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 565,75 $ nad 50h průměrem 564,17 $; RSI 14: 52",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.59,
-   "unrealized": 18.57,
-   "last_price": 570.16,
+   "unrealized": 17.39,
+   "last_price": 569.53,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1004,14 +1004,14 @@
   ],
   [
    1796199063,
-   1944.25
+   1943.07
   ]
  ],
  "next_id": 16,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796200272,
-  1944.25
+  1796200860,
+  1943.07
  ]
 }

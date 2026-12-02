@@ -216,23 +216,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0b5ee9376b108dae": {
-   "title": "New York asks Fed to let some stablecoin issuers return to state oversight",
-   "link": "https://cryptoslate.com/new-york-asks-fed-to-let-some-stablecoin-issuers-return-to-state-oversight/",
-   "summary": "An OCC rule taking effect in January gives covered nonbanks a route back, subject to a finding by the agency. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796028030,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "0b5ee9376b108dae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93749c0170ffad12": {
    "title": "France’s Commercial Paper Market Readies Tokenized Issues",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues",
@@ -868,26 +851,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "41bcb8586ccba947": {
-   "title": "Ripple's Schwartz Mocks Claim That AI Cracked Bitcoin's Cryptography - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WkZ3X1RXcFIySG0weTZlVkxINThjdjI4M0xMUXhsSjNBckFrQ21UaVlSSWxrbTRSVmZJeFVoYTBUSno5MGV2NUp4RG1PX2l5QjhMa0FyYk5oMzlad19lMU16OW1ReUd3MUpPdG1kTmdWVkw3enc?oc=5",
-   "summary": "Ripple's Schwartz Mocks Claim That AI Cracked Bitcoin's Cryptography BigGo Finance",
-   "published": 1796027700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "41bcb8586ccba947",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "01c0da0fe3936c15": {
    "title": "Bitcoin May Be Near a Bottom, but Immediate Rebound Seen as Unlikely - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxWFQyUjZ1aW1ueUw5ZWF0RG1mMTBvamYycTVMYTNROWxqY2owWWFfek14ZDR6eW9tTVRZcEtQaTZ6b2JTLUllOXc0NHBPdHQtbmFKcg?oc=5",
@@ -1361,26 +1324,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "3cdb7db48d22751f": {
-   "title": "US Crypto ETFs Lose $459 Million as BlackRock Leads Bitcoin and Ethereum Withdrawals - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJIZmlZaEhvUEtGSmFEbUkwWF80VjN5eDBULWVWbk9lTUdYdmppZ2NYeW9ZdWxfMm9DNU1tUlNvU2Vwd19ySThJYkZKSlNnNWt2N1dQREdyRTdpQm9vSzlDNk10bVRpWFhGR3lUeDA3UncyakJmMGs1Zjhhb2p5dlFVYWNKSC0ySU1GZlZqdkxvRk5WNFZnRlR6enhXNnhaVHlFdkc2OEJZdU8wVHc?oc=5",
-   "summary": "US Crypto ETFs Lose $459 Million as BlackRock Leads Bitcoin and Ethereum Withdrawals FinanceFeeds",
-   "published": 1796027819,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "3cdb7db48d22751f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ade5884f0c2a907c": {
    "title": "Ethereum post-quantum upgrade revises validator rewards - The Cryptonomist",
@@ -2060,25 +2003,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cc7f3aa44e0f3c74": {
-   "title": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes - Modern Diplomacy",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk1YRHhaSzF1X05Ia0NrQ1RhNWY3UTNRc29ENl84b3lrMlo1cmNMLW5fUzZTWkZQNGplcS1RTmpRQ2t5ZkZjdzBkLWQwbkJFMF8zZWMwU2ttV3FKSkt2U1ZYUUNUVnYySnRNc2FMMnpjOFlCMHdkQ0luSDhHWkREemNfUGZuaDJuNGlNQnhtZkpJNFBLSzVKSHNvZTdDR291SDZ0dy12Z1Foby02YXdFWUl3cDJtQmtmTzFqZ2p5R2Nydw?oc=5",
-   "summary": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes Modern Diplomacy",
-   "published": 1796027998,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "cc7f3aa44e0f3c74",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "af6f71fa64a07ccf": {
    "title": "Fed divisions over inflation cloud mortgage rate outlook for 2027 - Mortgage Professional America",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZGJmbVdKRGNPQnBLdWRGSjdDZ1JGY0Rpa1R0aGRpZ3pwQ3NWT0V5VDZueUtFSVNfSTc0WlNJQTZHWm9pSHQzakx1QmxPV0NJODR5UHBPa0x4eWVjWnJyT2t2VVhQSGp2c0xvcTMxWjVFTmlpWXZXMEJ4b2ZIZmhldThOOVJfa3hzQm5XZ2hodm5YclhFdGtDYWYzZnE1b1dGaklSQ2RHTU54NEtxR2RNbzlFMUdBUWFvRHpjUnZYa1hJMXgwVl92QURwWHc?oc=5",
@@ -2462,23 +2386,6 @@
    "words": [
     "delay"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b12cfe1ad59343ea": {
-   "title": "CBA seeks to attract legitimate crypto businesses to Azerbaijan - Latest news from Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGF2V0FiaVJJZTB2cHp1a2UyYXNOWFBtMGt5NlhwZ1lycG5xWGJXdHdhX0czOXZ3cVM2YzNRVFMwZkRRSF9XWHpzR1EwSFdUR1I1U1h2d2ZUeVFFVl9ieDM0TTh6cUlFSU9yaFlUbnJfckF4dl9GcEs1OGpMbzUyTTRCUWFXemkwQVlmbA?oc=5",
-   "summary": "CBA seeks to attract legitimate crypto businesses to Azerbaijan Latest news from Azerbaijan",
-   "published": 1796027741,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "b12cfe1ad59343ea",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -10005,25 +9912,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "339328ec55e5ae40": {
-   "title": "BOJ Rate Hike Signal: What Ueda Said About the December Meeting - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOXRLUlhPWm5YaUJnVndjS1RmN2RBUE9JMkMzZVdIVkZ4QTRPS3FHSTNLMFRuaW02WXhESnJyVFlhLTZHRFQyREI5dUx4dzc5eWR4RjJpT0xtT25RekJmc2JTMVpBTGxtYjlMdFQxWDFoa09wU3d1S1N6RGdXZzN2WlkwQWZWVDJsTVpV?oc=5",
-   "summary": "BOJ Rate Hike Signal: What Ueda Said About the December Meeting CoinGabbar",
-   "published": 1796028000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "339328ec55e5ae40",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "5bb7b62a58984ae1": {
    "title": "BlockDAG News: Is BlockDAG Finally Moving From Promises to Delivery? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX083OFJnck13N3VEMnhTUmpHVkwtSjlpelJXMTVjek93cGR4alBoUnhGSHMyZFk5UFpia3I4Z3M3T3F3V0liUDB1QVRlbkdWWlQ0SHNfYTdJZGpDRUtBNVBxc1B6cjVVQVc1UWVJbDBPSndMZjNMd3hyVEJHNi1pSG0zbm5jMXcxZUVDVkdpTVVkQ2NvT05B?oc=5",
@@ -10111,25 +9999,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d23edb885fb793c4": {
-   "title": "Where Does the PACT Price Prediction Go After a Sharp Surge? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUjBuWDhzczRYaE9JSWxzc3FOSmUwbUlpRnJaOVFMWkpaSC12LWxFYV9nekhkMURVMUZUUzNuak1oMVdQZ0hENXVEdlhHMVQ0VF84Q2o2S0MzZVJuWlBFanpmeEVTZkNhUTdaY3hKcGdxbDVMVXZTa3pRQVhiT3lhRW9qYnBiZW5nZDR0Zw?oc=5",
-   "summary": "Where Does the PACT Price Prediction Go After a Sharp Surge? CoinGabbar",
-   "published": 1796027760,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "d23edb885fb793c4",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -47272,7 +47141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "371839dae06a0680": {
    "title": "Comicbook HQ launches Doctor Doom gacha machine on Solana - Cryptonews.net",
@@ -50282,7 +50151,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -50832,7 +50701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3655181938d9ef83": {
    "title": "SOL: a +6.25% Week Contrasts With a -21.66% Month in CMC Data - CoinMarketCap",
@@ -52000,7 +51869,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7677c5f0e38ac7fe": {
    "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
@@ -58364,7 +58233,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e018c32451c01a75": {
    "title": "Litecoin Foundation Warns of Security Flaw in Electrum-LTC Wallet - TradingView",
@@ -62412,7 +62281,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "57fd5581cd90d3dc": {
    "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
@@ -63252,6 +63121,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b90a01e7c8f3d76a": {
+   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
+   "published": 1796200329,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "b90a01e7c8f3d76a",
+   "score": -0.691,
+   "words": [
+    "losses",
+    "outflow",
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2c2ab2c4f1e0926b": {
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "summary": "",
+   "published": 1796200800,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796200860,
+   "id": "2c2ab2c4f1e0926b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98582ab3a51a7066": {
+   "title": "Purchase bitcoin in 2026: Fast, cheap, or convenient - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1JvVnNvdEFIeWxscm81aE9YUjZPMGdUMlNQVEtyOHZKM1NmNWZxeXdIV1lyUGtCZVFJSVZzS01qWUE2c0hFaUZWdFExT0xBVk5DXy1qRHhpaGFrN1RmdVpCSENrWUtUVHZwQXN4cHlya2FNOGFpNTNfOWZhcHdSZGhyTnM4WkE?oc=5",
+   "summary": "Purchase bitcoin in 2026: Fast, cheap, or convenient The Jerusalem Post",
+   "published": 1796200232,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "98582ab3a51a7066",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a9f16b01ab532a0": {
+   "title": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzZENTVnV4dHpnSXh1VWx3TUx3eHJWRzJoVEtzb3lyNnhEZzNoVVR2RE1SZmI0anBKamh0Vk1Sd0FqaDMzS3ZGUDlOTFZsNnhpT1dNZWVCTQ?oc=5",
+   "summary": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool Cryptonews.net",
+   "published": 1796148224,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "3a9f16b01ab532a0",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "532aa18432369ac9": {
+   "title": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03ekw5NS0xZDZlZXA3NG5yOTg4VTdFUTBEQTRrNDNRS1dZUE43M2VGMUVWMi1Sc2FoSXhRZlJNOXEyVy1iM185bDB5VlFueXQ1NTh5eW01MFMyZw?oc=5",
+   "summary": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments Cryptonews.net",
+   "published": 1796132895,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "532aa18432369ac9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cb9b43736af38cdf": {
+   "title": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWVFOUhxcXd0VlZtNHM0aVlYUjBydXBKelg0MG5hYW5mbGs0bENTSGQtcjFuXzFfYXdUV3I0UWJ2b2Y5Q1NBNndaeC1pTU5UZU9rVGtJcGxiSnZPbFRjbXhITWUyVkh4TW5GYk1rR29vQjMzeFVIM0FMMm81ZHIxR1ZyclRlelpfY2FyMkE0cFZPa3BR0gGUAUFVX3lxTE9BZUU5SHFxd3RWVm00czRpWVhSMHJ1cEp6WDQwbmFhbmZsazRsQ1NIZC1yMW5fMV9hd1RXcjRRYnZvZjlDU0E2d1p4LWlNTlRlT2tUa0lwbGJKdk9sVGNteEhNZTJWSHhNbkZiTWtHb29CMzN4VUgzQUwybzVkcjFHVnJyVGV6Wl9jYXIyQTRwVk9rcFE?oc=5",
+   "summary": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments Coinpedia",
+   "published": 1796114653,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "cb9b43736af38cdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1810f9e74e37044a": {
+   "title": "Remittix Launch 2026: Live AMA Set After RTX Date Slips Twice - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2dhRG1rSGphNVFFV25DVV95aUJfcE9pU01DQWJTbGQwQkNvaHlVc05zS2VuVW1XLVlHNlVoUUpiRXpuSy1heEYwYWNIektOaUlkbXFuVTRoT1hYYjRqSFR4cmZtLXlTejV6aC1HWEp5cWdjTEstYXBFMUhBTXp6aFA5UWIteUw0UjUtNExraE0?oc=5",
+   "summary": "Remittix Launch 2026: Live AMA Set After RTX Date Slips Twice CoinGabbar",
+   "published": 1796199780,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "1810f9e74e37044a",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f23edfde85854eb8": {
+   "title": "Pi Network’s PI Hits New All-Time Low as Bitcoin Tests $60,000 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ZlJMaHNKaXVVZnFfSWFuVkhCSUF3SG10OWxoM2w1SlNxTFdQNnluOHY5bEJPRE5kQVJsZl9fbEdUeVVTR3VXWEw4NmtpU1dtVWxRMnM1eklyQQ?oc=5",
+   "summary": "Pi Network’s PI Hits New All-Time Low as Bitcoin Tests $60,000 www.tokenpost.com",
+   "published": 1796199210,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "f23edfde85854eb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9734d4be62e5f353": {
+   "title": "Sui Price Prediction: $0.67 tests support as Binance spot volume thins and derivatives lean slightly long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmdXR29jck4zVkNVU3lhRGg0NzFLaDdnVVcwczVwNi00c2VvRmNMMHZSMnBFTFV1MGxkV1VSN1BtNDFTTmMzWXRfZkFoN2ExSmFMMEZtQ05BazFzMEg2VFZYWVZRNjNFNE5nYnhqaFVFZDZEOW9uQ2JmWnlYOVpLMXBCTkktQ1Rma3RLc051c3dnbmV4VGdB?oc=5",
+   "summary": "Sui Price Prediction: $0.67 tests support as Binance spot volume thins and derivatives lean slightly long Blockchain News",
+   "published": 1796195820,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796200860,
+   "id": "9734d4be62e5f353",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee0e259e35ef559a": {
+   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRm5jVmJybTQwQUdCZlVwNmR1Qk9EMXlZTTR1ZUkzTkVmSldVYXhZTmJzUU91VGpNai13U0tfbzF1bTc4cHRtcC1WUWo4V1lUNk12ZmFYaWhGdW1hYml5X21Sa1dnZnRfX2RLb1V5Tm1FNEh3ZFVuSXRTaw?oc=5",
+   "summary": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? AOL.com",
+   "published": 1796197800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796200860,
+   "id": "ee0e259e35ef559a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
