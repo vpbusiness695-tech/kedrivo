@@ -68,8 +68,10 @@
    "direction": "long",
    "since": 1796188258,
    "until": 1796195458,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -122,21 +124,25 @@
    "direction": "short",
    "since": 1796187685,
    "until": 1796194885,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
    "since": 1796188258,
    "until": 1796195458,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      15
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
