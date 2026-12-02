@@ -1,24 +1,5 @@
 {
  "articles": {
-  "8f7497cdef2c9571": {
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-   "summary": "",
-   "published": 1796044294,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "8f7497cdef2c9571",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4751a0046c300a1a": {
    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
    "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,25 +122,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b50625df28db8b2a": {
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnJhMzQ4ODQyOFlRWmJnZnA2ajBQXzVGcG1KNUlKbGVwOXpZLW5GWE01RlRDeE5oZGNrb1Z4UEQ2LWhlWGFjMUUzNFV2UkptTzR4Y1RRMHFxQjNYa1pZTlFyb2RfSF9pNGpDUjNVWGlpY1VXdFNSV0NwYnkyMlgtYjVHVnBNVHJpZXRzUDFDZllDT2xxcGdOQ0NjWDVPX3RIUC1MUnBud1lkS25lNGxILUo4OURmVnlkTS1MV19PZw?oc=5",
-   "summary": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC CoinDesk",
-   "published": 1796044294,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "b50625df28db8b2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4ec8ffe9b0aefa73": {
    "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEItUi14cmZwUmNpaFF2TnZvaXRvVnhuOXBfdzRwTEVzNnppaklyUDhXaUNKVVVTazc0M1MxR00ycUk2Q3BnTXlCS19QYUlqem5tNERqSVBxZnQzWWV6bG1NYUV2UFhValNVOENlMFZ0cXRZRzU1b2MtQVJNaUN5c3B4UndZUlJhc0hKVEthU1VMS29wajNJVTl5SW1BTHVLc0k2bzdCZVo?oc=5",
@@ -174,25 +136,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6ca64c4e0e0ab30": {
-   "title": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelF0eXhoNkNRX2hKdUltMFV1aXJvamVONUg5VFlJWGJ6dkFSd2NSZS1uX3ZVZElVdlJaM3hGYmRaX19uRm1nMkFUaW16RE9uTjgzd256UHFabTRJelZ4SnRsU2w4LTVUTkFOVXJ4bW51b09hYkVodGNRME5hSGtGTE1ITjR3R0RoUklDREotOUU5RWNNMWxwcEV0VGpYZ21UWTJQTmVnY0NWd9IBrwFBVV95cUxPVEZ6Y1puaUZkUUtjZUhjakI3dmVkQlBoUFdVdVNXTE9UNk1fMWlYc2lpTFNYTjltZGs2VWZ4TU45YXdLY0pVYmdXZE43eHRMa082ZmJ2SmRwV2xORGcyX0lGUGFfaEdHRjlCNE56VW00WmcwdFhKYTZfdUU2akR3djhsWkN0VHU1RnVMbnNXRlowNXh6OUhEZDhrVXFSMnRONHIyY1dJRFJWc2lXa093?oc=5",
-   "summary": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC Coinpedia",
-   "published": 1796044444,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "f6ca64c4e0e0ab30",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -236,25 +179,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b01eedc87a746e82": {
-   "title": "Current price of Ethereum for Nov. 30, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
-   "summary": "Current price of Ethereum for Nov. 30, 2026 Fortune",
-   "published": 1796044500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "b01eedc87a746e82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "48103f1a8295f002": {
    "title": "Vitalik Buterin Urges Ethereum Developers to Give Glamsterdam More Time - CCN.com",
@@ -329,23 +253,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c12290ca07a3690": {
-   "title": "Nvidia Has Plunged 37% From its Peak. Here's What Warren Buffett's Investing History Suggests You Should Do. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa0pSU2xQaEZGWTFBbjR5bDlzMnFHdS1fdXhidU8tR3dxQ2VTaFp6eUQ4LVFWLWMwbllHR29oU0lYNmpybUhlSjl3b2tQVm13RER1VDREYlJkc2lJRXVON095M0xHTHBpSlJNZFBTRkMwUElnV1hKcHNEN1RvM2VvNmlqNk40SmZlY2NsQU5RMlJwbU1OckpReGc2VW5NaEZHYk85bzJ5VVRRUVA5QTF6LXpKYmkwTC1iTmpydDZjc3lJZlZacjNnUlBSbGhIaGM3MktCUVpuaHJpTmRLRmE0bzVn?oc=5",
-   "summary": "Nvidia Has Plunged 37% From its Peak. Here's What Warren Buffett's Investing History Suggests You Should Do. The Motley Fool",
-   "published": 1796044502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796046233,
-   "id": "3c12290ca07a3690",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3561,25 +3468,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f1e00c9dc7dacb1": {
-   "title": "ZetaChain migration: Coinbase halt and snapshot in December - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2dCRllBaGZkaVdfR2Y0cnBxZXE4ZUFKNFlUemhoaWZhbjZ1X2FDOTVfS0NTekoxOW94SmxvSHM2MGpqNTREVUlXZk9EanZERXp6S0J0RWQwdmdfNVVIa0RsOERDbXFDOUxCbVlnOWR2eVQ3N0lka3VqakhNSzhfNG1Ua3pSMWNa?oc=5",
-   "summary": "ZetaChain migration: Coinbase halt and snapshot in December CryptoTicker.io",
-   "published": 1796044836,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "8f1e00c9dc7dacb1",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -9438,27 +9326,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1014c04ffb9861fc": {
-   "title": "Strategy Speeds Up Bitcoin Buying, This Time Using Cash on Hand - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk16RXRWb3BiS0FtdnBJemZud3g2Y2NrNDYxeGpOQUhXN0pKSHRVV3Y4RVhwUkhUdE56NlhLX3lxZTc5MXdXUFljNHg3dnp6OWN1aFlmeTNlekRkcER0WVVYa3B6UzkwVFNscTBNVVRkVjl2VzJkMktNb2xBNkVUenQ5ODRhV1RCY0pFdXJCTUdZUkduSWt6Wm9INzdDZEhvS2Jv?oc=5",
-   "summary": "Strategy Speeds Up Bitcoin Buying, This Time Using Cash on Hand Koin Bülteni",
-   "published": 1796044533,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796068260,
-   "id": "1014c04ffb9861fc",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -35770,7 +35637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7c0a9991caf7b5f0": {
    "title": "Cerebras Shares Jump 27.5% After NVIDIA Partnership",
@@ -44834,7 +44701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c812f3a839b08592": {
    "title": "A $13.3 Billion Red Flag for Nvidia Stock - Barchart.com",
@@ -52750,7 +52617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1edcac7997c0dfa5": {
    "title": "Can Bitcoin price reclaim $60k as institutional demand weakens? - Crypto News",
@@ -55917,7 +55784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "02002d8032940849": {
    "title": "Resistance near $0.151 caps Cardano recovery attempt: weekly forecast - Traders Union",
@@ -57680,7 +57547,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "39c561be3625addd": {
    "title": "Dogecoin rally runs into overbought conditions: weekly analysis - Traders Union",
@@ -58339,7 +58206,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fc3d17aeb7977e88": {
    "title": "TRUSTCAT to BUSD Price today: Live rate TrustCat in Binance USD (Rank: #9813) - Holder.io",
@@ -60094,7 +59961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "74b66e241f38c7db": {
    "title": "Convert 1 POSM to BTC ‒ Real-Time Possum Conversion (Rank: #9635) - Holder.io",
@@ -60113,7 +59980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "249e04a2b3b135c8": {
    "title": "Why Russia Won't Add Crypto to Its Gold and Forex Reserves - CoinGabbar",
@@ -61290,7 +61157,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a62e110b40db9d4e": {
    "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
@@ -61626,7 +61493,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "63484a283e03ba55": {
    "title": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Kansas City Star",
@@ -61948,7 +61815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "287995124b81e1a4": {
    "title": "Coinbase’s planned 15-minute Bitcoin bets could settle differently from Kalshi’s - CryptoSlate",
@@ -62043,7 +61910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5770e53b991f0766": {
    "title": "Ethereum BTC (ETH-BTC) interactive price chart - Yahoo Finance UK",
@@ -62269,6 +62136,360 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf66396e2278a725": {
+   "title": "Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year",
+   "link": "https://bitcoinmagazine.com/news/sbi-vc-trade-bitcoin-backed-yen-loans",
+   "summary": "Bitcoin Magazine Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year SBI VC Trade, the crypto exchange arm of Japan's SBI Holdings, registered as a money lender and plans to let customers borrow yen against their bitcoin, ether and XRP in 2027. This post Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year first appeared on Bitcoin Magazine and is written by Micah Zimmerma",
+   "published": 1796217600,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "bf66396e2278a725",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "029b7d5403a00cf2": {
+   "title": "Motional Sets Las Vegas Launch for Driverless Uber Rides",
+   "link": "https://thedefiant.io/frontier/technology/motional-sets-las-vegas-launch-for-driverless-uber-rides",
+   "summary": "Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox.",
+   "published": 1796217553,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "029b7d5403a00cf2",
+   "score": 0.245,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26bec264e6492347": {
+   "title": "Cognex Closes Roughly $500 Million Deal for RealSense",
+   "link": "https://thedefiant.io/frontier/technology/cognex-closes-roughly-500-million-deal-for-realsense",
+   "summary": "The Intel spinout brings depth cameras for robots to Cognex. The companies say they will keep operating separately through 2027.",
+   "published": 1796217420,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "26bec264e6492347",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ca2589ed7a2dc6d": {
+   "title": "‘He wants to play golf’: My husband and I agreed to retire to a condo by the ocean. Now he’s changed his mind",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "published": 1796217300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796217656,
+   "id": "3ca2589ed7a2dc6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8cd4c0abb0ad367": {
+   "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkxxYmU4ZWF4R0VPT3J0WkNzQnFwT0NRc01pTFpzMjZRWnA0RExoMjlpX0haeGU5em9iRkU2T2dfZm9jWkZxYUdwZFF1WW1ObWFWR1V2dU5aMk0zU2lvRWktNGlwaDhmNE5hMDBLS0c3M0ZDYWdkVzlKMW9fTF9WVm5JZkE0NHFIbjFRSDBEX2lld2NXODFCSW5MQ1NJOGxlazZHNjRUdDAwclpjSWZRYVdfWWtXdw?oc=5",
+   "summary": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update Moomoo",
+   "published": 1796217075,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "d8cd4c0abb0ad367",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8953e4e998993e1e": {
+   "title": "Metaplanet - Superplanet's Bitcoin Holdings W - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3NCQTVXcDk5eTFPWkNqa1Fib3F5SjdfcmVRd3oyTDJ4Zllyc1QwajlkbnNxbXFpaGFOZk1ld2NlMFVEaTFIVVp4eEV4akZyamVSQVdkak9sLVY3T0hZaVI0SldtWV9LVnc4OS1IWTNGS2czdXhOeXVYbjV6NHpsTWtIelhub0l1UzhmeTJCZGVaVDROWE5iUFEzYlhKR3JpOVNpZTJ3SWdndw?oc=5",
+   "summary": "Metaplanet - Superplanet's Bitcoin Holdings W Moomoo",
+   "published": 1796217451,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "8953e4e998993e1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b2f30d313ce10f7": {
+   "title": "How to swap XRP to Bitcoin without a centralized exchange - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVGR4V2U5V1h5SkM2cktGZUI3TjQ1LURJRGhWRkQzQmxWNkh2OWx1aEU0RlYweXBiZU1qU2U4SDZrQTVoY1NyTmprUXUzTXpBOHdHTlN6VkRFamVycU1zRGxOYU9IRUZ3X1JXMGVPTFAtekJQWUVzbnl1ZDN5NVZxSWo2VVE?oc=5",
+   "summary": "How to swap XRP to Bitcoin without a centralized exchange Crypto News",
+   "published": 1796217187,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "0b2f30d313ce10f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ce98b26c8cf81d1": {
+   "title": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt - Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXRCeUQwb3VhVVRvMGFBRVlQVmhYMldlNkFQblJpQUFYZEdwR2JyNmxuTVNsSWlmRDBKeWNpVHcyNUlhUnpEUGhDLU1TRGdvUmZVa3N6SVEzeE5NR2xrSXJGNFBnVnA5SlRNS0UxZVg4dDVjQXJsMzRhTDk2bTN3ZWZValdvSk03REluS084S09fZlp0dUwtaEZQejhaUUF2OWNoYXRJdlUxS1ptUE9Fc0g2MHhXdnZuQ2hYNUxB?oc=5",
+   "summary": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt Investing.com Canada",
+   "published": 1796217482,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "1ce98b26c8cf81d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4c5c5ed0f300976b": {
+   "title": "Moving BTC, ETH and USDC In and Out of A Trading Platform Safely - finchannel",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkpDRThEYzhYUDJTdk5nUkpWQk9ZWUtzLUpjNnpOdlF4ZTJUUENKVUdyWmRhbWJtS2lDdFlnUXFsWVo5cElHamdTb1JBM1g4THV2akl4Qy1jZHBEUzlCaThBUHBTOHl4a1pVUHN2WjF6YjF3TkxNM00xdFI5TENFY0hZWjhwN3MwcDJVbW1JV1Y0VEc1ZzVYTXQ3MWNSVzYwRm5INEVEbng4cU5naUI4?oc=5",
+   "summary": "Moving BTC, ETH and USDC In and Out of A Trading Platform Safely finchannel",
+   "published": 1796217342,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "4c5c5ed0f300976b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bf9c79dfa2a9283": {
+   "title": "Convert 1 POSM to BCH ‒ Real-Time Possum Conversion (Rank: #9642) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14TEpqRTl2MDlCamphS21mdm1JbnRMV1JpTEJyWllLMzBYVm1CblNBQVBQQXV1N2FUR3didEJpd1NiVHNoRFhFYTZWaF8wVHJ3Mjl0YWNBbw?oc=5",
+   "summary": "Convert 1 POSM to BCH ‒ Real-Time Possum Conversion (Rank: #9642) Holder.io",
+   "published": 1796144055,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "5bf9c79dfa2a9283",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "684fb2df4c1a1fba": {
+   "title": "Unocoin Resume Operations: December 4 Target Follows Security Breach - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVBjVE9haVA4Y3JSS2E4VlZ1UjhEc3pxMmdUX2lkMk5CeWhhT1dsNTZvOWEtX0ZsdFhMOFRrY3JRY0dEQ2xJaG5mMXJHYVJxbmRIU1JZdVZQZnR3eklqVklybFZZNEpYTGtZcXdrVHVRMmJza293NndlRnN4VmFuVDZMVmo1YU1kb2d4Zi0xbnhJV1k?oc=5",
+   "summary": "Unocoin Resume Operations: December 4 Target Follows Security Breach CoinGabbar",
+   "published": 1796216400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "684fb2df4c1a1fba",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b2d557820b17565": {
+   "title": "Midnight Crypto's Quantum Shield LOADING, $0.067 in Sight! - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HaHQ0LWliMWYxRmRobHlKME9ORlRzT1ZrUGQ2LXN2UHRjUWxyNHlIMFdLampnM2E3WTNR?oc=5",
+   "summary": "Midnight Crypto's Quantum Shield LOADING, $0.067 in Sight! Howl.Link",
+   "published": 1796209237,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "3b2d557820b17565",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "135e8ec8f9c5a431": {
+   "title": "LINK Trades at $8.90 as Chainlink Brings OpenZeppelin Workflows to Its CRE Platform - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDh3SG9tSGduTUFVbnVRY3lBeGRTX3J6Y3RwVTVkcW11OTdoR2phRGF6U1Z1Y2htRkFQUEgwMWVJaS0wa1lpeEpuaTM4QjBHdnkyS2dxZmtmRkxGWkh5R3lsT2tJSjZEeVMyOTBfeEoyOHhFMDhBVHh6SmNyMEdHazJ2SmtDOTBQS1RlN0ZGNGhFUWdsTDJYR2w0c0tOcVVsYzF2T2M1R0VFdDliX0tHeGlzS3NLclE?oc=5",
+   "summary": "LINK Trades at $8.90 as Chainlink Brings OpenZeppelin Workflows to Its CRE Platform CryptoDaily",
+   "published": 1796209200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "135e8ec8f9c5a431",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "923d18f50a6c3640": {
+   "title": "USD1’s 94-Cents Drop Overshadows WLFI’s Black Friday Sell-off - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNnRTTVBOaEFiOTYtX0x0T2k0dkd0SEJfZXA5VjI5Smx1U1FCblBjQkpzT0FxcmxMZ1dMSXJ3NTI2RDJObkhsb0hWYVR3S3hEZmJRVFUzRkFJalNoVFNDcDZmMDl1TXd6aUQ1WDdhLXFVZ1VTWUp2aFpidUZnb25xME9yMi1PbXRVQnc?oc=5",
+   "summary": "USD1’s 94-Cents Drop Overshadows WLFI’s Black Friday Sell-off DailyCoin",
+   "published": 1796216760,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796217656,
+   "id": "923d18f50a6c3640",
+   "score": -0.938,
+   "words": [
+    "drop",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc47f9ce96cfdb21": {
+   "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5NDI4S0pyMkVXQXdSOTlfQjF3d3p2dDRvNTN3WHpFV0hQTFNkcm9pNmhwbXRRbjI1QVlibHBNSkNqVEFyMVF5TV91c3BfNjhnbVRqV1RHRQ?oc=5",
+   "summary": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe Cryptonews.net",
+   "published": 1796133484,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796217656,
+   "id": "dc47f9ce96cfdb21",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6dc0062d8bd8a6b2": {
+   "title": "AMF Finds 12% of French Adults Own Crypto or Linked Investments - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Z0lGV1FrS2hleGhpbzVHbkJycTBTY2ZfWVdqNmItTi0zLWM2a19YQUx0TXNjcXZXY05icFI5U0xzeVNiRW9TY0YyWnNUeVRqaWJreU5ZR1hJaGM?oc=5",
+   "summary": "AMF Finds 12% of French Adults Own Crypto or Linked Investments www.tokenpost.com",
+   "published": 1796216002,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796217656,
+   "id": "6dc0062d8bd8a6b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f3fd4e76d43e1a2": {
+   "title": "Fed to raise interest rates this month and again early next year - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+   "summary": "Fed to raise interest rates this month and again early next year Reuters",
+   "published": 1796214856,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796217656,
+   "id": "1f3fd4e76d43e1a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bb5b6752f6e23480": {
+   "title": "3 High-Yield Dividend Stocks Built to Pay You Through Rising Interest Rates. - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3FwV0Jrd05kYXBzQTVESmdOV1ktbG90am5qdzNVWEdhZ3c5bmVzSXZuSVRCbEIyUmhOOUM4ZWJFU1QyZWtscUszaEVuNVEyWDJIamJHMjRoUzJDMWNJWDFxMXNTdVRGMGZmbnR4a3ROamZoUWdaV2d1M3BYd19wQ1FaLUNGYzA5MGhKNmNKZ1VtVUxDZkp2WjlWdTZXMWNwTFpFX2JBWTZqSjJ1SWJTcXZzbW5SZ25VdTNN?oc=5",
+   "summary": "3 High-Yield Dividend Stocks Built to Pay You Through Rising Interest Rates. 24/7 Wall St.",
+   "published": 1796216880,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796217656,
+   "id": "bb5b6752f6e23480",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a0c4a70f871ddfd": {
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "summary": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop Forbes",
+   "published": 1796134560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796217656,
+   "id": "5a0c4a70f871ddfd",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
