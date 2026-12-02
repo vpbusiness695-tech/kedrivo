@@ -39,27 +39,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b45bf427a8f0c64": {
-   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-   "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-   "summary": "",
-   "published": 1796015606,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "8b45bf427a8f0c64",
-   "score": 0.462,
-   "words": [
-    "wins"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d8bcc584bfbd6ce": {
    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3461,25 +3440,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8d28461926fe7cd8": {
-   "title": "GBP/USD Price Forecast: Softens below 1.3100, bearish tone prevails under 100-day SMA - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3BfN1gzVGt2bWVES2ItZkx4c1EyaGJzSERVSEdjMzVDamgyNzdzQVliOXdDc1lRQy1LdXVvUkNudzdvZFlvNGlTNm0tQ1ZteWlESjBfamItS0c5MVhXLVJKX0FPUHpDSjFoNXZacTNlV19CYlQ2RzV4cjVLMWkyc0NzUnAyU055ZGhwbHBXVURsVVhOREpLdldXdEVfMDU1NkdyRFBJUmNpcW5qaWJsOW1jMDN5Y3JNUXRrR3BZS1pmWXM?oc=5",
-   "summary": "GBP/USD Price Forecast: Softens below 1.3100, bearish tone prevails under 100-day SMA FXStreet",
-   "published": 1796015993,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "8d28461926fe7cd8",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8c49c3837c9aaf11": {
    "title": "$3,700 area: Gold falters as Fed hike bets and geopolitical risks bolster USD - www.tmgm.com",
@@ -10965,25 +10925,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6b0c96dc9f877548": {
-   "title": "Ripple news: You could soon earn interest directly on XRP Ledger - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1pPSG9NRjJMcS1wTkVxQXhNMWtScmNmMTNKWVJDNXBNTm1IREkzWkRERUJMTmpDajJfblJ4bUtNQlBxMjlXQVRJS1huN01KRGY3dVhXRzBJek5hYU5VcFdfMjVIOEN5R09nMVFnbnRGT3pOSXFqSXMza2ptR3NFNkM2ZWRpMmJZN2dIWDVRdm1ETXNQeEp3S1hBNERaR0pRSlFjdVhRbHRXNGlFaGNXNm1ERWcxQ1NzanZPVDljMU4?oc=5",
-   "summary": "Ripple news: You could soon earn interest directly on XRP Ledger CoinDesk",
-   "published": 1796015606,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "6b0c96dc9f877548",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "264706282672514a": {
    "title": "XRP Escrow Unlock: Ripple’s Final 1 Billion of 2026 - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTRsRjlBeU1PUmFYQmdXSVhnd09DUU1rYndxbkhpdWozSjd3QV82ZE53ZlBFMjZCR3k5SXBsWG5XQWtZYWdmNzF1S2ZyTGZvQTRDMHJncHlZQkZGczVyY1JpdTFwYVZ0cTFZNkVRTFVob3BvWURpUjZ4am0zZDdwQ3JPSDRQb3pEYWU5VEFCTUoxaWtiVkJTYjlUeDFreTNFY0stQWFqNE0?oc=5",
@@ -11315,25 +11256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "04d2aba4d79eda94": {
-   "title": "Ripple’s native lending system set to go live on the XRP Ledger December 11 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XY2Rqd01HU3ktbDNreE8xOVRuSkliVXN1VmFmOFk3eEl5d2M5REhROWdLbXZzTGdxNHZHQnlJZmxxMFB1YUo5UUVXQUdVY3RMTmFMNHBnRXFpV2twQVZHbzBkU21oMEpuVlFZNE9lUDZBLUE?oc=5",
-   "summary": "Ripple’s native lending system set to go live on the XRP Ledger December 11 Crypto Briefing",
-   "published": 1796015842,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "04d2aba4d79eda94",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7ecd12b709214a7e": {
    "title": "Ripple's XRPL Lending System Clears Vote, Set for Dec. 11 - CoinMarketCap",
@@ -12552,25 +12474,6 @@
    "score": 0.358,
    "words": [
     "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b66f5cc727e8ad42": {
-   "title": "FIGHT Price Prediction: Can Spot Demand Keep the Rally Alive? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUndnbVpCVTlWQ1BldjViSEJvNElRcngzNHpMUll4ZnBxUWVrWkdNZXBYRmFUeU5RV3NFNUdtZjVIY2MySVliXzM5b3V6eFA5MGhZY09QUklpVVBybTR6MGplanpRUHpHYjdyeGI4M3ozTEUySjl4SXV0MHdzZEdtSlczcloySE9DNzBDUQ?oc=5",
-   "summary": "FIGHT Price Prediction: Can Spot Demand Keep the Rally Alive? CoinGabbar",
-   "published": 1796015460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "b66f5cc727e8ad42",
-   "score": 0.782,
-   "words": [
-    "rally"
    ],
    "coins": [],
    "macro": false,
@@ -30495,7 +30398,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4e97533856909520": {
    "title": "USD1 Pool Withdrawals Stall: How Trump-Backed Firm Reduced Its Debt - Koin Bülteni",
@@ -31917,7 +31820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3515ddd74168d77b": {
    "title": "Hoskinson: $10B Project On Midnight Will Equally Impact Cardano (ADA). Here’s why - Times Tabloid",
@@ -35772,7 +35675,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -38673,7 +38576,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -39436,7 +39339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b72d50ad07b061a8": {
    "title": "BNB price today, BNB to USD live price, marketcap and chart - CoinMarketCap",
@@ -58655,7 +58558,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -59404,7 +59307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4dce05a9a74a32f7": {
    "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
@@ -60620,7 +60523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8b7f5ef0df2c940e": {
    "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - Cryptonews.net",
@@ -60807,7 +60710,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4a0220ab4a1990fc": {
    "title": "Concrete price today, CT to USD live price, marketcap and chart - CoinMarketCap",
@@ -61401,7 +61304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -61668,7 +61571,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "e018c32451c01a75": {
    "title": "Litecoin Foundation Warns of Security Flaw in Electrum-LTC Wallet - TradingView",
@@ -61805,7 +61708,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "590a56968cbc076c": {
    "title": "Binance Coin Price Today: BNB to IDR = Rp10.44M - Pluang",
@@ -61843,7 +61746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4acc6ab544508a8d": {
    "title": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? - CoinGabbar",
@@ -62034,7 +61937,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9c632bff34c6c41f": {
    "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - TradingView",
@@ -62626,7 +62529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0974d8222818b232": {
    "title": "Ripple, XRPL Validators Delay Lending Protocol Launch After Final Verification Finds Issues - bloomingbit",
@@ -62766,6 +62669,208 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8aaf4f45b27360fa": {
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+   "summary": "",
+   "published": 1796188617,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "8aaf4f45b27360fa",
+   "score": -0.397,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d08e81546cbda9f6": {
+   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+   "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
+   "published": 1796188260,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "d08e81546cbda9f6",
+   "score": 0.149,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "708377ed10c8d756": {
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnEtOUQ1Uk01WFY4bWxxYUlEVkp2d2FOOFhnNURpQndKbF9RWWVsVnZ6SkdIQXY5WHVqLUhUQUVOekhJUkZMTWdMU1VJYXhCYXRLajFsMTNzMThMdnN5bWhlWVlVeFRDWFZXN2gtRFB5UWozR2pWa2h5X3QwcVVKdmlRWUVrNzJTb0E5eGNxbGotUGdfTkhDXzlmX0NTV2Q5SG9Zb2ViX284QmJhWFd0UWJpbFhKQ2RsU0pMbg?oc=5",
+   "summary": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish CoinDesk",
+   "published": 1796188617,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "708377ed10c8d756",
+   "score": -0.558,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "53b9d311a08163c3": {
+   "title": "Binance Uses Bitcoin 'Dust' to Serve $6.5B Freeze Order on 23,500 Wallets - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5heUtoUjJkdk01NkdSd2NTdkpqemdnT19mYTQwMHZOXy1Pb1FJemNiZjBSWV8xTXVtS2hfU1J2RXFaMjViQ3NqM2FJM3djdFoxS1h4bmNCTnlEOTZSTDNlTkw4RE9YN0NXNWtINXBCZ3pfSFlZbWc?oc=5",
+   "summary": "Binance Uses Bitcoin 'Dust' to Serve $6.5B Freeze Order on 23,500 Wallets finance.biggo.com",
+   "published": 1796187900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "53b9d311a08163c3",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b370a015e8596ec8": {
+   "title": "ETH price range on Dec 2, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEctZjlwOENxSTBZUEthQ2tMSkhsbXRiZzNuQmVKOHN3b1ZuZnMzWWlDUjZXa2RMVTZjcWlPTGgySnlHMTRxUkg2ZWtLRFdzVVM2UGl2Nno3M2QtRFdoV3ZEaTRVMjI2U2VqbnJFRzhzMnhjT25EZnFmY3p4eUZIRTQzOXh3SGN2eHJ6MHh3LVRMRzltWERuNFVyYTJCeDNGcjB3eGFuS3hUN1BZYWR0VFVUV0Q?oc=5",
+   "summary": "ETH price range on Dec 2, 2026 at 1am EST Crypto Prediction Market Robinhood",
+   "published": 1796188309,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "b370a015e8596ec8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b5b050071f3d3785": {
+   "title": "Evernorth’s XRPN share does not hold a fixed amount of XRP - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLc0ZtTW1KQTBCZUotOWV4VEljYXpzV0Y1bWozWXpzbm9nZ1hraXRlckRSaWV3MWZjdmhZNS1lTnpiLWc3WXpyeWJIRnR2RFA1VzNSZWpNZC0?oc=5",
+   "summary": "Evernorth’s XRPN share does not hold a fixed amount of XRP Cryptonews.net",
+   "published": 1796188380,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "b5b050071f3d3785",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d46d571d66646305": {
+   "title": "Monad Private Settlement Goes Live on Testnet for Institutions - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUdmSzd3bGhMR2wyaUQweFRvYjJMelZPTG1SMHNfS05wM0lPcWpzUktQeTB1c3BhcU45MkNhZFZwLVpIMmxPRmU4QTl2MHJrX0VsMWpZdFhzZ0stS1Q1WWxjeHpYWlRxdkRaS2FmUEFhZUtLTzhjSUc0TWl5TnJYNlZJTDlNZXUxd0Vj?oc=5",
+   "summary": "Monad Private Settlement Goes Live on Testnet for Institutions CoinGabbar",
+   "published": 1796188200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "d46d571d66646305",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0572b100be4af69c": {
+   "title": "Growth in the Adenosine Deaminase-Severe Combined - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0xhSlZyVkhlckdaTTdEZ3RNdThLb0hkblRRX2pCOTd4cnhxNXJ6eVV2dGw4LTRpX0wtZ21aNW1yUk5IWWpLNEZpZjBTZTF6OWxTWkdaR1pPSVdzNmFhNzFGdWVOSk1uWlQ5V3czck04NzJidXEzLXlTZkRSay1qS25xdzhmb3g3aElPVnFB?oc=5",
+   "summary": "Growth in the Adenosine Deaminase-Severe Combined openPR.com",
+   "published": 1796112549,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796188861,
+   "id": "0572b100be4af69c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02dd24d17d3e8127": {
+   "title": "$24M Crypto Ponzi With Fake Reserve Claims: Owner Gets 12 Years in Prison - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkdvTk1HSXNwaWFST2FHejFid0wtQ0M4aC0wYlZ6RDN1MXpLUGR1YWFzWHVsYS1KdkhuVW9OeUlGTFp0aGMtSnNxTVgxOUY1a2FxcTRnZklTMFFfSFBiSGhCS2dUWFBxa3ZPWUtmQzNpRGxGRkxQSFpnSU05UzJVTkx1ZWdlQzdhOG1IRmk2TlVra0JSUVU3WHJCeVlwRWU2TTZSR01rcWhCSWF6eHhV?oc=5",
+   "summary": "$24M Crypto Ponzi With Fake Reserve Claims: Owner Gets 12 Years in Prison Bitcoin News",
+   "published": 1796177100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796188861,
+   "id": "02dd24d17d3e8127",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b35d1e8549f8b0d1": {
+   "title": "Bitcoin Rallies Near $80K Shelf After CPI — Could Fed Rate Hike Trigger New Lows? - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3hHX19HZGdDWDVIRS1GTm1fNXNsU2JXR2J5Nlh3U1ZYejFVaE9zR0F2Y3QydFlJbU03cTgyM29qdGxVZHQ5eEQwRUpoMlJjR2NOTlk0dXB6RG9BZFdaREI5WnU4ZVljdG9ncVJaVGtSSVNaMVYxSldKN0hhU0I1cUVLc2VpRGIzQzJCRWZMQ0VTRDlZLW1GeG10dXY1UHhLLTVQUg?oc=5",
+   "summary": "Bitcoin Rallies Near $80K Shelf After CPI — Could Fed Rate Hike Trigger New Lows? CoinMarketCap",
+   "published": 1796150199,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796188861,
+   "id": "b35d1e8549f8b0d1",
+   "score": -0.149,
+   "words": [
+    "rallies",
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
