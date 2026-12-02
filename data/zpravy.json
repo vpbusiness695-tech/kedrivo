@@ -524,25 +524,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bf1449e86bf03c12": {
-   "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
-   "link": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
-   "summary": "The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information.",
-   "published": 1796004673,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "bf1449e86bf03c12",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -4498,27 +4479,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0e7fa8a84c1b6a63": {
-   "title": "Latvijas Banka cools talk of a national Bitcoin reserve and 2027 tokenized bonds - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xOHpvOURGNHRJbk5jeDF3clFueXl4LW9lWmtzNFZxNjd3NlkwVGh3dHkwa2RMM1hkMDM1Qjd3VnVmWEhJUksyTVFvbWoxLTJ2U2poc1YzSXVMRlFFNkhUcWpuaHFiVTBpcFk1Q1EtQ3pqUzRRWndDenl5QQ?oc=5",
-   "summary": "Latvijas Banka cools talk of a national Bitcoin reserve and 2027 tokenized bonds Crypto Briefing",
-   "published": 1796005004,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "0e7fa8a84c1b6a63",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "553321054c3ebba9": {
    "title": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention - bloomingbit",
@@ -13641,25 +13601,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bd7eec730237e692": {
-   "title": "Strategy MSCI Removal Is Live Today: What Is Bitcoin Doing Right Now? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVZFY2ZkWWRYWDdXNGNGWTRYeDFJWkRNekNZN08tZTItYkxxSm5Ua0g5Y05jSVZESmpTTzA5ZUxTYXd0ektWUm9mRW12cHp5WVdQQ1ZhNE1hMEFENGMxU0RtalZJNnhSd09DNFFObFNnNDRVam1KWm1ralk4SkNSZzc3dWRhZlF0N29yaGYyb1FaZ1U3?oc=5",
-   "summary": "Strategy MSCI Removal Is Live Today: What Is Bitcoin Doing Right Now? CoinGabbar",
-   "published": 1796004900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "bd7eec730237e692",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "70c7c56d9be69d6f": {
    "title": "Edel Finance News: EDEL Theft Raises Security and Spot DEX Questions - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQell6VnpSUGNHcVc4TVBUcDlMV3ZhamFiQUZxQ01PZzB6Sy1GeG9GVVkzckxZZTRSbG8ydVBBd2tqWThYRjJHVTdSeEJuX2FDX2lVQ2xMUDdrMGM4bVdaZWxEN1hRVW9ZOGwteDRQajluREYxaU91Wmp1Wlg1d0dhQzk4Zw?oc=5",
@@ -19405,23 +19346,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2051bb8f73f2bc0a": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796004900,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796064053,
-   "id": "2051bb8f73f2bc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "0a89f5b8ec983713": {
    "title": "Dogecoin ETFs Face Record Monthly Net Outflow as Futures Open Interest Falls 30% - www.tokenpost.com",
@@ -33154,7 +33078,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c64a880e7df276d4": {
    "title": "A Fed Rate Hike Looms. Billionaire Bill Ackman Predicts a Bull Run Anyway - CEOWORLD magazine",
@@ -35468,7 +35392,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "34f93201c79c16fb": {
    "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum",
@@ -37768,7 +37692,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40094,7 +40018,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -48625,7 +48549,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bff6d52b03605661": {
    "title": "Stellar Eyes $1 as XRP Catalyst Puts Long-Term Support to the Test at $0.12 - CryptoRank",
@@ -51300,7 +51224,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -57907,7 +57831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c23fdd7803aa0de1": {
    "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
@@ -61034,7 +60958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61450,7 +61374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d8ebc96930f851a": {
    "title": "XRP price at Dec 1, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -61486,7 +61410,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "aa980053e713c445": {
    "title": "BNB Chain Executive Nina Rong Exits as Network Prepares New Layer-1 - The Crypto Times",
@@ -61556,6 +61480,190 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3b7b8aa38e243b4": {
+   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly",
+   "link": "https://cryptoslate.com/binances-staked-solana-token-can-cost-investors-74-days-of-rewards-to-exit-instantly/",
+   "summary": "At a 1,000 SOL trade size, December 1 Jupiter quotes showed a discount worth about 27 days of recent rewards for BNSOL and five for JitoSOL. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796177426,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "e3b7b8aa38e243b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ea340be8c9dc6d5d": {
+   "title": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2F6TXVERTJVSTVFbTlodXpjdjlZT254M1Jhd3JieG5aZE1mSGc1VUgzaWpERjNxQWhscnJuWEtEYlBad2RfVFAwRTRDdndIcE8wMm1kWnZBb1JhaktOeWhFWFcxWWpKVU9nM3FCbmxKYjN3dWZDM0JxYWdPY1NVVFBxVC1yOFFraTBrVEowVTRqT1RFZmw1ZER3b3pOdw?oc=5",
+   "summary": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question Yahoo Finance",
+   "published": 1796167129,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "ea340be8c9dc6d5d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9924a75c3d0516b4": {
+   "title": "VanEck's Matthew Sigel says AI advances don't threaten Bitcoin security - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcmxuQU5fVEEwa2o3WkQtSVVuV0VQVFJ3T29Zel9vYkNlb013bFFBb3lwcEV4akwzLW1feEoxbzM0azFfdmpCLTAyNlRGQzZ1d1Z2Q1hTUlFsZXNqN0VoVkcxbFdITjItVG12QU10TDlxZlJRV2JGSmtLVEZLQ1ZFaVpLbEppNXJRZnc3UE1LSXpkV0tUaUlDdVpfM0lwNUFzcXJ0dnFUM21ySzFra2NfT0w4azhYeHlEeUVaYTJmd3k2d1pmN1haQmZFNzFjSHVOVnc?oc=5",
+   "summary": "VanEck's Matthew Sigel says AI advances don't threaten Bitcoin security TradingView",
+   "published": 1796177133,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "9924a75c3d0516b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "743b79d7c28eb633": {
+   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnZsMkdaTl9sR3czV2twYlJUNnU2emRDR0FGTGRQWG5FdzBWVmwwMHp2WVBqdWE5ZDItVGV5VlhUZHdXOFV0YzY2Ui1aN2dqdXA1UU4tWE1KVEZ4bWFQSHB1VUFGSFptd0FaRmJfVkgtNmpVakdWQ1RxUlJ2eGQwM0h3VG5jb1MyQ1JxdElCSlRGaUZRRldDNzV2cnhRbkRBLUJtcWdRdEVuRzlRMHc?oc=5",
+   "summary": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly CryptoSlate",
+   "published": 1796177688,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "743b79d7c28eb633",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a97bda876647100d": {
+   "title": "Solana (SOL) Price Prediction 2026, 2027-2030 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HSGduZmk0Vzhyc3cyYlAxVGVoZXIwUE4za0d5Sm1mMVpPV0FocDB3QTI4YXJVeFYzaXkwT1pvV0tEWW5TUEQ3Rm1Ya0ZhUWRLQ0h3RDZWUXB2c2wwZkZ4cVpoczZBMFh5VnRtOXhxdk5zMVpUYWc?oc=5",
+   "summary": "Solana (SOL) Price Prediction 2026, 2027-2030 Coinpedia",
+   "published": 1796150615,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "a97bda876647100d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b65a606bbcf50bb3": {
+   "title": "U.S. spot Solana ETFs saw $1.5275 million in ne... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb3REbzk5V01xV0tRYlZXZ3hNREtRZzU3Z002U3FWSkVpMnlUanNTMzFxTVJOaE5qT2NDZWRtbkFxQk5oRHZBT1B3SkxYQk51a25QM1BVdWNJS2t5dEJqQ19DX1RGaFZjRXFlcFZ4Rm1TajluTndiT09lMHRHWFZRcFpEZUFPMjA2RjB2TEs2WERjYzdVdWt2MQ?oc=5",
+   "summary": "U.S. spot Solana ETFs saw $1.5275 million in ne... Pluang",
+   "published": 1796177260,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "b65a606bbcf50bb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "30e6d6b74a4b88dc": {
+   "title": "DOGE Price Back Below $0.06: Should Dogecoin Be Dead? - Coindoo",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43V0NoaFFabV9ldXVRZEFGXzlZOTlIWDFNZDlhMDVhS0VjTm82YXUtNUdrUUtYblhpUHZLQkdfY0UtOWFpVXlQaG5ybzZhTUJ0UHRnT1p0YW1vS19EQzJSdDVJS0xXQi1NcDdTX2RHY2VBX3VsZzVTNWNuQQ?oc=5",
+   "summary": "DOGE Price Back Below $0.06: Should Dogecoin Be Dead? Coindoo",
+   "published": 1796177841,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "30e6d6b74a4b88dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3084c961ce9cd01b": {
+   "title": "WASTED Price, WASTED Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBsMlIzdjVXUTJQT0c4WVRtdjZ0cXFuZ2lRd1BpQnJfVDhGSXN6VGdQYmJnU19kLW9tNjRuMnplalY2QlFRV1BZZnk1TGFUSGFORUNEWnh5aWhGNi1IZlZSVHVFR2xEQU5IbHJjenBXUVpKUTlETlhCcXFNU0YzNWNBWUZBWHNJREZ6cWI5V043R1NpZk5OYy12WQ?oc=5",
+   "summary": "WASTED Price, WASTED Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796172936,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796178057,
+   "id": "3084c961ce9cd01b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "226951317c1daab9": {
+   "title": "David Sacks accuses Anthropic of using AI safety fears to push regulatory capture - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MdWxlLVl0NzFvZTR4cXZTY0JuZEUzZGh0YUdxOXo5cnI0RVp1SjA2ejZneUlBenhreWo0ZG5xbXBFTFYzanFLUTBuM2pwV19PRDVfRnNLcFNWYjRkaldMU2ctWHg3SUdJTkl0OTJwRjFoVUQ4azVMbU9zSQ?oc=5",
+   "summary": "David Sacks accuses Anthropic of using AI safety fears to push regulatory capture Crypto Briefing",
+   "published": 1796177131,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796178057,
+   "id": "226951317c1daab9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fe3f55136fa5143": {
+   "title": "J.P. Morgan Asset Management Calls Bond Market 'Almost Perfect' as 5% 10-Year Treasury Yield Buffers Further Rate Hikes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aZTNoVVVLbHNNZnlZODlUQW1fY2plVGJMN3RiODJJMVJrekFVWW81bW9zS0RjeUltVzFCSUNBUTU0b3FUWU9uZ2wtUHRjTm40SmNkWnd6bnRDRG85QlkxMDFIb3FRUEd3d1E4eERqYkpRWXNFaXc?oc=5",
+   "summary": "J.P. Morgan Asset Management Calls Bond Market 'Almost Perfect' as 5% 10-Year Treasury Yield Buffers Further Rate Hikes BigGo Finance",
+   "published": 1796177100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796178057,
+   "id": "9fe3f55136fa5143",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
