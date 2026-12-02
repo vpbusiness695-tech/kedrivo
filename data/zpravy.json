@@ -1,65 +1,5 @@
 {
  "articles": {
-  "6306dc317a806769": {
-   "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Zacks Investment Research",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNckF1bHo2OWhuTFplSEpjQUh4NnZnOW9SS29oTUo1Y3hqcUpoWEFnQ0R5Q1ZlTkNSZmljVlVCTlZxc2VsVVRWR0tsaHo1c0dFdVNqdHdoWk9IaWNvb0RTdHVsdFdKcUp2Zm9kdy1Eem1qcjMtSlI2ZnJfSWNtX2drV3pjVFdrZURvUi1aeHBVc1BTTlM5THJub2l2OFh1TFR0b2doOG9EeXlfdURn?oc=5",
-   "summary": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? Zacks Investment Research",
-   "published": 1796061645,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796061708,
-   "id": "6306dc317a806769",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32bf9498a3c8f6e3": {
-   "title": "Cardano Partners Release Free MiCA Whitepaper Editor - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UeThmbWxvSGw4ZGFVaERoc2JTeVV1cjJDUEFQbnNXRnFTR1VCOG05czhNZnV3Z1BKbUtMX2xCRGRieWREZ0lmWV9rbFFtZ2s3NDYxUzlUZ2RfWXV5bHNhX3V6aEV2ZllLZE9HYUtvMzhjQnJuWmxOdDEwSFZvYnM?oc=5",
-   "summary": "Cardano Partners Release Free MiCA Whitepaper Editor Wisevoter",
-   "published": 1796061551,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796061708,
-   "id": "32bf9498a3c8f6e3",
-   "score": 0.422,
-   "words": [
-    "partners"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d5a98323b82b4b9": {
-   "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets - The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcTV6NHJjUzRxVzAyVFUxOUtqSWZWSTRXNzk4ZDgtQUVTdnM5Nzd0OThaSU14OFZ1a0ltVU9UNTZxbm00blVIN3Z0TG9NMmtKYzQzREl4VnFQT0I4al9LUHhMeHc5d21QYXBVeG9FQ1lBY05iZG5tWURfWV9vTGk4OG1rUGlQU0FQWkZTaGx2Z0UyRVdUblYzaGNfeTRiU1ZTbGg2Y21USU1lOGI2V01PYVVBTdIBuAFBVV95cUxOVUZBLXBBTm5sZlhoazd3dFVEX0ZUZGQ0aThYclhYeWtoUEN0YU1zUmdEUmJRRi1Ycmx2UVdDOFBFX0xPazNHN2JaUThyQ1pwNnBtVmszX256cHYzbmF6SHpNLUhPX253bThBRUV6ZEZaTU03bFJUYlU0ZWVQTTNjUV9TQ0pxYi1EaFRUSUMtMlRQZGFvTldrdlpzcTFJNUtpdmhNZlRJWVZKZ1F2ckZDeUlhUk5LcWJW?oc=5",
-   "summary": "Gold heads for third monthly drop on higher dollar and rate-hike bets The Korea Times",
-   "published": 1796061240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796061708,
-   "id": "7d5a98323b82b4b9",
-   "score": -0.358,
-   "words": [
-    "drop",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "1532c4cb6069bf84": {
    "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
    "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
@@ -178,25 +118,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "637cc6efdf91121f": {
-   "title": "Cardano Foundation Unveils Free MiCA Tool to Simplify EU Crypto Compliance - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem9kY1NVZmp3aWpSSFlfLXVEV0xrNnZVSXNyTl9PTFhxUUFLWC1maG9RWG9TWUt6VnVaNHNDelI4U0xsNUVad2E0Ym95SEIwQ21iSHZ0aEdoYXBNQ2ZVMHJsZ3FzQjBIODlqUzRzek1OTUl6WjdaT2ViYkl0eEw3dGlXUHRYR09sT084ZzFsTjhTdUI1cEpyd1pCMVVhSFE?oc=5",
-   "summary": "Cardano Foundation Unveils Free MiCA Tool to Simplify EU Crypto Compliance Coin Edition",
-   "published": 1796061492,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796062265,
-   "id": "637cc6efdf91121f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1839f7963be07055": {
    "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMW9mdGFqdlVLSUxTcllJcFI3YzNhOEpaX2hHd2R1U1A5N0lVdE9qQWtiMktYa0I5UTJlaXJ0elVMRlRFWlZGU0lUMWRPWlVsNm1qT3lfRnd6bHJpTlI0Zl9NUHROSFo2ZXRycGNkN3pTdzl6RjBtWjJBcTV1NUh4cUhGS2h4dHFkVnpXMlhLQ0RxekIxN2w2Z0dLRlhYWDc4YjhvVDhFMmxXelo3RGRnU2hncHVVcjQ?oc=5",
@@ -249,62 +170,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "de6835260d398b63": {
-   "title": "DOGE ETFs Head for Record Monthly Outflow as Futures Bets Shrink 30% From Peak - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUlJza0t0X0ZVSXI5V0hIUFRkT21QVVFEcmY2bllVa0N0ZUJZZzRTNFA0MUFUdG5Sam1FZjlmS2NSWUNYclFvODVqRVAydDVCcFpjMXRiWWgzUjExNnUwSFpRMUpCdTAtZnpEVlU0UFhaV3RwdEJMZ2hoRkM5OTAwX3FYakRFQXUyYTZvcjJaeWpkUlo3UmVLTlA0cGFfWFRmWl9RYV9FSTRvUm9BTTVzdQ?oc=5",
-   "summary": "DOGE ETFs Head for Record Monthly Outflow as Futures Bets Shrink 30% From Peak CryptoDaily",
-   "published": 1796061600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796062862,
-   "id": "de6835260d398b63",
-   "score": -0.291,
-   "words": [
-    "outflow",
-    "record"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afbbb450281c1c3e": {
-   "title": "Why Broadcom Stock Popped Today - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pbnFFUGh3R2VSTkxQR1pHZERneVRNdFEzejIzZ2lDaDVBdkY1RHloanlKb1NVY1Z3T1k2dFZDUGtVLWk4dDY4aDUzSXlYVlNFUEhaZDFGRV85dU9EZUpIMW5uMHNZc3o4RnBDanhGRlp1aFlta0dPX0xCY3I0dGM?oc=5",
-   "summary": "Why Broadcom Stock Popped Today The Motley Fool",
-   "published": 1796061107,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796062862,
-   "id": "afbbb450281c1c3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7efcd727c4b89689": {
-   "title": "Why Nvidia's credibility problem could linger for another year - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0hkSWNESUg4QkJTVnBBZ2NjNGJ0elFjM2pDcDFNYXdaRnFCYVNlVXJfT1EzTE41UEpZQ1d2Tm9EckJtenlBcGtRNVNBTVotZkt1bjNncXJGMloxOVQ5NEdOTTUxX2U5YnN3Zi1FMFZyUF9TQ1VnOUdHOFFlTk14Zjd1czgwbGxjbGx1U2V6NUtQOU9jX2tSM21Fb01MbnNYVHdJOFF3WF9kU1pj?oc=5",
-   "summary": "Why Nvidia's credibility problem could linger for another year Yahoo Finance",
-   "published": 1796061160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796062862,
-   "id": "7efcd727c4b89689",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "38502b77cabbd657": {
    "title": "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market",
@@ -512,25 +377,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8c9e48eb1277d637": {
-   "title": "Binance's emergency fund is fresh out of bitcoin, but there is some good news - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzJfVlM4dVBsM3FwUllpcGFQVDdrM2tGdWFheGQ3OXNGQzNwUVMxU1M4U2VtUno4STFVLWQxRDZQZ1lHaDlXQWZIejNDNEFWd0tvMHRxX1paRGFGWEJIeXEtSlNpdTJHMWYxVE0wOG5wLUF4TDF1c1dCRHVJM3U2TExpVGpvY3dEazI5LXlMOXZjNHNUc092eUxvdHBiVjd4bEg4RjBWMzFoNFpibnpDV2dLNkFtakk2MGN5MjZ6SQ?oc=5",
-   "summary": "Binance's emergency fund is fresh out of bitcoin, but there is some good news Yahoo Finance",
-   "published": 1796061600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796064053,
-   "id": "8c9e48eb1277d637",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7ee872529a8ab301": {
    "title": "Ripple’s RLUSD climbs the stablecoin ranks with $2.807 billion in supply - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xYjRpN3hNNlVNeVdFWExsQTBON1pEMnVpS0Y2a1JnYTZ1OW5ZQUZxQXBYVGhQVEtjcmNOdmVXYVRUczg0Yl9DWXNzclA1a3hyenZqZTB6Z25MNUhuVTBGdllpYW52RTM4b3JZaEFhLWZXeml1?oc=5",
@@ -611,23 +457,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "60cba47634b60307": {
-   "title": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2VINGptNTFXQ3MxWlNMYTBwUmE2U3d1S3F5VjFfWkZCUDVFSUNzMmdqd3g5Q3Ezc3l3RTdaQU1obkF5ZjZjWE9Zd3N6dHEtWURnajM1TkZ4dVFRaXZOalgxeFZpU3BEdklaVENYUGg2QzJZcHNCUnZPajV4MlU1WnZyQzNGZ09LVGVFc01EZThpS0JmeFg1SUVB?oc=5",
-   "summary": "Jensen Huang Returns to Nvidia. Here’s 1 Stock Bound to Benefit (Hint: It’s Not Nvidia). Yahoo Finance",
-   "published": 1796061121,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796064053,
-   "id": "60cba47634b60307",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ebac7384c8c01f70": {
    "title": "The Real Nvidia GTC Is Happening on Capitol Hill This Week - Barron's",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0FxaFBydW9jSF9GWVh5ZTYySWYtZXVJRkRXZ2trX2luWkxDa3Exa0owWmFZcTdjSnRVbDY5aTRiTWZYVEFMWk5oZGI3TkVPQnhtbDUtMVpOWVNlWXFKZ1dqS3BOU19LZkRidHhzWUxMeWQyVjhPbUhCZ1hCNUhKbGhQNA?oc=5",
@@ -673,25 +502,6 @@
    "id": "428fff72481dafe4",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "197b982b11386a3a": {
-   "title": "2 AI Stocks Down More Than 25% to Buy Instead of Rushing Into Nvidia - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnphT2RUN0RqQUNVZnAyeTRHWTRGVTR0VTJqaUJJUHRqNlAwR2RrWnBDQ2lLUElSb0ZrVGh0YWVXSFZLNmY4eEp1eHZvTnZEcFJZbXdFQzdBaGxvVlEzT19ZSUxUbVF3M2hVS2V3cWo5UU5MSEZJTHRlZFlCeGxiNkxwVjRXemxjNWtfWjdhNm5MUHRseGRCTDZWSXZZNk5wSzhiandocFduLUswTlJR?oc=5",
-   "summary": "2 AI Stocks Down More Than 25% to Buy Instead of Rushing Into Nvidia The Motley Fool",
-   "published": 1796061606,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796064053,
-   "id": "197b982b11386a3a",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1659,25 +1469,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34362882232728b3": {
-   "title": "Cardano's fork now has a Q1 2027 target. ADA is LOADING! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xOEw2ZjFYWG1hTlJ6ZW5yOEpoSGlZT25JWkFjbm41NmwwVjVRcy1KcmdVMmJGU0tIdktR?oc=5",
-   "summary": "Cardano's fork now has a Q1 2027 target. ADA is LOADING! | Cardano Feed Howl.Link",
-   "published": 1796061632,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796067561,
-   "id": "34362882232728b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -3416,25 +3207,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6dd725a49409a10": {
-   "title": "104.60: US Dollar climbs further as markets factor in more Fed tightening - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHpSTW9zRmZ5eWtFWnZQNEFDSWZJSy1JUW5zMGFuaU9jajR0bVdjaEpnbVNqMUZaWFBMYS15TTN1SDVvZTJTNkJrZkJBdlhRVFJveS1lVEhNVl9LcHRqcUgxTlhoX0dtT3NHZG9MVmdxOHZCcFJKUlJtbXB6ajdZMlJrMDFPSXM5VDhabE5NTE1tZUFaREdvZUNMd0hfNG9QZ1pOemwtWjQ4TTg5aWVmX2ZQYjI3SG1WUUlDQmQxbGZDVjRsSmNRZHBnSzRRQ2dadzJKaHdkcWM?oc=5",
-   "summary": "104.60: US Dollar climbs further as markets factor in more Fed tightening www.tmgm.com",
-   "published": 1796061654,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796073527,
-   "id": "f6dd725a49409a10",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -16164,25 +15936,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ce363f2401951c07": {
-   "title": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90TFhpMEN3aklCaVp4UDVndG9nUmgwc2hWN1dPTGRMczBpT0hTRGp5Yi1SRVZpc0Q1S21jLVA0VjFVSHdBQUJtejRXSEx4c2tmMUt4RTZOTQ?oc=5",
-   "summary": "Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks Cryptonews.net",
-   "published": 1796061187,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796120454,
-   "id": "ce363f2401951c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "18e07400896ef552": {
    "title": "XRP price at Dec 1, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGI0NTg1Qnp6WEx1T0tMZFMtNVdtOGZKMkk5SE9fZ2EtdXJFY1NuNl9HcmtBQjh5Z1hKN0F4M2Y0RnJKU1h6VU9jVFNxaEtmOGtZcVZWcXFoNzFTeTladmFqLU8xMEg4YUJFMHRHb0VtU1Zmd3VrZTNXWlFCMmpFLUhOLXNTZmNwQzBscEhUVlRNN3JRV1Y0Tl94ZjUzbS1aZmd1ZVdXWEdPYTNC?oc=5",
@@ -25795,23 +25548,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7a2d0b35c62b5641": {
-   "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RbzFjVm5DbndjTlh1SDYzWWtLUExOSklpUVZPSnY0YjdTVU5peUxQazZOQVFfb0JIdjVTLTVmcFo0V0NPNnJGY3BGX0d3bWk5?oc=5",
-   "summary": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796061660,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796137869,
-   "id": "7a2d0b35c62b5641",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "6b55209255fc7b61": {
    "title": "Binance Withdrawal Issue: Update on Service Recovery - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JYkVUZ2UyZ0NBT2VZZnZaY0FPMFduMVMxT1Q1VkVkSUZ0RHNaeDNVemQyVDhxbmhRZGlnQUtqdHNhbDByb19JWklHWlpwN1YxM2dQX2J0WVEyUkxfUEJvZUNEUHBYd3BKU0FjMV9CbzA?oc=5",
@@ -31893,7 +31629,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "438a9463db5eea26": {
    "title": "The Fed’s next meeting could end this selloff - Curzio Research",
@@ -32207,7 +31943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "98d4601c03b80200": {
    "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Globe and Mail",
@@ -33514,7 +33250,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1c0f3a0bce988e82": {
    "title": "NVIDIA Stock Prediction After NVIDIA Unveils Vera Rubin NVL72 With SpaceX - Cryptonews.net",
@@ -35828,7 +35564,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2a9e180f7a3e0a50": {
    "title": "Gold vs Bitcoin: which asset offers better value after the selloff - Yahoo Finance",
@@ -60962,7 +60698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f4db500661067c6": {
    "title": "Bitcoin and Gold's 'Poor' Performance Explained in One Fidelity Chart - TradingView",
@@ -61207,7 +60943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6c8813d2553c9b7d": {
    "title": "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month - Euronext Markets: Real-time Stock Market Data | live",
@@ -62356,7 +62092,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c91b864fc6c4983b": {
    "title": "What Nvidia’s CEO Whiplash Tells Us About Corporate Governance - Better Markets",
@@ -62979,7 +62715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e750cba6867f8036": {
    "title": "Cerebras stock soars as Nvidia turns rival into AI partner - Yahoo Finance",
@@ -63059,6 +62795,178 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "89fc52da4138e5cf": {
+   "title": "Frozen USD1 from Binance hack returned to exchange",
+   "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
+   "published": 1796233317,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796234489,
+   "id": "89fc52da4138e5cf",
+   "score": -0.994,
+   "words": [
+    "frozen",
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "4141f8aec4c07eec": {
+   "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+   "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
+   "published": 1796234400,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796234489,
+   "id": "4141f8aec4c07eec",
+   "score": 0.462,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf74aeeb1d3eeb1f": {
+   "title": "South Korea Passes Bill to Delay Crypto Tax to 2029",
+   "link": "https://thedefiant.io/news/regulation/south-korea-passes-bill-to-delay-crypto-tax-to-2029",
+   "summary": "The bill would keep the 20% national rate and let resident investors use eligible losses to offset crypto income in the following three tax years.",
+   "published": 1796234357,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796234489,
+   "id": "cf74aeeb1d3eeb1f",
+   "score": -0.442,
+   "words": [
+    "delay",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc2cf86e3928bd01": {
+   "title": "This Bitcoin Indicator Marked the 9 Past Bottoms—Now It's 'Time for Number 10' - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0N4NDh3N3VjQ2RzLWpydTdwaDl5bzQtT0RBd3pGSEZkSUM4SVYzSzhPN2daUzZ0UXhnZUcwWm9TX3VBTDBZdC1DU0R0ZE8xRDh5UWFSSHVsSVhqSk9Kek9MNWJ0Wm9OMHRQNWNIWHB3WXZCd2xyUXJHc2IxT2c5RGFJWHNiYkdiZFhnd20tNUtNZlJXbjkyRmpBa0JoWFdQajhqMHk1VTJULTMwUVE2QkxrQjVlQ25fSUJReFIyVEZ1SEJHcXAwQzNsazdtMUw5ZUFn?oc=5",
+   "summary": "This Bitcoin Indicator Marked the 9 Past Bottoms—Now It's 'Time for Number 10' Benzinga",
+   "published": 1796233775,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796234489,
+   "id": "dc2cf86e3928bd01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cfa5c7249bdfc55": {
+   "title": "$59,000 Has Been Bitcoin Support Since 2024: Can It Hold Again? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWZ2TDNXbEtqR3R3WWJncXdqUFhlN1BiQmI5eEVqYkZqTlZHQWd3X1ZfMUFkc2xURjlnaHlleFNtUDd6THo1SmthaGxUdVlBaEVBaDdQQXl0SlprMjAyaGNBQWxOaE05TkxkeFNHWGIzUkRFcWhJZU1XeWJSXzZWTWVYSjZGS0FBZVNKMjhDTUFhRFprT3U4Y19PQmh1VEhxLUtEbGR5eV9Hbll2aV9nOWpGSnRHeHV1REVF?oc=5",
+   "summary": "$59,000 Has Been Bitcoin Support Since 2024: Can It Hold Again? TradingView",
+   "published": 1796229905,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796234489,
+   "id": "6cfa5c7249bdfc55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "592dd8b1a51c08a8": {
+   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW1pOF9IZG5Pd0Q0S29rRzhsSlozcnlDdkhJZjRBZ2dYSHg3cmg2em8xNlF0Rm9YOHNQNVNvaE0tOTBrVGdlZHNUVzVSdVJYSzdXcy1RU3ZDdS1WOWZhX1dUUkMxMG9RU1FaeTg2WXMtNnpDNklkTGdNU1J2QW95Q0RaU3lhWnFDVU92VHJuRFE3SlZKekRvdEQ5SG5qUURUVHU0WnVQbWVORGJzRnQ3QUpwdEtXdTBsZDdzYmEtVFJzc2ZqczdtdzR1aE90Z3ZncFNFUkdrTHVQQQ?oc=5",
+   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. The Globe and Mail",
+   "published": 1796233513,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796234489,
+   "id": "592dd8b1a51c08a8",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5369911ef6af6592": {
+   "title": "Is Nvidia a Buy at $157? Here's My Honest Take. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10NmZ5cng2OEp2N3JyY3BXX0U3cWI5OGJJb25Ub2UtaFVuTnZPNDBiOGtFSUNNY3NpY2RmVVhFSEFQdExkNUl3bnRuaklQbmFENWR5Nl9ERDNQT3ZIYlRaUGFGaHNGc09LeGtXSExMUHpCWG9fREE?oc=5",
+   "summary": "Is Nvidia a Buy at $157? Here's My Honest Take. Nasdaq",
+   "published": 1796228460,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796234489,
+   "id": "5369911ef6af6592",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "146106603acad339": {
+   "title": "Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSzJ0dnZrMkxrSkllWFE0RnRlVHZxMDh3dldseUFFbG53YzlENXJuVGRlTUlwMXdyaDZLcGZKNUh6VkRfWXBPVGg2TjBtbVNnS2FkUVBKaVpFRWJ6MXVHVnRuSTJwamljZlhETFpGMEZzb2ZlY250OFBMZWtZeV81ckI2V0NyNDQtWDA4Q3RydG1DVDFWdmhsNzJLSnlQdDJkbHVKemx3cEYwX2dFQWhoOHV5NTYzSXpBbTFnOW9vOXpLYlY0WDZUbzNPV0tiWEVLNlY4YzNIZlJPYVlqYUZDeGVUZWpUenYy?oc=5",
+   "summary": "Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending TradingView",
+   "published": 1796230596,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796234489,
+   "id": "146106603acad339",
+   "score": -0.291,
+   "words": [
+    "higher",
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e5c2d7a6ff18c40": {
+   "title": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWotalAycUVIZ3pnVVJ0R0VRZm80SE1IQ0FFOGVMbW05SENJOXB4ZUl6R3ZndVdQZmJscVdWTUdwOTlLVUpRNl9tQlg0Y0xWV2hsYUF5TXhjdnNhNzlZVGx6Mm9QX3ljVkVfYWpaeVBBZjM5NDBLb29xLW11Q2VUX1pDTEhyQUZ1emVRZ3RoWV9MTV9KVGdXbTZ2Ui1YN3RTVWt5dFdYaVA1QnZxSTUyakI4d28wVVVsREFLTA?oc=5",
+   "summary": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations FXStreet",
+   "published": 1796234116,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796234489,
+   "id": "4e5c2d7a6ff18c40",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
