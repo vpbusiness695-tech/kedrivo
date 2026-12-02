@@ -1,43 +1,5 @@
 {
  "articles": {
-  "89d8feff3b676661": {
-   "title": "Bitcoin Finds New 2026 Low as Strategy Makes New Buy -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXQxNWlQM0M1Y1pmY015Q2VxOXFlUVVSOUlUbFVyOHNmcXpock1NNUhOdnpoMlZaazlsQzhLSkM4eDZvUUlPRy1yODUzVkpaNGpwLXZ0TzdFMkJzZ295dGRXRXh5NzZNcWgtNnFpaFEwdnk2YXl5VzNMb3BWYXZJREJoWGVGLV9CUWZuZWpFd1phRlh1UzNBbkxqWjY?oc=5",
-   "summary": "Bitcoin Finds New 2026 Low as Strategy Makes New Buy -- Market Talk Moomoo",
-   "published": 1796063640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796064053,
-   "id": "89d8feff3b676661",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "381c59ca3e799c31": {
-   "title": "Fed Rate Hike On December 9 Firmly Expected - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
-   "summary": "Fed Rate Hike On December 9 Firmly Expected Forbes",
-   "published": 1796063495,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796064053,
-   "id": "381c59ca3e799c31",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "f7dd2298f7836caa": {
    "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
    "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
@@ -171,25 +133,6 @@
    "coins": [
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7f73a8779ce80fef": {
-   "title": "Ripple's RLUSD stablecoin surpasses PayPal's PY... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzdrc0dCLWJ1LXZtekFFZ0hEOTBBZ1gxd3VJMUlUWkQxVk92dWcxZlg2b05WY2NkT1dOd3pMRDdJaFhmeVpwaTd2ZDBrNEtOR1ZsSmRkZUppWWd5aU5UTVZDUGJkUzQwV2pHRnowcmtHS2pLYXZ1Y2IyVlNxT3REdUVxUlE0ZUVvdzZ5alRqMHhmdmpGOVIwTGRjY1M?oc=5",
-   "summary": "Ripple's RLUSD stablecoin surpasses PayPal's PY... Pluang",
-   "published": 1796063914,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796064652,
-   "id": "7f73a8779ce80fef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -481,25 +424,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ba7d3667a323a327": {
-   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
-   "link": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
-   "summary": "▶ Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796063593,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796066468,
-   "id": "ba7d3667a323a327",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "8c8fda16973f663e": {
    "title": "Sequent Publishes Proof for Vyper’s Compiler Model",
    "link": "https://thedefiant.io/news/security/sequent-publishes-proof-for-vyper-s-compiler-model",
@@ -535,25 +459,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a7b31b14778b96df": {
-   "title": "Matt Dines: Bitcoin And The “Dollar Squeeze” - Bitcoin’s 2027 Outlook - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXNYamN5a3dNRmF0UC1FaDZMM3Q2QXpNUlV4Nnh0ZkxEV0dxYVBnakJtb2NHS2tlWmp3TkxfclZvd2xEby1acHVTMVJLdWhrc3lCTUF4SWVtVktOOWlTZ1RHWTh6UTNjOEctQk1LYnNlTXR0Z0JsUGFqSnluT3lWZ05wbXh3UEVZU3RadVlac1F5ME9JTHpoejlKX2VEdlE?oc=5",
-   "summary": "Matt Dines: Bitcoin And The “Dollar Squeeze” - Bitcoin’s 2027 Outlook Bitcoin Magazine",
-   "published": 1796063593,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796066468,
-   "id": "a7b31b14778b96df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8c5cc0a8a449a767": {
    "title": "BlackRock Moves $400M in Bitcoin, Ether to Coinbase as ETF Withdrawals Hit Record - BigGo Finance",
@@ -1697,25 +1602,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "28eb724d4763a6e9": {
-   "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHBaU1ZGMktNREp0THZGQmZ3ZWV2YjI2U2dFdUZlMDFTX21idUxqUzNwVUFGWGl4MHo4UndPRVltWTljYXhET2xiU2FFTy1uOTl6SjlPdTdpVlk0UkMzeVZnUXZ0a2hfLXJ1WGtZb3Z1Sl9RXzQ5U0NfakVvM1hjNlpidVVJd0U?oc=5",
-   "summary": "Fed Rate Hike Expected December 9 As Inflation Stays High Yahoo Finance Singapore",
-   "published": 1796063495,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796070056,
-   "id": "28eb724d4763a6e9",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "e8d6fd29faf526a9": {
@@ -3425,28 +3311,6 @@
    "score": 0.716,
    "words": [
     "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f2549e3fbc361d3a": {
-   "title": "XRP Clings to $0.93 as ETF Inflows Return and XRPL Lending Launch Puts $1.13 Upside in Focus - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajBzeHhJZkhWNm9RYWN5ek9GczJJTko0dE1KRDFJSm14R2pRTU9kbTE5LUNMT1lKMUItUGZYeGhUNlNhQjdhT1lvc0tYWi1MNHZiMkY5M1h1WjVwMnRtdW9Zb2o2cG10UXgwTG1DMHlwcTNjcHZ0ZTMwYVZGZGNEbjh5RGVEUmZRdUtkNHFzVExjd1FwelRCM3ZsSnctbUIxMTlJODBZd1VLSDZMQTQzdUpHS2tFc0NMQ0JyZW1BUGVHWXFpdEE?oc=5",
-   "summary": "XRP Clings to $0.93 as ETF Inflows Return and XRPL Lending Launch Puts $1.13 Upside in Focus TradingNEWS",
-   "published": 1796063491,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796077259,
-   "id": "f2549e3fbc361d3a",
-   "score": 0.855,
-   "words": [
-    "inflows",
-    "launch"
    ],
    "coins": [
     "XRP"
@@ -26727,25 +26591,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ec57208ef1b95fb5": {
-   "title": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EQlVIX2hxN0trRmN5STF4dGd5b1pNRW9UMGQtcFF1cUpZX2FxNTVoSzhvWHNnT011dzRGWkZtNC0wal9FdHRCOVFKX0ZoVjVtQXEtQkhkRkFhZw?oc=5",
-   "summary": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET Cryptonews.net",
-   "published": 1796063712,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796141462,
-   "id": "ec57208ef1b95fb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "64eeba005a6da3eb": {
    "title": "Bobby Ong: CoinGecko offers free API access for Solana builders at Long Tail hackathon - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVdFNjk1bjF0WEg5a09ZQ0w1Q2JKVHlCU3ZBWlpoX2tfM0lJbnlDV2NZcXJvZUpwNzFzRFhENHp6cmx3ZUk1RWxSSzktMmFDLXlMd3lGMkZzUUVBQlpCX0FaSTZRejlJZFBKV2Q0ZzJ2WUNvend5TlJWc2JVRTZ6SXNlUXpIeW1icnVwd0gtVkRVdw?oc=5",
@@ -40034,7 +39879,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -46459,7 +46304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -51577,7 +51422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "191b46e3f3310a2e": {
    "title": "Fed to raise interest rates this month and again early next year: Reuters poll By Reuters - Investing.com",
@@ -52085,7 +51930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "af3136fdc9703dd3": {
    "title": "Ripple's XRP escrow holds 30.8 billion XRP afte... - Pluang",
@@ -52174,7 +52019,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f95e047d3967ee18": {
    "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
@@ -53520,7 +53365,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2d8a63fdf126f7c6": {
    "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine",
@@ -53948,7 +53793,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "8f2c04727fa71341": {
    "title": "Major Bitcoin Movement: 2,000 BTC Deposited to Binance - Coinfomania",
@@ -54546,7 +54391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "28803c54c6d95285": {
    "title": "XRP faces Fed rate decision and XRP Ledger lending protocol delay - PrimeXBT",
@@ -55796,7 +55641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d6ceda457cd0cc1e": {
    "title": "European shares edge up as investors focus on Fed, ECB outlook - Merced Sun-Star",
@@ -56948,7 +56793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61000,7 +60845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d53a4db115c2b818": {
    "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - AOL.com",
@@ -61689,7 +61534,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "44e19b9abb10dd29": {
    "title": "Marvell Stock Plunges 8% Despite Strong Earnings: What’s Behind the Sell-Off? - Coinpedia",
@@ -62937,6 +62782,371 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "8cd1d09a3c8de8a2": {
+   "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+   "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+   "summary": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
+   "published": 1796236563,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "8cd1d09a3c8de8a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a89cf3ab2491c5b": {
+   "title": "How Bitcoin miners make more money by mining less Bitcoin",
+   "link": "https://cryptoslate.com/how-bitcoin-miners-make-more-money-by-mining-less-bitcoin/",
+   "summary": "A lower-power Antminer S21 Pro setting retains about three-quarters of stock computing speed and can cover higher electricity costs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796236210,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "3a89cf3ab2491c5b",
+   "score": 0.075,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db38fb1c6740b858": {
+   "title": "US Urges Faster Cryptography Upgrades as AI Advances",
+   "link": "https://thedefiant.io/frontier/technology/us-urges-faster-cryptography-upgrades-as-ai-advances",
+   "summary": "NSA guidance points operators to secure connections and digital certificates as places to start the shift to post-quantum protections.",
+   "published": 1796236735,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "db38fb1c6740b858",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e7c170648f4a4f0": {
+   "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
+   "link": "https://thedefiant.io/frontier/ai/openai-brings-its-models-to-customer-data-centers-via-aws",
+   "summary": "AWS installs and runs the hardware, while prompts and responses are processed on site. Which models customers can run depends on where they deploy.",
+   "published": 1796236629,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "6e7c170648f4a4f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c88582623ad1d1de": {
+   "title": "California Sues Kalshi to Halt Sports Event Contracts",
+   "link": "https://thedefiant.io/news/regulation/california-sues-kalshi-to-halt-sports-event-contracts",
+   "summary": "California is seeking an injunction, civil penalties and restitution. A separate order bars Kalshi from offering sports contracts to users under 21 in New York going forward.",
+   "published": 1796236506,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "c88582623ad1d1de",
+   "score": -0.896,
+   "words": [
+    "halt",
+    "sues"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9c70a312c4ba901": {
+   "title": "How Bitcoin miners make more money by mining less Bitcoin - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXhtVWUyUUQwZGYzbHVzdjJXNWREV2M3U2pXUTQwd2NsMDRROGpOVG92djEwWVZrUkR2clZ5NFVrUmhwNEFvV2g0bDd4UDV6QTNKLTJ2OWh4el9ZcXpfYTZMdGhoZ283THJraVpRcmlLbWQ1ek9vcnZpRE5NeWVDQWtmY0loNVVLZ0E?oc=5",
+   "summary": "How Bitcoin miners make more money by mining less Bitcoin CryptoSlate",
+   "published": 1796236210,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "b9c70a312c4ba901",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4b1dad124b4cbaee": {
+   "title": "Anthropic Delayed Its Lattice Papers Twice as Rumors Grew, Ethereum’s Justin Drake Says - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2dKenJXNVkwRUZlcWozR0MxdGt5U2ZpWDY0TkVWUmFVd09sckMyQVFDd1lvZWVjVHBFeXZRbTNCekt2aHR0b1c1MmhKQlhxXzFfcWJIaEpKVUgybGtBY0FhbnFuaEtTajVNM0liSjVmdWJxZEx1U1ZnVGFDc1ZmNDl4UXFTTlRRTHdMWlNrazhCdm9mUXNMWEFZQVpxS1VIREpsbDhTN1NrZG1aMW5Md2VTakU?oc=5",
+   "summary": "Anthropic Delayed Its Lattice Papers Twice as Rumors Grew, Ethereum’s Justin Drake Says unchainedcrypto.com",
+   "published": 1796235600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "4b1dad124b4cbaee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "204e5aecb134a526": {
+   "title": "Richard Teng apologizes for $6.3 billion Binance breach as safety fund sits half full - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORExZTlo1R28za2Y1RnJ2QXBDNHZRNTVzODdITnBMRnMtM1loNllnQlFvLW8xVTdoM2ZzM29XUmlLTTZUYWs0elpGQzZWSlhNb3pwV0NMUVU3bFIxLXhNRlVzbEtBOHE2MTUtM1JxNGtlQnU4ekVaT2dIeUw1UjBYWnlaRmduSHNWcEtIRVJPTlEyaGZJMUIxT0E3Sl9KaDlwUDZMaEtZb242TDdGbmgycHpBaURYOGJkOEFaNTZraEhzRFJ4ZFhncVZJdW9UMXYzQldvTnBwak0?oc=5",
+   "summary": "Richard Teng apologizes for $6.3 billion Binance breach as safety fund sits half full CoinDesk",
+   "published": 1796230476,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "204e5aecb134a526",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27ac65576e17af93": {
+   "title": "ETH price range on Dec 2, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVY0WGZiVHJOR1R1VjlpN3BGX3VQTUd3RFVVYVhydVdEd25ESzBBMnZNRmdjckU3RWlNSEJxcVUxWGxnX2hBVG9wdWMyM0ptdkF0MmNqckdCd0FRZ1VYQ3lFbTNUTHA3ZWc4VXdfVjM2SWZSMllIRkxfSVF6a283V2xqdk4xX2VMUjVLOUxIbTJ3bVpNVjJXbEJLSE9KbTNCd2ZkYTdoRjg2c3l3TTRrb2tNZFI?oc=5",
+   "summary": "ETH price range on Dec 2, 2026 at 1pm EST Crypto Prediction Market Robinhood",
+   "published": 1796231077,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "27ac65576e17af93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "deefe515b5500671": {
+   "title": "Tokenized Openworld shares have traded about 11... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTRLREpYUHBjdmFmdlByeHAySGRFSGdMYm9KRk1ZU1Nvemt1M1NjQ2dpYUM5Z2lqVF9BWUlWZi1yWmNMSjE5MDk3MUR3R3VDMEM2eEd5SVJiYmRPRllaWG5JY1RZSGYwZzBiX3BqS1BjTmFTc0JwX0IzdkktVTRVSnRXM1d3bGh3NmExSWpsMkp6SjNyZmtrSXJUU1hZM2lvVnlySUJn?oc=5",
+   "summary": "Tokenized Openworld shares have traded about 11... Pluang",
+   "published": 1796236527,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "deefe515b5500671",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6e79ae9e026ecd8": {
+   "title": "Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nLWxUQ1M0dEdKc3Q4V1hOczU3UEgtckdOQjRjS3RScWdoUXFTYmRzanpkUU43R1Y3MlIyQndxNWdyNUFxQkk3M3ZRenhlU3gtNWVzQThTN0ZSMzFRR2ZQUXNvcWoteEU2Qk9LeEZnM2NwYTg?oc=5",
+   "summary": "Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK Crypto Briefing",
+   "published": 1796235933,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "d6e79ae9e026ecd8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dc0490c4269c77f": {
+   "title": "Grayscale Research Head Says Chainlink Is Key Infrastructure for Tokenized Finance - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTJTYUZIUngzbFNlVVlaeFdkZjV1aUhOM25mbHc1YThMYVh1eHRxQjlwcDdIODFUcnd0T3JGZWxOaWEtOGdxZEpMU1NabkdYQ0lDcTRGdDNpUVVIQ3paenVza0N4Y2hHZW5fdHd4ZEQzZnpfR3h1ZWo1SGhsQ3dIdXJR?oc=5",
+   "summary": "Grayscale Research Head Says Chainlink Is Key Infrastructure for Tokenized Finance Hokanews",
+   "published": 1796236320,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "5dc0490c4269c77f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddc5b29f658e8930": {
+   "title": "Study Explores Link Between AI Use and Wellbeing Among Claude Users - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNEFuV1poRXd0YUJ6NVVWUU14WXhPRkhHczRuaWF1SDRtbmFFOWlsVGdGNE0ybDJYQzRiWHlNY3VzUFVmclloN1c3N2lwZERfa2d3MHdaVXlEWXdUQ1M0aGNZeHlTMmxURnc?oc=5",
+   "summary": "Study Explores Link Between AI Use and Wellbeing Among Claude Users blockchain.news",
+   "published": 1796236417,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "ddc5b29f658e8930",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1669c74b8c25a39": {
+   "title": "Ripple Wins Turkish Bank Deal As XRP Hovers Below $1 - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53T1ZWWE5Oemx6dkpwemxjWWt3YmRQalI2cXVJaEdfQmxTNnNqNjZ1dWdTSUd2ZU11ajIyR0NLRkZub25HM3hEdDdtaE96WEVlb25TMHByUGsyYjNKamhGQ0tyOFdhVVdKc0ZwOUJtMEk5dktWVXkyQWY5QkcxME0?oc=5",
+   "summary": "Ripple Wins Turkish Bank Deal As XRP Hovers Below $1 DailyCoin",
+   "published": 1796234820,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796236856,
+   "id": "c1669c74b8c25a39",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84e446f0a48f5e41": {
+   "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2dMeWtyNTIwbGFiMmVRbFd0OGg1Z1pKTk1vSlJ3Q2dkWW4zUGxvdy1Obml1eFV3a2IzWGx1RkV1UW0tenNjb1Y5b1dXN3lFZkVfRmkxcFdlRVFYbktkOU5QRG9CZ0NfeDBpZEdRbFU0Y1M3ZmFMVEZlR0szeVBYVlh4MzRXVjByWUJacExSQkljdDM4Y1QzdTZDNE50MU9hVTJYRVUwS1F1X2FsY1dBTg?oc=5",
+   "summary": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. The Motley Fool",
+   "published": 1796234401,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796236856,
+   "id": "84e446f0a48f5e41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c57cf2a4362a047": {
+   "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjZrLXJKcDZrdXhZcW1LYWoydkUwUFlKa3VLYWlseWd1STlOTFFCd2FQTEVXNzNUNFNNTThvNnRFaU1rQVNmMkxjOEJjZ3h1X3dBVlVkTEJtelV6N3VSSEJteGtlR0prcHo4eWFjRDU1R1VhMGJFUzc1R3NJUzRDYm9NSjNnY3NBVEJ3T3NMQ01mUGNEN0dNdDVXQWpCX2JYYURqazhRZXNLODVaS0JMQTRocndZUkRCUnc1N2g5MDJiM2xadTUyQzZDYTdaUQ?oc=5",
+   "summary": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback Forbes",
+   "published": 1796232960,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796236856,
+   "id": "6c57cf2a4362a047",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eeb4dcbfbe1073b6": {
+   "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjNNZzdrNlhSOXNENjY1MjlORjNfblJfOFg0bFdtRWJlS2dMYWtwUXdYLWZhSXJtcHpyWkF6M2JWRWxfY3ZLcHQtVjY3ZGwxZjhVbVlLRzdQOVlGZHJZNkV5VkRLdElQMnlKTjdLd09PTy0xYVRzUjdSWWtWRUs3aE1RX282LTNfMXZRckQ4ZW13eEU?oc=5",
+   "summary": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other Yahoo Finance",
+   "published": 1796235289,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796236856,
+   "id": "eeb4dcbfbe1073b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cba709bbf5bf3a9": {
+   "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnJwa29PLTRBMlBlanRUVzh2d2w0d2p0ZlRoeEt3d3Vzdnl5MnVyMEJRakhoZnNBSml1eHFEMjBfTHZVdkNjcEVXcVpvajR3LXBQV2c2Wm1qbW1Nekh1emJhR2RCVFloLUJwS2NYWHNiNmlKMkFSemZvZG9MWHNQTGw0ZXBGVVREeWdVcW9PLXhsbmdrRm9EWDNQcGhvWXFqLWE0a01BTmlnX2M?oc=5",
+   "summary": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. The Motley Fool",
+   "published": 1796234461,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796236856,
+   "id": "5cba709bbf5bf3a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75d8260edd5ac020": {
+   "title": "Could credit card interest rates change soon? What holiday shoppers should know - Scripps News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZU9EQ1BwajRTNkZuS2M1ZHFwVnFxanhwRERFelRfUm1TSXc1eE9ObVppZWtodE1PTmNhYk53blBheGtfSmdRbVYwZ3g0bDE3ekhJOTM2NHU2NUNET2hWalFiMm4zallsM2ZjNWIzR0dYT2U5RzFfb0FYcjNubnRLMThfZmd2a0tuRTVnLXc3MGpGWC05Rkg4ZXRPLUR2NVN4aTlQNFcwMl90UjNEcFZ4NWRGQllUSnNv?oc=5",
+   "summary": "Could credit card interest rates change soon? What holiday shoppers should know Scripps News",
+   "published": 1796214409,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796236856,
+   "id": "75d8260edd5ac020",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ceacc2fee6662f8b": {
+   "title": "Key Advisors CEO Eddie Ghabour Sets the Scene for Likely Fed Rate Hike in Dec. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmp4N2g5U2dfZzJLVmVma28zMG50S0R3T2h2RXZzb0ZiX1NuTWNUUVBzU0stSjhocFpVT2NlclNjcExvYkNhdTAtazA4bjZmUklFdUZmeENxSXI2VXRIeEh5ZVJKZXM1NEFLUlByQ1lPLTdRR19Uc2ZVSHp5ZUhsal9KOA?oc=5",
+   "summary": "Key Advisors CEO Eddie Ghabour Sets the Scene for Likely Fed Rate Hike in Dec. Yahoo Finance",
+   "published": 1796230864,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796236856,
+   "id": "ceacc2fee6662f8b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
