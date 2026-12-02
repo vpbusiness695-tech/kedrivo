@@ -329,27 +329,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "7a6d9b43b0cea9b5": {
-   "title": "Chainlink Set to End CCIP Support for 11 Blockchains",
-   "link": "https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains",
-   "summary": "The Nov. 30 cutoff affects token transfers and messages in both directions for networks including Core, Abstract and Zora. It does not shut down the chains themselves.",
-   "published": 1796020923,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "7a6d9b43b0cea9b5",
-   "score": 0.052,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -2812,26 +2791,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "111ee8dc14dd84d5": {
-   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzB3WG1kMXV1T045QjIxRzc3WUxkcUREeWRXSXE3NWJUZ1YxYXZqYjdZVkxLRXh0bDRPUFh0T1p1T0RDejQwZXFkeUE5NGxSeXo4X0ZvUEUzODZTRXdsZ1ZHV29iUjlWdzk0b3M4OUdhb1RNUzExd2xEWnlRY0ptbUR5ckp6eHkzRDI5WUdwY1k4bkpQNDlNeGI3dVk?oc=5",
-   "summary": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets Yahoo Finance",
-   "published": 1796021220,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "111ee8dc14dd84d5",
-   "score": 0.149,
-   "words": [
-    "hawkish",
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0a1ef4ec16cd65af": {
    "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -3339,25 +3298,6 @@
    "words": [
     "rate hike",
     "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "6a8f5f437645e51b": {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-   "published": 1796020994,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796039205,
-   "id": "6a8f5f437645e51b",
-   "score": -0.664,
-   "words": [
-    "rate hike"
    ],
    "coins": [],
    "macro": true,
@@ -10698,28 +10638,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c8bb27f202104d23": {
-   "title": "XRP News : XRP Ledger Lending Upgrade Nears December 11 Launch - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWU9nYUtnYXRodUF0RUdnUDJqY0VicnNVaFh1YmpRMVZ1dmRMSEZJX2VZdXVBNmd3TzFqMlFRV3V3Y3YtZHhUTS1DWnViWTY0Yk1rcjZxQnJ5VUFEcEE0VXM4YllCZmdTc0kxUjAtenE3dFpKaERWSU9IY1ZxWFliaE1YQUFtOFFFSHIybjNaaGt6bGQ4SXRoSkxkcW1CU0RZeWpwMUVVONIBpwFBVV95cUxOWU9nYUtnYXRodUF0RUdnUDJqY0VicnNVaFh1YmpRMVZ1dmRMSEZJX2VZdXVBNmd3TzFqMlFRV3V3Y3YtZHhUTS1DWnViWTY0Yk1rcjZxQnJ5VUFEcEE0VXM4YllCZmdTc0kxUjAtenE3dFpKaERWSU9IY1ZxWFliaE1YQUFtOFFFSHIybjNaaGt6bGQ4SXRoSkxkcW1CU0RZeWpwMUVVOA?oc=5",
-   "summary": "XRP News : XRP Ledger Lending Upgrade Nears December 11 Launch Coinpedia",
-   "published": 1796021170,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "c8bb27f202104d23",
-   "score": 0.751,
-   "words": [
-    "launch",
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bb4ca35129a91ebf": {
    "title": "XRP Price Prediction as BoJ Governor Signals December Rate Hike - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzlPcjF5VVlPWkduczExU2VZYUIwLXJER3RETXZQVlFGTG9OTnF3MFppVWxQejJhMm11alJ6LVN5Mlg1Wmd4ODBLd3FCUy1NVjh2d2JjUTJRbjI2WlNvRkduYWJLdmRPTkRCTnpzZ0NSSll6N0RpdkRyQUNad19MdTdCdVY0bGIzNTVCNlJqV1B3MEJsSnkxRA?oc=5",
@@ -10795,23 +10713,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d755bc47abe2bb26": {
-   "title": "Binance's emergency fund received $500M USDC be... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTMtNnc3VXFTV0JudEZ6R3pEMTIzcjRPMGh5eE1hVHVSbWxMekVCMmpUSC1SREJlcWVsN2Ewa1BENlZzT2REUDZjeGFHTjhSQ0RxYnVPa1VPNDRrckpTNWlKQlc4NzNQUlFfUzMyS3VFNElMc2ZaSHMzT3ZmWmVGaGQ1QXlKc2psWXVKRDkwTmR2Y2dlWmFRWTlUNkhfdVpS?oc=5",
-   "summary": "Binance's emergency fund received $500M USDC be... Pluang",
-   "published": 1796021022,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "d755bc47abe2bb26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12986,25 +12887,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "fca5d1850f34b92a": {
-   "title": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jemxwWnYyelRMMTZyZEJlejUxLXN4R2J3N2s5MnBmQkpnOHRnZGxOc3o0ZW5WbXFQRnRLeHY4RDZQRnlFbE9NY0RCXzdJdVJoUzNId2RwaF9zNmhFV2R1S1lKRHA?oc=5",
-   "summary": "USDe Grew 33% on Ethereum. ENA Fell 47% in the Same Month. Reading ENAUSDT Binance",
-   "published": 1796021313,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "fca5d1850f34b92a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "11bfa948f8e3f333": {
    "title": "Ether Futures Volume Doubles to $27.7 Billion, but Open Interest Shrinks - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZzN0N255M0kyaDY4LVRhMVIwdEJxZldOT0lhaWtaQ2ZWSWZFb3ZXb0dKTDdUa2dzTy1HWWtqdVg0NThXYlRJN3FxeTcwM2FOZkdJQTVtV1BkQnZaYS1nU2NsWUJqazEzWXlLa2tFMWxRSm9uYlE?oc=5",
@@ -13207,44 +13089,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b75b4088b56daac0": {
-   "title": "BabyDoge Nears 2 Million Holders as BNB Chain Count Hits 1.96M - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CWlJtMVhOZ0RBandiVXpBSWRROVhxc01QRDlXMEhHOHlCY1FYMHdpOEVzRjRyLThQZGU1bm1qbk5fUWFBRmJrM053YzZTeC1xOXRSeW9ROUdLckRyNjN3bEJYa25EWVRJTlJsZzVOQQ?oc=5",
-   "summary": "BabyDoge Nears 2 Million Holders as BNB Chain Count Hits 1.96M CoinGabbar",
-   "published": 1796020980,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "b75b4088b56daac0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76ede386976ab430": {
-   "title": "Chainlink Set to End CCIP Support for 11 Blockchains - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUxQM0kxaGp4R3g4aW83ZjhGemlmOXFPZXpQUGZEd3pEZXhnV0xSc2xCaFE2RGNDWmZ3ckJjOHJZcDRaRm5ZM0VDdy1XWlBINTdPTnFlNWRRd1IzeDdWeTQxZmZrQmR0X1NiZS1JODdDSHJ3Z1NfdHlHZlRpSGlUaC1Ga0ZyUVZaVmFhUEhmaUJUQnYwX3F6cDN3?oc=5",
-   "summary": "Chainlink Set to End CCIP Support for 11 Blockchains The Defiant",
-   "published": 1796020973,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "76ede386976ab430",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8267af14e1850595": {
    "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500? - Finanzen.net",
@@ -22331,23 +22175,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "cd98980a156228be": {
-   "title": "Touriva Price Today | Live TOUR Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNjZVX2I1TTJmM0JrSGs2cUdab01iaGlueGxubno0S3BWZjhSWUc3VFhWZFF5VkZiRXBhRHRnV3VLbTBUUERTcXlocnlVeGg0OV9NM2FR?oc=5",
-   "summary": "Touriva Price Today | Live TOUR Price, Chart & Market Data Binance",
-   "published": 1796020860,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "cd98980a156228be",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "0b881d130e601da3": {
    "title": "o1.exchange price today, O to USD live price, marketcap and chart - CoinMarketCap",
@@ -33263,7 +33090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6ca53636dc6568f6": {
    "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -62905,7 +62732,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1b91f972835481b4": {
    "title": "Will Solana avoid deeper losses amid sustained technical weakness? - Traders Union",
@@ -63059,6 +62886,178 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c60fb2c5b96e525": {
+   "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
+   "summary": "",
+   "published": 1796192932,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796194258,
+   "id": "7c60fb2c5b96e525",
+   "score": -0.664,
+   "words": [
+    "falls",
+    "rate hike",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "f929ba246486546c": {
+   "title": "Bitcoin stays below $60k, set for deep November losses",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
+   "summary": "",
+   "published": 1796077979,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796194258,
+   "id": "f929ba246486546c"
+  },
+  "faaec50d2cd3f109": {
+   "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnRHYUduSTJpR0s2WF9QYlZJNFgyRTF6MXFHcEdOdjFVTmh4dDgwMU5kUjNVMTA2R25sUFllaFdodFJ1d3BTdVE3Tjc5aGxNZ1RoNXJ5SFJUVGZCbFJ0VXI5ZkJjbFZmUVY3MWVNUkpXT2RDNTY1d2hyYjRKN3pSWTQwRW5sUE9aajVLeWM0dFBmM29HNjdZVlJRUXhmYml5bDlUcW80SXhEWEdtUFBoYS1Qbmt0QQ?oc=5",
+   "summary": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment Moomoo",
+   "published": 1796194069,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796194258,
+   "id": "faaec50d2cd3f109",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1edcac7997c0dfa5": {
+   "title": "Can Bitcoin price reclaim $60k as institutional demand weakens? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTN2akpnY0hvUFJVNURScmwxRkVUWGFFbndELUdVVzhFZlR6VS1naDdzMjV3dG5LdDV5M1NVLWxfR2dPWHF4cXZmbmwzbk5ZZjdwc2RaeWRqbHpCbzhNRDJVSF85dzRsajBUY0djZ2ZRWUR0Qi1pZ0QyYmZIUHRFaGQ5Q2g0N3c2bEE?oc=5",
+   "summary": "Can Bitcoin price reclaim $60k as institutional demand weakens? Crypto News",
+   "published": 1796193840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796194258,
+   "id": "1edcac7997c0dfa5",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0a0d53dd5a7bad5": {
+   "title": "South Korean Crypto Exchange Bithumb Announces New Altcoin Listing - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fR1F5VzNMLUV2ZFcxU1BudlUzdmh6c0gwVnRVY0x2OGNWR2EwX0pyWTFwYXR4RFpNWGJUQ09oSWUyeUVIRXI4MEVhOHctajZweHY1TXZSTkhvM3l4TWVuVjlHOW1NeGNs?oc=5",
+   "summary": "South Korean Crypto Exchange Bithumb Announces New Altcoin Listing Kriptofoni",
+   "published": 1796190840,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796194258,
+   "id": "e0a0d53dd5a7bad5",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c5cb03bf66c6e94": {
+   "title": "Ripple CEO Warns Crypto Bill Has 2 Weeks To Pass - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxdmpKb29JRl9LaXBxcTkxc0kzS2hYUXRISU5RNmRpUlJDNTBpR2JKRzN5b2pjVE1DcmtYQTc3SE1jM0lZVjJOSnNlZi1wZ1JJVEgzVEE4LW05cW9naEo0Y3BUbWpFZDFETzRXV0p4YUx4NVFHN3E4akdtLUlQdw?oc=5",
+   "summary": "Ripple CEO Warns Crypto Bill Has 2 Weeks To Pass CoinMarketCap",
+   "published": 1796166850,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796194258,
+   "id": "9c5cb03bf66c6e94",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43bb14c1f2e761e1": {
+   "title": "Ozak AI Listing 2026: Can OZ Keep Its Year-End Launch Pledge? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0o5OHFPdkFjUTloRzRGRi1neUZLQk1EWS1DeE51X09QWEYyUDg3TnRSSmxTT0t6MjJBSGpHaU41c3ZieENEMFgzRGxoVlpMWlBEZktqdjNuMFl1NmFBaUc3Y1QwQmp3a0ZfczhfMFIyd2lnN05Gc1FWcEJ4TjBkOWFyeXFRUUtnN3Fn?oc=5",
+   "summary": "Ozak AI Listing 2026: Can OZ Keep Its Year-End Launch Pledge? CoinGabbar",
+   "published": 1796193120,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796194258,
+   "id": "43bb14c1f2e761e1",
+   "score": 0.751,
+   "words": [
+    "launch",
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e863f30449c22bd": {
+   "title": "Pakistan's PVARA Chief Pushes for Dialogue After Scholars Bar Crypto Payments - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnk3TVFzOUt2VHFFeFFHOWRHZ0tQUDhJejM3MGo4cWFmam9aZk5iRGx4elc4TkZyUDdETTg0cVBlU0tLQTV5b0xhaFJCRWthVkdyQy0yTjZ1a1BrUzFqYk55NlJnZDJfN253WVc3OEVzSFc4S0IyekVCQjhkY3NwM2c2Nk01RmVNdDdONUY4bjhQR3g2LXlud2dxdk4?oc=5",
+   "summary": "Pakistan's PVARA Chief Pushes for Dialogue After Scholars Bar Crypto Payments CoinMarketCap",
+   "published": 1796180548,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796194258,
+   "id": "4e863f30449c22bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2ddb7467e450918": {
+   "title": "Jensen Huang's Net Worth Rises $4B As Nvidia Stock Gains - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON3BLVlR0dzNhaDV5WlN4RnNfbDB4UkFFanpCaTBmb0l1ZUxJa2FkZzgwWjFpU1BMMXQ3X2hoUDVleThTTUNJa2dHZnpsRzd4MzhlS01EWks4b2RlN2tXQlZ4OHMtYUp5bThQSXNLdEtjbjl4b2JsdEg4eE9LZ3dnd2Z5dFVhekdTTDRsR2FiUWxMRGZ3MGJzbkxpZ1NJMmItTnBkLUZfQUlLTHN5TXI0Y3l6VFVDMlFUaWxRZlNFa3JCVmtDTVJuSGU5OUpGbndpbWs2MTczbklkeWhJ?oc=5",
+   "summary": "Jensen Huang's Net Worth Rises $4B As Nvidia Stock Gains Forbes Middle East",
+   "published": 1796194091,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796194258,
+   "id": "a2ddb7467e450918",
+   "score": 0.809,
+   "words": [
+    "gains",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
