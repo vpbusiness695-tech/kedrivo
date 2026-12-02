@@ -1,98 +1,5 @@
 {
  "articles": {
-  "a52772108cbbc0f4": {
-   "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
-   "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
-   "summary": "The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC.",
-   "published": 1796082640,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "a52772108cbbc0f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0013e92cefaaa27e": {
-   "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5",
-   "summary": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes The Defiant",
-   "published": 1796082471,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "0013e92cefaaa27e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88cabdb845909678": {
-   "title": "Solana proposes 2-of-3 multisig with post-quant... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaU5TV3NjTXNQTnk5d1N6WEI0VEJmUG53bk5lUjhpaHFvS1A3S3V3M2JULUp1YVY3LTdlV1VqS1FWcmdWWjllUzl2WmNIR19sSkNRYzctYU1XTWdBOWhUQVlYX3RwaHlsWm1LeVdiSTRkdlp1VTYyWnZyOGVhejRwbUV2LXJUTVBNZC1OWEY3Y1FKZw?oc=5",
-   "summary": "Solana proposes 2-of-3 multisig with post-quant... Pluang",
-   "published": 1796082207,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "88cabdb845909678",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e35ade5bb083f07": {
-   "title": "XRP or Shiba Inu: Where Could $500 Grow More by 2028? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzBQQWZMeWdvZ3Fod0JCOUpGb3BxdWRUaE1pR1lfdGY0Z0ptNXlxYkRvVDNYdmpRNk9Uenh3dWgxNkRIUW5xNE9Gdm9WT2tZVm1qUmpobUMtMmVlNmlrMEJvRkRLQWoyYzBuWGRfQzFBZUZ3T3dHbXBZZ3JnOTBLV1JmdVpldXBMc2ZfbkdyNzVRb1ZPdzg2ZmpESm1vbXFDS0FiZzZQMFYwUjNBM1E?oc=5",
-   "summary": "XRP or Shiba Inu: Where Could $500 Grow More by 2028? 24/7 Wall St.",
-   "published": 1796082060,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796082653,
-   "id": "5e35ade5bb083f07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7553ce17a705c000": {
-   "title": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZcWtxUFowTlZCSjZncF9kamZtYk9UM0ZndlR5X3piUDBlTDVtNUJ3cS12RU00ellxelZuckFiQ1JOZzBxV3JoRHFhMW1heHhvUDhhS2haT2VNdDg?oc=5",
-   "summary": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock Fox Business",
-   "published": 1796082129,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796082653,
-   "id": "7553ce17a705c000",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "27d732ac7af08535": {
    "title": "Cosmos Hub validators halt blockchain to patch security flaw",
    "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -489,27 +396,6 @@
     "liquidation"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa16e62f51f21303": {
-   "title": "Stablecoins on Solana drop $1.81B in November a... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdElsd0ZVLUhweEg3cnZ4bEpLeHJWMndUS2h1eG93Z1kycHV3SWxsOXdtTnFYUkpUZ2paLUtydEFJUVRGcFpJWjBLS3drb0h1dlp1Q09ZLVk1ODFlWG9mSkZ2MnZVRG9tbWJoZGlnS0c4NmpQb3pNX0EySXZqSnc3Y1M2cklUaXVVTlE?oc=5",
-   "summary": "Stablecoins on Solana drop $1.81B in November a... Pluang",
-   "published": 1796082326,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796086886,
-   "id": "fa16e62f51f21303",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -5605,26 +5491,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "1255ad2ecf3c2beb": {
-   "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0FSOTd6dzl4OG1INnV1RDlWS2VQcFZ4enFrem5fZVZLVm1YaXNZSjVQSnBtWUZ1WkVsM0Vvd2thc1E2Y3ZRb2RWcHJXWDlqZnFLdVIwUDdJVUd6UlM4eFREMWRmTzlIRzdYZ0JMZlJ0Vk55VXVRbzVMVDBKWC1XSXZvQ0FuMURvdWlnTktQQVR5NGRuM2M2OXpDNWRxMlJrc1JNMFdDLUZXQUlCbjBmNW9rZzVSRE9KU1RJ?oc=5",
-   "summary": "Gold price heads for third monthly drop on higher dollar and rate-hike bets Kitco",
-   "published": 1796082307,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796110271,
-   "id": "1255ad2ecf3c2beb",
-   "score": -0.358,
-   "words": [
-    "drop",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "ddb165ae6666e0c9": {
@@ -34920,7 +34786,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8852386ed02a19f6": {
    "title": "XRP price at Dec 2, 2026 at 1am EST Prediction Market - Robinhood",
@@ -40129,7 +39995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -46037,7 +45903,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "db78b24b35a4d43b": {
    "title": "ETH Selling Pressure Tied to Surging Oil Prices, Tom Lee Says - CoinMarketCap",
@@ -53416,7 +53282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "18513050b1c7dc60": {
    "title": "Solana Incubator closes Cohort 6 applications D... - Pluang",
@@ -58624,7 +58490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9c846132536c5e44": {
    "title": "Solana Price Forecast: December’s bearish history leaves SOL facing an uphill struggle - www.tmgm.com",
@@ -60249,7 +60115,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bf280899f52e90de": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance UK",
@@ -61785,7 +61651,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a62f5925e05aea38": {
    "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update - Moomoo",
@@ -62450,7 +62316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ca4ad8576ddd1a49": {
    "title": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure - 24/7 Wall St.",
@@ -62621,7 +62487,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b92b69f266e2a60b": {
    "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
@@ -63502,6 +63368,137 @@
    "score": -0.716,
    "words": [
     "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef9264a0135970ce": {
+   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+   "link": "https://cryptoslate.com/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp/",
+   "summary": "XRPSCAN labels the receiving address Gemini, and the exchange’s public records leave open whether the balances funded XRP orders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796254834,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796255453,
+   "id": "ef9264a0135970ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a05b7c71b0af4217": {
+   "title": "Only 25% of Bitcoin's Price Moves Can Be Explained by Stocks, Bitwise Executive Says in Correlation Analysis - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRHgydG0yVVdyNWdGSUFpdE9kTDFBX2Y3UGNrWXJtY2w5V09HUzRTazN2ZU5nUDZ4LUI2LVY2Tlk2dkRLY1NjZmNsOVR5UUVtN2JRWVE4VERvSXE5UDBSOXhkeDlhNnJQdk9jcGlEajY3SV8yQVE?oc=5",
+   "summary": "Only 25% of Bitcoin's Price Moves Can Be Explained by Stocks, Bitwise Executive Says in Correlation Analysis BigGo Finance",
+   "published": 1796254500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796255453,
+   "id": "a05b7c71b0af4217",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cec416f5f79f3d1f": {
+   "title": "Ethereum CAD (ETH-CAD) Interactive Price Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RWHZjVnNzRUxUNzd4T1YtOV9vamh6cFFaSFBGRWZ2bzd2dHlVS3VxU0pDcTRPbWY3NllsZHJRY3NTUXdDSXdXRmtQM3U2VUVoaHVRRURfc0hBa215eXc?oc=5",
+   "summary": "Ethereum CAD (ETH-CAD) Interactive Price Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796200228,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796255453,
+   "id": "cec416f5f79f3d1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "6972998a5f3fd652": {
+   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnlxZTFPQWstY3VGUHFhWFRvR2V3eGFTVndGZkZhTUVJalAxaDhMSGVhQVpvazBoRHpBNFNTSlZXTzZBWndXRXUxbGUySGxwRnYyNmxPRW96ampMMEpRaVpSeDVETUJTNHk4WXVKM3F0UUFXalIxTGtPQ1ZoOG85U1lxS2dsd1RrZ2tzNHhIdllzQUtMSVE0N3hPeF9BaUFDY3Br?oc=5",
+   "summary": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP CryptoSlate",
+   "published": 1796254834,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796255453,
+   "id": "6972998a5f3fd652",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0db350a575776118": {
+   "title": "XRP Ledger Tokenization Growth – XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnhFM1VrbS1lT3FsNDlJX1hTbENpM0o0cGdTSWhlTmUwUWk3amtxYXQ5aDJrczl6U19aUXMzQmxPRXlDdTBTd0FVVFlpeVU5aEtoel9KLXlabzBocDlXUFhEVS1XN0xYODRwQ1lqNTBnRkNlX052N0h0MkRQenRNN1lJejNLUFVUdmF4OHJtN2FBY0R6YVJ0azlMTHJBdE9FR0tIVjZXa3g0ckhkR0t2d2NhX2xyWGRPaVB6anh0OA?oc=5",
+   "summary": "XRP Ledger Tokenization Growth – XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% CryptoRank",
+   "published": 1796252295,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796255453,
+   "id": "0db350a575776118",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fbce7763626539dd": {
+   "title": "3 Changes AMC Wants to the SEC’s Tokenized Stock Order - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0UtTjB5aHo1eG1mTzA4RTN3emNxM3pfS1BkUTZfMWdDQjVoUnNmNHlZbWJfQ2N4UmxKTmNtSGs0cE1KbWttU1FrZllCUjVTTzdRN09UTlcwTnJ4QlJaS2lDSUxqYlBuRTByS3pZdzJOcHprRHJzcXU1bmxFMnJEbzFydV9sQUVqby1fdTJJaVA5aV9sR3c?oc=5",
+   "summary": "3 Changes AMC Wants to the SEC’s Tokenized Stock Order CryptoRank",
+   "published": 1796255220,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796255453,
+   "id": "fbce7763626539dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aaa66130ae509c2d": {
+   "title": "ASX Preview: Australian Shares to Rise on US Fed Rate Hopes; Ingenia Communities Group Extends Deadline for Binding Takeover Offers - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHN6UmZlS0gwQXRPVGNWaHZ2UnB1ZC04RkxrTEtZQ1FuREpmZld1TmNtSmFLcmV1ZXRfNkI2Q0htdTgwUjUzSk8yVjlpVkRSTW9FWFRSYnhoczM3Z2xRa3RhYk40ZGxnXy1iS0QxUnc2ZEJKTV8wNjJ6YVZSYXNOUXZUOVVHSlRNeE9V?oc=5",
+   "summary": "ASX Preview: Australian Shares to Rise on US Fed Rate Hopes; Ingenia Communities Group Extends Deadline for Binding Takeover Offers Yahoo Finance Australia",
+   "published": 1796252170,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796255453,
+   "id": "aaa66130ae509c2d",
+   "score": 0.422,
+   "words": [
+    "rise"
    ],
    "coins": [],
    "macro": true,
