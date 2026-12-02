@@ -1,66 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 20,
-   "coin": "BNB",
-   "direction": "long",
-   "entry": 565.75,
-   "sl": 570.0897920445881,
-   "sl_initial": 561.2997920445881,
-   "tp1": 572.4253119331179,
-   "tp2": 574.6504159108239,
-   "tp": 574.6504159108239,
-   "qty": 3.7706359068672977,
-   "qty_open": 1.8853179534336488,
-   "risk_usd": 19.75,
-   "notional": 2133.24,
-   "entry_ts": 1796184078,
-   "checked": 1796199661,
-   "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 565,75 $ nad 50h průměrem 564,17 $; RSI 14: 52",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 12.59,
-   "unrealized": 20.25,
-   "last_price": 571.05,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
-   "fees": 1.606221,
-   "slippage": 0.642488,
-   "funding": 0.081331,
-   "funding_ts": 1796198400,
-   "trailing": true,
-   "atr": 2.9668053036079507,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 39.5,
-   "orig": "papir:14",
-   "tp1_ts": 1796198484,
-   "trail_best": 574.54
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -1289,6 +1229,71 @@
    "gross_pnl": -8.69,
    "pnl": -9.83,
    "r": -1.0
+  },
+  {
+   "id": 20,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 565.75,
+   "sl": 570.0897920445881,
+   "sl_initial": 561.2997920445881,
+   "tp1": 572.4253119331179,
+   "tp2": 574.6504159108239,
+   "tp": 574.6504159108239,
+   "qty": 3.7706359068672977,
+   "qty_open": 0.0,
+   "risk_usd": 19.75,
+   "notional": 2133.24,
+   "entry_ts": 1796184078,
+   "checked": 1796199661,
+   "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 565,75 $ nad 50h průměrem 564,17 $; RSI 14: 52",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 12.59,
+   "unrealized": 0.0,
+   "last_price": 571.05,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
+   "fees": 2.143621,
+   "slippage": 0.857448,
+   "funding": 0.081331,
+   "funding_ts": 1796198400,
+   "trailing": true,
+   "atr": 2.9668053036079507,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 39.5,
+   "orig": "papir:14",
+   "tp1_ts": 1796198484,
+   "trail_best": 574.54,
+   "exit": 570.0897920445881,
+   "exit_ts": 1796199960,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 20.77,
+   "pnl": 17.69,
+   "r": 0.9
   }
  ],
  "equity": [
@@ -1430,14 +1435,14 @@
   ],
   [
    1796199063,
-   1958.29
+   1955.73
   ]
  ],
  "next_id": 22,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796199661,
-  1958.29
+  1796200272,
+  1955.73
  ]
 }

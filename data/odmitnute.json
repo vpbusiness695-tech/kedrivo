@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3983.05,
    "entry_ts": 1796166650,
-   "checked": 1796199661,
+   "checked": 1796200272,
    "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,40 (4 zpráv za 24 h); trend: cena 565,31 $ nad 50h průměrem 563,75 $; RSI 14: 52",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "23",
    "tp1_hit": true,
    "partial_pnl": 24.79,
-   "unrealized": 40.5,
-   "last_price": 571.05,
+   "unrealized": 37.36,
+   "last_price": 570.16,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 38.6,
    "notional": 4062.54,
    "entry_ts": 1796183455,
-   "checked": 1796199661,
+   "checked": 1796200272,
    "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 567,76 $ nad 50h průměrem 564,76 $; RSI 14: 57",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "26",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 20.41,
-   "last_price": 571.05,
+   "unrealized": 14.05,
+   "last_price": 570.16,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -133,7 +133,7 @@
    "risk_usd": 38.6,
    "notional": 3567.22,
    "entry_ts": 1796194891,
-   "checked": 1796199661,
+   "checked": 1796200272,
    "reason": "„Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com“; sentiment DOGE +0,44 (13 zpráv za 24 h); trend: cena 0,0596 $ nad 50h průměrem 0,0591 $; RSI 14: 64",
    "quality": 86,
    "trend_ok": true,
@@ -1314,14 +1314,14 @@
   ],
   [
    1796199063,
-   1779.03
+   1769.53
   ]
  ],
  "next_id": 22,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796199661,
-  1779.03
+  1796200272,
+  1769.53
  ]
 }
