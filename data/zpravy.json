@@ -61,25 +61,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "67bd501cc2b5df52": {
-   "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
-   "summary": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC—most of which sits underwater after bitcoin’s worst month since 2022. This post Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC first appeared on Bitcoin Magazine and is written by Micah Zimm",
-   "published": 1796048625,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "67bd501cc2b5df52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e7ea91494bc58762": {
    "title": "Bitcoin proposal editor plans to step down as two July drafts remain open",
    "link": "https://cryptoslate.com/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open/",
@@ -139,47 +120,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "edd5d3e8e93a83e9": {
-   "title": "Nvidia to Require Fleet Intelligence for Non-US Neoclouds",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-to-require-fleet-intelligence-for-non-us-neoclouds",
-   "summary": "Nvidia says the previously optional software helps operators verify chip locations for audits. New US licensing rules also target remote access.",
-   "published": 1796048771,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "edd5d3e8e93a83e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa937e9a369eb81d": {
-   "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
-   "link": "https://bitcoinist.com/solana-stablecoin-senders-growth-supply/",
-   "summary": "Key takeaways Solana reported 8.3 million stablecoin sending wallets in October 2026, up from 4.6 million a year earlier, roughly 80% growth. Bitcoinist’s calculation puts average tracked stablecoin supply at $15.17 billion in October 2025 and $15.22 billion in October 2026, a rise of about 0.3%. The separate weekly chart reports 114 million transfers for […]",
-   "published": 1796048716,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "aa937e9a369eb81d",
-   "score": 0.791,
-   "words": [
-    "jump",
-    "rise",
-    "rises",
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a1f65a3b1d6deb03": {
    "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
@@ -196,42 +136,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "cab1d3303d1671d8": {
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "summary": "",
-   "published": 1796049000,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796051489,
-   "id": "cab1d3303d1671d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea0beb9f938279b4": {
-   "title": "Strive (ASST) Adds 48 Bitcoin For $3 Million As Holdings Reach 43,452 BTC - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfOUhXUmt2QndXUFh1TzVKLUhjS2Q0SzlpVlZRcW9DMVBaX0UzNUhSVXhkWWRqT2xkTUdSdEJ6RFNuSkNiTFRmakxYMEk3NkRqY0dWNldsekFKQTFscUJvRFpDRXNwWEhvNmx6bU1MaGdYbjkwVnI5Z2RCaEF4YzA?oc=5",
-   "summary": "Strive (ASST) Adds 48 Bitcoin For $3 Million As Holdings Reach 43,452 BTC Bitcoin Magazine",
-   "published": 1796048625,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "ea0beb9f938279b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "146954bb95a41ddc": {
    "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation",
@@ -339,28 +243,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f0a47df6cf22cb0d": {
-   "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor’s Strategy Adds Bitcoin Amid $14B Paper Loss - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNXzRRYjZfa21SV1FHUVZoUHlaWXQzUHhRTnhXb1VvbzRONzQzVlROaFBpWi1nUThQaVR1MEgydmdITmRYMGhLVkJjdkNlVG56bHBFQW9NbURxNXNMOFNXbE1zUkNTZHptSmdyZHoxdF9QSGVqMnNSc1Rfc3VMNHZrbzl2Zk1mbDk0aGZQSDJndHVHbkhhdHJzVi14TjZnSWdmQ3FuQkpSUTN4RGNoUmg3a1paZk1SeWZQYl9fUUdYemd2dmJmSHROTWY5VE16VW9iNmRhOG9Qamg3dVNxMWF5aVJWTW9KdXlyeWVPeExJcXFBVnc?oc=5",
-   "summary": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor’s Strategy Adds Bitcoin Amid $14B Paper Loss TradingView",
-   "published": 1796048682,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "f0a47df6cf22cb0d",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c39352577e7f8701": {
    "title": "Bitcoin (BTC) Whale Accumulation Hits Strongest Q4 Levels Since 2020 - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSW9DRjIzd3B4S0M1ZUpkUEVXaHQ3ZWVtanl0OEVtRnZrV2Z5d2FQb1lueEYtTTB5OGIzUmhwLS13aHY0RGZwWlA0UWNJbzJHMFQwNlQ3WEJuSDdieFhDSDF6OGZUVmkxcGhwWDJBVXh3dmstX1Ftb1pVcUdieEJHNHhOMzBpaDl6QjRuSm9JTmViVWt5Sk1IdU5vdG9xMzcwVUdnNW5nWElERWR5OG8zbDRBSUJJdw?oc=5",
@@ -456,26 +338,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee7e951a34ee12ea": {
-   "title": "Sberbank adds a crypto wallet to its mobile app, starting with Bitcoin, Ethereum and USDT - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RNVBkQmdJZTNOUjhVenpORnR4T1ZsV1RNbjhkOGFRZ3dTWU1FV09RYkFWbTBmdV9ISVlOY1lOdDU5UENsVThsaHpvUjFXcjFmakcxbG95RTE1ekFxWVNRUTNGQVlFM2hvM2FoSFRn?oc=5",
-   "summary": "Sberbank adds a crypto wallet to its mobile app, starting with Bitcoin, Ethereum and USDT Crypto Briefing",
-   "published": 1796048733,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "ee7e951a34ee12ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -714,23 +576,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5222959a38feece1": {
-   "title": "Nvidia, Huang, and Why Cultures Outlast Leaders - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM0JKR2hWV3MyNnQtNUhBRDF4a1hSRExTOUZXMUc2ZFFaY2dMN2JVOWNkYTlTSzlyVnJPMmtMQ3kwa1pxakIwLU9IYk9WbS1LMHQ3dG02OV8wRFRycjZReHFZOWktV1liaHF0dXA3cWhrUUl6MDZXMnZwRHFuWGtQelk4a21sR3JvUHdNOWt0NkIyUQ?oc=5",
-   "summary": "Nvidia, Huang, and Why Cultures Outlast Leaders The Motley Fool",
-   "published": 1796049002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796051489,
-   "id": "5222959a38feece1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4f8abcaefba820cb": {
    "title": "LIVE: Nvidia stock price ahead of CEO Jensen Huang’s congressional hearings - The Audubon County Advocate Journal",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3hXSTl2U3hjTHdpekVwOTJvaFpKUDhYUDJtLTFQS0FiUjJMU2pqdUhSOEg3SnZEZktlMHMtbWdUTG81bTFDYi1ESFU5T3doS2pfZnpCUUtZdDUxcUFQVkxiV3o5aVFSVEVrY202empmNW5iSElmOUhKcHNYZnF3SUtoUHZrbDQ?oc=5",
@@ -954,23 +799,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2304d97934ba28e": {
-   "title": "Jensen Huang’s Return Has Left Steve Eisman Furious: Nvidia’s Board Should ‘Resign in Disgrace’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzdOMDlnWS1HakVid1M0U056NTdKcFk1ckNLYnBRLVZUTHZGUFVQTEk0elItT3A3LWtoVjZNNUdCSkktM0pseVJlcWREbW0zTnQ3Y0IxRlF4bnBBSTVOQmRHeDNicTJfVU56dGNMeFVQbF9tdlJVSkhpWElNODlCdUdFS2dZZnhZOEkyeXRtSkFBTHc5VDdEZHRFYw?oc=5",
-   "summary": "Jensen Huang’s Return Has Left Steve Eisman Furious: Nvidia’s Board Should ‘Resign in Disgrace’ Yahoo Finance",
-   "published": 1796049022,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796052161,
-   "id": "c2304d97934ba28e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1854,25 +1682,6 @@
    "kind": "krypto",
    "first_seen": 1796055049,
    "id": "aaf84a7ed8395683",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8c876ea7f6b3c9b": {
-   "title": "DeFi Development Corp. adds about 4,308 SOL, extending treasury streak to 12 weeks - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hUElFUDh5LVFTQTVPZmJFMThlQllkWEg2dnFRRExCLTVtN2twX1VUMm5TSFdhQVM0YTNENFRsMWVjWnBxWFgyOWwzUk13ZVh1STBRVi1DTS1jYy03TUQtdVViRlRYLUlhdHZja0d2cU8?oc=5",
-   "summary": "DeFi Development Corp. adds about 4,308 SOL, extending treasury streak to 12 weeks Crypto Briefing",
-   "published": 1796048615,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "b8c876ea7f6b3c9b",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -11025,26 +10834,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "59cd9bb73c43133b": {
-   "title": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEw4Y05RR0Q1eVdUNnlESHFUS1BCR1BweVJUWE9VTHpaaU9fMVRpSTBpRUpWeGpfLW1WU3UzSERFVzRDSURrXzdYa29JSzBHQUwwb2otQkVLUmpzMXBGbUVpSlM3cGJBNDEtOS1CVDVaaXNueEREdU1yYWc2aXlHdW4zdEU3cGRzOGVBd2Y5LThuOUE?oc=5",
-   "summary": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD Traders Union",
-   "published": 1796049061,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796079685,
-   "id": "59cd9bb73c43133b",
-   "score": -0.751,
-   "words": [
-    "higher",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "4b99b962f4a9a028": {
    "title": "Sky Halts New stUSDS Borrowing to Preserve Withdrawals",
    "link": "https://thedefiant.io/news/defi/sky-halts-new-stusds-borrowing-to-preserve-withdrawals",
@@ -14155,28 +13944,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7ddb10edabab677e": {
-   "title": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjBXdU9SZDM0QVA3VWlxcTdkZ0dIdDhyNjYtWGRwWTBIaENIVXllN01CSnplUEk1R09lLTZ1SWNUQ1gwLW5ZZ3VLdm43NkkyWVJ4TFpnMnFRYjdJU1N5bXpJMy1SeVliNDVlbmpNMm5adXl3ckV1Y21YbWNyRk52MHpvY081V0tqWEVOdk91US1ZVWQwYVFTVFJ4SW5Rdw?oc=5",
-   "summary": "Strategy Buys $71.5M in Bitcoin as $2.8B MSCI Outflow Risk Looms CoinCodex",
-   "published": 1796049000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "7ddb10edabab677e",
-   "score": -0.221,
-   "words": [
-    "buys",
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "64c7752c008423f5": {
    "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon - Yahoo Finance",
@@ -31126,7 +30893,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6db5141fad8a0dd3": {
    "title": "Bitcoin Bounces Off of Lows and Back Over $60k -- Market Talk - Moomoo",
@@ -32011,7 +31778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c825ba2a54f6e0e9": {
    "title": "Dogecoin price on Dec 1, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -32180,7 +31947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e244a57a3b2a5f41": {
    "title": "What Anthropic’s quantum research means for crypto - Coinbase",
@@ -32588,7 +32355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f31f3640bf8b33a4": {
    "title": "MoonPay's DFlow launches Solana equities API for tokenized stock trading expansion - Traders Union",
@@ -32685,7 +32452,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1161d2fe18d795b2": {
    "title": "Most big cryptocurrencies rise as Cardano climbs - MarketWatch",
@@ -33351,7 +33118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "abea9a5ab439f42b": {
    "title": "Convert 1 BNB (Binance Coin) to QAR (Qatari Rial) - Bybit",
@@ -37165,7 +36932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1d972f7b54e6df72": {
    "title": "Dogecoin futures open interest rose 4.27% to 13... - Pluang",
@@ -42888,7 +42655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e1042ff2d346871d": {
    "title": "Solana’s rent reduction could go live on mainnet soon - Cryptonews.net",
@@ -48640,7 +48407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5706a58f2b18961b": {
    "title": "Bitcoin’s quantum defense faces another challenge as researchers rethink how wallets generate addresses",
@@ -49761,7 +49528,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
@@ -54828,7 +54595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "db8edbedf9b9c218": {
    "title": "Hyperliquid and Paradigm Push Back on GENIUS AML Rules - CoinMarketCap",
@@ -56786,7 +56553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "99cbe9c588fecd07": {
    "title": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
@@ -59389,7 +59156,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b0e2bcb52ebc7fdb": {
    "title": "Fed to raise interest rates this month and again early next year: Reuters poll - Miami Herald",
@@ -61918,7 +61685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4932c54c297511e3": {
    "title": "Bitcoin Retail Investors Are Giving Up, But Whales Aren’t Buying the Dip - CryptoRank",
@@ -62567,6 +62334,228 @@
    "coins": [],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f469aa9ca7d42a52": {
+   "title": "Alpaca Wins FINRA Approval to Hold and Clear Stock Tokens",
+   "link": "https://thedefiant.io/converge/regulation/alpaca-wins-finra-approval-to-hold-and-clear-stock-tokens",
+   "summary": "Eligible brokers could offer tokenized stocks through their existing Alpaca setup. The firm says it held more than $4 billion in shares backing stock tokens as of November.",
+   "published": 1796221565,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796221877,
+   "id": "f469aa9ca7d42a52",
+   "score": 0.762,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c8bc04e4ab14d4a": {
+   "title": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
+   "link": "https://blog.kraken.com/product/promotions/50k-kraken-prop-holiday-sweepstakes",
+   "summary": "100 cash gifts are up for grabs this holiday season, and every Kraken Prop evaluation you buy after enrolling is a ticket to the draw.",
+   "published": 1796169600,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1796221877,
+   "id": "0c8bc04e4ab14d4a",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "009389574a42cd42": {
+   "title": "Bitrue Outlook: Bitcoin Low Matches Timing of Last Three Cycle Bottoms",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-outlook-bitcoin-low-matches-timing-of-last-three-cycle-bottoms-5061821",
+   "summary": "",
+   "published": 1796221132,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "009389574a42cd42",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9b838fa01076f502": {
+   "title": "1D NetFlow: -6,795 $Bitcoin (BTC.CC)$ (-$406.31M)🔴 7D NetFlow: -28,258 $Bitcoin (BTC.CC)$ (-$1.69B)🔴 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNZGFidFM3VHFTczBlT3pKVUpKbHUxLXBlaG1iLWlTWnUtY0pfcGNNbDFNSGxxRVkySHZORnBUWHpIdlBGX0ZNcndIRXJhN2xoSHZZekFjSjFpNk9fQzdUMVNtUGs1cFFGcnVBNHlVckNWVVlZYU5EazFNU1lEc0RBbVQxM2tvLU9iVnFSV1JSNEVrVzFjYlJnalhwOEFaekRiM0l1Ymo4ekt1VHNMbDJLcUFuTHZUd0lBczI3eXNENWMzS1hSQ09sbGNzZWRfZzJHSTk5bGNzNEo1Z3A3WEwyaGtlLXlBNzM4cVg4UlhwbERkTkg0a09ISklKSktMUUdzYUNZTzJHWWE3azYtVWxFbWlZakU4cmhhUU03ck80NkYyajQ1UFhaRW9RV2xrdEhoVTRMUGhmdFd2cnV1S01jdUlkX3czUERndmNZM1NxeXEwRnBHcDJMUTREVnFLMUhrVDJNaW5Id1ROdFMzaGViaVRxbnFKeTFF?oc=5",
+   "summary": "1D NetFlow: -6,795 $Bitcoin (BTC.CC)$ (-$406.31M)🔴 7D NetFlow: -28,258 $Bitcoin (BTC.CC)$ (-$1.69B)🔴 Moomoo",
+   "published": 1796218001,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796221877,
+   "id": "9b838fa01076f502",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c48b93d06d8ff64a": {
+   "title": "Russia's VTB clients bought over $1.2 million in crypto in first three days, led by Bitcoin - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUFSZ2g5Zmhwd2pGNmZ0Ri1MUkMzZjdvM2pjYXBCY0ZjVGtSakFzelZrOUFCbWlCNFdMS3ZHekpSX2ZfMXgwNFphZ0RlczNvVC1vOHg1Tkg3dFh5TENvZ0hQTHE1emY1VEhlUzdIc1lVMEk0MzVsUV9jMHRfWGRGbDh3Sm9GVnNXQTZvNTlSbWFvWDdQb2NfU2RlQ3ZXRDg0a0I5MFhXNGV0R3pya2pMbElBcFphelh6M2JGZUVidW1NTHJXcmNEb2d6WFZxNnh5T1loeDNqanJ3MEVta2FZNnp6djNacDJOc2c?oc=5",
+   "summary": "Russia's VTB clients bought over $1.2 million in crypto in first three days, led by Bitcoin TradingView",
+   "published": 1796208777,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796221877,
+   "id": "c48b93d06d8ff64a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "729c13861a2aae91": {
+   "title": "Cardano Foundation Adds AD Labs as Integration Partner - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1RzUmdkSk1EVkRZZVl6b0lhSF81VWM5MnBJYkFmQWQ2TGJQbFExQXVoVnNRZ01wSWl1TVdVcGsyM3oxTS05VDZSOER4SlJTUmprNEpsYUlQT3EtNk5Za3ZLeE1ZT0IxZkRxOHA0cEVNOGFxaktrSC1BdnhkOE83RzhCN1VJOUhFdzNDcUFRVENXUQ?oc=5",
+   "summary": "Cardano Foundation Adds AD Labs as Integration Partner KuCoin",
+   "published": 1796217032,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796221877,
+   "id": "729c13861a2aae91",
+   "score": 0.422,
+   "words": [
+    "integration"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6f0b93c3d9dd84bc": {
+   "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
+   "summary": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip The Motley Fool",
+   "published": 1796219702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "6f0b93c3d9dd84bc",
+   "score": -0.978,
+   "words": [
+    "panic",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f1190711b25f4af": {
+   "title": "Own AMD? Watch Chip Stocks, Not Nvidia - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGJfeUFvZjNMSzF5M212OGpyYmp2RzAySHJEZ1YyUFluMGE1X25JWjF6LTNyVHl4N2RNZFBCdThUNF9mbHNCMUs0dTJUUzREWlEzeGNGSlhKRS1wcEcxMktTVmNJQWY0UGY1NFJsa0FESnpaMnhDbENjc3Q1VTBkUUdQamthVEtyZFJmcFlaOXZHOV9BOXZJWlp4TDc?oc=5",
+   "summary": "Own AMD? Watch Chip Stocks, Not Nvidia Trefis",
+   "published": 1796218373,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "2f1190711b25f4af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "423257e3579fe972": {
+   "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5",
+   "summary": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs Barron's",
+   "published": 1796221200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "423257e3579fe972",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eaf3e73f3f9ec65d": {
+   "title": "Nvidia’s 10-Q Is Delayed. CFO Colette Kress Just Explained Why - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNU1pRUlyMlZCVE5aS1R2MUR5ektaWWN1VFJoRGhDbVVPZjI5akotbTNDWEhJbHpiNXlWODIwb0J3UjNpc1N0NHA5Y1RLMnlRYnlhdV8tZDhoX0lXcGtuTVNRb3pia21QbE9JU1RBTFl1cjlEYkVxVFdlMEhMMVIzY3FGLTh3Z2h3SE1SUVE3WFVuQQ?oc=5",
+   "summary": "Nvidia’s 10-Q Is Delayed. CFO Colette Kress Just Explained Why Yahoo Finance",
+   "published": 1796220797,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "eaf3e73f3f9ec65d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5291bfce20e20b74": {
+   "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDkxNVRvdmVEMVB3MW1DVjlRczB0eklZdFVYWGp4OV9OV0dwTWo2SmdrWmtzMHNBak5BSll2dVVYODZyS3lpa3dnQkV1NVgyX2VnNTBqNWVWN0ZDbzg1UFlWQ05GNkphSEZHUUdLY3BocnUxUTFQV3BmdVNWYTFDVmRSRmdpVDVIOXNvT1BEOGFrM0sydjRQaHdtVVpUemNIVUlvZTlCNlEycFJyazJ4SkVoTGlEYXlRMEVnVi1JSE9yR0tsaVROdngtQXhUWjl3d2lfMEVoWnpoMFkzcmhRVU9PTVl1UmxtcnRkU0F5a3E0bXJaX19QeVhn?oc=5",
+   "summary": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? The Globe and Mail",
+   "published": 1796188521,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796221877,
+   "id": "5291bfce20e20b74",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7f91c952ccb344da": {
+   "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEVPaktxSi1QVVZjemtMbXdPTlFYaEgza0FpN2ZHU3FsTVNBbC1mVDE4eWJUUGUtekpLbGxKazNFMEdTUXNXQ2FCMGJNNUdERXZxdFJSOHBsWGpodXBGSjlzUHRiWGJtZ0sydk9RNzdtLVZpQ1FUSnVuQzBHYW9KMnhzVmxPY3k5anp5a0lTVS1hb2FhTUxhZVFTRmdIREJxQUVCbU1nOXJXNmJmX1lNVjZFT0ticm9GVHNsYUY3WEFfdw?oc=5",
+   "summary": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell 24/7 Wall St.",
+   "published": 1796220900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796221877,
+   "id": "7f91c952ccb344da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
