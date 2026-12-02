@@ -1,85 +1,5 @@
 {
  "articles": {
-  "1b64dfa90fb6ba76": {
-   "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-   "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
-   "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
-   "published": 1796075280,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796075460,
-   "id": "1b64dfa90fb6ba76",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aad0432179da9b40": {
-   "title": "Is XRP Safer Than Bitcoin From Quantum Computers? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHZVeDVKV1ctNzVuQkp3ODFwc2trM2pFaXJjU05rdmZHWTU4SDFTcVlaUXBqTHRkM0xrSmVNZ2hibEkzOTRjZXZsSFdfOHpDZHk5VUpkVE5pMDlIbkVWUUNIUGxhQVI4VW80U3QxcHhxYVY5cGgtS0FtbzBVRF94U0UwM3dpTHdsMFJ5MU5JMkhYMnFGUXpkWUdicTM0ZzhSQ1Y3emt4a3pQQ28?oc=5",
-   "summary": "Is XRP Safer Than Bitcoin From Quantum Computers? 24/7 Wall St.",
-   "published": 1796074980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796075460,
-   "id": "aad0432179da9b40",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1e9aaa2ed575e6b": {
-   "title": "Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjN6aHlVVE14aW03QWRRUHpGemltcUtTQ2twaEY2UGlISG9KUlF5T1g1bzBfUWpmMUJ1NnNsOXVpc2lvZXh5dXRuRG5STHYtYk5uU2N5RFJhQ0FLTnNUZmI5NFFxWGVtbGlCalQ2RGZwMDNBQllORDlkejNCemFkTGhaT29CaGMwelVlU1RMOFk2bU80LUgwM3BQSEI0TEVScy1XaHNCZ3QwaHdZQU5CVEZNbmdrRmF6SllBMjZ5Qm9wbXhvMGhMWnozdFFERDREQzhGVG5rMS16WjQ?oc=5",
-   "summary": "Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss www.tmgm.com",
-   "published": 1796075158,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796075460,
-   "id": "b1e9aaa2ed575e6b",
-   "score": -0.874,
-   "words": [
-    "loss",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1448bba8b61d1fed": {
-   "title": "XRP Ledger Tokenized Fund Market Cap Jumps More Than 10-Fold in a Year, Ranks Fifth Among Blockchains - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxN2FnOUlBNFN6eUNoTWhHVzNla0N4YVo3ZjNGYlJfVzcwdWdxXy1PMHd5RGwzNXl2YjBRZjJkUk9TVUdEVzF0bnAyZHNIckJGamVFdQ?oc=5",
-   "summary": "XRP Ledger Tokenized Fund Market Cap Jumps More Than 10-Fold in a Year, Ranks Fifth Among Blockchains bloomingbit",
-   "published": 1796075291,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796075460,
-   "id": "1448bba8b61d1fed",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5c77d0fd38c31768": {
    "title": "Moscow and SPB Set Dec. 1 Start for Spot Crypto Trading",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/moscow-and-spb-set-dec-1-start-for-spot-crypto-trading",
@@ -99,25 +19,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "573bd511caa3f89c": {
-   "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-   "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-   "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-   "published": 1796075400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796076086,
-   "id": "573bd511caa3f89c",
-   "score": 0.336,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -222,25 +123,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1daceea5792364f8": {
-   "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZE5Tc1lDTmFDMnMyYTRMemdOM3NjdWREMFJnZGR0VURNZVlNeVVncXhLLVNMUjZEQVRjWkpjbnlLSC05OU1sYlJEdHBkd2NIZUszSmRPMlQ?oc=5",
-   "summary": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell Cryptonews.net",
-   "published": 1796074952,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796076666,
-   "id": "1daceea5792364f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3ad17492aedf19b3": {
    "title": "Solana’s rent reduction could go live on mainnet soon - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nRTZ3R0x6RTR1dkRTWERXVnRKZXUwbGIyOXpmT0kweDdVdWJiRnFFSTE2dzNkZUdWa3RNOUJYTXJRdURGU1VrN0M3ODNybWU0bno1MjFXLUM4T3BrLUJSSzNHcy1PSU5kejMxZ3Q3TQ?oc=5",
@@ -294,25 +176,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "01097dec5876c7f4": {
-   "title": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVBGMy1GdnJMY0R1VFRUcUhaMUs2aXhEU1Y0QURWSjZ3RHVzTXREaWp5czhBZDl6dlVCMjdnOXJSekgzbzJtT2p5WDJRVDNLdEp4UGVMUU1KaXRNYkxrRGg0SEJiSUloTjdHYmZ1d00xQ0JDSGdoMGJXb2h0TDg1anZTaUFXaUduSWdvZUJNa1RFcVJ5UUtF?oc=5",
-   "summary": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics IndexBox",
-   "published": 1796074934,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796076666,
-   "id": "01097dec5876c7f4",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "75c1e8cba5530577": {
@@ -538,25 +401,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d682344f4d55508d": {
-   "title": "Solana Price Forecast — SOL-USD ($71.63) $78.35 Upside Target on Positive Funding and Solana 1.0 - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWUx5bnl1TFNVdS1WVUpwd3poNTlyMlMtaFZmb1ZKMnpUNHNEeHl2SVhTZENPd3QxZDRicXA5OGRJNzNhLTNEUVB2SHB0Ympmblc4MVc0UXQ4T2JyZk1oUmdZX0JDbHZ3S2g3dU95VWZMMG5nNzFZQVRoWkhYQU1NTHh6c204YnN1dDlRYVlZX1l6WXBTSUNuOWtlbVVZOGZBRmtzd0ExYmZTbktTalNVVGdBckg5a3lobV83OWJsRWdRaHpWTmxVMkd2N2xlUlk?oc=5",
-   "summary": "Solana Price Forecast — SOL-USD ($71.63) $78.35 Upside Target on Positive Funding and Solana 1.0 TradingNEWS",
-   "published": 1796075100,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796077667,
-   "id": "d682344f4d55508d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d420e75101782333": {
    "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success. - The Motley Fool",
@@ -1095,27 +939,6 @@
    "id": "463ab7f13d4c6260",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0cfcf83c906c1a7": {
-   "title": "U.S. Spot Bitcoin ETFs Shed $1.64 Billion in Thanksgiving Week as November Becomes the Worst Month on Record for the Funds - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONnlnXzAyaGZ1UGtOejdCVWdtQTEzZEwzYXlHU01hSS1tV21XbnVyZDJFaTN0blNGSXhRZlZEdTkyWUc1REdKUURDTFBhSHdnQ05oVmpaQVNXNFh4NC1VTlZKTGQ1MVAwV2k4WGxSMWsyVTQ1cnVkN2Jnc3FHR1JpTklBWG8wTE1LcnpDYVJ2Ti0zbHNuVy1WMnctNVNIa09SZk9mYy13UHRrT0dfVzk4Q0lpVkNDWkFPczFyb05qVmpnaUFORU1CNEZRWTF4R3ZxNXRlYVJsQnFVMUNCaHYxVXh3V3d6X1hQRUZDbDRScw?oc=5",
-   "summary": "U.S. Spot Bitcoin ETFs Shed $1.64 Billion in Thanksgiving Week as November Becomes the Worst Month on Record for the Funds HedgeCo.Net",
-   "published": 1796075100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080259,
-   "id": "f0cfcf83c906c1a7",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
    "coins": [
     "BTC"
    ],
@@ -2016,25 +1839,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "1e723790b597da73": {
-   "title": "Malaysia Clears the Halogen Shariah Bitcoin ETF to List on Bursa Malaysia on December 2, Opening a Spot Bitcoin Fund to Islamic-Finance Capital - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQ0RNTF9XdWxUclNuVTB2NVEyOXlGNUJSbkMxNzctUE9qOUJ1WEZ5Mk1SWWxSUVR3VXFISk85YkZqUC1Qb2hGM2I4ejlYdFFfUDctZU1uZjJTNUkyYmtReDNjaC14RFd6SDI5aVIyX3MyV2tPTHdDVlZyY1lWRkZfRnRZQlFGaGF4aHhJckl3NWpkTE9QYjBKc0F1TVRBdEpvY1lnOFAzMUFDdlVEOVM5QVUzdXMxSm5xWXFuWVphVFVQcVZiWFNFNlZteHNacC1EX2NhYXF6azRTN2tpSmJseVA5Q3JLcUE1RzJITUR5TEpCU0lPVW9WekZnZ2JobkpjMGdvY3Z3bWVybEFs?oc=5",
-   "summary": "Malaysia Clears the Halogen Shariah Bitcoin ETF to List on Bursa Malaysia on December 2, Opening a Spot Bitcoin Fund to Islamic-Finance Capital HedgeCo.Net",
-   "published": 1796075100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796085074,
-   "id": "1e723790b597da73",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "e1955064a140f027": {
@@ -7358,25 +7162,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e816cb62f4ef0f3f": {
-   "title": "A Solana update can cut off one supply feed while servers still look healthy - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1X01GekNFaDNNM3dhdHFxZ2RlSEVEMFlPZnY1REhrdURsbzdoS2htLTl1bGtoZGQwcnlDUS12WC1kQmJLSGlWY0xKTnFjWDZ0QTBVZzZGcVo2Zw?oc=5",
-   "summary": "A Solana update can cut off one supply feed while servers still look healthy Cryptonews.net",
-   "published": 1796075011,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796109659,
-   "id": "e816cb62f4ef0f3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2cb95d22e4001f1e": {
    "title": "Stablecoin Supply Drops 5.4% to $279.26B as Liquidity Contracts - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmtNam1aOUUtbVB1dUFPU1NkampvOERzY1Q1dENWeGNEbnl0SDlKeTRXUVBOQ0UwNXdHNjJfeHNDMXI3STVkaHF6TmRzdE01WGhUelFnd1ZuX0swOWtlVkowNGoxZlVSakpXd29Fei0xQWpkeUlDUVpZZUVwVGotcDJxcExmcFdrUXdIWXRWdmhBM1lTSndlODRHSzZDM0RGQzR6VVdHY9IBpwFBVV95cUxNYmtNam1aOUUtbVB1dUFPU1NkampvOERzY1Q1dENWeGNEbnl0SDlKeTRXUVBOQ0UwNXdHNjJfeHNDMXI3STVkaHF6TmRzdE01WGhUelFnd1ZuX0swOWtlVkowNGoxZlVSakpXd29Fei0xQWpkeUlDUVpZZUVwVGotcDJxcExmcFdrUXdIWXRWdmhBM1lTSndlODRHSzZDM0RGQzR6VVdHYw?oc=5",
@@ -7911,23 +7696,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5dbe90cb84e1760a": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796074882,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "5dbe90cb84e1760a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "0c6396e132623114": {
    "title": "Ethereum Price Forecast: ETF Outflows Top $3B, Bitmine Buys 7,640 ETH - CoinGabbar",
@@ -54126,7 +53894,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b0f26a2cea2c9e79": {
    "title": "Solana Incubator opens final application window for Cohort 6 - Crypto Briefing",
@@ -56117,7 +55885,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "30c9490aaa5a8319": {
    "title": "OCC to Probe USD1 Depeg as Congress Scrutinizes World Liberty Charter - Bitcoin News",
@@ -63400,7 +63168,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ff5f0520f0d56b35": {
    "title": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks - Cryptonews.net",
@@ -63807,7 +63575,260 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 3
+  },
+  "89a266754d696ba2": {
+   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+   "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
+   "published": 1796247970,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "89a266754d696ba2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8118b7ad155dcde": {
+   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+   "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
+   "published": 1796247220,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "f8118b7ad155dcde",
+   "score": -0.635,
+   "words": [
+    "fraud",
+    "investigation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7a719d0f5c45092": {
+   "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+   "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+   "summary": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
+   "published": 1796247740,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "d7a719d0f5c45092",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 2
+  },
+  "4eeb18ecff30f3b7": {
+   "title": "FBI Warns Fake European Investors Are Draining Startups’ Crypto",
+   "link": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+   "summary": "Bitcoin Magazine FBI Warns Fake European Investors Are Draining Startups’ Crypto The FBI said scammers posing as European venture capitalists are courting U.S. tech startups for months, then demanding proof of crypto collateral worth at least 10% of the deal and stealing the funds. This post FBI Warns Fake European Investors Are Draining Startups’ Crypto first appeared on Bitcoin Magazine and is w",
+   "published": 1796248200,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "4eeb18ecff30f3b7",
+   "score": -0.604,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cf3ba66066691ca": {
+   "title": "Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jdTdWTTVGdzVUeHdidGE4YktoelRUMG9OWjA0RVkzZHJ6VkJpc0RYcVloRndQdl9HdjZVNVAtMnlfU1lrUW9yQ2luY01aTlJzNG05YWR4cmM?oc=5",
+   "summary": "Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? Cryptonews.net",
+   "published": 1796247774,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "0cf3ba66066691ca",
+   "score": -0.782,
+   "words": [
+    "crash",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "00bfe0e0edc3b86d": {
+   "title": "Bitcoin ETF outflows driven by mechanical deleveraging, analysts say - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TZ0VtbWgxOEhOQ1Z5X2Y0MlF0bFlQLW9JVUwwRldyd1BuSU1hMHJSUFNpYmhmNW1XOXVYclpBcS04Y01BQnA5eVdWVXVBbUtLOFV1M2NqRm9yTk1GTVhPdV9CdnY4R0lWRVZtQjV2ell5b3ZGTzRQQTliaHo?oc=5",
+   "summary": "Bitcoin ETF outflows driven by mechanical deleveraging, analysts say Crypto Briefing",
+   "published": 1796246449,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "00bfe0e0edc3b86d",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b0eed803a6045cec": {
+   "title": "ApeCoin: ApeChain pauses operations after native yield exploit - 02 Dec 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQME1XMGdBTXpUb05wc2U1dVYteXJLWm9aV19UWXVGN2tmaEtTRHAzQUNVRkhmMU0xTWdOZlhvakhodENqX1RIY2hkQTNiVlhiS1FZNDJMbGpSU2dKRFdsdFRETVYxOXk1a3owQmoyaW1CbHhxbmFWbVBCY0pfZmhpb2RTMnhBY1BaS0FEUUphSGstMERMVDYtdVpBN3FHTm0zLUJkUTV0czZrcmJJbDFxdkg1RFFCanZBdHVIaWhnY2lNWTJ1X3BINkc2NVZYSHltcktz?oc=5",
+   "summary": "ApeCoin: ApeChain pauses operations after native yield exploit - 02 Dec 2026 TradingView",
+   "published": 1796245216,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "b0eed803a6045cec",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9dfe14db953e524c": {
+   "title": "Peter Schiff called Solana an alternative to Bi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmtESnVkYjVTMm9CVzZNbGxmcGtpVVRJc1NCaE1kdU1SY1lneUdRREJxa29nY3ZiUzdGTEJsbWZBRGVOUnNlYng5bTAtRWR6TGQ1anlMaVlFTDRndnhObl90NVNKQndiaUtpTDFtR2FzakJCdnIybG9hNUxiZ3dMYXlOa0d3Ry1ZQWhWcjBOS25sd2NyQUE?oc=5",
+   "summary": "Peter Schiff called Solana an alternative to Bi... Pluang",
+   "published": 1796243575,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "9dfe14db953e524c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b79dce47ce01e46": {
+   "title": "Cardano (ADA) Price Prediction 2026, 2027 – 2030: Will ADA Price Hit $2? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XelBOQ29VbmNSTlBaQ3k0bmZvSjFtR0djSmZWUk5SUmFKZHp4ZzBzTUdNVnBBNU52OVJsbWtYN1k2Nm5iRnU3bmM4a0owa2hTa3hUczVBT3o0emVSUVpQWHlnZEdSUmhuUmM3Q3VrUU9JUdIBd0FVX3lxTE9JbWVLNW9WZmcxczI4M2UtNG1MdFJnR0ZwdmNRaXNjRTFBU3RtQlZTVG5kU0NWbVNJX1BSaUFSREFXZUgtQi1XeFN2Tzczb3BZcTFNUUN2NEJyWWwxWE9kMGdOd2x1ZlFkU3VPamZ4eHhWek9rTnZz?oc=5",
+   "summary": "Cardano (ADA) Price Prediction 2026, 2027 – 2030: Will ADA Price Hit $2? Coinpedia",
+   "published": 1796229069,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796248258,
+   "id": "2b79dce47ce01e46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01be7e0fd49305f5": {
+   "title": "'Our focus right now is with the regulators,' Ripple's Alderoty says as crypto recalibrates its Washington strategy - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2c5bk9PVmF1VmZPeGhlNi03VUhDWjRZdG5UMHhQMzJESzV3NE1FWlBGaG9jRGJOYnRFeGhOeC1RTFdEYlRUQjFRN0lzNGtRbWhqaWM2TnpkWS1IRWVuSV9UM0phaUhxUF9zcTl3OWlXc0xzM0JscUpKLWFodjFCeXRFT09rd2g4SkQtQnM2b1VQVTZ2VXpReE10dGVLZkhOVkxYbTZaTkxPbWRjZFFXMi0zWFVCaEFIRTdOUUFfTFJvdmtsZ3FmMUdwQmI3SXBqSU9hSWdKbGh0SV9halZkQXhaWQ?oc=5",
+   "summary": "'Our focus right now is with the regulators,' Ripple's Alderoty says as crypto recalibrates its Washington strategy The Block",
+   "published": 1796247720,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796248258,
+   "id": "01be7e0fd49305f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "68a6b4cad6f37e26": {
+   "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - The Herald Journal",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ1JmSVA4ZzdMajJqTkR5azk5OHY2YVpBVUNXaXB2QUJnTEZOdXBGNExCd2ZRS1BwWjhXaGFDY1pmMFJFTV9XM0RZaTQzNXpkd2FmOXhyNHQ3NzlUVlUyTjRuQkx6X1FfX2VLZkpiYlBLaWthYnBtOWV2eDZtWFI1V0ZKTW9jVTBRWWU2Nl9zb1hjaHRJa2p6VDlvSGZlZjZmX1NESzJkRjFNanlwbHZjc0YtTjM2N0YxdEFJc0R5QU5xYWFvYjlPM0x0RFhvM0NjRHFkNUVjUTBrOTc5MFA4MDVXazd1WXNRbHd0SE9KOUtGX0dQUXhB?oc=5",
+   "summary": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check The Herald Journal",
+   "published": 1796246605,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796248258,
+   "id": "68a6b4cad6f37e26",
+   "score": -0.075,
+   "words": [
+    "drop",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "392df81296eeb902": {
+   "title": "Futures: 3 Tech Earnings Movers; Nvidia's Huang Faces Senate Panel - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
+   "summary": "Futures: 3 Tech Earnings Movers; Nvidia's Huang Faces Senate Panel Investor's Business Daily",
+   "published": 1796247300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796248258,
+   "id": "392df81296eeb902",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6ae931cdbbadade": {
+   "title": "SA analyst: Strong jobs data could put another Fed rate hike in play - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeHB1M2l3aG9TaGthdzJ5Y1FSdEJpYjVtUHphWUlrMWlHMzFnZkhON3dQa0lrN0FyWVc0aUw3Z3VvZS1lTVFKakVVV3lkYjB3MjNfTk44b0xsZW14WEZvSGZPR0hlenA3SGhDNlVueEJSZC1SWlpRYzF1RVpuZ00zZDNxOVBaazNCMThSWXJ1a0RqSUthMTVfYlNYNVpqaFJ3Tl9mOGhlZi0tRG1STTk0UHZtQTQ0ODJWRG9JaEgwZ3RtTmVFWDZ3eE5B?oc=5",
+   "summary": "SA analyst: Strong jobs data could put another Fed rate hike in play TradingView",
+   "published": 1796245920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796248258,
+   "id": "c6ae931cdbbadade",
+   "score": -0.678,
+   "words": [
+    "rate hike",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
