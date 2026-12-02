@@ -16,15 +16,15 @@
    "risk_usd": 41.29,
    "notional": 4508.66,
    "entry_ts": 1796220666,
-   "checked": 1796243479,
+   "checked": 1796244059,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -24.12,
-   "last_price": 0.942,
+   "unrealized": -30.38,
+   "last_price": 0.9433,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -1594,14 +1594,14 @@
   ],
   [
    1796242263,
-   1947.49
+   1941.23
   ]
  ],
  "next_id": 24,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796243479,
-  1947.49
+  1796244059,
+  1941.23
  ]
 }

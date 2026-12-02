@@ -1,15 +1,10 @@
 {
- "last_run": 1796243479,
- "last_ok": 1796243479,
+ "last_run": 1796244059,
+ "last_ok": 1796244059,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1796064053,
-   "ok",
-   ""
-  ],
   [
    1796064652,
    "ok",
@@ -1504,15 +1499,20 @@
    1796243479,
    "ok",
    ""
+  ],
+  [
+   1796244059,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
-  "ETH historie: CoinGecko /coins/ethereum/market_chart: 429 Too Many Requests – použita uložená data",
-  "SOL historie: CoinGecko /coins/solana/market_chart: 429 Too Many Requests – použita uložená data"
+  "XRP historie: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data",
+  "LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1796243479,
-  "ETH historie: CoinGecko /coins/ethereum/market_chart: 429 Too Many Requests – použita uložená data; SOL historie: CoinGecko /coins/solana/market_chart: 429 Too Many Requests – použita uložená data"
+  1796244059,
+  "XRP historie: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data; LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
