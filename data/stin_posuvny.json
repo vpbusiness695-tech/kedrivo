@@ -16,15 +16,15 @@
    "risk_usd": 41.29,
    "notional": 4508.66,
    "entry_ts": 1796220666,
-   "checked": 1796220666,
+   "checked": 1796221258,
    "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.16,
-   "last_price": 0.937603,
+   "unrealized": -5.07,
+   "last_price": 0.938,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -53,6 +53,59 @@
    },
    "base_risk_usd": 41.29,
    "orig": "papir_graf:14"
+  },
+  {
+   "id": 23,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.148193,
+   "sl": 0.14975930968818085,
+   "sl_initial": 0.14975930968818085,
+   "tp1": 0.14584353546772869,
+   "tp2": 0.14506038062363827,
+   "tp": 0.14506038062363827,
+   "qty": 11372.277577359398,
+   "qty_open": 11372.277577359398,
+   "risk_usd": 20.18,
+   "notional": 1685.29,
+   "entry_ts": 1796221258,
+   "checked": 1796221258,
+   "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,02 (12 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1492 $; RSI 14: 46",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.18,
+   "last_price": 0.148193,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "fees": 0.842646,
+   "slippage": 0.337058,
+   "funding": 0.0,
+   "funding_ts": 1796221258,
+   "trailing": true,
+   "atr": 0.0010442064587872443,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    }
+   },
+   "base_risk_usd": 20.18,
+   "orig": "papir_graf:15"
   }
  ],
  "closed": [
@@ -1509,14 +1562,14 @@
   ],
   [
    1796218860,
-   1952.57
+   1949.48
   ]
  ],
- "next_id": 23,
+ "next_id": 24,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796220666,
-  1952.57
+  1796221258,
+  1949.48
  ]
 }
