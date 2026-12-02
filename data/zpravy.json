@@ -1,82 +1,5 @@
 {
  "articles": {
-  "ec67177fcc1016b9": {
-   "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
-   "link": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
-   "summary": "Three funds held about 20.1 million shares of the Nasdaq-listed HYPE treasury company, a position worth about $156 million at Monday’s close.",
-   "published": 1796078291,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "ec67177fcc1016b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "445917e40bc1c924": {
-   "title": "Valve Cancels February Steam Next Fest Over Review Delays",
-   "link": "https://thedefiant.io/frontier/ai/valve-cancels-february-steam-next-fest-over-review-delays",
-   "summary": "Valve said more games and demos on Steam had slowed reviews and a bigger Next Fest lineup called for changes to the showcase. It did not cite AI as a reason for the cancellation.",
-   "published": 1796078020,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "445917e40bc1c924",
-   "score": -0.291,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e923366c86ad5b14": {
-   "title": "Belfort’s Encrypted AI Demo Comes With a Shared Key",
-   "link": "https://thedefiant.io/frontier/ai/belfort-s-encrypted-ai-demo-comes-with-a-shared-key",
-   "summary": "The browser preview runs Meta’s Llama model on encrypted prompts, but Belfort warns users not to submit sensitive data.",
-   "published": 1796077954,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "e923366c86ad5b14",
-   "score": -0.173,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1a2948c7f09b47a": {
-   "title": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVhpYVo4eldOZUJwbklFWG5yeEMycmNsS05iZkcxQTg3MVlFNDd0R0dxdmFGT1dldXptWDdiSmlRb1pEVEVLYS1HWE5EVU5nQkdnS2dPWDI4ZjYyOUg1N1h0MjJ2ZmN1cGtwQ1BiSHdrNmVzUDBTSnBiQ0xrUXRiYlJSWWZ4WG5jQ09ES3E3ZVZkRjJnM2p5eDZ4MA?oc=5",
-   "summary": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days Bitcoin News",
-   "published": 1796078187,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796078458,
-   "id": "e1a2948c7f09b47a",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b0de5bbe674a478c": {
    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
    "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -93,28 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fb576b1a7c2adaf5": {
-   "title": "Mercado Bitcoin restores more trading services after $49M hack",
-   "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-   "published": 1796078263,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "fb576b1a7c2adaf5",
-   "score": -0.914,
-   "words": [
-    "hack",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
   },
   "6db7bc23fab39c03": {
    "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
@@ -149,45 +50,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86b4f9f770009c39": {
-   "title": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? - WKYC",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXpJakVJeVVKMk5EVk50VmhpbVpBUHlxLUZNbE1zTURrUXdpSXktS092MjFPWmlySTJMNDN5X2JmMEd2Vk9hTmRrTlpkWWFCeUxSZ0lvTmsyQmJ3RkJqQXJ1dmpJZ19GSkY2LVVtdzBReVQzbjIzRm1GbTJYa3puWnJ3WDBSOTlrSVBwUXRCSHJwSThXMXJtQTdWTHprQzRBaW55NTdILVFFV2UtempCblRWSE5nb2E5cmlwc2NnVmhTR3VIZUJ1N3JOYnZaNUNJcGpHa00xTVhjbEMxS3U4aGVDOHViZGg1MVFjM19aLVFublE?oc=5",
-   "summary": "Why is a tiny Caribbean island turning to a Bitcoin billionaire to save its economy? WKYC",
-   "published": 1796078220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "86b4f9f770009c39",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1586cf4c29730041": {
-   "title": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkZhUW1zb0ZPVktXUWFGeXdkcnoxMVVfY3M4VDNSS2JJZlkySWFkc0J5WnM5VnNVaDR3dC1IQmxJZmtOTVA2Z09saXBhYUVpaGQ0T0s5Y1R0anRZSWFKRmZzbnBsVmt0eVlSWDQtekxvak11cUtjTVdtbTcwc2k0WFRZR1luLWhTRnF6Y0R3LXdNRXl0dzg5QmNITlM4S3JQeEpXOGVpb2pwQk1FZkNCbWVtVExmdC1lZ3dNaA?oc=5",
-   "summary": "XRP or Ethereum: Which Is the Better Buy for the Next 10 Years? 24/7 Wall St.",
-   "published": 1796078340,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "1586cf4c29730041",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -230,27 +92,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "771d883e48547d8c": {
-   "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdGNYSDY3VnUzZnhfYVlWblpKNVlmVlIyLVZlTzQ5b1FMbUxuMmh4UThKaXUxM0RlaEM5WEVQdnpwS0RqQjVZVXBBS3AzdEJtMDV6WjlSQWhyNFhQYzdyMXM0VlpId0lxTjJxWE5MZ1doRUt6MGRWY2plcmVVQWRIMFFPejRma1pLUlhtYWFNRktOM0FrZkRZNGN6VHFab2oxSXEwc290NzRpTlFaellQX1dkc2ZfajR0VHplVlJFUmxhTnAxNXZfSWV5RnhPY0h1Si1YaHBrNXNHOGtoNUc1SlVSUWl6d1ZvQVdrZURkUExEXzFLcGpEZk81RXg4Z0lWVml5U0dwaEZld3BWdm5LNG4zUTJnYWJZSndUZDBObFBsT0Z4LWxUODM5c3BBbUVZbWVrZEZXTTR5bTNxV1N2bGpTSWtVQQ?oc=5",
-   "summary": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? The Globe and Mail",
-   "published": 1796078288,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796079685,
-   "id": "771d883e48547d8c",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ad0f058f3da2cce3": {
    "title": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours - Cryptonews.net",
@@ -371,25 +212,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "463ab7f13d4c6260": {
-   "title": "What's behind Bitcoin's worst month in four years? - www.marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGNBeVVYRVptV0xiaGlUUlRldTNlWW9feU5rUmNuMlVzWXNoTzlDb3V2aDNETDlYNmVZWS0xQ3NPY2NldXpvcGhwSlVtUFUwc0NzRkJiX1N4WHFPMWg1bjh1TWNWM242RC14Y0lOZkdPd2piNVJTX3NRTEFkbGRCYVd3ZEhpVjNHeml5ZkR0aw?oc=5",
-   "summary": "What's behind Bitcoin's worst month in four years? www.marketplace.org",
-   "published": 1796078400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796080259,
-   "id": "463ab7f13d4c6260",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3379db3d5a525479": {
    "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -2807,23 +2629,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3162efdf8c1b00ab": {
-   "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWxLNFJaS190eUI5Z3VvampWbUlwdWpGRnA1OG9hbFIxWUdIcVZsODJ3Q01yaFd1VnFVTVBrVW1VdHB0RTVKSGpScFpfbGJUQXNrbGttV25PQjlPZWs3aE44TnpvUEpFT2RVNnRIajJoeGQ2YUFwQU10OWdEYlh1UjRBVFkwYUZMcURKWU5ZbDI1YVNkS2dTRkNidmFOU0IxV095MlJsSGFCcHVVcGNiOF9oYnc1V3d4Nm1BWFhJSQ?oc=5",
-   "summary": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers Reuters",
-   "published": 1796077917,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796093460,
-   "id": "3162efdf8c1b00ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "66e97eb676242b19": {
    "title": "Nvidia B300 Rental Index Fell 13% From Nov. 9 to 29",
@@ -5876,25 +5681,6 @@
    "coins": [
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8a9fd8a1b25459ce": {
-   "title": "ChatGPT sets XRP price for Q1 2027 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jbk8zOW5IU0Jra3hIcWFaRlRwRThWbW5IT3dodzFBaF93eEJVbDJLUGJOQkNjellzOGFvdXJuTWEwbjNxbHJOMllyOVFsd0xXa0lWWEpOV1k1d2c?oc=5",
-   "summary": "ChatGPT sets XRP price for Q1 2027 Cryptonews.net",
-   "published": 1796078308,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796107256,
-   "id": "8a9fd8a1b25459ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -38072,16 +37858,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "f929ba246486546c": {
-   "title": "Bitcoin stays below $60k, set for deep November losses",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
-   "summary": "",
-   "published": 1796077979,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796194258,
-   "id": "f929ba246486546c"
-  },
   "faaec50d2cd3f109": {
    "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnRHYUduSTJpR0s2WF9QYlZJNFgyRTF6MXFHcEdOdjFVTmh4dDgwMU5kUjNVMTA2R25sUFllaFdodFJ1d3BTdVE3Tjc5aGxNZ1RoNXJ5SFJUVGZCbFJ0VXI5ZkJjbFZmUVY3MWVNUkpXT2RDNTY1d2hyYjRKN3pSWTQwRW5sUE9aajVLeWM0dFBmM29HNjdZVlJRUXhmYml5bDlUcW80SXhEWEdtUFBoYS1Qbmt0QQ?oc=5",
@@ -54541,7 +54317,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "14a550ffc3d75489": {
    "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price - 24/7 Wall St.",
@@ -61626,7 +61402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bf280899f52e90de": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance UK",
@@ -63464,7 +63240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bd48ffbd77441644": {
    "title": "BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing",
@@ -63561,7 +63337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ca7274b8b86d6e33": {
    "title": "Binance Recovers $27.82 Million from Hacker Wallet - Coinfomania",
@@ -63710,6 +63486,143 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "741b5203a3079911": {
+   "title": "Trump Media Details $450M in Bitcoin-Backed Loans",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/trump-media-details-450m-in-bitcoin-backed-loans",
+   "summary": "Coinbase Credit and Blockchain.com supplied the loans that helped retire $883.5 million in convertible notes.",
+   "published": 1796250754,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "741b5203a3079911",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aa9914e75ea73b09": {
+   "title": "Trump Media Details $450M in Bitcoin-Backed Loans - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUG1pN2luNGc4WEc2TFJDZG53SzE1WEhVeTZNNVRLNGk2NTUxYXV5QkpjUUN1bThkaGZ5dnBTZGhnU2QzN1VQaXNEbTUxc25kUnNkSGlHRjVnbzllclotM1VpX3RHcDRHd0NLYkx5czA2TzlmVFlYeUxGMW16YUJpT3ZrMkhtUUVLa2VCNG5YSnZmWk5OYUdmTGJB?oc=5",
+   "summary": "Trump Media Details $450M in Bitcoin-Backed Loans The Defiant",
+   "published": 1796251242,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "aa9914e75ea73b09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "101227d7e4bddc65": {
+   "title": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYU1JV3lqbkZUa2tRc01NT1N4RlVGa09MSUxGYU40VV9jZ0lwQkJTS3dKMWlTRDRGT2MyU2p1c3hLUE51cmhVdE1NYnNWNU9GREgxckZuczNCZVJLTVBpNDNfLWN6WFhadG5YcHBNU1NWRGFHbDJDY1pxX09XR0NVZWFyQ0RuQkU0YXhIenlKaUpvRnAxd0pybExlSE8zZmx6S3J6TWk4dGVZN0VkUjhtMDRfNGdYNzdrRG5IRVhaZnVROVdja1lLYzY2c0plTmxpUnZTLUc0azNjekVsNHEwb3QtOUU?oc=5",
+   "summary": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain www.tmgm.com",
+   "published": 1796250600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "101227d7e4bddc65",
+   "score": 0.221,
+   "words": [
+    "jumps",
+    "recovery",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "729a10697ee5c933": {
+   "title": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjdaLUFQTUl5ejVXaFVkRGVCUUNnNGNOMlV2MHh0ZXY1aS14dTZIemhxNWw2ZG5CQ1htSXFlbGNtQ3ZlZGp5SURzODZZc2NNVjFOQlZxQmJSaFc1QjljVVpuR0loaXR1cUlwcHhnT20yVDM1dktTQlMzZGZwWXI0SjNhOFlkcmhOZ1B3MlVtZm54UQ?oc=5",
+   "summary": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. Pluang",
+   "published": 1796251060,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "729a10697ee5c933",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afb3c0ac0b5842d7": {
+   "title": "Could XRP Reach $5 by 2031? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDNlQjRIMjdHNFktekM5N1pKWVpwUE9iNDlvbnFkRFkyNzdGTGttX2lVY0lDaFRaZE5XNUY5a19SeGt4Vkprcno4d2pUOHRBZUF0QkN2Y01ZRWY4YjViamtFSGd2a3d3Wk5rVzhRSzVsRzNNc1VBOHhVR0hJNTJKY0ZncXVGTWd1N0lZandjazE?oc=5",
+   "summary": "Could XRP Reach $5 by 2031? Yahoo Finance",
+   "published": 1796249325,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "afb3c0ac0b5842d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d000d700ddbfc27f": {
+   "title": "XRP Ledger Tokenization Growth – XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaExUWTdRaHpubERpampIcm1Kb21kT285VUJfLUszVDFSbkFtQUtpWnBkZmg4cm41UmVBVHNwdWF4N242OUhnZEVDOHFQYjFIaG1pYUlKNVVlakRaT0RzbDZGdzJ6bXZoYzZrZlJveURPaFdwZkFCWU5wM1R2OGNrODVxS3JMNXQ1Yk03VTFsQS1IT25jSWJyMnJIaGFYck1fNl96akp0RE90YTBKRnJYcnVIdUlXTFnSAbcBQVVfeXFMUGhMVFk3UWh6bmxEaWpqSHJtSm9tZE9vOVVCXy1LM1QxUm5BbUFLaVpwZGZoOHJuNVJlQVRzcHVheDduNjlIZ2RFQzhxUGIxSGhtaWFJSjVVZWpEWk9Ec2w2Rncyem12aGM2a2ZSb3lET2hXcGZBQllOcDNUdjhjazg1cUtyTDV0NWJNN1UxbEEtSE9uY0licjJySGhhWHJNXzZfempKdERPdGEwSkZyWHJ1SHVJV0xZ?oc=5",
+   "summary": "XRP Ledger Tokenization Growth – XRPL’s 30 Day RWA Transfer Volume Rockets Nearly 10,000% Coinpedia",
+   "published": 1796244114,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796251262,
+   "id": "d000d700ddbfc27f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca4ad8576ddd1a49": {
+   "title": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXladjNiQmFtODJZcnZRLXZxcTZhQU8yMkM2NlJZdFNQMURteVBCcHlkck4zRFlucFY4V3V3cVBDX29zYlRzNG80ZGQwU3gzTE5mUGhuMHM4alVyQzFoZFdDU0poSU94SXhHcmxPclZZVnBGc00tRlJtVHF3WmNONjdfRUYyUDhUOXlRM3U4TENuazA2NGpWTGgzVUhhWlRlMkYwNlZ0dHEwdG81NUVPQkNTbFdPcFpCSVNBd0ZQcjlCVlJLTGQxdGNRb2FMT3B1czF1THdXTzFpckRuRURobjZIS3BlbC1xTklJSA?oc=5",
+   "summary": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure 24/7 Wall St.",
+   "published": 1796242620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796251262,
+   "id": "ca4ad8576ddd1a49",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
