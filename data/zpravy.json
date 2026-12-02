@@ -2058,28 +2058,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a8fd30e2cee4a59b": {
-   "title": "Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wMmFrLXQtOURYTDZIZVNvMXlGS040d2xDTnRHS0x5WjZxZjNlNkIzZlh2S01mTHNxZHFqY1BLOS1FeXlsQ1ozVWpiaHluOV93WGtuUg?oc=5",
-   "summary": "Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key bloomingbit",
-   "published": 1796002578,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "a8fd30e2cee4a59b",
-   "score": 0.149,
-   "words": [
-    "liquidations",
-    "surge"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4c9dfee035541392": {
    "title": "Bitmine Immersion: Why It's A Contrarian Buy (NYSE:BMNR) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSVRMTl9tdXg1U0w4TjR6REwzR0R6dWlQVU1lV1M0TW5OdUxYc2VuelVLVmdCTGpUQThCQUdWUkJYZldSQzI3TTNmQXJOWmtidUtNbWlzUE4yTXUzaXpBMWowMUZMaVZEZnY3MEx2bm5mbjBHXzZBeTJBczFBMDI4aHBFTl9INlQ2VmhZ?oc=5",
@@ -4240,25 +4218,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0f318538cc139b89": {
-   "title": "Asia Stocks Rebound, But Nvidia And Fed Rate Hikes Keep Investors On Edge - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcmtIV0ZzWXQwYVZJVnY3TGNrTXFOTVFLU1puODN4dWJkYkR1OXYySnhORTdGUDRMVjlrcUlvcjAwZHZiZ3VEUjlIaml6WkV5VnlkUlAtRlJiQ3ZodzNNSkVnQUg4eU9oQnBlWlRubWxPWDhMd09hSFVvQ2F2TWtTTHBBamNzbHpzWTRwUkFlR1RvY2xYcE9Ea2U2Sm9HX2ZJTlJEeGhUYnB6djAzSUxiVWNnMDJTeTZa?oc=5",
-   "summary": "Asia Stocks Rebound, But Nvidia And Fed Rate Hikes Keep Investors On Edge BusinessToday Malaysia",
-   "published": 1796002292,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "0f318538cc139b89",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7f9fadd39cf9100c": {
    "title": "Gold Gains As Trump Opens Door To Iran Diplomacy Despite Fed Rate Hike Concerns By Kedia Advisory - Investing.com India",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd2UyTHc0SXlkUmdOYUNMc05DNldIMlNIR2xQS01MZmk3eUVHdDF5Zzl1X0lwTTEwMXh4N1VtaHBELUg0dzV1MjR0OE1LdVZ3cGYtX0M2R2l3aHJkaUhUNGRad0Z1Y3RfNGRiNzZHZHdrc2k0dDZHT3RmWXJ4el90MmphLXFtYjBiSmlNWVFqMEVzUWFmNXNJSlJseUwtTXRCNlRyU254QWJkT0ZSWTN0S1QwemlDRGw5ekxCdWtMUWJYcnZOaktPdDZzVFdCNmc?oc=5",
@@ -4419,28 +4378,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "c470888eb8765ce0": {
-   "title": "Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDdRQVBxMEZCRmlJSExGQWpwX291MUo4VU9PdVdNajd0Ml93bm90anpDRzNHRzRjYTZLR21GbC1SNUlyanVsTzh2VndNUGdNMzNGeXBHVVRoMFloZy1ib1Rha2x4VzFUTk5iVWdINHo3em84RWhneTBRRWRkZkQ2NmtXMkhKaXkzaGJ5UQ?oc=5",
-   "summary": "Bitcoin nears eighth losing week amid Fed rate hike anticipation and major XRP token unlock. Pluang",
-   "published": 1796002465,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "c470888eb8765ce0",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "d0b6c695be239451": {
@@ -8248,27 +8185,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "21809d177b8959fd": {
-   "title": "Gold gains ground but interest rate bets set it up for third monthly decline - The Edge Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MTVhnQ1A1SGVqU2k5emY4eUV0bHVmaEdRYWthdHNoWks0dzRqUV95TWdJb2VhWFJoNlI4TGZVYjBrZXVxclMxMXlhYlJGaWpI?oc=5",
-   "summary": "Gold gains ground but interest rate bets set it up for third monthly decline The Edge Malaysia",
-   "published": 1796002524,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796047245,
-   "id": "21809d177b8959fd",
-   "score": 0.291,
-   "words": [
-    "decline",
-    "gains",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b323feb85991869e": {
    "title": "TFLO ETF offers 3.7% yield, expected to rise wi... - Pluang",
@@ -28390,7 +28306,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "52c5cf9006cd6d44": {
    "title": "Focus on inflation, or the AI boom? Fed’s ‘good family fight’ could turn ugly - SMH.com.au",
@@ -32515,7 +32431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8442d928c7af5d4d": {
    "title": "Stock Indices Settle Higher on Tech Stock Strength - TradingView",
@@ -35189,7 +35105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d9af218d2bc3e9bd": {
    "title": "Dollar wobbles near 20-month high before US labour data - 1470 & 100.3 WMBD",
@@ -35895,7 +35811,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "34f93201c79c16fb": {
    "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum",
@@ -38195,7 +38111,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40521,7 +40437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -51727,7 +51643,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -58334,7 +58250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c23fdd7803aa0de1": {
    "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
@@ -61461,7 +61377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61478,7 +61394,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "351258d627933e5f": {
    "title": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause - 24/7 Wall St.",
@@ -61496,6 +61412,132 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "25e05030caa2ab64": {
+   "title": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUc5YVpRZGtVMlVhekJyVm5Qck1TanpOU3ZHZ0c0NlNQRzVta1V4YnFEUDZLVS1qaW5sdFlBUGlRS0l3ZEJQU3J3cDdoX0F0VHE3T0tWUEt2aHNJMVg3a1lKUXZlM1RuTWRVNy1KMUJXYVpYa1JOVW92QzVBZmFncWdR?oc=5",
+   "summary": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe BeInCrypto",
+   "published": 1796126188,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796175651,
+   "id": "25e05030caa2ab64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "843fac16a47e36b6": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796091300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796175651,
+   "id": "843fac16a47e36b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "59e7cc0e59b308e3": {
+   "title": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkdZYmVLcF9BTVgzN281QkxURy05UmNOVWFzNlJxdnpkemJZZ2dlYkVEaXhyX0VZeTJFOEo4OFlBTnU3bTd3RkpKbVN4RzlpUkVud1VaVDlTM2R3RmpNU3hraGd0RHdoR2hPQWJVaWFCQm9vVGZoRnF2UnRLM0l1N0ZVWUFkVzJ3eUE0NGFR?oc=5",
+   "summary": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. Pluang",
+   "published": 1796175378,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796175651,
+   "id": "59e7cc0e59b308e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87952ec875e560a9": {
+   "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - New Hampshire Union Leader",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBRZ2lheVNNSFpxVFBQUjlFaTRueVdtVFgxMlRUbXBnVTE4S3h1eFZ2eGxOMWNBWS1SWWRuOUxKR0NEcGhGUnk1Vlc5X2JkNGNETFFrOWtjTjRRWU5kdDJYZWw4MXFVRmt6OXJfdVcyZEFjYzJzZ1hKc0lxMnk3S0JzZ3NQMVVBdFdvNWlEOFVpdVVEZ2xJbkFwWWNhNjhQb1lYQVdKNnA0OEItT1p3YktCMENZTkYtOWJSS2ZhdlhlQXM3bWdLZ3V2TmJQWVNvWV83aFBHaTBNa3BZTU5GTTAxRFFaeDZiTDRyVA?oc=5",
+   "summary": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense New Hampshire Union Leader",
+   "published": 1796171445,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796175651,
+   "id": "87952ec875e560a9",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "955c6915a9312456": {
+   "title": "Yen at Weakest Since July Puts Traders on Intervention Watch - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
+   "summary": "Yen at Weakest Since July Puts Traders on Intervention Watch Bloomberg.com",
+   "published": 1796167787,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796175651,
+   "id": "955c6915a9312456",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fc0654c32739ddb": {
+   "title": "U.S. 10-Year Treasury Yield Breaches 5.06% Again as Bets on Further Fed Tightening Mount - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSGItdG56UUpXWFQxZ0pER2IyOTIzVzF6S0dCTDdZWWxtZ2Z2ZXZ6cVJUMDRaT0tDVGpYRG5raFhqMHkzc2JzZFdEM2NlMjU2TVlTQnNOSU9tT1VMNkRKRGJjakpMaFZtaDd4dWQ5R2NlRzNaUkE?oc=5",
+   "summary": "U.S. 10-Year Treasury Yield Breaches 5.06% Again as Bets on Further Fed Tightening Mount finance.biggo.com",
+   "published": 1796174760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796175651,
+   "id": "7fc0654c32739ddb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "941eaa8ec86ae7f9": {
+   "title": "Dec 9 Could Be A Huge Day For The Stock Market - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNzFocE1LY0RPbE44d3NNWjZ4ZW1BRmJFSkdndkk0ZE5pNUs0TFBqekRjNVRKR0JZOVdrZUxxM3ZINnhLMmdWYlZzVFk3MW1LT0pta1U2MFB3cEh1WDJUVUx1b0FaQksxX3ZJelVyUnJiYTlzMEFJSFAwMWFVOE01dlZFYzBYWGg3dEF1V2h2MmNIdV9UdVBuNnljaE5CbnlrWlZaZllrQUVKZDRiUXlHU1BSMldTRWxoZXp2Tlo3NGo1M1FGSmEyaGdXTQ?oc=5",
+   "summary": "Dec 9 Could Be A Huge Day For The Stock Market The Globe and Mail",
+   "published": 1796165435,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796175651,
+   "id": "941eaa8ec86ae7f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
