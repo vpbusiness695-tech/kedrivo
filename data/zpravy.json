@@ -3023,23 +3023,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8d57c2b60fda96a8": {
-   "title": "Stocks bounce in risk-heavy week, Nvidia back in spotlight - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
-   "summary": "Stocks bounce in risk-heavy week, Nvidia back in spotlight Reuters",
-   "published": 1796000340,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "8d57c2b60fda96a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "76fa09a34b43c475": {
    "title": "Trump Is Bullish on Nvidia and Huang. Why the Shares Are Still Struggling. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pdVAySm9hblJGNzR4dUZYMnJtMnZzbnI4YkhmVmxyaVVLVVZuZ0pkaV9qY01sX09tbmNqTUp4VzVVWnhtNEZXVHFhamJQMjBveUNhWWxNX290dVROODNjc0lNTENFd0h0NldWTjNlX3FRU1E4WVdzQTV5alA?oc=5",
@@ -3605,25 +3588,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "9965a569e277b729": {
-   "title": "Asia shares extend rally, Nvidia remains a risk - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHJsZkVMeERPVUJmZ3VkWXRld2lkbE9xVmxUc1dlWVdfNVV3S3RsU2R4ZWFMWmFEdUtNamVWalh1NnFmTDcySDhuQWdTbXZmX090c1hfcEVvZlI4clZYU2kwTHhOMTh1VUJFRmFidk1TZ0VNdGJyTUZDSERxOUZNRXhCam10eVNrbktWM2s4U2pmX2YyLTBkLWFjQi1ZTkRHVlNGV2JR?oc=5",
-   "summary": "Asia shares extend rally, Nvidia remains a risk Yahoo Finance",
-   "published": 1796000340,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "9965a569e277b729",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "51cf0407bb11bf3d": {
    "title": "Rep. Ro Khanna says, ‘absolutely not,’ to knowing about Nvidia CEO Huang’s affair before Nvidia stock sale involving family trust - شبكة تواصل الإخبارية",
@@ -4838,42 +4802,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90575171f73ac77c": {
-   "title": "Massachusetts pushes statewide ban on cryptocurrency ATMs as deadline nears - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2V0NW11eEIzcC11WWF5NUhzTE1JaGMzV1M1YlAwMW8yeVFpNnV1TTBnQ3cwdDBmQkpGME13Y0duV1NHaWRTeXdKTVFYd3lueU55Z0lSX0k0a3NuOU5kSEs0Nng1QVJQb0x2azljUkhLMTFwMThodzE1c0lJUEtqM1RCaG9BOVI1TFY2NFFFR1JXSzVGTF8wZmdrM2JvdXdLRXVWTEIwWHprQ3RnWUZ4a3NiZGs1Q3lScHc?oc=5",
-   "summary": "Massachusetts pushes statewide ban on cryptocurrency ATMs as deadline nears 디지털투데이",
-   "published": 1796000325,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "90575171f73ac77c",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8d5227c110dc1f5f": {
-   "title": "Web3.0 & AI Issues: Major Trend Forecast for 2027 - Iolite（アイオライト）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFJkbGNKX0IzeHNIY1RqR01QcDFQbkJoaVFlbWVOdVJ0c3VQZU1haklPaU5zNVV2SmtDTElkVHBrSEhvSHp5T2FtUEFnMDlZNEtWcW1vTEpLdWZYWVZpYm5oWk55TU50SjJ2SFNMUWpOR2lNNlh5VHJJaEwtTHBlMkZVME9BVmtY?oc=5",
-   "summary": "Web3.0 & AI Issues: Major Trend Forecast for 2027 Iolite（アイオライト）",
-   "published": 1796000400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "8d5227c110dc1f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -14390,26 +14318,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0861eb3f17e9a243": {
-   "title": "Best Altcoins to Watch in December 2026: LINK, NEAR, AVAX - Crypto.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1ZVdzcVVpeV9fNHAzcnZHQ2xfbTFYUlJfYWdKWEp4ZXhiVERtbktBRXAwdVVQcmwxdFdOV1B3LUhnZEk1VmxqLXdaMVlRcXJIZjkyTU54U1RrWWRZQjVNdThkSHNSdXJwM3dfTThSV21tQQ?oc=5",
-   "summary": "Best Altcoins to Watch in December 2026: LINK, NEAR, AVAX Crypto.com",
-   "published": 1796000381,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "0861eb3f17e9a243",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5ea7d9b9a5849af": {
    "title": "Cardano founder warns of crypto corruption unde... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWowVU5nTVBpRlBmblp5MUFYdDUwV29wSTVHNGJLcWpHTzEwLWVJbWptenVyRUJrY0hpX3BDX0doN08tRDZJZlVUZWJILTlkYUNWNXlEeHlKQUdobURGQlR5Y2RZSklWSVZGN3ZXTEQxQWZMcHVKaVZqTXRnZTdhVG8za19iSXNZa3FTQzN2aUFqcFpTbV9WWg?oc=5",
@@ -14443,27 +14351,6 @@
    "score": -0.156,
    "words": [
     "up"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "37997821f8aeb324": {
-   "title": "Cardano has named Euler as its next major upgrade after Dij - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DY01RR2lMUzhxNXdwa2tHaV9lR05WclBfRkQ3UmlsUk4ydGMzejYzYmpIMDdxY1c4aU9wV2RqREthQnNnQUVxUk1EenNKcXdvVzF2bjBZYXktMTF1VlpJVUN6ZDQtSGt0V1pYZjByVXFhZw?oc=5",
-   "summary": "Cardano has named Euler as its next major upgrade after Dij KuCoin",
-   "published": 1795999854,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "37997821f8aeb324",
-   "score": 0.537,
-   "words": [
-    "upgrade"
    ],
    "coins": [
     "ADA"
@@ -22645,23 +22532,6 @@
    "kind": "krypto",
    "first_seen": 1796070056,
    "id": "0cef73303ac0b6cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "316e940264b9857e": {
-   "title": "US Crypto Spot ETF Overview - SoSoValue",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Eb0VMWkFGVWQ1WkdaV1FnQjlPOHVjc0JkbzlfRzJhOW1Pa2ZVSWU3VnEzSXhtUkpRU1ZoLWhvdHVRalhaMWh0dzRrVjA3WWJ0U3EtODE1bGlSZmM?oc=5",
-   "summary": "US Crypto Spot ETF Overview SoSoValue",
-   "published": 1796000003,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796070056,
-   "id": "316e940264b9857e",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -38553,7 +38423,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40879,7 +40749,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -41151,7 +41021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bed56fd3fe7bafa3": {
    "title": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch - CryptoRank",
@@ -52085,7 +51955,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -55792,7 +55662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -58692,7 +58562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c23fdd7803aa0de1": {
    "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
@@ -60861,7 +60731,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -61475,6 +61345,156 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d855be5628a84757": {
+   "title": "AI trading agents have a backtesting problem that could give investors false confidence",
+   "link": "https://cryptoslate.com/ai-trading-agents-have-a-backtesting-problem-that-could-give-investors-false-confidence/",
+   "summary": "In a separate experiment, 26 of 28 runs that picked validation days at random reported scores more than 0.2 above their private-test results. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796172625,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "d855be5628a84757",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64d1d81bb489b1b9": {
+   "title": "US Bitcoin ETFs Draw $63 Million in Early Flow Tally",
+   "link": "https://thedefiant.io/news/markets/us-bitcoin-etfs-draw-63-million-in-early-flow-tally",
+   "summary": "Grayscale's funds led the preliminary Dec. 1 inflow after nine trading sessions of net withdrawals totaling $3.86 billion.",
+   "published": 1796173018,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "64d1d81bb489b1b9",
+   "score": 0.245,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e9d164e421897f0": {
+   "title": "Dolomite Announces a Halt to New WLFI Deposits",
+   "link": "https://thedefiant.io/news/defi/dolomite-announces-a-halt-to-new-wlfi-deposits",
+   "summary": "Existing WLFI positions can still be unwound, but an evening check found no USD1 on hand against about 79.65 million supplied on Ethereum.",
+   "published": 1796172959,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "9e9d164e421897f0",
+   "score": -0.604,
+   "words": [
+    "halt"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c82f45cb15dd638c": {
+   "title": "Scott Says Lutnick Backed Out of Nvidia Chip Hearing",
+   "link": "https://thedefiant.io/frontier/ai/scott-says-lutnick-backed-out-of-nvidia-chip-hearing",
+   "summary": "The Senate Banking chair demanded that Commerce preserve records on Nvidia and Megaspeed and asked export-control chief Jeffrey Kessler to testify on Dec. 10.",
+   "published": 1796172894,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "c82f45cb15dd638c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b5406a9e2baf68e": {
+   "title": "Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTFlpSDhOZVJvLTdNYVJUX2tva2UyRERGTmg0cmZrMlBVeVl4bmd0eVdVRDdjOVVNVmp2WG4xeTNwRl90TWp0U09BWHdqc1pzdDYzS1hOVTZTTDEyeVlBWkFxMnhZWkVTeDRSbml1V0ItTkVOSV94clQwelBJYzhoYnFTWlB6eThZLWNTX2xnVG5nSGJhQkFaNFFIZmtjLXN0R2UwckR2dlVTSDdVNmRKM2YwamZyX1U1OEdzUFBsWlllZ1R0X0k2cXlYWGIzcVBJTnc?oc=5",
+   "summary": "Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ TradingView",
+   "published": 1796125634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "9b5406a9e2baf68e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "127f90fdb1b675ad": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNN2hTaDV5X2dZSHpzQzJpb1JrYWt6M3BmOUNCTWlyX3RtYm5mNlVLTkFDclV3RzRUc1lqVURXdVZOVHdycEJCVWtZNndpbUs2M2NMT3g4X1pCVXN0OTlQeko0MjhiYWFWM2FCcFZ2ZkpRekt5c3d2aXAxSjh1aWFnZ1d1SUZtb0tUeGF3OTEyVGloTzRwa3FBVEYwTlBaQ2RiY0JsZG15SFVobzJMdXI2bHNZZFlhWW5vNXk4QjJSc0ZvM2FGOWNfbXpYeWdqQnltWklxdkRsUTBoVWIycFJmMmVKTFN3QmNpTkhKcGh2b2lzNmNYZ1JnbDVCRjZmNlR0aEdJVjd2eHJRbDlmTFRyZDNnQ3JxRklrOTdFbzR1SjA2dnF2bU1ZQ0ZJM0s?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1796169780,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "127f90fdb1b675ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "0d029b3df147928b": {
+   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WaDFXSHE2OW9Hd3RqUU5ibEstUXZFNFNkZ0pQQ3poQmU0QVMzalZUUWtVdEpGM1BLOXg4UzgtV2VNQ2pEc2hjWDQyY0g5d0YwRXZOd3dn?oc=5",
+   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
+   "published": 1796150040,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796173283,
+   "id": "0d029b3df147928b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "4dce05a9a74a32f7": {
+   "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
+   "summary": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 BigGo Finance",
+   "published": 1796168100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796173283,
+   "id": "4dce05a9a74a32f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

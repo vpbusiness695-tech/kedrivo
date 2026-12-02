@@ -16,7 +16,7 @@
    "risk_usd": 40.31,
    "notional": 3267.87,
    "entry_ts": 1796166650,
-   "checked": 1796172653,
+   "checked": 1796173283,
    "reason": "„Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant“; sentiment LTC −0,46 (2 zpráv za 24 h); trend: cena 42,81 $ pod 50h průměrem 43,50 $; RSI 14: 35",
    "quality": 73,
    "trend_ok": true,
@@ -72,15 +72,15 @@
    "risk_usd": 20.15,
    "notional": 1707.13,
    "entry_ts": 1796166650,
-   "checked": 1796172653,
+   "checked": 1796173283,
    "reason": "„Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Ch“; sentiment SOL +0,23 (29 zpráv za 24 h); trend: cena 72,43 $ pod 50h průměrem 73,14 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.66,
-   "last_price": 72.41,
+   "unrealized": -4.2,
+   "last_price": 72.56,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -107,8 +107,8 @@
      "why": "BTC za 4 h -2.9 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 20.15
@@ -128,15 +128,15 @@
    "risk_usd": 10.08,
    "notional": 953.78,
    "entry_ts": 1796166650,
-   "checked": 1796172653,
+   "checked": 1796173283,
    "reason": "„Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Co“; sentiment BTC +0,04 (141 zpráv za 24 h); trend: cena 59 681 $ pod 50h průměrem 60 431 $; RSI 14: 34",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.55,
-   "last_price": 59678.5,
+   "unrealized": -2.65,
+   "last_price": 59809.7,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.08
@@ -777,14 +777,14 @@
   ],
   [
    1796172056,
-   1997.04
+   1991.4
   ]
  ],
  "next_id": 13,
  "streak_reset": 1796079900,
  "pause_until": 1796166300,
  "equity_last": [
-  1796172653,
-  1997.04
+  1796173283,
+  1991.4
  ]
 }
