@@ -562,27 +562,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4cb30fd1b296c781": {
-   "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
-   "link": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
-   "summary": "Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014.",
-   "published": 1795999158,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "4cb30fd1b296c781",
-   "score": -0.291,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -7225,27 +7204,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "712e7c37c2b5afb3": {
-   "title": "Ethereum's Glamsterdam Upgrade Goes Live on Sepolia Public Testnet - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlM4R3k4eHE0dExuVUNPclFUb1ZzaGNndWhGajI3Zi1YZ1pRRVdveGw2UmxpRU5iSERMbEx3d2JUWjVYdUtlakNiU05jRlgzZ3dlTElUcnJqb0RTRTVtTnQyV1VOdzNyaVcycnc1OGVrQVJkUENHc3E0ZEJuZ0ZsQ081cEVuVy1GMkpj?oc=5",
-   "summary": "Ethereum's Glamsterdam Upgrade Goes Live on Sepolia Public Testnet CoinMarketCap",
-   "published": 1795999109,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "712e7c37c2b5afb3",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "621468fbe35d12bb": {
    "title": "ETH price range on Nov 30, 2026 at 7am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW94MlhBSHpvbENpdmNRUTdNb0FUQXRkSDhueFpKN0d5MkxONDRtUVNPRE1veGxFWldLMENMVmE2LUZnTTgtRlR3RTN4TGFpYlBhd0lEX2FwenFqSjcwNkc1SVpxWklPTWxnWFpsZUVLSnFwYUtZT3liQ3ZlVlhMR1F1QzZ4RUFOd1ZWQ3E3TDEwQ0J5amYzY2hWVUdyQk9fN0hyZnl0R0VfcUpqWTRONkVlTC1uZw?oc=5",
@@ -7441,25 +7399,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d5a8030ab5074e5c": {
-   "title": "Gold's 15-Minute Markets Pass Ethereum in Kalshi Fee Race - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTndXR09hTm1vM25yUmc0bmFhVlBMSUdZQVBJeFNhS2JqaVl1RHlfSkdmc2w1cmNrTmh0Y0F3NFozOFJkMlQ2a09EZnRUQnJnS3h5eUZNakZJd0NRQ0RLbDlCRTBoSmF3Y2JWb2x2NWV4clVvVGZFYllaNGRzOXZLNzhZYzRmRlRyZ0VxcUk2SQ?oc=5",
-   "summary": "Gold's 15-Minute Markets Pass Ethereum in Kalshi Fee Race CoinMarketCap",
-   "published": 1795999109,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "d5a8030ab5074e5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -19636,23 +19575,6 @@
    "kind": "krypto",
    "first_seen": 1796062862,
    "id": "84bffded9c607f9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
-  "a5121493e2932c37": {
-   "title": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLRkx6THZyNzdPZzZUUDZRdHJqVDRWbUM3ZHlUTklaRnY3NUJ2LUtUc0U1VlVkeVRGc1NfUzdCWVIxRFVFeE5FNVVHYXJMeG9iUkpQMU52dWtuRGs?oc=5",
-   "summary": "Robin the Frog Price (ROBIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1795998780,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796062862,
-   "id": "a5121493e2932c37",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -35366,7 +35288,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5322b69f072b7cd2": {
    "title": "Ethereum Price Rebounds Toward $1,700 as Whales Add 18,600 ETH Amid Extreme Fear - The Crypto Times",
@@ -50831,7 +50753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "394e3d767b354474": {
    "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -55209,7 +55131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "cc4dba4fd51d3289": {
    "title": "Dogecoin price on Dec 1, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -55228,7 +55150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c27fa264fbb743f1": {
    "title": "Blockfrost will shut down Cardano services in s... - Pluang",
@@ -56220,7 +56142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ebba2c1ecd9f3c99": {
    "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says - Bitcoin Magazine",
@@ -56515,7 +56437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "a8c13e9de6a7debe": {
    "title": "BNB’s price could target $600, but what if altcoin markets outperform BTC? - AMBCrypto",
@@ -56575,7 +56497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "ae011684ce97ca32": {
    "title": "XRP’s $5-6 Price Bid Resurfaces: Japan Opens Yen Loans - DailyCoin",
@@ -57885,7 +57807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c9501e9db2ba9695": {
    "title": "Polymarket traders see a 34% chance Solana falls to $60 by end-2026, while Bitwise’s 2031 base case is $385. - Pluang",
@@ -58097,7 +58019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "fc22114047b06b38": {
    "title": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? - CryptoRank",
@@ -58638,7 +58560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1846f652d5c9f254": {
    "title": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f - Benzinga",
@@ -59137,7 +59059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "eb577f1558b0699b": {
    "title": "XRP vs Tesla: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - 24/7 Wall St.",
@@ -59421,7 +59343,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a4300d79733a1af": {
    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
@@ -60650,7 +60572,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c6c76806bc4d51a1": {
    "title": "Convert 100 GBP (GBP) to BNB (Binance Coin) - Bybit",
@@ -60901,7 +60823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "01476588a1cf8ad8": {
    "title": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
@@ -60939,7 +60861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -61219,7 +61141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "15ca4c1ea2784ea2": {
    "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
@@ -61290,6 +61212,158 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "86598e5dba5cc127": {
+   "title": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ISUlaTmlBZUNDdVhaaU5jWlYzcVFmMkptcnNmQnhLY2dIeVNUa05feEpRV3FqcDZDa0c1N1dZSHlIdU9zQ3BNTXA4RHZvR0tMLW5WZkNCOVB1X1ZUV2dtVmZzemNFMVk0Wi05bHdSM3hRX3VzLTVz?oc=5",
+   "summary": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming? BeInCrypto",
+   "published": 1796154814,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796172056,
+   "id": "86598e5dba5cc127",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5646d7ffefdcd3b3": {
+   "title": "DFlow launches Solana API for tokenised stock trading - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWxRc0FxaUtBbXJjdWY2aE9IVmNma3RuVTBKQUktYzJLRk1UOVM2bFpnWWNEb2k3NU5UeEE4ZDgxcDlOQnJMY05lWVk0MUFUWm4zX01QZ2ZGc3NpOUFZcHl6QnhBOUVtazI5Vk1JWTc2dHBHX1Fuc2xrQTFQSWI1cUtFdE5OZzBEWlc4STNOOA?oc=5",
+   "summary": "DFlow launches Solana API for tokenised stock trading grafa.com",
+   "published": 1796169983,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796172056,
+   "id": "5646d7ffefdcd3b3",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f30c7adfd8b9fed": {
+   "title": "XRP price at Dec 1, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcW9GWjd0WUhhZlUtVGh1Rk1iWkxfRlFJb2RsTGJvS2RNOWo4eDhOZy1nNFZqOURZZnloM0ItU3I1ajJNRU1YNWgzT0dyWVhnQXNSbndIX0FkT1NkcU1TN0Z4RDBiMm1XZ3NrMlh0SFl1MWZ0WWwyUEd3VGxVSXpKUHlMR0tybmZnNnhxLU51TjBnZHdoejlMUGxRWlNBZlc0MDItdXVEMVRfdFBs?oc=5",
+   "summary": "XRP price at Dec 1, 2026 at 7pm EST Crypto Prediction Market Robinhood",
+   "published": 1796166139,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796172056,
+   "id": "8f30c7adfd8b9fed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "db7af840a9ccc6e4": {
+   "title": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QREZNS1M2Z1plaWF3a3Q4TFJuQ2VDR3p1TWFNSjZPejJLaVFLSEh1LVlRWWlvM1RtWFE4Q1dldm9KTEM5aU1obVhFSU1PN0ZVX0JRSw?oc=5",
+   "summary": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus bloomingbit",
+   "published": 1796171853,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796172056,
+   "id": "db7af840a9ccc6e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97418929efb069b4": {
+   "title": "Cardano price on 1 Dec at 3:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QLS1rekE0XzBKeW1rTVItMmg5VkI1WnlCRzV0UUJtdmFoallrWHNMRVV0WXhUakJSelRPRi1EdnRrbGhjdjhzMW5GaVJ6S08wUG1adWxERC1mbGM5Slo2aG95bHhaMTIxeFp6UGdFN1dscTQ?oc=5",
+   "summary": "Cardano price on 1 Dec at 3:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1796157900,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796172056,
+   "id": "97418929efb069b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed11a402b0cdde66": {
+   "title": "Putin puts Russian crypto investments at 3.7 trillion rubles as tax rules take shape - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2hidzliOTFDUkV2OG81U0pNWklPWmN5QzFWeVAzTTJJdGt0dzFBWkh6bmF3S0hQcFVycWJ0R0p4OFJLMlVmeHhNWXliS1B6T080cDRGNmxneklwaVl4Z2l3WmI4b1I3TENmZDBGWDZ0VkxlbkxjdE1GMG4tTTZ1dFhhdklWQWhxXzcyblJ2d2RxYko1T1RkTVFkMTZYS2N5NlpnRUdld0Y?oc=5",
+   "summary": "Putin puts Russian crypto investments at 3.7 trillion rubles as tax rules take shape Crypto News",
+   "published": 1796133928,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796172056,
+   "id": "ed11a402b0cdde66",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da50a3b21ebf59ae": {
+   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3AxRHhTOTRuWkNUeGQzc2wtVGtxYlFCdTNXYUhFeUFvVDhELVljNElaQmZpckIweVpyXzJVTzFVUHltZmxrZHhNZVdwY3lCdXBiam44Z3d3bmVPUzliUV9tMDlBWXdRY0lJdkQxWnRjZkFlazRhVEZmMmdDNllUSE02VWZuSkVlOTVSVmwwZWJ2T2xFV0pLYUFEbko?oc=5",
+   "summary": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return Yahoo",
+   "published": 1796167805,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796172056,
+   "id": "da50a3b21ebf59ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "472b0ba3d9ed2baf": {
+   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmpMOUtlTWdBdWthNVZVeGlDeXBRVmJyM2ljM3Z6UkVCQWFPOEVwenVYcVBNaktFVFZBeGQ3QXA1YkxYRnlJTTJENlU3NWZuX1JIWEZFMUxtVEZCNzdRV211TEg5WTQ0bXktckFOSXlEX2FqVUtlMk1sMUVwQk5iUjk0bFpJOTNWcGJoMnVGR0Q1UGtvUGlMNWJ5R2thNkRuR1NlM19LS1FYenNsX2JZVHZ5WWdFRGpvMDZIbzRZX2syUW9ObmlJaGVCa0FMTkJOVkFMeDRjdlo0MGtUMkphLVdGdjZScTBCRkdILTF6VHg3S2lNQjJ0eG5OMlBfM0duendxMnd1NE9zdlcwM21od3JKalRKakRlY2hkUmxKLU4?oc=5",
+   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. The Globe and Mail",
+   "published": 1796161872,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796172056,
+   "id": "472b0ba3d9ed2baf",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
