@@ -1,6 +1,6 @@
 {
- "last_run": 1796214065,
- "last_ok": 1796214065,
+ "last_run": 1796214678,
+ "last_ok": 1796214678,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
@@ -1419,14 +1419,19 @@
    1796214065,
    "ok",
    ""
+  ],
+  [
+   1796214678,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
-  "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
+  "XRP denní data: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1796214065,
-  "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
+  1796214678,
+  "XRP denní data: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
