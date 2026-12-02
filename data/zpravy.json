@@ -2160,28 +2160,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b858c2bebe987c0a": {
-   "title": "Ether and Bitcoin may rally if Anthropic's stoc... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlRTd1NIN2kyYVhKc3NuQXlabEdmZnBYa2VaX3Q4QUsxT2NrZ1hnVGU3TDRiQXUyNXJBcUpVMk5xTllEcTFzamQ5aWljYXh2NC01dFVMTy1wbnVhWFNrSmFjX1R1WS1NdHlwSU5zT241aFpxZG80OF9idkZRWHpQcUlBcnFSUVFFTXMxaQ?oc=5",
-   "summary": "Ether and Bitcoin may rally if Anthropic's stoc... Pluang",
-   "published": 1796012707,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "b858c2bebe987c0a",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "afe43ee21cce8db2": {
    "title": "Cake Wallet launches Kelex for direct Monero-Bi... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1EtYVpzS0EyQjM3bFdtdG1nYmF4MHhURng1VWJOX2lRZzV1Um15WXUyS0M4blo0aWJNSlJtaldfbnBSeGdneUV0Q0R4OWZDUzYyVThOY1lqNF9KWjRlQWZoTzdvSlRJNXdTdU5Bd2o3WUFsb2tFOFdNM01yS1FQSkJoZmhQakg0V0dfdVc4QnRkeFU?oc=5",
@@ -2368,25 +2346,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d2d32040f1da1f67": {
-   "title": "Coinbase CEO sees regulatory progress, adoption boosting crypto industry - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzJ5WGFSNkVZSkpBSHhONXlxdjFwcllScXctRkdxcnNPYjdpb1hfaVhBaWR0bzd2OHhacjRsV05BbmMzR1JDY2tWMW8yTVBBZl9EdHkwRk9YOU9zTEN3N1p4WlQxc0hWZV83S2NHY2lmZ3ZqalhFdTVzOVk1Z1dyTUV0VjFCR1VoMXVLUHB3WnRJdmx4RHJINmR3Y0ZsSTlQ?oc=5",
-   "summary": "Coinbase CEO sees regulatory progress, adoption boosting crypto industry Crypto Briefing",
-   "published": 1796012608,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "d2d32040f1da1f67",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d165d2ccefb74780": {
    "title": "REALITY CHECK | A7 Network Remains Active Despite U.S. Sanctions Designation, Admits an EU Regulatory Body - BitKE",
@@ -30608,7 +30567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a99748f433175741": {
    "title": "Bitmine lifts Ethereum holdings to 6.09 million - grafa.com",
@@ -30728,7 +30687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7f4297987ba9a8c0": {
    "title": "XRP Ledger Tokenized Fund Market Grows More Than 10-Fold in a Year, Led by Credit Funds - TradingView",
@@ -31009,7 +30968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "e2e8ef5d7c460845": {
    "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
@@ -32262,7 +32221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "cf1f035e40c4ee53": {
    "title": "ADX Says Units Of Grayscale Ethereum Staking ETF Will Be Listed On ADX On Dec 9 - TradingView",
@@ -32790,7 +32749,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2cb76ad8e6aa69bf": {
    "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
@@ -33806,7 +33765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "5e220fb3c5c85cb5": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
@@ -34591,7 +34550,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "f3212bda82960b13": {
    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 - CryptoSlate",
@@ -34825,7 +34784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a72c8660533d018f": {
    "title": "Russia’s Sberbank and Moscow Exchange Launch Bitcoin and Ethereum Trading - CoinGape",
@@ -36111,7 +36070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3dccb954ac2308c2": {
    "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -37083,7 +37042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "5c9d79f58b75e066": {
    "title": "Bitcoin Taps $61K After Brutal November, ZEC Jumps 12%: Market Watch - CryptoPotato",
@@ -37551,7 +37510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "688cfe1850355eea": {
    "title": "Solana (SOL) Price Prediction: Bears Still Have the Tape as Solana Tests Key Support - blockchain.news",
@@ -41003,7 +40962,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e68a8773f686cbab": {
    "title": "Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors? - The Globe and Mail",
@@ -43030,7 +42989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "1fbc80ea1efe6326": {
    "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum - Cryptonews.net",
@@ -62406,7 +62365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6cd0e8c312a2e9c1": {
    "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances - CryptoRank",
@@ -62464,6 +62423,130 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "9c632bff34c6c41f": {
+   "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVlKcGNsNFZTek5ib0FvSDg4TldBWFpCT2tpVWNzZFRwbkNXNXNpWkhkZlJBbUo1Tm1FVjlpMk91bkNtQ1dlby1IT1FjRE40WmVJRGQ1Z2pEamo0b3p5cVczc3AtVFpaX2w1bndaZFp0T2VmQlJEM1VuM3pOSUg5QnhfZjBZYk9iTzlGMWdzenFQZGc1VU1FTVp3SnlwMWxNeUUxdnlqUXExSGs2ZkpOdmQ5TW0?oc=5",
+   "summary": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play TradingView",
+   "published": 1796184720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796185870,
+   "id": "9c632bff34c6c41f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e550cd1ff3f7475": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1J1SThKZTBLS01pdGFubzNGa2R5bHgweVFVQmN2ZlhmbVFZMXZYQXpRQzB2VDlWc2NkZ1NkZ2I3blF4Q2Y4NEVrNjNQVjR6YWI4S2FvQTFudVFzVnFUcjV3MVhWSW1GV2cxdndWVmtNWEpuVHB5bENRMVY0Tm1RdXFZMzBpbUVBbHMzM0xmTXhRc0h0NV9MUldCcXk5ejV5dWtsdkVmN2Z1dDl1NS1BYnZTZHRNdGJsSkVfWXhkaHRHYUFZX2ZaOEhFT09uVERreUR2bTVCdkxRNWNRQUFHUkVNeklBQQ?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery FXStreet",
+   "published": 1796185070,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796185870,
+   "id": "3e550cd1ff3f7475",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2278d13737feea1": {
+   "title": "Bitwise Launches Avalanche ETF With Staking Plans - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEpaSWVLUnZ5c3dCQVdORVJ1cmh2TTdYTGRVemZZdkpsd2ZkOUFDOHF5aDZUdmhwdUFUbFlHT3lUNmdXUTZMa0sxVllvLXlVWG04dHZ3SlRYRVBhSWs1QmVSQUxVYldxQ0x1R1c1SDFrSGNYVm1JYnF6RnBjb211WldPdktSXzAtdnJ0TjM1cG5YVlNKcnc?oc=5",
+   "summary": "Bitwise Launches Avalanche ETF With Staking Plans CoinMarketCap",
+   "published": 1796170087,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796185870,
+   "id": "e2278d13737feea1",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c03a4cd4a90c39ec": {
+   "title": "AMC CEO Urges SEC to Mandate Corporate Consent for Stock Tokenization - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BaS1Jblgyc3dZNGFWSmo4Z1ZjZkxpTXNUc3FIdHl3T1I2a3lCeFpkOHkxQ0MwVEJwVWVjMUthQzZMblpaOWRpR0RNU0lFeXBKNENsdA?oc=5",
+   "summary": "AMC CEO Urges SEC to Mandate Corporate Consent for Stock Tokenization bloomingbit",
+   "published": 1796185492,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796185870,
+   "id": "c03a4cd4a90c39ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7eb2f3ebc493183": {
+   "title": "Expectations of a Federal Reserve rate hike surge! The yield on the 10-year U.S. Treasury note climbs back above 5% - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcENWTUJoR194bUJ5Qi1PdnVLMVdCNXVOSW9Ob3BLaWJiMFNsV3pPM1E2UnJpdFN4WG1zOV9wVTE5N1VSbFZLN29NQjAyOWQ1bFpQcGt0c2RheHM0aExrYnBsY3BPLVJEckoyekpkZ3pQeE5XQUpZaU8ybmY0cWVsa0JFMlZMbWg2YzB0N240aW9aZlVQUlFnTElCVW5heW4tUzBSU0tR?oc=5",
+   "summary": "Expectations of a Federal Reserve rate hike surge! The yield on the 10-year U.S. Treasury note climbs back above 5% Moomoo",
+   "published": 1796173417,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796185870,
+   "id": "e7eb2f3ebc493183",
+   "score": 0.834,
+   "words": [
+    "climbs",
+    "rate hike",
+    "reserve",
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fd13dc8f117dbb59": {
+   "title": "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZnA1WnNIb3RacEdYZEozcHowczZma21EaW5NRGlqMHQ3c0ZZTE9SYVF0d0JDc1prdFozVEFxMV9pMXFUcUxkZ2ZzaXRfUTg4enpPazdiR1U2dEhSSGpSUlRub3VnWE90aEtITzJMdlhkWXZEZFhfc2dNbEw1cW9QVkdta3FxRk5mNm1uUmlwUU1tOFlPelBNM1BIRC1FZw?oc=5",
+   "summary": "Asian Stocks Rebound as Dollar Gains on Hawkish Federal Reserve Bets Global Banking & Finance Review",
+   "published": 1796180479,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796185870,
+   "id": "fd13dc8f117dbb59",
+   "score": 0.716,
+   "words": [
+    "gains",
+    "hawkish",
+    "rebound",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
