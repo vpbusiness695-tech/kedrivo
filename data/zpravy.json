@@ -157,27 +157,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "36b14647584411a1": {
-   "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-   "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
-   "summary": "The new 9 p.m. ET session adds a trading window for investors whose brokers route eligible shares such as BITB to Arca. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796032239,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "36b14647584411a1",
-   "score": 0.291,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "93749c0170ffad12": {
    "title": "France’s Commercial Paper Market Readies Tokenized Issues",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues",
@@ -342,47 +321,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0307e118e7d8e270": {
-   "title": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenF3WURJUHJRZk9wRVhWY2RPalk4YS1oVTh2WV9NbzJ6ajhDdElZYi01WG94WkFiWUx0MkxoTnVDbFQ2c2lfeFQxY01KZmMydUp5UHZVVldQOEZRa3BZTVNfTWhrTmNCdEdFa0JTX3hhRlEyUUhxZVhHSngtdjNmMThiMXk4MmFiMzBQQlAweDN6c0VELVE?oc=5",
-   "summary": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 unchainedcrypto.com",
-   "published": 1796031900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "0307e118e7d8e270",
-   "score": -0.834,
-   "words": [
-    "drop",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "65924f808742a206": {
-   "title": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbU5fWEJwcERMNGd2OUlYNEVLNFdUYTBOS3o2bWsxSUdmRmE2YllnbTZiLUhIUXV2c1IxcTJVa0NidXRucFhwX2ZWT1NiSHYyNlpaZ1JTdWY4ekhURVJFRlBxX0RmOEVkaldGYmoxN0llQmlPcTZDQlVNX2lOTDdQekdaTkt0REQ3bjVzZVRhV3RicmF5bmJhTV9YUVhWVDJNNGZJTVVBa29PTWpTSFUyYlltcERLdjNNUUZKcXZNYW4zNWJhTWpjN1VDeEtTWnk0b1ctMA?oc=5",
-   "summary": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable investingLive",
-   "published": 1796031984,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "65924f808742a206",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4bf87238fc9ef8ff": {
    "title": "MiCA and Bitcoin Payments: What European Merchants Need to Know - finchannel",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVc1WVJWbmpRb3pqd1lEcVBfaWEyc1IzYllSbjJ4cjZaQzFKVXFZQ1lkbThadTRDSTFmdldnV3cydVAyemdMZ3pWS1hEbXR5UGp4ZXY0MENDUXBSWUJPb1NldEdiV2VKeDRROTBqZXgzNG1oVGNkUUNMckwyQzZGdzNuUHlEaGVNal9IYnhEVVVQNHNWRDY3ajNtZ2VENURCZjhxSlR2QkgzaVNK?oc=5",
@@ -476,25 +414,6 @@
    "words": [
     "bearish"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff3cc6b390254064": {
-   "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjZ6YjJCVTNnYlBmR1FaaTRtVWhHb0hJekpuNWlCWWZtQlV2T2JLb20tYlFRMzJJaExKWGJjTXZUUktMU3VrZDFCNWE5bWlDRkExa1g4R3c3ZDJEdVVPTUpzLWpmek5vY1BiOERxbGpwZnFCaXlmZXNfUEc2RWxwV2xmbS1tM1NEYUFSMUZXcVN0Vkx5U1pZTHFDbVNuT3R3Z29pX1BGMXRDLWdVdFhUU3NXMzhiRXlK?oc=5",
-   "summary": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500? TradingView",
-   "published": 1796032245,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "ff3cc6b390254064",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -669,26 +588,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "45bf306ab585d988": {
-   "title": "WisdomTree receives $5.14M in Bitcoin and Ethereum from Flow Traders - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXBxMmlmTzg1TF9XaFlUTl9YMk95ZVJtQVlGWnAwdVo0ZjJDc2R2MDBBQ09FSl9MckE2eV9wbzI2Wkx0RG5tODNRY1ZjalJUV1VmYUR3WUx4R0FtVm1SWW9JVHRfSXVLNW04MjNmcGpCeVpZR01wRDNVZzJUYkw0Wk1zN2pkMTB1dUxFNGFwWUJPZw?oc=5",
-   "summary": "WisdomTree receives $5.14M in Bitcoin and Ethereum from Flow Traders Crypto News",
-   "published": 1796031892,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "45bf306ab585d988",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3da6064926f79b3e": {
    "title": "Cathie Wood calls Bitcoin antifragile as AI hacking fears grow - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YWVBIRHE2M051STc2NUFiN01mVFpzQTlQNmtUdk5ZZ2lZQ21sVmo0ak1hZWozRVNDcUVyM1IzUDBrNzgwR1NkNHcydEV4TU5NYUhoemtWN2I?oc=5",
@@ -787,27 +686,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "134b2ae52b4d3070": {
-   "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkFwdm9VZkNuQnB6anFqMVc1QWtLSFFXSDVxTjk2a01hZ0FvaTVCanVncHRZUXo4dWNSZW1GTi03LVkzRzZ1WnJDSVQwNGxsMGVFOHN0VnpaOVk5NGY2ZjE2U1FSLTRRMHJxeGd5Ui1iZnRLTk9maDlmX25tSXNUZGduQWtIZE1FQ0pGejJZbHlHOVBhWk1uWFNkNmlpTVlOemNEbm9RTG9IZw?oc=5",
-   "summary": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus CryptoSlate",
-   "published": 1796032239,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "134b2ae52b4d3070",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b04bcb266dcde1e6": {
    "title": "Jensen Huang’s US Congressional Hearing Nears, Raising Downside Pressure on Bitcoin - bloomingbit",
@@ -1839,25 +1717,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec97995f5450de12": {
-   "title": "South Korea Tax Panel Advances Crypto Tax Delay Bill to 2029 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZX1hnWDlkV2Q0RjVyVDR1SnQ0U3N1VkRSOVpidWpNWENneVBYNTVxMTdqNGNiaU5UZjFXSnEyRHAwMGpWWXRVOTRhNk9TR0xEQk8wN0ZfNkVFQ2s?oc=5",
-   "summary": "South Korea Tax Panel Advances Crypto Tax Delay Bill to 2029 www.tokenpost.com",
-   "published": 1796032022,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "ec97995f5450de12",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3995,27 +3854,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d0e31dff9a75a24e": {
-   "title": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkZqOFpKdFRVOVBZSHlPV2RHSVNlN28xd0FaWHhMcEZHdE5PZ3poR2FlSWFUSmhMVzMzVG40akFXZER4R0tnZFRJUXEtU2VtSV9QNEt2UUk2UUEwRXh3Q3hfVEt0eFVjdWZEdkVMelc3dTJUaHVjWU5oc2NBdEx4V1Z2bFNTMmZMVVFHWFZRLW9fbHpSUnVsYzBVSGgxejBGWWc?oc=5",
-   "summary": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy CryptoRank",
-   "published": 1796032053,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796046233,
-   "id": "d0e31dff9a75a24e",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1612481b09efa8b5": {
    "title": "Ethereum price Today at 6:15 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBbmxEODJUR0d1RXRYTG1PZWpiaC00RkNNZVowandzNlAtQXNJZktCZUxhNmVsV0gybVRUOXJMUlUwZDZoVVlyek40bW9fakJwQlFWUUZpX2c1aTk4VUVQSk0yOVdGWV9IemR4UzByc2JMdURLa1E?oc=5",
@@ -4298,25 +4136,6 @@
    "id": "dcf4f5b1218e5906",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8bde4ba85677904": {
-   "title": "Gold set for 5.3% monthly fall as Fed hike bets lift dollar - Forextraders.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkVqUjdYZjZYSnJRWnNVZGc4d1RrbDZFRF8wMkM2MUItVFBqM016akY5Vk5COW1HOWRmZUpPY2ZtY0dqb0NPWjNwbWoyMUhkT0s0Qnh0Q3Y4OFRuTDd5Um9yd3dHN1BLeU4xeW13NFVCWndiVjRDeGFrU3JrR2tZOUNiVHYtQklZNkd2RjV4dzgxRFhQbjk0T1VaSQ?oc=5",
-   "summary": "Gold set for 5.3% monthly fall as Fed hike bets lift dollar Forextraders.com",
-   "published": 1796032088,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796046233,
-   "id": "f8bde4ba85677904",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -5971,25 +5790,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f1330b4367657daa": {
-   "title": "Russia Crypto Sanctions: Has The A7 Network Adapted To US Sanctions? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckRJQXRxOVJpZDhHd1RxbE0yd2NCeG9CU3pydUtBVFNINTRMdnhmWmtCQzF2dFZwemdNV2tkeGN3X2dmS3hRWVBvalBzZ0toU2ktYWxOUXR6TFJvRXZ0YTl1RHpUOGkyOWpTaEI1ZU42WXBNS2Y5OXpHMGdtM1Zra2N5LWpmNGdhUFdOMUFlSUk0MVFYN1lOS3BvZmR1N1ltUWV1UTNSbw?oc=5",
-   "summary": "Russia Crypto Sanctions: Has The A7 Network Adapted To US Sanctions? CryptoRank",
-   "published": 1796032055,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796051489,
-   "id": "f1330b4367657daa",
-   "score": -0.834,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b2ff9ed256ffe5ae": {
    "title": "Bitmine Acquires 7,640 ETH - ForkLog",
@@ -11314,25 +11114,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "08859652b6b10419": {
-   "title": "All 16 Rust versions of Solana's Percolator wer... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnRnUTFfVXdfNzZGZzB5TUE1S1RlOGh1a1BCYV83RXNuRkxwQXNfd2RFYURjRzRIaE9KM2tEc292QVFqSW5LR2oyUWxkZmRpd2NBX0cyWXc1MEwwN2dTN0RoYkxMb2dRQlUtbm1kSm1hVURCVzEyTlgzYWJXYnJrcHQ3aVA4M3EtM1FsY2ltOHV1MEZyaHdqQXduWFJ3QUxq?oc=5",
-   "summary": "All 16 Rust versions of Solana's Percolator wer... Pluang",
-   "published": 1796031858,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796058087,
-   "id": "08859652b6b10419",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a6175f294f5b4a4c": {
    "title": "Ethereum Eyes $1,500 Support as ETH Heads for Eighth Straight Red Week - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVl6Y0JRV3VYZWdpLWwtRDEtLXI0ZU43ZzE5bC1CRm1nQkNPM3B0U3VqSTR1VFNoSTVjTFh3NXd6RVBhdGFXYXRYQ3hQLW9kRmJoUVdVTTgtWUFNSVBIUmxORXlpLTl4TjY3RFEzUHM0N0FwTXQybG9kLU5XUUtCNWc3Mi1uNVRmWmYzeDRoLWE?oc=5",
@@ -12401,28 +12182,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4870dc3cd1ba4578": {
-   "title": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjRYbnM2a29CUlc5Z2VnY2RnNjJ0X05aMXd3WWRjX1hhdWlYOHJKOFJYM2tjc1F0TUtPQWpoUFVlR3pybkI1QXk0N05hbnU1VHRJbWRaSHJUTW9NTGtHVEVLbENFUmU0dE1LZTJxdE5pdWtzX1I0Y19iTzFTaVBWajFzalRJMUExanpCRXkwdTdjVkZjRjVz?oc=5",
-   "summary": "Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 Yahoo Finance",
-   "published": 1796031947,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796060450,
-   "id": "4870dc3cd1ba4578",
-   "score": -0.834,
-   "words": [
-    "drop",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "77761df9318f044e": {
    "title": "Bitcoin misses tech rally as Anthropic reclaims $100 - TradingView",
@@ -19279,25 +19038,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "9bb323a74bfc8b0f": {
-   "title": "Litecoin (LTC) Price Prediction 2026, 2027 – 2030: How High Will LTC Price Go? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQmM1MDdXQnQwZ2FKSkl1YW9UZjZEcDM4N21vS1BMcmkybnpDVDN1U1NuUm9xYjg0TVdpVWJyb2J2TWdsRlpnWkhfRHdZSFludENNWVhhRGlKeUVwTWVCRGFVc0NPOVFSMzNIa2cwajVkdEdNelVSNdIBfkFVX3lxTFB4QnZQMDM3bXZ1aFZ3RjJZbWtreWtXMHNpUUFmMkd5TXVnSkxNSkQySlRsZHNxMmQ2SVl4SEdwWjBuZEdfVDA0ZFptcm5USkRyMU5EMTJ0NE1ueU5TMm43dHF2MzRhcDRIMjFUSTlmMmIyeEhwTTUtYzY5TnFNZw?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction 2026, 2027 – 2030: How High Will LTC Price Go? Coinpedia",
-   "published": 1796032103,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796079058,
-   "id": "9bb323a74bfc8b0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f0fe7fb41f0e0fb5": {
    "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky - Yahoo Finance",
@@ -28540,25 +28280,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b1b4c65ea9198177": {
-   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZnlka045S3Q5d0czR2xIU291WTROMm9rTnlNWHZ0S1l1RVpkODlaZUQyVEMxdlY5YTdtakZfQzBrYUYzUW1OeGNZYUlTREVtOVZxbFBBLS0yYWowNVZSZG0yMmk5NkN3M1VpY3QwSnRqVDZ6ZUsySXpFcklxMlp2V3UzbUs4Zk00b0pOMlZHVFRaQk9VX0JTOG9pUzZ6TG9YcDZlMmxibjFyd1dNdWFCb3JKTmswNGhpdHZxYVIwVk02Y0VJYVpRVXJrTi1JYlNEQ2hHMVMyNGx5S3dsRkJMX2N1ZkVQXzYwbFJNOGJ3dmE5U1dJcVpHOGxkTGlWVml0d2hYYlJKbEF6UXJRVkY2Qmk5M3BaNXR5LU1mQVNn?oc=5",
-   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
-   "published": 1796031899,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796113257,
-   "id": "b1b4c65ea9198177",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "4e1135dc77f13108": {
    "title": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data - Binance",
@@ -63374,6 +63095,160 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "73637b1f5dbff158": {
+   "title": "Bitcoin and Ethereum ETF Outflows Hit $7.7B. Three Funds Drove the Exit",
+   "link": "https://bitcoinist.com/bitcoin-ethereum-etf-outflows-blackrock/",
+   "summary": "Bitcoin and Ethereum ETFs entered December after $7.69 billion in November net withdrawals. A closer look at BlackRock's funds reveals how concentrated the retreat was and what a genuine recovery in demand would look like.",
+   "published": 1796204891,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "73637b1f5dbff158",
+   "score": -0.38,
+   "words": [
+    "outflows",
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "25f0701ed9075baa": {
+   "title": "Warren Buffett Called Bitcoin ‘Rat Poison Squared’ — Here’s What the Late Investing Legend Thought of Crypto - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOME5MakdTUldFMUQ1ZlRyVEs2dVktNGFYT3dINTBBLTVRdVFXOXVHNldJdkFIMHpzWWl6SGpURFlVSHFCSjBmMFRma21MRUpyVFZiVVJ5bkIzNk5WLUFDNjZWNkNqR29jUllDOGdlb3NMS3RpRklpXzFkV09SQlo3Si1uZlE3dHZ6UzVKTjhLVHMyMXl1SThwb00zZ2JSeHVvdk5paw?oc=5",
+   "summary": "Warren Buffett Called Bitcoin ‘Rat Poison Squared’ — Here’s What the Late Investing Legend Thought of Crypto Benzinga",
+   "published": 1796204730,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "25f0701ed9075baa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df3c79a9e0e06666": {
+   "title": "Fireblocks Seeks OCC Bank Charter Amid Push Into Quantum-Resistant Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVd5WFBJSDlycUx0RlN6YjRpUDBBU3h3VUxNSHhzZ05PWVY1MVB2NDlYQ1B4NERzMDlBdUJqS3BOYTJYYUVrS3NyelV2MzN0dmxTbnBCaG9RcE5QeW9SeVhPMXlZaVoxcVpFWHoyQVRUak12RXRwTE9RVTNGY29aMXNzblpFRVYwYWZsaVFFR21kazlfVFU4dmRYTkpSeGM?oc=5",
+   "summary": "Fireblocks Seeks OCC Bank Charter Amid Push Into Quantum-Resistant Bitcoin Yahoo Finance",
+   "published": 1796194500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "df3c79a9e0e06666",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "374d697dd52fa3b3": {
+   "title": "Solana activated SIMD-0512, adding native SHA-5... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkpFb05DcTNXLXZKRlp2UUhEYWJlUnUtM1JNcG1UVFN4NGhUYmNFWC1tLXJjTk9USEFxM2xPMGY2TV9JbGIxeGJVaW91QTdNYUtrbmc4SmJweEhDRzBLem1lOHlQdGxCQkhpWEtzNU5PM0JBcU1jUU9ia0FWVTE4RHJpU3R3anVlTDRGZjZWM2o2VkU0c0JIZENwemhNMHNzbVAxTUNvck5wcl95bmJpWg?oc=5",
+   "summary": "Solana activated SIMD-0512, adding native SHA-5... Pluang",
+   "published": 1796204932,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "374d697dd52fa3b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "271b67e05377a763": {
+   "title": "Solana rose 0.05% in 24 hours to $73.16 early o... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHUi10M0RuRmVQa0JuV0h0WDhIMk9ZVFQ3Rl9tTk8yMHBjd243a0tUanZjazRVQ2dJcmlZcVZCRmFibG45bUdDdmxmYWU5WVZVSTRXa3JEQWhhSWxTUExPNkNSOThNNUt2Z1ZaYVNGTHo2THA0QVpN?oc=5",
+   "summary": "Solana rose 0.05% in 24 hours to $73.16 early o... Pluang",
+   "published": 1796202403,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "271b67e05377a763",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "667df457dcf4d691": {
+   "title": "XRP Ledger Lending Protocol Launch Delayed: Reason and What's Next - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFRwd3FJNV9pUTBkYkltMGFkUk9SaEVxUXdjZW9nUmtVMWJLLUMweUg1RFNvcEl4N004QnR2NGlvbGdtckN5OVJIdExJcmFvLVZfaWJ1T055SjFKRzFRZTUzQ1lhQk1kM0RWdWRQTFFEZzhZOUFJNmpORWo3LU91bXU1WGU1UQ?oc=5",
+   "summary": "XRP Ledger Lending Protocol Launch Delayed: Reason and What's Next CoinGabbar",
+   "published": 1796204400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796205063,
+   "id": "667df457dcf4d691",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ca2afdcfb8944a4": {
+   "title": "Russia Rules Out Adding Crypto to National Reserves, Citing Extreme Volatility - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFR6OERYWDFMN181akhrcFpPLWtkMHdUTS1QVkNYSEtGSzBVM3VHczgzQ0xuSllLSENsaDdqSmZpUFNHaTh2TXhobjlxWUxHWE9ScWVjd0VsZ29IRm41WkR1YjBuU1BaSVE2TGU1eHJZOUgydU1ZLWMxelBnSnV1Zzdkcm5IdTNRclNHMC12VktYVGxnS0xlb0YxUjdsc2tT?oc=5",
+   "summary": "Russia Rules Out Adding Crypto to National Reserves, Citing Extreme Volatility CoinGape",
+   "published": 1796202875,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796205063,
+   "id": "1ca2afdcfb8944a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73026f697450fd07": {
+   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+   "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
+   "published": 1796203101,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796205063,
+   "id": "73026f697450fd07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

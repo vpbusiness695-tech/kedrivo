@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 4062.54,
    "entry_ts": 1796183455,
-   "checked": 1796204454,
+   "checked": 1796205063,
    "reason": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 567,76 $ nad 50h průměrem 564,76 $; RSI 14: 57",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "26",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -21.95,
-   "last_price": 565.13,
+   "unrealized": -26.53,
+   "last_price": 564.49,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -53,64 +53,6 @@
     "A4": {
      "ok": true,
      "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
-   "id": 20,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.059589,
-   "sl": 0.05902718270233261,
-   "sl_initial": 0.05902718270233261,
-   "tp1": 0.060431725946501084,
-   "tp2": 0.060712634595334776,
-   "tp": 0.060712634595334776,
-   "qty": 59863.66174935219,
-   "qty_open": 59863.66174935219,
-   "risk_usd": 38.6,
-   "notional": 3567.22,
-   "entry_ts": 1796194891,
-   "checked": 1796204454,
-   "reason": "„Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com“; sentiment DOGE +0,44 (13 zpráv za 24 h); trend: cena 0,0596 $ nad 50h průměrem 0,0591 $; RSI 14: 64",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": "28",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -20.89,
-   "last_price": 0.05928,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com",
-   "fees": 1.783608,
-   "slippage": 0.713443,
-   "funding": -0.102565,
-   "funding_ts": 1796198400,
-   "trailing": false,
-   "atr": 0.00037454486511159167,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
    "base_risk_usd": 38.6,
@@ -1155,6 +1097,70 @@
    "gross_pnl": 24.79,
    "pnl": 18.88,
    "r": 0.49
+  },
+  {
+   "id": 20,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.059589,
+   "sl": 0.05902718270233261,
+   "sl_initial": 0.05902718270233261,
+   "tp1": 0.060431725946501084,
+   "tp2": 0.060712634595334776,
+   "tp": 0.060712634595334776,
+   "qty": 59863.66174935219,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3567.22,
+   "entry_ts": 1796194891,
+   "checked": 1796204454,
+   "reason": "„Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com“; sentiment DOGE +0,44 (13 zpráv za 24 h); trend: cena 0,0596 $ nad 50h průměrem 0,0591 $; RSI 14: 64",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": "28",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.05928,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Rebounds as Futures Open Interest Jumps 4.27% - www.tokenpost.com",
+   "fees": 3.5504,
+   "slippage": 1.42016,
+   "funding": -0.102565,
+   "funding_ts": 1796198400,
+   "trailing": false,
+   "atr": 0.00037454486511159167,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 0.05902718270233261,
+   "exit_ts": 1796204700,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.63,
+   "pnl": -38.5,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -1324,14 +1330,14 @@
   ],
   [
    1796203260,
-   1677.34
+   1655.15
   ]
  ],
  "next_id": 22,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796204454,
-  1677.34
+  1796205063,
+  1655.15
  ]
 }
