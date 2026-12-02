@@ -2452,23 +2452,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "70486d0b0d413aaa": {
-   "title": "How to Get a Crypto License in Estonia: A Founder's Budget and Project Plan - Global Advisory Experts",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXRvbWplUTBqY090d3BKUlhoYUFjcnBlNmZObG0zVVQtV1J1TE5kRWtfTU84YUZCb0N2anpybEFUNHBlWUdscUs5RTc4VlZINlRNdkprYWlqYkRfa050bnFCXzVJcF9DMVNwQWh6blU1WVNjN1N4NGJ2VlVhQjFQT2gxX29RSDR1TkkxQnIxdW8xNk5USWc?oc=5",
-   "summary": "How to Get a Crypto License in Estonia: A Founder's Budget and Project Plan Global Advisory Experts",
-   "published": 1796011814,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "70486d0b0d413aaa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba08102eb33e3ecf": {
    "title": "South Korea Digital Asset Basic Act Faces Growing Ruling-Party Rift Over Exchange Ownership Caps - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NSHpoYTRoV0toTENVd0tQX0ljUTlPdEdoWEdfU0tSWXNfN1hlZ0k3Uko0OXdnak1Ib3B4QTAtOTE2N3pQcmFRRHRrSXFqVE5BcTVhbA?oc=5",
@@ -3089,26 +3072,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "af523e87a2047bc2": {
-   "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close. - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-   "summary": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close. Investor's Business Daily",
-   "published": 1796011560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "af523e87a2047bc2",
-   "score": 0.905,
-   "words": [
-    "rally",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "5a6a2410f0c6fc75": {
@@ -11797,25 +11760,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "01e18c5c17c939b3": {
-   "title": "XRP price at Nov 30, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlJsYVNUYzZraF8yQmIxZ3VoVTVDNk1lRzU0QU1ZSEZONnluWU1vMjQ5V2JBNkNXaFhmTkpHV0VPVzlBWUNVYmtuZUxpZzFQS1Q5ck9hNW4wbzVOT1dheURwcVQ4YzBCYS1PektYaF9rbTFHZkhvYjlJZmlYWkVQVHBZZm1nUWI1NHNDQ3NjdWRiRUFTTGc5SG0zdVBCMXg2c0hDTU81a2NjaVg1Z3RV?oc=5",
-   "summary": "XRP price at Nov 30, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1796011456,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "01e18c5c17c939b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 22
   },
   "b0c0341a5fc9183b": {
    "title": "XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance",
@@ -30079,7 +30023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -30176,7 +30120,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "ed7a707f8c0721a9": {
    "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
@@ -31110,7 +31054,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "e2e8ef5d7c460845": {
    "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
@@ -32656,7 +32600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -35308,7 +35252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -35814,7 +35758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "bac8c1fb6d25919b": {
    "title": "FX Daily: The Dollar's Rate Advantage Bites Again — Yen Bears Eye 160 - The Dark Side Of The Boom",
@@ -36302,7 +36246,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
@@ -36860,7 +36804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36877,7 +36821,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38153,7 +38097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "ec3724ba1d8c02e9": {
    "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
@@ -38422,7 +38366,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -39203,7 +39147,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -39885,7 +39829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "b3e740ff4c1c5acf": {
    "title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 1 December - FXStreet",
@@ -41275,7 +41219,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "2e20cd79c3993bd7": {
    "title": "Trump Administration Weighs Taking Nvidia Stake, Report Says - Yahoo Finance",
@@ -42786,7 +42730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5eb27261fe000564": {
    "title": "XRP Price Forecast: Bulls Tests Key Resistance but ETF Outflows and Exchange Inflows Cap Upside - Cryptonews.net",
@@ -44906,7 +44850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "a27989a74ed8aa95": {
    "title": "Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research - TradingView",
@@ -46451,7 +46395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "de42071a96454cb9": {
    "title": "Bitcoin Reclaims $60,000 as Zcash Rises 10% Among Altcoins - Koin Bülteni",
@@ -47049,7 +46993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2d97ee48cd72c71f": {
    "title": "XRP price at Dec 1, 2026 at 10am EST Prediction Market - Robinhood",
@@ -47068,7 +47012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2ec96cdcd0c0f80e": {
    "title": "Ripple’s RLUSD stablecoin surpasses Trump-linked USD1 in supply - Crypto Briefing",
@@ -47567,7 +47511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a097fbbaa363981": {
    "title": "Nvidia CFO Kress Says Stock Repurchase Plan Still in Place - marketscreener.com",
@@ -48698,7 +48642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "cfe076736d5f9c9c": {
    "title": "Dogecoin (DOGE) OI Rebounds as Price Moves to a Strong December Start - U.Today",
@@ -49060,7 +49004,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "394e3d767b354474": {
    "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -49464,7 +49408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "391738b6c5a57f99": {
    "title": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies - Houston Press",
@@ -49836,7 +49780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -50656,7 +50600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5a896103b84373f3": {
    "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November - CryptoRank",
@@ -52242,7 +52186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "454d723e35423ba7": {
    "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
@@ -53438,7 +53382,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "cc4dba4fd51d3289": {
    "title": "Dogecoin price on Dec 1, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -53457,7 +53401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c27fa264fbb743f1": {
    "title": "Blockfrost will shut down Cardano services in s... - Pluang",
@@ -54116,7 +54060,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -54744,7 +54688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "a8c13e9de6a7debe": {
    "title": "BNB’s price could target $600, but what if altcoin markets outperform BTC? - AMBCrypto",
@@ -54804,7 +54748,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "ae011684ce97ca32": {
    "title": "XRP’s $5-6 Price Bid Resurfaces: Japan Opens Yen Loans - DailyCoin",
@@ -56114,7 +56058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c9501e9db2ba9695": {
    "title": "Polymarket traders see a 34% chance Solana falls to $60 by end-2026, while Bitwise’s 2031 base case is $385. - Pluang",
@@ -56326,7 +56270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "fc22114047b06b38": {
    "title": "How Much XRP Does Ripple Still Control Ahead of Its December Escrow Release? - CryptoRank",
@@ -57366,7 +57310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "eb577f1558b0699b": {
    "title": "XRP vs Tesla: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - 24/7 Wall St.",
@@ -58879,7 +58823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c6c76806bc4d51a1": {
    "title": "Convert 100 GBP (GBP) to BNB (Binance Coin) - Bybit",
@@ -59168,7 +59112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -59185,7 +59129,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -59448,7 +59392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "15ca4c1ea2784ea2": {
    "title": "Atomic Wallet for Dogecoin Holders: Storage, Transfers and Swaps - The Defiant",
@@ -59579,7 +59523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "db7af840a9ccc6e4": {
    "title": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit",
@@ -60143,7 +60087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60462,7 +60406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "02b2f73854cd8b5d": {
    "title": "Blockfrost will end Cardano ADA API mainnet service in 2027, Scott Melker notes - Traders Union",
@@ -60578,7 +60522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "476465aa0df4048c": {
    "title": "Pons Price (PONS/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60966,7 +60910,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "8645f0dd9040610b": {
    "title": "CeFi Leads Mixed Crypto Sector Performance With 1.73% Gain - www.tokenpost.com",
@@ -61150,7 +61094,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8b7f5ef0df2c940e": {
    "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - Cryptonews.net",
@@ -61337,7 +61281,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "4a0220ab4a1990fc": {
    "title": "Concrete price today, CT to USD live price, marketcap and chart - CoinMarketCap",
@@ -61410,7 +61354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 28
   },
   "f49d1965c9f91624": {
    "title": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing - CoinGabbar",
@@ -62198,7 +62142,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e018c32451c01a75": {
    "title": "Litecoin Foundation Warns of Security Flaw in Electrum-LTC Wallet - TradingView",
@@ -62218,6 +62162,214 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "29f03e0042d11831": {
+   "title": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
+   "link": "https://bitcoinist.com/ethereum-transfer-coinbase-whale-tracking/",
+   "summary": "Whale Alert reported 42,880 ETH moving from a Coinbase Institutional-labelled wallet. Coinbase's own custody and staking documentation explains why such transfers do not establish new demand.",
+   "published": 1796183960,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "29f03e0042d11831",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f799fc8d9b979bb": {
+   "title": "Trump Media borrows $450M against bitcoin to pay off debts - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGFkLW9OMC1mYlNmb3I3dmdHVE54ajIxQzIxeTl4dDBmUGVVUG8xcHFaNUJqWWFrRy1mX3dJWUNHRGFoejRPSExZSDVoamFjVDI2UmxDUURoRzNxdnpCTl9KbkpPZTdoY2p4SHhRMU1KbDgxQjZQTTNkWTRrX1pteS0zZ3A1dw?oc=5",
+   "summary": "Trump Media borrows $450M against bitcoin to pay off debts Yahoo Finance",
+   "published": 1796184000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "6f799fc8d9b979bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0b38fc3adc7cfd04": {
+   "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd052ckZuN1RHcVF2QXJQcFRpTzlQc1pOTms0OWtpS1RjV05qdFByd05HTndad3UwQTM3cXZCNXVaQWZUWXk3SlU0X091QUFtS0Q0TFU5OHNJM1AtcEdIZDdyVERXZEpUZFF0VHlOZ3dTWVlNWE5lTzlPblM0SlFKZENUUTB5WnQ4VE5vY3U4eU1LSG94Q1FjUDY1X1h4TTMydERscnVNYS1NWmdtb1JyM2I4VUNXZ0pwYnB0NGpXX3BFczVvek0w?oc=5",
+   "summary": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances TradingView",
+   "published": 1796183400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "0b38fc3adc7cfd04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dca1a29afd1c8f99": {
+   "title": "BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2dCc3c2RWc0ZWI2dWViaTNJdGs1UERXWkFrQnoxMngwMEZmZ1BpMnJsN3Y5X1FkZmo0OHBDWUNzZEhudlZ3YWZBdS0zQW54ODlaUnp3TmJXUDJ6N2ppYnE4Q0FFbzBoOUUyOGJJQnFVN1BKOFd1cWZpSjM5bG81VVpYdTZEVkJ5X1RqVmVBN2tHOVhmblVpbWMzTDRiMDNYbktWWDlnNEFZbzNrMm9tWWlfY25IVk9Dc1MxYl9jSTNFRXA3N0hVMTFPNm5CVlBPbUhTc08yTnFrak9wZEhGM2JxVXBJUQ?oc=5",
+   "summary": "BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs TradingView",
+   "published": 1796178720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "dca1a29afd1c8f99",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ebb598633e312a3": {
+   "title": "Solana’s 6-year track record signals caution ahead of year-end - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkFZa2lob3BKSDFKWk8xU2pJelAzLUpLRDRfRVpJQ0xZQUNXVmxncFZoaFBockFqNi1OSjVubXBPQ2tXd0lTSDduNU1uOERTV3lVdUxRWTdQTXFnQXd4cXNZWlZBRVlqUDFwWnpoLURaNUNWWE1FZmFIYk5yQ0pQS096cWtndTJIRWtTSnM0MTI1ZEpyNzZub3JNcGZ2RENTaGlZaUpPTmh0Z2ltcElNZGdsVDc3UnZxdUt5YmNsYXQxQUpMb1h6RXFpeFJYVGpCUEJUZzJIUGdNNjhRX0V3ZktHcGZma0E?oc=5",
+   "summary": "Solana’s 6-year track record signals caution ahead of year-end FXStreet",
+   "published": 1796184017,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "1ebb598633e312a3",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "683a2af83dce617e": {
+   "title": "XRP price at Dec 2, 2026 at 12am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1QY3BxQVAwaFFpWHcybVVlZmhVcGxZNEJMSkI2V3lvbTRjODdjRURhYldjY3d3X3JncERRVW9SdnhwMFZjM0R1UW9uM3BFQ2x5N1plYW1mYXB1LXR2WFl0MjVWcnF4SjdJX0R3MlM2aVNZU1hPYmhqNHdBcUVBekNNUGc2Ulh3dmRhU0daMkpJdWMxU2ptNDF1TVRBbktDVDNLdmdxQmlpYVFTeGc?oc=5",
+   "summary": "XRP price at Dec 2, 2026 at 12am EST Prediction Market Robinhood",
+   "published": 1796184216,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "683a2af83dce617e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "590a56968cbc076c": {
+   "title": "Binance Coin Price Today: BNB to IDR = Rp10.44M - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6alR6RC1rNW9CeGFYVEU3T0ZJQzBjcFNGa3hIbTYxR05ZZW9vV2dreGYyRXRDNkQybWVEYmhTNnYxc0RRUGMxdnFSVzhiOTZUdzFBbHpoUQ?oc=5",
+   "summary": "Binance Coin Price Today: BNB to IDR = Rp10.44M Pluang",
+   "published": 1796179041,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "590a56968cbc076c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9b6eaac596d682e": {
+   "title": "Dogecoin price on Dec 2, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbW9KZTdRaktDQ1haQXF2NUsxcC01NWIyN1ZpUEtlN0M4ZE1OMjVua0kxTFMtMUp5Z2E0YjFKaG5CQlpfa1ZQMEFrenI2MHdHckJEc2NCbFVGcGpvRE1qN1p6SENqQy1yUVJzTkRiaWZvVkEzdjZ5NDVPUFhtWHZvS1ljTjUxWFJKMUtFQTlYSXE5Q3psZ256aVAwYXVYLTNHd1JxRVZJNjZuWExzUEc4TzZITHY?oc=5",
+   "summary": "Dogecoin price on Dec 2, 2026 at 12am EST Crypto Prediction Market Robinhood",
+   "published": 1796184216,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "d9b6eaac596d682e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4acc6ab544508a8d": {
+   "title": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZG5YX0J3SXdnTXA1RmtIY0tRN25BMFEwdmMzSmxyMk5IY05IWll1Nk1ZbW9kYXBmUzlkLXdPenE0Z3FxZmY4eHhRRllCODhqM0lQVG10NUJ2VGoxZnkzVXBIVHVzZUV1U1B6ck9HekFaQ015MGdHWFhNajVRQzNkYjM3ZlJYcmlwSVp6Y3N1UEtBZklS?oc=5",
+   "summary": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? CoinGabbar",
+   "published": 1796184000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796184658,
+   "id": "4acc6ab544508a8d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "467e0041f9695b2c": {
+   "title": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1ZBMUsydlZWeDg1cVBub202M1UzYlF4aEFUdXZkbmE2SmwwOTRIYlVNY1FQOFVQLUpWYWhNLTBqTWtTU0Q0bVpmVmxBNVBBcVY1T1BvUnZDYllmTlpaUVIxMnlOTFp2QTRNSVNDQmZEVkpjcnVPWnBkZjFKNXhUWDFremMxYjBNaXFkekdDeTM4dw?oc=5",
+   "summary": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise CoinMarketCap",
+   "published": 1796166462,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796184658,
+   "id": "467e0041f9695b2c",
+   "score": -0.782,
+   "words": [
+    "bans",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9a50cb9ba02ca90e": {
+   "title": "Nvidia’s Huang tells House he didn’t share sensitive data - The Spokesman-Review",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVRxcFktMjh1UHBfQkZxa0pwN2c5OWJjWWY2anh5NzRLQ3dHVnotNjR0eXBGT1hMQTQtbTFEZlpYUFlYTVRuRWx2a2Z1R2k1ak1obE5oSTRlNmF5bFdIN282cTRTdkpSblBwN0JDOVZQbjNpaUVsb2FRWmFvck9QQV9uWENMRFd5bTJEMDRQSnZhOWVVdUo2aF9lc0VsQQ?oc=5",
+   "summary": "Nvidia’s Huang tells House he didn’t share sensitive data The Spokesman-Review",
+   "published": 1796183700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796184658,
+   "id": "9a50cb9ba02ca90e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 2
   }
