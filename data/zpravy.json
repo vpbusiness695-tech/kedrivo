@@ -1,161 +1,5 @@
 {
  "articles": {
-  "7d463e9851557fea": {
-   "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
-   "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
-   "summary": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
-   "published": 1796059560,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796059808,
-   "id": "7d463e9851557fea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8988bbe8a29cf29f": {
-   "title": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YX2g5cTdWcXd6MzIxU0JWOUVOemVuZGxybi0wTEJIc2tEbkdyVGR6bHF3U0Z2RnZQOXhIc1c3MDFySFVfSlBGZ1ZnRDlMdGVYYk1yVy12QVZyOXY4bEJMWU9yVGJTV2hoa3g1R3Y5cmhrTXBU?oc=5",
-   "summary": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues Crypto Briefing",
-   "published": 1796059383,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "8988bbe8a29cf29f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8d556524caac097": {
-   "title": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3pjRC05a3YtY1cyNVNtdDVlZklzVTlQTDZSVGo3b3AwMGdrQ2lMcjc1ZGdRRTBNeWRWNVo0eEZoZnFreUZVc3ZDSG9IZUJoNjJrOGx5VmkyN2I1VG9FMFFXNXFGLTlmalA4a25xWTI2eW5LandPcGxnRkh5WVphNmZTbw?oc=5",
-   "summary": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET Crypto Briefing",
-   "published": 1796059321,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "c8d556524caac097",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4efbdeb770b3ab22": {
-   "title": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOVNCLVdwT3BnVEFvc2kxUG0xWGJzZTVMa0hidXZ3MG5Hc3pLWTNONHd1RVVraDF6akFyNGdqWGxZT09tQVpQNTZGZWhmNGFKSGJvQWVxR2ttaWhqRl9oR3FfZlhhT2JMSDZwaVBiellNQWg5cFlBR0QxZnZhbnBCSXllR09nTTdva1ZGWA?oc=5",
-   "summary": "XRP Slips As Ripple Set To Release 1bn Tokens From Escrow MarketForces Africa",
-   "published": 1796059282,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "4efbdeb770b3ab22",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc6aa63ecbdc5260": {
-   "title": "Important Cardano News and ADA Price Update: November 30 - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjVmeXkxMVBiaWx6RmdWZ2ZCbk9wclFhZlNCNm5ud2p3dFFhYnJvUGVnU2NJZ2ZhVW1YQzdWSExUNDNWdGdJMHF2dzZUd01RUW5pQlIwbUw5bUhxVkMxQmhfNWYwaFA3N2hPQVE4OFdNZEdLbmQycGowdzdlVTgyVVRKRDYzT3Vr?oc=5",
-   "summary": "Important Cardano News and ADA Price Update: November 30 CryptoPotato",
-   "published": 1796059380,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "dc6aa63ecbdc5260",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "513eada35b7a853b": {
-   "title": "Cardano partners launch free open-source tool t... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnN6TnZwcy1sTTljUDlrclo3YjdPeHhxTUQ0S2Q1UFR6S2huQkJUeWxyUkpnWTdCVS0zRDZFVEE0MTU4TGlvUEVyNlRtLTVoS3I0b1plOGVNZzNmclplcXBTZ1dwSmlaUkVyX3lVMFZNTGs5V3dzUV9ubVVjaWoyZW1FS2tGa0w2dy1Scjlsa2tNM1hoYXg0Z0VUZWd3Wm5i?oc=5",
-   "summary": "Cardano partners launch free open-source tool t... Pluang",
-   "published": 1796059573,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "513eada35b7a853b",
-   "score": 0.678,
-   "words": [
-    "launch",
-    "partners"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cad888faa8950523": {
-   "title": "Chainlink price falls 22% in November, Reserve adds $4.4M in LINK tokens. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNF9YM2F1TjBrUUJ1UTlpN0FmSGtBaEZqM1FHOHFGVDNtbUM1TDdjemk3dVlocnF2NlFkRUlCU2tudzFqNVNxMUFGY0lkSzMyS1l5bkpteFhpS1JCZTdlQnpjblZuVk04NjRQVHZ5OVA2NVBUZGY5NHVQWWlHdlc2T1R3M0xzaHdMM3g0eW1nTms?oc=5",
-   "summary": "Chainlink price falls 22% in November, Reserve adds $4.4M in LINK tokens. Pluang",
-   "published": 1796059572,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796059808,
-   "id": "cad888faa8950523",
-   "score": -0.149,
-   "words": [
-    "falls",
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "93dab54c188b8c85": {
-   "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
-   "link": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
-   "summary": "The roughly $10 million buy added 3.7 million shares, and the voting estimate uses Bitdeer’s September 30 share counts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796059819,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796060450,
-   "id": "93dab54c188b8c85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "496ad5d701fd882a": {
    "title": "Bitcoin may have bottomed at $55K ahead of December Fed meeting, Moon Pursuit Capital founder says - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JZEhHQ1p0NGhQXy1OV25RVHpnbkNTQjM5RGwxc0VZU3oyQVk4bDdoUUkyMU9aYjRreEhCakFNUU9Dc2pVUG1ZVlpWVXBZdjFuVGNJMlpyRFRfLTBhQTdPZFRUSzhSSXNJWGFSMlhB?oc=5",
@@ -292,25 +136,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "e1a714b8fa3ab415": {
-   "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaU01VlRuMDVLbmVSb01fcE9JQmQxcXhBTi1UWnZpZHFXa19famJHZkczUjZtWThLYjJyd0V0cFJtb182bjBRNm9xZVd1YkViSXgzNEdxUHlfYU5lZXQ5R05TTkM0ak9SWklZMlAyRmZMalRVbzEyMVdNMDJ0eTVrNFhNQXpta0ZXeDNBZHNmNEZNMW5pZ3FVejFGbmc3VzZuNmc?oc=5",
-   "summary": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC CryptoSlate",
-   "published": 1796059819,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796061054,
-   "id": "e1a714b8fa3ab415",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "97a11ff3f912e805": {
@@ -581,28 +406,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e9d71450b6828dea": {
-   "title": "BitMine Buys 7,640 ETH, Nears 5% Supply Goal as Chair Warns AI Could Break Encryption - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84MDkxYjAyQ1VueEhXbkV2Mnc2aE1JSkpTN09VTnVhRTlNWkJiY09Sem84NXRFdEN2Zjk2eWZHR0xwM2dJZjU2TzFuMnFZd2tLZ19HbGg0aUJlMmZpM0JNNXJFSlAzb0tEZlI4eDlOdEtfSC1RQXc?oc=5",
-   "summary": "BitMine Buys 7,640 ETH, Nears 5% Supply Goal as Chair Warns AI Could Break Encryption BigGo Finance",
-   "published": 1796059500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796062265,
-   "id": "e9d71450b6828dea",
-   "score": 0.0,
-   "words": [
-    "buys",
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "52f78e038c7cb1dd": {
    "title": "World Liberty-linked wallets sold $8.4M in Wrapped Ether and Solana tokens recently - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkZNaWdYQVZWZVY4SlIzd3ZpN0tLYWVhSDR5bEgzdUlJWldLZVBrZzgwV1FzQnlLZDZESXlCMVRFWjVxSVYtMVhoUVh2UDVDN1lSVUF5RjllbDJ3Z3UzYVk4YUZVMUFhdURDSHJ6Qk1XSnBsVmhxSzRKMTBBMkM1c2JpX01tSFBqN3g2aV9pQ0M?oc=5",
@@ -823,27 +626,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f532c19d783ee8c": {
-   "title": "Chainlink Slides 22% in November as CCIP Cuts 11 Chains and Fidelity Files for Spot LINK Fund - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40UjVSSDlTOUxZbnZoME5RVEpMalljZXh2WUltQnVuU3NIRUNnSGZyMHdhUDd4TW1uRE5aWGZfSHE3QTZ4QVlHemh0cG1WY1c1MnBvdkp3dUdfeGJEVk1pdW44VENhdEpqellrZ3RXY05MMGwtbmc?oc=5",
-   "summary": "Chainlink Slides 22% in November as CCIP Cuts 11 Chains and Fidelity Files for Spot LINK Fund BigGo Finance",
-   "published": 1796059500,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796062862,
-   "id": "0f532c19d783ee8c",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -1569,25 +1351,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "dc7d0c929e31c725": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPTTBxcmtWUC1SWERlTW5kM2RtSmlhZk1zQ3lIT0p4eTNXNnN4dGZmSTBJSjd0NVd4WldlbWV6TGpEMkFCdmtFUFNqX0t1Q0ZhOFYyQ3BSNnZ2ZDAxc2tuRmV6VWF0SlZCNUVDSC1wcmJPTVU0cE5FckpJSVJKYXFhNkFWa0VkVUNhVkdJY2RQaUFUbDhtY0RhdHoyQmh1a3djWUpCTTZFVmc4SnpOckpqRU5ZVTBYRFJWME16TGZ6aFRwVFdONUFYanU3RXI3bFZNT3pZR05MUWl6MjRnWGJwSXhDS0NTeDA1OXRPMU5mTHRIb21uV3ZndEhtRUxnUm10MVp1NFAwM0E5NjdtTlV2Rkdaa1JPS01LVXVFbjRIdnNNR2xZQ2F1a0ZHVmUyNVlITENTYS04bS1mSlBCS3pKaUEtQWVNenF3UTNISkVtclBsT3B1akt6TXZNMTBxbWY5VU54OWFnNGlfU2tUbEE?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1796059818,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796065281,
-   "id": "dc7d0c929e31c725",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "7d72695f417ef321": {
    "title": "WLFI Crash Could Reach Washington: TD Cowen Warns on Crypto Bill - Koin Bülteni",
@@ -6929,25 +6692,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d12d156ddd3cecd1": {
-   "title": "Bankr, Behind More Than $5 Billion in Token Trading Volume, Opens Its Launch Infrastructure to Developers - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY0lQajBDVHRDcHE3ZWdkb2Q3Q2hYaW1wbjA1bVp2ZUJYMDBMTnhXcGhQcUxENHdsZE5JbVdya0ZPbWw0M3ZqT3dfQV9odEl2eGZlSmJROTFMaVg3RzdRU0ZxMUN6MXdsUWQybDFIcUcyMUhENkwxeWdNcEpuYno2ODJBVFpZblpYSVhNbzB5WTRwbFBCWVRLdmhTbHNGUy1uLUcybEVhdUtTRmxsa2dHaG8zeEwyUUpGNXlrelRhYzVpWVlsYVZjZkFYV0Q0UDhJbmVQSkVDdw?oc=5",
-   "summary": "Bankr, Behind More Than $5 Billion in Token Trading Volume, Opens Its Launch Infrastructure to Developers DailyCoin",
-   "published": 1796059869,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796084460,
-   "id": "d12d156ddd3cecd1",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -32324,7 +32068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "24940615b0edf21c": {
    "title": "Cerebras stock soars 19% on Nvidia AI inference partnership - CNBC",
@@ -32398,7 +32142,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "eb3b3382080b31dd": {
    "title": "Nvidia: Buy, Sell, or Hold Into 2027? - The Motley Fool",
@@ -34150,7 +33894,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a380479c3171d0f1": {
    "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
@@ -44626,7 +44370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "13e60c295f2c9be7": {
    "title": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country - CryptoSlate",
@@ -59591,7 +59335,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4b6ac0083e4eb40d": {
    "title": "SOFR options bets on Fed cuts signal a hedge, not a rate forecast - Investing.com",
@@ -62530,7 +62274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2d9b873f6e53a4a1": {
    "title": "Today's Cryptocurrency Prices by Market Cap - MSN",
@@ -62948,6 +62692,271 @@
    "id": "fce8dede6ab38d50",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26242aca09391d85": {
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "summary": "",
+   "published": 1796232600,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796232680,
+   "id": "26242aca09391d85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bb3a02f12121410": {
+   "title": "Bitcoins Technical Update: Bitcoin’s technical song remains the same as buyers and sellers trade inside the \"red box\" - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTWp6akNxVkxmZTZQVXU1RUVFanpaOWdFVXBCaFFPbDVTMUZKX0xYXzZuWnk5MEh5UFlBQ0JzUW1rSFY5OWEtVEhGVFBYeHJUcUs2OElMekZiMjN5RW9jU29xT0FYV2E5YklRdHJqWU9YLVZCLXBWcUhUMUEwVXA0NGNoUkQ1MWlkcUktMVFBaTZKZ0VDZFN2OUFCVUU5WWFRT3pBMGRUaDZnbkJncjJjQXJlN21WTHJQRVhDYmU1WVctZVdOelJqRndRMC14Rnk4U3JCd1hsX2ZKbHZoVGJSY2ZMME0xaXJwYldOSQ?oc=5",
+   "summary": "Bitcoins Technical Update: Bitcoin’s technical song remains the same as buyers and sellers trade inside the \"red box\" investingLive",
+   "published": 1796229661,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "0bb3a02f12121410",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cb6c190bf4bfdc0": {
+   "title": "Metaplanet launches US Bitcoin subsidiary Superplanet with 2,155 BTC - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJkTDdtYUs0QjlJT01xbmhoMVB0T2c4SlBSemJFZUZfWnc5c2dvMUtXX2RkeUlvbVpfX1RlZnJWd0o2TC1fbGk5ZERQejFIQkxweEVmZ2Nqd2tZa252Ylp1LVloRWEtN2g0NDVZUVNMdXVJbksyZXYwOWxQZ2xEZjdLcUhuXzhMRW9xYXoyZTJPd3BEUk9tYVN6MA?oc=5",
+   "summary": "Metaplanet launches US Bitcoin subsidiary Superplanet with 2,155 BTC Crypto Briefing",
+   "published": 1796232038,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "1cb6c190bf4bfdc0",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2402780401e24d41": {
+   "title": "Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxd05kSjN2RFdSaHVqbHh5VTN0LUZPdFJUYUgwSGQxWFl4a2k2YVJVaW5QazVUTjhTVW1WTGNHdng5ZHFySk1pUHRiek9tSXVlN042T2p2cW1SaWNrWkdFQjRBb0d0YnI4bWNWRnh2SU84ZkgzLWNN?oc=5",
+   "summary": "Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says Crypto News",
+   "published": 1796232267,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "2402780401e24d41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fa6ee8c229d3478": {
+   "title": "Stacks lets Bitcoin holders stake without giving up custody, with STX taking the risk - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41a0t2alBxLXU0VjVSYzN6ejVjZVRyTW9PSlFnZkFHSjNONTlwbjJsa3lITHBjdVNsN0ZsUDdhTF9xTUtibE1faVFYZEJ4ZFlTS1hvc2NHVkx6RzkxV3JZenJrdzV0bmNBc3Fjang0UTltYTltMjQ3Sg?oc=5",
+   "summary": "Stacks lets Bitcoin holders stake without giving up custody, with STX taking the risk Crypto Briefing",
+   "published": 1796232315,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "1fa6ee8c229d3478",
+   "score": -0.156,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "842ffb3a3254d158": {
+   "title": "Rep. Stephen Lynch ties Bitcoin to ransomware and leans on Buffett’s skepticism - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYVDM5WW10YWppWThaN29wVGpVOFVRVVJqUndCbkh4QnVFNkZuZFIyVzY5djlPOUZETVY2eS1saUtBSnF5dEZFVm9nSTZHczdaalBsZnlLVEhCWmppdFU0U0xzSVQwdmhwb3N0bVlWcG40aDlvSk00?oc=5",
+   "summary": "Rep. Stephen Lynch ties Bitcoin to ransomware and leans on Buffett’s skepticism Crypto Briefing",
+   "published": 1796232143,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "842ffb3a3254d158",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22eb4af175f6bd68": {
+   "title": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars - Can DOGE Reclaim $0.082? - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbDliTzg3WFZQRVhnZXRoN0piLVl1SjhBTS1XMzdYN3Nka1JSRkRhMm5peGVIXzBlR2g5TU1rSkd6UndWT2JZOFljOUtJb0I3NFYxem96MU1qU0k1RzFVRkdjT191dl96eWhfX0otVDhDM0ZQeW5SeE1vWTdwMktJek5sN2dVS2lQdlJ0bUFFN3pVTC1TWlA0ZmYxS1FkeHp3Y1c5RE5vLS1ySmxrNzNGSE1fdHZOdw?oc=5",
+   "summary": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars - Can DOGE Reclaim $0.082? CoinGape",
+   "published": 1796232025,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "22eb4af175f6bd68",
+   "score": 0.834,
+   "words": [
+    "soars"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "437f04134a402391": {
+   "title": "Financial Services Roundup: Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaDcwbE5yY2I2ZGM2MThyQVBfVDB0MkNzMEp5LXlLVTJhMHU2WklmdC1hSmc5bDY3V3ZSWG5NS0kxTjMzR3pYNGVoNk53dlRtYjkzVV9UNzc1bjVkTjBkR0ZyV1cxQTVEc3BEdHRrTXl6QW9LR2FheDFYMmNhTHRJMFFhdllSci11bEE?oc=5",
+   "summary": "Financial Services Roundup: Market Talk Moomoo",
+   "published": 1796232283,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796232680,
+   "id": "437f04134a402391",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b118da4ccd10c118": {
+   "title": "Why Nvidia Stock Is Down Today - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQmFpWDFNNE1ZNEpMQ05yNFpabFhfN1k4SmJob0x0SnhJX09uTG80NGJFTHUtTlUwZHpaalVadXhVQUFYQThFWXpwSHNfOGdBa2NLQ0xOYVRkQ3lGdjR3am1IMHBJS3lZR3gwdEZVLXcteXo0TTJYaS1hZTZMZw?oc=5",
+   "summary": "Why Nvidia Stock Is Down Today The Motley Fool",
+   "published": 1796231822,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "b118da4ccd10c118",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5ce67f2ba7e9a90": {
+   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONC1TVmRRaHk0Vl92WVVETEwtUTFfN0F3SzM1bTdreWJaSkQ5YlVSUEtyX3JzcHk1SXFhMnBEQ1dyYmZSaHFMZzJMb2J1VTFPanUtajNSMHhsVjIyaW54NVY5WWlFWXhKLWRoT3lMVEtjSkNyUFhWVDUyRk9ZNzFPV3dxSks1TFRLcUE5TWx4c25ESHpObUNyUjA2bWpfakJXb0RpRWNfeTBSdTFrcHc?oc=5",
+   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. The Motley Fool",
+   "published": 1796232122,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "e5ce67f2ba7e9a90",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c91b864fc6c4983b": {
+   "title": "What Nvidia’s CEO Whiplash Tells Us About Corporate Governance - Better Markets",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0FUYXdfd01TUTlrM3gzMEFBcjVnMHkwWGF5TjBTVm1JREVkWmRXWWtiSTNzSjdrWG9zRnFhNlpMS1k5MnFBZm9oSGY1UmlKX0pkM2dXRGZ2MWc1cXRiYVhRa1gzTGtNV0pHU3BUVjFtX1FaU0U0aHlHX2sxRWczOUtMSUFsanBFS2I2QTlYTjVZRzRyLUZ0Y2d5U0JHUQ?oc=5",
+   "summary": "What Nvidia’s CEO Whiplash Tells Us About Corporate Governance Better Markets",
+   "published": 1796232646,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "c91b864fc6c4983b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bae286095e10c40": {
+   "title": "Much of Wall Street rises, but Nvidia’s drop helps keep stock market mixed - Anchorage Daily News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjFrY3lxQWlocW5fMjA5QVBtTWNtZmhiYUhKT19xa0ZyX2N2aC1YenIwOXNGaVg3WGN6SnIycnRib1pvN3ViOGVlZ2g1RTRaQ3FHekloaXRRdzF0NzBVcFVlZm1IbVVJUU12SjNFZ1NlOG1wd2JTNnBRX1A3WDJYak8yVmFYWTdHWUtVdk1xNnpxV3hobVZJbUwydFY5VHcyWDA4NS1PUlh3d0xVWFNJV1NUN1gzYmp4Z2tIZlpR?oc=5",
+   "summary": "Much of Wall Street rises, but Nvidia’s drop helps keep stock market mixed Anchorage Daily News",
+   "published": 1796228338,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "5bae286095e10c40",
+   "score": -0.075,
+   "words": [
+    "drop",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32abcd874dbdb020": {
+   "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFVPa0hDaFQ3U21YbW5TdDBBVWxQM2F1bjJxT1kxWnZuWVMyaUI5TE42M1pzLW8zSXl4cEd4bGVXZXNuemlkekw4X1ZvRlFUd3BnZnktbkV2U1J1LTZEeUhRYkZmMHlVb1dMMjlraUxZaUI3T1ZtQlNBVkRlZEtCSjExMDJxa1pTYW9lekhQX25MSVZndk1YMUVLY0NtUQ?oc=5",
+   "summary": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock Yahoo Finance",
+   "published": 1796226315,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "32abcd874dbdb020",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eb7973e462e62523": {
+   "title": "Nvidia’s Relief Rally Stalls - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2Q0ZlLVlzZHduMXBGcXRMazNyODNQbHBwamVMa1ozM2pZcTBrRkFuVG9sYXBjRUpaT0c5ZnBENVpBVm94Vnpsa2xZQUhvTGZEdVNYcmJqRVJFWTBJZUdyQ2N0UDNiT21oTm1JWlhucV9KZEpSUVY0WHNtQQ?oc=5",
+   "summary": "Nvidia’s Relief Rally Stalls WSJ",
+   "published": 1796227575,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796232680,
+   "id": "eb7973e462e62523",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
