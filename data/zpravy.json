@@ -157,23 +157,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "956d129a8ea675ee": {
-   "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-   "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
-   "published": 1796013894,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "956d129a8ea675ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35a7da76e6cc2113": {
    "title": "LayerZero developing hash-based prover to add second post-quantum path",
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
@@ -14385,27 +14368,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9ae2e5bf808da713": {
-   "title": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1hBVFo3cG1QRkU4dDdnUXk1QzFCZGR3LXllUVAzazJkal9oMHloU1dJRFo5TDlScm0wRE9WamdyR3hnYjdSZ2wxTXZfQXpmbHgxYXRkVTgtZEZuMlh1djltMkp5Y25YYW1yMXdDY1FIMW50WU5XLU1WRF9sWlFFWVA5dzFuWlpCR01jVnRqLUljVm1oMENubldLbkRTMXlYRDdnYkxoRWt1Wjg2T3dsR1hn?oc=5",
-   "summary": "XRP Bulls vs Bears: One Analyst Warns of New Lows, Another Says the Bottom Is Already In CryptoPotato",
-   "published": 1796013660,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796056268,
-   "id": "9ae2e5bf808da713",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0a914610d46762bb": {
    "title": "Ripple's RLUSD stablecoin circulation rises $39... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzVnTTFRYm56RExma0FvYmEyV0pHM1NhRm42Z1ZzUWp0dkVwbWM1TC1SVTQ5ZDl4Q0lRX0hFbzFWcUVUdldibUx6blE0Yk1kaFNUc2lDbGdLX0FJOERodWQ1d01hR1JYcC0xQktjY3ZFSWR1QXktbnpQR3NIeXdrWkxkOHFkNzh6bXl4bWZ4N2U5Zw?oc=5",
@@ -22149,26 +22111,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bb99af3051e47816": {
-   "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
-   "summary": "Gold heads for third monthly drop on higher dollar, rate-hike bets CNBC",
-   "published": 1796013720,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796074272,
-   "id": "bb99af3051e47816",
-   "score": -0.358,
-   "words": [
-    "drop",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "2e89e313c9919d56": {
    "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
    "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
@@ -29831,7 +29773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4a973c59a0490e08": {
    "title": "XRP price at Dec 1, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -30090,7 +30032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2072e9ea23c4e119": {
    "title": "Circle Mints 1.5 Billion USDC on Solana in Six Transactions Over 24 Hours - TradingView",
@@ -32218,7 +32160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3515ddd74168d77b": {
    "title": "Hoskinson: $10B Project On Midnight Will Equally Impact Cardano (ADA). Here’s why - Times Tabloid",
@@ -35924,7 +35866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "42016356311c272c": {
    "title": "Ethereum's rebound lacks fundamental backing as macro headwinds persist. What's next? - investingLive",
@@ -38193,7 +38135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -38974,7 +38916,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -39737,7 +39679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b72d50ad07b061a8": {
    "title": "BNB price today, BNB to USD live price, marketcap and chart - CoinMarketCap",
@@ -49607,7 +49549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -60921,7 +60863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "8b7f5ef0df2c940e": {
    "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - Cryptonews.net",
@@ -62335,7 +62277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "9c632bff34c6c41f": {
    "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - TradingView",
@@ -62480,7 +62422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6ece04890c6a7d71": {
    "title": "Bitcoin Dodged The Latest AI Cryptography Threat, But VanEck's Matthew Sigel Flags A Bigger Risk - TradingView",
@@ -62611,6 +62553,128 @@
    ],
    "coins": [
     "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44f0623b0785288e": {
+   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+   "summary": "",
+   "published": 1796186970,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "44f0623b0785288e",
+   "score": 0.462,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65007d84f6d90bea": {
+   "title": "USD1’s October Reserves Show a Gap With GENIUS Act",
+   "link": "https://thedefiant.io/news/regulation/usd1-s-october-reserves-show-a-gap-with-genius-act",
+   "summary": "BitGo held $2.79 billion of USD1’s October reserves in a Fidelity fund that held agency debt at month-end. The new US reserve requirements take effect Jan. 18.",
+   "published": 1796186800,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "65007d84f6d90bea",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41fce45cd4336c7a": {
+   "title": "Solana Tokenized Equity Holders Hit All-Time High of 2.2M, Up 26.9% in 30 days - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xeHhvV0JFZDJIQVFqNnd5NFZ4UXdTQjYxSXluUTZveWVxbkM0MXNJYmF0U1RBUmFmR3h0dGdXc3BlM180WUdrU1JtaGRSTWZxYWpocnlNY0E1b2dS?oc=5",
+   "summary": "Solana Tokenized Equity Holders Hit All-Time High of 2.2M, Up 26.9% in 30 days Cryptonews.net",
+   "published": 1796130792,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "41fce45cd4336c7a",
+   "score": 0.938,
+   "words": [
+    "all-time high",
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b8b20504e3e1c4a9": {
+   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1Y0REQ1TzhQQl91X2JLeFNqTWRVVFJWQ0g3Zjd4bDh4SFhLbHFFTXlEejJtSmwtSm83N2tXRUUtOFR4ci1LcVNTNWVxNFRMOHNvM0VXSXdIR08wNWdwR2lRTkRQSTlRMV9WVWRDUEdyLS1HZ0ZZWmVEWEZaOE84T0U3NnJOejR1bC1rZ3ZYZERENmNpN3ZzaDkydmI4QXRzQ3hzZ0U2V0h4dGNYY1RFRHZUMzVLSFRZNEtn?oc=5",
+   "summary": "Ripple and XRP Ledger validators pause lending launch after last-minute checks CoinDesk",
+   "published": 1796186340,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "b8b20504e3e1c4a9",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e64a8d6396d6a1ed": {
+   "title": "Binance hack: Abu Dhabi court sets six-week return deadline as withdrawals stall again - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00ZTVrU1h0ZGlpcVg4T1RUTVZ2WVV1M0ZWcnVTWExRRTlSSDFCa1h2WnBmal9hNjZ1TTgxNzJzSHVOQlcwVHlFa0Q1TjRVNFdzckZpWUxNTzFSZWFwREVPa3Rsa2dKSWxuWEdIN05mdDBHSlBLYzdKRHpJTQ?oc=5",
+   "summary": "Binance hack: Abu Dhabi court sets six-week return deadline as withdrawals stall again CryptoTicker.io",
+   "published": 1796167261,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "e64a8d6396d6a1ed",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "094eb4b4b89bfe94": {
+   "title": "Tokenized US Treasuries: BNB Chain Moves Ahead of Ethereum at $4.39B - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWNrVk5PaURHZG9YeUNfSGVieFktQTluanVWU09ERFFLVnR5S3h4eGV1UEY5b3JlWEJpeEktc25VRUxwTzNJMVVrZ0xwWDFRU1FBNW9hOEZxeTlDZEN5UnNXSnduaDdLWlFfQ213cE5tbURCQVJPTkJmS2NCaVZxX0NyMk9VRWtCMlE?oc=5",
+   "summary": "Tokenized US Treasuries: BNB Chain Moves Ahead of Ethereum at $4.39B CoinGabbar",
+   "published": 1796184900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796187058,
+   "id": "094eb4b4b89bfe94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "BNB"
    ],
    "macro": false,
    "crypto": true,
