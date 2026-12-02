@@ -367,25 +367,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "667ad842e59bfdf8": {
-   "title": "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock",
-   "link": "https://cryptoslate.com/brazils-stock-exchange-wants-a-stablecoin-to-settle-tokenized-trades-around-the-clock/",
-   "summary": "Banco B3 would issue the real-linked stablecoin while the exchange runs the technology and six partners build integrations. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796001038,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "667ad842e59bfdf8",
-   "score": 0.149,
-   "words": [
-    "partners"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93749c0170ffad12": {
    "title": "France’s Commercial Paper Market Readies Tokenized Issues",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues",
@@ -2711,25 +2692,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9030447b38140d98": {
-   "title": "South Korea’s Crypto Tax Delay Clears Key Committee - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWxleWFsaV85N3VRUjl2aGtrT1ZCTnVMamhFYUZkWjZfd2h6UFhUZVJnNUxGSElfeWZYUGVoQ2d4QWtOYjY1eUxyb2JSZm1rcEFrLUcySDlaM1BFT2dfWVNpQ0lNZC1YRUc1elkxMDVtY3JINV9xeWJhdmhmRzF1MTdKcWRWYWw0YTlBTk5HYUQ4QkU?oc=5",
-   "summary": "South Korea’s Crypto Tax Delay Clears Key Committee The Defiant",
-   "published": 1796000800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796038689,
-   "id": "9030447b38140d98",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d165d2ccefb74780": {
    "title": "REALITY CHECK | A7 Network Remains Active Despite U.S. Sanctions Designation, Admits an EU Regulatory Body - BitKE",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXpMNWxtUXhyQTA3MW4xd0xrSW00WkVyNTY2cVV6YmI1WWliWnozcXllcW8yMFE4dUxyMG02S21HZ2Rwc3c3LUtCUUV4Wl9aMnlLRXhFYWRwVUhfNFJ1cDktX2VVb3pvOHZwWlQyMWQ5clpxS1BlRHhuQ1VUVXVCSnh3?oc=5",
@@ -4328,23 +4290,6 @@
    "words": [
     "rebound"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d7e57fc4018529b": {
-   "title": "British Pound struggles below 1.3100 as Fed hike bets and geopolitical risks support USD - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYS1mZFA4cHc1bzZxRFY5WkNuQW9NekZVMElONFFySnJyeW82RnpaYlYtYzhheHd2Zl9ZbmZ6NFZGc0tYeDVpZ0o4Z1BWbjY0N2liTk9hdWVUT2JPMFpGZ0JEN0ZlSGR5aFFjWTJ4dW1SYmVUeURWbHg4cFdtQ01NN3hMREQ1b1F6NHJKRkt3QjBvYW9MV0tHMjQwX2EyeFFpZGgtMDhmdGVaMkdRaW9BUGYyWVpQLUswelhpV1QzRF9ER2JfZlJ6bDJ3?oc=5",
-   "summary": "British Pound struggles below 1.3100 as Fed hike bets and geopolitical risks support USD FXStreet",
-   "published": 1796001027,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "3d7e57fc4018529b",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -15177,28 +15122,6 @@
    ],
    "coins": [
     "BTC",
-    "XRP",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bf2177f7822a431b": {
-   "title": "Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEVpeDNkS3FmTEJLX3VsckR3Z0NwZ1JLSTJZVWNGc0d0eVNkVnpZdmdnU3VvNmVoMlNhWUhMRFVIT2o5OUd0YTNCRWtjbUxrLWJzVmV3clo1TXljU1E1cVpfSDJPQ3UxWE9GZll0TEJ3QkxfWm1LN3VSdlhvbEtYVjNyUjRwNS1NR2c?oc=5",
-   "summary": "Zcash, Litecoin, and XRP face continued pressure, trading below key support levels amid weak altcoin market. Pluang",
-   "published": 1796000535,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "bf2177f7822a431b",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
     "XRP",
     "LTC"
    ],
@@ -28988,7 +28911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "8b86051c79ed5ac5": {
    "title": "Binance’s GTA Surprise: New Tokenized Asset Goes Live Today - Kriptofoni",
@@ -29745,7 +29668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
@@ -29973,7 +29896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "cf66319620699d04": {
    "title": "XRP Ledger AI Agent Payments Top 16.4 Million as Services Pass 5,500 - Bitcoin News",
@@ -31106,7 +31029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b933bf476c22d5ac": {
    "title": "Justin Drake: Anthropic Lattice Attack Could Affect NIST Post-Quantum Standards as Ethereum Foundation Speeds Curve Research - TradingView",
@@ -31163,7 +31086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "4f0d7898425a945c": {
    "title": "XRP futures overheating cools as short-term speculation and leverage ease - 디지털투데이",
@@ -31625,7 +31548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "f093636931b88ce6": {
    "title": "Bitcoin Cash Price Today | Live BCH Price, Chart & Market Data - Binance",
@@ -32314,7 +32237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "9151648a1e1fad32": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -33969,7 +33892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "f9677bdb4f82a33d": {
    "title": "Top Altcoins Price Forecast: Bullish recovery signals for Ripple, Cardano and Solana - www.tmgm.com",
@@ -34202,7 +34125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "5e5353e942680f1b": {
    "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
@@ -36854,7 +36777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "653d1c6874b2e557": {
    "title": "XRP fell 24% in November, its worst November in exchange data, before Ripple released 1 billion XRP after month-end. - Pluang",
@@ -38406,7 +38329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "2c91788b64992572": {
    "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -39699,7 +39622,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "ec3724ba1d8c02e9": {
    "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
@@ -41431,7 +41354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "b3e740ff4c1c5acf": {
    "title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 1 December - FXStreet",
@@ -41811,7 +41734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -42211,7 +42134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -44332,7 +44255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "5eb27261fe000564": {
    "title": "XRP Price Forecast: Bulls Tests Key Resistance but ETF Outflows and Exchange Inflows Cap Upside - Cryptonews.net",
@@ -45359,7 +45282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "cad911221837718d": {
    "title": "Bybit Marks Eighth Anniversary Amid Expansion Into Traditional Finance - DailyCoin",
@@ -46452,7 +46375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "a27989a74ed8aa95": {
    "title": "Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research - TradingView",
@@ -47997,7 +47920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "de42071a96454cb9": {
    "title": "Bitcoin Reclaims $60,000 as Zcash Rises 10% Among Altcoins - Koin Bülteni",
@@ -48595,7 +48518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "2d97ee48cd72c71f": {
    "title": "XRP price at Dec 1, 2026 at 10am EST Prediction Market - Robinhood",
@@ -48614,7 +48537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "2ec96cdcd0c0f80e": {
    "title": "Ripple’s RLUSD stablecoin surpasses Trump-linked USD1 in supply - Crypto Briefing",
@@ -50244,7 +50167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "cfe076736d5f9c9c": {
    "title": "Dogecoin (DOGE) OI Rebounds as Price Moves to a Strong December Start - U.Today",
@@ -51010,7 +50933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 19
   },
   "391738b6c5a57f99": {
    "title": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies - Houston Press",
@@ -51718,7 +51641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "8498a42f6c580e8e": {
    "title": "Polymarket traders put a 34% chance on Solana f... - Pluang",
@@ -52242,7 +52165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "95bc95f461d8948d": {
    "title": "PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga",
@@ -54498,7 +54421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "64c0db6e8958f64a": {
    "title": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch - Coinpedia",
@@ -55122,7 +55045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "0a632bd035b4a849": {
    "title": "GMX on Solana Leads All Venues in Open Interest - Howl.Link",
@@ -55824,7 +55747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "cd58b9632d67a5a9": {
    "title": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook - FXEmpire",
@@ -56250,7 +56173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "4acd8584e59ac839": {
    "title": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch - Coinpedia",
@@ -58061,7 +57984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e7925f99ddef61d1": {
    "title": "3 Cryptos Under 20 Cents That Could Double in 2027 - 24/7 Wall St.",
@@ -58815,7 +58738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "86092f305401a0b1": {
    "title": "Form 424B3 VanEck Ethereum ETF - StreetInsider",
@@ -61461,7 +61384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "0d029b3df147928b": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -61497,6 +61420,84 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "b702e45418bc1da9": {
+   "title": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jODc4ckc3T2poVzFSNHJMcm5GbVAtNXRVRTVMSHZYb0JjcUFYSWNYSkRObC01LXNzTDc1OEpucUFVM29kbDlET2xNUlRsYzNkOFRjNEJiN2ZfQU0?oc=5",
+   "summary": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains? Cryptonews.net",
+   "published": 1796088788,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796173850,
+   "id": "b702e45418bc1da9",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bad4a0fa45c28fe": {
+   "title": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10X2w3eEhWVGpvUWdKMzdzcGZ5dTdHVkxhWlZ0RmtJWjlVdDFyRDMtdHB1cWtuRi1RT1N2Vl9GOUlYNllsZXhSY0JoVXIySHd0ZnRZWkZhOG9idW5GeU1mdVFJOHdOUXU2Q25LMEtOSnZRdXhCd29vazlLTi1lUdIBgwFBVV95cUxNZlRYelpwOVJtUWI1eWp3RWtQZG5CQXhCN1JmUkZSZXVHVkF3QlpLUE9BMHdCWjR5NkdDek1heEVDa2FWN094ZmE0U2ctbzBIWERfV3BKTEE2Z1ZsVFpQZUYwX19VZ05tSXRXVDBGMWFRbWtVZFFMdnRWX05MOHFrUXh6MA?oc=5",
+   "summary": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? Coinpedia",
+   "published": 1796158498,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796173850,
+   "id": "1bad4a0fa45c28fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c7bc20a16940193": {
+   "title": "SEC Plans Digital Asset Custody Rules Focused on Tokenized Securities - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HdTlDaTl4UERYaThWTEI5QWNHaV9CQWYtdzA2d0d5RnZuQmFLMWtnZ1EtUTMyMGRrMkFTdnBLU19TVHVpb3M3QkM4ZFR1MmZuT2ZhVFg1V3pPaFk?oc=5",
+   "summary": "SEC Plans Digital Asset Custody Rules Focused on Tokenized Securities www.tokenpost.com",
+   "published": 1796172840,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796173850,
+   "id": "9c7bc20a16940193",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32a98670087f9883": {
+   "title": "US 10-Year Treasury Yield Breaks Back Above 5% as Odds of Another Fed Rate Hike Rise - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yUThaMHNkb1FIOHY3OTJMNHphM3g4SFV1SUg0VkViNW93WWt3SC1nRUlMZ2RpYVZMYjJFbXduaGRwLVFGT1VLTEp6YWVhcHNuSFlveg?oc=5",
+   "summary": "US 10-Year Treasury Yield Breaks Back Above 5% as Odds of Another Fed Rate Hike Rise bloomingbit",
+   "published": 1796173461,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796173850,
+   "id": "32a98670087f9883",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
