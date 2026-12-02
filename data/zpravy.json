@@ -505,25 +505,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "13db6b787f5c4d6c": {
-   "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
-   "link": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
-   "summary": "The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December.",
-   "published": 1796006478,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "13db6b787f5c4d6c",
-   "score": -0.716,
-   "words": [
-    "delist"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f145ddb467476800": {
    "title": "Strategy and Metaplanet Face MSCI Removal Today. What Happens to Bitcoin?",
    "link": "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
@@ -4403,27 +4384,6 @@
     "delay"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83c266aa371077e9": {
-   "title": "Crypto news: Feijóo wins Spain with 187 seats, will Bitcoin care? - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vV2lwOEZrekZmRTZ6SnRSYXN5bDVCUjVNMWt3R0VaWHYxTmdlenJEbFBZR1ZwbHlERU43NXFicFVPLW9kUE5QQ3hpZWFfY0dqbU1SVEkyRjI0bkRuM2VXdTloRUpfcnJZdktQOXNGVUhvMzl2V0Z3ZjNfaw?oc=5",
-   "summary": "Crypto news: Feijóo wins Spain with 187 seats, will Bitcoin care? CryptoTicker.io",
-   "published": 1796006724,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796039205,
-   "id": "83c266aa371077e9",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -37487,7 +37447,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -39813,7 +39773,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -40875,7 +40835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b5233ed628257473": {
    "title": "166% XRP Ledger Spike: Fundamental Reversal on the Blockchain - TradingView",
@@ -41275,7 +41235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "72abace0660bb70c": {
    "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
@@ -51019,7 +50979,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "ce031918b96474d1": {
    "title": "BNB fell 37% in a year but outperformed most altcoins - Holder.io",
@@ -54726,7 +54686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -57626,7 +57586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "c23fdd7803aa0de1": {
    "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance",
@@ -59795,7 +59755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b21a590682468415": {
    "title": "Blockfrost Shuts Cardano Mainnet Service in 2027 - Wisevoter",
@@ -60544,7 +60504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4dce05a9a74a32f7": {
    "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
@@ -60753,7 +60713,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61032,7 +60992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4d9f3998df14ffbd": {
    "title": "XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote - 디지털투데이",
@@ -61576,7 +61536,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "8645f0dd9040610b": {
    "title": "CeFi Leads Mixed Crypto Sector Performance With 1.73% Gain - www.tokenpost.com",
@@ -61681,6 +61641,174 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6efb62fa77f40684": {
+   "title": "Wall Street Is Moving Onto Ethereum — Why Isn't ETH Price Moving With It? - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEhSQm9EcHRYV2JXbWE3MUgtUThsZ0x1SE05cFJWN0dxYTczZzF2Z2F6YmVPOFgxUGhQU0tOaWlUQ1pPQ2FhcWdFeVJtWG1GTVltaDY5c0RROHZwQVk1V0txeEMwTzBNSFdaamtGYkhLTFNuWEk4WC1BRUV6WC1mN2ljeGdkalZDNGFRYWtQNGo?oc=5",
+   "summary": "Wall Street Is Moving Onto Ethereum — Why Isn't ETH Price Moving With It? CoinMarketCap",
+   "published": 1796152670,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "6efb62fa77f40684",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1338ae634455f4d2": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSU1VlVjBJalJLWG4wNWpFb0hYaXBQWmdVTkNlUzFEaDB3MVJ2ZzczbTN6Vm5lbDhGYzMzNDUyUzRQMW1DbDN3RjBBUVR1ZmxvUGRORFRn?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796161069,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "1338ae634455f4d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e8954247232a08a9": {
+   "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDZVLXdZYmt5NXM5M2Z0b3d2UVNTU0VCczV1anhmaE9ZV21WZkprT0hlWkxPVmpVdmZSYU9idmxEclNIODVxajVYMTlvVFpxdF8wejU3QU1qOFhWWXNCa1VQMkpkRnd0X2JiTllWc2JFSVVlZUg0cGxuMkFuRUg0cW9haXB6U1hGRXZrZlRnX2JyaFVVVmsxby1PR3lRMnctandXbDF30gGrAUFVX3lxTFBTZUtUeE5pX3dPWlVFRHh3c29uel9fWXQwUFQ1OFRMb0VIVkE3MUxvNnhuZVN1bklmZE5kcHo5S1M3YXY2TjYzeGhucF83bFZ6X3JpbGMxblEyX19DTzhOQzdQN1FPUW1KZWx2MUMxVVdaUV9JelFOTWplcFdWTG42N1I1TGpEWXhERFZYZWxRR3ozS3drc0xsV21URjMyUGg2WTVOa3ZOMEZGSQ?oc=5",
+   "summary": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? Coinpedia",
+   "published": 1796172077,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "e8954247232a08a9",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c75d643719c4f5d1": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1796107080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "c75d643719c4f5d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "8b7f5ef0df2c940e": {
+   "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51U2E3S29PLURUdDBNQmN0Q2ZXeWRWTEJkQ1d5ZFdJMWU2Q2g4a3c1aERLdjY2ZjNjcjhlTm82N0lDU2t3bjUxR1pKWXhlNFh4Skd3X3E5Nk04U0k?oc=5",
+   "summary": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record Cryptonews.net",
+   "published": 1796094753,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "8b7f5ef0df2c940e",
+   "score": 0.221,
+   "words": [
+    "down",
+    "record"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42e7ad90001741e8": {
+   "title": "Buy Monero in Ireland | How to Buy XMR with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0Nl9RZWJCcE9oeWIyY1Y1TDVrVTlVejg3WFZ2M2FBMnZDaHE4c1ZKaGJCdjk1aWNpaXVUdFlaUjFGYzdxRXVR?oc=5",
+   "summary": "Buy Monero in Ireland | How to Buy XMR with Credit & Debit Card Changelly",
+   "published": 1796161340,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796179854,
+   "id": "42e7ad90001741e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "927b9e3a95da89e2": {
+   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5",
+   "summary": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking The Motley Fool",
+   "published": 1796177940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796179854,
+   "id": "927b9e3a95da89e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22aa412e5dc89cb6": {
+   "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmNvYnlkeDAxR1o3VEFXVVJqazl3NlJpMlRRM1pJMVpselpMa204U1Y0d0l3QTljMlhzYVNDUEo1MUcxRURvenVKWnNwc0dXWGt2Vk9aU1ZfdmJDWFB4Tm5oanY0ZnRzTmEtMTBheXlLZnBIRnFNTmpBT0FtX3M0N3o3RFp6b0pmRDlFMXAzR1FJeEJS?oc=5",
+   "summary": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built Yahoo Finance",
+   "published": 1796176620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796179854,
+   "id": "22aa412e5dc89cb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9672b13cbbd8dd28": {
+   "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
+   "summary": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR Bloomberg.com",
+   "published": 1796179500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796179854,
+   "id": "9672b13cbbd8dd28",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
