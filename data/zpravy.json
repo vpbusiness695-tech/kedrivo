@@ -1414,29 +1414,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d5168dc55b9a62c4": {
-   "title": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP seek stability as recovery remains tentative - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaHc1ZHQ5WEc1cmt1dE1RbUVVbFFES1BzVEV0QWVOUWNsRWdYdGxESm1mYTQzOXBLbG50dlFmcHhKOVQ3TG9leERYeG1KcmltWFNXbW1mS0dDSjNIb25WbjZZbzN3QjFQV1FicHZzYW1QcEVmMWRBRElfajdiLU5PMW9tYUJKMHFrTXBydzdKSkZzUUhKNUR5Q0FoYjZHT2hFenQ0Z1lGcm5wLXlMQ09yQ0hTSUJzWk1mRTRCamhDTVFSSEk1WnVtd0Jad3NHeWp1aV9PTjFIS1BlTXl5anpORzRuS2k1UTZ2VzI2aVlYZWt4ZHFqNTZrYmlzTnFfSnhDbHV1TGFnQ2pldw?oc=5",
-   "summary": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP seek stability as recovery remains tentative www.tmgm.com",
-   "published": 1796024259,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796038689,
-   "id": "d5168dc55b9a62c4",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56b4fcedb28b34fa": {
    "title": "Binance ETH Short Squeeze Fizzles as $549M in Aggressive Buying Fails to Lift Price - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HaEFXbmVyU000MVFsLXhnLUhMbjZiWWctQlFydnlFa2x3ZjdFU2pKTlVIRldKaWhvV1NEMWxWRDBQVEdDU2hsellWa2o4ZFVORUFEWlBxemxndmsxSTdVZmJSSGwtYnB1VW9NMjhjdU1qWXQteGc?oc=5",
@@ -2549,23 +2526,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c84a8e35d4c6dfd6": {
-   "title": "US Fed enters quiet period as policymakers see inflation broadening - The National",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
-   "summary": "US Fed enters quiet period as policymakers see inflation broadening The National",
-   "published": 1796024458,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "c84a8e35d4c6dfd6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "00d3538b03b75d60": {
    "title": "Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be \"Slower and Longer\" - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VZmZ2dTZST0tLa1dhbDN2YTZFelA3eWZaN1lZdUxlUTdNSERUNzlCRGlpaVAxamlTVlpiREhuNGk5eThtajFhaWZaNFJJY3BXY0wyX1Nyc1R4UlExTjBiSExyc2VwMm53bjltaVMwMlZlYm14RUE?oc=5",
@@ -3373,25 +3333,6 @@
    "words": [
     "falls"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d5021bb43ac2564": {
-   "title": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVXUxNDBQVnQtOHI2ZW4tdU9PWnJBTkd0SUEyeS1oYmhocTV0TlU1TGFUdWp1X0owdy1sMnBMU2tqOWtlNUw2RW5Ya2JxSlBzQjJfYXZ4YzRUZmtVaVotSjNJeTB4TkJHVkZINnVuZkxOc252cVE?oc=5",
-   "summary": "Cathie Wood Calls Bitcoin 'Anti-Fragile' as AI Hacking Fears Rattle Crypto BigGo Finance",
-   "published": 1796024100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796041672,
-   "id": "6d5021bb43ac2564",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -9420,28 +9361,6 @@
    "id": "773b7e0b56a3b09c",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3664be73b7e6b42b": {
-   "title": "Solana Price Forecast: Corrective recovery held back by weak ETF demand - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYi1lUmJpY2NrV1hpWkJXeHlXT1M1RXM1V1o5QjhDTS1nZUl3T0cyblJZUnVTS0JiVFJkRlYxenBGX2hxel9xWElqQk56a0dQSVNpRUlhMFhTOE96YVR0VjFEa1RQODdYTXV6N3Nmam9qUWJZMkxFbVV2X1JRYlhrQ29WaFliR0ttejhHbEtTSXVUM05TaHUtbVlsLWdFdFVVMUctVGo2ZVUwZUtscG9Gd2V4TUJnbjRIYWRmcjdLQ0ROaDVHRnlr?oc=5",
-   "summary": "Solana Price Forecast: Corrective recovery held back by weak ETF demand www.tmgm.com",
-   "published": 1796024007,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "3664be73b7e6b42b",
-   "score": 0.149,
-   "words": [
-    "recovery",
-    "weak"
-   ],
    "coins": [
     "SOL"
    ],
@@ -30468,7 +30387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a8ca7672c2a113a6": {
    "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? - Coinpedia",
@@ -47401,7 +47320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cf13369350f82134": {
    "title": "Bank Crypto Custody Rules: SAB 121 Repeal and 5 OCC Charters - FinanceFeeds",
@@ -50534,7 +50453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5072fd8e450a1190": {
    "title": "Solana Leads Tokenized Equity Trading Volume With Record $5.5 Billion in November - PrimeXBT",
@@ -52989,7 +52908,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7677c5f0e38ac7fe": {
    "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
@@ -61073,7 +60992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dcf714c1cfca874c": {
    "title": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -61090,7 +61009,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "45d5822c9aa3bcc7": {
    "title": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) - Holder.io",
@@ -61678,7 +61597,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9acf0990a8418243": {
    "title": "Warren Buffett Received Bitcoin, Tron Six Years Ago, With No Transfer Record - bloomingbit",
@@ -61759,7 +61678,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b11734f3dd399140": {
    "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
@@ -62334,7 +62253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a5b13f6f722642d8": {
    "title": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -62351,7 +62270,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "6238352a179dfd6c": {
    "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - Mitrade",
@@ -62491,7 +62410,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "71fba814aea64646": {
    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
@@ -62764,7 +62683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a486660a126a6f47": {
    "title": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
@@ -62783,7 +62702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4ade45e792159279": {
    "title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
@@ -63057,7 +62976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bb2120c0d21550d5": {
    "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
@@ -63233,7 +63152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "acd353f2a70138ac": {
    "title": "MiCA Deadline Triggers Fraud Wave as Scammers Pose as EU Watchdogs - CoinMarketCap",
@@ -63250,6 +63169,229 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e485c861d9ac9bcc": {
+   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTNiMXBqYU1jWlpLTE9sbUJpaW9rSTQzSEtfUmpwSFR2OFd5Vm16ZEpOeUh6T3Y0Y1lwMmhxRW9hWmttMTdpOTBaR0FCQVJJOGNvUENfX0lfdjZqeGd0OWJJWnZISjlkRGVxQzRBa3o4VVZjQVlWSk1HMFBFd1JFTHRfV3VRZVlKWURndHplU3p0NXlub3B2aWJZRDUzVkNoYlNMbXUwT1ZlY3JxZTN5WHNKOWoyMU9tTWJTV3BhT1lxN080eVE?oc=5",
+   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? Benzinga",
+   "published": 1796196582,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "e485c861d9ac9bcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5e637d23ef5994b": {
+   "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeEwwU2lSVlRmb2pvcHRLbXdVQUZOZjhSWURCalZKWE9IMkhldVBzMTdGN2hBRUdiYTVRcmlSUlhLWWRrT3dDS1BvcUxXdVJNU0VQaUdIaFUzdU5tcWt0WUV2VExROXkzU1dBQTBxeHBBT1ZTX0V6bnFEVmhnX3dHME1hUUJKM2VadU5vNkVaV2FocUpNTHFkMU5iaUVRSGxzbFZ3aUZDdklkUzg3VV81UW5yaWJkRWRrS0l6TjJVclQ5MjFYVVJycy1TazR0eXNRdnFNdkU2M2ZuNFRUcERQUmJXckpPdDB4Z3dGWlg3RVJRUk0?oc=5",
+   "summary": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead TradingView",
+   "published": 1796196198,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "c5e637d23ef5994b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81a5033359ebe4e1": {
+   "title": "Convert 1 LIZARDMAX to BCH ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BSTdaWFdQZTFNcDZkWEI4YnR3dlZ0VjBVVmh6Mm5tOVZSd0dEZVBZR0ZFTnoyMC1FTDNiV09uR29RamtRU2dmdW41UUlFcDlyYk5mZS05eWZZMUVyY2c?oc=5",
+   "summary": "Convert 1 LIZARDMAX to BCH ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) Holder.io",
+   "published": 1796190748,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "81a5033359ebe4e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
+  },
+  "0a50ac1da7e789e4": {
+   "title": "Convert 1 RSOFI to ETH ‒ Real-Time SoFi Technologies Tokenized Stock (Reality) Conversion (Rank: #7594) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GRFV2aF8yYjEyekVGVWZzQ3UtUndZTV9JcjdyYVpiS3Q4UXRRejZBN29MLXZVOGd4aXJqQ00zWFFYcjhuVFZtYlJwekxQWkM1MUJjejNWeEw?oc=5",
+   "summary": "Convert 1 RSOFI to ETH ‒ Real-Time SoFi Technologies Tokenized Stock (Reality) Conversion (Rank: #7594) Holder.io",
+   "published": 1796190382,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "0a50ac1da7e789e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "76a073da5de38702": {
+   "title": "Dogecoin rose above $0.059 as derivatives senti... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDlhc0lLa1Q5NzdRZW1jZl95VUpsN0xNaFVBX2tLeVBhdVBSd1FIY0k1bFNxU0pyQjJKdV9qWUJZaWo0R0V4Zm9VN1dzRXBPZVo3TWxnQjg1dkNUdDk4VGxBd3VZVUplMXQyQTQ3QXlrMzdiWDlaOUVEMWpLbUF4OUtnakFCVHRFdFdvNEZVWl9zLVBfa2s2M1paQUFsSHljWmhsejlR?oc=5",
+   "summary": "Dogecoin rose above $0.059 as derivatives senti... Pluang",
+   "published": 1796196869,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "76a073da5de38702",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa71da56a9aa63d7": {
+   "title": "Hanwha Builds Tokenized Securities Platform on Avalanche Ahead of South Korea Law - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3RweHY1WXdkTUU0TVZONndwcF9ZZW12NmNpclNOOHB3cUxTQzhQNGhqT3hpSm92RzN5TWtUeWtGRDhBNkExWEdLR3pLa2Fkc21YR0FMUG9ZdEJJd0ttN3dlbTh6eXFlSmVuVUpMVWZHVnUzR2tLZ0FMMG9QWWpZMVVGUTFvbjFhOFlndWEwV2ViNHBCRkhoZF9vUmx6ck1weUZEX0IyQzM5OHJNeHJDeS1LUmRpWWc0Q2w2NlFhazA?oc=5",
+   "summary": "Hanwha Builds Tokenized Securities Platform on Avalanche Ahead of South Korea Law CoinMarketCap",
+   "published": 1796185192,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "aa71da56a9aa63d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14eb3149548f1078": {
+   "title": "Litecoin (LTC) Price Prediction: Bears hold the tape below $43.47 as Binance positioning turns net long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkwwNVRpdnVHeDJudklURUpvWFE4ZXlJZHo5MDlMMGFEN3Y5V2hRZkRjdWhoaUJQVmIxS2d4bnEyRGpKVjdDRWdzU0llMHZsX2NRVGM1V0FqNDRtSE1iU1FfRXZ6dzh2QnhveGtBaXRBWHhVblYwUWdMZTlDNWRielhXdVJhYXVCYlAxX0hPNlBSWnc?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: Bears hold the tape below $43.47 as Binance positioning turns net long Blockchain News",
+   "published": 1796196617,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796197260,
+   "id": "14eb3149548f1078",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "261098c3f717562d": {
+   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5",
+   "summary": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? The Motley Fool",
+   "published": 1796196602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796197260,
+   "id": "261098c3f717562d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "57fd5581cd90d3dc": {
+   "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
+   "summary": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar Reuters",
+   "published": 1796190300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197260,
+   "id": "57fd5581cd90d3dc",
+   "score": -0.482,
+   "words": [
+    "hawkish",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e8552d13717de963": {
+   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFJwUXhaVGFRMEE2X3pIb0lYN0dVZDVLS2hsQk4xMHE2QVlYNk1wTTNZVXBQRjlhakdLOU8yTU9icFNTc2JHV3hIY2NYU00yMDlMT3hYQVVTR2Q4X2YxRHBvOHVuYi1QUzRLU0M2ZERUWXlXeHVwZVZnVFZRUHBkdGJ3eXJXR0JsQVhNUHRfcHpOckduOW9KM3VmVWo4TklKRGNLY280Ul9XREpjbWVYNXJoeWU2YnlaU2VyMw?oc=5",
+   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook marketscreener.com",
+   "published": 1796196685,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197260,
+   "id": "e8552d13717de963",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "212bdf7d5b085a95": {
+   "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5",
+   "summary": "Gold price outlook: December Fed hike and US jobs data in focus Equiti Global",
+   "published": 1796196744,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197260,
+   "id": "212bdf7d5b085a95",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75f902f8b192fc41": {
+   "title": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook - Equiti Global",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnJQa0hUa3hqQkxIY1FPTDYzV1NncEtOdUZoVzdDSlp2T1VtR2ZNcWNfQUxBck5zaGI4ZEVvSVJYNV9CeEJCbU82X3UzaE5qdkhjd3VEUDBzNkpsdDlILW40OFVQTWdkaDNYMXk5bnpfQURzNEZTQnNwUTNHbnlwRFFBM3Z2ejJGWFBWb0NKV1lkQ2h1UFE?oc=5",
+   "summary": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook Equiti Global",
+   "published": 1796196600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796197260,
+   "id": "75f902f8b192fc41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
