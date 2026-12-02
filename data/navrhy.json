@@ -2344,37 +2344,37 @@
   "26": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 65,
+   "quality": 71,
    "components": {
-    "shoda zpráv a trendu": 15.3,
+    "shoda zpráv a trendu": 22.1,
     "síla sentimentu": 14.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 15, síla sentimentu 14",
-   "entry": 564.94,
-   "sl": 560.2409298941718,
-   "tp1": 571.9886051587424,
-   "tp2": 574.3381402116565,
-   "tp": 574.3381402116565,
-   "sl_dist": 4.699070105828234,
-   "qty": 3.517872566264888,
-   "notional": 1987.386927585686,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "why": "shoda zpráv a trendu 22, síla sentimentu 14",
+   "entry": 567.05,
+   "sl": 562.4605063303023,
+   "tp1": 573.9342405045464,
+   "tp2": 576.2289873393952,
+   "tp": 576.2289873393952,
+   "sl_dist": 4.589493669697635,
+   "qty": 7.1750773959455385,
+   "notional": 4068.6276373709175,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,41 (3 zpráv za 24 h)",
-    "trend: cena 565,42 $ nad 50h průměrem 564,25 $ (+0,21 %)",
-    "RSI 14: 51",
-    "ATR 14 h: 2,967 $ (0,52 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 567,05 $ nad 50h průměrem 564,28 $ (+0,49 %)",
+    "RSI 14: 55",
+    "ATR 14 h: 3,060 $ (0,54 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 565,42 $ nad 50h průměrem 564,25 $; RSI 14: 51",
+   "reason_short": "„Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn“; sentiment BNB +0,41 (3 zpráv za 24 h); trend: cena 567,05 $ nad 50h průměrem 564,28 $; RSI 14: 55",
    "news": [
     {
      "title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
@@ -2391,28 +2391,28 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 560,24 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,15 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 562,46 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,28 $.",
    "ts": 1796183455,
-   "valid_until": 1796193070,
+   "valid_until": 1796193659,
    "paper": true,
    "trend_ok": true,
-   "sma50": 564.15244,
-   "rsi": 50.15586067534444,
+   "sma50": 564.28426,
+   "rsi": 54.94751336114043,
    "signal_type": "zpravy",
-   "atr": 3.1327134038854894,
+   "atr": 3.05966244646509,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 4,
-    "winrate": 50.0,
-    "winrate_low": 18.2,
+    "bucket": "70–79",
+    "n": 7,
+    "winrate": 28.6,
+    "winrate_low": 10.0,
     "kelly": null,
-    "why": "zatím neověřeno – 4/50 obchodů",
+    "why": "zatím neověřeno – 7/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -2437,11 +2437,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 1.0,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2083.24
+    "notional_after": 4068.63
    },
    "id": "26",
    "status": "novy",
@@ -2449,8 +2449,9 @@
    "messages": [
     494
    ],
-   "checked_ts": 1796185870,
-   "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 14, shoda zpráv a trendu 13\n\nVstup: <b>564,94 $</b>\nStop-loss: <b>560,24 $</b> (1,5 × ATR)\nCíl 1: <b>571,99 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>574,34 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 3,51787 BNB ≈ 1 987,39 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3IydWctdzN6V2ZzMjIwMndkOGVSc0l0R2VzRlcta21wY0RBVExHaHlqTGhOcnVqelI4alVzYjlQaS1XMTAwamU5TnFDZTlfRjQ2N3p1LS04czdQRHVCNFZPSmRfcjc1c09DZHJ4NnBJUVpCbHFaX1RPeXlpNDUwOVNfd01hc0hCMkVtTWowaGl4MUJFWE84WmJiMkpfNW9mTm1OaWJsemhOOHRiWnFBQg?oc=5\">Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn</a> (Google News: dogecoin, +0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzVmZmw5V1FvZFRZd1hZTzVlLW5BME1IU1BZMFU1SkNvV2FCdXF1Z3JjYXFXNEN1Tk9DN2NfMXJScV9GbXVoZThlS2l2MXpadVIySlJnUGVNOTRmU3MyaHliSHJQcUNHOFNYNV9ISUljMG11aEtBUmFMeGhFTXIyRQ?oc=5\">BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features - TronWeekly</a> (Google News: BNB, +0,54)\n• sentiment BNB +0,41 (3 zpráv za 24 h)\n• trend: cena 564,94 $ nad 50h průměrem 564,15 $ (+0,14 %)\n• RSI 14: 50\n• ATR 14 h: 3,133 $ (0,55 %)\n• riziko trhu: 🟢 Nízké (20/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 560,24 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,15 $.\n⏳ Platí do 06:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (3 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 94\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796186459,
+   "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 14, shoda zpráv a trendu 13\n\nVstup: <b>564,94 $</b>\nStop-loss: <b>560,24 $</b> (1,5 × ATR)\nCíl 1: <b>571,99 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>574,34 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 4/50 obchodů)</b>\nPozice: 3,51787 BNB ≈ 1 987,39 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3IydWctdzN6V2ZzMjIwMndkOGVSc0l0R2VzRlcta21wY0RBVExHaHlqTGhOcnVqelI4alVzYjlQaS1XMTAwamU5TnFDZTlfRjQ2N3p1LS04czdQRHVCNFZPSmRfcjc1c09DZHJ4NnBJUVpCbHFaX1RPeXlpNDUwOVNfd01hc0hCMkVtTWowaGl4MUJFWE84WmJiMkpfNW9mTm1OaWJsemhOOHRiWnFBQg?oc=5\">Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn</a> (Google News: dogecoin, +0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzVmZmw5V1FvZFRZd1hZTzVlLW5BME1IU1BZMFU1SkNvV2FCdXF1Z3JjYXFXNEN1Tk9DN2NfMXJScV9GbXVoZThlS2l2MXpadVIySlJnUGVNOTRmU3MyaHliSHJQcUNHOFNYNV9ISUljMG11aEtBUmFMeGhFTXIyRQ?oc=5\">BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features - TronWeekly</a> (Google News: BNB, +0,54)\n• sentiment BNB +0,41 (3 zpráv za 24 h)\n• trend: cena 564,94 $ nad 50h průměrem 564,15 $ (+0,14 %)\n• RSI 14: 50\n• ATR 14 h: 3,133 $ (0,55 %)\n• riziko trhu: 🟢 Nízké (20/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 560,24 $ nebo se hodinová svíčka uzavře pod 50h průměrem 564,15 $.\n⏳ Platí do 06:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (3 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: ETH short se skóre 94\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796186459
   }
  }
 }
