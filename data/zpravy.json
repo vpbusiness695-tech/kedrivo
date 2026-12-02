@@ -2721,23 +2721,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "551d70287db2793e": {
-   "title": "Morning Bid: Mr Huang goes to Washington - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5",
-   "summary": "Morning Bid: Mr Huang goes to Washington Reuters",
-   "published": 1796016660,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796038689,
-   "id": "551d70287db2793e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "87b55fa837c3002d": {
    "title": "Nvidia's Biggest Stock Holding Isn't a Chipmaker. With Jensen Huang Back, That Bet Looks Even Bigger. (SPCX) - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYnFiLXhvQS1DWVlVbkVBaFg0TnNINWlQUlBKel9NLWZmNjhoeFpac3ZQUWRfLTBYX2E1UlJMY2FZR2p5NDVmbEVxcDZOeWxKMGE0Qk40U3haMVlEVWdjV0pmRHlGYVRGemh6dW9YQlBpcXQyNWtHMGhRU3Q1Ry1hTEdQdXNrbUNtdlVnZ3dFZGloTnZCZE9BMVRXVWtYRU9KZzdYaEdpVnRfNWlRMUlRX25FbldEQUdqSXowc2FuSVhjYmphWElqTjVZcTNHQjd5LTVBRFZfaU9veEx1?oc=5",
@@ -3212,26 +3195,6 @@
    "id": "c84a8e35d4c6dfd6",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "61a653f9298883dc": {
-   "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
-   "summary": "Gold price heads for third monthly fall as Fed hike bets swamp war fears Startup Fortune",
-   "published": 1796016112,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796038689,
-   "id": "61a653f9298883dc",
-   "score": -0.874,
-   "words": [
-    "fall",
-    "war"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -10550,28 +10513,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7831a6a22b3ad918": {
-   "title": "Solana Price Forecast: Weak ETF demand caps corrective rebound - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGI3Z1UtMEdCT2xFbDE5ajhLNmprX216emVoWEhFYWZsdHRJNVRqbVBuSTFBLTFjMGhLRkNldXd2c25FNUdfU0JsN0VidG1VMDg4SF9jY2RaZkdkc3hMblR5aFRjWVRnd0RDWkNWRUtaZ2hPYnZGSnZJVk04WW0wbGIwb1pLRUNNSVlfUFFyWFNxcDE5d0hPT2RDTFp0R0ViUm1zYkx1NU1jNE5lX0FXSC0xeE5fT1lnT1VDVlR3?oc=5",
-   "summary": "Solana Price Forecast: Weak ETF demand caps corrective rebound FXStreet",
-   "published": 1796016621,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "7831a6a22b3ad918",
-   "score": 0.291,
-   "words": [
-    "rebound",
-    "weak"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c1053fcf2c05c655": {
    "title": "XRP Price Prediction: $0.91 Support Divides Analysts - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEhKNThzWFUxRl9JUzQwdFpqVkNXOWhINDRFbWJCLUpQdWZmanVYem5ieU5YWkxwS0VCUmtXSWhFZlNTQ2FLN3R2bUl1a2hFZU5WczBiYXN6bWtrYjBlUmk2MHUxeC1tS0EyQ2l1b011Uy0xV2JxNFA4cmNLV0ZxQV9Lb2ZEOWM5X09PMGx6REZqMkJFbFBRUnJXTHpDcWZiZVpGdnFOY1NIQ2hPdXFQUzhNeEN5UU5V?oc=5",
@@ -10745,28 +10686,6 @@
    "id": "5689e369449a53c2",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "33db03b005d53cf0": {
-   "title": "Solana spot ETFs see $3.95M net outflows as two funds' withdrawals surpass Morgan Stanley inflows. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYaFlTWkJlTW44Qy1XSnNKSjBwd1ZNVTYtbXhwbWtxVHFFbjV3TUdrZDhvRzNwYzdEc2ZYOG83aExLTHFrSWoweXU4MmEtT3RtV3hRWWxSbzZ4ZGZZeW9qS0ZWZWNOS0JSU3lBWXBfUlZLcmZBRjBqajdB?oc=5",
-   "summary": "Solana spot ETFs see $3.95M net outflows as two funds' withdrawals surpass Morgan Stanley inflows. Pluang",
-   "published": 1796016431,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "33db03b005d53cf0",
-   "score": 0.0,
-   "words": [
-    "inflows",
-    "outflows"
-   ],
    "coins": [
     "SOL"
    ],
@@ -11350,26 +11269,6 @@
     "adoption"
    ],
    "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6f483ccf7a7f2d5": {
-   "title": "Ripple Veteran Pokes Fun at Claim About Breaking Bitcoin’s Cryptography - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOel9nRmlacFc4X2xBRW5Gc1ZwUmJRY1JfWGpIOGVkaTI1Qi1xenU0LXhBaUNnTVVld1hMZG5VMnZQSmN6bS14Tms5NnRxSnNmQ2FOS240SzZmVDBibTJwOWZWaGhSUEVGZjZ1ZzA0anhTUHNGWDhFQjg0aG1xTFJvU1EtNGZpYWJQcklsWURfTXk0ZXQ0UHlVRkhhTC1kRWxVdjM4ZDJuNVpCVmZqSzk4NGR3VDBuZ25CaV9TLWQ5Y01LQVRwUkFURw?oc=5",
-   "summary": "Ripple Veteran Pokes Fun at Claim About Breaking Bitcoin’s Cryptography TradingView",
-   "published": 1796016240,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796055049,
-   "id": "e6f483ccf7a7f2d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
     "XRP"
    ],
    "macro": false,
@@ -13764,23 +13663,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "af5e7224a96878f3": {
-   "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsQnEtWVR0ZGJEX3M1RjhXekNTVzdzOEJBdEZQd0thVUJ4UFA4VkJoekxYLWpNTldQY1E?oc=5",
-   "summary": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex CoinCodex",
-   "published": 1796016341,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796055869,
-   "id": "af5e7224a96878f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b9562ce8cb5a423f": {
    "title": "Pi Network Price Prediction: Can PI Reclaim $0.05 and Reverse Trend? - CoinGabbar",
@@ -31186,7 +31068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "983ec0ab14756f90": {
    "title": "Dollar wobbles near 20-month high before US labour data - Idaho Statesman",
@@ -35952,7 +35834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "64dfd8f4b19666f3": {
    "title": "Binance gets preliminary nod to set up Asia hub in Bhutan - internationalfinance.com",
@@ -62177,7 +62059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b0203ec18e7a8b9": {
    "title": "Solana apps generated $85.59 million in Novembe... - Pluang",
@@ -62871,6 +62753,139 @@
    ],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8a44ad83ec48c96": {
+   "title": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
+   "link": "https://bitcoinist.com/bitcoin-price-december-rally-november-losses/",
+   "summary": "Bitcoin would need to gain roughly 30% from its November close to undo last month’s decline. A closer look at the 13-year seasonal pattern reveals why a green December may not amount to a full recovery.",
+   "published": 1796188912,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "f8a44ad83ec48c96",
+   "score": 0.62,
+   "words": [
+    "decline",
+    "rally",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "529854c8f8ff3592": {
+   "title": "Fidelity registers Hyperliquid fund trust in Delaware - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOXc4NEpHcTl4Q0dibUdWdzJLNlBnWmhHMHppQXpBVTNKc3ptTzBfMkJOVXU1N3BFVGx4M0JLaEZOY0wwUTRHZnlxM1h5bmhJbDhoX2lOeTFsaFpnRkdGZjNPM3hKNERvbFAteEJRV1piN21oTWpSR2tqbDNsODc5OFFrUC00bUlHU1Ezcm1oMA?oc=5",
+   "summary": "Fidelity registers Hyperliquid fund trust in Delaware grafa.com",
+   "published": 1796189025,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "529854c8f8ff3592",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "184f1225009378f8": {
+   "title": "Solana meme coin Warren briefly topped a $10 mi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWx6YmVLREYwVHh5dFNram5NbDhYSjR1RWIxdXAzMzVNTWZOb2k3VkhDWDE2ejd1bFltTktTZThOMjZWT3NSOFRUdWFDYzQ0bXNCd1hjOVZoNGRmN3ZwRm14TkVfOXNkVHpZRGRDNEVSUHEwUW5BcXB3dFExZ2lfT01ULUo1VEV6dGtDWFIzcGxqeTNDRFdUcGZIYw?oc=5",
+   "summary": "Solana meme coin Warren briefly topped a $10 mi... Pluang",
+   "published": 1796187294,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "184f1225009378f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f761f0e8f53eff9f": {
+   "title": "Solana entered December near $72 after a 24% No... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWc5UkMyWUtBbmZFOFJsTDNIUUMwa0FyZ2dSWnZkTFRTdWVBN2VxRmJfakRUNTVMQl81bUlDRDlITmtoaGlEN1gwYWprb2tJZWh1aVdoWWhZLU5VcVRwSWd6QmtGem5UVHJxZjdSblB2R1BpWlJhSEVCR2hpd2xJazhsZTFpQ0dxQ3NhTmV3?oc=5",
+   "summary": "Solana entered December near $72 after a 24% No... Pluang",
+   "published": 1796188616,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "f761f0e8f53eff9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5a554eecf5c8b80": {
+   "title": "Ripple withdrew validator votes on two XRP Ledg... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sYktKUmUzeS0yZkhlY1o5Rk5nakhBU2NubkJyTkFxYzJQNmZtdFE0SUF1RzJ3dnBKd2U5bjZEUFpCMm8xXzkzMlFtMEhobFBQeXZfNlZpTUxNbjY3eTBBd3c2ZHBfd3VlaFRSX0xONy1nS0Ffdzk1NFNB?oc=5",
+   "summary": "Ripple withdrew validator votes on two XRP Ledg... Pluang",
+   "published": 1796189220,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "b5a554eecf5c8b80",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84df3a264ef54949": {
+   "title": "MEET48 Price Prediction: 14.56% 24H Gain, Can $0.02136 Hold? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXZSRjRmOE5oRkdGMVJXczE0OHRaQzVhSGVFZmR1ZW9SLXVodHdCNDBWQ3Q0dDBkTGcxNm13S2Z0eS1mc2hBQ1hvWEluSUI2VXAzRXc2ZWZtclJ0R0lNZU9Xel84bjN3ZFNPc0R3a0ZJQVFlZnNsZlcxMC00UXRLaUV3WkxITXNoS1E?oc=5",
+   "summary": "MEET48 Price Prediction: 14.56% 24H Gain, Can $0.02136 Hold? CoinGabbar",
+   "published": 1796188320,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "84df3a264ef54949",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "513d83af9d75915b": {
+   "title": "ELIZAOS Price Prediction: Will the Post-Breakout Rally Hold? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUdHTXYwVGdWMllQaTNuTEFCYkJDRWhValpvZDgwWEkxVnk1YjlxOGl6aTZxSnVfUVNNY3MyUks3S3dFT2lCb2JxTVR0UEozZjUxRW14TGczWnJmbjYwNm1jaEZVeC1vaGVDcmE4ay1QUkhZYW5DaWVwdm1qUFdXU1dDWk40d1dVN2c?oc=5",
+   "summary": "ELIZAOS Price Prediction: Will the Post-Breakout Rally Hold? CoinGabbar",
+   "published": 1796188500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796189480,
+   "id": "513d83af9d75915b",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
