@@ -41,7 +41,13 @@
    "avg_r": -1.0,
    "target": 1.0,
    "weight": 1.0
+  },
+  "Google News: cardano": {
+   "n": 1,
+   "avg_r": 1.51,
+   "target": 1.0,
+   "weight": 1.0
   }
  },
- "day": "2026-12-03"
+ "day": "2026-12-04"
 }

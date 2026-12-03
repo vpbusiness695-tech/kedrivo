@@ -1,43 +1,5 @@
 {
  "articles": {
-  "db5651408fbaf676": {
-   "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-   "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-   "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-   "published": 1796165700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796166088,
-   "id": "db5651408fbaf676",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2f1e46c45bdd46b": {
-   "title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX3IydWctdzN6V2ZzMjIwMndkOGVSc0l0R2VzRlcta21wY0RBVExHaHlqTGhOcnVqelI4alVzYjlQaS1XMTAwamU5TnFDZTlfRjQ2N3p1LS04czdQRHVCNFZPSmRfcjc1c09DZHJ4NnBJUVpCbHFaX1RPeXlpNDUwOVNfd01hc0hCMkVtTWowaGl4MUJFWE84WmJiMkpfNW9mTm1OaWJsemhOOHRiWnFBQg?oc=5",
-   "summary": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains Business Upturn",
-   "published": 1796165700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796166088,
-   "id": "a2f1e46c45bdd46b",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "99ab4960680fef1d": {
    "title": "Yen drops to 160 vs. dollar amid speculation of Fed rate hike - 毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYajNNeDRERFdOdkVLVUYzUTJ6a2RFYXJkN09ZZFhacFJ4VGpNRFFjemp6enBFZ2VJY1Z5bXVNcGFzTlZDN2JtX2hGUlNxVVlveU5LNmJva2JrT1prcmZIUFZ1S0R1c1hMR1RNYUczbDVaYW8?oc=5",
@@ -2860,25 +2822,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7b0203ec18e7a8b9": {
-   "title": "Solana apps generated $85.59 million in Novembe... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRUtVTzBOQUh4MlUydTlXempGeElockxfenpGYU5IeDlhS1FHTjMwMkw1VnNDWWdzVnlxSnZDSnlDcVdsR2l2U1Rwc29qdEtfa2JBTk5YOEhxaUNYcGpzUkFWNUN3VmJmV2ZCWVVRUGU4TDZOYkNuOFFMaWtQZDBOX3ZVand1R3c5UWM5a3NEWUNobllrYUR3dg?oc=5",
-   "summary": "Solana apps generated $85.59 million in Novembe... Pluang",
-   "published": 1796165792,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "7b0203ec18e7a8b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "44f0623b0785288e": {
    "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
@@ -3817,40 +3760,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "dcf714c1cfca874c": {
-   "title": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RZzRZdFFpRU9Yd2YzY2ppU2lYX212VU5NamhoV3B5aF9TdUxWUUctMkFMeXBjbldlbUpOWGppRDhiNTFRQVZ5eXdETTRveFNxU2haLU92a3ZDUQ?oc=5",
-   "summary": "Convert 1 PROMETHEUS to USD ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
-   "published": 1796165720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796190584,
-   "id": "dcf714c1cfca874c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
-  "45d5822c9aa3bcc7": {
-   "title": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NRDhRZ1M4eGhqaXdiTTA0NzBvdmFJSDFFMVl5YVhMUVVxUWFiTFZMWDJqdkt1WWpzbEV6d3lEaWNDelo5Z0k2TnB0bGRuV3c?oc=5",
-   "summary": "TRUSTCAT to USD Price today: Live rate TrustCat in US Dollar (Rank: #9813) Holder.io",
-   "published": 1796165722,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796190584,
-   "id": "45d5822c9aa3bcc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "54711bac1ddf1098": {
    "title": "Revolut Wins UAE Crypto Approval for Broker-Dealer and Exchange Services - CoinMarketCap",
@@ -4940,23 +4849,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "a5b13f6f722642d8": {
-   "title": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSlRxbW1LRGlkLUw5ZVlpekIyRVpPXzJoYmhXNmdpdlhBNHhXdE5pUDZ4Qk1VXzI4cWJFN3B6WUhGT2dkQXJWaEFNZzlBUDUxTkw5VUxJRFBzUnNZR2pn?oc=5",
-   "summary": "Convert 1 PROMETHEUS to BCH ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
-   "published": 1796165720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796194891,
-   "id": "a5b13f6f722642d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
   "6238352a179dfd6c": {
    "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - Mitrade",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1JTelZuQXJIU2o2OUdlNFY2WEVrSWhIemIwWVByNWFkZmUxdU5EZ2hGNnVJOU1TcUNXS1p1V1VIc0dzaDdZR0hTdDJ4ZVozWTNYYkw5YmFFWFFhbEVZOTg1c2YwcnhfQ0xCX05DNmFLREhtSHhvZ3lvT0N0UUdNMkhlRQ?oc=5",
@@ -5348,25 +5240,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a486660a126a6f47": {
-   "title": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GNHVqOWY0eThsLURMMlQwaldQb3M4ZHZkLWJZajIzSGF1dFFmYUpuWm5NNXluclNYY1ltMVZJSFNBTnhGME02c0tISE9nWVl6QVlmNjlNOEJTUnc0dVh3?oc=5",
-   "summary": "Convert 1 PROMETHEUS to BNB ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
-   "published": 1796165720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "a486660a126a6f47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "4ade45e792159279": {
    "title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
@@ -5763,25 +5636,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c74d27d36356ff83": {
-   "title": "Convert 1 PROMETHEUS to LTC ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYmdBOC1YdXNCYUV4aGxSM1Btb2xrTFVJNXpRWjZZZ2ZnN0ZYTkg0RFhyM29ER2JEUnFvUW1TdjB6ZEhxcVdEY25feHVFWURQa2liY0xxZmp4Z1A3TWlV?oc=5",
-   "summary": "Convert 1 PROMETHEUS to LTC ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
-   "published": 1796165720,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "c74d27d36356ff83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "acd353f2a70138ac": {
    "title": "MiCA Deadline Triggers Fraud Wave as Scammers Pose as EU Watchdogs - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZXpzSVFJc1d6TzJGR0R1Nk5YOHlpbmdVVmgzZ1Brd09rckZiTTJhZjFOOXVZTXB2aHlXcXdqdlo0NjQzd3Fsa2lkZWpjTldwaVJkeFYyRE9fcjVXZUFTVTdZcFA5ZC00ZlBzMUtIVXB1R2ZnSXVtYXBmV3RUSDBncXR2SUNKbWtpVlE?oc=5",
@@ -6078,23 +5932,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "6954e0fd86f4702f": {
-   "title": "Convert 1 PROMETHEUS to BUSD ‒ Real-Time Prometheus Conversion (Rank: #9792) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vVDJiMWRfNXZvYmJLUGoxY1RUa2tNdlZRLW55NEpMdzFURDYxUEZIakZnT0xFRThMdUxlZEsybTJTUjlHSFZXUEdtanJVV0RjM1ZZNmFJZExocWVHT3JvOA?oc=5",
-   "summary": "Convert 1 PROMETHEUS to BUSD ‒ Real-Time Prometheus Conversion (Rank: #9792) Holder.io",
-   "published": 1796165720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "6954e0fd86f4702f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "696c5054471da4b0": {
    "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
@@ -7706,25 +7543,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2b87df71354c4529": {
-   "title": "TRUSTCAT to LTC Price today: Live rate TrustCat in Litecoin (Rank: #9813) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTzFfek5wQ1RsdkNVTzhFazNSTk51c1RZcVM3czQ4MF90N201SUdGN0tGZFd0RGdjVG5nWkdvMnVrRDFNc3FLWkxKWXNQeG9IYmRKdw?oc=5",
-   "summary": "TRUSTCAT to LTC Price today: Live rate TrustCat in Litecoin (Rank: #9813) Holder.io",
-   "published": 1796165722,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796203870,
-   "id": "2b87df71354c4529",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "7a049adc1d1f6e12": {
    "title": "Global markets trade positive as AI stocks rebound, eurozone inflation cools ahead of key data releases - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEFfMWlCVW9Rc1BIa09lVTF6TjJVc2J0U3BmTmpIMVViaE5jVWN6OGlLMGp0dGRjSFRPTHphd3JXc3R5eGl6SjBaYVlWXzVNaDRETU5yOVVnVkZpUE9LbmdCeWlTSlc5YTlvdElhSkQyUTI4ZWRiX1ljNEFBWmJRQnd6UnBCaEZfMG9rdVcxRjdQNFQwZlpSS2FvMFhJNGxyWXRZNndoTmZhb2R5UUtaS2xwbXVObjRzZmxuYWE5ZTZ1RGpJeXEwRThieVQzUHEtUU9rUlNPaGxUY0E?oc=5",
@@ -7920,25 +7738,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "077412be72783e24": {
-   "title": "CONK to BNB Price today: Live rate CONK in Binance Coin (Rank: #8837) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oWmRjRGFsQV8zUHNKRXBTU2pxSWJJRGZFbzF1MVkzMXlWZ3Y5VWR2cmRwZ3hzMFJzdUxWT19NdE91WUZ6dEpfWGs1Q3ZwVHVkT3c?oc=5",
-   "summary": "CONK to BNB Price today: Live rate CONK in Binance Coin (Rank: #8837) Holder.io",
-   "published": 1796165723,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "077412be72783e24",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "8dabc9839d2f5707": {
    "title": "Convert 1 ROOTAI to USD ‒ Real-Time Root Edge Conversion (Rank: #9273) - Holder.io",
@@ -9880,23 +9679,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "fc3d17aeb7977e88": {
-   "title": "TRUSTCAT to BUSD Price today: Live rate TrustCat in Binance USD (Rank: #9813) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XT2ZJWmU0N1RnanpsMEJVYTFZY3pSOEx2RDY5RGtGTTRTeTRsQXJQdm9WQnYxU05LT0ZtQW85UGVqN05wYlE5OE9vd3RieFIzUk9qQ0Rn?oc=5",
-   "summary": "TRUSTCAT to BUSD Price today: Live rate TrustCat in Binance USD (Rank: #9813) Holder.io",
-   "published": 1796165722,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796209860,
-   "id": "fc3d17aeb7977e88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "6154aea881335aeb": {
    "title": "Nvidia News Today: Data Centers in Orbit? NVDA Stock Reacts After GTC - CoinGabbar",
@@ -20217,23 +19999,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d8ee06a0d2a7c272": {
-   "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
-   "summary": "NVIDIA Corporation (NVDA) stock price, news, quote and history Yahoo Finance Australia",
-   "published": 1796166065,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796229076,
-   "id": "d8ee06a0d2a7c272",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "14a550ffc3d75489": {
    "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ20zTm1UNVhvNzh4d1RNdVBhUW4zUnRRTVlwbmhDeTREVlJRVkdqOXJKR0NaaDk3bFhkVnpseGpxamU1Ym9oUFZZZVB1QnBFZmhYWlB2M1l0aGs2bWtqMFpHbFREcVpaZ185aGo5WFNmOG9vZ3ZkQi10NzY4Y2hCSGFLZHoxNVlPVnN1dkhvYklvNDRuTDBuZFFxejltQS1iaGF2amxUSFB3N0dHWlhkVDlybWxFeVd4RmRJUFlsMXJQSThRcGc?oc=5",
@@ -25946,23 +25711,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cc5e03f866ed7063": {
-   "title": "Sens Warren, Van Hollen urge SEC to rescind crypto assets rule - Financial Regulation News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGVucVYxX2EtSEVyeVhSUm9DMnhlWkx3c2V4VDBSQ0RUYUp2S1lrUjk1bXZCajdYSU50WW5HUkhITmZXaXhSUzViekxpMGhpdlRuTjV0Q2I0MHZPc1Eya3JwSlpsWEZrNjNyY2tpN0RDTjI3c2o1eS1TbnhLdzdaNWxYY2Y4SHJVeDdpaXEzV1NUbHEzWmc?oc=5",
-   "summary": "Sens Warren, Van Hollen urge SEC to rescind crypto assets rule Financial Regulation News",
-   "published": 1796165690,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242263,
-   "id": "cc5e03f866ed7063",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3e69d0dae1e291f1": {
    "title": "Democrats Open Door to CLARITY Act Revival in 2027 - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVmszV09lLXhSM2QzME5ZMWMxRWJzOE9fUGVLVGRUN1UxSEZDSXZvazM5MDloOFJPWVVScVNWZXd3S3VXZUxuWXlOd2lULW1VdXhwcWFENXRCbVdvUGczWWM3SWlzWm5H?oc=5",
@@ -30443,7 +30191,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ef9264a0135970ce": {
    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
@@ -63696,7 +63444,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7b3124c06e38617": {
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Idaho State Journal",
@@ -65265,6 +65013,45 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
+  },
+  "e3a186575367f0e3": {
+   "title": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
+   "link": "https://cryptoslate.com/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data/",
+   "summary": "Millie 2 answered a question from a prepared cache of nearly a million tokens on a phone with 12 GB of RAM. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796338213,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796338885,
+   "id": "e3a186575367f0e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf85294e76597d4e": {
+   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWFwQy0yOEoyZ0VTTThmeDFrLTR3ajRIWU54eTRERzhIamlabktWYnRsY19nMkcyaWt5Z1duQnB5UTN6VXh6aWdicVFrdnlETDNZVGFPM1NxZGUydDB3RFU1WDdrNTJfZ1dXLURlWFVqWHg4V0NOOHBQYnhjSFBycU02dFlwRDJZaHJBLXpIdGhvUTFIVWlCbzF3?oc=5",
+   "summary": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? Yahoo Finance",
+   "published": 1796333408,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796338885,
+   "id": "cf85294e76597d4e",
+   "score": 0.809,
+   "words": [
+    "down",
+    "record high"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
