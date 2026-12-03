@@ -1,27 +1,5 @@
 {
  "articles": {
-  "290e5aa2ffe9d2ea": {
-   "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52OW1GWGp1aWxRcWVGS3M0NDF5bHdVSUNpWUcxTkdJNlRoYURqQUkxRkpzeksxMWx3R0tYaVJDRllfNmJnVTY2akR2UGRCUVM3S2hnai1ZdW9WS3BHZHEtZ3pJcXBOX1ZzMVdSeVJLSWZPc2VaOTREZlducnNlUQ?oc=5",
-   "summary": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump CryptoRank",
-   "published": 1796118140,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796118666,
-   "id": "290e5aa2ffe9d2ea",
-   "score": 0.149,
-   "words": [
-    "falls",
-    "jump"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9372165543e3d315": {
    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
    "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
@@ -42,47 +20,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "2500788edc894b14": {
-   "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-   "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft.",
-   "published": 1796118599,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "2500788edc894b14",
-   "score": -0.984,
-   "words": [
-    "hack",
-    "stolen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "42016356311c272c": {
-   "title": "Ethereum's rebound lacks fundamental backing as macro headwinds persist. What's next? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0dHYlBTZzZxV29Bb1YxXzdiRjNnakE4cDU4ZHhaLXpreFVUd0gzemw3SkdCdUFXSjJSZEY0N3N1bjVUd0RfMXhZNUJVQWV2TFZwaEJLMGsxZWtZMWN0NUtpT0VXLVZHdFhoWnVBRjVWZ05wcHFIZDI2UFlrUnQ1dWFaem9oRG9DTEp3TTE4TVI5Ulg1THQxbjBEeFN5MnpTVGRCVjBySUpxSC1Ebjc1REhMN1VmTWxaT3I3QXJUSmtqc2M?oc=5",
-   "summary": "Ethereum's rebound lacks fundamental backing as macro headwinds persist. What's next? investingLive",
-   "published": 1796118197,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "42016356311c272c",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4358b142a45d3c73": {
    "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHB6d3FDOV9GZzJrbmhHRUU2TkNaM0tUeGZON1RQNGgxeG1VQm9fOHRlN3VUckJPMk5XNWcyc0tmLVVWNy1wdFFFRk1YMEYtT1dKRVBudS0xOEJ3eEdoWUlJZzhmSDM4RFhvZllEQ09oaGp5TVpiYlVWUy1GZGY4cFo2OXRaaWtHdTNLOURmTndlWHQtTXJvQTBFdzZpcnBKa282WWw4a09EMlducEo4N1ltYjhjVjg5dTdUN3I5YUxkdw?oc=5",
@@ -102,23 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "a970037655acdfad": {
-   "title": "Binance co-founder and co-CEO Yi He has expressed optimism about India's evolving cryptocurrency regulatory landscape, saying increased engagement between policymakers and the industry was encouraging the world's largest crypto exchange to deepe - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hdkJjaGhWTFNZRi1yTkMzTTdnNTFUVklKczI2VjlmbVU3MzZuRU1aY21xWGRrU2FkTVkwaS1YMTU0WXhIbTZvYWF2WVk4TVNWRVE?oc=5",
-   "summary": "Binance co-founder and co-CEO Yi He has expressed optimism about India's evolving cryptocurrency regulatory landscape, saying increased engagement between policymakers and the industry was encouraging the world's largest crypto exchange to deepe Instagram",
-   "published": 1796118469,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796119277,
-   "id": "a970037655acdfad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec8ea4e8316bd7ac": {
    "title": "Nvidia Stock: 3 Big Things to Watch as Huang Goes to Washington - Barron's",
@@ -32397,7 +32317,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -33719,7 +33639,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "52fa9f82a2828205": {
    "title": "Japanese Businesses Can Now Borrow Yen Against XRP as Analyst Eyes $48 by 2031 - CCN.com",
@@ -34041,7 +33961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "30669058d724ab81": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet",
@@ -34652,7 +34572,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "a350f3e1b01a4c62": {
    "title": "Ripple Frees 900 Million XRP Worth $849.7 Million in Final 2026 Escrow Release - BigGo Finance",
@@ -36899,7 +36819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "b2594dab09e2b141": {
    "title": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? - Coinpaper",
@@ -40242,7 +40162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "961638bd9e9241c5": {
    "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape",
@@ -42432,7 +42352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "79cbf78122ec329f": {
    "title": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) - Bybit",
@@ -43983,7 +43903,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "32abcd874dbdb020": {
    "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock - Yahoo Finance",
@@ -47068,7 +46988,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4eea4ea27d086041": {
    "title": "Cardano Price Forecast: ADA braces for a difficult December following a 55% annual decline - www.tmgm.com",
@@ -49224,7 +49144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "60302f9bd04998d1": {
    "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - Cryptonews.net",
@@ -51597,7 +51517,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "32b63504ed344890": {
    "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? - The Motley Fool",
@@ -52405,7 +52325,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "77cf7067a6168ed2": {
    "title": "David Hochberg: What a Fed rate hike means for you - WGN Radio 720",
@@ -53291,7 +53211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "f469ecdb8ecff1d0": {
    "title": "Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance",
@@ -53988,7 +53908,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -54292,7 +54212,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "881ae96714d07a36": {
    "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large - Reuters",
@@ -56164,7 +56084,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -57538,7 +57458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -59677,7 +59597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "48332233a0282ed5": {
    "title": "55% yearly slide: Cardano price forecast as ADA braces for a tough December - www.tmgm.com",
@@ -61713,7 +61633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "a33a7c472d182bf1": {
    "title": "iShares Bitcoin Trust ETF (Derivatives) Price Today | Live IBIT Price, Chart & Market Data - Binance",
@@ -62534,7 +62454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
@@ -62789,7 +62709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e7c0e1483df8d3fa": {
    "title": "$90K Bitcoin Price Target, $3K Ethereum: What Will It Take to Get There? - CoinMarketCap",
@@ -63318,7 +63238,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3373ccb9606c6f5f": {
    "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
@@ -63996,7 +63916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bed23de29abae9e6": {
    "title": "Top Six Reasons Why Bitcoin Price Is Crashing Today? - CryptoRank",
@@ -64193,6 +64113,251 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "642cb6bab26d4ebe": {
+   "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2NXV0tpVzBFNkRUbjdnd3lBRlFCTEYtWEw4UER5bTVtWDdyckdZMGxlSnp4NktXc0pSd01oRGd3YUNxa0xXSnFYRnJMQW5scEZ1bS00TFliTU1za2N4TW1WUkR6aVNOX0dtQ1BfYUFVaEFrVHJjanctVkxCQ0M1Mm5qQW5YU0VJZ0w0OWk1cW1iN3hGMU1XNw?oc=5",
+   "summary": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease Yahoo Finance",
+   "published": 1796290642,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "642cb6bab26d4ebe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "767d3f716ed81d8f": {
+   "title": "Breaking: Bitcoin breaks below $55,000 amid rate hike and quantum jitters - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjUzX3p3TXRxRGtnNFItcVBVdmxUOWNDcnJObGt0ZFRvY1Vib3FUZ0RWYmNiSFJDVllaOUYzRDNDNkFwTUlSOUhTYk1Za3dJUTFwRTdTdzBPb0kzc0ZGVFFvVW92ZTNYb3ZCX1d0cFBJVjRQdVVmRFBNX0s0dzJnWkYxZmNtN3hjWWFOTUZEUEdQZ01nc2hMdWRmM0x3WEtYVGVyaVB2TjdHUmJRMXR4Nmx6b1JQZGZiWFBuTngxRjdhM21CaGxsNXFMVQ?oc=5",
+   "summary": "Breaking: Bitcoin breaks below $55,000 amid rate hike and quantum jitters FXStreet",
+   "published": 1796290790,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "767d3f716ed81d8f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "45222b9aded8089e": {
+   "title": "DoubleZero Brings Wall Street Data Speed to Solana - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1JVMnUzaElZUmVDQWVOMUpYd1AwTWR1aVZ0VWRRMzVnZThsSFdXNE1URFBpanlGek4zcnRpZzJ1c25aV2NyeTNnRVBpd1NhSklvejVTaFRtVzRsenZscmlMd1JsUHlOSng0LVdOa3hCU01QM3VBSWRmbGlPeFRhbnRqR2ZkbmNGY0pPWnZiUjVzWnRMa0hv?oc=5",
+   "summary": "DoubleZero Brings Wall Street Data Speed to Solana CoinMarketCap",
+   "published": 1796274507,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "45222b9aded8089e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad46f3c2618a11b4": {
+   "title": "Anonymous Cat price today, ZCAT to USD chart, marketcap and volume - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FWDFnTjZjdDJfYm5fdGNGdXVGbVE2U3hCV2xPMEhtWUIyVTNldS1zQ0ZtRE5iQTZIOEZvTHRvQlFiLTE4VkhYWkplTEVjbXN3dDV2RTJ2OWhhanRUU0E?oc=5",
+   "summary": "Anonymous Cat price today, ZCAT to USD chart, marketcap and volume CryptoSlate",
+   "published": 1796250468,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "ad46f3c2618a11b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01aa416559dd0a8c": {
+   "title": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXI3dGFyOUp2b3g5bElBNk92d21wZWYtVTB0MS02VXk2d2lEVVcwX0FtSHNER3VucXN5MGxGN3o2YUNHX0htc0FJTk14SVFwSUJOQWhtUFRpNXAtTkg5V2dscjdtUm1YdmRnTUJWQV9lajdTa0FFbjJKWlN5aGFwbmVwZmlubE5xSDJCSkJZRDN1U1VsRlF5eFJ3aw?oc=5",
+   "summary": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal CoinMarketCap",
+   "published": 1796254295,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "01aa416559dd0a8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e74f22c0f6a11d2": {
+   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMm9PV1djaTBiTlg2bDQ5dXdZOFJZUG0tLWE5dXJxbmdyaEt5bFA0U193ZlRCRS0tMUJma2x1NVJZd3V6dWhpU0JFcHVKY1dzb0hTRw?oc=5",
+   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796243880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "1e74f22c0f6a11d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "20f9f4617cc0c82f": {
+   "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) Bybit",
+   "published": 1796256000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "20f9f4617cc0c82f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca31024bf33fe47f": {
+   "title": "Volume Surges Lead Upbit Alerts as 29 Coins Get Flagged - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2M3AySGZXVC1nVTB4RnFGTzVNQmJNY2ZhWGExaFFUR1BLMkpHQi1UX3JHRjR2SmdyUnpGcllXYmF0cE13X3NUYmtTMC1zOGRIdWd3cTQ4RVo5QQ?oc=5",
+   "summary": "Volume Surges Lead Upbit Alerts as 29 Coins Get Flagged TOKENPOST",
+   "published": 1796256000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "ca31024bf33fe47f",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c93818ac18bcd68": {
+   "title": "Cardano Price Remains Bearish in December 2026 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSjVQMUN6TWxDVVB4LVZYWVVWSm1yQ213YVFTZDVzUjBJMjMzd1ZNUjRWanZEU1o5S0piVXJhcHlSM2lacGw5RWRPNUVyZFprQXNpSVp6aDJGNUM3WTZEeXhjc3drcUllUTI0LUE4aFozd2lJSU9LdFRHcUV0ckJmalJDLW8xWVVqY09Mb20xQWxRTUc2WnpjTWo2Tml2QUhu?oc=5",
+   "summary": "Cardano Price Remains Bearish in December 2026 The Cryptonomist",
+   "published": 1796290743,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796291463,
+   "id": "4c93818ac18bcd68",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0581a89b850cbea": {
+   "title": "California Sues Kalshi Over Alleged Illegal Sports Betting, Setting Up Fight Over Federal Oversight - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVR6dnBoRHFrYjlrOUkwbVlRU201SjNMUmdkbmhvYzVTWnpfX2ZBMkdUbnNzekxETE1tR2NsVy1zOUY0WHJ6MEMtR2FsaEJ1RjFmN0xQVG1teG03WnJSVldFbnB3Y3g0cjZUMkdWekM5MG9CaDdPalkza1l3QWxPTWRWRXQ?oc=5",
+   "summary": "California Sues Kalshi Over Alleged Illegal Sports Betting, Setting Up Fight Over Federal Oversight CCN.com",
+   "published": 1796290841,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796291463,
+   "id": "f0581a89b850cbea",
+   "score": -0.716,
+   "words": [
+    "sues",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32be1e4ad2b76a34": {
+   "title": "$10,000 Invested in Nvidia in December Could Be Worth This Much in 5 Years - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUktWUdLR1VpYnA5YUlzeXBpMHJYd1RzSU40RF8zQ2twUU5rR1BGZUdyRGdNTG5HOWtJZS1xSUUybWRLOFhOSWZseHM1UmJ4UmhQM0NfX19UcTloTG1TcXN5dGdaX0QxWDNiekROQm1fNW9STGRFMHV4THVIOUxTejFNMHpRMFc3TEJDeGtxaGdad1V5UWtrS1R4bXo?oc=5",
+   "summary": "$10,000 Invested in Nvidia in December Could Be Worth This Much in 5 Years Yahoo Finance",
+   "published": 1796289302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796291463,
+   "id": "32be1e4ad2b76a34",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d40bb4bd51d35fcd": {
+   "title": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTV0Z2k5WGpTOHYyTmdOYWRFbXhXNm5ra0hxYTN3RGx3SFd1RWR2Y3Q4aVRBdDhPWVFYc1BNc0FtMmhLOWg4UWhGZUpJQW5mM3cwMEE2U1JISFluWWlHUFFIejdJUkxFcDB1UlBDZ04xUlZmckVvQWdMZ2RRd1drcV9iMVZzR0xCdnlQUEg2VF95WmljRjVJc05UN1lRY2c?oc=5",
+   "summary": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus Yahoo Finance",
+   "published": 1796289345,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796291463,
+   "id": "d40bb4bd51d35fcd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7de091fb2d95624e": {
+   "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Jackson Hole News&Guide",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFRrREMxR0FtSG5SSU1xQkZqbnBQaTVScGJLYnp0SmJSRkxTaFUzOXhJRC1Nbjg3SHhTTTNsNmlhM091Nkg1TENKSVpTS19jbWR1eHI4Q25RamtjTmhtRVNrT0hiYm5CSUg5UmRrTXJKcHBPdnBSVVJBSDc4RHFsb1d3ZTE1a29Mc1hucm1GT3k5OVNxVUlfQkNOdV9RVWVzbVRueEwyUGxIek90TTZQdVJCdEZpdnVMVGRoUlVQLVR4cmxrV1JDdERfVURrLVg4ZDJLTnhFZ3I3VjZLMGg3UXdIMGp0M2dlWXVPR1BGSWFGWnhhb2IwNEZYeUVSZHFjYWFlUl93YjRBN05UU0c1RVotY2I?oc=5",
+   "summary": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check Jackson Hole News&Guide",
+   "published": 1796281200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796291463,
+   "id": "7de091fb2d95624e",
+   "score": -0.075,
+   "words": [
+    "drop",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
