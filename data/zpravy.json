@@ -1,39 +1,5 @@
 {
  "articles": {
-  "26ad54fdf55c23d4": {
-   "title": "$16 Trillion HBAR Opportunity Arrives With Big Ambassador Plan - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeVl2TGUxYk4wNEZBOS1iRUkybVI4Z3FhakVzaVNaT1hWc2dZNVJVTWdaVnVFNkJsVnZ3NDMtbU01Vi1CZXQyeTZEc0dqcXJXRXpUWDJtT05NRm85N2QtSWZXX19qZ0wtNC1zYks1clplQmY0dnU2RGNTQjJlV3NQeXo2WVg3WWRiOEdvSw?oc=5",
-   "summary": "$16 Trillion HBAR Opportunity Arrives With Big Ambassador Plan DailyCoin",
-   "published": 1796156700,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796157082,
-   "id": "26ad54fdf55c23d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5647983348780ce7": {
-   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-   "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
-   "published": 1796156600,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796157666,
-   "id": "5647983348780ce7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5de6c585870effa8": {
    "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
    "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
@@ -65,25 +31,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1011cf5457b9c0e": {
-   "title": "US job openings hit a 30-month high as hiring falls ahead of the Fed’s December decision",
-   "link": "https://cryptoslate.com/us-job-openings-hit-a-30-month-high-as-hiring-falls-ahead-of-the-feds-december-decision/",
-   "summary": "Finance and insurance accounted for most of October’s increase, while the U.S. hiring rate held at 3.4%. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796157029,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796157666,
-   "id": "c1011cf5457b9c0e",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -166,42 +113,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ce505a8d220eefcc": {
-   "title": "Pudgy Penguins Price Prediction: Is a Triangle Breakout Next? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblZMMFJVTGsxdVltTnJvcHJLUDh6dzc0OXF3aWRCT3VyUnZhcTlvR19HYWFCQk9EaXI1TWNFX2ZuZ0VYekZjTkVUZDhsLV9WeVM2N3dBc1NhazltOU5qMW9kSUNYNGc1a25aTjhyR3YwMVVIdXFaQm4zVzd3MTdqRjFRYTA?oc=5",
-   "summary": "Pudgy Penguins Price Prediction: Is a Triangle Breakout Next? CoinGabbar",
-   "published": 1796156771,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796157666,
-   "id": "ce505a8d220eefcc",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7f596d15cbd412f2": {
-   "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnpFemJtcDNMOHZSYVBKU0pWaWRYalV6TXZVT2xTWV9OM1Y4OF85ZkpmaW1XUG90dkhCSHBhN3h0ejM0MkUzbWhPNko5WGdGTXJoTkxqYkZROGtqSklpdklVWV9ub3RYSG9fUHdCaV9zU2MyOTNUQ1pYWnU5MUdNMGR5cXBBdXBvMWxNTFVOSWNfLVFDMGFaX0ZxRTFLRVNBd05iSkVVVGlaaXo3MDUwYUdsS25tczdJQ1NQWHpxSGRGTC1qcGdnMTJSUklwSVRB?oc=5",
-   "summary": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? TradingView",
-   "published": 1796156600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796157666,
-   "id": "7f596d15cbd412f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9e1960d042967fb0": {
    "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote - The Block",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmo2V0htRVM0c2FIdFA0Rm5IZm5HaUVjMV9teUhkOWtwRkVvWllRU1hndjd4Q1VqNGJzRzZQbVg3LXlhWW9udEM3VV9KYkpSamk5WXdoQzlCMHJIVkI3bGNYRlpzZGxONVJuX1RSSDg5QVY0TzNwd0xXTVVtR0ZCQmlYQWdNcW5XTVFZWWo3aFhIOTBETkR4ZWU4Wkg4dEs0UEhFZGVsZGMxYUQtdjhWTnA5SnVNRlkxQlltLUlCa3d3UnZfbHRLNEZB?oc=5",
@@ -218,46 +129,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "bc29dd7302cc07e6": {
-   "title": "Fed’s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027 - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGR4U0JsRmE5d3diM01tSC1SdmFacERFaDdSS0t0eklCNnoyVTNPMkdfd3Rra3I2eE5hXzZXQW9kaXlVNk1KT2xNUnE1VnBDdlFwcy1xQXppbEtXZWFCanpBNHhVYTI2eVhPb3dPSk5IeTJUTWhWUDMzN3lUTXRpN3FmQmtxS3hDU19sSGlHMkJSUDJMYVRxdFc5VHlDVWZ3em9XemhJaEZrREhMVlpJbFJvV1hlelJQQ3c?oc=5",
-   "summary": "Fed’s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027 Investing.com",
-   "published": 1796156622,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796157666,
-   "id": "bc29dd7302cc07e6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4b7891a7c2f6de92": {
-   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUUllTEFaOGpVclVxVXNHUWh0cEwyNGdGc3lCdl9uTzg4UkJ5ZEtWWlhTbGdpbWZteWN5bTBGd1FRc0dEdVQ1bHpTd0s3ZV9vQ054TTJJcURoOW91SlJzWl9CWEdNbFJuWEZmS2lPSHVxMU0zeFR0REEzQjB2N01wWjBOY2g4eHNBTU1vUHFWeG5FX3Nqdl9pV2l6MndRNm45NlpucU1DU2FZVTdyYXhWMkx4V2RfdG5TaWVKb3lISTh6ajlKZEhIcDBEWkNwcG1Ud0VfNnFsckFleFVZOWZQNWNmRUpZUVdaY2N6SVdDbC1sZElFNWdJbGU1MA?oc=5",
-   "summary": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? The Globe and Mail",
-   "published": 1796156590,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796158254,
-   "id": "4b7891a7c2f6de92",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c569cc5c50e54ce2": {
    "title": "Coinbase Says Anthropic’s Quantum Research Does Not Affect Bitcoin and Ethereum - Cryptonews.net",
@@ -278,25 +149,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "dc529b6f07be700d": {
-   "title": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dLQWRtSlJPWTE5T0EzUElaWTV5cUc0TkRPV0hqNC1scS1XY1dxc3FGTUtkZDdSSFVrMHNjYzA0aHp5cjdVWWg5V0pMcFIwQUlXR2dFeHA1UDZQLTRNOTNQQjVmbEpmZzA0ZlhXMzdyby15UUNYcVlheElvTjNPeTVwc2c4XzRXMTNSM21YMFU0Y0lQM29BM05jV2xXXzdQYXpuSXY1bG15MDR2dGc?oc=5",
-   "summary": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind CryptoRank",
-   "published": 1796157001,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796158254,
-   "id": "dc529b6f07be700d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "91edd32c97b1755d": {
    "title": "EthenaPay card spending on Avalanche climbs 43% to a record $4.46 million in November - Crypto Briefing",
@@ -339,42 +191,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d6560d424187dd12": {
-   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5",
-   "summary": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? Yahoo Finance",
-   "published": 1796157002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796158254,
-   "id": "d6560d424187dd12",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "f9ac776ce3902390": {
-   "title": "Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFl1bVd0NXh3XzdiQ2FLampJNUY1Vmt2bkVhS2pHb2ZtRzRLNGJMNjVfU21XTlZIMUZxbjBELVlyZDF4Zk9DQTQtMjExQXJ3TkZpSkp4RnNOSVR3LUxFSXpZZWFxa3huRW15Rnp3bFQ0cFR6N2dsa29ETHNaSEcwMEFBamxockZhUlk1NzJlV3pqVEh4WjdyOFdUeFgwa2gwR3RXSW5nazNPT01NQlYwMmN4cHVsWHlsMmlEdHVNRkIyRzRZTHZMVkVsdE9zRGVZUW9YOU0yN0dwYUx6b1NPNWJ5Nk9kUnpOcDRj?oc=5",
-   "summary": "Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years Yahoo Finance",
-   "published": 1796156626,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796158254,
-   "id": "f9ac776ce3902390",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "954522a682f01057": {
    "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnFydVRfREtyS2tGZXJTUk42d3BodlNwUkVrNzAwRU9PMlJzTFZXWmlDTEU5NDNqZFV5a0dPUkc1Vl91cWdhY2ltYlBod0xkdGtnN0NseUI5QmNLV1hqM2JHUmxYQXpYaDRXSnFadTRkRHNaSmU2LU5QeUtQNU9aVVBMVUctQXY1LXJ5d0hBcmRvWTFNQlBndXZTVUViQ0QxQ3A5QzFGNEVOR05fa0tfajNIenlaOVhreVoyZW9HaEljcWs3bV9tampheTFxT1pHNDBqNmdQTTJVVWlFTFRTM2Z5QQ?oc=5",
@@ -391,23 +207,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b9e168b01792fd59": {
-   "title": "Jensen Huang Just Met With Lawmakers Behind Closed Doors. Should You Buy Nvidia Stock Before Dec. 3? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONlhpYnJXMDNiTUJKMm04N2pRVmNyVzFxckkzMV9OMnJZWmdqd053eURHN2tKYkR0TEdrSWpjM2pxQmQ5VzJIOTlDdXctZld0R3FZUl9mdVVkQWZPZms1TUtSWUtPa2Qta2NvcU9SWFlfVHFuWHkwaUtjUG01R1VQLWhPUmk0YkJReVpZRWFRNm9STGw4SE1kUkpXUVZkM1RfdGEzYlRrSE5uTFRRZXNUMEVkaDBNWEVyZVJYdkNnbXpzYWlmXzljVkI1RHNXVm9ZR3BhM2Rrdw?oc=5",
-   "summary": "Jensen Huang Just Met With Lawmakers Behind Closed Doors. Should You Buy Nvidia Stock Before Dec. 3? The Motley Fool",
-   "published": 1796157002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796158254,
-   "id": "b9e168b01792fd59",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "7677c5f0e38ac7fe": {
    "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
@@ -669,25 +468,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea4d8e6947009524": {
-   "title": "Russia rules out Bitcoin for reserves as crypto trading opens - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xWFpMOUJGUV9sOUZUZkd4clA5cGtnRUdFRjhOTXVSSUp0a2JmMnczS0tHRV8wR3Bld2xacmN4aXFLbDJFRC00aUVhTFhCNXVtcE8wSGtiUzZYaHo5bTAzekJVbGpDUUhONmVfVW9hVnp1bVFu?oc=5",
-   "summary": "Russia rules out Bitcoin for reserves as crypto trading opens Crypto News",
-   "published": 1796157000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796160056,
-   "id": "ea4d8e6947009524",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -957,27 +737,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cfb416a17775de99": {
-   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODZfZC1jVHFtQzYyallGSHJSZmVoRDcwbkFNS0JMUkh0SFlXRmpRM2ZveVVUVFZYeDlzY1pmYXV4X2hCcnRqb0dIZnpyOWJCZG14c2JaQlkxSnhCVTdHWnhZOW5SZTVQN0RHaG02SnFvZ3l0aHNmNVlrLU9DUnNrM2pFWTNPb0FxbDVGUlB5bGxCaXpxMXo2VFFOcV95ZUtzSldUaFo2OTRlQk95ZWo5LXBTekV0RDRTZzZfN01LVWo2aEpwS2dWRy1sMldIbk90S25abHZTT0hEYWtXSXEyTkdob0lMWVcwS0xhMmJ1RHFJZFowZ0ZFSElKXy1zRVQ1TGc?oc=5",
-   "summary": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? The Globe and Mail",
-   "published": 1796156971,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796161254,
-   "id": "cfb416a17775de99",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2c4755767c58b6bf": {
    "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
@@ -2231,23 +1990,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "6f8b0da39181333c": {
-   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjh4d2VIZzFiTE1jd0czYkRSTWFzRE5EWUN6a21CQWRJTnp1bXpQRVVDZmN4LVlHQWdSM0YzczRQdm9FUmpqWW92SjlDcVdHQzlpeHNJamdhSjZhTzdZLUxYVmc3dnhDYW9iYXUtWlZFZ3hzZThhd3pzeGtmcnIzcVJid1ZtNXNzQlZEZ2hWVGNlU3FhbHFBNzJpb3dYaHpER1lobnd3blo0bHl2Nk9mZnVkQ3B0MTRWWnd6LV9JZE1kZzcwOHVzZjlGeXZreGJxaFNMUUdpWUJZcEM3Vm4weG1WNWJsQQ?oc=5",
-   "summary": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? The Globe and Mail",
-   "published": 1796157031,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796166650,
-   "id": "6f8b0da39181333c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "99ab4960680fef1d": {
    "title": "Yen drops to 160 vs. dollar amid speculation of Fed rate hike - 毎日新聞",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYajNNeDRERFdOdkVLVUYzUTJ6a2RFYXJkN09ZZFhacFJ4VGpNRFFjemp6enBFZ2VJY1Z5bXVNcGFzTlZDN2JtX2hGUlNxVVlveU5LNmJva2JrT1prcmZIUFZ1S0R1c1hMR1RNYUczbDVaYW8?oc=5",
@@ -2691,27 +2433,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "82c2b7b2b96db0b3": {
-   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnpjVXM4dEdlWV82QmJJNDRoZVlXektwaWdwOWU3VE81cGI3eXNMVHFieTdsU0F1VzhIX1pGYk5ic3dkZFFBTzJ0TWlIemdBb0pnQzloRlU0UDZJN0ZFbkVtNk9zM3JVbjhMc05BREJfelZmZ0gzSmREdlg3TERwN3hkZVo2T3Vuak1CTi1zQTYyaE9JSzgtVVpBOA?oc=5",
-   "summary": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? Yahoo Finance",
-   "published": 1796156581,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796170258,
-   "id": "82c2b7b2b96db0b3",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "6d1ca37432ba8559": {
    "title": "Stacks opens Bond 4, aiming for 60% more Bitcoin staking capacity - TradingView",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR09UZzJCSWxrdUxXSnBzMGhzYjl0TjB5ejMzUUYtcGlMaFhUa2pPMHdJSGw0WUF1b0JnWW9FbG9VVWZ3WlhWUjRaWXVGRDdvYUVsdE5vd3oxYWpDdEQxWHhRTzNoSTcwMHpoQTNLSlZRV0htcmg3N285NXlTVXk1cUUtOGlkSU1TcGwteFZ0SVNYd3VCaVBPWndwS19iX0tHaHdzYjBLbHY5TjhDYjNoVVJNSXg5VTBGMUFyaE9lbWpBVndMaDBJ?oc=5",
@@ -3057,23 +2778,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "439c8f7d76b39112": {
-   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUjcyWlRiR3FqWTB0V2ZBdmxVQ05ERkVxYzhudF9pQzZUSWR0dHNiR2RiZmxHMFhhWTByc0U0RllLb0daUlZySmg5MmtOZ2hWbmR0Z2NhOE54aVMyeVNBQTJMV3BTVkFaS3dPZGppOGN1Vm1GbHAycWV5d2lFRGY4ODRvYjU5OEFJX0NjTURQTl93WmhTOGVTMDVKN3BMTHhFMjZBZXAyajNuVVNtRUwzbm5VWEI1UUxZMVZzRVE2ZzZJLVY1TTNuQmhET2JKRUU5em5IQkRfVUgyalRBLTFGMGhpbU1VZw?oc=5",
-   "summary": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? The Globe and Mail",
-   "published": 1796157032,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796171465,
-   "id": "439c8f7d76b39112",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "2478bf204b711bb5": {
    "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Motley Fool",
@@ -34436,7 +34140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0e28f38bc706ef5a": {
    "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
@@ -55856,7 +55560,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "30f234b53fce06f2": {
    "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
@@ -57528,7 +57232,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e49a6fa771652139": {
    "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
@@ -58158,7 +57862,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3ef910e37624409e": {
    "title": "Dollar holds above 160 yen as traders bet on more Fed rate hikes - PrimeXBT",
@@ -59453,7 +59157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a5a55167995d7c90": {
    "title": "Senator Warren calls Trump ownership of Nvidia stock ’huge corruption scandal’ By Reuters - Investing.com",
@@ -63465,7 +63169,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a4d92c5aef8bdec7": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
@@ -65120,6 +64824,217 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
+  },
+  "0bfa307b19df28b3": {
+   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+   "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
+   "published": 1796329149,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "0bfa307b19df28b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8919ba3d0ad8a93e": {
+   "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+   "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
+   "published": 1796329542,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "8919ba3d0ad8a93e",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "adeb01f0fd28e8ea": {
+   "title": "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap",
+   "link": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap/",
+   "summary": "LlamaRisk’s recommended opening cap amounts to about one-third of 1% of Babylon’s Dec. 3 daily active stake. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796329208,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "adeb01f0fd28e8ea",
+   "score": -0.716,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2e5fe9c301dd74e": {
+   "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPak9QaHFOcm1JbmlCZm5tZEQ3eXM3TDJHbjlrWnh0VkV3YWNjX0tiMmxiM0dLUzFFZWp6MlFCMTREQmpFeVZlRzV6NUFVODU3Vzg3LXFxTDlYNWc2NF9NdVdVTDVRMzFQOGU4MGxWSy1fV2RlUU1EZTlSa3A5TEFZa3JQUUt1bFM4cGNBNmMxYXJuTHhYYVRMaFk2bHFPQWhxZ1NUZzc5d3BJMVg5WTIxd0RJSTJrbk5RUzlQeXhTd3pqX3ktRWZGVkgyempJTm44MWE3RGVST051aGEzSmxCVQ?oc=5",
+   "summary": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares The Block",
+   "published": 1796329500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "f2e5fe9c301dd74e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6309944ae5a3b03d": {
+   "title": "Dogecoin Price Forecast: As the crypto sell-off intensifies, is DOGE nearing a bottom? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMjVfWjV5Y3gzVEI4MEh1OEdsdkhZdFczY2VZUzFoYllKZ1pwSTJQU1hTbElwTzZYYzl2TTN2TnhZY1l4dXh5djJWNW9qOURkdjVITXgxd3FvaWJ0bUs4U1Z6UkVjMmlsem5uTkVfX0d2b253LXh6Yks5WDNBT0ZRTXlTdjFxNl9md2NyZnVNWFVzTFo4Yk1KZDlsdVFXdnQwbEV3SmxLU0xpRTV3RHBsbFpyYTZIOXdfNHVmQlFwdlZqZDAwcW84VHpmZDdSeWMtWGZLamlmeVBrZ3pUcVlQbkpB?oc=5",
+   "summary": "Dogecoin Price Forecast: As the crypto sell-off intensifies, is DOGE nearing a bottom? www.tmgm.com",
+   "published": 1796322348,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "6309944ae5a3b03d",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a1dc6533d9c949ef": {
+   "title": "2026-12-03 OneKey-short-1 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93VVBwcXIxWXNPU0c2andNWVg1TFZXR1ZISGZONEYzcHo2clNIdVNaQ3UyR01DMXpZVUVz?oc=5",
+   "summary": "2026-12-03 OneKey-short-1 Howl.Link",
+   "published": 1796324416,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "a1dc6533d9c949ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "220b8a81f29d3301": {
+   "title": "Algorand Rallies 29% Upon Broad Market’s Quantum Panic - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWF9PY2N5eE9zRzdrVG53Y19ic1FxSlNHc2ljV0Jvb3hqdVpuY0NteXdpZGEtTXZvakctQWdNXy1JanRiazZBZEpCY0dGaGlQeTNhNVpDZFh0TjJaNUE5SW1jVEJxa2o1MkdnNC1aY0hab1YwNWFIY240X1FXZTlYXw?oc=5",
+   "summary": "Algorand Rallies 29% Upon Broad Market’s Quantum Panic DailyCoin",
+   "published": 1796329500,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796329880,
+   "id": "220b8a81f29d3301",
+   "score": -0.075,
+   "words": [
+    "panic",
+    "rallies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "954340e05f7622f2": {
+   "title": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing - Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG1jM3B2YUEydGVCVVhQSE1IVTdzNUphdURWOTl1VWJLZjVEalpMME1XSDhIVUFtTWdsck1ZT1Y1MGNFTG5lb2UyNnpjTm5YT2VJMWZIQVhXbkt4X1NNRU5Ja0I0YkNmZUNrWTNIcGpUUDFia21OaWg5SjR3REdIWTZVZFpRbDdkTmc?oc=5",
+   "summary": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing Beinsure",
+   "published": 1796329811,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796329880,
+   "id": "954340e05f7622f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ac0b077a337c4ac": {
+   "title": "US jobless claims drop to 181,000, lowest since 1969, as Fed rate hike looms - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vVUdyUGNYQ3ZBMXdicXJobGNHbUtoQWpaR3FUamI4MGN2RHljUVR3aXQzYUJURFZXd0VuZHAwTl9ncHl2U1dwU0tVR2t5V1A3Ym5tdDlrNU9ybVFISHdJTHFfVkR5X193ZU9xQU9TOTd1Mm5QSXc?oc=5",
+   "summary": "US jobless claims drop to 181,000, lowest since 1969, as Fed rate hike looms finance.biggo.com",
+   "published": 1796329500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796329880,
+   "id": "1ac0b077a337c4ac",
+   "score": -0.947,
+   "words": [
+    "drop",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5d902e129f935400": {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Caledonian Record",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOem9vcXl4cllqZ0djOUVrYko0aWMzNFBtM0JHczVjaEg3SEFtZjNWdjZJUGpnbmw4dHpYNlU4bkY5WmNyUFRMQnFJNjFEYlo5VEFRMUJRVF95SExRUHZnc2FEM1V0c09iMnUxekRDVkVSbFNfclFjMXpGMzFvX1RGZEhsZHlXeTJ0cnh3aEJnQzNtNnQ1c0hBanJMMVBxS2dNUnIzVkJwT012cUxNeTBoa1B1U2stRVZLMzRadjllYklwNVZsUV9DNVJNbnlLejRaaXBwTkhreFUyV2hwRmgw?oc=5",
+   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? Caledonian Record",
+   "published": 1796306411,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796329880,
+   "id": "5d902e129f935400",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "562fde2c36549001": {
+   "title": "Friday's jobs report is expected to show a labor market that's back to slow growth - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDVwODJTcFFETEd1eEppd29RVy1WQktoRUhEWEhMSThHVE5GejJGZnRWX1MtT01pcUIwYXU5Rm5qd3d2M3prcW15VHpoY2dvSW0zT2hhRjEyQU1HSkdmeDAtYUJkQ29CWUM4cUJwdXdLTm0xd1prWlBHZmgzRHh3dmV3dmhJOHJMMXg2YmU0Qm9vUC15dXV4c21jVk14a0FxeWFSa1RTY0lBamluYm5oQ1JzZ3VsVjY3WEpacUlCZWtUZDBpcGxwSQ?oc=5",
+   "summary": "Friday's jobs report is expected to show a labor market that's back to slow growth Yahoo Finance Singapore",
+   "published": 1796328992,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796329880,
+   "id": "562fde2c36549001",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
