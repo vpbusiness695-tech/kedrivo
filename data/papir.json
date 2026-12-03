@@ -16,15 +16,15 @@
    "risk_usd": 19.35,
    "notional": 1202.41,
    "entry_ts": 1796286668,
-   "checked": 1796286668,
+   "checked": 1796287266,
    "reason": "„Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com“; sentiment ADA −0,28 (10 zpráv za 24 h); trend: cena 0,1410 $ pod 50h průměrem 0,1460 $; RSI 14: 34",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.84,
-   "last_price": 0.141048,
+   "unrealized": -2.14,
+   "last_price": 0.1412,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1154,14 +1154,14 @@
   ],
   [
    1796285456,
-   1934.35
+   1933.05
   ]
  ],
  "next_id": 17,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796286668,
-  1934.35
+  1796287266,
+  1933.05
  ]
 }
