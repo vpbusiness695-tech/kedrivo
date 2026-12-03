@@ -1,41 +1,5 @@
 {
  "articles": {
-  "da7971102fbb2d84": {
-   "title": "Ro Khanna’s family stock trades draw scrutiny as he weighs a 2028 run - The Mercury News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3otRlA5TmlDM0cwTGt2U3FCdXU0RkJiN0xfbUhJTHQxX0Ywdm5FU3hGTktrMkhIY3JyeDV3dnJzSkN2b243Yy15b2lJT3FIT2tYR09WeWVGaGxXZXp6VExhOWZac3ZIRks2TTFkYXpwREtLMlBFR05pQ01KVjFSUXM2NU5iNDlWWXR2X3lSQzVzZzZvM1hURVpWTkFSbDYtcnNBRUxieHBIWUJa?oc=5",
-   "summary": "Ro Khanna’s family stock trades draw scrutiny as he weighs a 2028 run The Mercury News",
-   "published": 1796168551,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796169062,
-   "id": "da7971102fbb2d84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d21a09fe6fce53e1": {
-   "title": "Betting Against the Rate-Hike Narrative: Traders Place Large Option Bets on Fed Rate Cuts as Early as Late 2027 - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkh1Q3l0c3NpM2ZvZ1pzQkd0NUg0RHZCZGc5TWFBSHhoTnNXN0tnUTFWb1ZscnQ5ZmtEYm82cDduYmJtZTc4VlRRNnVxQVBKM0tUbFBiYkV4M0k2ZUlNbHozcVJqNjZjRzNEX0M4TUgzeENNMlBpRl9VMURMUGpnTWNob0d2c0tGUTByWWt0c0RDNDBxZjdTQ1Y3VkQyYnZfSmYxTzVYQm1TY05vN0E?oc=5",
-   "summary": "Betting Against the Rate-Hike Narrative: Traders Place Large Option Bets on Fed Rate Cuts as Early as Late 2027 富途牛牛",
-   "published": 1796169006,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796169062,
-   "id": "d21a09fe6fce53e1",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ff662abf9e6e1d9c": {
    "title": "Bitcoin climbs back above $60,000 after Anthropic's encryption scare fades - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanJOR096QmU1Z2hmUG1ZaVdwa2hYY3ZzZFc3Mzd4U2JVS0h0UFdSLUlRQngwX1AycEV6RFFfeTltSmtwTGNWLTBSdW9Ta3BmeWdDVHU3ZDJQZWtaRi1MVFBUQU9OX3NUYV8xaDRxQTktVlhXcFlFLUdZN3FqamRUWDNYeDNSbXRhdjdLSFdrT0MzNnVwSm5USVVidHpLQ3g3?oc=5",
@@ -323,25 +287,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56e3a07724809d6a": {
-   "title": "Binance extends XRP airdrop for RLUSD holders - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY3FpMmJLbFgzdDhSSklqa3R0MnEtQVNKM3RJcnBrTWVnZG1XZ1FQZXh3bzA0d200ZndTYmVmUGZKdFZnR0RMckRlMGZYeUgyemliNHkwdXViR0pVZWpLcXRqSUtMZ1RYLWwzeUZwOGNVY0kxMkJmcG1mVEU3eUplcXphVzFQeTc1XzNQUGlDLW5MdFppQlE?oc=5",
-   "summary": "Binance extends XRP airdrop for RLUSD holders 디지털투데이",
-   "published": 1796169006,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796171465,
-   "id": "56e3a07724809d6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -29397,23 +29342,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d80229d5482c862": {
-   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
-   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796168520,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796254854,
-   "id": "4d80229d5482c862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "34696b6eef863a2f": {
    "title": "GraniteShares 2X Long MRVL ETF Tokenized bStocks Price (MVLLB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTd6QXFETUZJeUp5RHdsdUJFV29Hemk3UWt3NXJOOENvcjVSVkF4SnZjNnZoaGhNdDJwMUtITVk4V3ZZSHRMOXpZVWdTaUFicnNjcEM0eUExR1pjeENESFhSX3VWWXFYOHVtSWFzb3M4dkc2MG43MENXTk55d19INVNncHZUT1Zz?oc=5",
@@ -49043,7 +48971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "62e71409673edfb7": {
    "title": "XRPL operators abort on-chain lending at the eleventh hour - Protos | Informed crypto news",
@@ -56077,7 +56005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4448fe9d7b7874cc": {
    "title": "Why Ethereum price fell 8.4% as Bitcoin plunged 12% to $52,865 amid Big Tech's quantum warning: Could XRP - The Economic Times",
@@ -60659,7 +60587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22693dec62fe7a4b": {
    "title": "SEC Signals Move Beyond Stock Tokens as New Rules Come Into View - Koin Bülteni",
@@ -61628,7 +61556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5751b57451c22595": {
    "title": "Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn’t Know Officials Owned NVDA Stock - Yahoo Finance",
@@ -61874,7 +61802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "454093d3826e9ce3": {
    "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
@@ -62383,7 +62311,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "783bd1aab913df83": {
    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
@@ -62423,7 +62351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -62855,7 +62783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9412731365031c87": {
    "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony - Yahoo Finance",
@@ -62910,7 +62838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "55485d481cc40745": {
    "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 - Nasdaq",
@@ -64285,7 +64213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "c2b1e3a565c358e3": {
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Toledo Blade",
@@ -64621,7 +64549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b3a586a819b5a1d7": {
    "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
@@ -64935,7 +64863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7fb665f95889b351": {
    "title": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms - FXStreet",
@@ -65066,6 +64994,226 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "bbba2d0beaa6b04e": {
+   "title": "Bitcoin untouched since 2009 moves one day after NSA quantum security warning",
+   "link": "https://cryptoslate.com/bitcoin-untouched-since-2009-moves-one-day-after-nsa-quantum-security-warning/",
+   "summary": "A separate output funded in 2016 made up about 800 of the nearly 1,100 BTC spent in seven transactions on Dec. 3. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796341242,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "bbba2d0beaa6b04e",
+   "score": -0.221,
+   "words": [
+    "up",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c90de8b084c2eba": {
+   "title": "Ethereum Accelerates Post‑Quantum Shift - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZ1Ui04NGx4YXl2ZElUUVFfWk1OMXpyZ2JOSUQtWlBhTXFLU25Hakx6NW5vX0lPby12TG8yaV8wekJtVXJYTlJidEZYbEx2ZFRreHdieDBFTVFRUFY1Wmd6b2paLUhnME5DeFFPblM4T0s1TlJ0NVZmX00wbzhXOXZTMDZwLUFNMFZUYzdyY0VJQQ?oc=5",
+   "summary": "Ethereum Accelerates Post‑Quantum Shift Briefs Finance",
+   "published": 1796322420,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "0c90de8b084c2eba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e051371492808331": {
+   "title": "Ethereum Developers Target Jan. 26 for Glamsterdam Mainnet Launch - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTNjT0pFckEzSXBhSEVCZzk2bFZZVDdzb3lDS0ZOQWw2ZnBjdERKNS1IZVF1S05tUTVVUDRxbG5qck40aURiZ193aVRmOW00ZXhYT2M5VG5pRlFNRFJVZU9URmNENURFMkh5VVpheVZoQ0ZISnp0MEI1RmQ2bEM5al9sNkZpRW1FV01UT0JnSnZOWlpucmc?oc=5",
+   "summary": "Ethereum Developers Target Jan. 26 for Glamsterdam Mainnet Launch PrimeXBT",
+   "published": 1796328125,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "e051371492808331",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "756b3b24bc39053f": {
+   "title": "Solana rebounds from $62.35 low as $75 resistance looms - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUxhRWwyZlRmT1dKU05rT192UkdVb3p2dmU1bF9fR1htVUJlRlBXb0xZVHpHeEN6UUtsZXRlazZiQ1JUa0pUUW5ld2NOczR2cEtGN0cxdk1DMGdZZnlwV1RheDI5YUVWYS1ubmJFYUpIUWxpLXJiUXBWcTFDSXRRZUJfcE5TOU0?oc=5",
+   "summary": "Solana rebounds from $62.35 low as $75 resistance looms PrimeXBT",
+   "published": 1796320940,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "756b3b24bc39053f",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d16263ea6705db6": {
+   "title": "Solana plans quantum-resistant asset protection by March 2027 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTFhUFctdDB2enZlNmxHVGp3el8xVFRLSGpJVmVoNTFKaEdpOU9LOEVnbHQxN1c0OU9Ec2dWeWVQakREREdleTZuRlA2d095TGZZZ19IRXZ1Y3p0REhrbUZ5b2FSTVQ5VHBURHdlZlR2blM3ZWFXNFBWTzJpLUowcDlUSXhZcjRLbXZpdWFLRmdydw?oc=5",
+   "summary": "Solana plans quantum-resistant asset protection by March 2027 PrimeXBT",
+   "published": 1796317322,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "7d16263ea6705db6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "78f9d8a6e0ed117a": {
+   "title": "Convert 1 DOGE (Dogecoin) to BTC (Bitcoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NaDNBVDlUZDRoM25OTHpGZEp1aDk3MlIycnNXeUxxeHJaaW9md2t3bXYyaUVjMEFoNDBLcVJld1V5UU1Ud29UYmZWa3VFZHhzNFdjb2lKTzNqRUU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to BTC (Bitcoin) Bybit",
+   "published": 1796256000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "78f9d8a6e0ed117a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b24c58892b47eef1": {
+   "title": "Avalanche (AVAX) rose 3.61% in one hour to $6.3... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOWpybjFzMmJtVHZGV3hCdDM4T3BZMEtqMzhxMXh0UHp6eVl1VU45Zkk5dXhoMmtmc3Q1NUR6eVBDYlgzSU5OZzZpY1JHWVVLRGtJcC1hTjg1UThsLVpkWG5DRnQwNWYxMXFqY1I5NmVBZlhkTV9zcHVpVHhLYnF3ZHRrSko?oc=5",
+   "summary": "Avalanche (AVAX) rose 3.61% in one hour to $6.3... Pluang",
+   "published": 1796338715,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796341863,
+   "id": "b24c58892b47eef1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f58a589ea8c3e43": {
+   "title": "Scott Wiener says elected officials, not corporations, should decide AI rules - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UcjI4OWx2LU9UMG5pN184Yzg0WFBvVS1iZmJEU3NBN3QzWkswOXBOX1M1ajl3RjdIRFA4cmVQV3V1T0xvbDdSZ0VIZm96MWk2SXplOVVFandNTmlzZHd6bkpEd2t2LUN2V0xYSkFMRmFnTTBEVXBTZ3BrQjg?oc=5",
+   "summary": "Scott Wiener says elected officials, not corporations, should decide AI rules Crypto Briefing",
+   "published": 1796341252,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796341863,
+   "id": "9f58a589ea8c3e43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47f8d1b424b65f5e": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYndkY3JqY1NEWF92NVZlUGNVWVJYZklMTnlqQlI3N2ZxM2x6VHhadXYwUmFhNk04ZkJxM2JLdXBTeFh3MlNmRElGcGNJbm56Y2NvVzV5TDFiWUZIUDdmRFBUNy16VGwwME9rd0JtTEo5VmcyNzYyZlFtc29XSThJM3FCMzBhNGliX0U3TV9WSUxVbHRmT1h5ZTYxLWM0QWJKbHZqR3dYTXMwNDI3OFJUckZXWmhjVnlfaUY0YURveDZSbUJsS1Nwd0xLdmNVa2ViTXp6X1dmV04tS1VyTm01NTRpNHdValZ4Q0daNl9UQ1gtbnpid2toa09sX2lvUHdYUnRPZFFR?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock Bozeman Daily Chronicle",
+   "published": 1796332920,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796341863,
+   "id": "47f8d1b424b65f5e",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e8a92f8c29603e39": {
+   "title": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia - MySA",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzRNYjR3NkdUWWU5VU4xb18yVGZpTDJGanphY3gxYXNCWFFuTXBVYVlfX0RXMWhUbDJGSkIwejlUU2gzcFFoY3hYZmIwa3ZiODFSc0RmWlU0NEZ3ZUJSOG1qNTlRdEV4WUN6bkl0OWVXZXlpTUtpXzFScXlqYWctV2RtRVVEWEdUaDdfbUZJX0RjMXJBb3M4UnZ4cTlqTkNWSDU1bW0za2E?oc=5",
+   "summary": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia MySA",
+   "published": 1796330250,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796341863,
+   "id": "e8a92f8c29603e39",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "df1c4a9cc0f8544f": {
+   "title": "Dollar rallies for sixth consecutive day amid rate hike expectations - The San Joaquin Valley Sun",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZV8tU2Nubk93ZWJ0Sm5aRWRnREN6cWRmRHRERGRKd2o5d3gtOHp0VW00OTVLTm9BSmJ2RWtsb2hybGtvT0dvRS1QMnFLXzVENTZueU92SEg5VWhSaDhhblktYlZ4bGxrdS1pR0U0b2U5Qkl1RW5QUnpkeUhLelVNa1RpQjlTaHl4VHBYNG43c0pKb2JSTjQw?oc=5",
+   "summary": "Dollar rallies for sixth consecutive day amid rate hike expectations The San Joaquin Valley Sun",
+   "published": 1796341297,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796341863,
+   "id": "df1c4a9cc0f8544f",
+   "score": -0.149,
+   "words": [
+    "rallies",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
