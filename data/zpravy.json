@@ -1,67 +1,5 @@
 {
  "articles": {
-  "60ec54b8893a905b": {
-   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xX25KWWZsS2pReFNuYUx6VG4wTTZsUlQyRGdrdnhBNGFmVVJ3SkVYMW1jc2RZeUtvRjJJVkhsNElsamltVGtfY2ozY3VFb2V4X3lCLVJwbl8?oc=5",
-   "summary": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant Cryptonews.net",
-   "published": 1796103153,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "60ec54b8893a905b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8e49e77bbe7a0f6": {
-   "title": "US Spot Ethereum ETFs Post $130.7 Million in Net Outflows, Extending Streak to 10 Sessions - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rZ2UyQUZ4bk0wcXdsLUhzc1pHeDV4NEZnOVkwU1ZYMm1uTGNLUUhVLVZZanlPUEVnWS1fcmVBb2IyRXZqZ3hNTThGWlJVUmkwWmdTUA?oc=5",
-   "summary": "US Spot Ethereum ETFs Post $130.7 Million in Net Outflows, Extending Streak to 10 Sessions bloomingbit",
-   "published": 1796103145,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "b8e49e77bbe7a0f6",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "03d16927930d8239": {
-   "title": "Ripple and Stellar outlook: XRP and XLM rebound gains momentum as selling pressure eases - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMUJKS0cxMkNfbFlkM2pGYmtlYlNoMlBtT2hCUGZHY0l4TlBJTVkwTnV2WFE3VDMtNzVYRE5uUzhfMTVFLUZkNGtVc0JUVHQ0a2FBMHNPd3lfWjB2X1VMWlQ3SVVidnpCMHZXX05adkRVZFpsckZlTkIxZEhXZXppQlFhazhUU0FTVlBZVU1yLUNac3p3TFNQRkpJWUoxdUMtQVd4ZkVpY0hQcDFQc0I3M1h3aGRZTzF0MkZtVVppbkxVV2Z3R2ZFaGxoeHR2Z0VibFhxb2x4d0xXTjZzV1hjUFpROVZvWXY1UkZ3?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM rebound gains momentum as selling pressure eases www.tmgm.com",
-   "published": 1796103218,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "03d16927930d8239",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0bb01f95a88b6c7a": {
    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
    "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
@@ -101,42 +39,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "4d4d025ac7326110": {
-   "title": "WLFI fallout could disrupt US crypto regulation - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMMVN6YmRRTDV2MFFSRm5OWXJvQkhLNWFQTUx6VVc5YW9kZ3BiNGFRM281dm1rMjFhUGluczI2a1YwZEhJUm9KV3VWdVYxM2ZQUGdxdHY5dGpxMUk4YS1YV0lxcnlOakhJMTYxSXhwWjZzZF9qMS1j?oc=5",
-   "summary": "WLFI fallout could disrupt US crypto regulation Crypto News",
-   "published": 1796103120,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796104267,
-   "id": "4d4d025ac7326110",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb15725191906d3c": {
-   "title": "United States Dollar Index holds near 104.40, retaining gains ahead of Job Openings and PMI data - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVkJjTTY5V3lHRGxuMWt1TDQzODdUeHp2U3dyWDE0dkhKSng2U0tSVm43b0RuMnVhUHFJUDBfSmZ6eVppaFBETE9FRUtOSGxodlpjSFh1QnZXTmpZNWNTMnBObDRRaUhVaDJIRHJFYlNVSjdnQVowajE3RTg2bTR1cnRIVWh2ekRKLVVLbUREeEF4QTN2d1BTQVRZNWRHZ3lQeENlRFE1Zm1pVHM1T21MYTZGMm1OYmNDZmtBaVpxWHFWbzNxSDhxMVB6ZVRvaGhpTzlYTmhKbVV2cFJHb2U2SW1Gbk1fdDFB?oc=5",
-   "summary": "United States Dollar Index holds near 104.40, retaining gains ahead of Job Openings and PMI data www.tmgm.com",
-   "published": 1796103218,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796104267,
-   "id": "cb15725191906d3c",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9194766db9925594": {
    "title": "Tether USDT Launches on Zero With Tech Behind $120 Billion in Transfers",
    "link": "https://bitcoinist.com/tether-usdt-cross-chain-upgrade-zero/",
@@ -169,27 +71,6 @@
    "id": "b1e5c0583afad325",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "992f70621e763990": {
-   "title": "Bitcoin Recovers to $60,000 as \"AI Cracked Encryption\" Rumor Proves False - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZUVljR1Vwd2M5LUtpVXJzSWRUZ3JSWHNSQlJUOURpYjlSQkxLS0taT1pWTzRFaUFiWC01eDdFQ3phYk5PX0c1ajZtNUFPWWtzVEdIeTh3czdSZE41a1hXN2pSZFRudlFzVHpkNEVNV0FVZHdjbnc?oc=5",
-   "summary": "Bitcoin Recovers to $60,000 as \"AI Cracked Encryption\" Rumor Proves False BigGo Finance",
-   "published": 1796103360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796105463,
-   "id": "992f70621e763990",
-   "score": 0.635,
-   "words": [
-    "recovers"
-   ],
    "coins": [
     "BTC"
    ],
@@ -622,23 +503,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "596ba6da56c5662e": {
-   "title": "Gato The Cat Price, GATO Price, Live Charts, and Marketcap - Coinbase Argentina - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFdwQmVNLTBaZ094Y0stR1BUQVdRaEFmSWc3YW54XzFTMzJpbzdZR0NZUHB1c0F1Nms4bUVKUVZCdl9FelpzN2ZJYXJuRVphazFQTTJKZjR4c2c4ZnU5NkUwei16VGZZWDJSSUhPSFJoMXlxYkkwTmhwQ1REa1pSZ0xYMy1pSU9OVVFieVphaDBhM09MbnlhQnZITHl6OUZvaVp3?oc=5",
-   "summary": "Gato The Cat Price, GATO Price, Live Charts, and Marketcap - Coinbase Argentina Coinbase",
-   "published": 1796103290,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796107854,
-   "id": "596ba6da56c5662e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "4cebdc5c47e9ca8e": {
    "title": "SOL holds gains as upward price move is confirmed - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmRIcmRIUklEcmNINlIxOXN0VzV1VE5KQ0gtRDBjSFQtWTlpYmFUb2tjWFBHY2VpRzVaWXFlbldQcG1EdzBNcVdPR2paclVXTWVwMTRCT3I1MEhLcmwyR094QzdNcjVCZ0VycHhJd3c1RmplcHE4Ny12czg5akFxaFdwUTM4ZTF4emsxODJONEFSWnItUldKYkdPRXlhQQ?oc=5",
@@ -655,23 +519,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2636292af4aa33c1": {
-   "title": "Binance Wallet Plans $1M in Rewards for Tokenized Asset Vaults - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95NWFTckt1M21KbEU4dFVIcGE4enItUHZxS0tTY1VFQksyS1prMzhDSUFFZFpwT1gxbTBoa2VWSl9lTUxCdThYd2FjWTdaUjVjZjVycW83dw?oc=5",
-   "summary": "Binance Wallet Plans $1M in Rewards for Tokenized Asset Vaults Cryptonews.net",
-   "published": 1796103153,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796107854,
-   "id": "2636292af4aa33c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -790,25 +637,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c64a880e7df276d4": {
-   "title": "A Fed Rate Hike Looms. Billionaire Bill Ackman Predicts a Bull Run Anyway - CEOWORLD magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlg2RDhTNFBXNi0yNmhtYUFheTFDdjFIeDJTT0U3MDlCTEpaT1ppM3p0YWpDWUh6aWhCRUZLZlM0SWY2cE95YmpNNlFCQjJnUXJxTG05Y1hPSHVTX1huLWRUcjhydVJwRUZHc2Juc1R1RHBUX1NudTJ3QmRfQnc2Z2I4VnZ5b2pXTEN0dnBBNV9DcDN1aWNHNmtiTXpjQmJZVDh0WURwYUM?oc=5",
-   "summary": "A Fed Rate Hike Looms. Billionaire Bill Ackman Predicts a Bull Run Anyway CEOWORLD magazine",
-   "published": 1796103336,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796108388,
-   "id": "c64a880e7df276d4",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "53d441d04ba8d89b": {
@@ -3793,25 +3621,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3d96450cecf9a6aa": {
-   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90LUU3OS05cm05blBYQlpwbzFkWXBOTkdtRHk1RU9rdDFRNEk1dkMwSlJvU0ZwaWM4WVpmTGJoM3BKQnBvNEdLdzk0QWtfR1NzT1h3a19KVGZ4Y2VIRWJLME5IcktKZw?oc=5",
-   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) options chain Yahoo Finance UK",
-   "published": 1796103351,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "3d96450cecf9a6aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "de0e2b9362241bc9": {
    "title": "Anthropic's Claude Uncovers a Cryptography Breakthrough: Are Bitcoin and Ethereum Still Safe? - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmZvZGtSb1djRWxZN053QkdKRG5jZmF6dTZPOVZRY21zRUJOaEF0TFFobWYxVVQ3OTFWaXhCSXFXamplUWpvR2JaNGgtYWZaZFo2YzV2Znh5ZlZXazNWNGNkOW5mSE9lRHRybDM1M1JiNXVtT1AyRWZqX3FsOWNBVUpCNDUxeFIzdmZaSTBsd2ZQSzhVak5ZcWFMU1pkZUhrNHFTeA?oc=5",
@@ -4599,27 +4408,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9937e699fcdf793b": {
-   "title": "XRP and XLM recovery accelerates as selling pressure eases: Ripple and Stellar outlook - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcGh1bTktVTRDdFBUU0RuZU95U09yM2xVeldSYzNwZUlvZS16ODc1emRsSWlQUjBXUTA4WkRRTld2MFV1OVZYRFctU2VWN01KTjR4M0pEbUNuWTVraU5wOHZqamNEYl8wVGJEc1dCX29fSVI3V1ViVlhZNFNUcE1KSkkzYmlvc0FFaXdOZDd1dTlkNFN1UE9ZWkk0WmM2R1plT1g4REYxSHRGYlVZdHRqdVFHX29ublo1MkV0S3plekZGOGxtTlBBdU1yLW1IUlVEc2VvVTRKd3RCZFhrcWVrYUM1S0N0dHJK?oc=5",
-   "summary": "XRP and XLM recovery accelerates as selling pressure eases: Ripple and Stellar outlook www.tmgm.com",
-   "published": 1796103618,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796121068,
-   "id": "9937e699fcdf793b",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c1b5dc6c8bd300c6": {
    "title": "Bitcoin Lifted by Improved Risk Appetite, Could Rise Further -- Market Talk - Moomoo",
@@ -7095,30 +6883,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "c84371f2564ca719": {
-   "title": "Top Altcoins Price Forecast: Signs of a bullish recovery emerge for Ripple, Cardano and Solana - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzFlTUdxd1ZVdGphbEdqZzZwdXljRWNqVzFSOFNJNzBseC1RWE5JaGc1VGNpN0RwZjJqZ1RKVmNwRlkzcm1La0YzTnN5X3dzbDFOT3hQUDdiRE5GMUpqMmp2ZmxsWlNEN0YtbEVSUEF4bWFScU5lejI3YnJTVzVlWVloUVMtWmhESVVJODV0OHVzUmdvMEhYV1dGREpJR19KeExUdzhfSmh0VXIxdGI5QndIc05WYUtwSElpTTU4SVJLMDdFTnR1dktFbUtnemV4R3RTbXZZWFlHbXgzUzducF9FZw?oc=5",
-   "summary": "Top Altcoins Price Forecast: Signs of a bullish recovery emerge for Ripple, Cardano and Solana www.tmgm.com",
-   "published": 1796103218,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796127056,
-   "id": "c84371f2564ca719",
-   "score": 0.905,
-   "words": [
-    "bullish",
-    "recovery"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b72d50ad07b061a8": {
    "title": "BNB price today, BNB to USD live price, marketcap and chart - CoinMarketCap",
@@ -33476,7 +33240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "c2b52140f20182d1": {
    "title": "Ethereum PQAI Readiness: How Is the Network Preparing? - CoinGabbar",
@@ -35326,7 +35090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "6bca24ccad69a8d4": {
    "title": "XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price - CryptoRank",
@@ -35719,7 +35483,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "3c4e3ecb13be34bb": {
    "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - The Motley Fool",
@@ -36113,7 +35877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "f84aedcbba1dec8f": {
    "title": "Who decides when an XRP Ledger upgrade is safe enough to go live? - Crypto News",
@@ -36726,7 +36490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "36601f9ab89083f4": {
    "title": "Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? - TradingView",
@@ -37561,7 +37325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -38883,7 +38647,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "52fa9f82a2828205": {
    "title": "Japanese Businesses Can Now Borrow Yen Against XRP as Analyst Eyes $48 by 2031 - CCN.com",
@@ -39205,7 +38969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "30669058d724ab81": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet",
@@ -39816,7 +39580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "a350f3e1b01a4c62": {
    "title": "Ripple Frees 900 Million XRP Worth $849.7 Million in Final 2026 Escrow Release - BigGo Finance",
@@ -42063,7 +41827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "b2594dab09e2b141": {
    "title": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? - Coinpaper",
@@ -45406,7 +45170,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "961638bd9e9241c5": {
    "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape",
@@ -58455,7 +58219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 12
   },
   "f469ecdb8ecff1d0": {
    "title": "Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance",
@@ -62370,7 +62134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3bcc22b0178ef62": {
    "title": "XRP News Today: Can Profit-Taking Ease Enough for XRP to Reclaim $1? - CoinGabbar",
@@ -62808,7 +62572,251 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "dfc4a0d847a3e1f3": {
+   "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+   "link": "https://www.investing.com/news/cryptocurrency-news/beyond-bitcoin-these-largecap-cryptos-are-at-heavy-discounts-heading-into-2027-93CH-5063265",
+   "summary": "",
+   "published": 1796274505,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796276464,
+   "id": "dfc4a0d847a3e1f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "d5ab4481ab90c09e": {
+   "title": "Metaplanet Turns Super League Into A Bitcoin-Fueled Subsidiary - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNabzVDNkRJX2tYYjV0MmJKVXJLQzlXUEF5V1BlZWw0NHNEdDczR0wyQ3lpZGVNSUg3eWw1R1A5T0ZXbTlIZ0lkRDlKM3Z1ZXl1WkhqYVp4RDBFaGJ4cGgtWUlfYkxXbll4anRxbHo3REpFTlJ4ZzYya1ZXQUxfUUp0d3RBbkRQRWpvTWRlR2RUQ0RiQ3c?oc=5",
+   "summary": "Metaplanet Turns Super League Into A Bitcoin-Fueled Subsidiary Finimize",
+   "published": 1796275379,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "d5ab4481ab90c09e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "994d83e90d026ec9": {
+   "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbUkzVW14V0dMcFQ3RTI2RGxXQlhIMG14MlhyZkw5Nl9yaS1STzdMLVJjSlcwMnRmMnpLanY0bHA4MmJNcWVwWjZOVW15OHFnVHJYeEhWRUFGa0dUQ3hOSTNINGZQbUg0dGZlNENjS2tDUXlnakQ1eEFzM0dHZUJfUkc5eHRDRjFOQXFSOWFyRk1QaUJlV2JCTHV3cHg4ZEFwdTFNRldqSFlDY09KbmpQeWZhR2JacDU2dk9BUTI0NXNvdUh5cWEwRTVTNnRIZko2aXpkTWEwWUI5cDg3RUx0VGJ6U2s4SjR5aEtjVFZPQzY5N1FhNDdtZFN2Wkx2QTl5LWtMLVZsLURxUkN3V2puSy1idXotZFMyZzZj?oc=5",
+   "summary": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ TradingView",
+   "published": 1796275860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "994d83e90d026ec9",
+   "score": -0.422,
+   "words": [
+    "accumulate",
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b62484437f8e7644": {
+   "title": "Ripple Withdraws XRP Ledger Lending Votes After Security Review - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemhkbWZJQndqM3Zfa3RndmFBSHd5TnVjV0Q0SmhORGlpMV9tRHIzeGlIalRVYl9jWkxDX0lSaVpvaG9ZMnk5VU1oa2xQcF96MGJSVHlYOFBiU29tYXZLVnh1enlBRVNISUZ4MnZJYXpyczFhMldPdE45dEJWTWtOdERrUm5uWWZ1UXNhbjU4b01ZREU2SkY0RzZFVHpiTF9GUmtJ?oc=5",
+   "summary": "Ripple Withdraws XRP Ledger Lending Votes After Security Review CryptoRank",
+   "published": 1796275240,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "b62484437f8e7644",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1f8f3c38a800ec31": {
+   "title": "Flare's Wrapped XRP Tops 145 Million Tokens as 83% Flows Into DeFi - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYjAtR0pJR1prakNlbmpmTWdrcW9oaW9HVTYtd0VEQUIzclFlcjZUUkdpVWdlVjJGalFlOGVQeklVSm5SbnY2WEd3TnNOUUV5cmpDMGxzMTJfcE10SEZrVDFvdGtWdzEyWmhleloxcUFFVG5Ic3c?oc=5",
+   "summary": "Flare's Wrapped XRP Tops 145 Million Tokens as 83% Flows Into DeFi BigGo Finance",
+   "published": 1796275500,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "1f8f3c38a800ec31",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e472d02e71a6964": {
+   "title": "Solana News Today: SOL Tops Daily Active Addresses in Figure 4 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWJUMkxnMFB2UEpjXzgzSTZERDRrbHktOTFqX0g1YjRyM2F5UlNKMTlFN3locE40NWlNRm9nOWRHclh6Vlo2VG0xREt3UU0tT1h4cExkRzFIU0U?oc=5",
+   "summary": "Solana News Today: SOL Tops Daily Active Addresses in Figure 4 CoinGabbar",
+   "published": 1796275800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "8e472d02e71a6964",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3faf50f1f319efb0": {
+   "title": "FIGHT Price Prediction: Can the Bithumb Listing Clear $0.02879? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NczBReUVXbGFfYUZPd05VS1pQckhQaHZFLTN4NFV2d3YwSXJieGJxOVdUX0JqSndrNEdzOEQ3cHo5VlRqQlIwemV0MEtLTDQwaEQ1alRCY0lNMmhnWi1Fby1B?oc=5",
+   "summary": "FIGHT Price Prediction: Can the Bithumb Listing Clear $0.02879? CoinGabbar",
+   "published": 1796275020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "3faf50f1f319efb0",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db511672b68dbea2": {
+   "title": "Vitalik Buterin Vagueposting Criticism Targets Crypto Researchers - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyMTZRcFpUeUJpTEQ5RjlLNnBvUWRELVFCejNBbl9VMDU2bUtLM3F0QlhVdGtNZ0FzbXJ4eUw2dWpWMER1WWw4M0wyRjg1ZkdSX3NhbUNIV2s0Qk5FazBsZzZYYzN1VmdNcVlXX09BeWZRMFhjdENV?oc=5",
+   "summary": "Vitalik Buterin Vagueposting Criticism Targets Crypto Researchers CoinGabbar",
+   "published": 1796275500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "db511672b68dbea2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d9cbf39b738e61f": {
+   "title": "Chainlink Price Eyes Recovery As Fidelity Fund Tops $25M - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTW5yUDI4cGp2dW5Udi1vV290MVd5NzV3SWZmblZsMU5qU29SaU5HRTJVaFpFVkQwZ3QzRXJQc0ZJZjE3Y01iUFZMa25QRWFZWi1QZDhVMWtLR29DZzhGR3lVQTY4TEx2WlNwbUhNdjF2M2xwZkFrdg?oc=5",
+   "summary": "Chainlink Price Eyes Recovery As Fidelity Fund Tops $25M TronWeekly",
+   "published": 1796275800,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "5d9cbf39b738e61f",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8736f463af7ab39a": {
+   "title": "GoMining Makes $7 Million Bitcoin Mining Move in Texas - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkM1bVU3djBrbnZZTUdNdjhYbjhDeVdKcDhjQ29kTWRrRjRudkNkWkNvMkd2SFFOZ3EwUC1pTV9KN1RSMkx0QWFCdzh5NkN0Y3h2Vk5xNG82bnNlV0xDdHJEa1ViZ2w5NHpSeWoxV3lHRTNoai1LSXZRaXdZcncwTDBVYlMtZi1FVmVQWkxuZXcyZUJjamVz?oc=5",
+   "summary": "GoMining Makes $7 Million Bitcoin Mining Move in Texas Koin Bülteni",
+   "published": 1796232166,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796276464,
+   "id": "8736f463af7ab39a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd6aa995f9696a02": {
+   "title": "CFTC Unveils Crypto Trading Rules Aimed at Preventing Another FTX - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUEtUnV5cnYzS0h0a0g0eWlhZE1ydFA2cWw1WVRHLUpEWEtMUUtmbEFUSVViUS1uTkdkcUR4clF6MlVLOFExc1hVRTRmYzVmSDVLOUFxTnlkQXJuVWtGYjZGLU92QWh5eC1jWmRJbERoZ2xmQ2JvU0lsRDd6QWhUUC11cnJxTi1DenVCLTBBU2FFQlFiS2FDOUdkb0pUdkdtSUpSbDZvZkVFVU0?oc=5",
+   "summary": "CFTC Unveils Crypto Trading Rules Aimed at Preventing Another FTX CoinMarketCap",
+   "published": 1796269457,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796276464,
+   "id": "dd6aa995f9696a02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69a7595b3793b942": {
+   "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5",
+   "summary": "Jim Cramer flags a 'very tough call' for Nvidia stock investors Yahoo Finance",
+   "published": 1796274180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796276464,
+   "id": "69a7595b3793b942",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "898a9f2a0d801944": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - WRAL",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEJlTVFrdEJVUUZZUWNKeTN6RXUyTk1QU0NxMjlqTTJUWkhyaWlIdnlmcjNmZGNVa3luYXB3SEpxREtCZUwyNmhsbWk0eWcwa2FmbkNhRWpCV3VPZzA5X211dEtuRWtZaDVfNkF6Q09hSWhUNXpNNl9WTHNGbVJHdFpkZ2pGZ1ZIRFhfZzBUY19Bb0xFQllFQ1M3WXJSZw?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US WRAL",
+   "published": 1796275832,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796276464,
+   "id": "898a9f2a0d801944",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
