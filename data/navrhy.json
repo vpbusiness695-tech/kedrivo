@@ -2938,16 +2938,16 @@
   "31": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 84,
+   "quality": 83,
    "components": {
-    "shoda zpráv a trendu": 30.0,
+    "shoda zpráv a trendu": 28.8,
     "síla sentimentu": 35.0,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 3.1
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 30",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 29",
    "entry": 53827,
    "sl": 55470.28851438565,
    "tp1": 51362.06722842153,
@@ -2962,13 +2962,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,53 (242 zpráv za 24 h)",
-    "trend: cena 53 827 $ pod 50h průměrem 55 501 $ (−3,02 %)",
+    "sentiment BTC −0,52 (243 zpráv za 24 h)",
+    "trend: cena 53 843 $ pod 50h průměrem 55 390 $ (−2,79 %)",
     "RSI 14: 52",
-    "ATR 14 h: 1 096 $ (2,04 %)",
-    "riziko trhu: 🟡 Střední (58/100)"
+    "ATR 14 h: 1 096 $ (2,03 %)",
+    "riziko trhu: 🟡 Střední (51/100)"
    ],
-   "reason_short": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
+   "reason_short": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,52 (243 zpráv za 24 h); trend: cena 53 843 $ pod 50h průměrem 55 390 $; RSI 14: 52",
    "news": [
     {
      "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
@@ -2987,7 +2987,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 55 470 $ nebo se hodinová svíčka uzavře nad 50h průměrem 55 501 $.",
    "ts": 1796337662,
-   "valid_until": 1796344862,
+   "valid_until": 1796345459,
    "paper": true,
    "trend_ok": true,
    "sma50": 55501.047999999995,
@@ -3035,7 +3035,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 604.11
+    "notional_after": 604.28
    },
    "id": "31",
    "status": "novy",
@@ -3043,7 +3043,7 @@
    "messages": [
     941
    ],
-   "checked_ts": 1796337662,
+   "checked_ts": 1796338259,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>84</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>53 827 $</b>\nStop-loss: <b>55 470 $</b> (1,5 × ATR)\nCíl 1: <b>51 362 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>50 540 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 1/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01122 BTC ≈ 604,11 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash\">Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears</a> (Bitcoin Magazine, −1,00)\n📰 <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-crashes-13-quantum-fears\">Bitcoin Price Crashes 15% to Two-Year Low as Quantum Fears Spread</a> (Bitcoin Magazine, −0,95, 6× zdroje)\n• sentiment BTC −0,53 (242 zpráv za 24 h)\n• trend: cena 53 827 $ pod 50h průměrem 55 501 $ (−3,02 %)\n• RSI 14: 52\n• ATR 14 h: 1 096 $ (2,04 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 55 470 $ nebo se hodinová svíčka uzavře nad 50h průměrem 55 501 $.\n⏳ Platí do 01:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 12×, úspěšnost 25 %, průměr −0,43R\n🥈 Druhý nejlepší: XRP short se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "32": {
@@ -3056,7 +3056,7 @@
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 6.5
+    "volatilita": 6.3
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 23",
    "entry": 0.870735,
@@ -3074,12 +3074,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment XRP −0,39 (35 zpráv za 24 h)",
-    "trend: cena 0,8707 $ pod 50h průměrem 0,8924 $ (−2,42 %)",
+    "trend: cena 0,8699 $ pod 50h průměrem 0,8910 $ (−2,37 %)",
     "RSI 14: 49",
-    "ATR 14 h: 0,0133 $ (1,53 %)",
-    "riziko trhu: 🟡 Střední (58/100)"
+    "ATR 14 h: 0,0136 $ (1,56 %)",
+    "riziko trhu: 🟡 Střední (51/100)"
    ],
-   "reason_short": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
+   "reason_short": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8699 $ pod 50h průměrem 0,8910 $; RSI 14: 49",
    "news": [
     {
      "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
@@ -3098,7 +3098,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,8907 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,8924 $.",
    "ts": 1796337662,
-   "valid_until": 1796344862,
+   "valid_until": 1796345459,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.89237134,
@@ -3146,13 +3146,16 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 793.53
+    "notional_after": 778.28
    },
    "id": "32",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1796337662
+   "messages": [
+    945
+   ],
+   "checked_ts": 1796338259,
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 23\n\nVstup: <b>0,8699 $</b>\nStop-loss: <b>0,8902 $</b> (1,5 × ATR)\nCíl 1: <b>0,8394 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8292 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 10/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 894,69248 XRP ≈ 778,28 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5\">Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbXlsUEYxTHI5eEJScjdPRTdNeWtGa05VZHVMTFlTTUJDdWFWTmMwdWpxazZuV3lORFlvSjZKNWxzLWlhSGZaWmM5dzNDaEF2V2hrdUtBMno2dkVGMEo0QmM3ejNTSEd0RHk5cDU3MkZXcU9LYnc?oc=5\">XRP crash after NSA warning: price falls to $0.85, lowest since 2024 - CryptoTicker.io</a> (Google News: solana, −0,99)\n• sentiment XRP −0,39 (35 zpráv za 24 h)\n• trend: cena 0,8699 $ pod 50h průměrem 0,8910 $ (−2,37 %)\n• RSI 14: 49\n• ATR 14 h: 0,0136 $ (1,56 %)\n• riziko trhu: 🟡 Střední (51/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,8902 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,8910 $.\n⏳ Platí do 01:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 12×, úspěšnost 25 %, průměr −0,43R\n🥈 Druhý nejlepší: BTC short se skóre 83\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "33": {
    "coin": "LINK",
@@ -3185,7 +3188,7 @@
     "trend: cena 8,730 $ nad 50h průměrem 8,642 $ (+1,02 %)",
     "RSI 14: 61",
     "ATR 14 h: 0,1344 $ (1,54 %)",
-    "riziko trhu: 🟡 Střední (58/100)"
+    "riziko trhu: 🟡 Střední (51/100)"
    ],
    "reason_short": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,730 $ nad 50h průměrem 8,642 $; RSI 14: 61",
    "news": [
@@ -3206,7 +3209,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 8,528 $ nebo se hodinová svíčka uzavře pod 50h průměrem 8,642 $.",
    "ts": 1796337662,
-   "valid_until": 1796344862,
+   "valid_until": 1796345459,
    "paper": true,
    "trend_ok": true,
    "sma50": 8.642179800000001,
@@ -3260,7 +3263,7 @@
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796337662
+   "checked_ts": 1796338259
   },
   "34": {
    "coin": "ETH",
@@ -3269,7 +3272,7 @@
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 6.7,
+    "RSI": 6.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 6.3
@@ -3290,12 +3293,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH −0,23 (68 zpráv za 24 h)",
-    "trend: cena 1 640 $ nad 50h průměrem 1 600 $ (+2,51 %)",
+    "trend: cena 1 639 $ nad 50h průměrem 1 600 $ (+2,46 %)",
     "RSI 14: 65",
     "ATR 14 h: 25,48 $ (1,55 %)",
-    "riziko trhu: 🟡 Střední (58/100)"
+    "riziko trhu: 🟡 Střední (51/100)"
    ],
-   "reason_short": "„StarkWare Proposes Moving Starknet Settlement Off Ethereum“; sentiment ETH −0,23 (68 zpráv za 24 h); trend: cena 1 640 $ nad 50h průměrem 1 600 $; RSI 14: 65",
+   "reason_short": "„StarkWare Proposes Moving Starknet Settlement Off Ethereum“; sentiment ETH −0,23 (68 zpráv za 24 h); trend: cena 1 639 $ nad 50h průměrem 1 600 $; RSI 14: 65",
    "news": [
     {
      "title": "StarkWare Proposes Moving Starknet Settlement Off Ethereum",
@@ -3314,7 +3317,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 602 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 600 $.",
    "ts": 1796337662,
-   "valid_until": 1796344862,
+   "valid_until": 1796345459,
    "paper": true,
    "trend_ok": true,
    "sma50": 1600.1096,
@@ -3362,13 +3365,13 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 390.92
+    "notional_after": 390.75
    },
    "id": "34",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796337662
+   "checked_ts": 1796338259
   }
  }
 }

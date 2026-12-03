@@ -1,24 +1,5 @@
 {
  "articles": {
-  "9be6a87f28af1bfa": {
-   "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeTJadXpnWmp6d2g0NVpXbGtmRzF2VGVhbWFPVThQZzJ2YXdzeWd5QkdENGxmMHctNEpQVWtOY0l6RllJcFZoQ19NUkJyRzlYMHVLTnJrNTZwVmxuQjlOVzQ0WlZjTWFJdWhLV2tibDJlYTZVQl9qS2pHellnSWZ4UXBVSUFqRXMtTWJZb21UOA?oc=5",
-   "summary": "USDC Treasury mints 250M USDC on Solana, boosting liquidity Crypto Briefing",
-   "published": 1796165269,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796165457,
-   "id": "9be6a87f28af1bfa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "db5651408fbaf676": {
    "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
    "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
@@ -225,25 +206,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "110cba141bec216c": {
-   "title": "US Treasury yields, oil prices surge amid stronger economic outlook - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5",
-   "summary": "US Treasury yields, oil prices surge amid stronger economic outlook Crypto Briefing",
-   "published": 1796165269,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796168454,
-   "id": "110cba141bec216c",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1171,23 +1133,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "941eaa8ec86ae7f9": {
-   "title": "Dec 9 Could Be A Huge Day For The Stock Market - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNzFocE1LY0RPbE44d3NNWjZ4ZW1BRmJFSkdndkk0ZE5pNUs0TFBqekRjNVRKR0JZOVdrZUxxM3ZINnhLMmdWYlZzVFk3MW1LT0pta1U2MFB3cEh1WDJUVUx1b0FaQksxX3ZJelVyUnJiYTlzMEFJSFAwMWFVOE01dlZFYzBYWGg3dEF1V2h2MmNIdV9UdVBuNnljaE5CbnlrWlZaZllrQUVKZDRiUXlHU1BSMldTRWxoZXp2Tlo3NGo1M1FGSmEyaGdXTQ?oc=5",
-   "summary": "Dec 9 Could Be A Huge Day For The Stock Market The Globe and Mail",
-   "published": 1796165435,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796175651,
-   "id": "941eaa8ec86ae7f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -40582,7 +40527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ffb8517b00bf584f": {
    "title": "Thailand SEC Sets Oct. 16 Start for Bitcoin, Ethereum ETFs - CoinMarketCap",
@@ -45813,7 +45758,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b8bd66ce17ec8653": {
    "title": "Bitcoin Plummets More Than 10% As Tech Giants And NSA Issue Encryption Warnings - Forbes",
@@ -46035,7 +45980,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9f0f8ea5c791c549": {
    "title": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone - TradingView",
@@ -46539,7 +46484,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d6db6e8237c0c465": {
    "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC",
@@ -47037,7 +46982,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "170c29be73e1dc97": {
    "title": "Dollar One-Week Volatility Breaks 8% Ahead of Nonfarm Payrolls and Fed Decision; Hedging Costs Hit Eight-Month High - BigGo Finance",
@@ -53209,7 +53154,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1076c95492c39d2b": {
    "title": "Compare Today’s Mortgage Rates - Forbes",
@@ -53533,7 +53478,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "85924c291e265512": {
    "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
@@ -53572,7 +53517,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0940400b6b66900e": {
    "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
@@ -54817,7 +54762,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e7ad465eab54a0df": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - The Franklin News Post",
@@ -57114,7 +57059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "063257620c857246": {
    "title": "USD1’s circulating supply fell about 14% from N... - Pluang",
@@ -57883,7 +57828,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "120d5e88d9db4f9c": {
    "title": "Why Bitcoin Just Dropped Again - Yahoo Finance",
@@ -58147,7 +58092,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "85b9c5e2cf3091f8": {
    "title": "Mortgage rates hold at 7.21% as Fed decision looms next week - Mortgage Professional America",
@@ -58181,7 +58126,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8fc2365408c70fcd": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Euronext Markets: Real-time Stock Market Data | live",
@@ -58936,7 +58881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d9efdaacd9b38b99": {
    "title": "What Holding an XRP ETF for 5 Years Could Cost You - 24/7 Wall St.",
@@ -59214,7 +59159,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e8e67f252013364e": {
    "title": "Dollar Rallies on Fed Rate-Hike Bets - Fana News -",
@@ -60600,7 +60545,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "43f5b40116334fb5": {
    "title": "XRP slips below $0.85 for the first time since November 2024 - Crypto Briefing",
@@ -61464,7 +61409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "294223615cce12af": {
    "title": "Ripple Turns to SEC After CLARITY Act Stalls: 'Crypto Rules Can’t Be Torn Up' - Benzinga",
@@ -63300,7 +63245,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "783bd1aab913df83": {
    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
@@ -63340,7 +63285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -63772,7 +63717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9412731365031c87": {
    "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony - Yahoo Finance",
@@ -64203,7 +64148,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "be0a627ee55921a5": {
    "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
@@ -64475,7 +64420,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "992def1c1612cb1e": {
    "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips - The Motley Fool",
@@ -65106,6 +65051,220 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "f2ff974e30696b68": {
+   "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+   "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+   "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+   "published": 1796337900,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796338259,
+   "id": "f2ff974e30696b68",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86e34020887fadaf": {
+   "title": "Going to be hard for bitcoin to have any sustainable rally here, says Bracket 22's Brian Kelly - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEZRNEV4NkJpOW9vMnRscTNGNWV4R3p3TWljM2MydXRjc005NUE4RmV1eUhBaWo0NkJmZlNLMU5PMXAtdENuNXRVMndxZDhoSnJOUW9YTGFQTlo4Ty1temM2a01sWUdoUlVLbWZtZE9mdGN3V28tQU1PaXVpLXFOUldVZ2oxR0hRMU5vT0FEQnJKUWVHa1dwYmlnY3BzSDVyMjZwemRtdVpvRkphVWVrYV9kM2VNbGQwRzA0bzFST29QVnNJbUw4THNGQ2Qzazhm?oc=5",
+   "summary": "Going to be hard for bitcoin to have any sustainable rally here, says Bracket 22's Brian Kelly CNBC",
+   "published": 1796336827,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796338259,
+   "id": "86e34020887fadaf",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "544f826f4d891f61": {
+   "title": "Dogecoin price on Dec 3, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPalFVa2w5Snd6WS12RDhWalZGVkdoQ3pMcjh3ZWplRHRzOTFDbWs3aDhiX1psRl81aHN1cU96VnhidGpEeFhpRmhzNlI1VWlrMGdWM3dKeGdEQjlKbDVvYUNsSXVFNFNyczU0dm9vckZHQVFQQUtCLW0wMjhRVmRZZUVKdnpXNkU0MGVQLUdwLXZ1QkdSVmlqRlV4RWJsREFKWURUUndlOGdSOEZTU3dqUGdyaw?oc=5",
+   "summary": "Dogecoin price on Dec 3, 2026 at 2pm EST Crypto Prediction Market Robinhood",
+   "published": 1796321320,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796338259,
+   "id": "544f826f4d891f61",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2f5a979bf8ee58ea": {
+   "title": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlVDUW9reFYzRm1MWno1bkJwcGcyR2Y3SkFoSUNTRjZRaG01TVhZYzRTek9ucUlmckFpX2FqRTd0UjY0R2o5TDhIVTJSYVRhWFZ4Rk9XYlJnakQ0Q2laM3ZvNUZ4Q1QtUE5NMExhWVhwdVVQUGpWWXI2Z2FSNGhoWUZfOWFicVJ0UzBWXzRFVQ?oc=5",
+   "summary": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role CoinMarketCap",
+   "published": 1796274984,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796338259,
+   "id": "2f5a979bf8ee58ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1f24498843bed71": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSUlNdVQ5UVdTQ19rcVNnYl9VZXdVeFZzQU5Tb29seVZlNFNCN1FOSy0zbkFZdnZiR2o2V2NPMGM3b3hRYi1JeWx6d05NYlRXMUJ1LTJYbHhNaTU4NnRJTXhsRE5sTnRIclEwUlNHZHE3dFNjTldINXJHMHhWSDhBWU82S2M4d0xyeXRsWnRWcktrWWRfb21DUHloaU9ZMU5vVFFUMDJyUDN4T2lIX2puNFZOWGY2ZzNSM3FwY0JzcWJPSlVQdkZpYmZ0TkR4TW1zV2l2R3lnMmNFcllUbjRKTFdvS3Y2UEFaeWt3LUExTG9JVnNS?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock Idaho State Journal",
+   "published": 1796332960,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796338259,
+   "id": "c1f24498843bed71",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "c2b1e3a565c358e3": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Toledo Blade",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMFU1UUZCYXM4aHQzbjNIN1pUTFdLZ092QkoyOEJPZXZWd3NuWHg5WWpIUzd5YkdiS093R09wbVRzMHpCWlpveEctNnBaLW9rU1FPZldZRWRncWVhOUpLX0dVTTBJSmRrNnNxODZCOVNYWXdIejRoLXJPblpoRl9pTWxDRnB3TjU1TW9ITmdiY21FNDdWSk04anhqV3ZxVkR5YktJclFXVVRDYmVIUElRMlFXLVVZSTFVMUtJVGUtUUhzc3k2Z3lYSlV0X1ZDNmJFQWl2VXNRTQ?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock Toledo Blade",
+   "published": 1796338104,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796338259,
+   "id": "c2b1e3a565c358e3",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "01d6d1a0c544d0ca": {
+   "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdFdKT3kxZEVnVlhyc0I5cTNpeTZDM3kwUWNxa0JyVlFrWW1XeThZbFB2dDVMVmlXNFdfNzBJU09faTZIS3EyOFhDRUJaOEJXeHExcGgwRzRwLWwwNXMzMXpMYVE4UVhaUmVZM0pKa0w1S1R5U3BXYnlQWkNKRzZFbnVTaF9NUC1pZzJvVmhSWmFOMG9hMXQwbHIzUmVVdTZaZ05CYlNUZw?oc=5",
+   "summary": "Dollar rallies on Fed rate hike bets; holds above 160 yen Kitco",
+   "published": 1796308022,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796338259,
+   "id": "01d6d1a0c544d0ca",
+   "score": -0.149,
+   "words": [
+    "rallies",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "b5a2c374c9a57a71": {
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WRAL",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWhUamF0YWM5dG5FUWJUZEd6SkJZUWtmbHdjZkxMNFA3RHF6eTViTGxpYlZnMDI3eVlNcGRrV0VUS003TlBfZXBLWW9CQTU1MUJaa1dyY3JCZ0s2RTBRQzZLSVRsY29oUnZVUVdNWF9KSUdsTXBYaTF2NV84ZWVGUXJTYWd1RmNSRW1sR2ZYU24wcGk3T1hZYXhYbGhhWEszSmJvZXhQakpoWUNTZjV0UGJR?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth WRAL",
+   "published": 1796338115,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796338259,
+   "id": "b5a2c374c9a57a71",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bf3dc31942e73f5": {
+   "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhxZWFsZVNxOEpFNkdKX3g5cW9CV0tPc25OdTR5c29WMTg1SGw3dDdIZWkzYWx0emFDbXBXbEl1eGhJRDRjUXp3bW4zMEszaFVQMDFOTGZjdXJ1Uk5ib0g2U3J1c2w1QWdIYlFEVG9xTXJydEszaVp5QWZmeV9JSVR0SFY5UEpkTC1KcHlyeUkxUXVESjBwN3RReFJTYUNJYVFadzF5ZU1WTEZLek1TRGFR0gG3AUFVX3lxTE1wWHh2LUpJcE96UG56Umt5MmhDUGNlbFpOemFKWW5JNl96VXhUMEJIc2FtXy1FbFNmNkt2TlZRbHdadkNxM0VkWElBTTh1a0czN2FIcFluNi02b0d1WTFkNHFPRFpvbnZjM2R2d3hncS1yNk4taDNYYlJlMjZNQ3FmXzV5emJPZFV5TWVTb3J6a3VTdHZNTkY4SkFmVTlHT1plV3M5bllSNGd6endPSHFZVWR5SE5ITQ?oc=5",
+   "summary": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates Fox Business",
+   "published": 1796330859,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796338259,
+   "id": "1bf3dc31942e73f5",
+   "score": 0.149,
+   "words": [
+    "lower",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98251ef613c53204": {
+   "title": "Why Schwab's Liz Ann Sonders Says the Pace of Fed Rate Hikes Could Shape Stock Returns in 2027 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0tCYWJJZWMzTjRILVJiRHY5Ynpzb1RHU05FcmtMX0ZtczYxZU9mclg0ZUJxNzlDSjFCNk5FZDJPREZid2hrV2R3TWp5REwxM0hUYThvc2lIblZjWGcydTdSTkctYTd3blhjcmVMRTBBVDJzQmlGbGFrZ3ZyMmpCQXlycWF0NFg1a3R3YmRwS3hHcHc?oc=5",
+   "summary": "Why Schwab's Liz Ann Sonders Says the Pace of Fed Rate Hikes Could Shape Stock Returns in 2027 Moomoo",
+   "published": 1796319682,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796338259,
+   "id": "98251ef613c53204",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dbf7892c1f305f8e": {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Zawya",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdW5kbGpydGk3LWZFMnpzcU9lQnRqNzB0dVhTNkk1X3p5WkFLTmJfR2Y0VVZNMFl6dUlsLVZXZWYwZV80eWlUcjdLR1RZcVhYamhhd3I2V0N3b2Z1OUFTVldsUC1zQTBmaXRRR1NMYmVyME9vcnQ3NlNpVHFYOFpzOE9HYm91Z3J3LU1BenIyMklWVU9MdVFVY2VFX3drUjhCX0VYM01sRjYzdVgzemJ0X0NJQlJlcGwy?oc=5",
+   "summary": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off Zawya",
+   "published": 1796313900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796338259,
+   "id": "dbf7892c1f305f8e",
+   "score": -0.075,
+   "words": [
+    "rallies",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
