@@ -1,24 +1,5 @@
 {
  "articles": {
-  "ae353f610d64747c": {
-   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-   "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-   "published": 1796162280,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796162488,
-   "id": "ae353f610d64747c",
-   "score": 0.075,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9014e33d776bba7a": {
    "title": "House Adopts Rule for BAAJA Energy Permitting Bill",
    "link": "https://thedefiant.io/frontier/regulation/house-adopts-rule-for-baaja-energy-permitting-bill",
@@ -31,64 +12,6 @@
    "score": 0.462,
    "words": [
     "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "718b2f59c4540900": {
-   "title": "Japan's new XRP loans demand 67% more collateral than Bitcoin - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORENROUs2Z0x6QkhfZVYxVTVRekgyMTVKNmI1ZkFHbU5pcGFrdmZSUm1LTndHUk9YbkdpZFk0UU45WjE0emoxRUg5Q3JhTE1IMmd4OFFlR0JEdDMwUF9ndEZnMjJSV0VBbXB1cm1YcjZYa1BIdW9sVWNMNHdwT1BPZ2lVbmRVTVBHZFpydjQtbjNIY19uTHZDV1NR?oc=5",
-   "summary": "Japan's new XRP loans demand 67% more collateral than Bitcoin Dealroom",
-   "published": 1796162016,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "718b2f59c4540900",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "86092f305401a0b1": {
-   "title": "Form 424B3 VanEck Ethereum ETF - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmFsNDZkdjNnQm5hZUNwTi15clZkd3U0UVpKWUltd21nTEtyTzJxdGw5alNnX2hWODYzOEEwWHZWME1IeUNpeWtYUFNCa01Xa2ROMDdDcU84MmtXT2FXR1VyZmdGSjN5dlBISjVkQ09hN0hYQzlQc09XSmk0QjRBNjZEbFNnZWY0OVAtR2kzWQ?oc=5",
-   "summary": "Form 424B3 VanEck Ethereum ETF StreetInsider",
-   "published": 1796162354,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "86092f305401a0b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2b1195fa6f15bd6a": {
-   "title": "DFlow will add institutional market-maker liqui... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVJ5cFBBd29fWmdwYmFPYUFSQkQtOWlXaUY2THhuVDlkaEFXb1dxeFBNdUFvLVJnZGdVWmVNbHhhbjlmWTZ3R05ScjQ0RzllQUZTcVFIT2Q1N2xFQ0R1MHh6eFNqMzNIM0N4alE5ZE1RZkM1akFRTF9WWnJwb1RCWm15NHMyUER6TXU1S0dvMXYtbW9aZ19YQ29BRV9STkZ5SEE?oc=5",
-   "summary": "DFlow will add institutional market-maker liqui... Pluang",
-   "published": 1796161857,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "2b1195fa6f15bd6a",
-   "score": 0.358,
-   "words": [
-    "institutional"
    ],
    "coins": [],
    "macro": false,
@@ -114,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
-  },
-  "eb577f1558b0699b": {
-   "title": "XRP vs Tesla: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUo2aWJUYTVnc2lfa3NWajR6eGVJWVpfemZHMFdYNEJPTHc2Y0VGcHk4Q3JtYTg5eUVwVHpEZWllZ0o4NDlBaWZvcHZyZUNEWjdMdVctRVlVcUk5QkhTak9wYXRyUTRiZzVDQk1GVDRnbk5iZi1PNjdMOXRNV2RaNHJpU3l1djZGZ3l4LV9KN2xIbUtDbnpOeWxDTFM1NHZmdjREWGdJeHc0Mzc0amo3YVU5Z0F4RlA2R3laT0pB?oc=5",
-   "summary": "XRP vs Tesla: $1,000 Invested 3 Years Ago, Which Is Worth More Now? 24/7 Wall St.",
-   "published": 1796161980,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "eb577f1558b0699b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6848d530c0d940a1": {
    "title": "XRP Price Slumps in November as Binance Reserves Fall by 112M - Coin Edition",
@@ -197,42 +101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "64d3b6e69ea2fe3f": {
-   "title": "Coinbase swipes Peloton CAO - CFO Dive",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlJhRjNINzVScm1VVFhSZ3dVQU1hYTU4Z2t2Z0wtMnNIM3JsV1hSZndVN2VqOWZ5S0RaZTJVaC0wTFdhb1lVdFVPcWRUcDlYR2NzMTBnbTFMbmh5T0lzYVA4a1JodFgzWXFJazZ1ZTdJOTVZUzM2eVV3ZkVobF9RbHE2d2ZKYkVWaVVGOQ?oc=5",
-   "summary": "Coinbase swipes Peloton CAO CFO Dive",
-   "published": 1796162298,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796163655,
-   "id": "64d3b6e69ea2fe3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "278741eac86e7760": {
-   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNk1RbFU2QnlHdll2M25OWFFLSkJlYXk3WWNNbmNVeUlMS1hxRk03ajZXc3A2R0tOMVE0WkVhTUpJaUxYcnZpRll1c2x3MExKRnlqZ1VjM3UxU3ZKWGI0QW84T2NuZFIwM2NkNTAtMUxrSFZFaFpDT2dGVW1acUtKaEtTalBlZEwtTTdrWVY2RE1OUEJBZjBRVWhLX1Q5bEJWNXNiSHdNSXR2WWZ4cnVzQzV0UjBPRFJPY0w5dVFsNUxPU0hTWjBPMm0zZWNvYmxRbUxTd0k4RnRMVkdsUEhkLXBvTk52anJvNVFvSnNCWml5UllZMXlaU0ZZa0JLdnpZWmtFWlNnWG1mek1DVkRyOW93XzhuUUE3UW0ydVFJUFQ1dw?oc=5",
-   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. The Globe and Mail",
-   "published": 1796161970,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796163655,
-   "id": "278741eac86e7760",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "0a4300d79733a1af": {
    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
@@ -440,23 +308,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "319ce8b655550261": {
-   "title": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2tFX2lUNU95NDVPVnFQdnhCZjNrbEJ5dnhTWHJraktrcEJqU3VIUHd4ZXJjd2YyMGVSQ2JBTWxlU2h5QVI5aVl0b2JBMmEzSG1pcXNOUndrRFBxRENsbldndmJkcHJPd0VyMDktTGRTVWZkdmZVa0k4dHAtYmx3NjBUeGNSZy1TYzY1V1pjcXRCbG1XakQ3Q2phaXFlVktHLXh3MlpMNjQ?oc=5",
-   "summary": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most Yahoo Finance",
-   "published": 1796162400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796165457,
-   "id": "319ce8b655550261",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1336,25 +1187,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "472b0ba3d9ed2baf": {
-   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmpMOUtlTWdBdWthNVZVeGlDeXBRVmJyM2ljM3Z6UkVCQWFPOEVwenVYcVBNaktFVFZBeGQ3QXA1YkxYRnlJTTJENlU3NWZuX1JIWEZFMUxtVEZCNzdRV211TEg5WTQ0bXktckFOSXlEX2FqVUtlMk1sMUVwQk5iUjk0bFpJOTNWcGJoMnVGR0Q1UGtvUGlMNWJ5R2thNkRuR1NlM19LS1FYenNsX2JZVHZ5WWdFRGpvMDZIbzRZX2syUW9ObmlJaGVCa0FMTkJOVkFMeDRjdlo0MGtUMkphLVdGdjZScTBCRkdILTF6VHg3S2lNQjJ0eG5OMlBfM0duendxMnd1NE9zdlcwM21od3JKalRKakRlY2hkUmxKLU4?oc=5",
-   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. The Globe and Mail",
-   "published": 1796161872,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796172056,
-   "id": "472b0ba3d9ed2baf",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "762b9d592fd22d3a": {
    "title": "Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea",
@@ -5350,23 +5182,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "df76cd2675be5498": {
-   "title": "What Trump's Proposed Credit Card Interest Rate Cap Could Mean for Ballooning Debt - Time Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmZTOVl4WWxEUjR0d0VNQjRoR2h6QXl4WHpJSk5ueTJwVGlSVmxPWlZWWm82bHFEV2hXVFI0UmVjbzVUN2twdmpyUnpPRkY5ZTJTbko3bnpBWHZzWkJLd2VGRVFpaXUtMDh0YzkwblpWb1lVd2R1YU9ZYnNJbTVtMVdxX0s5YkNJUFJ3ODZ5cEVIWFE?oc=5",
-   "summary": "What Trump's Proposed Credit Card Interest Rate Cap Could Mean for Ballooning Debt Time Magazine",
-   "published": 1796161891,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796193654,
-   "id": "df76cd2675be5498",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "694b201e580638ba": {
@@ -11824,25 +11639,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1a58c8cb7b8f4da0": {
-   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTVDUXVYellzRENPSi1FekVyd0gzanN6el9BZGhWVXZZbWR6SExjMzVrV2s3cmhnc3QzWHJMVzdEQjhFZVExUGpULTVpY1RyZUxSamFNRzl2UFVfNVYtLTU2ZDNEQU9xVUxuQnFuNXF0eWJnMTd5WlRKd1BySnlpMnJPcHl1dG5CLXotLWRqQWpJSWptR3AxWFRfQXdFYllGMUpwNFFEZnlKa3V5RkhnTzFOVFNxemlZcVhRUzdGQQ?oc=5",
-   "summary": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. Nasdaq",
-   "published": 1796161860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796212256,
-   "id": "1a58c8cb7b8f4da0",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6efdeb5776be8d46": {
    "title": "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month - Global Banking & Finance Review",
@@ -29839,7 +29635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bd48ffbd77441644": {
    "title": "BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing",
@@ -30145,7 +29941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "729a10697ee5c933": {
    "title": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. - Pluang",
@@ -31011,7 +30807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b0a20a347ecfb8eb": {
    "title": "XRP ETF Price Forecast — XRP ($10.51) $11.50 Upside Target on Late-November Inflows - TradingNEWS",
@@ -43233,7 +43029,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "340d07be819c8674": {
    "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
@@ -53980,7 +53776,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "1076c95492c39d2b": {
    "title": "Compare Today’s Mortgage Rates - Forbes",
@@ -54304,7 +54100,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "85924c291e265512": {
    "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
@@ -54343,7 +54139,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "0940400b6b66900e": {
    "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
@@ -58323,7 +58119,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "9aabe54b434e4019": {
    "title": "Global markets await US interest rate amid pressure on Nvidia - jawlah.co",
@@ -58918,7 +58714,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "85b9c5e2cf3091f8": {
    "title": "Mortgage rates hold at 7.21% as Fed decision looms next week - Mortgage Professional America",
@@ -58992,7 +58788,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "d416b4a93af6af44": {
    "title": "Markets See Another Fed Hike - The Debate Is Whether It's Needed - Seeking Alpha",
@@ -59985,7 +59781,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "e8e67f252013364e": {
    "title": "Dollar Rallies on Fed Rate-Hike Bets - Fana News -",
@@ -60237,7 +60033,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "12aedeb05bac6116": {
    "title": "Utility Dividend Stocks Worth Watching Before the Next Fed Rate Decision - Simply Wall St",
@@ -61504,7 +61300,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "10e985019be5bd27": {
    "title": "NSA warning pushes Solana price below $63: will SOL fall under $60? - CryptoTicker.io",
@@ -61723,7 +61519,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "0f0703a693d8a037": {
    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
@@ -61917,7 +61713,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b9363b3d8cbe55e9": {
    "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
@@ -64670,7 +64466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dac108c70f85c9f2": {
    "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
@@ -64893,6 +64689,88 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b5832448693dc4a8": {
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027 - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVDZiV21nTTJKSnZVZFZxSVJnbG9MaGQwTDBoN1o4dDU0eXNVVTZCdV9DOG14VWsyLUp0NzRYcEpBNTdBU2FvZmxJUVNJcEtVSkpaY2xiMGczdHBYRExwWFVaZjVRYnJvLWxUNmY0bTd3MUtlbU9RbVF6NW5OTk5QcjRvUHE4REpsSVQ0NmNJTFBtek11ZWRqWE1sSDRUNmpPTlNkcnFmUS1EdlhpbnY1MUFZVC1yWldT?oc=5",
+   "summary": "Bitcoin Core developers promise quantum fix proposals by end of January 2027 CoinDesk",
+   "published": 1796334284,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796335293,
+   "id": "b5832448693dc4a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce531b5fc2f80f20": {
+   "title": "Bitcoin hits 2-year low after Big Tech encryption warning - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU252V2pwN0FwRkJWNnpmdVVOamllWk5hbnlibUZZQ3lkMF9FMmdHcUhWME00c0NnaldfR3BiRDBqbnV1LUJ1aFA2V1NVTmtYOTJGUVF6bkt3dkRQWWVsRi1mZU93UFQ2ZjRzVFNCZEIyVmwtNTZzWTROcG5UaVQxUG56dkhsY3g2blU5LXBLRXp5ZG8wQVFfYTFUZFFmbHpYNFE?oc=5",
+   "summary": "Bitcoin hits 2-year low after Big Tech encryption warning CNBC",
+   "published": 1796330593,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796335293,
+   "id": "ce531b5fc2f80f20",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76777dbcce76dd7f": {
+   "title": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXQ3SzBpcUZNS1hycnF6eTRtT0VRRHZuZzV1eWxZakNXU2ZYckN2S2o2ZENaUWtCcXhhd3QxU0dPWm5QUXI1VnUyTlE4bDh5Tk1ZdlFNUzk2R3dEVXpLWERaUkZyaldXVHcwWUtnQVZJcHVBSE5mcTJyQTNaaGZJVnlB?oc=5",
+   "summary": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff Bitcoin Magazine",
+   "published": 1796328026,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796335293,
+   "id": "76777dbcce76dd7f",
+   "score": -0.537,
+   "words": [
+    "buys",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c24d5ec098e23374": {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Bellingham Herald",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEV0YzBLbFVyVnVHY2NsckhxTnBZS0x0cFl2dVhkMkNmQzJqU2lKdWJlWlFEWU1kZ3JnQXNyTmZNZ0Y1bDRBWnJvZ3RvQnE5WTlobTBaUXNYc0FpMVFzYkU1eUxIT3R2d21MYVEzT09VMDJ5NGxuOGNGaVB3UnAtSGZaYWZYVTBv?oc=5",
+   "summary": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off Bellingham Herald",
+   "published": 1796311937,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796335293,
+   "id": "c24d5ec098e23374",
+   "score": -0.075,
+   "words": [
+    "rallies",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }

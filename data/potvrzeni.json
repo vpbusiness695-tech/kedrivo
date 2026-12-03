@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796327466,
    "until": 1796334666,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
@@ -31,21 +33,6 @@
    "until": 1796164866,
    "status": false,
    "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
-  "AVAX-long": {
-   "coin": "AVAX",
-   "direction": "long",
-   "since": 1796076086,
-   "until": 1796083286,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     7
-    ]
-   ],
    "confirm_ts": null,
    "confirm_price": null
   },
@@ -132,8 +119,10 @@
    "direction": "short",
    "since": 1796325665,
    "until": 1796332865,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -166,8 +155,10 @@
    "direction": "short",
    "since": 1796325665,
    "until": 1796332865,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
