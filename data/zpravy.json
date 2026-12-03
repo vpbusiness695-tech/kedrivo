@@ -1,90 +1,5 @@
 {
  "articles": {
-  "519d03cb3831a2b4": {
-   "title": "Frozen USD1 From Binance Hack Moves to Binance-Tagged Wallet",
-   "link": "https://thedefiant.io/news/hacks/frozen-usd1-from-binance-hack-moves-to-binance-tagged-wallet",
-   "summary": "Ethereum records show an administrator moved 27.82 million previously frozen USD1. An Abu Dhabi court order lists the same balance but does not establish that Tuesday’s transfer was made under it.",
-   "published": 1796161102,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796161254,
-   "id": "519d03cb3831a2b4",
-   "score": -0.973,
-   "words": [
-    "frozen",
-    "hack",
-    "lists"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "2c4755767c58b6bf": {
-   "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
-   "summary": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked Cryptonews.net",
-   "published": 1796160777,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796161254,
-   "id": "2c4755767c58b6bf",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "1846f652d5c9f254": {
-   "title": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTFhMai11NWdWT3k3VTZCc1Z1cVAxRlhGYlpVX095TUg5RWVUVEJRNWRQeFRGTVFOelRxZFhDc3JaUlFaM0N1c0hNcXczQ3pyVUxGYy1QTGNhTWk0dlJ2QjRPOVMwdWExY2pSd3ZiTzZsVmVPb3QyWGg0aU5IWnRSOFlmYThRYldhWTh5RnJCYlh2aDQ1VlpFdDVuRFZVMWl4aWpZczNxcl8td0RROUxvS2l5THhYT0NfNUdkTmVmRWVnYW9mU0h3LWNoc3hnZ0Z4dzhSSlJrM3gyREEtTUpvNU1aVURNYUFPeW90NU44NE1PWnFFOHE1QjAwakhONnFlQ0RJ?oc=5",
-   "summary": "Nvidia Stock Gains, Walmart Stock Declines: Jensen Huang Moves Up Billionaires List and Could Be Headed f Benzinga",
-   "published": 1796160858,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796161254,
-   "id": "1846f652d5c9f254",
-   "score": 0.291,
-   "words": [
-    "declines",
-    "gains",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8917b5fd7a7e0224": {
-   "title": "Ro Khanna's Nvidia stock trades draw scrutiny - moneywise.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazM2STJQcG5CLV82enFpRHpEcno2azdUUVduVnhPNUxRd3NtSmFKdnNwTXh4X1E0eTdWWEoxaC14YWhwdUx0U2VSTDFkc3lVQUFjUnMzU0ZSb3lHX3AtcHAtWXQ2V1Q2bnI2QzdQdWROQlM4MERYQUZaTFR2ZnZLSjRncVB5VXNJdzNoMHhSSzJ2MWxQ?oc=5",
-   "summary": "Ro Khanna's Nvidia stock trades draw scrutiny moneywise.com",
-   "published": 1796161108,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796161254,
-   "id": "8917b5fd7a7e0224",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "29e5f575adb06347": {
    "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
    "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
@@ -2730,25 +2645,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1338ae634455f4d2": {
-   "title": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSU1VlVjBJalJLWG4wNWpFb0hYaXBQWmdVTkNlUzFEaDB3MVJ2ZzczbTN6Vm5lbDhGYzMzNDUyUzRQMW1DbDN3RjBBUVR1ZmxvUGRORFRn?oc=5",
-   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796161069,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796179854,
-   "id": "1338ae634455f4d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "e8954247232a08a9": {
    "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -20946,25 +20842,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "fe387691fac9a383": {
-   "title": "Solana Price Forecast — SOL-USD ($73.42) $78.35 Upside Target on Solana 1.0 and Treasury Buying - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0hqU1JXaEQ0SXpMemtNaHVETkkzMkVyMFJiWl8yeEhlX05FbXBvaGdmdmctdnU1bmE2U0Q1cUVyamxJcUJpMkZkT1lyVGduX0o1bFJCSGZOSTBuejNvMERKWElyb2ZwS00xb2NHSkVZU1ZkclhnQ3NpQ2pMTXdDQ2xkYUlfeDY3RXdidFVUV1RPb25iNGltTEZTeFpZMVFUMlJJSGRWMG1CZEFR?oc=5",
-   "summary": "Solana Price Forecast — SOL-USD ($73.42) $78.35 Upside Target on Solana 1.0 and Treasury Buying TradingNEWS",
-   "published": 1796160756,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "fe387691fac9a383",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bdecf09555142266": {
    "title": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns - AMBCrypto",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3ZlSnFscXk2X19pZWxCaHlNMHFtTURpSEtiNGtXMW93SUktS0FqNEU2X0d6LXhOTjdUMFJJZjZFdTFlVkF0OXFyNEpSNnVoaGxQZEdremx2UHRBa1hxT3ZCa25VZXJkT3dkLTRvRnRnWmdxUzh6YlMxZnBJOGM0Zm5xTXFUWEEtWFBDS1R3TllkT3Q4TW5PRGNtRQ?oc=5",
@@ -26870,26 +26747,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "40a61bf6b0da3c5f": {
-   "title": "BNB’s price could target $600, but what if altcoin markets outperform BTC? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdVZuTDhmMDlGaDltNHlOckdzVHJHeWJpTlQwdGE1V1ZrNEhCa3MweXNhcjJXNGFLaFhURUdkang4NkxpNXAwb3ZUc3R6ZVY5QjhtZmtob3lsMmM?oc=5",
-   "summary": "BNB’s price could target $600, but what if altcoin markets outperform BTC? Cryptonews.net",
-   "published": 1796160776,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "40a61bf6b0da3c5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -47750,7 +47607,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "4019a03927a0d5a9": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - The Lufkin Daily News",
@@ -48932,7 +48789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5d10d3087585f94e": {
    "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home - Yahoo Finance",
@@ -50295,7 +50152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "8ed84b4b05f67f6a": {
    "title": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
@@ -50722,7 +50579,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "e037930f593fb24f": {
    "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path - Bloomberg.com",
@@ -51932,7 +51789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d76fef02e134cc62": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - Yahoo Finance",
@@ -62559,7 +62416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "640b3e5891579ba4": {
    "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike - The South Shore Press",
@@ -63776,7 +63633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5751b57451c22595": {
    "title": "Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn’t Know Officials Owned NVDA Stock - Yahoo Finance",
@@ -64022,7 +63879,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "454093d3826e9ce3": {
    "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
@@ -64531,7 +64388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "783bd1aab913df83": {
    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
@@ -64571,7 +64428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -64901,6 +64758,217 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "cdc4151315f299bd": {
+   "title": "Crypto News Today: Bitcoin Crashes 12% on Quantum Fears - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOW5BZmNheEdjN0Rhd1d1X0M5X1FFcnE0WDlZZUVvMWhaX3liQWFKS3RPX1pPNkJEYkw5LWtvZU1iTUFSQ3lDZU56clRrdEJMbml5YjZTdURNZUVpaVRPbmx0VkhXVGVRN0xPZVpwNXJHNjlPcDA0SjZB?oc=5",
+   "summary": "Crypto News Today: Bitcoin Crashes 12% on Quantum Fears CoinMarketCap",
+   "published": 1796332922,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796334071,
+   "id": "cdc4151315f299bd",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "881851ee98e7fe1e": {
+   "title": "pools.trade Price (POOLS/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zcV9ldUppTmhuWWE1aVZWLUZDTW1YVnBsajhRQkdGeVlMbnJhdzFRY19PN1kyMEZMMmdWaHp3Vm9yMGp6eVRyWFlXNTJxQld2RFl4d3R0SQ?oc=5",
+   "summary": "pools.trade Price (POOLS/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796250540,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796334071,
+   "id": "881851ee98e7fe1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a71b1913d800b4e5": {
+   "title": "Dogecoin drops almost 10% after failing to break $0.06 resistance and spot selling rises - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVU0UnJnbXdDMFpZVjVRS0JtSFhfSUFMckRYc2RLNFl1a3VDcEJBRjlic2t2ZTh5VmoyQzNqYk52VUNONTBBYXhVU2FsZFRPdW40Y09yVEN4c3VOckFFUTdscjljNXlNTnJCdk1RWkdRQjV2VHFuak5qOU5DdXNfeHNJVlgtVEV5akFvNVFaN1pJTHU1RkxxWnQzOTFqQQ?oc=5",
+   "summary": "Dogecoin drops almost 10% after failing to break $0.06 resistance and spot selling rises Traders Union",
+   "published": 1796333680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796334071,
+   "id": "a71b1913d800b4e5",
+   "score": -0.075,
+   "words": [
+    "drops",
+    "rises"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbe11199c87a2726": {
+   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd21XZThVeFU2UDVaQi1EblhqZGRJTTgzcnExX0V6UWMxVm51NkxQR2xpU0tKbEJ4Ui1UZFE2cVE1cW1BVGV3TGFNMHBRaGFkRWpzZFB3LUhDd0tSd2tsUmphZlRiV09TWkdzZUVrQVFjRVJaTDVFckdLVTdJWURFR2pubzdacVA3akpxRW9vdzQ4U21GNzVHWi1aMUE3TldObE5laHRYUjlRQjJXT1U1NEZwODNaT3ZRUGJQS21ROUstUzBZNzgxTy1IUk9OOWRWNFZ5OA?oc=5",
+   "summary": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? Benzinga",
+   "published": 1796333408,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796334071,
+   "id": "cbe11199c87a2726",
+   "score": 0.809,
+   "words": [
+    "down",
+    "record high"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f7b3124c06e38617": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNzU0V0FUQVJrcGZHdEJFN3Z2RXdxVG1nVVkza3R3SGpXQWNXdi1xZVNZSEFidWFoOWdpeUF3RUllSFdqR05JU1B0RXVGaUJ6ZTZPZ1hfZFJfQnZxLUZtTk9NaDRhaFEzS1dMdWIybW1vcVBia2I0N2JyNXBETlBkUW1FMnpOeUE4eUl0SC0xbXVuU1JLN0wySVJkX2FaNUhXSnVYa0pNb25UOUM4T2VXTnpCQ2FSN0FyaGJXOUF5bHc0WXFOUXNsaV9fdE9Ja0RXX2h1RmxXNnVMT0FRQ0ZtQUxwZHRSQ0c3MHdhMVFiZVptUGM?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock Idaho State Journal",
+   "published": 1796332615,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "f7b3124c06e38617",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9412731365031c87": {
+   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckxmU2t1Z0xMcHdMeUUyTC1jeGd4NHMyUVozTi1oQXlfQ01QM1h5SW5xdTMzbUdUcWNvSGdRZkJWR0o3UnNQeUFYQkxKZnlMWHFvandMSHNYc053Vmo3SXdhQ0Y2RmRsM1dDRlNHclctRXpHZDhIcWhONVRDQWtKR2N1eFRqdnpQR2hxSmpfNllQdThZMi1QNjREajZBSmZVUDdNU18yd3ltZXR6cXlkeEVmMUVjSndmT3ZNS1RzaEpVbkY4ZjFnSGNBYVJfNEhEeEE?oc=5",
+   "summary": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony Yahoo Finance",
+   "published": 1796325540,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "9412731365031c87",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e9737963acaa7b43": {
+   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+   "summary": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony WSJ",
+   "published": 1796332980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "e9737963acaa7b43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c2ae3b0af6ec5a16": {
+   "title": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHp5NklhQ1ZNOFlMRGlrRzlUVzVuYW9QSlpZdmJRTGYybDJ0THA1T0xGcmNMUTR4aUI4RnAzQ0ZhQVg1UUlfOV91d3ZvdTU0V0FNb21rcW8wNXhGNmdBZFNzY2RtTHNZQ2JFMUcwbFQ1OFptRTVyaWpOS3NNMEZleVRHcmc3aEUyYW5PVUVyMFBEckhUMmZBSGRPNUhDNWRIZmVEX3JfQzhXZzN0bmFuc0xfOExTNW4zNVhuLXozNmVUcXY3MnlvUXVSY3h4RDFqbk5jYUJYeFBtZHhMcEhyYQ?oc=5",
+   "summary": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia Idaho State Journal",
+   "published": 1796329296,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "c2ae3b0af6ec5a16",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "55485d481cc40745": {
+   "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekZGalZiNF9ValN0b0xjWC01UkJwSFVLV2YwT2FzS09LdGMtUFRjcDZrcXlhOGhRbnRYXzJGbkpkQnVZcGRudEw0ZHJQWjUxb2dLYUg5c3lEZG1MVzdRVTMxUExSWC1tdnRBWVNsVlZRWlBSSjRkaVJid05TR3JfYmNwcTNVb0Y0SHhEZHIxR2JiNjRQdWgxbTd4bGs2MERqdGhRVw?oc=5",
+   "summary": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 Nasdaq",
+   "published": 1796300100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "55485d481cc40745",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "11127da5f545e903": {
+   "title": "Indexes Resilient As Senate Grills Nvidia's Jensen Huang; 5 New Buys - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5",
+   "summary": "Indexes Resilient As Senate Grills Nvidia's Jensen Huang; 5 New Buys Investor's Business Daily",
+   "published": 1796333760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796334071,
+   "id": "11127da5f545e903",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1bfd0812bf3e4df": {
+   "title": "Trump said Warsh called to praise US economic growth - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOThoS1lxTEN5ZWJiNHdscDB5dndXcFEwakhXWjhhVFdnS1RWN1Y4bnJrZWhDc3MtM3lOTUdzdmNiUWdLSXctMnZPR3pjZ2E5UFN0b1JDU0VTaTdQSHF3eVJiRmtReDZvbUxPVGJYRDh1SHdnb1pDUVVNbmhCZ21WX0JMRDN3d0lUNGtleFdrclhoRXI3RlI0WkJrM2xSaExVYURaUWk4STFZNDN5a092c3FrbTFudw?oc=5",
+   "summary": "Trump said Warsh called to praise US economic growth TradingView",
+   "published": 1796331413,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796334071,
+   "id": "e1bfd0812bf3e4df",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
