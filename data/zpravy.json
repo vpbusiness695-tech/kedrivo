@@ -1,47 +1,5 @@
 {
  "articles": {
-  "8b6cb0328b79b550": {
-   "title": "Solana's on-chain activity surges with record s... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2RxQmMzYmg0YU1GYVJEZnpsQ0ZXbE1Vel85Z3VVNWt4dEU1c1dIUG05ajRCOGwyeXVZalg2Y1FSZC0xS2Y4VXpVeFprMmEyeFZhYllIR2k3ODFxY2JXUUJ5NjFnSW9zMW9VRWpXZ0t5NDZOS0Y3NVYxbzJPZVpQRFlqRVcxT1FieXdOOGI0WlBqUnlzclBwR1pXZFl2SmR2NlNr?oc=5",
-   "summary": "Solana's on-chain activity surges with record s... Pluang",
-   "published": 1796088453,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796089254,
-   "id": "8b6cb0328b79b550",
-   "score": 0.929,
-   "words": [
-    "record",
-    "surges"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ede12fafea380947": {
-   "title": "Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTThrS1ZzYVhBSm5JeDhWYjJ5REpEZzF3QWlJaHd6RWU5ejNVQjI0cVVSNndmLU5XcVBJZVlDYmI5S2IxT0h1ZXRYS2o4VmlXX1AtM1lQLXhWaUN0aENlQlY1cUtjY0lVR3hXZXNETUVuM2tKMExuLWxQSlhWcUVYUHhVN1FpVW1lU2U0MWVETWxfQWZhcUE?oc=5",
-   "summary": "Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. Pluang",
-   "published": 1796088453,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796089254,
-   "id": "ede12fafea380947",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9774bae40f1af6a2": {
    "title": "Crypto exchanges held over 90% of Bitcoin and E... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzl5WHZKV2oyd1AxU3BLSFJ5WWRHZUl0Mkw5Qy1ydDdZZjdvd2Y5N0JvdUNhd0FqNDROVWNzbWo5OGY4OU1CU2VYbnBRN0lNN1BicFNRWi12b1dUTWRlczhBNjQ2dWJWbGxtb2I3a0JKdG52SzFJUTNrX3ZoNjJVSE9WUUlmSUFsVjdOcElFenRSaWE5RXNvUTliNENZNF9hcDBSOG0xZVU?oc=5",
@@ -1812,27 +1770,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "80183aba5a6e9506": {
-   "title": "House Democrats Seek to Ban President, Congress From Trading on Prediction Markets - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1NiMUt5Y19iTk05NzNjQTVSaFA2dVpvUnF3X1NuR3IzN0tVSzhLM2hDWHhkV2VnM240V1FIeHBvY3VLUTlidUVYQUxTNHh2TkpzRTdRWXBqbUVBTzdEQWtmRXdtbnI2MnB0R0R1bXFaWGs1OEh0Xzh4N2t3NzlfZnZwS3R0ZUZNS0dzMjdQbWpZU1c0bm1UNHN0eVBlSTFlaWFFaHhsSmdEb3RCZlE?oc=5",
-   "summary": "House Democrats Seek to Ban President, Congress From Trading on Prediction Markets Bitcoin News",
-   "published": 1796088600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796100057,
-   "id": "80183aba5a6e9506",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "d00992167bcaead1": {
@@ -39689,7 +39626,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bc0fbe5365b988dc": {
    "title": "Cardano Foundation Names AD Labs Partner for Blockchain Infrastructure - www.tokenpost.com",
@@ -44032,7 +43969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "db78b24b35a4d43b": {
    "title": "ETH Selling Pressure Tied to Surging Oil Prices, Tom Lee Says - CoinMarketCap",
@@ -51411,7 +51348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "18513050b1c7dc60": {
    "title": "Solana Incubator closes Cohort 6 applications D... - Pluang",
@@ -51471,7 +51408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "79cbf78122ec329f": {
    "title": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) - Bybit",
@@ -53840,7 +53777,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4e5c2d7a6ff18c40": {
    "title": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations - FXStreet",
@@ -54565,7 +54502,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "21c7b1b6358af61a": {
    "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Globe and Mail",
@@ -56107,7 +56044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4eea4ea27d086041": {
    "title": "Cardano Price Forecast: ADA braces for a difficult December following a 55% annual decline - www.tmgm.com",
@@ -56619,7 +56556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9c846132536c5e44": {
    "title": "Solana Price Forecast: December’s bearish history leaves SOL facing an uphill struggle - www.tmgm.com",
@@ -58263,7 +58200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "60302f9bd04998d1": {
    "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - Cryptonews.net",
@@ -58318,7 +58255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b4d3fab0c91eea4f": {
    "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
@@ -59412,7 +59349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0870e384dfbfcb14": {
    "title": "Stablecoins paid for half of Solana Seeker phon... - Pluang",
@@ -61559,7 +61496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "6972998a5f3fd652": {
    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP - CryptoSlate",
@@ -61785,7 +61722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb0d828a21c75753": {
    "title": "Dogecoin Price Forecast: DOGE relief rally gathers pace as derivatives sentiment improves despite whale selling - www.tmgm.com",
@@ -62049,7 +61986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "50b3900385bbd8db": {
    "title": "Bitcoin struggles to reclaim $60K as crypto market faces pressure - Crypto Briefing",
@@ -63011,6 +62948,169 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5dbe90cb84e1760a": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796250390,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796261473,
+   "id": "5dbe90cb84e1760a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "df2c900b0956fd0a": {
+   "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkRqUVlLY1RHT1FvMHhtMFVHRUhYeW54eUMzTnlIbEt0Z2ZTX2JoemtSVVJYTF9xdFhFTHdaV1FaeU5ndEhKWGk5Vzl2ZWxCVXZKWGJhTkhzU2dvQ1I1QWpjV1ZBWElsN0VROHhIY2U4QVNzMk93d2JLbGxiLUJmc2tQWmlUbERnTzFyMjdsOEhhc2d6bHp6NTA2WjU5Z1RVZUpsY1dTODNLMUFqSk1HaHR3?oc=5",
+   "summary": "What Dogecoin Did After Two Consecutive Losing Months 24/7 Wall St.",
+   "published": 1796260800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796261473,
+   "id": "df2c900b0956fd0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f77f8fe7d12c1c4e": {
+   "title": "Dogecoin Tests $0.06 Resistance as Short-Liquidation Risk Builds - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwRHc5bEsxdm9oS0VQTjhOOHJxOHE3WGd5MkR2d0p4UWFCNUthSkdBaVpoR2duY084QnRSQnlNR20zZkFIYnROc3NZZFZ6VGxjakdkejQ5eVoyQQ?oc=5",
+   "summary": "Dogecoin Tests $0.06 Resistance as Short-Liquidation Risk Builds www.tokenpost.com",
+   "published": 1796259840,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796261473,
+   "id": "f77f8fe7d12c1c4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab6392c1241b086d": {
+   "title": "Cardano Foundation names AD Labs a Community In... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3hBYzkxWkVjdERIX0lzNEZleVhGdlpjZEN3QTBEVVZjTnI2Ri1xR1lQcUs1ZkNIbGpqTURhazhWckNrMm9qQklKWlFDY0YwRnV3RzY2Y2hZLTg3RDVHUDVyM2RfYUdaSkRzLU5wVk9UZFFSb2FzdHBfMzN2dFdGOU9JWE9FNnBxcDJNMHNzbXJSUQ?oc=5",
+   "summary": "Cardano Foundation names AD Labs a Community In... Pluang",
+   "published": 1796260941,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796261473,
+   "id": "ab6392c1241b086d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba1a4cd8c855a0fd": {
+   "title": "Russia Restricts Crypto Purchases as A7A5 Trading Volume Falls 96% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TWlHdVMyUUMyUTk5MGVrNkt2ZHNud283VlVidGZ1OU5meTVMNlItOTRMdHVIa3hvVW9haGpNM3VSQU9mTk1rMFRoZkY2b00yd1hIbnZiWkRETU0?oc=5",
+   "summary": "Russia Restricts Crypto Purchases as A7A5 Trading Volume Falls 96% www.tokenpost.com",
+   "published": 1796260920,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796261473,
+   "id": "ba1a4cd8c855a0fd",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f69f22cfbc36c985": {
+   "title": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMW1iRkw5NzEwLVRhal9XSkZwdGcyM2NjWExoWjlTY2xnUnNld0NYazVEWTdDSVJRZEt3VjZZUjc4aDBFblYtbW1udDFha29KMmQybU5ZV2ZWeEFRcTFUSWNpUmRaNFUtU1BWZGtwTnNqM0pxOHdlajhOaUNUdEp6M3ZDTkdEZzRvWFRUNlEyXzZoQU5QNTRqclRnMHRSY1VHUGc?oc=5",
+   "summary": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028? Yahoo Finance",
+   "published": 1796235533,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796261473,
+   "id": "f69f22cfbc36c985",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b84553843005db73": {
+   "title": "Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd0VTcUxHOFNpZ3pqbl9hc1c5cG8tb1ZnLWlDVDVQM0FvZXlNbTBIbFdwN2xESHE1bHp6ZldNM08zSFNjVkJxbXNGTE9ubHZ4TkhIS215Sm5Uckp6Wk1IRVVnRVp5S0NFRllfM3ZxZHhxUmhnbFVVRlk5WTZMNzJ1WnVYT2ZCUFZ6TTBpYVZZWjBaSk9OOWdCaDVtQ3BtbjM5NjhndGxaWWxXZ3Vhck9hczE2cnFQWHBCYzdOVnlTZDBzdHkzN2FDek1WY29taDJZQTlIWnBmd1RvY3NiMEl1YU5WQkZKalhhMGZLVWx5NkJhZ2JFX2xwcEhVcFJsUVRLZHc?oc=5",
+   "summary": "Citi Expects Back-To-Back Fed Rate Hikes, Warns Higher Borrowing Costs Could Slow AI Spending TradingView",
+   "published": 1796230596,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796261473,
+   "id": "b84553843005db73",
+   "score": -0.291,
+   "words": [
+    "higher",
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54476a0decbcf714": {
+   "title": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FeVRSRjVGOWFwSjFjVkJpRjJlZDVUYmYwSGk3UHltLTNCS0luLWpBOXh6MVdoTF9wSVl4b3lrMFBFV1pIU29pVkRCbXFVQTNQQzVXVlVkNlRDX0R6ajIwWEJTWlpzdFVNSG4tSlBB?oc=5",
+   "summary": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash Crypto Briefing",
+   "published": 1796261082,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796261473,
+   "id": "54476a0decbcf714",
+   "score": -0.751,
+   "words": [
+    "crash",
+    "reserve",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2b22162732a81031": {
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+   "published": 1796101674,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796261473,
+   "id": "2b22162732a81031"
   }
  }
 }
