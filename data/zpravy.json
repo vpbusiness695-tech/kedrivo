@@ -1,62 +1,5 @@
 {
  "articles": {
-  "a1a922f91a725451": {
-   "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
-   "link": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
-   "summary": "The exchange marked the work complete at 10:00 UTC and separately disclosed restrictions on two public settlement history methods. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796095846,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796095873,
-   "id": "a1a922f91a725451",
-   "score": 0.197,
-   "words": [
-    "settlement"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "384fa5e4a5cc2ab9": {
-   "title": "Cryptographers Urge Quantum-Safe Shift Despite Claude Finding",
-   "link": "https://thedefiant.io/news/security/cryptographers-urge-quantum-safe-shift-despite-claude-finding",
-   "summary": "An independent review found Anthropic’s quantum method too costly to break ML-KEM or ML-DSA at their current settings and urged developers to build in ways to swap algorithms.",
-   "published": 1796095672,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796095873,
-   "id": "384fa5e4a5cc2ab9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4db22b56e16d4518": {
-   "title": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1vazh1cnh1a3Zwd3JHRndjM1Y2Q2RzVUtFVFdtTV9OMWNSU2M1NGJvN0dRTWliRm1uazVoTGZpODJGUUtJVkFTczliVktZVHdwZWx5WkxxdzhUbjJ1YkpNYWlSOGotamRaWmFuVUI3OWtPakV2bTkxLWhYU28tVHpOYmlOei10dkJqeXJhdmNSVmZmQnpnUWZsRG1LeVRpTTZWeFBtNjhsaUh10gGyAUFVX3lxTE85VjJ2eUhoZjhkZUhjZWFHb1Y1QlZadUZYcUt5SmJFckw3TjlXRl85SnRLZldFYzBMOEZBdmxCSUx0VHZRT0N3NVAwZW5rMkp5aTB2WVdKUEM3OVRLejlTY1VscWtQQlI1dnplbjg1UmJaR2FJQnpWYTQzaHZNVDBhQ3ZjdDRuclZpRllmdExQT2V3WVB2UjJaTktDOUhZY0VqenRxaXpHbmMxMUpIZHBuYkE?oc=5",
-   "summary": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC Coinpedia",
-   "published": 1796096069,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796096463,
-   "id": "4db22b56e16d4518",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9b4e099c947fe1cf": {
    "title": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
    "link": "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
@@ -99,23 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8098c12193e5a02a": {
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSnU2ZmZINWtaY1ljVHdlQzlPNjNsVEpYbVFzVFdlMkZfY3VXOFQwemZjQ3hndXNsU3ZxUnlOMlB3VXpOU3pZSXd0THJuNVlLaWd5OWdRM0prZWZrb01aMVZqT0t2clp0cnhDZGp4WkVPbFphY0x5SjlONGQ3X1g4SThYWU0tUkZJNy1FUTNDX0l5UXdpNzVDX2dGMzZ1blo1UnBUd1Jxd3dUaEJ3QXE1Mkw3XzlKTllYYldoWDFpWV9tQjZaek1iUGFQMlJpMDU3NmJTVTg4VVhTWkUyYnJLYXNBOURMdC1UQVhsTkstd0J4ZUhGNGQwNXJ3?oc=5",
-   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO The Globe and Mail",
-   "published": 1796096169,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796097053,
-   "id": "8098c12193e5a02a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4de3461dce1e90c9": {
    "title": "What if a Client Pays in Bitcoin, and Then the Value Drops? Crypto Concerns for Small Firms - CPA Practice Advisor",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcGVnYklDQWJWckYta3VfYkpLcXlNb0RZNDJ5RzZ4NGk2aWFGbnh3MnUwRlJtUkluUlk3VHpLNGEzU1RxNWtLN3lXZGlhNzRTV2Y4M283V2NrNUF0THY0WjNpM2kxTWh2Wk55N2hWTzQtYUFlSGE1X0hvTnoyUlB1NnVHMFFMZzdBaWFXYzRqVU1nd2d6RTdVY0ZPMTAtYWhzN2pOeDZTWnBNZzRfLWVrWHNlWUh0SU93TmRaTjR0cGFCMXBZYjFFTm5RSXJER2xxeE5aaUxXSDZZTms?oc=5",
@@ -155,25 +81,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2f7e42375a4d02e1": {
-   "title": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1vazh1cnh1a3Zwd3JHRndjM1Y2Q2RzVUtFVFdtTV9OMWNSU2M1NGJvN0dRTWliRm1uazVoTGZpODJGUUtJVkFTczliVktZVHdwZWx5WkxxdzhUbjJ1YkpNYWlSOGotamRaWmFuVUI3OWtPakV2bTkxLWhYU28tVHpOYmlOei10dkJqeXJhdmNSVmZmQnpnUWZsRG1LeVRpTTZWeFBtNjhsaUh1?oc=5",
-   "summary": "Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC Coinpedia",
-   "published": 1796096069,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796098253,
-   "id": "2f7e42375a4d02e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a2889e9b682238d9": {
    "title": "Ethereum Foundation researcher: Lattice-based post-quantum cryptography is unreliable; recommends shifting to hash-based signature schemes. - 富途牛牛",
@@ -346,25 +253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "40aec615e6dcf7b4": {
-   "title": "Strategy’s Bitcoin Holdings Hit 852,500. Buyback Could Save $28M a Year - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMGV6dVJFQzZkdHdTTzk4QXBVTi1RNWk2TXpsem8yWjNZN2xsWUdvTHlVd2s1RWRybHZlaXZkNC1hUnduaXlYWjVQTUxTN3BVR0lGZjVsU3VNdUVJeUlNM3hfMS0wRUhvSUdfMmdjaGtxREhpaFpUdDdpUkNoNk5laW5vaTFDTnJhSlFYTWNqRGtWYVZtdzZJZWVzMEhpcXFtVVhTVmMzYW9Zc29jR2EwLUwxOW02alJ1UGRKMnQ2RnZYUzQzSUE?oc=5",
-   "summary": "Strategy’s Bitcoin Holdings Hit 852,500. Buyback Could Save $28M a Year TradingView",
-   "published": 1796095980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796100057,
-   "id": "40aec615e6dcf7b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d26e93d75cadc10f": {
    "title": "XRP price at Dec 1, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -1604,25 +1492,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "7d0c09f0164177ae": {
-   "title": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZzc3c0t6RGVvaWNuY0xQWjBQY281TWc5STN6TFJKMERxVHBIUFZDNnNPbHduZXdyNF9VN1AtamtZVVp4M2FXRzJXWDJqMFdybXpRRjl6Q3FsNkJ1TFY4R2IxOU9VQUhFWFljOGszT0NaUHBGSEVRQnJqbkdLZ2dOTUJrZW9BQXgtUTJzN3V5UlVOMVZRbXRYblJLTGhpc3kyd1NCUWJUYUVqQQ?oc=5",
-   "summary": "Coinbase (COIN.US) CEO: Bitcoin has bottomed out and could surpass $400,000 by 2030 Moomoo",
-   "published": 1796096261,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796106058,
-   "id": "7d0c09f0164177ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "058216b3f1ca4381": {
    "title": "Ethereum technical analysis: Short-term bullish setup with resistance at $1,732 in focus - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3N0ekMyTU5qdlRZWFBja3g5MXlvTlJnd2dwVXVBWDZrUnpZTVpRUE9VZEJsZGNQVTNfX2pIY05oeUVyamFvMDlmWERHakdoWHczSGI0VlFYaF9LcUZrRnZSWWpDcHVKa010QXFlVXM2aXpxdW9KeGhKUjBWcFQyN3YtRlMzOGdGSUxSVHNuMVpDR1MwZ0cyNUZNOU9PZlRzdFhR?oc=5",
@@ -2078,25 +1947,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8be3a85512efab8c": {
-   "title": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVdldktvb2F5WnF3VTNwT2VhNE00OHJ5dW4yMTdySlpzb0xfUjJhTGpBampxY3U4UTlqa2tGYWlsSDJSSUhraktqaDRYQy10c2RrWWg2YXVxaDhBbC1uZkVmMWFTWHdybnlSUDM2NklxYURNSUF0WkxPZ1g3Zk8ySTdqZ1RmR1FwQ05iMjRRdlFZTE1QV2JRZmUwZ09JZlZaZENjRkZfa0pIN3M2OXY0ZzNFYTZ0RW42M0JRbjRCVQ?oc=5",
-   "summary": "Can Your Crypto Business Operate Under a Partner’s Money Transmitter License? Bitcoin News",
-   "published": 1796095800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796107854,
-   "id": "8be3a85512efab8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "86c80d01dfe79aaf": {
    "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
@@ -7697,25 +7547,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c5fa7e6964a2f3e4": {
-   "title": "Chainlink Discontinues CCIP Support for 11 Blockchains, Including Zora, Abstract and Core - Hokanews",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjlxTFZpYXRPMWREdlZmT1hWcU1BdWdKYndjNFlyakhHUGVxQjljbXFqOGJ2aVZWZE8tZFo4czFiTzZ3VTlCTkE4cThmd2FKZnlfMW11QXA3UjRXUWROSE96VlRZaDBWVWc5N2d0RFp2Q24tN09YX282dzhicHlwMGJSaw?oc=5",
-   "summary": "Chainlink Discontinues CCIP Support for 11 Blockchains, Including Zora, Abstract and Core Hokanews",
-   "published": 1796095740,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796125256,
-   "id": "c5fa7e6964a2f3e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20c231f221c9208e": {
    "title": "Good news: Revolut’s crypto services return to Hungary after nearly a year! - Daily News Hungary",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03ajN0YnZjU0VSWGxoaVBpajg2U3BsejhtcVJYWWxVOHNpNHdRWHBUX1RRWWJod2ZpdkhkdFpOY0lyZmJ6RzZpeU0wZmNDX2EwbnNJUnk5OVlRZWRHc1hhNi1Cb3AtdUJNZGZ3U0tmdWNOdEVjMF9aeA?oc=5",
@@ -8917,25 +8748,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46c2b3b523037723": {
-   "title": "Cardano: Five Nodes Produce Blocks on Mainnet - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWYzekE3YmVBQkJwam90QS1iMDl1OVRTUXVvc0M0dUJkN1VZb3NhREhtMWstYXFDSy1WdXZEdl9qSU1qdk9NQllERjUtYzdBQzgtamJZU1drRUp2RG1nUU03NFRJYkQxZS1yQUVEeVBvRWVDVklsQlJNUGthMTNrYg?oc=5",
-   "summary": "Cardano: Five Nodes Produce Blocks on Mainnet Blockchain News",
-   "published": 1796096280,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796127056,
-   "id": "46c2b3b523037723",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -19956,25 +19768,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ebd75ac8901001b4": {
-   "title": "Claude's New Breakthrough Could Cost Ethereum Years of Development - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXU3SHh1cTN1b1ZKVVVvS2Fya05nb196VVhKV0JOSkNFN2pkY1Vrem9YdVdwQU55VWttQUMxb2o2dkZXRkl4TzlEU2o2cG94UzVMcXNpUU1FbWZGeGY4R1F1cHJLUmtTNHVQX0tKWkF1eDJMVVJJa0JBd2gtQXIwT1hQT19oXzZ6?oc=5",
-   "summary": "Claude's New Breakthrough Could Cost Ethereum Years of Development BeInCrypto",
-   "published": 1796095800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796148661,
-   "id": "ebd75ac8901001b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5673d4d61114cb3f": {
    "title": "XRP Ledger Lending Loses Its Dec. 11 Launch Window - The Defiant",
@@ -62178,7 +61971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "82d310b6793d56ea": {
    "title": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche - 24/7 Wall St.",
@@ -62255,7 +62048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "11230187f4d6c019": {
    "title": "ETH price range on Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -62639,6 +62432,139 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec28fafbb9eb7b20": {
+   "title": "Cash is getting tight again and the Dollar Index is rallying",
+   "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+   "summary": "",
+   "published": 1796268630,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "ec28fafbb9eb7b20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6aeeb22247fde7e2": {
+   "title": "GameSquare Sold 97% of Its Ethereum Treasury After Yield Fell Short",
+   "link": "https://bitcoinist.com/gamesquare-ethereum-treasury-yield-debt/",
+   "summary": "GameSquare’s $19.3 million Ethereum sell-off exposes the financial risks behind its original treasury strategy, from disappointing onchain yields to costly ETH-backed debt.",
+   "published": 1796268859,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "6aeeb22247fde7e2",
+   "score": -0.358,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aafa96d79b48689a": {
+   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZldGQU5hSDVYYVR3TWRxbnFVeWREeEdNTGp5WW9MbnNWZzRUd3Z3S3VFX1I4R2EwR3VIVnJCWUpFcVBzS25IMHRNUFYxeTg0elBKT3RBclpnX0NSRFBDUjQtbFdkOGtjZlJCM0puWXhBSTlCRW1KVU54NlZPbUdNQ2JzUGoyeHRpbmcyY0g4VFAzc2VPVGxoWjFuWjJOV1B6NzNzdi1mT000OXFMLWZXclJUSQ?oc=5",
+   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
+   "published": 1796266200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "aafa96d79b48689a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bda9f10aa37c97af": {
+   "title": "Solana Enables Built-in SHA-512 Hash Function, Reducing Processing Costs - Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZmNsOFY0TW56MjRsaTBoajkzSS16MW9TSUZIbzNiMjdqYWhqNnNGWlh6WENzc1VaWWJhVkwzeEt4N2ZoV0hteEpNSmJiWWVZZUhVNw?oc=5",
+   "summary": "Solana Enables Built-in SHA-512 Hash Function, Reducing Processing Costs Iolite（アイオライト）",
+   "published": 1796268733,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "bda9f10aa37c97af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ebea80f768e1422": {
+   "title": "Solana developers merged a proposal to retire V... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjFjQUtHcVRsbndxUXVjNWE5dy1xdFpuTW8teWZOaUhqWWFoWVRyYlhzdVZfSWVLZ19SMUdfRU1MQ1FvMEo5NXdYd1cwWnJ2VEJ6MmEyTFQ3Rmd0S2VyUEJvUlhGSnRlaFZwN3lEOHdjR1BtZFJESy1FZVpXb2draGVZcjFQZ21Vdk1iNjdhRmNMOTVnOVlJV3czTFd6Qi1RRFdtbVVHSQ?oc=5",
+   "summary": "Solana developers merged a proposal to retire V... Pluang",
+   "published": 1796268300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "7ebea80f768e1422",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2eb087f2d2ef3c5c": {
+   "title": "Cardano's Hoskinson Promises 'New Era' Speech Tied to NSA Quantum Guidance - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZE1PdWY5X1RuY3JvSWQwN0t2RHJNek9YLVp2RjdnT205eTlRSzUwWGJSd3dpNkVQcW1aN3U5a0FFRlEwQTUtWjk3YUtjazdiWENsckhTc3NlTHlfaXpldjRUV21haDAwc3N5cjV5MENZWkVfSlE?oc=5",
+   "summary": "Cardano's Hoskinson Promises 'New Era' Speech Tied to NSA Quantum Guidance BigGo Finance",
+   "published": 1796266620,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796269257,
+   "id": "2eb087f2d2ef3c5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69f2fc50c0f22fa0": {
+   "title": "Citigroup Changes Its Tune: Fed Tightening Isn't Over, With 25-Basis-Point Hikes in Both December and January - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HRlVnSjk4dFIyWklzb0loaTFObkduSDUxMjlldi1GQVU5anE1QlNfWTF0OGZNVkJnbndDcjVhWHVNZG40dW01TXRYVy1PbG1jajhoc09GQWtON2l5QmFXQ0ZlSGNtNHBUSFpBRXhhRFBiR2IteXc?oc=5",
+   "summary": "Citigroup Changes Its Tune: Fed Tightening Isn't Over, With 25-Basis-Point Hikes in Both December and January BigGo Finance",
+   "published": 1796266500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796269257,
+   "id": "69f2fc50c0f22fa0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
