@@ -1,27 +1,5 @@
 {
  "articles": {
-  "e9773758f43812ab": {
-   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-   "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-   "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
-   "published": 1796151001,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796151061,
-   "id": "e9773758f43812ab",
-   "score": -0.947,
-   "words": [
-    "hack",
-    "stolen"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "907432703c8428cd": {
    "title": "Meta Opens US Orders for Its $299 Muse Charm AI Device",
    "link": "https://thedefiant.io/frontier/ai/meta-opens-us-orders-for-its-299-muse-charm-ai-device",
@@ -81,23 +59,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8a17a43e90cb33ee": {
-   "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEpza1ZpU1B5d3pMOXNZUDhpOEkyQTNjby12cjVxdjdZbEFxa2JoaWJHRWJDU2laR0NPTEYybUR5eXI5T1ZoZEJRSjk3WndmSlVkb2NzaXBWSm1vYkZqUENKbUxOWm9lRllJN2VzTmEwWm1nUE9aSmxCUUtJWmpNdGlSVzltYTF1MWswbEgzTU4zUXpBT004a21lSWdRM004MktMNVA0dkdwVXh1VnRROEdqTHN5UQ?oc=5",
-   "summary": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases Bloomberg",
-   "published": 1796150950,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796151689,
-   "id": "8a17a43e90cb33ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5dd90efad59ce863": {
    "title": "Strategy Had a Negative November, but Michael Saylor’s Holding His Bitcoin: Where’s the Floor for MSTR Stock? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3ViMGNLSktBODdPT3RSdkFtUlhteTlxb0YzcGM4d05jQ2xqM19rZFpBSVVfY01RYS1VLWFrTThPZzI2aWo0akRjdmxDSEdHdUZZd3VXU1V4M0RiSGVjN0hzczZBa0tub1VlZnpWd2VqMk44aHZEMmg0Zjg3d284ZmNVamVYbWt1aE1xMWs2ODNsSUtnQk5FWUhET1Yxa1B5TjVqZzd3?oc=5",
@@ -116,27 +77,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2d0eaab1b7ef62c5": {
-   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack - The Block",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9qcUhtWmxpelItNlpycTI5YS1SSXJ2Wk55a2FqQWVVNmYzbDQ5SUk1UU9naVdXLVBJZlNEZjFKczFIYk03X1JnTWV2WUVMZjhlVmtxUkR0ZWp5XzNUSjFDMnBkWVViQU1mNS1RNHRJemhGY1NLUFc2Y2F2ZWM3UmFWbTV6aXlraEtXM1JXTlBTdE9Ub1Z4Q1dFZkNPbFBKS21qaUFIWFVpSmZRQVI1Rk9MZUN2ejFFVVRiWFlhVUFEaEVnZEFJc1Y2NnkzMFE?oc=5",
-   "summary": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack The Block",
-   "published": 1796151000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796152261,
-   "id": "2d0eaab1b7ef62c5",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "36e32bce6077e820": {
    "title": "Algorand Opens Network To Ethereum Assets And Post-quantum Security - Quantum Zeitgeist",
@@ -390,23 +330,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "57bf28ab59cecb44": {
-   "title": "Democratic Lawmakers Say New CLARITY Act Version Could Come in 2027 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUURMQVBPN3lxM19wTUgwdXZLbXV5UV9MRWlzSWlkRU5kRld3MDNhQkVJbHVPZWdTVEZJa0xEZU03VU5renl5cllPckl1VndwLVFHOWlFb3M2Tzg?oc=5",
-   "summary": "Democratic Lawmakers Say New CLARITY Act Version Could Come in 2027 www.tokenpost.com",
-   "published": 1796150497,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796152868,
-   "id": "57bf28ab59cecb44",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79f966e49d905847": {
    "title": "Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny",
    "link": "https://cryptoslate.com/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny/",
@@ -557,23 +480,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "c79d0d9bfbb6fa96": {
-   "title": "Glass House Stock Doubles as Co-Founder Takes Over as CEO - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakRVeURiWjVfcHc2SFBZUktoZE43d3RRVjVjNWFzdXNQN2VjLUNtTnpLNDVUSkotTmR6WjFOZlZyRWg3cHd3X0dvYUpTTXc1QXpBTUZIbUo2WjVGVlBvVmx0TFRVeGhDNDRUbUJrTjJLZEctd2JqcERodHV6bENEWEFZWGl2aC1YeWhJY1o3X1p0Z19sRU9rSQ?oc=5",
-   "summary": "Glass House Stock Doubles as Co-Founder Takes Over as CEO Yahoo Finance",
-   "published": 1796150875,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796153469,
-   "id": "c79d0d9bfbb6fa96",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b62ff83c41720f40": {
    "title": "Baird Strategist Drops Strong Verdict For Tech Stock Investors - Yahoo Finance",
@@ -2206,23 +2112,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8823cedee8d63af8": {
-   "title": "How the S&P 500's biggest stocks have changed over time: A look at the index in 2026 vs. 2001 - Chase.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWszVUlCeGFXejdPRUJ1aGxmT1lvQVhQdjRIQW1TQXhWQXAxVUx2RjgtUnpvR1JOazZkWnZTc2JXTjhrRi0yNzBMeWxocEJCQjlhWVRGaGJqZGdYcUo3QnFOUXhhMjZMNHBZSXBrcDFaWFlzSzQxaFl6dTBSMGFiWVZ5TUk1WTh2RjlzVEVBT0NKQnp1dTVza29mVEtpWS1XU0w4R3VKQQ?oc=5",
-   "summary": "How the S&P 500's biggest stocks have changed over time: A look at the index in 2026 vs. 2001 Chase.com",
-   "published": 1796150716,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796158886,
-   "id": "8823cedee8d63af8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5920,25 +5809,6 @@
    "kind": "krypto",
    "first_seen": 1796178057,
    "id": "743b79d7c28eb633",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a97bda876647100d": {
-   "title": "Solana (SOL) Price Prediction 2026, 2027-2030 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HSGduZmk0Vzhyc3cyYlAxVGVoZXIwUE4za0d5Sm1mMVpPV0FocDB3QTI4YXJVeFYzaXkwT1pvV0tEWW5TUEQ3Rm1Ya0ZhUWRLQ0h3RDZWUXB2c2wwZkZ4cVpoczZBMFh5VnRtOXhxdk5zMVpUYWc?oc=5",
-   "summary": "Solana (SOL) Price Prediction 2026, 2027-2030 Coinpedia",
-   "published": 1796150615,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796178057,
-   "id": "a97bda876647100d",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -65130,6 +65000,101 @@
    "words": [
     "hawkish"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5455b1aeb7f11209": {
+   "title": "Bitcoin Tumbles on Security Fears; US, Japan Pledge Yen Cooperation - GV Wire",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazdybUI4TXdKRXZLVVhMT2Z2c29BTUlQN2cyWW04QVZKTUFBcHpzeGpSZU5mWGhIQnc1RktZeG8yREFRQjA2X2NYblRVbFdEXzFSWWExM2tvazM3Q3pQTXdCVXUyUUpjbzNvSndHR3ZPa3k0eG1QR2VQN2pIU3dXbHVJNmFucFB3a2pMbVFIdC05X1B2YkFYQVlmQVg?oc=5",
+   "summary": "Bitcoin Tumbles on Security Fears; US, Japan Pledge Yen Cooperation GV Wire",
+   "published": 1796323586,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796323864,
+   "id": "5455b1aeb7f11209",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb836c5567354ef5": {
+   "title": "Why Are Bitcoin, Ethereum and XRP Prices Still Crashing Today? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGY4dEhaczUyRkZJdmxVcWxvOUcwOUgyWkFqUEtDNnBvMzlWLUQ4TDBoZ0Q1LXNBM2VvcXBneXlRUnRRY1lLeGRzNkJYRXNBaTNWbTBJb2p2QW5DcXNIZ3ZiRTY2NmJ6dmtpRFV6T29tX1dPdW1QX243ZWI4RmR6OUR0NVBuRnpZVWV6Rlc2SWFmOTVN0gGaAUFVX3lxTFBtSmxHd0ViY2RQTnZ2R0hHWW9EZ1VsNF9CeExfbkpTazY5Tm9kOExaSlRjWkM4QkU5cFFxQWNoUkF4OE02WGVNMkNudnlTTGliVGxlQUJRVjA1b19XRF82TkxPcVFScHhHMkJIWWlMRUU2b3BpX2JwdUNTWHlYNlhEMk5pb0gwQWhyZktwODBob3NlalVxd3NZVGc?oc=5",
+   "summary": "Why Are Bitcoin, Ethereum and XRP Prices Still Crashing Today? Coinpedia",
+   "published": 1796323132,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796323864,
+   "id": "bb836c5567354ef5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fead8b02d42c119": {
+   "title": "XRP Just Printed the Same Bollinger Squeeze That Preceded a 240-Day Stalemate - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUi1ka0JEQWFoX055MmhIN2FzbC1kYmxGbHh3RnJmcUY1R3Zsc1Q0U0hLSzJQa0diRmNGcE02MUF2U0dLbk9yV21fMWd2eU85ZEJScUlYNDZoSzZ5YzNWdkIyZ3dKMjZoeTFuUVlTMUNBLUctR1VTdkRzMXkxNEhnRUdVR1UwWVFCY0NKaC1mYzBhZE9KRnNSN3hVT3pqam9UOG1hVEpjZTVsZ3dWOFRVLTlUNG9ZNWtLMTZfTWFuVGZ6dkVEWkhRd2gtU0lhMmw0?oc=5",
+   "summary": "XRP Just Printed the Same Bollinger Squeeze That Preceded a 240-Day Stalemate TradingView",
+   "published": 1796318210,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796323864,
+   "id": "7fead8b02d42c119",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd0cfd1dbcfbfdf5": {
+   "title": "Nigeria Signs Executive Order To Unify Crypto Regulation and Taxation - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUmQwZGJuWHVMd3JiZWtud0s3SGlWWjhUVlRIM1pya1hnQzFKTWNFM2R2TF82NTBFSm5DTmY5MkZpVGZMNS10cXczUzlTR3N5SE1YZ3ZqRlI0T0VNX1BLSG1Pb010aGFmVUpYUHBiVWs4QjdUZWc0a1k1ejVFXzhYY0lFRExGVGoxMlc1VVJuTnJWZk56QTZ4VlE2ZE9wbEtkaHhSbEs4V0JuYVBJTUl6QQ?oc=5",
+   "summary": "Nigeria Signs Executive Order To Unify Crypto Regulation and Taxation CoinMarketCap",
+   "published": 1796280026,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796323864,
+   "id": "fd0cfd1dbcfbfdf5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84703e3c29a8189a": {
+   "title": "Apollo's Sløk: Nvidia's AI Financing Pullback May Match Two Fed Rate Hikes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GN3E3OGxMWi1LQzdXNlliZlg5WGQ2dGNrZWtNeTRHckdQUTlUU2dhdXVxWFZFcTZiaWFZX2JRXzZUaC1tYzdEM091V0xoaGJ2dmtPVWVXLW94Nk1PdkRYMGtTM2JPZldNTDMySHViekU4WkNsNlE?oc=5",
+   "summary": "Apollo's Sløk: Nvidia's AI Financing Pullback May Match Two Fed Rate Hikes BigGo Finance",
+   "published": 1796322900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796323864,
+   "id": "84703e3c29a8189a",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
