@@ -1,24 +1,5 @@
 {
  "articles": {
-  "65645de8aaf03307": {
-   "title": "Claude’s AES Attack: 1 Week to Find, Bitcoin Safe - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0RuN2ZNVWRLdTFmVmhpNHduWEUxUlVaLWswXzFMLTlJQkdkeDR2R1hPLWtULWdPYXd2YmZMb1UybFoxLW9ScWNnczFxQ3V3Xzd3NE9iejdPLVI0WlBTUUJzejA0MWtwblBxeGlfajd5dXBvQmg4YUNLNkg1ZWtyU1pB?oc=5",
-   "summary": "Claude’s AES Attack: 1 Week to Find, Bitcoin Safe shattered.io",
-   "published": 1796091545,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796091659,
-   "id": "65645de8aaf03307",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "78cebd94459eae77": {
    "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
    "link": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
@@ -37,27 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "267d59c9e86d410b": {
-   "title": "XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDZaYTNzajJDeWI2R1B2SlRicjlHeFl0SnZFR085bjVxUnFxOXVEN0lhZmJTS1lsV1dxSXAwdjFIaWhGNFlsNHFPb0lrQUdMaGxxU3AydmNzQUJOU0xWRW1tNnN1ZHNZR1V4WU1hQ2lkWmw4ay1fRUwySFVzNmFrdk1EUndkdnpQU20tQ09GeDVKREk1d3p6ZXZmZFlrZjhyZmlB?oc=5",
-   "summary": "XRP Ledger’s native lending protocol reportedly set for December 11 launch Crypto Briefing",
-   "published": 1796091286,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796092276,
-   "id": "267d59c9e86d410b",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "68b964319e47a88e": {
    "title": "Polygon Sets Salvador Testnet Fork for POL Recovery",
@@ -134,23 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a1795819e5e81e1a": {
-   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRfVjNaYXlOcWhfUEdCTnpHdHl2RU1WUzEwVnhPSzkwdk8xcmdkNGxWNmplWF9IcHZDOW1zUFFGVDZQUEYzZk1OdFNpMEdkR2hqWk9OZDFNcXNkLVNTYU5peVBidnhEYnBvUmpuMERVZ1V1MnpnbU9WcVRGbi1BcTd0aWJ0UG5ac2o1Wk1FM1lqbVZhZDEwaU1XOWk2bGxwQ01fSk1FVmJweVNpQ2o4eDhUUnN5YWN3eGRXVA?oc=5",
-   "summary": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. The Motley Fool",
-   "published": 1796091300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796092858,
-   "id": "a1795819e5e81e1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d8b3f070f40c1b72": {
    "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - WTAQ",
@@ -369,27 +312,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b100690dfcbd441a": {
-   "title": "Bitcoin Regains $60,000 as US Tech Rebound Lifts Risk Appetite - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BLTdvejNrU3MyMlduaWY0d2Y0SmtWYlRGeTd6Ny1CVHF2a3lwTkZCTW5HLU96TDBZcnRPUkFNdjVMT1dUcmg1NEN1R1lwQnBaMUVNdA?oc=5",
-   "summary": "Bitcoin Regains $60,000 as US Tech Rebound Lifts Risk Appetite bloomingbit",
-   "published": 1796091569,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796094655,
-   "id": "b100690dfcbd441a",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "51e5fbe45c946394": {
    "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - TradingView",
@@ -2703,26 +2625,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e4977f56eafd997a": {
-   "title": "Gold falls 6.3% in November as US interest rate fears undermine recovery - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1paVNWa0ctR3ZySVV4VHFqZEhfSmJMYkRMN1FsUDVJbzR1NGpoM1Bua1BzSnpqWmU3aGczTVQ2OERhUnZ2QXZOWlhJOU1ZaFFSUHZ0WTNjeXBjYWRuaFRHN2U2cldQTmk5ZkJIRWZ2SmpldXVSaURTTmNTcmY?oc=5",
-   "summary": "Gold falls 6.3% in November as US interest rate fears undermine recovery Yahoo Finance Australia",
-   "published": 1796091540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796106058,
-   "id": "e4977f56eafd997a",
-   "score": 0.0,
-   "words": [
-    "falls",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e5d9c09db048b3c": {
    "title": "Gold rebounds amid a modest USD pullback from 20-month top; upside seems limited - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1dxRjVjME5tQ3NBT3RHN0xtaWRzZy1JQ2RpYkYzRkYyTUpoNnpzUXVaQkpEZWNOMDA3OUl5QTJxWlBScXN4UGVqZ3AtU2N6SjgteXRsY1lXNERSZHR3Ti1SU1ZxeURFOGhZeEpGQXBWLWx2c0M0ZVdPcTNWa2FESWhiUGo5blhmN1I2TS1iazc4ZDl0VHJHblozMVJJa001aGVxbFF1X3dXTklydEN4T0RZVzNIYmVYUks1bWFhRQ?oc=5",
@@ -4614,23 +4516,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f0e5bea397cc8199": {
-   "title": "Dollar hovers near 20-month high ahead of US labour data - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1dHZzlFUmZoRnhGOU9DOERsMW1WOTRvd180a2lUdXZoU0VSdWxnN08zVlFraHgyMTdWSGFKeU1PbWlUZWYtX3l5Y2dQREhyR0xXMEZqbUplZFV0bFVwNGZFWXpPY2hDT0g1Tng2dnZYVGpsMklZSFdleUhrYlhyRE9UWWhnX05JbFhpRC1R?oc=5",
-   "summary": "Dollar hovers near 20-month high ahead of US labour data The Mighty 790 KFGO",
-   "published": 1796091652,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796113257,
-   "id": "f0e5bea397cc8199",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2
@@ -29345,23 +29230,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796091300,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796175651,
-   "id": "843fac16a47e36b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "59e7cc0e59b308e3": {
    "title": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkdZYmVLcF9BTVgzN281QkxURy05UmNOVWFzNlJxdnpkemJZZ2dlYkVEaXhyX0VZeTJFOEo4OFlBTnU3bTd3RkpKbVN4RzlpUkVud1VaVDlTM2R3RmpNU3hraGd0RHdoR2hPQWJVaWFCQm9vVGZoRnF2UnRLM0l1N0ZVWUFkVzJ3eUE0NGFR?oc=5",
@@ -30594,7 +30462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ab8a4e9cf5c39441": {
    "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets - Reuters",
@@ -35422,7 +35290,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "212bdf7d5b085a95": {
    "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
@@ -35628,7 +35496,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "801e057a13d545e6": {
    "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
@@ -62920,6 +62788,104 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "def5b9f0dd00a375": {
+   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork",
+   "link": "https://cryptoslate.com/bitcoin-gets-a-new-quantum-defense-that-costs-just-3-in-computing-power-and-needs-no-fork/",
+   "summary": "Oren Yomtov’s PQB design uses existing Bitcoin rules and requires sending the lock and the spend directly to a willing miner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796263857,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796264456,
+   "id": "def5b9f0dd00a375",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e07c9848f36132f8": {
+   "title": "Bitcoin Gains But Stays Shy of $60,000 -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NFN2NxdENQQkZSWi12dEdYUXMwY2pxWXVaYkFGaktpbDNERmJVNHJWTFVDc01RQi0xRkwwbHN5eVAtVlR5WEJkZFd0bUpFNUNod1plYkZ4cVJybWMyb05nRDRGTzlGTDJvTEt4d2RneWljbXpHQTFVZ0EybTQ0Q2MyU0RFcjdwYl9ObEV6b2NRYllwTVV3?oc=5",
+   "summary": "Bitcoin Gains But Stays Shy of $60,000 -- Market Talk Moomoo",
+   "published": 1796264353,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796264456,
+   "id": "e07c9848f36132f8",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e52ff9a4d62894e": {
+   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzJFN01kdko5a1JxR1dVclpfN1pYWHJGa1hfNkdSdXlfZ21BRFI0eWVHNEpEek9PbUlsWFAtdnRLOFNLT2Vwd0RHMjN4UkZOd1I5WjVNdXB3SzhwUXI2aTh2VEFnT1VwNFlpTEJqQnB0WjVlVWJmXzdyaVE4M1VIS0VvYmdpVUZHeEhDNTVlV0w2TXJmOV9VbFJPdHBmZTJKMGtkZEdXNlFyMVA3MUktVEJ0UEg?oc=5",
+   "summary": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork CryptoSlate",
+   "published": 1796263800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796264456,
+   "id": "5e52ff9a4d62894e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bfb2f8fdbb5abb99": {
+   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdEVNZTRJbkRlcXdEUUIwRGZsYng0WF9FUVVKdEN2SEpPLWdQeE5EYVBmRktMeHpoY3dlYVFyS2ZxbjhDTXNsRkFxSVVLcmQwZzNBT1lCWQ?oc=5",
+   "summary": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly Cryptonews.net",
+   "published": 1796182365,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796264456,
+   "id": "bfb2f8fdbb5abb99",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fe97a80f2b0f23b": {
+   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTE3SG4tU014RHJlUS0zMURPcDlYSTRFOHhsSzVQLWptLXU0N0l3ZGdjQzFFQ19GWmlmMTJKNlowZUFxM3otNjhNYjVMYS1JSkQybFBKc3hPRWNiSGJUQlY2V0JPTVV2eW5iZkxDSW4tQURWMVRQRFZNVGEzN3hqZDNMSVhScWRpY0tVbmRpYjFwZE0yX1BvSlNuSW4xMmFEcTdFZA?oc=5",
+   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook Moomoo",
+   "published": 1796263869,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796264456,
+   "id": "1fe97a80f2b0f23b",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
