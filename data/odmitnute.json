@@ -1,6 +1,239 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 23,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 53827,
+   "sl": 55470.28851438565,
+   "sl_initial": 55470.28851438565,
+   "tp1": 51362.06722842153,
+   "tp2": 50540.422971228705,
+   "tp": 50540.422971228705,
+   "qty": 0.011223129419228936,
+   "qty_open": 0.011223129419228936,
+   "risk_usd": 19.3,
+   "notional": 604.11,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (245 zpráv za 24 h); trend: cena 53 469 $ pod 50h průměrem 55 274 $; RSI 14: 49",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": "31",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.42,
+   "last_price": 53827,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
+   "fees": 0.302054,
+   "slippage": 0.120821,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 1095.5256762570973,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  },
+  {
+   "id": 24,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.860517,
+   "sl": 0.8804090238401736,
+   "sl_initial": 0.8804090238401736,
+   "tp1": 0.8306789642397395,
+   "tp2": 0.8207329523196527,
+   "tp": 0.8207329523196527,
+   "qty": 914.300593937098,
+   "qty_open": 914.300593937098,
+   "risk_usd": 19.3,
+   "notional": 786.77,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8587 $ pod 50h průměrem 0,8895 $; RSI 14: 42",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "32",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.55,
+   "last_price": 0.860517,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+   "fees": 0.393386,
+   "slippage": 0.157354,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 0.013261349226782437,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.9 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  },
+  {
+   "id": 25,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 8.66,
+   "sl": 8.465456177889248,
+   "sl_initial": 8.465456177889248,
+   "tp1": 8.951815733166129,
+   "tp2": 9.049087644221505,
+   "tp": 9.049087644221505,
+   "qty": 46.727706868220785,
+   "qty_open": 46.727706868220785,
+   "risk_usd": 9.65,
+   "notional": 404.66,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,660 $ nad 50h průměrem 8,641 $; RSI 14: 56",
+   "quality": 61,
+   "trend_ok": true,
+   "suggestion_id": "33",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.28,
+   "last_price": 8.66,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "fees": 0.202331,
+   "slippage": 0.080932,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 0.12969588140716823,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  },
+  {
+   "id": 26,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1626.57,
+   "sl": 1589.6945652271215,
+   "sl_initial": 1589.6945652271215,
+   "tp1": 1681.8831521593174,
+   "tp2": 1700.3208695457568,
+   "tp": 1700.3208695457568,
+   "qty": 0.24665306323796182,
+   "qty_open": 0.24665306323796182,
+   "risk_usd": 9.65,
+   "notional": 401.2,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„StarkWare Proposes Moving Starknet Settlement Off Ethereum“; sentiment ETH −0,23 (68 zpráv za 24 h); trend: cena 1 624 $ nad 50h průměrem 1 599 $; RSI 14: 59",
+   "quality": 60,
+   "trend_ok": true,
+   "suggestion_id": "34",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.28,
+   "last_price": 1626.57,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "The Defiant",
+   "news_title": "StarkWare Proposes Moving Starknet Settlement Off Ethereum",
+   "fees": 0.200599,
+   "slippage": 0.08024,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 24.583623181918938,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -1537,9 +1770,13 @@
   [
    1796337072,
    1657.37
+  ],
+  [
+   1796340681,
+   1657.37
   ]
  ],
- "next_id": 23,
+ "next_id": 27,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

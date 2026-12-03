@@ -1,85 +1,5 @@
 {
  "articles": {
-  "9b8d0785cfbd1a25": {
-   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-   "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes.",
-   "published": 1796167413,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796167869,
-   "id": "9b8d0785cfbd1a25",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e70a5f876bd620c5": {
-   "title": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFFHd2xZZ1BqVHFiUlRBWUx2OUFLR2JEQkhVNWFjZzZOYnZkNmdMRjVQaUNCSWdqRE1ERXlUc1BLRWlXYXh2MXdZRE15SC02cW1HLXJlVzRhM0lnNGxXdlV5UVZsejd6d29sUzh4bHRZVVF0dGd5SjY2QjgyU1FPcTk5QTFsbjhodE5abml6TV9lRXlWOF8xMVlJQjRSeFM1UDdWNUF5NA?oc=5",
-   "summary": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures CryptoRank",
-   "published": 1796167485,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796167869,
-   "id": "e70a5f876bd620c5",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e029ab1d96abf5a1": {
-   "title": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYm1NRl9LTS0tUjh0cFBzbnVPRThuVlJMV1R1eElkcXk4eC1lZGhqbDR3N1Nyb0pDaTZlYzdDaWFydjlaZkpGbTFPR1oxemdPS2dXRlJaTTlWQm9EaEJCdzBKdm05MVU2RXVFV1dBcjVoUWJLU09IUHNUeXRjYkc3T21xY3FGWEZHUE5jTmlqQjEzRmljZ0dn?oc=5",
-   "summary": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT grafa.com",
-   "published": 1796167622,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796168454,
-   "id": "e029ab1d96abf5a1",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "10199f50dd3c6e72": {
-   "title": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3VtRXZLeXQtTUk5UWpBeXl3WWt3aUliWWtQQ0djRDFRNE9aTTNQb09HU3RRRFgwWEhBOUlTWlhsU1k0S0F5YW5XUU81bDVkQmhWRU5WR2tIUnphbVh2RDNEcS1pb1dZZUtDbFk3MmRBM2ExRkpPekd3VjNaVi1TalNBMzVtYVRKYS1tT2Q3NzFuTWZNSVU0TDNtOA?oc=5",
-   "summary": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT grafa.com",
-   "published": 1796167622,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796169062,
-   "id": "10199f50dd3c6e72",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "da7971102fbb2d84": {
    "title": "Ro Khanna’s family stock trades draw scrutiny as he weighs a 2028 run - The Mercury News",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3otRlA5TmlDM0cwTGt2U3FCdXU0RkJiN0xfbUhJTHQxX0Ywdm5FU3hGTktrMkhIY3JyeDV3dnJzSkN2b243Yy15b2lJT3FIT2tYR09WeWVGaGxXZXp6VExhOWZac3ZIRks2TTFkYXpwREtLMlBFR05pQ01KVjFSUXM2NU5iNDlWWXR2X3lSQzVzZzZvM1hURVpWTkFSbDYtcnNBRUxieHBIWUJa?oc=5",
@@ -113,26 +33,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2a8331fe0ecb355": {
-   "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTV1RlhONU8tZDFjR04tU2NmRUZNM3QxcExBb2JtYkNNMlJiNVJmZ1hiZ2twYmIxRzlqeVpaUnBtRktxX2lFeDhRalhxQWVQcWdhS2V1Z3dLbGtZcnNtekM2dHE3MmE1anlUSHBwTDF2TDh0ak9zaWtLdWVjOU94cDZodWhTNHNlUzc5LWFGc0RIVGY4ZFlfNlNwLTd4TFhEZ25VZWRQR3RjZw?oc=5",
-   "summary": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact Yahoo Finance",
-   "published": 1796167440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796169681,
-   "id": "d2a8331fe0ecb355",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -171,23 +71,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7de0ecf0d93d5194": {
-   "title": "What Is PayPal USD (PYUSD)? - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40bUZXekZlYmg5d1pQUGgtRkpQMHNKYkVqR0hkb3RxZHFRTWpONEpZZUJIZjhKMXAxQ0tJMXdlc0JLQkl3TzRqcFBqUTFEMUl5bklLNjNoNmNfdWtKMDFPU3Q0WXpMQQ?oc=5",
-   "summary": "What Is PayPal USD (PYUSD)? Kriptofoni",
-   "published": 1796167860,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796169681,
-   "id": "7de0ecf0d93d5194",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -536,23 +419,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "da50a3b21ebf59ae": {
-   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3AxRHhTOTRuWkNUeGQzc2wtVGtxYlFCdTNXYUhFeUFvVDhELVljNElaQmZpckIweVpyXzJVTzFVUHltZmxrZHhNZVdwY3lCdXBiam44Z3d3bmVPUzliUV9tMDlBWXdRY0lJdkQxWnRjZkFlazRhVEZmMmdDNllUSE02VWZuSkVlOTVSVmwwZWJ2T2xFV0pLYUFEbko?oc=5",
-   "summary": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return Yahoo",
-   "published": 1796167805,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796172056,
-   "id": "da50a3b21ebf59ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -927,23 +793,6 @@
    "words": [
     "denies"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "955c6915a9312456": {
-   "title": "Yen at Weakest Since July Puts Traders on Intervention Watch - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
-   "summary": "Yen at Weakest Since July Puts Traders on Intervention Watch Bloomberg.com",
-   "published": 1796167787,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796175651,
-   "id": "955c6915a9312456",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1377,27 +1226,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b98c4ba3196da6c5": {
-   "title": "Base Activates Azul Upgrade on Ethereum L2 Mainnet - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaGszMWxIUXZ0U3BrZnNtMGIzbGpsYlNOd21CcEpueTlzTjZWNERQLTNXaFlCVkxKNEtsT3lWbGd3TFUxUnBuZXRrN0hnLWZYSHZOTnYwVzY2MjNidnVzamZ0UUdyd0RheEVPckdzUHRaNUhvc0E?oc=5",
-   "summary": "Base Activates Azul Upgrade on Ethereum L2 Mainnet CoinMarketCap",
-   "published": 1796167451,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796178674,
-   "id": "b98c4ba3196da6c5",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2596,25 +2424,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e64a8d6396d6a1ed": {
-   "title": "Binance hack: Abu Dhabi court sets six-week return deadline as withdrawals stall again - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00ZTVrU1h0ZGlpcVg4T1RUTVZ2WVV1M0ZWcnVTWExRRTlSSDFCa1h2WnBmal9hNjZ1TTgxNzJzSHVOQlcwVHlFa0Q1TjRVNFdzckZpWUxNTzFSZWFwREVPa3Rsa2dKSWxuWEdIN05mdDBHSlBLYzdKRHpJTQ?oc=5",
-   "summary": "Binance hack: Abu Dhabi court sets six-week return deadline as withdrawals stall again CryptoTicker.io",
-   "published": 1796167261,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796187058,
-   "id": "e64a8d6396d6a1ed",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "094eb4b4b89bfe94": {
    "title": "Tokenized US Treasuries: BNB Chain Moves Ahead of Ethereum at $4.39B - CoinGabbar",
@@ -5783,25 +5592,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "74351657aa387465": {
-   "title": "Dogecoin: Wyckoff Reaccumulation Holds $0.049-$0.057 Support - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDFRYlp4ZkFPb0pnYXVxNEMwd3h3NFk2SlFrSTZPblg4SGZ1YlZKWC1vTko1T1FNQzVVLWI4WlFOMEJiZkZqcVBPc29DRU5iWTgweXV3REVkekFRTlAxc21XM2xGdjJKVlF0MVpZRW5VeDhGS2ZwdXZrZENGeV8zX1FDSjM1UTVXS0lpSUd4ZUFYMHI5Z3c?oc=5",
-   "summary": "Dogecoin: Wyckoff Reaccumulation Holds $0.049-$0.057 Support Blockchain News",
-   "published": 1796167500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796198484,
-   "id": "74351657aa387465",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e6edd1dde8435d2f": {
    "title": "EUR/USD forecast: fed and ECB policy divergence pressures the euro - Equiti Global",
@@ -28926,23 +28716,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "baa5c13bdd1a3d93": {
-   "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42SUx0MFI4akpXaV9MM1lJcy11MUllT0lJMU1zN2lkVXdsTHRuLW1CS3AtMVpIdmtFRmpIZ1l6TDQ3NEFEMFRNM2FNX3BHY210bnVVaE1INmcxNUE?oc=5",
-   "summary": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796167320,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796251854,
-   "id": "baa5c13bdd1a3d93",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "61eb6ba97be69d6b": {
    "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcFFXZURta3hHRThOa0l5ODFXSnVVd1UtOFQ4ZlpIZnZGXzNoaFVuNnF1MGNlelg3dEwtTXhYMVoySlBEVklRUXVkbkkyTE9R?oc=5",
@@ -45942,7 +45715,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dbe8d4680c04dbcd": {
    "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
@@ -62646,7 +62419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "783bd1aab913df83": {
    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
@@ -62686,7 +62459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -63118,7 +62891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9412731365031c87": {
    "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony - Yahoo Finance",
@@ -63821,7 +63594,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "992def1c1612cb1e": {
    "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips - The Motley Fool",
@@ -64548,7 +64321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "c2b1e3a565c358e3": {
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Toledo Blade",
@@ -64569,7 +64342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "01d6d1a0c544d0ca": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Kitco",
@@ -64725,7 +64498,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d256d4d5e1585d12": {
    "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
@@ -64785,7 +64558,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5ef08841182e30a3": {
    "title": "XRP price at Dec 3, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -64884,7 +64657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b3a586a819b5a1d7": {
    "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
@@ -64906,7 +64679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f8b491880f19b9e8": {
    "title": "Avalanche Speeds Up Quantum-Resistant Cryptography Plans After NSA Statement, Says AVAX Funds Are Safe - Cryptonews.net",
@@ -65042,6 +64815,182 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "2ca44f8a706d4a3b": {
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+   "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+   "published": 1796340180,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796340681,
+   "id": "2ca44f8a706d4a3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24b7381722789841": {
+   "title": "Bitcoin plummets on cryptography fears sparked by AI warnings - Axios",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WSVpjcnhFb1ZPWmpmT2loNlZ4aE56OU1rbWJPVXdKc3EwYmVlX1dkTEliRWtXamxxT0lPWWZQU25SdVBUWHJNTzhSMElqT3BMWV9WalR6VDRQMFIyZXJKSllsS01RTUF1dUI1djZ3?oc=5",
+   "summary": "Bitcoin plummets on cryptography fears sparked by AI warnings Axios",
+   "published": 1796340169,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796340681,
+   "id": "24b7381722789841",
+   "score": -0.874,
+   "words": [
+    "plummets"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3011af7ce9b05cd": {
+   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mX08zREZWcHdLSjZMNUE2aGNWOC0xeGVDT1NFTXB5U3ViNkUtS1dEZ2dFYVhLN09ZaVNsd2lhZlhWUmxjdDVWUUo0bENnSE1QYTg2SVVNRE82Ym9maklCNkZMSW5kemRqbUlPZjZUVU14VUdaT0E?oc=5",
+   "summary": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash Bitcoin Magazine",
+   "published": 1796339411,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796340681,
+   "id": "b3011af7ce9b05cd",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "5d83e5aee0d08724": {
+   "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVlXUFF0VVhrUjY4c09mQk1OcmFXbFRod3dETWctS0hXYW9aNVhydmRmeE51Zng2SGlXYno2ZTlMQkZyVU9UbGxPUTIzZkEyMU9ZTy03X2hVYlRHTXg3ZXR1czc4RkpPekc5WElvVXNSemxzV3NpZ05oR3FGMFJhSjhjTkItYU5aY0x4dHZUS1JmaUZJSzlZeXJyNUlMdVZDVWswT2l6Qld0UQ?oc=5",
+   "summary": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do Yahoo Finance",
+   "published": 1796335181,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796340681,
+   "id": "5d83e5aee0d08724",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adf79dcddecf29d4": {
+   "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdklfRTRLRVE2enQ3THNpa0pQUF9mVjdudnIzNF8xX25fOGUtVHRwMDRxTk5wa1l3TlF3TVlkRHBCaHk4T2VIZEl3dE50dVk3cVpKOE5qakJ5aXdkZlNRX1lrZkZGYzg1Q3BLbDRCR213R1V2dmN5aXJqMFFsNmpiQzNiakV3Z1VtaThXaVVvdVR0VHRlRFpmVUVoRWNqZU5tVGVKMjA3TWVxZ3RPbkl2WnhPMGhmbGliOG94Nk9YN21KdnhKUGhnNTFxYngxaE9DVDJJR3hDMjVXZlNfSmhCQXFLNE1tQ0V1MXlUQw?oc=5",
+   "summary": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off The Motley Fool",
+   "published": 1796336207,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796340681,
+   "id": "adf79dcddecf29d4",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9cd7c47a1116301c": {
+   "title": "Crypto Leaves U.S. Cannabis Payments Facing Banking Barriers - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcnlPY0c3VjkzQ2drRFB2cXM5Y1o4bjZUSnlYeGNEeC01cDM0VEdPcnZiSE9kSWxmZWRWVHhWS2VxWEhqTi10Wi1PUTdiVXc1LWhCcUhIanUxMU0?oc=5",
+   "summary": "Crypto Leaves U.S. Cannabis Payments Facing Banking Barriers www.tokenpost.com",
+   "published": 1796339611,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796340681,
+   "id": "9cd7c47a1116301c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "820f97d9abcc1650": {
+   "title": "Market experts examine Nvidia's stock outlook following Huang hearings - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMHExUk5aQ0RWVl9KbXl2anVKR2hXX0RyZ1JYU1lEc2tsOF9JUkczM1E0SEJORk56R0wwQksyVU9SWmNuSjdwbEJLMVVwV3R2TkR1Z3pwNm0waEE?oc=5",
+   "summary": "Market experts examine Nvidia's stock outlook following Huang hearings Fox Business",
+   "published": 1796339643,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796340681,
+   "id": "820f97d9abcc1650",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5630526bf1bd5a6f": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - San Antonio Express-News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnVkX2xmZFVNSlBXZ19yZWFxQ0UyMm9SaDlyXy1FZXVJMUxMTWQ4T1B0WTZJbDg0S24zb1ZhY015M09yS1o1OW9jcURXNkhHNXJGVVRRVHZ4VEZWbjRHRmo0WmR4NldZVlJSZ3piaUVzY19xS2JWQVJfSXg1ZW9mSG5QU2pxNm9jcG1yUHkzdnZfektNQUJJRE95SnJJYWNFRTZiXzRvdw?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock San Antonio Express-News",
+   "published": 1796330256,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796340681,
+   "id": "5630526bf1bd5a6f",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7fb665f95889b351": {
+   "title": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnJsa0NCY0VrZC13WHh2Z3BoUlhFSlZFTnlDYzhuNXV3NU1DeF9QS1dobmdGYXRIdlRrZHdJN1o3dWdTUk9NV015ZlItN0pDWkMzNmtLOXVJYl84OElrY0dVdlJTRTBHdlNqY0MyN09QekN0RjlDeEx0RURYUHRWWUFvMGxBc0M0UGJKeU9TM1dMejZkWEZycUNrRkE2bmZqcGRVUUVaZndnc1o1bjAw?oc=5",
+   "summary": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms FXStreet",
+   "published": 1796340015,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796340681,
+   "id": "7fb665f95889b351",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
