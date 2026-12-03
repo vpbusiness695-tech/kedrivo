@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2f6784fecb412055": {
-   "title": "Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit",
-   "link": "https://thedefiant.io/frontier/ai/apple-seeks-to-expand-its-openai-trade-secrets-lawsuit",
-   "summary": "Apple alleges that OpenAI, io Products and two former Apple employees misappropriated at least 481 trade secrets in all. OpenAI consented to the filing without admitting any allegations.",
-   "published": 1796084617,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796085074,
-   "id": "2f6784fecb412055",
-   "score": -0.635,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "1ceee798d80a767c": {
    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
    "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35,26 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e5214fcd50d3a1a0": {
-   "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JNFJhNGJNanN6OHZ3TlU4MHJiQ3ZXUHBKcllXY2Z0d3pEemRmQkFCaEprX3MtUlJvekFPQXEwLTljREYzU0haNldHZUEtLURJT2EteUdVZFlteV9ia1V0bEVrZk1GT045U1pyMlNEbWhXMUFBSVF5bXZyT1gzc28?oc=5",
-   "summary": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus Yahoo Finance Singapore",
-   "published": 1796084760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796086254,
-   "id": "e5214fcd50d3a1a0",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "28883c3b34545333": {
    "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
@@ -130,23 +91,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3eaeffd5be93c802": {
-   "title": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVFJNGFrNU5CVFNaN01rNVpkYV9WOWhaMnNBdDRPb2JkdlFxQVVjLXFDS21ZQUZTVjR6bTRGSHBhQ3Fpd2ZyeFVxaXEzUGtIanhLeWhRd0RWTlBfdElzaFIydjVEclg0bnpoTlhKR2tqZm5qbzNiVEN6NGtSSDEycnY4Z21ORFpIQlBOV3k5OGxyeEdsVjNIdE9JTF9sZw?oc=5",
-   "summary": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. Yahoo Finance",
-   "published": 1796084700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796087460,
-   "id": "3eaeffd5be93c802",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -422,46 +366,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "4384ea734f8aa04a": {
-   "title": "Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMlZJcEJjbHVOVVVCRm1EV1NESE1YUUlzOHAySDhyUlZXVFZLUUZGSTRHXzBjUUtKSlZxUk9RSmVoX1VSUlZjNzVFRW1wMXNYaEFWaHEyRXpqRUt5UkNYeWhydzhyRDdDX3JOZEY3Q3pYTFBzYUE?oc=5",
-   "summary": "Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 BigGo Finance",
-   "published": 1796084700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796089855,
-   "id": "4384ea734f8aa04a",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69593a365f0a16e9": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQczV0dmpUQ1ZFeXUwdFNhNW9Mbmlvd2xMNjVQR1JTWHhQc3VjTXdHbXY2RWNJdHdrenhGZlRXcVBJempFRjU0c1dxcVpsRll2S2pHbHdXaC1iN0piRHdRRW9QSmRidWVaejJSeEh0bm5XdEdUeXpDeTNmdk50ODZibmZsQkw2cURXNkQ2bkNtVVN6V0RaYVRsb2x2YUl4NFczbzRkdHJWaVNZTkd4YXVRSHlwcVJIaGRwUlcwN3lBX1hWWXU2VXd4eExPQm9MaXJZOU1iNldvMGVtVVRoNzRNVEF5eElVMC1mT2JJWG5VZzhQN3Q1Wk03eFBmMW9zZGJYbHh1UlVURFB4c1NENnNIVzh4YmJabVpaeGFjaVVuRWs2VkFKVURuclZWTHR2Z0paUVAteHExUnlrYVhyV1dWWnpYVTRLWDVDUnhPQ1JDbE5ZOTJmcU56TFVvTXpvbDlmUjEzbGU1b2Y5WHJIWkxJ?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796084892,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796089855,
-   "id": "69593a365f0a16e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 11
   },
   "91ab2224366ada3b": {
    "title": "Moscow Exchange Opens Regulated Trading in Bitcoin, Ether and USDT - www.tokenpost.com",
@@ -2753,26 +2657,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "217b0f1fbf9ea647": {
-   "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR0lHanJTaXBGRGdRRUwwWGdaNDQ1QmtUcXAwTU0zN3NUTURGTzh2NVJYc2N4T1NxMEJTLUY5ZV9zZDllM3o3UXk2enRpLXVyQXlWZUdXYkJQRWEzcTd4eVQ5eVBDclVHUXlTMzRvSnZLZnhlZ3BlTktCcHhoQWVMSG9uOXhvbXdNMVJrUzdoamtWRTVD?oc=5",
-   "summary": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus Yahoo Finance",
-   "published": 1796084760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796101855,
-   "id": "217b0f1fbf9ea647",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -5216,23 +5100,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caf0b443eb8d4239": {
-   "title": "Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0ZCUk9HS2RDaFFrLW5zMGYyWmNSZU93NVdaRlpidjdkbWxFNnpNUU13aUVLLUhBRUFxY0FaQUw0d3JpanJiZFVpZ3E4WUkwS3dydHRhWGNlTkNia0ljMDVocWNOQVc1SnJPc1ZKaXF2ZU54dEw3U20zS0pYMVdXdnFaM0NDMDV4UG5MeHl2NUNFcUg4Mi1Gby13?oc=5",
-   "summary": "Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming Yahoo Finance",
-   "published": 1796085000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796110858,
-   "id": "caf0b443eb8d4239",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -61621,7 +61488,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5daf1adf1ffa2d81": {
    "title": "Bitcoin Slips Below $60,000 as Dollar Strength and Sticky Yields Keep a Lid on the Rebound - BigGo Finance",
@@ -62739,6 +62606,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "da48836dc209fd5b": {
+   "title": "Is Bitcoin The 'Nasdaq-100 On Steroids'? Not Quite, Bitwise Exec Claims - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZElnaE5HTGJWWnVZZ0xtVmhZTEhBTjNJdWJvRzlsMnhmM3k0Wk51WW02RTJDVW1qdFJRcDBNeHpCQ0l3YTRDZDdvbU5BSDdPbVZfRmJTUWpSNTdNWmtka1NUNzh5YTlDVHVCYkxXRXlxdFBOdDlvbXdrYjB6VGRyQ3R0WlVMc1VtSEVUOE83UFcta21iTzFVT3hQdDJraGFYc0stS0N4WTVKNjQ4WEJYZmxoeDFIZzQ0YWF2WG03eGM3THBX?oc=5",
+   "summary": "Is Bitcoin The 'Nasdaq-100 On Steroids'? Not Quite, Bitwise Exec Claims TradingView",
+   "published": 1796252705,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796257873,
+   "id": "da48836dc209fd5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5d3a115acf8f65a1": {
+   "title": "Flare Breathes Life into Dormant XRP - Tiger Research Reports",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONWc4eDFjSDJYWFV1MG1CTWVqRXM4R0JyaGdMalhMa0ducW5JYnI2UTJPdTExYVVLMGhHWHk3WkZ3bXd6MmozRk9IcExtTEpnZlVFTEJobG1EaTJSNVBodlk1UFFLSU5LOWdPY1pzMTF2UjFDcGxMRnJ1OE05bTIwUGU4WQ?oc=5",
+   "summary": "Flare Breathes Life into Dormant XRP Tiger Research Reports",
+   "published": 1796256074,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796257873,
+   "id": "5d3a115acf8f65a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "548330281572fa40": {
+   "title": "Ethereum and its Layer 2 networks held over hal... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblBheDdmbXF2SllBdmZjUnZ3Q2RIOE1ORWF3SHVpVVVTS0p0NW1jUmxNbmhWYzFyMGYxcEhGX2YyRlFaN2hncGc3aExMVElwSWM1d25XaXppX3BXZnZpZ2hOWTk0UDlkUUI2ZjdIb04wSHRjanBzX0NWSkJ0anZJRU9oSkxhektTMlZSMmpiSHYtNkE?oc=5",
+   "summary": "Ethereum and its Layer 2 networks held over hal... Pluang",
+   "published": 1796254073,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796257873,
+   "id": "548330281572fa40",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6c111aa60a49662": {
+   "title": "U.S. Senate panel unanimously advances 2 SEC nominees as Trump speeds crypto regulatory overhaul - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0lPM0dxUFdKVElORmdCd0Nxd3Mxakhpb3A5YVVROVRPQl93NnJPVWpMcTVELUF0WlI4OU5LckF1QW9hcENNdEhxTXE2eXR3VnJqZ2VjQkJfQWZNd1pOOFZPNktVYWN1XzBSQjBmLUtfZmZ0eU1oVDFJNktSSFBsRXB6TFBLN2l3a2ZCMnBUMk03aW1ibm5HcnQ1M090aG54WnpiclFtRDZHSkJMQkt1T2FkUmoyLTBHMHVSNEFLSUdPOHdVU1ZYakFiUjJ2dDNsdE1uMHZyUU51UQ?oc=5",
+   "summary": "U.S. Senate panel unanimously advances 2 SEC nominees as Trump speeds crypto regulatory overhaul 디지털투데이",
+   "published": 1796256432,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796257873,
+   "id": "b6c111aa60a49662",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e578aeac39e8c65": {
+   "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5",
+   "summary": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. The Motley Fool",
+   "published": 1796257260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796257873,
+   "id": "8e578aeac39e8c65",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
