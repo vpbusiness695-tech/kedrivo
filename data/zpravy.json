@@ -1,124 +1,5 @@
 {
  "articles": {
-  "86c80d01dfe79aaf": {
-   "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-   "link": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-   "summary": "The two plan to explore the use of stablecoins for in-game payments and develop infrastructure linking digital wallets to bank accounts.",
-   "published": 1796108024,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796108388,
-   "id": "86c80d01dfe79aaf",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "672975dd1ad6c182": {
-   "title": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3podnBqQTZwSlQ3SFcyZkYyU1NKZi1rd1pEaWxRWVBwaW45RjloaERuV01aVTJYWEhrMzc2bUFteHZOUVN1YnZhYnQtaTBweTQxV2l2T1FpQ2pYOC0wdzluNWVXZWc5aTdmd01vVk5DQldKZ19LZU1DSjZ3N256aXFkdXNobU1GWHJvaTdGSm9YQ2dhZjJlOFV3?oc=5",
-   "summary": "Ripple unlocks final 1 billion XRP of 2026 as price eyes recovery above $1 Crypto News",
-   "published": 1796107860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796108388,
-   "id": "672975dd1ad6c182",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1998cb035ae51c1": {
-   "title": "This Trader Just Made a Massive Cardano (ADA) Price Prediction - CaptainAltcoin",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEdWNndQU2Y0dFQtZEZfZGpnM3dlTXE3V1c3TzIyUVhkdFFJZElPWEZJRmxPZVRHSUxyc3ZsQWJVWVMzMHFLZWt3UXg4a01LUVJfcEZXTUxrVVQ0SjFXZDlrZnE5UUl5dDR0LWgzR3ZDZUl1WnU5OGhFYThyWVR2YzI2MkdTRWk1VVQtMXpnc0VJUQ?oc=5",
-   "summary": "This Trader Just Made a Massive Cardano (ADA) Price Prediction CaptainAltcoin",
-   "published": 1796107891,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796108388,
-   "id": "b1998cb035ae51c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "53d441d04ba8d89b": {
-   "title": "ProShares Shrt Bitcoin ETF declares monthly distribution of $1.2013 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenY3ZWI1VXFmQWYxbHJXMXNQVzBBSmFEelNiU2hGWkUybmxaMy1GUlVWSXgwNFJXRkU5U0pmVkpOVTR6WUxFUXU2b2s5ODFXenNidGpqVkVtaHJ1NTF2RTc5clpiZ2V3dWlyU3RDYjV4ejhxQmNCQk1CbUhib2t3emEwd1RvVndQeEh3SEF1VmRiMWo5ODBlbWpxLXd3ZThfVkdFN1hYQUVHR2c2a0padUw2aGFnZC1hcnVGLWZ2OEhrZndZc010MQ?oc=5",
-   "summary": "ProShares Shrt Bitcoin ETF declares monthly distribution of $1.2013 TradingView",
-   "published": 1796107860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796109058,
-   "id": "53d441d04ba8d89b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17a9e05d71941e78": {
-   "title": "Ethereum Plunge Triggers Forced Selling at Treasury Companies, 57,000 ETH Offloaded in a Week as Debt-Free Bitmine Buys the Dip - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sMGd3WDdoLWl2NFJ5MDV6ZUNZb1FBblZaOGxRYTl0YWZIQ0pGQnBPY0lNQU1PTXBQUGJBZ2pzYXlNdEFEQWtMdkJpd0NNc295NWUyQkpvYmVuT25NVHpFQmZ0Wi12NVZudzA4eW56c0k5ZDNCU1E?oc=5",
-   "summary": "Ethereum Plunge Triggers Forced Selling at Treasury Companies, 57,000 ETH Offloaded in a Week as Debt-Free Bitmine Buys the Dip BigGo Finance",
-   "published": 1796108160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796109058,
-   "id": "17a9e05d71941e78",
-   "score": -0.678,
-   "words": [
-    "buys",
-    "plunge"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3515ddd74168d77b": {
-   "title": "Hoskinson: $10B Project On Midnight Will Equally Impact Cardano (ADA). Here’s why - Times Tabloid",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUm5GTjdJNk1UYmJGcnNjRW1TQjVnQW5xd256ZmsxM2pHM1NFZGl5czZHTUJGN2xvYlEtUkZ6R3h5cFRMTHI4RW5veHI1M3VpNmwyRXhFdHFuVzdQeVh0N3lrNnRRVEdXdUtoVEFmWlo0ZkgyMjFDOHh6Z0E4Yl9VOWt4OWVRU1l6eU1uTXZ5VEkxeXl3a2tHVHVIY25OdGlfRE5r?oc=5",
-   "summary": "Hoskinson: $10B Project On Midnight Will Equally Impact Cardano (ADA). Here’s why Times Tabloid",
-   "published": 1796108417,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796109058,
-   "id": "3515ddd74168d77b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0525e56bb3153ed7": {
    "title": "Dogecoin (DOGE) Price Prediction: Bounce Holds, But Futures Flow Still Leans Defensive - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2tpN1kycWM0WkNYeFlkWDlMU19qWUtsS3VxNGNzcDg0VnFTcS1WZzVUNW56NVY3cmFvdjNWRGJFWHR1VGdRelBCelBuQ0pqbGQzWWhWb1FaR0ZpT3J5blBPWGhHVGhFWTdLcWVZelVhU2ZOMk5QTnVzNFRBN29OR0Q0VndEMnZnSmdnTmREaXZIX3R3cFl2N0RNZw?oc=5",
@@ -798,23 +679,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0bcbb7a9af1295b2": {
-   "title": "£10,000 invested in Nvidia shares a fortnight ago is now worth… - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWlZUXdoTVQ2OUhWYWpkMDFlZ0N4bzJQbmZiM3BiSF9tTmVLTGkwRmIzMzl3NGlhM2twd1k2ajRod3hhRmFIT3Q2dGZIOUJ3WDNPSi1pSlpvdDJoQmR2cUVJdm9NTUVyLXdyRmFnUzZOeGpaUmV5VG1ZQTFpYzdpSllfS1Q?oc=5",
-   "summary": "£10,000 invested in Nvidia shares a fortnight ago is now worth… Yahoo Finance UK",
-   "published": 1796108400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796112078,
-   "id": "0bcbb7a9af1295b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a51db21b1ac32d8": {
    "title": "Rich In Nvidia? The Tax Is The Cheap Part - Trefis",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHhPbjZwYmdsVUZfRzJkc3p3d1FCTTdmU3JDc3c5amZCTlFtOFMxTzNKSnY0eUhfOUJDREFJWTM1U290SDZmRHhCcVBNQUtxUnRLdUpzZnY0SWhteTJSUFlIVHo3Y0dVeHlrU2VBcmVlOG9CejBrVGtaSW4yOHk1T3ZVVkxGRlhoVDcxemFSc0Y0VTNhRkxJUFB2aGw4WktlVDc4?oc=5",
@@ -962,40 +826,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "3286ac1597211e8b": {
-   "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LSWNMQnpBVjI4b2Y2QXVLN3liTGN4NmFNbnlTNTAycWNjMWVRMkhHMW5OVzVTdmVsR1M3TXZBX0FfRU1YTmJvR0J3VkVMRTFFN1A2cDN2MA?oc=5",
-   "summary": "DAPPOS price today, DOS to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796108265,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796113257,
-   "id": "3286ac1597211e8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8a1e97877453b1a9": {
-   "title": "COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1ZHRUxSZ3RGdm1VblFDUDBoR2xuZGlPWmlzRjM2Tm1aNEp3V3VRb2ZzWHdxU0VYem85QWtuV0NuMUJUWGdlMnNnUWxLQ2FuUml3Vk9yQi1pUXFGdzR6c3BTMk44V04yM1MwTjBTWFRXdmUzUkpDQjVLM095ak13RnBhM3RQbE9YRU1fdHV3cWJ6UlVFNEpqWUJ0bnJScmJtclo2R1VqcGJqQm5OS3NqdGNoNkJjOWNjaXc?oc=5",
-   "summary": "COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea Reuters",
-   "published": 1796108400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796113257,
-   "id": "8a1e97877453b1a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "176500070f9fef30": {
    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
@@ -1421,23 +1251,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "46ca1caf953d3a9a": {
-   "title": "Compare Today's Mortgage Interest Rates - NerdWallet",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
-   "summary": "Compare Today's Mortgage Interest Rates NerdWallet",
-   "published": 1796108474,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796114476,
-   "id": "46ca1caf953d3a9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "34f93201c79c16fb": {
@@ -10318,25 +10131,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98c532e3795353de": {
-   "title": "XRP price at Dec 1, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFZqZmZUenNIVUJtMTl1V1BSV3RMUnNKS0FjMWFiUVJSSmlnbFlVanJEMUFkOEU0bEtsT1QyRDFkLUJrdzVZMzhaNlFYOWp4MjBIcXp2MWxyUWt1bS12QWRKTmhfRVNKczdGbWszQUlQT0V3Q1FFV2JmLUJhUHI2alBmT0JNZmNfNGZJUmJGX0lFWDNmYlZmRDRwTWJmM3lOR1Nyd3IwYm5GaGZl?oc=5",
-   "summary": "XRP price at Dec 1, 2026 at 2am EST Crypto Prediction Market Robinhood",
-   "published": 1796108400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796134859,
-   "id": "98c532e3795353de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
-  },
   "a27989a74ed8aa95": {
    "title": "Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research - TradingView",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUdORWFFSkUxUmRRTkNjdDZkY0RQZ3Q3VnlMbnlOdTk0QmlaVXB6TnlNNUltbTFBczdSRENaQkNyS0pGLWdYemdrSzhEZjZ0OHZ3TUFKYnR3bjRoVU55Q0l2OXBrR2loaWZpbXJxMTVOMEVmX3lVWkVfVllHQVRUQUt5VnB2RkFDaDN5OFR1cTU4WGhlQ0wyclJOd1BwNG1NdmktVmhBV3pYWnhBeDduOERCRDdtZTVfLXBZalFSUF95QnhSVnhkSHdSeXRNUQ?oc=5",
@@ -11784,27 +11578,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "de42071a96454cb9": {
-   "title": "Bitcoin Reclaims $60,000 as Zcash Rises 10% Among Altcoins - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRk5obHNwbDB0c29HVGRDQTFKcF9jeUk5Sm0yOHJXTDZRVldZNGlhQWJCRmdrM0xHZkI0SVZ5TV9fbjEyWnE0RVBlZlJUUmFnMkxCV3JrUk5NcE1jY1ZseEE3anlNb3ZGTnc4VDROQTdLSVZMZU16V3hfcG93WHhTd2VmS1ROZDRpQk5TZGhVczJ6ZGE1NXpLVkhn?oc=5",
-   "summary": "Bitcoin Reclaims $60,000 as Zcash Rises 10% Among Altcoins Koin Bülteni",
-   "published": 1796108464,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796137288,
-   "id": "de42071a96454cb9",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f0a7c6487d45246f": {
    "title": "WisdomTree Secures UK Crypto Registration Ahead of 2027 Regulatory Overhaul - FinanceFeeds",
@@ -30870,7 +30643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f132eda1aaa66a9f": {
    "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? - Cryptonews.net",
@@ -31504,7 +31277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ad0a5fd33e682753": {
    "title": "Bitcoin Enters December With Growing Liquidation Risks - Cointribune",
@@ -32709,7 +32482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0a196304758ac4a4": {
    "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal - Yahoo Finance",
@@ -32728,7 +32501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b1aa8dbf12807aca": {
    "title": "Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish - TradingView",
@@ -50518,7 +50291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6bff70060e9a0f67": {
    "title": "Solana hosts 251 tokenized stocks worth at least $100,000 each - TheStreet",
@@ -62818,7 +62591,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "72de038b94220abe": {
    "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - Yahoo Finance",
@@ -63285,7 +63058,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29d76b6d819f867f": {
    "title": "Tokyo FX: Dollar-Yen Firm in Upper 160s as Fed Rate Hike Expectations Support Dollar Buying - finance.biggo.com",
@@ -63323,7 +63096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "009515b04824383f": {
    "title": "Bitcoin Futures Selling Pressure Persists Across Major Exchanges - CryptoQuant",
@@ -63632,6 +63405,292 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "f9517e3f4250b540": {
+   "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+   "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+   "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
+   "published": 1796280860,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "f9517e3f4250b540",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fe20c1932f6473d": {
+   "title": "Next Technology Sells About 22% of Its Bitcoin Reserve",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/next-technology-sells-about-22-of-its-bitcoin-reserve",
+   "summary": "The Nasdaq-listed company took in about 76.58 million USDT after fees and says it plans to use the proceeds for AI development and other corporate purposes.",
+   "published": 1796281159,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "9fe20c1932f6473d",
+   "score": 0.291,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6326d25607a1e4d2": {
+   "title": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years",
+   "link": "https://thedefiant.io/news/blockchains/two-2009-bitcoin-mining-rewards-move-after-nearly-17-years",
+   "summary": "The two 50 BTC rewards moved to separate addresses 22 minutes apart. At least four more early mining rewards moved overnight.",
+   "published": 1796280973,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "6326d25607a1e4d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0edc5c1821aaaa6d": {
+   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX0xfaFMxaUtEeVJnMkVtRWdpZnplcFlFTkJHb2o0NVJQRWp2ZDhMWEw5UXQyODZLWlhLTHRhNGc1LVhGNnVCUDRLVDd0alJBRW90aXR2ZXM4dzF3bEd5QlpGTHRuUTVJa0llSEFRcEZtRjM5ZXl6SW1FSTlseVJZQ0RvRXM4TDNOd2Ztcy05bXIyVmlGeW55cXpxNF9ESzhVb25UYlNmaGItWU93QmZSbVkyVkpXR0ZwTmRlb0IwcEQ?oc=5",
+   "summary": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work CoinDesk",
+   "published": 1796280381,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "0edc5c1821aaaa6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c70a170d1df363ef": {
+   "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjdmdTI0UXRRUGxhbUwxMS1XX2lROUQ4RHpGS1JmNGlyYzlZYzlISk93QVVaX3JJLWZxZkJZd3RRb1NKVFM3MjAxa01QY1hWMDBZT29JQWlBTkU3ZTlrYTBISDVZRVhnendDdktkZDVPUU5mTm9Nd0hjakdZTUx2WHdFU2tXQm9kM1pQVnFwcTgyR1p4X1ZfcWljNHp2d1R2cEgwWjY4clFkZTdHZ3dpamREdWEtcEE?oc=5",
+   "summary": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? CryptoPotato",
+   "published": 1796280240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "c70a170d1df363ef",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b8c3be79cad5108": {
+   "title": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckZjRHlzTE1ZV2pCc3lVbFhCOGZqenRfaDFYSUFBaUpzTFlNZmx5UVZ5SUpHQk9pTzRBVFk0SVMwTEd6dG1XNkhURHAwcTlfZ0hJUlNaVnBpcHZvaVdkTWdvMnNua1dMY0xMTFM4T3VJZ0VPbkZob2VLVEMwVUR4RVVsWGdTeEtETUJlRGxNbC02SzkweDREakRRNXlqUQ?oc=5",
+   "summary": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years The Defiant",
+   "published": 1796274720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "1b8c3be79cad5108",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "12cbbae7501f772b": {
+   "title": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TRThfUzhXdW9pUnJpWTRKM2lLTnVSRzE0dDZWWW4yNU50Z2JfdllLcVMteHJ5QS1iWUNGWnl5cEJpTldlazNXY0ZyTUd0RG5FTkZ0Xw?oc=5",
+   "summary": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million bloomingbit",
+   "published": 1796276088,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "12cbbae7501f772b",
+   "score": 0.635,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b64242abb4af5346": {
+   "title": "BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFo4emxSM3N6Tnh0UG16bk1jRlk0bkZpdTJLc18wOTdCNFV0cWkxSTFjbnZWX0h6X0YtZXVPQjQzMDdPeWFFWUMwZDhYMDhucEp5eHE3SWYxR3BQcGQwVFpqWmlaU1NRVUNNZVF5TDQ3dGpwbU5KNlI5UUd6YTYybnhPeHNyYTVXbi1YQ3NIMFR4MGpPU2FlS1R0bnE0eDNHWTRWZmQtVTRMR21CUjZ4OG13NC0?oc=5",
+   "summary": "BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON KuCoin",
+   "published": 1796281210,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "b64242abb4af5346",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cc1e350f247eff0": {
+   "title": "Bitcoin Slides Below 60000 as Crypto Selling Pressure Persists - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41UWdkakRKdThkWlI4SERuVFBVanpNQng2cUw3WU5EbjU3c0xDX3haZG9GNWJac0xGZV9feEUweTNFT2ktZzdpQlNzYTZuUW4tam91RlZGaldDSjJPbFRib3Y4dHZOTlhOM0hncE9Bbw?oc=5",
+   "summary": "Bitcoin Slides Below 60000 as Crypto Selling Pressure Persists cwibc.co.id",
+   "published": 1796279956,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "6cc1e350f247eff0",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbd0cbb9d8ebd51f": {
+   "title": "BlackRock Solana Report Reveals 3.4 Billion Transactions - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlNQWFBPeEx3X1VMbGNKbEk0M0x2SnA0dFNMeE9HblFNT3hPcW1JRkk3MXl4TFcxTjVDTm81YnZVSVpwZVBSQV9FYUdYcXQ1cnh2aHRIbjZMZGZ6T1NsRU8xY3czeHo5Ump3b3ZSbEJVOEJCVTIyVTl6cGFnQVZ0bW93Z3Y?oc=5",
+   "summary": "BlackRock Solana Report Reveals 3.4 Billion Transactions CoinGabbar",
+   "published": 1796279460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "cbd0cbb9d8ebd51f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f171e64004ee1bac": {
+   "title": "SPK Tokenomics Proposal: How Will Buybacks Reward stSPK Holders? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVVqbkd3eWl5bmdOTk9hWmVXanFLZEtrY3k5d3dVUWFkZ1RxTXFQZ010b1QzeTRpM2FyRkttYWl3LUR0bzlWU245aDB3MzdnMGZWRThMbnlxN2VybThMNi1sXzFGcjd5OXg4R3BJUU1UdERDNVhqRENLNXV1c2dDR2s1LWVRS2s?oc=5",
+   "summary": "SPK Tokenomics Proposal: How Will Buybacks Reward stSPK Holders? CoinGabbar",
+   "published": 1796280300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796281292,
+   "id": "f171e64004ee1bac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdc4f1723afed657": {
+   "title": "CMA's crypto analytics system advances as Kenya builds virtual asset regulatory framework - TechTrendsKE",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEhmZ3M3aW9rWG1JZm8zSy1fdnJFR0l3WmVmcDR6YXpQLV9SZ05JVWZhRVg3bF9TQmlmb3drV3JBbDA0cEV3Z2duQ1VqVkJQTi1GcV9hZEt0RnB4dkJMZ2dXYnZHSzMyZ1lia2hmcFF1UHotVUlZRWdzU0IwRGxYSg?oc=5",
+   "summary": "CMA's crypto analytics system advances as Kenya builds virtual asset regulatory framework TechTrendsKE",
+   "published": 1796275772,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796281292,
+   "id": "bdc4f1723afed657",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26ffa0491f0fc548": {
+   "title": "Huang decisions: Students weigh in on Nvidia scandal - The Stanford Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUm1YQy1IYjlLT3o5UVFxRGprRDd2TkJycnJGZEVlNHJsMFZzaEcxb1A1aDVvdzY2TXE0MVpEdno4ZTUyb2VMbWYtdEdxdGp2US13cTdpUWhIa1RPR1BteTNjd3RnV0xlY2xETXFhOWRsZkV0UzBuT3NVV19wQ0lIUg?oc=5",
+   "summary": "Huang decisions: Students weigh in on Nvidia scandal The Stanford Daily",
+   "published": 1796280894,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796281292,
+   "id": "26ffa0491f0fc548",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7df592e47f22c6e5": {
+   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Tacoma News Tribune",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk9Fd2xyY1VnZmdSSXFsdnlJRnFhdE41dWltNzBLUkQwVktaMmdNZWpTeXVDbnlvR0FFZ2xpenU3Y2lsSWVwNTBfQWFIVVZiWWVtNFpWdnNXaEdtdXFsejl4S09jVFFLQkxaeUg2SXYyZjZjbG16NGs0ZWJDQTVFeWRSN0Nxdw?oc=5",
+   "summary": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood Tacoma News Tribune",
+   "published": 1796278980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796281292,
+   "id": "7df592e47f22c6e5",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bcd00cc1a503a3d8": {
+   "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2FTSlc4NzQ0NkZGN2hPNWx6VHlpU3JPLVNQOE5aaTZFczh0bHFHd1pSNlMtOFFoLV9jdVh4UzZESGJOSkVBeUFOOEwzQ0U0aW5nZFF1RnFmOEttZmhiRk82R0hFSW1PMHJERV9GQk9OUkNUVjY1aEhIUS1zcXY4R0ZpLVBSMUdCY1NCRm1rdVo5cGJOZDNCUGhCSVhOUQ?oc=5",
+   "summary": "Dollar climbs as traders bet on US growth, interest rate hikes Yahoo Finance",
+   "published": 1796258400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796281292,
+   "id": "bcd00cc1a503a3d8",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
