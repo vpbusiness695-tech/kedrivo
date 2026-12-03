@@ -152,12 +152,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1796263285,
-   "until": 1796270485,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796274659,
+   "until": 1796281859,
+   "status": null,
+   "trades": []
   }
  }
 }
