@@ -1,24 +1,5 @@
 {
  "articles": {
-  "78cebd94459eae77": {
-   "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
-   "link": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
-   "summary": "Bitcoin Magazine Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan Trump Media repaid all $883.5 million of its convertible notes with about $450 million in new bitcoin-secured financing plus cash, and its interim CEO said the company will look to convert unencumbered bitcoin to cash. This post Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan first appeared on Bitc",
-   "published": 1796092200,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796092276,
-   "id": "78cebd94459eae77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "68b964319e47a88e": {
    "title": "Polygon Sets Salvador Testnet Fork for POL Recovery",
    "link": "https://thedefiant.io/news/blockchains/polygon-sets-salvador-testnet-fork-for-pol-recovery",
@@ -56,80 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9aa992f52bd7efaf": {
-   "title": "Unidentified wallet withdrew 6,736 ETH worth $1... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1pkSlB5Qm55a1BnWUVpNXJYeEs1QVd6NHVvVE1QS1RLeTZodTlrZXFMamVBd3lNSXVnMTlQSnFGdWtNZmhtM2Q3QzdJbmlDangtUjdkM3liRV9hOG1CZGRsMU1PQjdMRUJHZFFGb1p1QWNXaG1NNHB5Uzk5bkZldnROZjNPamdiVjBV?oc=5",
-   "summary": "Unidentified wallet withdrew 6,736 ETH worth $1... Pluang",
-   "published": 1796091961,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796092858,
-   "id": "9aa992f52bd7efaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "981ef3ddf19c7d4b": {
-   "title": "Mexico’s New Crypto Rules Require 10-Year Transaction Record Retention - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nODJadVlKVFZNQnpzTV9hY21QdklqWGcyT2wtdmN3dmM3Q1pQMWhUVDAtS21sR3NqbENOelhVZXpOUjZSV1pIX2VfSHB1TVY1dV8wSUZwbzFlNWs?oc=5",
-   "summary": "Mexico’s New Crypto Rules Require 10-Year Transaction Record Retention www.tokenpost.com",
-   "published": 1796091780,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796092858,
-   "id": "981ef3ddf19c7d4b",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8b3f070f40c1b72": {
-   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - WTAQ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOG5sZ1B3NXliSzJIYWlhcjhCWGo3cWhISHpVbGNUTEVjd2I3TF9KN0thQy1XUnhlMnloNktidnQ5R2pVZlVYVmdTRl9xQk9pUDJsVUtQVFp0X3A5a09LUVpDaFp4NzBwdlgyQnQyU2VtMzNTM1BWaFNTNDJhNTBlZ3h5bWVTeVJ0ZUwyRm03WTJkUQ?oc=5",
-   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus WTAQ",
-   "published": 1796092014,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796092858,
-   "id": "d8b3f070f40c1b72",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8823e748fcd31444": {
-   "title": "Silver falls 16 per cent as Fed rate fears weigh - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjJ0cUlVRkh2aVlwbG02VkRHR1FvUi1hVk9NYmVHN3RReEEtcDB4SWRqTUQwUlJpOUZoNlJpQ0xIcS1ETHUzREp2V0YyWUpmVVJmLVl2cTZ6bk5sZzJuemplWXFtVUF5Zzh5RzlOOVBtNTg4M3ZmZjVNVFRjXzZWVjBVMXNzZGp0OGpldFpaTlp3b0I4Q1hkMGtxRW52WXNyYThweNIBsgFBVV95cUxOVUxqSnE0OGVLMXA0dFVldlZBV3lBU0h1UVJSYldIR0lZc2xnSVk1bHI4REpnbk92NjlGdktYMFFoNmZSTkhjTjhjbDRaSmRDV0JwNXB2aUdTbHZZT2FRcUtZUnVwd1dZOTY0U1lnNGYydmlsSTIyS2J3b19pdWwzalQ0QXl1OFMxUkk5SHRERURMTkFGc19Ra1JZWXU2T1BObE94MDhHQ2xHdGgyaUwyZEl3?oc=5",
-   "summary": "Silver falls 16 per cent as Fed rate fears weigh The New Indian Express",
-   "published": 1796092082,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796092858,
-   "id": "8823e748fcd31444",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "adeefccf19853345": {
    "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
@@ -307,28 +214,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "51e5fbe45c946394": {
-   "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0Zka1ExREVpQWtuakRGVXlaMVpKdzJGUU0xVXJYb28ybGlnTVVVNm5BX3VCc0sxV21OdnB4aE5yRkRjR0NJX19sdGNwLUI0WGdBNTV4STVLUU1TaDBVeVNUbU9tY3ByR1dINDNfZGNpT0RpaU9lYjdqS0Z6REVvWDc2RnJtME9WdlZDS3NlaXJpa2J5Z3FoSzN0WldMczZuY280RGZVQVFoYnp3U0kyT0pHbTA4Smo1ZHE0?oc=5",
-   "summary": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record TradingView",
-   "published": 1796092260,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796094655,
-   "id": "51e5fbe45c946394",
-   "score": 0.221,
-   "words": [
-    "down",
-    "record"
-   ],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -4654,25 +4539,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39ac4d2facb8e62e": {
-   "title": "Global Exchanges Keep 93% of Bitcoin in Cold Wallets — Upbit Alone Holds 40% in Hot Wallets, the Biggest Risk - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRXlTRUpzUGlMV1lteEJmdEUtWFhqcllEVUxLZW1rRS1XQy1jSFQ5NFJ0ZXFXYkRuc05UWUUzdFdhNGs5RkNCUGxmX005SmFDTlV5SkdaRlVHcTJtdHNVVmgyeGd4QXJpTnJhTVdHbk9HTUtKM3c?oc=5",
-   "summary": "Global Exchanges Keep 93% of Bitcoin in Cold Wallets — Upbit Alone Holds 40% in Hot Wallets, the Biggest Risk BigGo Finance",
-   "published": 1796091900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "39ac4d2facb8e62e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -29594,23 +29460,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "476465aa0df4048c": {
-   "title": "Pons Price (PONS/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pNHM5TTc3dFdxb2FHRS1BWEVDRl9sanRDX3I5Y3NLRzlSMGhKUE83LXdtRDF3RVUweDc2Qi1Yd0F4VlNOU2kzYktZaUpqeGxLY0E?oc=5",
-   "summary": "Pons Price (PONS/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796092260,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796177460,
-   "id": "476465aa0df4048c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "aa980053e713c445": {
    "title": "BNB Chain Executive Nina Rong Exits as Network Prepares New Layer-1 - The Crypto Times",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0luelVzRW4xSmRvSGdvYk9BeHV1ZGFod2ZGS1FYbURVYkdGRV9Sb0thMGxjVDllc3ptQ1FpT09Ka3VQYmEyZHQ2M1dmVlJLU0tNbURia0MwOXBzRUxSR0lvX0I1bDdhM05ZS01jQTg2R0J2eEhpX3Bjb2lwVllLdldxOGZjd19DN1BrOElDaTJHb0hnVm9TV1pIRWphNUsxTnlPeGVWY21Fdw?oc=5",
@@ -32151,7 +32000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "8852386ed02a19f6": {
    "title": "XRP price at Dec 2, 2026 at 1am EST Prediction Market - Robinhood",
@@ -37360,7 +37209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -40177,7 +40026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a7fccc010bc08f67": {
    "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony - WSJ",
@@ -40937,7 +40786,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -41564,7 +41413,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "e433ed56a3f4d025": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - www.tmgm.com",
@@ -42032,7 +41881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9ff5b8fc4080d18a": {
    "title": "Hong Kong introduces bill to license crypto firms, aiming for regulatory clarity - Crypto Briefing",
@@ -54278,7 +54127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -60149,7 +59998,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a84feed073b98888": {
    "title": "eToro Hong Kong Dollar Price Today | Live HKDX Price, Chart & Market Data - Binance",
@@ -60586,7 +60435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e8557bd4917bc592": {
    "title": "Convert 1 RSONY to USD ‒ Real-Time Sony Group Tokenized Stock (Reality) Conversion (Rank: #10073) - Holder.io",
@@ -62692,7 +62541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "383446390d1cb065": {
    "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want To Be A Late Bear” - Bitcoin Magazine",
@@ -62886,6 +62735,237 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "68bbe34a207128f8": {
+   "title": "GameSquare Sells About 97% of Ethereum Holdings for $19.3 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT3l3cmxFZ3JlZjd1eE1NWEVZTExDMzBiNm05endZczZMS3pTZ2o1U1Q5d1R4UkpPNFNsdEJ3UV8xdWtyeWtCT0cxOFdLdDVuVEVDM1NHbmhxdHJiVVlYTzlueEktNmp4YzQ4eFNmOWZldWdFeGdsYUhVU0lOZWZxbVAzZkNjZ1Q5SXlhdlllTkY4ZHYwWXlySDRRMjdlM1JjcDFpZ1ViRWthSWRQbXo2VmxFOFNGcEVJRDYtZlhZQV9Sa0lS?oc=5",
+   "summary": "GameSquare Sells About 97% of Ethereum Holdings for $19.3 Million TradingView",
+   "published": 1796245855,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "68bbe34a207128f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cbf68a8ee0a53c1": {
+   "title": "Solana Co-Founder Says Stablecoins Accounted for Half of Seeker Phone Sales Without Incentives - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDNsWF9JeFJYdzZEVTVnMFZuREVqSWdWbTFZbnkwUllGU1JMcElHN3IzTG82X1FYME5GWGlFaTBpclFxcy1CWjVjRkt6dTA4VkJoM09XRURZcVhKV2NtZy1hRHFyQzFxNHBxaWVob3lxYmV5NGtYak1vRHRPT3JJblR6VFB2a1pHbG1wT2tfY3UtTDFyY2lvZ1VNTlpaa2pNNDlIdWc2UWpPS2Zvb1FTWTRIUXRyQmVQLVMtZ1hlZ1dBZTZ1YVhQU0ZJdUV5cExTZ3RLbFk2dk1TckZGbF9yNjRLMnhqeVNVVTc2alJB?oc=5",
+   "summary": "Solana Co-Founder Says Stablecoins Accounted for Half of Seeker Phone Sales Without Incentives TradingView",
+   "published": 1796240581,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "9cbf68a8ee0a53c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a04a62762a78d2a": {
+   "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVU4YXZnRlhRUFJ2M2tGaTV2T252X2JaMzVYNXEybGp2eEhoMDhxOHZQMkFFbU1zZXlBaWpMZmtNZ1pOMjJfTW1TOEJJT0tvdUZyWUNNOTk4LTk5aThfOGU4N0lDYlpfbjM4eFc1NTJYOWFVZVQyUno1aWJvX3hJeHhabEVySmpzaU5LMUk0TlFHTE9jU2VoZnFOSS1mcjFFNlFraGNJSzNJZnRYaW5lQ05ieE5Oa2tUZHhvN1dqOEN5WGVmQUQzX0xzNEwtUQ?oc=5",
+   "summary": "Is It Too Late to Buy Ripple After a 21,820% Run? The Globe and Mail",
+   "published": 1796210448,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "5a04a62762a78d2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "843fac16a47e36b6": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796193420,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "843fac16a47e36b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f8f8e5338c4850f1": {
+   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdW8tcDZSQWwyS0FJOEdwcV91V0pGZExFWWw1QUozcFhsc2pqMGxUa21ocjgwZG1GdG9YVGYwXzVUSHVJRGlmcHZQNTdsdzk1UklXTzl1ZGRFc1FNOTdpaVBjSENzZFdQdGhCUUNwOF9KekdJSmVyTTNOdlZNdGNMVndnQmdiM21qWWRrTWhHbw?oc=5",
+   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) Binance",
+   "published": 1796263746,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "f8f8e5338c4850f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "388976faca12f2c1": {
+   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Swiss Franc (CHF) - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVRQM2Zfdk1DRUdVRUw2emUwV21Md2p2djVJZjlFQzMxdENxVVdKM3ZaUFBPSWd6ZEZLT1Nlc2RDNUh0Y2tGSThZWEE3THhVWVBWSEllT1FVdW9HS2xCR1BYRXduN1lrOTh2ZnowSDVnbVVpRFJNQlU1aklibVFsUXN3RXc2WF9QY19WSlBvOA?oc=5",
+   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Swiss Franc (CHF) Binance",
+   "published": 1796263743,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "388976faca12f2c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1751fb3c9a1111bb": {
+   "title": "Dogecoin gained 9.7% in a week and is testing r... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWxCemhwYUZOTGdReWctYXNkUXljR2pZT21rNERObWV2YUFuZjN0Q0tROXFQRnFFQjQ4TkVVdWFqUFhWVGlHblBMWHRyMEZ3dm9JYmJXbFlPOU45MXY2SG5BVm9obE9TcnExOEQ5aXZOQU9hMkpuN0wxb3M2YngwRFRRaEtxM09OVHc?oc=5",
+   "summary": "Dogecoin gained 9.7% in a week and is testing r... Pluang",
+   "published": 1796264686,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "1751fb3c9a1111bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1071f83301a2fbcc": {
+   "title": "Dogecoin gained 9.7% in a week and tested $0.06; a breakout above $0.061 could trigger short liquidations. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9nQy1ucGhLaEQ2VU9XTktkTnNlc1lTaWppR043djFZeVl3OHlvNzl3NlBsODlVN0ZBLTJOVVE3YWRfZDNOTk8taWFTV1U4SVNvRUc2YUNDTTBrUDVFQ2preTZhWHZhdkdtY2RHQ1cwQmFQQWFqbExuRWNYMVBDRXNnOUVVUWFuXzAyOC1OM0x3M3Q4?oc=5",
+   "summary": "Dogecoin gained 9.7% in a week and tested $0.06; a breakout above $0.061 could trigger short liquidations. Pluang",
+   "published": 1796261731,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "1071f83301a2fbcc",
+   "score": -0.149,
+   "words": [
+    "breakout",
+    "liquidations"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd19bbb90de5180a": {
+   "title": "Tatra banka Launches Crypto Trading for Five Assets in Slovakia - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zN3A4aGk4OXc0ZkcxSXBpdmdSdEdDUlN6QWRrSWRhZXByNW5ra2MwdU5mOUd1UHllUXd2WUtwWjE2UklKTE94cTVhc2dheS1wbk5aR0ZRTGU?oc=5",
+   "summary": "Tatra banka Launches Crypto Trading for Five Assets in Slovakia www.tokenpost.com",
+   "published": 1796264460,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "cd19bbb90de5180a",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ca337397b7168e9": {
+   "title": "Bitcoin Falls Below $60,000 as ETF Outflow Streak Nears Record - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHNZT21rUXEzbk5WVldnV2ZZeWh6V2ZKZEtfeFBZelBqa1lmMF9FOUlseU1xQWRuQUZZLWRaOEVySTlySkRvLXZZbmlBYTFCdDFYUk1RT1RRTXcxWHVNSDBpWEpVYTJLTjVaVDk2amM3aHFnQ2FtOWIydVgyOW0wVEhvU1RmUVVFcjdKaEo4TG1yclgtSlZuREUzRHRaUDNB?oc=5",
+   "summary": "Bitcoin Falls Below $60,000 as ETF Outflow Streak Nears Record Koin Bülteni",
+   "published": 1796213336,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "7ca337397b7168e9",
+   "score": -0.716,
+   "words": [
+    "falls",
+    "outflow",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "255c7e0ef3c17d49": {
+   "title": "Litecoin Price Targets Powerful Recovery As 30+ Teams Apply - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5seTZQZEdtQm1vVkh6YjUtLXpJMWNSUVhLRmpOU3BkOWNXcXcwSzdsTk1oU0lMcTdmT3BuQVM5YmJZOHlERV91Y3V4ek5ER0pmRVlFQXlkNkJ0ZjJjNDZXcDZtbDdDcGVjSklib3Vnam4xa0Raamw1bC12VGc?oc=5",
+   "summary": "Litecoin Price Targets Powerful Recovery As 30+ Teams Apply TronWeekly",
+   "published": 1796265000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796265072,
+   "id": "255c7e0ef3c17d49",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "582f404b2e8724a7": {
+   "title": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOdmFfZ25ILVJhdUswUTJfRHRDWjgwR3NxaFU4NlVUbDlHLVFxVlFyTEc3M1NxYzdsd2tEX2VhZXJUZEpfYm10bl9Benh1NGVYcFBFaUNzcl9LTXVsUG9sN3JHdFN3RlcxNldUa0pzOXNGNGdZNC10OWxmbWc5ejY1SzB4YjdvZ09ITFM5eGtPVURMRl9RbXBYZllLWW1BaEVRZW52ZGJQWVQyUTBoY0NFLXNnRFdDNmpZZ1lTeDBpcW42SWYyOWFlQ0tlelB0a1dhNHBLcWRoMGhham1haTMweURKY1pmVFZWdlRmZE5jczFubmNZdUNSMnFhcG81RHg4SHRZSm5VUTI3TmpoWkZOWmY5a0pzMm5mM3RPVkFUandjRTNsbVFiV1lGbFJiQnV1aUh0OXZsdnlpQnFCVWVCWlgtNUhoT2xpdkN0ZVM2WU01a3RITk0xSg?oc=5",
+   "summary": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh BusinessToday Malaysia",
+   "published": 1796264195,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796265072,
+   "id": "582f404b2e8724a7",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
