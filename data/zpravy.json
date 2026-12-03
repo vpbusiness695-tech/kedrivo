@@ -1,24 +1,5 @@
 {
  "articles": {
-  "d1599ef466b0efd8": {
-   "title": "Federal Reserve rate outlook revives debate over market impact and inflation path - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSElRemgzS0htM25QTk1Ta0pSZmdfTlZvZ1lvcWdZZkFHdldSak1naUhyQ3ctdXNJMi1jRzVyc2h2U3lScGRMWGRIcUpjRmFOVG1RU1dSMDhra1lvOTdual9jcGkwV21STTNSYzBpdWxhT3hYV0ZjUUFBZ2hYWW1jZVVMVDdzaUlrSS1FOHRPZFJrVktuTnczSUM4SVc?oc=5",
-   "summary": "Federal Reserve rate outlook revives debate over market impact and inflation path Traders Union",
-   "published": 1796109098,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796109659,
-   "id": "d1599ef466b0efd8",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a14ab1fcae0b5b92": {
    "title": "Trump Media Completes $883.5 Million Note Repurchase With Bitcoin-Backed Financing - citybiz",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUJ2b0JyRmFIbVpSY1BHNXl0X0d1RkExWVdyZFptWjhqMnhXNzRUN0QtN254cndfbWJGVFZLQzNxUW1ESVdKaGZPaTl2d0swb0pldlFEbkpPZU5nSkFDRmVIMHRSRXNUOFJSRU1aQmpMekRLMkZ2UTROWkN0cHotRHZ6RUhLQjNQZFhVMERYM1dTbl9nVnhRYW1KWlZ0aWU2NHRVbHNXbVM5UEdaTGw5WlJ1Y3M1X0xtR1gzQw?oc=5",
@@ -35,40 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e5353e942680f1b": {
-   "title": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTktDT3VkSmhrUGlzSXZfUW14NWRJQl9SYXRfZldUTGk1RnAxVzhoeTExWWtlVDRxOEJhUXhHQW9QclA0NXI1TU84SHRybEZVNGhrZk5jVHhWY0hGdGE3ZUhuX0ZaQklvcTV3Rmx1N1lGeWppSURLaTRmMzJFZzZMbkZUaVc2ZmZnLVFpaUo1bw?oc=5",
-   "summary": "Robinhood Weekend Trading Could Change Stock Markets From January 2027 CoinGabbar",
-   "published": 1796109300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "5e5353e942680f1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "66737b15a035a6fd": {
-   "title": "Hyperliquid News Today: Bitfinex Joins Oracle, What Changes for HYPE? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazU4em5LZjVpX3RsaWtnaHBoSkEwUjRld2dVSkp3T09YYUVjQmV4Nk5YSTRCVmhIeXlSNmNfT1p4dVY1THFIYldGQzBya292dHVZMFlJRllKNlZUcU9qS0lBQlExdlRQVW5ObXJpTGFVSC1YRW1VVVJ1WnNGeFM3OXRPdXphaXdsWk14NGUzaDYyal9Zc2dzWm13?oc=5",
-   "summary": "Hyperliquid News Today: Bitfinex Joins Oracle, What Changes for HYPE? CoinGabbar",
-   "published": 1796109300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "66737b15a035a6fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -91,68 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0f24aaaf8744ca7c": {
-   "title": "Cardano’s ADA Gains 4.08% as Derivatives Signals Stay Mixed - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wM2V3Q0FJQ2RkM3RXOThCRWxFNmd0WVJLVzYzRmZHSWxTa0N6NDN0dXQzR0VzOE1hZmMwQ2hDZ0NvSTlSWk9XNzNtVXRxdzlZNmFYLTBiMWlJQQ?oc=5",
-   "summary": "Cardano’s ADA Gains 4.08% as Derivatives Signals Stay Mixed www.tokenpost.com",
-   "published": 1796109268,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "0f24aaaf8744ca7c",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79c87b3589cdf4b7": {
-   "title": "Chainlink (LINK) Price Prediction: Bounce Attempts Meet Heavier Resistance After November’s Selloff - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjVGbmZBRmJ2QWc0azJFNkM1NHJaYW9GNU12YmVGZ3hJMFdBbzJseGdxT00xaHJEWmVaS0R0a2s0dmFCOUw4RDVNYUh6Uy1IM0lUaDhjc3E0Zzg0YmJWamNYd3ZBdzBVTG9SX2kyMm1FbWcyUGRoOUtUUXhLNHJDMFNCRndJYVBkVF9rRk9FMGJacEdYamZFMGNyY0J5TWdCUDFNaFprQ1E?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: Bounce Attempts Meet Heavier Resistance After November’s Selloff blockchain.news",
-   "published": 1796109120,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "79c87b3589cdf4b7",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08ef21f4176d92da": {
-   "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-   "summary": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations WSJ",
-   "published": 1796109420,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796110271,
-   "id": "08ef21f4176d92da",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "57e7637a593d3ddf": {
    "title": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOW5jZDdYR3pVbUNvYll1dEdfbkJZWnpFZy1VdzM1cFR0ZXZuYTVTa2R6eTMtQ2hBQ2hzZ3hCOFZyWl9lejRBcWpRZXlrV2ZGNy1pS3NFS3BKMzBZbFVTOFRhaExOU2pRS0Y0dWs0bF9uRHlINTNLRWQ4R2tlYkNOOFRZSDNfRzF4QmJ2UUg2WWtIazlRT01Gakc5WHJ6ME5kSll1VE1EVGtNc2ozbmg4WmRRaEtmczRleG16M2NlQ25hZVgwNDV3ag?oc=5",
@@ -171,25 +56,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "ddb165ae6666e0c9": {
-   "title": "Japanese Yen weakens as Fed rate hike bets support US Dollar | FXStreet - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16SFktSDVySTZGazFpYTMwR1BtVnQxWlR5UHFzNGtoNUdTal8zZTZndktLNkJjZFJWMkpwQTFRSG5iUjRLOUJpMDl6NWdKQzJPQ21r?oc=5",
-   "summary": "Japanese Yen weakens as Fed rate hike bets support US Dollar | FXStreet شبكة تواصل الإخبارية",
-   "published": 1796109533,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796110271,
-   "id": "ddb165ae6666e0c9",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "2cb76ad8e6aa69bf": {
    "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
@@ -1044,25 +910,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "6d20657e8ad03960": {
-   "title": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbks4Q3JXV1N5SmJIM29uZ3h1WF9NekZNLW41S2pFOXg5TEx6a0MyZlV6YnhvQ1FwT2R0T09iTk1sdUtFOWNEeW1TWUllMkRWRUNJR2Z5RmZYazdRTmdld09YSVBkYWt4ZHY2bVFBZS12X1JQbEk5QkotakUtT05mMy16a2NBOE8xd2NB?oc=5",
-   "summary": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today Yahoo Finance UK",
-   "published": 1796109300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796114476,
-   "id": "6d20657e8ad03960",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "34f93201c79c16fb": {
@@ -3488,28 +3335,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "91bb4811969a2948": {
-   "title": "Solana Rebounds to $73.07 as Key Resistance Limits Recovery - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CR0dZNEtsMktsbGgyTXFyVkp3VTI2MF9jeVBEYkVMS2Uwc3d1Z1NFWnZCWkpERHF6bEdac0RlWTdZMXlTZlotODNiN2k3ZnNwc2I5MTllaU1nUQ?oc=5",
-   "summary": "Solana Rebounds to $73.07 as Key Resistance Limits Recovery www.tokenpost.com",
-   "published": 1796109262,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796122889,
-   "id": "91bb4811969a2948",
-   "score": 0.874,
-   "words": [
-    "rebounds",
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9332ef03c2c96e01": {
    "title": "Blackberry Tokenized bStocks to CHF (BBB/CHF) Today | 1 BBB to CHF Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HbmMxblZlSGl6WFNlRk5KdnpKb3VxTzdVUjBLeE9lVllaNGJ1SDVwZ2ZZN3JXNmNXd2MwT2lxUU13M1dBOXduNEZMdl9aekJVcVBaNF8xR0pkNm1Jem9zQ3gzQk5PRFpsdHZPcEdqeVFaTEZrVS1V?oc=5",
@@ -5780,25 +5605,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "33df03e59dd8da9f": {
-   "title": "Ripple Releases 900 Million XRP in Three Massive Transactions - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjVTRjJ6aEpOVzJjd0hzMXhSTnRwR0FKV1JDcHVVckZadlg1RGxyRExraTVrUjMzSWZ4RWFjazh6R0p4NVY1Z2c3RXE2alBRMGc5TWw5VHRRSXY0OEUxT29BU05IQ0NyUlFhdnNxVGZEYjVMbnJVNU9oN2RpZC1OWG5QNNIBiAFBVV95cUxPcy1JT3U4UENkZnB3LURUYjRUbFd4ZmNZVU5RT3BLZ1ktSXNhZW5fSXlZbEhONDFmRDRzNmtETHktSV9zNTc0dG9QdDk4ZnY1dUgzUjBnb0s2ZFBNZ3JYQ1VyMTdSMVZnMDlMcXE0VjN0SGd4T2ljVDVNdmpFZDBFTUtoNVlkZ0tx?oc=5",
-   "summary": "Ripple Releases 900 Million XRP in Three Massive Transactions U.Today",
-   "published": 1796109275,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796127661,
-   "id": "33df03e59dd8da9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2c0dfb815efd8512": {
    "title": "WisdomTree Gains UK Registration as a Crypto Provider - www.tokenpost.com",
@@ -8413,25 +8219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d8b286cd934a8eb1": {
-   "title": "NEAR Protocol (NEAR) Price Prediction: Bulls have a recovery setup, but volume and momentum still need to confirm it - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYndBNDc0a19qSHZ2QWZoLWFhUGtJZVR3OXVzV09LQldWcll4T1p1dENNT3l2YUFGWGJoTjdCWkwtNzdxaU9WWlVRRnZUWUpNOVk1UGtXZEFxTGI4eEFwRXlyQWJvNjVBQW1PMUE0SmNtY3kxV0l6bVZJYXFIOHpJeVlqR0xZLVlRYWNJVzdlVVMwWnVTc2c?oc=5",
-   "summary": "NEAR Protocol (NEAR) Price Prediction: Bulls have a recovery setup, but volume and momentum still need to confirm it Blockchain News",
-   "published": 1796109180,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796131871,
-   "id": "d8b286cd934a8eb1",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "657f102d5c79a4bd": {
    "title": "Uphold acquires DLT Finance to expand regulated services in Europe - Crypto Briefing",
@@ -31051,7 +30838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ad0a5fd33e682753": {
    "title": "Bitcoin Enters December With Growing Liquidation Risks - Cointribune",
@@ -61218,7 +61005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "dff2a03d95844336": {
    "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
@@ -63096,7 +62883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "cd73b752a51f189f": {
    "title": "Bitcoin Trades Fed Rate Path, Faces $80K Ceiling: CoinShares - CoinMarketCap",
@@ -63682,7 +63469,217 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "544f36d81a4d053c": {
+   "title": "Bitcoin Sell-Off Triggers $300M in Crypto Long Liquidations as BTC Tests $56K - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnA1TjlTRUpFTmlSMU9rbEVsakxQcFhBT1dsM0thR0JaRzZMam96d3VnNy15WjhnM053TVZBN0E1TjR1eDREQUg1X0NMT1ZtUDZPMWwwTEV1cnh2bERwMGlrbTR2RDkwTzRIZ2pZZmVVRnVZSWZ4VnA0Zl92RzBlQm9vNGhuc3V4MFVNT211al9JZDg2TmFJYi1oWjlNMm9iZnNFZ0lWakEtWnhYeGJlbkRvVkxLUdIBuwFBVV95cUxQZHlUd21ZMU9qTnlQS016cjF5enJwQkotX1NESklPWF9IdFE4ZUxscjA5M3pKSVd3ZHJNSEZZMHJ0TzI4c2lJTm5kMXBTMmFJcjRBbF9va2NyZnoxaFRJVnpNT2ZSMFdQMXRxbmx2Nmh6cTg1aDF0ZVJWRzZ6YTN2ZDB1WTNIM2ZvcEYwN3BwZTNlV2RQLWI2cmVEaThtVHNpTHdBdHQ5ZWZVd1BrS3NhbmVnQTNmbGRLZmhN?oc=5",
+   "summary": "Bitcoin Sell-Off Triggers $300M in Crypto Long Liquidations as BTC Tests $56K Coinpedia",
+   "published": 1796279651,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "544f36d81a4d053c",
+   "score": -0.975,
+   "words": [
+    "liquidations",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
+  },
+  "24e5b6bdfadf1539": {
+   "title": "Solana Backs Kazakhstan’s $6B Crypto City Push - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTUZaN0VLZGlvc3RUZ25NOXZwUkRmM19rVG83VWIyWENaUXdBSkhobTNZR1NZeUg1ZmpiMFpaYkJyOHp5ZzUtNHlsMVNiS1RiOHZyc2hpUlN6Q1YwbS1fcVg3TmI2UTBkTm9FQTZ3VHdIMmRkeTdmVVBZUm9VMjIyd0czY3JBYXdfMURrMllB?oc=5",
+   "summary": "Solana Backs Kazakhstan’s $6B Crypto City Push CoinMarketCap",
+   "published": 1796272609,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "24e5b6bdfadf1539",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13474eec1030d57b": {
+   "title": "Hyperliquid HYPE - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWU8tQjd5X1lFR0d4N1pwYTk5MUVMUFFNYmdxbTlyZVN6UWZ6NTgxNTN3U20zRUh2VkhoYVNtdzJUc0JKU0lfQXJPM3FvcDJWdGYzbWNNNko1Rll3THJBcXJtTFlmekE?oc=5",
+   "summary": "Hyperliquid HYPE Blockworks",
+   "published": 1796267004,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "13474eec1030d57b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a8b40dd30d06776": {
+   "title": "SOL at $68.25 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TaGxjUWRxZThycE5IalA4Z3NDdUtpc0xsaWNxTWQweEFsT1BDTjlWVENSaG5sempKSE5vN19jSkdZbEV5cW1yeVF5Uy1fcTFPMHd4dWVFV2tOcVdYTnNhVW1CQm1TZElYUkh0VG43MXE?oc=5",
+   "summary": "SOL at $68.25 Stands Near a Recorded 90-Session Extreme in CMC Data CoinMarketCap",
+   "published": 1796279580,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "1a8b40dd30d06776",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "710988799fe027fe": {
+   "title": "BlackRock’s report cited Solana’s fit for tokenized stocks as SOL traded near support at $66.42. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnM3NFkwWnYtYWtRRUNyZkFUN0s4RHp0X1FzdV84MVpFSGJHZTBuV3V6TzZIc1JYbktmbnM5cVlrQzgzNk1sM19WOXZyeHBIYk5BaUxZNWlWSjFXZTdqeW5YWHhmV3lEVnFnQzZMLTRiQWh0WlZVTDBYcm9ZM1ZDUjVfTEJ2S1JlTDJBN2owaTJ6Q3Z3cFhQbw?oc=5",
+   "summary": "BlackRock’s report cited Solana’s fit for tokenized stocks as SOL traded near support at $66.42. Pluang",
+   "published": 1796281974,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "710988799fe027fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f8a76376aed50a4": {
+   "title": "DOGE Posts a -5.23% Move With Turnover at 0.82x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xVVdHZ01Gam5TWWRVbW1vTDdNR0ZIdEwyWk9sVkhaWGRtbHV6ODlfLTZFT0dDcGotOGZfcm50MFBZY3RFVVN5RlhUSFlhMGZDa1pXZWRNY3g3dHhEMm9OS2g3ZE51Z0QtUExBRllEdlI?oc=5",
+   "summary": "DOGE Posts a -5.23% Move With Turnover at 0.82x Median in CMC Data CoinMarketCap",
+   "published": 1796279580,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "1f8a76376aed50a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e22697c125e4c60": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.06 holds as spot weakens and futures lean long - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXE2YUt0U2dUZHV5VHlmWWxmZU5UWXBTQmZXTk5jeW1ENkFDQkw2Y0tzdW5JMUVlYk1sTDE1Tm1KZjFsWEJjOW9FNEpvZWlTOXhjaWQ4VC0wRl90NHhkc1ZHdHpEblVqSWR2X0h2bDN6S2ZiTTZVQld6RkprRzM4OElKbjlLZ19jS0liUkFtT3V6M2M?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.06 holds as spot weakens and futures lean long blockchain.news",
+   "published": 1796281680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "6e22697c125e4c60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c4de3c16aea4900": {
+   "title": "Cardano (ADA) Price Prediction: Price slips to $0.14 as Binance positioning leans long but spot momentum stays weak - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORm0telZrSGVNX0lHUkpvVTQ0WlVTUVNLeFY1V1JvTWJqdHZYOFpzdTJ0Rm9objVjeThXREhkckE4QVk4M3Y4YVItSERRSmZPNGJjQW9wS3dQaGloQWhub2F1ZmlsakFxWEt1ajUwU3FvbXB0TGhzU1hXbFJyQ1Z3Y05GbU16emp4NEhUZlpIdThCM2VYT1FROHFHUmRaRlBrSmc?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: Price slips to $0.14 as Binance positioning leans long but spot momentum stays weak blockchain.news",
+   "published": 1796281740,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "0c4de3c16aea4900",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0df19fa5cd9a9af3": {
+   "title": "TRON (TRX) Price Prediction: TRON holds $0.29 as bearish trend and negative funding clash with aggressive buy flow - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUFdkS2pCMHVtTHEwRGx1R3JRY3lzcGVibzlyZHE4Z2FyS1pwR3V6QkhlZkc4a2t0b2V3Y3I5RWJSRjAzVm9CaHQxQ1RZZTVNazgxOWFFeGliRlktYlNjQTVzU2ZiRlowOXIwcm92V2lQME9KWmZOaTNUNnJLQlZsczVRY19SQld1Z3hOcUUyRlYwUmVV?oc=5",
+   "summary": "TRON (TRX) Price Prediction: TRON holds $0.29 as bearish trend and negative funding clash with aggressive buy flow blockchain.news",
+   "published": 1796281800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796282451,
+   "id": "0df19fa5cd9a9af3",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e510344c0502db94": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnNVNzdjQVZLUFN2RlBQMVBqYzNuZlp6b2JVc2pzM2ZTTmVFTmtCcURGQjhESW50b1hLM0RGSks0X1N0MlduY0h0WGJ6TUlDX2dvWjF4Q0h2emFud2pIeEpuQzRUcW84akpPLXBWZmdZMmxvbXg0Wnp0QTVEMDIyNW5NSGVSZHNzenNwaGtpUjczMXRLSlBXeElwVUFWS2FLcWVwRFpud3A?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Yahoo Finance",
+   "published": 1796275500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796282451,
+   "id": "e510344c0502db94",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3faf34ad9e8e8730": {
+   "title": "Sterling falls below $1.30 for first time since April 2025 - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkJ2Slh4ZXJwN1dMMU9ZWGI5WFhPR3hIUGU5TFlyS3E1ZmJiUnpFbUVlVkdtSlZTaFkyXzFXWHZ0MlN1cUF3V2NQT2FFM0Q1MURPTEc0RlRGYUxQeUNzWHpoc3UwQjhCYjA0bnI2T2V6LWFfWmxxbzA5Ql9DOTVvN3FUd0lPRkhUbE0xV1FXYjNYVDhwRE5XUQ?oc=5",
+   "summary": "Sterling falls below $1.30 for first time since April 2025 Anadolu Ajansı",
+   "published": 1796281242,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796282451,
+   "id": "3faf34ad9e8e8730",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
