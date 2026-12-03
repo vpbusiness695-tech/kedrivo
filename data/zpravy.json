@@ -1,24 +1,5 @@
 {
  "articles": {
-  "18a39af44d8d4104": {
-   "title": "Bitmine lifts Ethereum holdings to 6.09 million - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZEM2NTRudW04TFZtS09idVBneUUwZFI1U2J2UktzOGlvUWxzZWhyc3hzSXFKM1BhZDJvcmdHZlVEVjlLYnk0RjJ5OER3aXF2dFB0azI3M3AtNHdzVXpxcmw5b0dBWXJmd2p6YWktbmYwck5hLVF1S2k5SFMxTkxUR1ZNTUp0S3NnRDh6UmZhME9FenZ4OUJoOGFtYjgzTHRqY1BOX1RCMzFsUzBybEprNg?oc=5",
-   "summary": "Bitmine lifts Ethereum holdings to 6.09 million grafa.com",
-   "published": 1796102858,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796103078,
-   "id": "18a39af44d8d4104",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xX25KWWZsS2pReFNuYUx6VG4wTTZsUlQyRGdrdnhBNGFmVVJ3SkVYMW1jc2RZeUtvRjJJVkhsNElsamltVGtfY2ozY3VFb2V4X3lCLVJwbl8?oc=5",
@@ -37,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a99748f433175741": {
-   "title": "Bitmine lifts Ethereum holdings to 6.09 million - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0VIWElpOXEycHJuYUJFTGVEVWMtWXotb01rM3JhNzA4ZlZjUXpmOUQyb01lUGhzSl9MWWl2cklzMDFwNzgzeWxCbUk1X2NXQ01RQVAyTy1xLXNUR05JZ01uUnExMjY3NDlPOVc2V28wMGpMU1Y4OFczeWl2VHI2NlJqQmt1Y3c?oc=5",
-   "summary": "Bitmine lifts Ethereum holdings to 6.09 million grafa.com",
-   "published": 1796102858,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "a99748f433175741",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b8e49e77bbe7a0f6": {
    "title": "US Spot Ethereum ETFs Post $130.7 Million in Net Outflows, Extending Streak to 10 Sessions - bloomingbit",
@@ -100,23 +62,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e17dfd7399975c3d": {
-   "title": "XTEN Trading Expands to New Platforms: Can 5x Perps Drive Growth? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTczbk05OW5vYUx5eE5WQTBadjlNTkk2TnFEVDREZEd4emRZSFJYRmhMaDkzM1cwNTJCMG0zQ1ZGMzdvQVlXMERhaV9VdVpCMmR0T2ozY0xXUHhPNmRQNWFyZEh3STJ2ck1TVXpuWE1jaXZXdll6bnVYTXdRTFRuVzU4cElXUEU?oc=5",
-   "summary": "XTEN Trading Expands to New Platforms: Can 5x Perps Drive Growth? CoinGabbar",
-   "published": 1796103000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "e17dfd7399975c3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0bb01f95a88b6c7a": {
    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
    "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
@@ -133,27 +78,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "8301a80e084428ff": {
-   "title": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVllSmtHb1NUXzRLODhFOUxOdzZaUGFsdnQwaF9XTDZPdVY3OHc5Z01oNG91anJtXzJiQ3ZuYmNEM2JJTUNObVduUzBXVVZ1RDRZX3dLU041dEg2bWdSYi1BbnQ2QXBHT2w0VmsyUXNaWExENU1Wc3I3MS14Y0NsSkFKUlNFZ2NHZENyWGY5WG1iYy1HLVZ0Z2xDUUd3WU1qMWl3ankxOXFjblNnRjVB?oc=5",
-   "summary": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade Bloomberg.com",
-   "published": 1796103000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796104267,
-   "id": "8301a80e084428ff",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "33c6f96e21b022dc": {
    "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains - CryptoRank",
@@ -332,23 +256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0ba1eca6859e4b6e": {
-   "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXVEMU5FY1UzUUJ5cVVaTTBrbDlzZFNsUng5Qm9tTEstdjdKUzE3RU9YX2dKYzVTVzJnMlFmQkVpdHNXR25jSXF1c3lVSVdIeTVYNzV4RnVKVkI1MUJhWm5nTFpxQ1BzZ3R2RVh4RF8waHhuNGFRVVN3TmE2RndLX0hDSHVQNDlFNlFwOGJWLUM5SzZRME5PellFVmluT0pQMUJxM014VkNlbktWX2p1R01BaGFaU1hybDhQWnlka2lIN2d6aHFtbA?oc=5",
-   "summary": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now The Motley Fool",
-   "published": 1796103002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796105463,
-   "id": "0ba1eca6859e4b6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3f41029e7e823cf1": {
    "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
@@ -4178,23 +4085,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e87a9bac53e9e868": {
-   "title": "\"DYPE\" price data - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RbV9xY1BvQlFVWUM2LUU4V3FwdnB3LXFJeUh4RE1pdVliQUVhWHhvblEtS0lLN0JkQk1udkRtRTl4NmlEdEl3VllyNjg?oc=5",
-   "summary": "\"DYPE\" price data CryptoDaily",
-   "published": 1796102825,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796119859,
-   "id": "e87a9bac53e9e868",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -38563,7 +38453,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e433ed56a3f4d025": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - www.tmgm.com",
@@ -59262,7 +59152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -61438,7 +61328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -61846,7 +61736,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7770a54273da3924": {
    "title": "Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus - Stocktwits",
@@ -61987,7 +61877,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9acc5f8f37ee4ae4": {
    "title": "SEC and CFTC Signal Swift Crypto Rulemaking After CLARITY Act Fails - CoinMarketCap",
@@ -62772,6 +62662,151 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2922a39bd78ea932": {
+   "title": "Solana Foundation Launches DvP Settlement With JPMorgan Input - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVN2RW9lRkxQMHdmNlpMTkZtLU5lWWRaRGhmZ3lJVmtwUlRya1dCcnhocU1td1B4YkM4N3RURGpYUzZQMDJ5c3NoaWZ4bjcwMU1ja0xtdjFVb1hUNmR1MkdjMHU5SVBmRmJwZEtVY3JXOU5mZFU4NHZjajJHVFJBb3BDUDQta0pBODNoWjZR?oc=5",
+   "summary": "Solana Foundation Launches DvP Settlement With JPMorgan Input CoinMarketCap",
+   "published": 1796269456,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "2922a39bd78ea932",
+   "score": 0.751,
+   "words": [
+    "launches",
+    "settlement"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27a2e42702be7c6e": {
+   "title": "Coinbase Tokenized Stock (Reality) Price Today | Live rCOIN Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMSUJsclZLbE9KTEdaTnJZZ041ZmVrWU9uVU5wQWhqVFhEazlxVndwbTZLYlZxdEpBZGFzTjVkRll0OE5senVCZTROTE5HS001aE5qNVN5enRQWmpud1Yxa0xaOGJRRHdoYkhuZ3kyRWZMQ04zdTNJ?oc=5",
+   "summary": "Coinbase Tokenized Stock (Reality) Price Today | Live rCOIN Price, Chart & Market Data Binance",
+   "published": 1796221020,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "27a2e42702be7c6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2051bb8f73f2bc0a": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796224680,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "2051bb8f73f2bc0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b0e9529e7e023573": {
+   "title": "CTC Chain Security Incident: 1 Billion Unbacked USD1 Minted - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlV5UWw2aVdwR3c2MjhtWDN5YTF0QVpVSnFVUGtTZDNGQmczVHZJRWNtOWtWMDlzM25oVDk2dEJncUVwR2FPR0xSWk9mcVlhU0xIMTJwY3gyTWF4M3dna1dYY3hCWEdadUhoVHJKSkRwWUsxVnhoek9XdVJTX3VSVDMzTm5INWVC?oc=5",
+   "summary": "CTC Chain Security Incident: 1 Billion Unbacked USD1 Minted CoinGabbar",
+   "published": 1796275200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "b0e9529e7e023573",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc2e969d69fd452e": {
+   "title": "Federal Reserve Pump $101B in Banks: Bullish or Bearish for Crypto? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXJyVEpwaC1OY3hhZEFSRzJRVGhEa1M2M1RFQWNsU0NDVjcyc2pLbUh1ZU1uZDVYM3c5Q1BiU0ZfQ09YdEQ2Q0I5MGFPUVlJQU5WR3NTZW5qbzAzTmtlY2NyYWczZGNLRFBWempSNFdxS0pMZjRmWWJneFBkV2pVa1hwYjB3MmtzNVZ4aWRfT25RY2daVFE?oc=5",
+   "summary": "Federal Reserve Pump $101B in Banks: Bullish or Bearish for Crypto? CoinGabbar",
+   "published": 1796274600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "cc2e969d69fd452e",
+   "score": 0.422,
+   "words": [
+    "bearish",
+    "bullish",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "154909c55837fb1b": {
+   "title": "EU Stablecoin Split: Euro Leads by Count, USDC Dominates Market Cap - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2ljOGN1dEdaa1BRNG1GUmNHRlR2cjJvb0UyOEVwWDc3NlRoNTFHekg1U2s3ZTZHMm5WVTNpTGRLOEdJS0JkX2RIU1AwQkFwOW5PellvNWtseUZiVXBrbmdMZzg1dWhIQjJuU2h1Sng1TVQwYmVUQ1R4VHY0eTdua1B2aVVVTy1BRUNrVkRRVzRIcndpeGFfVVhLa1poaWJUOHJMNHBaSQ?oc=5",
+   "summary": "EU Stablecoin Split: Euro Leads by Count, USDC Dominates Market Cap Koin Bülteni",
+   "published": 1796227708,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796275878,
+   "id": "154909c55837fb1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33c2e9b01d58fa0b": {
+   "title": "White House Adviser Says Trump 'Blessed' CLARITY Act Ethics Deal - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0tlb2VhMjQ1UktUUXZkZW9ZM01UbExnb1dZTmZvSTh5QjVjSExVUXROZDFpOHVIUGV6MG1vdFRDR2l3bGIwWDU1YVo2cnJiMC1YR3hSbndyaGVkVVZ6ZGJIRDBxQ0w2SGg5Nllhbk9aU3lZcG40czdBOGcyR3dOUHY2SWg4V1J1V2ZZc1FJTjk4YUdvMTFseXZyYml4TEppTk1JTjJZYw?oc=5",
+   "summary": "White House Adviser Says Trump 'Blessed' CLARITY Act Ethics Deal CoinMarketCap",
+   "published": 1796270710,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796275878,
+   "id": "33c2e9b01d58fa0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e29220ff44da1cb4": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - WKMG",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajR4M21IWGd4Q2ptYm1HUGNSOEJySEt5bmJfbTBjU2xpOEkyaVB2RE45SEdpaTl2YTQ4c0gtNWZjalJOWmlBN0RLZXl4N3BGc3dvTlJPLVptNl9YNVdEX3pyVlRsWjMyNG9PTGZndlU5YjE5R1RVSUdSOTNrZFNLZkR4MjNrTUotRTVCWmlGVWVRUlNyQU1sZVZRMGk2RFpsZkVqXy0wTVRENUNkSFFOVg?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US WKMG",
+   "published": 1796275536,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796275878,
+   "id": "e29220ff44da1cb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
