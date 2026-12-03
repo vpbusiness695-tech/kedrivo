@@ -612,23 +612,6 @@
    "big": false,
    "cluster_size": 16
   },
-  "4dce05a9a74a32f7": {
-   "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
-   "summary": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 BigGo Finance",
-   "published": 1796168100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796173283,
-   "id": "4dce05a9a74a32f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9c7bc20a16940193": {
    "title": "SEC Plans Digital Asset Custody Rules Focused on Tokenized Securities - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HdTlDaTl4UERYaThWTEI5QWNHaV9CQWYtdzA2d0d5RnZuQmFLMWtnZ1EtUTMyMGRrMkFTdnBLU19TVHVpb3M3QkM4ZFR1MmZuT2ZhVFg1V3pPaFk?oc=5",
@@ -1226,25 +1209,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "597facee4d1e9cdb": {
-   "title": "EEZ Framework Aims To Connect Ethereum's Isolated L2 Networks - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVpnQVgtalIwZlJ3NGIxeFVqMEVPWTFYSWh1QWt2RUNvRE80dlFieEx0bEtxUmNMMHVTekZSX0FRYlREcGdONzVFSkxBUmpVcWFzVzd4N2JMMGxsX0ZkaGVPbnFiN25YTGt1WTRLRGN0WFN1R053ODlkcVZkV3ZRR0xHeWNYVjNzQUdYMDVpTlBqS2dKcFFkcW9wUEliTFZIdFVPNQ?oc=5",
-   "summary": "EEZ Framework Aims To Connect Ethereum's Isolated L2 Networks CoinMarketCap",
-   "published": 1796168427,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796178674,
-   "id": "597facee4d1e9cdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -36802,7 +36766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -42830,7 +42794,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52384,7 +52348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "07c8a3bdb9c21c29": {
    "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
@@ -54416,7 +54380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "546ca5c5eb68e2c5": {
    "title": "Lido expands into DeFi lending with launch of Lido Lend on Ethereum - Crypto Briefing",
@@ -56233,7 +56197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "063257620c857246": {
    "title": "USD1’s circulating supply fell about 14% from N... - Pluang",
@@ -57320,7 +57284,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a3f8baff1fa8600": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Korea Times",
@@ -57597,7 +57561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "2cd5c98fd123963c": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did - CoinDesk",
@@ -58055,7 +58019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d9efdaacd9b38b99": {
    "title": "What Holding an XRP ETF for 5 Years Could Cost You - 24/7 Wall St.",
@@ -59719,7 +59683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "43f5b40116334fb5": {
    "title": "XRP slips below $0.85 for the first time since November 2024 - Crypto Briefing",
@@ -60583,7 +60547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "294223615cce12af": {
    "title": "Ripple Turns to SEC After CLARITY Act Stalls: 'Crypto Rules Can’t Be Torn Up' - Benzinga",
@@ -61989,7 +61953,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "9da0bcea6025021a": {
    "title": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) - Bybit",
@@ -62596,7 +62560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e8d6e04df6260751": {
    "title": "Binance Coin Jumps 2.5% in One Hour to Reach $516 - www.tokenpost.com",
@@ -63073,7 +63037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "b01ca5b3bd5837ce": {
    "title": "Cardano’s ADA Jumps 3.98% in One Hour to Reach $0.1437 - www.tokenpost.com",
@@ -63649,7 +63613,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9f23e5ded5a5be9c": {
    "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
@@ -63879,7 +63843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "8350e91a7478c8b7": {
    "title": "Dogecoin rose 4.05% in one hour to $0.05755 as of 4:25 p.m. ET on Dec. 3. - Pluang",
@@ -63934,7 +63898,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9c050659752b7638": {
    "title": "Is Crypto already dead in India? - Express Computer",
@@ -64283,7 +64247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f5a979bf8ee58ea": {
    "title": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role - CoinMarketCap",
@@ -64991,6 +64955,117 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "260314949e3a3408": {
+   "title": "XRP price at Dec 3, 2026 at 7pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2l4TU4tZlZ0elVpc3JISFVHdGhmeTJtY01hcmRxbFJQOXNLQUZCQ0tVaC16Mmw3YlhXNWRyZDdzMFZfT2R1YmdVbGtFNy1INXZNRmU5SGhhUFdLbk9GeG80bHVuV2FwWGJ2XzZ0bzlzV1RIRFBnWGg3TW5jRWhGOS1DWXZhZmZqcmdjR01GbTB2ZDZPWGMzMm04YnA4VnJlVW95VzVzM0pjTDV4?oc=5",
+   "summary": "XRP price at Dec 3, 2026 at 7pm EST Prediction Market Robinhood",
+   "published": 1796339031,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796341259,
+   "id": "260314949e3a3408",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "b323be4ac7087bc9": {
+   "title": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYXpWTlpRakZYSmZ4aXhoSHREMzh2dFFUc1ZhZVZ1N1NXN0xabjNhZi1POFZiUUlsbnJHNVpzMUpnLW9wdll2d3BKN044TmtOZFd1SXYyeEdjd0k?oc=5",
+   "summary": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off Cryptonews.net",
+   "published": 1796340253,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796341259,
+   "id": "b323be4ac7087bc9",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9034b81188212d33": {
+   "title": "Tria Unified Balance: One Deposit Powers Trading, Spending and More - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXZHZVAwbWY3RWZzLUgyQVVZVlh2ZzdCWlFGcVREOUp1YjBZQUdfYkw5SDdHVkt3SDV4aGxTYUF2MVBRUlYyUHFHdDVlVFhyejF1YjZlVkRfeDdTM1R4ME1LTmNyX2NxV3Zldy1TZWZKa2ZjWVhnaUJncHVmZTNVV1JOV1BnOWVEemhYaTl6clU?oc=5",
+   "summary": "Tria Unified Balance: One Deposit Powers Trading, Spending and More CoinGabbar",
+   "published": 1796292900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796341259,
+   "id": "9034b81188212d33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "749a57534d9de820": {
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IaHFyVlJNaE4wRkFYQkdFZjVDVUQzM005c3FBMzNkS0pocU1WVV8wcnprS0RsVU52bC1SeDVFb1lVUWVVRWZxMzZwSWRPMF9aSk9aZjJKZw?oc=5",
+   "summary": "Upbit parent co-founder tenders resignation over regulatory hurdles Cryptonews.net",
+   "published": 1796338149,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796341259,
+   "id": "749a57534d9de820",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "67a11a6494a7a026": {
+   "title": "Crypto won't fix cannabis payments, experts warn - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUtBWTQ0RHpScFBabmhNSF9WSzhDbE5iRXg0b19fYWJhTU82aUtaQWNDbFlzSC1UVjFNLWFvUVdHTElvOW5UcHRhWmdPaGZNZnRtYndXMWZlRFVVZVlfZXhfckRrRjRFaE9iNy1HejBfMVU1LUs5VjVEbXVaVXhwSXExb2M0ejJLYWxBZHFBb1c3bzR5aXVxN1k3QXI5U3dlOXdTTkZrSExheVBEbXlKN2VB?oc=5",
+   "summary": "Crypto won't fix cannabis payments, experts warn TradingView",
+   "published": 1796339221,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796341259,
+   "id": "67a11a6494a7a026",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "405b951d4d9d5c85": {
+   "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGZ0N2lkaGpHTWtLQkVvYk9TaElfYUE5RG1NRTJZVmhRUVJ0RloteEVXTloybXhUZDY5RjFOMGtWbDYyLW9vdUNhODRMdFBBbno1UDVaQXFhQVBmd3paWm5xaU1zOHY4enV2NGp4NDlyR0d3clgtcHJYbEw3QThLN09UdVFCekEzTFVuY0kwNWhUZUY4MjI5ZW54WFVvRWU4bWNn?oc=5",
+   "summary": "Dollar climbs on Fed rate hike expectations, safe-haven boost Euronext Markets: Real-time Stock Market Data | live",
+   "published": 1796328189,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796341259,
+   "id": "405b951d4d9d5c85",
+   "score": -0.422,
+   "words": [
+    "climbs",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
