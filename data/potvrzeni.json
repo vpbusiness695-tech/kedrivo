@@ -158,12 +158,10 @@
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
-   "since": 1796304057,
-   "until": 1796311257,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796319070,
+   "until": 1796326270,
+   "status": null,
+   "trades": []
   },
   "BNB-short": {
    "coin": "BNB",

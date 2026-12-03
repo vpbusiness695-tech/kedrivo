@@ -1,119 +1,5 @@
 {
  "articles": {
-  "953339de2b62ba93": {
-   "title": "Fireblocks Says It Cuts Bitcoin Transaction Costs 20x With Post-quantum Tech - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRWp4YW93N0x5dkdvVmhtazFNZGVxWkhmLXJSLWEteXVEeHFodVh3c3F2UjFSUzd1dm0wNEF1alAzNmRxQWRKMHRpR0FxUTZ3RUc1S2wxTHpKMEFmOG9IUmk5dzdBMnZNdTVqOU9oWHo2NnpUMmdWM2NUSDBvMjk5SklR?oc=5",
-   "summary": "Fireblocks Says It Cuts Bitcoin Transaction Costs 20x With Post-quantum Tech Quantum Zeitgeist",
-   "published": 1796146195,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796146276,
-   "id": "953339de2b62ba93",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a896103b84373f3": {
-   "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXBVM1NHRnhkQUpTa0dxV1hnOXZsWGhJU0t6em1CVnJmMGN2d3lXa1N0a2V2OHFRWEl6QkVNSE5TYmZCOTNhOTQ3Q0VPT2NGU2dBWVRPTHNlMTdJZVV3R3JwRHlQWXhsaEI0eU1Da3FyUGt4OHlmbFc5UFB3cUx1dzFITG1wSGF5d2hrekZncFBPbVJtSk5OcW1VTkpFaV9lRGg4MmtZQkg?oc=5",
-   "summary": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November CryptoRank",
-   "published": 1796146250,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796146858,
-   "id": "5a896103b84373f3",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "95bc95f461d8948d": {
-   "title": "PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLVZPT25kVWdkekptRWRzZ0ZycEdsblFqdDR1cFZFMm1lN0Y2U1k5TUx1MDBRbXdjZDQ1RUFMZ1NXWnlPYjBrSVdia3dFVklKRHlGeWtRZ3ZGcENBUldjVnQ2NVZWQlluOWFzeHJZcmZmX0czQm5FQ2MwU0d6TnQ0WklQWHJad1pCbjNvQUlBWEJ1aThHVXdmc0JGQnpXMkd4X3FNZnA3QnkxRXVsd2x1ek5aTkpQbThaT2p4VHhTMVN1Q2s?oc=5",
-   "summary": "PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB Benzinga",
-   "published": 1796146210,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796146858,
-   "id": "95bc95f461d8948d",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c55df6cb9d81d007": {
-   "title": "XRP Holders Can Now Enter DeFi Without Leaving XRPL - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PekNtMWZxYXJpSTZhOUVaYzdJU0pSMG9GS2JuVzhzSEVLdUVsZEZNUEdBT2J0R2FxSkt5MzhsanU3b1liWVRxZUhmbm5xY3I4dzdJUTUyN3lma2t2c2RFRUN2bHV6OXdiZElCcFJ6NFhNTWZYMVNOek5aMVJBcFU?oc=5",
-   "summary": "XRP Holders Can Now Enter DeFi Without Leaving XRPL DailyCoin",
-   "published": 1796146200,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796146858,
-   "id": "c55df6cb9d81d007",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce3d12342bf084bd": {
-   "title": "RWA crypto projects expand tokenization and acc... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVZzWUJFZEJxVDBvTF9jcHdiVXFKclRsSmRqY3NQOHlKN01VTUxGc1daNUY1RHJrWVRZWFgtaVdPd0x0eUlLOFNZaGJFU1kwZmpBa1ZhTjJiOXpRWVRkODFzaFg4WF9yRzZVajB1NDVMZXBHbXJ6SjFhTy1ySXNYYjFNRjMzREdXdGVYMk1hMA?oc=5",
-   "summary": "RWA crypto projects expand tokenization and acc... Pluang",
-   "published": 1796145949,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796146858,
-   "id": "ce3d12342bf084bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39e8a8de61d50317": {
-   "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRU9VdGh0bm5uSXRxUG1jWUlQTHpGZHBMZjhBaUVoeUI4bC1FU2YtZ0ptZ0c0TGFXcmVlRmtrQ1lDejJmYmJNR3htYm5qNUdwbXBLZ3JOLW9PYWtQRzRYMnVwTzVWVFRITWtMOVA0X1pucDY3VjVhSGY4OXVVNEZoUHlvSkxzRGhodHJOMTRZN1hCclluRDhoM0F4NlBrZ2pwc3F2VmdWQ0Ffck1hRGdqcXBrakFzZ0xjbWFFZExHVG9Oc3JSTDZPVzVqNFNpX0tLVjVWXzhodw?oc=5",
-   "summary": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued. The Motley Fool",
-   "published": 1796146203,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796146858,
-   "id": "39e8a8de61d50317",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "40c06ce8ae461f28": {
    "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000 - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3k5Z3JqZGt6cXZCYnlCYnpOaTRkODhHNGVMTVg3X2dyOTJQN1hCdUI2UGctQlFDNmVxTHNnME93VTk3aEd0QV9TM25ITHEyWlJ4LTRTaDlJdDZvZzladjF1WExsNUt6bFZwNVBnZXNEZWdnNmxON2pRWVZjb1pkUk5zbDR3Y3Z2cGlSNDFTTDBzWDYyOEFTWVVfc19DU21pbG5zVG42TjVYQ2xiTm16YjlBMUJjdw?oc=5",
@@ -145,27 +31,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "29470939b71c1556": {
-   "title": "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2NFMUJBZS1mbjBfb3hvd09SZmkwdVNJUkRad1lGUWxFUzhmZUtjOWJFd3o1NVJERWdBOVNva1hhRXZFWnpDM0t0d3I2SHNDZndzTWRvOVg0TFU0cXh3Zm5TNjA4ci1zNkVQdE1xaG1NdElpX2JlbVdJbHdsNEVTQ2pWRGdLWVVpcGg2V3JZNEtkNU5yWjhBOU9DQ2NnVUk0bl9wVTBOaUpMbTF4WXNtdjVLd1JKT1BrSHlXdE9hcGZFQQ?oc=5",
-   "summary": "Bitcoin demand falls to lowest level since 2022 bear market TradingView",
-   "published": 1796146034,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796147458,
-   "id": "29470939b71c1556",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -231,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "cd35c6de2994c794": {
-   "title": "Comicbook HQ launched a Solana-based Doctor Doo... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGxza0pVdDZaQ3ptcmpvN3lhTWlLdDd3R09OUkVkcnNtYXdxSmI5dXpkeEotNm9xRnl5RUZUYWxUR2dkMHJEUURDMVdXai1CTlNsM0EtM09ISHJOVElqdHBoM0E5T3YyM3R0M1R4eVhld2JGZF9FdThuRjUzX3VWRERpbkFCS1I1Zm9Hb0RSZmpldw?oc=5",
-   "summary": "Comicbook HQ launched a Solana-based Doctor Doo... Pluang",
-   "published": 1796146264,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796147458,
-   "id": "cd35c6de2994c794",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cbecdc214afe6e14": {
    "title": "XRP Ledger Delays Lending Protocol Activation After Formal Verification Finds Issues - CoinGape",
@@ -452,23 +298,6 @@
    "words": [
     "launches"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec8712810ca6af83": {
-   "title": "Blockchain Association Policy Summit Puts the CFTC, OCC and Congress in One Room as Crypto Market Structure Stalls - https://genfinity.io/",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVdfaERjOVdDemJsRUlSMU9qYm9QZWlrNnJ4a0pGbXV4aU9peE9PRkhzeGJKZGJlWHo3dTRaQWlyWWo2b05DemI5SEFKQXFsSFlJdzJtSUF5OEgtYlZnMjdmUHVmSFZOUlg0N1dHMlhyM3QtTnJZUkRSMzRVZDlBUGl1dzd1dWhVTWVqS3Jn?oc=5",
-   "summary": "Blockchain Association Policy Summit Puts the CFTC, OCC and Congress in One Room as Crypto Market Structure Stalls https://genfinity.io/",
-   "published": 1796146126,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796148006,
-   "id": "ec8712810ca6af83",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -781,23 +610,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f215af9cecfd2921": {
-   "title": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGdyWkxRWmlKS0RRcHFqa2w4aXBCTlRzc29oUFhWWnc1VmpKSU1rN21qLTdmZ21iOF8tVF9vV0NvVVpoWGtPaDhJdnhoSGRWSlJFZFdSRzNSb3gyOVFLNnpZNW52aFlDVDYtZFdRYjJOWFVPM2xwMTN1YXE2T3BpVGJDdHZlRE9QQk5kRGlKYTlJc0RMd1E?oc=5",
-   "summary": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? Yahoo Finance",
-   "published": 1796146262,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796149263,
-   "id": "f215af9cecfd2921",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1168,25 +980,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "3b46a7d660ee75d7": {
-   "title": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PUTYxdmYwdXQ5aVllbjRhdW9RYW5XckpVb3lmdXpTeGI3RzM2WTBBVnJ2cWJMRm8zZWZQVjJGZnR1VmFRcmVXSXA5c0tUMXBEMU9KZkRwbUpEb3BTWkVkR05ydkhOdTkzNW85UVNTTllPaW5kelFqTkZWSWNTQQ?oc=5",
-   "summary": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal BeInCrypto",
-   "published": 1796146089,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796150452,
-   "id": "3b46a7d660ee75d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7517abb9839d0e62": {
    "title": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? - CryptoRank",
@@ -6066,27 +5859,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d5c8235846e108c": {
-   "title": "BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzVmZmw5V1FvZFRZd1hZTzVlLW5BME1IU1BZMFU1SkNvV2FCdXF1Z3JjYXFXNEN1Tk9DN2NfMXJScV9GbXVoZThlS2l2MXpadVIySlJnUGVNOTRmU3MyaHliSHJQcUNHOFNYNV9ISUljMG11aEtBUmFMeGhFTXIyRQ?oc=5",
-   "summary": "BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features TronWeekly",
-   "published": 1796145742,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796167869,
-   "id": "7d5c8235846e108c",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29571,7 +29343,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "9d64ec886906d1c3": {
    "title": "Top Scrypt and Multi-Coin PoW Mining Hardware for Institutional Buyers - Warranty, 24-7 Operation, and Beyond Bitcoin - TechBullion",
@@ -29787,7 +29559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e750cba6867f8036": {
    "title": "Cerebras stock soars as Nvidia turns rival into AI partner - Yahoo Finance",
@@ -29982,7 +29754,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5369911ef6af6592": {
    "title": "Is Nvidia a Buy at $157? Here's My Honest Take. - Nasdaq",
@@ -31278,7 +31050,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e647de5d4de268d6": {
    "title": "Why Warren Buffett's investing philosophy is perfect for bitcoin investors - Yahoo Finance",
@@ -31509,7 +31281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "62defb5a86e8389b": {
    "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
@@ -31791,7 +31563,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9259a4ddc4959011": {
    "title": "Why Nvidia Stock Is Down Today - Nasdaq",
@@ -35400,7 +35172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b9e81d88819b90d1": {
    "title": "Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - Yahoo Finance",
@@ -39206,7 +38978,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -41382,7 +41154,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -51893,7 +51665,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "47ad5085e0ccee9d": {
    "title": "ATOSHI Security Breach Update: Team Says Affected Wallets Secured - CoinGabbar",
@@ -63314,7 +63086,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e1a0a931b1471087": {
    "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) - The Globe and Mail",
@@ -63386,7 +63158,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3bbc60daa271c85c": {
    "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - The Lufkin Daily News",
@@ -63403,7 +63175,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2b3eef4cf5db26f0": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - The Globe and Mail",
@@ -63644,7 +63416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1ca8f7e3ee6ba339": {
    "title": "Euro, British Pound Sink to 1-Year-8-Month Lows vs. Dollar on Fed Rate Hike Expectations - BigGo Finance",
@@ -63863,7 +63635,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "65e6fa738cc8ebf2": {
    "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves - The Northern Virginia Daily",
@@ -63884,7 +63656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2d1d8ab3318c6ab3": {
    "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - Nasdaq",
@@ -63965,7 +63737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b86765e9d1a1dad": {
    "title": "Axelar Proposes Dropping Support for 23 Blockchains",
@@ -64512,7 +64284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1613c732e83badbe": {
    "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves - beloitdailynews.com",
@@ -64533,7 +64305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fe84b30df31c440f": {
    "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k) - Fox News",
@@ -64763,6 +64535,280 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "24b8ee026737c999": {
+   "title": "Who gets paid when stablecoins reach Jamaica?",
+   "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
+   "published": 1796318509,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "24b8ee026737c999",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b07b91349f121c6e": {
+   "title": "Nvidia’s Huang Defends $25 Million Ballroom Donation",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation",
+   "summary": "A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.",
+   "published": 1796318991,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "b07b91349f121c6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a06b012ca5a1d40": {
+   "title": "StarkWare Proposes Moving Starknet Settlement Off Ethereum",
+   "link": "https://thedefiant.io/news/blockchains/starkware-proposes-moving-starknet-settlement-off-ethereum",
+   "summary": "The new chain, designed to resist quantum attacks, is targeted for early 2027. STRK holders would have to approve the settlement switch.",
+   "published": 1796318511,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "3a06b012ca5a1d40",
+   "score": 0.691,
+   "words": [
+    "approve",
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b4742e0a420228f": {
+   "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
+   "summary": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves PBS",
+   "published": 1796317493,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "9b4742e0a420228f",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "567ff078393e8a2b": {
+   "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+   "summary": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption The New York Times",
+   "published": 1796316223,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "567ff078393e8a2b",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af0b3eec932ac44f": {
+   "title": "Why Bitcoin Just Dropped Again - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MUVdoWVNhczEzLVN5QUtKdlBfSWhYQkpEQXIzOUx2czgxaFJFNDhzczFKY2JpM0dESnBwTGxWaDZfZ2pHd0s5LUZ2NUs0ZE50eHJkREx6NXlBajd6M2pfTVBGbi1VRDRISUp0ZVJEQnVQYmZ5aHBNOTNxYml6Zw?oc=5",
+   "summary": "Why Bitcoin Just Dropped Again The Motley Fool",
+   "published": 1796317202,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "af0b3eec932ac44f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2157fd01417bae21": {
+   "title": "Bitcoin has crashed before, and earlier sell-offs show how far its price fell - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjNUTmJxUkFfZTcwWWItRFlFeTJmZXdsMkJKUkI2UE10YXMyaHpGblpObjNpT1k2cVB0Z2VPSTFBVDlkZkpXcVZZNFhZaUxOMzVCZ0gyR0Q2RG1KRWJpeGpVcVp2YlZ5SGxXLUltTHJmcWFPejhUZHczZGtVZFplQVB5QXkzRm8?oc=5",
+   "summary": "Bitcoin has crashed before, and earlier sell-offs show how far its price fell qz.com",
+   "published": 1796316980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "2157fd01417bae21",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53278bd00f4c66d4": {
+   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGN1TVgyN2F3a3BwQThOMXJtVDM4ZlprcTRKT2VfcndSYjBucVF3OEI0ZXpCNXRfbFBuWldyaXRxcFhkLWFTS25uVURBNFl2V0I5OFVUaG1RaUxxbUpzUUNwZzlhdnE3UllrUmlBTFRXQk4yaHAzMUFQcG5yM0hlLU9HbzhhMTlJOXJZZ2R4WEhETnlMenNOcEJUdVliVDhpanZsYm1YWFFKSUNkYnR6NnNiTUJqXzNLSzhaQ3RjdzVFTUdx?oc=5",
+   "summary": "Bitcoin slid on a cryptography warning that never said which systems were at risk CoinDesk",
+   "published": 1796317418,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "53278bd00f4c66d4",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "279a6073637afd91": {
+   "title": "Bitcoin drops toward $53,000, and stocks slip after warning about AI threats to encryption - Anchorage Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWJBTmphcThLVUNwOGNGeUVndlJaYnVFbHNwUGdGd19Rc3dhYUlmSW5PM2l5bHFyRUdzN2hodnpwaThEWWxYdkRlRnFmVXQtWERXZWppRFRQaFFyalhLM29jaUNUVTc3eFJpTHVZVGdfTDRlanUzODF2MS1Ic3pScHREZEw0ejNvcWJIc0ZNR2lfY2hHZy1DU1B3NnBBT3p1X0RhZld4WjMyZG54Wl9VbHBKcURZVC01cThJTXdyZU93aFdoNUpDeGtXWGw5ZEZKQ0E?oc=5",
+   "summary": "Bitcoin drops toward $53,000, and stocks slip after warning about AI threats to encryption Anchorage Daily News",
+   "published": 1796315821,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "279a6073637afd91",
+   "score": -0.782,
+   "words": [
+    "drops",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46db063eab3f5dd5": {
+   "title": "Solana accelerates quantum resistance roadmap with March 2027 mainnet target - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UckM3THFORnF5MmM3Yk9fNHRuZmZkSnRRaDczQ0RyRlFNQlRfUjE2dE9DQ3NVRF9aaFRlc2tsdWIwOXhtV2Jyd2VGeVhyWm9JVkZTQ0RIdjNDcXRlQWJVUzFSWHZXdWdJRXZCLXJ4X2xJTWNX?oc=5",
+   "summary": "Solana accelerates quantum resistance roadmap with March 2027 mainnet target Crypto Briefing",
+   "published": 1796318389,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "46db063eab3f5dd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34184eb1959bca08": {
+   "title": "BNY Now Custodies XRP and RLUSD in Expanded Ripple Partnership - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzg4X0hjQkpjVFM5M2dRQzI0blBzR0U3UXU1b2p5M2t2WnJzeDRVdFpNQ1cxajlrT0VORHJRa0ZDaW9iV0c3UzlEZ2VYUXZfaWVjZVBqaEptbmRlVWZFRWFjRVBzN2VEdFlBMnowemdEOXo5aVEtUEFMdmh5aDl1RFk4VW05Qms?oc=5",
+   "summary": "BNY Now Custodies XRP and RLUSD in Expanded Ripple Partnership CoinMarketCap",
+   "published": 1796312485,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "34184eb1959bca08",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "596f3a886e8ed5d2": {
+   "title": "Ripple Fast-Tracks XRP Ledger Quantum Protection After NSA Issues Urgent Cryptography Warning - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmJWVllJdEdONTRLOGtDS3g4ejF3bzZxR3lSRFdUbThRb2JqVXd4SDZ1N08xck9UNkQ2Z3Z1SXNCT2swTXdjOHkwZUlzRUxnN1lmS0l2Y1E0U3NvZlhoa3pnU25FeXRXVTJFOVJtdktJNVFQbXZHTmxHZUFoQlh0a09TWU5JbzVXYnk5Yjd3T3FIdlFKdDNVM2tTYWNnT05hLWQ0YlFhSEExWWxZa3NscGh4cGVST1M1YWlCMFd3QzI5S3d6X0t3WXFhUQ?oc=5",
+   "summary": "Ripple Fast-Tracks XRP Ledger Quantum Protection After NSA Issues Urgent Cryptography Warning CryptoRank",
+   "published": 1796318826,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "596f3a886e8ed5d2",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c4ed603493b0095": {
+   "title": "Pi Network Price Today | Live PI Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WYUgyTm1wUmZKX2NQVjVIR2U1QVR4Wk5vUDZZb21vX19zWHVGb2IzSmpSSmFZRjZGdTNEMkpmdC1IbGgzM1VZTnJuSEFHdmNrQzNkYmFWekQ?oc=5",
+   "summary": "Pi Network Price Today | Live PI Price, Chart & Market Data Binance",
+   "published": 1796245500,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796319070,
+   "id": "5c4ed603493b0095",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "7e6405291e926c14": {
+   "title": "Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’ - WTVB",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGJPVW03RnlOLVVUaW44OFE3VDFpNmtLb1VKbTBmVWFqNzRhbVdKTHowOGw3LXYwZTNIaFNLTU1JaWRiV3FZQzlDNmRUaW5SVkNlQjNpQjBaVzVZT0tHTlF4YkRReEJ6b2xKY3hmazd4Vl9vc0hzR1ZkdHo4eXRkTzhkSXdTTmZEZnRqcjg1aWV0ZUxTcDE2Q1F5YmZoNDFROXBnYlM5UlIzZjg?oc=5",
+   "summary": "Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’ WTVB",
+   "published": 1796317317,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796319070,
+   "id": "7e6405291e926c14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
