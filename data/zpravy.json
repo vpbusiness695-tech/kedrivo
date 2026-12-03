@@ -1,104 +1,5 @@
 {
  "articles": {
-  "adeefccf19853345": {
-   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
-   "link": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
-   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bitcoin. This post Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC first appeared on Bitcoin Magazine and",
-   "published": 1796093400,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "adeefccf19853345",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01454212fd0e07f4": {
-   "title": "Cursor Becomes Grok Build After SpaceX Acquisition",
-   "link": "https://thedefiant.io/frontier/ai/cursor-becomes-grok-build-after-spacex-acquisition",
-   "summary": "The desktop app keeps its editor and third-party models, while the terminal app adopts Cursor’s software for running coding agents.",
-   "published": 1796092909,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "01454212fd0e07f4",
-   "score": 0.245,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0cb9836896e2a2c": {
-   "title": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures",
-   "link": "https://thedefiant.io/news/security/anthropic-s-quantum-papers-don-t-break-bitcoin-signatures",
-   "summary": "Research using unreleased Claude technology yielded a theoretical result that bears on two post-quantum standards, not the signatures Bitcoin and Ethereum use.",
-   "published": 1796092881,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "c0cb9836896e2a2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a2557fdd498ad50d": {
-   "title": "Bitcoin Rises Alongside Rebound in Wall Street AI Stocks -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGc5dC1UQl9ubml5dURJWHJDck9Ea2tVN1dVc2taMW12T0kydnQ3NE9EbHg0UHdOVy1fQXZqaTZBVEYwRkU1TUQxZ1k3UE1vbVdzUks2dEE3UUpYQ2JWYnRYMnhZTWF6ZGplLXM1Nk1vamtKZ0VSMWRHV1ZUTTRkTk9mNEwwNFNBU3EzMFhKWFh6b0xITkhfUUJEeE84RTZ3SmtNQ0RLSEJHdEU?oc=5",
-   "summary": "Bitcoin Rises Alongside Rebound in Wall Street AI Stocks -- Market Talk Moomoo",
-   "published": 1796093204,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "a2557fdd498ad50d",
-   "score": 0.855,
-   "words": [
-    "rebound",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15f9ffbe6bb6686f": {
-   "title": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamRaeUNDNlJPUlYyVFg3ZmJTNWYzOGpWS2R1cEx1bTVPdE9YR0dmRnExVHJNX3hkekdnYUFMZ09UWnNQQ04wTVJnemM2Tkdib21lMTMtN3hxWV9tVkpJRWhGSWpfc3pWblBrN0ppUC1ic3Z3NzdtbkpTd05WUUpWV3pRVnF2OU5HYnNmWnVaRVRLd1RfV1FLSg?oc=5",
-   "summary": "Anthropic’s Quantum Papers Don’t Break Bitcoin Signatures The Defiant",
-   "published": 1796093309,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796093460,
-   "id": "15f9ffbe6bb6686f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "66e97eb676242b19": {
    "title": "Nvidia B300 Rental Index Fell 13% From Nov. 9 to 29",
    "link": "https://thedefiant.io/frontier/ai/nvidia-b300-rental-index-fell-13-from-nov-9-to-29",
@@ -113,49 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3827c6cce6cabf83": {
-   "title": "Ethereum Whales Show Accumulation Signs, Adding 18,600 ETH Worth $30.65 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xNUw1dmZOUndLLThqT3QtNGd4MWRpaWlBd0VlYWF6eUFhQ1MydmlxUjdqcnViWnQ3VVdTUjBQQ1FnRVJYNXphS1FnT3hPM19laXJHbw?oc=5",
-   "summary": "Ethereum Whales Show Accumulation Signs, Adding 18,600 ETH Worth $30.65 Million bloomingbit",
-   "published": 1796093263,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796094079,
-   "id": "3827c6cce6cabf83",
-   "score": 0.537,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d7ff5ee807a7545": {
-   "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQ0JWTXZqTjRlZHVqNnlnN1lzSW54a0x2dG5xaGtXRmVpLURsamFKdVNUclh6NDBrUjdzZGV5MHZIUFJFeXRxUFRhSUhTMWtUVUFPNmp3LXdIbTZ3TjhSV3NZX05nbl9Jd1B0T0lsYXRDeHpCdm9hSHhn?oc=5",
-   "summary": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record CryptoRank",
-   "published": 1796093412,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796094079,
-   "id": "2d7ff5ee807a7545",
-   "score": 0.221,
-   "words": [
-    "down",
-    "record"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -206,25 +64,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "e792f61ba39e690c": {
-   "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5",
-   "summary": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices Yahoo Finance",
-   "published": 1796092860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796094655,
-   "id": "e792f61ba39e690c",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "de6e7420a6246aeb": {
    "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Motley Fool",
@@ -1929,25 +1768,6 @@
    "id": "e17dfd7399975c3d",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96b9f95ad2c4ae54": {
-   "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaGpjWVo5M3A0NlVFN0NWUUk2VEdTcnJSMDNvQXhWZ0xFSkFGLXNObldHTC0yaGVpUWVubG1nQTR1V0x5MXdDeW1GaWNpcllmUWVCNndhdFdrY2phQ3ZfM0Y2VTlZMm40OU1OZEpvSHI5enZfdWVDdXQ0WXlmd1dWRDlVSDJNVnRjZndHdXFKN2xpckhtM0xwX2hVU1lKUzdjQU5yVE53cXlETVdXb1A1dW8zWnNEUVBXWGh4cS00N29ZQ3l0eG02eW5ydUFKYUl1WF92YnB4Tk8td0VOanJMbF9PWEk?oc=5",
-   "summary": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices Stocktwits",
-   "published": 1796093059,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796103655,
-   "id": "96b9f95ad2c4ae54",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -62819,7 +62639,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "553a0969e40f06ca": {
    "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - Nasdaq",
@@ -62951,6 +62771,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "eb02a747c54f84d8": {
+   "title": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted",
+   "link": "https://thedefiant.io/news/hacks/yuga-labs-pledges-138-million-ape-as-apechain-stays-halted",
+   "summary": "Yuga’s CEO said the company would use its own tokens to back the APE released on Ethereum. He did not announce payouts to holders or stakers.",
+   "published": 1796266117,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796266264,
+   "id": "eb02a747c54f84d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f47830c105d5e0f8": {
+   "title": "Ripple's Alderoty Says Crypto Is Refocusing Its Washington Strategy on Regulators - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWt1SXNDaVlIYl9hMHNRT3dIeFJYWDFEUmducHc2MWl6VG1iZkRUaS1PUTdmdlF4ZENKcXRqMDZUTF9nV2dIM3BEUS1VOVQyNV8tdkhKOU12NktnOVFneE9obTJ4b3BkaDg5TUdZY2NQUlBLd3M0RE93R2xFc0RxdF9YdFNvc3ZXRW5wYTZIck8tdm9TbzNVaHd0eDRsVnRLazUxTnNYRGRvVVVvRjVaVjljNXlNZU5ubjR6N1dEU0EzLUNpbDZjMnV6YTI1Z3lJUWVQMmUyQi0wYVV6?oc=5",
+   "summary": "Ripple's Alderoty Says Crypto Is Refocusing Its Washington Strategy on Regulators TradingView",
+   "published": 1796250594,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796266264,
+   "id": "f47830c105d5e0f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76377e1abe9427ef": {
+   "title": "South Korea Crypto Tax Delayed Again: Implementation Set for 2029, Introduces Three-Year Loss Carryforward Mechanism - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PY281X0dUY0wyX2ZQZXVOWEkzWllrT0RGMlp3ZmlWT0xvbmVZR0hyT3hkYTVldlU3cTJhbGREVWlreHBYWUVmYkFFY1pIdm1iaWFhanhiLTk0c21jUUJyUUVqTVdJMThWejQwbXVfRQ?oc=5",
+   "summary": "South Korea Crypto Tax Delayed Again: Implementation Set for 2029, Introduces Three-Year Loss Carryforward Mechanism 深潮TechFlow",
+   "published": 1796224862,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796266264,
+   "id": "76377e1abe9427ef",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a85e90ba548912d": {
+   "title": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWI0MzRfMGtDV01MTC1vcnFIVlZvMHBzVWRfUkhSN1RTbG9rZzM2NGpWT1Q4NndZajdnY3V6OHdyLUU5Zk9zMXBwa3BpSG5RT2k0TXJSTFFja016YWZQMVlUUG9kRFFuWkFFRDUteEs1MVJTY1hqQ0JjN3duaUY5OFg1TFpick9KaGhuQzAyWTdpLXkxYUM4ampTbVpjeFc2aTZ4c2JQMlNERVlRWElhZ1hmbHlHeGxpNm53?oc=5",
+   "summary": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh BusinessToday Malaysia",
+   "published": 1796264195,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796266264,
+   "id": "4a85e90ba548912d",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3235add546546d10": {
+   "title": "Why is the 10-year Treasury yield above 5%? Job openings, factory data and oil pushed it to 5.08% - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXlqMFlGMnpVbjM1WlM0X09URzhrbkNhd2pvSTZxeFFmRmJWc2RRV3RacjVvXzk1T0p3UXBmdVhBQ0N1Z0FPaDltQVd1eW9LTHVnOWRfa1NxOGR1djVIUjRMNkVjaUFaNnBKeER3Tk93QlJKaWw1YjVSVUdqVVJ1Rk5qOHZfS1c0X0tIX3Y0WWtDV00tNTR5Q25BUlVuTEVfV1RqRXJLMnVJN01nd2ZmT1E1RW5SZw?oc=5",
+   "summary": "Why is the 10-year Treasury yield above 5%? Job openings, factory data and oil pushed it to 5.08% Nacionale",
+   "published": 1796265588,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796266264,
+   "id": "3235add546546d10",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
