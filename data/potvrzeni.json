@@ -140,13 +140,15 @@
    "direction": "short",
    "since": 1796286668,
    "until": 1796293868,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      16
     ]
-   ]
+   ],
+   "confirm_ts": 1796292000,
+   "confirm_price": 0.1365
   },
   "LINK-long": {
    "coin": "LINK",

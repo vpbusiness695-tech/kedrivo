@@ -1,81 +1,5 @@
 {
  "articles": {
-  "9372165543e3d315": {
-   "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-   "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-   "summary": "",
-   "published": 1796118963,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "9372165543e3d315",
-   "score": 0.762,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4358b142a45d3c73": {
-   "title": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHB6d3FDOV9GZzJrbmhHRUU2TkNaM0tUeGZON1RQNGgxeG1VQm9fOHRlN3VUckJPMk5XNWcyc0tmLVVWNy1wdFFFRk1YMEYtT1dKRVBudS0xOEJ3eEdoWUlJZzhmSDM4RFhvZllEQ09oaGp5TVpiYlVWUy1GZGY4cFo2OXRaaWtHdTNLOURmTndlWHQtTXJvQTBFdzZpcnBKa282WWw4a09EMlducEo4N1ltYjhjVjg5dTdUN3I5YUxkdw?oc=5",
-   "summary": "WisdomTree wins FCA approval to operate as a registered crypto provider in UK CoinDesk",
-   "published": 1796118963,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796119277,
-   "id": "4358b142a45d3c73",
-   "score": 0.905,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ec8ea4e8316bd7ac": {
-   "title": "Nvidia Stock: 3 Big Things to Watch as Huang Goes to Washington - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUhxZFhGSTJwVkR4Vm9iXy0wU2ZqZHlpVmQ4cVBLY1F5UlZraWZNeWROQW5td09uMGFReEFNMU9NZlBnNFlJUDBqV2lnZV9OMWt3NFlSeGk3ZnVaWTNtS2d0YWVPS2NKUGpHVWlQb21zbFZoS3VJeU4xRHNNYkhiWE53TmdoSkFtVkRHWjlHa2Y2U09SbnVRZHZn?oc=5",
-   "summary": "Nvidia Stock: 3 Big Things to Watch as Huang Goes to Washington Barron's",
-   "published": 1796119140,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796119277,
-   "id": "ec8ea4e8316bd7ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "58bcd6ccb456953d": {
-   "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
-   "summary": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery Beinsure",
-   "published": 1796118950,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796119277,
-   "id": "58bcd6ccb456953d",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "de98eff17c9479a2": {
    "title": "Solana’s Agave 4.5 Deprecates Six Account-Scan Calls",
    "link": "https://thedefiant.io/news/infrastructure/solana-s-agave-4-5-deprecates-six-account-scan-calls",
@@ -111,59 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "40071a3e4d27c0fa": {
-   "title": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkZmWWZTSy1Pc3ZjV2NFenNHa0U1ME9ONDZPWXBfLU03bUcxUWtCbko0SC0xRkYwTTFVMldVR3pLQnU3YmJiNzhSY1FabE5SeXZjQjVzbVc3UjBZRHdSb041M3BjdkF1YVRFQW1CTU1IUk1qSTJHMGI2TGFhX2ZMTHhsdGhiUV80VEdIZjRJWlZ0UHZVZ2c?oc=5",
-   "summary": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington Barron's",
-   "published": 1796119140,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796119859,
-   "id": "40071a3e4d27c0fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "bba3b21931161b01": {
-   "title": "The Fed Shouldn't Raise Interest Rates? Get a Grip - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5",
-   "summary": "The Fed Shouldn't Raise Interest Rates? Get a Grip Bloomberg.com",
-   "published": 1796119206,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796119859,
-   "id": "bba3b21931161b01",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50034bf73e308b72": {
-   "title": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2k2d1Z6OGhGTlhWRVBMU1FVbF9GTDFEYkFEckxReVRIRTJfdHVhRFdXY0F6N3N1aEdhYmdoNDUtd0tuZExRdnJiejRad0I2Q0JnVVl1eGhPNnJvOEE5MTFuSnYwTDkyOV9ZekVaTUtIOGZ5bkxuN3VwNlVOU2pRWXhWcUc1aHRKX01nQ3RkZVFZN0NEX3FjVjhVem5lVHQwdXpmdXhtbzNRcjRJcmVEQ0x3?oc=5",
-   "summary": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% WSJ",
-   "published": 1796119200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796119859,
-   "id": "50034bf73e308b72",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "acafdf8b1a3a3d59": {
    "title": "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
@@ -295,23 +166,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d6cd28a515bafd49": {
-   "title": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yblplQUFzOFZfc3RlSnNVTnlDWU4xcnd5S2drd2FzQThWTGRwOThWWDI4TFBaSUNUUlRhWUQ1YmVUcTB5QWF4Zkc1U2RVNFdPdEFPaV96QlRTQ08tZEJCRllfZ3kyVDBicTRJaXhWcktjbmk4OVVpaUtnRC0?oc=5",
-   "summary": "3 Big Things to Watch as Nvidia’s Huang Goes to Washington Barron's",
-   "published": 1796119140,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796120454,
-   "id": "d6cd28a515bafd49",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "ba245f8160bf61fb": {
    "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress - WSJ",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5",
@@ -347,25 +201,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "86dc349f32d9f2a5": {
-   "title": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnVQY0xBQWtGcnVhU2JsZXMwdTBQNnpqMjJRMWNiUnd2R0ZtbDdleFVCS0RpWDlsRDdOREhwMVlBN0JxXzRlT3lndTlBLThUcER3MXhoYzU3dDhhaVMwSnNGbGdzN2hGX3Nuem1hOEpsc2RrUGpfRkpqUzFPRUlqMjM0NWVpYzNMUzFIbTlOTlpveldBQmNwSA?oc=5",
-   "summary": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% WSJ",
-   "published": 1796119200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796120454,
-   "id": "86dc349f32d9f2a5",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c41db6b5722fed0b": {
    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -2651,25 +2486,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "427637f829ce099d": {
-   "title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbkljanBYMDZ3Wnk0UjRRczk4N2tmMnRNUjdSc2JhUi1GYjMxd3ZValBxdjJhTTRYMmkzTHVZTF80SGV4MVJSWXNNSXZTV2RkNWJKeHdtTXlMbS1HNDMzN21YVENsY2dCZXViSnZSVUFhc3FQTVNFLVNDTUhMTkNnNm5uWGNrdUtBcURmc0pBcHZoVUJiblRXejVfa2lfdm1VSHEyZ0VEakJiakQ3VV9n?oc=5",
-   "summary": "Options Traders Doubt Dollar’s Rally Will Last Much Longer Bloomberg.com",
-   "published": 1796119228,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796127056,
-   "id": "427637f829ce099d",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8490e32a9e554da8": {
    "title": "Philippine peso weakens as dollar gains on Fed rate hike bets - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmdzbXhtNnBEUGtIbEdKcGlpX2ZEaUZ0MUYwSkJkMXNYRC1MYzFSSDFYS1hCNklDUTNFY0NPN01NTE1MNVNEMHF6d2RPejNIcHdWaE4zYTZaQnVmYWhONW9LY0ZTX3JTU3ZCVjVjcHBOV3N4bnVRX1VYd3pyX1RFTXhCbVVHSVZ3dkotekt3YzJuX0JVMVhIQnhmbw?oc=5",
@@ -2799,25 +2615,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2c0dfb815efd8512": {
-   "title": "WisdomTree Gains UK Registration as a Crypto Provider - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOWno1ekJqYUVuaHNtUlBnUUltTkI2bXgtcVFyV3I1SlFjRldEc1UxeEdEVEl1MWVydzVtcDk4bDg3YWJLelV5NUlIenlZTXVlZXhybWxaWEhPbGM?oc=5",
-   "summary": "WisdomTree Gains UK Registration as a Crypto Provider www.tokenpost.com",
-   "published": 1796119178,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796127661,
-   "id": "2c0dfb815efd8512",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "060e8dd935f531fc": {
    "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market - Barron's",
@@ -7880,23 +7677,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3dd691d6b6aa6069": {
-   "title": "South Korean business lobby calls for review of 20% cap on crypto exchanges - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUVIQVVsVXU0OVNzZ3ZXWmZJVnBxcUZaNnhTVExVVkwwNWZBR1ZwaFNwWkZUWVZGQkxnbk5wNE5lWlV4OVZMWTE5MjVNaW1va19ETlBKU2t6cm1VTmF3Q1RqalkzczVqWnZvUmdPcnZneXNIWEEwSnQ4cE03d1NGQTBKUjRGSXdPUkRpRDYtb3h3bmhnSVFUYkFNUUg?oc=5",
-   "summary": "South Korean business lobby calls for review of 20% cap on crypto exchanges Observatorio Blockchain",
-   "published": 1796119200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796136657,
-   "id": "3dd691d6b6aa6069",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "395da30e85fb11a9": {
    "title": "Uphold acquires DLT Finance to help banks bring assets onchain under regulation - Invezz",
@@ -22222,27 +22002,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "f49d1965c9f91624": {
-   "title": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkdpUUo5YnZISlJNQlVEWTFzeFZPckR6eGYxbENoRGhERzdkRTd6QnY0SlhvNWEzSFkxNDcxd0pjMFUxSmYtMmlla1BKV1A5al9RQWhvWUJPaGZyRURmQ0JOQTZSUjlIYjBUR2E2SU5iR29ydktkM0szUy1HRFdnZUltVkQ2V1J5MmpZamNOX2lmWm4x?oc=5",
-   "summary": "Bybit Proof of Reserves Shows BTC Surge, but USDe Goes Missing CoinGabbar",
-   "published": 1796119200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796181056,
-   "id": "f49d1965c9f91624",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1e46cd47c86978f8": {
    "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXRzNko4YkMyYnZ4YWoxcVVsYkNXa1dQSmEwMXQxYUM3NGNSdjhTLXNVZl83RE5yOVJpUkM1T21iWjlCZzFxRUpkb1U3TFhrRnBwNzlZRnJuLW1mTzZBYUxJakQ1LWRKU0hkQU9XSF9GMWpvT0k3RHVwanBOZ0JxOTFZNG5qZExfdHJRYjE3NjFHa00?oc=5",
@@ -24468,23 +24227,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b48bc9a4efb7f17": {
-   "title": "KuCoin Security Guard protects $2.07 billion in user funds in first year - CoinJournal",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGhTbjF2Ump1QTJIZEpEMjQ0blBQakt6RlRfaU1ISFllX0VjTEs0SUczOV9pb3dqNnJ2V3RGLVd3anRoMUlUMmlNRVFPV0dYYTBwVWVDeE0zVGRWOTcwUnltQjUtVUJLeWxkVGNBREpRSXNzS2o4d3FBT1BWS0JGM3huM2FyZEtEbXFmc3VaLUJtWXJySkJkaGh5TnpqMWdXMW40?oc=5",
-   "summary": "KuCoin Security Guard protects $2.07 billion in user funds in first year CoinJournal",
-   "published": 1796119257,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796190064,
-   "id": "5b48bc9a4efb7f17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -29785,7 +29527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b18bb25a1e8df37e": {
    "title": "Why Nvidia Stock Is Falling After Huang’s Congress Appearance - Barron's",
@@ -30101,7 +29843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "44148a2c7aac1f05": {
    "title": "Dogecoin price on Dec 2, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -60075,7 +59817,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a91d6eea9f07b175": {
    "title": "Top Six Reasons Why Bitcoin Price Is Crashing Today? - Coinpedia",
@@ -64358,6 +64100,312 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "340d07be819c8674": {
+   "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
+   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "summary": "",
+   "published": 1796292049,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "340d07be819c8674",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3ecafd40685c57c": {
+   "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+   "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
+   "published": 1796291728,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "f3ecafd40685c57c",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d6b94c2bd4cc512f": {
+   "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
+   "link": "https://cryptoslate.com/nsas-quantum-security-warning-exposes-a-problem-facing-both-banks-and-bitcoin/",
+   "summary": "European banks report limited visibility into supplier plans, while Bitcoin’s draft proposals leave open how to handle older coins. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796291429,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "d6b94c2bd4cc512f",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ea9e355badbd6c3": {
+   "title": "Bitcoin Falls Below $53,000, Outpacing Ether's Drop",
+   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-53-000-outpacing-ether-s-drop",
+   "summary": "Bitcoin was down 12% over 24 hours and ether was down 9% as of about 4:55 a.m. ET. US agencies urged faster security upgrades but did not identify a break of Bitcoin's transaction signatures.",
+   "published": 1796291952,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "0ea9e355badbd6c3",
+   "score": -0.74,
+   "words": [
+    "down",
+    "drop",
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5e56b65285fc420": {
+   "title": "Bitcoin Falls 10% In Bearish Trade",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
+   "summary": "",
+   "published": 1796291580,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796292084,
+   "id": "d5e56b65285fc420",
+   "score": -0.762,
+   "words": [
+    "bearish",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f09d0e9620e86336": {
+   "title": "EOS Falls 10% In Rout",
+   "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-10-in-rout-5063757",
+   "summary": "",
+   "published": 1796290861,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796292084,
+   "id": "f09d0e9620e86336",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbde37c34352d579": {
+   "title": "Bitcoin Drops 6% Toward Two-Year Low After NSA Quantum Warning - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcWtqdUN3NEhIX29lUTdlakpyS1dHLVJtaWJkOGRYdFF0ZnRVRGZWZVAtWDk0Z1ZwTzRjZ2R1YV8zVnFPeHNaTXRUNXJrMFoyVl9hVlRGOHdHNFR6SFhqeHVNdjgtU00?oc=5",
+   "summary": "Bitcoin Drops 6% Toward Two-Year Low After NSA Quantum Warning Bitbo",
+   "published": 1796290500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "dbde37c34352d579",
+   "score": -0.782,
+   "words": [
+    "drops",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d65ac0cf3a89bb1a": {
+   "title": "Bitcoin Falls Below $56,000 as Crypto Remains Under Pressure - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFVlTkRZTFY2SzVuWjVHU0hGSEo0VTRaU1NBdVZRcEVTY25ycGJLYkFfSGVDLTRDT1YzendKWmhuSFNqQkltbFJIY3FuOUJGR3l6dWxXaUMwcE80V09uSVFJN1lfeHJjeGlPb09vSExOUFNZMWhmMnlILWh6Z1Z0VQ?oc=5",
+   "summary": "Bitcoin Falls Below $56,000 as Crypto Remains Under Pressure Yahoo! Finance Canada",
+   "published": 1796285641,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "d65ac0cf3a89bb1a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8bb98948227b7d89": {
+   "title": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSnNMQVBmRTlSdURyOHBGVHZPOC0zd0pOWmtOdkVHOVhWQ0c3b0R2QlFPOGpENjRQaHRWaFM0TVhXTENWSzUwU241aDhWSlo0dzZqc0JINkZYakNscnhwVHJWNUJjMWV0cThRc2NRdmRLaXl2Vk1SWDljS0tqdFR2VnRvaGlyNmg3MG9NZFpkdFhWWHRFMkRqLWhqcWgybEdSM1lWeG15WWpsX1hfYTRVOTVUVGttWXJobjJDYzd0elpiZw?oc=5",
+   "summary": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B Anadolu Ajansı",
+   "published": 1796291318,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "8bb98948227b7d89",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d63b88c07be0967": {
+   "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns - The Block",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRHQWZmN0xWWlpycFphcDJFV1hqSXZHaEVzZFE4UjI2ZjJsZjZBWDE3d1VsUERGMUdFaW5fa0xjcldOaG8xRDJMX09zelhuSlJJWGxyRzM1V3NtT2NaRlkyUDVoRE50SHNhZG9IYlJZZnhmelBXZVRncjBhaXNGOE5yZDBPaTJQUnQwMXFyazRianpzbG5nMmN3MUNiWFBPTGR6Y2ZjNk8ycmtncjI4?oc=5",
+   "summary": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns The Block",
+   "published": 1796291700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "4d63b88c07be0967",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eae42ea0c2e65669": {
+   "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNXl6OHZEMUFhdWxCSDg3MUMzajZqbkcxVGpUeXFaWW56aUhHZjNvT3JUY1RiaHNTWmN5Z3drZzktdlFQS2JXUk5BNVBRWGxYXzd1c21uWmdmWkh0UWJ3STRoQXBfR2t4elJ6dA?oc=5",
+   "summary": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? BeInCrypto",
+   "published": 1796291100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "eae42ea0c2e65669",
+   "score": -0.891,
+   "words": [
+    "crashes",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29c8cbc0cb985ae9": {
+   "title": "Why Is Cardano Crashing Today? ADA Drop Reasons And What Comes Next - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2lteEF5TDVtTkQ5SVJNdkt0ZE1TUFFCX0txbzJ0M2JodlZqWnRMU2dsRVlVUkZtakZHVkcwWGowWEpudGlvbDJIRnMxN1lWOVRLWHVEUjItTUx0NWRBS0U2OER0YmxyblBxYjVTT3BsWUxqdThYQ3FxZkNTY1JMU3kzYjRVVVlzM3MweWZPLTFTQQ?oc=5",
+   "summary": "Why Is Cardano Crashing Today? ADA Drop Reasons And What Comes Next CoinGabbar",
+   "published": 1796290200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796292084,
+   "id": "29c8cbc0cb985ae9",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fc333679333e729": {
+   "title": "South Korea Requires Registration for Cross-Border Crypto Transfers - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk85eGdQYzZBeGc5TGllQUIzVjV0SnFjMk9jWlZCWlAxM09EX1dYR25sU09YenJsdVBWTVIzRTJMcF9MWGlPb2sxRzlXb05FM016MmVUV0lKN0x5UWhrdXlwU3lHVVE1UTdORnpGd3dla0tJb1k4UlBhOGlCanZXNVQwQVFNTHhsMTJna1VWQjlaZ0o5bGhRTjRn?oc=5",
+   "summary": "South Korea Requires Registration for Cross-Border Crypto Transfers Altcoin Buzz",
+   "published": 1796291258,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796292084,
+   "id": "7fc333679333e729",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8507a11bbdaaf6de": {
+   "title": "GCrypto Confirms Support For Self-Custody Wallet Transfers - BitPinas",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tQU1PdzA5bkp4eWZSUkNyOU5JME5wTkxzWXN2ZFcwTGF5VVc0TE0yWDJCbUpuMjdMckRpZ01YNkdOcERXdU00bllkSHlxak1kVm9jUFN1VEotck9aTlJvOUpjbWs4OXBI?oc=5",
+   "summary": "GCrypto Confirms Support For Self-Custody Wallet Transfers BitPinas",
+   "published": 1796291400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796292084,
+   "id": "8507a11bbdaaf6de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81fd270d49ef12d8": {
+   "title": "Trump's SEC Picks Face January Deadline After 24-0 Vote - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXJLbzR1cFJDMC1vYk1ETEljM2l6b05mOFFDeF9mWjZ1aTZXdms0aG1IdEJBMi1acTBZOFhaN1hjcU1rbUlBV1hKczhnT0RLNTBqV2pEVVFfQk9uUTRBdTE2Y011QlUzaEZYX2Y3ek8tdTJlSkliOXJiOHgyS29QSm1vMjNpSlVuYVE?oc=5",
+   "summary": "Trump's SEC Picks Face January Deadline After 24-0 Vote Altcoin Buzz",
+   "published": 1796280255,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796292084,
+   "id": "81fd270d49ef12d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
