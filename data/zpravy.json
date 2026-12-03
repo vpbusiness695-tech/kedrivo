@@ -1,84 +1,5 @@
 {
  "articles": {
-  "2a843ed2cc7c26c2": {
-   "title": "Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXJoeWttemkxdGV2N1cwZUVWbjRTWVVLWGNILXhXSzYwYkxfMEM2Y29OV2lEY1FELVBuNF8zUlVadjN1Qjg1VUpjN2d0ZzJCcFhkTXJ5SG9VT2FTbTRIaHJWRGRtMVBIZUtvUy1QZnlGbVNHR2pReHlDeHZZM2h2UkVsdXdNOEJCUndlQTZMbnQ?oc=5",
-   "summary": "Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades Crypto News",
-   "published": 1796111280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "2a843ed2cc7c26c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7f04c185610d2b23": {
-   "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0pVc3BKTDNYOUtSdk9KTjQ4Q1RnczcwQ01WUlUyN21VczRvRV8tZHMwNXRqZFA4ZTl4NFBqZ01pdjhWLXI3RnRwN2FXQ1hGNkZlNFpyVFRTaV9aRHB4eXJyN0d1cDdRblVoWDZJUjZiam9MT01mSGVqNDR3eGdZZGFiUk1EcEkwcmNXXzBmOWwtbFFuS3pqbHJoYjNFRTBObUE?oc=5",
-   "summary": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst CryptoRank",
-   "published": 1796111129,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "7f04c185610d2b23",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a8ca7672c2a113a6": {
-   "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVwX3hkMGxKemh2YUVPampYZ1hJV2xGY1g0ZlJfNjlHWGpiRk04aVB4TTVzSHVCZ1VwR1pxd25lYUM1bzNidjU5UlVhWEpFdHE3VElXTkZJWGZCZnBPZzdKUlZGSDNOaWtZLXBLZ1lWaUN3RnhlVi1pTGJGU051NmtBR0EzbVpLWkJRVFQxS3dyZ283WTd4TUZINXVYS3ZUX1NJeDhZWkpYWWhfbXd4bUJBRHo4WWZGd3dINjNYejNFZE3SAcgBQVVfeXFMTXVQUlQxT3BaQWNkMlFtb0xIZnNqYWxDVXVwa2V3ZHVVVlVIMC1hUGFhV0pLdXlOSTUtX1BNQ2RaX29RT3VEU2xTa0plQjRRQWRjSnYxM3RyY1c0T1VzemkwQ1NyM0FFVXhCaDNxUlBCZ3ExSVFtOXhya0N5eExQbkoxXy1CZk9WRGtXRzNURDhtOEdHSmV3WHY0VG45OTdJRDh0MzMwQ2xNcEs5b2N5SGh6bktndVMxX05nVEJEbFhtOTdjdkw0dTI?oc=5",
-   "summary": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? Coinpedia",
-   "published": 1796110953,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "a8ca7672c2a113a6",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "297b65c5fad95091": {
-   "title": "Cosmos Hub Inflation Hits 12.7%: Is an ATOM Supply Fix Coming? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanY4OTUydV9LRTR2R3BJUmNGNFp2SnZpdkNLQ0tyZ2R1OGRNcUV5bHdqS19jakdEZDBKWmNRLTVTWGZMdDgyams5VVRDQWV1Y2pHMmYzMkktNXZHRGg4dnhKMEFGblR0bDF6MVdtVUNXSEYtanUtOURINU04RWVkY0pWZXNSSnUta1Q2c3Z0TQ?oc=5",
-   "summary": "Cosmos Hub Inflation Hits 12.7%: Is an ATOM Supply Fix Coming? CoinGabbar",
-   "published": 1796111100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "297b65c5fad95091",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8e25340424e7ada": {
    "title": "Piero Cipollone: Interview with The Banker",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
@@ -189,27 +110,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "78c9411c06af371a": {
-   "title": "Krystal Hack: Attacker Drains $310K From Ethereum Automation Positions, Full Refund Pledged - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWFzeUdxZkZudjlRNUs3bDVIMUdGeEZWRmJpUWZHeUVJNDJiQUxqV2FfUzhWbXlnOV9JZXhDXzUwNk8zZGNDRnlwREF4cWNVdWJfZTJMQnBTeFVJekZ1M2xZbk5QYnBTWjNUNUN1ME1TMlVoX205TFVDTDRsWHlvZHNuZmRVTVI4cnFSeWdWd3BqSFlYYUVyZ0ZfUzFJTGQ0SjlQSEhaLTNQMXcxQkdlUFl0ZXBQZWdBc24ydUM3RUtHZmZvVHc?oc=5",
-   "summary": "Krystal Hack: Attacker Drains $310K From Ethereum Automation Positions, Full Refund Pledged The Crypto Times",
-   "published": 1796110952,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796112661,
-   "id": "78c9411c06af371a",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "3f916ff885db745e": {
@@ -2542,25 +2442,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60418452773dd8c4": {
-   "title": "Ripple Completes Its Final Major Move of 2026: One Billion XRP Unlocked - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rUEppTFVvYXZibG9jZU1GeXNLaWh6NWNqZVc1STc0WTBxUEQwTUMwUnRxUUQtb1V2NFVsellvZ1VYOERiQUhlTmZlRHh6U0lmdWtlZHRESElxZXFCdXhvWVFSZ2RVSDNYWFg0Rkc0cDU4dDI3STBsTnBfOFlFdFE?oc=5",
-   "summary": "Ripple Completes Its Final Major Move of 2026: One Billion XRP Unlocked Kriptofoni",
-   "published": 1796110887,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796121068,
-   "id": "60418452773dd8c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -14789,23 +14670,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "90d7c13fdbe40225": {
-   "title": "Nvidia, Anthropic, Micron, HPE, Analog Devices, Insmed, Dollar Tree, and More Stocks That Explain Today’s Market - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRTRaZW5hTGIxY0lPci1LcHZIa09rUW9WZDktay0yVG4zMlBVSVdLZy1TN3RjNFdtci1nVk5rb2tuTkVCbS1SQldkNm9EMS1BZ3daRUVDY2c1Zk5XVzR2dWxQR0w?oc=5",
-   "summary": "Nvidia, Anthropic, Micron, HPE, Analog Devices, Insmed, Dollar Tree, and More Stocks That Explain Today’s Market Barron's",
-   "published": 1796110991,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796146858,
-   "id": "90d7c13fdbe40225",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6f0fd3312819c334": {
    "title": "Ro Khanna: ‘Zero control’ over stock trades - The Hill",
@@ -36874,7 +36738,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "30a1ef002d226c33": {
    "title": "BankThink It’s time to automate a fix for the interest rate risk that sank SVB - American Banker",
@@ -36961,7 +36825,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a62e110b40db9d4e": {
    "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
@@ -37297,7 +37161,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "63484a283e03ba55": {
    "title": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Kansas City Star",
@@ -38260,7 +38124,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bb5b6752f6e23480": {
    "title": "3 High-Yield Dividend Stocks Built to Pay You Through Rising Interest Rates. - 24/7 Wall St.",
@@ -38925,7 +38789,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6f4682fc82bd84be": {
    "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
@@ -39465,7 +39329,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4221d459e6102c75": {
    "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market",
@@ -39752,7 +39616,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "d439bf9296e197b6": {
    "title": "67 Companies Object to Third-Party Stock Tokens on OKXICE",
@@ -39790,7 +39654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "115a5fcd32a955ce": {
    "title": "Bitrue outlook: Bitcoin low matches timing of last three cycle bottoms - Crypto Briefing",
@@ -40180,7 +40044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f19aa38d54b972ee": {
    "title": "Spark Proposes Burning 203.8 Million Repurchased SPK",
@@ -41554,7 +41418,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0984468b578b732a": {
    "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
@@ -52091,7 +51955,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c2c909c0b1cdb986": {
    "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
@@ -55954,7 +55818,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "23a3e3e872bab190": {
    "title": "Gold: Recovery strengthens even as Fed rate hike risks persist – TD Securities - www.tmgm.com",
@@ -60629,7 +60493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dff2a03d95844336": {
    "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
@@ -61380,7 +61244,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "729c46e9c0748f2c": {
    "title": "Metaplanet’s 2,100 BTC transfer reveals a hidden risk in corporate Bitcoin treasury rankings",
@@ -61740,7 +61604,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5bdf3f9ae22adea8": {
    "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models - TradingView",
@@ -62243,7 +62107,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "29d76b6d819f867f": {
    "title": "Tokyo FX: Dollar-Yen Firm in Upper 160s as Fed Rate Hike Expectations Support Dollar Buying - finance.biggo.com",
@@ -63844,6 +63708,273 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "8339178802b00745": {
+   "title": "Solana Targets March 2027 for Post-Quantum Asset Security",
+   "link": "https://thedefiant.io/news/blockchains/solana-targets-march-2027-for-post-quantum-asset-security",
+   "summary": "The first phase would let holders register quantum-resistant backup keys. A separate upgrade for validator signatures is targeted for the end of 2027.",
+   "published": 1796284149,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "8339178802b00745",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e864c6f29283217": {
+   "title": "Crypto prices sink as US tech companies sound quantum-security alarm - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+   "summary": "Crypto prices sink as US tech companies sound quantum-security alarm Reuters",
+   "published": 1796283360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "8e864c6f29283217",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "944753fe4af2f354": {
+   "title": "Malaysia's First Spot Bitcoin ETF Debuts on Thin Trading - Blockhead",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXZOVVpiV19fbDlqakJOd3Q2R0REcDJTY1gwZHVKUmljYldjaGhFangyaUk1Y0RIUmNHeF9lRVhOdklKZ0lpNEtNeVBoR1E0T3B0QWVVZ0NVQWlEVTMxdXdGalNyTWctamVmUWRxbkNIeW1NbDdRcEhpR3FpanhvbThlVWYxZHNYbFpVSUhLbnVLOXNGVHc?oc=5",
+   "summary": "Malaysia's First Spot Bitcoin ETF Debuts on Thin Trading Blockhead",
+   "published": 1796283206,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "944753fe4af2f354",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d13278c2bb4e0faf": {
+   "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5",
+   "summary": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears Crypto News",
+   "published": 1796283420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "d13278c2bb4e0faf",
+   "score": -0.978,
+   "words": [
+    "crashes",
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ffb8afe791a961d0": {
+   "title": "Can Quantum Computers Steal Bitcoin? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaUgtX2xJUVE4ZzU5WjNiRzFZelJDaFlQMm9TbjYxM1dOQi1WcjNaZ09YX09XcnJfcmhfek5udWZvcmNuMGQyc0pCYUxKNWUyNno1Y1JJLU9hZWM3ekVvNkk5NG5YQVhnMGtQTS05THE4LURkR0syUkthWE1rcjFzStIBhgFBVV95cUxNV3lUTWNmd0RPemdXNWtKUDVVanowNWk5b3gyMm9yUjlMdEQ4X014SFlIRzR0a2lXWHlDNGtXeW5mQ2ttSGsxMVJTNmRzT3RXXy1RS19Yc01GUk9CeEZpT2hjTW11RmhRRFpRVTdPdWVqZ0VrNGM0Uk5aaXZHSGpEYjdvOUpjQQ?oc=5",
+   "summary": "Can Quantum Computers Steal Bitcoin? Coinpedia",
+   "published": 1796283442,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "ffb8afe791a961d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c0f11b6581921eb": {
+   "title": "6 Words From Cloudflare's CEO Spooked Bitcoin: Did AI Just Break Encryption? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkc5YWswdjRNUEpjaTh0S2Z5c0tsX2FPN1UtekdCZjJOMzlnYkdkRDJKQ2IxLXhiN1B5SGZNaXBFU29EOW5XNzRiWkZwRzhTMU5uNDVVckNocVhNajJ0blJUanpGZ1FTMUZGTGg1ckNFQVhzbzF0R0I2aU5SVjNmYkZn?oc=5",
+   "summary": "6 Words From Cloudflare's CEO Spooked Bitcoin: Did AI Just Break Encryption? BeInCrypto",
+   "published": 1796267400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "7c0f11b6581921eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcf51c9b79ffb088": {
+   "title": "Ethereum overhauls validator signatures to prepare for AI and quantum threats - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEhPTVZqY1I1ejhoZlhudFF6cjMzdEpCSGVZX2ZoOTQ5aFRZdHZlLThyQ0U3cnlDcE1Ob3BqWjRESnFSYXBkcVlRSlgtcnM1c0Fnak5SUjV6OVNadXNwX1ZmUS1VczdGN2pnNzVHOHRwZUpHZFVydXY4YzFoVV9ESmpnNEV5Skc0dG1abVlfc2pQQTF4MFNtOUxMOFBzME9NbDYtcE5NUTlSOHN6UWlkbjRrRG5lS2I5N1djeEx0bmg?oc=5",
+   "summary": "Ethereum overhauls validator signatures to prepare for AI and quantum threats 디지털투데이",
+   "published": 1796280374,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "bcf51c9b79ffb088",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "809104798675c741": {
+   "title": "Drift Secures $127M From Tether After $280M Solana Exploit - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmFoZUtFVEhibzZGY0Z3VVhXZGs5S2l4cVFrOGl5RkxyanFDNXVsQmJrWTdmZEhGLW5yRWp1alhEaTJGam1hSzNWdkVFVkJlMUdCSUZNbjkxcGNtcFR1MjlndTFwZ1ZuWXQtYkJtcjN6OW44dXJEei01eHFEQ25nMmpXYlRDdk1SR21kQlBsWUpuTVVRRlZzanNNREhhTEQ2UEh1QmlPakhwNW5pcENr?oc=5",
+   "summary": "Drift Secures $127M From Tether After $280M Solana Exploit CoinMarketCap",
+   "published": 1796274524,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796284258,
+   "id": "809104798675c741",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6f1b9481d5fbd3ab": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - CTPost",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3hEZ0dRdUZrM1RUdWZSSHRzeE0tTkFNVE0tRHlqYWJKOGd4ZGpKbkYya3dxUnB2YS00ZlRWV3pfeU84SmwySkI0elA0ZXBhZHdtRmRDbHdVNEtWNEY4Q01UNC0yYnJRQjVva1pnLUMtVHVmNTYzQm84eVc0elR5TVR4RXRGM0RSdnFXaWlvY2JGbmZ5V0R1eGRXWE40LWVz?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US CTPost",
+   "published": 1796275814,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796284258,
+   "id": "6f1b9481d5fbd3ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4e30cd19c3d723a5": {
+   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Centre Daily Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0RPYTMxT1NfMGhhMjZON19rUVdWTkloaVRPZ1lGUi01amRGXzFDVUpWaVlnbFpaWi16ZExGTmtNMkFlM0JPTFdqUzZ2Q200NW9qbTJoOVRiNVFTdW9nQTFodGVqeUdjanFLYTR5ZDFid0NYUks4UVNXTS1oM0wzY1N3?oc=5",
+   "summary": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood Centre Daily Times",
+   "published": 1796279528,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796284258,
+   "id": "4e30cd19c3d723a5",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5eb85faa4ce5f935": {
+   "title": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYU5sQ2pNQXNFcWdQYWp3bUpPekY1QXlORTBFTWZnQ2Q4cEdkaTFQVXE2QUd6U2hKc1VaUWpaVUEzSU1vS2docDZxLXNmWGNKOTdXdFF3ai1VMXNnYkJVb0NheFUyX2dRek9pYVR4Znl1UlJ6cHRjNjJzRHhGVTFaMXMzd0ctWTQ1QmpDTzZnXzBEQldheG91Zzd5YUJCSTdkeTdyb2gycU14alF5OTk1NmdEcXMtcE5ReGt3Ug?oc=5",
+   "summary": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks www.marketscreener.com",
+   "published": 1796283556,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796284258,
+   "id": "5eb85faa4ce5f935",
+   "score": -0.809,
+   "words": [
+    "down",
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e64b0654ec2d1462": {
+   "title": "Euro slides to a 20-month low on Fed rate hike bets - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2dBcndUNHQ4N05kWXhmWUE3dlBmV0FnM0NLMmpVdlU2UzY0bWJQUzdNcWt6STN1NThaOVJ5WHl1eVBicmNyaE1vYzg4dzNmUDNIRnkzekhaV1gxcHNLa2ZhU0x3SnVWRGh3T2RTdFpRQ0hMM25UMjQ1UnF2MUJ1ODRtOGcwZkdxelozVGZtUVJGZndkcC1NUHlfaUxtY2pIMGMtdUlJSEExcjQ5VmdkNUpuaTQ?oc=5",
+   "summary": "Euro slides to a 20-month low on Fed rate hike bets www.tmgm.com",
+   "published": 1796254168,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796284258,
+   "id": "e64b0654ec2d1462",
+   "score": -0.947,
+   "words": [
+    "rate hike",
+    "slides"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "9e299f0042bcf7dc": {
+   "title": "Fed to raise interest rates this month and again early next year: Reuters poll - Modesto Bee",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DZzdpejlIdEZqOFkteWVQMi11RXZUSk0ydWdCRHlGVTRRemFQSEswQ25nQ2c0bnNrdTJfdmFMaFJENTNueEtpRWxNaVdTb3ZPWlVYUEpBSURDejlpZm11N1RQLWo0cWtfVG9rZEstSkg2MnRGQndIeml1bw?oc=5",
+   "summary": "Fed to raise interest rates this month and again early next year: Reuters poll Modesto Bee",
+   "published": 1796214240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796284258,
+   "id": "9e299f0042bcf7dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "84ffc43a3875e889": {
+   "title": "Fed to raise interest rates this month and again early next year: Reuters poll - Idaho Statesman",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVbnF1YVE2WHRaV0w3NmR3ekZzZE45dWdYSFNSOHdZRmMxMnpGR0dySEhRcW9OdGdrZXcwRHp0dWtRRkhSNmdFTy1xUUpTT0IzZ3hMWEh0bmJFbzRHRHl1Z3F0VFdqSXJHTzVDeTNqT0RWSVg3?oc=5",
+   "summary": "Fed to raise interest rates this month and again early next year: Reuters poll Idaho Statesman",
+   "published": 1796214251,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796284258,
+   "id": "84ffc43a3875e889",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
