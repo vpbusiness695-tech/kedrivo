@@ -1,43 +1,5 @@
 {
  "articles": {
-  "f4da63aca057561a": {
-   "title": "Cardano News: Midnight Network Unveils Minting Capabilities as Use Cases Expand - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GMnlpS3UyWHJzMzgxbllmSGVpaDY1Q3F3MTJCaHJzbWRUZHZsTXo1YlNSUXRlZnlmNEFN?oc=5",
-   "summary": "Cardano News: Midnight Network Unveils Minting Capabilities as Use Cases Expand Howl.Link",
-   "published": 1796100969,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796101285,
-   "id": "f4da63aca057561a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "214fcc1b07ba50ed": {
-   "title": "Gold prices slip as strong dollar, Fed hike bets weigh - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlZkUWJTNkhRa1ZILUZSQkZzQjI1azRJMlViWlNWUnQ2QmlLRU5ZUnY5LUJmcUswVFJyak9tWTJmTzJYWFBNMTIyZF9GbkpYX3JWck9nRUctcGdMR3JJXzI1b2tobnBwbTRQc2RZOVJqWEJ1S0J6WGt0cEpWeHBXeDFnMNIBiAFBVV95cUxOS0pVLVBaeHd1b05FTDFoOXB6aWxJMVk5S3RQLUVIVFBKSi1EOUpKNUt6Yk8wWGpCS0lXYUYwbjh6SVc4N1MxeDhRLWpwOHpnOGc3aDU0Q0lRWjRzcFFUMVpzU3lsNl8yWGU3VVlvOC1wNVhYS3R3ZVk2S3VNY19BblA5LXhRSk9F?oc=5",
-   "summary": "Gold prices slip as strong dollar, Fed hike bets weigh CNBC",
-   "published": 1796100900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796101285,
-   "id": "214fcc1b07ba50ed",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "869c8fa36ece866d": {
    "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
    "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
@@ -147,25 +109,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "89bba8b8de8b6c34": {
-   "title": "Cardano News: Midnight Network Unveils Minting Capabilities as Use Cases Expand - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OT0VvNmp3b1lFVmJqOUlGOTdRS0ZQVkllWGJBVmQydTlmNEZ3cjZBNVFfaEFNekpRUHNV?oc=5",
-   "summary": "Cardano News: Midnight Network Unveils Minting Capabilities as Use Cases Expand Howl.Link",
-   "published": 1796101111,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796101855,
-   "id": "89bba8b8de8b6c34",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ed7a707f8c0721a9": {
    "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
    "link": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
@@ -204,25 +147,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "e0f5ae3ab479ee50": {
-   "title": "Bitcoin Price Prediction: As Long as $55,000 Holds, BTC Bulls Are Back - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXBremEtMFVhaUN1SHdHb0o5MHhFajJxMVBLV3pPS1BOY2FxUnk5M2FBV0ZucnJYN0hIaWVEQ3FLNTVUYklNeThBTV9jVEJnX1JIWXFWWk1kOGkzR0JPNnNZRFNfNFJxX3JJOXQ3T3Q1Zjc1dDVIVXIyaWdFN3BoRXZNMFBIaXcxNDNQVWllRHN2T0NKdGJFSV9B0gGfAUFVX3lxTE9fQkNia2ZoSGRlNkdrREcyZHZIaUN3RTk5QzIwMnpaTWJPSk9DekpQaF9DYjRuQ2R3bGwyYnNSaHdHWjFJeFd6eE9LMFlCVjJRam4zeXM5M3Vsb0Q5cjVGWWQ2TlpRSUdMc2VkalZaLTJTMTFURlNEYmRudWd5V25zZWRBdDZDVEJJN2M0QmFMbnNrMmVwZFRQbmxLZlFYYw?oc=5",
-   "summary": "Bitcoin Price Prediction: As Long as $55,000 Holds, BTC Bulls Are Back Coinpedia",
-   "published": 1796101059,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "e0f5ae3ab479ee50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "62d62c5fdb438aa6": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback - www.tmgm.com",
@@ -342,29 +266,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b9639fc9b0712be": {
-   "title": "Bitcoin, Ether Post Second-Worst November Returns on Record; December Rebound Hard to Bet On - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNkxkcFQ1eHkta1k0bXJhRVhIb1JQeXJyVmVJNFlKVFk3R0VrdDBLa29XUWxfcm1iMkFHWjNWVXZPc3U4V3RZNE1hV3ZhOFpPeGYwOQ?oc=5",
-   "summary": "Bitcoin, Ether Post Second-Worst November Returns on Record; December Rebound Hard to Bet On bloomingbit",
-   "published": 1796101267,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796103078,
-   "id": "8b9639fc9b0712be",
-   "score": 0.834,
-   "words": [
-    "rebound",
-    "record"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -596,23 +497,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2e8ef5d7c460845": {
-   "title": "Treasury Yields Snapshot: November 27, 2026 - Advisor Perspectives",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
-   "summary": "Treasury Yields Snapshot: November 27, 2026 Advisor Perspectives",
-   "published": 1796101247,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796104267,
-   "id": "e2e8ef5d7c460845",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3036,23 +2920,6 @@
    "kind": "makro",
    "first_seen": 1796114476,
    "id": "46ca1caf953d3a9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acbea881479cab4b": {
-   "title": "Dollar hovers near 20-month high ahead of U.S. labor data - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
-   "summary": "Dollar hovers near 20-month high ahead of U.S. labor data CNBC",
-   "published": 1796100900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796114476,
-   "id": "acbea881479cab4b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -11407,23 +11274,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6869c5d86f60f288": {
-   "title": "Crude Oil, PCE And Predicting Interest Rates - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlpyWEFMcWl2TWE1emxROFFuLVZDNFVtYjB4RTdGXzdpcnJUSDVuQWx3bmNhUkRQYkMyVEx4NUE5MkxFMnNodVU1MUZEeUxPZm54UzNZckxONDBpUlN2djZadDVMOV9sTi1UeUdPSldTdHh0VEZDWm1oNVRiZFMzQzdZSUQzTlU?oc=5",
-   "summary": "Crude Oil, PCE And Predicting Interest Rates Seeking Alpha",
-   "published": 1796101200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796133061,
-   "id": "6869c5d86f60f288",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -62871,6 +62721,120 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fe3f5faffa487a5": {
+   "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
+   "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
+   "summary": "The Dec. 3 rules require advance registration and bring covered cross-border and certain self-hosted wallet transfers into foreign-exchange reporting. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796273417,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "1fe3f5faffa487a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d738c2bb9fbe5e50": {
+   "title": "REALITY CHECK | An Average Bitcoin ETF Investor Now Facing ~25% Loss - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1U1RCQzBVSzE1VzFlSDkzWlZDMFFrSTlIanFBR1RWWW9vX2lqaEFRZ2hvOW1fTWFjalZqaWVqU1JhY1RKcmZ6OHhkdkRsTjR0SVl2N01aTThYWHJpWS1HSnROZThiNEVLY2c?oc=5",
+   "summary": "REALITY CHECK | An Average Bitcoin ETF Investor Now Facing ~25% Loss BitKE",
+   "published": 1796270458,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "d738c2bb9fbe5e50",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ca466eec8f5af224": {
+   "title": "Telcoin Network Mainnet: Genesis Is Live, but Can Users Access It Yet? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29PVmFrVkl2MjFPVldFQTJNOVMtZWllbVNaZnRqd2tYaWtkS0l1NVM0a0s1M3VoZVBoV1V1bW9VaC1NMWZMSVJWYmhlWVhGQU00U3ZJWWtFTWhBdFZvcy1vQmxIZlNibngtLUFUWGhZOE80RGJ2dkNHVlNSbENxSzJlbk1BWkNPVWs3VUNoUQ?oc=5",
+   "summary": "Telcoin Network Mainnet: Genesis Is Live, but Can Users Access It Yet? CoinGabbar",
+   "published": 1796273100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "ca466eec8f5af224",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "340f6fb4f0287616": {
+   "title": "5 Best Cryptos to Buy Now With 100x Potential in 2027 - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zX3E0WVd3SGkwcTVnTW0wOUx2cGZtMHA2ZWxxWG1NT3hpMUpqR3d6ZjdvRm56emotdTQwREkyMnN5dWdFQVk4eTdBUU5mVXdaekl6eHhMbW9GM2ZIQmxYR25wSU1TQ0VHWVNUUE9EVHBpYmc?oc=5",
+   "summary": "5 Best Cryptos to Buy Now With 100x Potential in 2027 Bitcoin Foundation",
+   "published": 1796270919,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "340f6fb4f0287616",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "980e2ce3789ef08c": {
+   "title": "Bitcoin Whales Are Accumulating, Demand Is Weak: Analyst Watches $53,000 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2EzRnNNNmFDUjFMclc1Sm51X3Q5OWRNRklBWVZSQWpLV1Q4eU9nN29lX3l6X2R6bWtZNXFyVzFrZ0ZBYkpTNDZjTGJ5d0dnY21mcThQM0RiaXdVYkxVTkJrLWNKRlRtUjRfd2J6Ti1Iai02S2RVZGJ6RWRqSW5ZMUxRMThEQ2VaYTQzNGNTTVB6TE9vVi1wRE13WUxqNExKNktRZjRocExubms?oc=5",
+   "summary": "Bitcoin Whales Are Accumulating, Demand Is Weak: Analyst Watches $53,000 Koin Bülteni",
+   "published": 1796241172,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "980e2ce3789ef08c",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e8ecfa14e554c6d": {
+   "title": "Upbit to List This Altcoin: Price Surges 111% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcV95UlNsdGswb21wYlBma1d1Q2xhWXVvcUthNHcwc0xGYkF3N28xUi1NTHdBY09IaEZZcHJKZjZKRGdCWXVTRUEwbGF3WkxpeUIzZ1hnOWpSbVd3Qk5hQVRZUmM5dVpVYXJVVm80a1ZLSGFfeDJtZVM5bG1kSVdhcnJiTmZleHdQVUE?oc=5",
+   "summary": "Upbit to List This Altcoin: Price Surges 111% Koin Bülteni",
+   "published": 1796208403,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796274090,
+   "id": "6e8ecfa14e554c6d",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
