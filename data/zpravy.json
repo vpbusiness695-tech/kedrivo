@@ -40,86 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1af1621aa61dd28e": {
-   "title": "US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OcEsta2M1TnJjckdSNjRlQ2NXTlkxcURnTHBoMDRHRTN2dGVTSmdOdEhiZE5oa1BCQnY3MlRfMURZT1IzS2c3RjRBM2dQNzF3X01wTkdzUjl0dHI0bXNzXzR6NkVkeHlDUUNyTklMMnRVQmtjelE?oc=5",
-   "summary": "US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions BigGo Finance",
-   "published": 1796104560,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796105463,
-   "id": "1af1621aa61dd28e",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ea88c9de41c11c7": {
-   "title": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONXdTRFJFaU0xeHNBY1B6cWZORW51VTBFWlF1LXJqTW9lN1h3MmNQZUxvUDlFak8yRjFnd2JWb2l6ejVQNEFUdHJNdS1lT2tmZFNnUXpSYUt3ZmxvSkFmQXd5a1ZqOW5PY2tTeHNncVlMbnRDbnJ1bkRmRXBRcnIxRERvT3pLTEJuUkxNeWdFb3F1SzFlelZVX2pnN3JZc3ltMDlQMEhlMzlmdnV1M2VXaVZQSFdnWVNiLTZaQ1ByemttZ2xndkRIbnRNTTNkbkUzY2x3aU5pX2hfZ2tkQkFFTzRLbw?oc=5",
-   "summary": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment FXStreet",
-   "published": 1796104772,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796105463,
-   "id": "8ea88c9de41c11c7",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5c0083eb610e9e17": {
-   "title": "Investigations into Trump-linked crypto firm ma... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lXy1JXzY1ZjlaZGJCZzNCUHpudnNhZmFNcXdaclVGOVBmdWMwTTBkcXNjMXBRN3EtZEh3ZkdxMEZ4U0luYjYyWjF4dVJKLWM0WTFDMlN3bHZKMkdyelh4S2lMbG9MZE1EQkhqNFRzckNIOXR6RTYyVTZoX09uVE0?oc=5",
-   "summary": "Investigations into Trump-linked crypto firm ma... Pluang",
-   "published": 1796104486,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796105463,
-   "id": "5c0083eb610e9e17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d0e9a39bc7d8881": {
-   "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
-   "summary": "",
-   "published": 1796104863,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796106058,
-   "id": "2d0e9a39bc7d8881",
-   "score": 0.336,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "058216b3f1ca4381": {
    "title": "Ethereum technical analysis: Short-term bullish setup with resistance at $1,732 in focus - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3N0ekMyTU5qdlRZWFBja3g5MXlvTlJnd2dwVXVBWDZrUnpZTVpRUE9VZEJsZGNQVTNfX2pIY05oeUVyamFvMDlmWERHakdoWHczSGI0VlFYaF9LcUZrRnZSWWpDcHVKa010QXFlVXM2aXpxdW9KeGhKUjBWcFQyN3YtRlMzOGdGSUxSVHNuMVpDR1MwZ0cyNUZNOU9PZlRzdFhR?oc=5",
@@ -1074,25 +994,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "df65bf879ccf77b0": {
-   "title": "CryptoQuant finds $13.9 billion in Bitcoin outside cold storage - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0xwVURFbEROTkxmOUJiWTNLQlBDRC1iOEVGSWxWMThzY2d5eENLRVk1NTQ0N3EzUmNaZGh5cUFUeElZN2RISmdMV0U4WE55MUdRdHpoUW9RNUU5aGtiVWxtTmpER1VMOTNFd2Q2MEpBNkthR2xjV1NNZDlGZDBNQ0lZMWlsclFWZXBCMktlUjlCel8yYWM5MnJyZw?oc=5",
-   "summary": "CryptoQuant finds $13.9 billion in Bitcoin outside cold storage grafa.com",
-   "published": 1796104426,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "df65bf879ccf77b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2bef0e2b50734a78": {
    "title": "Altcoins Shed $408 Billion in Two Months; Correction May Extend Through Year-End - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xVC03UWR5YzA5emxiS1BfWV8wQTl5V0twb2x1MlpZczk0M1NjS2pZNzFWUVdrcEM5MHV5cmU5azIwSFB2TUFCOVhHbDk4a2VPSzR6dA?oc=5",
@@ -1307,23 +1208,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "124223d081f574d6": {
-   "title": "Franklin Crypto Index ETF Plans to Add Hyperliquid’s HYPE Token - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JeXVDY3lZNGtmUGxqWHV6eVN1TkdXdjRzWldvbW5ZaW5OWmdrMXFHRmpXVmdjWGJiSnRuS3NZTVkwLUJBS0JkUm9BZzlnTlhtMWlYVDlvaHhjUQ?oc=5",
-   "summary": "Franklin Crypto Index ETF Plans to Add Hyperliquid’s HYPE Token www.tokenpost.com",
-   "published": 1796104338,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "124223d081f574d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3508,23 +3392,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3bb519072a1228e3": {
-   "title": "Top Trader2(@Square-Creator-add9f03540eb7)'s insights - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WT1BXOTlBcUlOamRjX0FwaWhpdGVDV1VZM3JHTk1oMEp0Tzl1azdUUzRDVUtPQ1FTLVBxWUNkV1VGSXRWNUZTamNQTDQtcHpaLWRfR05IVUN3b3dQdmtSamllNzY?oc=5",
-   "summary": "Top Trader2(@Square-Creator-add9f03540eb7)'s insights Binance",
-   "published": 1796104710,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "3bb519072a1228e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "af50e0a12ddca983": {
    "title": "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjcld1ajA1cHg2aDJtNDZPSlc4dHZXdm95a2J4ekRYU2FNUmxQX1RXNjlaTVVIUzhYbF91bUFnR2pHZEdOOFpoM0E2c1IycVYxS0hmU2ZrWjRtUm0yRlhDYm83QkE5TWs3SGFGSXZoR21DQ25P?oc=5",
@@ -5382,25 +5249,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc96a66d1c208b49": {
-   "title": "ADA Price in USD: Understanding Cardano's Value and Where to Follow the Market - Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRklmV09UanVIRDVaR1VvU3k4N0NISnJIR0M0MHU1WGhFSlZvNkpwR29Yb05YZFBHYUlZV3JEb0wwbDJSSV9yRGtENXEyZDQ1ck9zS2JrZWJERy1rVURwMlFRRkJBLU5YRTlqRkQzcWhlYWtxVXhpYWg0VUxWMmt5RGdRei1aMC01Vk03dk4xZ0R1UHl6VnpXT1JTb05xbFlVX0tuTVhMeFJac0RDT2FXRVBBNno2c09KOVE?oc=5",
-   "summary": "ADA Price in USD: Understanding Cardano's Value and Where to Follow the Market Kalkine Media",
-   "published": 1796104620,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796124676,
-   "id": "fc96a66d1c208b49",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -8584,23 +8432,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7061661e90667856": {
-   "title": "Zcash Community Backs Faster Blocks: Why Did Foundry Oppose? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnBXaW1uRk1JYXFURmpwNUM4bnhRSkFEWkNpUXF2RkdZV1JtTmIwZHFRQWxnZktkSXdoT3NrRTJnUHVMMm1QRm9ONGt4c0s5eVJVXzhOYmROSVphSkJZV05mV1ZxN2IxWkRWamN6RG04dExSWGtRaGhiVUNENUptWk5PaTJBWU5oTFk2VDJSWS11Qlg5Q2dGNzNzcmY4dw?oc=5",
-   "summary": "Zcash Community Backs Faster Blocks: Why Did Foundry Oppose? Koin Bülteni",
-   "published": 1796104452,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796130093,
-   "id": "7061661e90667856",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "f9fa97b9e74c0c5c": {
@@ -54019,7 +53850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bd23d46e732deb26": {
    "title": "XRP Whales Maintain 95% Transfer Dominance as Transactions Attain 203 Million - Cryptonews.net",
@@ -62420,7 +62251,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "dfc4a0d847a3e1f3": {
    "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
@@ -62664,7 +62495,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "dff2a03d95844336": {
    "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
@@ -62978,6 +62809,262 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "e967e1b789e96cf4": {
+   "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+   "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
+   "published": 1796276400,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "e967e1b789e96cf4",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a9e0fb091e456aa": {
+   "title": "Bitcoin Slides Below $58,000 as Encryption Rumors Swirl",
+   "link": "https://thedefiant.io/news/markets/bitcoin-slides-below-58-000-as-encryption-rumors-swirl",
+   "summary": "Bitcoin fell 2.1% on Coinbase between midnight and 12:45 a.m. ET on Dec. 3. A Cloudflare warning offered no proof that AI had broken the safeguards used to sign Bitcoin transactions.",
+   "published": 1796277448,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "1a9e0fb091e456aa",
+   "score": -0.501,
+   "words": [
+    "slides",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d417f8892c19b888": {
+   "title": "Why is Bitcoin price down today despite $190M in ETF inflows? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckZmSm0yZXJrZXNYS2hub2FMdUEzSkhvSklldnNBdG01SFV1ZkZuQ3ZUYTUwWU5tbmUxZkxaNEJaRzdKVl84bE1Jazl6MTNpS3JXc1hOd0x5SUxpQUFIV1F1SWlDdHVNWkgtek9oTnNkc0Q4ckljT2dybGJLeEhXSQ?oc=5",
+   "summary": "Why is Bitcoin price down today despite $190M in ETF inflows? Crypto News",
+   "published": 1796277240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "d417f8892c19b888",
+   "score": 0.588,
+   "words": [
+    "down",
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b4fbe6f9f24608ea": {
+   "title": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YVFRZE5zMVFCSlRjWjgtN1dIamcxYVdVWjJ5SnpRZUZEbDMzbzZMN2c2SWdmQmhSbVA1UVBDeFo0dWRYTF8yVTY5YkVNM3pKMjQ1dnV1ZWhtbnc?oc=5",
+   "summary": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns Cryptonews.net",
+   "published": 1796240024,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "b4fbe6f9f24608ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "beeae999069948c2": {
+   "title": "RLUSD Could Become More Important Than XRP Itself: Overview of XRP's New Institutional Strategy - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFY5ZVJjdU9JUXRFSTVmOW5DNXhPYnk4Ql9NVW1QaWx6MWF6TVpaVXNfUl9UT291SHc4LXA3a3VrcEgtMldQSUpkRUNXRnJLNjJROG5aSDZpeXJFV0xZS1dySmpQNG1LM3B1WkE5Z1YwUUp5NHZKRFI5YmlXOUh1WTBEbFZKYnMwTGsyNkwzT0hBRlBpTWNJRngzVzZKSk85NV9vTVZ5RFdLdDF4eFFKdnd1d1lQbGpBX0HSAb8BQVVfeXFMT1pveEdYaXlmNzNmVW13cFg1OU5laFhoYU5PdU1tS3ZSTFNMVTFKY3BLcWlRQV9KT3g1LVN0dlNpZ2dSazNxZEk5NDdQSXdPeERxOE1qN0dTSmEtZ0I2UGJ3U0Y4UENrN1NwT1dmNUdLOEpISHlPeVBEX05nQS1MQks4aFc5ZTlySUx4UE9nRkFsSHJWTzB5dlZxRV9EdktVVndxOUNHWktaYXY2Ykd2cFFXN2lSQ3lJQmZNR1BCVDg?oc=5",
+   "summary": "RLUSD Could Become More Important Than XRP Itself: Overview of XRP's New Institutional Strategy U.Today",
+   "published": 1796256167,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "beeae999069948c2",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e47015e7274b31dd": {
+   "title": "Avalanche fell 3.59% in one hour to $6.21, whil... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjJfZVBBR0l5emFlanFTSGtaTlNvaHJDUmlCSzlIcHBsa0RMLXdTSTdvaE4tVHdTaVdvVENHTGZmU1d3WEh0QXl4Mmkyd2VISXhTeHl1ZHF1clRQa3RsYUQxeVBXN21QQmVRNk9QUXlEbUlha1VWQjAxOGpCaUQ2NGVsZnlVTkQ1MWhObmoxRkZVWEtqQ3A5bUZvOA?oc=5",
+   "summary": "Avalanche fell 3.59% in one hour to $6.21, whil... Pluang",
+   "published": 1796277278,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "e47015e7274b31dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87e0881626487426": {
+   "title": "Avalanche Drops 3.6% in One Hour to $6.21 Amid $280,000 Long Liquidations - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PakMyY2RtRkt5TG16QU9meFg3ei1VSGZCRmxHa2NHTUZ0aTRfMWpfaXE5Sm1pSUNzSm9TNGdxZEp2Z3pNdzJyTjZUdkEydzFIYU1mUzNXWWZNdw?oc=5",
+   "summary": "Avalanche Drops 3.6% in One Hour to $6.21 Amid $280,000 Long Liquidations www.tokenpost.com",
+   "published": 1796276006,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "87e0881626487426",
+   "score": -0.929,
+   "words": [
+    "drops",
+    "liquidations"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "11ace37267cb1126": {
+   "title": "Bitcoin Breaks Below $58,000 in Earlier Trading With 2.90% Intraday Drop - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XV1ZhbnJlX3BBektjY3puOWtiZS1KQk9uVWRvUlpqQ0tTd2N0U3JDTUdtXzZNZEQzOGhNVkxIVVY2emo4ZDNfdFAwQ1BUSHR1Qm43QkVOaXh3UQ?oc=5",
+   "summary": "Bitcoin Breaks Below $58,000 in Earlier Trading With 2.90% Intraday Drop www.tokenpost.com",
+   "published": 1796275695,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "11ace37267cb1126",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f57122dbbd1f5e7": {
+   "title": "Fidelity Tokenized Fund Tops $25 Million as LINK Derivatives Fade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUGpkX1R2OUl0QW9TZTJMVUxZUnhvLUNVUFpMUHIzQ0ZWNlp2SXpnZWNuSzMydHFOV3RFeEVjUlcycmhSZkczYXpEa0wwaF9FaE56RnZGUWtMU1E?oc=5",
+   "summary": "Fidelity Tokenized Fund Tops $25 Million as LINK Derivatives Fade www.tokenpost.com",
+   "published": 1796276044,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796277690,
+   "id": "0f57122dbbd1f5e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b224700d21a6128a": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - News4JAX",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1JWVElxalBPbHRpYjFkR2RuTnFzRUx6LTFMWElnOFVYUUVSNFJWQUxNd0hKblgyTmhFSnhDY0M2cmlsQzZPcGVmd2JMNUtFU3FSdGxYbWFGMjhYSnVnYzdwQVJVSi1ES1BKN2VZcjMweVN5anV0UEpJbWNRbmtyR3ItRzBpNXJwajFsUHFRTDZxZ211UUx6azVTUFBVbExJRnVlRzZ0UGM0V28?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US News4JAX",
+   "published": 1796275536,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796277690,
+   "id": "b224700d21a6128a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7d323f4ac0fdeef5": {
+   "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDJCQ0Y4WnNiM21CTFRaQmtON1A3UWIyOXBtZFF4aDlzRlJxRzJEdUhrUFh5SE82V0JSYkl4X0VYZXRIMUtpY0xNSk5aMHdGcmdVeU4yR1BiMnIxMkxSeEMyZTlvVjI3OV9OM2R4NVFkSnE5UC1qZmRLS1lSSllLQTloeTBRLWZmNFM5Q2tqMDNyZFRMVzVPVUhmMkhsQUIxVWhQaGplRWhRN01MWDNrdnZvWEpWQXp2eDNIV01VcDVUQm8wYXc?oc=5",
+   "summary": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? The Globe and Mail",
+   "published": 1796251513,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796277690,
+   "id": "7d323f4ac0fdeef5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "daed3508fd43c654": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Post Register",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd0o1ZU5TV09TSkdtTmJROHNMd1EySmIxRmx4dUh3bWc0YllrQWljeW1BMVBORWItQXYtcHE3MGdEQmdWT0k3c3p3ZkZ3bDY0SjNCWEs0djh1T1RGYXQ2WTJ3bDNpTjdfQXAwcm4wUDdoby14SFpoVnJPTnNKX2pmTkFOQW4xR3hsSjVvR2ZlbHRWQmt1ZmxweEZidldBREt3U3A1QndVOWo4djN3ZWp5Wl84Qy16TUVoRkFPU2ZFY3otSzBNZ3E0aTNQVHFCVDNha2xJNlN1QkdycnZxRm8xblk3aw?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Post Register",
+   "published": 1796275537,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796277690,
+   "id": "daed3508fd43c654",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "9e09b6d84b91f0f6": {
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - cecildaily.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUnlyNlk4enhuaXZFQkR2eHpBUWFDY05jM3RZZjV6TWV3MVVnR2hXd2JnY2o1S0ptWUh5d2thVThVcVJLZElmMV85cUhEOXJxTkI3bjZ1czNBcWs3Ri1lQWkwNVhpWUtUNVRXWl9SYkV6enQyT0hwTDhxWXFZYVBSNVRmVUdmd01Xa0xRbTVuYW5LdmFNclRmVlB3UzhPbnJHVE5pLW82SVNrVlQtVkFXaExXU1VOTUNWUU92MnNIdWczYVdpZHl6VXRIbE9YSFNGWGw2YmI3UzFBekY5b0Zjcg?oc=5",
+   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US cecildaily.com",
+   "published": 1796275537,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796277690,
+   "id": "9e09b6d84b91f0f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
