@@ -1,25 +1,5 @@
 {
  "articles": {
-  "1c8fc33debffeeac": {
-   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
-   "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
-   "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
-   "published": 1796143140,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796143256,
-   "id": "1c8fc33debffeeac",
-   "score": 0.8,
-   "words": [
-    "bullish",
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "71233c6b6736e7e1": {
    "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
    "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
@@ -57,23 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "190bbb0b067f2348": {
-   "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXJfd29NQU01a0R3cHpkMUczcFJQNTZzbTRsRXZWa1E1dDNPellRZWFHOUtzSEFKdDNaZFdaNUVEektzalFkVTdHRjhyVUZnUE1ueTJXSGFKdEZMbFA0VXZNckRFVGpLeVJMdC1ZQW1nMjFxYXQyMjlERDYxWjVaTWVMVnAyZDDSAYwBQVVfeXFMTXRtR1Z2R0k0QjM5SHJCTFB1ZkN2V1pQVjNPYVhCeGtpb3JTc1hqd09CWFBNV3N2bDNfVFVQUm0xOGc5NGNyU3U2dUZha1FlMFgxb0FmWUpBdFk2QUZEOWJaRllEZ1YyVGhrX2FLZXdhcGJlZzN3blFZQmdOLVVZVEF2WmhEVEZXOXVtbmM?oc=5",
-   "summary": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert CNBC",
-   "published": 1796142976,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796144493,
-   "id": "190bbb0b067f2348",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c911d325043c1c08": {
    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
@@ -146,23 +109,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d3d7af2e3b0cef84": {
-   "title": "Why Nvidia Stock Jumped Today - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13bmJvTUl4YktRMklYT3NhZjFJd191VGpNZ1E5Y3B4TmJNd3J5MjdMSjlkYmVEZ2NhX1U2TlBBRDRfQ2U0WDVQOVBWV1NVdDNhZTI3al9OcUNTaFhpNktVSFZyQWF0ZVhyTDcxRHowekt5NlBud05kTjZWT0s?oc=5",
-   "summary": "Why Nvidia Stock Jumped Today The Motley Fool",
-   "published": 1796142938,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796145069,
-   "id": "d3d7af2e3b0cef84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "541b921bae731626": {
    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
@@ -391,27 +337,6 @@
    "words": [],
    "coins": [
     "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d4a35b96f528808": {
-   "title": "Could Buying Dogecoin at 6 Cents Set You Up for Life in 10 Years? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGg3X1NkekZCX1VlRGhIZGtXOUxZUnJwbUFvMnV6SUR0bUk0TVdITGhSN2NJQ25fV0VvMC1WUkc1bVNhWUVKdEFGY0pUY1FpaHdvY3I3Q1FxWWh5VlZ2ZXROUmZwNmJUODdEc1g5WDBKSVFsWFF3bnVrVVAyZnJ0VEZhd1BwVnFzakNXQkdwMkI4dHFHRXQ1bGM5UXVIS1BKVnNqaHpmblBtR2xXRndLRlRhMDlUUWZIX3ZYUk45cy0?oc=5",
-   "summary": "Could Buying Dogecoin at 6 Cents Set You Up for Life in 10 Years? 24/7 Wall St.",
-   "published": 1796143140,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796146276,
-   "id": "6d4a35b96f528808",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -1002,23 +927,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dfd139b6241d9884": {
-   "title": "Jordan sets 90% cold storage rule for bank crypto custody - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzU3NybzhJbXA3NUpYTjZOSFV2anlmd3hsdGZsTVRqNlJfeGE2N1dJaUF5bVZuOHlwMy0zSlEwMlZEQmdyc0ZBeTFSYVJQV2I0T2NTMHBWTGFVWUg1ZFJVSk1JMA?oc=5",
-   "summary": "Jordan sets 90% cold storage rule for bank crypto custody Crypto News",
-   "published": 1796143234,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796147458,
-   "id": "dfd139b6241d9884",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3382,26 +3290,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "de6dca89a4b7286e": {
-   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
-   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
-   "published": 1796142680,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "de6dca89a4b7286e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ea3fffaf62e7f811": {
    "title": "Three US spot Avalanche funds saw no net flows for 11 sessions as AVAX fell about 25% from Nov. 12 to Nov. 30. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU1GeUd0Y2FmLVl2ZHNhSWJqMzlNOWxaaFRINmkzN2FxTEloN2Z6U0VaRXpLWk5pVUh5UmdNQUlnNGlzdWlTUFJkVUxIWWgxZnd3NU9kaWtBVFdrdnMzbHBNOFpMaDhfR1hBb2JzbW9iSVNOS2tXY0tsY3AtY1NpNjY4Nm10aV9DQXlLZmNpTGZJbkx1REhZ?oc=5",
@@ -3711,28 +3599,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f217f279bb5b92ba": {
-   "title": "Crypto news: Bitcoin back at $61,000, Ether up 4% - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6dll1RFNITnFaUVhYTlduOU5oQmlTVW03WEF5UjVIcFlJMDJ4T2NHUHE2eUltZG1oMDZoalNKcVdyQjh1T0J2X2Z3aEx3SFBONDBSLVVIeFJ1Z1U4Z1lhSDFwMERhWW5LMXl2MHNfN1NLTjEzb29tYw?oc=5",
-   "summary": "Crypto news: Bitcoin back at $61,000, Ether up 4% CryptoTicker.io",
-   "published": 1796142977,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796155279,
-   "id": "f217f279bb5b92ba",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -5510,27 +5376,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "ef1934ce1b3f13dd": {
-   "title": "Bitcoin ETF Buying Gives Way to Outflows: 274,000 BTC Difference From Last Year - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb242WG9LUFBydWQ1Y3Y0clpnMTk4bGFqVUs4bXVGU2FqYW92NzZCbmlvMFZfM24xSVRCQk1wOHJwREMyTE5BdnZfWXY5WVVlbFJQa0swUzBySUc3MzlWRklMbkJWdVVMMFJtTGtLVU9QcEp1SUxtSko0S2pRS0I1U3VudVloaUhXLXQtTU9uSDdlNkpnS0VERjBpdFFxdHVtMVhILUMydkQtZzRnOEo0cHVUdkJBc2s?oc=5",
-   "summary": "Bitcoin ETF Buying Gives Way to Outflows: 274,000 BTC Difference From Last Year Koin Bülteni",
-   "published": 1796143042,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796160678,
-   "id": "ef1934ce1b3f13dd",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ec1cd6359464f9a4": {
@@ -10930,27 +10775,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "80102f3bb2b84c94": {
-   "title": "Bitcoin rebounds as Anthropic releases closely watched research - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVldiRlhaRUF3WnFoOWh6Q2VsemFRQkZiNVgyMnZTZmNYSmcwOXdQZlZXbk9yeWZ1VGZ4SWdNUWdxTVVFN0Vmd1pIYzNNak5iMjc5MW84NUlhYVlVRFJzYmhFcWg1N1AzU2Q1UTNQam1lMmdNU2dWOVhHd3NVU2I5Mzc0dzZpWmJLNktXSkdxUXVWMi1uQk8zM2Z2SGg2V3VzNVlNUkZSYnVoNGpF?oc=5",
-   "summary": "Bitcoin rebounds as Anthropic releases closely watched research Yahoo Finance",
-   "published": 1796143253,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796187685,
-   "id": "80102f3bb2b84c94",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "49df452bd78be4fc": {
    "title": "Blockfrost Shutdown: Can Cardano Developers Migrate Before January 31? - CoinGabbar",
@@ -33935,7 +33759,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "769d75d2fc02aa42": {
    "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - Nasdaq",
@@ -40798,7 +40622,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -42974,7 +42798,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -47933,7 +47757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8e864c6f29283217": {
    "title": "Crypto prices sink as US tech companies sound quantum-security alarm - Reuters",
@@ -49737,7 +49561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e5a8faab38c38238": {
    "title": "Solana drops around 8.5% after institutional inflow volatility and tokenized equity growth - Traders Union",
@@ -53485,7 +53309,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "47ad5085e0ccee9d": {
    "title": "ATOSHI Security Breach Update: Team Says Affected Wallets Secured - CoinGabbar",
@@ -56579,7 +56403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eac4c8c82af885b2": {
    "title": "Ether Falls Below $1,500 on Coinbase, a 20-Month Low",
@@ -57084,7 +56908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "419e0f5e003306e4": {
    "title": "What the NSA’s New Encryption Warning Means for Bitcoin Holders - 24/7 Wall St.",
@@ -57631,7 +57455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "96e98da5f7b96023": {
    "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
@@ -59503,7 +59327,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d3d35e5afed5aad9": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - Nasdaq",
@@ -62927,7 +62751,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "643f6ea1813745e6": {
    "title": "Market Minute: A Fed rate hike for the holidays - The Real Economy Blog",
@@ -63243,7 +63067,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9cf4446ffd7a821e": {
    "title": "Cathie Wood delivers a stark prediction for Nvidia stock - TradingView",
@@ -63917,7 +63741,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "924252624806e835": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Lincoln Journal Star",
@@ -64486,7 +64310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6df0054654da7572": {
    "title": "Bitcoin wallet recovery could become easier without changing a single network rule",
@@ -64687,6 +64511,342 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "621f31b024451723": {
+   "title": "This Week, Crypto Remembered What Its Name Means",
+   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+   "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
+   "published": 1796315462,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "621f31b024451723",
+   "score": -0.149,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64fd65a6c407dc9c": {
+   "title": "Tim Scott Tells Nvidia to Preserve Chip Export Records",
+   "link": "https://thedefiant.io/frontier/regulation/tim-scott-tells-nvidia-to-preserve-chip-export-records",
+   "summary": "The Senate Banking chair gave Nvidia until Dec. 10 to confirm it had put a company-wide hold on records involving Megaspeed and other firms.",
+   "published": 1796315783,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "64fd65a6c407dc9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a95491f3c413c0fd": {
+   "title": "Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNUmNienJRMnJDWm85aXFCNGxMbVprOWxLc0lIS3FOQXpleUZreEJwSDlTWFBYZGkzWDgzOFk1Y0Y0ejhBX3BoTnFHeTJ3NlhKaklRQm9JX2R2cy1TNlhRR3FQUFhoYzlYdTlRVFFnMXp6X2liUGVNUkFTaw?oc=5",
+   "summary": "Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread Bitcoin Magazine",
+   "published": 1796301669,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "a95491f3c413c0fd",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5003ffd8200da11d": {
+   "title": "Crypto Insiders Urge Calm as AI Fears Fuel Brutal Bitcoin Rout - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2tRZTFtX2hsU2prb2w4Y0ZQZGNnWUJjNFR1UXd3eHdUMU5aY0RNNmhqTHhyd2dLNjN4N0JPam1id1BzUkxfU3JpYlpfSklxT1hiUVdYVHBDZU5DclVJd0dVZnlGMjB5MllGYklqbzBvcnFYaGhjakhJaDczWF96TXkteWpNbzJFVDM5TG9GSnZocmJZOUU4LTNlY0U0a0VKNFo3b1ByRUZ2THlUNURET0pjTQ?oc=5",
+   "summary": "Crypto Insiders Urge Calm as AI Fears Fuel Brutal Bitcoin Rout Bloomberg.com",
+   "published": 1796315123,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "5003ffd8200da11d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8aa756023674f2c": {
+   "title": "StarkWare pitches quantum-resistant 'vault' to replace Ethereum as Starknet's settlement layer - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHpmQTBLSkxPMHo5M0hsbHU1VHd3eXhGQU1LLWE5YUlhU1podFdRZHRSWF9fQW5SU0hNd09wQlRfTG5kWWxaOTgxek42cDR0Zi1YNnUyS2xINlRtdllCd0hRQnZWSHdhNjM1R25GeVZGS0ZNbG9SaDJsbC1XN3JIWGFiME5CU0ZJUGZIZEhzWFpQSUg0eUFhUVRtRUtIZk1fMDlKeVBYUU10cTgxWU43SkRzVlVwOGpaekpWVDFnNzJZQlYzVmphcmdCQzJtZUZmN2sxMHRxZUtabUk?oc=5",
+   "summary": "StarkWare pitches quantum-resistant 'vault' to replace Ethereum as Starknet's settlement layer The Block",
+   "published": 1796315400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "f8aa756023674f2c",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c874bea027fdd94c": {
+   "title": "Allfunds Blockchain picks Solana for Harmonia fund distribution project - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkVfRzJncTZzTnhaY0hSMl8tdnQ2NkNoYXRLc2pnU3VZdVJEUmFLT2N4UmVNQUpQcFBVN09lU0RVakdfWDJjY2ZlQ25JcjdlVGZpcUlTOEhHWWJtdXFoekFyYVVPTUp1dnRUbmE1X0RJdHJ5WXJ0XzBlV05ybTJWV0tiTmJ4Tl9i?oc=5",
+   "summary": "Allfunds Blockchain picks Solana for Harmonia fund distribution project Crypto Briefing",
+   "published": 1796315692,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "c874bea027fdd94c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8b6e65ffd06a656": {
+   "title": "Quantum Threat to Bitcoin (BTC) and Altcoins Grows! Solana and XRP Reveal Their Plans! - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwbkNFSkd1NGtZVEgxbXM5OEQxWTI2a2VNbHZSTHVWaG5TdFJNVEtVbzBvdmluWGowSk1xbGhKVnU5RV9ZazI3WEZyU0sxeS1tcy1ud1g1RmFGQQ?oc=5",
+   "summary": "Quantum Threat to Bitcoin (BTC) and Altcoins Grows! Solana and XRP Reveal Their Plans! Cryptonews.net",
+   "published": 1796311438,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "c8b6e65ffd06a656",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edc85e1ce28b56a8": {
+   "title": "Solana Plans to Bring Post-Quantum Asset Security to Mainnet by March 31, 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXV0c2pMbmo0d3NLYU9WNHNJUGJCSExyTjZFMkhhc1ZrRVRfY3ZqcElVUEZkalgxR2hQUlItT3d2eXFzb3ZEVkVYT3pvbERHX19MZHNCeU9UY3FEdUxRZVg4V1RwcWRFSV9ERW5GdmtveldrTUItZkg3ZGozcE8xQUJCREZwMU0zcnNlcFVRNFhGN3I1SXdiSWhrcmVqZk8zcWpSU0JjRlI3S1FpZDNya3JXcFFOWEVlc3pzTkdWbVRRR2xuRWp1LXFRN2ExWUFGWGxJZ2drRQ?oc=5",
+   "summary": "Solana Plans to Bring Post-Quantum Asset Security to Mainnet by March 31, 2027 TradingView",
+   "published": 1796283780,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "edc85e1ce28b56a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fbe8da1188dd2164": {
+   "title": "Dogecoin Price Forecast: Is DOGE close to bottoming as crypto sell-off accelerates? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0VZWVlLZzl2aE5FbldoWDF5UkczZTlDUjFwRUh3Zk9Nd2dyQ1M4M2lfd18wWGhadHQ5cno0OEl6TGY2cTdxNnNFOEhtbTRMMHR4R0s3dU45d3Y2RVZ5UjN1Zm5UN0x1ZXEwMFBrMnFwQ204a0o4LWZxYlVRdUNYNGp2VFlTQ1loVFlPZUZzVG5BZTNKTW93UWdaQjI3S3p4ZHFUSmRLRk0tQ2tMVS1WWVl1bVN2UjRjTGxZdjUwd0FWOHJ6NVZhUk81cDF3eWIxcnFIelZoXzI?oc=5",
+   "summary": "Dogecoin Price Forecast: Is DOGE close to bottoming as crypto sell-off accelerates? FXStreet",
+   "published": 1796315456,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "fbe8da1188dd2164",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "606caa2729001d55": {
+   "title": "Cardano’s roadmap proposes verifying historical... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnVkeUxEVFJvZ0pEYXN1dmVzXzBUV1BLUDhadmRDWnRtWWNBMzd6TGg4MklNcW5hOW5VTFotaTBfZTk3bWlGbjlta09UUnBkYnZ5RGpfRG1rNDFLWXBpSkduVk5tSEJyUWtjR2dMazA1c2YyQm1iN3cyZmRpbl9LZXJ0X1B0TzQ?oc=5",
+   "summary": "Cardano’s roadmap proposes verifying historical... Pluang",
+   "published": 1796315691,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "606caa2729001d55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33cd7b4945a18f5f": {
+   "title": "These Projects Lead AI and Big Data Development! - Santiment",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFltcTc4d2s3enl6N19rNi1VeHZJUEZ0RDZiUTdGbDN5VkZhdFg2bW13cmRHSXhPM1FibmtLT0FkSVIxdmU3QncwRVdJYmFmZXFSY3lCOUh1LWhnWnc1MmhfMEFoUHNaNXlyUzhWRVBRay12ZzEwc1JGUTFiTVowenVIVmZvOVAtWFZhRWJUNmxIR1FXd0pIZw?oc=5",
+   "summary": "These Projects Lead AI and Big Data Development! Santiment",
+   "published": 1796241032,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796316064,
+   "id": "33cd7b4945a18f5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9291b6bae616f33b": {
+   "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
+   "summary": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' Reuters",
+   "published": 1796313943,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "9291b6bae616f33b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e1a0a931b1471087": {
+   "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQelpjMVRpaEltQVJxTGNvRXZkUnRUMnprUjdEeDFTLWF5YW1KUUZBMlQtMlN0SHlhcHdDNHFJZldfbDVPRUVjYjVKOXlEV1VIaFJDbDh6eUZodkNZMGtZMTI0dDMwZFkwUWFlS3UxOFdaUVl3Z1BlRnBoLTFJS1hELWRtRXZQSjc2eWJjQzMwWjBPT1BGUmVIMElIeS13aDBvRHVYWjZDUE5MWnpJLVpDek5aRHVzbWRmSVJfOXU5bmx4cWlUT0dIME1fajRsUjF2VDFDUVg5SmprbS1IcmxReU9PTVFSaTNKMzFfUC1TV1lMTmozU21NTEpxSUw3U0VhMUstZkVtcUtYMFpaSEYtQTM0Q1daMTkzazlQLTlqYw?oc=5",
+   "summary": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) The Globe and Mail",
+   "published": 1796312062,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "e1a0a931b1471087",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a5f6bf260112ddca": {
+   "title": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVDb2NySkFjYjR2UFM2bGhXX01EWG5oRTJqQ1Jub0p6SXZfYVFyZ2hOYWRZVElYdmpuYXluVDBkb1R3bDIyenZjWHJxS3FoT19LaXNEMXJ0TWtVMTlNallpa0YxM25FTHhScXpOeko3RFFibGZiWVZjWkJqbXJKMG1nMHBfZjdsTDVxRENmQllmMGZvbTJJ?oc=5",
+   "summary": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed Yahoo Finance",
+   "published": 1796307114,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "a5f6bf260112ddca",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e119bd515cec1a1e": {
+   "title": "Nvidia stock falls 25% as export control scrutiny mounts - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IU1lvSEZWeXlYSmNsOVNzcFRvQ2lUNndmN2dtRjVUU3pZSnFoZnRZdURMWmVrWk1UMTNCbmplU0t0Y2J4Y1hSM2RtWUVyY1luSnJQZUlaa1pDY3BtdlNfdjlZckUzQlo5S0JFSFR5Ql9XMmhnM184c2p3?oc=5",
+   "summary": "Nvidia stock falls 25% as export control scrutiny mounts Crypto Briefing",
+   "published": 1796311660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "e119bd515cec1a1e",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "718ba8aea465c31f": {
+   "title": "Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’ - SRN News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUW1mODlXLUhEQnlEdWZMZEpCM0ZaUnRtRjd5NUV6ZGFPY1VYZFQzaFRCeG1oZzAzNkJwbXdXcm5nemszdGhncU1jMm9zcWdTYWpjWTA3aE5pYmFacTRDbXBrVGt0a2s2ZHg5aXlROU1lSkJtMHJXamcyUGhBY0JDdkNPYVBLYi1fYWc2cTlkYmVnVUFqU0RTV3pTUkNwUQ?oc=5",
+   "summary": "Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’ SRN News",
+   "published": 1796314128,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "718ba8aea465c31f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3bbc60daa271c85c": {
+   "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOR2JIYXh6b2hhN1VGbk5LT21nTWRzbHFaSXJKZ0J4V0pNQ05FeUttSlBaUjhESFJUTGJmbFUycHhWY1BPdjZ2Z2VCMi1Za2JaYWJONXJyWHZzeS1KbXhhamZ4UXMtanc0ekR6TjNLMmxrdFpfbjg5YzVMOU5sa05xckxKY1BsZUdFQ1paWWpLOU9RaU12aEw4UlJPMFIwc01Da2o1cFFrNlZXaEZRX2Q2TndISGJVZk1RcHFEaUNRT1FQbmM2TVBvS3psTDdNRHRnbExKS3NUNDEzdHRHSnJpZmluLUpsSVk4cF9MZXc3Y0owVG1hdTB0RFBTRVRGWWYxY0U0Yk0wcw?oc=5",
+   "summary": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' The Lufkin Daily News",
+   "published": 1796313823,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "3bbc60daa271c85c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2b3eef4cf5db26f0": {
+   "title": "Is Nvidia Too Cheap to Ignore in December? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0Q4ZTR6ZWRXZ255Yk5UMV93NERrei1OMU14VGgyMkZqQUlvTG8tLUM3bHNzbnBmRjliNnA5R0JWRTZDQmQ4TTdoOUEwTUd6RGZkWmxkMkNjNWljWWhVUXVldTBhbmdBeVJ4SVFWTVJlVE52MUpESzdPRjJTOThJbkI3MHNsVHhEcjF1OEdiY1J6VEhOZTlyeGlfbFBFSFBvcEQ1OHp3OFQzLVNkVjZlVFFkNVBxdDYxdWxZM25jcjZKLXdSMnFR?oc=5",
+   "summary": "Is Nvidia Too Cheap to Ignore in December? The Globe and Mail",
+   "published": 1796305052,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316064,
+   "id": "2b3eef4cf5db26f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
