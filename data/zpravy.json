@@ -1,66 +1,5 @@
 {
  "articles": {
-  "3a986ee2d2df2353": {
-   "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQel9DY2lvOW4zcmtyOURPQVBYdmdhZlNJWm9vV1VLUk5aSThuRDVlcnlQYWVxaVNXZ3Vfbzhkak9hYTZvcnV2czFmeVAwcXZ1Sl85aGlQdVN6anNEdVBkajZ0MVhvNTlTNUx4SEl3cFdMZUY5TXdyMWFlVS0yMzI0d3NHYUxDNzBKME5IRU1nVkJyUW5sc2NzVQ?oc=5",
-   "summary": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K CCN.com",
-   "published": 1796110469,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "3a986ee2d2df2353",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "43aba0b8097901c5": {
-   "title": "Cardano’s ADA rose 4.08% to about $0.15 but rem... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUlvV0xfeGM3RFczQTI4MVlKQThNdHdGdS1tZTVmZnFoRmJNWVdlaHU1WmJ5d3ZfeV9QMVNCVjBuVGpKVldhMFRXdWZPbmFhekxYQzMtZ2YzcFExZzBuU1VBNjZubzF0MExWUmtSTVVMQlUzUGZaNEhyQXozN05wVFc0XzI0NmsxaF9GUw?oc=5",
-   "summary": "Cardano’s ADA rose 4.08% to about $0.15 but rem... Pluang",
-   "published": 1796110509,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "43aba0b8097901c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "33706555c98cfb1b": {
-   "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1JObGhiZDVmSlBTd0VIRy0yX1pxa2VxakJkbFEwR0gxOF9LMlpwYkxzSDZvQTI0UG5xdFBydlZRaFg4TlVPckpzMHJ0SnlpYmRYT2pUaTZKbFJlYS1oOEZ1cXZWd205QW1pN0RZcVJYV0FnbkE1RURkdnAzZ0ZHRGw4T2RzY2owSDhpVmxiYlFqZw?oc=5",
-   "summary": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst CryptoPotato",
-   "published": 1796110320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "33706555c98cfb1b",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "2a843ed2cc7c26c2": {
    "title": "Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXJoeWttemkxdGV2N1cwZUVWbjRTWVVLWGNILXhXSzYwYkxfMEM2Y29OV2lEY1FELVBuNF8zUlVadjN1Qjg1VUpjN2d0ZzJCcFhkTXJ5SG9VT2FTbTRIaHJWRGRtMVBIZUtvUy1QZnlGbVNHR2pReHlDeHZZM2h2UkVsdXdNOEJCUndlQTZMbnQ?oc=5",
@@ -80,25 +19,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "241ec3a9e65999e2": {
-   "title": "Anthropic Publishes Lattice Cryptography Papers Touching ML-KEM Foundations; Bitcoin Briefly Dips Below $58,000 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FdFAxXzRrUlNDcDg0eXhGSzdKa2txVzNjNEthTC1xZmtuRHYzUFdJMnVqZmwzdGhzQ1I3cnI2bi1xN2FCLXBqQ3V2eUVZQTY0ajN5T3RzVk9YX1JLQ25RQ05Td0lHV1FzbU1FUEtObk03V19xTlE?oc=5",
-   "summary": "Anthropic Publishes Lattice Cryptography Papers Touching ML-KEM Foundations; Bitcoin Briefly Dips Below $58,000 BigGo Finance",
-   "published": 1796110560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796111459,
-   "id": "241ec3a9e65999e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7f04c185610d2b23": {
    "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoRank",
@@ -157,28 +77,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "58e2de0f5993448c": {
-   "title": "Silver Rebounds to $43.58 an Ounce as Strong Dollar and Fed Rate Hike Bets Cap Gains - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkT1lNdFRXMHlFd1lMVllpTjIxVVZXN29tZUJPeXZUcUo2cWoya01INlI3S1Vsc3J2Z1A3OTZHZEo1WThoSHdXRm9JZ205Sk96b3NHM010Q0pQMXpxSEwzY29uMklxR3RpbzByUnc5M1g2Qlo4c3c?oc=5",
-   "summary": "Silver Rebounds to $43.58 an Ounce as Strong Dollar and Fed Rate Hike Bets Cap Gains BigGo Finance",
-   "published": 1796110560,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796111459,
-   "id": "58e2de0f5993448c",
-   "score": 0.482,
-   "words": [
-    "gains",
-    "rate hike",
-    "rebounds",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "d8e25340424e7ada": {
@@ -291,27 +189,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "135c6af8f9cd1035": {
-   "title": "Mercado Bitcoin Resumes Trading After $49 Million Hack - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenV6bU5XUUd3Q2VmUkd4RjJJMUVIemd2QjM4Xzg5YjRITkxvQXhIRi1RNXRGOEhlLWNCNURLNVBTamNnajJUSGNsNkV5eFNKRGpZVHQ3MjdvWERKX1RsTGM3WTgwVnYxX3VzNG1KWlVHR1V0b19tMlN4WDRjdmtwZFg2OA?oc=5",
-   "summary": "Mercado Bitcoin Resumes Trading After $49 Million Hack ForkLog",
-   "published": 1796110320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796112661,
-   "id": "135c6af8f9cd1035",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "78c9411c06af371a": {
@@ -619,27 +496,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "118b880ef0cae249": {
-   "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalkzNFphTlVMVzdDeFNNR296TENoYW5XSlN6TEEyMUh3ekoyZHpHdnpBNWJVa1BqSmhKeUFzejJISkpBRGViY2hKTm9TdzJnbmVlaXJuWWNqNVJlZS1QNE1EdUcyanBqZEI0XzVqM0pyeWo5THFEeXNLc1FkTExEUjBaTkZ2NVVKSG9NZjUxZ1NqdVhxZWJj?oc=5",
-   "summary": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K Yahoo Finance",
-   "published": 1796110320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "118b880ef0cae249",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0ae81835440a86e4": {
    "title": "H100’s new Bitcoin strategy: BTC Treasury and Active BTC Pool - TradingView",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3RaVnFvcDlvaWhPR3JYUDkzWlg4ajFCVHZZcDJJaU1mWWt3SHRVeHE1bzlxN3dKQWRUcFhPUnFiUXJicmliUXIwLWIwZlBEazVqUDhoUDhkdTdaMndfMDJWb0pnSnJVbTlfMnVBZFlXc2N3R2ZVX1pqSDZwWkZGZGZBNGdRS1MwX0Vrd0xTU3lTajFJS2FyTWRQTWF5TmZSQ0NHa0lzWGw3VnZpRFh1Q2Fxa3lxSVdnZVpPa3BUdERodE9C?oc=5",
@@ -717,25 +573,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c8c858978cc553cc": {
-   "title": "ADA Posts a +4.02% Move With Turnover at 0.95x Median in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UnRjWlQzdHZaOVZEemEzVE4zSHZma3dUMGcxWk1fSlFuXzIyM1VsTkVndnJCRldrS0xlcXU3MFU4OTE1NHV5Z0QzeG9GOUR4bDZKbk5FaFFXdk92MTN5UUF6QWhVMEZiMjFYVUxJUEI?oc=5",
-   "summary": "ADA Posts a +4.02% Move With Turnover at 0.95x Median in CMC Data CoinMarketCap",
-   "published": 1796110380,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "c8c858978cc553cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ed42225334a3b5de": {
    "title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
@@ -1956,27 +1793,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "c88a7fd85931f82a": {
-   "title": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVkandVdDc4eEVJeXMzczEydEdHWlF4UHZKNWdaR01RaWVGTkVZUkNQOVNlbkFJNDdjYlhGbzVCb08yUGJUVzhpeG15V0ZLeVBfck1YSE5FUVBSTlBXMUYxQW5DQTB1akhPeDREYzlOYjJnQXpVQnF1a3psazFDMjFaOGg4UHlZTXY2MmpVOU13MUt5Smc?oc=5",
-   "summary": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? Yahoo Finance",
-   "published": 1796110680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796119277,
-   "id": "c88a7fd85931f82a",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "42016356311c272c": {
@@ -5667,25 +5483,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "72abace0660bb70c": {
-   "title": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMkJ1QUNKNWlUaG5zeE1EemFSRVhGemdneWRycmZsOUNMZFVvNWtwSk1OMnFGSHRsWHZ4dWxadkZVM3F5bWM4M1E0N1lpTE5xWV83eEd5azNUcElQeF8xRVpyQ2xDUWdFQWFkazdqbi1nVEwzejVFY2E1T2xvRnlORjB3ck12V0gtYVRleWgzTXhYRUVjd0tMajdlY3pQSDJjOE9RMzNHY01nT3huSGJucmk5OTJuNE1vdDhJUHM1Ti10RTJ5LWRpTXU5NFpZRGVieWNJeURsZnNldw?oc=5",
-   "summary": "Zilliqa Starts ZIL Migration to Ethereum, With Hard Fork Expected on December 18 TradingView",
-   "published": 1796110740,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796128268,
-   "id": "72abace0660bb70c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b78c12d5da9e6037": {
    "title": "Futures traders: Dogecoin dollar-margined long positions slip 0.19 points - www.tokenpost.com",
@@ -33537,7 +33334,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "797ca7ab9cd1ebc3": {
    "title": "Convert 1 POSM to USD ‒ Real-Time Possum Conversion (Rank: #9636) - Holder.io",
@@ -33632,7 +33429,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3a6ee16477866cb8": {
    "title": "PATH to LTC Price today: Live rate UiPath, Inc. • Robinhood Token in Litecoin (Rank: #9990) - Holder.io",
@@ -55806,7 +55603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "af3b1a65d569ea33": {
    "title": "Best Crypto Casinos: Top Bitcoin Casino Sites for U.S. Players - Los Gatan",
@@ -57544,7 +57341,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "68bbe34a207128f8": {
    "title": "GameSquare Sells About 97% of Ethereum Holdings for $19.3 Million - TradingView",
@@ -59620,7 +59417,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e4732396dc18d52f": {
    "title": "XRPL sees RLUSD balances surge as accounts fall and trade sizes grow - 디지털투데이",
@@ -59944,7 +59741,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69c1fd55985ede43": {
    "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Philippine Peso (PHP) - Binance",
@@ -62889,7 +62686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1b8c3be79cad5108": {
    "title": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years - The Defiant",
@@ -63689,6 +63486,357 @@
    "kind": "makro",
    "first_seen": 1796283067,
    "id": "792401aa74400786",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eef9421d5936a699": {
+   "title": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
+   "link": "https://cryptoslate.com/binance-clears-a-key-voting-threshold-to-recover-8426-eth-and-74-5-million-arb-frozen-after-hack/",
+   "summary": "Voting remains open, and any transfer must clear Arbitrum’s waiting period and comply with applicable court orders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796283013,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "eef9421d5936a699",
+   "score": -0.96,
+   "words": [
+    "frozen",
+    "hack"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3816e5a92a48bf2d": {
+   "title": "‘Nobody Is Buying’: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNBdXowa3BfSjR3eUN1cG1xRlNTa3ZwdDVDNTFPUzBlQVh3akltWXRBTVdjbXdWZ0t5RDh1R2Y3WWkzanhTVjhpM3FJNUNoMmxJUDdGbW50eWVfOUo5WEZMN3U3azk3QkVSREZXbGtzajFWVHlibUQ4WXliTF9faWFJQ3dMNXBPMkNJYkRvTzJqaHF5MnJBLU00U284cjJxN2dfbWVvMk5QRGRXSHZSSnlJWHlPMl9iUUZVSDNxaE1wakRtR2U5OFp2RUc1QlZobjZF?oc=5",
+   "summary": "‘Nobody Is Buying’: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back Benzinga",
+   "published": 1796282810,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "3816e5a92a48bf2d",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e3e113a530e98dd": {
+   "title": "Bitcoin (BTC) under pressure as U.S. issues AI cryptography warning. A deep dive - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjFLYWVIWVQ0RkliMFdMaDhXcExWN0tjU3FvUV9UNWptMVRkQS0yRGlDRjNyQk10VUpXRUdwdThHSnpLdU1jdUY0TmdsNnZDTUVxa3p0dEJOR2I3ZDc0eDFXX29mck0xYnRBRDZLT25CLVJmMEd5NjcwV2w4UEgzWDVFYl9EYWZhazVqNW1ySEtXenJDampzWUdnUkFuOGNhRjRaU3FCRWxFMEt1S1pUMzhNcnFyTzhq?oc=5",
+   "summary": "Bitcoin (BTC) under pressure as U.S. issues AI cryptography warning. A deep dive CoinDesk",
+   "published": 1796282991,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "3e3e113a530e98dd",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a69a0474f4016b64": {
+   "title": "Is Bitcoin at risk as AI breakthroughs trigger urgent US cryptography warnings? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnJCQWtuWU8wYVJCNkhseDRweGgxLUJ6VmNwZ0dzQVFidG1RRnVSNVZwQjVUUEROLVYtYU1QSmhyTmg2MzNzTmhXckdJTFJxRXpIb19Zc1VSSmFsMl9GakV3WDRGbnFJOU4taWNYWjBRN2pybmZMQlg1WVd1cHYwSnZLVVhWUFBoOUhCSjhXZllONTJ6MmRsblB5aHByZE54?oc=5",
+   "summary": "Is Bitcoin at risk as AI breakthroughs trigger urgent US cryptography warnings? Crypto News",
+   "published": 1796282820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "a69a0474f4016b64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8be8d5b951d67cf": {
+   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOC1ncUg2OHFVaGhqUXhLbUFPdlUtREd5NWRjS0d1XzVQai1HNkhlY3BEeVRqUlJ1OWFycXdpVmM0ejlpQkFHWHduTUYzTkU2cm53c3JuTTk?oc=5",
+   "summary": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk Cryptonews.net",
+   "published": 1796282361,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "b8be8d5b951d67cf",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c63bd6a0423045e": {
+   "title": "Elon Musk Says Your Bitcoin Is Safe “For Now” As Cloudflare CEO Warns - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1J3V0pnZkRWV0xqWEoxWnROSTBJSkd1ZkpPRHhjZXY4OUN0bzFYSkdPYm9KZHZMeTcwTlJLUmRnM0RaMVBQUmlZUUcyeXZZMEZPNjlISDV1eTFCSWZPU09LSEVPd0x2OHlCakJJRlJjLXJETU01eTBWYWltN3g3amhBNWljWnlpalBDdzIzclVaVi1hM0RnVmN1OWtDRGI0OE5KVVNlaGoya2PSAbABQVVfeXFMUDZndXJ6bEdrTVhTUFBPa1VqVWFFN0lMWkFHcVNBOVlZUEpUUEp0ZXQ1Uk9xS01ucEp1VUtuLXZueDVyY0JzXzJLN3l6bmJSSVppMW0zMmwtcThNSlBJMFpzU1FUZ3hsSFFfa3BFY3NnWV9wNjBQcjluOUtpcFJhNjI5bjFnQ21mWjJvQk95UjdUd0VrVzVwaUFwbEJqMXB2cTlyeGdUQTFNTHN6ZGVTOVk?oc=5",
+   "summary": "Elon Musk Says Your Bitcoin Is Safe “For Now” As Cloudflare CEO Warns Coinpedia",
+   "published": 1796280928,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "2c63bd6a0423045e",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d3a8e57944491e7": {
+   "title": "El Salvador surpasses US in Bitcoin per capita holdings - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeDFnZkN6VXdxVjNsR2ZNMnZNS01hd0JBR2o3TkVuSWZjenVocHUzRl9WSG03UzVPZjJ5VlFlcGxld25PVUlYMDF5enJUMnVqeVJ1NU9sWlI?oc=5",
+   "summary": "El Salvador surpasses US in Bitcoin per capita holdings Cryptonews.net",
+   "published": 1796273460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "2d3a8e57944491e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de90377007b368d3": {
+   "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNlhoZmlJVkNFLWZzYnpFV2tPeUpweWsxOTIwZTF6R2JraXRmRlhBaGZpY0I0S3JOenpPRFFNeEs5NXNuUDZoT1pjd3lZZXJsY1B6VnBaOFBwS2dzdlI2cDdIMnJIZVU0OTRpZDlNZVo3ZWpBTTFYd1g2TVN2Q011dDZaeDdHQkJqMDduREVfQ1l3LVFETmFnMEtKeFVIN2hFS3ozWTJ6TVN4RDdkSUhETHlONkpNX29yR1NXRUYzYlBFWVVocUNJ?oc=5",
+   "summary": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? CryptoRank",
+   "published": 1796281379,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "de90377007b368d3",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c599adb0b04744f7": {
+   "title": "A claim that Ripple will move $5 billion in XRP to Solana remains unconfirmed; the arrangement involves wrapped XRP. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmM2QTh3Rk9hMFhSeWZBYWlHOS10cVpwRFNzWGRXSUtOOVRocVNBOEVkQTl2bHFra1pDZXppN2ZvTHBVOVJRdE5yb21CaU5DTXFQbFlMbFlrU3VlWE9oUHZOV3ZEdG91cFlFRU1pSlFHNFhiaXNwaEJBeDg2UHJJa2xaVGJFMUVpVGRCOVh5SDY0SlVrUVlMVzBB?oc=5",
+   "summary": "A claim that Ripple will move $5 billion in XRP to Solana remains unconfirmed; the arrangement involves wrapped XRP. Pluang",
+   "published": 1796282601,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "c599adb0b04744f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a13f30acdcec2786": {
+   "title": "Ripple and Stellar outlook: Bulls’ struggle to regain control leaves XRP and XLM at risk of further declines - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbjBRUzE3TXlOX1pHcWljVUFsdW5sZzNkT0ZQN2V0cGNXdFRfWGhJdXNfM1lLcTh5MEZJam5TWUx4bFNmNXVEdVJHcXp6RUU3MlUtM0NqaWtsM0JqRG9JUlpUTnZfckNRSy1LNnZhdEZpQTltOXZUWldvSFp6bjNNbEhEay1tSTJ0U2stRWlFSFpMQmhMa1dzNEFmcnoyMDRXVjhaQ2wyeEdVaTM2VzhVN296VERFSXA5SEtuYjZrZHVWMnBFbjBjeVp1WUNSWGlURkd4ZHVnTG82WlItbkJQTUthM2VnakJTelBSaTBkYWltZFE?oc=5",
+   "summary": "Ripple and Stellar outlook: Bulls’ struggle to regain control leaves XRP and XLM at risk of further declines www.tmgm.com",
+   "published": 1796280214,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "a13f30acdcec2786",
+   "score": -0.482,
+   "words": [
+    "declines"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5da92ce0c59b098d": {
+   "title": "InterLink ITLG Distribution: 3.9M Joined KYC, but Who Gets Tokens? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnYtdEY3ZEotVDJMdWlyZTJ0dVF5QUhReWhYcnhmMGVua0lFNThKVVQ1eEZlcHZleXdQT0wyeUJ4OTNPeTlLRm91WTBwODV4MkJaeXVpWGVmX19MU3BIakQwOFhJRWI5djJ3QTJVZW5kUVZQQkM3X0JVczVHdlFmRmxRZUk?oc=5",
+   "summary": "InterLink ITLG Distribution: 3.9M Joined KYC, but Who Gets Tokens? CoinGabbar",
+   "published": 1796283000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "5da92ce0c59b098d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f686591247b2245b": {
+   "title": "Telegram Eliminating Sleeves: Latest X Post Draws Attention - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IVmczMTZsZUVBVFB4cHJBZ29malFzVXE3ZlQ4Yjg0Y2ZFbDVOZHpQdDRFekNaSVMwQkhOeXdBcWk1Wk0tOVloRWFOczMtekphYzQzNFI1VmZRcW9WcjNZOGdQemxiRVhjV3c?oc=5",
+   "summary": "Telegram Eliminating Sleeves: Latest X Post Draws Attention CoinGabbar",
+   "published": 1796282400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "f686591247b2245b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0f9dc3f39586346": {
+   "title": "A Historical Range Edge Frames ADA's $0.14 Market Reading in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9teHYxUS00WENDV3F6LW9HVFozS1g4TG1KYlRVS2ZhZUJUTUVySzZ0ejVveG12MFp1SE1Td1Nva19Tc085dEJHR29LeVg2QkVhYjF4NE9ZV19yeHB3RmE0RXBzX2N6VWR3Y2ZRcDNWV3A?oc=5",
+   "summary": "A Historical Range Edge Frames ADA's $0.14 Market Reading in CMC Data CoinMarketCap",
+   "published": 1796281380,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "f0f9dc3f39586346",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5331262c60e6bf6f": {
+   "title": "Chainlink (LINK) Price Prediction: $8.64 price slips under key moving averages as futures buyers stay net long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVhtRVJ2eC1PQzItLTg3MUx4Qko1R0YySzdwdTliMXZCQlRoZXU0U1ZyTVJUMUhFVzdRWXpOUXcwMkZmakViTmt5RWY4YUNkRXFIS0hOQ1AzNng4YlMwdjRFcWk3OGRuQnl0bkZZenRBaGRrSzNLRlZ3QlJzNXVfMUVvN0dHdmt2U0tNeENvV1dfNkZ6ZXB3RW9nZnNiWTEyNEw4?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $8.64 price slips under key moving averages as futures buyers stay net long Blockchain News",
+   "published": 1796282160,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "5331262c60e6bf6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db585d3f4066de83": {
+   "title": "Litecoin (LTC) Price Prediction: $40.17 slips below short-term averages as support comes into view - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUdCRDR4VUlkbE5QS1FpVzZSM2FpMzN4N3BYc2l4amUxdEY0MHREZ3VhN3dfUVNlZ3daUUMycVAzNnh1SXBMZkhVYndmZ3RPOEZXSEl6NXpPcjZrVVV3LW16emI4aFg3VjUtRkY4c255bjVWeU1HUlZaQzQ5Z3g2ajRLamppaFhYQm16M0IxaTI3anJmbnlUdnNyOA?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $40.17 slips below short-term averages as support comes into view Blockchain News",
+   "published": 1796283000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796283661,
+   "id": "db585d3f4066de83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eadb1e4a19102eea": {
+   "title": "South Korea Digital Asset Framework Law Reignites Clash Over Exchange Ownership Caps - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XRzhJWTR4N2ZnakdwRlBwRXB5TkQ4VGFiTmNqVnMyNXFsUk8yY21zNnVHcm9CWmFNYjNTTEF6OC0tdExvYl9kOEs1eEhJbHcwZ3NVdg?oc=5",
+   "summary": "South Korea Digital Asset Framework Law Reignites Clash Over Exchange Ownership Caps bloomingbit",
+   "published": 1796283042,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796283661,
+   "id": "eadb1e4a19102eea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd04089647db33a5": {
+   "title": "Fed Rate Hike Expectations Fuel Dollar Surge: US Dollar Index Breaks 105 to 20-Month High, Japanese Yen Nears Intervention Red Line - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LVi00aHBGaHd5WlR6dDFOdlNxVk1NT2RCWU1PNWhBRWxJNmxaUXNTQ2lVOEg2VTJ1M3F6aGxMX0lmZmZsQXlQRVJTOElnd19ISzZMRnl5S3FIQkZCNG9qYXlnTGRkR0h3akNJd1ktemZhakVubnc?oc=5",
+   "summary": "Fed Rate Hike Expectations Fuel Dollar Surge: US Dollar Index Breaks 105 to 20-Month High, Japanese Yen Nears Intervention Red Line BigGo Finance",
+   "published": 1796282700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283661,
+   "id": "dd04089647db33a5",
+   "score": -0.0,
+   "words": [
+    "rate hike",
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f292cf4c8ee5827d": {
+   "title": "DXY: US Dollar Hits 21-Month High as Traders Brace for Back-to-Back Fed Rate Hikes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkhwTWF1S1NVOTVuQktfaTFVUmI0M2JsWFRPMGtxckZfWHlzQ3FjVHYwVkRvaE1JUXpuY2NBMVFmaTMtVFRuUG1VZFFWOXNzRkFzLUxyZ1JlTmlnTmoyWWN3c19aSTRsY09VTkY2V1IybTIxX2JJVVo3YVZCNDNRcnhWLUtpTkF3LVVySnpETXVJa3R6VFJXeS1HRWo2cjdxb1RCdE4tOFV4eW8yUzRHV2cwcFBhTXRNWU9RaTRJMDE3ODNzMXlDOHBrbHV3N203WTVCVEROSkhpUlE?oc=5",
+   "summary": "DXY: US Dollar Hits 21-Month High as Traders Brace for Back-to-Back Fed Rate Hikes TradingView",
+   "published": 1796278080,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283661,
+   "id": "f292cf4c8ee5827d",
    "score": 0.0,
    "words": [],
    "coins": [],
