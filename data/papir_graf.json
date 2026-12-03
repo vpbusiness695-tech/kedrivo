@@ -1,111 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 22,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.141543,
-   "sl": 0.14364794973690484,
-   "sl_initial": 0.14364794973690484,
-   "tp1": 0.13838557539464277,
-   "tp2": 0.13733310052619035,
-   "tp": 0.13733310052619035,
-   "qty": 9581.688379562687,
-   "qty_open": 9581.688379562687,
-   "risk_usd": 22.08,
-   "notional": 1356.22,
-   "entry_ts": 1796279478,
-   "checked": 1796290277,
-   "reason": "„Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com“; sentiment ADA −0,01 (10 zpráv za 24 h); trend: cena 0,1415 $ pod 50h průměrem 0,1466 $; RSI 14: 33",
-   "quality": 80,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 18.42,
-   "last_price": 0.1395,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
-   "fees": 0.67811,
-   "slippage": 0.271244,
-   "funding": 0.205225,
-   "funding_ts": 1796284800,
-   "trailing": false,
-   "atr": 0.0014032998246032173,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -4.4 ATR"
-    }
-   },
-   "base_risk_usd": 22.08
-  },
-  {
-   "id": 23,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.90377,
-   "sl": 0.9144076967656092,
-   "sl_initial": 0.9144076967656092,
-   "tp1": 0.8878134548515861,
-   "tp2": 0.8824946064687815,
-   "tp": 0.8824946064687815,
-   "qty": 926.9949280424117,
-   "qty_open": 926.9949280424117,
-   "risk_usd": 11.04,
-   "notional": 837.79,
-   "entry_ts": 1796286668,
-   "checked": 1796290277,
-   "reason": "„XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa“; sentiment XRP −0,01 (26 zpráv za 24 h); trend: cena 0,9038 $ pod 50h průměrem 0,9313 $; RSI 14: 30",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 10.32,
-   "last_price": 0.892,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
-   "fees": 0.418895,
-   "slippage": 0.167558,
-   "funding": 0.0,
-   "funding_ts": 1796286668,
-   "trailing": false,
-   "atr": 0.007091797843739481,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -6.3 ATR"
-    }
-   },
-   "base_risk_usd": 11.04
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -1312,6 +1207,124 @@
    "gross_pnl": 16.01,
    "pnl": 14.36,
    "r": 1.33
+  },
+  {
+   "id": 22,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.141543,
+   "sl": 0.141543,
+   "sl_initial": 0.14364794973690484,
+   "tp1": 0.13838557539464277,
+   "tp2": 0.13733310052619035,
+   "tp": 0.13733310052619035,
+   "qty": 9581.688379562687,
+   "qty_open": 0.0,
+   "risk_usd": 22.08,
+   "notional": 1356.22,
+   "entry_ts": 1796279478,
+   "checked": 1796290277,
+   "reason": "„Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com“; sentiment ADA −0,01 (10 zpráv za 24 h); trend: cena 0,1415 $ pod 50h průměrem 0,1466 $; RSI 14: 33",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.13,
+   "unrealized": 0.0,
+   "last_price": 0.1395,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
+   "fees": 1.338573,
+   "slippage": 0.535429,
+   "funding": 0.205225,
+   "funding_ts": 1796284800,
+   "trailing": false,
+   "atr": 0.0014032998246032173,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -4.4 ATR"
+    }
+   },
+   "base_risk_usd": 22.08,
+   "tp1_ts": 1796290620,
+   "exit": 0.13733310052619035,
+   "exit_ts": 1796290680,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 35.3,
+   "pnl": 33.22,
+   "r": 1.5
+  },
+  {
+   "id": 23,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.90377,
+   "sl": 0.90377,
+   "sl_initial": 0.9144076967656092,
+   "tp1": 0.8878134548515861,
+   "tp2": 0.8824946064687815,
+   "tp": 0.8824946064687815,
+   "qty": 926.9949280424117,
+   "qty_open": 0.0,
+   "risk_usd": 11.04,
+   "notional": 837.79,
+   "entry_ts": 1796286668,
+   "checked": 1796290277,
+   "reason": "„XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa“; sentiment XRP −0,01 (26 zpráv za 24 h); trend: cena 0,9038 $ pod 50h průměrem 0,9313 $; RSI 14: 30",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.4,
+   "unrealized": 0.0,
+   "last_price": 0.892,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
+   "fees": 0.829162,
+   "slippage": 0.331665,
+   "funding": 0.0,
+   "funding_ts": 1796286668,
+   "trailing": false,
+   "atr": 0.007091797843739481,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -6.3 ATR"
+    }
+   },
+   "base_risk_usd": 11.04,
+   "tp1_ts": 1796290680,
+   "exit": 0.8824946064687815,
+   "exit_ts": 1796290800,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 17.26,
+   "pnl": 16.1,
+   "r": 1.46
   }
  ],
  "equity": [
@@ -1553,14 +1566,14 @@
   ],
   [
    1796289059,
-   2236.92
+   2257.5
   ]
  ],
  "next_id": 24,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796290277,
-  2236.92
+  1796290867,
+  2257.5
  ]
 }

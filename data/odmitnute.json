@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 22,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.141048,
-   "sl": 0.14311915308664278,
-   "sl_initial": 0.14311915308664278,
-   "tp1": 0.13794127037003587,
-   "tp2": 0.13690569382671447,
-   "tp": 0.13690569382671447,
-   "qty": 4251.300445014244,
-   "qty_open": 4251.300445014244,
-   "risk_usd": 9.65,
-   "notional": 599.64,
-   "entry_ts": 1796286668,
-   "checked": 1796290277,
-   "reason": "„Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com“; sentiment ADA −0,28 (10 zpráv za 24 h); trend: cena 0,1405 $ pod 50h průměrem 0,1460 $; RSI 14: 30",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": "30",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 6.16,
-   "last_price": 0.1395,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com",
-   "fees": 0.299819,
-   "slippage": 0.119927,
-   "funding": 0.0,
-   "funding_ts": 1796286668,
-   "trailing": false,
-   "atr": 0.00138076872442851,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -6.3 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 27 je přeprodané"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -1225,6 +1166,71 @@
    "gross_pnl": -32.94,
    "pnl": -38.89,
    "r": -1.01
+  },
+  {
+   "id": 22,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.141048,
+   "sl": 0.141048,
+   "sl_initial": 0.14311915308664278,
+   "tp1": 0.13794127037003587,
+   "tp2": 0.13690569382671447,
+   "tp": 0.13690569382671447,
+   "qty": 4251.300445014244,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 599.64,
+   "entry_ts": 1796286668,
+   "checked": 1796290277,
+   "reason": "„Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com“; sentiment ADA −0,28 (10 zpráv za 24 h); trend: cena 0,1405 $ pod 50h průměrem 0,1460 $; RSI 14: 30",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "30",
+   "tp1_hit": true,
+   "partial_pnl": 6.6,
+   "unrealized": 0.0,
+   "last_price": 0.1395,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com",
+   "fees": 0.591933,
+   "slippage": 0.236773,
+   "funding": 0.0,
+   "funding_ts": 1796286668,
+   "trailing": false,
+   "atr": 0.00138076872442851,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -6.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 27 je přeprodané",
+   "tp1_ts": 1796290680,
+   "exit": 0.13690569382671447,
+   "exit_ts": 1796290740,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.41,
+   "pnl": 14.58,
+   "r": 1.51
   }
  ],
  "equity": [
@@ -1482,14 +1488,14 @@
   ],
   [
    1796289059,
-   1648.95
+   1657.37
   ]
  ],
  "next_id": 23,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796290277,
-  1648.95
+  1796290867,
+  1657.37
  ]
 }
