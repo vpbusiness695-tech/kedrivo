@@ -1,98 +1,5 @@
 {
  "articles": {
-  "7677c5f0e38ac7fe": {
-   "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-   "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-   "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
-   "published": 1796158645,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796158886,
-   "id": "7677c5f0e38ac7fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "abc03a04c7a89a0d": {
-   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
-   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "published": 1796158499,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796158886,
-   "id": "abc03a04c7a89a0d",
-   "score": 0.124,
-   "words": [
-    "strong"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7a3fd83d7f245714": {
-   "title": "Uphold Acquires DLT Finance to Give Banks and Brokers a Regulated Path to Bring Any Asset Onchain",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/uphold-acquires-dlt-finance-regulated-path-bring-any-asset-onchain",
-   "summary": "Uphold has completed the acquisition of DLT Finance, a Bafin-licensed German firm, adding nine MiFID investment-firm licenses and MiCA authorization to give banks, brokers and fintechs a regulated path to tokenized markets.",
-   "published": 1796158695,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796158886,
-   "id": "7a3fd83d7f245714",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cbcaa1ffd1177ac5": {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "published": 1796158800,
-   "source": "Federal Reserve",
-   "kind": "makro",
-   "first_seen": 1796158886,
-   "id": "cbcaa1ffd1177ac5",
-   "score": 0.716,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b561da7dd7d4b6dc": {
-   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TYmp0N21LMUZWWU9selk3bGo4MHR4MTNaZ3NlVDNoMDVWRnF1UEtxZVpOYmdjQl9mNmw0R0o4VmpuZ3BIWHNQV0VoLVZIblBoN0EtQ1p0V3NrRnlsTzB4TmRvTFJ2LVNHcWZnTXVXb1lQRDZXaVlHYTMxYw?oc=5",
-   "summary": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% Bitcoin Magazine",
-   "published": 1796158499,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796158886,
-   "id": "b561da7dd7d4b6dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c9501e9db2ba9695": {
    "title": "Polymarket traders see a 34% chance Solana falls to $60 by end-2026, while Bitwise’s 2031 base case is $385. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQkV0SVFEWkpXcDV3VDhfTEZnVHNMZHVrUVVkaHFHMHdpUnJvWGJPeWVnM0F5TXBZVU5LVTJLLUkzTGtKRHd1dTlaNnJTeG9zb1lXNVFvYnM5Zk5CQlpNeW82a1BkMEhFZVcxbjRMVXE2UWI0eUdCdHdFWWRoZGZNclBuVEk?oc=5",
@@ -133,27 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "343a4a4ad06e455d": {
-   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
-   "link": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
-   "summary": "▶ Bitcoin Magazine Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand. This post Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” first appeared on Bitcoi",
-   "published": 1796158801,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796160056,
-   "id": "343a4a4ad06e455d",
-   "score": 0.762,
-   "words": [
-    "inflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c1f9719a3966c91e": {
    "title": "CME Group Targets Dec. 21 for Anthropic Stock Futures",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/cme-group-targets-dec-21-for-anthropic-stock-futures",
@@ -190,26 +76,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "52975b7fe6d3a83a": {
-   "title": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUHk0RjZLOU5XSmw4Wjlfczh2R2Nkem5XOGdSeGFfanh0dTRrRWEyeGw3Q1NzM0dVVUJHdzFfLXBzVzRURjlDbDlGeWRfSGFfaFRNRXNQelN6Z3hLVm5hMDVjNXgzbUE0alpRWjdBQ1c3OTQwTERvWlpUc3BxS1BfdC1JSlE0QllrS2F4MkIxUkl3V2pOdEVOcjVrNXhiTWxsUUFDczVhZ2lMbUZ3eUs2Zy1CNDNWUFBmRE1HZUNvZ0I2MkU0TF8wOS1B?oc=5",
-   "summary": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says Benzinga",
-   "published": 1796158806,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796160056,
-   "id": "52975b7fe6d3a83a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3e33e68a36222c3b": {
    "title": "\"You're talking ~$10 trillion in the in the retirement 401k market...there's a fixed supply, but there's not a fixed amount of capital that can go into these.\" - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeng4MUo1SUpmaTBxU0FGS1Q4TWhLTkVidF9HUzhRdVcycXZXNEZHRDFmRWV1d2l2dG5OSkVCeGoyU2tmZGg5eTQ2Y0d4Skp3UmE2RmdteVhLWFBfTHlvak5kM2JDYi14dk5KVlJROUkzNnFwQ0U1dnFjWGUyZkw0VGRvSlZjUXRReEtpcVcxZUxhdWp5UHNkWHN3aWhzRFN6dVhxZ1dPX2E0LXRs?oc=5",
@@ -226,27 +92,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6c7d130bf1b8b063": {
-   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUE2RUc2bzFOQ3BTdGZiNk8zUWpWWU5zV3VFQy1aVjktVi04eTJhZHUzOURXSmxuY1pYa0VDN2NoQU5POEpxbGgzSFJndFF4eHJzdmZGWFpBM083N29jUktaNHZ6QkUwQTdNRjYzRnNITjk2dS1MX3FhY2l6ZG5Fd01OWERqUUoxREFYcjFjWktDTWItN0dENkRVTFNNZ0tsQWlDMjE1Zi1INjU0YTA1eU84emJZWDIwTHpLLVFGVkFNNFdu?oc=5",
-   "summary": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” Bitcoin Magazine",
-   "published": 1796158801,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796160056,
-   "id": "6c7d130bf1b8b063",
-   "score": 0.635,
-   "words": [
-    "inflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2ff9aaea3a6fbec3": {
    "title": "3 Cryptos Under 20 Cents That Could Double in 2027 - 24/7 Wall St.",
@@ -379,27 +224,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "2a9e180f7a3e0a50": {
-   "title": "Gold vs Bitcoin: which asset offers better value after the selloff - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSS1UODhGTmpEN0UtS2o0RVZhdUJyZzRMcHBabjlqRVRSOU5KMmpIZWxGbE5kWTBfOFpXYU9Tc09yQmt6VWRqVXdGQWs0TXpYTWNVV29KcDlCem1UcElDa2VoU1NsdWlzR0VTR09pd1Fyd3o2NDFIY0JNM3QtWGZYQkNWcnVFYnJMVjhYbHkwdkVzNGVsODNtdTRqU1FXUDA?oc=5",
-   "summary": "Gold vs Bitcoin: which asset offers better value after the selloff Yahoo Finance",
-   "published": 1796158488,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796161254,
-   "id": "2a9e180f7a3e0a50",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2c4755767c58b6bf": {
    "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OTHVxRXhYXzNmSE4tNVlhZ195RFpxVU5weWFLX2xIbW5ja2ZRY21UQzUyLVY3MG5lMElPaE5uRnprODhZLURpWE5IRUxDWjE2RGNYa1F0MTE?oc=5",
@@ -423,27 +247,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "cfc2321e8a436641": {
-   "title": "EthenaPay Card Spending on Avalanche Reaches November Record - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NRGdkd0ltMC02U2c1ZklxZzdLWWtFQkN0bFNmU1ZlYWhyZDNuOGt6czNPTFpnWERMdXU3MUVyZGZnekxmM3JDWjNGdDRDZkx2b1BCWDJSakE?oc=5",
-   "summary": "EthenaPay Card Spending on Avalanche Reaches November Record www.tokenpost.com",
-   "published": 1796158324,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796161254,
-   "id": "cfc2321e8a436641",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3bb10b5056329b45": {
    "title": "Barr Looks to SEC, CFTC to Advance Crypto Regulation - MeriTalk",
@@ -1104,25 +907,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c13e3cc7aeff6c42": {
-   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-   "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
-   "published": 1796158852,
-   "source": "SEC",
-   "kind": "regulace",
-   "first_seen": 1796164268,
-   "id": "c13e3cc7aeff6c42",
-   "score": -0.716,
-   "words": [
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "28e7a72816c92e08": {
    "title": "Bitget Wallet Report: Why Bitcoin is Diverging from US Equities Amid ETF Outflows - FF News",
@@ -2681,25 +2465,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1bad4a0fa45c28fe": {
-   "title": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10X2w3eEhWVGpvUWdKMzdzcGZ5dTdHVkxhWlZ0RmtJWjlVdDFyRDMtdHB1cWtuRi1RT1N2Vl9GOUlYNllsZXhSY0JoVXIySHd0ZnRZWkZhOG9idW5GeU1mdVFJOHdOUXU2Q25LMEtOSnZRdXhCd29vazlLTi1lUdIBgwFBVV95cUxNZlRYelpwOVJtUWI1eWp3RWtQZG5CQXhCN1JmUkZSZXVHVkF3QlpLUE9BMHdCWjR5NkdDek1heEVDa2FWN094ZmE0U2ctbzBIWERfV3BKTEE2Z1ZsVFpQZUYwX19VZ05tSXRXVDBGMWFRbWtVZFFMdnRWX05MOHFrUXh6MA?oc=5",
-   "summary": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? Coinpedia",
-   "published": 1796158498,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796173850,
-   "id": "1bad4a0fa45c28fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9c7bc20a16940193": {
    "title": "SEC Plans Digital Asset Custody Rules Focused on Tokenized Securities - www.tokenpost.com",
@@ -23508,27 +23273,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1deb62135319323e": {
-   "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vN2ZzYkJuR1pkR0F6R1hBUnpZNmN1UElQdlZGSmFOc242dkx3cktvdldfZW9yWHVqRjJ2ZlJ5V0pJd0R0Wmk1cWhwLUhPY0RFR1VjZGRselFFdw?oc=5",
-   "summary": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November Cryptonews.net",
-   "published": 1796158848,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796231464,
-   "id": "1deb62135319323e",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2d9b873f6e53a4a1": {
    "title": "Today's Cryptocurrency Prices by Market Cap - MSN",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sa1VCQjlPX0k2Z01SaWRWTDhQVTlTUDJwTVc0d1Nhck8yenlMSTltckdNdHZERGh3OUNjbVIxUVRrSUFOM1ZSYTVDWl92QnlEUWEtM2FxYlhLTXBXQXd2Yk1KU29YS0lDT3lFRw?oc=5",
@@ -32793,7 +32537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9e28565f9ef93458": {
    "title": "What EigenLayer is and how restaking works - Bitnovo",
@@ -33150,7 +32894,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "50b3900385bbd8db": {
    "title": "Bitcoin struggles to reclaim $60K as crypto market faces pressure - Crypto Briefing",
@@ -39798,7 +39542,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -41733,7 +41477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "199b5896d648f806": {
    "title": "BlackRock’s first smart contract blockchain report spotlights Solana’s speed and usage - PrimeXBT",
@@ -42674,7 +42418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
@@ -42929,7 +42673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e7c0e1483df8d3fa": {
    "title": "$90K Bitcoin Price Target, $3K Ethereum: What Will It Take to Get There? - CoinMarketCap",
@@ -45826,7 +45570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55380,7 +55124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 2
   },
   "07c8a3bdb9c21c29": {
    "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
@@ -57412,7 +57156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "546ca5c5eb68e2c5": {
    "title": "Lido expands into DeFi lending with launch of Lido Lend on Ethereum - Crypto Briefing",
@@ -60593,7 +60337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2cd5c98fd123963c": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did - CoinDesk",
@@ -64907,6 +64651,121 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "454093d3826e9ce3": {
+   "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
+   "summary": "Bitcoin Magazine Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks The bitcoin price slipped back near $52,000 on Thursday afternoon after a late-morning bounce faded, while Strategy, Coinbase and Strive extended steep losses on quantum encryption fears. This post Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks first appeared on Bitcoin Magazine and is writt",
+   "published": 1796331480,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796331692,
+   "id": "454093d3826e9ce3",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1846d09fb2878b0": {
+   "title": "Is Quantum Computing Really An Existential Threat To Bitcoin? - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjVYeDVYaUluenk1QzRCVGJFQ2VBUTVaR0F4dXVXVWdVamNRVTN4bjEtb3NVUTRPd1ktNUpEMVNJOC1aVmg3MzdoeHB5THdGeFBzYlZqcmtPVjZxSHctMGFFaVlqdUh3R3JVTnk4MnNGSWVBQkw5ZVprM2FiMGxqMk9SaFZaMTBPN2s2SFFpajV1Q19zNndiTi1LNkxITWhnVFJ3VHBLbmRWUGcybXpwU1licFpTYzA?oc=5",
+   "summary": "Is Quantum Computing Really An Existential Threat To Bitcoin? Forbes",
+   "published": 1796330258,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796331692,
+   "id": "c1846d09fb2878b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2faa5d841b5d1af5": {
+   "title": "DefiTuna shuts down after reimbursing exploit victims drains its treasury - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55M3FWeFdiWm5TeTBfSF93QUhLTy1TanJXRXBYN0J0S3NNcDljOG14cFlwY1JIUjVzdWFyUEVJTi1pNDZmR2U2NFdGVXdpak5pSzBQdU9Pd05TTEMzanhpaGFlR09Hajk2eURPcS1aSVRXUUowMDIwYzFB?oc=5",
+   "summary": "DefiTuna shuts down after reimbursing exploit victims drains its treasury Crypto Briefing",
+   "published": 1796331294,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796331692,
+   "id": "2faa5d841b5d1af5",
+   "score": -0.97,
+   "words": [
+    "down",
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f1d7f0f91e45f4a2": {
+   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZHo5SkE0c2o3TFpTSHY5YVJ4QlhBcEdfaFVhRFZwZThjUjYxNVMwR2Q5Ujh4Q0xJamlkbTdOYk5mR28tZURrSUJQb2lZVVZYR2ZyY0VB?oc=5",
+   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796295808,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796331692,
+   "id": "f1d7f0f91e45f4a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9da0bcea6025021a": {
+   "title": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41YW9MUno3SlpzTndJR1hmcnc5LUg3aHNJcndNSlVyOUZLazRvMHk5V1RqTFBEYnE2TnI4SUFpMmF4WWZNUUxRWUw3dkUzT2FraGMyU3YxemdIOGh5?oc=5",
+   "summary": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) Bybit",
+   "published": 1796256000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796331692,
+   "id": "9da0bcea6025021a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28251d90a503cd52": {
+   "title": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFIxMWwyYi1wcmNVdnVid2w3T3lDaF9hVlRaQWtLVXN5M3YyTVBWQ3FIMDIzeExrNTFMNjJxMUVNdVA0bXlKZlkxQ3pEVnByYkV3M0lnUUJZWDdQWVZJUER5THdKRW9WdUZLeklnMWZSWDRSWWNhWDdlUlRwY0t3bnZENThleXlTMks3ekYwQmRQZWtMUUNkYUdTUEJfUXl3emVhSEFCWE9zcWR6YWRnRFJFcHRnSnJHRldPNDhB?oc=5",
+   "summary": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington CNBC",
+   "published": 1796330785,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796331692,
+   "id": "28251d90a503cd52",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
