@@ -1,24 +1,5 @@
 {
  "articles": {
-  "10388ac73493e25a": {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
-   "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
-   "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed Coinbase CEO Brian Armstrong said bitcoin has \"probably seen the bottom\" of its four-year cycle and could reach $400,000 or more by 2030, repeating a call he first made when the price was near $77,000. This post Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed first appeared on Bitcoin Magazine and is w",
-   "published": 1796090474,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796090481,
-   "id": "10388ac73493e25a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0d1f93b9b902804b": {
    "title": "Russia Bars ‘Unfriendly’ Foreigners From Buying Bitcoin and Crypto for Six Months",
    "link": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin",
@@ -28,25 +9,6 @@
    "kind": "krypto",
    "first_seen": 1796091052,
    "id": "0d1f93b9b902804b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "50b8c57a5e1eec0b": {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2eG9jdl9zWURqdVhEaGRPdXJ2VzJwLUw1X1E3LWdaM0dfMXJwZldhTmIzSWF4LUFaTTFfaGVBV1dDTlBuX054d0FVVVFfTTBCdWs4QnFqN2ZBeVIxeHh4bmQ4S0xQQ3VTaWdkcm12UUNRcWhCcG1B?oc=5",
-   "summary": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed Bitcoin Magazine",
-   "published": 1796090474,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796091052,
-   "id": "50b8c57a5e1eec0b",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -94,43 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "0a01f980b9af49e0": {
-   "title": "Crypto exchange ownership cap draws business community's concerns over retroactive regulation and property rights - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04bHBLWXBwNEpIZGFITFJwRE4zYlpQa3JfZkl5OFRkWHRFT1dCbk1ZYy1PczZOVVNPUzVwcUR6dmljbmVjQ0RidGljdEtheUg1YVN1bzZEVmJQc25sdms3TnZiaGJFZ2FsN3VObzJtRmc?oc=5",
-   "summary": "Crypto exchange ownership cap draws business community's concerns over retroactive regulation and property rights 머니투데이",
-   "published": 1796090400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796091052,
-   "id": "0a01f980b9af49e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "61a922d12eeffc13": {
-   "title": "After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82bWx6akF3eWNncHAxdmlpWGpfMTVBSjNIS3RRZS1XRkh2X0FKVVZqUWhfUWZVUzhjOENzV1ZNcDhwb1BuSEtqcGVyMV9qRDdVR1FLVDh0T3l0dEhobjlvdkRLUEtjZVpENlJ2ZEFGS0c0SFM3TEE?oc=5",
-   "summary": "After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks BigGo Finance",
-   "published": 1796090160,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796091052,
-   "id": "61a922d12eeffc13",
-   "score": -0.291,
-   "words": [
-    "dovish",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "024a1d702741407b": {
    "title": "Anthropic’s Claude beat expert-written code on 86 of 100 scientific research problems",
@@ -551,25 +476,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5700534662a59187": {
-   "title": "ADA/USD (ADAUSD) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOMTlWVWRFT3gwaVdhVEVZNkl4czVXeUtWLXZDVkpuZDVja3A4bDRJT1Bial80YTluTmxHTVVIVW9hUEFMTWdqLUN1eGFCenBRRG1LOWNuM0ZqTXB0aXdaQ3BnSW1hYlp5M2M3UENKcjZvN1dVaS00Z084aTA1NWlFd0xiUzVuaFVjeUZHZmxCZ0lxWDEydVJPOHRicy0xYXVZczhWY3VmbTQ1a1ZYWHpINjItQUtPcUhRMXllRmtSU0s4Njh3RDZpQklkakY3bDJrZFVBR3RYTnFidV9IaU5VQjZlNVNHdTR3czM5b0UtclFNVUNhMjhtTmNXN3B5NEE4dGlFSmVwUHBJVUVkUUVIZGJoT0ZZXzZ4S3hOT242Wl9IbnFqbkE?oc=5",
-   "summary": "ADA/USD (ADAUSD) Price Today | Quotes & News Moomoo",
-   "published": 1796090340,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796094079,
-   "id": "5700534662a59187",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
    "link": "https://thedefiant.io/converge/regulation/moscow-exchange-s-december-usdt-trades-face-22-vat",
@@ -989,25 +895,6 @@
    "kind": "krypto",
    "first_seen": 1796096463,
    "id": "8f8506d3e6a043bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "871e2a38a5b00901": {
-   "title": "Ethereum Foundation researcher suggests transitioning blockchain to hash-based signatures and reducing reliance on elliptic curves. - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkRDMElLSjhWdDNVOFNRMlJCbVBEYnFPZmVHVFQ3S2VUNjZKRUFvUlR2VHNjR1JSYXEydlZvSk96TUs1OVdpN0xJMG1OV1ExdzlDTDhZQzBZNDl6RW96UnRESVBqZjhEZGhlLWVsTnUwZE1BcmRXODhrQWVUUkxkY3ZRTVhsTklBdW9JMkl5X0dLem1Dd085STVsM0FkeHZMSnZBRkp4TU9rQm9kRVQ4TDAtdTBXQ0gzUm41WUtGSlQ5bDJST0wxUlRoUUlfcmRINmNpVWM4NFdJemxK?oc=5",
-   "summary": "Ethereum Foundation researcher suggests transitioning blockchain to hash-based signatures and reducing reliance on elliptic curves. KuCoin",
-   "published": 1796090231,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796096463,
-   "id": "871e2a38a5b00901",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -37825,7 +37712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "96b748c917dd6631": {
    "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
@@ -54743,7 +54630,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -57964,7 +57851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60302f9bd04998d1": {
    "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - Cryptonews.net",
@@ -60614,7 +60501,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a84feed073b98888": {
    "title": "eToro Hong Kong Dollar Price Today | Live HKDX Price, Chart & Market Data - Binance",
@@ -61051,7 +60938,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e8557bd4917bc592": {
    "title": "Convert 1 RSONY to USD ‒ Real-Time Sony Group Tokenized Stock (Reality) Conversion (Rank: #10073) - Holder.io",
@@ -61750,7 +61637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "50b3900385bbd8db": {
    "title": "Bitcoin struggles to reclaim $60K as crypto market faces pressure - Crypto Briefing",
@@ -63079,6 +62966,85 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1a1ef143f1ef1fcd": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORW8ydnJYb05QWlhLbnp2NGlKbkxwcDNmLW9fX2RGX1dsMjJQSHI3czFmWmR5WmNtNnlCMGtxbjVYT2pDYXFwVGZoUDkxWHpOdmNtZUdFNFUxWHdOcDNReWZQTXJPRVdNcHNFbVo3bEVVemVwWlJuWWgtN000TTNNcGEta1d3a0YyTTR6ZkswYWlNMW9HMmVaSWhUcHIxbFQ0S3ZxVkhjdw?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of Benzinga",
+   "published": 1796262881,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796263285,
+   "id": "1a1ef143f1ef1fcd",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0484ecbb35eb577e": {
+   "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTEhsN2dRYTFyRFpMWlZOWnp6bHVtT2U1cUdQZkxfWG9MeFZ3OVpNSU8tZXdZSGtiajV6V1hHSy1nc2psdjc1bXFFak10OFV5ODdSVGFR?oc=5",
+   "summary": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796227129,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796263285,
+   "id": "0484ecbb35eb577e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c356d26a5456aec3": {
+   "title": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUX00wMFhvTUUwOU9SQU1iM19QOFJhTjVwb3ljWmtPdkZ1YUhDYlpjOW55Zk4tbTBfZ09KX2l3U3gyTGJpLTlBNHFMWUNkYnBwSmxfVjJEZHJLQWlrcUNn?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) Bybit",
+   "published": 1796259240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796263285,
+   "id": "c356d26a5456aec3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c200d98c236f67ca": {
+   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
+   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796184660,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796263285,
+   "id": "c200d98c236f67ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
