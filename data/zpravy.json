@@ -1,43 +1,5 @@
 {
  "articles": {
-  "a7de275667c91d63": {
-   "title": "Google Says Gemini 4 Helped Solve a 69-Year-Old Math Problem",
-   "link": "https://thedefiant.io/frontier/ai/google-says-gemini-4-helped-solve-a-69-year-old-math-problem",
-   "summary": "The researchers say eight shrunken copies can cover any convex 3D solid, down from a proven upper bound of 14. They released a machine-checkable proof alongside the preprint.",
-   "published": 1796106639,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796106676,
-   "id": "a7de275667c91d63",
-   "score": -0.075,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1bff2973189c1868": {
-   "title": "Japanese Yen weakens as Fed rate hike bets support US Dollar - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkg4bmNqTmFRbkcyZDJsUUVjY0JaaC1NekZSOHA0dTNJbVh4UV8xcEdTX3lLMXhOTW0xZ3Y0aVVDVHhnM2dEcEtNbXhOREJ5U2lFN0U1ZTRQSThIeVh3Y19CNjQyWXM5ZjBxa2RsUVEyQ2FJNnRNdEhHV29Ea2VuU3JYbUhmZkQ4RURSeWJrZF9URzFROVNCMGRHamI0R0QtTmFHYzlB?oc=5",
-   "summary": "Japanese Yen weakens as Fed rate hike bets support US Dollar FXStreet",
-   "published": 1796106370,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796106676,
-   "id": "1bff2973189c1868",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
-  },
   "cf0badc5c1f784b4": {
    "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
    "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
@@ -72,25 +34,6 @@
    "words": [
     "jumps"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a04406ce0be1f9d7": {
-   "title": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcEJJUThoOVRFa1Bsa3l6SEJlZkdOVFVUbUhHajA4SWxXQy1rSDVfelJ1TFAtVjJOTUpSVVZwSWxpbmF0N0ZpR0dGdkhlZ0JUS0VSdHRwdjZCS0JWcnprQllKNTZzV0RtVEJSV1Nxc1J0a0w1b3k1TGxSczU3NnBKb09OejRpb29Bb3g2WFk3R0FXejNjT2ZMbUxLYTlWcmMzYXdz?oc=5",
-   "summary": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming? investingLive",
-   "published": 1796106526,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796107256,
-   "id": "a04406ce0be1f9d7",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -216,26 +159,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d5150ffc53f67c4d": {
-   "title": "Cryptocurrencies Price Prediction: Ripple, Cardano & Pepe – Asian Wrap 01 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDBxVmZwRURTUHhtUjN5QUhhZTIwUFdybzVPLTR1d1hiWUJBMTJmaWlWNmZrZ0pKNDRVYmtFS1BfOWlmUk5oWG1wWko5WUVQTlBSb01mUllJUHhVUDJOTjRnY2NyaHA4LVEzWldGNmwzb3pHSWJLbTNYSHhKNVhfZGVMZlFkV0k2VkdkVEctb1BENXVUenVlaFdSX0FFR3BkSXoyWGxpNkR1bGJwY3k2bUpQcmhmZ19vZTcwbzExNV9jcV9JaTYwaXp2SlZUd2dadVE?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Ripple, Cardano & Pepe – Asian Wrap 01 December FXStreet",
-   "published": 1796106319,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796108388,
-   "id": "d5150ffc53f67c4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6dab85ed853a720e": {
    "title": "Cosmos Hub Emergency Patch: December 1 Restart Raises 3 Key Questions - CoinGabbar",
@@ -1822,27 +1745,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6967ecbed560ac1": {
-   "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVYyMVpSNTRnTF9FdlA1Xzl3enVrZ0EwVmlJdmc5M0U2MEIzMGU5cVVxSy1RS1NzOTFuQnA0TmlIejRsRnpsOUs0elR2NWF3Y21hbmhuMExHNF8zMFNwcDNGdzlIeFg5M0tNUzZjTVlETC1qR29IbkJKX2Q5V1R6c2h0djZid09qSk8wdG5lcGFoU1RtR3YtYTkyb2Q?oc=5",
-   "summary": "Bitcoin rises above $60k after falling on Anthropic cryptography fears Yahoo Finance",
-   "published": 1796106660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796115073,
-   "id": "c6967ecbed560ac1",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -6895,25 +6797,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "42c98df69a8d8336": {
-   "title": "New U.S. Proposal Would Ban Prediction Market Trading by Top Officials, Including the President - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWE8zd3FXOWJCRm9EMURpM05FLTdzZFExczlaWlhrNU9lMEs3Mmw2RmFSNzVWd3NFazZzY2RHYlBlQU1keHFDbW4yVVR4UmZEVDdqVDhVdkdtR0JCTEw5YmhvSVJNbnh0WWVSMDA4dHVEN0dsTEJxdmZySk91RG0zQ3hPbVJxRmxBcGFtTFVpU0JBTzJLWFd5ZXlwNTAwX1AzSDhOY1YxdldubWlZdXBsMmlvOGg2T29Dd3F6eGJLejRFUXhLSUJ4US1zNTQ?oc=5",
-   "summary": "New U.S. Proposal Would Ban Prediction Market Trading by Top Officials, Including the President Koin Bülteni",
-   "published": 1796106599,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796128268,
-   "id": "42c98df69a8d8336",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "40a778a5968452c4": {
@@ -29083,27 +28966,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c1733638270216d1": {
-   "title": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMVBqLWthbHlnbEZnTV9oTmZMMnZ5dndyc2Rjd2loVlgxendSY1hiejhiYnhhX0dfV3BveTBLRGVEMHRFUU44eEdaRGh0dlhZTHNqZlQ1eF9lalJYZVM0T1VmbGhIVmFZU1dFanBKT3ZmQW1QZnc4aVQ4OTVVRWZpTXBIakVaT0FqR2VKdWV1c2VqWm9jNDMycVRDTzBYNm04MXE3RlpUQ3lzMTRPWTF3cHF1V0gyV3EwQ2MtVGxfa3dzbXhIdjFGOGdsSTFFY0tES2RydXhiQ2o5UzFfWGxrTUNZdGhEZ3cwQVRN?oc=5",
-   "summary": "Cardano Price Forecast: Rebound holds as MiCA tool and derivatives metrics boost sentiment www.tmgm.com",
-   "published": 1796106434,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796191283,
-   "id": "c1733638270216d1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d98b6d8fc040c571": {
    "title": "\"SoFi Technologies Tokenized Stock (Robinhood)\" price data - CryptoDaily",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdE9ERk9CMDkwMkhINmcteHczZ1hfR1pfeC1jb09CODRDTkltVmdwclFzbnZCMFVibTctdThEd2g5R2pVLVRZY1BiREN3UGtxdUlqTkFOdG9VWTFqQWFTWnk1MVU0djdQdkNOWTRlMGRaa2xJd241WldDM3hJR3pfVQ?oc=5",
@@ -29733,7 +29595,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1b91f972835481b4": {
    "title": "Will Solana avoid deeper losses amid sustained technical weakness? - Traders Union",
@@ -57020,7 +56882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "4f8acbe0e8fe7fba": {
    "title": "Pheasant Network Ink Bridge: New Routes, Fees and Safety Explained - CoinGabbar",
@@ -61957,7 +61819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b62484437f8e7644": {
    "title": "Ripple Withdraws XRP Ledger Lending Votes After Security Review - CryptoRank",
@@ -62741,7 +62603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ff2ee2567be86e77": {
    "title": "Zk.money Privacy Wallet Returns to Ethereum After Three-Year Absence - CoinMarketCap",
@@ -62934,7 +62796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "487119b981e22dc6": {
    "title": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind",
@@ -63289,6 +63151,219 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "72de038b94220abe": {
+   "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0czNm5EeXk0QWpvclF3NE0zQk56NXM5UWF5blZjMUxEcHpoMnQ1VmZhdGlCWGw1VFE2Zm9JdVgySjN6ZWFFaFNMSk43WFlORThxNGMxa0F6YTI5eWp3cENST0NQZzFCX0lYNUV4eTRwSkpUVXNzM2pNZHROQkplMUpKaS1wa1FOQzBMempscWRGckRx?oc=5",
+   "summary": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ Yahoo Finance",
+   "published": 1796275860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "72de038b94220abe",
+   "score": -0.422,
+   "words": [
+    "accumulate",
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a0bea79fcd1e18b5": {
+   "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUi1xVEZuUmVIT29kUEJwT3hubDQwbjc2WjZwTGp5ODVSRW9RNTVWQWRkSEdKN2JpSGEzQU5Ob0lfTjlqZi10UjV6LUM4cHRIS2o2N3NyQ05qLWJyMWlkc21mMmJYQ2N4d2NhR3RsRDhSLVZlNXY5dG5SaDRPX2k3WmhGYUl0dktnbzVyQw?oc=5",
+   "summary": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 The Defiant",
+   "published": 1796278853,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "a0bea79fcd1e18b5",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5664b44ab45bcc42": {
+   "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZkU1J1U0tQd2p0aEpKaGxwXzhDZzJUZmFxR0lMV0hSbVNxbWp3NEY1enhVWUNuOFZEVC1xeHJFdi1XcjktR2tZY0VDZ1M2MlZmdm94WVlMUGhHM1lENjUxNjM0XzMyYVVVOFVVNTZ6eU5OVmpLdDNxamNEcXFnMnZPTGpWTjdRbGg2RjhYZXp3RS1SZXZmTGFTQTNQdzJHVDFBb2llaFBSVUpEX0lILU1BTE1QUENrenNCN3h3?oc=5",
+   "summary": "Bitcoin slides to 56k as rate hike fears quash crypto appetite Investing.com",
+   "published": 1796279284,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "5664b44ab45bcc42",
+   "score": -0.947,
+   "words": [
+    "rate hike",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "88d647a9f36e9792": {
+   "title": "Bitcoin Falls Below $57,000, Extending Losses - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LS3RvbUNuSHRINWV6aTlibVpVWVh1dTE4MGxoQXdtRnFQeXROYk5TckFvZXRobEhZZHlpM25UZ21PYW5JaTVHMFRMSUVFQXdhOU13aw?oc=5",
+   "summary": "Bitcoin Falls Below $57,000, Extending Losses bloomingbit",
+   "published": 1796278636,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "88d647a9f36e9792",
+   "score": -0.809,
+   "words": [
+    "falls",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b54c9a80d4a4ff9e": {
+   "title": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84NzZUQm5pZDRBb01HYm9iNjFDMjJrcEhBRFE1cHJpQTdXZmJyM3lNUjdZR21vSi1SWFZHQ2poRnFYZU92UGJzY1I2NlVpY2x0WEFlVQ?oc=5",
+   "summary": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime bloomingbit",
+   "published": 1796279016,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "b54c9a80d4a4ff9e",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55c05270458e42cb": {
+   "title": "H100 Group Will Hold At Least 3,000 Bitcoin in Long-Term Reserves - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fR1FPVjViMUJha3QyUW9hcDhPYWVMeXI5MGZENWNkWV85QUR1ZVF0Z1FMdU1MdGxYUU13Um9CMkpTZEhlQTd0TzJLZEVQbGpwbzU3X2w2Y3U?oc=5",
+   "summary": "H100 Group Will Hold At Least 3,000 Bitcoin in Long-Term Reserves Cryptonews.net",
+   "published": 1796278456,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "55c05270458e42cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1aaccacd3d924f20": {
+   "title": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLUt0d3MzNlM5RGs5UEw0Qzd5OEpFalNsb3R3dXpuX0Fhc3ZZWHVoZGxxZHpQYVM0Z3BiMDBpaVhFYm51RzJVb0V2TFlMZlpzYkJHVy1SaTBiRTRWVDAzR1FfcTNvQ0ozTU9KejBtWHhSb0t2QndSNTJRRnliRy1QN3hOVVJOVGp4QXhBRHUzWlA5S3Fo?oc=5",
+   "summary": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade CoinMarketCap",
+   "published": 1796272996,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "1aaccacd3d924f20",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30401229062e20a9": {
+   "title": "Record Global Outflows From Bitcoin Funds: What Range Does CoinShares Expect in 2027? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkRDckxBYnRPZnlMRWxTMjloMjNId29ZenBVZl9ocEpIMjhZekpyc2NxZVBRTXM3NUZyU3lJQlNfR01OMWxYR3hxWi0xTEVYaTNFYnpBWUx0cHkwZ19XUjUxaWV0SUM1R1g3ZWNzWHpyNlNWSmZMc0NncGVpc0FNOEx3b1lBbElUUE0wSEg2bGsweE1WWGdkSmRWbFI3dlRRanhPUTVFMnU5QzB6UHplNDhiWUM1NWNoeUVhdW9hWQ?oc=5",
+   "summary": "Record Global Outflows From Bitcoin Funds: What Range Does CoinShares Expect in 2027? Koin Bülteni",
+   "published": 1796219698,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "30401229062e20a9",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af90b9425fafef5e": {
+   "title": "What's behind Litecoin's latest 7.0% price pullback? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3g3cVFlN0U5Q2VoXzZCRGVIX3BFTFhkVWhXUXlIOTVxRkRRNmJlQk9SRnVDaXl5c3QxeGxUN2pmdmY2Rm1KSjEzNHREWjNHLUdGaDVTYmh0ZlVJOW4wRlpuakRNazhyMGFLb050MFZFZzd3eEpjYl93VEJkbVcyZnc2NDlvaXdLaC1tLXEzT1h5WkFFUDN5a3JxbVV5c3JVUEE?oc=5",
+   "summary": "What's behind Litecoin's latest 7.0% price pullback? Traders Union",
+   "published": 1796278609,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796279478,
+   "id": "af90b9425fafef5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f2f57a732abebcf": {
+   "title": "'BTC Still Has Room To Catch Up': Bitcoin's $80K Breakout Draws Institutional Demand - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVlDSG1YM19EVWZsTnIzeXg2R3lxZVdQWFI5YVZRUko4MWpnN2x0VUMySmswcFlUeHc2RkpYTXFiWU9wSXlIaktmcE1VdTYzSjlSSE1hbWM3XzZoYldHOVVJLXdsWU1ycUNqaFowV2xpRkpvTWlkeVBKSkNpem1BRHhvR2h6NE1Ka0FmSHdhZ1ZnQWhDLUo1eDVwT1FMZFBmZ0xIOWdJcldjM1VhQmE3SndqRVZPcmp1RWV6U2JiMEF5MVpOMUE?oc=5",
+   "summary": "'BTC Still Has Room To Catch Up': Bitcoin's $80K Breakout Draws Institutional Demand CoinMarketCap",
+   "published": 1796269457,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796279478,
+   "id": "9f2f57a732abebcf",
+   "score": 0.905,
+   "words": [
+    "breakout",
+    "institutional",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

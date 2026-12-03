@@ -1,6 +1,60 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 30,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.141543,
+   "sl": 0.14364794973690484,
+   "sl_initial": 0.14364794973690484,
+   "tp1": 0.13838557539464277,
+   "tp2": 0.13733310052619035,
+   "tp": 0.13733310052619035,
+   "qty": 9581.688379562687,
+   "qty_open": 9581.688379562687,
+   "risk_usd": 22.08,
+   "notional": 1356.22,
+   "entry_ts": 1796279478,
+   "checked": 1796279478,
+   "reason": "„Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com“; sentiment ADA −0,01 (10 zpráv za 24 h); trend: cena 0,1415 $ pod 50h průměrem 0,1466 $; RSI 14: 33",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.95,
+   "last_price": 0.141543,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
+   "fees": 0.67811,
+   "slippage": 0.271244,
+   "funding": 0.0,
+   "funding_ts": 1796279478,
+   "trailing": true,
+   "atr": 0.0014032998246032173,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -4.4 ATR"
+    }
+   },
+   "base_risk_usd": 22.08,
+   "orig": "papir_graf:22"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -2001,14 +2055,14 @@
   ],
   [
    1796277690,
-   2078.08
+   2077.13
   ]
  ],
- "next_id": 30,
+ "next_id": 31,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796278868,
-  2078.08
+  1796279478,
+  2077.13
  ]
 }
