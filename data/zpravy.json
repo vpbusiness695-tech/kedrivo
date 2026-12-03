@@ -1,60 +1,5 @@
 {
  "articles": {
-  "9d92f3ec8d07fd2d": {
-   "title": "Bloomberg: Nvidia Blackwell Rack Backed Shanghai Loan",
-   "link": "https://thedefiant.io/frontier/ai/bloomberg-nvidia-blackwell-rack-backed-shanghai-loan",
-   "summary": "Gigabyte says it shipped the rack to Malaysia under an export license. How it reached China remains unclear as Nvidia CEO Jensen Huang prepares to testify on US export controls.",
-   "published": 1796084316,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796084460,
-   "id": "9d92f3ec8d07fd2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb8d5867d2aeb5e9": {
-   "title": "Bitcoin will go up again. Here is why 👇 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaE9aQldRQmlQNWhjdFdKbmlDNzVNRDhFN2ZYRG5vZzdBcVlaTE5RbVRqeUhHcXNEWXJVNEVBOE01eTJUQ1p5WjdKS1ZJT1FRaHdNdnpDX01hUWhuT3NvdTh0UXA5S0NXRzhQVURRemtPd0FzWS02UHpBNG5UeGE4SW5SUVh5RHBCUkRPdy1hcGh6NElY?oc=5",
-   "summary": "Bitcoin will go up again. Here is why 👇 Moomoo",
-   "published": 1796084022,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796084460,
-   "id": "eb8d5867d2aeb5e9",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8563c799e8acc1fb": {
-   "title": "Trump Bought Nvidia Stock as Sons Invested in AI Firms - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkU2enBoX3NWbmRDT1BWRFZCbWxZV3NvUmFmVmNleGdKX2pUUG5xMENNZElWd3RPUlQwRURlemZnN2c1V0hqMEZycXBaRndEZWhHY0lucVlYQTNacEg5RTRmXzNvZHhLQkNINzA1eFRVcFJaQUV2YzhhWDRnLU9BTzdvTF8?oc=5",
-   "summary": "Trump Bought Nvidia Stock as Sons Invested in AI Firms 조선일보",
-   "published": 1796083873,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796084460,
-   "id": "8563c799e8acc1fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f6784fecb412055": {
    "title": "Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit",
    "link": "https://thedefiant.io/frontier/ai/apple-seeks-to-expand-its-openai-trade-secrets-lawsuit",
@@ -72,26 +17,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "b0aa38e542281138": {
-   "title": "Gold on track for 6.3% November loss as US dollar climbs - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qWUFmd09XS2JpNmJpdlluY0laMDBwVGFxWnJEYzZ0Q0dMRTQ1NHU1TnA0aXFJR2RUOW5EbkN5dFJDN3VXMTFHSk5rRXJsZWUtVFJibEw5UWg1UnU1QU1QdTNGN25ISUZ5Z3Zaa0FFa2JNVDAtSWc?oc=5",
-   "summary": "Gold on track for 6.3% November loss as US dollar climbs Nation Thailand",
-   "published": 1796084460,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796085665,
-   "id": "b0aa38e542281138",
-   "score": 0.291,
-   "words": [
-    "climbs",
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "1ceee798d80a767c": {
@@ -3204,25 +3129,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "121c586ed2d2c71e": {
-   "title": "Bitcoin BTC (BTC-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVVlSSER2QW9pY0paWEVOWWl1Q2c2dE54ekl2aEQ0ci1SSkxfdEI3d2h3LUMyWWxKZVdDSFAxWW55RkxfT29waVJMdTItVXhBbjIxVGR3?oc=5",
-   "summary": "Bitcoin BTC (BTC-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796084005,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796103655,
-   "id": "121c586ed2d2c71e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -6767,25 +6673,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a0e83b0f9995d87": {
-   "title": "Dogecoin: Tests 6-Year Trendline at $0.055 - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yWGF3OHFKbW1XWmI0NlRYb2trLUcwMk12LVczMGFYMjdac3VRN3FSRXJYUXJ4aHVJcksxcWNxWXlXeEQycU90VURKWjRqUDZrcHdzQkNSX291N0h2b1FCbnhkNDFKMDdSQ2dNQXpYS3VxeWFPcWFCd0tObw?oc=5",
-   "summary": "Dogecoin: Tests 6-Year Trendline at $0.055 Blockchain News",
-   "published": 1796084220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796115073,
-   "id": "5a0e83b0f9995d87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -57312,7 +57199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0579335e8bd2e307": {
    "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - Nasdaq",
@@ -61567,7 +61454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ee505dbde0ef8007": {
    "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - InsuranceNewsNet",
@@ -62757,6 +62644,101 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "83c55e7f41bdeb3b": {
+   "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
+   "link": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
+   "summary": "▶ Bitcoin Magazine Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” Why did Bitcoin fall so hard in November? This post Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear” first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796252415,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796257264,
+   "id": "83c55e7f41bdeb3b",
+   "score": -0.149,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c40b08a2ce16d337": {
+   "title": "How High Could Bitcoin Go in Its Next Bull Market According to ChatGPT? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONjc2R1NxRzQ5cjlZMjIyYWx2R0RRSGxDOTgtYVFUZ1lIaEp3eGJ2Q2lwSFNheFN1NGNhM0t3aFRuODM0MnFZQ1RFbDhpY2h1aE9nSE5xdjdlZTJRb1lsNy1IQzZZRGxqcFZ4eWxlRFJ6WEg4c2RmZGlnai16azlOYV9zQjJhSldvd3lPT1d6YWFUTGhfOU5Xajd4TkxrR3FVUTlQU0NBV1Btd2RaWnl2MXlHT3pCOV9QVnhTdFB0c2taY1hsSU1kWg?oc=5",
+   "summary": "How High Could Bitcoin Go in Its Next Bull Market According to ChatGPT? 24/7 Wall St.",
+   "published": 1796255880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796257264,
+   "id": "c40b08a2ce16d337",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41d41284e9cfbbb8": {
+   "title": "El Salvador surpasses US in Bitcoin per capita holdings - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzWEZDVGJTcHM3U0RIbkpzR1lJSUpZQUJVZXJlSEZYYTh6T2JqN2ZTZGtMNTlCWWtLWDNxMXNoLWk5a2R2akZWSmdCdWpFUjB5QzdaZEhJZmtYZDFSMnR1eTBrY0k5S2N2OENHYXF3?oc=5",
+   "summary": "El Salvador surpasses US in Bitcoin per capita holdings Crypto Briefing",
+   "published": 1796256795,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796257264,
+   "id": "41d41284e9cfbbb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af3b1a65d569ea33": {
+   "title": "Best Crypto Casinos: Top Bitcoin Casino Sites for U.S. Players - Los Gatan",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04VDVxdlZOeFFGbFFaZXl1cGNtOEtyOHFPRTRsR0drazJpNXBoNGpOTkF0N3drLUhyb0Z0eERZcklUTVI5ZDlTbE5qeFlTbk5uYTdLbEJORWE?oc=5",
+   "summary": "Best Crypto Casinos: Top Bitcoin Casino Sites for U.S. Players Los Gatan",
+   "published": 1796256436,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796257264,
+   "id": "af3b1a65d569ea33",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcb2585f2fa446cd": {
+   "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU05c1dpbFozYmVJTzdXaDJ4WENYbjBfcHFPNFF6LWRNVnBsLUtDd3JiTnVaSDlkelhybV9zM1FaWHktdTZzeUo2am5zM3g2aHlUVFBXeW9DRjl5cDVXTEdJcjJJcWpkZWk3TU80MDhjZnR2aERhZEtlcjRQQy1oVi1VQ2s3U2NkdmFQZ2pwR3JlNzRNNUd6bmliR1BDTjA?oc=5",
+   "summary": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? Nasdaq",
+   "published": 1796239740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796257264,
+   "id": "bcb2585f2fa446cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
