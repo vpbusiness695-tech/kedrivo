@@ -1,22 +1,5 @@
 {
  "articles": {
-  "66e97eb676242b19": {
-   "title": "Nvidia B300 Rental Index Fell 13% From Nov. 9 to 29",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-b300-rental-index-fell-13-from-nov-9-to-29",
-   "summary": "Ornn’s on-demand benchmarks for the B200 and H100 SXM fell about 4% and 3%, respectively, over the same stretch.",
-   "published": 1796093482,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796094079,
-   "id": "66e97eb676242b19",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "55706023a4954f5f": {
    "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
    "link": "https://thedefiant.io/converge/regulation/moscow-exchange-s-december-usdt-trades-face-22-vat",
@@ -64,23 +47,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "de6e7420a6246aeb": {
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
-   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO The Motley Fool",
-   "published": 1796094000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796094655,
-   "id": "de6e7420a6246aeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "102fa945378b1c5c": {
    "title": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion - finance.biggo.com",
@@ -266,27 +232,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9f5a429eb00fc1df": {
-   "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTJENzJhdE1xVlhMaThtekc4akV5NjA5TWxxdEx0NnFvcGxCMm9ZWWlCM19xRE9US3g0OVptQlhzNnpRb3pITlVqWTNRQkRWVUV2Y1o2ZTV0RFhtVkd4NEdSVTVUaDNYVEcyNVhhclpUTUNqaENmSWc5Tk1MQnNRZ1piaWZlWnBsMk1PMk9SX1hlUEJCaVpaQWVpUDRralJrbkF0XzlTdktBdnVNOTdEWEVPRFE2TjhnVHo1OXd1cmgyUQ?oc=5",
-   "summary": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows TradingView",
-   "published": 1796093640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796096463,
-   "id": "9f5a429eb00fc1df",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "d232aa57d3dcc143": {
    "title": "Bitcoin’s Quantum-Safe Upgrade Faces New Questions After Anthropic’s Lattice Cryptography Research - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNkk5MVBhOTVzcW9FeWk0UHY3dzd0djloMFFvMjFZV0p1N29ObEM4c3hzSkNvbzBLUUtZZFZNZnJfUUZPbnNqTmpIZmxhS1FOWjJ1YmJuUWdMc1pDVy1fRFR2U2p0QWJ2UHZXM0xWSHJYT1llUVNudHJ1endLYlRyMWJaeHlsNjRkWWFmS29XZG1aV0pfSFpadjU4VjBKMEI3dG5FaTRyTmJGZzVQUC1EcVJqWk9KczJFY0ZCLUg1WV9KNFhyeEM1azdaM1pmeXVXVHNiUFBSUzB6VEdyYTNjcXJqLXNVbmhwS2NhckF4RXI?oc=5",
@@ -326,25 +271,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8f8506d3e6a043bd": {
-   "title": "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeE5QVDQ3YlE0dTh3Y3BpNV83TFBYVzRmOGJxcEhGdW1qQnpFN21BejMwU1VoYzFzTW04QlpxaVBtVkZ2RFo5eFVXRU43QTltbUNaME9DWjI3Mk9RZXpZX3lKeVZKTXBHdlh1M0pic0NaZXYtNjh1Um9XVy1sQ014dmxHdHo1UXpHM1BjT1cxX2RueVlxSl9Cd3ZuWDZNc21oT2xOQkdPcG9ScU5maXhKRUhFbVVmWXZna20yNXlJR1k1Ni1wQjJxVXJDRjJ1aWxkWjFNOHhTYVBhQTlFSmJjYlloaUZhNkRiZkE?oc=5",
-   "summary": "Justin Drake: Ethereum Governance Could Declare a State of Emergency Under Current Structure TradingView",
-   "published": 1796093820,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796096463,
-   "id": "8f8506d3e6a043bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "84e50ac14d49d1ee": {
    "title": "Brazil’s Tighter Crypto Rules Coincide With Exchange Exits - www.tokenpost.com",
@@ -395,26 +321,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "aee5b0cc1a6eb1b5": {
-   "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India - Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy?oc=5",
-   "summary": "US Federal Reserve Rate Hike Raises FII Selling Risks India Multibagg AI",
-   "published": 1796094038,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796096463,
-   "id": "aee5b0cc1a6eb1b5",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "9b4e099c947fe1cf": {
@@ -879,26 +785,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b6e4d358dcb916ad": {
-   "title": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN09sZF9IdXcxdEg4cl9yVlN3WEY4TG5YRWxnOUtuczF3U0lsZE5wMnZRT3M4aVFrZk1qRkMyNXR4Z0pMLTVyU1dMZW4wYVpaUDNEdkhoczZDdER5a09keTRFZVdvZTltNGsyR3hKWXBCTVVYSnZPN3liaTNMNGplVlRydXJCT2RhdnZxMGVxWUlDc3ZuLS1CZ3VELWltR2lSN3VwTm82Y0tPM2NQbXFDRDB4R3Z4OVVrdDJGaW1ISnp4NkRUVXE2a00yaGpjMFRi?oc=5",
-   "summary": "Anthropic AI research poses no immediate threat to Bitcoin, Ethereum www.tmgm.com",
-   "published": 1796093910,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796100057,
-   "id": "b6e4d358dcb916ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d26e93d75cadc10f": {
    "title": "XRP price at Dec 1, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWJ6WG1qZFhPeHM4ZlpDNHU2VjVnMzV4Q3RMSWJmenBpVXYtLUdwS1dJR2F4VTVYd3lJOE16TGFWU0U3OFBwSXNqMFBrcWlNSGtGYXhVdEh2cWhLdGxYT2xjcWpVOFVmQ285VTZ5R0pkMUd5TEw4NnZGQWVZdE1SZXM3UE9mekstYXZmSGNvME50dFNtMHU3MlF0cWRzc3ZiZzZyWU56V1BTYU1ZOFE?oc=5",
@@ -948,26 +834,6 @@
    "id": "d00992167bcaead1",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a77a4b0145778676": {
-   "title": "Gold declines as rate-hike bets offset stock-driven recovery - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR1M3VjVpSlVDR0VobW52dTVIRDRMLWxTUlFzLUllRzl6NkcxYnFuek1ub3V4bE0teVVJN3BiTkNfZWV2SmVNbGpxTE9MRVZEWElCcUdVVkZ2cUpIRmxvZFpEUnFtTlMtTDIwRU5MRUdVeXZpS1dXVGFqakNCUVlOUHdPLVlKMHNub1JfdlpRTjdPc1dZLUFkZ0NDS3loT2ZBODFXMFNaMUtOU1o2b3c4TXlIWUhwWTlDMkdZT0gwMkU?oc=5",
-   "summary": "Gold declines as rate-hike bets offset stock-driven recovery TradingView",
-   "published": 1796093700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796100057,
-   "id": "a77a4b0145778676",
-   "score": 0.075,
-   "words": [
-    "declines",
-    "recovery"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -4387,25 +4253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2fdde77ad0e7d24b": {
-   "title": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmFzSVFoMGJwOHdQR3lsb21rRm9qNUNQLVItVmxWcXJMR1hhd2M0S0w5bFZoSE9ZREYwM2pnTi1hdEU2YWpLOGUwaUZzVnRDSktqS0NGT043SXBuZTlmVWdWMFA3bTg5Qjh1N093MzdXLTRkaHZsWXVsOFZmbGUtWFZXZUtNbXIwbktNaHhBb3gtX0l2V1lVaG9KbDY5LUpSdng5clFtYw?oc=5",
-   "summary": "Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? Yahoo Finance",
-   "published": 1796094000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "2fdde77ad0e7d24b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2c7a61dd6c753a39": {
    "title": "Bitcoin Reclaims $60,000, Zcash Jumps 10% as Anthropic's Encryption Scare Proves Theoretical - Moomoo",
@@ -8836,23 +8683,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "bfee8d76e03f2429": {
-   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - hi99.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2lIUW95Zk55SERQRmpIblR1djRNX3p0X0dCY2w5bllfR3ppSHhfSTdqUWJ3TzFhLWdfY1ZwNTlEbDd5Ykp0bklsQ2RXSGpnRllEWmtWQmRpZVZKYmZwZE1adUlmWGl6OFZQQnBjU28zQzlkS2VrYXlJaGc4OTItZE40djVhQ3ozRWhRem1WUWF3dw?oc=5",
-   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus hi99.com",
-   "published": 1796093508,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796125864,
-   "id": "bfee8d76e03f2429",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "bb1011a91dace2ec": {
    "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
@@ -58306,7 +58136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0cf3ba66066691ca": {
    "title": "Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net",
@@ -62862,6 +62692,83 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "100fb9b9a5c1e4e3": {
+   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUVRalpWT1Z4Y1VJTF9UeURua0RWalZlYS1ERlYtUkpoSDhyaVhXWkNjOEZYaTBXOS16Q1EyRXpwcXZoMUlWdXQtblMydVNPeS1LR2xGTThWYlczal96MkIyRFliZXZvNTVHN05iclFLN0VHUEZfRXpGWVJlamZDYmc3Q2g5V1IySG1NaHBUdHJrRzZXTzlsVVN2Ymc3d1BtWnBYLWFXOU5mVnhBNkx6M01oWXpsR2NtMnZB?oc=5",
+   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
+   "published": 1796266200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796266889,
+   "id": "100fb9b9a5c1e4e3",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82d310b6793d56ea": {
+   "title": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmJiVmd4QW1EeEV6aURCOUo0dmVHRWJjbFBYUWtzYlpYRUZkVl9GOW53TXBtbnVSX2JaRTc4dEduX3pTcHFfeU5qN0l2S0ZSRHJrYzRqa2lrLVg5R2htOGc3SEZ6dFdYVWV4WjZFQVdmQ05yWXM1N1Z3Mi1QSGV0QlFCNHZReE81d1BzaHJKaFpJQVdnekEyWnVhcGxydjcydnVBbEFqS3QzYTAzUndqeEp4N2JJQUo5VzZHVC0zZTgwNUJaVHhmcWxpanlsVFU?oc=5",
+   "summary": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche 24/7 Wall St.",
+   "published": 1796266080,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796266889,
+   "id": "82d310b6793d56ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2742b6725ab7fcec": {
+   "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme - The Block",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEc3SWlQQXlsdE5rclgyWEFDVXNYQUJicmJEX3R1VzhRZ2l4NGI1VVZLck1XbHFyMkpKdVh3NWlUbmQyWDg5dUlaY0REalRUNkJTNXFBMk0zLTJfSHJ0c2xCZFRYZmMtdUN2VUdKaXZTZjRleVRhSG4yTVNuWFl2X3ZxVnFtWENkcXhwY3BvU2JPZ1YzNTFZWi1XRlljN0VsYnpUY2xaa2NLZlgtNFBaZ1R1SDkzWHNHR2t2aTdhaWZ1TnN1djl5eXFJVVlUQW8?oc=5",
+   "summary": "FBI warns fake European VCs are targeting US startups in crypto theft scheme The Block",
+   "published": 1796223300,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796266889,
+   "id": "2742b6725ab7fcec",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "804d866926869902": {
+   "title": "Exchange Ownership Cap in Digital Asset Bill Amounts to Fire-Sale Confiscation, Hurts Korea Venture Ecosystem - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2REJsTnYyUkVON3U5ckJ4ZTJMQWpFSk1jNFh5Rzh1Sk9QSm0xSGU1cXBhYUhOTXp2VFpBSmFCcVk1ZlpubmsxeVI5T1JvNUl6S2E4Qg?oc=5",
+   "summary": "Exchange Ownership Cap in Digital Asset Bill Amounts to Fire-Sale Confiscation, Hurts Korea Venture Ecosystem bloomingbit",
+   "published": 1796266654,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796266889,
+   "id": "804d866926869902",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

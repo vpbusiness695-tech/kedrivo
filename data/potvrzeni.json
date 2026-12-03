@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796256662,
    "until": 1796263862,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
@@ -104,8 +106,10 @@
    "direction": "short",
    "since": 1796258463,
    "until": 1796265663,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -120,8 +124,10 @@
    "direction": "short",
    "since": 1796256662,
    "until": 1796263862,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
