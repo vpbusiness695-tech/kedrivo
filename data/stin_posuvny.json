@@ -6,7 +6,7 @@
    "coin": "ADA",
    "direction": "short",
    "entry": 0.145389,
-   "sl": 0.14133199784870637,
+   "sl": 0.14073199784870638,
    "sl_initial": 0.14702099784870637,
    "tp1": 0.14294100322694042,
    "tp2": 0.14212500430258726,
@@ -16,15 +16,15 @@
    "risk_usd": 10.48,
    "notional": 829.2,
    "entry_ts": 1796269863,
-   "checked": 1796277690,
+   "checked": 1796278262,
    "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,06 (11 zpráv za 24 h); trend: cena 0,1454 $ pod 50h průměrem 0,1471 $; RSI 14: 46",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.98,
-   "unrealized": 20.91,
-   "last_price": 0.1402,
+   "unrealized": 22.05,
+   "last_price": 0.1398,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,14 +54,14 @@
    "base_risk_usd": 10.48,
    "orig": "papir_graf:19",
    "tp1_ts": 1796275259,
-   "trail_best": 0.1397
+   "trail_best": 0.1391
   },
   {
    "id": 28,
    "coin": "LINK",
    "direction": "short",
    "entry": 8.85,
-   "sl": 8.701199804787377,
+   "sl": 8.674199804787376,
    "sl_initial": 8.933199804787376,
    "tp1": 8.725200292818934,
    "tp2": 8.683600390425246,
@@ -71,15 +71,15 @@
    "risk_usd": 10.75,
    "notional": 994.75,
    "entry_ts": 1796273464,
-   "checked": 1796277690,
+   "checked": 1796278262,
    "reason": "sentiment; sentiment LINK −0,08 (0 zpráv za 24 h); trend: cena 8,850 $ pod 50h průměrem 8,924 $; RSI 14: 41",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.01,
-   "unrealized": 16.93,
-   "last_price": 8.655,
+   "unrealized": 18.45,
+   "last_price": 8.628,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -109,7 +109,7 @@
    "base_risk_usd": 10.75,
    "orig": "papir_graf:20",
    "tp1_ts": 1796275800,
-   "trail_best": 8.618
+   "trail_best": 8.591
   }
  ],
  "closed": [
@@ -1990,14 +1990,14 @@
   ],
   [
    1796277690,
-   2078.59
+   2081.25
   ]
  ],
  "next_id": 30,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796277061,
-  2077.62
+  1796278262,
+  2081.25
  ]
 }
