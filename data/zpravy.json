@@ -1,94 +1,5 @@
 {
  "articles": {
-  "bffd899372f59ada": {
-   "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-   "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
-   "published": 1796142559,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796142676,
-   "id": "bffd899372f59ada",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60d70c9f709d70a9": {
-   "title": "Inside The Community Racing to Port GTA 6 to PC",
-   "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
-   "summary": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
-   "published": 1796142216,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796142676,
-   "id": "60d70c9f709d70a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "950dbf86370d5e04": {
-   "title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3",
-   "link": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin",
-   "summary": "Bitcoin Magazine Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 Fireblocks released open-source research it says makes quantum-resistant bitcoin transactions about 20 times cheaper, with no change to Bitcoin's consensus rules, using MARA's Slipstream to get them mined. This post Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 first appeared on Bitcoin M",
-   "published": 1796142300,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796142676,
-   "id": "950dbf86370d5e04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc6db6e28c7be0f7": {
-   "title": "Waymo Picks AMD Chips for Its Robotaxi Driving System",
-   "link": "https://thedefiant.io/frontier/ai/waymo-picks-amd-chips-for-its-robotaxi-driving-system",
-   "summary": "Under a multiyear deal, AMD’s embedded processors will help Waymo’s vehicles interpret sensor data, plan their path and control the car.",
-   "published": 1796142068,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796142676,
-   "id": "bc6db6e28c7be0f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b0a746388c1b32a": {
-   "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
-   "link": "https://cryptoslate.com/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went/",
-   "summary": "By Rick Cramer, Head of Analytics at SimpleSwap In the third quarter of 2026, the crypto market grew 39.6%, while stablecoin supply rose 0.6% to $300.3 billion, according to CoinGecko. Supply changes only when stablecoins are issued or redeemed, so a flat number says little about what holders did with them. Swap data shows what… Read the full story on CryptoSlate Understand the crypto stories that",
-   "published": 1796142649,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796143256,
-   "id": "0b0a746388c1b32a",
-   "score": 0.604,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1c8fc33debffeeac": {
    "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
    "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
@@ -109,23 +20,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "391738b6c5a57f99": {
-   "title": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies - Houston Press",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTF2ajlFOG52NmlFa2xGRngxXzhWYlBuYkhDM0hXeUJqaXRNVVJlNWlZNHM5b1A0Zm82SU5iNGxHQXVJQVBmeU95WlBCMjQ5UVpBSjg5Z0EzMmNycTFnZzZNaG04aHpSd1d6RHF1UWFJd09aQW9iNWFkUXhDUnFZb2JVVEtkZFdWMUVJeGFIWmJ6clByWExXX3ZkQXJDTk5BTm91MjZXNzFvWE9BemVrVWI4WQ?oc=5",
-   "summary": "Fast Payout Casinos Australia – 5 Best Instant Withdrawal Sites for Aussies Houston Press",
-   "published": 1796142091,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796143256,
-   "id": "391738b6c5a57f99",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "71233c6b6736e7e1": {
    "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
    "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
@@ -140,68 +34,6 @@
     "rebounds"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78288a60c4b0bfc7": {
-   "title": "Ethereum’s Glamsterdam upgrade set for Hoodi testnet on December 15, 2026 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnlkbjc3YUxKS0hUa0RneXZZNnJEZmFNOS1CQ0QwNjFVeGprdzlJTWJtUmhFS1hoeHhqWGVEV3RiUUZJQjI1ZHpENDZtUEVSV0NTRVd0aUJqTmZRLUIyaGo1MTdBemY0Rmw4enVnS1dyT1VnRUhXRWtzd3l0UlpTSER3?oc=5",
-   "summary": "Ethereum’s Glamsterdam upgrade set for Hoodi testnet on December 15, 2026 Crypto Briefing",
-   "published": 1796142256,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796143856,
-   "id": "78288a60c4b0bfc7",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2fe132ecbe4cddb8": {
-   "title": "Coinbase Says Anthropic's Post-Quantum Security Algorithm Research Does Not Break Bitcoin or Ethereum - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMk1INi12VGFtUVFZclBSaGlFRHVRTmdKSzlqR2JlUWFlRTdxSENFdzY2SHRlZUJPVjNGX09tU0x6bnZnbGdPRUwtU0tEYS1oU3Z2UDYzVy1LNktqTTJKckhTb1BZbzZlLWNXNXhYbVhHdzRuUE5YMEdHd090a01WN180QzVWRXByM004MW9nRnJmUkN6dk9YUEtwdXR4aE5GUS1KT2xZT2llM0JNM1dVRE1DTEIxZw?oc=5",
-   "summary": "Coinbase Says Anthropic's Post-Quantum Security Algorithm Research Does Not Break Bitcoin or Ethereum Moomoo",
-   "published": 1796142100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796143856,
-   "id": "2fe132ecbe4cddb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2304de49aa01db7b": {
-   "title": "XRP Futures Volume Drops 12% in November: What's Going On? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODF0RDBmckVOamNXMC1ZVFpSQmx3RXRGOE9VQkEtZjJQdVFyWnpnakVsMzJQNHc2TG1rSnJIMlM1cmVwQXM4UzhKM2hJTHRZcDYxcWs0bGR2Q2xTR3YyTkhRRDlxeEFaNmpiOTNfNV9IVHFuclYwVG91dFFPdUpqRWFtdnVjeW1jVW02OGNSemxsaUtZbHJsd1RsQ0dzZmJNVWYxTk5EdlV3elRYQzhrbVNYbmRfZWM?oc=5",
-   "summary": "XRP Futures Volume Drops 12% in November: What's Going On? Benzinga",
-   "published": 1796142607,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796143856,
-   "id": "2304de49aa01db7b",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -279,23 +111,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1afd4836e741ad5f": {
-   "title": "Important Pi Network News and PI Price Update: December 1 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGpWVWxXTi1oS3FkNFBLcUNCRUM2NFBfbkQ0T19iTW5kb3AzZGVpMjVoclVFV3EyVTlUVkJBcnlHVXdWVTF3d0VKd294bGp6Yk5BNlNpVHdwdEROM0lHZHN2UW81UmVDR21pMk1pSkhoWTJkSENieThYUU1Sa1Z2eW9kR1h0eTR6SHEwNHpHYy1fYkJ0MU10cUJ3?oc=5",
-   "summary": "Important Pi Network News and PI Price Update: December 1 CryptoRank",
-   "published": 1796142510,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796145069,
-   "id": "1afd4836e741ad5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "686a67d5570624be": {
    "title": "How Much XRP Could $1,000 in Ripple’s RLUSD Earn on Binance? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0JJQVpXWm5TcktEUzNPaHB5dl9wVGlVUENYT0dpUVN0SVRlU1RERmY4Z08za1hKcGxxT2FFc2NKU005UjJ5Z2YyMHp5TTdkcUJQOTZuR2RjT2hldFJPekl6Z1R2emZiWEt5U3dNSU45Q0o5SmtfbjBWNFFwdUFvdEItMnZDTEhscklaUzBHT0lOck9MLUQ0NTZFaEhQM01OZTYyTWFKbU1aakNTNUZWeS1aM2ROZw?oc=5",
@@ -341,23 +156,6 @@
    "kind": "trhy",
    "first_seen": 1796145069,
    "id": "d3d7af2e3b0cef84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a9a10ebc2c44a428": {
-   "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaTZXU2NvSTM0MF9ZVFprbXYxTFNES2V5UzhKUzhtZmZ6ZmNGOWV5M3U2d3ZLVjRmenh2aGJHZldjZnF6VG80WXh3emNaN29UQ3dqa2kzODJxQ01qclpFVmMyRFZnS2hQRzJNQWg5b3JLaDZlVXctcHFYa2pGeERDY0stdzJ0RlNyeUYzVHY4NA?oc=5",
-   "summary": "Nvidia and Micron Both Look Cheap. Only 1 Is. The Motley Fool",
-   "published": 1796142601,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796145069,
-   "id": "a9a10ebc2c44a428",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -486,40 +284,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4d4c24e0066f4246": {
-   "title": "Crypto Hacks Hit $268.8M in November as 64 Incidents Hit Industry - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hRVRtZE14dlhZRkFOMzB6dnVIdVZ1dTE1TTZsbVpvNHJqa2xiU05uYmlXc0J4Zjlfdk13?oc=5",
-   "summary": "Crypto Hacks Hit $268.8M in November as 64 Incidents Hit Industry Howl.Link",
-   "published": 1796142473,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796145660,
-   "id": "4d4c24e0066f4246",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf13369350f82134": {
-   "title": "Bank Crypto Custody Rules: SAB 121 Repeal and 5 OCC Charters - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Scy15Rk1ETE9Yb2tTOC1jcURiakRnZmx3RV83OGlsNUMtbmxONnFuN09UUDdEa1lYa0JEanRBbW1FQXpNN2JBWDd1ZUNzRVlYamlrRTJOcTUtUy1fX3VhM1V5MHh5ZWFScGgzbzBTNHR3U0p5X0tlQmI4OTc?oc=5",
-   "summary": "Bank Crypto Custody Rules: SAB 121 Repeal and 5 OCC Charters FinanceFeeds",
-   "published": 1796142433,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796145660,
-   "id": "cf13369350f82134",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d911e54148be79f4": {
    "title": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues - marketscreener.com",
@@ -892,23 +656,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05df9054a7599eeb": {
-   "title": "I’ve just bought Nvidia stock at $153. Here’s why I think I’ve bagged myself a bargain - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3ZvZlN0eEhqY3c0QXc0WXMxbC1BUHhhMmZRdmZnYmM1OTdOUWVwN2p6WUFTSERUc2NoaHE4cTd1MnVkdGRVTFhXU1ZNc19kZ3pHcHJsb3J1QWQ2RVhzcTlyUVFib2VMNkRQNXJKOXQyNFE0Ql9MZVBKQVU2TVlqemR3?oc=5",
-   "summary": "I’ve just bought Nvidia stock at $153. Here’s why I think I’ve bagged myself a bargain Yahoo Finance UK",
-   "published": 1796142540,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796146858,
-   "id": "05df9054a7599eeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2537,27 +2284,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c8f60fb1f79e1e6f": {
-   "title": "US Job Openings Surge to 7.739 Million in October, Highest in Nearly Two and a Half Years; Layoffs Hit Bottom, Paving the Way for Another Fed Rate Hike - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44cU5UQzdnUlVUZ3lqVFotNnlWM0FrMFRMNzZpVDAwMm1IdlAzdDlQUVVWSEdUS2F2a1dZTmRmYmxCaTZ2R3F6S2lJVF9GMVlIM3l0V2llOVYtcnlyX2dZajN3STUzc252ODY4eDk3RzJXMzBXSGc?oc=5",
-   "summary": "US Job Openings Surge to 7.739 Million in October, Highest in Nearly Two and a Half Years; Layoffs Hit Bottom, Paving the Way for Another Fed Rate Hike BigGo Finance",
-   "published": 1796142300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796150452,
-   "id": "c8f60fb1f79e1e6f",
-   "score": -0.537,
-   "words": [
-    "layoffs",
-    "rate hike",
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ab24f86b1e965c61": {
    "title": "Fed Could Be Making Big Mistake with Another Rate Hike, Says Apollo Expert - Apollo Global Management (NY - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTl90eG52UWk3Tjk5SHU4UXptLWJrdFRRckxMRnNrRE52RzZNOTBtTGZJMmNzWlc4ZXRFU09MOTIxUF80T0o0eHE3a0VuSHBXYTdRQkFrRW9qV1ZMbnNKR0Y5eDFVNU1oOEM0amNDNlRFaXk4YjBaODNZNmppMW5UdlJ2WFZ0Q1daTkIwMm1TTFNKaDJ2Uk1UcE85cjAteUxQVnhERVQ2NzZNUWpKMVB5d1d4alE5QUpGSHJRMy1vejk3WV8xYmlwMlBndUI4NnMyV3ZxOE9mVmVYYVBNVzJfdw?oc=5",
@@ -3292,23 +3018,6 @@
    "words": [
     "jumps"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09352da9225005cd": {
-   "title": "Michael Burry Still Sees Trouble Ahead for Nvidia Stock Despite Jensen Huang's Return - FinanceBuzz",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxemRRcm1kRDFLcUNpbmtjcnpmOWduZWVwSm9ONFYwMEt6dnhDSjRhRGxjYl8tYm00TS1ueGJBVjdoWEFQYUVKWktfTGVqN0sxazRUcUNQWHNnQVEwbzQxNGlRS09JTWZ5Q3ppcXRqemo?oc=5",
-   "summary": "Michael Burry Still Sees Trouble Ahead for Nvidia Stock Despite Jensen Huang's Return FinanceBuzz",
-   "published": 1796142353,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796152868,
-   "id": "09352da9225005cd",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -8509,23 +8218,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55a1e0e900195c40": {
-   "title": "U.S. Crypto Bill Could Return in 2027 as Two Democratic Lawmakers Signal Support - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2RmQUowRFg2VFlVOG44ZnZydnpmWHhrUHN0NHppOUgzRVlQWGxQbmhSUjdXT2Jtb1NFUDBobkJ6eDlocDBSQm1raDN0NnhKRTBjSUotM0RLcHhQNjlYanhPOUJCdkRhckRtT3RLQm5QZGNaYnd6NGxXQnBRY0FaMFE2ZVUtb0JUZUpnSXZMNGxqbklCOGdpTi00aHcwbVRnSE5LMFdiRzlWajRRdENUdVNtTGo0Qy1BdXc?oc=5",
-   "summary": "U.S. Crypto Bill Could Return in 2027 as Two Democratic Lawmakers Signal Support Koin Bülteni",
-   "published": 1796142142,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796172653,
-   "id": "55a1e0e900195c40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -17771,25 +17463,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44768aa6d611b91d": {
-   "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeXVpR3FnYjlvUFc1REFUZEg4UW45U3NWZldWZXBpV1ZpRjl3RUxxTk5HTE1GYlZ1d2FXeEtYNUNFV0dmcXpWVnVpbW81djY4SWJjRG9R?oc=5",
-   "summary": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796142569,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796208659,
-   "id": "44768aa6d611b91d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2729799ee5dc2531": {
    "title": "Solana activates SIMD-0512 upgrade to cut on-chain signature verification costs - WEEX",
@@ -29407,7 +29080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2c797640bd82bf0b": {
    "title": "Top 3 Price Forecasts: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to keep recovery on track - www.tmgm.com",
@@ -29468,7 +29141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9e1ed36cffc4d311": {
    "title": "Solana Price Forecast: SOL braces for an uphill battle against December’s bearish track record - www.tmgm.com",
@@ -55286,7 +54959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "49b5a3820547a7bf": {
    "title": "Dunamu Kim Resigns: Upbit Co-Founder Steps Down as Naver Deal Stalls - CoinGabbar",
@@ -57593,7 +57266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "39fe3a31a88c91b6": {
    "title": "Infinity Dao (infinitydao.ai) Price (IDL/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63752,7 +63425,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3e610aaa9bd6c386": {
    "title": "Squid Price (QUID/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -64478,7 +64151,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "7e83eeeaa61122e7": {
    "title": "PayPal Holdings Inc (Derivatives) to GBP (PYPL/GBP) Today | 1 PYPL to GBP Live Rate & Calculator - Binance",
@@ -64793,6 +64466,227 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "e10a9e83141160e6": {
+   "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
+   "published": 1796315400,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "e10a9e83141160e6",
+   "score": 0.38,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6df0054654da7572": {
+   "title": "Bitcoin wallet recovery could become easier without changing a single network rule",
+   "link": "https://cryptoslate.com/bitcoin-wallet-recovery-could-become-easier-without-changing-a-single-network-rule/",
+   "summary": "A Dec. 1 proposal shows how a shared format could make equivalent multisig backups easier to compare during a restore. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796315433,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "6df0054654da7572",
+   "score": 0.38,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4836980aebd2fb59": {
+   "title": "Aave App Adds USDC and USDT Deposits From Solana",
+   "link": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana",
+   "summary": "Users can fund their savings balances from a Solana wallet. The update adds a way to deposit, not a Solana lending market.",
+   "published": 1796315118,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "4836980aebd2fb59",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "84b2a2c70db26169": {
+   "title": "A Flash Crash Drops Bitcoin and Ethereum - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQbkFhUm9LYlJIZ2RmZEdfbWYyVW1BTVJueURqSEJNVDdYVXUxWnNSQ3I2SktTWmt3dnJXalJkcVRFa1RGRmhQQmlvVVgycFREdGhsRGlqSVRLbmVaSUQ2UEpSMWVpVF9neGlDbDA3Q1VHb2JicDlkWlFxUHA?oc=5",
+   "summary": "A Flash Crash Drops Bitcoin and Ethereum Cointribune",
+   "published": 1796314664,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "84b2a2c70db26169",
+   "score": -0.978,
+   "words": [
+    "crash",
+    "drops"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "aa1d895fedae3b03": {
+   "title": "Solana Puts a Date on Quantum Defense, Aiming for Recovery Keys on Mainnet by March 2027 - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlQ2QnJCT05fSTBGMjhIRGYtdnFVNzJsQTNUZFZFQ1g5SU5hWUIySndDU0NzTnJLNzVSOWlYbDRKODQ3X19wMnhFcnpOTmhOYWZfdTBQWkxyQXhkdWY1d1kwb2VyQl9TT3h4d2luTnJfU2U1RWRwUXFVaFZxeUV1MktmMmJSZFFJSjlGRUJ5VEJfREV1djhNd0t3cVNaOFM4MWwxa0JkRVZlSVNPRHlnNTVIanQ2V2M?oc=5",
+   "summary": "Solana Puts a Date on Quantum Defense, Aiming for Recovery Keys on Mainnet by March 2027 unchainedcrypto.com",
+   "published": 1796313600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "aa1d895fedae3b03",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8be9cc1df91d6204": {
+   "title": "DFlow launches Equities API for Backpack tokenised stocks on Solana - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVExkbDd2bXl4cVRRRExWVUFqS0JOYmtwcU5XZ3RGRkVoUFNzMV9wc2RxODFfdzctSmhtb3RXLUJ0a2xtRnJpMjF6Nk9DdzJvQUpEY3I1VVNhZ3ZkRlU4blhlNy0zd2tLdGdTeWdMQjJnZXFoVlZWTmZUa3JXcDFyX0h6Y0ZxOXVJSFhEZ3BZaldJOFYtVTk0aHQwbi1jODJ4YU1qa0I2czlRRjZDZkR5a2Z1akpGSkk?oc=5",
+   "summary": "DFlow launches Equities API for Backpack tokenised stocks on Solana The Paypers",
+   "published": 1796314766,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "8be9cc1df91d6204",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2603fa26d43d1249": {
+   "title": "Solana and Zcash accelerate move to post-quantum cryptography after NSA warning - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDAydFBjMkFqZ0wxRFRDdUVidWtVcG53cXNOcHpaRmVWbVRIaHQ0M3ZpZ3dEdGJlOTVyWVMzUjBFNVlhZC13UHg0SUdmbHFSd3pzZXJpeFZJVTJEN0lhRXdNdnNka1NhRFhYclNFYzVUVUFnTFNfTnpRemZtZkVYdGI5cm1LM2YxWm9sTGpELTFXdVNnRTVHTDhqTVh6aVNRQ3hxNzhn?oc=5",
+   "summary": "Solana and Zcash accelerate move to post-quantum cryptography after NSA warning ForkLog",
+   "published": 1796313806,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "2603fa26d43d1249",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8c623dda624973d": {
+   "title": "Aave App Adds USDC and USDT Deposits From Solana - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVdDZEVSVGRWckZ2VF9xMlJsRlBDeGZZYzFSdjhZWmZhY0pFM1d5ZV8wQi1zam1xb3FZYU5kX0ZKQjJXUV9MMXNnckZKck5qUDMwZHFMaVdSNjVNZzhac3MzdFZmaC1WdGU5QjZkWDQ0MkxkWkZLY2dhZ3NGZm82QjZtMmp5dTA?oc=5",
+   "summary": "Aave App Adds USDC and USDT Deposits From Solana The Defiant",
+   "published": 1796315314,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "a8c623dda624973d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27292cd1ceb03cbd": {
+   "title": "XRP Price Prediction: Quantum Fears Set Stage for Stronger Correction to $0.80 - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlNhQjF3Nzk5aTJoZEg5UUxJbjQ2NXQ5cTNEY2hMMkltRkZCd3R6UW1YYkpJeG5QTnM0ZFZlSzZzb1lveGdyNVZielE4aFZmRGtlSXV6M3FuSnc0RUViV04tV2J2ME1PTmwxZHdmM2xEdm9QR3Y3YWY2NXVuckswUkZ5c01VWXdURnhqdV8xR0MzWHV5em50bElkSTlBMjFOanNqYWxTWHJySEtkUk80djFZS0s2WC0tWjd5YTA1blFMak9PdkE?oc=5",
+   "summary": "XRP Price Prediction: Quantum Fears Set Stage for Stronger Correction to $0.80 FXEmpire",
+   "published": 1796315317,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "27292cd1ceb03cbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6b56df02b337914": {
+   "title": "Rigetti Computing (Derivatives) to PHP (RGTI/PHP) Today | 1 RGTI to PHP Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnbFNaZl9yaHdtaU1pX3FnN1VoVUwzRWFJczg5UlZRbVUteGlXSjU1VTFWUTA4MXprSEZINkxybXFaWWsyQ1dHMWY2YjFDOHlXLVNSTmtPVC12cU1lMi1jUmdQNWdrbzRDMC1pVy1qZmRtX1VyR2N3?oc=5",
+   "summary": "Rigetti Computing (Derivatives) to PHP (RGTI/PHP) Today | 1 RGTI to PHP Live Rate & Calculator Binance",
+   "published": 1796295931,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796315472,
+   "id": "e6b56df02b337914",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "17add7f16267377f": {
+   "title": "Euro hovers near 20-month lows as hawkish Fed expectations dominate - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdW5YUXlPSWJPcl8yUHZqVm5JbzNEeU9sZTQ0QlVHZkJZUDhRempqalREd2dnMTJ5WGM1NWVoWXdBSUtkVTlWQ0tWN0xVaTU2bTQzcWlIMF9JZDlRZG8yU1pydEppQWFLLVJxMEhkb0hMU212NGdvZUZrZ21RakJ6ZWVsbzhlYzhSaDI4Mkx5TUN6b215M0pBRTVvWTlvOG9hZ1NDbXN4cGtwdURwZ0dz?oc=5",
+   "summary": "Euro hovers near 20-month lows as hawkish Fed expectations dominate FXStreet",
+   "published": 1796313925,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796315472,
+   "id": "17add7f16267377f",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
