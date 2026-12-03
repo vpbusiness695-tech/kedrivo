@@ -1,22 +1,5 @@
 {
  "articles": {
-  "1ceee798d80a767c": {
-   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-   "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
-   "published": 1796085447,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796086254,
-   "id": "1ceee798d80a767c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "28883c3b34545333": {
    "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
    "link": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
@@ -210,49 +193,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "213463ea28c6b25c": {
-   "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QbWZZODNWaUJXRTg0MmE1XzNOSDR4VTZUem93Qk1INDg0dmYzZFYxS2g5WEd4QjlnemJ4cTFCb016RmZrRi1WSUU1U0xHY0Iwc0YtelBnNFlEcG1PMndtNmptdTkwWW9wZl8zeEV1emU0MjU1?oc=5",
-   "summary": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 Businesskorea",
-   "published": 1796085602,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796089254,
-   "id": "213463ea28c6b25c",
-   "score": -0.834,
-   "words": [
-    "drop",
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d775aa550f18b69d": {
-   "title": "Bitcoin Plunges 24% in November; $5.8 Billion Flees ETFs as $350 Billion in Market Value Evaporates - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGTnl1QUhUVWRzMFNNUWtqZGc0SXJxVVVhM3NmTHFITWV6MHpIaUN0WGpWZGVqYmVpQ2NXWTRMLVV0MXJscjBHWDV6YzAwZUtYSUppeWxna0FYa1JSZnJkaC1GQmpaSmVHd0NSNXFIRTYwYWxrd1E?oc=5",
-   "summary": "Bitcoin Plunges 24% in November; $5.8 Billion Flees ETFs as $350 Billion in Market Value Evaporates BigGo Finance",
-   "published": 1796085300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796089254,
-   "id": "d775aa550f18b69d",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "8b6cb0328b79b550": {
@@ -523,27 +463,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "bf3ab41e3029deb7": {
-   "title": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iR1dUMV9HbUJHS0hkSnlDUkZnSFRKelRPYUs2OUJZSnp5OXR6Z1hIWFBWSjM3MU9CSTVtVDNoZ1Y2bGFwTEF2TE1RM2RFdnUxTnVTRnJpSHpNTk9CZzFST0JRV3h4NF9NckhNTDg3SUFVUTNSWVE?oc=5",
-   "summary": "Mercado Bitcoin Reopens API Trading, 12 Major Coins After $49 Million Hack BigGo Finance",
-   "published": 1796085174,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796090481,
-   "id": "bf3ab41e3029deb7",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "631d597e74fe6a72": {
    "title": "Binance Launches Pay Later Credit Backed by Crypto - CoinMarketCap",
@@ -3262,23 +3181,6 @@
    "kind": "regulace",
    "first_seen": 1796104267,
    "id": "4d4d025ac7326110",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8a5e403f8520959c": {
-   "title": "Bank of Russia Closes Crypto to Unfriendly Countries Until June - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fWEs4Wm5RTk1reklSTllEUlFxNjhOQXBCVTFIVFBqU2pXLThBb1JmdEt6OVRpb3l6R01kLXlVU3ZhdUd6emJ4RjhJdVFkalR4ZEI0OTUwTS1fNGpLc2tYV3hGMUI4UzBsblhmNDdneXBVQy04?oc=5",
-   "summary": "Bank of Russia Closes Crypto to Unfriendly Countries Until June BeInCrypto",
-   "published": 1796085304,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796104267,
-   "id": "8a5e403f8520959c",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -37219,7 +37121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "a1136a93a8171779": {
    "title": "Federal Reserve News Today: What the $99B Injection Means for Crypto? - CoinGabbar",
@@ -42996,7 +42898,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e433ed56a3f4d025": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - www.tmgm.com",
@@ -59434,7 +59336,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "615526e5e2152e45": {
    "title": "Dogecoin Slides Back Below $0.06 as 92% Drawdown From 2021 Peak Tests Meme-Coin Faithful - finance.biggo.com",
@@ -60448,7 +60350,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a62f5925e05aea38": {
    "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update - Moomoo",
@@ -61284,7 +61186,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b92b69f266e2a60b": {
    "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
@@ -61395,7 +61297,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "f5984923302d2427": {
    "title": "Coinbase swipes Peloton chief accounting officer - Banking Dive",
@@ -62170,7 +62072,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ef9264a0135970ce": {
    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
@@ -62339,7 +62241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "541b0192387d5033": {
    "title": "40% decline: Is ETH close to a bottom? Ethereum Price Forecast - www.tmgm.com",
@@ -62698,6 +62600,248 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "dfa8cad1a295abd7": {
+   "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5",
+   "summary": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796254426,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "dfa8cad1a295abd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50b3900385bbd8db": {
+   "title": "Bitcoin struggles to reclaim $60K as crypto market faces pressure - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ORHk5cW5UY0p4Vlh4SEdXdWlDcXg5d3BvZGEySlFpSFhIUmlfSnJaVERJOHpkcjZwaklXejczT3RFaGhaQ2tmbHVnNy1ZRl9paXN5MVMzRWZXMkhOdTNCLTNpRFNQQ3hXWVlpOXJqNzhiWlVaRmgtQlJR?oc=5",
+   "summary": "Bitcoin struggles to reclaim $60K as crypto market faces pressure Crypto Briefing",
+   "published": 1796250627,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "50b3900385bbd8db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "651ae2c9c28b271f": {
+   "title": "Ethereum whale withdraws $30.73 million from GMO Coin as exchange flows challenge accumulation case - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFJCR0tpZDZuWU9hbEVYUnI4aTdQbGhWN0FIdTVuQ3pRdWpEblN1VERzSlpGSUxkdEZMcUxyc2lNNldSMlYza21qX2Y5YVFTMWZsSWJfdDZDbDJTY1dVWHVlUGhoQTh6OXM5Tjh4Sk1MTE5VTENDYWhHajgwYUd5NGdMYzZZaTQ0cVF2NnRxQXRVQy1wVEJRXzdxSEVaZlFydERqR3hMRGxETmM?oc=5",
+   "summary": "Ethereum whale withdraws $30.73 million from GMO Coin as exchange flows challenge accumulation case PrimeXBT",
+   "published": 1796248927,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "651ae2c9c28b271f",
+   "score": 0.537,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9210ea8a6e402799": {
+   "title": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MRnZpVEY0SkNwVUpNRlFmN0ZzYTdOMHhYSGZYMUE4VXBQQ0RmR3BpWEZaMzFFcTJ5UXJkNGxfaVlPM2NQUTNUbGZaVHc4WUY4QkN4bTBra0pWUQ?oc=5",
+   "summary": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B Cryptonews.net",
+   "published": 1796242327,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "9210ea8a6e402799",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "115076e71ac61ab1": {
+   "title": "GTA6CAT (thegta6cat.com) Price (GATO/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FT2R6RWhtbmZnbmY4X0ZmUldKRVl3QmRBQTQ3ZUFpb2lMemY1Y3RYVTJael9YQWlDZVA0Z3Vxd0k1akgtR0ZkSFBFVW9VSGUyWlE?oc=5",
+   "summary": "GTA6CAT (thegta6cat.com) Price (GATO/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796207760,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "115076e71ac61ab1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8591ab20112ac299": {
+   "title": "TrueUSD to VND (TUSD/VND) Today | 1 TUSD to VND Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sbWtiQ2dINkVNaXMwdlBjSzc4SG1QbUxBMXoyTUQ3bmN5TXdfbXZVUmgtWWZndy1GZ0JscjVYMWlRSEFlMGFNXzBYNWtMTGIxb1hUb1JlNTMtOEE?oc=5",
+   "summary": "TrueUSD to VND (TUSD/VND) Today | 1 TUSD to VND Live Rate & Calculator Binance",
+   "published": 1796245564,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "8591ab20112ac299",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ffd5666a276716a9": {
+   "title": "Dogecoin price today, DOGE to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93SzZpMjNOdzJGUzFMb2M5d0tFanJQYXhFUjczUTJ4Q3RWSG5sdG5oMmZHZlhfOU56VkJPWEx2Y2owUndYVm9DNExTenNSNDZIRTVOaXNBM0JuZw?oc=5",
+   "summary": "Dogecoin price today, DOGE to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796207609,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "ffd5666a276716a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e9ae0dbf4052a9f2": {
+   "title": "What Could $1,000 in Pepe Be Worth at Its All-Time High? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBMQ2dpcXlIUFJMa2JXeXFESXNXbnh4dlczcmhGSUE2cW5VOW1CMG13eERxWFByLXlkdkhqMWZncWZLOG1YMFdzZWprbE1hZXRXaV9EZmphN2wwNWp2ZlVhOFhna2RXMF96M3cyek5UbVBSV3E4TXNpVTZndVlPNFlWV2p6RUVBZmtuSTBrX1djVEJaV2RwMnplYVlPUTFCUGJ1c2tsaHpCUFVTSmNVWW9jZEM0clk1TEIxVWw2U25lNUpnNG5yWWlucDRZTkN0WmRmbEV3clhkVm0tU3ZpTQ?oc=5",
+   "summary": "What Could $1,000 in Pepe Be Worth at Its All-Time High? 24/7 Wall St.",
+   "published": 1796251200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796258463,
+   "id": "e9ae0dbf4052a9f2",
+   "score": 0.905,
+   "words": [
+    "all-time high"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1dc6cc56538142a0": {
+   "title": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1pveG94cUFpQ0tkbGVMMEpJNTdMMDJVSG93WWxvVDhXbjBLZDNiRlFrc2ZUQ2prWjJBWElKLWVpQ0psTGpRYlZCSmxxczA4WWN6d1JhN3JIbVlaOVJaUE9QWWdQUkR6allLeHl0MDhEQWRQVkhNN2NjN0oycjJEb05DNTFRLW50?oc=5",
+   "summary": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation FF News",
+   "published": 1796237383,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796258463,
+   "id": "1dc6cc56538142a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0a78dc75c4ba936": {
+   "title": "Nvidia’s board is ready for wrong reset - Breakingviews",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVlUWThueEg3MjFhbUxvZHBrY28xbW9wTk5pMERtVHZ0Q2pxM0NFWG5NZmdmMmpuSVRvN3BFNlJEOUh3MnoyUWVxdUl5blZQc1Z6Zm9WbDVMUnhnbnJPQkxsN2owaGc5Q2pZZ1ZKS29PQ3h3enhvZTh0TkZWWnZINU1sV19DTEFCSlB0ZkVCWG0xSjRFc1JlNk5Ub1UzTG8?oc=5",
+   "summary": "Nvidia’s board is ready for wrong reset Breakingviews",
+   "published": 1796257350,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796258463,
+   "id": "a0a78dc75c4ba936",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c16ec4499c34bc0": {
+   "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcS1NNGcxVGNzVXRtSHcwcUNwcVczY2FWX19FZFZtR3lZaVc5R1lSRFRMeF9rRTZIbU9nWk9aTk9tZWZ3WHdZSWM1cU5rTklreDVLTzY0eHJTVDVxYzUyaFZrVFg4U3JGclVsQ2ZRaU1mcGowRG5zM3FoRXRnWGNpQlRvejNnb1RqdVVxSTc0VzUydGRMeVdLWkUzR0JwX29MWTBGakVaTEhlemx0VzMweXlRZ21aZ9IBtgFBVV95cUxNcS1NNGcxVGNzVXRtSHcwcUNwcVczY2FWX19FZFZtR3lZaVc5R1lSRFRMeF9rRTZIbU9nWk9aTk9tZWZ3WHdZSWM1cU5rTklreDVLTzY0eHJTVDVxYzUyaFZrVFg4U3JGclVsQ2ZRaU1mcGowRG5zM3FoRXRnWGNpQlRvejNnb1RqdVVxSTc0VzUydGRMeVdLWkUzR0JwX29MWTBGakVaTEhlemx0VzMweXlRZ21aZw?oc=5",
+   "summary": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears FOREX.com",
+   "published": 1796251923,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796258463,
+   "id": "4c16ec4499c34bc0",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3f32fbc138efa530": {
+   "title": "Amid bets on Fed rate hikes, euro trades near 20-month low - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGRQTkxaYWhWT09EaTVKYjV1eFNVMDh1MG5lTWhfZWdrTHlWZmNrVllQeTd4OTdDMk9kaFNscEpGVkxyWTc4ekQwdk9uaUhMX2M4LWJPeFpsN2ZNbDh4RlplU1hiSk45T1E0cXM1aEZQdXd1UVZ2UE1yQ3hpRGc5cTlOX1RuWTRFWjRQc00wb1RUNUJnVkVZbG1LaEVwU0NDWXNrNEQzMFlPaHhfWGhfYTdXTmtUU1J2NXotNzRZWQ?oc=5",
+   "summary": "Amid bets on Fed rate hikes, euro trades near 20-month low www.tmgm.com",
+   "published": 1796225749,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796258463,
+   "id": "3f32fbc138efa530",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23a3e3e872bab190": {
+   "title": "Gold: Recovery strengthens even as Fed rate hike risks persist – TD Securities - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUEVzY3NmakNQYWo1RkVycG1GQWEwMHJMdzdySHA0dFpJUnZlNGhrSWJlZUNzbzZad25yaVpXUVRBaUZfWmRJc3dvNDNBdUk5cFdqUGN1U3V2MWViQjIxVzlKcTRGSTRFV3o4TXVjLWhuMS1EUVRLemhCeVFHZFViaHhQMWZMMVNFbHBiTWx2SEU5cGd3WlF0Nmp0Tl90aS1GWEhjN0EtNEpXUUpuLTdsSmdnOERGaHh5UHlHaVZpQXhsQVdvWGVyd3dVQlE?oc=5",
+   "summary": "Gold: Recovery strengthens even as Fed rate hike risks persist – TD Securities www.tmgm.com",
+   "published": 1796249588,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796258463,
+   "id": "23a3e3e872bab190",
+   "score": -0.537,
+   "words": [
+    "rate hike",
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
