@@ -1,81 +1,5 @@
 {
  "articles": {
-  "a380479c3171d0f1": {
-   "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
-   "link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
-   "summary": "Bitcoin Magazine Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says Russian Finance Minister Anton Siluanov said crypto is too volatile for the country's gold and foreign currency reserves, calling it a lottery, on the same day bitcoin began trading on Moscow Exchange. This post Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says first appeared on Bitcoin",
-   "published": 1796154341,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796154662,
-   "id": "a380479c3171d0f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "97bbe5dfb59a6660": {
-   "title": "OP Labs Proposes Linking OP Mainnet and Unichain - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnhOZEItMm91YXROdXpOTWZaaFlWUG4wUllRaDViZVRBc0JxWldBSVEzejFiMEJxUzlyRTFReW1hblp5NVhibGtCeDhCRDZzMVBnSklaVHNScnBQNkFRTHVpY0x4QWtMWHFNWWJMMUNnZXo4T2NwRFd4U3VQSHU0cjQ3bXZ4Rk1kU2pDeTdvTEI?oc=5",
-   "summary": "OP Labs Proposes Linking OP Mainnet and Unichain The Defiant",
-   "published": 1796154630,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796154662,
-   "id": "97bbe5dfb59a6660",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd58b9632d67a5a9": {
-   "title": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRWdfMnVoVUlSTWRpTm5LaUhYTjFMNTVBMGY1OTdTcGVzTFZ3RkhXUFhySi10OFZPU1R4ZGgtZkFuVE1OX1VJeW5rV1dEaUpqWVpZcE1QblhxQUxWYlViQzZhWTVPZ2lQQVduemI1MDlsTW9vd0FvRXFFRmxFMmNWUnVGaVVyUkl1RFEtTldRVjZMUFpYZkcyWVk3SG9yVTh6Y2oyYU5uNTRkYXZyNDRpV2RiZTAtUGEwdWxodUJqTENtN2QxdEdTdjhDLS0?oc=5",
-   "summary": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook FXEmpire",
-   "published": 1796154263,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796154662,
-   "id": "cd58b9632d67a5a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8450a2c9b6aaa3f0": {
-   "title": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDh5LWRZVGxaR1lXSE1SeDJhRFdmX3pQUWpZY0dIQ2lMbk1oUndjOWdDeDhYaTQtNkYzWFNfZ2lhUzlZQzJnaXhpREVWVVo3SmlNNll1NXR0S3Rwc2F4SUV5OXY1c3B5Y3h1UjlkSFNyQWxoUHk3VUZuZXVZU05ZRXJoaWUwWkhOcTlDZ1RxY25raUdoaTBnWDhLcDI5cWpUbDhvNGhlekdFc3RpN0FVby1CM1ZXTHNvQVlfVDUzLWY3ZGNwQUhz?oc=5",
-   "summary": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over 24/7 Wall St.",
-   "published": 1796154420,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796154662,
-   "id": "8450a2c9b6aaa3f0",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fe939cfeb728fdca": {
    "title": "Sky’s stUSDS Has $122 Million Available for Withdrawals",
    "link": "https://thedefiant.io/news/defi/sky-s-stusds-has-122-million-available-for-withdrawals",
@@ -93,25 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ebba2c1ecd9f3c99": {
-   "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BWHJTdlU4dElfWWhtMkRVN04zcEJXUVdneTlhNFNLcFQ4bTVrZVRnbXJIbGwtX2MyOXdxWFFWWGJyS09uaVptUVRXdG03RURjdDFuQlVNV1E4OEE3M2hiTGV2S2pyTURRTmJMSXFDeVM3Ry1BNVM4?oc=5",
-   "summary": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says Bitcoin Magazine",
-   "published": 1796154508,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796155279,
-   "id": "ebba2c1ecd9f3c99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "863f84bd57ec08ca": {
    "title": "$13.9B in Bitcoin (BTC) Still Held in Hot Wallets by Crypto Exchanges Despite Cold Storage Shift - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON0d1VTJrS1U3bzB3akdscnh4Ym1WblAxbC1nc2xwSlJwWjNOTDByVVBPVXhOYzJ2WHlNeXBmQjI4VXF0cG9uT3F5QWVIVl9UNC1hZVFKS3pIVUF2NGUteTRQZlBOcHJ5UlhzWElvLVhOS3BuaWl1eTVnbmZNV09XNXdkb2Z2ckhtV2pscVVqTm9qbV9fSmY5S1RkZUZFa29PTHpiTkhRSG9fVnB5VzJzSUh1cTNQaEZOWVFTSjdLWDZoSUJTNWxGNWJybUdRbWFZdlQ1RUtGYlFSdw?oc=5",
@@ -126,25 +31,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dcdcea1a02188c6c": {
-   "title": "Strata Markets launches srnOPAL on Pendle with Plume incentives - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05YWJrNFdZd0NtV0hLaXQ4RkVWd0JfT0ltakR3ZmxybnhQbUF2WnIxWG1ncEE5N3VBVVlPTzFWV3ppTnJFY2JPZDl0VHFLY2h0aFBlMFZqZGl0S0hmTGZfMmFkY1VVWGVBQXFxRGMzVkE?oc=5",
-   "summary": "Strata Markets launches srnOPAL on Pendle with Plume incentives Crypto Briefing",
-   "published": 1796154516,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796155279,
-   "id": "dcdcea1a02188c6c",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -361,25 +247,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "214932dbd8e81126": {
-   "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXVhVGphb205bkQzSlJfQWlJRDd4NTNQandPb1R3dC1pT2xaVVZBZ3BVNVJFTzZMSlZ4MFpEaF9ZcnBLeTNnVUw4Ull0ajJaaVUzNlRlMlBQeUU0NW1ITE9IQXp6UG1oajFWZFhvWkdfYzd1S2pNR0ZPYnpJWnprb3lqeFJKSEJ4aExTSlVOYVB0LV9sMUUxVW16dlk?oc=5",
-   "summary": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. Yahoo Finance",
-   "published": 1796154421,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796156461,
-   "id": "214932dbd8e81126",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8905b0583ab9e76": {
    "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmoyUDIzU05pWGZSM2RNZTdxNFhCWXllX3c1WXhodkRFYnlPS1dqZGRhaVlJVWpkWEFObFczN29sdzk3X015RXFUTDFUNm9JX0xzUzZxb0R0NE9uU0oyZFF4MDdUa21Yc2R2dngzU2ZJZ29KRktpMGpSTGtDNmMtckVVcW1RaEpoWWZITzdXZ0VxUFFBa08tQTlnYTBOaE5DOEVYTU5iY1FzcG92V2VRUXlUMnlLbGNBSWc?oc=5",
@@ -480,25 +347,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e9d033913a8c3d83": {
-   "title": "Russia Keeps Bitcoin Out of National Reserves as Crypto Trading Opens - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQQU9EVTV2TFNCLV9aVU9nZGxfUFdrN0NhR1lMSnpJSUpQOTNfMndhZEVDTE05WDNUc0V6ekdlS3JhcGozaFJqeDhFTjVWNEgxMnhqTHVqc3U2R0U?oc=5",
-   "summary": "Russia Keeps Bitcoin Out of National Reserves as Crypto Trading Opens www.tokenpost.com",
-   "published": 1796154548,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796156461,
-   "id": "e9d033913a8c3d83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1bba60ed71ff5b2d": {
    "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkp6QW8taUhkY0JPaDFXeDBWYTE2cnVfR0Q5SEs1N29vYVFJMHJaVlNvbjFfcTJsQXRrMzVHNE12UkhyWG9TR1RhX1FZc1RUbmFqNFFCbEw2SWJtWk82ZGFwdTYwTDVKdmhNbDNZTGVNTnE1UUJGTlcyRmpoa3RySFBOQ0VDTFp4RUlkQUdiUGhucmpZVWtBelN5TGxTZ2VDUGZVVDdCTjdNY3c?oc=5",
@@ -563,25 +411,6 @@
    "id": "26ad54fdf55c23d4",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc0646f97ae9e0bb": {
-   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazM4STJmSVQ2SDdxZU1Gek01aWhCdTJFTnlMQkE5Wmg4NFJvSVZSV2hySU1Sd01fQnEtQl9Rc0Vnckc1RzZ4T1NwdW9YdG9YSGQ4ZWpERkRRbkRST3Z5QlM0cmlVa1JoRkxhSnQzWkpDd2xVNVBNdWNlME4xUE1GQjRvOWljVmlsQ2tQY1FuOW5Db0hOcGYzeU03VElwMktwRUlxOG1XcHpLaVpOSE02S3hTektGN3hmaTBOZjdpdjNsLWFJcEh3TVVERGFJbGE1WHVRS3g5elFveGVXbGc?oc=5",
-   "summary": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? The Globe and Mail",
-   "published": 1796154415,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796157082,
-   "id": "bc0646f97ae9e0bb",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -20630,25 +20459,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1a11b941901be0f": {
-   "title": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd2tkU2ZNN3IzM3BKZk8yejM3RlI1TGxhRWxhLXJNdG9OUE95SXlzUndVbWVGT0x5VWZ1bldWbnhjWGlqdGRka1lGcVVVV1QzVGc0dUhJUEhUS0JoSjEzOGt6S0NoLWhXYURRbnhVdThRQXFwLW11djVIU2prMHJadkJiZk14Rzg0LXo5bGhsT0R2QjRBT2xfUFdReUJoUjFG?oc=5",
-   "summary": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook Yahoo Finance",
-   "published": 1796154110,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796223061,
-   "id": "d1a11b941901be0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3638fefac6f6fc18": {
    "title": "XRP (RIPPLE) PRICE ANALYSIS – 2 DECEMBER 2026 📊 XRP/USDT – Potential BUY Opportunity - Binance",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04MFBZNC1ZS0dXZnl3QXNRTXBFWGxkUVBRaExCdUtEb2VrS1hobS1RcElMWm9GZUo5dnY5NXMzM2x3MlhyMk5nWGMzd0JPUHpzaGtrYW1wdWM4bkJGVkZuOXpjOXI?oc=5",
@@ -35526,7 +35336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ee4228dff92a6ed6": {
    "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
