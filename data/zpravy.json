@@ -1,106 +1,5 @@
 {
  "articles": {
-  "55706023a4954f5f": {
-   "title": "Moscow Exchange’s December USDT Trades Face 22% VAT",
-   "link": "https://thedefiant.io/converge/regulation/moscow-exchange-s-december-usdt-trades-face-22-vat",
-   "summary": "The clearinghouse will add the tax to covered USDT trades. Sales of bitcoin and ether, also on the launch lineup, fall outside VAT.",
-   "published": 1796094167,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796094655,
-   "id": "55706023a4954f5f",
-   "score": -0.025,
-   "words": [
-    "fall",
-    "launch"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b3ce45dd32108bd4": {
-   "title": "Bitcoin falls 23% due to ETF outflows, interest rate worries, tech sell-off, Binance hack, and leverage liquidations. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjR1d1hDZHNDWi1fRzBQa1BnQUs2UVFfaDJaNTFWQThDc194cE0zUEE2b0ZSd0pmeWI0NnhzNzlMeXk2YUxpaTBQa1VzZDFEbTN6dklHVnZqcVd2d19hcTVILUh6UUotU3lmY0hYNTVlS3dETUMxYWdMSXNBbWN2eDZJbXVVQ3dURXZZ?oc=5",
-   "summary": "Bitcoin falls 23% due to ETF outflows, interest rate worries, tech sell-off, Binance hack, and leverage liquidations. Pluang",
-   "published": 1796094494,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796094655,
-   "id": "b3ce45dd32108bd4",
-   "score": -1.0,
-   "words": [
-    "falls",
-    "hack",
-    "liquidations",
-    "outflows",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "102fa945378b1c5c": {
-   "title": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PWmlLWUd6Y3MwQU1KS2dwckRXTmRLWlJJOGpuSVFGWmRWaGdXNUxWZGFsM19fS3RsS0FuWUpHYTJvUjZfMVdBcnVhLWNpel9sMFhHWk1iaFU4MjBpYy1hWHp0NlptVUlSMTFGQnNOeTdhVjBvalE?oc=5",
-   "summary": "Gold Slips Toward $3,600 as Dollar Firms and Rate-Hike Bets Weigh on Bullion finance.biggo.com",
-   "published": 1796094300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796094655,
-   "id": "102fa945378b1c5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22e69fc658a347b0": {
-   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3dYMmpkVEtFbnRoWUFUaDJCM3Jpb0hhb1RzcnpmS3JNZ0NPNGwzSHJyVHdTYlZmRHJlRjJuOEVnX3g5aFJ5bVNaNzZNMklvYXc2ejVybFVncVhpZWFZdDJQazk5Wmc2S0lGY1ZBVmk4NUJOM1BxTko5LXo1dklsYnkxQXdVakE?oc=5",
-   "summary": "Asia stocks pause, dollar supported as AI, Fed risks in focus SRN News",
-   "published": 1796094137,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796094655,
-   "id": "22e69fc658a347b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4376beac8679bf3d": {
-   "title": "XRP price at Nov 30, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3BPVTlhMmgxM0xVRm1EdDJjUGVQbDVfR29ZbmJkZHBjN2Q2ZWd6bnR6ZlBDc0dNRVJ2RTBWUjVRMXNmSFNLS0RLejFqWXdyeXJVUjRqcHc1U3p5dUlSQUxQcWgyc1ZwWXh6LXUxQTlyRTNnNnRZOWc4eTZ0Q0NpMmhCbk9zUXRDODA0WnZ0UkJ3M2c3ak5DOXlQbFBPSEdCcnNLRkFCelc4VmQ2UEFF?oc=5",
-   "summary": "XRP price at Nov 30, 2026 at 11pm EST Crypto Prediction Market Robinhood",
-   "published": 1796094266,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796095258,
-   "id": "4376beac8679bf3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 29
-  },
   "d2c989a75c699f5a": {
    "title": "Strategy Bitcoin Purchase Has a Twist This Time, BTC Eyes $60K - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenpreTVxcVRnS2t4amEwY1hXSTdEb3VOQl9vdGg3RjJBUnEzRUNfSk5INVNGYkowQ3F5bGVXek1EWW1pUE5JWmZsbTJYbFNldWltOG42WHNyY0dKX1JKNWVPNk1mZHJudlVoVjFrLXE5dUU2Z2tMMzh4T3ZyRF9IY0NoV2pDbUpXOFRUZ2NrMklxN3hB?oc=5",
@@ -212,25 +111,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "91e3f32671eb322a": {
-   "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenhFclB4VkZuazV0Nm9YYUhWTWFoU21WcXVScEE1ek1DNUVZeXhjNjJyU1M0OFBCQm5QNE94UGNGSnpXNzY1VmtnbzdTbmJHTGpiNzBUeGV0NVNXSl9rTEMtNDFJLTNfdzVPTjg4eFBFUzIxYWU5S0FPc1Y5b19fZXdJOEFOVlhoOGlueWJOUTQ1QlJQOFBaRUdJZ0pUZzFaNDhQa2lua3JjUThSam5sM2dFQnNqQmVmb0xYdVcwc1dHZw?oc=5",
-   "summary": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours TradingView",
-   "published": 1796094540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796096463,
-   "id": "91e3f32671eb322a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d232aa57d3dcc143": {
    "title": "Bitcoin’s Quantum-Safe Upgrade Faces New Questions After Anthropic’s Lattice Cryptography Research - TradingView",
@@ -572,29 +452,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "bdac88e01f0a9fb1": {
-   "title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JSnRfYTcyRWtxRVduRGMwR2xLRmtWVDU4X04wcVMtbjlFemdMX2U2UE14dFF6ZV9QaVMwN1JQOVYtUTJUd0o4QnRCYWJrR1RZWUNTZkVTcnZaNzN4WGhzc1JxZkdZZE55N0dLQTR3THY?oc=5",
-   "summary": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout CoinMarketCap",
-   "published": 1796094300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796098859,
-   "id": "bdac88e01f0a9fb1",
-   "score": 0.975,
-   "words": [
-    "breakout",
-    "rebound",
-    "rises"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d48dda0ba3cdbcf9": {
    "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
@@ -670,25 +527,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "ebdbaa1e3e259ce5": {
-   "title": "Cardano Price Today: ADA to IDR = Rp2,786 - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WUVZfS3MwOUgycUlwN2IzblBGZF9lTmlGb0JRcTdrUlNrQ1lIQUZnYlI5bV9WMy0yenp2cDdwOGF0RU5ZWTRXVVE3X2t2STF5Z2ptWk5wNA?oc=5",
-   "summary": "Cardano Price Today: ADA to IDR = Rp2,786 Pluang",
-   "published": 1796094132,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796099469,
-   "id": "ebdbaa1e3e259ce5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "717f91dcaa25366f": {
    "title": "FKI Says Digital Asset Basic Act’s Excessive Regulation May Hurt Industry Competitiveness - bloomingbit",
@@ -1483,25 +1321,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cab0cda2fa9d10ae": {
-   "title": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do' - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3hSa3gyd0pTcGcyM1RxeVJ5SUpuRFlxLW81SXpCbEVKRXZOUjgtcXpVY09RSlBYVC05dUZGUFo1NW56MzI5NTZlSXVHNzFXNzE3MzZYXzd0VzU5WVZtV05Ccm1yazBqamVzNGJ1ZzF5eHRYTEpuRjBOTDlYeHlCbHVKbmxobW50c0JFdDZnakNuSXltV1ZrM0ZYNEV0UENGY05vSg?oc=5",
-   "summary": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do' Yahoo Finance",
-   "published": 1796094420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796103078,
-   "id": "cab0cda2fa9d10ae",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "60ec54b8893a905b": {
    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant - Cryptonews.net",
@@ -32758,7 +32577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "e581ed652bc88ab4": {
    "title": "XRP price at Dec 2, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -33148,7 +32967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "2dfbf36137571c9b": {
    "title": "Crypto ETF Net Flow: Bitcoin and Ethereum Starts December in Red - CoinGabbar",
@@ -35940,7 +35759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "c2b52140f20182d1": {
    "title": "Ethereum PQAI Readiness: How Is the Network Preparing? - CoinGabbar",
@@ -37790,7 +37609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "6bca24ccad69a8d4": {
    "title": "XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price - CryptoRank",
@@ -38183,7 +38002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "3c4e3ecb13be34bb": {
    "title": "Is It Too Late to Buy Ripple After a 21,820% Run? - The Motley Fool",
@@ -38577,7 +38396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "f84aedcbba1dec8f": {
    "title": "Who decides when an XRP Ledger upgrade is safe enough to go live? - Crypto News",
@@ -39190,7 +39009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "36601f9ab89083f4": {
    "title": "Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? - TradingView",
@@ -40025,7 +39844,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -41347,7 +41166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "52fa9f82a2828205": {
    "title": "Japanese Businesses Can Now Borrow Yen Against XRP as Analyst Eyes $48 by 2031 - CCN.com",
@@ -41669,7 +41488,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "30669058d724ab81": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet",
@@ -42280,7 +42099,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "a350f3e1b01a4c62": {
    "title": "Ripple Frees 900 Million XRP Worth $849.7 Million in Final 2026 Escrow Release - BigGo Finance",
@@ -44527,7 +44346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "b2594dab09e2b141": {
    "title": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? - Coinpaper",
@@ -47870,7 +47689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "961638bd9e9241c5": {
    "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape",
@@ -60919,7 +60738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "f469ecdb8ecff1d0": {
    "title": "Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance",
@@ -62714,7 +62533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82d310b6793d56ea": {
    "title": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche - 24/7 Wall St.",
@@ -62769,6 +62588,63 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9256ecaa1392cc79": {
+   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVRiNktkRFVoenFKQnB6ZXJGaFdHWHdLcXRMSVE1bkpLM1p2MGpsa2NHVzAzZnludU9ZYzRwR3g1SS05SnhVZ2NtQktPc3VjeFptQTMxZ1NNMkh6RTFUR2JvYTNUTDVaRDdvb0RwSkY0aTFST2VjLVJvVVFNOFpaT0h2UFJhMHBfMUtCamZYUE9lVzFSSDBLQl9VYUtUZU1Fd3JxcmJ2b1pXRnczSDhaNjVJUQ?oc=5",
+   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
+   "published": 1796266200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796267461,
+   "id": "9256ecaa1392cc79",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "11230187f4d6c019": {
+   "title": "ETH price range on Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzVjcjdOdVRlVm92WDNFVzE2OEFDZlhyLVpCaXl4M0VhY3dFcGFZNjk2SFBIWDNWSWV4bjhLdFVDOXJsY2Q0M1JBemJwdjJ0d18yYjFSUERzblJSXzlHVU44Zi1uNXdTSkI4NWtJZFR0Sy1FTEVNY3I4SlNXaFlRTlpYaFFHM0NZTGRsYjBBdW5JZDRGM0l1VDJWU244X1dRa0FUVHJKU2ppVzhjRGxDSkVGa2hhUQ?oc=5",
+   "summary": "ETH price range on Dec 2, 2026 at 10pm EST Crypto Prediction Market Robinhood",
+   "published": 1796263640,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796267461,
+   "id": "11230187f4d6c019",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 34
+  },
+  "553ad9bc786ef7b8": {
+   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVWstYVZNZFRpdkRORmluR3I5ekg2aXJIbG10Zlo2MzJ4VUNWZTVQVVNUUEF3QXplWkpSVzFoWkxvc1FnQzNIajhiN2dBWWMyRzV4LUd5SFdxLV9wRVZNNDZNQjNBclRLMF9ZMzZFZzluTnBqVzFnaUtwWE9scXBidmw5Y0sxT1hJZnU2aHZ6U09BdFNDRXI5QTVISTdCVERMQ2lEckdwanNQWC1ZSVRWbUo4aFM4cEFDX3FBNDg3eEpaNTEydm5JMFpLV0JYbE40OTRxN0daQk1NN3lleEp3SGJPYWkzT0RiYnlTWXR3UVBGS01GYXlhT09zY05xMXNaRENDcWd0bThjeTZvNkZueXBkbjZBMGpHbTdHQnlLTW55cUNpd2c4STByZw?oc=5",
+   "summary": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention TradingView",
+   "published": 1796266020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796267461,
+   "id": "553ad9bc786ef7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
