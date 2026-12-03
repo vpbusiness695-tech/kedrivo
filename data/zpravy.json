@@ -1,107 +1,5 @@
 {
  "articles": {
-  "ed7a707f8c0721a9": {
-   "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
-   "link": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
-   "summary": "The reported stake is equal to about 52% of CoinGecko’s circulating-supply estimate, but that doesn’t mean the lockup took that many tokens off the market.",
-   "published": 1796101924,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "ed7a707f8c0721a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62d62c5fdb438aa6": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVGtKV2kzX0MycnBTZm4zLThWbXFnSjUtWUh3QmFGU0J5UE5nWmYyWVE2N2F2djZ3emFhVkJsa3BITy1HQ0hxd2FkZzNjckNiRndZVkJTRUZGLVBEQkh4QVFfbmlrZzNsaVgtazBxNjE1ZFJYMG82S1ZiTlhwdGxBOGZhV3Z6ZU1HdzBIWnkzdjNnZnNjNlBtZEU3YW5Dby1EaXZ0MzRJczVOanBybG9zUUR6WlpGaWR2c1puMGhfM1AtVjdncWVKYldXbmRBNE5ITUhlbFQ5UVFRZGpfbkln?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback www.tmgm.com",
-   "published": 1796102374,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "62d62c5fdb438aa6",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "13f8bbe71e3749e4": {
-   "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUpsUE1LczZXSGwta2p3Q3czU25yYmpOUmQ2a2ZEcTJmZmxQTjJYQm9nakx4SzZLc0d0eFFPa2NSLTQ1WkJCOE9jZ05Fd3NxeXhXYjNXWDBTWEJTWWZRLVhRVHJFd0UteC1IQzRPNENIbVpOYzFBTTJWUUNpVVJqVk1DYVBKRmRscVdEWWdB?oc=5",
-   "summary": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains CryptoPotato",
-   "published": 1796101980,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "13f8bbe71e3749e4",
-   "score": -0.422,
-   "words": [
-    "all-time high",
-    "gains"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "f165b67ad6fc15b8": {
-   "title": "XRP, Cardano and Solana Rise as Selling Pressure Eases - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qbVQ3OTdSd0lWcHl5Xzd3Ti1UTlZaOGNFSmxzd2ZfN0ViVWhXVndzTlhELUo2T29CSVZtc1pJQkJfdXJCcGFvTjltLTBpdU5ZUnh0NWlIN2Z0QQ?oc=5",
-   "summary": "XRP, Cardano and Solana Rise as Selling Pressure Eases www.tokenpost.com",
-   "published": 1796102075,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796102460,
-   "id": "f165b67ad6fc15b8",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85469dafc7a927ce": {
-   "title": "Strategy's Biggest Buyer Is Its Own Preferred Stock - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbl91S0NCWHp2MUFCbGZ0RDQzZE52X1NpYWlyR3ppRExRSGt6VHhsN2RZcnpHeC1rVTRZOVlVYzZJNGk1VDNxTVRlMFRVdFo1cVV4REdzeU94WGpDSEF1LXh1VngyeHpnU081bGtmOWxyMlN5azVnUDZKaFdLelRaaDFiSkZMdnQ4enZjdzlhOEY?oc=5",
-   "summary": "Strategy's Biggest Buyer Is Its Own Preferred Stock Blockhead",
-   "published": 1796102142,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796103078,
-   "id": "85469dafc7a927ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "18a39af44d8d4104": {
    "title": "Bitmine lifts Ethereum holdings to 6.09 million - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZEM2NTRudW04TFZtS09idVBneUUwZFI1U2J2UktzOGlvUWxzZWhyc3hzSXFKM1BhZDJvcmdHZlVEVjlLYnk0RjJ5OER3aXF2dFB0azI3M3AtNHdzVXpxcmw5b0dBWXJmd2p6YWktbmYwck5hLVF1S2k5SFMxTkxUR1ZNTUp0S3NnRDh6UmZhME9FenZ4OUJoOGFtYjgzTHRqY1BOX1RCMzFsUzBybEprNg?oc=5",
@@ -288,23 +186,6 @@
    "kind": "regulace",
    "first_seen": 1796104267,
    "id": "4d4d025ac7326110",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20fe038de9ffbbc0": {
-   "title": "China’s Gambling Rules Put Crypto Payment Channels Under Pressure - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55cE9iY3pHRkd6S05ja3VSalZCbERlN0VQS3d3VFVBSjFEWi1yVmtUaThkdV9wZURsZnZOY3hRMGl6TG16VWJPZHdpWFlmTXNsTmVmMGxfdGVBSVk?oc=5",
-   "summary": "China’s Gambling Rules Put Crypto Payment Channels Under Pressure www.tokenpost.com",
-   "published": 1796102350,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796104267,
-   "id": "20fe038de9ffbbc0",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5919,23 +5800,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "7ae5bc2d74f34cf8": {
-   "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tZEUxRGh0czc2T19GbDRCWEV0YV9sdVoxc094ZTdOc0lJSHV6eE1hOHExQXFwSTh4V0NFdzJmMWZ5Rmd5a1V0d0xFYnl2bHVRT0ZVOWF0Ry1rUVZsRDFjR2lfWFhSMGMtT21RQg?oc=5",
-   "summary": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796101902,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796124676,
-   "id": "7ae5bc2d74f34cf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "73b91d566afb1765": {
    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump - TradingView",
@@ -16520,25 +16384,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fd332600c9b624bf": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price Today | Live BNCB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzFOTjRxam5wV0lRWG1oeFRGTjhJREs4ZEdhYWlDTlQ0aDBETm9ybnBNM1p5MzZSRGx6QV9oa1pLQktHQmhZSUlGUldBMXZCaEZtdi0tWFlSZTh6WjgyOGZIb3BCX0FiT253c3N3U0pwaGhrZXhvcU11dks1MW5ZYzJ0YXA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price Today | Live BNCB Price, Chart & Market Data Binance",
-   "published": 1796102280,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796144493,
-   "id": "fd332600c9b624bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "190bbb0b067f2348": {
    "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert - CNBC",
@@ -30390,7 +30235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "14a36d202dec9685": {
    "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -38718,7 +38563,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e433ed56a3f4d025": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - www.tmgm.com",
@@ -54708,7 +54553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b4d3fab0c91eea4f": {
    "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
@@ -59417,7 +59262,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -61593,7 +61438,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -62001,7 +61846,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7770a54273da3924": {
    "title": "Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus - Stocktwits",
@@ -62142,7 +61987,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9acc5f8f37ee4ae4": {
    "title": "SEC and CFTC Signal Swift Crypto Rulemaking After CLARITY Act Fails - CoinMarketCap",
@@ -62752,6 +62597,183 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "6c0a6be31716a9fc": {
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "summary": "",
+   "published": 1796274883,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "6c0a6be31716a9fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6ce59c469700c794": {
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWTR5a0VTOFZoR3Rud3d2M1gwNkIzbzNWbExucDdoQzUtWFNYT0licHFNaTVsRm1pZ1NKNEdvbXRndjZiWmQ4azAzTTR5SHBZQVljVXNIblZDZi1JajViN2g1ZGdjMGVibW9UV2lTY1otSTlYMlZqVlRFRG5qeGlwYWM0TmlTR3h4bktpaGM1M0t3aUNFRjF2THFtdjg3a0tnZEpfQ1NMUHFFRUhMYUR3TEFmWHhZSy0tdzFWeVNBTGJ0RURudmZVZkd4eUZ4Zw?oc=5",
+   "summary": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan CoinDesk",
+   "published": 1796274883,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "6ce59c469700c794",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a51c8547ce5a343d": {
+   "title": "Bitcoin made more gains on days when Nasdaq-100 remained flat — Bitwise - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSHJYREY0cjJ5VzdReWpJX3E4X2d1bGNJcmIycU10c3BoMkpEd3NHejltejQ4RXFZSTFQN0twZ0E4YlJ1T2hYcW9hRVhPU0NReC02V2laWEVEajFGekgtdXlHbk9VU05MSTJ0QmxjMGMtQW9udXlGX1ZEUE9FXy15bnJWSnVwOW8zeFM2R2VGOFJuUWg2ZTVtYkl4QW13bDhvQzNyRERtd2pCa3k4N18yV01VNmd0VDVVb0pwbHowdnhDaEh3bTVJNV9EZzgweW5GckxpNQ?oc=5",
+   "summary": "Bitcoin made more gains on days when Nasdaq-100 remained flat — Bitwise www.tmgm.com",
+   "published": 1796275171,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "a51c8547ce5a343d",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b41676c4c5bb8b49": {
+   "title": "Miner (1MgMKp...1o6v6F, Bitcoin) - Arkham",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqRnYzME43M0FJNFdhUVVjSVMzNi1TbWpiSGpIUEdZM2tyNVNwdmpNdmJEejA1WnJUMlBieHVDWk01dEc5MGJEbFEzWENNbmtxU3lNUlBqRVpUaW9sQlJWVGllMUMya1ZuTDdzQVFxM253akNkOFNv?oc=5",
+   "summary": "Miner (1MgMKp...1o6v6F, Bitcoin) Arkham",
+   "published": 1796274771,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "b41676c4c5bb8b49",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60b48c9db6fee1ed": {
+   "title": "CHAD preferred stock raised enough funds to buy over 590 SOL, up from over 230 SOL in an earlier update. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGNrN1hURnlqWjBNTXdoc0ZBOGV5NVFpNXM4MUNLNTg3azdQazFER0NEYy1rZXJWZlRKemcwcVFkLVVjSXFHS0lrQ2dYb0xWbzU2TUxZMThJaGdTQWFkeXhNVEttOGZHU296N3RVYnR6Rm9xSUdnM3VYc2pGQm9TaG9OMzlqRlB0c1F4eGp5Nlc?oc=5",
+   "summary": "CHAD preferred stock raised enough funds to buy over 590 SOL, up from over 230 SOL in an earlier update. Pluang",
+   "published": 1796265733,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "60b48c9db6fee1ed",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cebcbe762c1cb517": {
+   "title": "XRP price at Dec 3, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGNPbWZKX2JoczYyWnQ2dndqZFRnZlNhbDF5aEpEVFAyaUN3VFN1ZUpaMDRpdzVtYlZhX19LSW0yM1ItaGVIQUZ1WVFOOE41cFJmdzFYdlhWSjNySUtZUURkbTQ0UFBlUkMwd0dwcHNUdVJOWDFEMG5DWlFXVFFkZjQwZFFvVndtWDNuaXIxMUcxbmZOeElxSDhXNkdRX0VKRHlsRzJDYjBrZDlD?oc=5",
+   "summary": "XRP price at Dec 3, 2026 at 1am EST Crypto Prediction Market Robinhood",
+   "published": 1796274714,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "cebcbe762c1cb517",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 35
+  },
+  "5db5408d170f8b84": {
+   "title": "Ripple XRP escrow balance down to 30.8 billion tokens after December release - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmk5ZVRTOWdIS3NiQkVjOE1zckNYZ1g1U0VQRFNGcVJzSUlsWWc2RXJkS1JpTHZheGN4cGpHQlVvRkc0QTRXc3lJOFZSX3YwUWdabFV5UlcxOGIxUmNiZU1lSEp2UFBUSE5USnBSc2p3NXM5UHJaQ3dtdU5TeDMtRkN1Q1BTSG41eVMwWktON1ZBMlhET3Q4bFVwTzNEd2hjMmJERTNKTjl3R2pZc2NFVHQwSUxWODV3dG4zVU9TaVpjR0RfaEZJ?oc=5",
+   "summary": "Ripple XRP escrow balance down to 30.8 billion tokens after December release 디지털투데이",
+   "published": 1796272897,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "5db5408d170f8b84",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aed7701f4e19dc4e": {
+   "title": "Dogecoin tests $0.06 supply zone as short liquidations build - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OLUswTm5DWWJTVUtYUGNzOVI3bm5uS3BwVXBTalVscHJwVEdKcjhlMWJmWXdpeXp3RjgyWUR0NnEtVmEtdm1RVmpuSnRJdW9xUzVQelBLaDI?oc=5",
+   "summary": "Dogecoin tests $0.06 supply zone as short liquidations build Cryptonews.net",
+   "published": 1796261880,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "aed7701f4e19dc4e",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "24c49a3dbeea2af9": {
+   "title": "Arthur Hayes AI Bailout Prediction: Pain Before a Crypto Boost - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53UF9NdFRHeERpdThLamF3NWMyRWhHbUpZM19aeUJraEh4a0RsNkk5UWlCUFRaa0FiRDV4ZmEtdVVVdEdKYXAtWUdSRVNGYXFiT0RVMk55TlFQV0ktYjZXeEU2ZmkyRFhOaU1RR2dCLUEzQQ?oc=5",
+   "summary": "Arthur Hayes AI Bailout Prediction: Pain Before a Crypto Boost CoinGabbar",
+   "published": 1796274180,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796275259,
+   "id": "24c49a3dbeea2af9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
