@@ -1,24 +1,5 @@
 {
  "articles": {
-  "e42ed20995ab81d1": {
-   "title": "Binance admits delay in firing executive over suspicious transfers",
-   "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-   "published": 1796163181,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796163655,
-   "id": "e42ed20995ab81d1",
-   "score": -0.291,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0a4300d79733a1af": {
    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
@@ -246,42 +227,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28a0bce09cb3670f": {
-   "title": "Mike Foy, AMINA Bank - Investment Reports",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DTEVlMXpCRmxOZzZMbGF0VU1aX0FaVjFMeEdKaGdwaVkwYXVRU2pudV9UMW56cTZUc3pYRzBsQURBOUNvX2JIOW1zOVJ2elhQRjRoOUc2NFdQVUhTVEhHdzh2SjFuXzg?oc=5",
-   "summary": "Mike Foy, AMINA Bank Investment Reports",
-   "published": 1796163283,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796166088,
-   "id": "28a0bce09cb3670f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f8f9c9af0d54369": {
-   "title": "Nvidia’s Rally Ripples Across Markets - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmRrWGlNNEhKN1FYMEt2NmxkREM3N2toWEt1QW9NOW5ULUt5MHpuRmdjMnI2MnpzbnFIdVdTcFhXMEJDZkNFenAxSWM5aWdaYVZyLVFwTjhFODJ0dUNIWGdmdkZ2ZFhBSnE4YjJZYXFDSWRZc3NTcHJSb0FvcEduX3Y4M1JINDZRaDlKMEZLbkJjLXRMMGM0Skt6V2FXZXlTZFV3bE93?oc=5",
-   "summary": "Nvidia’s Rally Ripples Across Markets WSJ",
-   "published": 1796163326,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796166088,
-   "id": "0f8f9c9af0d54369",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2163,27 +2108,6 @@
    "kind": "krypto",
    "first_seen": 1796180482,
    "id": "e93e55a33d28cf23",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "886458b90249ccda": {
-   "title": "Ethereum Developers Postpone Glamsterdam Upgrade on Hoodi Testnet - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVdnWk13Z2lSZzQtbi1wVDgzckdicWVWWFFKNXBuaVFmeUUxMk16YmZSUnpKUWNFU1Qyc3pCZ2ZEWTlPbmZOLUpVRmNyZTgxOVdJcm84MGloeEpMa2dCRWtDb1JGVmNkd0Q0TXlYR1cybTJheEVOWlFQZ3BsRWluNHdsMWREUV9zMjZ4M2RsTkI1VFptcTRFUl8tWXdZNktmUUZ6RjVFaUdtb2s?oc=5",
-   "summary": "Ethereum Developers Postpone Glamsterdam Upgrade on Hoodi Testnet CoinMarketCap",
-   "published": 1796163561,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796180482,
-   "id": "886458b90249ccda",
    "score": 0.537,
    "words": [
     "upgrade"
@@ -22793,23 +22717,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f228cdbdc72e44f2": {
-   "title": "Super Inu Price (SI/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XOE1ZY3A1TzdnZTliaTlBTUU4U2cwRFNHbzUzM04zNVpTNjduNUNLVWYwSURMRDNkdlJDeE92bldFVzZKZUhfeXpiVFcxRFhhT29NTXlPNA?oc=5",
-   "summary": "Super Inu Price (SI/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796163300,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "f228cdbdc72e44f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "44e19b9abb10dd29": {
    "title": "Marvell Stock Plunges 8% Despite Strong Earnings: What’s Behind the Sell-Off? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVdOVXBtZHFPLXlkVkFhQ1ptbGlmTTN4TWtlbVVoSHpwQmVRTkF5cEZnWU9qSEo5bHJ4VjBEeG0zQVNhN1lyaUdMeVBoalBLLW90NlFGNk1URFB1OXZwUHpxRnU3cWttTzIyeDJlY1oxVWJMMUlqSnhCSGhTYTdUUmdNWE9TZ1VnSVI3bkhLUVUwc25Wa2U0YVpGWWtWZmRhZXJWMi1CcHI2NWJOOXhHa09rTHpxalhpRFHSAboBQVVfeXFMTmFXTlVwbWRxTy15ZFZBYUNabWxpZk0zeE1rZW1VaEh6cEJlUU5BeXBGZ1lPakhKOWxyeFYwRHhtM0FTYTdZcmlHTHlQaGpQSy1vdDZRRjZNVERQdTl2cFB6cUZ1N3FrbU8yMngyZWNaMVViTDFJakp4QkhoU2E3VFJnTVhPU2dVZ0lSN25IS1FVMHNuVmtlNGFaRllrVmZkYWVyVjItQnByNjViTjl4R2tPa0x6cWpYaURR?oc=5",
@@ -29786,7 +29693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "729a10697ee5c933": {
    "title": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. - Pluang",
@@ -29902,7 +29809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "09acae5fac3e93e7": {
    "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography - Bitcoin Magazine",
@@ -30277,7 +30184,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "0276067fe44f0516": {
    "title": "Basecat Price (BASECAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -30484,7 +30391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0daf015bfc9fd7f2": {
    "title": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security - Crypto Briefing",
@@ -31810,7 +31717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "4efb2b0a86a207b7": {
    "title": "Cardano founder Charles Hoskinson teases a new era announcement - Crypto Briefing",
@@ -32179,7 +32086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "4f1ea5be02c5ece8": {
    "title": "Solana Price Forecast — SOL-USD ($72.62) $78 Upside Target on Tokenized Stock Boom - TradingNEWS",
@@ -32372,7 +32279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "7cd7d9870ab79174": {
    "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Yahoo Finance",
@@ -33609,7 +33516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "553ad9bc786ef7b8": {
    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - TradingView",
@@ -33876,7 +33783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "33a03728c92504ec": {
    "title": "RLUSD market cap grows to $2.8 billion, raising questions over Ripple institutional strategy shift from XRP - 디지털투데이",
@@ -33935,7 +33842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "cd4fb30628e841b9": {
    "title": "Litecoin Accelerator Draws Over 30 Applicants - Wisevoter",
@@ -34928,7 +34835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "4a146203b6fe373d": {
    "title": "Stock tokenization comes to six Solana apps - Observatorio Blockchain",
@@ -35376,7 +35283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "f7af821ea5d70627": {
    "title": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction - TradingView",
@@ -35877,7 +35784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "5db5408d170f8b84": {
    "title": "Ripple XRP escrow balance down to 30.8 billion tokens after December release - 디지털투데이",
@@ -36540,7 +36447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "9b9592d9dbe579aa": {
    "title": "Bitcoin fell below $58,000, while XRP, Dogecoin and Avalanche also declined. - Pluang",
@@ -37240,7 +37147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "e4c78ff32112a395": {
    "title": "Bitcoin Nears ‘Death Cross’ as Moving Averages Signal Market Pressure - www.tokenpost.com",
@@ -40994,7 +40901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ffb8517b00bf584f": {
    "title": "Thailand SEC Sets Oct. 16 Start for Bitcoin, Ethereum ETFs - CoinMarketCap",
@@ -43421,7 +43328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "a289a12a90bd4494": {
    "title": "XRP drops almost 7% after U.S. spot ETF outflows and Ripple withdraws support for protocol upgrades - Traders Union",
@@ -44492,7 +44399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "759d9eba4eb56cd7": {
    "title": "Uniswap v4 to USD (UV4/USD) Today | 1 UV4 to USD Live Rate & Calculator - Binance",
@@ -45745,7 +45652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "12047bbc939cef36": {
    "title": "Russia's Duma Passes Crypto Bill Permitting Use in Foreign Trade - CoinMarketCap",
@@ -48833,7 +48740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -49214,7 +49121,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6e2ed4879df4ac66": {
    "title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
@@ -49797,7 +49704,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "2db3e08860a5397b": {
    "title": "AVAX fell below $6 as Aave Labs planned, but ha... - Pluang",
@@ -54465,7 +54372,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "15eeb5dbeae70175": {
    "title": "Chainlink, ICP Lead Santiment’s Top 10 AI & Big Data Crypto Projects - The Market Periodical",
@@ -56000,7 +55907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "de9b32f6f2176c05": {
    "title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
@@ -56042,7 +55949,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0cf628757e71844c": {
    "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - CNA",
@@ -56062,7 +55969,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b501c814131103e6": {
    "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - شبكة تواصل الإخبارية",
@@ -56082,7 +55989,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e10a9e83141160e6": {
    "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
@@ -60790,7 +60697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "8d2029b9d36d7d81": {
    "title": "Should You Buy Nvidia After Its Stock Price Fell 25% in a Month? - Yahoo Finance",
@@ -63769,7 +63676,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a368a7e191a067ae": {
    "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
@@ -63929,7 +63836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 22
+   "cluster_size": 21
   },
   "2558a0488fbbbcf2": {
    "title": "Bitcoin Falls 12.06% as Crypto Liquidations Reach $1.36B - www.tokenpost.com",
@@ -64917,6 +64824,114 @@
    "kind": "makro",
    "first_seen": 1796335854,
    "id": "58c3269090ff1b20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "93b3d586cca7a15d": {
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+   "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
+   "published": 1796335802,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796336461,
+   "id": "93b3d586cca7a15d",
+   "score": -0.149,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f23e5ded5a5be9c": {
+   "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+   "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+   "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+   "published": 1796336024,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796336461,
+   "id": "9f23e5ded5a5be9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f00a5ac28d551587": {
+   "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5",
+   "summary": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain Blockchain News",
+   "published": 1796317920,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796336461,
+   "id": "f00a5ac28d551587",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79b6434e79c62c06": {
+   "title": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWM0bE41YW9xdUhRYmRDcElnU2NobEowYXFLZjdia0xwNndhcUhwdlhIMEpKU0pLZENwd0dHNmZ3NkVxaEZxYkEtWFpUTEhac1ZleVZkbThsSGNKY1RBM2FsempkUWI0eWpYNVNkUFY1UDl2SnhocmR6enlFVDVEWGdkOXRMRGhmUkE?oc=5",
+   "summary": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over Barron's",
+   "published": 1796334540,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796336461,
+   "id": "79b6434e79c62c06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab96666d45f572ad": {
+   "title": "Economists Expect Two More Fed Rate Hikes, and Markets See a Third - Globest",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlpiSGVISGdSQXhyZEYyTHdTbEw1MUVnazQyRFgxeU1ZTzloaFBZaGFPVDVrNlJ4X21zVzFVdHp2R2ZaWU5SN29QSThMaENTTHc0WnllREIzSzh3VUtVS0p6YWkzZTJmTzZ4S0ltckNweWg5SXNWN0RMc1RQZjlHTzI5bUY3NHFaVEtjTVQ5WWw3MFNUUFNtbnR3bkNVQQ?oc=5",
+   "summary": "Economists Expect Two More Fed Rate Hikes, and Markets See a Third Globest",
+   "published": 1796335824,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796336461,
+   "id": "ab96666d45f572ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c40b4a12cd8b61c": {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDlnaFp5Ri1WUVp2N0N4SnpoU1FRMVpid0w0RjBFenhQYVcyTVBnbkhwQTA0eG1Ma1EwdVh5X3lTcVFFSHJLTUtuT3hHUnVGVmZyREJGbFZZVFUzR2JhY2NzWjFpMXFWS2hNbFZqZmlYRWw5ejZoYWVqRXBWME9JNDk5ZXVnNkdLOHlNdzJuREw0QmttZFlCYTNHUm9tMERDc3JmWtIBqgFBVV95cUxPUXFWeVR4UVVsVnNLWHRQVm8ydWRPRmVlazVoR0E1ZEI0c1pZckp0MUxXYnhNem44WnozMlhfRDZDb2o0SW5WVkZuX2JxbE5oZTBmbWZLdVlDQVMtakJXOWMwTlBsbWd0eUNIVDhLWEhLUGNWRGp0WnJSMU5FZEhyenExT0FuWkRCc1JDZ2dyY0FTQjV4T0M1MjNkMVVXd0pYck1NMzFRVU4zUQ?oc=5",
+   "summary": "Trump says he received phone call from Warsh ahead of Fed meeting CNBC",
+   "published": 1796332136,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796336461,
+   "id": "0c40b4a12cd8b61c",
    "score": 0.0,
    "words": [],
    "coins": [],
