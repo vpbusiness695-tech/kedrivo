@@ -1,98 +1,5 @@
 {
  "articles": {
-  "d8e25340424e7ada": {
-   "title": "Piero Cipollone: Interview with The Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "summary": "",
-   "published": 1796112000,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796112078,
-   "id": "d8e25340424e7ada",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c12f11a01f67ceb": {
-   "title": "Trump Media uses $450M Bitcoin-backed loan to pay off debt, eyes selling Bitcoin for cash - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVF3U2lpQ21xZlNJbU1LZUhmXzRVWlBWeERnQThybTFmNFBBQUw1ZVAyQzF3dVFyQklwY0pFbElrLTZPV19vUEY0R0ZxWXZQZS1fSHp0enNITGlQVFRCNmppNmRteDJiYzRDeDNWcVh0YV9zTTBXam03Tkw5U3BpeENTdXlNbmc0WEx1cUZQQy10a0prOWpWaE91UnNWN1FMRnB1b0k4ci1PQ1JXbU1oLUJub0dEM3dnd0l0b3k5dXYyY21xc2Fj?oc=5",
-   "summary": "Trump Media uses $450M Bitcoin-backed loan to pay off debt, eyes selling Bitcoin for cash Anadolu Ajansı",
-   "published": 1796111886,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796112078,
-   "id": "8c12f11a01f67ceb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7b2ad07a38e6743a": {
-   "title": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVVFVRTVBYV85ZXpUNDkwZEk1RXdYUm9pZ293V0l2cjlQLVc2U2JvNlhMWHVCa1EyQnpxcElRR0M0WTZSUlRYRXExOVQ4cUdnaERaTndtVmF2bVNYdDg5d1hoYmlLSjBKUDZYRmlkUXJTUkozbzBZT1pLbWx4OGEyaTIySW9weHhkUXZXcGpVcHRoY0xfUzVZYk5BNA?oc=5",
-   "summary": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings Benzinga",
-   "published": 1796111773,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796112078,
-   "id": "7b2ad07a38e6743a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "448a5e2fa644dfc4": {
-   "title": "XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvaWVKZVBWMXo2Mm5mbUpKX1Nwa2RSNGdINTl4c0tBRkdXQkdaSllGR0dyb2dZY2dkMXV2c0pkdGxJVi1FTDZ4WjZ4c3I4bmk4Rm5TTg?oc=5",
-   "summary": "XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow bloomingbit",
-   "published": 1796111590,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796112078,
-   "id": "448a5e2fa644dfc4",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de82e03582601e6b": {
-   "title": "Nvidia Stock Still Worth Buying Despite Current Noise -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcll1d2E2b2NtS3ZNVkx4UnBZQ0haTll4R0RfcTVKMWxwcTJNN2Fob2JOY2pJeHM5WEI0MmlBOFhiYmtYbi15aGVvb2NEMUcyellJSm5fRmpWMU9iMktPT2lNTXNiSWc5bkhRZGNFZm9NVjBCQnFNWVpoendrWHFMZkdNZFhmTVZjbUZ1ZWRLS3ZpMlREakdMMXlQRVdqWGYyUUQ4c3VXcnU4TW1sU3c?oc=5",
-   "summary": "Nvidia Stock Still Worth Buying Despite Current Noise -- Market Talk Moomoo",
-   "published": 1796111820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796112078,
-   "id": "de82e03582601e6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f56a9d7f26f6525": {
    "title": "Unlock DAO Vote Hands Over Upgrade Control on Base",
    "link": "https://thedefiant.io/news/hacks/unlock-dao-vote-hands-over-upgrade-control-on-base",
@@ -111,40 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "3f916ff885db745e": {
-   "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQVBRb0lnNHVNSmhEamRVX0VTMDVoUjZmR0JjUXVkc29vcm5yWTI2TjJ0Y01uZ0tqMW5MWW5xLUhQal9jUXN2VmRranJFeGVLYV9TNGkxOG1oeU5XMk9DeDhfSjZrZTYxX2dneTBQUQ?oc=5",
-   "summary": "Mortgage rates Tuesday, Dec. 1, 2026 Fortune",
-   "published": 1796112060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796112661,
-   "id": "3f916ff885db745e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "47194c1f9963c1eb": {
-   "title": "Current refi mortgage rates report for Dec. 1, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WQU8zeVBRQU5qT2pEc25IaGczSWZDSE50SGZxYXRaT2lXOFZIcFd5QnhZSGc3eno0MDU2ZkprdVY3YkNUWHdHZUtLdW9IUGdfaHJQRklsaEc1Zl9pSGR0Z1JrXzRKY2Qwa08wLVpQaFMzQk02?oc=5",
-   "summary": "Current refi mortgage rates report for Dec. 1, 2026 Fortune",
-   "published": 1796112060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796112661,
-   "id": "47194c1f9963c1eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "176500070f9fef30": {
    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
@@ -396,25 +269,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0ae81835440a86e4": {
-   "title": "H100’s new Bitcoin strategy: BTC Treasury and Active BTC Pool - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3RaVnFvcDlvaWhPR3JYUDkzWlg4ajFCVHZZcDJJaU1mWWt3SHRVeHE1bzlxN3dKQWRUcFhPUnFiUXJicmliUXIwLWIwZlBEazVqUDhoUDhkdTdaMndfMDJWb0pnSnJVbTlfMnVBZFlXc2N3R2ZVX1pqSDZwWkZGZGZBNGdRS1MwX0Vrd0xTU3lTajFJS2FyTWRQTWF5TmZSQ0NHa0lzWGw3VnZpRFh1Q2Fxa3lxSVdnZVpPa3BUdERodE9C?oc=5",
-   "summary": "H100’s new Bitcoin strategy: BTC Treasury and Active BTC Pool TradingView",
-   "published": 1796112000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "0ae81835440a86e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f424b31362b54f0": {
    "title": "XRP and XLM Extend Bounce as Derivatives Mood Firms - TradingPedia",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmhiOWdaaG9aZ2FMUEs0ZllhajhGSVBZTVpGNUY2bW5IckVqMzFmOGxuVldSc1JoUDFGZFdQM1FCTHV3ZXhmSS1idFFfRE5rbFpWcGN5czdhT2NqdWpqSThENVdIRklQNVE1d3FHUHBRVENsdjVRY0tpbWRVeGNRQzlOSFV5YmhZVzBrUG1CZnUyNXFDYzFn?oc=5",
@@ -468,28 +322,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed42225334a3b5de": {
-   "title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkNEbmlHYTlBVkVpRmt2dEpMYWRIVTJ0LTFOd3dLbTNHUjhHU3NsWWFrWEZrSGduR0EyY0xaMTMwZ3pxS0dwVlhIUHJ4TGxWSngzVkphQ3hJN1RhRUlDaUtKalZ4cDUtN0tTX0ZDZ1p0aFNKcEVuMlRQYVNXTjBoeHNqVi0wcVZHUm1aRDlvbXRyOU5lTjB5MGxZOFQtVDdqVURmV19MWGdzS3BNeUFQbQ?oc=5",
-   "summary": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow CryptoDaily",
-   "published": 1796112000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "ed42225334a3b5de",
-   "score": 0.751,
-   "words": [
-    "outflow",
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -724,25 +556,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "51bf327a9a6191dd": {
-   "title": "Bitcoin Cold Storage on Exchanges Surpasses 90% - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xN0ljRktqLTl0cGh5a0lROEZ3OFNRNE13NjJNUlU3SkZ6aW5uaDhYTUJKckVaZ1d2NmtKbmk3Rnc0aEoyMXRhR21oMjJEeXRvNDRSTUtTZ0ppZ05YeGEzck5weVBPODNaS1N5Tm9jRE8xRWI4Y2tCVXJR?oc=5",
-   "summary": "Bitcoin Cold Storage on Exchanges Surpasses 90% ForkLog",
-   "published": 1796111880,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796115692,
-   "id": "51bf327a9a6191dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "222d529cf6173545": {
    "title": "AI Capital Inflows Drive $5.8 Billion Monthly Outflow from Bitcoin ETFs - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDFYbHRmeW1fYVhKbHhKbl9IY0JBaVRCMzJOTnlQYzRFYVA0UFN5VkdVYVlKT1FhcDJVVTNrMWNxVGtuWUlpX0ttU19zN21EMXdUeS1GRXZpZE5vOXhLemhrZVFXNW5pRFVZcFpISDNtRFhLdXg5OWNJRW9rek1kV0F4VUNtY29hT2xiTGwteHIxajR1SzlqVFd4aDFSVmhfTkM0?oc=5",
@@ -820,23 +633,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "98eae52a61fea660": {
-   "title": "Mortgage rates Tuesday, Dec. 1, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wXzdZQjZOZXJUdEFYVERuR0RpUHB2YkJTVWkwRTQyaHQ5ZDUtOWxteGZEMlB4N3pWLV9oRVUtdExGWkt6U2xySlZqdlo2VUpYQ292OF9jSTc4d0FPUmtha0JsZnItNWk0ZXk4RmlB?oc=5",
-   "summary": "Mortgage rates Tuesday, Dec. 1, 2026 Fortune",
-   "published": 1796112060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796115692,
-   "id": "98eae52a61fea660",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "5a38d8f75fb36eca": {
    "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
@@ -1127,23 +923,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "94bdadcd5c8ecaad": {
-   "title": "Current refi mortgage rates report for Dec. 1, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OTNDZDlaU0U5dGpRWHlmdFpKZ2hKVmxBTlBqcEhEalJiRXlyVUdxME9SNnlDa3NuaEdNSFNfZVBJYXJtdzlkNDRCNkJXekYwNFZqTU9pSlZPeWhweUpZOGdIVzhITlRkVTl4cF9VYzJtM0JnOWc?oc=5",
-   "summary": "Current refi mortgage rates report for Dec. 1, 2026 Fortune",
-   "published": 1796112060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796116862,
-   "id": "94bdadcd5c8ecaad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "8e8b2ef1caed8e3b": {
    "title": "What do you own when you buy a share in Evernorth’s XRP treasury? - Crypto News",
@@ -1917,25 +1696,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d5ea5d9deeee4f4f": {
-   "title": "How TBC Turns UTXO into On-Chain Products After Solana Bids Farewell to Beta - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUDRsS2JXNDN6dEUyeUQ0b01EY081U0xvY3YxYjMySVpIRDlpVTRqLXpvay1nLWNCS2Jfamt5cHVhX1ZkdzRIMEx5bEdNbHJhY2Nxel9WeDI5MElIdEtKTzN1RXVVSVNxVXZLQ1FkLVg2NmpER3VpOGFkRjdfMy1sVHpiSUdpREp5bGN4NU1VTkNqVmx6c0stYjJ2VVZGSlBGT3lxRWMzMzY0QTRqYWRLalNyNndZSWlfTlh4dk1pMGhvYThTeVl5UjA3YXJ5R1E?oc=5",
-   "summary": "How TBC Turns UTXO into On-Chain Products After Solana Bids Farewell to Beta WEEX",
-   "published": 1796111914,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796119859,
-   "id": "d5ea5d9deeee4f4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ebfbd1bed5bf8517": {
    "title": "How Does Ripple's Lending System Bring Interest Payments to the XRP Ledger? - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlg1bXdRWHB0VmU2NEhYUHoxRXI2azBXTXQ5QTk2Q0JCdkQ4OW0xVHVDVjcxOXFfeU5VRXFJbEF3UzMzcE5CTTZXeE5BcnhBbW1kenJzM1U4VzI0NEtEdmgwck9qb2RGajRKdEQ2aEdLazZfaEhJMnNYeTZPWlFHdnJGQnVwclFZd1ZTMklDZWdIT0pZVm5pb2hKbjhPNkI1VGVqMW5CSmU?oc=5",
@@ -1976,25 +1736,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a2b034f4407e8615": {
-   "title": "\"Chainlink\" price data - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NVVpVRDMtSGswYUdpUWZzenhRam02cmtscmtYbXBhd0dkRDRzcTRlX3BuOWVkSDZvejUxZ0pZQ1BlWVNZSEY4ODlCa2J1SlYwczVJ?oc=5",
-   "summary": "\"Chainlink\" price data CryptoDaily",
-   "published": 1796112054,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796119859,
-   "id": "a2b034f4407e8615",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "64dfd8f4b19666f3": {
    "title": "Binance gets preliminary nod to set up Asia hub in Bhutan - internationalfinance.com",
@@ -3581,25 +3322,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "eec8cc203d9a4ada": {
-   "title": "Trump Media Clears $883.5M Debt With $450M Bitcoin-Backed Loan - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2VBX3NWWGNqSGI5XzlMSHM0RVdqOU9xZm1vSjd4WVhkQWdObG9wcEJucExuNUlZYVBBZVN3TTA3NG1hb29UQ0Vfbms2ZjA0YkZGRlZrNm5PUTg0eEhLbnU3WWJ3QXN1VW1rZnI4c3NMQ0xNcXR4Qk1lTG1pM0xUU3MyWUtQRGh0WXhCbHpxdjMxVHg4OW9uSHhfRkpWTXg4Q2FsZjZvdXZuUHI3MllBMkNsTDMtVUZvZGRJSA?oc=5",
-   "summary": "Trump Media Clears $883.5M Debt With $450M Bitcoin-Backed Loan TradingView",
-   "published": 1796111640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796125256,
-   "id": "eec8cc203d9a4ada",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "5edf6ca5e9d1719c": {
    "title": "American Bitcoin Corp. (ABTC) Announces Up To $460M Site Transaction - TradingView",
@@ -8946,27 +8668,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "06f06b68377c4656": {
-   "title": "Hoskinson Touts Sony Exchange Listing as Proof Midnight Growth Lifts Cardano's ADA - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vYndXMGVNMVNCekM1ZHJoSXBWOXBqRFVtS1hneVNHS2RXVFFCNWlFdlpBcUJlWWtzeW9XQUE2YmgxM1BYb1JvT0xOelZVWHdTX29PUDNkSEt1VFFSRGZaaGlnU1VhVlQ5TjJTRElPSVRLZjQ0RFE?oc=5",
-   "summary": "Hoskinson Touts Sony Exchange Listing as Proof Midnight Growth Lifts Cardano's ADA BigGo Finance",
-   "published": 1796111700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796134260,
-   "id": "06f06b68377c4656",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8b85e4af92d2e606": {
    "title": "V Reversals And Head And Shoulders: Which Entry Is Better? | Market Maker Playbook 23 - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41RDJPV1hfcDlxdEhaWkpIeTdKSzd0LWNwX2JFOVAxakVwZjhoOTZlVHdybjdHM1pJR0xJ?oc=5",
@@ -12186,26 +11887,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f3e781cf8c92567": {
-   "title": "Trump-Backed World Liberty Financial Offloads $8.4M in ETH, SOL to Bolster USD1 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NbFRvb2dNb3NHNlROcWEyWHM0U295X1ltNy0zclY5ZlBuUDdRdDJaX3NXOGJIX01sNWhpemQ1d213aE5jNWl4bVJHUHhSbUhVT2E2b3ItWmc0YjNEX2ZNOUl5QXpxRzAzSllnY3lPTy1jWjl6Unc?oc=5",
-   "summary": "Trump-Backed World Liberty Financial Offloads $8.4M in ETH, SOL to Bolster USD1 BigGo Finance",
-   "published": 1796111760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796140253,
-   "id": "5f3e781cf8c92567",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -25026,25 +24707,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "13e8e6c607ffbd71": {
-   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
-   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
-   "published": 1796112014,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796182283,
-   "id": "13e8e6c607ffbd71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "15c86e1ef464996a": {
    "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
@@ -63975,6 +63637,87 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "d917b716cba0c4de": {
+   "title": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONktBNDdyN2JkdVduUk1CZXdWZXdqYlA4Vy1xQmdfa1FyNHZ3QjVhRlYxYkRNNFI0ZlZjcFNKTnQ5cWpGMFk1UmhUQnlHa2EwM3k2QXJrbk1TbnNULXpNOW1KUEZoV1hCMUNIY25BaC01QUxUX3RzVFQyb094ZzdNWXdFZ1pqdzRvYVJSb3RLUDJIZ1BqUGNwUUFfd0NtZkZGSjFXYmtzVko3a194bVdFZ09lQzBwbmVxX28tMW9tYkIxS2VHUDJyUVpvTy1RREs0cFBvWjRZdWgxMmZYLThuVUhfeEFlUW1FTFI0?oc=5",
+   "summary": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC Proactive financial news",
+   "published": 1796282100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796284884,
+   "id": "d917b716cba0c4de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "938b3fb92d34035c": {
+   "title": "Ethereum price prediction: Could quantum security fears push ETH to new 2026 low? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnpzcU52emltSlg3YzBHRkNtZmJXNDFmMUFtQkYtYS1CRzV2OGViME9DTVMzXzEzVDcxM29yb2V6MG05R3lUdkEzRl9lT2xYWk1CNU1fZ3VsdWtOYmZKUVg0QXlzcV92RE9OSFBqMk93eExWQ3RTSEp0ZjJEa21mcUdFN2QtcUNDNUUzM3VNelJZX0JYOWFERmdR?oc=5",
+   "summary": "Ethereum price prediction: Could quantum security fears push ETH to new 2026 low? Traders Union",
+   "published": 1796284451,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796284884,
+   "id": "938b3fb92d34035c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c81037058193e22e": {
+   "title": "Ethereum Extends Losses as ETF Outflows Weigh on Prices - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5Q3pIZ3doc3BoN3BrUjRNbFFxeUFuUkhwcl8yaUxaTFhoTzJPckFIeXhfdUNkVVNmZWR2ZzI0TjdjMlFVVXdYaFhVSEk3REh6YkZoVjliNXJWSzA3Y1c5eQ?oc=5",
+   "summary": "Ethereum Extends Losses as ETF Outflows Weigh on Prices cwibc.co.id",
+   "published": 1796284196,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796284884,
+   "id": "c81037058193e22e",
+   "score": -0.891,
+   "words": [
+    "losses",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "405812c4b4163dc1": {
+   "title": "Solana accelerates quantum security upgrade for March 2027 rollout - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekRMV200c3lFUVJ6QmFza1pmblJ3My1GeFJ6Vko4RjUxVGFhT2JNRlQzNU1iUTZzdHR4NXZXNnNNZF9rd2I5WWRhOUtMck1Nb0ViX3VIUmVSTEdxZXlQM2RHT2NXbS1GSXFPcWxPd2pScmlHTFRQSm9oQVFmekUwQ3lTc2FhakhueU1PTlprQ28?oc=5",
+   "summary": "Solana accelerates quantum security upgrade for March 2027 rollout Crypto News",
+   "published": 1796284440,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796284884,
+   "id": "405812c4b4163dc1",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
