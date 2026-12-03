@@ -1,166 +1,5 @@
 {
  "articles": {
-  "2c59d1f308cc4b98": {
-   "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites",
-   "link": "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8",
-   "summary": "Bitcoin Magazine American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites American Bitcoin will receive up to about $460 million from majority owner Hut 8 to move its miners off four sites, as Hut 8 signs a $7.2 billion AI data center lease. This post American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites first appeared on Bitcoin Magazine and is written by Micah Zimmerma",
-   "published": 1796135100,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "2c59d1f308cc4b98",
-   "score": 0.358,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1ce288389a8a3e73": {
-   "title": "Bitcoin falls back below $61,000 after a morning rebound",
-   "link": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
-   "summary": "US spot Bitcoin ETFs logged a ninth straight session of withdrawals on Monday, and Friday brings the November jobs report. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796135412,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "1ce288389a8a3e73",
-   "score": 0.1,
-   "words": [
-    "falls",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b51fa31cd35d291": {
-   "title": "20 Solana Meme Coins, One Wallet and a Reported $2 Million Profit",
-   "link": "https://bitcoinist.com/solana-meme-coins-2-million-wallet-profit/",
-   "summary": "Lookonchain says a creator made more than $2 million from 20 token launches. A closer look at the wallet’s coins reveals why high trading volume and successful launches can hide weak demand.",
-   "published": 1796135008,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "9b51fa31cd35d291",
-   "score": 0.1,
-   "words": [
-    "launches",
-    "weak"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6b72a86d1187eada": {
-   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
-   "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-   "summary": "Nvidia CEO Jensen Huang was facing scrutiny Tuesday from four House lawmakers in a much-anticipated closed-door interview.",
-   "published": 1796135280,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796135481,
-   "id": "6b72a86d1187eada",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fb35a8af917b9fc": {
-   "title": "Crypto Commentator Warns Most XRP Holders Will Bail Before the Breakout - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUjJEVzFQRVVnaUlkc0ROS000QlNaU2R4dS1kNzdiLTdUUEtUaktLMUxOZFBPYTFmYmZVd3BxV3VmXzNQdG9GN09EYjJUVEoxaV93RmJ3U0JlSzFvdm5QYmg3RDdVS0hleU1SU2l3SEFOdXRva2c?oc=5",
-   "summary": "Crypto Commentator Warns Most XRP Holders Will Bail Before the Breakout BigGo Finance",
-   "published": 1796135280,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "9fb35a8af917b9fc",
-   "score": 0.358,
-   "words": [
-    "breakout",
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebca6299aedb1888": {
-   "title": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoU2lqUU9vRExwYUpTeDhpeEhSV2hXOUlxeTBWQkZLd2tKbnRPU3dwTWhRNjc2THBIMDhnZ0dSODhNR3lSOS1MdndtN3V3cWk1VWxKWFI1RWdHQTA?oc=5",
-   "summary": "Cardano Price Prediction for December 2026: Can ADA Reclaim $0.1751? Cryptonews.net",
-   "published": 1796135265,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "ebca6299aedb1888",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "768d39cc2ee2fc9f": {
-   "title": "Cardano founder plans to link SelûneCraft game to Midnight’s proof system; multiplayer features are not yet launched. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3c0TlpIcXUwVENIbTAwUXJVZmVOWG5VdExISFJXMWptSkhGR0xrWTJIUXJwWVhjXzkzdnhJQXlmUXpoREtQYjlUUTNEcW5kZ1Zob2hWdjZxS0dVUlNweURpMWU5bGZEMTdEYlAxSGNKY3FFelc0czNyTURkelVWNEpsU0JMakRO?oc=5",
-   "summary": "Cardano founder plans to link SelûneCraft game to Midnight’s proof system; multiplayer features are not yet launched. Pluang",
-   "published": 1796134960,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "768d39cc2ee2fc9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "19b1af49262750aa": {
-   "title": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNF96UGR2YkY5UlQtdXhKcHlIaFBaaXp1YkdLY0JrRzFtdGoxY2xtWUl3X2NqX25kOHc4d0pHRW14WXdNc1FTV0YtcWZNY2RSaF85bGVrTGxqMzA?oc=5",
-   "summary": "Chainlink Price Prediction December 2026: Can LINK Clear $11 in December or Will $8 Be Retested? Cryptonews.net",
-   "published": 1796135284,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796135481,
-   "id": "19b1af49262750aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "decb172d1bbd9c9b": {
    "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85T0Y4OXhMVGpkeG1XcTlwbDJtdjdpYklQNFBxUU95QzhLczEyTlR3aV9odFJpdmNxTHExTUEzZ3V0dnMxc0hOS1VTUUNQMzF3SkVJcHNldFVKWlBLNElWWHhvMlhkcGxKZGZhbFUtQkMxbnF2Y3c?oc=5",
@@ -212,27 +51,6 @@
    "id": "b9c831357a6d0720",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2d4da4c8c77822d": {
-   "title": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG1SUjdjUHFWZ0lPTUJhVzFpOXZDSUl4OFE5a1F1Y3hjVzJPTTROZTBpajU1dE1OLUVTNWRUUWw3WXF2QlRkRWROaWlWTUNHZjBkRHNrd0l6YVlzbFktNnZyYkpBeEZWTlBCM1BwNjZWZjE3SHNJWFVxcnFydEc0LTV3NlQwTHVxT25DbnFValU0cW9QblJqWW1WX1dTSHU2Smc?oc=5",
-   "summary": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease Investor's Business Daily",
-   "published": 1796135160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796136050,
-   "id": "e2d4da4c8c77822d",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
    "coins": [
     "BTC"
    ],
@@ -378,28 +196,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "288761cdbdd9f33f": {
-   "title": "Bitcoin ETF Outflows Hit A Record $6.2 Billion In November - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVF3c1ZlMTAtbmN0UnpncXFPd2poTDYzRkZ6VFpqMUFJZVZzSkhTZHVMT09YTEFvc1p2Z2dubHNhUFlub1d6dVJJc3VudjlybE1OWU9hN2pDWk5PbnhkQ2VJTnczVVYwOHAwOHozTS1EaHNlRHF6Ry1NZjNucEllSFhkM2tmYkw2MV9DVE1yWXNkYUt6S3lnUldieUM?oc=5",
-   "summary": "Bitcoin ETF Outflows Hit A Record $6.2 Billion In November Yahoo Finance",
-   "published": 1796134920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796136657,
-   "id": "288761cdbdd9f33f",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7844c24f69b858bb": {
    "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZWNxWE9rUllsa25xcktmSDFQTkNxUHFnWW0ybXRDT2tYcWNycUJsZENvSklNUkprdVFnVktxRmhmUlA1Nk5VOGs5clJpTlEwYUVYejBRbnZrYmg1UTBvVGIwYXFSZnQ5Zk1VSzRDUDlXS2xoY0NxMHNOZkJDM2lwTTUyOEhXbDUzS2F5NWVBYW9zUXBtaWNnQ1lyUQ?oc=5",
@@ -460,47 +256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8ec5ceca8a1a3083": {
-   "title": "XRP price nears a crucial barrier: could a breakout unleash a 30% rally? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96b0VsYlZiTUFkNS0wUzdueUFzZjFrT2dwOWh2UkdEcm5FRF9UYmo0YVE5eXM2LVFyY1FVU2VUUTlPQVhtN0xHX3VxOGRqdDc5WkljQ0lKT18wQ1k?oc=5",
-   "summary": "XRP price nears a crucial barrier: could a breakout unleash a 30% rally? Cryptonews.net",
-   "published": 1796135286,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796136657,
-   "id": "8ec5ceca8a1a3083",
-   "score": 0.96,
-   "words": [
-    "breakout",
-    "rally"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef8cbf5503bcca2c": {
-   "title": "XRP Holders Get One-Signature DeFi Deposits in Xaman as Firelight Cover Vault Goes Live - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVUJCNFFLZnRwSUlwSUYydXlWQU1YR0NCdDc5a2NCZ0hOWndHTEVUZlYzNzdlcVc2Y1JNTFVvQUtwWDNiclB2dHcxRlhUY19DWG9ITkRXVVRVVEpONGFldzRyTXE1VC1ORENBZFd1ZGJDSm9yTjd2aUp4cUV3RjRnczU5TnN5WVo4elZ5WGRDeTZFbUhyTTVfN0pvNndfWE5WeE93ODBMd2QzT0g1Yy13U192Yw?oc=5",
-   "summary": "XRP Holders Get One-Signature DeFi Deposits in Xaman as Firelight Cover Vault Goes Live CryptoPotato",
-   "published": 1796135400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796136657,
-   "id": "ef8cbf5503bcca2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "395da30e85fb11a9": {
    "title": "Uphold acquires DLT Finance to help banks bring assets onchain under regulation - Invezz",
@@ -778,23 +533,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9137c3907b982005": {
-   "title": "Binance Faces Fresh Scrutiny Over Executive's Alleged Drug Cartel Links and Iran Transfers - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWNsM1ZvSktJdWlXOFdFdVlLTUI4YzQwN0h4Njl2MTI0WS1tTEVvSFJ2enYwdUpwZ3cya0dodDJFcGpmV3AwQmNJTkhfWWRHUUMyQVgwQ01FeDVMdDN0Q2gwY1ZiYS16OWtWVWRxTmdHdXh6QUtxbWVucWhGVkp5QjlKT3pHdExhR0NXSk5Palpyc0owRUNWQlV4TFU4dzY3UGNCUnZlbXZUdGM4SnhIbHp2T04?oc=5",
-   "summary": "Binance Faces Fresh Scrutiny Over Executive's Alleged Drug Cartel Links and Iran Transfers Coin Edition",
-   "published": 1796135407,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796137869,
-   "id": "9137c3907b982005",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1358,27 +1096,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5b5abc2d8677966c": {
-   "title": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczMxYUxpUHd3NzgySHdHUFRPUjQyandDQjFObE5wQTRNTmhDZ3Z2b29YWmNNYUVSZW9LM3FfcEdsUl9wOTFLTklVY0tZaG0zYkdOUzRLWVhUeFV3OFdDUUtwVVRPUFhQMTBEWDFpNWNYcmdBUWJKWHJrR3RfOXpyb1g1aTRrMndiNjQtQkNyMHpxVEw3NzIwa25jUFI3Z0toWnhEVXEzblV4bUNmQTNBN2VWbWU0NU9FWmUwUXJjRlJYdFdibTgwaXRfSHp4QdIB0wFBVV95cUxNcHFzdTJDd1FPZG9jVFdsVlJpaWlKQS1JWjVGWDFqWVJ5S3hpX3RTcGxYelBhS2JRRzIwTXJBeXM5S0ltR2Vsbl9xcmFhZXBvMDJfdUs1RGswX1JYU251WlQ3WU9icl9JQVNnVGtlTXExeW1yeWdNTTdqZjJvN01CeG1lQTFMaHJHWmdnY1BfNzhyZVBIaWVwNUMyakhjSW1ZaVNEcERSTHRYUXRkbkFJTmkwbVV5SkhFZ1FNQ1pXaTZVRVdKay03eTY2Z2xXanpScmZj?oc=5",
-   "summary": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? Coinpedia",
-   "published": 1796135000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796139084,
-   "id": "5b5abc2d8677966c",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "ebe6e5babc88adde": {
    "title": "Meteora and Pump.fun gain Solana tokenized-stoc... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUDFaOW9PY2dVMmlGbTh3QmhBZzZNY1kybGJDZnhUOGhTREF4aFpRZU00S0xTLUZYUkVVa1dBSXhaRGtOdWZMaXhQa2t4WTZRSjcyaWlLb1F2YVRqU19GbEdZejkxZmRiNDM2T2xMX2Y2LWpXUkI4QTVDd0w4all4SGM1clJxZ1V6dVVmXzhvRy11MnpmV3doYkZ3?oc=5",
@@ -1430,26 +1147,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d60bcd5dfddae971": {
-   "title": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUVYUWNwLUg4Z3BYV3FOSlhuOFZYc1FDbjdXbTFTWFlmdDdGMmlya1N2WV92SFRMY0psc01QbElXRU5IM3ctdHdxTHhIb0c0cGlVc0plXzRmZEZTOGxPcmVhSkY2VmRuNDNNc3pwNzJ2Y0xfeldCeGJDNkhXY2ZTQS1wZGptekk5c1lDT3l0X09LbVFOQ0ZrVTh4THE3OXBO?oc=5",
-   "summary": "WLFI Price Near $0.013 as Wallets Sell $8.4M in ETH and SOL Today CryptoRank",
-   "published": 1796135296,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796139084,
-   "id": "d60bcd5dfddae971",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -2670,26 +2367,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "db2475af601f1fc7": {
-   "title": "Raydium’s market share drops to 26% as Meteora AG surges in tokenized equity trading - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWVWX1lBODlHTXhzMFNjRHRodzFyLWxEbGpxZDBzZXJfaVNYdnhYb05iWV9fVEhJWl9xdUxldnVJNWVGX196aTZnb3JkQ184TDBkMVdlMUZySjRBLUdVRWIwdGJnd3pmZm1idWRUNjI5Q0U3YnRBdXJEdTh3aUxRdTRkSFIxdw?oc=5",
-   "summary": "Raydium’s market share drops to 26% as Meteora AG surges in tokenized equity trading Crypto Briefing",
-   "published": 1796135167,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796142059,
-   "id": "db2475af601f1fc7",
-   "score": 0.537,
-   "words": [
-    "drops",
-    "surges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3583feb5db38deaf": {
    "title": "XRP price at Dec 1, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVBGS1k3ak1uZ3FzbTR2d1BIUjV0YUJkcDNxdkhvNnY3WUpYaENrMWc3VG8zMnl3R245cFo5ZENvNUpmN2lPUm8za181bkZyZVFqWWM3T1dpeXBVcFJQTjhmOWQyaTlCM0FPeGFDQ2ZMM21nVVRrTHk2X3RkMEZxTVlNNVZja1BRZHZ4TUtNcnhSUmswbDllVnVkVEVaTmVCUm80MVBIZkRMQ1U4LVE?oc=5",
@@ -3123,25 +2800,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "64dfc64195f03aa4": {
-   "title": "XRP Price Prediction December 2026: Can XRP Reclaim $1 as Tokenization Hits $3.2 Billion? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1NaTVJKNW9pUnBqbXplRXZIV0Jha2UyTnIxclNYeDRZTUlKcFR2b0xwMU4wQmhqSlBWeGpnTzRlZmJZR25yNm1GUmtwRzdQaE9BVnptdDNlcm40QlA1VWhieFNhTUxjMEhwRlZKZGQ2bWNjQVYtUzVBTUwxa1pmazU4T2xLYTU3N29yaHpvbjc1WUdUZUhKaHRuTEdSblBLb09DR1AwMzBoaVBfUXJ2OXBfRExmMWRkalMyR2J5ZUtJT2t3dFHSAcYBQVVfeXFMUDdTWk1SSjVvaVJwam16ZUV2SFdCYWtlMk5yMXJTWHg0WU1JSnBUdm9McDFOMEJoakpQVnhqZ080ZWZiWUducjZtRlJrcEc3UGhPQVZ6bXQzZXJuNEJQNVVoYnhTYU1MYzBIcEZWSmRkNm1jY0FWLVM1QU1MMWtaZms1OE9sS2E1Nzdvcmh6b243NVlHVGVISmh0bkxHUm5QS29PQ0dQMDMwaGlQX1FydjlwX0RMZjFkZGpTMkdieWVLSU9rd3RR?oc=5",
-   "summary": "XRP Price Prediction December 2026: Can XRP Reclaim $1 as Tokenization Hits $3.2 Billion? Coinpedia",
-   "published": 1796135018,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796143856,
-   "id": "64dfc64195f03aa4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "dabb7292ccc622d5": {
    "title": "XRP Futures Volume Slips 12% to $61 Billion as Leverage Retreats to Two-Year Low - BigGo Finance",
@@ -6234,23 +5892,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98d4601c03b80200": {
-   "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNWN4YjM1NWlsTENnbkxQTGNsS0VYZGpabXZ5dnFldURfT3RmWGdqZWp1a0tLQ3dyYnhZaXY3ejF4WXlpZHBiSjMyd3JNMkFIMEplcWpaLV9CczFyNmtGcm1Sb1VHQzQ4VXdaVk5jWHdTZXM1ckFwNVVxWU5nOGZ3bk5SMkxPWW1wSEJQQzlmYzQtWjRLLXlVVzFKTVlfRjAxTDFVc2NseWFzOVlIaWVMZnVlcFZTSFpRWFo1Sy1TNkFpazFvZ3d6RFpHQml5QkdO?oc=5",
-   "summary": "Will Nvidia's Stock Take Off Before the End of 2026? The Globe and Mail",
-   "published": 1796135043,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796151061,
-   "id": "98d4601c03b80200",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "907432703c8428cd": {
    "title": "Meta Opens US Orders for Its $299 Muse Charm AI Device",
    "link": "https://thedefiant.io/frontier/ai/meta-opens-us-orders-for-its-299-muse-charm-ai-device",
@@ -6771,23 +6412,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f872b3949643780a": {
-   "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYUtkYkY1dTNPalVleW9ISWhWMFNoOG5yNEZlUGlYN1R1ZHV1bnY1TlZwRzZaZmpDTkxoalRRSDBUV0FrVDNZdWZwNTRyQktiUnM2UndyMWE1Q1RYSXkwcHhCSWJhM3pGWG1pSzVzUlZUWEpySlZLVFpsUTF6eWJFTEk1S2N4eVZic3ZVbG1sMDBDUTdmNnNCRTZSMzROS2RpOFNyc0VUMW1wY1VNSWtaZVpObEJ5S0hJWExhR1JVN3hqWjktQmJUaS1saFR3aVd2Q3BV?oc=5",
-   "summary": "Will Nvidia's Stock Take Off Before the End of 2026? The Globe and Mail",
-   "published": 1796135135,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796152868,
-   "id": "f872b3949643780a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e7daa455b2e53f80": {
    "title": "Fed's Warsh is 'about to make a big mistake' straight out of Europe's 2011 playbook, Apollo's Sløk warns - Yahoo Finance",
@@ -33440,7 +33064,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5f5e3e76ec2a7bf0": {
    "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
@@ -34756,7 +34380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2402780401e24d41": {
    "title": "Mt. Gox still holds $2.01 billion in Bitcoin, Arkham says - Crypto News",
@@ -35495,7 +35119,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "89a5a7a6860e76ec": {
    "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Globe and Mail",
@@ -36803,7 +36427,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eeb4dcbfbe1073b6": {
    "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other - Yahoo Finance",
@@ -41706,7 +41330,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f6a72cef1cf7b606": {
    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
@@ -44933,7 +44557,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 7
   },
   "df2c900b0956fd0a": {
    "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
@@ -47109,7 +46733,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -47658,7 +47282,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9acc5f8f37ee4ae4": {
    "title": "SEC and CFTC Signal Swift Crypto Rulemaking After CLARITY Act Fails - CoinMarketCap",
@@ -48500,7 +48124,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "b0e9529e7e023573": {
    "title": "CTC Chain Security Incident: 1 Billion Unbacked USD1 Minted - CoinGabbar",
@@ -50622,7 +50246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "48332233a0282ed5": {
    "title": "55% yearly slide: Cardano price forecast as ADA braces for a tough December - www.tmgm.com",
@@ -52658,7 +52282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "a33a7c472d182bf1": {
    "title": "iShares Bitcoin Trust ETF (Derivatives) Price Today | Live IBIT Price, Chart & Market Data - Binance",
@@ -55249,7 +54873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -56648,7 +56272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0f79265ca0fcae0d": {
    "title": "ADA continues downward price move as oversold readings limit further selling - Traders Union",
@@ -57620,7 +57244,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "47ad5085e0ccee9d": {
    "title": "ATOSHI Security Breach Update: Team Says Affected Wallets Secured - CoinGabbar",
@@ -61418,7 +61042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "60cdc946a0b2dce9": {
    "title": "Circle and Nairobi Securities Exchange to Explore USDC on Arc - CoinGabbar",
@@ -62744,7 +62368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "98c756814caf409b": {
    "title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
@@ -62897,7 +62521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bf85b9365637b896": {
    "title": "Gemini Neon Predicts How High XRP Could Go in 2027 - Yahoo Finance",
@@ -62933,7 +62557,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "dffc2d4367264cea": {
    "title": "BNB Chain Overtakes Ethereum in Tokenized Treasury Supply - CoinTrust",
@@ -64473,7 +64097,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "77ea9d4b7fda8849": {
    "title": "FDIC: insurance fund shouldn't rescue stablecoin banks - Cryptonews",
@@ -64669,7 +64293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3bb060dca1320fa": {
    "title": "Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana - Yahoo Finance",
@@ -64731,7 +64355,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "c705440a9a52b61d": {
    "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball? - MarketWatch",
@@ -64763,6 +64387,269 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc40e6c1514adf60": {
+   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+   "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+   "published": 1796307579,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "bc40e6c1514adf60",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d36e0fc683566045": {
+   "title": "Strategy Shares Slide 14.5%, More Than Bitcoin",
+   "link": "https://thedefiant.io/converge/markets/strategy-shares-slide-14-5-more-than-bitcoin",
+   "summary": "The stock touched $68.02 before the US open, below any regular-session low since February 2024. Strategy used stock sales to fund part of its latest disclosed bitcoin purchase.",
+   "published": 1796307836,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "d36e0fc683566045",
+   "score": 0.149,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "627f1aa10d7851db": {
+   "title": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
+   "link": "https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade",
+   "summary": "The Dec. 15 Hoodi test comes six weeks before the target, giving affected app teams a chance to test fixes for the new gas rules.",
+   "published": 1796307688,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "627f1aa10d7851db",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca00a4a1c54887f1": {
+   "title": "Bitcoin Just Hit Its Lowest Level Since 2024. Should You Buy the Dip? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbndDdkIzWVV3R3JVZlJ5c25ZZXdxTUJEQUNHWm50VTRKeGZXaWJmQi1OamhtY29UNVlLUE5yOWpsV0cwZHFwQnFoX1dRMDhKYUlmT1Fma2lEUmRRQ2w0RXpwQTdZWmFQdE9MTzdEQVcweXh0WE5jbmREMFdER3AyQ2Z4UHB2SnRzdHhMWGlyTllhMFNkX19TSDhEWUU3c1VvUEFsMnFRQzlvMzhWRWpJ?oc=5",
+   "summary": "Bitcoin Just Hit Its Lowest Level Since 2024. Should You Buy the Dip? The Motley Fool",
+   "published": 1796305862,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "ca00a4a1c54887f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f58b4104e5ae55c1": {
+   "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTA1N0d0NzBQM0dBSGFEWm5LZllJdU9aejlGOHZjUXBRWDY4SG96UGRPbVlKMFB1RGd1R0dDSmlDbGhZNHN0S3hHV3ZrTk80YmcwTWNmRTRnd0k2ck9xWmVDVFJfbGtwLVF0dTF6em1yUWJzREpxUkZQTDQ4T3VSdXJaVzRPN2djZkNr?oc=5",
+   "summary": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears Bitcoin Magazine",
+   "published": 1796304600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "f58b4104e5ae55c1",
+   "score": -0.149,
+   "words": [
+    "jump",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "152ef71b4e8de7db": {
+   "title": "XRPL operators abort on-chain lending at the eleventh hour - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk5uQ0xaTTRLUGlVLVJSRGVQR3lCYzQwMmdLRlh5MW1PQXktWjBqeHpUb1dOZERSZElLV0JaSEc4eWhrRURMeF85VWpxd09USEN1WWktTnlzaHhFb2hGc19uaFlhYjdzUnE1LXRRSi1raFZUOFNXeG1BRDNNVmhnX3pSaHhPNEhkMld2TU1wd0d0SDFXZWdwSDRzb2I?oc=5",
+   "summary": "XRPL operators abort on-chain lending at the eleventh hour CryptoRank",
+   "published": 1796307864,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "152ef71b4e8de7db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a0fb14145b36e91b": {
+   "title": "Crypto Today: Losing streak continues for Bitcoin, Ethereum and XRP - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZTd0NmVTVEF0RnprUGtTMkl1Sk1iQ3VkUk10TUJYUkpmR1dWV0dmSUFVd0VObG4xOG9EYjVvdFNZd0tCWGNwOXdzRjYwMS1QQUc5NVAyNW9kS19oQS00VTZZcWNNUm9lTzQ2Y29oZXNoWld2WGJ2QTFyeTFxNzFGcUJPWFozR294NXNBbjBhekp1WnBRWWd3eUhtakRhaUZLbmpnWEtycHZDZWNET3hwVWNadXprMG15eE1YOWRmbUQ?oc=5",
+   "summary": "Crypto Today: Losing streak continues for Bitcoin, Ethereum and XRP www.tmgm.com",
+   "published": 1796303401,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "a0fb14145b36e91b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "520509fea9d53470": {
+   "title": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KYkN1dThmdzFBUXE4RWdXSDBRemNUZXk5b1JzVlhvbnYxWnZxT19DMFBxbUJYYkJxSnotLW16VmVLdU9jYUg1cmVnTVB0LVNRYkZSSWdWa0lvZw?oc=5",
+   "summary": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple Cryptonews.net",
+   "published": 1796247765,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796308270,
+   "id": "520509fea9d53470",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6580304ecd310e69": {
+   "title": "Nvidia stock slide, Fed rate decisions analyzed by market expert - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
+   "summary": "Nvidia stock slide, Fed rate decisions analyzed by market expert Fox Business",
+   "published": 1796307627,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "6580304ecd310e69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "219056ed093022cc": {
+   "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5",
+   "summary": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback Forbes",
+   "published": 1796306760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "219056ed093022cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "37debc6fdba2ba91": {
+   "title": "All eyes are on Nvidia CEO Jensen Huang as he testifies publicly before senators amid growing scrutiny over AI chips and China. - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcElheXBaMWM5RzBpTVVBNkMzeGlwUlhDMnUyREc0d1RUclRzYzhhZnJ6VXJaSjRmNG1DRXF0Q1lYNl91NENCTWp5ZVByMGNWaWYyaFBvVjNfamtMOWw2blJNM3ljVkR6NTVxdWNyTGVEZlNtbTdJYWF0NTBlWDNfSmV3TTBZNGx0bHI0QklBOGliZmhQeHJLTWxHMDZoWWIxZWV3RVF2NXJPdU0zS0h2UjlVTmlRVEc4UjlrbkJ1Y2NwamxjRXNXTDNmX1VWRjMwM09NazFDV3VqODg?oc=5",
+   "summary": "All eyes are on Nvidia CEO Jensen Huang as he testifies publicly before senators amid growing scrutiny over AI chips and China. Facebook",
+   "published": 1796307085,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "37debc6fdba2ba91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81490de51346725c": {
+   "title": "Wall St set for lower open ahead of Nvidia CEO Huang's Senate hearing - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+   "summary": "Wall St set for lower open ahead of Nvidia CEO Huang's Senate hearing Reuters",
+   "published": 1796306469,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "81490de51346725c",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f552562b20887189": {
+   "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2h5a18zYXNrZ2NhWVJmWUxoVW0zYWtCcmpueGxKVVdyNVhKWlg4SER1LXp1N2lXcnBLc2x4RkVqVkY1bzlUY0dXeVFfMmxfLTNhUmNpWUpnYnJZYk9WZ0REMzFPUUlnb0tneG1aZ0RjQVF2NHg0dFFscEg3SDVFZjJBR2U2U2lqcFE?oc=5",
+   "summary": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more CNBC",
+   "published": 1796304195,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "f552562b20887189",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "476a33c142b7c585": {
+   "title": "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWpna002WnlsVzRVaThDX3laTXcySG5nT3VoTXJjX2hUQlM1cmpMem45NHZaNXo4NkF6SWV4Ty1LUnV3bXZBRG9CMlRQYXZNODJQUGdsRjB1eFBtRWM0em1pNWt0LVRCQ2MxQk5jNDdjR1pfWW5QV2dnN0s4WWFiRjRrQko3dW10SnRJMDVFbVZRR21KQU5v?oc=5",
+   "summary": "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt Benzinga",
+   "published": 1796307337,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796308270,
+   "id": "476a33c142b7c585",
+   "score": -0.782,
+   "words": [
+    "halt"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
