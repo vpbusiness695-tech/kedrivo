@@ -11,22 +11,18 @@
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
-   "since": 1796262659,
-   "until": 1796269859,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796317867,
+   "until": 1796325067,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796307063,
-   "until": 1796314263,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796317867,
+   "until": 1796325067,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
@@ -126,12 +122,10 @@
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
-   "since": 1796307063,
-   "until": 1796314263,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796317867,
+   "until": 1796325067,
+   "status": null,
+   "trades": []
   },
   "ADA-short": {
    "coin": "ADA",
