@@ -1,22 +1,5 @@
 {
  "articles": {
-  "5eedac376637cc42": {
-   "title": "Dollar hovers near 20-month high ahead of US labour data - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVFqdHluRmFQVC01S2hGLU56MTJxdV9ZOS15ZEsyMmJvS3Q3X2F1OHZodm56SE5YNlhKZTBZM0VRcTlac2JzaWl4WDkta3FhWXVjTU5xdzBLb3hDUVlYMVlocm1fZ1VuTk81cWgwUlFCRk5tYVpZYnAtTF9TSnFLZXcxMm9NY0x1LVoyREh3?oc=5",
-   "summary": "Dollar hovers near 20-month high ahead of US labour data KELO-AM",
-   "published": 1796089550,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796089855,
-   "id": "5eedac376637cc42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "10388ac73493e25a": {
    "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
    "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
@@ -35,52 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "588c3c843b276e85": {
-   "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1MRlJoMG0tNTFjZ0lBUkVzRzBQOU9wU1gtVHJ6ZlhyaWJjZk9ZaEdrR09VQTFOXzVzZ09yTGJ5Z1dxNHZfT0s4YUJsbTl4UVg5c2FDOUpkWlY5OGY5MmlDRVAwTE1xUVBnTlMxcUx1UXlYVExPX3U5NlR2TnBUM1JubHhlWDJSLVhsUVdibktNeHlUNzhVa0JLd2NtaUliVWNzNk5PbGlPWW8?oc=5",
-   "summary": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys Benzinga",
-   "published": 1796089777,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796090481,
-   "id": "588c3c843b276e85",
-   "score": -0.482,
-   "words": [
-    "bearish",
-    "institutional"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7c94386ae0844980": {
-   "title": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdTOHEtWXJCbkRMTW52VEpES2pIUmpPT2RZalBreXZ6NXN3d0xqWGd0N3cwRVEyRkZSSm5CYVZBSktXLXhmZDYtZWxSeW54bmEyS3FYZ0JnenptRmxGSl8zSFVzMHJLeEJ0UmE5X3lQcnRTQ3c?oc=5",
-   "summary": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC BigGo Finance",
-   "published": 1796089500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796090481,
-   "id": "7c94386ae0844980",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0d1f93b9b902804b": {
    "title": "Russia Bars ‘Unfriendly’ Foreigners From Buying Bitcoin and Crypto for Six Months",
@@ -650,31 +587,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3161a76ad6e9df06": {
-   "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analyst Flags Clear 'Weakness' in BTC - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS28xZ3JyRmdUd2ZKb2VKU1VVc0NBaG1JV1dMTHpvXzJNN0FPbzhCTm1FYkFaQXVwZUM5OHF0SG5HbExnUUIyYUFmZ3FmVmRYdnJuTzFsaURrRTRBcENlWkJaWUI5ZWRDV2VMZ1RTX0hmWEVJd3U5a1NPdjMtUFo2TlpTNkJSRnFZRjZGbkJLM2Q5T3E2OFBSRmZXRFZYUFZ2UVhqRU9aaTdhY2Z6MXFOdUt5endia0x2SXU4Y1dyNERfMUNKeXI5OTVsVWVtU0tiM3k5T2g1X3NoZWxEcVdQQXlOU2pyaTRvWWRJOXZkOTJqS1Zxa2RfZzM3a2JFOFJYaWlKcmtPUS1fcGlEdUpqd1RZWGlfZw?oc=5",
-   "summary": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analyst Flags Clear 'Weakness' in BTC TradingView",
-   "published": 1796089740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796094655,
-   "id": "3161a76ad6e9df06",
-   "score": -0.482,
-   "words": [
-    "bearish",
-    "institutional"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -12331,25 +12243,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5bf2e36dc8079bf8": {
-   "title": "Ethereum Holders Pass 215M While Price Lags Cost Basis - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnNSbWRjVldhRkF3UlAwcFBFalVpLVIzcXRhTjZCajdVaUt1Z2wxMEo2MDFUU0IyVk5KOW1rSXV2MzBCX2hyZ0tsdFZSMW9hUkVKWFI5R2N0V3ZHZ2I4a0hUMVpWdUN5Q280WFFMa1hvZHhWQTJhRVFpSTQ2SnhtY2pnRjBGRGpaZ19Ld1ptWm9TNFFwMHE40gGcAUFVX3lxTFBndW5lcnQtRmRMaWp0WUlaUEVwVVRXWjJpajJjTnNaUFpwa2lBR1VaYnNIc3p5UHlKTUdCNHF1bHg4OUxkelhsM25GZGM1eVBOUWI2c2IyVC1nNVZoU1ZFWndvWEtLUmxJM3B5M2tWOHpibEpCYVVnNFF4X1NTRU5iZ3FYMzBBaVhMM0czWVVkV0FrdmhkY3ZrVVpDVg?oc=5",
-   "summary": "Ethereum Holders Pass 215M While Price Lags Cost Basis Coinpedia",
-   "published": 1796089403,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796130093,
-   "id": "5bf2e36dc8079bf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2d684731312bf965": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - Mitrade",
@@ -29748,23 +29641,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "c200d98c236f67ca": {
-   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
-   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796089800,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796175073,
-   "id": "c200d98c236f67ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "351258d627933e5f": {
    "title": "2-Year Treasury Yield Ends November at 4.74%, Signaling Fed Pause - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnJpRXRSczVMYm1ybHRMUXVZRGNoYzlVNGUxUTBfd19WdTcwMVZxb1VuX1hZUjdhSEFueWJtTTh0U1kyZUhwa2U0MWhTU2hFZFdHeFVwUWJtWTRZeURvU1dkdTRpYzB1R05ZSG5Mb0w1UFhBNnhrR0VXMF9ZdkdEVEF5RFJsUjNob2VZb1RnaU43NF81eVU5cV9vZ2pYQVk2MVZfcnV0dDJtTEF6LTRFaDltTUtfdDROZ1oxZTBkdGtneFRJNFgw?oc=5",
@@ -40935,7 +40811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "63095725db5b2c21": {
    "title": "Gold Is Warning Of ‘The Mother Of All Financial Crises,’ Analyst Luke Gromen Says — Bitcoin Could Fall Further - Yahoo Finance",
@@ -51236,7 +51112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "18513050b1c7dc60": {
    "title": "Solana Incubator closes Cohort 6 applications D... - Pluang",
@@ -51296,7 +51172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "79cbf78122ec329f": {
    "title": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) - Bybit",
@@ -55932,7 +55808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4eea4ea27d086041": {
    "title": "Cardano Price Forecast: ADA braces for a difficult December following a 55% annual decline - www.tmgm.com",
@@ -56444,7 +56320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9c846132536c5e44": {
    "title": "Solana Price Forecast: December’s bearish history leaves SOL facing an uphill struggle - www.tmgm.com",
@@ -59237,7 +59113,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0870e384dfbfcb14": {
    "title": "Stablecoins paid for half of Solana Seeker phon... - Pluang",
@@ -60552,7 +60428,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f5984923302d2427": {
    "title": "Coinbase swipes Peloton chief accounting officer - Banking Dive",
@@ -61384,7 +61260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6972998a5f3fd652": {
    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP - CryptoSlate",
@@ -61988,7 +61864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e9ae0dbf4052a9f2": {
    "title": "What Could $1,000 in Pepe Be Worth at Its All-Time High? - 24/7 Wall St.",
@@ -63131,6 +63007,78 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
+  },
+  "afb4173ec933afe9": {
+   "title": "California becomes 14th state to sue Kalshi over sports contracts",
+   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
+   "published": 1796262114,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796262659,
+   "id": "afb4173ec933afe9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e37de1f40a4e9213": {
+   "title": "Solana SOL (SOL-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqdlRhY2U1ZllSYWs2cmU5OGFHaV9DZTUtbG51NUdsVTRtaVI1T3BrUXp2M2Uxc29tcklHbC1iXzRTUWI3YTdXcXpnSWRUdUpnR1JqMFpR?oc=5",
+   "summary": "Solana SOL (SOL-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796227667,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796262659,
+   "id": "e37de1f40a4e9213",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "881ae96714d07a36": {
+   "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+   "summary": "Asian market rebound battles into sixth day as Nvidia and Fed loom large Reuters",
+   "published": 1796262240,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796262659,
+   "id": "881ae96714d07a36",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dd9cd0b884e3d18": {
+   "title": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EeU9ZdHhQalFfQWtIZ1c4bmpxTHp6MElzVk5sRXlkY2pVVElFM3FmODliNDk3RXhYOFVQMTU3VXV0eEZlVHFuOUIydDNQX2RXQk9TLTZPNjlmVW1ueWc?oc=5",
+   "summary": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796249603,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796262659,
+   "id": "5dd9cd0b884e3d18",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
