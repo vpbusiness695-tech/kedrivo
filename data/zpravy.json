@@ -1,47 +1,5 @@
 {
  "articles": {
-  "9b4e099c947fe1cf": {
-   "title": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
-   "link": "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
-   "summary": "Key takeaways 92.8% of identified Bitcoin exchange balances were in cold storage on November 4, 2026. About 213,000 BTC remained in hot wallets; the report estimates 230,000 BTC outside cold storage overall. Bitcoinist calculations suggest the non-cold balance fell roughly 68% from the start of 2020 despite growth in the tracked reserve base. Internal wallet […]",
-   "published": 1796096575,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796097053,
-   "id": "9b4e099c947fe1cf",
-   "score": 0.149,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2b7b909653fed43c": {
-   "title": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2xNNmFpdi10RjNpcTY3LXJpRUZ2XzMyTVQwLXM3MGRMYlpRQUI4NDdjOWRWM3Z4UWJXTEVUbmRvTC14NUtCMGZZZGlxRmhSNS1EYVJtQ0ZTNzhWR3pxQkxGWGI3LXdTcFpCWU9JMW1FT2NzYk51MmxxQXp6d2dOODhyRTBHUUFJU25YSUdXV3IwY0VIcjVtd3JYanhEVDZIblJxZXN2endMZW5YT2NUMVpLQlJpS1kxTVgtU2QwV0d2R0lWRUlGSmsydTRwTGZHc0J5WTJjWHdmU2lnbl9Z?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades FXStreet",
-   "published": 1796096627,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796097053,
-   "id": "2b7b909653fed43c",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4de3461dce1e90c9": {
    "title": "What if a Client Pays in Bitcoin, and Then the Value Drops? Crypto Concerns for Small Firms - CPA Practice Advisor",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcGVnYklDQWJWckYta3VfYkpLcXlNb0RZNDJ5RzZ4NGk2aWFGbnh3MnUwRlJtUkluUlk3VHpLNGEzU1RxNWtLN3lXZGlhNzRTV2Y4M283V2NrNUF0THY0WjNpM2kxTWh2Wk55N2hWTzQtYUFlSGE1X0hvTnoyUlB1NnVHMFFMZzdBaWFXYzRqVU1nd2d6RTdVY0ZPMTAtYWhzN2pOeDZTWnBNZzRfLWVrWHNlWUh0SU93TmRaTjR0cGFCMXBZYjFFTm5RSXJER2xxeE5aaUxXSDZZTms?oc=5",
@@ -76,25 +34,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2889e9b682238d9": {
-   "title": "Ethereum Foundation researcher: Lattice-based post-quantum cryptography is unreliable; recommends shifting to hash-based signature schemes. - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2RaTVplenMxXzdJMjNBb1B0SElacW5iT3JqUm5qZmV1a202VjlGT3IwbzhZYnpKMks5Z1dJTmdHYk9tcEdNa2F0NEE5Q25JbUFxTDdOdDVraEtZMkJENDYtZ2lmTDRGcGpITFZfY2t3aGRfeUh5eDIwYlU2alhmZTBHUVcyMHF1RUIyY1AxNHpOX3hxeGNSM05SRnN2SnpjdkgyRlFUYUk4U2tEQy13QW1lR0N6aGZ5Z1Fsb3BCWHBENHc0VlE?oc=5",
-   "summary": "Ethereum Foundation researcher: Lattice-based post-quantum cryptography is unreliable; recommends shifting to hash-based signature schemes. 富途牛牛",
-   "published": 1796096607,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796098253,
-   "id": "a2889e9b682238d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -30150,7 +30089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "304f2bb01d63537d": {
    "title": "Ripple Pulls Validator Votes on XRP Ledger Lending, Scrapping December Launch - BigGo Finance",
@@ -31182,7 +31121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f761f0e8f53eff9f": {
    "title": "Solana entered December near $72 after a 24% No... - Pluang",
@@ -45001,7 +44940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "27469af61a8753a7": {
    "title": "Why Ripple Withdrew Support for XRP Ledger Lending Before Launch - 24/7 Wall St.",
@@ -62564,6 +62503,161 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39605688d5c4caa1": {
+   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity",
+   "link": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
+   "summary": "The first notice covers roughly 60% of the mining capacity American Bitcoin operated with Hut 8, and restarting those miners depends on replacement power. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796269256,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "39605688d5c4caa1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "23afd9b5771e5e5b": {
+   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXpxVjNqMzBoVlZVNHM3bFEyWU5XcWVEQXl6NjBhb18tUlV1QWJfeThUMGxweWZoRVRUN0lfV24tc0c5Rjg4dlJwa2xDMHdtcC1zOUI3Wk02LTdtYzBYaGxjUUVKU0dGTEI2TEprTW5sWDN2T3ZIZmpQeWRKUTFxWkJ1cW9sMFFENmxKWXl6aE41bVhnOHFDZ2ZaQjFvMzM0ZERmU3NXR3Zqd0pVWnJEMmprbW9STzdqeU5V?oc=5",
+   "summary": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity CryptoSlate",
+   "published": 1796269200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "23afd9b5771e5e5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a2cc99c24b93f5f5": {
+   "title": "BlackRock’s Seven-Chain Revenue Table: Hyperliquid at $748M, Ethereum at $207M - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJc2dldmhhY3NYMUpuS01JT1VzQkRPSmliT1lodnMwMjJHQ2lmZ1JCa2JYZm1HSDMtSTdnS0NtazJZWU1pbENralEzZzRaLTdZaWtmNXlQVmpfdw?oc=5",
+   "summary": "BlackRock’s Seven-Chain Revenue Table: Hyperliquid at $748M, Ethereum at $207M Cryptonews.net",
+   "published": 1796258100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "a2cc99c24b93f5f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b5063b5136d3f6a": {
+   "title": "Where are Ripple, Cardano, Solana price heading now? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWl0dm5QRWNlMjZKaGduY1NjR1ZWd0R2MVBweC10MV96R0V3NXh0cDh6X2hhd2pqRWItY0dNWHpESkE3SkRTaUVBWE42TlpiQm5ISE95ZXV3Sm9GQnk1dUtLek9aTjZVNTNXWjNQQms1Sm5idUVSWU9UNW42S19TZzZfWFdUVS0tdzMwQ0ZtQ2JtYzRPb2FnRUpTMEhqS0t6QUlaUmFvaUJGVWpsblp3X1BORFFsMHJEdVpydXJGWGdJaXQ2QjlYNlIwR0NMWFFPRmhEMG8xWWZHc292SWlwbHIxV3pqTXo4VXc?oc=5",
+   "summary": "Where are Ripple, Cardano, Solana price heading now? FXStreet",
+   "published": 1796268998,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "7b5063b5136d3f6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a3016056fb58bef": {
+   "title": "Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFBLaHFnb0t2R3o2My0zdVRfQ2tod1llYW1QVGJod0VFYldGSzYwMkRrU2k0c3BHUHRZVEw3TXViS0pRR2tmMDFSVlZoNUlhNzF1dWZnSHIwQkhJTldZanVSdEUtN0hLY2dhMVFHNmVoVjlJSlVwSDRSendabmlxODN4WFhsTzQ0NUxtNF9sQQ?oc=5",
+   "summary": "Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower Yahoo Finance Singapore",
+   "published": 1796220967,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "7a3016056fb58bef",
+   "score": -0.678,
+   "words": [
+    "drop",
+    "lower"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e1efb28429c56c07": {
+   "title": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDcE1kZ2t6a25ORTlMNmI3LUdJamd2Yjd5RzFPQW9Pb09WdktRUzNDY2thSy1qcjhrN1hBaXVGNmVUTUVTYTM3aDZJTjlhU2NfUi1Rd0FBUno3SnV0ak5GampNaEpsYlVYbC1jZTlPV3lOVEZETTR2Zg?oc=5",
+   "summary": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction CryptoRank",
+   "published": 1796269217,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "e1efb28429c56c07",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3bbe9a95f1666e10": {
+   "title": "Gram Staking Launches on Telegram; TON Prediction Market Also Unveiled - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3ZQNG1xTzRKZWp0OUhCTkdFNzl1aGRPYl9RTlNTUjhoZVdyZXVpRlZXclAxQVF3OE0zcEhmSnNXNFM4Nk9jTTZ5NkkxNHJJUDVLdUhmRXBxTDJUak9reWpCekctQkx6TEdPSmFHUHY4Z09mdDRydW1FNERoSWFWbVlaZ0dHVHpSRnZDQmJ0UzdtMjlVaWlBckRMcXh3bEZPRzUwVmo2NW1NcDlx?oc=5",
+   "summary": "Gram Staking Launches on Telegram; TON Prediction Market Also Unveiled Koin Bülteni",
+   "published": 1796239291,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796269863,
+   "id": "3bbe9a95f1666e10",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6628c8bbda69549": {
+   "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
+   "summary": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why Fortune",
+   "published": 1796269620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796269863,
+   "id": "c6628c8bbda69549",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

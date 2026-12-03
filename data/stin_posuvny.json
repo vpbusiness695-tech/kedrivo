@@ -16,15 +16,15 @@
    "risk_usd": 10.42,
    "notional": 1222.04,
    "entry_ts": 1796262058,
-   "checked": 1796269257,
+   "checked": 1796269863,
    "reason": "sentiment; sentiment BNB −0,07 (0 zpráv za 24 h); trend: cena 561,94 $ pod 50h průměrem 564,21 $; RSI 14: 48",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.6,
-   "last_price": 562.74,
+   "unrealized": -3.7,
+   "last_price": 563.25,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -53,6 +53,59 @@
    },
    "base_risk_usd": 10.42,
    "orig": "papir_graf:18"
+  },
+  {
+   "id": 27,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.145389,
+   "sl": 0.14702099784870637,
+   "sl_initial": 0.14702099784870637,
+   "tp1": 0.14294100322694042,
+   "tp2": 0.14212500430258726,
+   "tp": 0.14212500430258726,
+   "qty": 5703.31922537859,
+   "qty_open": 5703.31922537859,
+   "risk_usd": 10.48,
+   "notional": 829.2,
+   "entry_ts": 1796269863,
+   "checked": 1796269863,
+   "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,06 (11 zpráv za 24 h); trend: cena 0,1454 $ pod 50h průměrem 0,1471 $; RSI 14: 46",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.58,
+   "last_price": 0.145389,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar",
+   "fees": 0.4146,
+   "slippage": 0.16584,
+   "funding": 0.0,
+   "funding_ts": 1796269863,
+   "trailing": true,
+   "atr": 0.0010879985658042476,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.2 ATR – neshortovat altcoin"
+    }
+   },
+   "base_risk_usd": 10.48,
+   "orig": "papir_graf:19"
   }
  ],
  "closed": [
@@ -1800,9 +1853,13 @@
   [
    1796265660,
    2012.68
+  ],
+  [
+   1796269863,
+   2011.0
   ]
  ],
- "next_id": 27,
+ "next_id": 28,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
