@@ -1,99 +1,5 @@
 {
  "articles": {
-  "744c3d0ae08d47b1": {
-   "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-   "summary": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
-   "published": 1796153880,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "744c3d0ae08d47b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6299044e3caa31fe": {
-   "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-   "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
-   "published": 1796153763,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "6299044e3caa31fe",
-   "score": -0.075,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ac9f5fe2cf3b52cf": {
-   "title": "OP Labs Proposes Linking OP Mainnet and Unichain",
-   "link": "https://thedefiant.io/news/blockchains/op-labs-proposes-linking-op-mainnet-and-unichain",
-   "summary": "Upgrade 22 would let the two Layer 2s exchange messages directly. Users who have proved but not finalized withdrawals would have to prove them again after the migration.",
-   "published": 1796153925,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "ac9f5fe2cf3b52cf",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "69f7cbc509d45d13": {
-   "title": "TerraFirma Raises $290M to Scale Robotic Construction",
-   "link": "https://thedefiant.io/frontier/technology/terrafirma-raises-290m-to-scale-robotic-construction",
-   "summary": "Felicis led the Series B at a $2.9 billion valuation. The Austin startup sells site preparation, not the robotic machines that do the work.",
-   "published": 1796153891,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "69f7cbc509d45d13",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea3fffaf62e7f811": {
-   "title": "Three US spot Avalanche funds saw no net flows for 11 sessions as AVAX fell about 25% from Nov. 12 to Nov. 30. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU1GeUd0Y2FmLVl2ZHNhSWJqMzlNOWxaaFRINmkzN2FxTEloN2Z6U0VaRXpLWk5pVUh5UmdNQUlnNGlzdWlTUFJkVUxIWWgxZnd3NU9kaWtBVFdrdnMzbHBNOFpMaDhfR1hBb2JzbW9iSVNOS2tXY0tsY3AtY1NpNjY4Nm10aV9DQXlLZmNpTGZJbkx1REhZ?oc=5",
-   "summary": "Three US spot Avalanche funds saw no net flows for 11 sessions as AVAX fell about 25% from Nov. 12 to Nov. 30. Pluang",
-   "published": 1796153573,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "ea3fffaf62e7f811",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a380479c3171d0f1": {
    "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
    "link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
@@ -244,44 +150,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ea667dc02de3a6b8": {
-   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTI2YXZqd3RkdUZPaXRYZ200V3ppU2Z4VjdxN2lTZ0lMWkpvUTJUcUo2TWdZeS1tMjNrazd2emNKODNqRW5QTGc5X1piNjJGV3ZXUk5kOUw2eGNZRzd6ZzBpZ3Vjay1ZWi0tM0VVcGxHSHlVUXFFTy00TXhuTHJBYm15U0RoTWl3eE5QWkdMcFYyUk1na00tbA?oc=5",
-   "summary": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? Yahoo Finance",
-   "published": 1796153969,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796155279,
-   "id": "ea667dc02de3a6b8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a042b9e0270e6b59": {
-   "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWswQTY4ejRUWE9QTXpNeW1QWUlkSTNMM2g1SWdyMnlNbEVlQVl4OFlvU2NmLWc0UzFUQ3RxRHgwaHpjXzJJRlJ0QnNfVDlnN0xIaW5pa21TWjYzNVd2Q3c4Mk94dXdwazZ4c2dNcEJENWNqMVZuZUJCV09mUWJHSHkxSEotSUhrMXk0QUN1WmU5VXR1Q1VZa0JOWkRIVEtJN0NweENjb2Y2ZF9jdVdGX0ZOR0xFWmNaa2hBcG5vODFFTXN1cVdvTk1VVGctc3M4eEhkZGZyeDJVbVk?oc=5",
-   "summary": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? The Globe and Mail",
-   "published": 1796154023,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796155279,
-   "id": "a042b9e0270e6b59",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "99016cc8e85477b5": {
    "title": "Japan’s ¥500 Million XRP Loans Require ¥1.67 Billion in Collateral",
    "link": "https://bitcoinist.com/japan-xrp-loans-collateral/",
@@ -319,25 +187,6 @@
     "upgrade"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3655181938d9ef83": {
-   "title": "SOL: a +6.25% Week Contrasts With a -21.66% Month in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vX216czRacWpTeF9mV2dCWjJYNDBqbmJHd2ljSVZaQkdQcVZucnJ4NENtLTFYMUJjRElwSzlPS3M3aXIwMEpTdUpXVkdBblRUaHFndUZCSjBwMDVLOUhfSUQzQVhmX1R1VW1RZS1GMnY?oc=5",
-   "summary": "SOL: a +6.25% Week Contrasts With a -21.66% Month in CMC Data CoinMarketCap",
-   "published": 1796153580,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796155858,
-   "id": "3655181938d9ef83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -494,25 +343,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b3f333bd01127af6": {
-   "title": "George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset",
-   "link": "https://bitcoinmagazine.com/videos/george-selgin-bitcoin-too-risky-for-banks-but-has-some-legs-as-investible-asset",
-   "summary": "▶ Bitcoin Magazine George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset George Selgin doesn't expect Bitcoin to replace the dollar or become key bank collateral, but he says it has found its place. This post George Selgin: Bitcoin “Too Risky” for Banks but Has “Some Legs” as Investible Asset first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796154037,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796156461,
-   "id": "b3f333bd01127af6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d5557fa4a31df9c0": {
    "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
@@ -712,25 +542,6 @@
    "kind": "krypto",
    "first_seen": 1796157082,
    "id": "430e9c70d7422f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3e3b08d2907776de": {
-   "title": "George Selgin: Bitcoin “Too Risky” For Banks But Has “Some Legs” As Investible Asset - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPenNxR2VkcUpESG9UNUlGQnZYZk5CMGFXNG9yQWFnUWJjTGt3N3B0b0RhN3NwLUNjWmFqNVNXVXFoYjJjMmVnYmd2SVo3RTVkb0ZUaEE1NEtqWWZYYzE5LXdYSTZoaHB1WnRiRnAzNlE1R2lmbGZOT1B4aGhpbFBFQ0ttaWJVVHRyNVhLRzJsM200ek1BVm51TlhkM2tQNE9sOTJJdzcyVHg0MXhQMVB0WHVoM3M?oc=5",
-   "summary": "George Selgin: Bitcoin “Too Risky” For Banks But Has “Some Legs” As Investible Asset Bitcoin Magazine",
-   "published": 1796154037,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796157082,
-   "id": "3e3b08d2907776de",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -2878,25 +2689,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "497b67c930077daa": {
-   "title": "Ethereum RUB (ETH-RUB) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SRTRPMjFxWlhwSVZBU3hBSTU0bE03a1ZDcGtFeWVSVVN4SVBWNzBrUF9ES3dvQTdQQW5VYXBGWVpjbUZrM0FRb1pmbUc5YXY1QUtIVVlXUkx2blBhdHE1aVJROUMzZw?oc=5",
-   "summary": "Ethereum RUB (ETH-RUB) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796153578,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796164854,
-   "id": "497b67c930077daa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9331bbba043da012": {
    "title": "XRP’s New ATH Is “Inevitable,” Analyst Declares as Years of Accumulation Set Stage for Explosive $10 Rally— Here’s Why - CryptoRank",
@@ -12254,25 +12046,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01b9961fef4fc3de": {
-   "title": "Fireblocks Seeks OCC Approval to Become a National Trust Bank - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOExlTnhFa0REWVBCTXRvNjhrZmJmOUdxdmlFby1USVBJV3JlLVNVNDFEWjh6MTc4elF1QnJzNHBSSmNudm9peVJ0X0xUM3h5N1Q5QWxEVW8xbzA?oc=5",
-   "summary": "Fireblocks Seeks OCC Approval to Become a National Trust Bank TOKENPOST",
-   "published": 1796153608,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796205685,
-   "id": "01b9961fef4fc3de",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -35424,7 +35197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3f65192007a1fda3": {
    "title": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await - TradingView",
@@ -64497,7 +64270,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eacc01ff4cf85862": {
    "title": "'Mr. Huang lied': Sen. Warren rails against Nvidia CEO in hearing - WCVB",
@@ -65038,6 +64811,188 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
+  },
+  "0f0703a693d8a037": {
+   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+   "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+   "published": 1796326682,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796326874,
+   "id": "0f0703a693d8a037",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "775c67c5576a9733": {
+   "title": "Cloudflare CEO Warns Elliptic-Curve Cryptography’s Vulnerable - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjh5Z3RDWW4wbU9QODJzNThxNnlXc3BSY3pBaTdhb2NjWTFaakNMQTAyVE9HZkdQc3dUZlQwTHBTTUt6bUkzOUp1MFlQSm5kRUh2SFpoc0J2X1ZvdEJDb19QajdmWUd3a0pqQzkxNEVHdGJhOXVSTW0yczJLeUlvT0hiaC1XSENiX3Rn?oc=5",
+   "summary": "Cloudflare CEO Warns Elliptic-Curve Cryptography’s Vulnerable DailyCoin",
+   "published": 1796313600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796326874,
+   "id": "775c67c5576a9733",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492d64330ce5d518": {
+   "title": "Shiba Inu Breaks Into Europe’s Big-League ETPs - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzZTN4c2tTMzFKbV9Qbk9SalNRcWVkbnpWUGRRRExsWFpjZWowWXJ0RUtxN3BFOE5KaW0ySUlLX2Z2OVlwaDlOVzVwOFhGamNFWVAyVjl4aW5ZZnV6cTB1bmZxODFMSFdhVTVOZ0FQTnRsX0JlUDRj?oc=5",
+   "summary": "Shiba Inu Breaks Into Europe’s Big-League ETPs DailyCoin",
+   "published": 1796326140,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796326874,
+   "id": "492d64330ce5d518",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "395b3d003b4e9f3d": {
+   "title": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkdFZnN6dDhBZll3UFd4TXN3enJkMGd2cjdyVkI0QUVrdEY3Z1ZBa2I4Sl9xVU5pUkFHeGNTTUowQTRYNDVTNzBmc3plcnBzOFVEWW84TFBEV05kdVhIRm9EdXVkOXlxX0owV2gxdmRPeVh5ZnlEUWhtRkVzaEVpSFZoZkVaNV9BSWtjTFNtLWtJX2NnTTBVdzBkbmk1VVlqRVk3cWt3?oc=5",
+   "summary": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning Bitcoin News",
+   "published": 1796261400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796326874,
+   "id": "395b3d003b4e9f3d",
+   "score": -0.97,
+   "words": [
+    "crash",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e26e252d4ff0402d": {
+   "title": "China moves to stop people falling for humanoid robots as companion androids go on sale - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WZ1RzRkNGMElnanlHemVRX2FvM1lNRlBxTGM4aDRNaDhWZUNGRnFyZHdzeUxPOFVMQm4weVhOallmNmtXMTBveVdoR05NRnU0alJBSkFjY1lWUlJQNWJTa1llaVFhWGRpUUh4ZFh2MTFNaU5hbUd5VA?oc=5",
+   "summary": "China moves to stop people falling for humanoid robots as companion androids go on sale Cryptopolitan",
+   "published": 1796305132,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796326874,
+   "id": "e26e252d4ff0402d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a30cb41a3d6df409": {
+   "title": "Bitcoin ETFs Snap 10-Day Outflow Streak With $190M Inflows - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTdwU3o2TXFMamU2NGY1bzJUVFYzWVpFUHZTWW1KOHpvaGkzeDlDQlJzSVRHLWNuaGRzNVN6QjdydXRmdGZBd29nSUxjeXZFQk5QbkJNZVhlMnlvT2Y5N3pRTWh2SGZRaTV3OUZZcXl3YWg0SnU1Z3JhNm1HSjl2d1lKT1RTY25xRlVwWDlEVGtZN1RvLW1ieWtERjBwTmN1SlhB?oc=5",
+   "summary": "Bitcoin ETFs Snap 10-Day Outflow Streak With $190M Inflows The Market Periodical",
+   "published": 1796289870,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796326874,
+   "id": "a30cb41a3d6df409",
+   "score": 0.149,
+   "words": [
+    "inflows",
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76727177d330d65a": {
+   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUldXRG5ubi1PaThTbVNaMjlPS1R1M1loQXY0OTV1WElMS2NvcDgzWmo2cVZ4M3NrWnRxN1dtM0o2Y1A1YzJvanVlUzhJU3QzblhhejlUaUNxTi1fTW9OZDRVZUI0TVpxTGNzQUpkSVMxTlU1YUlaeDBtcjVTZi1FRklscXVDSFJRbkdBdDhBczg4RUc5SHNMZjcyeGxOY2hRSno2TDdiQmRCVGFYeGFFX1FjOFhwVzdmenNwQ1NPNFI3MmszVHk5dlNfLTMwakxaQl9US1RuUTUxOGV2TVNDN0JUWUtkMmV4ZlYzczR4VkJYTjhq?oc=5",
+   "summary": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy? The Globe and Mail",
+   "published": 1796325723,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796326874,
+   "id": "76727177d330d65a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5df828ad36ba90aa": {
+   "title": "Huang Denies Knowing Trump, Officials Were Invested in Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHRoSFc3LUxlS3dRVUZwR09BZ3V4a3ozWnpwSHNoTnJOU0VaN0RMOG8ybTFpcHlTWXJwakIzc2l5MWFtSjB3cDhBeDlQbGJlZWNRRmxtdW01N3JxTG9YOFBLSW10Y0hwUF9VblBxRE5ESXdVNzJTSzlheHZJdFg2Qmk0NG1DcGlnQzU4M0ktcVZmMFZVM09GTFBvaTZnbzhZNFZF?oc=5",
+   "summary": "Huang Denies Knowing Trump, Officials Were Invested in Nvidia Yahoo Finance",
+   "published": 1796317261,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796326874,
+   "id": "5df828ad36ba90aa",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d822bb2e7f4bd513": {
+   "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike - The South Shore Press",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU2VjNmNxOXBWYUVHbW90cmFINWpCTG02OVRveUxuUjJNWF9nMEpzOEJ2R2Y4cFFoSTh5aWp4NkxZQ25uNl9ELURoR2YyX1NwMzVoMDNnbmlnRmx0NnNyOXk3NGxGT2VUN1ZwTFYtQjE2UGpvVmR6eGxzZlZQMjJXaW96OU9YWUVCSjU0cERqWVhhbG9oTG52OVpiQWE0REVBNGVGWVBB?oc=5",
+   "summary": "Strong Jobs Data Clears the Way for Another Fed Rate Hike The South Shore Press",
+   "published": 1796326004,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796326874,
+   "id": "d822bb2e7f4bd513",
+   "score": -0.678,
+   "words": [
+    "rate hike",
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "960bb592f6ee6400": {
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "published": 1796155058,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796326874,
+   "id": "960bb592f6ee6400"
   }
  }
 }
