@@ -1,43 +1,5 @@
 {
  "articles": {
-  "71233c6b6736e7e1": {
-   "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-   "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-   "summary": "World Liberty said it has no plans to use WLFI as collateral in the future and it intends to pay its remaining $7.43 million USD1 debt.",
-   "published": 1796143547,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796143856,
-   "id": "71233c6b6736e7e1",
-   "score": 0.462,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "048bee184f557757": {
-   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-   "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-   "summary": "",
-   "published": 1796143853,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796144493,
-   "id": "048bee184f557757",
-   "score": 0.664,
-   "words": [
-    "surges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "c911d325043c1c08": {
    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
    "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
@@ -93,23 +55,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ba068f76016c1af3": {
-   "title": "Blockchain-native sovereign bond USDM1 SEC registration milestone - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hZDduMGRLUmZtVzNIRXNQVGpYNmM1TThHQkJfQVFOTElXOUZpZmZuT2NxWFNyUmxyN19CTDJWN2MtSk92WExwZkNVTmlkdHU3VWptQjF5NGx3NHprT2hHWmFVZncyR3I2SEhNRElXMFNTNHl6SVd2dDhjYw?oc=5",
-   "summary": "Blockchain-native sovereign bond USDM1 SEC registration milestone The Cryptonomist",
-   "published": 1796143551,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796145069,
-   "id": "ba068f76016c1af3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "541b921bae731626": {
    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
    "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -161,27 +106,6 @@
    "score": 0.782,
    "words": [
     "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2dfa42f1e9762cdc": {
-   "title": "Gate Bitcoin Reserves Rise 20.3% as Hot Wallets Shrink - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1RPcUpDaDE2X0tWam5UUkdBcnViUXA0S1YwZml1ckNCR1lsOGFITGxtSk9GZTJLOVJFVGswWDhoOE5MTmV3S1YzVlZFYVhDSXQ0dnNucEh5Tkt1TlBOb2lJMnRaekxFNXVoYm1vbzltVGdPUW8tNWNtdlhpU2lsNTdMN0FCNEdV0gGOAUFVX3lxTE40RWtnZllialNNRmFpN3E4MGd5RUZ1Q1JnMmx2SkpCS2pJZ2xkMVY5emVha3FaWExHZlZMYThMa0pQZUJOQVFoSE9RenY0emY0ZFlHbEJibkFUcTRWdnNhaF9rTmduMTJOclp4T3AwRGNITWVfb1k1d1FiV3A0RzlrSDZCRXo4YkdWeWx3UUE?oc=5",
-   "summary": "Gate Bitcoin Reserves Rise 20.3% as Hot Wallets Shrink Coinpedia",
-   "published": 1796143277,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796145660,
-   "id": "2dfa42f1e9762cdc",
-   "score": 0.422,
-   "words": [
-    "rise"
    ],
    "coins": [
     "BTC"
@@ -1616,23 +1540,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "92d58792d4b54201": {
-   "title": "Nvidia and Micron Both Look Cheap. Only 1 Is. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2RzeU9LNVRRMV9FSFRoSUxBWW93TUtZbGtDU1ZxY2xpdkk0SERsdm5TSkl1TVZZZ1VsR21BLTRmaW9EdGZsUmdRVEJjYWFnZzdvbXBmLWhKZlROUUpzb0hWdkZhM2E0SUlCSnpaeFFSR1NqY1RJcnJ6bnRtRUthMWhaOWozY0I2SDV2ZWs0bjA4T0RtNUc0WjN3?oc=5",
-   "summary": "Nvidia and Micron Both Look Cheap. Only 1 Is. Yahoo Finance",
-   "published": 1796143801,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796149263,
-   "id": "92d58792d4b54201",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f215af9cecfd2921": {
    "title": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026? - Yahoo Finance",
@@ -6034,27 +5941,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5bf3cdfaf1c88db5": {
-   "title": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczMxYUxpUHd3NzgySHdHUFRPUjQyandDQjFObE5wQTRNTmhDZ3Z2b29YWmNNYUVSZW9LM3FfcEdsUl9wOTFLTklVY0tZaG0zYkdOUzRLWVhUeFV3OFdDUUtwVVRPUFhQMTBEWDFpNWNYcmdBUWJKWHJrR3RfOXpyb1g1aTRrMndiNjQtQkNyMHpxVEw3NzIwa25jUFI3Z0toWnhEVXEzblV4bUNmQTNBN2VWbWU0NU9FWmUwUXJjRlJYdFdibTgwaXRfSHp4QdIBigJBVV95cUxOWlJjVXkwSmRSYVoxMlBsdTNIQTE1TzhzeGVqcC1aWHd4VHpFMXNpSjQ0WmsxSkpFRnk2em5zUGpFTUY0Y3JQVTAxQVFaOXUwblNfSVktRkhmeVZJMnFxRXBVR3VaZnlUS1V6cGRiMDBLUEozZExPR2p0bFdINVJnV2s2YUZBVUxMZVVjYVpkYXdtcDFtTzVtc19oNVBHQzdZVUtDVjF3b1VVcHhlVTNOZVBZTDZUYm5BdjJHOFJxbUV0TC1hdUVOMGpXNzVHTll4dkVaWFVndnRPYTJUNFZISTJzeVlSbzlEc195bE9HemVQNlZvbmV2YzZGeDhzM21kVFhVeGpVQkJaUQ?oc=5",
-   "summary": "Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? Coinpedia",
-   "published": 1796143810,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796163059,
-   "id": "5bf3cdfaf1c88db5",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b1195fa6f15bd6a": {
    "title": "DFlow will add institutional market-maker liqui... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVJ5cFBBd29fWmdwYmFPYUFSQkQtOWlXaUY2THhuVDlkaEFXb1dxeFBNdUFvLVJnZGdVWmVNbHhhbjlmWTZ3R05ScjQ0RzllQUZTcVFIT2Q1N2xFQ0R1MHh6eFNqMzNIM0N4alE5ZE1RZkM1akFRTF9WWnJwb1RCWm15NHMyUER6TXU1S0dvMXYtbW9aZ19YQ29BRV9STkZ5SEE?oc=5",
@@ -7109,25 +6995,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ce5fa044a32f5a4e": {
-   "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbXpybXA0X05XWk5zNWE5b3BPaE5XN3dJcl9EZGJ3Nm0zWEdIWGRpYzZ0aHNNUVpmdnB3LWhUMDgxaDJvZEQwU0l4WXl0WFZKRGZQV2dDQnU4WE04NnI3cjVMYlVVSDg5MTFRVm9vNFBnUzNCMzNvdDNNTG1ZV1RUOHFkUFNUcVYzQ01YYVluRVJ6c2E4Nmc5VElqcDk0cFNqNWZxWUVta2pKMFhMb2FSQlYyLWp0STFYT0xpUFNnYS1OZ095U0pzdWl6NXFJQQ?oc=5",
-   "summary": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool CoinDesk",
-   "published": 1796143853,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796167869,
-   "id": "ce5fa044a32f5a4e",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7d5c8235846e108c": {
    "title": "BNB Price Signals Potential Recovery As Binance Wallet Adds 5 New Features - TronWeekly",
@@ -30241,7 +30108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "38c3bbb05b4df5fc": {
    "title": "XRP price at Dec 2, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -31184,7 +31051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "89a5a7a6860e76ec": {
    "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Globe and Mail",
@@ -39988,7 +39855,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "438daac7424d204a": {
    "title": "Dogecoin price on Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -43266,7 +43133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c7233255d06671f4": {
    "title": "VanEck Drops Gemini as Custodian for Its Bitcoin, Ethereum and Solana ETFs - CoinMarketCap",
@@ -64740,7 +64607,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e1a0a931b1471087": {
    "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) - The Globe and Mail",
@@ -64812,7 +64679,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3bbc60daa271c85c": {
    "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - The Lufkin Daily News",
@@ -64829,7 +64696,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2b3eef4cf5db26f0": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - The Globe and Mail",
@@ -64847,6 +64714,249 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "6e0fb707b260cb38": {
+   "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
+   "link": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
+   "summary": "Bitcoin Magazine Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade Cloudflare pulled its post-quantum deadline forward two years as Michael Saylor said no practical attack on bitcoin's cryptography has been shown, while bitcoin's own fix remains in draft. This post Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade first appeared on Bitcoin Magazine and",
+   "published": 1796316649,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "6e0fb707b260cb38",
+   "score": 0.8,
+   "words": [
+    "up",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a24a9bc00a609d4a": {
+   "title": "Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide",
+   "link": "https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide",
+   "summary": "The total crypto market value fell 6.1% in the 24 hours to late Thursday morning, even as Starknet and Algorand posted double-digit gains.",
+   "published": 1796316383,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "a24a9bc00a609d4a",
+   "score": -0.197,
+   "words": [
+    "falls",
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92eda5a892c2a922": {
+   "title": "Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+   "link": "https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation",
+   "summary": "Sands Capital and Altimeter Capital led the Series G as Baseten adds model routing and tools for running AI agents to its existing model-serving and training business.",
+   "published": 1796316241,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "92eda5a892c2a922",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54647cfe5e1886d1": {
+   "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+   "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+   "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+   "published": 1796316000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796316656,
+   "id": "54647cfe5e1886d1",
+   "score": -0.422,
+   "words": [
+    "down",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7f8eff253d51aa8": {
+   "title": "Bitcoin is tanking amid rising quantum computing risks. Here's why. - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lV1pWcEd2azdzaHBweXh4WjBHY1lCd0ttYk1RLVRwNXZSbkcyV1VOV3V2VkxCT3NEOGduU1Fac0s0TklreFFnUFZnT0hpckthVk1nRlFmRURjSjJ0Yzl4SjhMZEJ4WjNwSElqTmRTdFRyamM?oc=5",
+   "summary": "Bitcoin is tanking amid rising quantum computing risks. Here's why. CBS News",
+   "published": 1796316077,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "a7f8eff253d51aa8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce9646746840fad5": {
+   "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVE9LNmhyakNtRURxSEo1VU1xai1iVVFvZUZlakdSYU56WWdOY1BFQll4emJucW9IdDViZFE0OXZiVXFrODlmVklOaEdLOHNxMDEzbGNzS1RCRlBJU0w5RjhpLUM2bWpWUFkyNkJJdGZGdnAwQnczVkJsdmEwb2xSQVdJV3FoMnl4V3lfaEh3S2xoVFRULUlNY1FEMnQ?oc=5",
+   "summary": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing Fortune",
+   "published": 1796316360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "ce9646746840fad5",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "355d00e41a77fa6c": {
+   "title": "Ethereum Foundation Researcher Urged Holders of over 50 BTC to Switch to \"Bunker Mode\" due to AI Hack Threat - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcTNYcEVXOWdEcnRqOGJwaUE5RjkwdmE1M0Z0aTlXaEczUC12Y2F0YWdNZzRqLWlBN2FLekFmRVZ4bFI4R2dHNmYxQjVtT1VmSzR4SUtGRklma2h6aGVRajlmYU12ekw1d1o2VVRwaEZkZk5CNjFmRkEwZjhxTXlKZGtGVERPQ3V2bUdoWVVYay15azQzZXJ5dGNiOXotX0c2ejdsN1N4dzI0QkNDaFQtMFFpay1ONVl1RGFHcG50WHVWcUZWUXBCd1pUMHg?oc=5",
+   "summary": "Ethereum Foundation Researcher Urged Holders of over 50 BTC to Switch to \"Bunker Mode\" due to AI Hack Threat Incrypted",
+   "published": 1796308456,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "355d00e41a77fa6c",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c262aff1fdf278a5": {
+   "title": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2V6Q3pITzdnaDFuX3dQeTZwN1dNS0FlUDlwc1YyaVlBMjdWLWxJWGhnaXhHX3pQcWJSdk9ONHpJMlY5ejVCY1hPOWhodzQ3dFAwVVA4cHJOV0Q4eHFYYk1ZTl9EU2JRdmFOdHVXZVdvLVA2NTRkenA2eHJSLTRKOEtxRnNwQy1qNS1LWkVQX05ibkh6Q3NRZGFKSTlvd3RJQ3BZV2hoc19YSmVOMEdTbjhJNWg1c3VNdERKVlJkUQ?oc=5",
+   "summary": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? 24/7 Wall St.",
+   "published": 1796316120,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "c262aff1fdf278a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "142fe6c1b9b73497": {
+   "title": "XRP vs Global Banks: Can XRP Compete With Project Agorá? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaC1xQ3BHUWFuUEZXcmNPZElKZzN5STdDRHdpQ2UtYjRLZUs3RV8zV0tnWGRGSVkzc1NGUW1Qb0ZLUmctZEN5Qkctd05XY0FGUVQ5N2d6TTgzdTRTWGR2Nl92MV9peWVnYklSZjh1c2pna1RwS0pkVlJXd0Rrd2RnSXlDekRVMU0zcllmOW5ybXdCTHRXTDNJRFJ0Ulc4Y2RmRm85N1V3?oc=5",
+   "summary": "XRP vs Global Banks: Can XRP Compete With Project Agorá? Coinpaper",
+   "published": 1796315988,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "142fe6c1b9b73497",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc65f6a996bf7563": {
+   "title": "Dogecoin Price Forecast: Could DOGE be nearing a bottom as the crypto sell-off gathers pace? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSTRpSHRpa0JJeHdBaUM0SW0yOERjaGJvTF9ERjdiWmhqNWZJRlllSThfN3NEd3M1QXR3bVV4S2l5LXhRdFhyQkNUUWtLWlJqRHNMajFZVlNMVkZ1LTlPR2FNZDdlQWEwM1JBcC1xWFc0OFZzc283dGVlV0pKUVE3VV9CalU4UGY5dFlBSW5hVm0yUUZPMTg0dTFPQl9jbTl0Y05NX0xlVUYydTdFVl9rc3pPQVctcmxIUWVUNVYybWtsOFBURXdiSWhjZllDTzM1LV8teDByTkU2aXkzcDFWNURjVHg?oc=5",
+   "summary": "Dogecoin Price Forecast: Could DOGE be nearing a bottom as the crypto sell-off gathers pace? www.tmgm.com",
+   "published": 1796316197,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796316656,
+   "id": "bc65f6a996bf7563",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5a55167995d7c90": {
+   "title": "Senator Warren calls Trump ownership of Nvidia stock ’huge corruption scandal’ By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUhodHNVVTdnRHBZcm9IQ0VhTy1pQXRWaThHV093Y2R6NWFmQ2U1QnJtdF9FREZfMzlPY3Ytc284Z3drQnlnTURUZ3djdUM1SzBXT2g4RWZQRGlaUDQxX1lfMjdWT2xzYkJ0WFlTLUh0WjVjQlRTN0lBMjA0dGlBY2d2cWhfazBoNExVcDJUekJPSXFjb2NldVdmZTV0emRQeWtnakhrN2VtRWlTQjZPa2t2c3B5UUt2QThZTWZERXpxZy10NFQxNVpoQWNjZw?oc=5",
+   "summary": "Senator Warren calls Trump ownership of Nvidia stock ’huge corruption scandal’ By Reuters Investing.com",
+   "published": 1796315781,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796316656,
+   "id": "a5a55167995d7c90",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1ca8f7e3ee6ba339": {
+   "title": "Euro, British Pound Sink to 1-Year-8-Month Lows vs. Dollar on Fed Rate Hike Expectations - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12V0taMU5DQndFMFVseWRRMUtBdzFJNVRWMkswVEVQX3VYUjJETmR6RzJ1VkxIOWg2b25XeGxVVHFzSFpQTENsWHRNZHg0dEh6LTFSSTFGdnFSYnMybE1ueFplY0hFSXI1WlVOMjZFNEZ4VE81UFE?oc=5",
+   "summary": "Euro, British Pound Sink to 1-Year-8-Month Lows vs. Dollar on Fed Rate Hike Expectations BigGo Finance",
+   "published": 1796294160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796316656,
+   "id": "1ca8f7e3ee6ba339",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
