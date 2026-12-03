@@ -19,25 +19,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "5e220fb3c5c85cb5": {
-   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
-   "link": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
-   "summary": "Halogen’s fund is due to list Dec. 2, with 100-unit lots on the exchange and 50,000-unit blocks for redemptions through the participating dealer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796113214,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "5e220fb3c5c85cb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5df151ebe028e7ef": {
    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QVFtcDdpekV3NGhrTW1ySDdReHl2V1M1V1lYVnhFM3JDNkdvUzdxYWxGeDlZQ0F2S0JpZlg4bHJNRExodUhicjVNdnVHTF9XNDJMRWpQcUI?oc=5",
@@ -57,27 +38,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c8fb3ec414c68fef": {
-   "title": "El Salvador Buys 1 More Bitcoin, Bringing Holdings to 7,351 BTC - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoWVlNMUdvb0NlRVpxZEpTMlBTWXRZN0dBTHdyZUhTOWFjd0NwTDBIMjRkaEpwZERRdzVpY0wxei0xenlkMEV0dml6QnlnNmJuZW9hYQ?oc=5",
-   "summary": "El Salvador Buys 1 More Bitcoin, Bringing Holdings to 7,351 BTC bloomingbit",
-   "published": 1796113061,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "c8fb3ec414c68fef",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "09c4f3a962870473": {
    "title": "Claude’s Cryptography Research Published, What Did Experts Say About Bitcoin and Ethereum? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10bG85QmJhbXV4aEs3Q0Z2b1pzZFlaSzYxNGtJMFp5ZzFYQVh0YnhzNXNJSURLT3NmZDBjZW5vWHAtbWVCNTByNUZoLUFQcDBQLVZCVzVlaFB3TFk1?oc=5",
@@ -91,27 +51,6 @@
    "words": [],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1858fa5eaa886a99": {
-   "title": "Ethereum price prediction: Death cross deepens fears of selloff toward $1,400 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2hCN2wtRVZPcWhNWjBlZXY4dF9UQThzZWVrS3EzOXdfQTdIOGpjbWRkaFlDbUJjY2pPWTlvRlhLa1BoWVZPRmE0N0I4SDhuTnFaWmFhbVUzUE9RVmN3dGFpS1FSaV9Wb0pjUzJRWFlpSHp4ZVI4YUh2TjJBNDlxd2llbnhPejg5bHRDX3VlZXo0djg?oc=5",
-   "summary": "Ethereum price prediction: Death cross deepens fears of selloff toward $1,400 Traders Union",
-   "published": 1796112836,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "1858fa5eaa886a99",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -135,42 +74,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "907b1ec82444b6e2": {
-   "title": "Top Tokenized Stock Issuers Compared - Coingecko",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoRHFXWnFsbnlZV0tEdHJoNi1kOThKUjMxdVFNbEtYSXRleWtCbFcwTC1ob1J4UzlEY0ZKWURpQ3JDRGx4M2hYQnlGM1VRNHhPRzFNeVpVVlEwTERQUFZvbHVWN3JPanNYZEEwbUllRkJKUDhSa2hz?oc=5",
-   "summary": "Top Tokenized Stock Issuers Compared Coingecko",
-   "published": 1796113249,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "907b1ec82444b6e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c1c37c5ea87e0e2": {
-   "title": "Pi Network News: ETP Crashes PI Price, But OpenPay Remain Positive - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmxiVzZob3lFRk5pdDhLdFRUQWZLc2RsTGJNTElmamNqT2VuemxJQmctUkZYaTVBMmtxVm5nY2lKcHczZEhVM0tidHJQVlBQTE9JSFhXQ3lEQXdpQzVpTXQtbFBMcFJ2cTVFTGtTV2ppNkx6TWNDbF9SV2k3cjg4NmNyeHR5SXI4TjFJ?oc=5",
-   "summary": "Pi Network News: ETP Crashes PI Price, But OpenPay Remain Positive CoinGabbar",
-   "published": 1796112900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796113878,
-   "id": "0c1c37c5ea87e0e2",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -228,25 +131,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f424b31362b54f0": {
-   "title": "XRP and XLM Extend Bounce as Derivatives Mood Firms - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmhiOWdaaG9aZ2FMUEs0ZllhajhGSVBZTVpGNUY2bW5IckVqMzFmOGxuVldSc1JoUDFGZFdQM1FCTHV3ZXhmSS1idFFfRE5rbFpWcGN5czdhT2NqdWpqSThENVdIRklQNVE1d3FHUHBRVENsdjVRY0tpbWRVeGNRQzlOSFV5YmhZVzBrUG1CZnUyNXFDYzFn?oc=5",
-   "summary": "XRP and XLM Extend Bounce as Derivatives Mood Firms TradingPedia",
-   "published": 1796113140,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796114476,
-   "id": "1f424b31362b54f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -384,25 +268,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "f3212bda82960b13": {
-   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmdBYlZqQmpqeFVYQVlNUXVuUGppck90LTR5bVE2ZDJPb080d0t3dXBLSXFzdDcxWTRRZW1aU0pNLU9YZkg0UWstQ09PZHZ3eHRVQkpfMGtlUlJuTFljQ3YxRndockYyQUM4TjVQeFUxazZWdmJIaEhCaUx4dlZja3NwOERrdDcxZlRTejJPcHB3eFM3NzBaMW9lalk0aTItQ05yaVlNV1VJYkhJcElPcS11T2ZONlpVa2gzLQ?oc=5",
-   "summary": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000 CryptoSlate",
-   "published": 1796113214,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796115073,
-   "id": "f3212bda82960b13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c54845b345408c1a": {
    "title": "Zilliqa Begins Preparing to Move ZIL to Ethereum - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3ZtNnpZemhCQ0JXOVNTai1RMDJVX0h5UUlsUzNZRDhCZ05hQVpVN0pZeTBvZlRkaUxES2xVMVpxOXpXbzI3YXlkbzh4WnJLblVuU0UyRGlmWkV6TVVJRGhEcXBrdW9KSkFCWVE5NEtTZUJHeHBFNVNiYjI3dGNKc3J1NWVKYUlqV1dpMWJMNW4?oc=5",
@@ -459,25 +324,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1e490d1827e9390f": {
-   "title": "XRP fell 24% in November, its worst November on... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1RlZUhGbUNrZkdDc0ZCT0V6VGxhS1ZZcVJXT2kxNkFKYXZRQzh2WllGc3VJQjVtaDhtZlRTS0h4cUUzb2g2aXQ4c0VSX0JiaFp5ei1raktrVEhYZDhhR1VUMC1GX3hDdGozMExLWDlkeHJiREk1TFFxdjNhRy1qV3RxWWhNcUhWVHFsdWZLdUt1RFE?oc=5",
-   "summary": "XRP fell 24% in November, its worst November on... Pluang",
-   "published": 1796112678,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796115073,
-   "id": "1e490d1827e9390f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ef792c179ca8280a": {
    "title": "South Korea exports more than double in November as chip shipments surge 265%",
@@ -850,25 +696,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4ced44902fe4e670": {
-   "title": "TikCoin Listing: December 12 Target, but When Does 30% Unlock Begin? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOU1jQ29ySVdpanBFb0xpRHBqaTlvQmJzS3ZwT3hDdk1OQnJTZWs2YXRMUFZiU1E4ZlZsOWVzUVBjQmNoNmtmQk9GdHdldnYwblNuM2ozRjRJWGxmeG9XM2p6Qng2MUt1Zm13OXNwSFpzZFVCajBQV3IzTVNEdDZtUUJpcW54Y0oyX2NmY0hjRWs?oc=5",
-   "summary": "TikCoin Listing: December 12 Target, but When Does 30% Unlock Begin? CoinGabbar",
-   "published": 1796112900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796116862,
-   "id": "4ced44902fe4e670",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e8b2ef1caed8e3b": {
    "title": "What do you own when you buy a share in Evernorth’s XRP treasury? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkhONnNHNERLc3FVcUpzTXRCR2pUcl9QQzJIZmJZWUtrbDhLSmd3a0lRd3U4QkNWb21zcHNFLU8ydHpUSXVHSnNqNGZHb3psZlJYY1ZkeU5vMzlFRE93Q0Zxa0xLd2VyT09kWXNlUXRvTFlSODhXby1QMnBpd3VhcFVHMmV6NFM5cXUtcQ?oc=5",
@@ -953,25 +780,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "faee89641883f62a": {
-   "title": "Crypto Bitcoin / US Dollar BTC/USD Chart Daily - Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83S3BsMmJMT1A2MzlQdjdxQ2ZzanZVdWhONENHUFgwUnc1M0RFaExKZGdtT2ZfbWxaeUpQai1QVm5QdFV1UER0THB3?oc=5",
-   "summary": "Crypto Bitcoin / US Dollar BTC/USD Chart Daily Finviz",
-   "published": 1796113249,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796117849,
-   "id": "faee89641883f62a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2332,25 +2140,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23de8305c469bd0c": {
-   "title": "Sberbank Launches Crypto Wallet for 100 Million Customers - Serrari Group",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFdrMVpJZXU0NGtYaWpyRVY4TXZZUWNhUXg1ckZuSkNObFJrM2EyN2R0VUhKOFRpX3NHQ1Y2Q2hkcTFMdWJ2ZkR6MVJmN0lRYld2R3l3N1RkOHEyVFhjV0hHcFdna0ZSWkRkbWIzN0lkbmlyMTFqbU5SZmx5OEFmaEkxVUt2Yjl4cHhJ?oc=5",
-   "summary": "Sberbank Launches Crypto Wallet for 100 Million Customers Serrari Group",
-   "published": 1796112804,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796121654,
-   "id": "23de8305c469bd0c",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "08a384c8dc41ab18": {
    "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
    "link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
@@ -2428,23 +2217,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "048b452bde6b977a": {
-   "title": "Binance Makes AI Expansion Move With Three New Spot and Margin Listings - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EZ1ZUelZrWmV5LWpadG5DWmNNTElRTUozU2t4emZoaWZhZ0VEbDNfMURXZm9IWDV4TkVkQjJTbEJkNWk0UGZubmkzVFlxS2lYblZFYmIySGQxV3N3akZGdF9YZXFZdG14NkdWRWFhRFBubDZM?oc=5",
-   "summary": "Binance Makes AI Expansion Move With Three New Spot and Margin Listings Kriptofoni",
-   "published": 1796112732,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796122261,
-   "id": "048b452bde6b977a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3271,25 +3043,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c6aa8b1eeb63b5af": {
-   "title": "Crypto Analyst CW8900: U.S. Hedge Funds Cut Bitcoin Shorts and Add Longs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTVJfTE5YMXp3dURCQ1VfVF9rRUtZRDF1Z21OMDg4Sm04X3d4WlM0d3JocXJCaFIyOFN0d0w3Zmg5T0xXQTJhbHhodVVkOENVUHhNRklDTEFwRElUZ202V2Z5SEp0NFl1X1lhcFkwZXNucmJVMG43ZUwtZ0w2ZkhDdk1qLWdWOWhDeUtYSEhaTTRKZXBidXRpS2ZEbkZOcHBTeUJnZGdvd1A4TnpnS3VKOHV4V1kyeFIybXZ0blZCR2lkNDZBM3pGUTM3U1F0dw?oc=5",
-   "summary": "Crypto Analyst CW8900: U.S. Hedge Funds Cut Bitcoin Shorts and Add Longs TradingView",
-   "published": 1796112679,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796125256,
-   "id": "c6aa8b1eeb63b5af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6a1852dbfaedbe5f": {
    "title": "Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap",
@@ -63633,7 +63386,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "034caf9277c4a64d": {
    "title": "Smarter Web CEO buys more Bitcoin amid cryptography security fears - Crypto News",
@@ -64059,6 +63812,246 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05429d561a3f4229": {
+   "title": "Bitcoin Slips Below $57K as Cloudflare CEO Warns on Encryption, Musk Says Holdings Safe 'For Now' - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSOHc5blQ1MjVmRUdudU1hNVhqYWQ2aExGS09ub21jX2NtcmZDTm01dVRGU0VBbFZpNTEwb2ZmQXVpaUEwNUEydkptdVBWYldFNmxtZjloZXJRWWVoZG12bzlSbzg1QlpXVVQtOWtfUmp6ZTJHekE?oc=5",
+   "summary": "Bitcoin Slips Below $57K as Cloudflare CEO Warns on Encryption, Musk Says Holdings Safe 'For Now' BigGo Finance",
+   "published": 1796285160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "05429d561a3f4229",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a902ec55ba79091a": {
+   "title": "Bitcoin drifts toward $56,000 as crypto selloff deepens (BTC-USD:Cryptocurrency) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcG1UY3U0emtING9hUjd4TDU5THpJNV9EUUtlbEVKNmJ1eEg2ekxfUFBmZlNTWkxQQTVwTGZ4cnJKZ2tYTnlIVmtXMHhfLS1OYXB0SGRISzQ1RjV6akhvWjVWZWZIcGdHMm5DYVdGRlJ0UG1vZjRtTWZDWklJSmhYT0E0WGlJTXU4RXh0SFZXaWtibVM4c2c?oc=5",
+   "summary": "Bitcoin drifts toward $56,000 as crypto selloff deepens (BTC-USD:Cryptocurrency) Seeking Alpha",
+   "published": 1796285691,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "a902ec55ba79091a",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36a994cba106510d": {
+   "title": "Bitcoin Slides to $56,000 as Whale Selling and ETF Outflows Overwhelm Long-Term Buyers - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQjNZMTBnYUl6ZlhQU3I0M3d6eC1WbEp0NnJEQUpkZWNCbTJmajR0RlA2ZkE2TGJ6YTlSaGxLOHZjSlYxMV9TcUhSN05nRG5EOWk2bWxwT0JhTDRsMVNuaHZnaTVNa09ITk9hdm5KUUlSbDBMMkE?oc=5",
+   "summary": "Bitcoin Slides to $56,000 as Whale Selling and ETF Outflows Overwhelm Long-Term Buyers BigGo Finance",
+   "published": 1796284560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "36a994cba106510d",
+   "score": -0.905,
+   "words": [
+    "outflows",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a664ead3b1396161": {
+   "title": "Hydration Reports $2.23 Million Outflow After Exploit - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3loRUdoUUFwdHVJdWxrajBBWTF0TGhQTHZUdkJiT1duT2tuYnM4T1pEVXY0dEw1bHUwVEpSUlRCYUpGSU1ZUVNiVl9kWkhsYnMzLXE4SEVxRXRBQzNPMVJfdVRUZ1RuNnFVYzVTRndIMzhPRkpwM2RUY1dORjVfdDcyaXBEY05vMFhPTS1R?oc=5",
+   "summary": "Hydration Reports $2.23 Million Outflow After Exploit The Defiant",
+   "published": 1796285611,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "a664ead3b1396161",
+   "score": -0.99,
+   "words": [
+    "exploit",
+    "outflow"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "af63cc76cb82390e": {
+   "title": "Solana Unveils Quantum-Resistant Roadmap, Targets Mainnet Rollout by End-March 2027 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPZWlWLVBMWHI3S3lwakd3cFprbzFIdks0SGN6dTkwSm9fcWUteTBkdklXVDNnRExoNlRYcWlfY0x2NkVSbVlhQkVtVU1NVnRjSjZPcQ?oc=5",
+   "summary": "Solana Unveils Quantum-Resistant Roadmap, Targets Mainnet Rollout by End-March 2027 bloomingbit",
+   "published": 1796285364,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "af63cc76cb82390e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a60a402185411c87": {
+   "title": "Finding the Next Solana: A Report Card for the Next Big Crypto - Pintu",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PY0JNN3NacjZOY0ZVZ2hPOUthUlJUU3luSGJCTzdzTi1SZFdrQzZTX0NPZm9hY3pXbk1VY0VNQjA5czY1UmUxS1lJUV9iMF9IMTdnbUMwWUpQQzFROFo2TVNBZV9MQkVNb0NWOWE4OEQ?oc=5",
+   "summary": "Finding the Next Solana: A Report Card for the Next Big Crypto Pintu",
+   "published": 1796285783,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "a60a402185411c87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4345e7c7b2bb50b": {
+   "title": "BNB fell 4.57% to $536 in four hours, extending its 24-hour loss to 5.16%. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aNGVIYjRjdGtiZHZsdWVzeEdrcUUwMEhQMk56OTRZb1Rfb0tpUG10aGtDY1RHVXgteU5scjZ4NDNhUXdsTGdMMWFfSXdmcFVpZ0ZBSlpyZmdPbUh3Q2o1NF9PVkh2dHU1dExkWjJXTEh6cHlTeE9CaldxZ29jQQ?oc=5",
+   "summary": "BNB fell 4.57% to $536 in four hours, extending its 24-hour loss to 5.16%. Pluang",
+   "published": 1796285467,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "a4345e7c7b2bb50b",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "991abcb724699a67": {
+   "title": "NEAR Price Prediction: Will $24.50M in ETF Inflows Lift Price? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjRDFLWmlKb29OaTlzMUlLMEFpdTdJVF9SamdfOG9wdlUtaEJILUlPeWNwdjBnRkZSaFN2OXRVTFFjeVJXYTlBX08tQVdqcUdoaHFfNjNhRWtaaXpvSEJwMw?oc=5",
+   "summary": "NEAR Price Prediction: Will $24.50M in ETF Inflows Lift Price? CoinGabbar",
+   "published": 1796282520,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "991abcb724699a67",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "82285ec11a5a9de8": {
+   "title": "WLFI USD1 Transfer: 27.82M Frozen Tokens Move to Binance-Linked Wallet - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVpwYWFucURhSkRWNkNIZ1VpR2pfQ09Iel93LXpiWTk1eHpzS0ZodWc2VGdnZDJIeVV0NkdqUTJkRC1PTTJTTDJLMFNQQXdhazJqX1k5Q3Y0S1JQWGgyb2JzZ3ZYWHBZdnJ1ZmVfMmE5cDlWLWVZSktuamtaNkZ0SQ?oc=5",
+   "summary": "WLFI USD1 Transfer: 27.82M Frozen Tokens Move to Binance-Linked Wallet CoinGabbar",
+   "published": 1796282880,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "82285ec11a5a9de8",
+   "score": -0.782,
+   "words": [
+    "frozen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "231ba944dfca80d8": {
+   "title": "XRP, ADA and SOL Hold Key Lows as Chart Signals Split - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0ZaR0NEb3RsTkhFQUNMWGdjcnBKR2t6TU5YT2tVYzVqTVV6SkdhWXZBNmZpTzdXLXZGa1ZRSzJ0aHM4NlN2bVNwc19ET2V3ZHMxZS1YaFNOcVhMc1dxREFjZG5VU3RvbE93MHNBRXZ5MXI3cDZEQVJZM2otYlpjUmM1eXJMUVg3RkZjNEIxLURxaXE4TjhqTA?oc=5",
+   "summary": "XRP, ADA and SOL Hold Key Lows as Chart Signals Split TradingPedia",
+   "published": 1796285237,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "231ba944dfca80d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a4e6f737e7e7778": {
+   "title": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXJ4TEs0S29SeFZUeDFISkRYQldXYzdKWmNCYTJTTVZyZ2ttREJPT3NDZFI0aDRyQzZwNkxBX0Roek9aWmY4bWdpVWRxaGlINkFHcmhZQjRaSFM3Vlg5NDFxUng1UHNUbFFYY1ZSdUdfMGNCbEFta1Rmd3ZlU2dZQTNYTWJHWjNyRW5zSGQ4NW13MER0Y2JlUXVSZUIyd2hqQVJUQ0lB?oc=5",
+   "summary": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era CryptoRank",
+   "published": 1796285328,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "2a4e6f737e7e7778",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "301906508b8fb3f3": {
+   "title": "Cardano fell 4.91% to about $0.14 as Binance fu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlBOVU8yMWtyTzV4d1d1WG0xRWZ5dmNkN3M4T2ZDMGFoQVp3bENSbWl0LTVldFVmSFM0bVRVMnZpWjFMdUhSX3N2MURQRjZUYUxYN1JndXpxeEt2ZlRYLWFuWEJUWGNreC1sTWd4YW9NVjFWWEJ3eXFqOW1DSDN5aUQ0TGJPcGFtdGRad2hLUQ?oc=5",
+   "summary": "Cardano fell 4.91% to about $0.14 as Binance fu... Pluang",
+   "published": 1796285000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796286061,
+   "id": "301906508b8fb3f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
