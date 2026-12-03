@@ -132,12 +132,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796314861,
-   "until": 1796322061,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796325665,
+   "until": 1796332865,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -168,12 +166,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1796314861,
-   "until": 1796322061,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796325665,
+   "until": 1796332865,
+   "status": null,
+   "trades": []
   }
  }
 }
