@@ -1,81 +1,5 @@
 {
  "articles": {
-  "a14ab1fcae0b5b92": {
-   "title": "Trump Media Completes $883.5 Million Note Repurchase With Bitcoin-Backed Financing - citybiz",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUJ2b0JyRmFIbVpSY1BHNXl0X0d1RkExWVdyZFptWjhqMnhXNzRUN0QtN254cndfbWJGVFZLQzNxUW1ESVdKaGZPaTl2d0swb0pldlFEbkpPZU5nSkFDRmVIMHRSRXNUOFJSRU1aQmpMekRLMkZ2UTROWkN0cHotRHZ6RUhLQjNQZFhVMERYM1dTbl9nVnhRYW1KWlZ0aWU2NHRVbHNXbVM5UEdaTGw5WlJ1Y3M1X0xtR1gzQw?oc=5",
-   "summary": "Trump Media Completes $883.5 Million Note Repurchase With Bitcoin-Backed Financing citybiz",
-   "published": 1796109686,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "a14ab1fcae0b5b92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8fe3fef9a91d98c5": {
-   "title": "Cardano (ADA) trades above $0.150 with new EU c... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTRYT0pIbkNFS3duYU8xLW5GaG1xcEN4SVBxTlI2X3FXSUFVVUJrYXF3a3h1dG9Jd1I1UFNzTEhuSUIyYm1PRWRHalM3aHNBYlFmYk9nNjlwMjNaTmJhYnR3eUk1Vlg1UFZpWUZBeGVYbUJSaktTTXh6N3ZEMlczY3ZwNGxSQWFYUHgySkdIUWJ2STk5Sm4yUzln?oc=5",
-   "summary": "Cardano (ADA) trades above $0.150 with new EU c... Pluang",
-   "published": 1796109905,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796110271,
-   "id": "8fe3fef9a91d98c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57e7637a593d3ddf": {
-   "title": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOW5jZDdYR3pVbUNvYll1dEdfbkJZWnpFZy1VdzM1cFR0ZXZuYTVTa2R6eTMtQ2hBQ2hzZ3hCOFZyWl9lejRBcWpRZXlrV2ZGNy1pS3NFS3BKMzBZbFVTOFRhaExOU2pRS0Y0dWs0bF9uRHlINTNLRWQ4R2tlYkNOOFRZSDNfRzF4QmJ2UUg2WWtIazlRT01Gakc5WHJ6ME5kSll1VE1EVGtNc2ozbmg4WmRRaEtmczRleG16M2NlQ25hZVgwNDV3ag?oc=5",
-   "summary": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen www.tmgm.com",
-   "published": 1796110200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796110271,
-   "id": "57e7637a593d3ddf",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "2cb76ad8e6aa69bf": {
-   "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
-   "link": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
-   "summary": "EasyEquities said every payment provider must pass a test transaction before withdrawals can resume. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796110246,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "2cb76ad8e6aa69bf",
-   "score": -0.716,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a986ee2d2df2353": {
    "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQel9DY2lvOW4zcmtyOURPQVBYdmdhZlNJWm9vV1VLUk5aSThuRDVlcnlQYWVxaVNXZ3Vfbzhkak9hYTZvcnV2czFmeVAwcXZ1Sl85aGlQdVN6anNEdVBkajZ0MVhvNTlTNUx4SEl3cFdMZUY5TXdyMWFlVS0yMzI0d3NHYUxDNzBKME5IRU1nVkJyUW5sc2NzVQ?oc=5",
@@ -96,49 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0c6396e132623114": {
-   "title": "Ethereum Price Forecast: ETF Outflows Top $3B, Bitmine Buys 7,640 ETH - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVlhb3pGazZZMlhib1VfTFY3dEwwX2ozQnVrUWtQU2FsLWticC1oMjY2dkhGcEdGRU5xeGsyVTR2Rzl6NmFLT0pJaEdySXg1TnFBMGR5UmRoS1R6TU1NTGRoRWpVNnVtVGJYSFdGRnhOTTJFR1lSVDdDNzdLbDVpRHpVZUVERVNNWXVZeFR1UDQ2QQ?oc=5",
-   "summary": "Ethereum Price Forecast: ETF Outflows Top $3B, Bitmine Buys 7,640 ETH CoinGabbar",
-   "published": 1796110020,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "0c6396e132623114",
-   "score": -0.358,
-   "words": [
-    "buys",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "781a6493f6bc9e2c": {
-   "title": "Cardano Price Forecast: MiCA tool and derivatives metrics lift sentiment as rebound holds - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ2w1WHZBaGNubmt4Sk5zY0ZFWWhwQTVldW44TTNuVU5rZXNmQ2RjbTNEaGlnODRHWmxxZTZ3RG9PdFZNSnhOQ1lBU3UtZUxPODgySTNMWk5LVFFsXzZ6MFA5amFJa1A2ejRrM0czd0dYOXdramk1UFFZcjRTQTJPYzdDT0NyN0YzTWhJWUp3U2M3VVBVY2dhVzEzcmphSEVLMTRFWVEzNXRnWVZvUngxVVU0akE0ZnlseHpWZTcyUS1SMjlRZERxRTEyV0xNRm1vT200dFJzRlNXVlR3R0ZJaHpyWjFKWllkaHNVY1V1WQ?oc=5",
-   "summary": "Cardano Price Forecast: MiCA tool and derivatives metrics lift sentiment as rebound holds www.tmgm.com",
-   "published": 1796110201,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796110858,
-   "id": "781a6493f6bc9e2c",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "43aba0b8097901c5": {
    "title": "Cardano’s ADA rose 4.08% to about $0.15 but rem... - Pluang",
@@ -392,23 +273,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2a51db21b1ac32d8": {
-   "title": "Rich In Nvidia? The Tax Is The Cheap Part - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHhPbjZwYmdsVUZfRzJkc3p3d1FCTTdmU3JDc3c5amZCTlFtOFMxTzNKSnY0eUhfOUJDREFJWTM1U290SDZmRHhCcVBNQUtxUnRLdUpzZnY0SWhteTJSUFlIVHo3Y0dVeHlrU2VBcmVlOG9CejBrVGtaSW4yOHk1T3ZVVkxGRlhoVDcxemFSc0Y0VTNhRkxJUFB2aGw4WktlVDc4?oc=5",
-   "summary": "Rich In Nvidia? The Tax Is The Cheap Part Trefis",
-   "published": 1796110069,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796112078,
-   "id": "2a51db21b1ac32d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6f56a9d7f26f6525": {
    "title": "Unlock DAO Vote Hands Over Upgrade Control on Base",
@@ -2769,26 +2633,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a75c8e34523cf4f6": {
-   "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVItTllETWRydE9xQXFmbnVnRE9mOG5OdVh3bWFKaFVRTkw2eDFoXzl6cTk1dDlDTy1SeS1OQXROWDUwcUhRSkY1eHlqcktfb3ZMN0FnOF81cWIwdlY1ZS1pbkcxSk5LNWt1VUJFTzV5S3VORWZaMERHdDVzVU8yNVhoSWtzdF9KMEJ6V2FHbExQVFZGckZacGUyQ2huc3lPTG5YSWpEeGd4SzBDSEhXT1RWU01DejNxUmR3S005U09qQWFoeHRwdkpn?oc=5",
-   "summary": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations marketscreener.com",
-   "published": 1796109918,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796120454,
-   "id": "a75c8e34523cf4f6",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "86dc349f32d9f2a5": {
    "title": "Today's High-Yield Savings Rates for December 1, 2026: Up to 5.00% - WSJ",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnVQY0xBQWtGcnVhU2JsZXMwdTBQNnpqMjJRMWNiUnd2R0ZtbDdleFVCS0RpWDlsRDdOREhwMVlBN0JxXzRlT3lndTlBLThUcER3MXhoYzU3dDhhaVMwSnNGbGdzN2hGX3Nuem1hOEpsc2RrUGpfRkpqUzFPRUlqMjM0NWVpYzNMUzFIbTlOTlpveldBQmNwSA?oc=5",
@@ -4563,23 +4407,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ec49c36992500f33": {
-   "title": "USD.AI Price Today | Live CHIP Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xMVJDN0pNbXp1RG03NjVEbXo1NlJrOGNtTE5ZZ0N1VFFaQ05fYTJBcTZqMXVvcktYbGJLRko1VnlrekI1R2hRYmJQS2o0VzZiQlR2dA?oc=5",
-   "summary": "USD.AI Price Today | Live CHIP Price, Chart & Market Data Binance",
-   "published": 1796109816,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796125864,
-   "id": "ec49c36992500f33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "47cd69ad00dabe66": {
    "title": "Midnight Crypto And Netstars' 700,000 Payment Points - Howl.Link",
@@ -30132,7 +29959,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "212bdf7d5b085a95": {
    "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
@@ -31124,7 +30951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e71cc249f157e157": {
    "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
@@ -31657,7 +31484,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9b5fb81a2ffb3a36": {
    "title": "Nvidia, other AI stocks recover more of their losses - Northwest Arkansas Democrat-Gazette",
@@ -37250,7 +37077,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "30a1ef002d226c33": {
    "title": "BankThink It’s time to automate a fix for the interest rate risk that sank SVB - American Banker",
@@ -53450,7 +53277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "20280efeaf47e171": {
    "title": "Bitcoin Price Analysis: Has BTC Bottomed at $55K Ahead of a $64K Recovery? - Cryptonews.net",
@@ -57717,7 +57544,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "68bbe34a207128f8": {
    "title": "GameSquare Sells About 97% of Ethereum Holdings for $19.3 Million - TradingView",
@@ -63680,6 +63507,195 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ac8d036ed28674b0": {
+   "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "summary": "",
+   "published": 1796282887,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796283067,
+   "id": "ac8d036ed28674b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e719622ff06c47b7": {
+   "title": "Stop Insider Trading Act: Will Congress Be Forced to Sell Stocks? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRpNjdxQVRqTlNJUm5FVFdtMEFPdU5WcDhFVExEbXY4djZMS3pRSVdFSVpoOFpFSXJzMjJ6aUo1Q0huaU91Z2hhS2RDYUVnd0dYRE5JX3VpZmp6ZzUtRHpnWnFhel9nUjRTU0hVRGJnck9WeW5Lc0FuTlI4YUNPOGx6dEU4QllqU2ZNaWdfSm9ienBUeEE?oc=5",
+   "summary": "Stop Insider Trading Act: Will Congress Be Forced to Sell Stocks? CoinGabbar",
+   "published": 1796282100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796283067,
+   "id": "e719622ff06c47b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4acf3230070bcdf8": {
+   "title": "Ozak AI Presale Is Over, So Why Does OZ Still Have No Price? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWZHN0FMTVlDNkVXZDVTQnBRYjh3T3p4a2pfY2RUUTVYWXVhdFkxdW1MRnFfemduU2E5Q0lfMjNULURoLUFseURLVkFkazIxRXI1SlRwYmx2ZjhQc21jc2VuODVTcGFqak0tWEhJTGc1SW1JT0Y3ck52X1hidTdCLUk0UHN0QQ?oc=5",
+   "summary": "Ozak AI Presale Is Over, So Why Does OZ Still Have No Price? CoinGabbar",
+   "published": 1796282100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796283067,
+   "id": "4acf3230070bcdf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03c05416a61cda85": {
+   "title": "Avalanche (AVAX) Price Prediction: Oversold at $6.12, but the bearish trend still caps rebounds - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDBlR3EyRnU3WEZ2MzhGMkZlNmFBVjZyWW4wMXM4d3BuLUgtblM2NUtpUU5iaUhJRU5qNXlzay11Z21wbFFLY01xTzlJU3BuRzRxUlRPeWNXXzNENEl6bjdhY0g2VjBjZENJZ3hWTUJZSllTRllFR19XVkxldV8yemg0Y1NiUVRqcXV5TEhROVNXWnVvcFE?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: Oversold at $6.12, but the bearish trend still caps rebounds blockchain.news",
+   "published": 1796282640,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796283067,
+   "id": "03c05416a61cda85",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "rebounds"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9fa274cc190bd70": {
+   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "published": 1796270279,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796283067,
+   "id": "a9fa274cc190bd70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60bcc17f88e4213f": {
+   "title": "Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pUXJ0bE1WRHFlamdRRFpCRG5wdW02ZUQtRDlsRW52YUtGT0FvdGZOZW0tNkNBRC02QUNqZ09YR0diZnI0d1BaUzBiRnpXczJXYk5SNkVaRVBSbmk5RndMTmtjRTZ1UklGRDBoXzJJdjB5Y0ZuV2c?oc=5",
+   "summary": "Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender BigGo Finance",
+   "published": 1796281560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283067,
+   "id": "60bcc17f88e4213f",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ed0b75e28e5203e": {
+   "title": "Gold holds steady as focus shifts to US payrolls report - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+   "summary": "Gold holds steady as focus shifts to US payrolls report Reuters",
+   "published": 1796265180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283067,
+   "id": "4ed0b75e28e5203e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52822e354e7c9e36": {
+   "title": "Is the Fed Not Hawkish Enough? With Real Interest Rates Near Zero, the US Economy Could Withstand More Rate Hikes - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbC1NbXN3RTY4dHgxSkZOU29Nclp3Y25UWTljRWxUSEM0VkY2WW5NUm1CemdBdnZRdV9PcDd3aWk3NVhpQ3JDbnc1VFZUVGVsdGJGRnVxMExmM2JoRFlfeUhRVFpUdEJWU1lub1dNTnFhd3JzaGxEQWZ6S3licEtoM0I2bndFZUw2dEhRbnUxUzZkY21waHNYbkZ5UnM2aDF3VGYzb05qTWFUX2RDWVNILThuckQ?oc=5",
+   "summary": "Is the Fed Not Hawkish Enough? With Real Interest Rates Near Zero, the US Economy Could Withstand More Rate Hikes 深潮TechFlow",
+   "published": 1796271267,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283067,
+   "id": "52822e354e7c9e36",
+   "score": 0.558,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59f5a420155461d7": {
+   "title": "Bitcoin Price Slides After Fed Holds Interest Rates Steady, Rate Hike Odds Rise - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXlrOGJQQ2I4WnJWeThMMXdxTGFNZGNsUHZwXzNEVU1Ib0Q1bklSb0w2cC0zcjZyaU9LeGtPeWRXTUxMWW03dkRjZjhuRTY2UVdEMGk3SHZhNmROcUNDSml6Zm1zRHlpX2d5Z1FmWUNoWXIxS1hROFB4V1RiZHpKOVZfNkRVYm5JTGtlMDUzR3VqRnFuQUJ3?oc=5",
+   "summary": "Bitcoin Price Slides After Fed Holds Interest Rates Steady, Rate Hike Odds Rise CoinMarketCap",
+   "published": 1796274073,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283067,
+   "id": "59f5a420155461d7",
+   "score": -0.874,
+   "words": [
+    "rate hike",
+    "rise",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "792401aa74400786": {
+   "title": "Nvidia Risk Rattles AI Investment Frenzy as Global Markets Brace for Fed's December FOMC - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BZ3NNSG14Slk5ZllrMUNJQTlSeWNaUXVldnhYRkhCSm9WMzRsem82Rm5NU1k1aU5pZnZ2c0tXajJVV0ZNd05NM2JNUEVRT1drd28wWVduYW5jRTRPRGR2VkFjbHc2UlQwbFFwOWQ3MXJjcHJuNVE?oc=5",
+   "summary": "Nvidia Risk Rattles AI Investment Frenzy as Global Markets Brace for Fed's December FOMC BigGo Finance",
+   "published": 1796280960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796283067,
+   "id": "792401aa74400786",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
