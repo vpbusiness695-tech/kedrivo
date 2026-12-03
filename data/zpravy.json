@@ -1,95 +1,5 @@
 {
  "articles": {
-  "acafdf8b1a3a3d59": {
-   "title": "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
-   "link": "https://thedefiant.io/frontier/technology/nvidia-unveils-rubin-ai-system-for-orbit-with-spacex",
-   "summary": "NVIDIA says Kyber Galaxy packs 72 GPUs into about a third of the space of its ground-based system. The company did not give a commercial release date.",
-   "published": 1796120439,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796120454,
-   "id": "acafdf8b1a3a3d59",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "61187ed520af8ad9": {
-   "title": "Cerebras and NVIDIA Split the Work of AI Inference",
-   "link": "https://thedefiant.io/frontier/ai/cerebras-and-nvidia-split-the-work-of-ai-inference",
-   "summary": "Cerebras expects to offer the combined system through its cloud by year-end and says installations in customer data centers have begun.",
-   "published": 1796120006,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796120454,
-   "id": "61187ed520af8ad9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58b4fca39bfeee0f": {
-   "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-   "published": 1796120100,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796120454,
-   "id": "58b4fca39bfeee0f",
-   "score": -0.149,
-   "words": [
-    "denied",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b93a2f17569346ae": {
-   "title": "A fake warrant, a real sheriff’s number and a $7,500 trip to a Bitcoin kiosk - WMAR 2 News Baltimore",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWtBbWNYMjJzM09IS08zTFd2UlEtSEJOemZHQ0RNdW9td0c3WF9MeEtUbV81Nl9fLXZUVHc3LUhOZ2VWQ2FKYUlaa3VoeXdUUXVDSHQ4aFc0NjR4RXF5anY2RWl4SVZVTnZ0bkRZcm1zWjk0WXRaR3lTWUlXUmlyWHduT2lyVUQxS09pZUV4NXNEUFlOcThzRk1YM1RFd0JhOFoxaVVLNUw5VXlsblkyLW9Xakt4ZlU?oc=5",
-   "summary": "A fake warrant, a real sheriff’s number and a $7,500 trip to a Bitcoin kiosk WMAR 2 News Baltimore",
-   "published": 1796119896,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796120454,
-   "id": "b93a2f17569346ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0aec4f89bf894fd": {
-   "title": "Has Nvidia become too dependent on Jensen Huang? - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTl9WcV85R0FEYnlSd2oydU5OUUlyT3ZUYng1VkJXOUo1R2ZyU0JMeWwtM0t2SUxoemJqZ3NxN0RCOVl2STF1ZFFZWE1iUEctQXpsZ0dyQWd1Y1h5NWdob1EwLWk0cDBKSGtVY3dxeGd3c1IxYnhCTVNDMEZ1Wm00cXFNdEM2SFU5OHVaNVVUdnRRTnB0SjctYmFJbFdybktFSHNlNHVHUTVtVnFwS19yT3pmU3Z4WUU?oc=5",
-   "summary": "Has Nvidia become too dependent on Jensen Huang? USA Today",
-   "published": 1796119873,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796120454,
-   "id": "f0aec4f89bf894fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79556d6c6f54683a": {
    "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
    "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
@@ -102,28 +12,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1ca0338c24b74879": {
-   "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
-   "link": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
-   "summary": "BitMine’s annual report warns that AI could weaken Ethereum’s cryptography on conventional computers, a risk for its $10 billion ETH treasury. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796120421,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796121068,
-   "id": "1ca0338c24b74879",
-   "score": 0.314,
-   "words": [
-    "adoption",
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -168,46 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "a7a0b7bd360d2592": {
-   "title": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUkyMDlRUF9uNnlnMk9kU2dOVGtSdG9UbENCYUVQMlRaeDB1MUFXSjhMMGpyckRndWl6bm9EQjEybm1ldVN1Yjk1aWNHNzM2WlFsUWxoaHBHN19hbjNJRUdwSkdudTZlVDhyc2hRbFU0Y2hxNWVuaWdvRU0wMGsxR1JudVhGeW5GQTg1azFRUG9NQXVCYTRqcWNkdmNQT3lfVEtORFd2NTE4eDdEZEdNMTdVZkJrU3J5ZWxLTGdn?oc=5",
-   "summary": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption CryptoSlate",
-   "published": 1796120421,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796121654,
-   "id": "a7a0b7bd360d2592",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c0eaec5997c8a013": {
-   "title": "12 ERC proposals by Finch founder Gary Yang merged into the Ethereum official repository - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOajhWNWFNNXhKV0pRZ2VuWWkzc1BpRWgxQkdjbndaTTlIUkRiTmMwbnlMOWZycmJzS3ZibHlEeVVtUG10WE1DZEVKT1JOeFBCc05CdVpEcWVEZ1VlTjNRWWVZTlpYZU1MZDlhVmR1QUhTXzB4RWtVX3MxUHlZazM4YTN6bzFXSUp6eURLOU5yenRoNkpDb2tpeUU3ajBSaWR6Y2IxN3I0c3NuUnJQVi1Qa1V0cnpCRy13UkE?oc=5",
-   "summary": "12 ERC proposals by Finch founder Gary Yang merged into the Ethereum official repository KuCoin",
-   "published": 1796120299,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796121654,
-   "id": "c0eaec5997c8a013",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "54ceafdbe5c07fcb": {
    "title": "Binance Hacker Moves $55.73 Million in Ethereum-Based Funds, Uses THORChain - bloomingbit",
@@ -260,25 +108,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2924990c13a00d87": {
-   "title": "Liquid Hacker CoinJoin: 598.5 BTC Reportedly Mixed in Major New Twist - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmg2enM2WWNTd0VfLV9yTkg0NjFMN0RnUVBySVZuNFUtOTVpTmowUy1uQjVDRHRVRUdSRUU2eU1mUUVvZTd5TTdSNFVQYUhMenoxSDRValFDTkU1b1NSdlVwYW1CWjhvRkxCeGFhUmxibGpFUDVxaW9tOTdlcFdCLVl5Z0NGTWN4TmpN?oc=5",
-   "summary": "Liquid Hacker CoinJoin: 598.5 BTC Reportedly Mixed in Major New Twist CoinGabbar",
-   "published": 1796120100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796121654,
-   "id": "2924990c13a00d87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -346,23 +175,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2b6b58a53049b702": {
-   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPakZKWDFnRkIwdVZFUnNfYk1xUzdaQmhhcjJoWGx6d0k3ZVhyZk42WXE1TmRZMUFUUFRjdzlSWWR6NHJ6NHUtS1loeHVBU2hTYlBsTHVXV3NDYkpMa2I1MG9icWFjeHdzYTc3RVpCelVNWFdZNFlDbWdhRUxuSnpSUGg4RzB1MTQ5cko1OFFUYU1VU0JKaW4xRTFBSUlMSVBEQzcyMDB1RUVNUW1URE5zU0IxT3VMM0RHMG1ZOEpKZ0ZULVBxZFNmT3hVWkY4RmxSTXpHRjhCY0JiYWVrRnNtZDM2c01hazlhYV9PdHpCb2tMbEVOOWw0?oc=5",
-   "summary": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. The Motley Fool",
-   "published": 1796120102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796122261,
-   "id": "2b6b58a53049b702",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8d93d57e14b138c4": {
    "title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
    "link": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
@@ -421,23 +233,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "fb25c841faf0f3c2": {
-   "title": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZndEUUV0cXEwVnV4LU1fSUFUUzhfTGhfTEo5clRCRUNiVmRmcHRiamViZVMtRm5yUWpnUWpjemJPZ2VVOWtuWFJFaUFNZ0l1YmwyblphSk9TaFNhUjA0SkZqd05LZS02QVd2dXFvcG44cFp0MEk3aV8xOV9rMU5sX0dDbnZXQ3ZHdVQwYngwREZzYUQ2SHlCMndwNA?oc=5",
-   "summary": "US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
-   "published": 1796120283,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796122889,
-   "id": "fb25c841faf0f3c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7906167edd4ac656": {
    "title": "Nvidia Stock Premarket Today - Coinpedia",
@@ -1413,25 +1208,6 @@
     "SOL"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c65c77465b61f26b": {
-   "title": "Solana Validator Client Agave 4.5 Deprecates Six Account-Scanning Calls - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhlNGRqbTAydWRqdWh6MXhaNDFXUGlnUk5ZamY5WlZ2MHY2b3ByVmV4b0ZXV0tndXJ4dk0xd0gydFY3dk1UY05oc3plbTgxNDB4ekFMNUpCZkdaVlFFTlQ0RURITXZScWFZcF9iNklVMVRqRlVTLVRIQ3Y0NFFIdzhMbFAzT2s1UHotVWc0T0h3WGhzc2E1ajY3ZFRnYlJGVmZBWV9yYzQtRGdXaUFzWHJUS3RxbUVMdzN4amx3eW01LW9YZE41VXJvaGtCdFE?oc=5",
-   "summary": "Solana Validator Client Agave 4.5 Deprecates Six Account-Scanning Calls TradingView",
-   "published": 1796119887,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796125864,
-   "id": "c65c77465b61f26b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -14836,23 +14612,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1c7f6140845f0a15": {
-   "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuSDBMeEpkUHl0WVBWcC1mNVNPQnRkdnpVczZVX2RvclJJaVBRcVF5d0Vqb0tBUkJ4WmtQZnlHb21jbWFaeGs1OXkyZE9FWk1f?oc=5",
-   "summary": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796120280,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "1c7f6140845f0a15",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -30232,7 +29991,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c88cf06afe036238": {
    "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
@@ -30747,7 +30506,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c96c9bca0ee6c56d": {
    "title": "Jensen Huang drama or not, Nvidia still has the Midas touch for other stocks - Opening Bell Daily",
@@ -30781,7 +30540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b42e956787dc09cd": {
    "title": "Gold Stabilises Above $3,600 as Strong US Employment Data Reinforces Fed Rate Hike Expectations - Yahoo Finance",
@@ -31163,7 +30922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "353c699c184778de": {
    "title": "What’s Driving the Canadian Dollar’s Losing Streak? - Morningstar",
@@ -32508,7 +32267,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ba3a0e30b36eddb0": {
    "title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
@@ -33112,7 +32871,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "52fa9f82a2828205": {
    "title": "Japanese Businesses Can Now Borrow Yen Against XRP as Analyst Eyes $48 by 2031 - CCN.com",
@@ -33434,7 +33193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "30669058d724ab81": {
    "title": "Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet",
@@ -34045,7 +33804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "a350f3e1b01a4c62": {
    "title": "Ripple Frees 900 Million XRP Worth $849.7 Million in Final 2026 Escrow Release - BigGo Finance",
@@ -36292,7 +36051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "b2594dab09e2b141": {
    "title": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? - Coinpaper",
@@ -39635,7 +39394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "961638bd9e9241c5": {
    "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape",
@@ -41825,7 +41584,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "79cbf78122ec329f": {
    "title": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) - Bybit",
@@ -48617,7 +48376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "60302f9bd04998d1": {
    "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - Cryptonews.net",
@@ -52403,7 +52162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "50b3900385bbd8db": {
    "title": "Bitcoin struggles to reclaim $60K as crypto market faces pressure - Crypto Briefing",
@@ -52684,7 +52443,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "f469ecdb8ecff1d0": {
    "title": "Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance",
@@ -53685,7 +53444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "881ae96714d07a36": {
    "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large - Reuters",
@@ -53764,7 +53523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c356d26a5456aec3": {
    "title": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
@@ -55485,7 +55244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b0a0d22044220c87": {
    "title": "Ethereum moves its post-quantum plan forward to 2028 and points to AI - Observatorio Blockchain",
@@ -59051,7 +58810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -60986,7 +60745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "199b5896d648f806": {
    "title": "BlackRock’s first smart contract blockchain report spotlights Solana’s speed and usage - PrimeXBT",
@@ -61927,7 +61686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
@@ -62182,7 +61941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "e7c0e1483df8d3fa": {
    "title": "$90K Bitcoin Price Target, $3K Ethereum: What Will It Take to Get There? - CoinMarketCap",
@@ -63937,7 +63696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f09d0e9620e86336": {
    "title": "EOS Falls 10% In Rout",
@@ -64511,6 +64270,336 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7924c557324f7913": {
+   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+   "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+   "published": 1796292742,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "7924c557324f7913",
+   "score": -0.716,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ded64f2fda958639": {
+   "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
+   "link": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
+   "summary": "Bitcoin fell to a two-year low on Dec. 3 as mounting concerns over cryptographic security rattled the broader cryptocurrency market. CryptoSlate data showed Bitcoin fell below $53,000 to $52,867, while Ethereum and other major digital assets posted losses after US intelligence officials and eight technology companies called for an accelerated transition to post-quantum cryptography. The… Read the ",
+   "published": 1796293169,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "ded64f2fda958639",
+   "score": -0.855,
+   "words": [
+    "crashes",
+    "losses"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1f6e6e0b182b971": {
+   "title": "Elon Musk just perfectly explained why bitcoin prices have plunged - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM080eHFacUVZQjMzNXJheU0yQlFuVkJyUTQ1WEFUYWgzV3hlX0Q5MjJxZzNzTVFwZ2IwdzJndk5MbHBiN3pXU0FNNHZKTjBxZGJCNUtsSTloNi1aNmt5cEp5VWo4RUVNRUthQzhqSVNfRkp5dWR3VXJVZWJtbmYxdXJSeGZGYi1HWm1KUmhia0h3OWdoWkwtMndURjJ3Y1ZqY2tGZnQtRlU2YlNBc1VveFpqeWJUMjZwQ2lCRXB1WjJBMVhRaXBzOEdB?oc=5",
+   "summary": "Elon Musk just perfectly explained why bitcoin prices have plunged Yahoo Finance",
+   "published": 1796292606,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "e1f6e6e0b182b971",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b8e83a18ff3a705": {
+   "title": "Bitcoin Plunged Below $54,000, Market Cap — $2 Trillion - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25SZ011Szc5QjhxaE1UQmZfNlZZbFFncmt4OWRjSTBDNnlFM19fRVd4djllRnJnUTNWN3N3Rzc3Ym1rcmxzMUU3MXZnZGkzT3AzZnZLSWM5OXo3RlpNR2xKNXFtWkkwMEVkOHFRcW9kQ0E1SVYzZVdyZElyVUFkdA?oc=5",
+   "summary": "Bitcoin Plunged Below $54,000, Market Cap — $2 Trillion Incrypted",
+   "published": 1796292443,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "1b8e83a18ff3a705",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ddb4f2ac96212c5": {
+   "title": "$960M Liquidated in an Hour as Bitcoin (BTC) Plummets to $52K - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzlMak9uemtKVHBtS3RfNkNBOUZpV0Fjb2pvZUdJZGZSZjZUSU5kM0pJUDNZOTB4SVoybV9fQm5ENHFRTGdwdEtaaUl0YlRsUF9EVVROcVctd1hNZ2NVdkMxMWJzZDU3ZTctVDVrdlJLOFM0RlRDM2d5NWRjWlYtQzdDMXBEaTF6RkJ0dkJJNVE3cUN4YlNEWWEycw?oc=5",
+   "summary": "$960M Liquidated in an Hour as Bitcoin (BTC) Plummets to $52K CryptoRank",
+   "published": 1796292800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "3ddb4f2ac96212c5",
+   "score": -0.984,
+   "words": [
+    "liquidated",
+    "plummets"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad5505512f72508c": {
+   "title": "Bitcoin Falls 10% In Bearish Trade - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkZDUk1zNXprbmkxc1JQMEpqV3lxZVQ2anRyYzhiZ2hrREloYWNZTmxkUEMxZUtiRXhIbzB5bkhvMHp4YjNXQUdJOUpjQVZiMnhrWVI2ZENhd1BKYjdxNGtFUXlZeHNuZzl4Qkd5bFNrTm1ZQmtuRWxsQU1abldOUFRiX3RrbURmZDFDbWdxS2plY0cyTDlN?oc=5",
+   "summary": "Bitcoin Falls 10% In Bearish Trade Investing.com",
+   "published": 1796291884,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "ad5505512f72508c",
+   "score": -0.905,
+   "words": [
+    "bearish",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "80625acee6d0d1a2": {
+   "title": "BNB Chain Topples Ethereum as Top Blockchain for Tokenized Treasury Supply - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45a1JhXzIxWWxvWmRKUE9ieEJMeVB2dWhnbmdncmpmalpobmdKamZUdjlyNFlaQnZWdGswZUdxTzVHcC1jSWUxZEo2bHAwMmlHZjItYlRhU0VsTk5fNFFaSzNOeE15QTJuZVV2VDMtOEpIb2JxZWc?oc=5",
+   "summary": "BNB Chain Topples Ethereum as Top Blockchain for Tokenized Treasury Supply BigGo Finance",
+   "published": 1796292300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "80625acee6d0d1a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4c9c21a18ee940e": {
+   "title": "Why Ethereum's 26% November crash may be just the beginning - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NbEtBZmJva05aeFpOOUxGamZIUEdyaThQbUtNa0hjTzFNMmpMVC1qV2VlUnp4OGFuMlpQalZhckNnRWxJZVRvUm5reE5yZlF0Y01QczVMZE8tQQ?oc=5",
+   "summary": "Why Ethereum's 26% November crash may be just the beginning Cryptonews.net",
+   "published": 1796240995,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "e4c9c21a18ee940e",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2f5362f2ce15d4ed": {
+   "title": "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORElvUFc4WDNfR1J2SWxLSUFOcGRxUk9MMU5TdGFyY091ekxWLTBDMVQ2OVhjcVpZdXhuQjdNSVNNOV9QdWpwa2VaZEtTRFV1bm5GOGVjS3ZmYzRmVzh0cXMzbmNBU3J0X0R6UDUyMkgwTnZnQ1FZVDFLaGZfWndSMHAwaTJVZklyOC1CMkg3QTMtb2FLYk96b296ZWdncEF0YUZCdHI0dkRkcTBkcUJBSGY2MG5iMFhNZ2YwYlNFNGQzRGNkMy1tV1VnQnRSYWppa0Vr?oc=5",
+   "summary": "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears TradingView",
+   "published": 1796289699,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "2f5362f2ce15d4ed",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a6f0c357d6aa979": {
+   "title": "Solana Launches On-Chain Governance, Sets Entry at 100K SOL - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUFWS3Y2djFMV2dmLVBDYnNCVVVjeGExRnZjak9TTUZ3ZngxUEZPcWNFN1JlUEl4cjlZNGhaeTVUMzNDNVcxTnVORXFwRXVvMlhGSGpaa0VRTnE0LWZsMnRUSkt1ZVhtdFNJOU9Xb09UdkY0bE9wUFRGTi00cGZqMHRlUUp5ejdJR0ctNS1PMlNVeGFGY2tXOTRmSlRlUFE?oc=5",
+   "summary": "Solana Launches On-Chain Governance, Sets Entry at 100K SOL CoinMarketCap",
+   "published": 1796286532,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "8a6f0c357d6aa979",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3e0f46d2b797e71": {
+   "title": "Crypto market drops below $2T as Bitcoin slumps on quantum alarm - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWhFdzl3UVA5OHFReGRtN1pqbVlDZGcxZU1UcGVPaERuYWpXSkxiZ0s5Y2RTOWd6MWRqSWJ5eDE4UWhFQlAwdzlBRlctYTRIMFQ2QVV6Z1VhTjVia1BPSDN2WFpTLUVMRFlVcHpSNW83dTVTLTd4RnpsTk5tLWhVMnVLeFUzRTNYdDZQYw?oc=5",
+   "summary": "Crypto market drops below $2T as Bitcoin slumps on quantum alarm MLQ.ai",
+   "published": 1796292376,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "c3e0f46d2b797e71",
+   "score": -0.929,
+   "words": [
+    "drops",
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88f253615dea093a": {
+   "title": "Dogecoin fell 3.17% in an hour to $0.0543, exte... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbzh4LS1pajI1M3RGUVdlajRTQUdnVUpqUDA5VXlnZlB3a0tNemN5SWxxZWd6Um0tcTdRV0xHTGUtQ3l5Yk1yMkxueEZWOEdwMkVhdGJvbXFacDU0eksxTHNJZHhCQ0pTM2VGWFVpdkFtSm9seU1mUm50eklZWGpZSFVtRFA3Wjc5WjJaOERLSGZwbldhOXc?oc=5",
+   "summary": "Dogecoin fell 3.17% in an hour to $0.0543, exte... Pluang",
+   "published": 1796292766,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "88f253615dea093a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e59f221128f872ff": {
+   "title": "Crypto Market Quantum Fears: Is the $80B Loss Claim Real? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmRIeVBzcWN3SDNOdmdZeVp3bDBxTnlaRjh2SXlNaDZLb3hrem1TNVlNWDY4Mm5ZeUhkQUFkSGozSHJXZWZCSE5rQ2VGTXZzUnZ1WTRibXVKd0JERXVjR3p3MmhDX2ZZYTViSFh5WVUzRmgwUEtkRWlXRFRERG80c1YwLWRGUQ?oc=5",
+   "summary": "Crypto Market Quantum Fears: Is the $80B Loss Claim Real? CoinGabbar",
+   "published": 1796290740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796293258,
+   "id": "e59f221128f872ff",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef447143a8820d9a": {
+   "title": "Buy, Sell Or Hold Nvidia Stock At $152? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSE8zZlV6TDNFX2NDbXpMR0JhMVVpUGQ0UWVuSkN5d0lqVHhyWG9NUF82cEpKcVJtenJZY1E4ekxBcVFwb0laSFFjbHNSeVpaSXRLSzFOaDZ4S2xVNThadHdJd2liZGpXVTVKeDdwSzRpS0xWM3J0QUhaN20xUExLYkNtUnlPR1drdlNYMlFMdzd1Sk9oZHZpWEk2bjFldw?oc=5",
+   "summary": "Buy, Sell Or Hold Nvidia Stock At $152? Trefis",
+   "published": 1796292443,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796293258,
+   "id": "ef447143a8820d9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bab05f70056267f2": {
+   "title": "Nvidia Drops 3% Before Huang’s Senate Hearing. Sell Now? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2Y5eDdIc0F0RkNfVFZsM0NkMU1mY3hhR1YtU2FPMHlHN1NtMnJRVldmOTlmY21qejZkSlF6YU9DMVRwdHZlZ3Bib3k3dE5GY1FkeXVNdjVRUG5PaDhldl94LTJ1NTZPTzlRSEZxV1JUVzAyMWt3ODR5ZUthb01QSFVjSC1JZmkwdXdPYmcwVlhKa1lhZ2FzdzNvUEsxZjI5SG1MNjdlSkVkdUM1WE4yZi0tdkg?oc=5",
+   "summary": "Nvidia Drops 3% Before Huang’s Senate Hearing. Sell Now? Trefis",
+   "published": 1796292449,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796293258,
+   "id": "bab05f70056267f2",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4043a144fb3f9ace": {
+   "title": "Taiwan Matches China As US Supplier. Is Nvidia Exposed? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFppTFU1ZGE5blc4M0Q1dC1jMjBtcGU3TVBJMGU2X1RJOGZfMFB4MFhYeFN6Z2dTQ3djLWp5Znl1dEdteU5KdWhOOUdnZldKRy1pX2cwZ3Q0UkwtNmZRSGpBRHBZdERST3Nnb0N5dnZUN1FBU3pmN0I4RTJDa0Y2aGZFN09ZV2w0MmVpclNlLTVXX25EUERBdlJ5UWtMTV95bHJLenVLUTVDRlBYaFByT2J1VQ?oc=5",
+   "summary": "Taiwan Matches China As US Supplier. Is Nvidia Exposed? Trefis",
+   "published": 1796292457,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796293258,
+   "id": "4043a144fb3f9ace",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c41db6b5722fed0b": {
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "published": 1796124198,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796293258,
+   "id": "c41db6b5722fed0b"
   }
  }
 }
