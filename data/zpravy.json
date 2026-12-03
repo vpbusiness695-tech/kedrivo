@@ -1,39 +1,5 @@
 {
  "articles": {
-  "94c6f4dfe3ce0778": {
-   "title": "Warren Buffett, Who Built Berkshire Hathaway, Dies at 96",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/warren-buffett-who-built-berkshire-hathaway-dies-at-96",
-   "summary": "Greg Abel had already taken over as CEO in January, and Buffett’s son Howard succeeded him as board chair in September.",
-   "published": 1796166688,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796167250,
-   "id": "94c6f4dfe3ce0778",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "06b6bc01c8fbfc00": {
-   "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-   "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-   "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-   "published": 1796166960,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796167250,
-   "id": "06b6bc01c8fbfc00",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "9b8d0785cfbd1a25": {
    "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
    "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -91,23 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "caa71beb010dcdc7": {
-   "title": "NVIDIA Stock And 2 U.S. Growth Picks Facing The Next Fed Rate Move - Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGwtc3p2TklacTVDbk1CTHJzZjYycmFVYkZzYy13ZE9fV1RoRHR5YnVRcWU2SXl4b3BUNHp3bHNlU2FnUlNsaW5FOFdXQ3AwbENWR2pHUnIybUN4VnlNNjhjX2ZmYUJCWm1zY0Y1LTNYQ1VRVlBzSVVwN3M2bEhvYnRxcUg4VHNCa0M2c29iY3dVc25FTWpMcmw0cU9fSlpFQlFfb2Z2LXBGVGZUMXBTMTJLWjI4UW8xQXk0eXhRX0Nrd2RoYUxJTXVn0gHPAUFVX3lxTFAtOHN5TU5maS1JWVVyaXp6OXBaX042WThvU3o2WE9wdEU2R3Zka3FnRWNXZS00QmlCQlZCckZXdElHTEdhQXNfc0xtcjhaLVpvREtZckN4cTdJa1VSa0N4TjZheDU5OHVLMzNzWmtHNDVmeVZjU0h0SlZ1eGp6SkhOU0FCdEx0blhfdHNIc21SRXVPUEdrdGlCVHkzQ20ySWNzSmNvWUxQaHN2SjhWT1NSTHVZOWYtb0Y4VkZmQWR3V1I1d1FUNUVuREZSUFppbw?oc=5",
-   "summary": "NVIDIA Stock And 2 U.S. Growth Picks Facing The Next Fed Rate Move Simply Wall St",
-   "published": 1796167047,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796168454,
-   "id": "caa71beb010dcdc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "10199f50dd3c6e72": {
    "title": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT - grafa.com",
@@ -1158,25 +1107,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cd5723d35549211d": {
-   "title": "India's RBI Pushes Crypto Ban as Tax Filings Show Wide Compliance Gaps - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjNOQVJYX1BUN1lLR1YyWmFMM1cyU2Jramt2MXNnaEpGVWQtV05xQ0lJTEYxN2RHTHdTWVYtOHpJY0J5SFF1azZvSUxWMXZhS2pmbHFOVTktaXhCRjVWSk1BbVc4NU9YS2hNcWxSODctSFBKR08zOW84VzBoY1BWRGFIUFJCNWdDdUhUR2FnYmxmTVk?oc=5",
-   "summary": "India's RBI Pushes Crypto Ban as Tax Filings Show Wide Compliance Gaps CoinMarketCap",
-   "published": 1796167096,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796176889,
-   "id": "cd5723d35549211d",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "cb0bc4bc924ad39d": {
    "title": "U.S. spot Solana ETFs took in $1.5 million on D... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZF9jaWRjWmlqd3EwMTRib2cwZjBMNG43NXVVVURfS3JwVWxEc3k4bDlFWlltZHlCXzZrZzR1LUdNeDU5U3M2WnJsRWg5NWpRQlBsNXotS1gtV1dFeDFrd1RxS1BfLVFGTmZrWk9qaTBUbTVNNU0tYW9HTHFKaXNEc2dKcC1aMmFuUU1aYW01cWxVMWFHQnc?oc=5",
@@ -1267,25 +1197,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ea340be8c9dc6d5d": {
-   "title": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2F6TXVERTJVSTVFbTlodXpjdjlZT254M1Jhd3JieG5aZE1mSGc1VUgzaWpERjNxQWhscnJuWEtEYlBad2RfVFAwRTRDdndIcE8wMm1kWnZBb1JhaktOeWhFWFcxWWpKVU9nM3FCbmxKYjN3dWZDM0JxYWdPY1NVVFBxVC1yOFFraTBrVEowVTRqT1RFZmw1ZER3b3pOdw?oc=5",
-   "summary": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question Yahoo Finance",
-   "published": 1796167129,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796178057,
-   "id": "ea340be8c9dc6d5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9924a75c3d0516b4": {
    "title": "VanEck's Matthew Sigel says AI advances don't threaten Bitcoin security - TradingView",
@@ -1656,27 +1567,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e93e55a33d28cf23": {
-   "title": "Ethereum Glamsterdam Upgrade Pushed to Q3 as Gas Limit Target Set - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS19vZFJ0dHNNdE44dDY4M3d4Y0diTUtoeFdOQ0JmWlowaGlNNGpVN2JzLW1WdHF1OV9Od2dKMTNZWi1NZ0VDZFVyTG0xTE96X1R5QldzSjBsQlFNbmNvdkRnRndXLTgwUlU4VnNUdnk3YXpJUHRqdEJSMXVic2VVRHZwOFBiQUk?oc=5",
-   "summary": "Ethereum Glamsterdam Upgrade Pushed to Q3 as Gas Limit Target Set CoinMarketCap",
-   "published": 1796167161,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796180482,
-   "id": "e93e55a33d28cf23",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "166093fb00920a07": {
    "title": "Form 8K VanEck Ethereum ETF For: 1 December By Investing.com - Investing.com Nigeria",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJEZEw1cjFZV2tTQVg3N1pwTkVUc0JENFA3NXhZallHbjRnaDdnQTVWS1lBdFZ1TzdmTXV3YkhOdjFIMXNkcmFRdXVpMlVCVzNRZ1ZlZjdobjBhMS16dzVNZDlrY05ZeDZ2YUg0R28xempBcGE3RTFGZ1lkSWFtMThsNWl4THRGYjNMYXk4OGEyRVZKVFhzZTVxanlKcm9MeHlNamx3?oc=5",
@@ -1961,23 +1851,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "645e9f1c15cafe85": {
-   "title": "Vitalik Buterin Says Obfuscation Could Enable Private On-Chain Voting - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHp6TFRFTENfMG5aU3RyU05weEFYMkxTdWdkNkhMU1BXb1YxZ3h2cERqVzlJOWNhWndlemxTLVlaQTd2MlNneHhZVktqQWJhanlUN0ZqVktiSWVkT3NZTldRbENjZ2tEWVlERTFuSW9JVHB1N0VwN2dnMHp5cGtwZ1Vnb2ZBSXE3aTNTN0hNQXg5emlBd0kw?oc=5",
-   "summary": "Vitalik Buterin Says Obfuscation Could Enable Private On-Chain Voting CoinMarketCap",
-   "published": 1796166897,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796182756,
-   "id": "645e9f1c15cafe85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9c3b637f42496b0a": {
    "title": "VanEck Ethereum ETF updates index platform composition, replaces OKX with Bybit - Investing.com Nigeria",
@@ -4514,27 +4387,6 @@
     "listing"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c5cb03bf66c6e94": {
-   "title": "Ripple CEO Warns Crypto Bill Has 2 Weeks To Pass - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxdmpKb29JRl9LaXBxcTkxc0kzS2hYUXRISU5RNmRpUlJDNTBpR2JKRzN5b2pjVE1DcmtYQTc3SE1jM0lZVjJOSnNlZi1wZ1JJVEgzVEE4LW05cW9naEo0Y3BUbWpFZDFETzRXV0p4YUx4NVFHN3E4akdtLUlQdw?oc=5",
-   "summary": "Ripple CEO Warns Crypto Bill Has 2 Weeks To Pass CoinMarketCap",
-   "published": 1796166850,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796194258,
-   "id": "9c5cb03bf66c6e94",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -17834,23 +17686,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c8ed3b044ab6121": {
-   "title": "UAE Dirham and Dollar Stablecoins Get Regulated Conversion Rail - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTE0NTRiQTFBT3U0ZVJNYUlRbFhaRUtlMnlnb2xvNzlKYlMwMEowQ055ZGlCakNxTmRLTEpjYU03OGtRcFg5SFhoSXF0Y1pieXJpNTRCUDY4MEEzWG1HdFVmc3Z6aVN2cGF5SjNEcG1hY1pVd0RKVFZQYUk0QldSc24yY1FIQQ?oc=5",
-   "summary": "UAE Dirham and Dollar Stablecoins Get Regulated Conversion Rail CoinMarketCap",
-   "published": 1796166886,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796224854,
-   "id": "2c8ed3b044ab6121",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -31481,7 +31316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "7cd7d9870ab79174": {
    "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Yahoo Finance",
@@ -32718,7 +32553,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "553ad9bc786ef7b8": {
    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - TradingView",
@@ -32985,7 +32820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "33a03728c92504ec": {
    "title": "RLUSD market cap grows to $2.8 billion, raising questions over Ripple institutional strategy shift from XRP - 디지털투데이",
@@ -33044,7 +32879,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "cd4fb30628e841b9": {
    "title": "Litecoin Accelerator Draws Over 30 Applicants - Wisevoter",
@@ -34037,7 +33872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "4a146203b6fe373d": {
    "title": "Stock tokenization comes to six Solana apps - Observatorio Blockchain",
@@ -34485,7 +34320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "f7af821ea5d70627": {
    "title": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction - TradingView",
@@ -34986,7 +34821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "5db5408d170f8b84": {
    "title": "Ripple XRP escrow balance down to 30.8 billion tokens after December release - 디지털투데이",
@@ -35649,7 +35484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "9b9592d9dbe579aa": {
    "title": "Bitcoin fell below $58,000, while XRP, Dogecoin and Avalanche also declined. - Pluang",
@@ -36339,7 +36174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "e4c78ff32112a395": {
    "title": "Bitcoin Nears ‘Death Cross’ as Moving Averages Signal Market Pressure - www.tokenpost.com",
@@ -42520,7 +42355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "a289a12a90bd4494": {
    "title": "XRP drops almost 7% after U.S. spot ETF outflows and Ripple withdraws support for protocol upgrades - Traders Union",
@@ -43591,7 +43426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "759d9eba4eb56cd7": {
    "title": "Uniswap v4 to USD (UV4/USD) Today | 1 UV4 to USD Live Rate & Calculator - Binance",
@@ -44844,7 +44679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "12047bbc939cef36": {
    "title": "Russia's Duma Passes Crypto Bill Permitting Use in Foreign Trade - CoinMarketCap",
@@ -47932,7 +47767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -48896,7 +48731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "2db3e08860a5397b": {
    "title": "AVAX fell below $6 as Aave Labs planned, but ha... - Pluang",
@@ -53564,7 +53399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "15eeb5dbeae70175": {
    "title": "Chainlink, ICP Lead Santiment’s Top 10 AI & Big Data Crypto Projects - The Market Periodical",
@@ -55099,7 +54934,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "de9b32f6f2176c05": {
    "title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
@@ -59889,7 +59724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "8d2029b9d36d7d81": {
    "title": "Should You Buy Nvidia After Its Stock Price Fell 25% in a Month? - Yahoo Finance",
@@ -61822,7 +61657,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "58b29ccfc4540552": {
    "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
@@ -63028,7 +62863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "2558a0488fbbbcf2": {
    "title": "Bitcoin Falls 12.06% as Crypto Liquidations Reach $1.36B - www.tokenpost.com",
@@ -64773,7 +64608,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "1bf3dc31942e73f5": {
    "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
@@ -64950,7 +64785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5ef08841182e30a3": {
    "title": "XRP price at Dec 3, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -64969,7 +64804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 19
   },
   "f3c76f9e5ff02d1e": {
    "title": "Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News",
@@ -65050,6 +64885,163 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
+  },
+  "b3a586a819b5a1d7": {
+   "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYk41RlBGV1hybFFyRE5QLUc2OHVFckRMcTE4dXVuTjY2cVZ4YjZBaG4tU0VGeXRTSjBycGZsS3ZtZG9YU0VhcDREZFJQdmcxclB5bTd6ZFpsS3hfMFdiR0xJb1phczVKOEJsMjhOY2xjaWNfQVdkbU1UbENzQnVPdExPMjBVcU1SdndiNWZnNXViVDd3N21DdjVYNkxPYW1sTlk5T3d0bm1uSkdLRktwWHVFbWZIX3lvMnZHOWdWY19aUmJmdkZTWTRIaXdRa3FTY0dUS3YwaWJtUm84c0o2MXNLM0xSY0paTlVPRjIwUkhmTUJ3VjE1UERnaGoycWhZ?oc=5",
+   "summary": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off The Globe and Mail",
+   "published": 1796337825,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796340022,
+   "id": "b3a586a819b5a1d7",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f8b491880f19b9e8": {
+   "title": "Avalanche Speeds Up Quantum-Resistant Cryptography Plans After NSA Statement, Says AVAX Funds Are Safe - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWkpFWnhGejI3RG9UOHM4ZWZqWUpmdVZaeDZOenU4ekg1SEVhakZBNWdKMzZCZkltWlVuTlc2NWluSU9lSU9NY3E5UjZFMWZQN19CLXFaT0dnUQ?oc=5",
+   "summary": "Avalanche Speeds Up Quantum-Resistant Cryptography Plans After NSA Statement, Says AVAX Funds Are Safe Cryptonews.net",
+   "published": 1796339614,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796340022,
+   "id": "f8b491880f19b9e8",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4893f1176cc7a23": {
+   "title": "Solana Sets Timeline for Quantum-Resistant Asset Protection - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT014bXQtZXZFalotR2Z1QkxIbGl6dTB5TXJHZGtWQzVxMXdLTzhtWE1KSGtITm1vN0c3NWN5a1dkcnRnRkh6ZEtqMkpfSlBSb243ckhOS1NCSm9BVmxkUGZXc2FiZnZNby1zTUt3OF9vb3pFMllMZnVBU2J4Z2dEa2VlbHpXbE4wN3pmZU9HbTV4dG12dHBkaDVYd0U3eEU?oc=5",
+   "summary": "Solana Sets Timeline for Quantum-Resistant Asset Protection Koin Bülteni",
+   "published": 1796304923,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796340022,
+   "id": "e4893f1176cc7a23",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d71e747bf1fbce3": {
+   "title": "Bitcoin Hits Its Lowest Level Since 2024 as Options Traders Look Lower - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3lSdU5tc0ZOaTVpQk9qVXdobmhwa2pmakJxUFJXRTVOa0Uybl95RDhGMXQwQm02VzhtM3FHa3VhdV9KSEd5bGw2LVI4Ml9Ybl9YVUhyYjJvTUFNbzlxOFVGS0xUZVkta1hJQzdvbUhZdU9GdHhZeDI2cE5CLU9kRko5aUhrbzhWZFZTWXE3ZVJyTk45NW1Zcl81TXlLODdaOS1aRldScjZ4SkNlc1E?oc=5",
+   "summary": "Bitcoin Hits Its Lowest Level Since 2024 as Options Traders Look Lower Koin Bülteni",
+   "published": 1796318395,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796340022,
+   "id": "1d71e747bf1fbce3",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53af0d26ca9bcc95": {
+   "title": "A solid jobs report could clinch a Fed interest rate hike - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGM3XzVqNGFFX1FuZW9jenFZMzdHTHdkSDlQcEFFMktqdzBmVVdvR3Fad3p0UUJxckc0RVRwa2o3UUh1OS1RODJKXzNCVEtYTWNwNFVBZkhRY2MtSll6ZHhkUE1Xek53Qno1MWxhc1RZQWRzRkNjY1ZUTTE4UER5cTE5MWpjbVU?oc=5",
+   "summary": "A solid jobs report could clinch a Fed interest rate hike NBC News",
+   "published": 1796338800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796340022,
+   "id": "53af0d26ca9bcc95",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fb8b0c0a16d18f58": {
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQ1AwM3dHNHFzUkFTREpTaHA3dTdZMTFYcjZzWFN6TjJ4QU5CVmhhUjhxNk1uWWRjeWlwSnY5MUhEUVB3ZTNfcG1RSDh0cDdUdXc1ZFVpOTczMTNQVm92TlJYbnJMU0IzZGNkUnBXSDRvMFFtTHFTS1lWNWRRb3FJNVM5WFdjeWZZZUFHVUxBdWgzREx1V2YyTm1QVHkxY05DU2JBYzl0aWpOWlU2UV9oRzUwZjNrYWxIOXpfYXhWZjNMSEhwTGsxMFUxZXJOTlBLM1l6dXV6NHVOeGtBWUhmX3ZiRnJkQ1FDLVZGNm8ycW9nblhweXk5WWZnUVdGNVVweXRHZTRzVXNzdw?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth Bozeman Daily Chronicle",
+   "published": 1796337697,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796340022,
+   "id": "fb8b0c0a16d18f58",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "de2083b5ad34a830": {
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Midland Daily News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVdrYjYwMzJ5UUJBbEZjaXF0Y213MzNPdGpCS0EzN3dZTGF0RUFFZ0dCdzBhMnNvdHIxZkZGSVRJV09FWW96cW9hekJpbFpLbDgzdVhqWTRLSmdiRk5tS1RMakVEanZTSXM5eTFHNVpyb1NvSmd6V1k2a3g0UUdFWkEtemRBRGY0OEZrNnVpZjJDM0NhdjdMeHk0R3YtYnhXZDlHaTNwWUM3SmY0?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth Midland Daily News",
+   "published": 1796338688,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796340022,
+   "id": "de2083b5ad34a830",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8b8d6c119c01d778": {
+   "title": "Friday's jobs report is expected to show a labor market that's back to slow growth - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkZlaGViQlZuNVlDalpLdUlvRWhxNW05YVp0QUhBMDQ0V2QxUUpibHNxbXM1OC1yQnJrWTJ5QmVHa3pZdE5SbFlhd3ZUUzdTNUhHSEVJZ1VLalk1OVNGMzNRcngwLVEzeVcxYzllUl96dXF4ZThzRnFNcjFoYjdfeTZtd2RJeHFTTVRkQU5adFFhUS1HU0gyZGd1QWpmaXhGYUxFN2dDUzY4aU1zQXQ0a1o2MUJGR0dwdVMxU2hEeTdLbTIxNVM2OGRuVkFUZmpQNndF?oc=5",
+   "summary": "Friday's jobs report is expected to show a labor market that's back to slow growth Yahoo Finance",
+   "published": 1796328992,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796340022,
+   "id": "8b8d6c119c01d778",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
