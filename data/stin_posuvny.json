@@ -16,15 +16,15 @@
    "risk_usd": 10.42,
    "notional": 1222.04,
    "entry_ts": 1796262058,
-   "checked": 1796272272,
+   "checked": 1796272865,
    "reason": "sentiment; sentiment BNB −0,07 (0 zpráv za 24 h); trend: cena 561,94 $ pod 50h průměrem 564,21 $; RSI 14: 48",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.12,
-   "last_price": 562.06,
+   "unrealized": 3.04,
+   "last_price": 560.15,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 10.48,
    "notional": 829.2,
    "entry_ts": 1796269863,
-   "checked": 1796272272,
+   "checked": 1796272865,
    "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,06 (11 zpráv za 24 h); trend: cena 0,1454 $ pod 50h průměrem 0,1471 $; RSI 14: 46",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.35,
-   "last_price": 0.1457,
+   "unrealized": 2.21,
+   "last_price": 0.1449,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -1856,14 +1856,14 @@
   ],
   [
    1796269863,
-   2011.81
+   2020.53
   ]
  ],
  "next_id": 28,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796272272,
-  2011.81
+  1796272865,
+  2020.53
  ]
 }
