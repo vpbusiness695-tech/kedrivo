@@ -1,78 +1,5 @@
 {
  "articles": {
-  "79f966e49d905847": {
-   "title": "Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny",
-   "link": "https://cryptoslate.com/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny/",
-   "summary": "Providers will use Fleet Intelligence for export audits as a separate US rule ties some chip licenses to who can access computing power remotely. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796153411,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796153469,
-   "id": "79f966e49d905847",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b21abaee88438c96": {
-   "title": "CISA Warns AI Is Speeding Up Attacks on US Networks",
-   "link": "https://thedefiant.io/frontier/ai/cisa-warns-ai-is-speeding-up-attacks-on-us-networks",
-   "summary": "The agency said it responded to ‘numerous’ incidents involving government and critical infrastructure organizations. It urged defenders to patch high-risk flaws and watch for bursts of activity.",
-   "published": 1796153192,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796153469,
-   "id": "b21abaee88438c96",
-   "score": -0.197,
-   "words": [
-    "up",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f68556b8b61ca97": {
-   "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk9KYjhlRTRfUUpBcGhDUGVCMmRNa2puT2NLOWowZ2UtYjlLUFJuN1lLeVp5RzZxMHFYVlhsb2VUYjVWeF8yVDNtVGlucnZWbjRBSjhtMjdFSDhqekxzZTRYbnRucTRGZVM3ZDNnTElkbTVJdjdwRjcwdXZsYlRpN240cENwU2d5eHExMFRPX0RhanVuRUdmQ1hQSklxUjBfY3ZEMGh4RXFhVXl4bk5VUERfNFZlaGhhUnc?oc=5",
-   "summary": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. The Motley Fool",
-   "published": 1796153221,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796153469,
-   "id": "2f68556b8b61ca97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1814421da69582a4": {
-   "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-   "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
-   "published": 1796153208,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "1814421da69582a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "744c3d0ae08d47b1": {
    "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
@@ -167,40 +94,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "94d52c1f61255506": {
-   "title": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals - Houston Press",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0VfZi13OS1YaDdhWkdMTzRud1NDak1KRWhNaFpyLUpHOU0yMXp4V1pUdzI2QnctZXZvTXB0NFNySWFvcTIyOFFHZ0FOU1FDOGJFQUVtb2hBYWxPRmFVRXM5RXdGdjZsdFQwUG9rdml5ZHVPM3htTUxHeFNPUDVlQWVhRWRValhWckJPYlg2NkxIdXdzaUdLMjBKRlhfUUhNRlVPN29xWW5GT1hsZEhyUDdMVzBoN01a?oc=5",
-   "summary": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals Houston Press",
-   "published": 1796153083,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796154068,
-   "id": "94d52c1f61255506",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d853e33a2d96ab9d": {
-   "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnQtd3R6ajR0MzR1b3VNRk9xQlVFejNiU3BhelhQTXhodDlGRm91cUdSbE9YdVhWRFIybGNJYkM3V3Q3Mm9HZ2Q2X3ZKNVdGczRtOEpYYUlESEZjNGNtMGg1VzNzOEdEU2xsMzdzSHpHbldFSXNnVXk0eXFlZ0xQQ2JZRl9qbWM?oc=5",
-   "summary": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring Barron's",
-   "published": 1796153040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796154068,
-   "id": "d853e33a2d96ab9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a380479c3171d0f1": {
    "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
    "link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
@@ -274,25 +167,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "960bb592f6ee6400": {
-   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "published": 1796153092,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796154662,
-   "id": "960bb592f6ee6400",
-   "score": -0.716,
-   "words": [
-    "crackdown"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4999,25 +4873,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "aa980053e713c445": {
-   "title": "BNB Chain Executive Nina Rong Exits as Network Prepares New Layer-1 - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0luelVzRW4xSmRvSGdvYk9BeHV1ZGFod2ZGS1FYbURVYkdGRV9Sb0thMGxjVDllc3ptQ1FpT09Ka3VQYmEyZHQ2M1dmVlJLU0tNbURia0MwOXBzRUxSR0lvX0I1bDdhM05ZS01jQTg2R0J2eEhpX3Bjb2lwVllLdldxOGZjd19DN1BrOElDaTJHb0hnVm9TV1pIRWphNUsxTnlPeGVWY21Fdw?oc=5",
-   "summary": "BNB Chain Executive Nina Rong Exits as Network Prepares New Layer-1 The Crypto Times",
-   "published": 1796153372,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796177460,
-   "id": "aa980053e713c445",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c962159394bbd11d": {
    "title": "Chainlink and Pyth Land Major U.S. Government Contract - CoinMarketCap",
@@ -45484,7 +45339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a5336e3e6de891eb": {
    "title": "Cardano price Today at 5:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -57439,7 +57294,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "1076c95492c39d2b": {
    "title": "Compare Today’s Mortgage Rates - Forbes",
@@ -57670,7 +57525,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5ab06b0e1f0129e3": {
    "title": "Crypto Bans vs Regulation: 10 Bans, 45 Legal Countries - FinanceFeeds",
@@ -57763,7 +57618,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "85924c291e265512": {
    "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
@@ -57802,7 +57657,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "0940400b6b66900e": {
    "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
@@ -61782,7 +61637,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "9aabe54b434e4019": {
    "title": "Global markets await US interest rate amid pressure on Nvidia - jawlah.co",
@@ -62377,7 +62232,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "85b9c5e2cf3091f8": {
    "title": "Mortgage rates hold at 7.21% as Fed decision looms next week - Mortgage Professional America",
@@ -63444,7 +63299,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e8e67f252013364e": {
    "title": "Dollar Rallies on Fed Rate-Hike Bets - Fana News -",
@@ -63696,7 +63551,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "12aedeb05bac6116": {
    "title": "Utility Dividend Stocks Worth Watching Before the Next Fed Rate Decision - Simply Wall St",
@@ -64907,7 +64762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "53bd50c8f1e6e051": {
    "title": "Nvidia is 10.7% of equities in Schwab’s self-directed retirement accounts, about double its S&P 500 weight - Pensions & Investments",
@@ -64964,6 +64819,225 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "10e985019be5bd27": {
+   "title": "NSA warning pushes Solana price below $63: will SOL fall under $60? - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWpfdUkxd3hlQlBJUTFDNkI0dmZSZDlyQUlaM1FRczktLXc1YlFDMnhMbGZOWVhvY0VDLW1RZzdhLUl3MVY2aVBIZ3NDRGRsREhhM0VXd1Fxekk2WlZmcFdmWVo4N3Zmc1RQRUFSOWFkdjRoZWdLOGc1THRNNEdXNllR?oc=5",
+   "summary": "NSA warning pushes Solana price below $63: will SOL fall under $60? CryptoTicker.io",
+   "published": 1796311092,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "10e985019be5bd27",
+   "score": -0.716,
+   "words": [
+    "fall",
+    "warning"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3506d47b0b437c65": {
+   "title": "Solana Targets March 2027 for Post-Quantum Asset Security - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVNwc1RPY2JfRXZsZ2hXSGlMWThCZ3gtWTVTdGhicjRhRjQ0enpMVXd3OGkyTnpFZEEwR19mNUw4YTZldUVqNHZGaEJOUHRaa0lSenRGN3lOQlRsRDlHYVA0V3czWnFGZzZSZXZHdEczSFYxeG53TE10cG45b0h0NGZHcUdLczN0SWJMd3VYNUI?oc=5",
+   "summary": "Solana Targets March 2027 for Post-Quantum Asset Security CoinMarketCap",
+   "published": 1796324857,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "3506d47b0b437c65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0aa9dc54cbd5c215": {
+   "title": "Why Solana Crashed 13% Today: Sell-Off, Liquidations, and the NSA’s Quantum Warning - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFViMlRNejljN2N3LTdsX2xaTEN2a2FFeHBIN2hrM2JRcFFvdlVjUENLTzFOb0pYV2JZZ19TZEdOVFRDTzhkaGI5WXc3Z1hWeWEzck94TVN2U2s5VGQ1TmRfZ19IY2cyaWRFVlJCdmtJbjFfY3BZem1TR1BZR3JBRWlYSW9MbllfTDEzT2dRcmIxeWZOci1pcnlZRl9CUlhob1JYZVdEWmhhSXJjMURFdUhjLVZvUlF3?oc=5",
+   "summary": "Why Solana Crashed 13% Today: Sell-Off, Liquidations, and the NSA’s Quantum Warning The Crypto Times",
+   "published": 1796302873,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "0aa9dc54cbd5c215",
+   "score": -0.99,
+   "words": [
+    "liquidations",
+    "sell-off",
+    "warning"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6f7c50a335800e1c": {
+   "title": "XRP crash after NSA warning: price falls to $0.85, lowest since 2024 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbXlsUEYxTHI5eEJScjdPRTdNeWtGa05VZHVMTFlTTUJDdWFWTmMwdWpxazZuV3lORFlvSjZKNWxzLWlhSGZaWmM5dzNDaEF2V2hrdUtBMno2dkVGMEo0QmM3ejNTSEd0RHk5cDU3MkZXcU9LYnc?oc=5",
+   "summary": "XRP crash after NSA warning: price falls to $0.85, lowest since 2024 CryptoTicker.io",
+   "published": 1796306356,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "6f7c50a335800e1c",
+   "score": -0.991,
+   "words": [
+    "crash",
+    "falls",
+    "warning"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c95a04d294e78fec": {
+   "title": "Solana Price Analysis: Bearish Trend Test - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0JPdU9HSFUwLTZyMHNfcFBpM3VKRnRJZ2trYmU5cU1vczhRU0lhbGlXWU5tN1hXMmNXMDRSUDAyLXdNRWRJWGdHb1hwSGxudFJDeWc0cFpadThraTV1M0NzVk5VYlRHeVQ5VmJRUFBOWlMzdE5lQ2VxWF90azhmRmJKVGVxYVdwV2VsLURsQmh4SGc?oc=5",
+   "summary": "Solana Price Analysis: Bearish Trend Test The Cryptonomist",
+   "published": 1796287825,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "c95a04d294e78fec",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "baed34807f245699": {
+   "title": "Solana Targets Post-Quantum Asset Security by March 2027 - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGJfYjdxRWNaenNjUXRLeGJrMjYyNml5YVF6RkppZXIzRjBoVy1XTGxLb3dyaDJwb2EzQUJnejBrSWUzVWV3NnNlbmk3bGdIUmN3bTdZa01lNU9TX19UNGVsNVdOQXhWNWNZc3FGelNNd3dkaFFYeFZxNVF1YnNkcENpUVVwMDZGdkVJSE1jektqYk5MRzZldzJzUQ?oc=5",
+   "summary": "Solana Targets Post-Quantum Asset Security by March 2027 The Crypto Times",
+   "published": 1796291765,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "baed34807f245699",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "422527ed19b5a8da": {
+   "title": "Solana targets post-quantum cryptography to protect assets by March 31, 2027 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXTjBuWWp5TDAxNFVpUUprNGtLbEpnZ2tjeFpnNmdmejBUVUxpR2dsSTdjbV9Xald4WVhQNzgzN21KUkJPS0JFYkllZnBlSHdxUzFMSnQxTlZVOExHRWVhUHJXZUxhaVBqa0ZWcVhRWl9OTnFvemhDVTREYw?oc=5",
+   "summary": "Solana targets post-quantum cryptography to protect assets by March 31, 2027 The Cryptonomist",
+   "published": 1796292149,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "422527ed19b5a8da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d91f98799fb971ef": {
+   "title": "What Could 500 Chainlink (LINK) Be Worth by 2031? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGVlRnVkNjJEbWpaMDY0ZTM2LVF0Z3czSjU1WVJmdl9VaEpiX1lRcGlRdUo2YTZIZEZvcHdhV1ZXSm9EZ2tJdjVId0RLQWpWSFhhWXRLS3ZXLWJ0RXF2RlRvc3hpRnYtdVhXUnI1NnRDR1dzNElhREVFd0s2eU1vblNQNXU1STNEUDNnYnM1eXRpaE9iR2tJSm9YNjFPbXJPTEQ4RkVFbGpvem9pQkItSlpIZVhEcHBsWFlzd1l4T1JfWlNDOFJ0N3lyZjhuWWMxcEI0SV9Ocw?oc=5",
+   "summary": "What Could 500 Chainlink (LINK) Be Worth by 2031? 24/7 Wall St.",
+   "published": 1796325420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "d91f98799fb971ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1de0d06e22ba85bd": {
+   "title": "Hashdex Announces Five New Crypto Additions to NCIQ Multi-Asset Spot ETF - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcWNvMTQzc2tmUThqMEwzZjhNM3BQTFRiMzZjSEhfRnBYSmNNQWFvVkFBWjk3dlhUSE9sTF9Xb05HREUxTmpCSnpaZjY5QmVGTko0RTRqczJadTBpX0ZjT0k1cy02OFpkM2l3S0VGTEY1Y3d0NS03dnI0MHhyLTU4aWx2bXJGNGRPWDJKWGdNR014U1c1b3ZEWFJHbVdMaGZrVGZQc3YxNWFoZVZfUWZlTXdEUGNWQ2ZZRDNNR2RuakdFc0VhU29NTTBSajFaTnBKalZhbW5URG9MTEJYNEFILURoMFbSAeQBQVVfeXFMUHFjbzE0M3NrZlE4ajBMM2Y4TTNwUExUYjM2Y0hIX0ZwWEpjTUFhb1ZBQVo5N3ZYVEhPbExfV29OR0RFMU5qQkp6WmY2OUJlRk5KNEU0anMyWnUwaV9GY09JNXMtNjhaZDNpd0tFRkxGNWN3dDUtN3ZyNDB4ci01OGlsdm1yRjRkT1gySlhnTUdNeFNXNW92RFhSR21XTGhma1RmUHN2MTVhaGVWX1FmZU13RFBjVkNmWUQzTUdkbmpHRXNFYVNvTU0wUmoxWk5wSmpWYW1uVERvTExCWDRBSC1EaDBW?oc=5",
+   "summary": "Hashdex Announces Five New Crypto Additions to NCIQ Multi-Asset Spot ETF The Manila Times",
+   "published": 1796321747,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "1de0d06e22ba85bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b918c8809272db0": {
+   "title": "Demand for Fed Overnight Funding Hits $41.7 Billion as Dollar Nears 105 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXpKOWdNU0N4SVZjSVlRaEJ2UndseWNoLTNtU3lKM2JPQXFuem9EWmRpY2s0cW5nY1dsblFIcy1tS05KTkVQdWRRZkJQRzQxWlY0YUVSZEFkWUtoMmI1dXFjQURaV0pJb2RNQndZVzZlYWdOUW01cTc0MGhWQWROVVFRRzhHWktDcnRYb1VxVUxWZkd1cFlmZDFtSGpqQ0I1aVNrVk1EUU9jOG1qdHc?oc=5",
+   "summary": "Demand for Fed Overnight Funding Hits $41.7 Billion as Dollar Nears 105 Koin Bülteni",
+   "published": 1796270783,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796326280,
+   "id": "7b918c8809272db0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e4ecc61cd97db80": {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWdZTHg3bDdwaXdwcVRtTjRfa1NJQThuUHRVUEVFM2d4R3JUSWVFckZBNlhYX1JncUNrTWpxVW5jaXB0eUJwcGw4OEd3NENjWkZmN2ZxWGk3Q2tPUFhmcXB4SnRBa0N2czJWbzIxQVRWVGtHd3RlVm1VQ1B3dGVWOWJfb3QwTm95UEFOOHQwNnBoQ3QzNlJ1YlBPdnIwNXQxTXZnV0J0NlprN3lpazNNdmpqRnFMcVA2TUdMN3lRWG9CVjBDWkdtZzc5Skt2b2c?oc=5",
+   "summary": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off StreetInsider",
+   "published": 1796316045,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796326280,
+   "id": "6e4ecc61cd97db80",
+   "score": -0.075,
+   "words": [
+    "rallies",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
   }
  }
 }
