@@ -1,50 +1,5 @@
 {
  "articles": {
-  "99ab4960680fef1d": {
-   "title": "Yen drops to 160 vs. dollar amid speculation of Fed rate hike - 毎日新聞",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYajNNeDRERFdOdkVLVUYzUTJ6a2RFYXJkN09ZZFhacFJ4VGpNRFFjemp6enBFZ2VJY1Z5bXVNcGFzTlZDN2JtX2hGUlNxVVlveU5LNmJva2JrT1prcmZIUFZ1S0R1c1hMR1RNYUczbDVaYW8?oc=5",
-   "summary": "Yen drops to 160 vs. dollar amid speculation of Fed rate hike 毎日新聞",
-   "published": 1796166157,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796166650,
-   "id": "99ab4960680fef1d",
-   "score": -0.947,
-   "words": [
-    "drops",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4578057df5abc5a9": {
-   "title": "Bitcoin needs to break a 13-year historical pattern to deliver a December rally",
-   "link": "https://cryptoslate.com/bitcoin-needs-to-break-a-13-year-historical-pattern-to-deliver-a-december-rally/",
-   "summary": "Bitcoin enters December facing conflicting historical signals after suffering its steepest monthly decline since June 2022, falling 23.1% in November. According to CoinGlass data, Bitcoin is trading near $60,000 after eight consecutive weekly losses. The downturn erased much of its third-quarter recovery and pushed Bitcoin below its 200-week moving average. The sell-off has also created… Read the ",
-   "published": 1796166610,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796167250,
-   "id": "4578057df5abc5a9",
-   "score": 0.173,
-   "words": [
-    "decline",
-    "losses",
-    "rally",
-    "recovery",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "94c6f4dfe3ce0778": {
    "title": "Warren Buffett, Who Built Berkshire Hathaway, Dies at 96",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/warren-buffett-who-built-berkshire-hathaway-dies-at-96",
@@ -109,23 +64,6 @@
    "words": [
     "rejects"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dd15455e319d037": {
-   "title": "Jamaica plans law requiring stablecoin conversion to JAM-DEX - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56TkpIQTU2bl9BR0JVQk1ROTB4UU1WUTFmMDgzSlJSdjV1a0lCaDVEbjl2WVFxeTloUUdGUWdaZm5QWWVsbDRHV1NxWHhaQ3VKelZra01JMmxmT3NJcmU4bGJXR0FCLXp0WlNkZnNOM3JQSHlWNVp5UA?oc=5",
-   "summary": "Jamaica plans law requiring stablecoin conversion to JAM-DEX Crypto Briefing",
-   "published": 1796166339,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796167869,
-   "id": "0dd15455e319d037",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -632,25 +570,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8f30c7adfd8b9fed": {
-   "title": "XRP price at Dec 1, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcW9GWjd0WUhhZlUtVGh1Rk1iWkxfRlFJb2RsTGJvS2RNOWo4eDhOZy1nNFZqOURZZnloM0ItU3I1ajJNRU1YNWgzT0dyWVhnQXNSbndIX0FkT1NkcU1TN0Z4RDBiMm1XZ3NrMlh0SFl1MWZ0WWwyUEd3VGxVSXpKUHlMR0tybmZnNnhxLU51TjBnZHdoejlMUGxRWlNBZlc0MDItdXVEMVRfdFBs?oc=5",
-   "summary": "XRP price at Dec 1, 2026 at 7pm EST Crypto Prediction Market Robinhood",
-   "published": 1796166139,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796172056,
-   "id": "8f30c7adfd8b9fed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 31
   },
   "db7af840a9ccc6e4": {
    "title": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit",
@@ -1219,25 +1138,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eeb650e2ffb344b7": {
-   "title": "Dogecoin price on Dec 1, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVkxURElCSmI1bkZNMVBMajJ1bnZQdTZmeDlqM2l2bTdFQVN2SnpKdGF4Y0FKUWhzSzRoUWpvQS1KVjNJMXk0bUtIYUt4VGJlSURmeGsxc25uUUFReUEyQ0V3RWdNbzd6TzFGdTVDVktvTjhVeldCTGhucmEzMmVlclk3ekUyTXRIdzBGWkc2Zjh3cS1hcWdGUlRQbHBvVC00bDhZUmZtYmxXVjIxV3NKWEVUVQ?oc=5",
-   "summary": "Dogecoin price on Dec 1, 2026 at 7pm EST Crypto Prediction Market Robinhood",
-   "published": 1796166384,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796176889,
-   "id": "eeb650e2ffb344b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 31
   },
   "02b2f73854cd8b5d": {
    "title": "Blockfrost will end Cardano ADA API mainnet service in 2027, Scott Melker notes - Traders Union",
@@ -1945,26 +1845,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "77d19381704214ed": {
-   "title": "Solana and XRP Lead Crypto Funding Rates at 10.9% Annualized - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzRXo0ZmFRekpRREhOc3BJck5qNl9HdUdyaExQZ2hRZjctOVRORXhPeDFVa3pQd0MyNG5ZWnVSeFFWTndlRUJwUnRyTTNXaWxyMURYOElNVUp3UQ?oc=5",
-   "summary": "Solana and XRP Lead Crypto Funding Rates at 10.9% Annualized TOKENPOST",
-   "published": 1796166352,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796181658,
-   "id": "77d19381704214ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fd024a6d60300f6f": {
    "title": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUGtoN245M2l1cTU0LWV6NFVESHdTelY4WXpsUkQxUHRzbTJvd01aQUwwRGJnN3pCWUhoTlBMeWpXZWtyZV9wQ05NSWVBbXBhdTdlY1N2c0VGSFIyZmVGZV9OMlREeGFjNS1oZXpqVl8?oc=5",
@@ -2196,25 +2076,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f7db58752e6cc40a": {
-   "title": "Circle Mints 250 Million USDC on Solana - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjhHNWxvbzdVRVprc1lvc1BwMDREQzhSb2pRSVItNkxrSnh3ZmFRc0UxcVpNUHVvUGlDRVhjWVZlcGFLNkc5czhPN3hzQkVYWllmOGk0TTEtdEQtZDV0aXY5TXZ5b3Y3R1hITzNaLXVpSlJkTDBPcndqWE40b3NLMW1IS1BEa3dmcUhNRktWa2FITEF4M3l5a21SbV9sb0pQb1h3Vg?oc=5",
-   "summary": "Circle Mints 250 Million USDC on Solana TradingView",
-   "published": 1796166194,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796183455,
-   "id": "f7db58752e6cc40a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2c4f69f3e20ce3f1": {
    "title": "PRECIOUS METALS | Gold Holds Decline as Strong US Jobs Data Bolsters Fed Rate-Hike Bets - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm5wN1g0bWRzVm84NW5yWWo5NjNBUUs4YV9wN0NBdG5EMEpCT2ZXTzE4cXdqYmVaUDFLamhoa1B6dGVfYmFLLWwzZ1k1dDFHaTlVV2hXZDY2X2NZb29zaHE3TTExUWJWNWNoNDFjOVlESDBieXRBQVhmUDRsZ0tpVVVYSE52Z193WWJQb21wSjJZRk1NWGVjOTNrTDdUSzgyV2hJWDNnN3p4a1JWcks0dWRRRlZtUWIzdFVKTU1FRnFPaXptZG9tdzFTZ1lDd0JFeFZwQ0dxZjN6R0ZKUVROVV9n?oc=5",
@@ -2423,26 +2284,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "467e0041f9695b2c": {
-   "title": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1ZBMUsydlZWeDg1cVBub202M1UzYlF4aEFUdXZkbmE2SmwwOTRIYlVNY1FQOFVQLUpWYWhNLTBqTWtTU0Q0bVpmVmxBNVBBcVY1T1BvUnZDYllmTlpaUVIxMnlOTFp2QTRNSVNDQmZEVkpjcnVPWnBkZjFKNXhUWDFremMxYjBNaXFkekdDeTM4dw?oc=5",
-   "summary": "Hong Kong SFC Bans OTP Logins on Crypto Platforms Over Phishing Rise CoinMarketCap",
-   "published": 1796166462,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796184658,
-   "id": "467e0041f9695b2c",
-   "score": -0.782,
-   "words": [
-    "bans",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "9a50cb9ba02ca90e": {
@@ -28630,29 +28471,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cda67d7e23d2d6ba": {
-   "title": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMVUzU0hrNzEtUk9hdnJwXzVLa1RTN0ZYTEpfZE9jeGFxc2RYTjc1LWY2WWl2a290VnljZEZvQmNMck9QMTIwMmlvN25lU2FVMDAzSzFRTWo4LVE5NFZLOWtMcWxWV2F3dXYzdXpzYktCRkdfMzY0emhHa2ZxVzhTYjRfNjhMSFdVeG1UVmpySW8xQlRSUnhhdGd2T0JMRkhfVm5NRzBrQlRGV1B1ck9PSXFRWXpZZmtZU2xFX2ptVmtlQk9hdGx1a0pRX0hZLTBKU1BuSjF2b09RQl85V1Rhc2NrX2xwcVBYYV9zN29XaWFvSTZjdlVUazVRSWVtREVUYWwxd3VZeW02bXlYZk5Nekc4dHh2cmYxY0RV?oc=5",
-   "summary": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? The Globe and Mail",
-   "published": 1796166547,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796249464,
-   "id": "cda67d7e23d2d6ba",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef4c19b680c6613f": {
    "title": "Dogecoin price on Dec 2, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczNUbU54U2kzZkpGTVFidV9fQ3k4U0RHNTM3dDdETGFYX2RSU01KUFZKRGVfMVpoaUJadDZSOFR2Q3k1dGtzby1oTUx1clI2NzFXQnhHUlpaVldFdHFXLS1rd2xPaTR4aUpQWWh0bGVsZ2txZGNFa0tzbU5yN1NrOGdNdWhjYmtDZ1V4a0xrQ01VZ19OeXByU2htQUVOZVhjbV9VbVV0aGpzc3ZrQmZ0SVZJUQ?oc=5",
@@ -33653,7 +33471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "64b24a8cc12e1b6f": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -42155,7 +41973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "340d07be819c8674": {
    "title": "Live updates: Bitcoin nosedives below $53,000 as quantum fears grip crypto",
@@ -56384,7 +56202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2d1d8ab3318c6ab3": {
    "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - Nasdaq",
@@ -57012,7 +56830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1613c732e83badbe": {
    "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves - beloitdailynews.com",
@@ -57033,7 +56851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "fe84b30df31c440f": {
    "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k) - Fox News",
@@ -57341,7 +57159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "567ff078393e8a2b": {
    "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
@@ -59909,7 +59727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "49dc8100652cda77": {
    "title": "Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections",
@@ -61004,7 +60822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "baeca9dc4ad8daac": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Motley Fool",
@@ -61435,7 +61253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "8af5df3d45e8a228": {
    "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost - marketscreener.com",
@@ -61756,7 +61574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1186706d9c469ded": {
    "title": "Bank of America bets on three straight Fed rate hikes, but Charlotte analyst sees a likelier stall - The Business Journals",
@@ -64916,7 +64734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "01d6d1a0c544d0ca": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Kitco",
@@ -65052,6 +64870,186 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
+  },
+  "102f8d285c1e8cf3": {
+   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+   "link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+   "summary": "Bitcoin Magazine Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796339411,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796339463,
+   "id": "102f8d285c1e8cf3",
+   "score": -0.976,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d256d4d5e1585d12": {
+   "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
+   "summary": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? The Motley Fool",
+   "published": 1796333402,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796339463,
+   "id": "d256d4d5e1585d12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "863cc67b7f0426b5": {
+   "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeENDSXhhNzk0WENnNmduelJjX2F4eC1QX3RiQmtBVTI2bjdUS04wTUhNRzFqX0JZNUF1dk1Ed0l6RXMwMmJybGxjUHZkTUk3Ynczb2tJMC1OdWhMT3ZXblRxazd6VDVCMENyb21hNE1IRWFSdHRlWnZidkdPbDdzUG1PVllLd0xQcExOeVp6MF9uZ2E0bHBYVGNzT1lSTG9oUk9xZjVhNk1YU1lrb3dhMkNHSQ?oc=5",
+   "summary": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? Nasdaq",
+   "published": 1796334600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796339463,
+   "id": "863cc67b7f0426b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8b1c18047dd4966e": {
+   "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdG94bUVIWUVwWkJqc0JwZ3RqLXZZUWtnUDVqZmZPT0JHSzhHR3lxcXNlTjhZTU5SUXB0cGJUbWxrZVNtWHVQUUJVSnpsMTRBTWwwUnZFQThtRWZKLTFEM3pmWEdwaUtTeVVzMzcxQVgtd0NxZllNREl4N2hqSnYyT2lJUlNEcG0tdGZTbUtXVW9kbFpxYk5GZC1JREhnRXl1YkxhSVNEeG1zcFdseTBoS0V5ZnpvT1VERmI0Mzc2VnpuUGc3SU5hVzN0TGZGNWxKQjBPc0paTVIwNFkzUnNQNUQ4dFFMdnRfekQ3aW5GUXd4T0RxRjc5OTFpVm1IdjNuYVctLVdR?oc=5",
+   "summary": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off The Globe and Mail",
+   "published": 1796337464,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796339463,
+   "id": "8b1c18047dd4966e",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ef08841182e30a3": {
+   "title": "XRP price at Dec 3, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUzdaS0JaSEVpV2lTZ0h5S1EwLWQwYm85Q0NNSld1Q0xZMzluMFpfYmIxeGZTTTU1ZGZjdkV0eXlZMkJQY2hMemx2VTBwejFJM2xIZ0pJbllJX0xDNUNCTEFkU0E3VU1Xa2tIVVJrbXM5UlBvS0FkTXZ5NGEzODlsUnk0Rmd2WEdNMXVCQmVOWlJMN0xjNlgxX1JQWlM3eUZ1cWNBamlmUzdtUHhRR3c?oc=5",
+   "summary": "XRP price at Dec 3, 2026 at 10am EST Crypto Prediction Market Robinhood",
+   "published": 1796306593,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796339463,
+   "id": "5ef08841182e30a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 21
+  },
+  "f3c76f9e5ff02d1e": {
+   "title": "Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFpSbm5qZHNJdERpV1lGbF9OeVZGWG96dEVXa0JybUVBb0tYTzZNUVMwRHFyRWhpYkZrSkFJNXUzcTBwVklvRnR2ZHF5NW44SkU3UnExU3hrdXZKU0pianMyQ0pHRW11WEMzaE5YbHlIdmdGZVNaLVFvZlBseTQ3ZTYxb2xLSUZpcTl0UXZXbW1Ham5INjRFdlFtWVc?oc=5",
+   "summary": "Elon Musk’s Tesla-SpaceX Merger Reportedly Near—$1.6B in Bitcoin on the Line Bitcoin News",
+   "published": 1796334656,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796339463,
+   "id": "f3c76f9e5ff02d1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12f0e89f73609521": {
+   "title": "Nvidia or Bitcoin: Which Recent Laggard Will Have the Better 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjBRTm50VERldHJRQzBFR2todk9SWDVMUDlvRXYwWkRZUlBkVXZBOUNvRnZvTW1xcnVDUUM4NFA1dVB2azlzVzJDQzl0M29uS0w5QWNpRXBycDhJMS1ULUttS1RKLXY5NkpoYUdNUW56OGItVkRvdXRMS3Z6NWlUM2NSaDFCeUNOdHJQaVNzUnpyUnJlYi0yNDExZDBIRTZTVW00?oc=5",
+   "summary": "Nvidia or Bitcoin: Which Recent Laggard Will Have the Better 2027? Yahoo Finance",
+   "published": 1796338010,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796339463,
+   "id": "12f0e89f73609521",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ee0dec24c28db51": {
+   "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves - Spectrum News NY1",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMnVBWUR6RnUyTV9WRDl0RElIRkg5MTFPX3k0QzlmUG1CZ3N0T0tIZTZ4YWNzZHhYZnZkNW1Gb2I4LWVvT2N3Y1RVVXRxVzc1cUx4M0d2eWNQNS0xZlJxd202N1paZmp1cEY4Y2VvVlA5RmM3dERIdnVpQ1ZoUWt2MFNOVm1kdW1mRUtPUFJyMHVsRHFfcjRkVGZ1NWotVkRueG1LbnpybDdFSGJPenlSLU1ObjZIYldzdzdvYnR3Rnd5NzhXTjVJ?oc=5",
+   "summary": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves Spectrum News NY1",
+   "published": 1796316480,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796339463,
+   "id": "8ee0dec24c28db51",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "bc716dedc304a67c": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY3JYU29raUxHV3hJLVU1MXBvZHZMMlVhb194Vk5RZlFjZ2xFa1ZRRDJ2SmNLQ3BTZnZxUXQ0VTdBQy1HVTg1SlotNUdMc0p3a3J1MW5FbGQ3MW14a2FoWlRwTTlpcWhSaF9fS1kxa2t4T2NfaUdZdWFKeVlhMVVaVWJSNWxZRXpzSXFuaWcteV92UHJHd0R6NTRPc2RtZjVsM052QVVRMGw4d2h2ODNUNUNjVVpzZEprMW9jME9Yd1ZnMEx3OEdvMFJ2LVVGUQ?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock The Washington Post",
+   "published": 1796332366,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796339463,
+   "id": "bc716dedc304a67c",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }

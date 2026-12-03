@@ -16,15 +16,15 @@
    "risk_usd": 22.57,
    "notional": 850.97,
    "entry_ts": 1796337662,
-   "checked": 1796338885,
+   "checked": 1796339463,
    "reason": "„Solana rebounds from $62 as $75 looms over recovery - Crypto News“; sentiment SOL +0,02 (40 zpráv za 24 h); trend: cena 70,35 $ nad 50h průměrem 68,09 $; RSI 14: 67",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.67,
-   "last_price": 69.6,
+   "unrealized": -11.24,
+   "last_price": 69.47,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -49,6 +49,58 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h +1.9 ATR"
+    }
+   },
+   "base_risk_usd": 22.57
+  },
+  {
+   "id": 25,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 521.24,
+   "sl": 532.5511832447205,
+   "sl_initial": 532.5511832447205,
+   "tp1": 504.27322513291926,
+   "tp2": 498.617633510559,
+   "tp": 498.617633510559,
+   "qty": 1.8736248040570849,
+   "qty_open": 1.8736248040570849,
+   "risk_usd": 22.57,
+   "notional": 976.61,
+   "entry_ts": 1796339463,
+   "checked": 1796339463,
+   "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.68,
+   "last_price": 521.24,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
+   "fees": 0.488304,
+   "slippage": 0.195322,
+   "funding": 0.0,
+   "funding_ts": 1796339463,
+   "trailing": false,
+   "atr": 7.540788829813657,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.6 ATR – neshortovat altcoin"
     }
    },
    "base_risk_usd": 22.57
@@ -1667,14 +1719,14 @@
   ],
   [
    1796337072,
-   2247.83
+   2245.58
   ]
  ],
- "next_id": 25,
+ "next_id": 26,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796338885,
-  2247.83
+  1796339463,
+  2245.58
  ]
 }
