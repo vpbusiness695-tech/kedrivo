@@ -1,6 +1,175 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 17,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 53827,
+   "sl": 55470.28851438565,
+   "sl_initial": 55470.28851438565,
+   "tp1": 51362.06722842153,
+   "tp2": 50540.422971228705,
+   "tp": 50540.422971228705,
+   "qty": 0.011422455314362045,
+   "qty_open": 0.011422455314362045,
+   "risk_usd": 19.64,
+   "notional": 614.84,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.43,
+   "last_price": 53827,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
+   "fees": 0.307418,
+   "slippage": 0.122967,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 1095.5256762570973,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.64
+  },
+  {
+   "id": 18,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.870735,
+   "sl": 0.8906812872926234,
+   "sl_initial": 0.8906812872926234,
+   "tp1": 0.8408155690610649,
+   "tp2": 0.8308424254147533,
+   "tp": 0.8308424254147533,
+   "qty": 463.7622528149941,
+   "qty_open": 463.7622528149941,
+   "risk_usd": 9.82,
+   "notional": 403.81,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.28,
+   "last_price": 0.870735,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+   "fees": 0.201907,
+   "slippage": 0.080763,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 0.013297524861748938,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.9 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.82
+  },
+  {
+   "id": 19,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 8.73,
+   "sl": 8.528333967177494,
+   "sl_initial": 8.528333967177494,
+   "tp1": 9.032499049233762,
+   "tp2": 9.133332065645016,
+   "tp": 9.133332065645016,
+   "qty": 45.95225256987018,
+   "qty_open": 45.95225256987018,
+   "risk_usd": 9.82,
+   "notional": 401.16,
+   "entry_ts": 1796337662,
+   "checked": 1796337662,
+   "reason": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,730 $ nad 50h průměrem 8,642 $; RSI 14: 61",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.28,
+   "last_price": 8.73,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "fees": 0.200582,
+   "slippage": 0.080233,
+   "funding": 0.0,
+   "funding_ts": 1796337662,
+   "trailing": false,
+   "atr": 0.13444402188167165,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.64
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -1212,14 +1381,14 @@
   ],
   [
    1796337072,
-   1964.43
+   1963.44
   ]
  ],
- "next_id": 17,
+ "next_id": 20,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796336461,
-  1964.43
+  1796337662,
+  1963.44
  ]
 }

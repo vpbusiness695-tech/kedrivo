@@ -24,7 +24,12 @@
    "since": 1796329256,
    "until": 1796336456,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     17
+    ]
+   ]
   },
   "SOL-long": {
    "coin": "SOL",
@@ -112,7 +117,12 @@
    "since": 1796329256,
    "until": 1796336456,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     18
+    ]
+   ]
   },
   "ADA-short": {
    "coin": "ADA",
@@ -130,7 +140,12 @@
    "since": 1796337072,
    "until": 1796344272,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     19
+    ]
+   ]
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -157,6 +172,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "ETH-long": {
+   "coin": "ETH",
+   "direction": "long",
+   "since": 1796337662,
+   "until": 1796344862,
+   "status": null,
+   "trades": []
   }
  }
 }

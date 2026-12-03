@@ -1,22 +1,5 @@
 {
  "articles": {
-  "386ee25aa5c7f8d8": {
-   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-   "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-   "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
-   "published": 1796164563,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796164854,
-   "id": "386ee25aa5c7f8d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9be6a87f28af1bfa": {
    "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeTJadXpnWmp6d2g0NVpXbGtmRzF2VGVhbWFPVThQZzJ2YXdzeWd5QkdENGxmMHctNEpQVWtOY0l6RllJcFZoQ19NUkJyRzlYMHVLTnJrNTZwVmxuQjlOVzQ0WlZjTWFJdWhLV2tibDJlYTZVQl9qS2pHellnSWZ4UXBVSUFqRXMtTWJZb21UOA?oc=5",
@@ -6475,25 +6458,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e42c8a49023e0343": {
-   "title": "XRP Price Slips as Evernorth Debuts With 473M Coins From Ripple and Backers - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWxFa09EQWVuR3N2UEIzNGIyTk5Bb21NclFhZGRCN2hvTlpQVW1NeVlkdE9RVmlzSHdSY04xQ3FhVjlCR29saHROeFRzd0VHM1BEX0RYZTlNbmgtRlZwWDVFUGtxbjZuMHhNaFVwcVdGN3JaQVphOVVHUUZ5aDB4UExGT2F4UQ?oc=5",
-   "summary": "XRP Price Slips as Evernorth Debuts With 473M Coins From Ripple and Backers CoinMarketCap",
-   "published": 1796164571,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796199063,
-   "id": "e42c8a49023e0343",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -23229,25 +23193,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3fa35551d2fe868b": {
-   "title": "Solana USD (SOL-USD) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVRoNm52dThSaERYNFFHMHY2QnFUYnBORlVOTmZGMVY2dkYyUlN3bHBySVp6ZlRMX1NpTUdCUVlvaWxvZ0M5d052X09PeTdkeVlYTWxGVTBnNWI0YWl3UHlvbTE5Zw?oc=5",
-   "summary": "Solana USD (SOL-USD) stock price, news, quote and history - Yahoo Finance Yahoo Finance Singapore",
-   "published": 1796164569,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796235661,
-   "id": "3fa35551d2fe868b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "78fcf36189dfdae3": {
    "title": "Why Ripple Is Delaying One of the Biggest XRP Ledger Upgrades in Its History - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHZWUmRBTjFUSTRhT29ObFFDbkVYYzcwQXJqcHpfMVJ4Z1pBTFpvTklPOEYyUXpKLXU0clNZb09lYS02eUpmM2ktQk1ya2J4S21oSmFudkpLRFQ3U0dfV3p2Vjg3UWtwLVJweHA3QU4tUWNnQVZMUTU0MXdGd3NESW5pN3dmbzMyLXhaaU5uS1NZa2x6RTV5YkcwaGZlQUNhRUdQTlFUT3Flbm5XU0xuWTd5a3Q?oc=5",
@@ -30137,7 +30082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0daf015bfc9fd7f2": {
    "title": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security - Crypto Briefing",
@@ -36513,7 +36458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "daed3508fd43c654": {
    "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Post Register",
@@ -36548,16 +36493,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "2d0e9a39bc7d8881": {
-   "title": "Bitcoin stages rebound, tops $60k after falling on Anthropic cryptography fears",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
-   "summary": "",
-   "published": 1796164438,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796278262,
-   "id": "2d0e9a39bc7d8881"
   },
   "a7646488420fed04": {
    "title": "Bitcoin Falls Below $58,000 as Selling Intensifies - bloomingbit",
@@ -40647,7 +40582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ffb8517b00bf584f": {
    "title": "Thailand SEC Sets Oct. 16 Start for Bitcoin, Ethereum ETFs - CoinMarketCap",
@@ -57578,7 +57513,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ec3724ba1d8c02e9": {
    "title": "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7 - BeInCrypto",
@@ -60606,7 +60541,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "75860d30c0979489": {
    "title": "Foundation-Linked Wallet Sells $4.2M In Ethereum - Cointribune",
@@ -62509,7 +62444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "328fb3f16a7554dd": {
    "title": "Ripple News Today: Can Quantum Computers Hack XRP? Ripple Says It Will Be Ready by 2028 - Coinpedia",
@@ -63100,7 +63035,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08c4e02b07908736": {
    "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
@@ -64985,6 +64920,192 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "c0cc5a1f0e58f16b": {
+   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+   "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+   "published": 1796336833,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796337662,
+   "id": "c0cc5a1f0e58f16b",
+   "score": -0.716,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2aca0b350bbb30f1": {
+   "title": "Coinbase CEO declares Code Red: What you need to know about the NSA warning and Bitcoin - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uMDVrSUFJRFhDUzh1QVV5aFJEamtMOU5EOWNGQmN2a0RyaGY1dU5IXzJONzZtdDlKeXljWXRHS0JyT3lIaW5TXzBNRkxOWnBwcEVrU0xtN01YVW11MU5tdVJFVjJXTnE4NkJrQjQwT3lDVHMwbGF3UTJaNWo?oc=5",
+   "summary": "Coinbase CEO declares Code Red: What you need to know about the NSA warning and Bitcoin Fortune",
+   "published": 1796337360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796337662,
+   "id": "2aca0b350bbb30f1",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b908bae21a8a1d7": {
+   "title": "Solana debuts native SHA-512 in its signature technology - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnNvM2tEZUJGeWZvRlFBSmhBcmUxamdlSnJnVmRFd0FQdWhyQkxxOExqaThHRlJwcFJCV3BmUzlpZF9lRkZBcWxDX1hwcy1EUm5BUXk3Ty1Jbk5VNmJ4a1BwQUVOcGJoWkFqSE1zMXJHMlBfWGwyMjFPWTFpWTNHakZEaEh6TXFOakdFb1dXUlRKdw?oc=5",
+   "summary": "Solana debuts native SHA-512 in its signature technology Observatorio Blockchain",
+   "published": 1796308200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796337662,
+   "id": "5b908bae21a8a1d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "773919521886add4": {
+   "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
+   "summary": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock CNBC",
+   "published": 1796336380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796337662,
+   "id": "773919521886add4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b7bce9d790d8bf9": {
+   "title": "Nvidia stock holds steady as Huang speaks on Capitol Hill - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWdnODlBeFlQdkN0VmgwQnR5eTRsblRRR1htSGRFNDN4d2Q4d3lVa0dWa09xM1JtNVk2RDgzSVVtckFJTUNqQTRuVG53ZW1nZEstQVZydWlxQmhVMGNtbDBjRjExeDZDLWNreHpjaEZrMUx6ZFdpQ0lTZF96Q0RWME41ZnFoZEpKZVJ3N0xJYUVWQ3R2N2ZfelZWM3kzWENKTF9EY3VtWG5taHNiRlhuSF82d09IUdIBuwFBVV95cUxOX3hRWUdsdWtteElNX25xXzc0MEFFdWQwT041WDBhbk9hWmJqV0c0S3lhbVBIMTdtOS1uQlZ6NHVndjlRQXM4RlJsT2cxUHVMamVid2dpd0lvQTgwR3h0ZVlOdGV3cFZjWnJKblNGQndnbVNEeXplaHphMHpMU1pjOW5HbmhLNTI5UVdvaFlUdjlrc3FvZlM3NHVFNm9SdWxLbzJKMDJadW5vN2psYnI0QVhCdkZRTzRwaS1V?oc=5",
+   "summary": "Nvidia stock holds steady as Huang speaks on Capitol Hill The Hill",
+   "published": 1796336100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796337662,
+   "id": "0b7bce9d790d8bf9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7733f7fac984c77d": {
+   "title": "Jensen Huang Makes Startling Admissions—And Awkward Deflections—In Senate Testimony - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN29VaURRWjJUeDhOVnN2RHNsLUFxblNsUWhBRXZPNXF1eWJGQkc2TzR5bGlMenNJSGxaZkMtSGZrOUUyOGtnX25JZXdmN2ZFSFgyQzJyVS1zT083LW9aaXBRbHpCSThPTDZwWTAwZ09pTUdhT1NqQ0ktanpHak1JVE9CSWxwLWcxbGI3c0FpaUFwTDBHWVNXaFB6bVlVYVFwa193ZUVEdklfTU0?oc=5",
+   "summary": "Jensen Huang Makes Startling Admissions—And Awkward Deflections—In Senate Testimony Forbes",
+   "published": 1796333100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796337662,
+   "id": "7733f7fac984c77d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1aec06961d96f445": {
+   "title": "Nvidia Issuing One-Time Stock Grants to Some Workers After Rout - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEk1QXllSTZQWEwtUHJ0eXUtZ3c1T1A0MHlZMmI2SE1UbmZvS3BXODk3SDhROTNjZTg5Sm1YWjFscnNfQWpNVU9hbGxHdnNHUjdYYjhRVk5hUEMyeS1EcU5rbHZBeFA0QlpmcjN4aWQ5NVRBdHotVGk4VzlybWlDVkZXVmVJdVhDbjBzbDB4dzhvSlNKR3FjYkRGdGMyd3VoRGlRWVZzU3hkblFFU1l3djhqeW4?oc=5",
+   "summary": "Nvidia Issuing One-Time Stock Grants to Some Workers After Rout Bloomberg.com",
+   "published": 1796336564,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796337662,
+   "id": "1aec06961d96f445",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73427ba44216eaa6": {
+   "title": "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25% - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2dUTzRyT05wZjZHVnY0eFZVdUhRNlgxZ21hMi1BYWJ0RF9PYUNSZHdpNkZ2RTJIcnpmbVBRQmNUQjNxd2ltSmYyeUV3eE9NT0FhQkVyRGdhc2hhZnhEenN0MG9zVGtCS1ZWdGlaa1BOOEdmMUN4S0RnWkYtbjJaa05DM1FjSHJBZHNDbHpDWWxDTllobTZYUWMwMDhsMk5NcWVHN1AyY2I2UG9ZZ0Z2a0lpdTBmNWdhQlRNeDM0V1VDYUhKVjViaXo2SzFLNDBB?oc=5",
+   "summary": "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25% Barchart.com",
+   "published": 1796336324,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796337662,
+   "id": "73427ba44216eaa6",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8711e93e45e3db5": {
+   "title": "Strong November Jobs Report Could Nudge Fed Toward Back-to-Back Rate Increases - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zN1h0SzV6VEw5NTkxbl84QW1XVGZyS3gtSW5JSERCakFGSFJYYUVxTFl1UEdjY2tDZnpxTnNOMlhSVVcxcGZfbHV1SUcwejNldHpBWFp3bEpBSW9MbzJ1eng1S2JSb2lMSmRkd1lJMThwUTN4U1NnNWw2WGFOUQ?oc=5",
+   "summary": "Strong November Jobs Report Could Nudge Fed Toward Back-to-Back Rate Increases Barron's",
+   "published": 1796336760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796337662,
+   "id": "a8711e93e45e3db5",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a86316352a24510b": {
+   "title": "Dollar Rises for Sixth Straight Session as Crypto Rout Lends Support; Fed Rate-Hike Bets Lift Index to 105 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wMjJfeEg2MUZPS08xdDBDN214LXU3MlhQNm1qUlhHOHFjOU53LV9KYmM5cU8zOVQ4TVotRVlCWHdDWlFLV2xlMnh1ZXpyOGVkVi12aWFvSnFXZlZqa2tBaWlPblZsaVBEdGEtcUtnTjNSSURTZEE?oc=5",
+   "summary": "Dollar Rises for Sixth Straight Session as Crypto Rout Lends Support; Fed Rate-Hike Bets Lift Index to 105 BigGo Finance",
+   "published": 1796336760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796337662,
+   "id": "a86316352a24510b",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
