@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796305261,
    "until": 1796312461,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
@@ -106,8 +108,10 @@
    "direction": "short",
    "since": 1796303463,
    "until": 1796310663,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -132,8 +136,10 @@
    "direction": "short",
    "since": 1796303463,
    "until": 1796310663,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -160,8 +166,10 @@
    "direction": "short",
    "since": 1796304057,
    "until": 1796311257,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
