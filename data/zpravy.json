@@ -1,64 +1,5 @@
 {
  "articles": {
-  "e5dd330b48fbbe11": {
-   "title": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RUTFFSExOa09qbXZMSE4xWEk2ODRuSkg4bjlXQ3N3Ni0zdUVyTjV6cXNlN0xRT0l6QUhVZ1IwNC1PNkF5R093UEQ4SFV0M3Q3YlpLcHpocjB4dURsSTdWcHdBRzhIZnpmdzZFZllhajRycGF5OVRoSg?oc=5",
-   "summary": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool Crypto Briefing",
-   "published": 1796147209,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796147458,
-   "id": "e5dd330b48fbbe11",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "371839dae06a0680": {
-   "title": "Comicbook HQ launches Doctor Doom gacha machine on Solana - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RQjFWMEd6aGJBd3JlX0h1Q3AtcElHZVAwbnpTVFVzNHg0T0cxbEN5c2pCdmlxa3daRGVjM2txMGJaYkpjeHppNm51R05idXB2NHg4?oc=5",
-   "summary": "Comicbook HQ launches Doctor Doom gacha machine on Solana Cryptonews.net",
-   "published": 1796147008,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796147458,
-   "id": "371839dae06a0680",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0435301b27fa5f9": {
-   "title": "10-year Treasury yield pushes back above 5% - Mortgage Professional America",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUlVFbnphb29NNll5NlZTZldyR2xIcHhpU3psd3BUSTRYMDlnUC1yWDJaeC1wQzdkOWQyWWNGM190bUpKamRTa1ZCM1YxbEd2T3NLeHcyaW5IQXhUb3huQUhCcVVsM1I3ajJjV18wajBlZUZFVGhkazVMOVMza0JqUC1za0xIZ0hvLXpwNWp4Z0tZRjRKTEFHT3lYV3c2Wmd3cVdXMlJvelR3Qmg2TUE?oc=5",
-   "summary": "10-year Treasury yield pushes back above 5% Mortgage Professional America",
-   "published": 1796147002,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796147458,
-   "id": "f0435301b27fa5f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3329dfee08d3c207": {
    "title": "Amazon Releases Ergo AI Model With Downloadable Weights",
    "link": "https://thedefiant.io/frontier/ai/amazon-releases-ergo-ai-model-with-downloadable-weights",
@@ -102,64 +43,6 @@
    "kind": "trhy",
    "first_seen": 1796148006,
    "id": "7cde75392e2bdc73",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ef12f0efc789bbc": {
-   "title": "Sberbank Launches Crypto Wallet in App for Bitcoin, Ether and USDT: 7 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1NfS045clllNkNLZUZKNXJpWHVpUGV4ZG1qU21LVjlYSzg3SE16NFBnX3lvS1FBZEM2Vm5PT19DbVRUc0RhS2QtdzBOLTNnNHZ0TVlORDcwUUJjdzVlcGVpSmN4TjdtOWZoSmdtYU1mYnhjSDJiSmV6TTY3emNHWHhoVFZsMndaeW4wRnZCODUxZUNYUndOQldRTUdUYVhzVnZheXVOSjAxbEpxMkNZNUx0M2NnUVlyMXlMQlgwQXQxeFhQY2NUUU4xVVpYWmJSaFVWLTRn?oc=5",
-   "summary": "Sberbank Launches Crypto Wallet in App for Bitcoin, Ether and USDT: 7 outlets compared NewsCord",
-   "published": 1796146873,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796148006,
-   "id": "0ef12f0efc789bbc",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9d7bd4623f45794": {
-   "title": "Google Launches Ask Family Link for Easier Parental Controls - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wam9mdS1haXNfTnR4c3M0cjdVbjJzcjg5amtYWUNpUmhjc2VpSlVmTjBUeHVTQWRsMG5DeVNXOVVJWFkzQ0lWNXJZdlQ2ZjQtNmtsZUV1V05sb0NjSTFSMFVjbHhtT2pHVWc?oc=5",
-   "summary": "Google Launches Ask Family Link for Easier Parental Controls blockchain.news",
-   "published": 1796147220,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796148006,
-   "id": "f9d7bd4623f45794",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b68d543df348c3d4": {
-   "title": "Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWHJhWTdLTm4waGRNM0R5VWpsMVFRVGtNRW5JdXRQeXdSSDlfN29fOTBqdzJhYWNZX2VLaVUxalFlci1jUnBhcHJXYVRIejczb09oVFd0RGQ2N2kzMEtKVFliQW1oVXVaX2R4R2l2WXh3WlNuS3BneTFfZ3JsbVczbThqRnlicEFoYjJEb3JrZGM2T0o1MXpxSE9KeThrTUExWG03WWlVaGkya0hZYU1qRlhTUENzR3Z3akp3Q3luN2Rqd056SkRac0RmWFRBQmlDZXJmeU5BbmVYcmd6cXB4NkpRc01jY0NnZEtVNlJR?oc=5",
-   "summary": "Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst Yahoo Finance",
-   "published": 1796147051,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796148006,
-   "id": "b68d543df348c3d4",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -682,23 +565,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "eb3b3382080b31dd": {
-   "title": "Nvidia: Buy, Sell, or Hold Into 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUdSNElrZjUyRU9DWUl1dWhEWHlkZDBNekUxcVc1bFpLN212Ti1oLUNvNjNkblE2U0xjbERBR0hQNkxvY2JBZzNucmZwY0RUeE94c0NHYzZDaVY1VGN6MjFFU0NMeUVGb1haUjdaSHVxV1dmaWNwTWQ4ckhZWWh5OURn?oc=5",
-   "summary": "Nvidia: Buy, Sell, or Hold Into 2027? The Motley Fool",
-   "published": 1796146921,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796149884,
-   "id": "eb3b3382080b31dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f983250c2f3687aa": {
    "title": "Australian Dollar regains ground despite rising US yields - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRtcTdCbUtlaHV5aGtHVDdlOTd0dlhrRzJyQ0FiV2N4U0l1QTJ5QUVXYmFpQWV0TFBSd1JOdWJfWndCXzJNSTlTQm5PU1RQSnAzQy1IMFBqMnJsd0V4MDktVVhmdG1mSUlsZTVtRDdTWFdGRW8xUldiOXZiWFJqaFF2WmRHaER0UzAwbER1ZnpQWnJSWW9UWnVjTHM5MUgzRXlMRE9yMm9vVnlVN1FfT2hjVWltZm1Yamc?oc=5",
@@ -792,26 +658,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "7517abb9839d0e62": {
-   "title": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0tBQmNaLXJoN3JESFV1eDV3ZzlfUkowYkp5NXdWRW1fRlZ6Smh4N1lfQXRzbkZ1RVQySHBlaHR3eXRKQmpodFNpdXRNeE9haDhFbTVJRUhHdldETlVZMEN1dXUtS1E0andjNmVHQnFMT3R6WXIzcHgtZ0tGeDRCWXp5MHVxd1pYSThHaW5ieXBxMHhlOFdmWUJ4VEhxUlZNZ2tFeQ?oc=5",
-   "summary": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? CryptoRank",
-   "published": 1796147093,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796150452,
-   "id": "7517abb9839d0e62",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "51e6e034c935367e": {
    "title": "Bitget Wallet Named Mobile Wallet Partner for Solana's Frontier Traders - markets.businessinsider.com",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORElnQ0UzNUFPRGlvMkotbVZPOVJiT2Z3YWZhQjFqZmQtYWRCNkdka0dtUVNBTjI2R2NpM0gwOFVOQTNYUnV0UDhmbVg4cVJHajRzMFpZNGFsTFg2TGdURlJoNVBIcGhFWTlhOVhFVjBkMjRGSkFpc3gzX0tnOGNGc3JCQlRTN1M5dFRoSEZMeGpDZ3IyMFd2NS0wU2tJalgyT2Y5T19uWFFDbnkzOThtN2tESE1za1J0ZGhOZDRYbHc3QTJuOEFSTHNB?oc=5",
@@ -844,25 +690,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b943ee1afbff4483": {
-   "title": "ADA went from today's price to $2 in 142 days once | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwSk9NY1g1MVRRM1pFU3EzMEpUMl9OUU9TM0xSUjRKcFE2UWk0RlNuWHpVSEpzTjR4ZVVN?oc=5",
-   "summary": "ADA went from today's price to $2 in 142 days once | Cardano Feed Howl.Link",
-   "published": 1796147128,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796150452,
-   "id": "b943ee1afbff4483",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -985,45 +812,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "dbe64bec3e96e928": {
-   "title": "NEAR Protocol (NEAR) Jumps 10% Daily: Further Gains Ahead? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2FrV1puNDNaNEZwNmRzQjUxejBCNjd2NlFtRGJGcDJ6Q3VBNjYxai1HaGtHQkJnbWhzdGQtYkJwTklMS3pyYlRLVHJoeTRpcUNabl9xTUF6M1JuWGloWDV0R082c2pCaWZvT1FRcEFUWi1GaGRoUkQxQ3YwUzBHM181YTNPUS1vMVQ2WUcwZVU1VU5FblE?oc=5",
-   "summary": "NEAR Protocol (NEAR) Jumps 10% Daily: Further Gains Ahead? CryptoRank",
-   "published": 1796147089,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796151061,
-   "id": "dbe64bec3e96e928",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "jumps"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c6fb5c5c2996136": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQVEcyOXhOZmtoMks3bGRQRl9xQXpwbldTekNieUF3QUR1RDM0X2ttWTRvOEtMTExyYldYTUkyR0VPd2JVMG94YVduaE9fYTZ5aFdSeFpGSTVYck1zRUVoZzNORzBiLVczcHc2VUtWc1J3akxMdDRmSTN2cVJJdzhRVlgtQjVIaTRwcWFuRk80OXd0V19acjlBRExBZ18wME5vRnNkLVRocjgwQV9TTmtPdFJiTV85LXZ5VDE1QWQzdlVrbmJtYms0RWRYeGFNelhENkhXak9Ia2MyODlCUE9QZ0FOTTBvWTR3RVRWQ3hSZ3ZaRjRWd2ZYOWc2OWZjcHBzQ3djZXVTd0ZsWEdRNHpNYkRZYjhOZVRoa1kyM29MSQ?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796147040,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796151061,
-   "id": "7c6fb5c5c2996136",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 20
   },
   "64c0db6e8958f64a": {
    "title": "Ripple Withdraws XRP Ledger Lending Votes Days Before Launch - Coinpedia",
@@ -2090,25 +1878,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c48c1bf7c83d55db": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWUQwQmlMVC1RZkZZcWdyVkFockVyTnFHYm5KbGFmdzhWMUZpWGpORjJNRDYzSFFFbEpJZmdNcjA5N0lzNHNMNXktQlprbVd6ZnYzTHo0VTFkUGFEdDdycVI5YnhBdXdYcjMtT05Wc2pGNXVscDNHbVZSMXVobFdkVzhReUI4cFhTM1dDUU13OHlUZ0hUcWFCeXF2eWNsbE1ZclhKMzYwSk9zamI0REQzX0x1NmxNQnNJS090WXdUeWR2dGlpMFBrRS12UWphT1F3TjhORHRDV084SnhqeW9TbDBFaGdWZGRmTnhfbFNPRmMwSFEzNnR5Y1hGVEV5dmg1d29BTEMtZU1KSVFRcjc5b1VEcDRZOUhjV2FTbmExOUZQUQ?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796147040,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796154662,
-   "id": "c48c1bf7c83d55db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 20
-  },
   "cd58b9632d67a5a9": {
    "title": "XRP Price Prediction: These Two Important Events Will Shape XRP’s Near-Term Outlook - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRWdfMnVoVUlSTWRpTm5LaUhYTjFMNTVBMGY1OTdTcGVzTFZ3RkhXUFhySi10OFZPU1R4ZGgtZkFuVE1OX1VJeW5rV1dEaUpqWVpZcE1QblhxQUxWYlViQzZhWTVPZ2lQQVduemI1MDlsTW9vd0FvRXFFRmxFMmNWUnVGaVVyUkl1RFEtTldRVjZMUFpYZkcyWVk3SG9yVTh6Y2oyYU5uNTRkYXZyNDRpV2RiZTAtUGEwdWxodUJqTENtN2QxdEdTdjhDLS0?oc=5",
@@ -2886,25 +2655,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e80a69dffb7fbfb": {
-   "title": "Gate Keeps 98% of Its Bitcoin Reserves in Cold Wallets - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdE9FTWJyVk1rRkdvdTNzMk1OYlU5TDZnUzgtNEhmdERhemdGSHZzTHdjcU10T253RllydkFUMmh0dWRBLWVhMU5YZE5LUjJXTmlTVjM4YmVEOXc4WlMydFo3VTBSaW1DbG5hTS0tQS1Ydk1zUE8zVU9rbHYzSmlCWG5iZVlRbEgwUFIyQWFPb290WFJlVFVv?oc=5",
-   "summary": "Gate Keeps 98% of Its Bitcoin Reserves in Cold Wallets Koin Bülteni",
-   "published": 1796147180,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796157082,
-   "id": "1e80a69dffb7fbfb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8325,25 +8075,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a0f771cc548b5786": {
-   "title": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUGQ5TGJ3TThMazAzXzZUZEpqOHdrTXZHNl9MX2NuemFVNE51ZVhYbDlEcmR0RmdEVGdoZVVEQ1hZUERYVW1NaDVNU2UxbGxkR19qcFNn?oc=5",
-   "summary": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796147211,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796183455,
-   "id": "a0f771cc548b5786",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "c1b36afff774cb9b": {
    "title": "Binji: 17 of 21 CIRG Members Have Contributed to Ethereum Research and Ecosystem - TradingView",
@@ -34208,7 +33939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7943d6826d01c5be": {
    "title": "Bybit to Automatically Swap Users to New Telcoin TEL Contract on Ethereum From December 7 - Cryptonews.net",
@@ -44668,7 +44399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0edc5c1821aaaa6d": {
    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work - CoinDesk",
@@ -44727,7 +44458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "12cbbae7501f772b": {
    "title": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million - bloomingbit",
@@ -60529,7 +60260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2107c9f66e9d468": {
    "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now - The Motley Fool",
@@ -61843,7 +61574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b78688d9f41697fe": {
    "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be) - Yahoo Finance",
@@ -64977,6 +64708,93 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1576b5c44ed6805c": {
+   "title": "An AI trained on 168,000 surgeries just outperformed doctors at a critical medical task",
+   "link": "https://cryptoslate.com/an-ai-trained-on-168000-surgeries-just-outperformed-doctors-at-a-critical-medical-task/",
+   "summary": "ORacle's average forecast error was 13.3%, compared with 18.3% for anesthesiologists across 192 scenarios from recorded surgeries. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796319625,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796320042,
+   "id": "1576b5c44ed6805c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a61b439fb32fdbc": {
+   "title": "About 1,300 Early Bitcoin Move After Nearly 17 Years",
+   "link": "https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years",
+   "summary": "Kairos Research traced the old mining rewards to fresh addresses and saw no transfers to exchanges in its initial review, even as bitcoin fell about 10%.",
+   "published": 1796319790,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796320042,
+   "id": "9a61b439fb32fdbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4ff13ec5103749d3": {
+   "title": "Kenya's Crypto Rules: CMA unveils Sh33.7 million blockchain monitoring system - Pulse Kenya",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXlOak4teEFYOXNBT3ZvM01lOVJJU3BDdGtyZFVDVVlRVElMZ1VMVEpqZVdmYlRTSzYtTkJENWJTb2ZSNnctU0NSNlJEcUtMWV9naGJ1eDFXUGNGMHE4a1l0Z3UzX2o2QVZWZko1NWRRM2FxNWRiU0F1R1dMdEYtQXBsMDBKYlltYWFheWptOEVodDNlclZhUVFaY25KNmlzYjdxQm5MZ0doRmVybFpEUHhzazdkakZZTFZwN2Z4dkxUdw?oc=5",
+   "summary": "Kenya's Crypto Rules: CMA unveils Sh33.7 million blockchain monitoring system Pulse Kenya",
+   "published": 1796319209,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796320042,
+   "id": "4ff13ec5103749d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbb839b2a318e99f": {
+   "title": "South Korea Digital Asset Bill’s 20% Exchange Ownership Cap Spurs Constitutional Fight - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uX096RDBscDRqVlFoa1hIWjVtbXZaNDRuRHZLVk1PM3VVaHZiR0NKYkk2SkZna2MxaWN4TWZ4bkQya0pKYndLMVMtdWdhempjdGgybQ?oc=5",
+   "summary": "South Korea Digital Asset Bill’s 20% Exchange Ownership Cap Spurs Constitutional Fight bloomingbit",
+   "published": 1796288910,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796320042,
+   "id": "dbb839b2a318e99f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "854fad1636911505": {
+   "title": "Should You Buy Nvidia After Its Stock Price Fell 25% in a Month? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYWVId0QxRE56MnlWSl9odlVFdktrbkJtclpBQ01xQlA4b1ZEV0xpSFk5S21IV0o2MUd5cHR2b2syZ3AtcGJVTU5iXzBCbWg5anR2dUljblBOZXppby1xN0w5WWRoS2JUNVBnMmE5eFQwRk5VRnZfV1JldTM4YzdvdUJCWkVtRFg5VnpSaTVnVXA2djFuTVVKZHVtZ1dXYUlrVlV1azQzVHV6Y2RUeGpMMi02VExGWlpqZDFoYzVlVHRWSWNfNWI3NFF3Y056cENrUGoxZ1MzNnZqbGZFZFR5LS1zQQ?oc=5",
+   "summary": "Should You Buy Nvidia After Its Stock Price Fell 25% in a Month? The Globe and Mail",
+   "published": 1796313026,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796320042,
+   "id": "854fad1636911505",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
