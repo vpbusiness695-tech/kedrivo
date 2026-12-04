@@ -1,45 +1,5 @@
 {
  "articles": {
-  "db7af840a9ccc6e4": {
-   "title": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QREZNS1M2Z1plaWF3a3Q4TFJuQ2VDR3p1TWFNSjZPejJLaVFLSEh1LVlRWWlvM1RtWFE4Q1dldm9KTEM5aU1obVhFSU1PN0ZVX0JRSw?oc=5",
-   "summary": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus bloomingbit",
-   "published": 1796171853,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796172056,
-   "id": "db7af840a9ccc6e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "762b9d592fd22d3a": {
-   "title": "Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PemNUN1hHWWpzUDFDb0dDQ2dleGVTUUh1bjZLTDhqRWwySVpBX1ZGbTZ6VkJ6eUc3T0JXd0xlbmRDR0N1MEZkaHVSR2RGVTdNRExYVDRCNnhkMEV0QV9TQjU2LTRBU0lwa3NxWTZOYlJYdGdQ?oc=5",
-   "summary": "Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ Businesskorea",
-   "published": 1796171928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796172653,
-   "id": "762b9d592fd22d3a",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f4c2aa181573e811": {
    "title": "Chainlink Integrates OpenZeppelin Defender Workflows - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1JWN0o3cGdDOFlHOUd5SC10SEpvZzNIcWVWNWZyMGhiaWl5LWxZcERhdWNKVmpGZ2pJUVBMMmQwN3ZrSU5lTFl5VlpaTndNb0R2bzR4RTVTNlJEUU43VnF6V285eV9TZExTVUhWY0RvX2pBejNGUkd0YVN2VndnZktOc3dKSk1aT2w4QmxLVUVhMmM1UUE?oc=5",
@@ -70,25 +30,6 @@
    "id": "5724e50fd3a2e4fb",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5797a5b788eb3e16": {
-   "title": "Spot gold falls 0.4% on 1 December as US dollar strengthens - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UV2RTY3dKNkpCM3BzbjVZamgxaDFCbmhXX0VNR1pZUGF4QUhoR2YwT1I1aDVvLXNWMDZaVmk2Qy00bjU1cl8wYUtJN1o3enZaLU5zR1BVRDhDQkx0R09mbTJzcVVSMVhWWGkzNWFJWHZLamQ0aVE?oc=5",
-   "summary": "Spot gold falls 0.4% on 1 December as US dollar strengthens Nation Thailand",
-   "published": 1796171640,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796172653,
-   "id": "5797a5b788eb3e16",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -30054,7 +29995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e015f5eaaf181c16": {
    "title": "Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea",
@@ -30208,7 +30149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b4ee17b721662b87": {
    "title": "Bitcoin Posts Eighth Straight Weekly Loss, Second-Longest Streak on Record; Four Bottoming Signals Flash and $54,000 Line Becomes Key - BigGo Finance",
@@ -31202,7 +31143,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "803a6d7bddb53985": {
    "title": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B - finance.biggo.com",
@@ -31831,7 +31772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b5a4a3aebd71d609": {
    "title": "Dogecoin price on Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -32385,7 +32326,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9c6e9a7cdea8bea2": {
    "title": "What the NSA’s Post-Quantum Push Means for Bitcoin",
@@ -32592,7 +32533,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "6ea74643ae03531c": {
    "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Idaho Statesman",
@@ -32611,7 +32552,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e21c6b132e74f4e9": {
    "title": "20-month low: Euro falls on Fed rate-hike bets - www.tmgm.com",
@@ -32824,7 +32765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "719df6464e891fb2": {
    "title": "ETH price range on Dec 2, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -32984,7 +32925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "c7233255d06671f4": {
    "title": "VanEck Drops Gemini as Custodian for Its Bitcoin, Ethereum and Solana ETFs - CoinMarketCap",
@@ -38668,7 +38609,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6f2d9769dc456ff3": {
    "title": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks - 富途牛牛",
@@ -44491,7 +44432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "49b5a3820547a7bf": {
    "title": "Dunamu Kim Resigns: Upbit Co-Founder Steps Down as Naver Deal Stalls - CoinGabbar",
@@ -46054,7 +45995,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "12340c415705f2cd": {
    "title": "Traders place big options bet on Fed cuts as soon as 2027 - Asset Securitization Report",
@@ -46798,7 +46739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "39fe3a31a88c91b6": {
    "title": "Infinity Dao (infinitydao.ai) Price (IDL/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54711,7 +54652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "142fe6c1b9b73497": {
    "title": "XRP vs Global Banks: Can XRP Compete With Project Agorá? - Coinpaper",
@@ -58630,7 +58571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7f49ac8e2de4e18d": {
    "title": "Ethereum, Solana, XRP Price Gains Aren't Guaranteed by Blockchain Adoption, BlackRock Warns - Benzinga",
@@ -58858,7 +58799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "75860d30c0979489": {
    "title": "Foundation-Linked Wallet Sells $4.2M In Ethereum - Cointribune",
@@ -59571,7 +59512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e5ec2e18e802d261": {
    "title": "What Could $100 a Month in Dogecoin Be Worth by 2030? - 24/7 Wall St.",
@@ -60761,7 +60702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "328fb3f16a7554dd": {
    "title": "Ripple News Today: Can Quantum Computers Hack XRP? Ripple Says It Will Be Ready by 2028 - Coinpedia",
@@ -62068,7 +62009,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f7b3124c06e38617": {
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Idaho State Journal",
@@ -63675,7 +63616,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "102f8d285c1e8cf3": {
    "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
@@ -65126,6 +65067,191 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1efff9dcece6cf1": {
+   "title": "Warren to Discuss DOJ Referral for Nvidia’s Jensen Huang",
+   "link": "https://thedefiant.io/frontier/ai/warren-to-discuss-doj-referral-for-nvidia-s-jensen-huang",
+   "summary": "The Senate Banking Committee’s top Democrat pressed Nvidia’s CEO under oath about whether restricted AI chips were being diverted to China.",
+   "published": 1796344637,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "d1efff9dcece6cf1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85ae223b02935ecf": {
+   "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority",
+   "link": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority",
+   "summary": "Ripple’s April roadmap targeted a full switch to post-quantum signatures by 2028. The CEO gave no new mainnet date or instructions for holders to change keys.",
+   "published": 1796344284,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "85ae223b02935ecf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8d00adcdb3f2ccc6": {
+   "title": "Solana co-founder urges major shift in crypto security, calling it an opportunity - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGpQWEhhRU9aNkQzSWxWS1pRZXVkRDdvb2laaHdvaGZaZ3pQZ1RxR1hwLUNIa2FOM3R0QnBQaDMtUzAtd3V3OGdRM1JKV1RCbm5neE1FNmQtN2xVTVZZR1pGd1Q4Yy1UMXlfR1ZnX2VxX0FFUFFrOWhMTV9hTTI4VmhWRW8xR3VObVRWSkNkVkI4MTlyVjJaUUN5TmJueDRqUk5SbjB3MnFxTUJDaHdpeWo2Q00xNkZUTmUtWk9ucTBYWnJq?oc=5",
+   "summary": "Solana co-founder urges major shift in crypto security, calling it an opportunity 디지털투데이",
+   "published": 1796341878,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "8d00adcdb3f2ccc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2746ca04afa4fbd0": {
+   "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjRtejlrQmg5blNmdXdEdWZ0c2FaTFVKN3hMRlBacVJCbFJSZzh6bnVPcmpqa0xheGN3UGtIdnRkUTM5MjNRbnNHbGpDSjM3VUM4d21xMTViUHlNWUVkMmZGUkU1aUx2U0c1R25VZUkta1RGblEtTkZ6amhFRlZ4Y3Q3T3F3dVd2SnpjdmM5ZzVPa1A1?oc=5",
+   "summary": "Ripple Makes Quantum Safety for XRP a 2027 Priority The Defiant",
+   "published": 1796326417,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "2746ca04afa4fbd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "44a36a52600a3d13": {
+   "title": "Ripple plans to make the XRP Ledger quantum-res... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkZoUHlVYjQ2WG9ZM3BjWDhQajJLQ0Vja2lnd2FIRC1VRGcwWGh1RkZ2alZIUkVkSTMzZEJ4NDNmMDQxeUJkTUdsMVNtYmowVmNaSGt3WDdjTUJVZjUzbEpNLWpXVDEwTTNsM1UxNEttVnpaYzh5SjVjSHZteHg5WUFVTQ?oc=5",
+   "summary": "Ripple plans to make the XRP Ledger quantum-res... Pluang",
+   "published": 1796344627,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "44a36a52600a3d13",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "252cca379b7d02ec": {
+   "title": "Wrapped Bitcoin to THB (WBTC/THB) Today | 1 WBTC to THB Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcGZ6OTNwSkNyaUUtMnZadEg4dDhDZ0hXdFhXNmhxeDllMVNOUS1mT2Z5R2JOdTl6VEJzMVZ0OXdpalh0Yy0tRWExUkRfNkZoY25BRlM1eTZFVXBhcl9KZ2JjMHNGUQ?oc=5",
+   "summary": "Wrapped Bitcoin to THB (WBTC/THB) Today | 1 WBTC to THB Live Rate & Calculator Binance",
+   "published": 1796285115,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "252cca379b7d02ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "928a9915d49d1ade": {
+   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHWWVuNDIxdjlxdkp1cll1azVTUFlNTWxiT1gtanhIZ3l4MEJUUXdyY2VWQWdpeFNJZlZSMmU2X2N4RDhxOHpubjVTeC1nNjk3azdYTmVOc2g4SVk?oc=5",
+   "summary": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? Cryptonews.net",
+   "published": 1796344714,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796344873,
+   "id": "928a9915d49d1ade",
+   "score": 0.809,
+   "words": [
+    "down",
+    "record high"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "35c4b61f4d87e62d": {
+   "title": "Ruben Gallego hammers Nvidia chief. 'You sold us out' for stock prices - Merced Sun-Star",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGU2Vk9xbjFMdExkMU5WN1pqdi1pbGxOZnRhRVJSRFlMUFE2NnZvQWZqYmQwSkFIZjh1ZjN3Mll5VVNDdjlwRUYxY0E0VlpSMEVpc1BQRjRqMUFYNEFlVTFQenBHTHZlU0VVNC13RWhXalpuaFpGdmQwVmdnelUyT1NJMno?oc=5",
+   "summary": "Ruben Gallego hammers Nvidia chief. 'You sold us out' for stock prices Merced Sun-Star",
+   "published": 1796340180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796344873,
+   "id": "35c4b61f4d87e62d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a262996545df3a44": {
+   "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZDJzejVOamZQektfUlpiR2ZveXBQS0dpdk9EVy1ubW82YmRiU09IUnFBLU1PQ1ZPaHpPWDhZR0ZCbC1ac2V1RnRmTEIzVGVDUDVSQ2dOaDdMVzFZNjFYd3dfb0ltcFgzYm1uQ0lvNVFYcm1YR3htRDlPUWJKTFhJSEhEYTEtc0JxcW41VmYzNUZBZFMyYldNN0I0UUxWSzd5dkFiMnAyQ2loajhfRVJ1NGpCMXNLek9sdmZfR0trbENqY3k2VWpHbjVwLW1rclEyNWpKU1RTdlpmTjJEQmx4OHJFTnBiVmFyNE5GZENR?oc=5",
+   "summary": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal TradingView",
+   "published": 1796341570,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796344873,
+   "id": "a262996545df3a44",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fe9e6ae91833486": {
+   "title": "NBC 6. . “You want us to believe you’re this naive?” Nvidia CEO Jensen Huang was grilled by members of the Senate Banking Committee on Thursday over reports that his company’s microchips were given to the Chinese military. “I don’t mean any disrespect, - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHNNenVDc09IQ1hVY1BWOFY2Y25OQVZVYTVzUU1hMmFEenVfak44R0Z0ZzRFZk4yMkpLZXBYancxM2RIUkRhYVgtUnRkcU1kNmJqVXZlMEtvanV0UmNPU1VidS1lQ1FxbWh6Y0ttWVBkY2dYdS1kSGZyejJBUHozYUlKTWF5dm5RS2JNbVNIeWg4REVvUUtDMlFMUVBKQWhnU3ctTDU2V3ZkRTV5dDNPckpkdnFFRHB1Y2o5OFI1c3Q1TG9yd3ZUR2s3T3FJX19VZ2tQMU52c1cyQ1BGQ3E1dA?oc=5",
+   "summary": "NBC 6. . “You want us to believe you’re this naive?” Nvidia CEO Jensen Huang was grilled by members of the Senate Banking Committee on Thursday over reports that his company’s microchips were given to the Chinese military. “I don’t mean any disrespect, Facebook",
+   "published": 1796343950,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796344873,
+   "id": "4fe9e6ae91833486",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
