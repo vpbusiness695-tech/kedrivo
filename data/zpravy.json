@@ -1,98 +1,5 @@
 {
  "articles": {
-  "410d91a181b18f5b": {
-   "title": "Inside Nvidia’s $105 Billion Backstop for OpenAI",
-   "link": "https://thedefiant.io/frontier/ai/inside-nvidia-s-105-billion-backstop-for-openai",
-   "summary": "Nvidia signed the guarantees in August. They cover certain lease and power payments at an Ohio data center and take effect in phases.",
-   "published": 1796201054,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796201457,
-   "id": "410d91a181b18f5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96cd159af001cd0a": {
-   "title": "Solana activates SIMD-0512 upgrade to cut on-chain signature verification costs - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREpoSTJrTWdwaklPOTRYVlBrSHMyTTJBSlpnWXJubjJrS1ZUdzQ2OGJacHdvcXN1aklVUS04WjV5VXEwWGp0UWthWTItc1BWSFBWWjNfcWRfZS05eGFBR0FIQ2xTUjdfU1pWN1NGck52SFdPYjJIZ2VueGduQk9MRQ?oc=5",
-   "summary": "Solana activates SIMD-0512 upgrade to cut on-chain signature verification costs Crypto News",
-   "published": 1796201050,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796201457,
-   "id": "96cd159af001cd0a",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3f3e3206daad7268": {
-   "title": "Dogecoin Price Prediction: What Could DOGE Be Worth by 2030? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGtoV2RWbDd6czY3MmFVaF9ZcHVtUlJsN3h5NjdfTkhpZ2g3UC1ZQ2NNT1kxdUkwTnpvNHYyVFdDOG40NXdkUnVFYWpVVGNSTF9UYjhNWjNwR0tfZDltbWpUVjhTOF84YXNzT05IS0s0ZGhpR2E0b0N2MEljM1pmeU5UbTBRN09JWDljTEdRbmlXcGRjbFNUQkYzbEVBNkhJa0wwVk14ZnpLZXhVYmtPSFh4eTE1d0Z2NXRKSA?oc=5",
-   "summary": "Dogecoin Price Prediction: What Could DOGE Be Worth by 2030? Benzinga",
-   "published": 1796201123,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796201457,
-   "id": "3f3e3206daad7268",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8eb1e050d702dd3c": {
-   "title": "CFTC names Coinbase, Goldman, CME for 24/7 roundtable - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TNzRUNUFCdnVFaTdhRXlHWGdnSWVVQm4xeTFLakFfUkR0QXpPa05acEQ0bWxidVpXRl9oblpCYTBHdFRlQ1VjdEJnd1pCUWw5ZTJkdVJQblQ2SmxfOVY3dWdOOGN4eHBsNUo2a0VtNHJKU0J3Y24tblJn?oc=5",
-   "summary": "CFTC names Coinbase, Goldman, CME for 24/7 roundtable Cryptonews",
-   "published": 1796201055,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796201457,
-   "id": "8eb1e050d702dd3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1687f1a3677f4bb3": {
-   "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQTZaYlZzQVJmRE9CTnJyTEVyTUk1a3pVYV9vZXh2Ty1zUTNIblpSQmxjZmdfb2tRX1pvbUxKX19QeDREUnktTVVxUFJmT0k0TEtsMGhIOEpLN0ozSkVQVTUwNVgwcUdSQVlXRDNLNVo?oc=5",
-   "summary": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets Cryptonews",
-   "published": 1796201196,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796201457,
-   "id": "1687f1a3677f4bb3",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "16c03ea1549e82e0": {
    "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
    "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
@@ -112,27 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d514899af641d42": {
-   "title": "Malaysia’s First Bitcoin ETF Set for $5 Million Debut",
-   "link": "https://bitcoinist.com/malaysia-bitcoin-etf-debut/",
-   "summary": "Malaysia’s first spot Bitcoin ETF is scheduled to debut with five million initial units. The planned listing brings Bitcoin exposure to domestic brokerage accounts, but the offering ceiling does not represent money already invested.",
-   "published": 1796201363,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796202096,
-   "id": "4d514899af641d42",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c4b83845f5f4d772": {
    "title": "ECB publishes new digital euro progress report",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -147,25 +33,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2b52140f20182d1": {
-   "title": "Ethereum PQAI Readiness: How Is the Network Preparing? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUy1qM28tWUt5Vmdjb2E3T0JiRDN2UzNiaDlsZ1B4R3k0cTg5X0tWU2REdzZvcFZ0SjdoanhtQ0x0OW1DcnJwSllmcmVKVk9HOTd4Q0h6OG5YSk5RQ3RiNXBRbDdUZXJPbVUwYVZ2N3B0MG9mcGktY2pUUjBLbGVwelBSWm1LaWM?oc=5",
-   "summary": "Ethereum PQAI Readiness: How Is the Network Preparing? CoinGabbar",
-   "published": 1796200920,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796202096,
-   "id": "c2b52140f20182d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -533,23 +400,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8dabc9839d2f5707": {
-   "title": "Convert 1 ROOTAI to USD ‒ Real-Time Root Edge Conversion (Rank: #9273) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMbFFLSUwwSVVJZFdpcnI2YlRQMmc1S2NJYkVHQkJRWU9pbHdXZXJDT3V1TTJrVHJNRmlQVkR6RWFCQldWWFJBOHEwNFFuVTBCaDhzWWZ3cw?oc=5",
-   "summary": "Convert 1 ROOTAI to USD ‒ Real-Time Root Edge Conversion (Rank: #9273) Holder.io",
-   "published": 1796201460,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "8dabc9839d2f5707",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -26719,25 +26569,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796201008,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "81865af9818c3e88": {
    "title": "BNB Drops 2.65% in One Hour to $548 in Spot Trading - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WUmpMRlNkVk5hRjRpeTA2YXhsQWhtdWlYZU1KeHlib001Nk5JRWM5OWg3dkFfRlNGb2FycnE4M1BvWTl5V0NzWHhuTWdaSWYxVE5iNFZScm52dw?oc=5",
@@ -31892,7 +31723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a5336e3e6de891eb": {
    "title": "Cardano price Today at 5:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -37931,7 +37762,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dc6e392d624e00a7": {
    "title": "OZ Community Sale Ends: Will Ozak AI Launch Before 2027? - CoinGabbar",
@@ -45994,7 +45825,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "7e83eeeaa61122e7": {
    "title": "PayPal Holdings Inc (Derivatives) to GBP (PYPL/GBP) Today | 1 PYPL to GBP Live Rate & Calculator - Binance",
@@ -46510,7 +46341,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "17add7f16267377f": {
    "title": "Euro hovers near 20-month lows as hawkish Fed expectations dominate - FXStreet",
@@ -51856,7 +51687,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "d53e3a0c252387d1": {
    "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52140,7 +51971,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "b916b6f8f52e1c5c": {
    "title": "JasmyCoin to AUD (JASMY/AUD) Today | 1 JASMY to AUD Live Rate & Calculator - Binance",
@@ -52157,7 +51988,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "613e45036a986574": {
    "title": "Circle launches EURC on Kraken’s Ink network, a... - Pluang",
@@ -53042,7 +52873,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "eedf4eeeafd86087": {
    "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - Coinpedia",
@@ -59999,7 +59830,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "32261cedfd64d7fe": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - www.tmgm.com",
@@ -62143,7 +61974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5aa37295146ab239": {
    "title": "1win completes first token burn, as daily burns begin - Cryptonews.net",
@@ -62330,7 +62161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5c5cf17eea9ae931": {
    "title": "$3,700 breached as gold rallies on softer Fed rate outlook; US NFP looms - www.tmgm.com",
@@ -64564,7 +64395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "16f4912f7e12e9f2": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - Nasdaq",
@@ -64934,6 +64765,117 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "c26df7b2ae993e08": {
+   "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03c0gyN0tITzEtU3ljMmU2UGNrdGJnb0RkZGhaRk5Nek5NdTZGb240UTdSMTNGbUdWdW9Sa2xaNUM4cHpfcnRYRGh1R0hmY0hrcXQ0M0pUYXgxUQ?oc=5",
+   "summary": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support Cryptonews.net",
+   "published": 1796303914,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796374264,
+   "id": "c26df7b2ae993e08",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3277a871cf200112": {
+   "title": "Rigetti Computing (Derivatives) to USD (RGTI/USD) Today | 1 RGTI to USD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UnpUdmdaNXdxLTZNWExqbFhVTkprMm95UVNqZTY3X2pkQVRGYkZsWlNFdmZ0Zmt6YlBjWGI3M0ptYkRqSmdJTGtRU3JQVE9YZ0ZmbklEU0l0NHlXRHBSd29RS18zSkNIVFphZjg0NzUyNVdMQTd3?oc=5",
+   "summary": "Rigetti Computing (Derivatives) to USD (RGTI/USD) Today | 1 RGTI to USD Live Rate & Calculator Binance",
+   "published": 1796295927,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796374264,
+   "id": "3277a871cf200112",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "853c112b43e3a0e9": {
+   "title": "iShares MSCI Indonesia ETF (Derivatives) to IDR (EIDO/IDR) Today | 1 EIDO to IDR Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJBQWo3SEFtREtlRDJaR3BLMVJ2c2dURnpiZ3B4U0R1VDIyMVhxXzAtck1wZGEtNFFwbmZmQngwT2I4cWdVVFRkSWRGU1prYTBpMFFHcFBXWVlaWElyUy1uaUpSdkpmR05SdkJxUE01SzI5RTY3aTh3WmtfSFN3T0Y5Tnk?oc=5",
+   "summary": "iShares MSCI Indonesia ETF (Derivatives) to IDR (EIDO/IDR) Today | 1 EIDO to IDR Live Rate & Calculator Binance",
+   "published": 1796292283,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796374264,
+   "id": "853c112b43e3a0e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d1b11b2fa4cc4126": {
+   "title": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade - Pintu",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ta05ac3R1ZVdHcFYtX2xpT1NkMUdaNmFMbkE0MVVwNmtYeWltaGRFZFhobWc5RHNKNzRhUlhqNUFncUJQRllaTld1a09mMFFaa09mZnZBSjFpV0lpQWN5bnNRUmE0anBweTA2aHlqTkxKTXdOT190RV9BeWFXdw?oc=5",
+   "summary": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade Pintu",
+   "published": 1796373243,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796374264,
+   "id": "d1b11b2fa4cc4126",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0d711610a7c1754": {
+   "title": "Hyperliquid Post-Quantum Cryptography Proposal Due Q1 2027 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGkwQlE3QTJObTZ4aXdxNTcxMERUeU8zcWJodGZYZ1RUd1hJblZ3NTBiWkRqbzdMRE0wc2NEQm9hbl85Q0ZrSjhMN1FwczlsYU1oR0lreXNQdXhWWVFoWEVFNFAwc3ZIWTJMWFVfRS1oYlhKLTZsZU9iSVpIQmhhQg?oc=5",
+   "summary": "Hyperliquid Post-Quantum Cryptography Proposal Due Q1 2027 The Cryptonomist",
+   "published": 1796373696,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796374264,
+   "id": "c0d711610a7c1754",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4ae9b9feac1bd4e": {
+   "title": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles to a 2-Year Low - U.S. News & World Report",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5",
+   "summary": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles to a 2-Year Low U.S. News & World Report",
+   "published": 1796362560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796374264,
+   "id": "c4ae9b9feac1bd4e",
+   "score": -0.918,
+   "words": [
+    "fall",
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
