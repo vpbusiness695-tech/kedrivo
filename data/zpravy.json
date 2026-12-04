@@ -1,22 +1,5 @@
 {
  "articles": {
-  "c03a4cd4a90c39ec": {
-   "title": "AMC CEO Urges SEC to Mandate Corporate Consent for Stock Tokenization - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BaS1Jblgyc3dZNGFWSmo4Z1ZjZkxpTXNUc3FIdHl3T1I2a3lCeFpkOHkxQ0MwVEJwVWVjMUthQzZMblpaOWRpR0RNU0lFeXBKNENsdA?oc=5",
-   "summary": "AMC CEO Urges SEC to Mandate Corporate Consent for Stock Tokenization bloomingbit",
-   "published": 1796185492,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796185870,
-   "id": "c03a4cd4a90c39ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ee73cac2da440024": {
    "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
@@ -1048,25 +1031,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8ef893f910f0ce7c": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa0F1SzVfWkc3cjRERDJSdGZJbmhpM1hTeDd3XzlPbHZQT05hOGdNdG16b2FRWDJwNnNhZWw0aGRnaEJJcVRVS29UZGgxb2hRLUVickJrcWlXMVdGUDIxSjlZWXE0Szk2UXVfS25lVVRwMTNpZFdCZzNyNDN0RExyXzE1cHZWSDRHeTl5ZHBicXgtUEttUGJhazhrUnVBc2lyZjhzck5HTk5jeFBBLXdJSmthOXVNenBaYjhiVXZvdnczWnFJS1ZvRWE5NUI4VFdNRDlrYlhiQWw3azd4cjFnZm1TaUJSMnpqYWdMd3BYR2FhblVWdTJOMTlwdHN6U1V5TlRHYlVHSjREeTBGQWVtYmp0OFFLak1uS2YyV2l1Q0Y?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796185826,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796192455,
-   "id": "8ef893f910f0ce7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 14
   },
   "e581ed652bc88ab4": {
    "title": "XRP price at Dec 2, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -4103,28 +4067,6 @@
    "score": 0.0,
    "words": [],
    "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c642f9f8d38e1780": {
-   "title": "Ripple's RLUSD Flips Trump-Linked USD1 as Report Flags Reserve Gap - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVZYZDdvdEh6WTk0c3BZdlZKUktqVzZ4dTlJbGhrWmdlUlhNSi05TzV5b3BQR0xTNXFjaUc5R3o1YU1zRVhmQUhPM2hDMHhOWmJGcl96a2ZaOUVZM2ROYy1NUmJZYjY1MjYxMXBtUGtyNHVrUG1Yd2wwOVlNNW5leHRrcnBVYUFjMUhhV05pNThaQ1JUQ3c?oc=5",
-   "summary": "Ripple's RLUSD Flips Trump-Linked USD1 as Report Flags Reserve Gap Bitcoin News",
-   "published": 1796185800,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796203870,
-   "id": "c642f9f8d38e1780",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC",
     "XRP"
    ],
    "macro": false,
@@ -8457,27 +8399,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "9b6c2288a4af086e": {
-   "title": "Raydium Price Rises 64% as Tokenized Stock Trading Shifts to Solana - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFpBckc2SG5HSE1mTXljOFlrd2FTVmZpN0JNc2dLa1dzTENoYzZKNDF2QTQ2VHhObXdpZ2M2YkJ3bldPVzdDU2tGNEJ5VThkTy1MZWpnc0Y4N3ZpMFd6VUlheW9LYlB3NDNOTmoycUx2MkNXamYzVTdmMFVzOVZKWEQxM0cyd2dBVW45R0Jsd1VnN1ZL?oc=5",
-   "summary": "Raydium Price Rises 64% as Tokenized Stock Trading Shifts to Solana CoinMarketCap",
-   "published": 1796185383,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796214678,
-   "id": "9b6c2288a4af086e",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3be9a60d61189d8c": {
    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk",
@@ -34650,7 +34571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5da92ce0c59b098d": {
    "title": "InterLink ITLG Distribution: 3.9M Joined KYC, but Who Gets Tokens? - CoinGabbar",
@@ -40178,7 +40099,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "24ffd5504e0481d6": {
    "title": "Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook - Yahoo Finance",
@@ -51298,7 +51219,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0cf628757e71844c": {
    "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - CNA",
@@ -51318,7 +51239,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b501c814131103e6": {
    "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - شبكة تواصل الإخبارية",
@@ -51338,7 +51259,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e10a9e83141160e6": {
    "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
@@ -57430,7 +57351,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7b5641c394ca53f5": {
    "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
@@ -57768,7 +57689,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0bfa307b19df28b3": {
    "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
@@ -58284,7 +58205,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3f35a2d0565a0534": {
    "title": "Trump calls for lower US interest rates after Warsh praises economy - Crypto Briefing",
@@ -59262,7 +59183,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0d405dc28cbda2f4": {
    "title": "Fed chair praises US economy, but may push for higher interest rates — Trump - TRT World",
@@ -59301,7 +59222,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f200ef32faa9bbd9": {
    "title": "North Penn: Interest rate hikes could mean more earnings on funds in 2027 - thereporteronline",
@@ -62514,7 +62435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8d00adcdb3f2ccc6": {
    "title": "Solana co-founder urges major shift in crypto security, calling it an opportunity - 디지털투데이",
@@ -62552,7 +62473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "44a36a52600a3d13": {
    "title": "Ripple plans to make the XRP Ledger quantum-res... - Pluang",
@@ -65639,7 +65560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8983a9dbff5571ce": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
@@ -65659,6 +65580,206 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
+  },
+  "d4fa7ee2163143fa": {
+   "title": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
+   "link": "https://bitcoinist.com/bitcoin-whale-binance-loss/",
+   "summary": "A Bitcoin whale returned roughly 500 BTC to Binance after its reported position fell in value. Bitcoinist examines the wallet history, the potential sale loss and what the deposit can tell us about selling pressure.",
+   "published": 1796357984,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "d4fa7ee2163143fa",
+   "score": -0.462,
+   "words": [
+    "loss",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5a60dcde9ea85ea": {
+   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2xDYWhJNXo2dmUtYjRMUUhHVmx6ZjQwR1BwT0RWYU4xR25NNzV4c09mN3pkY0FpMGdRQ0pROHJRYVlrVkRSckxtY01jdEMtSFNtUGduS0hOQWRaODZhWmVCOG1Dbjg3OFZ5eUJ4ZFZSclU1QnNuazFvUjFwZGZZako2M0IxVzJYanAzMUhR?oc=5",
+   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell Nasdaq",
+   "published": 1796357820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "f5a60dcde9ea85ea",
+   "score": -0.947,
+   "words": [
+    "plunge",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ba3856f9e42df7f": {
+   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEFncGpod3dJV05UUTVyTW5Delk5X3NhREFMTU1IVVpfYWpFNmdTRUpMLW1fLUtDS01iaXVLVEdCNWRFaWFNSE9IZTZaanhqNlBwVUcyT3BQRzZXYW4td1dZa192SG5ZdW43VVQtTGVIMDZqMmNkSmx1UGFXSXJ4TFVhZXdKWU5oUHppcnRXWW9EdlN4UGxGcmhHel9yRXA3YlFkRQ?oc=5",
+   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell Yahoo Finance",
+   "published": 1796357820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "8ba3856f9e42df7f",
+   "score": -0.947,
+   "words": [
+    "plunge",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "926dda6a23d2ba5c": {
+   "title": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tM1BQZ0h6WDlyWXpwUVRwMG1DeUhHT1F0MW5mYWlzSUVrU0tLZlRFaHQ4UkRxc1RpbDdpM1llbUJxN2FlaDdtaHVrdV9ROTA3YjFDU0ExMWJ5Zw?oc=5",
+   "summary": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says Cryptonews.net",
+   "published": 1796358245,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "926dda6a23d2ba5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "527b1db3069db03b": {
+   "title": "BlackRock Says Hyperliquid Revenue Topped Combined Ethereum, Solana and BNB Smart Chain Total by 1.4 Times - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2M05TYUMtRVlZU1dWd25DQ0dmMFVQNjZ0QWFRZ0lGcWxHNlVNMzVrRldVb1hSQjN3blQwdllrWWMzYVlTQTZvTlZnR3J0dnRjSXNjRA?oc=5",
+   "summary": "BlackRock Says Hyperliquid Revenue Topped Combined Ethereum, Solana and BNB Smart Chain Total by 1.4 Times bloomingbit",
+   "published": 1796358240,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "527b1db3069db03b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ada280c678008223": {
+   "title": "Ripple CEO Makes XRP Quantum Security a Top Priority for 2027 - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MnlFSG15c1NHdjlkYndaNzg1dlp6SFpTVlRQU0wtWDZmRVREelM3WW8zX01UbjQtaFU1S21rRjBCMjE3SGxDZkNKenZSODNwNTRxMlFhVUs4eGc2WXNDNS1PMTZ4QTJZcUJkSDFNSHVrQWE0ZFE?oc=5",
+   "summary": "Ripple CEO Makes XRP Quantum Security a Top Priority for 2027 Cryptopolitan",
+   "published": 1796356301,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796358677,
+   "id": "ada280c678008223",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a0006d39ba4ba60a": {
+   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcWNZcFhBSnY4emNBUzNPandDbjFNTndUaXc0eEFYZDRFS0tsZlhKdVBEUUxrWFRaV1ptOFJVOWxIUkx1MWJnYVNpR1BuRk1GUEZwcF95WmV0SHBCd3pwZkRFYklzRUVoRE45UzhCclA2ajFaU0wwbVA1U011WWp1cDYzbFB3ZlZITGY0S0lvSGtHMU1qMjNoLUMwOXRZVWtDbmlVMWw2V2lPajZhYXZsWVJ1NzR2ZkR1NjU4R0Z1REwtNTBoZm12aGRGNy1oVWF2TndGaEJUdW9NOUhlVmVTWVNuaXJyQWgweEYxTzExY1R3VEVjWEg4N0hfZjVjYkhyLXIyMHFoN19WbThKaEFSRDZBLWtJcnZzOTc1V19FbUUxM0RBOHFyUWxMc2M3djRZTkF3ZGtOdkpQZ2NtMTJ3T1pXN01GLThhWXRNRDRldUQ5NjZRbEh1ZHhVQXhWUnRQMUUzZi1vV1lPbUYzT28zcHhEeUpKU0J5YnhhbmlOVVNhMEQ5a2VlSFVIMlNqSExNSlRxUFVmUVRiODVUV3l6WDQyZ25WaFhHb1dxcXhkdGJ5dGJBNy15M2s2X25nM2NJMmNFV3hWcHh3SUhSTnlQWA?oc=5",
+   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Business Wire",
+   "published": 1796281200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796358677,
+   "id": "a0006d39ba4ba60a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8e66ef3938e4ce64": {
+   "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - WTVB",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXl1LWlLRExELS04ZGRNRzhjb3lDZkVQdnlIVUM2dmg1QjQwcFJudUlIOU1lLTdlMzJZaVZZSnNSNHk0bm45QjV1VUU5dFk2SWNVY2hiQTRLeFRXaFhOU3YtMjhWaE9uaDRvV05LVm5oQU5tdmk1UlJzdUhnd3Z4XzlLWnl1U2ZEbnJVcTRTQkxSQWQzYWtHcFpuU1hodVh0?oc=5",
+   "summary": "Trump says he spoke with Fed Chair Warsh about strong US economy WTVB",
+   "published": 1796343715,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796358677,
+   "id": "8e66ef3938e4ce64",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "58dce8e67976952d": {
+   "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc25Ud0xnUWx3STNNMVdNd3FrV1F5UjNhR0xLQjUyZlJCcExtU3E2ZFNFU1hEVW1Bd182bG1IR0ZGLU83d3didzZpc0ZJN25NeEdZamJQcjZyUk1nV1pHdE51Q1NpQ1lHWFNDNnVrYWRsVGJfSV9UbjRtVE9wNWVCdWJ3QzJKZXY4eE1JSGtBcl81OXNISUdndkVvNS05eTZrT1NTTGJnXy16WFREQnFhZ3VONUgzZVZNYlluRWRQSUhzeW1MeDJvME52Q0tQUW9BaGtCZ0wxbU1EQ2lkdjJQQWw5X1JJankzWjJHeW5HYnkwQQ?oc=5",
+   "summary": "Dollar climbs on Fed rate hike expectations, safe-haven boost The Lufkin Daily News",
+   "published": 1796328189,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796358677,
+   "id": "58dce8e67976952d",
+   "score": -0.422,
+   "words": [
+    "climbs",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "e204aa79674c21a2": {
+   "title": "Wall Street Banks Bullish on 2027 U.S. Treasuries; Goldman Sachs Sees 10-Year Yield Falling to 4.6% - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZzAyVlZwV2Fmanlwd2o4WTVpZmNGY0VQZ29kS3NmMjdPRGF5cHF3RXRack1LRzc3SUtKLUdXRXVlSFhXZ2dHWkdiVGljdjBFOHU0UldNU1ZnWmdmTjZQUlRFR1kwNWQzS1p0N01XS3pZWjMycUE?oc=5",
+   "summary": "Wall Street Banks Bullish on 2027 U.S. Treasuries; Goldman Sachs Sees 10-Year Yield Falling to 4.6% BigGo Finance",
+   "published": 1796357100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796358677,
+   "id": "e204aa79674c21a2",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
