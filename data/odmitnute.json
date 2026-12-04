@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 411.96,
    "entry_ts": 1796353294,
-   "checked": 1796379662,
+   "checked": 1796380277,
    "reason": "„ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers“; sentiment ETH −0,19 (71 zpráv za 24 h); trend: cena 1 590 $ pod 50h průměrem 1 593 $; RSI 14: 45",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "38",
    "tp1_hit": true,
    "partial_pnl": 6.8,
-   "unrealized": 10.45,
-   "last_price": 1558.25,
+   "unrealized": 7.72,
+   "last_price": 1579.3,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 9.65,
    "notional": 383.87,
    "entry_ts": 1796360496,
-   "checked": 1796379662,
+   "checked": 1796380277,
    "reason": "„Dogecoin Price Forecast: Could DOGE be nearing a bottom as the crypto sell-off gathers pac“; sentiment DOGE −0,33 (8 zpráv za 24 h); trend: cena 0,0554 $ pod 50h průměrem 0,0557 $; RSI 14: 42",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "41",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.08,
-   "last_price": 0.05522,
+   "unrealized": -1.03,
+   "last_price": 0.05567,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -117,6 +117,122 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment −0,15), cena je nad 50h průměrem, skóre kvality 31 < 60"
+  },
+  {
+   "id": 32,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1548.77,
+   "sl": 1582.0620914571905,
+   "sl_initial": 1582.0620914571905,
+   "tp1": 1498.8318628142144,
+   "tp2": 1482.1858170856192,
+   "tp": 1482.1858170856192,
+   "qty": 0.2719771921427566,
+   "qty_open": 0.2719771921427566,
+   "risk_usd": 9.65,
+   "notional": 421.23,
+   "entry_ts": 1796356894,
+   "checked": 1796356894,
+   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment ETH −0,09 (56 zpráv za 24 h); trend: cena 1 547 $ pod 50h průměrem 1 576 $; RSI 14: 37",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "39",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.29,
+   "last_price": 1548.77,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "CryptoSlate",
+   "news_title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
+   "fees": 0.210615,
+   "slippage": 0.084246,
+   "funding": 0.0,
+   "funding_ts": 1796356894,
+   "trailing": false,
+   "atr": 22.19472763812693,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem, skóre kvality 40 < 70 (návrh jen z grafu)"
+  },
+  {
+   "id": 33,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.054904,
+   "sl": 0.05623146644134033,
+   "sl_initial": 0.05623146644134033,
+   "tp1": 0.0529128003379895,
+   "tp2": 0.05224906711731933,
+   "tp": 0.05224906711731933,
+   "qty": 13735.168286208187,
+   "qty_open": 13735.168286208187,
+   "risk_usd": 19.3,
+   "notional": 754.12,
+   "entry_ts": 1796376059,
+   "checked": 1796376059,
+   "reason": "„DOGE long liquidations totaled about $7.8 milli... - Pluang“; sentiment DOGE −0,49 (12 zpráv za 24 h); trend: cena 0,0551 $ pod 50h průměrem 0,0556 $; RSI 14: 42",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": "43",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.53,
+   "last_price": 0.054904,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Longs Account for 91% of $8.6 Million Liquidations - www.tokenpost.com",
+   "fees": 0.377058,
+   "slippage": 0.150823,
+   "funding": 0.0,
+   "funding_ts": 1796376059,
+   "trailing": false,
+   "atr": 0.0008849776275602232,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem"
   }
  ],
  "closed": [
@@ -2148,14 +2264,14 @@
   ],
   [
    1796379662,
-   1664.55
+   1658.71
   ]
  ],
- "next_id": 32,
+ "next_id": 34,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796379060,
-  1667.16
+  1796380277,
+  1658.71
  ]
 }
