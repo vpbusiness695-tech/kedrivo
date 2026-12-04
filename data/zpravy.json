@@ -1,45 +1,5 @@
 {
  "articles": {
-  "20280efeaf47e171": {
-   "title": "Bitcoin Price Analysis: Has BTC Bottomed at $55K Ahead of a $64K Recovery? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40UlVwNVZUd2F5SVZDQjYyT2w1TEVhZTVDb1ViXzFTTk5WZ04tb2dvcjByazFjdGpibHM2N0NmRDM1bkU2d0FubkNfQVZEYVhlWFN4UXNiVmE?oc=5",
-   "summary": "Bitcoin Price Analysis: Has BTC Bottomed at $55K Ahead of a $64K Recovery? Cryptonews.net",
-   "published": 1796247186,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796247655,
-   "id": "20280efeaf47e171",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0870e384dfbfcb14": {
-   "title": "Stablecoins paid for half of Solana Seeker phon... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRm5sY3JtTnRxU0MweU9aeWxrc0I1NVFTSHJtQ2hWRFBfMHVLRTJLUDE0anFDSGs2eEpTQjBoODN3UlVLd20xWElMVlRNVDB0R1RDbTExeU9GU1VVMzVhSVNnWWlOU19xdjdrTGtBT1B5VzgwaS1wc1Z5M3Q5QkEtaDRsS3BGcWgxc2hqQ2R3cDFCQWlkVGFlVg?oc=5",
-   "summary": "Stablecoins paid for half of Solana Seeker phon... Pluang",
-   "published": 1796247318,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796247655,
-   "id": "0870e384dfbfcb14",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "89a266754d696ba2": {
    "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
    "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -51,26 +11,6 @@
    "id": "89a266754d696ba2",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8118b7ad155dcde": {
-   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-   "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
-   "published": 1796247220,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796248258,
-   "id": "f8118b7ad155dcde",
-   "score": -0.635,
-   "words": [
-    "fraud",
-    "investigation"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -157,23 +97,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "392df81296eeb902": {
-   "title": "Futures: 3 Tech Earnings Movers; Nvidia's Huang Faces Senate Panel - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
-   "summary": "Futures: 3 Tech Earnings Movers; Nvidia's Huang Faces Senate Panel Investor's Business Daily",
-   "published": 1796247300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796248258,
-   "id": "392df81296eeb902",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ccec3c9ae15c5486": {
    "title": "Bitcoin Price Prediction: Can BTC Break $61,400 or Will the Triangle Floor at $58,500 Give Way? - Cryptonews.net",
@@ -332,25 +255,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "4c02fd7b43e088bd": {
-   "title": "ADAUSDT-PERP (Cardano) Price Today: ₮0.147 - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13UWdGandEMHNsTHdLTlk3dEl4T0N2cmhaTVIyQ01WcVlqcGNRVkZaSG1GTmlhdnFMdFFSMUkyTlE5Uy1MbXZvSTRCcDJ5cEdlMmJwbjBtTDNtb1JOTjUtZkxEcmNZcUJWSUVBNzlB?oc=5",
-   "summary": "ADAUSDT-PERP (Cardano) Price Today: ₮0.147 Pluang",
-   "published": 1796247572,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796249464,
-   "id": "4c02fd7b43e088bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "29a06a740d3adaf2": {
    "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
@@ -28810,23 +28714,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cb57c41ac912244b": {
-   "title": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWVRPRXkwR3ViYUZvSlBneGxTdFlhd0ZrU3ZobGoxWEpGY2trTkM0b2ZsSmtlZkJjZTVmdmFucTRCMkhuTXJaNlZiYXdiZGtRdGp4b3BhWQ?oc=5",
-   "summary": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796247480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796324486,
-   "id": "cb57c41ac912244b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "2148b44e4fe299f8": {
    "title": "Convert 0.1 UAH (Ukrainian Hryvnia) to LINK (Chainlink) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WX0tiTmh6MFJiQ1AyaFdBYWhpZklEbkcxdGRPMThISU9xbU93WVN0ZU5GNDY0emF2WGlVdlJEb2t2WEFQX25ldGpra3FMam40N0JrSXB3NjdwVHNlSnc?oc=5",
@@ -43951,7 +43838,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "8b1fc8e062bf7c97": {
    "title": "BNB price: Hashdex adds BNB to NCIQ crypto ETF - AD HOC NEWS",
@@ -50500,7 +50387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cecbb40de9688140": {
    "title": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? - CoinGabbar",
@@ -52738,7 +52625,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f86f4e5da14dc01b": {
    "title": "River price today, RIVER to USD live price, marketcap and chart - CoinMarketCap",
@@ -55086,7 +54973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55103,7 +54990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4e047d4ec62fc709": {
    "title": "Meta's Llama Predicts DOGE Beats XRP by 2027 - Cryptonews",
@@ -59485,7 +59372,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "108d2c92dd2f71ef": {
    "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
@@ -59525,7 +59412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d91cfacf903a62d3": {
    "title": "Trump Media faces Bitcoin liquidation risk on $200 million loan as BTC nears $50K - Crypto Briefing",
@@ -60175,7 +60062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "27d5cb337d6152c2": {
    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
@@ -60988,7 +60875,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -63425,6 +63312,180 @@
    "words": [
     "decline"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12a6b958a43ea22a": {
+   "title": "Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGVqZWJUNjlIaklFbUt4RWdTQTBnZVpFbjJGblFZYVJkNU9NSTQ1aWxKUDA0Y1FQckVWaXdlQVgzVVYtT2R4dkFVcldBb3dlbUNEOXRmdWdlaHZGWVd0czFfeTgxTTl4dlVtdnVzd0NGTnZaTmdXVFllVEh5NHFJVlpXSzVIZklFYXVlNk4wMTNUTzF6QjBnTzJCT2E?oc=5",
+   "summary": "Bitcoin crashes below $50K for first time in 34 months Yahoo Finance",
+   "published": 1796419925,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "12a6b958a43ea22a",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "25200981902e73db": {
+   "title": "Ripple (XRP) Drops 4.70% in Four Hours to $0.777 as Losses Deepen - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWjdvajNNaFFidnVGUzVWUS1lQW8wazdBWnNZeE9FRHF3Sk95VmRQbk54X240bEhIVDdOdktqUG5oeHlqSS1nTUtqd2J4YUJ0cy1FTGNyZDYzdw?oc=5",
+   "summary": "Ripple (XRP) Drops 4.70% in Four Hours to $0.777 as Losses Deepen www.tokenpost.com",
+   "published": 1796410932,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "25200981902e73db",
+   "score": -0.809,
+   "words": [
+    "drops",
+    "losses"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1edca6e1cddba818": {
+   "title": "XRP price prediction: quantum plan 2027, lending stalls - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVlLZGp5YlNKMUVPeWJkcUhCaFlFU3lfZEhWMmQ4STkzUHFfQldJbUlzYUNjM2gydGFoTkpqRXpTQmFwSzVwUFpyTGxWSWpwZm1fVUpCckdKeTJ2TVFvSExhQnYxeVllc0pQRk1mbS1aMk9NTXRfNXBJMGdhT2dwRg?oc=5",
+   "summary": "XRP price prediction: quantum plan 2027, lending stalls CryptoTicker.io",
+   "published": 1796418995,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "1edca6e1cddba818",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8ab61b69389ef05": {
+   "title": "Analyst Questions Ripple’s 300 Million XRP Monthly Escrow Releases - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTFlqaHdOSlVyT2Z6Qzc2X3A0NE1SVHRFUHFRVVhfWkN6TURZS3V3VkYyMElLeGRRZWlnWmpwMG1jRVM0UDhRWmpNV0dSQ0NZX2FJeVRGNlJfdw?oc=5",
+   "summary": "Analyst Questions Ripple’s 300 Million XRP Monthly Escrow Releases www.tokenpost.com",
+   "published": 1796382340,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "f8ab61b69389ef05",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a49eecb86cf499f": {
+   "title": "XRP price prediction: Binance hands 600,000 XRP to RLUSD holders as XRP slips below $0.95 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1JmYVgwbkpsSERkODlRbXVQd1RfSkRwR21VWXBJeFFxbXNCLTlBWUpwQnhzRmZtX3ppNzU0OXlNLTFMbV9jN3Q5dVdMSFdudFVBLUJmdTRyT3U1Z3pfVEpRRjl3OVJCOXVnc3Rjd0Q1MVJIRm9vc2hybG95amd3LVFfa0g5NGF0?oc=5",
+   "summary": "XRP price prediction: Binance hands 600,000 XRP to RLUSD holders as XRP slips below $0.95 CryptoTicker.io",
+   "published": 1796398085,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "6a49eecb86cf499f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69fb1b686a4f47fb": {
+   "title": "XRP Drops 4.8% In Four Hours To $0.7933 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWlvbzZsWUIxQW5jTFhOZ2hPOTBWSi1abkVEYkxNUE9MeWdKM1JXdGI5OWhvYktpU0xEeTNTQzhxMXdlamJ2VjZySUpuWF9oaWVHUUVVTE1JQQ?oc=5",
+   "summary": "XRP Drops 4.8% In Four Hours To $0.7933 www.tokenpost.com",
+   "published": 1796405527,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "69fb1b686a4f47fb",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "967c1bed41c54db6": {
+   "title": "Ripple Accelerates XRP Ledger Quantum Protection to 2027 After NSA Advisory - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzVVeWVRczJneVlXU21qMVgxbXFoZXdvcS1reURIVEhzUy1zaXNucG00Y2psRFh0MGU1NTRrUms5LWZ6a0l3NFJvZWRxU0w5WXdTMldHc1E2aF9EcGdjQTBadlpfQ1ItVnFkUGdTbFZNYTBVNng2RmtYNXRPSGVYdmRPTDUyZ0VLT0lpTVJsaWpZYTNUdjZBcnFndVNCQl82Y29OQUhweDVaNjRheEJPeENFR1Q?oc=5",
+   "summary": "Ripple Accelerates XRP Ledger Quantum Protection to 2027 After NSA Advisory The Crypto Times",
+   "published": 1796362122,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "967c1bed41c54db6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16586bfc76e6c9ac": {
+   "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zeERuMGRxUkY3OHBRMTRRQzBmN1MwLWN3UTd1Tm8zQW5mZWRTUGt5SUJOckdMUTBvdExIWWxOOGdVcDJRUWlYcVZwNXdFOS15SXIyZEJWdTVNUVE?oc=5",
+   "summary": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796334540,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796420451,
+   "id": "16586bfc76e6c9ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4f5e4e08804b8108": {
+   "title": "THINK Ahead: An optimist’s guide to US inflation in six charts - ing think",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUNYR0k4VHdmYV9Kb1hJeXk1VV9XdVhhclF3RjFacXBMNC1GWEdEM2VDeVRZRnljNnhfOEo2M0FWVFU4Y0dlbFJ5WnotNEFhdHZUOWlOa1ZLVWdPVEJHbk5pREh2NTl2WFdtejgwdTV5c21VaF93ZExNZXBzbEVKM2hGeVNfcnpIYS03b2I2SDBkVExSdFE?oc=5",
+   "summary": "THINK Ahead: An optimist’s guide to US inflation in six charts ing think",
+   "published": 1796414625,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796420451,
+   "id": "4f5e4e08804b8108",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
