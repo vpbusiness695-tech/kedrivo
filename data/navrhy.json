@@ -1,5 +1,5 @@
 {
- "next_id": 37,
+ "next_id": 38,
  "items": {
   "1": {
    "coin": "SOL",
@@ -3425,13 +3425,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,53 (248 zpráv za 24 h)",
-    "trend: cena 52 583 $ pod 50h průměrem 55 030 $ (−4,45 %)",
-    "RSI 14: 43",
-    "ATR 14 h: 1 086 $ (2,07 %)",
-    "riziko trhu: 🟡 Střední (53/100)"
+    "sentiment BTC −0,52 (248 zpráv za 24 h)",
+    "trend: cena 53 264 $ pod 50h průměrem 55 043 $ (−3,23 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 1 100 $ (2,07 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
    ],
-   "reason_short": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (248 zpráv za 24 h); trend: cena 52 583 $ pod 50h průměrem 55 030 $; RSI 14: 43",
+   "reason_short": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,52 (248 zpráv za 24 h); trend: cena 53 264 $ pod 50h průměrem 55 043 $; RSI 14: 48",
    "news": [
     {
      "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
@@ -3450,7 +3450,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 54 560 $ nebo se hodinová svíčka uzavře nad 50h průměrem 55 263 $.",
    "ts": 1796341259,
-   "valid_until": 1796350860,
+   "valid_until": 1796351478,
    "paper": true,
    "trend_ok": true,
    "sma50": 55262.96,
@@ -3498,35 +3498,35 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 595.65
+    "notional_after": 595.48
    },
    "id": "35",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796343660
+   "checked_ts": 1796344278
   },
   "36": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 78,
+   "quality": 79,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 22.8,
-    "RSI": 9.0,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 6.3
+    "volatilita": 5.9
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 23",
-   "entry": 0.853235,
-   "sl": 0.8739369166973164,
-   "tp1": 0.8221821249540252,
-   "tp2": 0.8118311666053669,
-   "tp": 0.8118311666053669,
-   "sl_dist": 0.02070191669731651,
-   "qty": 880.9070997575585,
-   "notional": 751.6207692616404,
+   "entry": 0.861823,
+   "sl": 0.8826309815198411,
+   "tp1": 0.8306110277202383,
+   "tp2": 0.8202070369603178,
+   "tp": 0.8202070369603178,
+   "sl_dist": 0.020807981519841097,
+   "qty": 876.1819868845016,
+   "notional": 755.1137884827618,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -3534,12 +3534,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment XRP −0,39 (34 zpráv za 24 h)",
-    "trend: cena 0,8489 $ pod 50h průměrem 0,8880 $ (−4,41 %)",
-    "RSI 14: 37",
-    "ATR 14 h: 0,0132 $ (1,55 %)",
-    "riziko trhu: 🟡 Střední (53/100)"
+    "trend: cena 0,8618 $ pod 50h průměrem 0,8866 $ (−2,80 %)",
+    "RSI 14: 46",
+    "ATR 14 h: 0,0139 $ (1,61 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
    ],
-   "reason_short": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (34 zpráv za 24 h); trend: cena 0,8489 $ pod 50h průměrem 0,8880 $; RSI 14: 37",
+   "reason_short": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (34 zpráv za 24 h); trend: cena 0,8618 $ pod 50h průměrem 0,8866 $; RSI 14: 46",
    "news": [
     {
      "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
@@ -3556,15 +3556,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,8739 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,8894 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,8826 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,8866 $.",
    "ts": 1796341259,
-   "valid_until": 1796350860,
+   "valid_until": 1796351478,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.88943558,
-   "rsi": 39.48510333761456,
+   "sma50": 0.8866209399999999,
+   "rsi": 45.740263576559336,
    "signal_type": "zpravy",
-   "atr": 0.013801277798211008,
+   "atr": 0.013871987679894065,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -3606,13 +3606,122 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 781.42
+    "notional_after": 755.11
    },
    "id": "36",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796343660
+   "checked_ts": 1796344278,
+   "updated_ts": 1796344278
+  },
+  "37": {
+   "coin": "LINK",
+   "direction": "long",
+   "quality": 65,
+   "components": {
+    "shoda zpráv a trendu": 15.9,
+    "síla sentimentu": 22.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 6.7
+   },
+   "why": "síla sentimentu 22, shoda zpráv a trendu 16",
+   "entry": 8.69,
+   "sl": 8.494734818244098,
+   "tp1": 8.982897772633853,
+   "tp2": 9.080530363511805,
+   "tp": 9.080530363511805,
+   "sl_dist": 0.1952651817559028,
+   "qty": 46.55574643916037,
+   "notional": 404.56943655630363,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment LINK +0,21 (8 zpráv za 24 h)",
+    "trend: cena 8,690 $ nad 50h průměrem 8,633 $ (+0,67 %)",
+    "RSI 14: 58",
+    "ATR 14 h: 0,1302 $ (1,50 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,690 $ nad 50h průměrem 8,633 $; RSI 14: 58",
+   "news": [
+    {
+     "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd21XZThVeFU2UDVaQi1EblhqZGRJTTgzcnExX0V6UWMxVm51NkxQR2xpU0tKbEJ4Ui1UZFE2cVE1cW1BVGV3TGFNMHBRaGFkRWpzZFB3LUhDd0tSd2tsUmphZlRiV09TWkdzZUVrQVFjRVJaTDVFckdLVTdJWURFR2pubzdacVA3akpxRW9vdzQ4U21GNzVHWi1aMUE3TldObE5laHRYUjlRQjJXT1U1NEZwODNaT3ZRUGJQS21ROUstUzBZNzgxTy1IUk9OOWRWNFZ5OA?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.809,
+     "count": 2
+    },
+    {
+     "title": "Chainlink Joins Bank Group To Study Stablecoin FX Settlement - CoinMarketCap",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS05XcDZvM1FSbEd2ZnptdmpWUUJnNmVwX29TZ3RRTUNpSnFqYS1pd2F6S3ZKbEJ4b3FiODczYTZLTTJIMHNsbV9yYUhUanZlVzJXcUI2OXZBQmlJb3BHTExfaENHQmVidjNHNnFLb01WWDZtNFRNOVBOQURsQ3NRLUREb3FMM2E5OTZIOFB6WlhUYVpTQ2lVYQ?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 8,495 $ nebo se hodinová svíčka uzavře pod 50h průměrem 8,633 $.",
+   "ts": 1796344278,
+   "valid_until": 1796351478,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 8.6325352,
+   "rsi": 57.7171378898544,
+   "signal_type": "zpravy",
+   "atr": 0.13017678783726852,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 5,
+    "winrate": 60.0,
+    "winrate_low": 27.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 5/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 404.57
+   },
+   "id": "37",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796344278
   }
  }
 }

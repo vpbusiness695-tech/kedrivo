@@ -1,39 +1,5 @@
 {
  "articles": {
-  "ddd3f4a547b5fa4a": {
-   "title": "Zcash Groups Back Lockbox to Redirect Grants Funding",
-   "link": "https://thedefiant.io/news/blockchains/zcash-groups-back-lockbox-to-redirect-grants-funding",
-   "summary": "A plan to keep Zcash Community Grants open but redirect its share of new issuance drew 99.2% support by ZEC voting weight in an advisory poll.",
-   "published": 1796171009,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796171465,
-   "id": "ddd3f4a547b5fa4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d7544a50dff8d4a": {
-   "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA’s 12-month Price Target - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeG1TU1RFaFdnMFVYRExRLU14cnpqbnh5TTB4R19UWkVpaEdNanJXWnI3UGFHck9RWk9IeXJObHpVYnNzelo1UDYzdXMwS3hweG1pUngxR2pYTzFidVduU21TNEpXd0ZLQ3hYVTJQblhkbVJDcU1GTUUxbXBNbFJVRTFHaklwR0ZseGR5cURCZFJjcnl0NnItX3ZEVHNDeG1tb1hjb0c5Z2lSNkFJbU9vN0xzcmFGbjhCSTVrdEdB?oc=5",
-   "summary": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA’s 12-month Price Target CryptoRank",
-   "published": 1796171006,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796171465,
-   "id": "7d7544a50dff8d4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "db7af840a9ccc6e4": {
    "title": "Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QREZNS1M2Z1plaWF3a3Q4TFJuQ2VDR3p1TWFNSjZPejJLaVFLSEh1LVlRWWlvM1RtWFE4Q1dldm9KTEM5aU1obVhFSU1PN0ZVX0JRSw?oc=5",
@@ -91,25 +57,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c69e59a25940d4a9": {
-   "title": "Sherman Says USD1 Depeg Exposes Stablecoin Yield Workarounds - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZldrWElScXBnMFhFUUJCVVAyYkpkTmtkZWFHWmVPSG15RTJld1dYODU2bWpQN3JIMVNaQ1hyb1BEQS1TTEtPNFhrQjN2bmp3SnYwVzE4Y0xjVUU?oc=5",
-   "summary": "Sherman Says USD1 Depeg Exposes Stablecoin Yield Workarounds www.tokenpost.com",
-   "published": 1796170980,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796172653,
-   "id": "c69e59a25940d4a9",
-   "score": -0.929,
-   "words": [
-    "depeg"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "5724e50fd3a2e4fb": {
@@ -374,25 +321,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "87952ec875e560a9": {
-   "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - New Hampshire Union Leader",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBRZ2lheVNNSFpxVFBQUjlFaTRueVdtVFgxMlRUbXBnVTE4S3h1eFZ2eGxOMWNBWS1SWWRuOUxKR0NEcGhGUnk1Vlc5X2JkNGNETFFrOWtjTjRRWU5kdDJYZWw4MXFVRmt6OXJfdVcyZEFjYzJzZ1hKc0lxMnk3S0JzZ3NQMVVBdFdvNWlEOFVpdVVEZ2xJbkFwWWNhNjhQb1lYQVdKNnA0OEItT1p3YktCMENZTkYtOWJSS2ZhdlhlQXM3bWdLZ3V2TmJQWVNvWV83aFBHaTBNa3BZTU5GTTAxRFFaeDZiTDRyVA?oc=5",
-   "summary": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense New Hampshire Union Leader",
-   "published": 1796171445,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796175651,
-   "id": "87952ec875e560a9",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7fc0654c32739ddb": {
    "title": "U.S. 10-Year Treasury Yield Breaches 5.06% Again as Bets on Further Fed Tightening Mount - finance.biggo.com",
@@ -18416,28 +18344,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f248ef15ced4a338": {
-   "title": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb210eWpPMWlFQ3gzUGtPOExDUHNKOS03c1pLSU4weUU3bU1zR2w5V3RObDNIeEZRbFFLaUtuLUcxSkxCR0pBZlZnS1ZRLVdhSExxVlRuYW9MbEtVRmVFS1EyRThxZm9uZEI5cmNiZmh5Z1pCR21YU3d3ZXduUEdBTHBnSkRrNlFUOGszaFN3WU8tU3RXMUgyb1VRcw?oc=5",
-   "summary": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B Bitcoin News",
-   "published": 1796171400,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "f248ef15ced4a338",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9141f135db49d8d4": {
    "title": "Solana (SOL) Price Prediction: $72.41 price holds above key support as ETF inflows and bearish December seasonality clash - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjlVWU00dElNQ3NkalRrQktfTWZ5RVk0VGtWV0xGTlQ4SUNPZUpqRXNMT1lZX0R4OVp1akF1ZEVjNDRSUFMwa2FuVUpsZDJrLWhacHFsZVlVaTBFY1JrR3ZfdlZWeUhjS2xHTWozUS1zOUhveC00eHVtSjRwMjVPa3dSd0l6WlFyRXJzbHlHZF9jcHpEaVRaMjUwMno?oc=5",
@@ -30400,7 +30306,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "14005f80a618fefa": {
    "title": "China’s tech giants look to ditch Nvidia chips in wake of US restrictions: report - Yahoo Finance",
@@ -32686,7 +32592,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6ea74643ae03531c": {
    "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Idaho Statesman",
@@ -46076,7 +45982,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "88f04d825a5401f7": {
    "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - Nasdaq",
@@ -50315,7 +50221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ca00a4a1c54887f1": {
    "title": "Bitcoin Just Hit Its Lowest Level Since 2024. Should You Buy the Dip? - The Motley Fool",
@@ -65069,6 +64975,158 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "2737edf03e9934eb": {
+   "title": "Bitcoin Developers Target January for Post-Quantum Drafts",
+   "link": "https://thedefiant.io/news/security/bitcoin-developers-target-january-for-post-quantum-drafts",
+   "summary": "Nine signatories made quantum-resistant signatures their top priority. Their proposals would face public review, and adoption would depend on Bitcoin’s users.",
+   "published": 1796343973,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "2737edf03e9934eb",
+   "score": 0.245,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "890f33f1f154684e": {
+   "title": "LIQUIDMANZANA Price, LQDM Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVQtRnp1WlFicWQ3SlZTd1JMaXBiZmNlOVo1SUw4TkJRSG9ZY1gtT0ZGTVdvT3ZleGxGUnpsWmRCdVZKNXBtSlU4ZUtVTjBoTGJjSkRSTFY0MXozdzhvWGpSN05ELU5XUXJ5QVJxZnJkQ1BtdEJkcGFmbUs5NGpDRUp2ODhDUEVOVkRRUzA0MzZkUkJOSWNxV3RwUm5vajNESGlaVw?oc=5",
+   "summary": "LIQUIDMANZANA Price, LQDM Price, Live Charts, and Marketcap - Coinbase Mexico Coinbase",
+   "published": 1796343798,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "890f33f1f154684e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f082b15639f99849": {
+   "title": "STARDUST Price, STARDUST Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXp1WkVjYnNtY1ZfOHVfakJtWWZPNk53VVZQZFZFdURHb2NKQ2lDNFl5dW9MZ2JkTUp4VlpuZlFRSWV0SmU1bVhLQ0xaUFpxYW9OMjdNUDROZlVfbHJsbU5OM2V5VVR1c1JWQnlrTzZtMFVHQ1pkTFI2YzI3NncwZlIzN3dfYlBMWkNDOG5DNWk5bEc3bG5VRTNERHJDQQ?oc=5",
+   "summary": "STARDUST Price, STARDUST Price, Live Charts, and Marketcap - Coinbase Mexico Coinbase",
+   "published": 1796343797,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "f082b15639f99849",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e88f2041112b0ebe": {
+   "title": "BNB Chain, Solana, Zcash advance post-quantum security plans - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVktakJ4NU45UF96YjN6RkpTU1ZTcVdOQ0ZSOUw0a0FkRDkyZEpMTHpPX1hrMTNENnRLVGtGeGtfUGZFbEc4STlqRlBKcjFZMmZ2SWN0bVRxc09XQUFwTnVpYTBmMlNkNHdhLVpNM3M4RHhYejVTWkZOYThoSGplcFF2UV8xcnJRV3Y4Vy13b2dlTGVmZ2trUm5yUG5NRnBPWFlram5ZbExBZTlSQ2trd2x5a1BPZlBtZFE?oc=5",
+   "summary": "BNB Chain, Solana, Zcash advance post-quantum security plans FXStreet",
+   "published": 1796343280,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "e88f2041112b0ebe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb65e261374905ef": {
+   "title": "No one has broken Bitcoin - 21Shares",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zaFg4WW9GSlFCQkpvQW44Z19HZ3UyN2xscks5dHVUZzNuZHprMzlHXzNKVUk4YnJPeUw3Y0hqVTR3YlRoRDlBNm1EOEFiRFpnTkFSX05VeU1fWkFuaU12QXBkOUFtTmZKUEI0YUVhVXNIWUU?oc=5",
+   "summary": "No one has broken Bitcoin 21Shares",
+   "published": 1796328963,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "fb65e261374905ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d91cee776879d5a1": {
+   "title": "Ripple CEO pulls quantum-resistant XRP target forward to 2027 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BSW93VElwUmVOWU9wVlJGbDY3SEZMU21wcG1jVng1NmEzRXFVUjZ1bVA3MlV1MEtVODhVWHdWZGFlR0VIRlAzamxaVHdfNy1iWE1CSUtIOHhOT3ZmaTFHMUptZHBiRDVCaDFnZHNR?oc=5",
+   "summary": "Ripple CEO pulls quantum-resistant XRP target forward to 2027 Crypto Briefing",
+   "published": 1796343685,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "d91cee776879d5a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7053e2184d5ea07": {
+   "title": "RLUSD Beats USD1: A $287M Lead Built on a 14% Drop - Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xTVdPbzI1aXY4eHVXdkJHbUtmQnFsQ0xPOWxUcWU0dmFuNHQ5VzZPYVh2aG1raTBmNTFnZVVxeHg5bjNqVW00dDJMaXBmLXBZTFJKWnQ0U2RoS3FQb1BWSHNjYmwyV21U?oc=5",
+   "summary": "RLUSD Beats USD1: A $287M Lead Built on a 14% Drop Memeburn",
+   "published": 1796322664,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "d7053e2184d5ea07",
+   "score": 0.0,
+   "words": [
+    "beats",
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea4dcc849c463797": {
+   "title": "Is Bitcoin's New Bottom a Trap to Shake You Out? - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtal9RSTFRMHNCdjYyWnhOT0wtM0xPWkY2Y3hXQ1NDN3BRcXRsOGNoTkFvVkdHd1FyMzZz?oc=5",
+   "summary": "Is Bitcoin's New Bottom a Trap to Shake You Out? Howl.Link",
+   "published": 1796335828,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796344278,
+   "id": "ea4dcc849c463797",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
