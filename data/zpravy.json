@@ -92,23 +92,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "1e46cd47c86978f8": {
-   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXRzNko4YkMyYnZ4YWoxcVVsYkNXa1dQSmEwMXQxYUM3NGNSdjhTLXNVZl83RE5yOVJpUkM1T21iWjlCZzFxRUpkb1U3TFhrRnBwNzlZRnJuLW1mTzZBYUxJakQ1LWRKU0hkQU9XSF9GMWpvT0k3RHVwanBOZ0JxOTFZNG5qZExfdHJRYjE3NjFHa00?oc=5",
-   "summary": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking Yahoo Finance",
-   "published": 1796179140,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796181056,
-   "id": "1e46cd47c86978f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab8a4e9cf5c39441": {
    "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets - Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
@@ -167,25 +150,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "fd024a6d60300f6f": {
-   "title": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUGtoN245M2l1cTU0LWV6NFVESHdTelY4WXpsUkQxUHRzbTJvd01aQUwwRGJnN3pCWUhoTlBMeWpXZWtyZV9wQ05NSWVBbXBhdTdlY1N2c0VGSFIyZmVGZV9OMlREeGFjNS1oZXpqVl8?oc=5",
-   "summary": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data CoinMarketCap",
-   "published": 1796178780,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796181658,
-   "id": "fd024a6d60300f6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4e41dd71dadd8341": {
    "title": "Brazil Police Investigate Former Economy Minister in Crypto Ponzi Case - www.tokenpost.com",
@@ -361,25 +325,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dca1a29afd1c8f99": {
-   "title": "BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2dCc3c2RWc0ZWI2dWViaTNJdGs1UERXWkFrQnoxMngwMEZmZ1BpMnJsN3Y5X1FkZmo0OHBDWUNzZEhudlZ3YWZBdS0zQW54ODlaUnp3TmJXUDJ6N2ppYnE4Q0FFbzBoOUUyOGJJQnFVN1BKOFd1cWZpSjM5bG81VVpYdTZEVkJ5X1RqVmVBN2tHOVhmblVpbWMzTDRiMDNYbktWWDlnNEFZbzNrMm9tWWlfY25IVk9Dc1MxYl9jSTNFRXA3N0hVMTFPNm5CVlBPbUhTc08yTnFrak9wZEhGM2JxVXBJUQ?oc=5",
-   "summary": "BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs TradingView",
-   "published": 1796178720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "dca1a29afd1c8f99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1ebb598633e312a3": {
    "title": "Solana’s 6-year track record signals caution ahead of year-end - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkFZa2lob3BKSDFKWk8xU2pJelAzLUpLRDRfRVpJQ0xZQUNXVmxncFZoaFBockFqNi1OSjVubXBPQ2tXd0lTSDduNU1uOERTV3lVdUxRWTdQTXFnQXd4cXNZWlZBRVlqUDFwWnpoLURaNUNWWE1FZmFIYk5yQ0pQS096cWtndTJIRWtTSnM0MTI1ZEpyNzZub3JNcGZ2RENTaGlZaUpPTmh0Z2ltcElNZGdsVDc3UnZxdUt5YmNsYXQxQUpMb1h6RXFpeFJYVGpCUEJUZzJIUGdNNjhRX0V3ZktHcGZma0E?oc=5",
@@ -419,25 +364,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "590a56968cbc076c": {
-   "title": "Binance Coin Price Today: BNB to IDR = Rp10.44M - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6alR6RC1rNW9CeGFYVEU3T0ZJQzBjcFNGa3hIbTYxR05ZZW9vV2dreGYyRXRDNkQybWVEYmhTNnYxc0RRUGMxdnFSVzhiOTZUdzFBbHpoUQ?oc=5",
-   "summary": "Binance Coin Price Today: BNB to IDR = Rp10.44M Pluang",
-   "published": 1796179041,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "590a56968cbc076c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d9b6eaac596d682e": {
    "title": "Dogecoin price on Dec 2, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -942,25 +868,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "93094e6152bff0df": {
-   "title": "Solana Price | SOL Price Index, Live Chart and GBP Converter - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TUs2RnBUTXhGQy03VTM4WERuclhpekhJOEJjRFNBUmxXVVhRUWE0R1VKT29xanRtV1FpekNoNHIzVmV0Z0IxMWFCS0xEa1JuNlFPN3V1cmZkQQ?oc=5",
-   "summary": "Solana Price | SOL Price Index, Live Chart and GBP Converter Binance",
-   "published": 1796179058,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "93094e6152bff0df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8852386ed02a19f6": {
    "title": "XRP price at Dec 2, 2026 at 1am EST Prediction Market - Robinhood",
@@ -63593,7 +63500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "890f33f1f154684e": {
    "title": "LIQUIDMANZANA Price, LQDM Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
@@ -65474,6 +65381,152 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce86788a492624a9": {
+   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+   "link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+   "summary": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bi",
+   "published": 1796351991,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796352056,
+   "id": "ce86788a492624a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5b974ba72a0b4a6d": {
+   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+   "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+   "published": 1796351640,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796352056,
+   "id": "5b974ba72a0b4a6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ab01ea5b324e205": {
+   "title": "Elizabeth Warren won't tell Bitcoin investors not to worry - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUVXQnN4cUV6YWdYMXRDZ01sWHU4NDR5M2xyLTMxeXlxZkNFN3JIZ1hwWHFrcDhEa1RGdnR6QUMzLVU2S3o3bDQxbE4zM3NITFlLSlBaOGNTV2xtVDFJNW92TGk1ZEw2cWdvSHhGRE9RX2dNUlRKc3RwLWtiMzZJYzdHWS1XMHA5aHJnNExpTGV6bnZvb3FyVDBHZThqamx1?oc=5",
+   "summary": "Elizabeth Warren won't tell Bitcoin investors not to worry Yahoo Finance",
+   "published": 1796351400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796352056,
+   "id": "7ab01ea5b324e205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f77b462aef9d1aee": {
+   "title": "Ripple now targets making the XRP Ledger quantu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONFpXQVZoT08zN1V6Mk5LWDhwTGppTkpaNXhMeV9CcldyWnhOVGFvbHZpNlZabHhIWWR4MDdvU2wxWjVxZFdDMjVqd080OGEya1dCU2xhTF9WZzBSZFlJVHI1OVJuelljUmdjTXdYbFVvTVNfZGVJS2dRTThSRHQzeU0wdWlUa1p5NTFaTTBsSkQ1cTgyUGc?oc=5",
+   "summary": "Ripple now targets making the XRP Ledger quantu... Pluang",
+   "published": 1796347885,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796352056,
+   "id": "f77b462aef9d1aee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bf42e84e0fbc608": {
+   "title": "Hashdex’s NCIQ ETF Expands to 14 Assets With Five Additions - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jWW1WYUdpZ1hJNkoxcW9ETUlFa3RfTFp2MkdJcTVLLUxJYzhDUm94NEdsMXhiSGdrM1R5aGFvNHk4VmJpVVYtOWdMcU5Rb2w3QnoxYzU0WmQ?oc=5",
+   "summary": "Hashdex’s NCIQ ETF Expands to 14 Assets With Five Additions www.tokenpost.com",
+   "published": 1796348640,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796352056,
+   "id": "2bf42e84e0fbc608",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ceec78010573b36": {
+   "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdpMGtzYzQzZzJRR2lYa0hGNHpwRGktN2hkZElXVTU5WVBsWWdzOVc2N3M0M2J2WmgzbDRzS3lKOG40MEFGb2x5UzRDek1idUZfSjVmYmxGcldnYUVMMjh4eTd1Qnl6ZDRPX3dwNkd0LU42aTJvN0RacTlyNmdDNDBTN19Mc1JwaWZacWpZUzZrMTVCdnlPMUlWcExnZllpb0lNcGpYc1lGMTJEY0hDXzctSG5Pdw?oc=5",
+   "summary": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming Bloomberg",
+   "published": 1796350680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352056,
+   "id": "9ceec78010573b36",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e3f4d1fc6f82463": {
+   "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony - PBS",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5",
+   "summary": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony PBS",
+   "published": 1796340531,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352056,
+   "id": "0e3f4d1fc6f82463",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b42a3d96a1d422c": {
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlFMMTVVSGV5TVVrSG9FYzF5RGtQRllFYkRQbHNQRGg2SW14bEsxenY0ellUTmtJc2VnenB0T1lWU3VhU1dNS0xOWGNDU0o0aElaMVlCNXIyRVJEVURNM3J1M25WNlBXb0VTeDBGY3ZyTDFPWDhLeHJuZkZYcXl3Sl9QSEh2ZHVySXNEaVc0U1JvWFk2c1pZSHk2TzlYRkFDTDhRMDZ6WElnRWowMjF1SDZ1WTR5NEpIck1KZ2JlQmxYbnI3aVp5bHpNWQ?oc=5",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock AP News",
+   "published": 1796347440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352056,
+   "id": "0b42a3d96a1d422c",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
