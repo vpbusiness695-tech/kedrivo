@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796376059,
+   "checked": 1796376677,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.27,
-   "last_price": 0.8215,
+   "unrealized": 11.17,
+   "last_price": 0.8205,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.01,
    "notional": 314.88,
    "entry_ts": 1796370671,
-   "checked": 1796376059,
+   "checked": 1796376677,
    "reason": "„Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo “; sentiment BTC −0,52 (218 zpráv za 24 h); trend: cena 50 883 $ pod 50h průměrem 52 996 $; RSI 14: 33",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.34,
-   "last_price": 50905.3,
+   "unrealized": 0.41,
+   "last_price": 50784.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1553,14 +1553,14 @@
   ],
   [
    1796375465,
-   2012.22
+   2013.87
   ]
  ],
  "next_id": 22,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796376059,
-  2012.22
+  1796376677,
+  2013.87
  ]
 }
