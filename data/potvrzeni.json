@@ -23,12 +23,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796407863,
-   "until": 1796415063,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796410800,
-   "confirm_price": 48988.0
+   "since": 1796422259,
+   "until": 1796429459,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",
