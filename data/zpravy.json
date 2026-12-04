@@ -1,113 +1,5 @@
 {
  "articles": {
-  "6847d4f7bea44d80": {
-   "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-   "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
-   "published": 1796241282,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "6847d4f7bea44d80",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0b478f3d8d668bfe": {
-   "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-   "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
-   "published": 1796241330,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "0b478f3d8d668bfe",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c9a34a1dbce8eb4a": {
-   "title": "AWS Previews Trainium3SR to Speed Up AI Inference",
-   "link": "https://thedefiant.io/frontier/technology/aws-previews-trainium3sr-to-speed-up-ai-inference",
-   "summary": "Amazon says its Ergo coding model can generate up to 2,200 output tokens per second in Turbo mode, which is available in limited preview.",
-   "published": 1796241685,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "c9a34a1dbce8eb4a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62c2a64574755024": {
-   "title": "Vistra Plans On-Site Gas Power for West Texas AI Campus",
-   "link": "https://thedefiant.io/frontier/technology/vistra-plans-on-site-gas-power-for-west-texas-ai-campus",
-   "summary": "Vistra, Diamondback and Helix expect to invest about $2.3 billion in the first phase. A grid connection could follow as early as 2029.",
-   "published": 1796241656,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "62c2a64574755024",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0ce9d86332e09e1": {
-   "title": "Telegram Shows ‘Dictator’ AI Agent for Mac",
-   "link": "https://thedefiant.io/frontier/ai/telegram-shows-dictator-ai-agent-for-mac",
-   "summary": "The companion app adds an AI Assistant chat to compatible versions of Telegram for macOS and lets users choose between cloud services and a model running on their Mac.",
-   "published": 1796241608,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "b0ce9d86332e09e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "adc6fdfc92a8b276": {
-   "title": "Hut 8 Signs $7.2 Billion AI Lease, Will Build In-House",
-   "link": "https://thedefiant.io/frontier/infrastructure/hut-8-signs-7-2-billion-ai-lease-will-build-in-house",
-   "summary": "The 18-year lease draws on about 200 megawatts of power already connected to the grid. Hut 8 aims to finish the build-out in the second quarter of 2027.",
-   "published": 1796241223,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "adc6fdfc92a8b276",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "31eb0c36848dfaac": {
    "title": "FAA Chief Links Router Install to Nationwide Ground Stop",
    "link": "https://thedefiant.io/frontier/infrastructure/faa-chief-links-router-install-to-nationwide-ground-stop",
@@ -227,25 +119,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8cb48a4ba4fe1625": {
-   "title": "BDAG Community Establishes Independent Blockchain Operations and Completes Major Mainnet Upgrade Following BlockDAG Split",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bdag-community-establishes-independent-blockchain-operations-and-completes-major-mainnet-upgrade-following-blockdag-split-5062405",
-   "summary": "",
-   "published": 1796241508,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796242263,
-   "id": "8cb48a4ba4fe1625",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "13ffcfea754bfe32": {
    "title": "Peter Schiff Suggests Solana as Bitcoin Alternative as BTC’s Scarcity Advantage Comes into Question - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS004VHFDbDlBTnphb0NiVnlYLXkwUkhEbUhZQ1AwWEtXdnFEMDBMSndXZ1FHQ21DU19XbHVUQU9XWjB6S2ZkU0VGdDNuY2J4NVVlRkQzZkxGR1BxY3VfRVZ1dGVUMENoM1pYS1VVNnY3TTRKRWZQUW9PNjVXTUVvbVJFSmZZSG9VV2NpVS10b2V0RVBkUEstRUZXc3NneVY4Qk5aQ1B6SjNESzBXWkJPbUJRbHh3OWZZR2EyRnFqUUQ4VGxIVU1fSHp6S29QRC1EcGc?oc=5",
@@ -265,23 +138,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "715fd3ad7fb67c84": {
-   "title": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2Q3S1k3ME82eWNhYndKcEJCNTg4TjZvNFNEWVdSOWhZTGk2MW4tZ1E5aWlkM0x0Z05qTklyUE1zMEZSUnVicFlfcTU3MXg4NDdRLVNUTTAxemFBU1JBRjh3U3VHbndKaWlTT0tGSGJMdVdsUWc5N1NYUnd3OVlkNkkxQ2RuMld3bHdzNFEyVUJ6V0RVWXF2UTAzNGkyQVRpVzdTcDBkZ0NoNGR3UkZYNWYxOVBoUEE?oc=5",
-   "summary": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA CryptoRank",
-   "published": 1796241596,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242263,
-   "id": "715fd3ad7fb67c84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8c23988d1722aca4": {
    "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
@@ -463,25 +319,6 @@
    "kind": "krypto",
    "first_seen": 1796242863,
    "id": "fa3c0a4e8ee74734",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4ca7245568485fe7": {
-   "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGI1MmhGR0NyOEt6SjI4bzhJaFZzVUJaUFhXZG0tQlRxUzlZOEJyOUxSaEVldDVGVUNoQjRXaGhZcG1LbjVoa0Fpa1N5YnFLNElyel9LU04yTnVHNnV3MUtjYUlfTjZpczJSSlZKYVVDYlRxNHhoM0JZYlY2ZjE2NlVXUTBmTzNrc0FxRkNxQnBmRWhWYXdUandFN0wxNUlBZHNseTZlZXRMWFN3R25GQ25xalc5Z1hic3g4VUxia2h4dWdBXzNMVW52ZW9nZnBHY3NNZg?oc=5",
-   "summary": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure TradingView",
-   "published": 1796241282,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "4ca7245568485fe7",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -883,25 +720,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e0d5d6bc29f5197d": {
-   "title": "Ripple’s Lending Platform Halted Following Last Minute Checks - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmRvaTdKa2c2Rzk2bGozZ1AzRDlsTThuUXNHUFU1WjN4dXpPNlZnM1RySFJuZW0wMklhODZXdTJtYlQ0QVhHMVRLX2xEZ01QUFNkdVY4bVlvZTd1UnRmU01tRTgtT1pPdWJNeFQwQllOVHFDcE5ZWXVxTmpiaXpfMjByeVQwVDZyY0FkQk1BeXRPV3RZLTRyU09TZ0dsR0F1OFVzTDhWYw?oc=5",
-   "summary": "Ripple’s Lending Platform Halted Following Last Minute Checks PYMNTS.com",
-   "published": 1796241470,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796244059,
-   "id": "e0d5d6bc29f5197d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1b14c6c4619fed5": {
    "title": "My Honest Opinion of Dogecoin - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzlGbEM4d05WV3huX0RpMWtBcXZwSnUwMXVUc3NtUG00aHBxNnJsWHdHdkdpUnJrSFR1bkRZUUJ2NUFTMDhBRm9fRElTNERZaEgwZE1ZSnFRLWJJZXBhS1lpOHU5N0NBa21EejE4RDUtT0Nidm44cnJqME9OVlN3Z0U1V3NNOFcxdzhnNk9EUDNMQQ?oc=5",
@@ -959,25 +777,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
-  },
-  "5eb67d08df3ed6e3": {
-   "title": "Gold Climbs 1.5% as Soft ADP Payrolls Test Fed's Rate-Hike Resolve - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eldNNFMtYU95WWg2ZVZzamR5Q3hFYlJ1WlVnOGxXOEphcVNUMG80YnRldGE1cmhOSGFpUDNtOEdHYXo4WEJmZ3VPblZ5Mm9xY01zQ1J1U2plT1VPRV9ZdDZQREpxRmVHYUFFRk11UXE0RlNDTXc?oc=5",
-   "summary": "Gold Climbs 1.5% as Soft ADP Payrolls Test Fed's Rate-Hike Resolve BigGo Finance",
-   "published": 1796241300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796244059,
-   "id": "5eb67d08df3ed6e3",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f405f8ce13adf8bf": {
    "title": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet - Yahoo Finance",
@@ -6487,25 +6286,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2dfd92930600962d": {
-   "title": "Solana Considers Phasing Out V0 Transactions, With No Date Set - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUR2LWUybFVnN0thSFY5bGdvemNUMVlXNGFabkdkYzVMbm5tdm13LTY1SXFCRFpvMldXN3pVemhwUFZON05yT0Z2TDNaYzFzOWx4N1hpQ3BhQm1UY2dveU9wemtJc184WkhFR2RHOVN1TTBSSUdjUGVtMGM5NnhGVndVMTEySjA5VzhHUm1IQ2NaRUxESWJ5TkZ1UXdZQWRvTEw1X0xWNmZzZnlNbGlQdDJhM1ZSaW9JbDJUV2d0bk1wUQ?oc=5",
-   "summary": "Solana Considers Phasing Out V0 Transactions, With No Date Set TradingView",
-   "published": 1796241659,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796271054,
-   "id": "2dfd92930600962d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a68e251a4b491963": {
    "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
@@ -7279,27 +7059,6 @@
    "id": "340f6fb4f0287616",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "980e2ce3789ef08c": {
-   "title": "Bitcoin Whales Are Accumulating, Demand Is Weak: Analyst Watches $53,000 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2EzRnNNNmFDUjFMclc1Sm51X3Q5OWRNRklBWVZSQWpLV1Q4eU9nN29lX3l6X2R6bWtZNXFyVzFrZ0ZBYkpTNDZjTGJ5d0dnY21mcThQM0RiaXdVYkxVTkJrLWNKRlRtUjRfd2J6Ti1Iai02S2RVZGJ6RWRqSW5ZMUxRMThEQ2VaYTQzNGNTTVB6TE9vVi1wRE13WUxqNExKNktRZjRocExubms?oc=5",
-   "summary": "Bitcoin Whales Are Accumulating, Demand Is Weak: Analyst Watches $53,000 Koin Bülteni",
-   "published": 1796241172,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796274090,
-   "id": "980e2ce3789ef08c",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
    "coins": [
     "BTC"
    ],
@@ -12568,23 +12327,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6b89b45d7fcdd0cb": {
-   "title": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUxFUE1ad1hwNTdjZ1ZBNnh2U0RnX2VtNmhzWHZBU0dtZlRjM2h6ZG1WSS1pX2FzQmpIVk51T3NReFV2TWVaSXRLYkJxWWZSREFZN3o4S2ttYlpFekwzMDh5ZjloZ3FjN3Z2RkktbWZhUEZMcV84alVPbFFsaE56cnlVcUJBVW1ObWVhTm5LRTZCUzV2SzF5RHFueWc1MWRMdW1Qa0QzMVk5UQ?oc=5",
-   "summary": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA Coinpaper",
-   "published": 1796241219,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796287266,
-   "id": "6b89b45d7fcdd0cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "607676b017c8f270": {
    "title": "Asian Stocks Are Mixed as the Nvidia Inquiry Widens in the US - U.S. News & World Report",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTVZQTBkSWZBQW1CU05ubF84VEZ5XzVXSWd1c0NxSWh1OXBiWE9hMVFoc0VUanV4cmlRZ045UmJEWXJ2c1FGS0tyWkZjbE8xYWE3eUNYaEVyNlZ3cHVhaUtmeDNmQzNLMi0yVmljQTVOQk8wY2Flc3hlbnpQSHBSM1JFMkZWX0t6N3Atd3NkT3RELXdtZjEyT3hMb1JuSFdPUDJyNnlqZjBOTkJhM1VyeHBNSzhYZ2FTTXc?oc=5",
@@ -15919,23 +15661,6 @@
     "LINK"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3cc836119719310": {
-   "title": "Bank groups urge Fed to ease stablecoin capital rules - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBITmZkVnNKX19objZ2aDRUbC0zTGJ1WFZXcGtHSEcwb3FQQlhCT2ZIM1hhVWFZX2x4SXdzeUc1cmZtUElfMUl2YjJEMWctS2NpZ3J4ajY5X2QxX2l1cTZxaGZBMW9EdzdOVWtpV0tB?oc=5",
-   "summary": "Bank groups urge Fed to ease stablecoin capital rules Crypto News",
-   "published": 1796241389,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796294454,
-   "id": "c3cc836119719310",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -40141,7 +39866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c88a517e665c0578": {
    "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
@@ -44477,7 +44202,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3bc0b284fe0f63a8": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - News Channel 3-12",
@@ -52375,7 +52100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "14165ae3a02cfdb7": {
    "title": "Daily Briefing: Bitcoin Tumbles on AI Threat - WSJ",
@@ -53988,7 +53713,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f9cc632fc3edbec": {
    "title": "Binance: Spot Trading Tournament Returns With 400 BNB Prizes - Blockchain News",
@@ -62088,7 +61813,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e8742a9f75320ed5": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -63284,6 +63009,232 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "183a455647a3df07": {
+   "title": "Token Terminal to acquire Artemis’s crypto data business",
+   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
+   "published": 1796413930,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "183a455647a3df07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1b2ba1475d2b75c0": {
+   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+   "link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
+   "summary": "Bitcoin Magazine Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys. This post Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears first appeared on Bitcoin Magazine and is written",
+   "published": 1796414175,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "1b2ba1475d2b75c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29833fd60e12f27b": {
+   "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+   "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+   "summary": "Bitcoin fell below $50,000 on Dec. 4 for the first time since Aug. 5, 2024, extending a bear market that has lasted longer than several of its predecessors and had a shallower drawdown. On Dec. 3, Glassnode recorded the largest capitulation day in Bitcoin's history, with $4 billion in realized losses, compared with the $3.2… Read the full story on CryptoSlate Understand the crypto stories that mat",
+   "published": 1796414448,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "29833fd60e12f27b",
+   "score": 0.124,
+   "words": [
+    "losses",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0171932d55919cf0": {
+   "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+   "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+   "summary": "A Lightning Labs engineer’s one-key-a-day scenario illustrates how a slow quantum computer could threaten individual rewards long before a mass sweep. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796413856,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "0171932d55919cf0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a36d4e5b47c4526": {
+   "title": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1lMRmlTbWx2ak15U3h2bnFiRU1hY3VZRTdNa0ZLX1E1XzcxUjE5bXhiRy1keTFTWkpHVV81Z2NsRGlsUV9fNm5YRjdkYUZOWXdxZDFFX3ROLWtoYk1QRklfcTdWcFJHekdaeDBEMmdBNGJRN1p4M1BNWmxxdFZSZmJJcDBLOE1uaW5zdVg0OG9MWUw0R3ZiZm9qc2VIWWszYUd1d0VJMTdTVmZhVVJ2UE1tUUVHUl9ZT0F1RTkxNE5WT29tNjctY0hfdGVyLTFE?oc=5",
+   "summary": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? 24/7 Wall St.",
+   "published": 1796414220,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "1a36d4e5b47c4526",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caa7314044cbe8df": {
+   "title": "Ethereum Developers Shelve Censorship-Resistance Feature as Post-Quantum Work Takes Over - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2NzQV92TGo1ZzRfZC1oSll5bHhOS3JSRHRMMDJwbTVQek5NaE5xeVR0UzlQSi1aN0F5bElldVUzc0lkel9xTTNTVkdPdVQ1a0Izd1JNbWNYaDNNbHZvdGtmLWRXQV9TNVlXQ0N3VzVFS2dzX2xqei0zeUdvOXpxX2ZnQmo4a1o0VjA4RVlSNF93TEJUc2VRamZ0SmRGQjNYdzlzblVFc1FZUjN5OUpidTlyeE44ZC1E?oc=5",
+   "summary": "Ethereum Developers Shelve Censorship-Resistance Feature as Post-Quantum Work Takes Over unchainedcrypto.com",
+   "published": 1796409000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "caa7314044cbe8df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ec44aabfc96d43e4": {
+   "title": "Do Dogecoin and Shiba Inu Have a Future? Elon Musk’s Grok Answers Mike McGlone - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmtGaTZsSzU2NkJZZ1hqcW8welFOelk1bUw2X0s2MnpUaHJhR0xQUWt0d00tMXdlYmJINzRxVmROVmNfeTJWbDVvamRxbVkyeDRIWFhBM1hjQ1plY0dxdHJwZm8wZDgtQlN6b3ZnZHkzQ21WYUp3MmlFb2lRbHdPaERpZmlkNVJyc2pQUGM3WXFsakV1RWNLZDBrOUdVWHVzR1o5UERCLWdzbnVzYkFlb0l5bkxDUVdfWDE2VHEtUFZ4U3dDVE1wcERRNTRZOWta?oc=5",
+   "summary": "Do Dogecoin and Shiba Inu Have a Future? Elon Musk’s Grok Answers Mike McGlone 24/7 Wall St.",
+   "published": 1796413740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "ec44aabfc96d43e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4ad64f9e573094f": {
+   "title": "\"Eli Lilly Tokenized Stock (Reality)\" price data - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ed19XSjFXMVQ2UXBuRFRGWG1QZGw2MHVJUWNmLUQyMHREaEo0Y2EzejBGS084LWl4OU5rUnNqZ1pEci1LODBlQzAtb0xPMFhSZmp1d1NJYlVGY2s3SUhobU9HSHAybDdaNUMxb3JYb2w3OW8?oc=5",
+   "summary": "\"Eli Lilly Tokenized Stock (Reality)\" price data CryptoDaily",
+   "published": 1796360400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "f4ad64f9e573094f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73543819c42b4b55": {
+   "title": "Chainlink AUD (LINK-AUD) Seasonal returns chart - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpRW1tR2dhVDRlWW5BNUc3cUVJQTVoM290bUoxNmpiSVRkaS1ULVlzdXktT0EtVWxYM29oZHp6ZmhpX1RSRUJYMFZFdnJxTnloN2JoZWhHRjlmeWFRaE5oNzhFcjcwZFE?oc=5",
+   "summary": "Chainlink AUD (LINK-AUD) Seasonal returns chart Yahoo Finance Australia",
+   "published": 1796397166,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "73543819c42b4b55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5a17a96e3e8d223": {
+   "title": "Convert 100 INR (Indian Rupee) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBva3dWNzc1Uk5XU0loUy1SZHZtVXZvaTVUWnhOMVdtaFp5MTJDcHRJVjUweklXTmUwci1JVW0zU2VuOHVDWWc3TDF5Y2lSSTRyOGY0M2U5SWU4dW5i?oc=5",
+   "summary": "Convert 100 INR (Indian Rupee) to LTC (Litecoin) Bybit",
+   "published": 1796342400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796414490,
+   "id": "e5a17a96e3e8d223",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3c8a40a6646f000a": {
+   "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQanFIQldnNEE1WVZ4TGYzX19OQWJEQVA0cjlPNnZwR2dqa2pBX002NTk2MFJiMkNZNkhHalBBN29QWFVxRERCV2c2NkxQYTh2ajRyRnlseWZCNERDVm1BaDljQkxDeDg4SGFjcFY2MnN6SXJEc3lfdGpkSXBOY0w4cGQzSnh5RDRhOW9sQ0ZMNWFxT2tHXzZuR2R1ZkdGbldjc3VzTjJDeTVrM3hyUTJJLXhucTVvYjVuSzV5aWplWnNzNGVVOVpQU1BGeDdHY0FxaDFwcDZFX0ZMVGFKd3V3Vk9lUnhYTmRqN2xXU3lOUDVBS05qVTR0V3VHOHFtMGhXUlk1MWlKSUFZY2dvcnhnOVN0cko?oc=5",
+   "summary": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling The Motley Fool",
+   "published": 1796412122,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796414490,
+   "id": "3c8a40a6646f000a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b3119c7358c61425": {
+   "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmRndmp2NWRXdGVRVi1CN2paTndRMDlBV1BUbnBLSE5TcnBLa3BSX3pjalozSlRsMVFzbGp4dDJTN2hDWDNTalBFbS0yYzBJV1FFb3o1YmNqYmpMQUNfZ0VaYV84Q3ZlbHY5VTh6UkJfWFMtUi1YX0k2ellMTXktYmJWazk3ekEzMFVheVlMXzItd3laUWFfWkE4S1BFelU?oc=5",
+   "summary": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling Yahoo Finance",
+   "published": 1796413322,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796414490,
+   "id": "b3119c7358c61425",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
