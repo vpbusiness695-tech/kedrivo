@@ -1,22 +1,5 @@
 {
  "articles": {
-  "9672b13cbbd8dd28": {
-   "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
-   "summary": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR Bloomberg.com",
-   "published": 1796179500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796179854,
-   "id": "9672b13cbbd8dd28",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e92e71702c712623": {
    "title": "Rubio Says Possible Nvidia Chip Diversion Merits Probe",
    "link": "https://thedefiant.io/frontier/regulation/rubio-says-possible-nvidia-chip-diversion-merits-probe",
@@ -35500,7 +35483,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "60bcc17f88e4213f": {
    "title": "Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender - BigGo Finance",
@@ -38738,7 +38721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b44cd097666fee87": {
    "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
@@ -43340,7 +43323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4019a03927a0d5a9": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - The Lufkin Daily News",
@@ -45885,7 +45868,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8ed84b4b05f67f6a": {
    "title": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
@@ -46312,7 +46295,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e037930f593fb24f": {
    "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path - Bloomberg.com",
@@ -49311,7 +49294,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6eda3a7e3736b59f": {
    "title": "TSP G Fund Rate: Current Rate and Monthly History - www.myfederalretirement.com",
@@ -50010,7 +49993,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e081c3abc27e06cb": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Lufkin Daily News",
@@ -51313,7 +51296,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eda9f86047399777": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Richmond Times-Dispatch",
@@ -51655,7 +51638,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aadb1a15fc309016": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -58149,7 +58132,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "640b3e5891579ba4": {
    "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike - The South Shore Press",
@@ -60665,7 +60648,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "11127da5f545e903": {
    "title": "Indexes Resilient As Senate Grills Nvidia's Jensen Huang; 5 New Buys - Investor's Business Daily",
@@ -63267,7 +63250,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3ff2416103470f45": {
    "title": "Nvidia’s Sinking Stock Takes a Toll on Morale Among Employees - Bloomberg",
@@ -64451,7 +64434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cd3408ac7e2d38a1": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - 95.5 WSB",
@@ -65529,6 +65512,152 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "01a9f5786d93138f": {
+   "title": "Ripple will make post-quantum protection a top ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVNBTWV6RXdOd3VFeW9VZlpwWmZwbnREdm04bUN4WUY1RnNOeEJtaHRWdG5jU2hqelFEdlJiczlTYktranBiMEN0elozbXhEanMzTXpkRzZhM0hVUGdpV3VCOThaVlhrVnVXVHpCZ09pOWVIdFpHckRHX3FENFlnaFhMZXVyRXN1bGtlUHJKdDJId2FuZmZ5MXJB?oc=5",
+   "summary": "Ripple will make post-quantum protection a top ... Pluang",
+   "published": 1796351643,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796352658,
+   "id": "01a9f5786d93138f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "590a56968cbc076c": {
+   "title": "Binance Coin Price Today: BNB to IDR = Rp9.33M - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6alR6RC1rNW9CeGFYVEU3T0ZJQzBjcFNGa3hIbTYxR05ZZW9vV2dreGYyRXRDNkQybWVEYmhTNnYxc0RRUGMxdnFSVzhiOTZUdzFBbHpoUQ?oc=5",
+   "summary": "Binance Coin Price Today: BNB to IDR = Rp9.33M Pluang",
+   "published": 1796301748,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796352658,
+   "id": "590a56968cbc076c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ba1623f6b6055a1": {
+   "title": "Bitcoin Briefly Hits $50,000 as Crypto Market Sells Off Broadly - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vaFhUNHFzSWdGT1FxTmtuZlY5aGt5c2xkS2dPa3pnNUkxR0VkbTZaTmNJM01PRmpGM09tdTZiMkh2d1RoUlpCQVNqTk1taS1EeFRvMWh1enZBdw?oc=5",
+   "summary": "Bitcoin Briefly Hits $50,000 as Crypto Market Sells Off Broadly www.tokenpost.com",
+   "published": 1796351160,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796352658,
+   "id": "1ba1623f6b6055a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8ee06a0d2a7c272": {
+   "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) stock price, news, quote and history Yahoo Finance Australia",
+   "published": 1796328992,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352658,
+   "id": "d8ee06a0d2a7c272",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "200cdc992ab4c8d0": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbF9LSGJxdjZ2dW5PUlVJeTdraUtkcUZPc2s0VTBmenVZcnVZbG9rcGhWeU90UXFYN3c1WXBQOUF2ZmJLR1NWWWplM1p0bk5xV0w5b2ZXNE93NHktUXFkd3JGck5wNjN3RHZ0Z0lIbDVudHVkVndETVBuX1JDUm1ZWENEeTUzWXo0NG85V2ZCWXhIOUVqdTNLSlY0M1doSFNBNEVUNEZkSjJMNi1UMDF6Vm5MRHZPZHBRTmllZnNnaGdpWWFTNjNLcC1PMzM3N3NRY2hsV1dKQS1HQlE1MHQ5OVFxekRGZw?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 The Globe and Mail",
+   "published": 1796329279,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352658,
+   "id": "200cdc992ab4c8d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "c88a517e665c0578": {
+   "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZ3R0SWQ2Zks3aUtrSUtQVjFjZjFHd1JZNTB3TThtY0toc1JyUmQ1M3J6T3dZWXpoRGh1OV9nT2o5UjJ4X29WelZ5NFdfemRCeFk5bklaQ3RMOVV3d1g00gFcQVVfeXFMUDFZbmZGbEpzbkczN0pHNW0wcmE3bGU1dzFVMm0xa3BCSTZ5SnNyOUNhY2NDVUNwcU13TjZCb1JGbEp5M0ZWX2s4M0EtTTR3bUpiVlg5d1AyUGRZcmY?oc=5",
+   "summary": "Watch Nvidia’s stock price as Huang faces Congress Modern Ghana",
+   "published": 1796349000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796352658,
+   "id": "c88a517e665c0578",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d267dcc0ffbd671c": {
+   "title": "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DaTBYd0FZVURDSWhtemd3VnliNnlmT2pDbklEdTNDNWJ3R1pXTTEtR2JyelFhaG41dE9RbjRfaTlCOUF0bWdyXzMzanhKdDFvSVFjLUxmLWV1bklxQ0k5VGpMay1qZDU2ODBmWVpRR1BtZ3NCMUE?oc=5",
+   "summary": "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session BigGo Finance",
+   "published": 1796349900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796352658,
+   "id": "d267dcc0ffbd671c",
+   "score": -0.422,
+   "words": [
+    "fall",
+    "rate hike",
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "dbdcd4fe53f87670": {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - The Bradenton Times",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHVGZ1ViQzRzUzhBV0lSeVI3dnhTVUZaTmswVmQ1QXJaMHZ5X2xlVktNTVNCQWh3N3MwQXBCMl80MjVROEhQRDNPa1lDeDlvQmpYMk90S29UUHBhWmI0VkJsMGNGbmZyZVpwNkhyendZZHMtMXNyeUU5Uzdmb2gtTDF0MV9pcVhic2c2YkF5WEUwOEJ0ZXBLU2t5T0E0UWtrVXJjbzBXQ2sxTXFlNGN3azZMdlZvc0dIb1RJbk9qeUw1SFk?oc=5",
+   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? The Bradenton Times",
+   "published": 1796306411,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796352658,
+   "id": "dbdcd4fe53f87670",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
