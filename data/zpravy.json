@@ -1,45 +1,5 @@
 {
  "articles": {
-  "ee73cac2da440024": {
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-   "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "summary": "",
-   "published": 1796186353,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "ee73cac2da440024",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6ece04890c6a7d71": {
-   "title": "Bitcoin Dodged The Latest AI Cryptography Threat, But VanEck's Matthew Sigel Flags A Bigger Risk - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeWRQMUFHajU2QzlLTkhmWmFsUlZNT0ItU3Y2Q0wzY2JwdFdYMExuU0hKS2hTZXdWaWlyNGcyUkxjSHlpcjd3MU1zTjBPdFU5dEx2RV9DMWN2N2dqalVGMEdWZmVwX3JnOFQ5ZUtJU29yUm9haEd2Y2s3SVRWMVVsTmUtQlJveTBiQkVVTDZRUUNfWDBJeXNOdTJGSEVUODhZam41MEJsM2JUODM0Z05nNEM2a3hjRy1iM0x4S3cxZUEyZHFqNzRsakwtVWF6OEVmOGFDUTNKcjRadTBtWUVMaDNCanNHSHRZUGtiUA?oc=5",
-   "summary": "Bitcoin Dodged The Latest AI Cryptography Threat, But VanEck's Matthew Sigel Flags A Bigger Risk TradingView",
-   "published": 1796185920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "6ece04890c6a7d71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "44f0623b0785288e": {
    "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
@@ -79,27 +39,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b8b20504e3e1c4a9": {
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1Y0REQ1TzhQQl91X2JLeFNqTWRVVFJWQ0g3Zjd4bDh4SFhLbHFFTXlEejJtSmwtSm83N2tXRUUtOFR4ci1LcVNTNWVxNFRMOHNvM0VXSXdIR08wNWdwR2lRTkRQSTlRMV9WVWRDUEdyLS1HZ0ZZWmVEWEZaOE84T0U3NnJOejR1bC1rZ3ZYZERENmNpN3ZzaDkydmI4QXRzQ3hzZ0U2V0h4dGNYY1RFRHZUMzVLSFRZNEtn?oc=5",
-   "summary": "Ripple and XRP Ledger validators pause lending launch after last-minute checks CoinDesk",
-   "published": 1796186340,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796187058,
-   "id": "b8b20504e3e1c4a9",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a4973aba0a639dcb": {
    "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
@@ -312,23 +251,6 @@
    "words": [
     "listing"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "14a999ea13cabcf0": {
-   "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2ZFOFdyRlExMHNmZERaQ1BFNXhRVno1bDN5MzVCTHFlNzh0ZlZVX09pWWV0R2tqb3B0SzgxdEcwM3NLRXYwZXR4TjFESlJUeXZFMHVuRkZORm1ILTdaYk0xWE9Tbkw3WEl4aExfQlZaSjRIdTNDaVVrNk1Od1d1b0hHN0h3MUxJTXBSSHoyWkZmWEw5cVNR?oc=5",
-   "summary": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials Yahoo Finance",
-   "published": 1796186040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796188258,
-   "id": "14a999ea13cabcf0",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1457,26 +1379,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "38f8848462bd0a38": {
-   "title": "Gold seems vulnerable below $3,600 amid hawkish Fed bets and bullish USD - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXlCbXpMdWdtVGpVaE9nSGdxMWl4aGhzZ1VnTjFBdnoyTVZjRlJ0Y2o1U3hrN05iMVUxR3JmUkh6dTdYQjRSa2UxQTk3WWNuaUN5WGZvbW14ekptSEpsS1ptaUdKY0Y2bTlsNXNNQVZtOGcxSkNKT243alRZSFZEQ2NYYzB6aHpYUXN5akhhc1NkeG9fdjlvSDFfdGVLb2toWmdtYUFfUlFCTHgxTlItS2NSNEY?oc=5",
-   "summary": "Gold seems vulnerable below $3,600 amid hawkish Fed bets and bullish USD FXStreet",
-   "published": 1796186016,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796193654,
-   "id": "38f8848462bd0a38",
-   "score": 0.0,
-   "words": [
-    "bullish",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -3032,25 +2934,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cf331c15949cb8b5": {
-   "title": "VALOUR DOGECOIN (DOGE) SEK (VALOUR-DOGE-SEK.ST) cash flow - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKdkRobko0eV9TYk96NGtFc0tqaFFOYzFhQmk4ZUt2NmU3Qzd4NVBOc1oxMTJBMFpDZkhsN0xpRjhtZDNsMFd5WU5WZ0FBdDNoU19KVm1nZm85TUMxWEMxZFBlZ25KWmVadHNkVHNIYjI0dw?oc=5",
-   "summary": "VALOUR DOGECOIN (DOGE) SEK (VALOUR-DOGE-SEK.ST) cash flow Yahoo Finance UK",
-   "published": 1796186304,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796199661,
-   "id": "cf331c15949cb8b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f5469f4dd41e4791": {
    "title": "EA on ANewz and WION: Trump Camp and Nvidia's Jensen Huang - Corruption and a Threat to National Security - EA WorldView",
@@ -15897,25 +15780,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "28202648dbbee06d": {
-   "title": "Avalanche EUR (AVAX-EUR) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZ1V5TWd0bEpkMFBGX2dPSmI0T2kzbHBIaTNhdFh4T2dFenAwWkhVS1R5WDYtaWVWcWdUWEpoNjNpN3F1VS1hTkVUS1kyMm5Da2ZrNHhGcHlndUJ1QlVuRWdraGtWR2s?oc=5",
-   "summary": "Avalanche EUR (AVAX-EUR) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796186316,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "28202648dbbee06d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ec6178c37c246cee": {
    "title": "EBA report finds nearly two-thirds of EU-licensed stablecoins show little or no activity - Crypto Briefing",
@@ -65623,7 +65487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8ba3856f9e42df7f": {
    "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Yahoo Finance",
@@ -65645,7 +65509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "926dda6a23d2ba5c": {
    "title": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says - Cryptonews.net",
@@ -65778,6 +65642,129 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8dc4ebcaab1ba94": {
+   "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
+   "link": "https://cryptoslate.com/bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed/",
+   "summary": "The bill would charge eligible customers for existing and assessed added transmission costs, with lower charges when mine operators choose interruptible service. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796358636,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "a8dc4ebcaab1ba94",
+   "score": -0.482,
+   "words": [
+    "charges",
+    "down",
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a89e5718f8fefbbc": {
+   "title": "Bitcoin takes beating on fears AI could crack crypto — as mysterious bitcoin holder moves giant trove - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPck41OW9Oc3Y4MUtVUTk1S3U3MXRaS2k3NGJNN3EzVWdxN0s4WGt3ZTdDd3RLVUY4c2RwSGw2cUZKM2Jhanc2dWxnOHU4d3hHOVZxNHBBQmh1Q0UtTTAyclFWSDdUb3U2OEJONWxLMVJoMlBXVURoNm1md0theUpFY2FPYzJlU1lCRElKTGF1YzhpSHdNVTZvRzdzMA?oc=5",
+   "summary": "Bitcoin takes beating on fears AI could crack crypto — as mysterious bitcoin holder moves giant trove Yahoo Finance",
+   "published": 1796327752,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "a89e5718f8fefbbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfa2889133a76215": {
+   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2xPaFlUOG1YUjczZDVwd0pMcFdNSWt4UDFGZzhYNEE5RGNGR0FpY3VxTEdsckJPTjd4X1hrdW9nUURLVTVxczg3Q1Jma0hGQVk4MFhtVld1d3dmNnc5cXd6MFFGOFlVWlF5RVFsTG16Y3FYVDNNZXdLYVRfanE4MjdRb3labXEwTlBwNVFVUVQ1RmFHQXVWZzY0bGNlZTJ5bG1uSXF5MA?oc=5",
+   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell The Motley Fool",
+   "published": 1796356699,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "cfa2889133a76215",
+   "score": -0.947,
+   "words": [
+    "plunge",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b2329e742ecf727b": {
+   "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVR3MERpMzBDaU1XdnhfRjlvdV9rb0UtcXIzYnBjWllhYUpBRVZGcFhWTEtGNkdKZ3dzZW5iWk9CNHliSENnMkNhYkZsaWZNZUVPTVVCUVpMVUdmanBBb2h0dklGT3FBZ2d6QkhsbzNFVG81Y0pILTZNSFk0RTJxbm1wX1dKRHVJZ3lRYmZnNlJwLUlNZFJ6TWZfakU?oc=5",
+   "summary": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason The Motley Fool",
+   "published": 1796358780,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "b2329e742ecf727b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b26eb8e549a88e7": {
+   "title": "Litecoin fell 5.16% in 24 hours as sellers kept pressure on the price, with $39.50 highlighted as support. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pMzhfdHJFcGZKMEV3MUxWWDdIX1VlMDczWURtUTlTMzgyOGxqWi1oMm9wM1NXeGFZak1DMWh5ekhqVjNFZDhFZ0U0YnVxODE4ckppZFdweS1ucGY2OERmeVNibzhjaGVIWDN3enc2eDhIRmlwclJ0SVV3?oc=5",
+   "summary": "Litecoin fell 5.16% in 24 hours as sellers kept pressure on the price, with $39.50 highlighted as support. Pluang",
+   "published": 1796359010,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "9b26eb8e549a88e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9d9e8d08e17b224": {
+   "title": "Litecoin fell 5.16% to $40.17 as bearish techni... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRm1kaWdlallCbmkwSDdHeXlaSXVXeGFxYnFBWmxPbl8tUko5emdpMFdnMTgzdGRxVGx4UHpOMlFvZ3hza3N5cDVrb2t2N1NmWnVhTXRhTVBFakVjdkZSMW96RmZQM2Y3ZG1rM01FZFBkTFhvNHhHTVRGS21LLVZRcDFWYlF4R2ZMOVE?oc=5",
+   "summary": "Litecoin fell 5.16% to $40.17 as bearish techni... Pluang",
+   "published": 1796359010,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796359261,
+   "id": "e9d9e8d08e17b224",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
