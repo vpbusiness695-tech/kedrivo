@@ -1,81 +1,5 @@
 {
  "articles": {
-  "b11734f3dd399140": {
-   "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRXZtSWJFeHNob1VoVHhMVXFvMkl0dXp3THZxVTlKOG9BY0V4S1JoOGFOaldzcVh4d3BrRVlvWFZ4Y1V6UVVEc0MzNEVBblZGTUdQX3N1bF91TGtSVXBSc2wxSnJOS2p0NmJSNjk2c0R0eFZDQWtseWVyZm9qcklkMWdCOUs1dw?oc=5",
-   "summary": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship CoinGabbar",
-   "published": 1796192700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796193074,
-   "id": "b11734f3dd399140",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7328719fc7d8b36c": {
-   "title": "Blockfrost to Pull Cardano Mainnet Access on Jan. 31 as Community Buyout Bid Expires - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKX0xqX2xGTHhnRHY2M3RIOHR1U1pJMHdSZGRncWJVT2hvY0lZZUczbXpPSGl1N19OMVpVUXBlem5KRTZJN0pRTVdGU01uVFVTRWRGcTFjdzJFSjFUUnROcF9FUlQ0NHJIbUFZMXFocDZHY283WkE?oc=5",
-   "summary": "Blockfrost to Pull Cardano Mainnet Access on Jan. 31 as Community Buyout Bid Expires BigGo Finance",
-   "published": 1796192700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796193074,
-   "id": "7328719fc7d8b36c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f3868b199539a60": {
-   "title": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country",
-   "link": "https://cryptoslate.com/russia-brings-bitcoin-to-its-stock-exchanges-while-tightening-control-over-money-leaving-the-country/",
-   "summary": "Nonresidents from countries Russia designates as unfriendly face a purchase suspension, with an exception tied to wages earned in Russia and credited to workers’ accounts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796193028,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "8f3868b199539a60",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "13e60c295f2c9be7": {
-   "title": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUMtc0JvSWxLUHFiT3RkQlkwOTdJZUhqSnl4SXVTN0Vycy04eHZZU0RyYXFrZHJuVXd4OTBUUWxiZTJPazBfZTlNTVBmUmlRa0VDeHBTU2hxd0I1cnp6QW1pcU5wNEJFb0NNc2NfTXZOd3B6VWk2bmptelV4QklPMTU4RnBUbDIxRHNmU3JJRmR6cFlfbGhOVlYzdElQVE1tSEhUQzkzaHJYZGJvTGw1Nk1uTjlSckhvU1FRYWNPS2Rqems?oc=5",
-   "summary": "Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country CryptoSlate",
-   "published": 1796193000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "13e60c295f2c9be7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "76a0c1d54447177a": {
    "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFNFeDNaR2NxdS1GdU9vTFF1Z01BZzIyaE1nRTBrekNGSTBYeGFqLVBjeEJ4Y1ljUC1Pc0xKWW9vXzlUVDI0d1UxaHZneWVGTjZ1OVdQVXczelBkRGNTMmNjT0ZiQ0YwTGhxYlVvMHZoSVdDcFFSR1VZVXpza0E5Yi1vSXZ0SE9oZS02TzlKbzdZYXJsSWRRNjFGcHpxVHA4R3ZfbTNHY21tRDlRTE9teENKQW1McFQwZDlFQm9LS1VhYjlj?oc=5",
@@ -98,71 +22,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "1b91f972835481b4": {
-   "title": "Will Solana avoid deeper losses amid sustained technical weakness? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWJMbFpKcHNKOFN1S2hBQXVLaFpKVzBiWWJtWGFSOTFkckp4bGhqNHM2dmZzaE82eXR3VDFSSml5TGc2OWRXQVphQ2pIUlJ6S0k1S0pTWEhGR21lNHNUUWtuelBhZW1Bd21aZW45S3BkYktNd2M3Ym1QZFduVGtia3VjMVI0VXNta3ZubmFzQnRqSmt1VXdxV0c5Q3Y0R1Z2cnc?oc=5",
-   "summary": "Will Solana avoid deeper losses amid sustained technical weakness? Traders Union",
-   "published": 1796192972,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "1b91f972835481b4",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1dbb5874ac4051f9": {
-   "title": "Electrum-LTC Joins DefiLlama's Hack List After Server Swap Attack - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON1A5UzRlT2pxV3hqV1pyOUZzbHYtTGVwRHJqVndURS1pTEtWYmdEVnpMbklNQlQ3cEREd1hLN3dUQkNLQ2pBbi1tT0Zpb2xvQlBlYndjcXd2aUhDUGV5TE1UUmk1SHM4ZWtTUGVEVEg1aFJVX05HMHNzMTFJZUI0d2YzaV9IN2VkVkZKRF9xVTk0d0ctMmFN?oc=5",
-   "summary": "Electrum-LTC Joins DefiLlama's Hack List After Server Swap Attack Altcoin Buzz",
-   "published": 1796193000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "1dbb5874ac4051f9",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "7c60fb2c5b96e525": {
-   "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
-   "summary": "",
-   "published": 1796192932,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796194258,
-   "id": "7c60fb2c5b96e525",
-   "score": -0.664,
-   "words": [
-    "falls",
-    "rate hike",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "faaec50d2cd3f109": {
    "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment - Moomoo",
@@ -423,25 +282,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "17d63a0a83749400": {
-   "title": "How UAE businesses are building Bitcoin payments into their finance systems - Technology Org",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0RhaUJsY2NSUkhvMkh0M0VKRXQtSEw5Ni16VkdrczRwdlhjVlFNRzhSeTFadXRtUFZvVEUwY1dmTTZsSE11dzlpdFE2dlltMERETVN3RnZ4R1F5T1pGQW1PdUdrMU5wLWl5Q1BjV3FCeklxN3FrNGs4MUZwT0lhX0Vka0dvT19OY0gtbGdRSHhFb1VibHQ3VllYWTRISGtBUlJsaHlCU2liSXB2RUQ3eHctVXQ?oc=5",
-   "summary": "How UAE businesses are building Bitcoin payments into their finance systems Technology Org",
-   "published": 1796192522,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "17d63a0a83749400",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a9bc9472375b4f77": {
    "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0REM0YzVkNrQ3Fic2loR250RG9hMDVmWjNWaUk3QjhfNHdLa0dkWHpGM2hNZlk2MXZDZ21OYUhZWGZla2V6aWZkc0tsQk5ucWI1ci1LdWVOX0xua0ZTcFVNM1F6cnoyRWxLdjZWeHQxaTJVc0VJY2l1RHRvOGl5ZWl1SkpPS3pNZkUwdnE3RC1OWHBhX29wQTJvSmJPbG4yUUs1V0RieXNzeXNJZUZsMVZZZFktM2JW?oc=5",
@@ -661,27 +501,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1ec802cb7cac592e": {
-   "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnNZVjNvV3Z6bUdiakJ5ZFhTb1gyNE1rdElhNlEtbFpoOHhuZU53a2s4S3dBMXVkZ0VWZjhhTHpFVnRVNHVrQnREQUZkblNCanRSWXE3TmdRU1pMdzd2Sm5aT1czX0RTazVwVEE5YTVQSVo2ZXdRaG9yT2plVUkwQXV3ZXBkYW1yQkZDWEh0Z0pocG1NVFpQeWVTVjRiVUNSUlFoWlZEazhHWk11UHBCYUxreWpiV1RlbFVGbk1qdXJRY0V3aDZCZGVPSEhwRmUzdjZTSWZJeUNRM2hObzhxaGNoaW9QbzhMajBlWnpjTGp4RVhVMEFKdEhSQ0Q5NDY0?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling FXStreet",
-   "published": 1796192993,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "1ec802cb7cac592e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "dabee573196d6d97": {
    "title": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHQ1T21wVWFraTlGU19taTQ0Nk9scUdwdThCTFdLUkMwS1Fqcko3ejA1STJtQkFhRTFCMk45TFNOVHByZmQxN3VJZnFsSzRhc1dlUEZLakQyZnQyYU9VeWJfanJ0SDJTM0pNZldNTFVId2JieXNkcTRiZ3J0TExERzk4djRLZU9fMjRYbGtTYjBvTElEclhkSTVfRzNVanlLZ2ZSQThn?oc=5",
@@ -736,25 +555,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26568c66c88807a6": {
-   "title": "Cardano Price Forecast: Why history points to a year-end dip for ADA? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRk9BU3dMdkdkWmhTczlhZDJ4OFJsQW93Z3NuUVo5X3BLZzVvY3pRR2tCWjAtbHRvNlhRUThYNHlmNTJpeXlzTzNhajRsVjAxaXAtVk42VEs5X2E0NHprY1I5Q1VfZEFNdVVvQl9VUEttZzM0MVBvbGZxNkFTcEthRHdtRWQ3Znd1ZlJnZ3FQMXZSOGdxTWxzRkFPZW9iX1lJLTVXSTJqX05KelVxbDJZeE9FNUpzUFdKVEViZ2c4LURzMl9XVGV1U3VYamlPM3BTNXFR?oc=5",
-   "summary": "Cardano Price Forecast: Why history points to a year-end dip for ADA? FXStreet",
-   "published": 1796192964,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "26568c66c88807a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -5285,23 +5085,6 @@
    "kind": "regulace",
    "first_seen": 1796211663,
    "id": "f24ca14d8e122ecc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4061679a9bdd9ec1": {
-   "title": "US Quantum-Security Plan for Crypto Firms Stalls Amid CLARITY Act Political Dispute - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnVTZnNSa0s2bkt5X2g1VlZxVldoLXVhZ0dSSE5tbjBjVkRKVTdLNFYxbVlvUW9EcDRCVGFiSm1FMGxNYVB6R1ZKOWtqWjhXVmFuSW5INUlMS2RQN3E3NFR6S01YMkpmZWxyc3Ftb2xpc2dPNXZTSmlyazhSWWltU2Y1bHJJMXlTVjV6dThvb0pLZ0pWU2dmVFhXMER5WFZydnprb1RIRmc1YzV6?oc=5",
-   "summary": "US Quantum-Security Plan for Crypto Firms Stalls Amid CLARITY Act Political Dispute Tekedia",
-   "published": 1796192497,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796211663,
-   "id": "4061679a9bdd9ec1",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -11377,25 +11160,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1efafb7be2b43f12": {
-   "title": "Litecoin: Nano-GPT Eyes LTC for GPT Services - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XMUJ5aFc3Ni0wek9PVG42UlNMc0xORmZBSnY3RmlsdGMzZk9jUi1TaVFJczdCNzdsS1Q3eFVxNlNqaUZKcU42bUhZNlBvazVDWFRpSUt1NFJKRlI2QWdfbnFBSndIdndtZDhFZlZKT2o5QlBqMDJ3YXVFMnBEQQ?oc=5",
-   "summary": "Litecoin: Nano-GPT Eyes LTC for GPT Services blockchain.news",
-   "published": 1796192640,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796223558,
-   "id": "1efafb7be2b43f12",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "330656fce7b9cc81": {
    "title": "CNMV Issues Guidance to Combat Crypto Fraud - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44V3paZmlTbVVXSFQxMDJRSjlYRk1TeWxYMTFYaTdrVWRYQWduczlZQUJwM1FHY0I0N0FRVS1LbGpsNDBpQW11QURYVlVYc3RpUGZScnFmWk1fN0lwQVU3bDNncnBxbmFzV05ncW9Fc0VMWldDOHdF?oc=5",
@@ -11917,25 +11681,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6e114ed6ab6df319": {
-   "title": "OKX: Launches X-Drops #37 With 1.5M CT Pool - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DRUhHWU9XYXRoNkdpdnQzRkJqTWZNWjBSQ1pqY01wV3k2cFlzRklRcUtyRl92dmpObmlWdm9NRl8zRXhuX0R1NjZmclF4ejFHVGt0T0U2dXJNUEptUHVnYjZzajliTzIwUUZ3bFB6YWVuRkxNR1hQVlJ3?oc=5",
-   "summary": "OKX: Launches X-Drops #37 With 1.5M CT Pool blockchain.news",
-   "published": 1796193000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796224261,
-   "id": "6e114ed6ab6df319",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "750390c55b46d708": {
    "title": "Rep. Andy Barr urges US leadership in crypto regulation and innovation - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXlaTnFZV0hqNUNIWC1GdGR0QVFhcnJMczFKaS10TUNMaXVVTG5GNnE2Qkl5QzVhSGpBNUZIbU9DalRfa3VFWUtERk1laUtNQUMwMW5sNnNaTFBfdDNaX1E3NEJMM3kwV1FBMHhZcVNmNTkySzF3Q005aktsZER1MVVjVURHSkpIZE1mME0yMEFDWWNkUllsaHBQbkpBZw?oc=5",
@@ -12253,25 +11998,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bd29fadb3e451ddc": {
-   "title": "Weak altcoin rotation and WLFI’s debt concerns ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXpIZmc2aFVEcHVaQkN1dmV6M0V2c1VPNFRIVFFsS0t6SzhTNjVwaDhQVnNFQkNYRWYyREVESlJVSU9PTXRKRk1jYUx2dzMyRVFsb09KUHhfbXFnQlR0aDN2TEQyMU9LUDV4T2xMYXhmUDFLMENzMHZudmtMWkZGbDNUQ25lRGFHVVE0Y1p3?oc=5",
-   "summary": "Weak altcoin rotation and WLFI’s debt concerns ... Pluang",
-   "published": 1796192840,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796224854,
-   "id": "bd29fadb3e451ddc",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9103ab2f4b324f66": {
    "title": "Latvijas Banka Issues Two Licenses to Depa Latvia for Crypto - Coinfomania",
@@ -33731,7 +33457,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "087bf7343addb3b0": {
    "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Bellingham Herald",
@@ -46664,7 +46390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "07c8a3bdb9c21c29": {
    "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
@@ -51877,7 +51603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2cd5c98fd123963c": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did - CoinDesk",
@@ -56269,7 +55995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9da0bcea6025021a": {
    "title": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) - Bybit",
@@ -61155,7 +60881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9bbcfba1179e6988": {
    "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
@@ -64197,7 +63923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "41725b156f196824": {
    "title": "Coinbase Tokenized bStocks Price (COINB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -65179,7 +64905,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9668b07b185791a4": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
@@ -65242,6 +64968,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
+  },
+  "524cd6a6e2b573eb": {
+   "title": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcExuUUFZckV4Wm1fQzFSQVVqdU1xUGszS0xyNVI3Y3dmeUZkaEV2VnJmWTk1LTNwdEVnbnhhbWhLQ3FELUdiVVRDU0NsTTB6eEVzSGo2eWNKOGVWSGR4Z01aOVNyeDZQVEkzWTVDR1hrUjhCMWlkMUdqN1hmQlZDOUM0eVRZR0d0MWhja0wtdG12TjVGQnJ3WExvSWczSVY2ZHBEUWFJNlpiM25q?oc=5",
+   "summary": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more Crypto News",
+   "published": 1796365200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796365875,
+   "id": "524cd6a6e2b573eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94bb0316b572ed9f": {
+   "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLXc4SnVJSlBGVlB5NnZoajg0eFNOMGwteTlmRXFiaXh5WnRmVl9hX1NveUpkOXB3V3ZzcWtGRFJwOGdNeE5TNzBSQm9mUXFDNDJxd0pKUUxNZFR0TFZGWXZNdDhDZXd3VktBMkdWaThnM1I2ZmVKNnlCVm5XQ0NtaFAtdkxfYXQ2SURpemVRdlhGVGtXWE5kRVBISm42azBScFpXbUJvUGVNM0VMWlREOGtMSjBqNm4zQ2RiR3Y5S2ZpdWJmSEFNVXB3UlJrQTl4UnhFRUt5MkFOTWRMTnZwa1E5V1VFQQ?oc=5",
+   "summary": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low FXStreet",
+   "published": 1796364252,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796365875,
+   "id": "94bb0316b572ed9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0c413bb93679b579": {
+   "title": "DefiTuna Winding Down: Users Must Withdraw Funds by Dec 31 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBncTd4WUJud3ZYeHYyNnducGRCN0M4akxERkxkZ05GaFRNTTd1d0ZIQ1dRdTlfYWVSMWd6a1ZtZU04aHNaUlcxUjM0WGlOd3pPSXJqV3pha21xaWJUQk9YbWNuUkx0dlFwd280LUZWQmxnSmQ4R1I5Z3c4UzY3QQ?oc=5",
+   "summary": "DefiTuna Winding Down: Users Must Withdraw Funds by Dec 31 CoinGabbar",
+   "published": 1796364960,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796365875,
+   "id": "0c413bb93679b579",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
