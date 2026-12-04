@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796399456,
+   "checked": 1796400091,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.21,
-   "unrealized": 26.69,
-   "last_price": 0.8042,
+   "unrealized": 27.56,
+   "last_price": 0.8023,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
    "fees": 0.560668,
    "slippage": 0.224267,
-   "funding": -0.023952,
-   "funding_ts": 1796371200,
+   "funding": -0.026779,
+   "funding_ts": 1796400000,
    "trailing": false,
    "atr": 0.013906884729781894,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 9.96,
    "notional": 461.63,
    "entry_ts": 1796387474,
-   "checked": 1796399456,
+   "checked": 1796400091,
    "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.98,
-   "unrealized": 11.39,
-   "last_price": 38.81,
+   "unrealized": 12.28,
+   "last_price": 38.66,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
    "fees": 0.34273,
    "slippage": 0.137091,
-   "funding": 0.0,
-   "funding_ts": 1796387474,
+   "funding": -0.015235,
+   "funding_ts": 1796400000,
    "trailing": false,
    "atr": 0.5330305650396243,
    "shadow_rules": {
@@ -1641,14 +1641,14 @@
   ],
   [
    1796399456,
-   2030.39
+   2032.15
   ]
  ],
  "next_id": 23,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796398859,
-  2029.79
+  1796400091,
+  2032.15
  ]
 }
