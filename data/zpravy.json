@@ -1,22 +1,5 @@
 {
  "articles": {
-  "a4973aba0a639dcb": {
-   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-   "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
-   "published": 1796187454,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796187685,
-   "id": "a4973aba0a639dcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5706a58f2b18961b": {
    "title": "Bitcoin’s quantum defense faces another challenge as researchers rethink how wallets generate addresses",
    "link": "https://cryptoslate.com/bitcoins-quantum-defense-faces-another-challenge-as-researchers-rethink-how-wallets-generate-addresses/",
@@ -55,50 +38,6 @@
    "big": false,
    "cluster_size": 36
   },
-  "0974d8222818b232": {
-   "title": "Ripple, XRPL Validators Delay Lending Protocol Launch After Final Verification Finds Issues - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PbUZCWWdpalJQSTl6X3YyeUdsRU9MV2VveEVYZUhHTjc2Qk9XQWhvY2wySm1rTVQwbzMta1k5dXNRaVMwOUk2UFNkLWM0ZTBub2JNTA?oc=5",
-   "summary": "Ripple, XRPL Validators Delay Lending Protocol Launch After Final Verification Finds Issues bloomingbit",
-   "published": 1796187636,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "0974d8222818b232",
-   "score": -0.075,
-   "words": [
-    "delay",
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13c64598b1238c69": {
-   "title": "Ripple, XRP Ledger validators halt lending launch after verification issues - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenBzVEZibTFqYzBnOXRMLVhmUEgtSmZxVExua3lHS1R1ekszbXFzZ0RyaUZWdzEtbUw1bHQyTG9IYTN1SkJENTNGZ21uUmhNZHgzQ0NodGM2SlJQN2ZqRWxtV2piS2N2clNYamJVQy0zZXBiNnhlTHBMSlJTR2xuRl94VkdfejA1SGVwNjJKU2ctd1ltbDNoVlpzcC0?oc=5",
-   "summary": "Ripple, XRP Ledger validators halt lending launch after verification issues Traders Union",
-   "published": 1796187265,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "13c64598b1238c69",
-   "score": -0.588,
-   "words": [
-    "halt",
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f4809cfd8bb9a97e": {
    "title": "Crypto Market Cap Falls 3.32% to $2.09 Trillion as Bitcoin Slips - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZUZDN19HM1JiNnRsMEx5cWVXR2RqRk56YVI3dU9vSS1RS2dONFM1Ti14dU4yU1YweWxPNnpzUWZTU05vSHJiOXJLNG1sUmlNQTI2b19ieGNfdw?oc=5",
@@ -117,46 +56,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0da21c47f1a4f98d": {
-   "title": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlREZ2JTeloxNHR4dGxWX0VIMHg4SldNQkdKLWJLRDBvVWYxWjEwT0hHWDUyNkE2cUliMWRzY204a3NfSGVBWFdXem50NHcwOHVoaTl3eHcza3VhUFZIV1pya2FSTGFSSXdwMTlHbmJlMjhNXzloWm5TbmtabWtweW5FbVFRMWRjVktjdmQ0QlNtX1E?oc=5",
-   "summary": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines CoinGabbar",
-   "published": 1796187300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "0da21c47f1a4f98d",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "05063e59401e9268": {
-   "title": "Wire Network Listing Update: What Does the Latest Verification Reveal? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVVNBZjV4d0xHZ0pQZ2VBN2JmUFdydHFoRG5iekx5RkpLc1BsdFJhSGVUODkwRmt6RlJkbk52NEQ0OVdCckNHQWl2UDVKM3FfdnFHOTZXNFJEbk5JcE1mdkoxcTVvV2hGM3B1Z3FIUmFBVzZrQUJOd2R0LUozWnJPX3cwWk5BTXJrbUxtRC1yd0dDQXM?oc=5",
-   "summary": "Wire Network Listing Update: What Does the Latest Verification Reveal? CoinGabbar",
-   "published": 1796187600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "05063e59401e9268",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -341,25 +240,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "184f1225009378f8": {
-   "title": "Solana meme coin Warren briefly topped a $10 mi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWx6YmVLREYwVHh5dFNram5NbDhYSjR1RWIxdXAzMzVNTWZOb2k3VkhDWDE2ejd1bFltTktTZThOMjZWT3NSOFRUdWFDYzQ0bXNCd1hjOVZoNGRmN3ZwRm14TkVfOXNkVHpZRGRDNEVSUHEwUW5BcXB3dFExZ2lfT01ULUo1VEV6dGtDWFIzcGxqeTNDRFdUcGZIYw?oc=5",
-   "summary": "Solana meme coin Warren briefly topped a $10 mi... Pluang",
-   "published": 1796187294,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796189480,
-   "id": "184f1225009378f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f761f0e8f53eff9f": {
    "title": "Solana entered December near $72 after a 24% No... - Pluang",
@@ -629,23 +509,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ad0e5b645c35a9d3": {
-   "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUJDbHF6SDZNNmlTVEsyWmdVMEVxQ2NXMC1zenhNZjVqeXhpMGp4YTR0TjZmdmwxeG0zcTl4bFhqUXgwN2FfU1NGcFpMelczZFhNaTRuVndhdDhGY3hZcFZ4eEhxemlZSTU1aWVsT19NdWtPQ09XUXM5bmhhamVBZ3lJcVpoSS0wZDJpY0RaVXBCM0RScEZXR0NUM04yZw?oc=5",
-   "summary": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters Yahoo Finance",
-   "published": 1796187240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796190584,
-   "id": "ad0e5b645c35a9d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d046720a529b0980": {
    "title": "DFlow connected six Solana apps to institutiona... - Pluang",
@@ -4880,23 +4743,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "db8edbedf9b9c218": {
-   "title": "Hyperliquid and Paradigm Push Back on GENIUS AML Rules - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM01ETERRSXdsamNsa25xa2lFaTNHM042ajVBRG1GTWl4N2t6d3pYal9ZV0lwSFc1ZFJNQ3diUHpmUWRCUHFjV0FTTnBJS0Y4cTdyM0s0ZDR3enE4aVdDVnFLRnlaUl9xSV9rekc2SFpsOGVlZzVpWWpXbUU2R2stajhKVjJESmMxdDNacWJiNl84Ym5xTEVRR2dWVWpGdmNwMFFaeVo2T3MwNjJFcmJUVF9UdlNUSEU?oc=5",
-   "summary": "Hyperliquid and Paradigm Push Back on GENIUS AML Rules CoinMarketCap",
-   "published": 1796187453,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796206864,
-   "id": "db8edbedf9b9c218",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "077685d22ee89752": {
    "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
@@ -12810,25 +12656,6 @@
    "kind": "krypto",
    "first_seen": 1796223061,
    "id": "3638fefac6f6fc18",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc30589b91b43752": {
-   "title": "SoFi Adds XRP but Blocks Wallet Withdrawals - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYl85UW9pdk9qUGFQMkJKVjVEOGNFWjZtSWVDQVpLVUJyclNVbDZ4UXBubGpfTzF0dGFFOVoyaU0wc09GM0pkRW5GQlFvQWZFdnE5U1kwNlBWbFhOZGlXejVCdW9fWlpyYzE0THV5cWNiM1dyb0xrZzRfX05FYTJoM00tU2hzNGxSUUJHQ2RB?oc=5",
-   "summary": "SoFi Adds XRP but Blocks Wallet Withdrawals CoinMarketCap",
-   "published": 1796187506,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796223061,
-   "id": "bc30589b91b43752",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -30133,27 +29960,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "09a9ac613f6e0e37": {
-   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVlVOU18tdFd1SjhTUGdvSnhaQVdqZnpqQ0lOci1zbWlaSmUyTVB0R2I0Z2lud2VocnBSUmx4N1dIaGVhMnBzc2dOV25UZ1oxdWhKWi12YjljZw?oc=5",
-   "summary": "Ripple and XRP Ledger validators pause lending launch after last-minute checks Cryptonews.net",
-   "published": 1796187483,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796272865,
-   "id": "09a9ac613f6e0e37",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b25752cff315cf63": {
    "title": "California Sues Kalshi, Seeks Halt to Sports Contracts - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3d1VS10MENqX0VybjRsU3l0dHFYelFLUkdKbWFlMk93OTBrYUEtVEJQVzZtNzFDT1p6UGMyb0x4YTFkUF9QSEktZ1d4QTVfY3Y0dk9XdXRtRTRzbEs4SGFpUEJhbVNiZ1lCUmQ0cUVOTVpVbEhjb1c5am9EWkwya09DSnNNRVNHNUlDQjh2aGRUbUVvUFdJ?oc=5",
@@ -34295,7 +34101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5da92ce0c59b098d": {
    "title": "InterLink ITLG Distribution: 3.9M Joined KYC, but Who Gets Tokens? - CoinGabbar",
@@ -41449,7 +41255,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3d2c1fe66dd33b69": {
    "title": "Binance Coin technical analysis: Support test at $505.4 as selling dominates - Traders Union",
@@ -42794,7 +42600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "01e0899951199ed4": {
    "title": "Ethereum Falls 10% In Selloff - Investing.com",
@@ -44594,7 +44400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2eeaa798e1b86ead": {
    "title": "Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana - 24/7 Wall St.",
@@ -45499,7 +45305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "36a4a89c4bd01276": {
    "title": "Why Is Ethereum Down Today? Ether Trades at $1,524.53 as Quantum Fears and Rate-Hike Bets Hit Crypto - Around Prague",
@@ -45876,7 +45682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7413e56a4509b709": {
    "title": "Why Is Solana Up Today? It Isn't: SOL Trades at $63.78 as Quantum Fears Deepen the Crypto Sell-Off - Around Prague",
@@ -49896,7 +49702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fec34777a625eb37": {
    "title": "Crypto News Today: Bitcoin, Ethereum and XRP Sink as Quantum Fears Shake the $2T Crypto Market - Brave New Coin",
@@ -65586,7 +65392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9b26eb8e549a88e7": {
    "title": "Litecoin fell 5.16% in 24 hours as sellers kept pressure on the price, with $39.50 highlighted as support. - Pluang",
@@ -65719,6 +65525,145 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da0b9b6a05d5dc00": {
+   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+   "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+   "summary": "",
+   "published": 1796360035,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "da0b9b6a05d5dc00",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3955e542b703fe0d": {
+   "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+   "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "At least 2,300 Satoshi-era Bitcoin worth $119 million have moved in just over 24 hours as the crypto industry grapples with emerging threats to cryptography.",
+   "published": 1796359979,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "3955e542b703fe0d",
+   "score": -0.537,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da7664073ffbcde0": {
+   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGRQNDhhVXZVQ1NVNWxYZElkcEFNNjcxMmFZME9LMG5lVXR2bHBCdF8wZ2Nfamo3VXRoQnRyQnY0bnJuWERtQ0xLVXNQNXA1YlpZRjhQQzVkcWtvMncxaUJXNURFbDZVQjdZVFVrdmJqNUhfQzMzTTFKeWV0dlV1YnFPSVlMN2lMeS1qVVdsak9XX3RxT2w3TXVFM1Y1TG9VUlJSUllaclNUV0t2WW4tNjVXcHpzMnlm?oc=5",
+   "summary": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning CoinDesk",
+   "published": 1796359980,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "da7664073ffbcde0",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dbac83bd49b15dc0": {
+   "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc3BCN0xuODB2SHMzVVpSSjVPLTlaeU1RTUlkMkRaUWszWGJydDBvbnU4YWR2MUNLcDJjcVlyTXVySkNub1d1Z0EweEtETHlNbUNDNXFWeFpFVWlwY1Zwc0lKV0tqY2RJRXpsem9vTzRmVW5HcjdSR3NYY01IdTZJU3V2bjFwb25CUFBlRWhJQm5qc1ZJUmRHU0o2ZC1xQ3Y0TnRleUV2Ry1ZanV6R3dzLUpGejhyRFZKWnVMNlVYdllwaW1kX3dDamVDZ1UtTGN2QlpEcjR3?oc=5",
+   "summary": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason The Globe and Mail",
+   "published": 1796360192,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "dbac83bd49b15dc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4529913378cbed6c": {
+   "title": "XRPUSD|XRP|Price:0.858|Chg%:+0.001 - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDU1FxcjBBSWVLN0QwRVJ5OXhsY25vT0M1WXVTa2NXMmJNa0JQYkpBT1R6WkxZSVhkMXdvLWZOb0pEdjFncVhTclVVd3hlUU1acVgxY1pUV2g0dlFlSWd3TVo3QTYzZw?oc=5",
+   "summary": "XRPUSD|XRP|Price:0.858|Chg%:+0.001 TradingKey",
+   "published": 1796308954,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "4529913378cbed6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ea4c88ee1c83ffe": {
+   "title": "Litecoin Falls 5.16% With $39.50 Marked as Major Support - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUkd5VW1oQTNpTzJTTmFMc0ZGaFR3LUdFeTc3X0tpVDRONFk4Z3NCTkxZVDliOUlUSWJlMzJFeV9LcXktSGIteXUxYngzMGxOaFk0MnpzZVFHQQ?oc=5",
+   "summary": "Litecoin Falls 5.16% With $39.50 Marked as Major Support www.tokenpost.com",
+   "published": 1796356980,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796360496,
+   "id": "8ea4c88ee1c83ffe",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54904804a4ac043c": {
+   "title": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1ZnbWV5b0R0MXBZUTRIMUoyMldCczJCU3llUXhhUnBSUndiem4yVkJscjJMTzFTYWRlSVM1TmdSam9uNWpjZ2tDbzVXSDN0bTRVbEdBZW92cFVYR2tqdm9YdUl5a0prZUlLRDhuUDBhcjN2cFRvME9uelMtRm5OT1JHWE45YXZrNWIxWE0zVGo3WUx5T3ZZ?oc=5",
+   "summary": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang Yahoo Finance",
+   "published": 1796348160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796360496,
+   "id": "54904804a4ac043c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
