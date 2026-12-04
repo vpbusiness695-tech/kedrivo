@@ -1,59 +1,5 @@
 {
  "articles": {
-  "ebb5de0802457a21": {
-   "title": "Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000 - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck1JVGl3b2Z0TFctNXVtZDFZWjFEWDI1Q2NfaFAtVnBiSHdmQmNRTzJ1bjVlMWZhZGRBZnJxNzhleGlXbVRFOVI3UHRhZjJ6blBaVUZyb2NsSGt2RWVSSVlYQXl4ZHphZExuYk51ejlreHNEUUhqNUJSVzBUMXRETEpEUGZOOHU5UllRN0tn0gGTAUFVX3lxTE5hYnprWUlOSVYwMUFzOFZFY2VMN09WM19IdWpReHZEWmNrWWtqb3VWamsyNUlyTzdRS2lHYWRUZDkyVjRUR2RoaVg5aE9fX2h0QVR2ZmJxeWJ3eF90XzdLR0d3TGZheUtOamRpVFJLUDg5OUktX0ZOMlV0TTk5VU9kUEhjOUliYW91R2NqVFNValMwRQ?oc=5",
-   "summary": "Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000 U.Today",
-   "published": 1796202675,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796203260,
-   "id": "ebb5de0802457a21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8a613343783ad954": {
-   "title": "Fed may raise rates as inflation persists, AI-driven stock market at risk - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1JuRzd2cDR1N205blRFbEt1RS1OYi1xUTVUVjlBLW50NlM3NVRlU3lqZFMyY2FoV0pfOXlHanM5dUtXSjF4OFo0dTNDUWhOUUNpU0xmRGQ2TGRtMlBicVhYYlExVTMzYlNuVFZmVURDUTczWmJrdjhmWmFEM3dONmZ0NGY3ZGNzM0g1bzlGOG5JQy00NHBGQVctZ2tJWjFkcXc?oc=5",
-   "summary": "Fed may raise rates as inflation persists, AI-driven stock market at risk Crypto Briefing",
-   "published": 1796202858,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796203260,
-   "id": "8a613343783ad954",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bce57ce35dd1a64": {
-   "title": "Euro languishes at 20-month lows as Fed hiking bets keep driving markets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTA2ZjJZSXRiVlRsc1pNQTFVdFNCY0ZFZEFTaUl2c1NOYzdrM1pMRy1KaE1XSVY1Nm5ueTlPbXQ2UDNpclFVeXNXb3ZEeTgtZjJjZ2pfa21CRnVveVo0ZUNzTFNTblpiQmlFVllpRzh1M18zWjJjMl9XcG4zUC1iOG4weHBzR1E4V1lvdzlPX2FJeGYxb3NlLXFLRXhhN2o3dXlaT3NZOV8yZTA3NV94bDV6VThNUQ?oc=5",
-   "summary": "Euro languishes at 20-month lows as Fed hiking bets keep driving markets FXStreet",
-   "published": 1796202959,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796203260,
-   "id": "2bce57ce35dd1a64",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "aaa5c5f151602e49": {
    "title": "Ethereum Price Forecast: ETH posts worst month since February 2025 - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVFQamtQTU4tZkNGLTF2UjFzNnQyOUJYYktIVE41NkJKZFF1QkFjX2VZWmhCQkZ3S3pHaW15UFNPNDBVUkZCWnRCUmJRcHBQNVRuaUg0ZlNKeXB2dlIzRFlGcURsRnVBamlacG9BT0t5RXBzbWJnZE9jU29OdWtfSjY5TklMVDktNzRLTjhXSVFacVlZR1ByT2IyYnhReHl0eXFlbHc5bnVkb3A0dzhwdEFpdTNONEhqcjAzcjh0enpvekdLRXdzNndEcDZWVzg?oc=5",
@@ -70,47 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02002d8032940849": {
-   "title": "Resistance near $0.151 caps Cardano recovery attempt: weekly forecast - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWdSNFhiN2hkb3lDN2VKYmNzTFc1VklPdUJnYmpDdzgwU09RMTFfanhaMjBkZWR4eTIwYzl2RnBfbXpVMTBZMXVQLUVKdTM0akpfT212MVBvd2Z4b2hlUEdZb1ZBYjFaZWUwV21CWjNjT3BNV1UyQmdGa0dRN01GSGtvYlFpektuUDRZcXdjZ3dTZnF1UENVdDAwUlVza0k?oc=5",
-   "summary": "Resistance near $0.151 caps Cardano recovery attempt: weekly forecast Traders Union",
-   "published": 1796202989,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796203870,
-   "id": "02002d8032940849",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a049adc1d1f6e12": {
-   "title": "Global markets trade positive as AI stocks rebound, eurozone inflation cools ahead of key data releases - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEFfMWlCVW9Rc1BIa09lVTF6TjJVc2J0U3BmTmpIMVViaE5jVWN6OGlLMGp0dGRjSFRPTHphd3JXc3R5eGl6SjBaYVlWXzVNaDRETU5yOVVnVkZpUE9LbmdCeWlTSlc5YTlvdElhSkQyUTI4ZWRiX1ljNEFBWmJRQnd6UnBCaEZfMG9rdVcxRjdQNFQwZlpSS2FvMFhJNGxyWXRZNndoTmZhb2R5UUtaS2xwbXVObjRzZmxuYWE5ZTZ1RGpJeXEwRThieVQzUHEtUU9rUlNPaGxUY0E?oc=5",
-   "summary": "Global markets trade positive as AI stocks rebound, eurozone inflation cools ahead of key data releases Anadolu Ajansı",
-   "published": 1796203175,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796203870,
-   "id": "7a049adc1d1f6e12",
-   "score": 0.938,
-   "words": [
-    "inflation cools",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -184,28 +89,6 @@
    "id": "51d839c022a6fb2c",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e283d238c648556": {
-   "title": "Ethereum Layer 2 transactions surge as mainnet fee take plunges - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFZRdE94OXJuck1HeGZJMnFLejY1QWwxWUNBN2hiZGtjbUY1Ym83TGw2dW9SekNmZHduc2pndUJaallCZWUtVlYtY2RzS2NyRWNROEY5bjlzbUFXN0NCMnp6dkVuV2tiX0xWWTdEQXA4OGJ0SnlqNGppOGlmRFY3bEZzUGtXUEtDSTJJdkRkcjllMldhdzlPX3FEd1lCVERJOVE?oc=5",
-   "summary": "Ethereum Layer 2 transactions surge as mainnet fee take plunges 디지털투데이",
-   "published": 1796202833,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "4e283d238c648556",
-   "score": -0.149,
-   "words": [
-    "plunges",
-    "surge"
-   ],
    "coins": [
     "ETH"
    ],
@@ -428,40 +311,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ca2afdcfb8944a4": {
-   "title": "Russia Rules Out Adding Crypto to National Reserves, Citing Extreme Volatility - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFR6OERYWDFMN181akhrcFpPLWtkMHdUTS1QVkNYSEtGSzBVM3VHczgzQ0xuSllLSENsaDdqSmZpUFNHaTh2TXhobjlxWUxHWE9ScWVjd0VsZ29IRm41WkR1YjBuU1BaSVE2TGU1eHJZOUgydU1ZLWMxelBnSnV1Zzdkcm5IdTNRclNHMC12VktYVGxnS0xlb0YxUjdsc2tT?oc=5",
-   "summary": "Russia Rules Out Adding Crypto to National Reserves, Citing Extreme Volatility CoinGape",
-   "published": 1796202875,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796205063,
-   "id": "1ca2afdcfb8944a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "73026f697450fd07": {
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-   "published": 1796203101,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796205063,
-   "id": "73026f697450fd07",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -10703,25 +10552,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2abe613f714be000": {
-   "title": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlp4TEdSZ1pBUVdncm1QOWthUWZ4S1R5S3V2c0J6S3ZFclgwLUxsaFNqMjNwUlcxZ3NBSUZzNHZrZzFrR0ZBbHE4b19INHM3OERCbWZzbEN5MXRlb05Ld1VGWFJnVTBBZHNRekpwckVWSUVwVTlNWC1xVWIycnVaU1VDVHBvX3lHcFdZaXF0dkpNVkk?oc=5",
-   "summary": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress ABC News - Breaking News, Latest News and Videos",
-   "published": 1796202846,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796228461,
-   "id": "2abe613f714be000",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "10fcb4013c29e875": {
    "title": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pbXBOTmdNdVo4N3FCMnk2WGFHV2o0cjNfLUREZUsxUWpCQjItRXpOek82elhHV1Z5WmJjcmo1VWtNYlRwT2swWWlwTTZ1SUV5bXZRMFpHTENFSTNDcW9EMWlzTQ?oc=5",
@@ -18359,26 +18189,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "6cd460bb9e73f79e": {
-   "title": "Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000 - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck1JVGl3b2Z0TFctNXVtZDFZWjFEWDI1Q2NfaFAtVnBiSHdmQmNRTzJ1bjVlMWZhZGRBZnJxNzhleGlXbVRFOVI3UHRhZjJ6blBaVUZyb2NsSGt2RWVSSVlYQXl4ZHphZExuYk51ejlreHNEUUhqNUJSVzBUMXRETEpEUGZOOHU5UllRN0tn?oc=5",
-   "summary": "Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000 U.Today",
-   "published": 1796202757,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796246460,
-   "id": "6cd460bb9e73f79e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "cc7758438d461408": {
    "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Idaho State Journal",
@@ -31863,7 +31673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0b027f8453bccf10": {
    "title": "Why is Binance Coin price down 6.2% today? - Traders Union",
@@ -33073,7 +32883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "34949daec14c60aa": {
    "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - Post Register",
@@ -33617,7 +33427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d8c612b3f723c176": {
    "title": "Bitcoin Hits $52,000 on Bitstamp, Sets 2026 Low on Coinbase - The Defiant",
@@ -33750,7 +33560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3ec2828d6ad38248": {
    "title": "Nasdaq Futures Edge Lower Ahead of Nvidia CEO's Senate Hearing and Key US Jobs Data This Week - Kotak Neo",
@@ -37534,7 +37344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a3617703817f2819": {
    "title": "XRP Ledger Settles Tokenized Treasuries Across Borders - CoinMarketCap",
@@ -58702,7 +58512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1ba1623f6b6055a1": {
    "title": "Bitcoin Briefly Hits $50,000 as Crypto Market Sells Off Broadly - www.tokenpost.com",
@@ -64720,6 +64530,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "248807dc31744406": {
+   "title": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
+   "link": "https://bitcoinist.com/bnb-chain-quantum-resistance/",
+   "summary": "BNB Chain plans to test its first quantum-resistant signature tools in January 2027. Earlier experiments reveal the costs of stronger security, while a later upgrade could allow users to keep their wallet addresses.",
+   "published": 1796375571,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "248807dc31744406",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c2eb5a169271cc4": {
+   "title": "Ripple CEO Brad Garlinghouse Makes Quantum Resistance Top Priority for XRP - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeU41STJ6blJfbGNSV0s2a3JMelBxc3JFU2ZOdjlsVVROanRRQjBabVozS29jeVphMmtLNmR0WXY1R3JrbWRpQ2xPZUlqRkdpZWNzYkdTRzFXdlM2d2tUQVVvY1RUTE1UTWVhdmRXZkhDNlNWMDUtSmI4NFFseUhUd3c1ZWVZaVBpb2dDdVJKZDNzTGpuLXp4eEx1MVhYRmJvaVE?oc=5",
+   "summary": "Ripple CEO Brad Garlinghouse Makes Quantum Resistance Top Priority for XRP CryptoPotato",
+   "published": 1796375400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "8c2eb5a169271cc4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fa7da5bee4ff033": {
+   "title": "XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzdyd25zbkFTYzlzUmxmUm4ycjY3OG5zMnhNYmFmRGh1emFTb21kZkJiR2xyV3ZxblJsSjRqUS1LcUVBMjZEQVVhNkJNQjVDMDlGdDZCR1ZZLTl2SW9IcEtYTnE0NURLZ01SdzdVaHZUdmRaNzVXbl84dnU5YzYzNjJ1Y3VvVFE?oc=5",
+   "summary": "XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? Invezz",
+   "published": 1796372524,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "7fa7da5bee4ff033",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d81bc53b72b9b6a": {
+   "title": "Dogecoin Longs Account for 91% of $8.6 Million Liquidations - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hT2NmbzkxU3l2QUxGYWFvN0RhT2pPQ0VoVno4RHZiV2JDdG5zS2IyakhpUkVIR2NPMjFUdmFUZTZENVc4VnVWS1JYcmRuM2FqOFdFMVkzdnpKQQ?oc=5",
+   "summary": "Dogecoin Longs Account for 91% of $8.6 Million Liquidations www.tokenpost.com",
+   "published": 1796375328,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "3d81bc53b72b9b6a",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9b9f6201c2a811c7": {
+   "title": "$8.6M in DOGE Positions Wiped Out in 24 Hours as Longs Take 91% of Losses - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORWJyZnFoT2FTZmlzdWlPVWNFeFZJSFVPUFFhUjMxMjgwenNxS2FDeXZ4SU1MNy1EeFYyai1IVHBMRGtrOVVpUVlNS3FzWDRNbXBSRkpGV2hONWJoV0lzUkdqdjA2ZXJwaXhIdzFtYW5PNDg4a3lfdXhNNUtIaFMtdlRMMFNvOGo5d0poUThjSkxuZVk3NmdtbmVFbVNRX0wwNlZTLUhYY2o?oc=5",
+   "summary": "$8.6M in DOGE Positions Wiped Out in 24 Hours as Longs Take 91% of Losses CryptoDaily",
+   "published": 1796374800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "9b9f6201c2a811c7",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed8d9b4e7cd90388": {
+   "title": "Sible Network Update: Does Ambassador Cycle 2 Reward Quality Content? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wXzZsaVZmNnZFY1ZwMTNVU2pSOFhYTG14T1UtZVpkbE5GOG4wTTJVTVB0WDFEcm42VmVGMWdHc29tLUMtb2hKUVA2RFUwUERhTlhVeVp4TTFuNG9MdGRBNHBLTV9NV0xBX1pFWm9pUk0yQ043N0Uyag?oc=5",
+   "summary": "Sible Network Update: Does Ambassador Cycle 2 Reward Quality Content? CoinGabbar",
+   "published": 1796374800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796376059,
+   "id": "ed8d9b4e7cd90388",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54448adbfa37b883": {
+   "title": "Financial Hype, European Rules and Ukrainian Exceptions - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDQzUFJCYTdIbExMQ1NiY3hSLU16RTdzeEFiZXc5QndlRERzOWVpazJnYTJ6N2J5NWZqbERXa3o5bnJYYU04Vlk3YlFEWWFCSGROMVZqSHFhWFJTRkdmb3p0eFVXZFpXZW5zZ3NfMFVNeTRCdHNNQjRUNkd2aHE3bHlaaC0tbVVEX0E?oc=5",
+   "summary": "Financial Hype, European Rules and Ukrainian Exceptions UA.NEWS",
+   "published": 1796338638,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796376059,
+   "id": "54448adbfa37b883",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45b63c5f118dc634": {
+   "title": "Solana Foundation Joins Tokenized Securities Framework - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYmtyRVlGSXdWZHVDRldqSFZkNDdIOXdORjBSckNCeWZVQlEzQy1ZTTlCSDFHcU9pbVlSblJJVTl6UmR3VWhGeG9QWktjaDFTcGZLNVBSVllJWGxvakoyTHVJRmtsengyMEZ1Y0NCQXUzSFhITjZCa1RJQldGU2VLc3ZLZjhEdw?oc=5",
+   "summary": "Solana Foundation Joins Tokenized Securities Framework Coinfomania",
+   "published": 1796353016,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796376059,
+   "id": "45b63c5f118dc634",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
