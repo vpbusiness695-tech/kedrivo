@@ -1,143 +1,5 @@
 {
  "articles": {
-  "71fba814aea64646": {
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "summary": "",
-   "published": 1796194997,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "71fba814aea64646",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "0e18c90fe9c61627": {
-   "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-   "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
-   "published": 1796195140,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "0e18c90fe9c61627",
-   "score": -0.173,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "10a9d9f557f3ffc8": {
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc05DMWl4ZjBPYURUcWUxS3ZRRkt2Q0RIZ3U3cW1LWXZHY2ZNZ0JETWhyQU5TRk1la2UxeFZ0QXpEX0lZLWJfdUpMZl81dDhoOWZDWlY2OEs1b015OFJHTjhUVmx4Q2ItWXlCNDZmdm1FUzZEWUwwVHRPcWtZdmlSZ3BaaEhXM29DX2x0aEQzSXdYOW5BbFpRNGJQejJ0Z2FUaG5LeFViQzM2cUJkTWtOZkk5X01TYW9yRGNfWU9yWFdCdWds?oc=5",
-   "summary": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments CoinDesk",
-   "published": 1796194997,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "10a9d9f557f3ffc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "2e80b2698c435e82": {
-   "title": "Bitcoin gets new protection against quantum attacks with Fireblocks launch - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0d5UGRVYVdlZVFtbHZtRTlXZVNkNTdBSi1yUGYyU09lbTNUdnRPbm9GMTlFMThnOGE4b1EzTUhIREZoS2tWX3RrRVlkcUthbWVKMXBPcFdkejhPRmIxLUxkeUtobjh0UGZubHZVSEhDYlp4RXpVLTB6bGprOWx1cm1scmk2akNrSWdGeEJhaUxHRnlEakw5TThIbw?oc=5",
-   "summary": "Bitcoin gets new protection against quantum attacks with Fireblocks launch Crypto News",
-   "published": 1796195160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "2e80b2698c435e82",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa746ea32b6a6065": {
-   "title": "Exness feels the pulse of Latin America’s Bitcoin community at LABITCONF 2026 - Finance Magnates",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdE54d1VqYkh1WUwtYnJHc0hOOFJXUjZJdngyUXROYWl3Z2tvcHlfMWt2RkVUSTVxcVhnWFRaSWJnTFo0aXVGeFNibUo2Z3dtWkRLdlRBOXM5RVZBRWNmb1hCSU5fVUxmaWtRenpnVXlvOU5HYU1mQ3JIc1RyeHRlNlhpaUlycVBBZkkzM2NuTEVhdDlQUnNwUTV1eUdOVEpBOVpZUnlObld4S1pyelBib1ZlY2xPR21Nb0swYXEyQ1dJdUxhRlAw?oc=5",
-   "summary": "Exness feels the pulse of Latin America’s Bitcoin community at LABITCONF 2026 Finance Magnates",
-   "published": 1796195110,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "fa746ea32b6a6065",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8337923ac8e1f5c7": {
-   "title": "Bitcoin price: What is holding back a sustained recovery despite recent gains - CNBC TV18 - LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR21uWlFmZ0tBUzAtczBWNWZXZk5mT0tDZjY3R1RFdmFYcEtyWmtuUXdqQzdCclZaWXlHaUhxdzBiOXh5ZW52N2hiaV9JNGMwY05EVjA4QkZPZlBvQWd6N0VfalpaOHlDMjlYVm9EODVCV2FnQnVsNGUxQVVIR2t2TzFCNWtfX19qYThFekRiNXRhS0xuekRhSVdDb3RHVUQ4alZya3RsdWp0bTdUMmlyQW9lQm5qTm9lR1hZSFJR?oc=5",
-   "summary": "Bitcoin price: What is holding back a sustained recovery despite recent gains - CNBC TV18 LinkedIn",
-   "published": 1796195178,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "8337923ac8e1f5c7",
-   "score": 0.834,
-   "words": [
-    "gains",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3cbbb5d3a427798": {
-   "title": "XRP price at Dec 2, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGlweURjQUNMWGRHYXlEOHRPRnF6eGtWU0Vja2R1b3V0b3RqRGFWenRsbzZocVBBT0xhM2pwM2dmTU5pX3pyTENzdUZYdXFJRDdIWk9hWFNMOWtiVWV1ajhJdkU4TEVlYmREeWtRZWhYd0Q0Mm0zSURlb1BTcGZJVFhvVkQ4ZDUzbC1QUHhBZVdPOU1aV3FpSEU3UTJPS001d1pvY29ubXUyT3VU?oc=5",
-   "summary": "XRP price at Dec 2, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1796195287,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "e3cbbb5d3a427798",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 36
-  },
   "1347d54bbc8e2515": {
    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
    "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
@@ -154,65 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "dabee573196d6d97": {
-   "title": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHQ1T21wVWFraTlGU19taTQ0Nk9scUdwdThCTFdLUkMwS1Fqcko3ejA1STJtQkFhRTFCMk45TFNOVHByZmQxN3VJZnFsSzRhc1dlUEZLakQyZnQyYU9VeWJfanJ0SDJTM0pNZldNTFVId2JieXNkcTRiZ3J0TExERzk4djRLZU9fMjRYbGtTYjBvTElEclhkSTVfRzNVanlLZ2ZSQThn?oc=5",
-   "summary": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed blockchain.news",
-   "published": 1796195340,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "dabee573196d6d97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd18aaffe54e0045": {
-   "title": "Cardano (ADA) Price Prediction: Price holds near $0.15 as futures lean long while spot flow stays weak - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0FjaVN6aFdCUWFSQk9GdU92NWkySTZ4MFFhdTZxbGg0R1RLbnQ2MWlINS02UVlCd1UyVkE0d2syOTJkSE9NYjB3b1hZZlN1dW1BTnpRRFlSOU9DRlpkdkNJNXJ1cTBhZ1B2UUEtWE8wbDV6clZDanJGZ0JwZURYX1k4eWNoTGFuYUZXZmlVaTZyOW1ocnlrNzc4VQ?oc=5",
-   "summary": "Cardano (ADA) Price Prediction: Price holds near $0.15 as futures lean long while spot flow stays weak Blockchain News",
-   "published": 1796195280,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "cd18aaffe54e0045",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d00e72168e1f9b1d": {
-   "title": "Cerebras Stock Jumps 17% After Nvidia Deal - www.trendingtopics.eu",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWTRDNU94ZEFwemdUZFAyb250Q0EwbkRkd3UtZlZkZlZVQjNPRXlaXzBqUERlLTI1Vi1zU3I0dEJpUHd5cVpBOXVJblU5TkFSemlVQ1c0YTZDbkNxQXpHOEpZNVlsSldtZ3hONllyb09wbjNtdThF?oc=5",
-   "summary": "Cerebras Stock Jumps 17% After Nvidia Deal www.trendingtopics.eu",
-   "published": 1796195272,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796196061,
-   "id": "d00e72168e1f9b1d",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "44b46b4bcc2b7a21": {
    "title": "BlackRock ETF sheds $398M, Bitcoin price holds near $60,000 - CryptoTicker.io",
@@ -1714,27 +1517,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f3a43780a0565520": {
-   "title": "XRP Price Prediction: $0.95 pivot holds as funding stays neutral and XRP Ledger lending launch is delayed - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlYzc3dvbkZFeUFHVE42aWc0ODBaVG1FZnhqZDVialpTOXo1aFplYmxmWi03bnBmb3hkY203c0d5RmE4eGZ4UFRwT2I1ZVM4Z0xpaUtaVGhMZlZRbTM0SFRvYXFSUThRNWN5SVdLdU52QXJ2aUJIaXBPcVpnbjJPWmtpZExUSFNQLXAxM2RFQUFrWjhiOHc?oc=5",
-   "summary": "XRP Price Prediction: $0.95 pivot holds as funding stays neutral and XRP Ledger lending launch is delayed Blockchain News",
-   "published": 1796195096,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796203870,
-   "id": "f3a43780a0565520",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "02002d8032940849": {
    "title": "Resistance near $0.151 caps Cardano recovery attempt: weekly forecast - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWdSNFhiN2hkb3lDN2VKYmNzTFc1VklPdUJnYmpDdzgwU09RMTFfanhaMjBkZWR4eTIwYzl2RnBfbXpVMTBZMXVQLUVKdTM0akpfT212MVBvd2Z4b2hlUEdZb1ZBYjFaZWUwV21CWjNjT3BNV1UyQmdGa0dRN01GSGtvYlFpektuUDRZcXdjZ3dTZnF1UENVdDAwUlVza0k?oc=5",
@@ -1794,25 +1576,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "0a196304758ac4a4": {
-   "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd04zdWRNbTB6NmxlUGN0SXVhM1dyQzlDQjZNeFhfR193bUV3eFd5RDB2MHdZWF9lSHE4LWtWdXJCb3dGd1R4WThYTHQ5TWVyOWRKME1yV0JPLVFPekRvYlJ1cUNLRmdfeG1HRFFwclVFMGtUQVhTNzNibjM2dXRuSU84b1d1VVIzR1lEQWJFOTluVGFkakluN0tjQXpyMGtDcmhWYzNR?oc=5",
-   "summary": "Bitcoin treasury stocks: bargains and risks after MSCI removal Yahoo Finance",
-   "published": 1796195100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "0a196304758ac4a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b1aa8dbf12807aca": {
    "title": "Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish - TradingView",
@@ -5293,25 +5056,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c9beaa19651d66cf": {
-   "title": "Current price of Ethereum for December 2, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TOW1BS3BoLVYwQ2tSLXlwU21tbi1RRU5YUE5uSGE0WUpnVHdfaExtcVBaVTRBVE90c2xINm9Id0l0QU44U3FybkgzU09wWi1yMV8zZDZfcWd3RFBkc0dBdGlONUtLUnNM?oc=5",
-   "summary": "Current price of Ethereum for December 2, 2026 Fortune",
-   "published": 1796194923,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796213467,
-   "id": "c9beaa19651d66cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "385044d15e67631b": {
    "title": "GMTrade led Solana perpetual-futures venues for an eighth month, with November volume of $14.64 billion. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkhkWGpOdGtySWM1ZEl5d25GWW1oZFhVVWtuQ3c4WDk4LVEtRWR0Wm14dERYM0pkMmJRSjkwdDZLRi1rNlVMcmpMdEplMkxhMjlwUTRab0JGYjlFMTNzU0FXLU1MLTlQaURoZkpIdkpURkhVUFVMWFBpb0FETkZpLVFJZVJWcnF1c0FzU3hTOUdmaXBMRkgybw?oc=5",
@@ -5889,25 +5633,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "3be9a60d61189d8c": {
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLTZWM0gzZm1yTHZEdVU1QnJBNmZvcnpKdnVEaW8xS0FCem8wN3BDMDBxOWVoUEtLeGZ1OHc4YjY1RFNXT0xGSjIwREtQQ0VJd1lNS2k4a0xJTHJORm5PUjExS2o2SW1WR05IeWFmVFhrNmNEZTFhMWVwQ0Rxc3VlVUc5NHdSaTN4N1doS3gyYmkyMWRIQnktN3d1YU9aeFlpQlVtYmllX25FampOSGR4SVE0Z256ZnVKbWVkemJvZ1IyMTdPMmloSg?oc=5",
-   "summary": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments CoinDesk",
-   "published": 1796194997,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796214678,
-   "id": "3be9a60d61189d8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 4
   },
@@ -12965,28 +12690,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9141f135db49d8d4": {
-   "title": "Solana (SOL) Price Prediction: $72.41 price holds above key support as ETF inflows and bearish December seasonality clash - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjlVWU00dElNQ3NkalRrQktfTWZ5RVk0VGtWV0xGTlQ4SUNPZUpqRXNMT1lZX0R4OVp1akF1ZEVjNDRSUFMwa2FuVUpsZDJrLWhacHFsZVlVaTBFY1JrR3ZfdlZWeUhjS2xHTWozUS1zOUhveC00eHVtSjRwMjVPa3dSd0l6WlFyRXJzbHlHZF9jcHpEaVRaMjUwMno?oc=5",
-   "summary": "Solana (SOL) Price Prediction: $72.41 price holds above key support as ETF inflows and bearish December seasonality clash Blockchain News",
-   "published": 1796195216,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "9141f135db49d8d4",
-   "score": 0.0,
-   "words": [
-    "bearish",
-    "inflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "16ffad53dbc04a7e": {
    "title": "Solana Mobile has burned 2.9 million SKR tokens since its buy-and-burn program began on October 15. - Pluang",
@@ -34609,7 +34312,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ee0cba74227a0d3c": {
    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years - CoinDesk",
@@ -35639,7 +35342,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "49e80611b71f2fc6": {
    "title": "Dogecoin Price Prediction: Wyckoff Setup Signals a Major DOGE Reversal - CoinGabbar",
@@ -41244,7 +40947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "730ae25a0142e8ad": {
    "title": "11 Best Crypto Exchanges in December 2026: Fees, Safety & Rankings - Coin Bureau",
@@ -44122,7 +43825,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "77ea9d4b7fda8849": {
    "title": "FDIC: insurance fund shouldn't rescue stablecoin banks - Cryptonews",
@@ -60843,7 +60546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6872d18727656117": {
    "title": "Dogecoin price on Dec 3, 2026 at 10pm EST Prediction Market - Robinhood",
@@ -63401,7 +63104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e1e5056f34ee18d8": {
    "title": "Gold experiences a justified profit-taking– Analysis –04-12-2026 - Economies.com",
@@ -65064,6 +64767,87 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "42b9d65c70845f74": {
+   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUU51dGRzWHlGY0VxRTdTN3NISkJyWFJoM0tGeVBfa2VDcmR1SGp5OURKU2hudWhxVHczTVNvSmVhWERGaFlxS0huTF9seXVGTS1UOFJ6cHBzSktWU3NmR25LS1dTb0ZkYmthRnZLa2pQLWZLMXk1czduRkpzdnBpVmNtc3FfajVmMmx0R1YxaF9Cdmk2eXZ0b2cyZDVJNGI3MlVSNUJURU9veDA1U1k5eF8xd0pfTFRlOWt2Uk5DMHTSAcYBQVVfeXFMT0FOTlg5TGJHTnJkX2ZnR24xTHNhdkJyNnVoWTVrUDg3andlVTJfakdIbkFOZENkLVFKaTZaUG1QYjJFblhLSnJEZ01WSkdndzNmWEFyZWV2YVJoOW0tN0dFLTVoZU5LQm9DSzloaC1qYVNNOVZvVjctRTdfbkVMekhVWlp2UGpTLXBQSVdYM2ROQXVWeldDcTBKS0hkdWJOZTRSREQxLWFNZ1V6S3hPTE1Dc3ZuSkEtQUNyMzRULXhHbXprb1Jn?oc=5",
+   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? Coinpedia",
+   "published": 1796366932,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796368256,
+   "id": "42b9d65c70845f74",
+   "score": -0.96,
+   "words": [
+    "falls",
+    "lower",
+    "sell-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c94bbf878fb3a375": {
+   "title": "BNB slides around 6.5% as momentum indicators confirm bearish pressure and heightened volatility - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkFQdWhiWV9DSFRvWTR2TnpUem81NHpwQVFXVXp4Nm9nSEpNQTVWa21HSG1RYU1WZU1zM0VDOEpHS2ZNTll5YnY4bjZYTUNUSkJKSDFJNUloeHgyTnNKdU9nazBXSXpSQnRXSzMwUk40UndUd0J3NThCcmFYY3ZvYkZZYjFFTVRxQ3AyZ2RUUEFnNkpoOHQ1dkJWZllsVmd3M29N?oc=5",
+   "summary": "BNB slides around 6.5% as momentum indicators confirm bearish pressure and heightened volatility Traders Union",
+   "published": 1796367746,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796368256,
+   "id": "c94bbf878fb3a375",
+   "score": -0.905,
+   "words": [
+    "bearish",
+    "slides"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f25a17d720b62cd": {
+   "title": "Upbit STABLE OUSD FDUSD Listing: Three Assets, Two Start Times - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk1JQ28xYkktVVQtX2wwNUN4TkxwUDN3STV6WE9WRTlBWnhQTk5KUll6c3llTW5GUXJ0MDdXV2JWMzZvRnU5MTdZVzFGNFlVYjJuQmRsVG1aR0ZVNmNxZUlMdmhTOGs0eHFzZTI3Q2w1SnBQREVBbUQzV2JPcnRSdmp5MjVlemRzTjhERDhuaVFIUQ?oc=5",
+   "summary": "Upbit STABLE OUSD FDUSD Listing: Three Assets, Two Start Times CoinGabbar",
+   "published": 1796367600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796368256,
+   "id": "8f25a17d720b62cd",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03c8b67e3424994b": {
+   "title": "Binance Post-Quantum Cryptography: Are Your Crypto Funds Safe Today? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1VPcWJnZ2xkUnhvV0dRVWs1dzRINEpscjljUkUwbHplSXRCWk8xdFBIM3hNTHJ1cjg3aC1uOEZjN2s5TmJoTlZuY3YxZUlyNlFYaHlRWHE2X015RkdPb0pMUGs5dGQyRW9FWUhaTmIzVy1uTnpjZm94WFhIaHhSaGtGUWROY3Q3WnVCelpvdnVFZw?oc=5",
+   "summary": "Binance Post-Quantum Cryptography: Are Your Crypto Funds Safe Today? CoinGabbar",
+   "published": 1796367600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796368256,
+   "id": "03c8b67e3424994b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
