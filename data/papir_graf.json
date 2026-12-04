@@ -16,15 +16,15 @@
    "risk_usd": 22.37,
    "notional": 950.16,
    "entry_ts": 1796404865,
-   "checked": 1796404865,
+   "checked": 1796405476,
    "reason": "„DefiTuna shuts down after reimbursing exploit victims drains its treasury - Crypto Briefin“; sentiment SOL −0,07 (11 zpráv za 24 h); trend: cena 64,58 $ pod 50h průměrem 67,29 $; RSI 14: 30",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.67,
-   "last_price": 64.58,
+   "unrealized": 1.54,
+   "last_price": 64.43,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 22.37
+  },
+  {
+   "id": 29,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.98,
+   "sl": 6.100801653798563,
+   "sl_initial": 6.100801653798563,
+   "tp1": 5.7987975193021555,
+   "tp2": 5.7383966924028735,
+   "tp": 5.7383966924028735,
+   "qty": 86.51674482575463,
+   "qty_open": 86.51674482575463,
+   "risk_usd": 11.18,
+   "notional": 517.37,
+   "entry_ts": 1796405476,
+   "checked": 1796405476,
+   "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.36,
+   "last_price": 5.98,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche price slides below key averages while Emin Sirer highlights network safety - Traders Union",
+   "fees": 0.258685,
+   "slippage": 0.103474,
+   "funding": 0.0,
+   "funding_ts": 1796405476,
+   "trailing": false,
+   "atr": 0.08053443586570892,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    }
+   },
+   "base_risk_usd": 11.18
   }
  ],
  "closed": [
@@ -1968,14 +2020,14 @@
   ],
   [
    1796403060,
-   2235.93
+   2237.78
   ]
  ],
- "next_id": 29,
+ "next_id": 30,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796404865,
-  2235.93
+  1796405476,
+  2237.78
  ]
 }
