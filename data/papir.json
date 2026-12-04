@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 20,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.833357,
-   "sl": 0.833357,
-   "sl_initial": 0.8542173270946729,
-   "tp1": 0.8020665093579907,
-   "tp2": 0.7916363458106543,
-   "tp": 0.7916363458106543,
-   "qty": 908.4128894322913,
-   "qty_open": 454.20644471614565,
-   "risk_usd": 20.02,
-   "notional": 757.03,
-   "entry_ts": 1796370671,
-   "checked": 1796405476,
-   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
-   "quality": 89,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 14.21,
-   "unrealized": 31.6,
-   "last_price": 0.7934,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
-   "fees": 0.560668,
-   "slippage": 0.224267,
-   "funding": -0.026779,
-   "funding_ts": 1796400000,
-   "trailing": false,
-   "atr": 0.013906884729781894,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.2 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 20.02,
-   "tp1_ts": 1796398260
-  },
-  {
    "id": 22,
    "coin": "LTC",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 9.96,
    "notional": 461.63,
    "entry_ts": 1796387474,
-   "checked": 1796405476,
+   "checked": 1796406061,
    "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.98,
-   "unrealized": 12.45,
-   "last_price": 38.63,
+   "unrealized": 13.27,
+   "last_price": 38.49,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -114,6 +57,62 @@
    },
    "base_risk_usd": 9.96,
    "tp1_ts": 1796397960
+  },
+  {
+   "id": 23,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 50326,
+   "sl": 51661.31380927115,
+   "sl_initial": 51661.31380927115,
+   "tp1": 48323.02928609327,
+   "tp2": 47655.372381457695,
+   "tp": 47655.372381457695,
+   "qty": 0.007195752138043948,
+   "qty_open": 0.007195752138043948,
+   "risk_usd": 10.12,
+   "notional": 362.13,
+   "entry_ts": 1796406061,
+   "checked": 1796406061,
+   "reason": "„Bitcoin's quantum selloff confuses preparation with a breach - ETF Database“; sentiment BTC −0,45 (152 zpráv za 24 h); trend: cena 50 326 $ pod 50h průměrem 51 962 $; RSI 14: 35",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.25,
+   "last_price": 50326,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin's quantum selloff confuses preparation with a breach - ETF Database",
+   "fees": 0.181067,
+   "slippage": 0.072427,
+   "funding": 0.0,
+   "funding_ts": 1796406061,
+   "trailing": false,
+   "atr": 890.2092061807688,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.12
   }
  ],
  "closed": [
@@ -1264,6 +1263,69 @@
    "gross_pnl": -9.56,
    "pnl": -9.98,
    "r": -1.0
+  },
+  {
+   "id": 20,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.833357,
+   "sl": 0.833357,
+   "sl_initial": 0.8542173270946729,
+   "tp1": 0.8020665093579907,
+   "tp2": 0.7916363458106543,
+   "tp": 0.7916363458106543,
+   "qty": 908.4128894322913,
+   "qty_open": 0.0,
+   "risk_usd": 20.02,
+   "notional": 757.03,
+   "entry_ts": 1796370671,
+   "checked": 1796405476,
+   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 14.21,
+   "unrealized": 0.0,
+   "last_price": 0.7934,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "fees": 0.740451,
+   "slippage": 0.29618,
+   "funding": -0.026779,
+   "funding_ts": 1796400000,
+   "trailing": false,
+   "atr": 0.013906884729781894,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 20.02,
+   "tp1_ts": 1796398260,
+   "exit": 0.7916363458106543,
+   "exit_ts": 1796405760,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 33.16,
+   "pnl": 32.15,
+   "r": 1.61
   }
  ],
  "equity": [
@@ -1645,14 +1707,14 @@
   ],
   [
    1796403060,
-   2036.36
+   2037.48
   ]
  ],
- "next_id": 23,
+ "next_id": 24,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796405476,
-  2036.36
+  1796406061,
+  2037.48
  ]
 }

@@ -1,154 +1,5 @@
 {
  "articles": {
-  "b298b730f083ef27": {
-   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-   "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-   "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-   "published": 1796232963,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "b298b730f083ef27",
-   "score": -0.826,
-   "words": [
-    "hack",
-    "stolen"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "6c9a532ef7d5900d": {
-   "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
-   "link": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
-   "summary": "Bitcoin Magazine White House and NSA Say AI Isn’t an Immediate Threat to Cryptography The White House's cyber office, the NSA and CISA said recent AI discoveries affecting some cryptography do not pose an immediate and widespread threat, days after Anthropic released theoretical lattice papers. This post White House and NSA Say AI Isn’t an Immediate Threat to Cryptography first appeared on Bitcoin",
-   "published": 1796232834,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "6c9a532ef7d5900d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8044e54923362119": {
-   "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled",
-   "link": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
-   "summary": "The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations.",
-   "published": 1796233058,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "8044e54923362119",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "191419a73c94f952": {
-   "title": "Terra Classic Restarts After 84-Minute Security Halt",
-   "link": "https://thedefiant.io/news/security/terra-classic-restarts-after-84-minute-security-halt",
-   "summary": "The chain kept producing blocks past the planned cutoff. Restarting required validators with more than two-thirds of its voting power to run the patch.",
-   "published": 1796232801,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "191419a73c94f952",
-   "score": -0.604,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "66fa1095df1d84a7": {
-   "title": "Google Rolls Out Gemini 4 Live and Faster Translation",
-   "link": "https://thedefiant.io/frontier/ai/google-rolls-out-gemini-4-live-and-faster-translation",
-   "summary": "The two audio models are rolling out in the Gemini Live API and Google AI Studio. Google says the new translation model starts speaking in under two seconds.",
-   "published": 1796232765,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "66fa1095df1d84a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c74909a1e81ac989": {
-   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3JDeU01bDZJUkg4NmJvVm54eXNraGxmQ0hsVDNONkpMck5SdDN0ei1iUkFRMUxaVFdUNUIwTHBYcURLekU3cFlWc244Y1pjdGlVT2haSkpMUFlSRWhSbmVjOVJJYkZsSTJSSFJnbm5aSFFHZFlobW9WRFZhenFveUwwakVXUQ?oc=5",
-   "summary": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust Decrypt",
-   "published": 1796232963,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "c74909a1e81ac989",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "55f24b42a5534084": {
-   "title": "Financial Services Roundup: Market Talk - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3pFWGZ2SnJNdGZNZXVOMW1HTF9DVDJqNVJsUzdwdnJlS1ZRR0ZGUk1VR0Q0emk4Q2ttQmpEVUNuemE1ZmY4aW9SbGo5NDByaTdOM3JFX3BNd1Fvd2VJNGMyWk5wWG0xUmIwSXNSTmtnNnhBdHp4b0ZHZWlyWjNwTHJsQ0lNb2lq?oc=5",
-   "summary": "Financial Services Roundup: Market Talk 富途牛牛",
-   "published": 1796232914,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796233257,
-   "id": "55f24b42a5534084",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "756fbdb6282f403b": {
-   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQclpfSVdZVUE1clVJMEhCclN5S0YzN2FacXFuQUFSYzM2YTl0b3lJVHhaSUxDX3RQdk5YZGYzRGptS0NFRkVSQ1ZxcE50U29wRUhaUUVIdkxfbU1jWW5GYmtxQmxTeS1TVGl6LUFZbmxueGFWMUc5cVZxb0Y5N2lFOFM1QTNzUnoyTFFtNnhEbE85MDB4WXlsVXREOW0tQQ?oc=5",
-   "summary": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust Yahoo Finance",
-   "published": 1796232963,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796233863,
-   "id": "756fbdb6282f403b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "511f8f0864597f45": {
    "title": "Ethereum Developers Propose New Lighthouse Security Checks Amid Network Validation Concerns - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1RCUFNoNElBTnJmbXhDbk1mWldQZjlJdkh5ZDdZU1BPOGxUcEtoZFl5bFlDaE1WTVN4UlBpRmFya0pIWVY5MDVxZ1BvcUdJVnFsWndlZmRMWlNibVJlNEFSUnZtLXgxSnQ4Q3pnVTlMNzlTODNCT3lPUVpaY18xa0pBLWk4WTJWZ0s0bDFBd0ZVT0lUVHZjQy1LYUNOajRrdGhYNExhNVd5aTNpaUdyTmJyUQ?oc=5",
@@ -206,25 +57,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "e750cba6867f8036": {
-   "title": "Cerebras stock soars as Nvidia turns rival into AI partner - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlY5LThZR3F3QVJqMW9hRXF4aFQ5dllwUk1uVUYwamlHM05hUmNLLWNmVjR0NTFSREVBNGFSTUpSZWNVRnlVRkc1VFZvZ25yZk9lREx0RXM0aUx1cF9yb2NHTGFZMEFPWFJhbUd4U2g2UEhudHNTb2NDZ3pyMl9ZTHV6alhzeU9MNEd6TXhBWjBIWHE1MWs3V19lUlhVQQ?oc=5",
-   "summary": "Cerebras stock soars as Nvidia turns rival into AI partner Yahoo Finance",
-   "published": 1796232780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796233863,
-   "id": "e750cba6867f8036",
-   "score": 0.834,
-   "words": [
-    "soars"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f927e92cf17b4c8b": {
    "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd05hdHZuTEpTWVB4dmNkN01UeUtSZF9VQkVpRXVxeWlHVWo5LVFoUmJ0VXQ5Y0FsNUV4VzNxX0hvTUFYY0V0eks3UmhHSXJpV0pNNzJQd2JvenlPeXNvSUNnNDJmTXBRX2YwdWlnelBKRE1EWXhNOGFnYkF5MXRLOFRlWnFXU3ZLU2lrYWF5eDEyam5vZFpmS3VGUVh6TTNmbnI1R21jTndscmhNYzJnczduLURlNzQ?oc=5",
@@ -241,23 +73,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7581019932af085": {
-   "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
-   "summary": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed Chase Bank",
-   "published": 1796233210,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796233863,
-   "id": "c7581019932af085",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -581,27 +396,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d6d09bb1dcf2024": {
-   "title": "Cardano price: Plutus release 1.73.0.0 advances node 12 integration - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlJJeGVXT3JVWjhtdHNMeTY1Z3JBOUNYNXY5cW9SdXVyajd6UnVoZjdzZHVLTkRnbVFkZnlpTXRHNlNqcW5XX0lyZ2tDOVJ5djAxSGNTZk5oVV93SERPYUdua0dkXy0zeldaRUh3dmlhaGFib3lhWnE0UEhEQUF2dXRmdmJQTDdIYzZPUWNfeFZmTjVaS2JURFRFS25vWk1EQzVDeXNxU0gtNm83OG52V3I3U3JpcDZ2X1RoTVVjbkN1a244a0RR?oc=5",
-   "summary": "Cardano price: Plutus release 1.73.0.0 advances node 12 integration ad-hoc-news.de",
-   "published": 1796233034,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796235661,
-   "id": "5d6d09bb1dcf2024",
-   "score": 0.422,
-   "words": [
-    "integration"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "78e3d376f9e1fc1c": {
    "title": "LTC Foundation Warns Older Electrum-Litecoin Wallets Are Being Actively Exploited - CryptoDaily",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU0I0ZXVwVnVKOTN5aDZPZzljVERJYXBwM3M1M2E5dHZOeGxaMmsxQ09DalltdGZsRk1rX0NPU3RWc2R6dUJjTk0tejVzVjIwUkVSVkd3SEpZUEF2Wm1IQkNudGN2VmF2RkE2aVRlN2kycTJ6RzdxTEhwNHNnRTY1NEh6T1daa2FZQXlPeXdPOHhYdDJyMnFMei14N20zTDhkTVpOUG8za2tXS3JwOHZyRVlyYlRwZw?oc=5",
@@ -733,48 +527,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9f7020e6a871b8a8": {
-   "title": "XRP Gains on Bitcoin as Volatility Drops to Multi-Month Low - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkk1UXctdzdjYWV4LVNLRnJ6ZjNoSUVHUlpfZXpSMXpTc2xBbXdoelQ3dXdfQm10M1VBaUFDR2ZRTVFpOG51V21ZbkJsMG1UTm4yejl5RExYcjhTOWhsbmZ2dUtpazFqcTg5aFdCU2VSYnVNUFBMLURMaHJ5OUJWUWNzNnNtQ0xXNGlHQnRoQWdfSGliZkHSAZYBQVVfeXFMUFZJNVF3LXc3Y2FleC1TS0ZyemYzaElFR1JaX2V6UjF6U3NsQW13aHpUN3V3X0JtdDNVQWlBQ0dmUU1RaThudVdtWW5CbDBtVE5uMno5eURMWHI4UzlobG5mdnVLaWsxanE4OWhXQlNlUmJ1TVBQTC1ETGhyeTlCVlFjczZzbUNMVzRpR0J0aEFnX0hpYmZB?oc=5",
-   "summary": "XRP Gains on Bitcoin as Volatility Drops to Multi-Month Low Coinpedia",
-   "published": 1796232773,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796236273,
-   "id": "9f7020e6a871b8a8",
-   "score": -0.0,
-   "words": [
-    "drops",
-    "gains"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b42b38cabe84cfdc": {
-   "title": "Ripple’s RLUSD Pulls Ahead of Trump-Backed USD1 as Supply Gap Reaches 287 Million - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xSjY4OERzd2h4SktUTWxJLWo3c250b2JMNUtNdGJTbFdxZkVsQjdIRmZmdWxJWG5UVUthTjNHOUhEMHdjMEFuUUJmYVBnTkpxZ3NtY1JPcHlpS1BEbVdmYjFPQkZxT19MRTJmUmUzRjVUcDBLOXZEWXVtWQ?oc=5",
-   "summary": "Ripple’s RLUSD Pulls Ahead of Trump-Backed USD1 as Supply Gap Reaches 287 Million Kriptofoni",
-   "published": 1796233200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796236273,
-   "id": "b42b38cabe84cfdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "78e92571201d373e": {
    "title": "Litecoin Foundation warns attackers are exploit... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQXzBKbUlWc05RTWg4dllXbE52VHZkVWlvN1NfVWxuMXBuMkw0M3BxWi1TeFFQSEdMaWU2UlFjc09JUnlWckJCQWVIeGl6c0pHWC1xMXVPd1hydU5JQ2pGMURNM0FiY1VnbnY5MnhrRjNnUUZpTEZVV2g2VUViR0VwbWNVZ1pKbThJbllDWG9QQzg?oc=5",
@@ -796,25 +548,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "bbac4a4405e933a8": {
-   "title": "Why Nvidia Stock Is Down Today - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckRKTlBRNmJMc3U0b2J2dlE0RlJ4alE2bjhHZTNsdUFJUG9ZQlNrWmhyQVV5VzYzWUNIbkhwSVNrMjVWVFFyYk5FZTZKOWVJcjEzNDVzdkZFRXRpZFdqRllhYXRKMmlSZXd2d0FKM0dKZm5wRldzakV0ZjIzV2V5VUs4OUhzdkhaaXVCRnVFUGNLRThjM1BF?oc=5",
-   "summary": "Why Nvidia Stock Is Down Today Yahoo Finance",
-   "published": 1796233022,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796236273,
-   "id": "bbac4a4405e933a8",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "79215dd7e174af30": {
    "title": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028? - Benzinga",
@@ -1072,23 +805,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "6c57cf2a4362a047": {
-   "title": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjZrLXJKcDZrdXhZcW1LYWoydkUwUFlKa3VLYWlseWd1STlOTFFCd2FQTEVXNzNUNFNNTThvNnRFaU1rQVNmMkxjOEJjZ3h1X3dBVlVkTEJtelV6N3VSSEJteGtlR0prcHo4eWFjRDU1R1VhMGJFUzc1R3NJUzRDYm9NSjNnY3NBVEJ3T3NMQ01mUGNEN0dNdDVXQWpCX2JYYURqazhRZXNLODVaS0JMQTRocndZUkRCUnc1N2g5MDJiM2xadTUyQzZDYTdaUQ?oc=5",
-   "summary": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback Forbes",
-   "published": 1796232960,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796236856,
-   "id": "6c57cf2a4362a047",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "eeb4dcbfbe1073b6": {
    "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other - Yahoo Finance",
@@ -1599,25 +1315,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "9259a4ddc4959011": {
-   "title": "Why Nvidia Stock Is Down Today - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LTVBiR1JfUjlMSnQ1Rk9vLTRYOU1aSjRQVEswM3A0RHhETm90UWh0SWV5dm5UcjlSWDZWMVFfNFRvY2lPNWFpeHVUYTV1U3E4bms0S2xPR2tDeFZmUFIxSWNtS290cWVPQ05xR0FR?oc=5",
-   "summary": "Why Nvidia Stock Is Down Today Nasdaq",
-   "published": 1796233020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796238658,
-   "id": "9259a4ddc4959011",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "69349c07df0aa359": {
    "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - Yahoo Finance",
@@ -5650,25 +5347,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "09acae5fac3e93e7": {
-   "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU25PblhGZTl3NG1WYWNMY1ZMT01YYWdzVHRrckd0LWU2SFBJQWpXWm9NSjc1WExLeFp1SjNxcFdXYTFEQ1VjZXF4RHdDd1FlM09wMTF0T1BhLXpVN3Q1cU5fbVUyYnhlUWJxdnBueUZSbFJqVm1peDlVZEdqbG9yVA?oc=5",
-   "summary": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography Bitcoin Magazine",
-   "published": 1796232963,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796251854,
-   "id": "09acae5fac3e93e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "530ebc0edb29d2d0": {
    "title": "RIP Warren Buffett: His Timeless Rules Investors Should Remember - CryptoRank",
@@ -35333,7 +35011,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "10e985019be5bd27": {
    "title": "NSA warning pushes Solana price below $63: will SOL fall under $60? - CryptoTicker.io",
@@ -37004,7 +36682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eedf4eeeafd86087": {
    "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - Coinpedia",
@@ -39899,7 +39577,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "dbf7892c1f305f8e": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Zawya",
@@ -43813,7 +43491,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8d50e04b1418d314": {
    "title": "When will mortgage rates go down? Rates are still stuck above 7%. - Yahoo Finance",
@@ -53426,7 +53104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5e397587967df0f0": {
    "title": "The cryptocurrency market experienced a wides... - 链捕手ChainCatcher",
@@ -55979,7 +55657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "030d1316f2feb38b": {
    "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve - Bitcoin Magazine",
@@ -60257,7 +59935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7f2368133b47b482": {
    "title": "Ethereum’s Second Post-Quantum Devnet Expected to Launch December 8 - TradingView",
@@ -62874,7 +62552,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8ece8ab2e49a0685": {
    "title": "Ethereum draft pulls quantum defenses forward into the I* fork - Crypto Briefing",
@@ -63060,7 +62738,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0ab0b8b59d8114da": {
    "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
@@ -63277,6 +62955,249 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "24b14885fb6993ca": {
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+   "published": 1796405763,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "24b14885fb6993ca",
+   "score": -0.537,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8dcd6732707609d7": {
+   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Virginia Business",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGhUdzhXWE1CUmtQcXJtSWlWMHd4VEplYVRsOHZnQXAyNWJlMHltVGhGOHROcXhXMW9POEhNdmxWOHR0MnFSc3ZVdlREYmVNb2tvMmFnZm9qZC0yZ1k4YXVLaFpIT0ZoM18waVBoX2ZjZERNZzZoT1Vod3pzeHlBODdiVWVrRDNpNmQyR01B?oc=5",
+   "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Virginia Business",
+   "published": 1796405443,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "8dcd6732707609d7",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cbf8daa937d22c09": {
+   "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0tVR1FVcUlBVzlDbjA2OWlyQlBIWUdzUWRRTVd3akV4NUNic0RQbGd2Nm5BNmp2Rm5tRkNFSDVQMDNkNkZicTJiTmZWcnYzdWFUUEUzN3NDbzR2eXZmS0VRYUQtOFkzLUxMQU9OTWdHbWlHZWhxX2FaSF9IeGRaaXlNQ1RzQ2dQV0hBbw?oc=5",
+   "summary": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? Nasdaq",
+   "published": 1796405100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "cbf8daa937d22c09",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ffb28c31f7669ff0": {
+   "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVdYZzRUdzlXaGZDTWJHTkpHbGNDQ3M4VjJNOFZyRl81Z2dyVGZlOWxnY21rRi05RDktbTVkVHo0dUdqZ01vR1Fxc0hIZXFzNGhWN3RJanVxVTY1MEdDSW51ZjNhOW1pOVJBelRSN0o5YXJFdVBpX2h0eDdtdmJHUmM5R2RZV2hXTmlSU2ZsUUZWdUVqVnprMDhlR0tsdE15a21KOExRX292RXRST01NR19JYw?oc=5",
+   "summary": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? The Motley Fool",
+   "published": 1796403919,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "ffb28c31f7669ff0",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "356f701b0ad6348d": {
+   "title": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5",
+   "summary": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k Bitcoin Magazine",
+   "published": 1796404716,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "356f701b0ad6348d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a62aa64cffc83cf0": {
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNktteXBMLWVSNFVFY1lJMDZhRnJWWS1tZ2xZMVFmVW80WnRZZzBDQjhQcFI3ckYzUGl4SUhjOHd1UE8xcXQxb0JtczRYbDE4a3BmVlVVWFB1ZDdSa3lzNWctaWZ2VlZSQzhfY0h2dTdMVkhHZFh5cnMzd19RRVIyblN1RmowLTQ?oc=5",
+   "summary": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' Decrypt",
+   "published": 1796405763,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "a62aa64cffc83cf0",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "abf6a4798c2bdd7f": {
+   "title": "Ethereum Drops 2027 Anti-Censorship Feature to Fast-Track Quantum-Safe Signatures as ETH Falls 3.8% - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZT29nMy12NzZoWTNScFdiV1R6QW9MZGQwRnVIQzJBaExGcWpGQ05xU3JROUNsUk9aa0xQaTVoUlNvZm5XSWI3ZGhYNWlSdm84QVFnOVZ0WmlDZURRSkhwOFlfNXlqY2NQWjFicXhvb014QnEtRGc?oc=5",
+   "summary": "Ethereum Drops 2027 Anti-Censorship Feature to Fast-Track Quantum-Safe Signatures as ETH Falls 3.8% finance.biggo.com",
+   "published": 1796405700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "abf6a4798c2bdd7f",
+   "score": -0.834,
+   "words": [
+    "drops",
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2302962e091bda6a": {
+   "title": "Ethereum Launches pq-devnet-2 with 65,536 Validators - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYnYwbDR6cE1URmdqOHk0Z20xWXItbDdLX3VVVUdnUlBvOXZmblcxOVZjQXdMdmdJa0RrY3k3YlhyWFJEdnF3cndZd2JKcWUza2tKcTEwZkFrRHNMcTBFdVdod1Y5V21uNjJwRUlHVWpxcFZ4Q203OHdGb3gwcmZsYkZ4Z1dsTjFUZnlyOWNieWZHQQ?oc=5",
+   "summary": "Ethereum Launches pq-devnet-2 with 65,536 Validators Briefs Finance",
+   "published": 1796387400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "2302962e091bda6a",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf7e3e95b0aa2145": {
+   "title": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GaVVlNzR0RHhXS3JsNDM0NzN0dWhuX2lVM3FqdklCR1Q2Vldpa2hBWlVEUmxhazJyQktYZkVvTFdrT0UxQV9QbmlWR0xZSldDNjBlVmFMRmxlejg?oc=5",
+   "summary": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator Binance",
+   "published": 1796400287,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "bf7e3e95b0aa2145",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "0c02a69f375fa641": {
+   "title": "Charles Hoskinson Warns Quantum Computers Could Steal 1.1 Million BTC - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGRMdGEwZGRraVF5RUZaN2VLSzNPZGtjUURIZnVnMjZLNGZ6ZGd1MUZDX0Mwc1RORVVsRTVNa3o0UlVSOVJfcUdsT2QyM1BtalVBbUlWRWdkczd3dW1CUU5qck9sLWVaOW44clhtWmZ2X2VqRUZHQzhxSnZIeDByRkQ1RnlDVlc1Snl2aE9uTmNtX2g5bm5JV05VRU5fUENPcmtXcXBB?oc=5",
+   "summary": "Charles Hoskinson Warns Quantum Computers Could Steal 1.1 Million BTC KuCoin",
+   "published": 1796389161,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796406061,
+   "id": "0c02a69f375fa641",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6d461df6c368b5f": {
+   "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
+   "summary": "Nvidia is 2026's worst chip stock as Micron races ahead Yahoo Finance",
+   "published": 1796405336,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796406061,
+   "id": "a6d461df6c368b5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7637281e35333c3": {
+   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkowSXFRSFNvSmQ2YjVPRzJ0cUtsQnI4RmNnal9IY3dmajVMZXJBckdxU21KaExCck5YdFF3bE41NWIzQldNNjhLclhGcklDR2xPMnRMU0xkSUVzQk9ETnhIaTRJa2ZwTklVeVJOX29PM3dRbmc2aERKRVJhOFdiZThQaWxNMlEzdWFzbGZNRml4MThBMF9xMXc4ZTUxWlAwOU1LcEtpeDVvcEUzSWhfNXkyTE10bnBHeE5jVHBhUU1NSWFpY2o3N3FB?oc=5",
+   "summary": "US economy loses 6,000 jobs in November ahead of Fed rate decision TradingView",
+   "published": 1796404737,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796406061,
+   "id": "d7637281e35333c3",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
