@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796360496,
+   "checked": 1796361058,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 24.06,
-   "last_price": 51687.2,
+   "unrealized": 24.94,
+   "last_price": 51609.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -62,25 +62,25 @@
    "coin": "XRP",
    "direction": "short",
    "entry": 0.870735,
-   "sl": 0.8906812872926234,
+   "sl": 0.870735,
    "sl_initial": 0.8906812872926234,
    "tp1": 0.8408155690610649,
    "tp2": 0.8308424254147533,
    "tp": 0.8308424254147533,
    "qty": 463.7622528149941,
-   "qty_open": 463.7622528149941,
+   "qty_open": 231.88112640749705,
    "risk_usd": 9.82,
    "notional": 403.81,
    "entry_ts": 1796337662,
-   "checked": 1796360496,
+   "checked": 1796361058,
    "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 13.01,
-   "last_price": 0.8421,
+   "tp1_hit": true,
+   "partial_pnl": 6.94,
+   "unrealized": 13.48,
+   "last_price": 0.8408,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -91,8 +91,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
-   "fees": 0.201907,
-   "slippage": 0.080763,
+   "fees": 0.299392,
+   "slippage": 0.119757,
    "funding": -0.016152,
    "funding_ts": 1796342400,
    "trailing": false,
@@ -111,7 +111,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 9.82
+   "base_risk_usd": 9.82,
+   "tp1_ts": 1796360940
   }
  ],
  "closed": [
@@ -1411,14 +1412,14 @@
   ],
   [
    1796359861,
-   1991.65
+   1993.0
   ]
  ],
  "next_id": 20,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796360496,
-  1991.65
+  1796361058,
+  1993.0
  ]
 }
