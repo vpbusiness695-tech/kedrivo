@@ -1,64 +1,5 @@
 {
  "articles": {
-  "29f03e0042d11831": {
-   "title": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
-   "link": "https://bitcoinist.com/ethereum-transfer-coinbase-whale-tracking/",
-   "summary": "Whale Alert reported 42,880 ETH moving from a Coinbase Institutional-labelled wallet. Coinbase's own custody and staking documentation explains why such transfers do not establish new demand.",
-   "published": 1796183960,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "29f03e0042d11831",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f799fc8d9b979bb": {
-   "title": "Trump Media borrows $450M against bitcoin to pay off debts - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGFkLW9OMC1mYlNmb3I3dmdHVE54ajIxQzIxeTl4dDBmUGVVUG8xcHFaNUJqWWFrRy1mX3dJWUNHRGFoejRPSExZSDVoamFjVDI2UmxDUURoRzNxdnpCTl9KbkpPZTdoY2p4SHhRMU1KbDgxQjZQTTNkWTRrX1pteS0zZ3A1dw?oc=5",
-   "summary": "Trump Media borrows $450M against bitcoin to pay off debts Yahoo Finance",
-   "published": 1796184000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "6f799fc8d9b979bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ebb598633e312a3": {
-   "title": "Solana’s 6-year track record signals caution ahead of year-end - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkFZa2lob3BKSDFKWk8xU2pJelAzLUpLRDRfRVpJQ0xZQUNXVmxncFZoaFBockFqNi1OSjVubXBPQ2tXd0lTSDduNU1uOERTV3lVdUxRWTdQTXFnQXd4cXNZWlZBRVlqUDFwWnpoLURaNUNWWE1FZmFIYk5yQ0pQS096cWtndTJIRWtTSnM0MTI1ZEpyNzZub3JNcGZ2RENTaGlZaUpPTmh0Z2ltcElNZGdsVDc3UnZxdUt5YmNsYXQxQUpMb1h6RXFpeFJYVGpCUEJUZzJIUGdNNjhRX0V3ZktHcGZma0E?oc=5",
-   "summary": "Solana’s 6-year track record signals caution ahead of year-end FXStreet",
-   "published": 1796184017,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "1ebb598633e312a3",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "683a2af83dce617e": {
    "title": "XRP price at Dec 2, 2026 at 12am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1QY3BxQVAwaFFpWHcybVVlZmhVcGxZNEJMSkI2V3lvbTRjODdjRURhYldjY3d3X3JncERRVW9SdnhwMFZjM0R1UW9uM3BFQ2x5N1plYW1mYXB1LXR2WFl0MjVWcnF4SjdJX0R3MlM2aVNZU1hPYmhqNHdBcUVBekNNUGc2Ulh3dmRhU0daMkpJdWMxU2ptNDF1TVRBbktDVDNLdmdxQmlpYVFTeGc?oc=5",
@@ -96,40 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "4acc6ab544508a8d": {
-   "title": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZG5YX0J3SXdnTXA1RmtIY0tRN25BMFEwdmMzSmxyMk5IY05IWll1Nk1ZbW9kYXBmUzlkLXdPenE0Z3FxZmY4eHhRRllCODhqM0lQVG10NUJ2VGoxZnkzVXBIVHVzZUV1U1B6ck9HekFaQ015MGdHWFhNajVRQzNkYjM3ZlJYcmlwSVp6Y3N1UEtBZklS?oc=5",
-   "summary": "CFTC Roundtable Participants Announced: Who Joins the 24/7 Talks? CoinGabbar",
-   "published": 1796184000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "4acc6ab544508a8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a50cb9ba02ca90e": {
-   "title": "Nvidia’s Huang tells House he didn’t share sensitive data - The Spokesman-Review",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVRxcFktMjh1UHBfQkZxa0pwN2c5OWJjWWY2anh5NzRLQ3dHVnotNjR0eXBGT1hMQTQtbTFEZlpYUFlYTVRuRWx2a2Z1R2k1ak1obE5oSTRlNmF5bFdIN282cTRTdkpSblBwN0JDOVZQbjNpaUVsb2FRWmFvck9QQV9uWENMRFd5bTJEMDRQSnZhOWVVdUo2aF9lc0VsQQ?oc=5",
-   "summary": "Nvidia’s Huang tells House he didn’t share sensitive data The Spokesman-Review",
-   "published": 1796183700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796184658,
-   "id": "9a50cb9ba02ca90e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "69f897e8d46db132": {
    "title": "Canada Says Export Permit Hack Affected About 125,000 Files",
@@ -481,25 +388,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8ed21db0de36c317": {
-   "title": "WASTED Price, WASTED Price, Live Charts, and Marketcap: ethereum price - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOE0wdnhUekQwLXNRdEE1MzRacWFWVVBsaE9hT0lGcEFYWkRPZExvUWZSNE8tZ09Zdkd0REVtLXE5dE9ZVzBiSUZmRjJ5UkNIVG9uT3djcGNxem5FdDEzSlBRYlpkNEhCQmlDdjB6Y2c1NExjUm5iMlJ5Y3ZpVUVOZGlBb2g3dmVVZnVuOFlISkkxNFVlVklNRUJNdw?oc=5",
-   "summary": "WASTED Price, WASTED Price, Live Charts, and Marketcap: ethereum price Coinbase",
-   "published": 1796183531,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796188258,
-   "id": "8ed21db0de36c317",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8852386ed02a19f6": {
    "title": "XRP price at Dec 2, 2026 at 1am EST Prediction Market - Robinhood",
@@ -9484,25 +9372,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "001df3a95b0ef462": {
-   "title": "Ethereum Foundation Opens $1M Fund To Cut Audit Costs - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWNlOS10MklsUXBwM1doRWd3dUEydmtYV3JiM3c0YmJpVnh0dC1pNFZWWUhSTW04OGpqakx5emFHa1VuQ0dTc0I5M0RxUXVSUkVFSzhreVktenRNUXBvNE15ZW9lMEEzN1dQeHY2N1VVNzM2RU5ZOFFZb2ZwUzNpQ2ZrbjJzMkFuYVZXQURjRFpNdG9SRm9NQmlwY1pqYjU2bHc?oc=5",
-   "summary": "Ethereum Foundation Opens $1M Fund To Cut Audit Costs CoinMarketCap",
-   "published": 1796183967,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796215854,
-   "id": "001df3a95b0ef462",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e2dd65228bad2383": {
    "title": "Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M - TradingView",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0twUmtWUFZhM0xiYWlfWHRkSUpWcGkwTWdvaElXZTF5ZWU2dDg2R3gzdWoxUFEzUm5TSGp2R1RvdmFOcjcyV3VCX3NMenJnWTFzQlEwNUktWmpta3NSajltTjQ5emtXUXFQMmlMaGZBekx3NW82NVFmRmsxRHJGTHhMaGxvSERtUTBjTW5EcnVjb2xBVThMWnR3U3lQV1JNZHJIX2o0blBBS1RBRmVSRVZESlpST01IWWxyOVdoTHNUOW9pUGc?oc=5",
@@ -10745,27 +10614,6 @@
    "score": 0.422,
    "words": [
     "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ef64f472d13de8f": {
-   "title": "Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVl6dE9QN0EyNmJWcFltRGQxcF9GcTF6ejZwZzhHLWw3QlVCcTlGdnRvLTc3eGlNOWlPY0RYQW5RYTc5WUw2TUVCdUpSLXVIYXpIdE5IZVVnSk1IV0hISHNPOVdTUDgzaWFxdk5CSkdsRS04akVlUzBiSGl6SnMwNDhFMi13SUtXUlJIM3lyaE5Pdktrd0lWLWd6SjBuTXVDOTFQNw?oc=5",
-   "summary": "Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation? Yahoo Finance",
-   "published": 1796184000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796218272,
-   "id": "5ef64f472d13de8f",
-   "score": -0.537,
-   "words": [
-    "drop"
    ],
    "coins": [
     "BTC"
@@ -16437,27 +16285,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1c2102432372cce6": {
-   "title": "Bitcoin Price: BlackRock's $430M BTC Outflow Explained - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yUHBNWGNJTjhrdUotSVFhRUp5ckdBU2JFUjg0QTdKeTNVeWNNeE5feDl3SU9hNFpnVUltUWpmZWtkVTR5MmlIeVNCbHMxU181MV9sSDd6Q1pyYnAtaldZU28tVnZvbTA1a1RDekUyblB6N2hTVUpGbg?oc=5",
-   "summary": "Bitcoin Price: BlackRock's $430M BTC Outflow Explained TronWeekly",
-   "published": 1796184000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "1c2102432372cce6",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec6178c37c246cee": {
    "title": "EBA report finds nearly two-thirds of EU-licensed stablecoins show little or no activity - Crypto Briefing",
@@ -64929,7 +64756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "200cdc992ab4c8d0": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Globe and Mail",
@@ -65693,6 +65520,68 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "04dfb7e6b6dc3f10": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNREJKQkJiS3NGRDZmWURoMGwxQ1dYYWNOemZKcmhVUUNvQzBaWkNFQTd2QWtIbmZWSkFBN1ZDT09OMnVLVWRtRkRHZDZ0MmZYdkQyX2tqclRmLTBQMlBiaFAwUzJsM2NjemtMLVhkZ05keWxrYXZmcFJtRUJGTlZzVW5ST2w5by1VTnN3WUVHc2c0RkJmZEJKQnBrYTNCUFFWX2IwMGo4anRiX1pwS0tGT3doQjJ3ckwzcnhwRWRqWFRYbHV4ZlpReEtxWkUxUEFmQWdqeWY3TjZsb20tX2J5WUxsQlF0d2w2dkQ5TWl4Q1QzQzhlLVZzYXNYc0FuTmtFeE51aUdNMzhUVnJPaEhTN3h5STBTRk1pamt6MDVKS0dJa1lJX1kyN2hJcVB0SENo?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 www.tmgm.com",
+   "published": 1796356481,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796356894,
+   "id": "04dfb7e6b6dc3f10",
+   "score": -0.905,
+   "words": [
+    "drops",
+    "sinks"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f26f241fd23f59d6": {
+   "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUg4SHR3MElmcUJJN1VUTmxVWjJiYlFURV8yV0F0OHlmMDRiVFB1azVGY2RMT0YxaGU0MThRMWUzejdILU5zSlFHOHlzNFM1U09GRWxMckwwdlV4eElHbEEwRjM3TXpqUGpCaG9ZQ2lZTHhLbUxMTTRtTUdYc0Mxc04tcW5DWWdOMThoWkliVnhNLUg3MEJ1TFU3VS1najlacC1BX3dRNG1CRmRf0gGyAUFVX3lxTE4tSC1uVmsxRnJaWi1CclA4QzhVQ1ZpVlMzZ1BrcE9nYlJ2TURibWVsemZnWFRkdTdTb2I3MUFhdXZZbS1JTFF6YTA1WTJLTGhkZ3E2R2FuclVWenNRQl9UMkVBeVhQbm1pbnlHVGF1cUx0TlFfU3YyNlNoZjQwNkxKQkJ1VlNIbF9lZXkyZzdmMkVoZkR0dWxRaXhaejJLZ2QwckQyNzM2Yjl2bmFzWlFmR2c?oc=5",
+   "summary": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 Coinpedia",
+   "published": 1796355785,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796356894,
+   "id": "f26f241fd23f59d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9587d6a22d78b5c2": {
+   "title": "NFA Withdraws Caroline Pham’s Moon Global Markets Approval - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tVnZtcVloTEJLbDBLQVY1cWJqbmVLb0tpWEk5NVhZNTl3ME83bElhSHl2SE1qQ3BZMS1ia1h4OGdNbmJKbzZKYzF0b0tzbFZfX1hDTjBJd0ljbzA?oc=5",
+   "summary": "NFA Withdraws Caroline Pham’s Moon Global Markets Approval www.tokenpost.com",
+   "published": 1796353920,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796356894,
+   "id": "9587d6a22d78b5c2",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
