@@ -2,11 +2,11 @@
  "last_level": "yellow",
  "suggested": {},
  "limit_alerts": {},
- "last_run": 1796367055,
- "last_hourly": "2026-12-04 07",
+ "last_run": 1796367692,
+ "last_hourly": "2026-12-04 08",
  "config_version": "v6.0",
  "config_hash": "3ec029463c0d",
  "mc_day": "2026-12-04",
  "hours_blocked": [],
- "last_morning": "2026-12-03"
+ "last_morning": "2026-12-04"
 }
