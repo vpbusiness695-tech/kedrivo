@@ -19,8 +19,8 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796385690,
-   "until": 1796392890,
+   "since": 1796396495,
+   "until": 1796403695,
    "status": null,
    "trades": []
   },
@@ -107,8 +107,8 @@
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
-   "since": 1796385690,
-   "until": 1796392890,
+   "since": 1796396495,
+   "until": 1796403695,
    "status": null,
    "trades": []
   },
