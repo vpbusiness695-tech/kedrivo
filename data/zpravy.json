@@ -1,80 +1,5 @@
 {
  "articles": {
-  "76a073da5de38702": {
-   "title": "Dogecoin rose above $0.059 as derivatives senti... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDlhc0lLa1Q5NzdRZW1jZl95VUpsN0xNaFVBX2tLeVBhdVBSd1FIY0k1bFNxU0pyQjJKdV9qWUJZaWo0R0V4Zm9VN1dzRXBPZVo3TWxnQjg1dkNUdDk4VGxBd3VZVUplMXQyQTQ3QXlrMzdiWDlaOUVEMWpLbUF4OUtnakFCVHRFdFdvNEZVWl9zLVBfa2s2M1paQUFsSHljWmhsejlR?oc=5",
-   "summary": "Dogecoin rose above $0.059 as derivatives senti... Pluang",
-   "published": 1796196869,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "76a073da5de38702",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8552d13717de963": {
-   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFJwUXhaVGFRMEE2X3pIb0lYN0dVZDVLS2hsQk4xMHE2QVlYNk1wTTNZVXBQRjlhakdLOU8yTU9icFNTc2JHV3hIY2NYU00yMDlMT3hYQVVTR2Q4X2YxRHBvOHVuYi1QUzRLU0M2ZERUWXlXeHVwZVZnVFZRUHBkdGJ3eXJXR0JsQVhNUHRfcHpOckduOW9KM3VmVWo4TklKRGNLY280Ul9XREpjbWVYNXJoeWU2YnlaU2VyMw?oc=5",
-   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook marketscreener.com",
-   "published": 1796196685,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197260,
-   "id": "e8552d13717de963",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "212bdf7d5b085a95": {
-   "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5",
-   "summary": "Gold price outlook: December Fed hike and US jobs data in focus Equiti Global",
-   "published": 1796196744,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197260,
-   "id": "212bdf7d5b085a95",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b77110161a53cecb": {
-   "title": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
-   "link": "https://cryptoslate.com/a-24-million-crypto-fraud-exposes-a-dangerous-misunderstanding-about-fdic-insurance/",
-   "summary": "Brent Kovar’s 12-year prison sentence follows a case in which investigators say he falsely promised federal deposit insurance. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796197203,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "b77110161a53cecb",
-   "score": -0.762,
-   "words": [
-    "fraud"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "696c5054471da4b0": {
    "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVTJSWVB2c0ZpOTdHaWM5aUFzaS0xR0lPNFVsMDRZYXNzanRUb3pRZFI5eFhzWFZ3LTRGMnR3Yi1ESXlhOFVjbWFtZXRNMnN3eHAxV2p0RFdmRU1ZU2ZBZ1Fmd1JkM2pJeW5SUXljcUp6ODd5Y2VtbHkyVlhaMnlNSUxB?oc=5",
@@ -88,27 +13,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "247288ab2a7e66e4": {
-   "title": "Litecoin Falls to $42.53 as Binance Futures Accounts Favor Longs - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McGFOWlR5YXBKc21HRnowT1ZTQ2otV2dRQ3U5VkpUWXZONnRKYk5YQkFOcmJ4VkRvbTQtd3VNUGVCMTJVYXNReEZRb25HR3FqVW91UjBBUHBhUQ?oc=5",
-   "summary": "Litecoin Falls to $42.53 as Binance Futures Accounts Favor Longs www.tokenpost.com",
-   "published": 1796196930,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "247288ab2a7e66e4",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -133,43 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "9bacebdae7901c04": {
-   "title": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkFhcF9VMWhSMnJEWUNwTHdON2RIRUlPSVVFUkRHMFVsNDFQdUNuZ1VURnNUdF9MRXZZYnJoT05KQi0zNEVkbzUwd3ZhcWliSko2V0F1SGNsMk5OMTdXLTQydnBaSGNOMTl0ZFd0VlRHNjlFWDh5amNjZHRfSVNzOW90a1lKdklNVGhYcWlHQVFmTVBMTEp5cEMxeGJjQ08waThEcV80dnhhcEhLLXB1dGllcDJ3V3pFaXQwMENFc3paUV9GUnlQMUxZN3UwWFc1LXNiWk1Udw?oc=5",
-   "summary": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface TradingView",
-   "published": 1796197200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197860,
-   "id": "9bacebdae7901c04",
-   "score": -0.149,
-   "words": [
-    "rally",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6edd1dde8435d2f": {
-   "title": "EUR/USD forecast: fed and ECB policy divergence pressures the euro - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5",
-   "summary": "EUR/USD forecast: fed and ECB policy divergence pressures the euro Equiti Global",
-   "published": 1796196744,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796198484,
-   "id": "e6edd1dde8435d2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cad6e5c5c7c8ba91": {
    "title": "RITUAL Surges 778% Ahead of Scheduled Upbit Debut",
@@ -355,25 +222,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c39ae32e9b11e69": {
-   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdDJQZThNak1vdTlTVzdKWk9PSGdrbTJDQjkyZS1hUjNCTkxLMHFyNGQ2ZlVkQlJvRE9ZSUZPekRnY0ZwbWtxU2NjVHhDc2NtVWZJdXNCbHN3bWMxQmFYLWd2TFFwc3FfaHU2cTZsYUsxT1lXOG03Y0pmUHRNeUNiNmJ0R2JrTzhJSl9NU1VYWW1jN2d4SUM5alFITW5MTWJtU0M5MlR4OTY3dTdJUGlFY0dZRWtOckNUdlhkR0c0R0hWcy10MlNLTHpDNWpia01MLVg5bWtkU2FmY1NON2h2YWNzRlFqNHFYRTBCY2xZWVo?oc=5",
-   "summary": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. The Globe and Mail",
-   "published": 1796196926,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796200272,
-   "id": "8c39ae32e9b11e69",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1393,25 +1241,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "96b748c917dd6631": {
-   "title": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jQklMRjlFSzA0OVM3NUROX3AtclhReF9YZUFtWThIUUJOd0thc2VlbnVWbDJOQ0VpNWpSd1JCZjNmSjdjR2NucnBmY3FBTVlx?oc=5",
-   "summary": "WTAIL to BNB Price today: Live rate Whale Tail in Binance Coin (Rank: #9503) Holder.io",
-   "published": 1796197013,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "96b748c917dd6631",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8dabc9839d2f5707": {
    "title": "Convert 1 ROOTAI to USD ‒ Real-Time Root Edge Conversion (Rank: #9273) - Holder.io",
@@ -4107,23 +3936,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "672760af8d944ef4": {
-   "title": "Gold price outlook: December Fed hike and US jobs data in focus - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSl9HcFNPY3JhdGFDNFVJRVczX2NPeVNYclJ2S0tWWjBINzVtR1BGOFJWaDdMU0RTTm4tTVc5OWhCcFBtTktCLUNmWDdldmQzdTZqVXVMQ044VzlpeU9udjdQbVVRMUhuSk5LWVNBZk9qRFFNVHQ3RUgydzNiZWlLX1huRFFrQUM0YjVjTk5ZeDNxQVNWODNZOUlsU2dxTHpJUGc4QWcyOHlGYUxiSnJR?oc=5",
-   "summary": "Gold price outlook: December Fed hike and US jobs data in focus Equiti Global",
-   "published": 1796196744,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796211663,
-   "id": "672760af8d944ef4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "572dd60bd5fdea1c": {
    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
@@ -36389,7 +36201,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "24ffd5504e0481d6": {
    "title": "Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook - Yahoo Finance",
@@ -38398,7 +38210,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4019a03927a0d5a9": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - The Lufkin Daily News",
@@ -40943,7 +40755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8ed84b4b05f67f6a": {
    "title": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
@@ -41370,7 +41182,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e037930f593fb24f": {
    "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path - Bloomberg.com",
@@ -44369,7 +44181,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6eda3a7e3736b59f": {
    "title": "TSP G Fund Rate: Current Rate and Monthly History - www.myfederalretirement.com",
@@ -45068,7 +44880,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e081c3abc27e06cb": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Lufkin Daily News",
@@ -46371,7 +46183,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eda9f86047399777": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Richmond Times-Dispatch",
@@ -46713,7 +46525,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aadb1a15fc309016": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -53207,7 +53019,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "640b3e5891579ba4": {
    "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike - The South Shore Press",
@@ -55723,7 +55535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "11127da5f545e903": {
    "title": "Indexes Resilient As Senate Grills Nvidia's Jensen Huang; 5 New Buys - Investor's Business Daily",
@@ -59714,7 +59526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4eccba1d9ad6bb89": {
    "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
@@ -60677,7 +60489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c88a517e665c0578": {
    "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
@@ -64046,7 +63858,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cba9e6e3b0be4dbf": {
    "title": "Crypto Regulation Trends to Expect in 2027 - FintechNews CH",
@@ -64318,7 +64130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "896b69f8e8d0ae7b": {
    "title": "Romania prepares emergency ordinance to regulate cryptocurrency companies - Romania Insider",
@@ -64532,7 +64344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "baf666d821e00391": {
    "title": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation - Moomoo",
@@ -64806,6 +64618,231 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "bd7654c0bc61a453": {
+   "title": "Dogecoin (DOGE) Price Prediction: 6-cent resistance, weak momentum, and spot ETF flows stay quiet - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3ZNNk5NX1NpR3I1b2d1Q0U0M2tkaW10MnFpcEM1RHVaLXAxUVFmem5fZVgtY1paRFNFbG01NVEzQTRkRW9xdjF1Y2xCa1piRG9RZkQtRko0ZlRsWWE5OVdGNG9MblJwQVo3WlhHRFhMNkNtcHFkZ1hwbWhRRmpwLU9iWmFLN2ZmbVkyM0hlNjJTS2EzR0hQNFhvUQ?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: 6-cent resistance, weak momentum, and spot ETF flows stay quiet Blockchain News",
+   "published": 1796368200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "bd7654c0bc61a453",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d1cbfbaf7f3922b9": {
+   "title": "Coinbase Code Red: Why Is It Rushing to Upgrade Crypto Security? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXBsbnhDTERhajlrSmRDTnAtb2JVU21YTWgxbUhaMHRlQTIxUmpqZ3Y3d2VPeXVnZ29RX3Z1NXVxbGVqczZBTEF3OU1rSHVlQU51c0MxdmhsN3BOX0c5WHdKd3JZcWRoYm9rdEdsT0xGeVZqQVpndTBUM2RlaWZ1VGRmeGlSbGhyNHBQYw?oc=5",
+   "summary": "Coinbase Code Red: Why Is It Rushing to Upgrade Crypto Security? CoinGabbar",
+   "published": 1796364000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "d1cbfbaf7f3922b9",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "310c49b23594ba59": {
+   "title": "MEXC RUJI Delisting Likely on December 14, 110K Tokens Announced - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9id3B6NnpYS19YZkN6S3E0YXZySF8zeVhGY0xuejBnVldOZEtyVUxIRG9kX2I0MHhvUy1aS3hwWDVxYTl1b08ySHctbHVRZ1VCbmp0czYyalhjNldfS04xaEgxV0F3TVJmTmJOTjJ3?oc=5",
+   "summary": "MEXC RUJI Delisting Likely on December 14, 110K Tokens Announced CoinGabbar",
+   "published": 1796365680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "310c49b23594ba59",
+   "score": -0.874,
+   "words": [
+    "delisting"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7fcc4c2aef9a530": {
+   "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFloUEtuOHFEYklFaWpLYmc3NkY1NTYxSE5XWS1FWkE3M1lOTHFMU3dORUJXWFB6X0pQMWJwTk41OVJGMFFKSHFhdjN4dlpNQlFVaWl4V3BvQWliSTVDWUpSWG9aQWZxTnBrMEczdzlyRjc4UDd1TUV4ZkVlRVFMcGhBaDJ6UlJDQzZZN19ibFJLejNNeS1NUXRJZ1pZVlFIWDVFQ0lHY21hZnFrLUh0cEo1cw?oc=5",
+   "summary": "Hoskinson outlines post-quantum plans for Cardano grafa.com",
+   "published": 1796366797,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "f7fcc4c2aef9a530",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "39b5456f49fecac4": {
+   "title": "Cardano founder Charles Hoskinson outlined a dr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWi1RWENLLW90ejN6M3hHZzZNWGhEZW1rTWw3aGdyMm1ZWC0tTExzc08yTWc0Q0tRazVnRXR6cE5GSm80SEdjWE5OWnpoS0E1bmw3MElrVHY5RXczZ3dvZGRUY2xRZXk0cXVoaFJLLWxoOEIxbE9QcTdjWmJHTmw2czVSdThjRE0yRkFz?oc=5",
+   "summary": "Cardano founder Charles Hoskinson outlined a dr... Pluang",
+   "published": 1796369492,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "39b5456f49fecac4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "753a5df5b1f2cfe3": {
+   "title": "Cardano (ADA) Price Prediction: Cardano holds $0.14 as Dijkstra governance steps and low-volume consolidation frame the tape - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0ZKZTZZazdzVXhqMWpWdGx1Uk1OY2tId19NWnhka2VZTGFDdno2MzBXdUNsVUV6YTJSN2p3a1RYTmN4N2hfUDVOVVp3cjFvWmRPNFFxUVJ0WURfTmROalU5WExnUW9ZWGRzTlpydVhZa3dNWVNDSFM5dS1hdFpCSW1SdXYxcjEzTjJPOENYcGZsZWlkZGRQMURPTGVhcU5D?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: Cardano holds $0.14 as Dijkstra governance steps and low-volume consolidation frame the tape Blockchain News",
+   "published": 1796368260,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "753a5df5b1f2cfe3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7627a30a0ff7663": {
+   "title": "Avalanche (AVAX) Price Prediction: $6.11 tests support as momentum stays weak but flows are not one-sided - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaF9mV1dyWVc5LWZER09BWTRtaEdIcndmbTJ4bmdLTXRnOGJnWTBrZnhkbVFlN0tLR2t2OTNqTncyMG5TS0tERWs3N2lDSTJzakJDWTZ0Vml3SXhiMmc1MnROOEVZMmpwVDNTVTF4bFJraVJiZWNtbGNKaHNQVDEzNjdhc3VYV3JjcEJ0U2xYV0R2QnM4U0c1R2NGRQ?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: $6.11 tests support as momentum stays weak but flows are not one-sided blockchain.news",
+   "published": 1796369100,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796370062,
+   "id": "b7627a30a0ff7663",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30b934bfca67bd37": {
+   "title": "Trump Signs H.R. 2347, Putting Crypto Mining Sites Under New Power Rules - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DMkx5R21JOVRMWTBhX0czeUxhYU9QOWpqNWJWX21KSFFoUlVVa0NUaGJlTmtBOEhaWHR4VzRhQnIyQXlOSXFUd3VuMnFKd1VldGxYWFhKS1F4Wlk?oc=5",
+   "summary": "Trump Signs H.R. 2347, Putting Crypto Mining Sites Under New Power Rules www.tokenpost.com",
+   "published": 1796368718,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796370062,
+   "id": "30b934bfca67bd37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "983f86b7e65bd36b": {
+   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Crypto Reporter",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVndYSlhNS3JMZUhRRnBJZFRCc3piNE05Z25vWlpETFp6VGhSYXdCT2hjNzM4ZVMyZ2FzbjQ1R0x4WG94VGo3Ny1rMVZ1dVlKX21fWV84LUpUdm9FaE1qUzVhb1RCNFlfSVFPcC1OeWxyOUpJeG5PTUxEdXB3WmxzZ3g2UktLb2ZHYXVlVHU1Y01aOHlVNm1ZNmhFZS0yRGxlUWRCLWJCNWx2aW5abEJJcnRNcUNPVTNEdHVFR3dPSWd4TXNWZzRISEVRX0JWYnNWWEJFMXNzajAzeHRkUGxnMVZnVk1fbmF2cUlV?oc=5",
+   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Crypto Reporter",
+   "published": 1796369312,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796370062,
+   "id": "983f86b7e65bd36b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "08ed43144cd79b16": {
+   "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNWJUQzhGZXFhREh3Y28xZXA0NlZGYi1Jc0lrXzJ1a0F3eDhNZThiVHNKSkNGNnE3QlZJaTRuSHo5c3REMkVmQU1URTdxTk9OYmJSczJjcU9BVlB5Q1pVUGhsOE5JMFVLLVBZV2F0elBQVUM5SUExTWVxeDBDNFA1M01seUhKNDZOWVBqWmRWNjJ1TkdEVVJiTElMNms5akh2Ymc2RDdUTHdfYmZRV2hINnlVZ0w4bVJvay1UX0JjRzhLc1BCeGszc0pmMkFuLVRPT05EOExkWS0tTF9ZYnpYS3JxWnVxMmdPUGVWSGZTTDBtME0?oc=5",
+   "summary": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs TradingView",
+   "published": 1796368800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796370062,
+   "id": "08ed43144cd79b16",
+   "score": -0.978,
+   "words": [
+    "selloff",
+    "tumbles"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a926a35cc56e2d12": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ1MxeE5OMkhOZmFwR2VPWVl0a3hGTXFjRnBzMkktSHUwT2dCN3RpVnFsUXNkU0tEeE52a2g0WU9NdW5QU1FDakpEUDhUeEFYZ0wzbGhKWUR6VFhiUlY5Wk9FLTFrbkQxdTFhNHM2Zzk2LU9XWmtBcGgwajhrOENKRWtWbzlERHc1QzNyVzZPb1Z5WW13WWZUeHRodXF5WG5mdVpNOWszS3A0NEozQ3FHd29VSVJTRE9uMzFmMjRWR1p6ckFFa1N3T0w1T3UzQllteHM3eFpHNGJFZUx6Wk95YXRpWFFMcUhO?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 The Globe and Mail",
+   "published": 1796329163,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796370062,
+   "id": "a926a35cc56e2d12",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "3bc0b284fe0f63a8": {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - News Channel 3-12",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC1zZ0piNDZtWG9vU201amo0SGZROWZLVWswWHhNeFo5LW12UzM3VXQ3U2lJV0pnbzIwWUpEdVpxV3lUTWpvZHowMjdtbDVVSHBaUnJwcWF1Ujd6bFZkTVI4Z09XMEIwUm5pT0tkRDk1eDhoV3E3dXRTVGVxaElvSWlkSWswTlJuSDZ2a1NObTlUWnVIUTc0aXJNanNhaTR3NHMxMUVGdE5UU1V1ZjAzUDIxNmEtN0tld0xoUENkaTl3NGZUaFE?oc=5",
+   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? News Channel 3-12",
+   "published": 1796340919,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796370062,
+   "id": "3bc0b284fe0f63a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }

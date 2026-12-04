@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796369476,
+   "checked": 1796370062,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.08,
-   "unrealized": 26.33,
-   "last_price": 51578.1,
+   "unrealized": 27.78,
+   "last_price": 51324.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 22.57,
    "notional": 976.61,
    "entry_ts": 1796339463,
-   "checked": 1796369476,
+   "checked": 1796370062,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 21.97,
-   "last_price": 509.18,
+   "unrealized": 23.45,
+   "last_price": 508.39,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -2580,14 +2580,14 @@
   ],
   [
    1796367692,
-   2184.89
+   2187.82
   ]
  ],
  "next_id": 38,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796369476,
-  2184.89
+  1796370062,
+  2187.82
  ]
 }
