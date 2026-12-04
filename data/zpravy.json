@@ -1,66 +1,5 @@
 {
  "articles": {
-  "8b8d686a7c7ffc3d": {
-   "title": "Litecoin Foundation Warns Electrum-LTC Users of Active Exploit Stealing LTC Through Fee Bumps - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2k5VVRlOHB2NldaV21SbVpoelp3OWIyckZXSUg5V1pVSnd5ek1WdzBmNFlleFViVFpIZGcwUVQ4alg5azEyRWlhU2xGUkNXME9CNkNJVEd3QnVTZU5OcmpLSXlBM2xpclFlUk1IcVViVEhvS005N3RseTh6c0hwZ0VFTnUwMU5ET1ZiRHQ3TjNTSXIwSlpNZThScTJTLTdFUFpLcTlXSjlPZS1iQ0tmLTlYV2hFMHdWQVhfRGVoUjVzRFZ5dklMcEV5VEQ?oc=5",
-   "summary": "Litecoin Foundation Warns Electrum-LTC Users of Active Exploit Stealing LTC Through Fee Bumps The Crypto Times",
-   "published": 1796196228,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "8b8d686a7c7ffc3d",
-   "score": -0.984,
-   "words": [
-    "exploit",
-    "warns"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e485c861d9ac9bcc": {
-   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTNiMXBqYU1jWlpLTE9sbUJpaW9rSTQzSEtfUmpwSFR2OFd5Vm16ZEpOeUh6T3Y0Y1lwMmhxRW9hWmttMTdpOTBaR0FCQVJJOGNvUENfX0lfdjZqeGd0OWJJWnZISjlkRGVxQzRBa3o4VVZjQVlWSk1HMFBFd1JFTHRfV3VRZVlKWURndHplU3p0NXlub3B2aWJZRDUzVkNoYlNMbXUwT1ZlY3JxZTN5WHNKOWoyMU9tTWJTV3BhT1lxN080eVE?oc=5",
-   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? Benzinga",
-   "published": 1796196582,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "e485c861d9ac9bcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "c5e637d23ef5994b": {
-   "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeEwwU2lSVlRmb2pvcHRLbXdVQUZOZjhSWURCalZKWE9IMkhldVBzMTdGN2hBRUdiYTVRcmlSUlhLWWRrT3dDS1BvcUxXdVJNU0VQaUdIaFUzdU5tcWt0WUV2VExROXkzU1dBQTBxeHBBT1ZTX0V6bnFEVmhnX3dHME1hUUJKM2VadU5vNkVaV2FocUpNTHFkMU5iaUVRSGxzbFZ3aUZDdklkUzg3VV81UW5yaWJkRWRrS0l6TjJVclQ5MjFYVVJycy1TazR0eXNRdnFNdkU2M2ZuNFRUcERQUmJXckpPdDB4Z3dGWlg3RVJRUk0?oc=5",
-   "summary": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead TradingView",
-   "published": 1796196198,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "c5e637d23ef5994b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "76a073da5de38702": {
    "title": "Dogecoin rose above $0.059 as derivatives senti... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDlhc0lLa1Q5NzdRZW1jZl95VUpsN0xNaFVBX2tLeVBhdVBSd1FIY0k1bFNxU0pyQjJKdV9qWUJZaWo0R0V4Zm9VN1dzRXBPZVo3TWxnQjg1dkNUdDk4VGxBd3VZVUplMXQyQTQ3QXlrMzdiWDlaOUVEMWpLbUF4OUtnakFCVHRFdFdvNEZVWl9zLVBfa2s2M1paQUFsSHljWmhsejlR?oc=5",
@@ -79,42 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "14eb3149548f1078": {
-   "title": "Litecoin (LTC) Price Prediction: Bears hold the tape below $43.47 as Binance positioning turns net long - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkwwNVRpdnVHeDJudklURUpvWFE4ZXlJZHo5MDlMMGFEN3Y5V2hRZkRjdWhoaUJQVmIxS2d4bnEyRGpKVjdDRWdzU0llMHZsX2NRVGM1V0FqNDRtSE1iU1FfRXZ6dzh2QnhveGtBaXRBWHhVblYwUWdMZTlDNWRielhXdVJhYXVCYlAxX0hPNlBSWnc?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: Bears hold the tape below $43.47 as Binance positioning turns net long Blockchain News",
-   "published": 1796196617,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "14eb3149548f1078",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "261098c3f717562d": {
-   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5",
-   "summary": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? The Motley Fool",
-   "published": 1796196602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796197260,
-   "id": "261098c3f717562d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "e8552d13717de963": {
    "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - marketscreener.com",
@@ -152,23 +55,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "75f902f8b192fc41": {
-   "title": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnJQa0hUa3hqQkxIY1FPTDYzV1NncEtOdUZoVzdDSlp2T1VtR2ZNcWNfQUxBck5zaGI4ZEVvSVJYNV9CeEJCbU82X3UzaE5qdkhjd3VEUDBzNkpsdDlILW40OFVQTWdkaDNYMXk5bnpfQURzNEZTQnNwUTNHbnlwRFFBM3Z2ejJGWFBWb0NKV1lkQ2h1UFE?oc=5",
-   "summary": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook Equiti Global",
-   "published": 1796196600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197260,
-   "id": "75f902f8b192fc41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b77110161a53cecb": {
    "title": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
@@ -208,25 +94,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "11f1dc206900c558": {
-   "title": "Chainlink’s LINK Trades at $8.90 Below Key Moving Averages - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUTHlMZ2Zwcndsenc1MWZsRGJySGM0ZHpyZ3BqV01hcFAwWkxOR3RYejdpYWkxVVJRdFJRQUtzTUQtT3hUZ0JPSVQtVm5jb2NHNmJTU0JMUUYwQQ?oc=5",
-   "summary": "Chainlink’s LINK Trades at $8.90 Below Key Moving Averages www.tokenpost.com",
-   "published": 1796196202,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "11f1dc206900c558",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "247288ab2a7e66e4": {
    "title": "Litecoin Falls to $42.53 as Binance Futures Accounts Favor Longs - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McGFOWlR5YXBKc21HRnowT1ZTQ2otV2dRQ3U5VkpUWXZONnRKYk5YQkFOcmJ4VkRvbTQtd3VNUGVCMTJVYXNReEZRb25HR3FqVW91UjBBUHBhUQ?oc=5",
@@ -247,26 +114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "27896d497f3e40fd": {
-   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook WSJ",
-   "published": 1796196600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197860,
-   "id": "27896d497f3e40fd",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "801e057a13d545e6": {
    "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
@@ -306,26 +153,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "dfef237910ec3c48": {
-   "title": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3RSbHlUazcwNWViUmpOYVVCeDJhYjZBM3dtUzY4eW8wc1puWnVxeVgya1B2YXhCYk1yYW9UaF9CTmNlR2lHUDNBcmxfTzM4bTJFVjVkMW9MZnNURTJ3VS1kZThyVDVjbVZnbE84SENjd3RGajk0SExmd1NaLTYwS3JqMmx2VndXNnBXTmNfNFlSdGVyR1N4aVZQZWFiMjhnX3JyZVdWV3M?oc=5",
-   "summary": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead Yahoo Finance",
-   "published": 1796196180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796198484,
-   "id": "dfef237910ec3c48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e6edd1dde8435d2f": {
    "title": "EUR/USD forecast: fed and ECB policy divergence pressures the euro - Equiti Global",
@@ -1067,25 +894,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c7aef0a62233b543": {
-   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzNJVGxJM3pFdVhDLUl2UmFOV2dFWmN0YmROYjRSQVh1OHNPS3NMa2xnaFp2Z3lLVVcxb3Z1OGs2c2JkU2taUG51SjU0OU5mMFI5QWczWWdfaWNtbmdUNWpmNURiSVY2UFlOY1FLbFZwVzhqeEtqdTkzM2E2d0FHQldmajhLdGJ2SnZDdHF0UnlGM2tHVmMtZ1hkbU9oVnB3bU5teTlVLUFOelp0U0JuRnowZkRwRmVWRGo1UkpFem5fMG9Za2tNUDZJV25jR1BZdnFOY0o0aDdtWTZ2ejBmMHpjU2dsS0E?oc=5",
-   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? Benzinga",
-   "published": 1796196582,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796202657,
-   "id": "c7aef0a62233b543",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "975332f4d6188d95": {
    "title": "Long-Held Bitcoin Is on the Rise: A Time for Patience - CryptoQuant",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmpVenV5b3ppcGdmazNkLWV2VkU2VENvRWp2MExkMzhGYmhfMjNQWDkwYmJ5eFdlYko5SEtMcFI5RmpvVVJPYjNZM3dFeFhFVHlUNzJaUkhoMDB6NThHOGpoU3drVWZTWW80UTRCOGFZSlRZNHBPTHdlSWFGeHVwZVFpa1pXNUZsV1lITlJ6NXR1VGg3LVdhcmNWMno2WGlEOFlYWEZMbXI0SGV2cTJXWWZmN01RREZoVFVDVA?oc=5",
@@ -1711,23 +1519,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b233aef6008f0693": {
-   "title": "12 Best Banks for CD Rates for 2027 - MONEY",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pLXRLal84VF9sRll4Y1Zvekd2eEVUX2pNNU1Gc1dCaDRtTFZqMXk2VUw0bzNBelhHczUyVnlKZzRqcEZ1QVVB?oc=5",
-   "summary": "12 Best Banks for CD Rates for 2027 MONEY",
-   "published": 1796196143,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796204454,
-   "id": "b233aef6008f0693",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -4471,25 +4262,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "aa8203cb7b0471dc": {
-   "title": "Avalanche (AVAX) Price Prediction: ETF flows stall as price slips back under key moving averages near $6.46 - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUEhkX1gzLXRzSmJrUURNTG9wTHlkVkhRRWdLSTYydjR0TjQtWXkxUFhxM2l6dGMydDRhZnY2RW1RZDVFZ0I1VVJtc3N2SDQzREtqTFZSYWVCNUxWQ3pvV1dMZll5UDlCT0oydExxOWVNZkdXMmhidDFBdGY2cEtvS1dwa2JZX2ZrSVBBT1R6dnhUM2hmZm51YnNPMA?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: ETF flows stall as price slips back under key moving averages near $6.46 blockchain.news",
-   "published": 1796196356,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796212256,
-   "id": "aa8203cb7b0471dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d952cca185901a3c": {
    "title": "Electrum LTC Vulnerability Risks and Security Measures - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41YmhQMmx6WU43RUc3SnItOWUzWlNHbnpKWS1lb1VBVC1LVUoyMjFzQnlpYXBBRThUODZXVGtUcm95MnpGN0tEaGtJcDlJZUFVMkN5eGFuZTNNeTEwcTBXVVg5ZFAxUG94b1hQZjg4MDNqR3M?oc=5",
@@ -5771,25 +5543,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6995bed2d2068a81": {
-   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMFUwYmlIVW1TXzZ5OXJiMnMyb1p4aUF2RDVWYmNSTzBGQ0t5LXVoZVM5YzlSUGpLSldsZ2hiOEtBSHpScUNuVkdxclhFNVliRWxua1hUd2RYMVZFVnhRVi1nc2NMaWdvZTVxY2REUzFZbkxlMjN5UEhoRm5XZmhhcWxrRGtUbmRrczczM2FOQ3R5QUpnUVFBTnVPeEszYzE5dGcyUlp3WGZCcjNobE5ndEVyOU1veFd5WkloMFh6bkpGVTR0d3B0OVRSY0ozTlN6bE9PeVZFTksxR0dHM21KWUlFNzI1VWc2QVVJNDJR?oc=5",
-   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? TradingView",
-   "published": 1796196540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796215150,
-   "id": "6995bed2d2068a81",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "f5f9dda5997acab7": {
    "title": "Ethereum price prediction: Can U.S. jobs report push ETH out of its trading range? - Traders Union",
@@ -11617,25 +11370,6 @@
    "kind": "krypto",
    "first_seen": 1796226065,
    "id": "0892d4294352e0bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c91be418ccb43a7": {
-   "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tbkhHNEN1cm1jSjJ4SmctZ1pQSnBCOTBqNVRjeVpWUWhVQ0FmQTRQLVJzZ2p5MDc0QXlWN1YxZFJpSEdRTm9yOE9rd2JFejA?oc=5",
-   "summary": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History Benzinga",
-   "published": 1796196598,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796226065,
-   "id": "3c91be418ccb43a7",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -20276,23 +20010,6 @@
    "coins": [
     "AVAX"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60ad573d2f6339dc": {
-   "title": "Polkadot (DOT) Price Prediction: $0.66 holds as Binance futures stay balanced and spot remains below key averages - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVFMYzFhbFI5OXVxX1E4SFpHQ20tN3h2OW1XV3FmeWtPYVYzclNGT3JENnZ1ejJTR2F2c2NvQTcxNUJGSWZEZmp0aHVodkdzbTJVNUtUSVhQZng0c0FwNUsyNWZuM3RNb0ZCZ0lrQ1c3TVNUWEJyblg5RW5ieWJNWFd0b2EtQmpBQjBGR2hCbjdIR2I5WHNJ?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: $0.66 holds as Binance futures stay balanced and spot remains below key averages Blockchain News",
-   "published": 1796196300,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796245756,
-   "id": "60ad573d2f6339dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -64945,6 +64662,148 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfa032565f934ace": {
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
+   "published": 1796368675,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "bfa032565f934ace",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b441a4f312cff75": {
+   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+   "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+   "published": 1796369125,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "5b441a4f312cff75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ed2c08631ecde5c8": {
+   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target - The Block",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXJ0OS00M2JkVGVNeGxlbGQtNEFoRWRCZ0hpLVI5VVZ0WU5QUEpGUDBWalFJZkJ1UkZ2dWdRQkdldnhKYjhOWVhUUFlFS0h3NWUtM01zWGdrUDlxVDZZNHFJbGtuTDZwZEhndDBGZG1ZMGZTLVpmSEF1eHl5RkJ2cGI3WUNvUmQwSTZnOFBoVlk?oc=5",
+   "summary": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target The Block",
+   "published": 1796369100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "ed2c08631ecde5c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dfe7ffde2da652e0": {
+   "title": "Ethereum’s EIP-8530: What Would Post-Quantum Validator Signatures Change? - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldUNBeVVSX0x6V0tld1dBV1hnNHU2NDh3cUo4M210dHo4Y1ZxYk9DV1lPNExkdm13ZE1sRUI3ak5Ga0JOT3EzRjdhLUo0RnVpWmE0V0R4eGFWQ1Zta2VyVW94ZkJWd2ozN25QaGJqTWo?oc=5",
+   "summary": "Ethereum’s EIP-8530: What Would Post-Quantum Validator Signatures Change? Phemex",
+   "published": 1796368721,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "dfe7ffde2da652e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a575dfe12a68ce3b": {
+   "title": "ETH Rebounds Above $1,600 as Quantum Jitters Lift Flow - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzRUZllNNHMtM09sdE4xWnpYYy1mbGFsdjZWSHNHTjh2XzFpYVp3TzNzMlNqaThLaDFFMElJX1JRMzJ1NE9UVENDbGdVT2RzYkZERG9kMzdLNmdnQlB2dTRqM3Z3YXZ5azh4WmxlZHNjZjBpa3l1UFUxTDlsM25YMnpWLXd6NktBeEIzQmZmMDZ0RHR6Q0R4SA?oc=5",
+   "summary": "ETH Rebounds Above $1,600 as Quantum Jitters Lift Flow TradingPedia",
+   "published": 1796368682,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "a575dfe12a68ce3b",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "846219f1dfbad35c": {
+   "title": "Bitcoin Ethereum Solana Target 2027-2029 Mainnet Deployments For Post-Quantum Signatures - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOci04ck1RS0l6ZDdfbFlNdVVRcXJJN1ZxX1ZOUXdIZll1M2VNRWF0YzhWSFBZNHRGMjlLV1lncXAyODlYb3U2Qlg3MGdCYzJfWHhyemoybHo5eFdjVUdvVGhNVWZ5SGJkekRLSEtFZjhGbDNlWHRUSHF4WFV2c2VQc0ZrR3dZX0ZaeVhqZktseC1ENUF6OXpIZUttWi16c2wxc2JhbmtnM3NLMWNLTGtiSHN4bUpnU1g1RUpveEVQNGViVktSVnh3?oc=5",
+   "summary": "Bitcoin Ethereum Solana Target 2027-2029 Mainnet Deployments For Post-Quantum Signatures OneBullEx",
+   "published": 1796365299,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "846219f1dfbad35c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d3d9def2832040c": {
+   "title": "Chainlink (LINK) Price Prediction: $8.52 tests support as bearish moving averages cap recovery - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1NUMUU5YWE0dzlpSVBweGhuUHdudElQOS1lYmJOTXBKa0RJN1pHamJkTVNhYzZHaVhTNVI4WXZleS1XZGpfbHZZbS1IaW1oNVBRb0RiaDdnZWZ5ekZsbnFGbnZUeTRpclIzc1ZkWTRqQU9FcEVaUFRmQnNENGE2a3RjMUVHZ2Fpc3dOaDNRR2pXVFpzQ3NPa2otNA?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $8.52 tests support as bearish moving averages cap recovery blockchain.news",
+   "published": 1796368620,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796369476,
+   "id": "5d3d9def2832040c",
+   "score": -0.291,
+   "words": [
+    "bearish",
+    "recovery"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
