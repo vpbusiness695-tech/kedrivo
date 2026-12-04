@@ -1,268 +1,5 @@
 {
  "articles": {
-  "667d3d1ab468bbee": {
-   "title": "Abu Dhabi Exchange to List Grayscale Bitcoin ETF Dec. 9",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/abu-dhabi-exchange-to-list-grayscale-bitcoin-etf-dec-9",
-   "summary": "OCEANE Global says it will help keep shares of the US spot bitcoin fund available to buy and sell during Abu Dhabi trading hours.",
-   "published": 1796242851,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "667d3d1ab468bbee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "506e646af826bc3a": {
-   "title": "Aave USDC Borrow Rate Jumps After 600 Million Exit",
-   "link": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-jumps-after-600-million-exit",
-   "summary": "One wallet made two withdrawals less than six minutes apart on Dec. 1. Available USDC in Aave’s main Ethereum V3 market fell about 70% across the two withdrawals.",
-   "published": 1796242812,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "506e646af826bc3a",
-   "score": 0.462,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "af5260cb063b872d": {
-   "title": "Ex-Alameda Co-CEO Sam Trabucco Opens Board Game Preorders",
-   "link": "https://thedefiant.io/news/people/ex-alameda-co-ceo-sam-trabucco-opens-board-game-preorders",
-   "summary": "The $40 preorder announcement drew hundreds of replies on X, including jokes about the FTX bankruptcy, where Trabucco agreed to give up about $70 million in his own customer claims.",
-   "published": 1796242657,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "af5260cb063b872d",
-   "score": -0.501,
-   "words": [
-    "bankruptcy",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "094f71bd2ed32c50": {
-   "title": "Microsoft Drops 365 Requirement for Copilot Business",
-   "link": "https://thedefiant.io/frontier/ai/microsoft-drops-365-requirement-for-copilot-business",
-   "summary": "The standalone plan starts at $18 per user per month in the US for the first year, paid annually, and can draw on Google Workspace data through plugins.",
-   "published": 1796242427,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "094f71bd2ed32c50",
-   "score": -0.38,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d04d9e25df20b619": {
-   "title": "Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending",
-   "link": "https://thedefiant.io/converge/regulation/jamaica-eyes-jam-dex-rule-for-stablecoin-cash-outs-and-spending",
-   "summary": "The central bank governor told Reuters that Jamaica is preparing legislation to curb the use of dollar-pegged tokens as a parallel currency.",
-   "published": 1796242390,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "d04d9e25df20b619",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c485a0580c15860f": {
-   "title": "Huawei Cloud Launches Ascend 950 AI Service Overseas",
-   "link": "https://thedefiant.io/frontier/ai/huawei-cloud-launches-ascend-950-ai-service-overseas",
-   "summary": "The Nov. 30 commercial launch followed Huawei’s domestic rollout schedule, but its international product page does not list regions or configurations for the Ascend 950.",
-   "published": 1796242359,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "c485a0580c15860f",
-   "score": 0.358,
-   "words": [
-    "launch",
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8da661b722b1da9c": {
-   "title": "WhatsApp to Require iOS Updates on Vulnerable iPhones",
-   "link": "https://thedefiant.io/news/security/whatsapp-to-require-ios-updates-on-vulnerable-iphones",
-   "summary": "The messaging app is signing users out when it detects signs of account compromise. It says the update requirement will expand even to users who show no signs of an attack.",
-   "published": 1796242315,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "8da661b722b1da9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b9eb8f615aab4a35": {
-   "title": "New York Grants Crypto Market Maker B2C2 a BitLicense",
-   "link": "https://thedefiant.io/converge/regulation/new-york-grants-crypto-market-maker-b2c2-a-bitlicense",
-   "summary": "The November approval for B2C2’s US arm follows a separate MiCA license for its European affiliate in May.",
-   "published": 1796242275,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "b9eb8f615aab4a35",
-   "score": 0.245,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6f93ac9b15303049": {
-   "title": "Why Ripple’s RLUSD Keeps Growing While XRP Falls - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjQxYi03SDV0Qnc4SG52XzA4NVJKZnNYd1VjY2FEZ2JTbG1MbzB5XzFpVTBuYjFZT1RCUVVDQ2d1cTBPeVp6dFhaVnoyQXVrdjd2aDRySFVnNmNjcHdWWW5tNUl2TldCTUVwamlGVE5TLXVra05kTktuSWZEZFNIY2hMMFpxclFFOWRNRG1iMWZqVFc5S1dSSF93U1dpc0pwemFUM1JVVGlpQQ?oc=5",
-   "summary": "Why Ripple’s RLUSD Keeps Growing While XRP Falls 24/7 Wall St.",
-   "published": 1796242680,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "6f93ac9b15303049",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ff26caf5657472b": {
-   "title": "Peter Schiff urged crypto investors to consider Solana as an alternative to Bitcoin for long-term growth. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFfYVpPcFQtaXphZWhIZzd4T09RbUtkMUJSWTFnNU4xTHM4dm5ST3RKbEJkaDA4NHFJWUc5Y09BWGVwdklNdG51VFhIdGRYeVhPNUhqVjh2WkRUdGtvQ3BMTEo1OTMxTFduZzNPWjlxc1ZuSE1ydWdJeDdoTlRuMXRSSkdkaExXc2VCWnF3?oc=5",
-   "summary": "Peter Schiff urged crypto investors to consider Solana as an alternative to Bitcoin for long-term growth. Pluang",
-   "published": 1796242359,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "4ff26caf5657472b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8ffe0949909f5a9": {
-   "title": "New York Grants Crypto Market Maker B2C2 a BitLicense - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUWVXYkRvTy1XSnVsbkJTa1d3al9LckJNaU9tY3FiM2d3cjJFdng1V3JVYkF6TS1nekpzZi1WNGY2d2R4REdsSmM5UjRWOGtvOWxrdGxsUkVla21qaEg5TW9oaXZWMEp2YnpxbXNBdFhEcGEwM1dFaG9hMEJrdHZoSE1MOXptY0dmOVpIRzRBUzdLTGdxWUdfN0hNZw?oc=5",
-   "summary": "New York Grants Crypto Market Maker B2C2 a BitLicense The Defiant",
-   "published": 1796242404,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242863,
-   "id": "d8ffe0949909f5a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f03dff2cfd5abd4c": {
-   "title": "B2C2 Wins NY BitLicense: What It Unlocks for Institutions - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzViVXZUUUZBNnJQMHI0MWU2bXBEZU41SUV6Uk5XR3hVYVliUl9LbndiaWZnenZtNUgwbW5OTTc2RkFSN1ozb1plcENnQ21fZFQ5bzZ0ZW1WZ1BBcUFweU4xNTBSaWhGM3U0NWlwRVZVS21pOHVxLUlXVjUxLXpoNm11OUstclB5QlBOcnIxV2R4TDBLdzhNcTJ2SjhmQQ?oc=5",
-   "summary": "B2C2 Wins NY BitLicense: What It Unlocks for Institutions FinanceFeeds",
-   "published": 1796242581,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242863,
-   "id": "f03dff2cfd5abd4c",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50d8e8c3a1bf67af": {
-   "title": "Jensen Huang's Return to Nvidia Offers 1 Big Lesson to Stock Market Investors - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2pvbXVCYmk0U1Q5eVoxdnNEMFdoS1VyclA4QWt1c0dIWmViMjdIa1BmeXd2Q1B1QUh2NFF2YmxOZGJ0SnFlT2wxZmFzQ3VMTXFXUUV3cl80RVA2N3BEbkNNV05lNWx1R0JnRktldnd1eW80UVU3YmYxaFRhdkFJY2JtRUhJNmVXX3JQcEZ6SWRNcTQ1emhoT2NDUEQyMGpPdVVqazRZZVd5RHM1R1o2SThKNmcwOF9Pc2tsSQ?oc=5",
-   "summary": "Jensen Huang's Return to Nvidia Offers 1 Big Lesson to Stock Market Investors The Motley Fool",
-   "published": 1796242502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796242863,
-   "id": "50d8e8c3a1bf67af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13096b3bec7a1796": {
-   "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-   "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-   "published": 1796242717,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796243479,
-   "id": "13096b3bec7a1796",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b6e1563c19eed43d": {
    "title": "Ripple CTO: Offline Bitcoin Payments Swap Custodial IOUs, Not Coins on the Chain - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXa00tS3NiN2NURHlmR3dKdk90UzRDMUJkQVlWcjBXU0Q2djRsdXB0bUZaLW9rem1MR0pvVzVIdjRyV3lsc3hqUEVhMWVVVHdKeHNJOHB3OVFLdWFiVHE0UE9CTEJBM3lnTWNOeTljX2hFRjBMcFE?oc=5",
@@ -301,25 +38,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7632fa314faa9cff": {
-   "title": "My Honest Opinion of Dogecoin - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaF9GbkZ6eFhVaHFUcjRocGJhNHFoRGdzaC1uMTlQM2FfWTFBZkI5NTlIMGlkcmFlUE1xdWRkdDdWaVRKZ3diUVVRVHh5Z0FHTXBLemRXcVJ2a1FwcDdzb1c3S0x2eDhsX1JrWUJ3b093dHJ0SjBqYUI3Y2xUVFlpYWI2WWFjbjE0WHJjMEpsZ0t6ZXNERm1ZLXpCSDBlNURlQ1VGOUpkUEY2TmUzaG5xRG9PSmI?oc=5",
-   "summary": "My Honest Opinion of Dogecoin The Globe and Mail",
-   "published": 1796242485,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796243479,
-   "id": "7632fa314faa9cff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0e4638778c9a84c8": {
    "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
@@ -543,25 +261,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
-  },
-  "f405f8ce13adf8bf": {
-   "title": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUm9oa2FtQjNCNGlZeHJzcVRCYVE2Y1ZOcENodjZDeEl0NzVWZl9GNVIzVndkWUdCbHVCMTY0VXI3RVo1RTJOLUZ4UjllUVZveC1GcFhJeEFPelNCSmpIMnhJNDUtUE9fQ2g2QWtLcVJZLUFEa1ROM2lWWHQ5RzAxV2twQmpQZGdiT0xkNVJra25ZQ0N2ZlhkOVlLZzBodTFl?oc=5",
-   "summary": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet Yahoo Finance",
-   "published": 1796242440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796244669,
-   "id": "f405f8ce13adf8bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2891abeba62d1154": {
    "title": "Bitcoin Above $90,000 in 2027? AI Sell-Off Could Help, CoinShares Says - Benzinga",
@@ -2374,25 +2073,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ca4ad8576ddd1a49": {
-   "title": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXladjNiQmFtODJZcnZRLXZxcTZhQU8yMkM2NlJZdFNQMURteVBCcHlkck4zRFlucFY4V3V3cVBDX29zYlRzNG80ZGQwU3gzTE5mUGhuMHM4alVyQzFoZFdDU0poSU94SXhHcmxPclZZVnBGc00tRlJtVHF3WmNONjdfRUYyUDhUOXlRM3U4TENuazA2NGpWTGgzVUhhWlRlMkYwNlZ0dHEwdG81NUVPQkNTbFdPcFpCSVNBd0ZQcjlCVlJLTGQxdGNRb2FMT3B1czF1THdXTzFpckRuRURobjZIS3BlbC1xTklJSA?oc=5",
-   "summary": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure 24/7 Wall St.",
-   "published": 1796242620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796251262,
-   "id": "ca4ad8576ddd1a49",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c8c6182ee7788ff5": {
    "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
    "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
@@ -3521,27 +3201,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9210ea8a6e402799": {
-   "title": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MRnZpVEY0SkNwVUpNRlFmN0ZzYTdOMHhYSGZYMUE4VXBQQ0RmR3BpWEZaMzFFcTJ5UXJkNGxfaVlPM2NQUTNUbGZaVHc4WUY4QkN4bTBra0pWUQ?oc=5",
-   "summary": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B Cryptonews.net",
-   "published": 1796242327,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796258463,
-   "id": "9210ea8a6e402799",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -5814,23 +5473,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "7015bd45bb8a7f1d": {
-   "title": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWR4QmtzQVc5dFhVenQyUXB6M1psQVJlZUVVV0FRQV9IcDhCYjdKcjVsS0pBU3ZnQ3A0eFpYQjBCbVRvZGtzcl9tNEQ1alp5bVlUOXBvZTg1U0ZaWlpQazRTaTBkamJYNXdkODNmb1l2aHhzenRzeWhaTW9jdnNWSTdOU2tyNzNpWlpOd1Q3MnBnWjMyLVE?oc=5",
-   "summary": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted The Defiant",
-   "published": 1796242448,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "7015bd45bb8a7f1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "0b922ee49740ea8f": {
    "title": "BlackRock Highlights Solana in Its First Smart Contract Report - Cryptonews.net",
@@ -32328,25 +31970,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "61e2aea68300e53e": {
-   "title": "My Honest Opinion of Dogecoin - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEFRM1E2cTE1NkRZZzlvbGQxekk3R1RpVkFydFpaQUloRUZtVGZPQ2FvenFZNEhiaUlfSGxIZnZJTDFpY0dxWTRfZnlXd3F3UWUxTVFZZDhDNmFzYklBdmZUWUEwcjF4OWtyUlpEWG42YjNiaERsRlhOU21UVXlOXzB3U2d1VW95c2xWemhXZGJzRk4yUWhic2lJNXNZQTBrbWN2V1pyckhBaUFCc1l6MGtSZmRZZk0?oc=5",
-   "summary": "My Honest Opinion of Dogecoin The Globe and Mail",
-   "published": 1796242499,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796328660,
-   "id": "61e2aea68300e53e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1092be05d32c2bd0": {
    "title": "Convert 0.01 DOGE (Dogecoin) to DOP (Dominican Peso) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oQzdraUpQTHhMSld0MlJLa3VmR1BJMnczUUVhNkQ0VDJiSHpreVVORFVOR2pheDBfbmNZT2FYUWtQQ3I0NXIxX3dsazFMT3k0YWhwUjc1QkJnNWp1b0dB?oc=5",
@@ -36699,7 +36322,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9034b81188212d33": {
    "title": "Tria Unified Balance: One Deposit Powers Trading, Spending and More - CoinGabbar",
@@ -39576,7 +39199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c88a517e665c0578": {
    "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
@@ -49118,7 +48741,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "74ffc90b7ef9d3e3": {
    "title": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report - Coinpedia",
@@ -59866,7 +59489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "97e60566b70103d1": {
    "title": "Why Nvidia Stock Just Dropped Again - The Motley Fool",
@@ -62754,7 +62377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29833fd60e12f27b": {
    "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
@@ -63221,6 +62844,233 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "0e690a2c1375c35e": {
+   "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+   "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+   "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+   "published": 1796415360,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796415655,
+   "id": "0e690a2c1375c35e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff91f31ff71634ed": {
+   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+   "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+   "published": 1796415300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796415655,
+   "id": "ff91f31ff71634ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67e3a39ab0b58fb5": {
+   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwUV9LYkJYVUF2d2FBUDZvMkJBZ3FPVlo3YmlwNWN2M25DMndGUDFTNkhhTHlTNmJFekRjczBWbkp5TDBnMkpMcFBaUWh3OFZpcXBteTZZVldIam53REQzRmx2VnRmc0kzVUcxa2R0SVBtOUN5aW1nbUF5Q2tKREU?oc=5",
+   "summary": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Bitcoin Magazine",
+   "published": 1796414175,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "67e3a39ab0b58fb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6dc4d111012898e": {
+   "title": "Solana falls 6.23% to $62.92 as November ETF ou... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFodTJPMjFYcGI1T2p3VTlWSmJwZkNYdDJlV2E5c2pWRnIwemdPUUJDeEF4cS1iOFBmdFpJcE0xajE2bjB2d0o3SFN1UmFkekQ1UUlnSFp6dzE2SFhZcHFIa1dGeV9yNEhtcVRwcW85UnpOV2kyU1JVVkM3bS1LckpUVVJTTFRPajVQbmlBVQ?oc=5",
+   "summary": "Solana falls 6.23% to $62.92 as November ETF ou... Pluang",
+   "published": 1796415094,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "b6dc4d111012898e",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "34edb7907617c818": {
+   "title": "Solana fell 6.23% in 24 hours to $62.92 Friday, amid November ETF outflows and bearish technical readings. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGNEZDg1T3lUV3JLa3J1R0k4NUQ5bmVMRFJ2aGlBRkhpVjhxOTBmYmtUc2twSUtyeGZLN0FnYnpwOWJiWER0N1VMcFhkZUkxVEtVNjg2Y3BYRkkzdnYweEpDQUk4RmhoeEpPX0tQOXdPQWJGM2l4bzRhV1Q0T3BSeA?oc=5",
+   "summary": "Solana fell 6.23% in 24 hours to $62.92 Friday, amid November ETF outflows and bearish technical readings. Pluang",
+   "published": 1796415094,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "34edb7907617c818",
+   "score": -0.947,
+   "words": [
+    "bearish",
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "be0368ca4153406c": {
+   "title": "EVERY ADA buyer since 2021 can break even under 28 cents! - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85a1RvdUpXUUprRVdXaGhfQWlWYmhPNEpTOV9NOUVNMkh0Q0c5MW1EdHlWak1CODcwcWxj?oc=5",
+   "summary": "EVERY ADA buyer since 2021 can break even under 28 cents! Howl.Link",
+   "published": 1796407236,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "be0368ca4153406c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92c084dcb77d11f8": {
+   "title": "Charles Hoskinson Speculates About Recent Hacks #Shorts | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54V3J6Z2F6V3hkY05ldEtpaGFiVVYwT2hNeDhreGYtTFk4ZDRweTk5dXYyZXNkOGhiZ0Fn?oc=5",
+   "summary": "Charles Hoskinson Speculates About Recent Hacks #Shorts | Cardano Feed Howl.Link",
+   "published": 1796407232,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "92c084dcb77d11f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "818920da2119c231": {
+   "title": "What Is Project Gibbon? Charles Hoskinson Explains #Shorts | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TbEFqTnFob2R1b09GNGVTVUpRa3JqYVpIMGdzSm0wdklFVWRZc3lTZzY0UURTWjNSYkpr?oc=5",
+   "summary": "What Is Project Gibbon? Charles Hoskinson Explains #Shorts | Cardano Feed Howl.Link",
+   "published": 1796403615,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "818920da2119c231",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65d2eded3ab6bd4c": {
+   "title": "Cardano Post Quantum | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQeV80UDhTcEFWTTBRZ1I2dUtyT1luZGpUQVdOVFFQS29RamhYNmtSU1BvNDExa2gzcVB3?oc=5",
+   "summary": "Cardano Post Quantum | Cardano Feed Howl.Link",
+   "published": 1796404298,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "65d2eded3ab6bd4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "616f3ac7866164af": {
+   "title": "Hackers Struck 64 Times in November, and a French Bank Suffered the Biggest Loss - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yR083SGgxdHNoRnhHbFhBWU5ZLVkyb0pMMlJxdGpBT3JtM3EtT2lfWXh3NjdXSFFockVv?oc=5",
+   "summary": "Hackers Struck 64 Times in November, and a French Bank Suffered the Biggest Loss Howl.Link",
+   "published": 1796414861,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "616f3ac7866164af",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec6725426e1578ed": {
+   "title": "Essential Chainlink 14 Days Price Prediction Guide: Lido 2.0 & Cuban Analysis - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzEybVlVdjFSN2ZJdnlSX093U09jTzVNOXZRV1I3eHg3b0NZb3dKVm9WNzRKY3V4ZjRQWUJXYzlrRDZldFVQSlVSV3l4LUZLRG1IY3lzelBCZkZHc3ptanh1aVJqVXFCNmxaanYzMUVRcjdOMGtPbFBRR0lEM2dzeTBTeU9iX3JFWlJQaTFyUi1HdVo2MkpKZlpLMA?oc=5",
+   "summary": "Essential Chainlink 14 Days Price Prediction Guide: Lido 2.0 & Cuban Analysis openPR.com",
+   "published": 1796414742,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796415655,
+   "id": "ec6725426e1578ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7af8a952b595ed09": {
+   "title": "The Jensen Huang Affair Detail I Can't Get Over - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlppdWJzdHVGMUFIRkQ0YmxnaFJNdG1PdFdIWnJucFlKel84WVJTYnBhOGVGR3BldHNta0VDSzU3aGZaLTI3RHdsLTMxSm1GOFQydFZmYWpxdnQxc0RtZnhpYjlOYXRnbjM0WlpGVzVnNHVaX2ZSRUF3RXQ4TkxQRVR3bmo5M0lrcU5VTE5R?oc=5",
+   "summary": "The Jensen Huang Affair Detail I Can't Get Over Business Insider",
+   "published": 1796413380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796415655,
+   "id": "7af8a952b595ed09",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
