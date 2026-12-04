@@ -1,60 +1,5 @@
 {
  "articles": {
-  "602fd88e124e1ca3": {
-   "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-   "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-   "summary": "",
-   "published": 1796199275,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796199661,
-   "id": "602fd88e124e1ca3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "646299a817b6c312": {
-   "title": "Pi Network’s PI Tanks to New ATL, Bitcoin (BTC) Struggles at $60K: Market Watch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFhhR0dfbmJTaFRxMEtoT0ZuNEQ1MHVKVl9SeVplZmhFZ3dmckxONnpINlpmQ25HWGdmMUlWWE5mRGgxd0E4SUdOMWI1dVBXSm1xdHVWY2pqT3g0Ry1GcFhqQkQzNlFrVHZ6OUdnOTc2YVhTTWswbmdZd21FVGhhQzQwVEI1MF84Y0locjJuUUdDSy00TVRCdzRCWU92RnZuWWxuQmdwbUs1SzMxRTVRMw?oc=5",
-   "summary": "Pi Network’s PI Tanks to New ATL, Bitcoin (BTC) Struggles at $60K: Market Watch CryptoRank",
-   "published": 1796199241,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796199661,
-   "id": "646299a817b6c312",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d320bbae2bb8cbe5": {
-   "title": "European shares muted after rally with Fed outlook in focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOek1ycHRMTU0zRkRKeExSVFBvRUVZWVNYcWpKb25DbGEweDNXS20yXzhpSHdoemg3amZrTllfVWhqZjNDV3RSbF9ERDdJc2hMbXVmVl9UNkhHVWVwdHl5Ym9CTUQ1ZVRPTlBLaFRzcmFySS1LRzFfNTZSV3ZzcEpuLUFMYUVxblFCOHBQM2diTjBsakZfOHBrY2J4QVNJb2VCUjR4U0FR?oc=5",
-   "summary": "European shares muted after rally with Fed outlook in focus Yahoo Finance",
-   "published": 1796199302,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796200272,
-   "id": "d320bbae2bb8cbe5",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b90a01e7c8f3d76a": {
    "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -133,25 +78,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f23edfde85854eb8": {
-   "title": "Pi Network’s PI Hits New All-Time Low as Bitcoin Tests $60,000 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ZlJMaHNKaXVVZnFfSWFuVkhCSUF3SG10OWxoM2w1SlNxTFdQNnluOHY5bEJPRE5kQVJsZl9fbEdUeVVTR3VXWEw4NmtpU1dtVWxRMnM1eklyQQ?oc=5",
-   "summary": "Pi Network’s PI Hits New All-Time Low as Bitcoin Tests $60,000 www.tokenpost.com",
-   "published": 1796199210,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796200860,
-   "id": "f23edfde85854eb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -4812,25 +4738,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f5f9dda5997acab7": {
-   "title": "Ethereum price prediction: Can U.S. jobs report push ETH out of its trading range? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkp2b0hHWjFma29jcW1oUzZfTWRDUGhnZzFlOHRfaEhIejhXLXFUeUpuZHQ4dGxJc1BkUGZaUW9ESHVMcFJ4U05SNXVOdURLWlJDSU43V2RBcWV5OUYzNlVSMWhYb2Y0bDJpSGVlSGRkY21ocGJhY0hhV25OWld4T2JPYkZsRUc5MXZoU2RwSDU0YWx5UDloZ1lzaw?oc=5",
-   "summary": "Ethereum price prediction: Can U.S. jobs report push ETH out of its trading range? Traders Union",
-   "published": 1796199397,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796215150,
-   "id": "f5f9dda5997acab7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5bb17e5bc90387f0": {
    "title": "B2C2 wins New York crypto license to serve Wall Street banks and hedge funds - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0ltMENaUWdaN1B3T2ctM1V5cnB3VVpvbXUtX0owM3lRZ2tpX21FeUpUcVFFWHFpUEpPdExKa0xVemNKaV9vWGxPaEJNMC1DWEQ4dHJpNVVNNnZWenhOLWxuSHBRcWFpRFlwV2s2cWxOS3dnNUdpbUFPYTgyVHFIMlFrZElXc1Rpamk5SzQtalpuLVVySDFpNGg1NTd2Tm5ETXd3bl9OREdFOUJXLU9qeTNyUkpIZ0U?oc=5",
@@ -5244,23 +5151,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7fc9baae5ac9cd09": {
-   "title": "Warren Buffett’s Legacy: 5 Investing Rules That Outlasted Wall Street - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmdmlRZ0ZxSzVkTUtRckVwT2hJcVhuY3lLVjlzeTJnbUltTVJiY0FFdU51WVMxeElJdy0waG1ZdkI2cExKNVZPa2twMGlrNlFfdndwM0hXbWt0ZEtSY2Mwby12eEx1YlFOMV9rUA?oc=5",
-   "summary": "Warren Buffett’s Legacy: 5 Investing Rules That Outlasted Wall Street DailyCoin",
-   "published": 1796199568,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796215854,
-   "id": "7fc9baae5ac9cd09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "b510a58c6095e19b": {
@@ -8432,25 +8322,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ac3a2b23cd37d04f": {
-   "title": "Bitcoin IRA Co-Founder: 1% of $10.8 Trillion 401(k) Market Could Funnel $108 Billion Into Bitcoin - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55emNobTlqdTBXV1pZRGxtXzcxTUFpcl9VNU9Ud0xrejJXc2t6UVlEcG1iRGd6QkFmbUlrWnF5X1J1OHhRU3A1RHQtQWJGRy1FZ1J1STQtUmVtd19YY1BTNGhSX2VkV2lFRzVNNjVUdGFLY0pzWkE?oc=5",
-   "summary": "Bitcoin IRA Co-Founder: 1% of $10.8 Trillion 401(k) Market Could Funnel $108 Billion Into Bitcoin BigGo Finance",
-   "published": 1796199300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796222465,
-   "id": "ac3a2b23cd37d04f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6c269587018bd04b": {
    "title": "Meteora hits $949M record in Solana tokenized equities trading for November - Crypto Briefing",
@@ -42330,7 +42201,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "76c1aab746b1da0a": {
    "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
@@ -44321,7 +44192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "07c8a3bdb9c21c29": {
    "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
@@ -53926,7 +53797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9da0bcea6025021a": {
    "title": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) - Bybit",
@@ -58812,7 +58683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9bbcfba1179e6988": {
    "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
@@ -61854,7 +61725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "41725b156f196824": {
    "title": "Coinbase Tokenized bStocks Price (COINB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63419,7 +63290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fd9bb239b65b8c63": {
    "title": "Ripple News Today: Can Quantum Computers Hack XRP? Ripple Says It Will Be Ready by 2028 - Cryptonews.net",
@@ -63573,7 +63444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c94bbf878fb3a375": {
    "title": "BNB slides around 6.5% as momentum indicators confirm bearish pressure and heightened volatility - Traders Union",
@@ -64717,6 +64588,219 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "2a5c3615ae12b27e": {
+   "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
+   "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
+   "summary": "Bitcoin Magazine Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
+   "published": 1796372400,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "2a5c3615ae12b27e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31482c4ed4858023": {
+   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+   "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+   "published": 1796371860,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796372465,
+   "id": "31482c4ed4858023",
+   "score": -0.8,
+   "words": [
+    "collapse"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "056bd101c536d665": {
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "summary": "",
+   "published": 1796372100,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796372465,
+   "id": "056bd101c536d665",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd8efc61a3c40adc": {
+   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQU5OWDlMYkdOcmRfZmdHbjFMc2F2QnI2dWhZNWtQODdqd2VVMl9qR0huQU5kQ2QtUUppNlpQbVBiMkVuWEtKckRnTVZKR2d3M2ZYQXJlZXZhUmg5bS03R0UtNWhlTktCb0NLOWhoLWphU005Vm9WNy1FN19uRUx6SFVaWnZQalMtcFBJV1gzZE5BdVZ6V0NxMEpLSGR1Yk5lNFJERDEtYU1nVXpLeE9MTUNzdm5KQS1BQ3IzNFQteEdtemtvUmfSAcYBQVVfeXFMT0FOTlg5TGJHTnJkX2ZnR24xTHNhdkJyNnVoWTVrUDg3andlVTJfakdIbkFOZENkLVFKaTZaUG1QYjJFblhLSnJEZ01WSkdndzNmWEFyZWV2YVJoOW0tN0dFLTVoZU5LQm9DSzloaC1qYVNNOVZvVjctRTdfbkVMekhVWlp2UGpTLXBQSVdYM2ROQXVWeldDcTBKS0hkdWJOZTRSREQxLWFNZ1V6S3hPTE1Dc3ZuSkEtQUNyMzRULXhHbXprb1Jn?oc=5",
+   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? Coinpedia",
+   "published": 1796367083,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "bd8efc61a3c40adc",
+   "score": -0.96,
+   "words": [
+    "falls",
+    "lower",
+    "sell-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f450548b1fd91ebf": {
+   "title": "Solana Developers Detail Post-Quantum Upgrades Slated For 2027 - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1FyWU5KaG1pYU41Y1Rvb096SnFOM01CVWpSbFF3VlFHMFdyUE9kR1ZHZWR6bS1KV3p5ZUl3cE80b1FEcElxNlZWRHF4N0xpcWNneG9yMk9YUE5JYlZLdEN5czJqMlVXMTFZc3Uyd0V0Z2NFLTF1dHF4TEFMTFVqMk1xMU1hWUJPYlR0anJYa0c4X2NYYlUwY2RDanVtSVFvWVJLRw?oc=5",
+   "summary": "Solana Developers Detail Post-Quantum Upgrades Slated For 2027 OneBullEx",
+   "published": 1796365297,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "f450548b1fd91ebf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8726844c7f6f4dd0": {
+   "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNc9IBgwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNcw?oc=5",
+   "summary": "Why Is XRP Dropping So Much Today? Coinpedia",
+   "published": 1796367567,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "8726844c7f6f4dd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f1e30c87939e038f": {
+   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43RkRzZW0zTWM1ZDJDcGZmNU5ibEQ3ZkQ4cVVNdXpuNTBzeTJadW5uS3MtTXlpOXUzc1E5al9IajB6VlcxRVR0YWgzZU8yTXdyd3p5S3dR?oc=5",
+   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796301485,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "f1e30c87939e038f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3dd49f6a42d9e201": {
+   "title": "Remittix Price Forecast 2027: Will $RTX Surge After Its $0.46 Presale? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGJMOURUQWM0UUQycmN0S3YwOTZqMXJiUW5pbjlpZVVPUmpOaHBuY3FHZGxkaTdCb042TFdOMUc4SnM2cllRZV9Gek4tZEtrLVZIMzhHTmFKeXhGb2RqQUVadWNVeGFUdnNpV3NUMmd1ckw5MmlfNi1DNF9kczQ4eG5wR0dQRUdpVWZfeVdWSE4?oc=5",
+   "summary": "Remittix Price Forecast 2027: Will $RTX Surge After Its $0.46 Presale? CoinGabbar",
+   "published": 1796368620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "3dd49f6a42d9e201",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a16b75d57fe3d29d": {
+   "title": "Avalanche traded at $6.11, down 0.12% in 24 hou... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjZWNFBpbk91ZXBkLW1oRWZJSDVSRHczRkZqRDlqRUtFUzFpVVhGZWNNVFl0UC1rRTRpYlI0RWJRUlhNZ055anpVVDA4MWdEaTdTbXQ2U1VWSTdOcVdMUC0wWDVzekh6MkJydVV1dU93eDhfWENsbTNGbHVqR1p3QUFYcFE4aWpn?oc=5",
+   "summary": "Avalanche traded at $6.11, down 0.12% in 24 hou... Pluang",
+   "published": 1796372022,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "a16b75d57fe3d29d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb1cb80026350354": {
+   "title": "Starknet Proposed to Build Its Own Chain Instead of Ethereum: STRK Holders to Decide - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZW9FVmp0UXhkdDhqRjNNVWY0S0V6dzEwc2FWRTM1N0JuUzdOOUxUVlVueVFQNWZjX0lWb1VNMVh2WG82b05RNFRhZU9CV0hDY2EwYmxpNTVzX3dscUoxV0NXbFowSGtncVoxeW42cDlJQWhuSko5bWd3eHdVREdEdkR3TjNvdk1ZV1ZxSDBZYmlYUG82WWdTaXVnaEtvaF8xeGducG42ZWVrdjRmeFg1YUE2RVVCS043VDRGQ011aw?oc=5",
+   "summary": "Starknet Proposed to Build Its Own Chain Instead of Ethereum: STRK Holders to Decide Koin Bülteni",
+   "published": 1796316319,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796372465,
+   "id": "cb1cb80026350354",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "319938dfc95f618e": {
+   "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQnhFMWJ1WlhXdV9BWjlZV21MeTJrWnRvSzRLZ3hsbndzelFTWkd1Tmw1VjZNdWJyVTd0Y0MzOGZlaEQtbHd6QTF4cERTdUZFd2JTMHIyeE05aFIxZ2VJTG52NDlhdlZUMnF2d3l1cjVWXzdoNTVrbkQ5TlR0YkZvdTlYRmlmOEpNWlRtbGRKN0YzLTlnaXhVSkY3NkUwQ2FDUFVhbFhQR3pXZDdxZW4waEs5YlNlSVNpUm92YlZPSVVBdUpuM0hsUEdJMGwzaWxZMk1MUlhQMjVscGpxdVlSdVQ4ZG1xMnVaSUZ3alE1bw?oc=5",
+   "summary": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor MarketWatch",
+   "published": 1796371860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796372465,
+   "id": "319938dfc95f618e",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
    "cluster_size": 2
   }
  }
