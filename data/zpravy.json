@@ -38,25 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0b38fc3adc7cfd04": {
-   "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd052ckZuN1RHcVF2QXJQcFRpTzlQc1pOTms0OWtpS1RjV05qdFByd05HTndad3UwQTM3cXZCNXVaQWZUWXk3SlU0X091QUFtS0Q0TFU5OHNJM1AtcEdIZDdyVERXZEpUZFF0VHlOZ3dTWVlNWE5lTzlPblM0SlFKZENUUTB5WnQ4VE5vY3U4eU1LSG94Q1FjUDY1X1h4TTMydERscnVNYS1NWmdtb1JyM2I4VUNXZ0pwYnB0NGpXX3BFczVvek0w?oc=5",
-   "summary": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances TradingView",
-   "published": 1796183400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796184658,
-   "id": "0b38fc3adc7cfd04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1ebb598633e312a3": {
    "title": "Solana’s 6-year track record signals caution ahead of year-end - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkFZa2lob3BKSDFKWk8xU2pJelAzLUpLRDRfRVpJQ0xZQUNXVmxncFZoaFBockFqNi1OSjVubXBPQ2tXd0lTSDduNU1uOERTV3lVdUxRWTdQTXFnQXd4cXNZWlZBRVlqUDFwWnpoLURaNUNWWE1FZmFIYk5yQ0pQS096cWtndTJIRWtTSnM0MTI1ZEpyNzZub3JNcGZ2RENTaGlZaUpPTmh0Z2ltcElNZGdsVDc3UnZxdUt5YmNsYXQxQUpMb1h6RXFpeFJYVGpCUEJUZzJIUGdNNjhRX0V3ZktHcGZma0E?oc=5",
@@ -326,44 +307,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "39cabcc1997a15ae": {
-   "title": "US Bitcoin ETFs Draw $63 Million in Early Flow Tally - LCX Exchange",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWQwYk5ycGVQMk1HYm5mOTU1WWE3QVFwaTRWZXFnQV9lVHdISHptZGlYdkM2TzBZOElWMDhmLXZQSG5MQVo2S3kxaVRlaF9fb2tfc2g5a1VaNGdPT2FHYUExUjNuWmhQN0hSTXFqd2N5ekRrcXJpa24zUFViT283VmllRlQ4eklU?oc=5",
-   "summary": "US Bitcoin ETFs Draw $63 Million in Early Flow Tally LCX Exchange",
-   "published": 1796182967,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "39cabcc1997a15ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7222f4820bb4275": {
-   "title": "Solana meme coin Warren briefly reached a $3 mi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3pGSDl6MUxINDNna1ZWTGVKOXlQNkRGSXF2MmZZdlhoenFtYlpDeFVtdVJpTENTRkp2V1JPMEpfS2d4ZWdmVHBBb3pldU54dFRNS0kzMTJReEE3V25LM3k3b1JGNjEzc0p5TWtzMkZuWHh1bVpEcEpWN0pCcEVXdjlhTVI5T0Jtb0Z3RWl3bGY?oc=5",
-   "summary": "Solana meme coin Warren briefly reached a $3 mi... Pluang",
-   "published": 1796182967,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "c7222f4820bb4275",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "44f0623b0785288e": {
    "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
@@ -1584,27 +1527,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "66642d72e4f7403a": {
-   "title": "Solana Company Posts $3.4 Million Q3 Revenue, Up Nearly Fivefold on Staking - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWZ5eWQyYUNMUlV1ZW0xRm14ME1DaVBUMUJQdnR2NXR6d2c2MDN0bjVLa3BZSDhCREp4QWNwZWM1OWxvYklTQVROZlZDTlgtNm15YlJYamk1TFgzYW5lUjlNazdla3E2dm42OG1PTjB4aHVyYjNpcUd2WWxEeGRURmpQZUg3cWFZMndnSGJyaHhJVEthS0lHS2h3RUNEaFRUZ1k5Z2RMZnpBZHd0ZVI5R05LMlFFeG15dmZ4WA?oc=5",
-   "summary": "Solana Company Posts $3.4 Million Q3 Revenue, Up Nearly Fivefold on Staking CoinMarketCap",
-   "published": 1796182937,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796193074,
-   "id": "66642d72e4f7403a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -54943,7 +54865,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e424cf9697bd07b5": {
    "title": "Gold Up 3% To Two-Week High Ahead Of US Jobs Data - Forbes Middle East",
@@ -55672,7 +55594,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "16ffcbab4c22365a": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off By Reuters - Investing.com",
@@ -56691,7 +56613,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f30804890854b401": {
    "title": "Today's Mortgage Rates: December 3, 2026 - MONEY",
@@ -65675,6 +65597,101 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 4
+  },
+  "99c2832262be98b0": {
+   "title": "Coinbase’s Quantum ‘Code Red’: Can It Protect 12% of Bitcoin’s Supply?",
+   "link": "https://bitcoinist.com/coinbase-quantum-code-red/",
+   "summary": "Coinbase is accelerating its quantum security plans, but protecting the roughly 12% of Bitcoin it holds depends partly on upgrades beyond its control.",
+   "published": 1796355021,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796356260,
+   "id": "99c2832262be98b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4bb1115a5c32f8e": {
+   "title": "Ethereum’s Quantum Leap: Embracing Post-Quantum AI Innovations - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jX1FqUmI0aEJ0UVZDaW96bWJvWmx2UGhYb2x4MDNlZXhQa1dNcUlZcmhEWVhmT08zRDhxclhfU3hpR1dfcTRqNk81SllRZHIyTl9pQmxlT0V0UQ?oc=5",
+   "summary": "Ethereum’s Quantum Leap: Embracing Post-Quantum AI Innovations Cryptonews.net",
+   "published": 1796356151,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796356260,
+   "id": "b4bb1115a5c32f8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfd37d905447de95": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEU2NUxxUzk4SFBsSGI3SzA1MHVYT2VCWGU0VGR3djYyMWFQcFEza05zV3RWcGJpM0V4TlVNaXM3N200LTJQMkpiR2dlc002M3NSWHZQQ1JrT0h0U1RkQ2RTeFdiYWdsN0tYU0szTWpoUDV2cmdXUndFWkUtSmo5ZkNhWQ?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends Mitrade",
+   "published": 1796270031,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796356260,
+   "id": "cfd37d905447de95",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6940ef4e05264ad3": {
+   "title": "NVIDIA Issues Accelerated Vesting Stock Awards to Employees to Prevent Talent Attrition Amid Turbulence - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUZid3VmNFRoWl9mR1Y5UnE0SjhOd2VOc3R4QmNOUXdVUXBBQ1F6RzYzY3JiTlFadFZwZmlDTWdVY3N5RUN0djk1WmtKUGZRelMtNW9oUVNZV2QyRFJjMlRpMmxaaGowNjdQNkFVdmE4ZEdEWmd6dlhrRlNkTmtMTGNXZDllSHhiM2IzdnpVeERQOTA5MmdPMWllY3d5SEZVdG4yYU9PSU03OGRDa3hNcUczWWg?oc=5",
+   "summary": "NVIDIA Issues Accelerated Vesting Stock Awards to Employees to Prevent Talent Attrition Amid Turbulence Moomoo",
+   "published": 1796351812,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796356260,
+   "id": "6940ef4e05264ad3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2488924fcf0a05ee": {
+   "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc203WndWU0hXZUowVkRCa0NjV25DSnJhckVyRFd2emFJaC1vejlKS2Zrd1FyS0FXc1QtUG9qeGlXX3hsNkNYLUV4Z3U1SjhVM2hwRXFQTFB3d1VJR1d1MEdtYnRfZ1N6a2llMkMta0VMS2lBWkUzeHVRRUJaU1NJWEgwWlJFV2hrSGRnY0VTVkRYSmJEU2JWQTdUeHRMUHE4NHdmRDJ5MVlpOE91aGtfYnVMUkVjMkUtbFBBNg?oc=5",
+   "summary": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. Nasdaq",
+   "published": 1796321220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796356260,
+   "id": "2488924fcf0a05ee",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 4
   }
  }
