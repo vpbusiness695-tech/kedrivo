@@ -6,25 +6,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 50326,
-   "sl": 51661.31380927115,
+   "sl": 50326,
    "sl_initial": 51661.31380927115,
    "tp1": 48323.02928609327,
    "tp2": 47655.372381457695,
    "tp": 47655.372381457695,
    "qty": 0.007195752138043948,
-   "qty_open": 0.007195752138043948,
+   "qty_open": 0.003597876069021974,
    "risk_usd": 10.12,
    "notional": 362.13,
    "entry_ts": 1796406061,
-   "checked": 1796414490,
+   "checked": 1796415067,
    "reason": "„Bitcoin's quantum selloff confuses preparation with a breach - ETF Database“; sentiment BTC −0,45 (152 zpráv za 24 h); trend: cena 50 326 $ pod 50h průměrem 51 962 $; RSI 14: 35",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 10.91,
-   "last_price": 48774.5,
+   "tp1_hit": true,
+   "partial_pnl": 7.21,
+   "unrealized": 13.88,
+   "last_price": 48366.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Bitcoin's quantum selloff confuses preparation with a breach - ETF Database",
-   "fees": 0.181067,
-   "slippage": 0.072427,
+   "fees": 0.267997,
+   "slippage": 0.107199,
    "funding": 0.0,
    "funding_ts": 1796406061,
    "trailing": false,
@@ -55,7 +55,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 10.12
+   "base_risk_usd": 10.12,
+   "tp1_ts": 1796414820
   },
   {
    "id": 24,
@@ -72,15 +73,15 @@
    "risk_usd": 10.2,
    "notional": 486.95,
    "entry_ts": 1796407287,
-   "checked": 1796414490,
+   "checked": 1796415067,
    "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.83,
-   "last_price": 482.63,
+   "unrealized": 9.73,
+   "last_price": 479.71,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1781,14 +1782,14 @@
   ],
   [
    1796414490,
-   2057.87
+   2063.74
   ]
  ],
  "next_id": 25,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796413860,
-  2057.04
+  1796415067,
+  2063.74
  ]
 }
