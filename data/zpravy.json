@@ -1,22 +1,5 @@
 {
  "articles": {
-  "97a71411caf39ab1": {
-   "title": "Fed Chair Kevin Warsh Vows Price Stability With ‘No Ifs, Ands, or Buts.’ 4 Ways to Keep Your Savings From Falling Behind - Money Talks News",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRjctd2tyNGJKOFRNSjdGMnlUeV8xMnk1dzliRnZ3Q0hBbzNKT0xhUFNrODlKczVJcS1BRGFndFNHRm56cnU2ZDEzajhPTlZoZnFmMUsyNzhFeVdNSEFJOEhYWmtXZjM4N1QxVk5KQ0hQVjV4T0drZG02YzB6UVRPV1N4WUV2LXc4MGJNdGZDSC0ySkktNllXaVlUR0RWYVNWT0RWUG1faWxpSTc5Slh5RVdtamtnSmhZWTAxWEU1M193TlBRVGhrMGNVZHZFVE13NGt4OHJaOWVMX21DMnc?oc=5",
-   "summary": "Fed Chair Kevin Warsh Vows Price Stability With ‘No Ifs, Ands, or Buts.’ 4 Ways to Keep Your Savings From Falling Behind Money Talks News",
-   "published": 1796211275,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796211663,
-   "id": "97a71411caf39ab1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "572dd60bd5fdea1c": {
    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
    "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
@@ -451,25 +434,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e73f79323d1139b6": {
-   "title": "Crypto company onboarding: 16 lists compared, no two matched - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDdFRnM4RmRsU0xpS1Zwel9VSXFwUUhnVDdKN2ppdmVaaGVHX2FCU2xXUl9nOG5fR2JZN0dYNTdyYko3aGRJX2FaQnNmWEppNHhqR1Zzc19MbHRLYzY0bkxwVUxnQ25DNjRWdHlIMDlWQVRpQkV2Q2U2WTlLZEZSQ3p6dDBpaldZaUp4S1ZoUWo4T1Vy?oc=5",
-   "summary": "Crypto company onboarding: 16 lists compared, no two matched The Cryptonomist",
-   "published": 1796211275,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796213467,
-   "id": "e73f79323d1139b6",
-   "score": 0.422,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba3a0e30b36eddb0": {
    "title": "Dutch cop Dutch cop jailed for stealing crypto using police records",
    "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -726,26 +690,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "715244e60714cb27": {
-   "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalFuRFZKanExb1ZZSUhzVlg5MTl2MGxzSmdRVTB5RkpOUG1DRlNVSG5IeWJTVDJWd3BaUVpVZnh5ZEphU2ZRbnVWMl9sM1FXeERCQVRudnNSa2o5NDlzNFE0azNubUhQYnB1THk1eko3S1Rsdm41MXREZlk4U3pyVV8xeHFTcW4wb0hxMVA5MDZYVlgz?oc=5",
-   "summary": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up Moomoo",
-   "published": 1796211350,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796214065,
-   "id": "715244e60714cb27",
-   "score": 0.635,
-   "words": [
-    "rises",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "52fa9f82a2828205": {
    "title": "Japanese Businesses Can Now Borrow Yen Against XRP as Analyst Eyes $48 by 2031 - CCN.com",
@@ -4603,27 +4547,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25639d0d8c7dd4b8": {
-   "title": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmdqb2ZVRkZ6bXhaZTdyTlg1WGdaRFJ2Q2NYOFN2c0d0ejU4RVg5NGlGd2cwOGxjdHo1WU9DRGo3T3RZcmRSY3prcUN3VWhxamVUYjc1Y3FoMnNqd2J5dFdiTXdCUmhYN05pN3htYTNsY0hmT0FEZ09wc0tFai13cFI3aDdfWk9kUDJSQUZqQ3pheHlmX3VCSUcyWVV3X1k2c1I1SlRXbk9fcVFyQ1dBNGJTSXVSR0puXzlIdUVWUGJqbWFzS01fV0ZBZ1U2Q3ZCSnc?oc=5",
-   "summary": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It WEEX",
-   "published": 1796211361,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796223061,
-   "id": "25639d0d8c7dd4b8",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -32695,7 +32618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "957915c565d84068": {
    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital - CNBC",
@@ -32919,7 +32842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "25e05030caa2ab64": {
    "title": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe - BeInCrypto",
@@ -35300,7 +35223,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2eeaa798e1b86ead": {
    "title": "Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana - 24/7 Wall St.",
@@ -36582,7 +36505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7413e56a4509b709": {
    "title": "Why Is Solana Up Today? It Isn't: SOL Trades at $63.78 as Quantum Fears Deepen the Crypto Sell-Off - Around Prague",
@@ -40836,7 +40759,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e7ad465eab54a0df": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - The Franklin News Post",
@@ -41375,7 +41298,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7e83eeeaa61122e7": {
    "title": "PayPal Holdings Inc (Derivatives) to GBP (PYPL/GBP) Today | 1 PYPL to GBP Live Rate & Calculator - Binance",
@@ -48423,7 +48346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "eedf4eeeafd86087": {
    "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - Coinpedia",
@@ -51262,7 +51185,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b5a2c374c9a57a71": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WRAL",
@@ -61810,7 +61733,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "875600569ca29e58": {
    "title": "ASX Preview: Australian Shares Set to Open Flat on US Fed Rate Hike Bets; Monash IVF Group Reports Cyberattack on IT Systems - Yahoo Finance Australia",
@@ -61867,7 +61790,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fea0a0f886aa107a": {
    "title": "Building a Bitcoin-native endowment - Alliance magazine",
@@ -62572,7 +62495,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "42fc5c9f9e552bee": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - marketscreener.com",
@@ -62591,7 +62514,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "300956302388899d": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - TradingView",
@@ -62610,7 +62533,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "16a3fd395f1e02ab": {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
@@ -62775,7 +62698,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "84b2b3ea52759807": {
    "title": "Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar",
@@ -63182,7 +63105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "579c5a59ae040b46": {
    "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027? - The Motley Fool",
@@ -63560,7 +63483,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: Bitcoin (BTC), EVAA Protocol (EVAA), Starknet (STRK), Solana (SOL), Quantum Resistant Ledger (QRL), Ethereum (ETH), NEAR Protocol (NEAR)",
@@ -63869,7 +63792,260 @@
    "macro": true,
    "crypto": true,
    "big": false,
+   "cluster_size": 3
+  },
+  "d787c9296bef8603": {
+   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+   "published": 1796383919,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "d787c9296bef8603",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82e888d2e2d72dc6": {
+   "title": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+   "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+   "summary": "Just as the leadership of Nvidia is being questioned by Congress, one veteran market commentator is illustrating some of the drawback’s of the company’s growth strategy",
+   "published": 1796383920,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796384324,
+   "id": "82e888d2e2d72dc6",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b22873d953ac4143": {
+   "title": "Current price of Bitcoin for December 4, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fb3FIQXlyaFkxQzhhZVV0V1hValo2YjdCdWdwdV9yVnhyZ0VNb3dfaE44MF9LV2JFSXRXZWltbTdWNGFKY19rNlpNT0NlM0FpNk1IWmNLV3NhZVNMVDVjMWxoYWE0X2c?oc=5",
+   "summary": "Current price of Bitcoin for December 4, 2026 Fortune",
+   "published": 1796382900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "b22873d953ac4143",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "37c98cfad54701da": {
+   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVN6alVGcUdvbzBkZTRxYnFLVHlvbGlrY24xRk5wWmxnVVQ2cjAydTV1VmVRTWxtV09Tb09BRm5YZTg1VlRJUnVsTlZ6RmJJTGhYbzVDdV9HWnpqZzVhbzBfZVlTMlhBNFctd3BSR3hLVlFQbzV1SG43Nkk0QjZmMFZkYnhhZWEtNTlBWDhGdS1oOVhBdXdFQ21jcHBRNU96bWlmTS1xWC1ZeEFsaDVQVkNkVVZuVnZYWU5tX2Y5RGFldUVBYnBlWjhSVnNMLWFTWWVkcnh3?oc=5",
+   "summary": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift CoinDesk",
+   "published": 1796383246,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "37c98cfad54701da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86f2ed9d6045f85d": {
+   "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
+   "summary": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls Yahoo Finance",
+   "published": 1796381548,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "86f2ed9d6045f85d",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fb01d9fdeed3e46": {
+   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU5tc2JrMjJoRlpoZ29iYkJLdTBIWEx5NndpajhvOVlHT1l0WnB5MXNGaXpDZ0Rid2FDNUszNjRZazNCamVnMFhXRk5Zdm1NYWxxM2ZvNV9rSkxqQzJQVmd3ZE1TXzJfd0lYWVR3VDBMNk90dEgtLTBuYU5QQVJFTjhIR0VPc1d2TjIzUG1hd1JUTEFoSGQtMnJPS0ExRkJySnJaTzR2SUw?oc=5",
+   "summary": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. Nasdaq",
+   "published": 1796383200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "7fb01d9fdeed3e46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8ef0d7bab0fb7f5c": {
+   "title": "Current price of Ethereum for Dec. 4, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5dkE0ckNMX01LaUZvR0gzejdIcjRTQUNCajd5THl4bjE1STl1MERHaWdlbUJLNjNyZmFmWlN0UzZpa2pFS1FOWTlOT0xnSXZoSS1Vd0ZFYTFETnRHMGZwaExCcGJSRTRE?oc=5",
+   "summary": "Current price of Ethereum for Dec. 4, 2026 Fortune",
+   "published": 1796382900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "8ef0d7bab0fb7f5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c9a6b5b4472c7b37": {
+   "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1haNzdtOXNKem5IZ3BaUUFGeU5MTjJZWUpfM2FqNHdHS1g2VmNOaFpjWnc1RjhnS2dqUE11ZWZ3WDlXSmRSZXIwN3BuR3ZFNXdJOTVwTlBza0JUM2prLUd3V2NtTzd4ZkpDcHNuN1Z0N3Y1WXctc2V4M3ZJZk8tZ1dpVlN2dDNTa1YteXd1QjlEUXAwY0YtczdGcGhRakIyNXpuNUJoU3hRZGlKYlNJQUFUX2U0ejdna09WMUZSZmRzNXF5bHJHbWQ2NHQ2aVhLOXc?oc=5",
+   "summary": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined TradingView",
+   "published": 1796382634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "c9a6b5b4472c7b37",
+   "score": 0.537,
+   "words": [
+    "beats"
+   ],
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a2cc0138c978f38": {
+   "title": "Rockwell Automation Inc (Derivatives) to IDR (ROK/IDR) Today | 1 ROK to IDR Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSTk3TFkzdlpsZnJfWk8xXzJURkp5ZVV0emJ4bV9lYVcxNzM4d1U4Vkdsc2RlczZsMGNrM1Z6M3pNclYyLXUyTExab2owNXhlQXNHX192RjJGSHBpX2N4dE1sbmN4ak5DZS1nT1dOMlI2ZDdyRnFUMXhBZ0hRSjZ2QQ?oc=5",
+   "summary": "Rockwell Automation Inc (Derivatives) to IDR (ROK/IDR) Today | 1 ROK to IDR Live Rate & Calculator Binance",
+   "published": 1796310384,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "8a2cc0138c978f38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c5ab2595e0e84309": {
+   "title": "Ozak AI Listing Update: No Exchange Name Yet as Q4 Deadline Nears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XSlFvc04wVy0wUzdhMnVEMEUzdWNkMWdQeDNta1ZrTGU2b29mMVYwT3A3VnNGelJnWlAtNWowLTJYR2M4bkVJV05XcVNXM3JIQW1idGRTdkY2ckdrZDZMbUoxS3hBNW90S1BHMQ?oc=5",
+   "summary": "Ozak AI Listing Update: No Exchange Name Yet as Q4 Deadline Nears CoinGabbar",
+   "published": 1796383140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "c5ab2595e0e84309",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ca07236f84e9c98": {
+   "title": "Cardano Partners with UNDP, IOM and UNICC - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUgxQXZaeVNIcjRNalZ2V2ZPbERhTkFRYkZNT1dxMlRpRUVUeXRBdDBGRmRzUmdMckZZOEdXQUpEMGpnajkyaXo4TTZFd2IwUDhiVW5Oa2tvOTVzdzBtMWlMVUJkQ0g3NUFFcERjTTNqd04wQjhzTnJCbGJSZzVKTVQ3U1Y1NWx6NzZvU1p0VmNtSURUcXE1MXRWMnprUk0?oc=5",
+   "summary": "Cardano Partners with UNDP, IOM and UNICC TradingView",
+   "published": 1796382794,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796384324,
+   "id": "2ca07236f84e9c98",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ee2bfef17b32c9d": {
+   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzdVSmg1dzd5blVScHktcWo3d2pVY09KYU1MNE82R0dsMHlZaTM1cEh6cmlYNldVNDVDcGxybnFHUEpJdTJSZlZabTZVUW92cFlBYzFwXzhwZ1Y0bVlnUmxobzBELXQxLW56X1JCYXVGWkRGQXlDb19IamtCdDhHVlhuNW1vVk9VajNUZFJyek85QTcyMnRr?oc=5",
+   "summary": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion Yahoo Finance",
+   "published": 1796381580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796384324,
+   "id": "4ee2bfef17b32c9d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
+  },
+  "8017edef1a7826b1": {
+   "title": "Fed interest rate outlook set to test US stock market's rebound - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTYm1xYjdzWFJlSER0bzZVeVhHVGI4dmtMRGFUUWtnWlZPRXR2QkRHSDNsakZTMF9MYmxkNjB4aVNwRzRmcFZ1WU1nREU4MXJlQWM4U0F1QklWUkNKNmxEWW0wY3k1SExTZkhTMklpTFdIYjRUczJEVVBTR3h3Zw?oc=5",
+   "summary": "Fed interest rate outlook set to test US stock market's rebound AOL.com",
+   "published": 1796378509,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796384324,
+   "id": "8017edef1a7826b1",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
