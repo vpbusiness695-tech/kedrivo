@@ -1,104 +1,5 @@
 {
  "articles": {
-  "69f897e8d46db132": {
-   "title": "Canada Says Export Permit Hack Affected About 125,000 Files",
-   "link": "https://thedefiant.io/frontier/ai/canada-says-export-permit-hack-affected-about-125-000-files",
-   "summary": "Global Affairs Canada says it contacted about 4,600 affected people and organizations. Officials suspect AI use in broader unauthorized activity on federal networks.",
-   "published": 1796185102,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796185256,
-   "id": "69f897e8d46db132",
-   "score": -0.848,
-   "words": [
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4ff9091ded068eb9": {
-   "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4T0o5RVlTMFl5T01oY3otVkJoTS04UDNWMmNKRDN0Ulk2dkFyN2pCNXd5eC1yVWdZVEVIUktIUzdxMEZ6eDYtNGRpQnFKVGRIbWZINmhBQTduTmhhaEVXSHpTYTNnV19FekxTRVZLeURBbzFycHB3?oc=5",
-   "summary": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play CryptoRank",
-   "published": 1796185162,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796185256,
-   "id": "4ff9091ded068eb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6cd0e8c312a2e9c1": {
-   "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vcE5lSFJZaWpLb3IxYTVUREw3VGxzNDhLNndNX2tMU0xYWVR2bWZaRWRQZFMyX1NtckpfVGhsYXFabW16WjFnR1YyMXpOeXRRekllTVY3TWVEMWowYXg5V1puX2tfTGVTMWUtMGZJVWYxRnljM3c?oc=5",
-   "summary": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances CryptoRank",
-   "published": 1796185137,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796185256,
-   "id": "6cd0e8c312a2e9c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c632bff34c6c41f": {
-   "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVlKcGNsNFZTek5ib0FvSDg4TldBWFpCT2tpVWNzZFRwbkNXNXNpWkhkZlJBbUo1Tm1FVjlpMk91bkNtQ1dlby1IT1FjRE40WmVJRGQ1Z2pEamo0b3p5cVczc3AtVFpaX2w1bndaZFp0T2VmQlJEM1VuM3pOSUg5QnhfZjBZYk9iTzlGMWdzenFQZGc1VU1FTVp3SnlwMWxNeUUxdnlqUXExSGs2ZkpOdmQ5TW0?oc=5",
-   "summary": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play TradingView",
-   "published": 1796184720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796185870,
-   "id": "9c632bff34c6c41f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3e550cd1ff3f7475": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1J1SThKZTBLS01pdGFubzNGa2R5bHgweVFVQmN2ZlhmbVFZMXZYQXpRQzB2VDlWc2NkZ1NkZ2I3blF4Q2Y4NEVrNjNQVjR6YWI4S2FvQTFudVFzVnFUcjV3MVhWSW1GV2cxdndWVmtNWEpuVHB5bENRMVY0Tm1RdXFZMzBpbUVBbHMzM0xmTXhRc0h0NV9MUldCcXk5ejV5dWtsdkVmN2Z1dDl1NS1BYnZTZHRNdGJsSkVfWXhkaHRHYUFZX2ZaOEhFT09uVERreUR2bTVCdkxRNWNRQUFHUkVNeklBQQ?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery FXStreet",
-   "published": 1796185070,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796185870,
-   "id": "3e550cd1ff3f7475",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "c03a4cd4a90c39ec": {
    "title": "AMC CEO Urges SEC to Mandate Corporate Consent for Stock Tokenization - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BaS1Jblgyc3dZNGFWSmo4Z1ZjZkxpTXNUc3FIdHl3T1I2a3lCeFpkOHkxQ0MwVEJwVWVjMUthQzZMblpaOWRpR0RNU0lFeXBKNENsdA?oc=5",
@@ -216,26 +117,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "094eb4b4b89bfe94": {
-   "title": "Tokenized US Treasuries: BNB Chain Moves Ahead of Ethereum at $4.39B - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWNrVk5PaURHZG9YeUNfSGVieFktQTluanVWU09ERFFLVnR5S3h4eGV1UEY5b3JlWEJpeEktc25VRUxwTzNJMVVrZ0xwWDFRU1FBNW9hOEZxeTlDZEN5UnNXSnduaDdLWlFfQ213cE5tbURCQVJPTkJmS2NCaVZxX0NyMk9VRWtCMlE?oc=5",
-   "summary": "Tokenized US Treasuries: BNB Chain Moves Ahead of Ethereum at $4.39B CoinGabbar",
-   "published": 1796184900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796187058,
-   "id": "094eb4b4b89bfe94",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a4973aba0a639dcb": {
    "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
@@ -2286,25 +2167,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0353e5d21c55c874": {
-   "title": "XRP Scores Multi-Year Branding Deal With University of Florida Football - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVhkSmlCRFJoWV9hTWp3eGFyYTBmRWE1cGM5RVh3Zk5mWlNhRXU2Ry15S0lQVV9hbEVicXFQSlNMQ0sySkNPTzNFaWlLNWZtaVFOMThWRWlGOU1PQmtjSEswRkFsM2R4eFlBV2ZsQTVIQ2ROYV81X1Jobi1ody0tMmhKaExTbzVVRlVraGM3WW1YS0Y3RVpmd0FR?oc=5",
-   "summary": "XRP Scores Multi-Year Branding Deal With University of Florida Football CoinMarketCap",
-   "published": 1796185192,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "0353e5d21c55c874",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1ec802cb7cac592e": {
    "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnNZVjNvV3Z6bUdiakJ5ZFhTb1gyNE1rdElhNlEtbFpoOHhuZU53a2s4S3dBMXVkZ0VWZjhhTHpFVnRVNHVrQnREQUZkblNCanRSWXE3TmdRU1pMdzd2Sm5aT1czX0RTazVwVEE5YTVQSVo2ZXdRaG9yT2plVUkwQXV3ZXBkYW1yQkZDWEh0Z0pocG1NVFpQeWVTVjRiVUNSUlFoWlZEazhHWk11UHBCYUxreWpiV1RlbFVGbk1qdXJRY0V3aDZCZGVPSEhwRmUzdjZTSWZJeUNRM2hObzhxaGNoaW9QbzhMajBlWnpjTGp4RVhVMEFKdEhSQ0Q5NDY0?oc=5",
@@ -2444,23 +2306,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "bb2120c0d21550d5": {
-   "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZS1jVzhCR0xxMUxzakxGVW5wVmcyNERiM3paY014OXpTWWRqM1lISjRaZFNxaHYyZmZVc1NlaDJ2cU52VUFzVnY0NnRncWJlRDRFaGxWQjdTVkFSLW1vaG1pRGpWblpvNE9iZ1JRLXVsNFJobGxhVC1kdXNKN1FJSi1tbF93aUVsQUl3NHlfUm5maF9NRkxuWDRxUXo?oc=5",
-   "summary": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds CoinMarketCap",
-   "published": 1796185192,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796196061,
-   "id": "bb2120c0d21550d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d00e72168e1f9b1d": {
    "title": "Cerebras Stock Jumps 17% After Nvidia Deal - www.trendingtopics.eu",
@@ -2667,25 +2512,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa71da56a9aa63d7": {
-   "title": "Hanwha Builds Tokenized Securities Platform on Avalanche Ahead of South Korea Law - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3RweHY1WXdkTUU0TVZONndwcF9ZZW12NmNpclNOOHB3cUxTQzhQNGhqT3hpSm92RzN5TWtUeWtGRDhBNkExWEdLR3pLa2Fkc21YR0FMUG9ZdEJJd0ttN3dlbTh6eXFlSmVuVUpMVWZHVnUzR2tLZ0FMMG9QWWpZMVVGUTFvbjFhOFlndWEwV2ViNHBCRkhoZF9vUmx6ck1weUZEX0IyQzM5OHJNeHJDeS1LUmRpWWc0Q2w2NlFhazA?oc=5",
-   "summary": "Hanwha Builds Tokenized Securities Platform on Avalanche Ahead of South Korea Law CoinMarketCap",
-   "published": 1796185192,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "aa71da56a9aa63d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -28305,23 +28131,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c200d98c236f67ca": {
-   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
-   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796184660,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796263285,
-   "id": "c200d98c236f67ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "383446390d1cb065": {
    "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want To Be A Late Bear” - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0xwWk1zenVwX2dUczZZc2JETWJLR0daTXBhQ1NsZXBVaWlaT3BObGtMRk0tRm1PRklBbEltRi1sX3lpNUxodU9xQmVWUXBsSHgyR2Z1ZTFMVXcxUDJYV1hFV1VDRm9jOER3T0U1MExJcktVSWlmeEttMWZUZXdIMlYxSlJSNVJBcWtkUDd4MVRqMEt4d0dHdjRzdVhJQThJMk5NdkQ0dER1cEk?oc=5",
@@ -43954,7 +43763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7fb53f18561b5f8c": {
    "title": "Bitcoin just hit a price level where previous bear markets lasted for months",
@@ -54576,7 +54385,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e424cf9697bd07b5": {
    "title": "Gold Up 3% To Two-Week High Ahead Of US Jobs Data - Forbes Middle East",
@@ -55305,7 +55114,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "16ffcbab4c22365a": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off By Reuters - Investing.com",
@@ -56324,7 +56133,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f30804890854b401": {
    "title": "Today's Mortgage Rates: December 3, 2026 - MONEY",
@@ -65403,7 +65212,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "04dfb7e6b6dc3f10": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
@@ -65713,6 +65522,143 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "430818fac7dc4999": {
+   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+   "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+   "summary": "",
+   "published": 1796357782,
+   "source": "CoinDesk",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "430818fac7dc4999",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2991a8020a7f1c71": {
+   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDVLeHpyQUt1cThKT05fQVZaNmFYbWdfZzRSWXIxTk9JWUVrbzBKWEtXX1VkdkZWTUlFUGZqR1JnMDF3NGRZN091bkxCYnJKWEZLMVpjQWZ5WktGQXpOT1BSSWxBUlBoLXBmLW1zdG9xMFpCX3I1c3ZFcktDTHdmRU1heWJGTzY4YXFlRW9sOTdNRUtRQmRBRG1rSl9FRDRVdUhXdmE4N1BUdUdWYUR1OEo5TllwaVRGZk1ycW02Yw?oc=5",
+   "summary": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target CoinDesk",
+   "published": 1796357760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "2991a8020a7f1c71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "10c2a6b4db9b08d5": {
+   "title": "Most Asian stocks build on gains, bitcoin extends losses after rout - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm8zU0xPVUY5djNEUzU0Z1ZGcnZsSDlwUHpORnJoTUJfRmJsNjlhRk8tb2xiX21YMEtWTEpsTFFWNGZYZldtUjlSUjFYSmZGaUhLekhrbWxWWlFyOS1RZDRZV0x2N040N2RDTGQ0MWVFSE5ZRnNnci1Dc1hGS2FKNWFxZ20?oc=5",
+   "summary": "Most Asian stocks build on gains, bitcoin extends losses after rout Yahoo Finance Singapore",
+   "published": 1796352480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "10c2a6b4db9b08d5",
+   "score": 0.075,
+   "words": [
+    "gains",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e0f940c69bf2782": {
+   "title": "Ethereum Vs Bitcoin: Which Is Better Prepared For The Quantum Threat? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVpKMFp5VS00RE14ajNZRHFXWjNGX1g1MnRGSV9KZXBRaW5nX3dwRTN0TGRpWENOZm5ObURZTkllU3hFWlFOMTVsbE9JTWdZNkdXeDFTZWFGOFNjdGNHWjlpRHZWQXgzb1dZQU5Ea2MxaHFmN0pVOFY1YW5FendBUmc1RnFyWVprYzRIMlNvWUJ0RThKUFFWMzZzeGpJRUhXd3AtWVBpZUcxWjjSAbABQVVfeXFMTjZLTkEtVjlRZmhRQ3JtdTVXN282MU1SY2dnU0xKYVlQMlp0SFA2dTJhTHRlUnFKaGF1eTBMTTZKSFNyeWF5Y3dmU0VIWXdlOGk1MnpTQTlHUnlzMlRLRUJiZm9IQ24xVm85b3BqWVhvNy1Idm9SQ0Q0eF96UEdtUzZ6WDE0c1NEMFI5N2dyZlRMcTdWQ21xMEsyVHRUWnhvaDl1MnBTS3lvNUQ2T05PMGs?oc=5",
+   "summary": "Ethereum Vs Bitcoin: Which Is Better Prepared For The Quantum Threat? Coinpedia",
+   "published": 1796355720,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "1e0f940c69bf2782",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f2946bf5005a2f0": {
+   "title": "Lido Co-Founder Linked to $59 Million in stETH Transfers - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLekRHM3NqLVRtZG9hbUN4YnNjWDBidkVDTkVPc0lVNFBxMHh0eWgwNXQ1Z1lfWmw0b3dURi1KTEZWYm5xNnMzSURZSzFrS191TUg0VGY0VjNsSGxyT3ZDeHBJQ3FtMng0dUIzRmZ0R1BlNVBQVWRr?oc=5",
+   "summary": "Lido Co-Founder Linked to $59 Million in stETH Transfers CryptoRank",
+   "published": 1796357482,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "2f2946bf5005a2f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de1339c1a2047664": {
+   "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdVByakhNRUtqenFIQVM5cVNUNGRGaTMzVXFkdzkxYmFNX05CNlhzTjcwd0JNakdHR0k1aHhUV0FyUUU2RVktVmlPNnhwNC1kbmRIbkwwNDFXN0IwVFNhN1NmTy01ZXRaTG5MNGwzNkhPTzVUMm5jTGdURnp3S3hQREpxblhDWjdSMy15U01NRkJqU0c4SDlmVzVWWjF4bUkyeDFONHc1RUp6S2ZqY3FBRGVlZ2hwUENtb0NXLXFYbUZCdFB2UVNxN0x3a1pnY1cyQnEzLWpVaGtNLUc0WllmUDVIT3ZDNWg2d0xyVlZoclB4QQ?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control www.tmgm.com",
+   "published": 1796273964,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796358067,
+   "id": "de1339c1a2047664",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8983a9dbff5571ce": {
+   "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaFlCOEJDeE9hRk9PU1lUUDNfNGNrWlBzRnNwTXNHaU9ETWU3TjRITHFBdzkyVGpRVmNCQVBnMDdNZVlZb2ZyaVBISUdCbVBhZmgtNjhoTjRPbmNHVFB1SURXbmcydDZrbG83MDdHNG8tV0luR1N0N0JNbHd2b3VlUENtQm1ITHlXalRkQWNsbXd6cWdzRnB3U2NBcHZlckE3d0xjQ0R5OHFpdFRwX2ZHc0lQVWZqalNGV3dDV3FDb0RNcUY0OWtmTkgyN3dFNTgxUVoxUjd4RzN3emNDZ2JZbXdBUjFGSnNlMGE3Uk5xbmc1V2ZVdzFrZnd0by1MTUhDbTgwVkY4X1FkUQ?oc=5",
+   "summary": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. The Globe and Mail",
+   "published": 1796321506,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796358067,
+   "id": "8983a9dbff5571ce",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
   }
  }
 }

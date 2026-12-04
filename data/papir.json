@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796357457,
+   "checked": 1796358067,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 21.51,
-   "last_price": 51909.8,
+   "unrealized": 22.4,
+   "last_price": 51831.7,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.82,
    "notional": 403.81,
    "entry_ts": 1796337662,
-   "checked": 1796357457,
+   "checked": 1796358067,
    "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.97,
-   "last_price": 0.8465,
+   "unrealized": 13.06,
+   "last_price": 0.842,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,62 +112,6 @@
     }
    },
    "base_risk_usd": 9.82
-  },
-  {
-   "id": 19,
-   "coin": "LINK",
-   "direction": "long",
-   "entry": 8.73,
-   "sl": 8.528333967177494,
-   "sl_initial": 8.528333967177494,
-   "tp1": 9.032499049233762,
-   "tp2": 9.133332065645016,
-   "tp": 9.133332065645016,
-   "qty": 45.95225256987018,
-   "qty_open": 45.95225256987018,
-   "risk_usd": 9.82,
-   "notional": 401.16,
-   "entry_ts": 1796337662,
-   "checked": 1796357457,
-   "reason": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,730 $ nad 50h průměrem 8,642 $; RSI 14: 61",
-   "quality": 67,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.81,
-   "last_price": 8.545,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
-   "fees": 0.200582,
-   "slippage": 0.080233,
-   "funding": 0.024667,
-   "funding_ts": 1796342400,
-   "trailing": false,
-   "atr": 0.13444402188167165,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.9 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 19.64
   }
  ],
  "closed": [
@@ -1068,6 +1012,68 @@
    "gross_pnl": 30.9,
    "pnl": 29.24,
    "r": 1.51
+  },
+  {
+   "id": 19,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 8.73,
+   "sl": 8.528333967177494,
+   "sl_initial": 8.528333967177494,
+   "tp1": 9.032499049233762,
+   "tp2": 9.133332065645016,
+   "tp": 9.133332065645016,
+   "qty": 45.95225256987018,
+   "qty_open": 0.0,
+   "risk_usd": 9.82,
+   "notional": 401.16,
+   "entry_ts": 1796337662,
+   "checked": 1796357457,
+   "reason": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,730 $ nad 50h průměrem 8,642 $; RSI 14: 61",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 8.545,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "fees": 0.39653,
+   "slippage": 0.158612,
+   "funding": 0.024667,
+   "funding_ts": 1796342400,
+   "trailing": false,
+   "atr": 0.13444402188167165,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.64,
+   "exit": 8.528333967177494,
+   "exit_ts": 1796357760,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.27,
+   "pnl": -9.85,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -1401,14 +1407,14 @@
   ],
   [
    1796356260,
-   1988.1
+   1990.04
   ]
  ],
  "next_id": 20,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796357457,
-  1988.1
+  1796358067,
+  1990.04
  ]
 }
