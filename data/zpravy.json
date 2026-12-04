@@ -1,24 +1,5 @@
 {
  "articles": {
-  "e067dd0b39180513": {
-   "title": "Analyst: XRP Real Price Roadmap Opens With $7.59 - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4cXpnRHVwd3FXNDNhQ1B0ZWwxeDZ5SFBQN2pIb3A5NzNxdFZXeUR0V0hUZFRSRk1id2pjV3VrSXk0NTRneGRHVGxUNzJmdGEwZ0M3dE9ybHUwS3NRUWdMMVNOM3JsR3RZMWhQU0lhWExqbjVmLVJUeQ?oc=5",
-   "summary": "Analyst: XRP Real Price Roadmap Opens With $7.59 DailyCoin",
-   "published": 1796170560,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796170856,
-   "id": "e067dd0b39180513",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ddd3f4a547b5fa4a": {
    "title": "Zcash Groups Back Lockbox to Redirect Grants Funding",
    "link": "https://thedefiant.io/news/blockchains/zcash-groups-back-lockbox-to-redirect-grants-funding",
@@ -1331,26 +1312,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c4f69f3e20ce3f1": {
-   "title": "PRECIOUS METALS | Gold Holds Decline as Strong US Jobs Data Bolsters Fed Rate-Hike Bets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm5wN1g0bWRzVm84NW5yWWo5NjNBUUs4YV9wN0NBdG5EMEpCT2ZXTzE4cXdqYmVaUDFLamhoa1B6dGVfYmFLLWwzZ1k1dDFHaTlVV2hXZDY2X2NZb29zaHE3TTExUWJWNWNoNDFjOVlESDBieXRBQVhmUDRsZ0tpVVVYSE52Z193WWJQb21wSjJZRk1NWGVjOTNrTDdUSzgyV2hJWDNnN3p4a1JWcks0dWRRRlZtUWIzdFVKTU1FRnFPaXptZG9tdzFTZ1lDd0JFeFZwQ0dxZjN6R0ZKUVROVV9n?oc=5",
-   "summary": "PRECIOUS METALS | Gold Holds Decline as Strong US Jobs Data Bolsters Fed Rate-Hike Bets TradingView",
-   "published": 1796170380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796183455,
-   "id": "2c4f69f3e20ce3f1",
-   "score": -0.149,
-   "words": [
-    "decline",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4352,25 +4313,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a20c13561707d715": {
-   "title": "Price abrdn Physical Palladium Shares ETF Tokenized Stock (Reality) to Binance Coin - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JRjdtQkl0SVM5MDZwN01ES2lDWmN1OVJqV3NRNmhXWEN6UjRHSDIxdkMzRFNneWlfakZLdlo4LWF3QUlfVklQeS1maTd0eW0w?oc=5",
-   "summary": "Price abrdn Physical Palladium Shares ETF Tokenized Stock (Reality) to Binance Coin Holder.io",
-   "published": 1796170666,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "a20c13561707d715",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -37389,7 +37331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "de90377007b368d3": {
    "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe? - CryptoRank",
@@ -55583,7 +55525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "063257620c857246": {
    "title": "USD1’s circulating supply fell about 14% from N... - Pluang",
@@ -57405,7 +57347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "d9efdaacd9b38b99": {
    "title": "What Holding an XRP ETF for 5 Years Could Cost You - 24/7 Wall St.",
@@ -59069,7 +59011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "43f5b40116334fb5": {
    "title": "XRP slips below $0.85 for the first time since November 2024 - Crypto Briefing",
@@ -59933,7 +59875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "294223615cce12af": {
    "title": "Ripple Turns to SEC After CLARITY Act Stalls: 'Crypto Rules Can’t Be Torn Up' - Benzinga",
@@ -63633,7 +63575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "2f5a979bf8ee58ea": {
    "title": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role - CoinMarketCap",
@@ -64359,7 +64301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b323be4ac7087bc9": {
    "title": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off - Cryptonews.net",
@@ -64690,7 +64632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4a4a1b4b64dac60e": {
    "title": "Dogecoin price on Dec 3, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -64709,7 +64651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "538f005cdffaeb34": {
    "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months - The Block",
@@ -64843,7 +64785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "009f61f5e3e5e238": {
    "title": "STRK Surges as Starknet Adds New Advisor - Koin Bülteni",
@@ -64943,6 +64885,182 @@
    "kind": "makro",
    "first_seen": 1796343068,
    "id": "8055ece2b6f997ca",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "47dc211e4643418e": {
+   "title": "Bitcoin’s next confidence boost could come from AI companies revealing which attacks failed",
+   "link": "https://cryptoslate.com/bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed/",
+   "summary": "Cryptographers are asking AI labs to disclose which systems resisted testing, what they tried and how much effort went into each. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796343048,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "47dc211e4643418e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9d370a8e45c9e68": {
+   "title": "OpenAI Warns AI Models Are Getting Better at Spotting Tests",
+   "link": "https://thedefiant.io/frontier/ai/openai-warns-ai-models-are-getting-better-at-spotting-tests",
+   "summary": "In one OpenAI experiment, telling a model the real test goal raised its pass rate. Giving it an opposing goal lowered it.",
+   "published": 1796343363,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "c9d370a8e45c9e68",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84d308edb5a53f01": {
+   "title": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today. - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWE9kZFh5ci1yQ0EtZmJ0Y1ZMSkJFX19NUlV6WGRVZ0FWaTN2T2Y0a0tQd0NWamdXMVdpbDhDRFZJN0E5amJISmxhT3NGZmVTVGszeV9tcjhDTEtqLUZocl9KOUlYeVdHSTRWRV9LYw?oc=5",
+   "summary": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today. Mashable",
+   "published": 1796342400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "84d308edb5a53f01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68390c1bf13754d4": {
+   "title": "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSk93c1NRS1Q2a2szVU9QT0tRUmNYOWxWc0VXMGZac0ZhQm5fN3lTYVBiMk9RVzlPVHFLTVN2Y2M5Vmg1dXNoUHd3Vnduak44OHlnQWxhV0w5Yi1iZWFWZGhiSUVIY1Iycl9zZFBLV0M1T3g3eUk4c0FYRUJoLTZpdUpoNHNCUVJkTUdpeDhuTnVLUUJFOEhyYw?oc=5",
+   "summary": "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned. Yahoo Finance",
+   "published": 1796341801,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "68390c1bf13754d4",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dae10f0a0a54c79b": {
+   "title": "XRP price at Dec 3, 2026 at 8pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSUV2X1Iya1JaMWRnUjZOQl9LajYzSGZUcnk4RnEzMG55LUc2MGtCXzVETDVwSUNuV3BzZjM1WGFyZkpzbEFQR0hEZ2VnNE5ydTdrY01zbGpad2dGTFRMSW9nb3I0YjBxQjA2WkJRSnhyMG5FYWZpdHpjM2t1M0VJY3FUY2VJRXU5UEM3X1RXWkEzYnRrR0tjUEpuUmxUT0pkdkYtVXNob3p0ak03?oc=5",
+   "summary": "XRP price at Dec 3, 2026 at 8pm EST Prediction Market Robinhood",
+   "published": 1796342772,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "dae10f0a0a54c79b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "b5bc20fa08491e0a": {
+   "title": "AI Cracks Crypto? Bitcoin Quantum Threat Puts Markets on Edge - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVpRWEtlR0x6OUxTeThheVFIcWhNVzBtY1VISFhLLXJEa0xPUWktX3UzR0dqMmFKRktLcDg0MWpWRnkza3U1MHpvLXE4eHpuSEsxSUhETGhEeTZMT0JMUkF2a25mTlRqSW5rQVJLbEhpcmszSlY0UjFidkhVYjFyTHRKcHlzZ3hRcFZaOV9n?oc=5",
+   "summary": "AI Cracks Crypto? Bitcoin Quantum Threat Puts Markets on Edge CoinGabbar",
+   "published": 1796306400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "b5bc20fa08491e0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff375a9b6ef7650d": {
+   "title": "AI Crypto Tokens Rally for Second Day as Bitcoin and Ethereum Stall - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZnBPUzhFTDlOTFlGdlpncUV5SUpVd3NabEZrcVlfNTFZaVRsOU05c0JwYVlTa1hRX0NFaXgtcmxrekZpb1E2aFdmWFJUOUZQXzZqVnJHb2dDV3lnMEFhZ2tuM0l2N3dCNzgzSGFEejJkaWZ1dFpFaXVHNnFVSjVULVpPQ0xtUEdYQ3c4VEJRRWlfQ0tf?oc=5",
+   "summary": "AI Crypto Tokens Rally for Second Day as Bitcoin and Ethereum Stall CoinMarketCap",
+   "published": 1796332444,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796343660,
+   "id": "ff375a9b6ef7650d",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6151e080998e0cae": {
+   "title": "Chipping away at the myth of the indispensable company: the rise of free enterprise ingenuity - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1pEbmVVUmthX0FibWwyUXc2MGpLdUUwZ0ZWZWNub2NXb3NERTM0WjZZX19tektKdUxBcjNfUHZPbEJraWFyc0ZlNEYzOXNXYWxMaGVLRDB0UTVsaTNmZFF1aXFQeHp1UThNV2N3aUVMaWE5a3VqSUdhRkFpRzlWX1VMeU9VWEctZHM1ejV3VkF5UjVCNWwzZVBha3JWUTdNVjUzbm1sblN2cUQyejZB?oc=5",
+   "summary": "Chipping away at the myth of the indispensable company: the rise of free enterprise ingenuity Fortune",
+   "published": 1796328600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796343660,
+   "id": "6151e080998e0cae",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4aa3e013cc7c04b4": {
+   "title": "ISM’s November Service PMI Data Sets Fed Rate Hike Tone - RealMoney Pro",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUYzNWV0cUNPVU1xbWdDcUNyVUUyb09Ucmlvam1QNUxrRFpacnNGalMyMFdrZThtRGIxX1lkS2phNXpSVWpaOUZxM0xud1MwRFpmUTIybFRjbzM3U3hTdnFCMmJKTDNhWHFNRW1RVmdVZnA0VFpvbktxQXR1RUc3cURHc3dOaE44eGJpTlZwZWpnNDhC?oc=5",
+   "summary": "ISM’s November Service PMI Data Sets Fed Rate Hike Tone RealMoney Pro",
+   "published": 1796315100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796343660,
+   "id": "4aa3e013cc7c04b4",
    "score": -0.834,
    "words": [
     "rate hike"
