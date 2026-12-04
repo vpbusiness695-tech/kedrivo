@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796397058,
+   "checked": 1796397656,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 21.17,
-   "last_price": 0.8095,
+   "unrealized": 20.53,
+   "last_price": 0.8102,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.96,
    "notional": 461.63,
    "entry_ts": 1796387474,
-   "checked": 1796397058,
+   "checked": 1796397656,
    "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.53,
-   "last_price": 38.89,
+   "unrealized": 10.16,
+   "last_price": 38.75,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -2917,14 +2917,14 @@
   ],
   [
    1796395260,
-   2176.78
+   2177.77
   ]
  ],
  "next_id": 43,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796397058,
-  2176.78
+  1796397656,
+  2177.77
  ]
 }
