@@ -1,48 +1,5 @@
 {
  "articles": {
-  "c01f77898b6ac586": {
-   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-   "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
-   "published": 1796175779,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796176253,
-   "id": "c01f77898b6ac586",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f1125f55717c6e87": {
-   "title": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWY0SFczaHRfM1pxc3ZQYk9VVHJJVjRMWkpNMUxyN3FobjFiRFFPb0RSS19RUlB3MlpIWUItWjdiT3k4bkRYMFVKSFNBWDVNMUhiZ2Q4N3ZyNHVkUlphWjRKVmJXMk5MUDl4TUl5S2NQZGxhV05rdlB5ODFmRnlRSk9wTzB1Z2Y1eEJDNXJZMUVJcUVNaWN0UTAzX3Eydl9nOFdNano1Vm8wQQ?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev Benzinga",
-   "published": 1796176148,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796176889,
-   "id": "f1125f55717c6e87",
-   "score": -0.855,
-   "words": [
-    "bearish",
-    "slides",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb0bc4bc924ad39d": {
    "title": "U.S. spot Solana ETFs took in $1.5 million on D... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZF9jaWRjWmlqd3EwMTRib2cwZjBMNG43NXVVVURfS3JwVWxEc3k4bDlFWlltZHlCXzZrZzR1LUdNeDU5U3M2WnJsRWg5NWpRQlBsNXotS1gtV1dFeDFrd1RxS1BfLVFGTmZrWk9qaTBUbTVNNU0tYW9HTHFKaXNEc2dKcC1aMmFuUU1aYW01cWxVMWFHQnc?oc=5",
@@ -4488,25 +4445,6 @@
    "big": false,
    "cluster_size": 35
   },
-  "0be4470b593e1377": {
-   "title": "Dogecoin Price (DOGE): Live Chart, Market Cap & Forecast - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzWHExQXNDWHQtSklqaFpyZXE0REV6X094VmgwU081ODBvU3l5WlpuN1Z4RUw4aHVmT0pLcThEeWtrNzhCLU9kQ05ZWmh6aHhvV252My05UGxiaEhQ?oc=5",
-   "summary": "Dogecoin Price (DOGE): Live Chart, Market Cap & Forecast The Market Periodical",
-   "published": 1796175840,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796199063,
-   "id": "0be4470b593e1377",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "a1136a93a8171779": {
    "title": "Federal Reserve News Today: What the $99B Injection Means for Crypto? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1V4SnFFN29hWnhla0lWRm9Mc3F0YmhSRTRWR2Jkel85TUJTdDdaWlZWYUtGdjZVZTlfY2F1SDZEcWhLTFFubUtpOWVabXE1NE1MaWxOZTk3Y2V0V2plRUlDTUEwODZ2WUQ0T1ZmOTEzcXg5WGVYOWtUSTdIZVdTRV9jcEQwaHR4YTdldlJCOGhZakxPb0E?oc=5",
@@ -4611,27 +4549,6 @@
    "words": [],
    "coins": [
     "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8230f48fdd869f3f": {
-   "title": "XRP market bulls target $0.98 price target as XRPL lending upgrade looms — Details - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdFJuWkEtMzZvSGNWZmFwNExkUm1mNWRqZThtaGpDT0VMTVBYV2VSZ01OeEZ0STI4VkdoTkpBM0tTSnZTc3ZNcWJBMnFiUmxlaUZIMEVNRnlQSlU?oc=5",
-   "summary": "XRP market bulls target $0.98 price target as XRPL lending upgrade looms — Details Cryptonews.net",
-   "published": 1796176098,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796199661,
-   "id": "8230f48fdd869f3f",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
     "XRP"
    ],
    "macro": false,
@@ -38079,7 +37996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
@@ -38334,7 +38251,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e7c0e1483df8d3fa": {
    "title": "$90K Bitcoin Price Target, $3K Ethereum: What Will It Take to Get There? - CoinMarketCap",
@@ -62239,7 +62156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "067415131118f3a2": {
    "title": "XRP Suffers Huge Loss As Top Cryptocurrencies Plunge - MarketForces Africa",
@@ -65315,6 +65232,107 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "124de37698825a83": {
+   "title": "Bitcoin Crashes After U.S. Government and Tech Companies Issue Urgent Encryption Warning. Here's What Crypto Investors Need to Know. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlpTbGdJSTFBZjdCd2I2NUQtR0o4QnMzM21KTVJYay10TVFrUU5rSEJJQzE0aHhfRXh5eTMxVHBaMjhnaTJHN080NDMySWhCNUg3enRzVTVnbjJNRHNPbDZsY1Y5S29sODA4R3NjWTdPNEFLQWlxUE9WZUlNVlNqNU9qTldHdExQYnlHeDlJUGNldFNzTDM5OVJLLU4tSXFhY2JjVE84MG9CVnRmVEZRcVBPYnh5ZDFSaUtWUE9UZU9JbW5xVUdKUVNsQi1za0swSk52M0lYbG1OVlBxa252MVF2TFVWNnJYUmZnc19tejNPX1lYTXpXcV9pWUpOdGNxWlE?oc=5",
+   "summary": "Bitcoin Crashes After U.S. Government and Tech Companies Issue Urgent Encryption Warning. Here's What Crypto Investors Need to Know. The Motley Fool",
+   "published": 1796331602,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796349051,
+   "id": "124de37698825a83",
+   "score": -0.97,
+   "words": [
+    "crashes",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "84726f3e42c7d8a4": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxORWc3UlN4ZnlOaWZnZ3JCMDlJVHNDYl9tMWRkaHpXenhUemR0ZUxuRlV2ZHFwWHBESXJvNE93ekJ2MzJKTW5DV3pJeVRZdHBxSi1IaURSNllBWldzTzVlRkFLbjNlVzdVR3AwdGstX1dlajgyRDR4Q1BhMzdraHNYNU5hRGd1cjdYLUFmX09xQksxVGx3NDd3WGlENFdra0ZMSGt6Y1Q2dmxtbVZSclduTnJHeXUzV0JMemdtSGlmUmtsVWF2Um9ibG9rc2FVMXpjVlNHRmhrMjV6Y0JxTDhoN3RsZUdCWkRLYkp4NXk4NWlHVHNrdUh2U3MtV18yd05NalFnLUs0cGdWdEJrcFRCUDYxcHVVeVRubDIzZ29Kd3hHWWdWblVISDB6RnNzNllyV24wc2UwMG5KZk9RTU92ZW5CbjJ6MHpJRUJlemI0aG9QUFNONjFyZ2ZFS2xXaWlfTzdZUzZ2eHpiUU1zcG14WkRn?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796346913,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796349051,
+   "id": "84726f3e42c7d8a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4eccba1d9ad6bb89": {
+   "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQb2MxN2pheUMwdDYyYkRjaVNzRGRSZkxPNkV1bGVFRVZjRHFiZjdqakowYUQ4YlExSWh1a2t5UXI3XzVubmM2UXF2aW1KcU9iemJxV1h4N3NmSlV5UkxUNFFpMlpKaUFtR2xNMG5ZZURQeE12VUdwV3FGSjVCMTJJRjN2SEpCMW1OVHhweGhLRHRicHFEQUlCWXJUUUlNUFUyalppcFdXOW5HVG5rZkhwY2RYSG45T0JMWDRQajNzVWlqY1lXaTRsWm0tZG5QSDJ1REd6V2RVN1RKMkVYWEoyRTZ4ekJQTTQtM1pucGlDVQ?oc=5",
+   "summary": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations www.tmgm.com",
+   "published": 1796348749,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796349051,
+   "id": "4eccba1d9ad6bb89",
+   "score": -0.291,
+   "words": [
+    "liquidations",
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e92eecea914092c6": {
+   "title": "Crypto Crash Hits Hard: Market Under $1.90T, XRP at 84.8 Cents - YouTube - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBWHZGYWl6QVVvVVpfUDRXekI5V056alFTV0pydGNiMGZoRG52cVo0TVFUWkhTRGdUYkFr?oc=5",
+   "summary": "Crypto Crash Hits Hard: Market Under $1.90T, XRP at 84.8 Cents - YouTube Howl.Link",
+   "published": 1796346090,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796349051,
+   "id": "e92eecea914092c6",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e41d0af35d42a934": {
+   "title": "Latest Crypto Video News - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VT0hYcGRYZkc5c0w4aWNLX05Ha1V5R0pNNVF3eV94V0ZvTDN1REdhS0lyd25JU0szZUpGMUN2YXEtQ0gyQ0E?oc=5",
+   "summary": "Latest Crypto Video News CoinDesk",
+   "published": 1796312289,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796349051,
+   "id": "e41d0af35d42a934",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
