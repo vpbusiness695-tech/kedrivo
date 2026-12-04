@@ -1,127 +1,5 @@
 {
  "articles": {
-  "a0d687c90f3b199d": {
-   "title": "AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjY3a24xdE5NN3ZkMmxtQm1jS3ZWU0pvbUswRno4RU9jOUE4RUFhSXhFcTVobXd4UUdoMVZmNU5GZG96OEFaM3V2VTU4RlVwUVF1U0VVeEFYSzVVOThkX2p0dzNvbHRMUUNtaHhxd2tlMTBTX21wbEFzbWluRm5IbE1DaldJSnhLbGdBM2xMc2dQeGdVRHpsR0x0anZjYWVHejlpWTFnRGVIWXh1Z05iQXF3MXh1N3hI?oc=5",
-   "summary": "AI Cryptography Threat Not Immediate or Widespread, U.S. Says Bitcoin Foundation",
-   "published": 1796239729,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "a0d687c90f3b199d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a142d816211254a2": {
-   "title": "Metaplanet’s U.S. Bitcoin Treasury Firm Superplanet To Debut On Nasdaq Tomorrow - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZUhkdklZUUwwSWFqYXotUl9nYjEzNHJyYXFaRXE1RjBubDVjWVhtQkFlMnJxYVlrb2c1czZDaWRoeWp3RW1tbXMyUHhWSFkzUWtvRVVSb24?oc=5",
-   "summary": "Metaplanet’s U.S. Bitcoin Treasury Firm Superplanet To Debut On Nasdaq Tomorrow Cryptonews.net",
-   "published": 1796239391,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "a142d816211254a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dba4858afdf0cca": {
-   "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSzRqcDYxb05VVjVfT2c1NlhvM09WVzFjaHI1alpPRlptYkp5cDBtNndiVURUNXRnVXpTbF9PQm52WjZTR2ZCRnNteWxWMkh6dkxWWHZtT3E4dw?oc=5",
-   "summary": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? Cryptonews.net",
-   "published": 1796239390,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "9dba4858afdf0cca",
-   "score": 0.905,
-   "words": [
-    "accumulate",
-    "bullish"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a92eacb5f297d55": {
-   "title": "Polygon Launches Fast Confirmations for Onchain Apps - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUZXTm9jM1JUR1NQeEZUcGhQTkRYcTdseG9zMmhYNWRRVGpXUVpCdWRqWlozWGRwa3hTRFNlMGttYkZfVWJzbkRLaURBQlFBaUU0aXJSUVJ3ZEpXR204c2x0b1VMN3hmcUd2ck5CMTA0MnhJUnEtc3llTTAyY3pCQlNWQk5ibGtKNEdJUHlyb1RzdE56N2F4dWtn?oc=5",
-   "summary": "Polygon Launches Fast Confirmations for Onchain Apps The Defiant",
-   "published": 1796239291,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "4a92eacb5f297d55",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7fc932be7b2402a": {
-   "title": "XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTl9MSFVfcUlsVVNadDdZMEJXMHRPZlMyWV9NRkJnYlhybHl6akxCR3VjRzdaSzUzMXk4Q3pBaE1PVzdtckduVXJGS0YxUUo3R3ptVEZGbEdzTG94V2htSFlSUFhyNTlmVjdYVnZ6RFVqaG5scFcxQ1ctblJCanoyblFsWFJfTHNaLWtRc294MVljN1VMLXBUYzN1SUtqRTV0REdYNlB3MWhsTWR5eS0xZU9TLTRhc3VIcURDTXZJWQ?oc=5",
-   "summary": "XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP FXEmpire",
-   "published": 1796239465,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "d7fc932be7b2402a",
-   "score": 0.291,
-   "words": [
-    "drop",
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "758663ff8a3d4fed": {
-   "title": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars – Can DOGE Reclaim $0.082? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80aWViaXJHLWdOejJKaDd1LV9HVmZVVGxZWHphLVFTdXE5N1FSYkgtT2dnTXYwR1VPRzBDNndrQzVpSzV5YmFvNmZKcEozQUdVeXVQcmNmakZNMEE?oc=5",
-   "summary": "Dogecoin Price Tests Key EMA Resistance as Open Interest Soars – Can DOGE Reclaim $0.082? Cryptonews.net",
-   "published": 1796239392,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796239871,
-   "id": "758663ff8a3d4fed",
-   "score": 0.834,
-   "words": [
-    "soars"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8097d7ecb1ffeb0": {
    "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
    "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
@@ -302,23 +180,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6d2fed647439f5fa": {
-   "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXB5cFlGaWNOcGhwclVNU3lfYXV4OUxXR0RxYXFtOWVtX05XUDVidHJCUkc2M19QRXlzUDJZdUE5MmNnbWFMOTBhaU5NOXo2V2w2My1FNFpVZXZfdW40cnVfMXJEQXJ2RWNzcHVFTzZ6MWNqMTV1ektpaUZWclVEMUVlQlVmd0JuZDZjTjJuRWdUSkt6NDVPRVBlNE1RSm5IZXdr?oc=5",
-   "summary": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? Yahoo Finance",
-   "published": 1796239741,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796241058,
-   "id": "6d2fed647439f5fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "77b1a0b42d685aa8": {
    "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - WardsAuto",
@@ -986,28 +847,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "820cf6c330f6d121": {
-   "title": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows — Analyst Explains Why - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOelNYbUZ4eV9CWnQzc3RNUjFVQlZhalQwQ0lhcnFZTUlkNm5qWFVUMjVGSWI3RnZielVPR0pOWGo5M3dHSm5Ra210Qk9iR0d5TS1EQzlISlhCV3NScE5IR1ZnRTg4WnptYWxhYXJLSjRzMkFyUVVvbnJvZlpLMXdkYm1nbGdkRk8tZGZXRmg3MFVsMmxKR0syS3M4TGhzWEQ0dHNITFZPNVlSQU1fd3FZT0JzV25YN2RHalM4c2lSYVdfX24zN3pkN0hZcGpqOHJ1NVpZLTdpcVVTTWNob3J1OV9LVG9VOVM4M0E?oc=5",
-   "summary": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows — Analyst Explains Why Benzinga",
-   "published": 1796239395,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "820cf6c330f6d121",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "6f93ac9b15303049": {
    "title": "Why Ripple’s RLUSD Keeps Growing While XRP Falls - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjQxYi03SDV0Qnc4SG52XzA4NVJKZnNYd1VjY2FEZ2JTbG1MbzB5XzFpVTBuYjFZT1RCUVVDQ2d1cTBPeVp6dFhaVnoyQXVrdjd2aDRySFVnNmNjcHdWWW5tNUl2TldCTUVwamlGVE5TLXVra05kTktuSWZEZFNIY2hMMFpxclFFOWRNRG1iMWZqVFc5S1dSSF93U1dpc0pwemFUM1JVVGlpQQ?oc=5",
@@ -1455,27 +1294,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b8495f1558587483": {
-   "title": "Ripple Withdraws Support for XRP Ledger Lending Protocol, Scrapping December 11 Launch - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MRUdRSFV5OEFoU3Zfd0dTc1o5OUJ4MmZKV0NIX0duRF9CaGZnLThwSW9oMWlLa18zeS10c2pBbkRrTlRybzNWakE1ZDFLUENIei1zR08zN0FmY0RmRkJtelI1eWl0dkJsMjc2YWNqVlJlN3JqWmxOS003eXNqUQ?oc=5",
-   "summary": "Ripple Withdraws Support for XRP Ledger Lending Protocol, Scrapping December 11 Launch Kriptofoni",
-   "published": 1796239380,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796244059,
-   "id": "b8495f1558587483",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1b14c6c4619fed5": {
    "title": "My Honest Opinion of Dogecoin - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzlGbEM4d05WV3huX0RpMWtBcXZwSnUwMXVUc3NtUG00aHBxNnJsWHdHdkdpUnJrSFR1bkRZUUJ2NUFTMDhBRm9fRElTNERZaEgwZE1ZSnFRLWJJZXBhS1lpOHU5N0NBa21EejE4RDUtT0Nidm44cnJqME9OVlN3Z0U1V3NNOFcxdzhnNk9EUDNMQQ?oc=5",
@@ -1585,25 +1403,6 @@
    "words": [
     "sell-off"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f578b1cc0c59194a": {
-   "title": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOGd0aWJ6VDNyLVBBRFVHWDl2U1lkbmQ5Y1lsQ2l3a1cxUjhMcTRrNk9XeWlRWWVzS1hGQWNMT2g2czlSZkgxLVJ4dWtxUmxCTm9ZdHRORHQ4NHVNckpHdi1RdHdzNXUzdUhMRm9zOGRYSVFycW9nbDZIaEJHVndQLVN6clNSR0VfTnhpTUZsT1FBdHJ6c1cwbw?oc=5",
-   "summary": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy Yahoo Finance",
-   "published": 1796239805,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796244669,
-   "id": "f578b1cc0c59194a",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -1909,28 +1708,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fd14264ffc1f28c8": {
-   "title": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows — Analyst Explains Why - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3VfUFUweERYdHUwNW80NHkxMngxcGdhLUk4OXpnMnBOcW9oZzRuVzE5OXdCMW94WkFkaWZoY05kSUwzTXJQRmFJRm83MFJnS0FOUEtqdXVKem5QVDg5RFdvSVh1YlVQLWpxeW1meTVGNnZIdS1abDdmbkNYeHlkSVNPZU5EYUo5cFhYWHN1X0MwX2pFVkExQWVtcUR5VmQwMWxoVnlyRXZ4VFRZTGxnZTh5TnFjQmIxOTVZbjJsdFNEa0xfLTlDYnAwdlF4bkJzQzFpVDVBcEFZUjBENFFjUk9OV21YRE9M?oc=5",
-   "summary": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows — Analyst Explains Why TradingView",
-   "published": 1796239395,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796245756,
-   "id": "fd14264ffc1f28c8",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "fcd924ec540a3d63": {
    "title": "Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - BeInCrypto",
@@ -4480,23 +4257,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bcb2585f2fa446cd": {
-   "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU05c1dpbFozYmVJTzdXaDJ4WENYbjBfcHFPNFF6LWRNVnBsLUtDd3JiTnVaSDlkelhybV9zM1FaWHktdTZzeUo2am5zM3g2aHlUVFBXeW9DRjl5cDVXTEdJcjJJcWpkZWk3TU80MDhjZnR2aERhZEtlcjRQQy1oVi1VQ2s3U2NkdmFQZ2pwR3JlNzRNNUd6bmliR1BDTjA?oc=5",
-   "summary": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry? Nasdaq",
-   "published": 1796239740,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796257264,
-   "id": "bcb2585f2fa446cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "da48836dc209fd5b": {
    "title": "Is Bitcoin The 'Nasdaq-100 On Steroids'? Not Quite, Bitwise Exec Claims - TradingView",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZElnaE5HTGJWWnVZZ0xtVmhZTEhBTjNJdWJvRzlsMnhmM3k0Wk51WW02RTJDVW1qdFJRcDBNeHpCQ0l3YTRDZDdvbU5BSDdPbVZfRmJTUWpSNTdNWmtka1NUNzh5YTlDVHVCYkxXRXlxdFBOdDlvbXdrYjB6VGRyQ3R0WlVMc1VtSEVUOE83UFcta21iTzFVT3hQdDJraGFYc0stS0N4WTVKNjQ4WEJYZmxoeDFIZzQ0YWF2WG03eGM3THBX?oc=5",
@@ -6893,25 +6653,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "3bbe9a95f1666e10": {
-   "title": "Gram Staking Launches on Telegram; TON Prediction Market Also Unveiled - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3ZQNG1xTzRKZWp0OUhCTkdFNzl1aGRPYl9RTlNTUjhoZVdyZXVpRlZXclAxQVF3OE0zcEhmSnNXNFM4Nk9jTTZ5NkkxNHJJUDVLdUhmRXBxTDJUak9reWpCekctQkx6TEdPSmFHUHY4Z09mdDRydW1FNERoSWFWbVlaZ0dHVHpSRnZDQmJ0UzdtMjlVaWlBckRMcXh3bEZPRzUwVmo2NW1NcDlx?oc=5",
-   "summary": "Gram Staking Launches on Telegram; TON Prediction Market Also Unveiled Koin Bülteni",
-   "published": 1796239291,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "3bbe9a95f1666e10",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "c6628c8bbda69549": {
@@ -23066,23 +22807,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "14f5f536debfaa37": {
-   "title": "Fed to raise interest rates this month and again early next year - Virginia Business",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXdremVpSVNzVXdPZUVfbEp4VUktSVA1b2ZxeGxEcGctanpxTW96VFN4cTRpNmZJUThoRWRRbnExS2ctaTVaVFVmUUlqUUt4SEowQ0JOVWZVTHZUSlhINUhWd05pbF93YXU4RDJsWi1ENDVROEY1aDJkeFlJemJHVVg5Rk1MM3VBM3JqdzZvaHN6OThYbVZmYnNn?oc=5",
-   "summary": "Fed to raise interest rates this month and again early next year Virginia Business",
-   "published": 1796239782,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796305858,
-   "id": "14f5f536debfaa37",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "99ddf07d784af0b1": {
    "title": "U.S. Jobless Claims Unexpectedly Keep Falling - WSJ",
@@ -41712,7 +41436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9587d6a22d78b5c2": {
    "title": "NFA Withdraws Caroline Pham’s Moon Global Markets Approval - www.tokenpost.com",
@@ -44254,7 +43978,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "96d70ad7e7bf920b": {
    "title": "Bitcoin Miners Grid Costs: Trump Signs H.R. 2347 Into Law - CoinGabbar",
@@ -44404,7 +44128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e13ab7d36d5f4543": {
    "title": "Ripple Moves XRP Post-Quantum Upgrade Forward to 2027; CEO Says 2028 'Won't Be Soon Enough' - BigGo Finance",
@@ -47456,7 +47180,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8b1fc8e062bf7c97": {
    "title": "BNB price: Hashdex adds BNB to NCIQ crypto ETF - AD HOC NEWS",
@@ -47837,7 +47561,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fa4e2f3f853d9653": {
    "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal - CryptoSlate",
@@ -48562,7 +48286,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5323014159773b5e": {
    "title": "O (o1.exchange) Unlock - Howl.Link",
@@ -49279,7 +49003,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "39e86fb787d06600": {
    "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI's Revenue Stalled at $50 Billion - 24/7 Wall St.",
@@ -54005,7 +53729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cecbb40de9688140": {
    "title": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? - CoinGabbar",
@@ -57854,7 +57578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c6bacdb85a4a1e09": {
    "title": "Calls led Ethereum, Solana and XRP options open... - Pluang",
@@ -58591,7 +58315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58608,7 +58332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "4e047d4ec62fc709": {
    "title": "Meta's Llama Predicts DOGE Beats XRP by 2027 - Cryptonews",
@@ -62990,7 +62714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "108d2c92dd2f71ef": {
    "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
@@ -63584,6 +63308,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "750ccf311ecdf8ee": {
+   "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+   "link": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
+   "summary": "Musk said AI advances posed no immediate risk to bank accounts or cryptocurrency as Cloudflare and Bitcoin contributors accelerated upgrade plans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796412015,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796412625,
+   "id": "750ccf311ecdf8ee",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "452164e92c8fbb8a": {
+   "title": "How Much Financial Cushion Does Strategy Have After Bitcoin’s Crash Below $52,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX09ldHpCQnNGa0ZKRkVzVE5xa001V0VIbzFsVjlSSFM3MERJNEktVXNSajhPaUJZd3QyVmZINHBGMlppMFU2LV8yOWJIS2VQWkQ4bjFkb29FejNuTWRiTEUxTEx6QnNzb1VwclI0V3lIVVBrVnBHLVdoU3dWdzdGRVQ0eHJwQ21iZUdfSUlQU3ZES3BwdnJZZ0JBZzcwMDJEb1hCeFdGY0JUV1g5SzBiTmcyT2NxZ3JEemJGd3FtU3dhMkFfX0FBZzVkcEFRS3NjMDQ0?oc=5",
+   "summary": "How Much Financial Cushion Does Strategy Have After Bitcoin’s Crash Below $52,000? 24/7 Wall St.",
+   "published": 1796409420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796412625,
+   "id": "452164e92c8fbb8a",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6ec389298e2dd6d7": {
+   "title": "BlackRock research found XRP Ledger’s average f... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSHhCdGR2Uk95Y2hFbWV2NEZzdTJlTVRUeDJYMU5GWHBuaEJfdVZlVklfcmViaHVYRnVhRG1fcWx0eUp2Q1FtUF9nWkxGWnlXQnc1Wi1yTUo1WV9keW5Td0trSzY0QUV4TWdIeVcwN0tfS1Nlc1lYbzFrNTNXN2VySkhiSUZCZTNJT3c?oc=5",
+   "summary": "BlackRock research found XRP Ledger’s average f... Pluang",
+   "published": 1796383465,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796412625,
+   "id": "6ec389298e2dd6d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4421298822532eb9": {
+   "title": "XRP Must Go Quantum-Safe in 2027 — Ripple CEO Brad Garlinghouse - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45WHNaZ0NvclFLWWtZbm5DZWxkb1l2OUVyVEwybnl3bXFsQ2FQOWR1UUVDTVVEMlU2blk5QnRRTkpUZC05LW5VT0wwQmlQWTJ5S2diTkVrakN5SWpjZW9TUlAzazFSOVVqT0tfem1Kb1ZOcTRzWUJ4czdB?oc=5",
+   "summary": "XRP Must Go Quantum-Safe in 2027 — Ripple CEO Brad Garlinghouse CoinMarketCap",
+   "published": 1796342220,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796412625,
+   "id": "4421298822532eb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "af643fb59dd0b629": {
+   "title": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTjFwUEhFVy0tN1BRd051YnNxY2xRS1BtYXVjZkt0Wm51REtMaTZqRGZydlh1WWsyMUdWR1JPZU9mNGt5WldDY1c3ZEx2Q3hNYjNWRg?oc=5",
+   "summary": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796342280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796412625,
+   "id": "af643fb59dd0b629",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
