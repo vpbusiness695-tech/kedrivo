@@ -98,25 +98,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b8f256616b18353": {
-   "title": "GoMining’s $7 Million Bet on Bitcoin Mining in Texas: Can It Pay Off?",
-   "link": "https://bitcoinist.com/gomining-texas-bitcoin-mining-deal/",
-   "summary": "What could $7 million buy in Texas Bitcoin mining? Bitcoinist examines the potential computing capacity, electricity costs and implications for GoMining’s digital miner customers.",
-   "published": 1796238018,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796238658,
-   "id": "8b8f256616b18353",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "62defb5a86e8389b": {
    "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
    "link": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
@@ -152,26 +133,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4a4e3f12e230ad9d": {
-   "title": "BNB Chain overtakes Ethereum in tokenized government debt - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1p0Z2lFV05vWGs2VkJ3TXc1U0FaMVF6ZldrQVhVRVBVYWZPY1ZaWmlVLUR6SVNXVWFUUmhmRVRPZnRPQU1EcU1XaVBGTU1RcWdGanA4V0EtUkxwWUN0YS1lcnN2VG5BYmk2bUtaQmJwN3J6UjlyR3k4V2EzUnlqQQ?oc=5",
-   "summary": "BNB Chain overtakes Ethereum in tokenized government debt Crypto News",
-   "published": 1796237579,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796238658,
-   "id": "4a4e3f12e230ad9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cd0db2c391f22cef": {
    "title": "Exploit Pulls 138 Million APE From ApeCoin’s LayerZero Bridge - The Defiant",
@@ -246,59 +207,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "97c4eae194c835f9": {
-   "title": "Edgy XRP Traders Cash Out En-Masse; XRP Price To $1.30? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2pIUzZRbzFOQlp2Z08weTBnY2M5TFo5NnF0RHhaOTJDbC11OUl1TFYzZVFDV2pYU1dGeklyZEd6dllLWnU4ejlOc2J4X3MyeGgyQzRsajQwQnpqbmVtY0ttbFZnWkI2SFRxVFc0aGRWSnhfeGFfQjBwdXpsOXlJdDBvQQ?oc=5",
-   "summary": "Edgy XRP Traders Cash Out En-Masse; XRP Price To $1.30? DailyCoin",
-   "published": 1796238000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796238658,
-   "id": "97c4eae194c835f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17888a569337d43f": {
-   "title": "Senate Committees Advance Trump’s Four Crypto-Regulator Nominees - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFRTZkeGttXzVpSURidmtfeGhPUXJMMjdMaEhweDBSUVdPbkVOOVFSdF8zMXpYQzFnU2s3OUNQZkdPREZINjVXR2lLVkcwLVZOaWF2YTNsTlBpbUE?oc=5",
-   "summary": "Senate Committees Advance Trump’s Four Crypto-Regulator Nominees www.tokenpost.com",
-   "published": 1796237632,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796238658,
-   "id": "17888a569337d43f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "118ba58d51ae2d13": {
-   "title": "Citi Expects a Total of 50 Basis Points of Interest Rate Hikes from the Fed in December and January - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oUThCazVyRnVzMjF2QlBYOElMQVdXdFpBcjRsVVlHNl9nWXdkRXRCcGlSRjNpMk9rdUNsR1NtWXAzSWdPeUFXc0JObnFHVnE1TVVlZkdvWlc?oc=5",
-   "summary": "Citi Expects a Total of 50 Basis Points of Interest Rate Hikes from the Fed in December and January Cryptonews.net",
-   "published": 1796237885,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796238658,
-   "id": "118ba58d51ae2d13",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e789d178c98e79d1": {
    "title": "South Korean parliament passes bill delaying crypto tax until 2029",
@@ -4324,26 +4232,6 @@
    "big": false,
    "cluster_size": 21
   },
-  "6fb20e4979fc48db": {
-   "title": "Binance CEO Apologizes for $6.3B Hack as SAFU Rebuild Faces Delay - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM01iSjRvZ3M4Y0JmbWhzbXRrbnlaX25PN3BNSVJlaFJCTE9LSE9DTElyWHQ0MGh1d1BTZmU2TWVfQkhRLXdmR2NQci1ucENwSVdXajJDUHc1RDJPYVpVQ2g3YUNhVzRVNWVGQXJQR0dRWVU2SDNzUVQ4bU16OHlIclRZUjFMOFVHSy03REFrUDBLa0psMmhkcjhtRXd4YWphTWc?oc=5",
-   "summary": "Binance CEO Apologizes for $6.3B Hack as SAFU Rebuild Faces Delay Coin Edition",
-   "published": 1796237775,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796253062,
-   "id": "6fb20e4979fc48db",
-   "score": -0.981,
-   "words": [
-    "delay",
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "4ff26b36e39c6583": {
    "title": "Dollar Edges Higher on Fed Rate Hike Expectations - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTREcFZCUXBkNlZMY0RrWUFJVXVaQU4wTVdfT25pd0dmTm5fZkZ4UnJKMzVrZWNySHVLREN6b181bGpNRjFHcm9wUE1nOWN3TGc5VFZ3Nm1nbjk4MlE3aU1BQ04wUURXeDUwZW9NWW9IUFZDLTNVRXJiNS0tUi1UdzN1c2Q?oc=5",
@@ -4623,27 +4511,6 @@
    "kind": "krypto",
    "first_seen": 1796254854,
    "id": "b0a20a347ecfb8eb",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "dc9c407f77007786": {
-   "title": "XRP Price Forecast — XRP-USD ($0.9461) $1.03 Upside Target on $5.1M ETF Inflows - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2d2LVR2NUNRWGZ6MS1GaGJ3c0w1YWI2dHJkZGVuYTRaWllIWlY0ay1sX0FOY2liRThrOWJ3VFBzcTZGM180T0djekxWVUhfQU8yRkV0VnlMcmduVnY3aUt5WWQ4NEhzWGZMRmJUV2hWb2M1REl6Nl9TSDFuUXVFY1lCeXRTZ3JSWWwtM1l4ZWsydF9nRFNjZS1mdzlCUG54S0s4NVM3RDIwMHVaR3Y5RnR3REhseVd3NTFMWg?oc=5",
-   "summary": "XRP Price Forecast — XRP-USD ($0.9461) $1.03 Upside Target on $5.1M ETF Inflows TradingNEWS",
-   "published": 1796237860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796254854,
-   "id": "dc9c407f77007786",
    "score": 0.716,
    "words": [
     "inflows"
@@ -33872,7 +33739,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5df828ad36ba90aa": {
    "title": "Huang Denies Knowing Trump, Officials Were Invested in Nvidia - Yahoo Finance",
@@ -34077,7 +33944,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7720ca59d3fa9e47": {
    "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
@@ -36855,7 +36722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "37e16a6e100d9949": {
    "title": "Trump says Fed chair Warsh called him ahead of rate decision - StreetInsider",
@@ -40612,7 +40479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4eccba1d9ad6bb89": {
    "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
@@ -45430,7 +45297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "baf666d821e00391": {
    "title": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation - Moomoo",
@@ -48108,7 +47975,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8b1fc8e062bf7c97": {
    "title": "BNB price: Hashdex adds BNB to NCIQ crypto ETF - AD HOC NEWS",
@@ -49214,7 +49081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5323014159773b5e": {
    "title": "O (o1.exchange) Unlock - Howl.Link",
@@ -49600,7 +49467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -54868,7 +54735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3322fdd220c50764": {
    "title": "Bitcoin Tests $50K as Devs Pledge Quantum Proposals by January - Bitbo",
@@ -59243,7 +59110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -59260,7 +59127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4e047d4ec62fc709": {
    "title": "Meta's Llama Predicts DOGE Beats XRP by 2027 - Cryptonews",
@@ -61329,7 +61196,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e048588556cfa2c0": {
    "title": "Bitcoin is testing $50,000: Will it rebound or crash out? - New York Post",
@@ -63399,6 +63266,266 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc85679ed010e6b2": {
+   "title": "Cryptocurrencies tumble as Bitcoin falls below $52,000 - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FrMlJKWUg3NG5DWlRZUk0zV1o2V3dxSkNodjk5bGNESndwTkgzeldRd0puLU8taGt4SWNVLU13WEFnLXVsc0lYYThuWk9tOTB5dWd3X0FSd2xNXzF1WkhmSFdPTGhwNnZ1MVVmMUhTRXpueXl5YTM5bWRpaV81QXdaWFd5bkVyY0pOQXJFckJXZ3JYejVxdlMyVnRWVjDSAaQBQVVfeXFMT01NUlRXdzhUR2t3c2xqSlV0dnhnRXhkUml2MnpteDB1WUl3ZHZNTklQR25vNWxFdzBhMU1NSDVLa2x3bTlIUktOLVhZRWRSRjJkLTVheGtEWGpDdGZnSVFvOHB1ZTBUVml0ZUNOamRSZXloTlM4ZFVWVlJLVmc5cWk5cGM4V25MWlRRdGJ6czhZMFUzWVBFVEJrSnNHNXZ6U0Uxbk0?oc=5",
+   "summary": "Cryptocurrencies tumble as Bitcoin falls below $52,000 ABC News - Breaking News, Latest News and Videos",
+   "published": 1796392795,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "bc85679ed010e6b2",
+   "score": -0.938,
+   "words": [
+    "falls",
+    "tumble"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3855e1123840e9f0": {
+   "title": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFVDZVBHVzFpVWN0b2hvMUFSbGtZYUhRSWh5N1lyaGxneVowdE9TSkYwNEg2MUwzVko1dkRVR3prdzlNb1ktUlRIM1Q1eHd3MnVWS3NMaXJBRXRxWkRPbUpLdFdxUHRPQWNZbjExRHlBTWVxaHNGd2NLMkhYb29DN1dwQkJxTXdxbUdPT1NjMy1oMExsVzdTMFRCLXBvQ2dCYlRiUmVxT1oteDdFTzdEdnM0SUJ1WUVfelVuOUFSYzBiR0R6OVNQSXR6Z3E?oc=5",
+   "summary": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow CNBC",
+   "published": 1796408782,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "3855e1123840e9f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1abb60cf4404215": {
+   "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWRfNkZLeFZNOEk0a2o1SGloSm5pT0V1bGExbWdrY0IzSm1WblRpOU5YOGpvdmUzT3JLWTFHMGZsZFRIMjZ4dUprU093bU5PenhjX3pTNXVJcHIxMDR0eUFtbzZiUVl1UzZxYW9Wb3prV1lzbkhkLUtuTnVLa0d1bWdpemhjOUFtREFRZzR3ZHltcks4OFA2Qmd0alpIS2hqZWZsTlJvMTg?oc=5",
+   "summary": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 Anadolu Ajansı",
+   "published": 1796410613,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "c1abb60cf4404215",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35eea9885ca189fc": {
+   "title": "Consumer headlines: Bitcoin hits two-year low - news8000.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWlMOHNiak00WTNCbmxRbGgyY2RQNlFhVWFQWDNaYUY2Y08yZmF4elYtS3dfZGJjaU9PMFI1aS02Zm5aVHkxaGVkSWJsWmpPcE9sbGZGdnNRWWwtT0prZ05NaEZIcUY1elRPX2Z0WkJkLU1YOE1FbDFTMWZTb0I4UEF3RDJnaW5LdDhNdVZoYzNYeUtKZlZEV3JWemlQUlMyRDRYNHI0WFExX3FGZ25rQlJjSVhuRW1XSGE5Nm1LZw?oc=5",
+   "summary": "Consumer headlines: Bitcoin hits two-year low news8000.com",
+   "published": 1796410076,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "35eea9885ca189fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "431bffc4325978bf": {
+   "title": "Ethereum Foundation pulls PQAI security upgrade forward to 2028 I* fork - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQjV3dmRDVEdsRnJibEYwUmpUelVlRXJZOVFRS2syOGJvaVZyOG02WTBaaDR2d2NQYVE1bXNxWW0wSm5wdG9xbGJ4ZjJSNHJIcFhlZ205b0JvaDdYT3dvNDFuRnFOa2JCVGlvaWNNV2VoQzFqOENDb2N3?oc=5",
+   "summary": "Ethereum Foundation pulls PQAI security upgrade forward to 2028 I* fork Crypto Briefing",
+   "published": 1796410391,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "431bffc4325978bf",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09b06f05bf7f834e": {
+   "title": "Ethereum Developers Shelve Censorship-Resistance Feature as Post-Quantum Work Takes Over - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmp5WWQ0cDVoWmpLZ1I1dDdKMDZtV25nckpWdjhpNTVMYlRucDFOVlhKd1NTN285ODI2dlROVFdVcm9uX3M3RHpfeDJpY3VCcXhtaDBDNVpDMnQ5SzcyTDZIb3RYRmszaHRSVzFUQmVxWFgwRGRvT0I3NnZsQXY1cXFDalhfSE5YZFJJTUg1WmZ1eUtGRUdtclFadVR4R1p2OFRxUnZ3?oc=5",
+   "summary": "Ethereum Developers Shelve Censorship-Resistance Feature as Post-Quantum Work Takes Over Yahoo Tech",
+   "published": 1796409000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "09b06f05bf7f834e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8742a9f75320ed5": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMko0TkVXRFhFZDR4bWpvUFQ2aUhwM2R4X3V0MUNFZ00ydFgtOE9MLXFwM2dTbGxvOUJKbXRoRTZyYzJRNzVvWXdJWjZtQVV5S056V3UxUExnLXJHRWVKa3F6ZzQ5b0FLNFlrOHYxMkxUU3hZUzBnTGVHUDhubm9BdktTYmUwc2VmU3poMGxqQWZuYi1NSTYyQ0V3ZVIyMmJnZkdKWVFjbkVJTmxMSGhOVjcyeU42WlNZR2Z6SVRYOUZ6RVNXcmJ1a0hldWp0RU1yXzVFODZBY0R2ZG1ZSFhMcjg4XzlZMDA4bVI0VUdOZzUyaUhRd1ltOVJKdlJrT1REZ1JmMEtXQWdHamEzV2RMcXdNZ1dHbTJz?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796359800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "e8742a9f75320ed5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4cf76e6da6717722": {
+   "title": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNkJWS2M2bm5QSXpMVXhWRFhndFh1cXJ1elNMYmNxOURsc09UYlRBZG9OdXl2d3VVejYwanQ4YTJNQ0M1TDI4a3BKUE1oZkNnUmZXWkZsMF9xdw?oc=5",
+   "summary": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 Cryptonews.net",
+   "published": 1796410771,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "4cf76e6da6717722",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33a4fd41587fce39": {
+   "title": "Ethereum Gains 9% Against Bitcoin in Best Crash Day Since 2019 - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMktDSWhEWE8yOGNlN1kya1ZVNHpRR0tGbVNlcTRuRWY4TDBmTGRlTXpkRFF2MXFDeWhCcGNhOVR1MmxXa19KZ2VqWlRMM2VuR0M2ZGlWa0NiaFpPWjBjVmlNdnVDWVhHNjRPU3ZpUVB4RXlMS3VFWXlIMFhaX1pXR0VJQV8?oc=5",
+   "summary": "Ethereum Gains 9% Against Bitcoin in Best Crash Day Since 2019 CoinMarketCap",
+   "published": 1796379651,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "33a4fd41587fce39",
+   "score": -0.782,
+   "words": [
+    "crash",
+    "gains"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "48024a59ce5e6b6d": {
+   "title": "Bitcoin Today: Price Falls Below $50,000 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd19KRzIxY3RrZGV5QWV6bGZ1RmNhNUlIeW4tSlJkc3ZjcGRaOC1lMDhxdXpNLWJDeXBpM2pGYU1IN2VvM1l4NUIwM093VFkzcEluRWJMbzQ4dElyZzdCU3NrMDJEVG8zV2Y2X2NDVlNvRk1UVXRlb3NncE9SamJXdVNXMk9VV0tKR2pzTFE4X0IxWU45?oc=5",
+   "summary": "Bitcoin Today: Price Falls Below $50,000 JournalArta",
+   "published": 1796409426,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "48024a59ce5e6b6d",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "203d59938daa0113": {
+   "title": "BNB rose 2.49% in one hour to $516 on Binance, but remained down 8.68% over 24 hours. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TaDZ3Z0I4OEVCV0tYNDdPdHpNeExMWURpOW9SbEhDNjdHLUJHeGJ1dU1JWF9tLXktczVJWGpESzVMRmExLUFaRnZ3SmFhM0xRaFpEQ1dBTDBhQWRyVTctbGdDS0tMWnJ1ZFRNdGttdzRPNGZVWlJCLVRYZw?oc=5",
+   "summary": "BNB rose 2.49% in one hour to $516 on Binance, but remained down 8.68% over 24 hours. Pluang",
+   "published": 1796371644,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "203d59938daa0113",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2051bb8f73f2bc0a": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796343501,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796410882,
+   "id": "2051bb8f73f2bc0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "108d2c92dd2f71ef": {
+   "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
+   "summary": "The Federal Reserve has a new problem brewing in the bond market Yahoo Finance Singapore",
+   "published": 1796410020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796410882,
+   "id": "108d2c92dd2f71ef",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
