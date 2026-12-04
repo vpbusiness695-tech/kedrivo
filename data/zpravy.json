@@ -1,62 +1,5 @@
 {
  "articles": {
-  "ef9264a0135970ce": {
-   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
-   "link": "https://cryptoslate.com/ripples-139-million-rlusd-move-raises-a-bigger-question-about-demand-for-xrp/",
-   "summary": "XRPSCAN labels the receiving address Gemini, and the exchange’s public records leave open whether the balances funded XRP orders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796254834,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796255453,
-   "id": "ef9264a0135970ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a05b7c71b0af4217": {
-   "title": "Only 25% of Bitcoin's Price Moves Can Be Explained by Stocks, Bitwise Executive Says in Correlation Analysis - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRHgydG0yVVdyNWdGSUFpdE9kTDFBX2Y3UGNrWXJtY2w5V09HUzRTazN2ZU5nUDZ4LUI2LVY2Tlk2dkRLY1NjZmNsOVR5UUVtN2JRWVE4VERvSXE5UDBSOXhkeDlhNnJQdk9jcGlEajY3SV8yQVE?oc=5",
-   "summary": "Only 25% of Bitcoin's Price Moves Can Be Explained by Stocks, Bitwise Executive Says in Correlation Analysis BigGo Finance",
-   "published": 1796254500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796255453,
-   "id": "a05b7c71b0af4217",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6972998a5f3fd652": {
-   "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnlxZTFPQWstY3VGUHFhWFRvR2V3eGFTVndGZkZhTUVJalAxaDhMSGVhQVpvazBoRHpBNFNTSlZXTzZBWndXRXUxbGUySGxwRnYyNmxPRW96ampMMEpRaVpSeDVETUJTNHk4WXVKM3F0UUFXalIxTGtPQ1ZoOG85U1lxS2dsd1RrZ2tzNHhIdllzQUtMSVE0N3hPeF9BaUFDY3Br?oc=5",
-   "summary": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP CryptoSlate",
-   "published": 1796254834,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796255453,
-   "id": "6972998a5f3fd652",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fbce7763626539dd": {
    "title": "3 Changes AMC Wants to the SEC’s Tokenized Stock Order - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0UtTjB5aHo1eG1mTzA4RTN3emNxM3pfS1BkUTZfMWdDQjVoUnNmNHlZbWJfQ2N4UmxKTmNtSGs0cE1KbWttU1FrZllCUjVTTzdRN09UTlcwTnJ4QlJaS2lDSUxqYlBuRTByS3pZdzJOcHprRHJzcXU1bmxFMnJEbzFydV9sQUVqby1fdTJJaVA5aV9sR3c?oc=5",
@@ -204,25 +147,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "dfa8cad1a295abd7": {
-   "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3UycVZqZEJIblcwdHR4dFFWTkl0YTNSZUNDdXl5bk9zdjVockJaMVJUZlEzYmFDLWlTSUJyX0FHdmVnOFFodWhUZE9MMjRXYmlBVlJB?oc=5",
-   "summary": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796254426,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796258463,
-   "id": "dfa8cad1a295abd7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "a0a78dc75c4ba936": {
    "title": "Nvidia’s board is ready for wrong reset - Breakingviews",
@@ -2315,25 +2239,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e21c6b132e74f4e9": {
-   "title": "20-month low: Euro falls on Fed rate-hike bets - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbm1Id0pPLV8zWHFXMHI0bDhxaWdmWWpNeXd2R013UzZ6eHNVbTVkUDluWTNGd3IyWHhEWjZLb2RsRElPaENicXpjaVA5U1diQnpJWDd4RUFLa0h3WHktT2hFWVRYenNKSnpvZVJyTWgxWWszVDRmdC1aUThSQi1hTHFwTmpERGhtZVF6UFFSdjQtM19pY1lyRndsZHZiNzdsWVlUdjQ2d3dNcnlGTjhfcnpR?oc=5",
-   "summary": "20-month low: Euro falls on Fed rate-hike bets www.tmgm.com",
-   "published": 1796254510,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796271054,
-   "id": "e21c6b132e74f4e9",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3425fb5c52d049c8": {
    "title": "Apple, Google and OpenAI Back Faster Post-Quantum Shift",
@@ -9514,25 +9419,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "01aa416559dd0a8c": {
-   "title": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXI3dGFyOUp2b3g5bElBNk92d21wZWYtVTB0MS02VXk2d2lEVVcwX0FtSHNER3VucXN5MGxGN3o2YUNHX0htc0FJTk14SVFwSUJOQWhtUFRpNXAtTkg5V2dscjdtUm1YdmRnTUJWQV9lajdTa0FFbjJKWlN5aGFwbmVwZmlubE5xSDJCSkJZRDN1U1VsRlF5eFJ3aw?oc=5",
-   "summary": "XRP Set To Debut on College Jerseys Through Kansas Jayhawks Deal CoinMarketCap",
-   "published": 1796254295,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796291463,
-   "id": "01aa416559dd0a8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
@@ -13541,25 +13427,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e5a45473d9e3362c": {
-   "title": "Euro hits 20-month low on bets of a Fed rate rise - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSk1pUzFrMzdqWHAweU9iRjJ5NWxvdl9vWmFPWUFZdmxSYkxxUnM3YmNUNm1EUTdsVU9GaXp1LVZIYnAyN0ppeHpsamF5ZWp6bVB5LXdYcUk5dGpMUUswNVZONlFtWlAzVEEzTFh0cjdMSEg3U3k1d3FMRUxFbFl3dEU4LV9wak9JWUNJd2RuSVdrQ1ptc2NwRWZVQXhzQnlxd1BUSkx5NXNUeTVwQlVVQXNEYjg?oc=5",
-   "summary": "Euro hits 20-month low on bets of a Fed rate rise www.tmgm.com",
-   "published": 1796254425,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796299293,
-   "id": "e5a45473d9e3362c",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -42234,7 +42101,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1aa8924108305e19": {
    "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound - Reuters",
@@ -50570,7 +50437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f86f4e5da14dc01b": {
    "title": "River price today, RIVER to USD live price, marketcap and chart - CoinMarketCap",
@@ -52918,7 +52785,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53406,7 +53273,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8dc2e1e60697f1f7": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Seattle Post-Intelligencer",
@@ -55778,7 +55645,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9efd1d7c9843b422": {
    "title": "Bank of Canada to raise interest rates on December 9 and again next year - Reuters",
@@ -57317,7 +57184,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "108d2c92dd2f71ef": {
    "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
@@ -58007,7 +57874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "27d5cb337d6152c2": {
    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
@@ -58820,7 +58687,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -59865,7 +59732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3a6d47b672900c39": {
    "title": "Charles Hoskinson on Cardano's Crypto Agility #Shorts | Cardano Feed - Howl.Link",
@@ -60876,7 +60743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b669036617f0e05": {
    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule - Decrypt",
@@ -63859,7 +63726,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "48f86e09c33aacc0": {
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com",
@@ -63897,7 +63764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "12b44d3996f738e9": {
    "title": "[ETH/USDT] Ethereum Drops 1.98% in 1 Minute on Binance - bloomingbit",
@@ -64139,7 +64006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d08749372e623ae": {
    "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
@@ -64390,6 +64257,257 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ed245600aa08868": {
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+   "published": 1796427300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796427654,
+   "id": "8ed245600aa08868",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7413eea43895cbbd": {
+   "title": "Why Bitcoin Keeps Falling - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53M0N6M3BicE9hMGw4Vmw0c2QzdW1Jbjd1RHpHR0cwMjU2Z0V5MmJUN3ZpeW5XMFFCTm5DamVrczU5MTlpWEc5UFZKTVpzU3ctY3RNLUgwSlo3eEdsOWdLc1h6YXVHdUlo?oc=5",
+   "summary": "Why Bitcoin Keeps Falling Nasdaq",
+   "published": 1796425500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "7413eea43895cbbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "90c5e0f61eb6dc89": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - The Mercury News",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5TDNwZFFoWDI3bThnblBackxzLW94dnd6eUpoYzdZY3RxME5kZjFsQVNqUTVadkEzOFF6UDBFNERCbE1OUGZjbHU5djVwRUNVTlkxbkJYMkNweVR3MnNhM0UyYw?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply The Mercury News",
+   "published": 1796422279,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "90c5e0f61eb6dc89",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ac4e3f76348697b7": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Los Angeles Daily News",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WOTRpZFV5VUVNMUZqclBKU3Zrci1NNVhVdUZNd3NEWVlyeDRlTHNZYXlUa2JMVGp2TmJDVE12cmZINm8ySUY0cjQ4VEE1Ukd0Qk9VYk1Db3RGcUxSLVA0Yw?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply Los Angeles Daily News",
+   "published": 1796422279,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "ac4e3f76348697b7",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b3a785f99400607f": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Times Union",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGhJb2drQ2U2THpuVUZkZ1dFU1dkUno1LXRZdFdYSGdISTBrS0M0UVVDTGM3Z3JIWmpVdEp4X3RMc3IyLWVtbHJNam9OeVBWbUk3SFppMFRsa2N3UTduZHZOMloyRC1oZVEyTXhnREJzaGpzOE1TYXp0dm9KaWxId0dRTHNuS192RVRQNFVud3l0ZVp5cWxIUW9xOTVJdHdkQWJpT3QzOVQ?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply Times Union",
+   "published": 1796422674,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "b3a785f99400607f",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1e74f22c0f6a11d2": {
+   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMm9PV1djaTBiTlg2bDQ5dXdZOFJZUG0tLWE5dXJxbmdyaEt5bFA0U193ZlRCRS0tMUJma2x1NVJZd3V6dWhpU0JFcHVKY1dzb0hTRw?oc=5",
+   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796391120,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "1e74f22c0f6a11d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6e69d0ba811f5436": {
+   "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00bU52dUdVaXVXdFZxYzJwX0FGSUlwSlVlS1VJNXNXVGRQZmZuSVBuT1NlSjU5b0RpZ3FucFV4bnd5SnNrb2NTT1FxWXRhZ2h0WmlN?oc=5",
+   "summary": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796385120,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "6e69d0ba811f5436",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b70bb16542f4db47": {
+   "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iRkp3QjBLa3VwNGtsWVZ4UnRBRW5abWg4Q3dKbGw5R3Q4ZGIxd1JGR2hTN2RXMDBEdFhV?oc=5",
+   "summary": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed Howl.Link",
+   "published": 1796414029,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "b70bb16542f4db47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4c7c41c4dd91a6cf": {
+   "title": "Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation) - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12dVNGM0gzeE1pdHQ0elNQbUE4MGk0cDNldVNIYmc4cnBDbk85enlENF9uMmdlOFpRTjRN?oc=5",
+   "summary": "Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation) Howl.Link",
+   "published": 1796416180,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "4c7c41c4dd91a6cf",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "498cc453d0f167b3": {
+   "title": "Chainlink urges the CFTC to include oracle infr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGR4WUdYS1ZfTURNaXVrWXpuQnhUVUpPZWxJUVVqdW1UeHhHcnNUTHdQS2x4S3pMLV9hQXFIdWdJYXM4Wjc4S3NPUXBjNG5wd2g3RmxzTTVqOXV5MGNyMW16NlNSb2JxSHFiOGhTVWhOeUxVcDJPWmhpbnVvWGx1bE45OEdyMzZ4T212dVN2SDd6dw?oc=5",
+   "summary": "Chainlink urges the CFTC to include oracle infr... Pluang",
+   "published": 1796426679,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "498cc453d0f167b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df0f2a37110ba348": {
+   "title": "Chainlink Labs Urges CFTC to Address Oracles in Market Framework - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kVEVlYnRkRmk1M0dfTklXcmppMEFjMzEwalUzZnBEemwtVHNhZFFNSkRvekYyWjQ3blNHTDlVMjduUEN5RkJPOGhGckdFb2hyMmJLOW5BRm1WUVE?oc=5",
+   "summary": "Chainlink Labs Urges CFTC to Address Oracles in Market Framework www.tokenpost.com",
+   "published": 1796426149,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796427654,
+   "id": "df0f2a37110ba348",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9d2bfd492a7ceb6b": {
+   "title": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CbjJxUkRzMGFwRFdYN3Fjb1RyZXVYNFdsdzhKR2QtbFFwS1oyWWUyMFFINGRYbVlnVjJsUDFSVldtYi1tUDlKck0wanhJMm5TYXRQdQ?oc=5",
+   "summary": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody bloomingbit",
+   "published": 1796426983,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796427654,
+   "id": "9d2bfd492a7ceb6b",
+   "score": 0.954,
+   "words": [
+    "approval",
+    "institutional",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e460a5d643505f12": {
+   "title": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmFoN3dWbVdWMF9SakxOSV9OZ2F1MUtJTUNheE9TT0RoVG5CaHI1NFp1OS1DQ1dtNHFmU3U5bkptQy1GY3hWeEgtd3RQSnprQTd1NGZvZ1RROWR2S0JnSEdnZ18tTEF2bk1sVUZERXZlcVE4NXdSOWNCdHIzd05rQ3BJbFZyVGU0YV83MkdvODA2eng3V0FTTnhUNDA0X29ZODhnR3FLWlZmQnZxdmhCaV93S2ZwTnRyblRpa29sSExmOTJGdDdn?oc=5",
+   "summary": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. The Motley Fool",
+   "published": 1796426102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796427654,
+   "id": "e460a5d643505f12",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
