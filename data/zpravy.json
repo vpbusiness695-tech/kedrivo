@@ -1,113 +1,5 @@
 {
  "articles": {
-  "67fb4d2368320760": {
-   "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-   "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
-   "published": 1796212608,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796212890,
-   "id": "67fb4d2368320760",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8543e690e9dcdb68": {
-   "title": "Bitcoin futures offered a $24 premium per coin. Borrowing could cost $156",
-   "link": "https://cryptoslate.com/bitcoin-futures-offered-a-24-premium-per-coin-borrowing-could-cost-156/",
-   "summary": "The Dec. 1 spread implied 0.64% annualized gross carry, below the 4.03% overnight dollar funding benchmark for Nov. 30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796212812,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796212890,
-   "id": "8543e690e9dcdb68",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "423d98eb99e047d0": {
-   "title": "EU Ban on AI 'Nudification' Apps Takes Effect",
-   "link": "https://thedefiant.io/frontier/regulation/eu-ban-on-ai-nudification-apps-takes-effect",
-   "summary": "The rules reach beyond purpose-built apps. Draft European Commission guidance explains when safeguards matter for general-purpose tools.",
-   "published": 1796212371,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796212890,
-   "id": "423d98eb99e047d0",
-   "score": -0.762,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1d15d1e545b6969c": {
-   "title": "To win the pizza wars, Domino’s might need more chicken, analyst says",
-   "link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
-   "summary": "Domino’s is trying to reach more solo diners, which has involved venturing beyond traditional pies.",
-   "published": 1796212800,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796212890,
-   "id": "1d15d1e545b6969c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8394f2a2b8e1c425": {
-   "title": "South Korea Mandates Reporting for Crypto Transfers - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDMzUG0ycV9qWTNKRGFkb2UtbDZndmJVN3RpY3FGMUhvamtXaG1mcDVtRjRTT1RqRWxhVHpZUjBCRWxxbEt1UnNtMzdDQXZjSm43RGk0bUs3RlZFMmQ5cVJsYXpnRW9NMnFuRVdBdXFOZ3BCRVJzVUQ1TnlhT0g1OGQ0azVMb3ZUbnprOXppSlFwMTA?oc=5",
-   "summary": "South Korea Mandates Reporting for Crypto Transfers The Defiant",
-   "published": 1796212749,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796212890,
-   "id": "8394f2a2b8e1c425",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a9eb0d7dd115eda": {
-   "title": "The Fed’s Own Words Show the Limits of Its Mandate - The Daily Economy",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXlXd25HTDN2cFRJUm01bXBvb0ZrTFhjTm9sQzFKUTJRRVFCSEowcUxfOENXWFRFbEYyeE1CZzExMGZ3emkxLWVwV093T2xtUkJKTUpNMVJ1eHZOMEhpaGhQSVJMaGpPMHJwb0xfQ1JPbEwyNjBzVk1vSkxxZ25tNWo1VkFTUjVJd3lkQlk5TQ?oc=5",
-   "summary": "The Fed’s Own Words Show the Limits of Its Mandate The Daily Economy",
-   "published": 1796212440,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796212890,
-   "id": "3a9eb0d7dd115eda",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f0682bc9746bee1a": {
    "title": "Russia's top stock exchange logs only 50 crypto trades on day one",
    "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
@@ -142,49 +34,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "09527390f2fdcb23": {
-   "title": "Bitcoin Spot Volume Jumps 46% in November as BTC Slumps to Two-Year Low - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kYms2R0c0Zk9obDVmRTA0OXhhNFdfdGN6SVEwb3hBYTVkTng2dUQ5UFpzc3FpTFlvVTF3RkFoSFlfbTV0MnBiVGpsYU04S0NMQ3VmczJyWnY4Z2tTa2NmV1ZXMkpDd252d3o0eTJZVTNRR2RodFE?oc=5",
-   "summary": "Bitcoin Spot Volume Jumps 46% in November as BTC Slumps to Two-Year Low BigGo Finance",
-   "published": 1796212500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796213467,
-   "id": "09527390f2fdcb23",
-   "score": -0.291,
-   "words": [
-    "jumps",
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e3b2f5c443c2f20": {
-   "title": "Key facts: Bitcoin logs 8-week losing streak; ETF outflows, $1.5T volume - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWp3UjN6LW5kSG1hUmpLOFBHN0VTbHJnN0xqNFV1ZW9qSl9raUd2VlRHaXNTNnhCS2pkMUljMmh6S0pqSEtaeDFZT1dZS1lzNmttbEhVSGZjYzB3T2gyX3JnYkRHNkl4dnkwZEtVRlBCUEFnM1RZTmR1Y1BxdFNocHgwSUs4VmVhWGxaTXR1WHl6djY5dmJtSWY1dktEWlZlWk8wQW5DQWRKeEU2OE1zR05jZ2pGSFJnSllSTTg4V0FMUXFPZk9oUzdB?oc=5",
-   "summary": "Key facts: Bitcoin logs 8-week losing streak; ETF outflows, $1.5T volume TradingView",
-   "published": 1796212800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796213467,
-   "id": "1e3b2f5c443c2f20",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "385044d15e67631b": {
@@ -360,27 +209,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d99c559520d5fff2": {
-   "title": "Ethereum News Today: Hoodi Upgrade Countdown Begins, Whale Makes Move - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUGZXLVlCQ1NaQ0FmSzRGd0h1Wkhtb0hmdTMzZ3NfUWw4SjUtZTF1eU13NjhjbDF3RnM0YUR2ZHl1akVqYy1nSDVJZnlPRXpIdEQ3TjhYNEI4c25taDNqSkVHVnFEUWIyMjZISUlXZUlCWDZmQkx5THgxeWw5WG1ZdEtPX2VWWmQ5S3Qyb3NNUkpzUmQ0MC04?oc=5",
-   "summary": "Ethereum News Today: Hoodi Upgrade Countdown Begins, Whale Makes Move CoinGabbar",
-   "published": 1796212800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796214065,
-   "id": "d99c559520d5fff2",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "45146a1315c7931a": {
    "title": "Cardano price: Blockfrost begins staged Cardano API shutdown - ad-hoc-news.de",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZi1PRURmNm1LNUpXUnQ4Q2NNTHZDemlZX0ZmY2tTRzNwSHdKUFRXdzk5N2ZYSUlDSVRjOU5XSWpwQ1AyeV91b0tOVFEycXZOYkdDTkRxWXI5VzZNNndzbVdhdnJsR0FlZ0REdG00SzRJSjhUWC16N3JrenlxZ2Z6TEZqcTZrTWs2dzlfS29ObmpiUVBwcHdIeGVxQkZfX2dMNDZZV3dfaVY4enRmUlE0cnNZN2lxOXZ2TWdhdjF3?oc=5",
@@ -424,23 +252,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3707808dc6858244": {
-   "title": "Nvidia stock faces fresh China worries -- Why the biggest buyers are looking elsewhere - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc21ERWxVLTVEWkNoN08xc0JqR1NkSjBmc0FYZUlaMWZXTHo2UlVoNUVXbW50Qzdvd0RmYzJJTzlnX2hSQ01pc3N3dmtGRUgxdnNiVDRXQk0xc3JORFdXb0k3TjhvUW4wRzRKdk9GSWpYSm1ZcWt0N0FkUEIyYlVWSnVIdjVrWmw2VnU1UFBmbmhYeXJLTE44MTFiQkN3Z3g1WEtxM0VmTnE4am1vM2xzNk9KOHNVbWttd2kxN3I4bnEzM1FFbHk0SjhNOGFBX1dPQkFiUXpsLTZHNWM?oc=5",
-   "summary": "Nvidia stock faces fresh China worries -- Why the biggest buyers are looking elsewhere TradingView",
-   "published": 1796212824,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796214065,
-   "id": "3707808dc6858244",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1070781647e5f47b": {
    "title": "Nvidia stock could rebound as Jensen survives congressional scrutiny, Lynx says - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWR0bmh3dzNmNWxBNnh0bG1waWc3MlA1QVlEbWpaWDdJbjM4N0ljdHo2VUcyZTZDVkdBUTNEb3NyV3pLaWlsZTVNRTBoZHVvbXV6clhJLUpwbzR4UGxybGVHNnBVWW1iRlNZUFJrSGJWbHpYdkJqZlM2YWhSZVJjZ0k4cDhaQy1zSkRtY2pmQ29QekVmMV96Y080Z2pxVHNWNzNMLUp1Vi12Ny0xaE5xVzRRV1NvS3BFWUtxN0ZCNHJqYTR1OC1LT1JqYTdueXYw?oc=5",
@@ -474,23 +285,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9ff5b8fc4080d18a": {
-   "title": "Hong Kong introduces bill to license crypto firms, aiming for regulatory clarity - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlFHMlhzVGR1dUJnc1JZWm44VHljVW9acDB3dGtnbXpSR095eHp3U2NLdFJkSW8zVTlmbmtIWUdxUThEYUNFUHVRYlVnVVY5NUZMRi00LUswX1owQWVITE5nRHJFTDYxTUNwQVVHeXhzVmdXTTlhaHIxeVpnRmNIaEhfc05xZHBxdjdXU0M2c0FIQWhCcUNrcEtOenpER01wd2pyTE1zZ19UWGc?oc=5",
-   "summary": "Hong Kong introduces bill to license crypto firms, aiming for regulatory clarity Crypto Briefing",
-   "published": 1796212853,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796214678,
-   "id": "9ff5b8fc4080d18a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -866,27 +660,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2dd65228bad2383": {
-   "title": "Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0twUmtWUFZhM0xiYWlfWHRkSUpWcGkwTWdvaElXZTF5ZWU2dDg2R3gzdWoxUFEzUm5TSGp2R1RvdmFOcjcyV3VCX3NMenJnWTFzQlEwNUktWmpta3NSajltTjQ5emtXUXFQMmlMaGZBekx3NW82NVFmRmsxRHJGTHhMaGxvSERtUTBjTW5EcnVjb2xBVThMWnR3U3lQV1JNZHJIX2o0blBBS1RBRmVSRVZESlpST01IWWxyOVdoTHNUOW9pUGc?oc=5",
-   "summary": "Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M TradingView",
-   "published": 1796212800,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796215854,
-   "id": "e2dd65228bad2383",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -4259,25 +4032,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1bc0cfdce263406": {
-   "title": "Datos clave: Ripple retira dos actualizaciones de XRP Ledger; los ETF de XRP atraen $9.2 millones - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42M0RmeWxzTzE1TTBqeUxNSG82ODc2ZUhWVDh2aUdmVzFNd3NxejJfSHl0Tmg4aExiQnNUUWFRQkYyN01Sa01HYklRWjhxNWNuY0pfWlZiRklsNk44dW10WDZYM1BEMnM5RkZaaWlR?oc=5",
-   "summary": "Datos clave: Ripple retira dos actualizaciones de XRP Ledger; los ETF de XRP atraen $9.2 millones TradingView",
-   "published": 1796212800,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796223061,
-   "id": "c1bc0cfdce263406",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -34657,7 +34411,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "8ed84b4b05f67f6a": {
    "title": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
@@ -35084,7 +34838,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "e037930f593fb24f": {
    "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path - Bloomberg.com",
@@ -36294,7 +36048,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d76fef02e134cc62": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - Yahoo Finance",
@@ -36789,7 +36543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "73fecb66be27ab24": {
    "title": "Ripple USD price today, RLUSD to USD live price, marketcap and chart - CoinMarketCap",
@@ -46921,7 +46675,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "640b3e5891579ba4": {
    "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike - The South Shore Press",
@@ -49437,7 +49191,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 1
   },
   "11127da5f545e903": {
    "title": "Indexes Resilient As Senate Grills Nvidia's Jensen Huang; 5 New Buys - Investor's Business Daily",
@@ -52720,7 +52474,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c1237bece6c771b8": {
    "title": "XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
@@ -54381,7 +54135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "c88a517e665c0578": {
    "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
@@ -58717,7 +58471,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "3bc0b284fe0f63a8": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - News Channel 3-12",
@@ -63500,7 +63254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "37c98cfad54701da": {
    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift - CoinDesk",
@@ -63578,7 +63332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "c9a6b5b4472c7b37": {
    "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined - TradingView",
@@ -63960,6 +63714,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "94bef484f8ef9622": {
+   "title": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMG9sc2hsQUp6RWRvaUpjTkh6Z3MyTjZFeWVmc1d0Z3ltcDVnYTE3eWstZ0FFV1F5dUk2aXVKckd1a3ZGNzhWYUc4TTdKYmdIclpDWFJsRThCZjQ5TmsxUFNhdXVnYV9vRkZvTmJZM1JwUlZCVGxMa0RuUm10YlRNeUQzU1pDZTRXOWVudlpJT3dURFlKRGJxQUF2UXMyUzJCdzNPc3hfQ3FBYWh0Zzd2OWhfTXZmbEJ6c3VzenR3ZXBYNE1BekZPRFRBZU53eVlnckE?oc=5",
+   "summary": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads CoinDesk",
+   "published": 1796385307,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796385690,
+   "id": "94bef484f8ef9622",
+   "score": -0.918,
+   "words": [
+    "loss",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41bf8c4d8ee094f9": {
+   "title": "Latest Cardano (ADA) Developments, Ethereum (ETH) Slumps, and More: Bits Recap Dec 4 - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGZndklkU0ZCdWw2eTJnczJpdGRMaEdocGdGN25MWnhkdFBOWFZPdVFVM1dDT1p6dUZESkUyUXZjeWV0Wl9Xbll5MW43Y2p6V1ZBaVYyNmpDSmhsbUxYLV9IcE5UbWN3Zl9EY1VyOTRRTE5NQzZ3Q3dfTm5aTjdnX2lHZ1dnZ0IzaldYRkowcU1scG5Bai1NSWZNbk9hWVFEUE1xMkhR?oc=5",
+   "summary": "Latest Cardano (ADA) Developments, Ethereum (ETH) Slumps, and More: Bits Recap Dec 4 CryptoPotato",
+   "published": 1796384160,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796385690,
+   "id": "41bf8c4d8ee094f9",
+   "score": -0.782,
+   "words": [
+    "slumps"
+   ],
+   "coins": [
+    "ETH",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b80a5f3364c5376": {
+   "title": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkFKbi04VzYtUTZic3dpMWtyRV93cmFFQURwLVc1bnhHVnJqUks0TUpEeGd2anViZF8tLTlNMGVlNnBJVnRsSkVIZHhveWVEV2ROaHo2WlJYdW42T0Q3cWkyTUpaVWhxbm96R3NoNVhVZVVXajY2amhoOHQ1ay1YQ1BCVVNQcV9CY1djNzhBZWF6ekh6RTFCUmNUTDh5a3dHdEh4Zld3?oc=5",
+   "summary": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast Traders Union",
+   "published": 1796385387,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796385690,
+   "id": "1b80a5f3364c5376",
+   "score": -0.291,
+   "words": [
+    "bearish",
+    "recovery"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95b2b03ce4e8fab4": {
+   "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXdsSGViUTZsQXhxSm9FR0R2bGVqVFREeFRmT1dnMWQ0c2p0YUloZXE3RFFhM1Z6aHplY05KTV9SODcyemtIMzQ4REFqYS13N2dFVjZHYWV4VUhlbEVvaFFoSWNiLW5MX2had19ZaDlPcWJXS2VIRUVmbUdWQmhNcGNfYXdtQ1RiaHBfZV9aZEVPSGpHQ0VaNlZJdEc1UHA1aTlfaDFDRFo1bC02T09zT0Z3UFRrSHhLMS1UOHNzZDkybmNPVEYyZGQ5dlFrdWs?oc=5",
+   "summary": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon Yahoo Finance",
+   "published": 1796384989,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796385690,
+   "id": "95b2b03ce4e8fab4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f936e3e8fa244240": {
+   "title": "Nvidia revenue: up for 11 straight quarters - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTlhWkFkb2JaXzJsRE92R2N4ZGlRS1I2aV8xSzdxbHJmNl9adzJGZHpzXzBHTVI5bjR4OHE5T0M5SmYwSW9WTnN2ZnFYamhtR2Y1eDRNY25wbkE4dFRfWHRIZlZ4YXlna3dmaV9hTFB2M3JTaG9iZ0ZhbVN6dVhTeU1EYnY2c3h5dW55d3FB?oc=5",
+   "summary": "Nvidia revenue: up for 11 straight quarters Opening Bell Daily",
+   "published": 1796385077,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796385690,
+   "id": "f936e3e8fa244240",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca220af8997e35c9": {
+   "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19IcmVyeXc3UHNqeEpoRnZYczJPYU1WY0k0cjVXNXkzWmVXbmFsSkljRlM0YWpPcm5HZWFDOE1mdnZqc0FnQkhDU3lqOWVxdDVMLVU3SGdhMWlRVUlPWGpKVjBGWXFzZGRxZTNHS2tsUkxfWnlEZUlIYVNObDR3NmhPY2FZNU5GQmJFUjFhMXMzX2ZuX1NERnlB?oc=5",
+   "summary": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks Yahoo Finance",
+   "published": 1796375622,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796385690,
+   "id": "ca220af8997e35c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "817cafb2cb515f65": {
+   "title": "Watch Jobs Data Key for Fed Rate Path - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWENkbzRKWU15M21ZNEN4Szg4UjVLc3FsQUpYMVpDVlJraGNDNWlGcVFuOHl6d0hLTFc2RXdlelNTRHo5YnFWRFZ2aU5mSWUyajZ5WDNORTl4RnZRSk15eU0tRXB3Um9vZFpBVzhwSHZNSkJ4Z0piSEU5LTgzalBjWjdCTUVlWVRzdC0zdlk2RQ?oc=5",
+   "summary": "Watch Jobs Data Key for Fed Rate Path Bloomberg.com",
+   "published": 1796342400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796385690,
+   "id": "817cafb2cb515f65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
