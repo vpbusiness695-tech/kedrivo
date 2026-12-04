@@ -1,22 +1,5 @@
 {
  "articles": {
-  "c8c6182ee7788ff5": {
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-   "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
-   "published": 1796251565,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796251854,
-   "id": "c8c6182ee7788ff5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f6057810c896c58b": {
    "title": "House Intel Chair Seeks Classified Hearing With Nvidia CEO",
    "link": "https://thedefiant.io/frontier/regulation/house-intel-chair-seeks-classified-hearing-with-nvidia-ceo",
@@ -128,29 +111,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "385ad0a80ac95cd7": {
-   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMkxLRGI3MnZ4MXlqRWlFaUtHOWVOclVoLVZOMFFDVjBscE5LQkNIOUNnbGVXQWVBT3VBRzA5eXBhZGRReDhnMEQtLTAzeWR6VEVZRUxSUTZ6cU9tQi1IbXRQeThTVmJhMmtwRGRpa1EweV8xLVp6NzBZR1REejNRcDJKenBWdEtQNW83WXBPakFGUlVQR1l2T0htUmw3UWx5TDdTQk4weUxTYlc4ZkwwRV83bEYxSVQ0UjJaZnZxY2hTN3BaWXc2V3dxOGVaczRpa0pFdmtXSFVkNnlBUUk4NDYtSkcwekI0aXp4T19qcVgyYUV6dFZNdUkxWHpVQ2FLVlJNTThaejVjS0hzb1dUSTJ6OTFDSEZVd2ktekd3?oc=5",
-   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Globe and Mail",
-   "published": 1796251272,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796253660,
-   "id": "385ad0a80ac95cd7",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0daf015bfc9fd7f2": {
    "title": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security - Crypto Briefing",
@@ -3464,23 +3424,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "798bf52a6367263b": {
-   "title": "Yen Weakens Into 160s, Four-Month High; Fed Rate-Hike Bets and Japan-U.S. Finance Ministers' Talks in Focus - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMUWFoa0c2bVlPV19VZ1Rob2U2V3Zla3ByRzM0blpZWGNVMkFvS2VFZ2lBSzFLLXE2ZDhLajdPNlBLZGJ1OVNWdk9ZWFVtcFhvTlFWY1loeFpYNS14VnJlQU1GNWVfZFVQeGo4NG5uRUQ3YXZ4ckE?oc=5",
-   "summary": "Yen Weakens Into 160s, Four-Month High; Fed Rate-Hike Bets and Japan-U.S. Finance Ministers' Talks in Focus BigGo Finance",
-   "published": 1796251500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796273464,
-   "id": "798bf52a6367263b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1fe3f5faffa487a5": {
    "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
    "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
@@ -4661,25 +4604,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "7d323f4ac0fdeef5": {
-   "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDJCQ0Y4WnNiM21CTFRaQmtON1A3UWIyOXBtZFF4aDlzRlJxRzJEdUhrUFh5SE82V0JSYkl4X0VYZXRIMUtpY0xNSk5aMHdGcmdVeU4yR1BiMnIxMkxSeEMyZTlvVjI3OV9OM2R4NVFkSnE5UC1qZmRLS1lSSllLQTloeTBRLWZmNFM5Q2tqMDNyZFRMVzVPVUhmMkhsQUIxVWhQaGplRWhRN01MWDNrdnZvWEpWQXp2eDNIV01VcDVUQm8wYXc?oc=5",
-   "summary": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? The Globe and Mail",
-   "published": 1796251513,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796277690,
-   "id": "7d323f4ac0fdeef5",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "daed3508fd43c654": {
    "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Post Register",
@@ -24035,25 +23959,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "2d1d8ab3318c6ab3": {
-   "title": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41THBVc1lxODFBNzR5eER3c3NPRDhVRGM4Z0IyRmREUUd3bGRuWWU0Nk1qSXNsT2NZRi05V3cyOEJZRnFNbVBRY3N2SC0wdFkzTmhjaTk1VXVvT3l6UnpleldNd2xWdGVLcDZ5dURvWndZTXM?oc=5",
-   "summary": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip? Nasdaq",
-   "published": 1796251260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796317299,
-   "id": "2d1d8ab3318c6ab3",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "34055e906d21f84f": {
    "title": "Bitcoin Slips Below $56,000 as NSA Encryption Warning and Fed Rate-Hike Bets Trigger $1.8 Billion Liquidation Wave - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tdEE0QVJhUkZ5NEZXMl9ycG81b0FmSTdyc0hCb1BLWkVBNlBpc2ZzSlVEeV9KWmVmNmQ0bE5mLWVFOHh2M2ZWVk5IMENueVpmb3ZEelBLZF9tMUlNY0FPNGNiYUIzbTY4ZVZLLXU5OHpMQXhpZHc?oc=5",
@@ -32877,7 +32782,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 4
   },
   "8b8d6c119c01d778": {
    "title": "Friday's jobs report is expected to show a labor market that's back to slow growth - Yahoo Finance",
@@ -34595,7 +34500,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 4
   },
   "3bb4cabb80f243dd": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WFTV",
@@ -39031,7 +38936,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 4
   },
   "524cd6a6e2b573eb": {
    "title": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more - Crypto News",
@@ -41103,7 +41008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6071091fc2020d03": {
    "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The Herald Journal",
@@ -49415,7 +49320,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 4
   },
   "f7b4b53fb2310e18": {
    "title": "The US lost jobs last month, unemployment ticked down - Yahoo Finance",
@@ -60399,7 +60304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3dbb7f9724f8d64e": {
    "title": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? - Coinpedia",
@@ -63769,6 +63674,366 @@
    "crypto": false,
    "big": false,
    "cluster_size": 10
+  },
+  "5f6562c9442a130f": {
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+   "published": 1796424641,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "5f6562c9442a130f",
+   "score": -0.537,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a40ea4361995dbb": {
+   "title": "California to Tax Some Software Subscriptions Starting Jan. 1",
+   "link": "https://thedefiant.io/frontier/regulation/california-to-tax-some-software-subscriptions-starting-jan-1",
+   "summary": "The tax covers paid access to standard cloud software, including chatbot plans that fit that definition. The rate varies by location.",
+   "published": 1796424619,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "1a40ea4361995dbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef00c6276d7ce0ff": {
+   "title": "Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
+   "link": "https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live",
+   "summary": "The memecoin launchpad plans to raise the surcharge on its launch bonding curve every few days to deter sniping and bundling. Each coin’s designated creator wallet is exempt.",
+   "published": 1796424354,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "ef00c6276d7ce0ff",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cf9656330258584": {
+   "title": "NYT: US Officials Suspect China-Linked Hackers in CIA, FBI Breaches",
+   "link": "https://thedefiant.io/frontier/ai/nyt-us-officials-suspect-china-linked-hackers-in-cia-fbi-breaches",
+   "summary": "Officials cited by The New York Times say the attackers used an advanced AI tool. The report also names the Agriculture Department.",
+   "published": 1796424141,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "5cf9656330258584",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17038e14a3ad7113": {
+   "title": "Litecoin Falls 10% In Rout",
+   "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-falls-10-in-rout-5068249",
+   "summary": "",
+   "published": 1796424120,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796424660,
+   "id": "17038e14a3ad7113",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9455576357f1c73d": {
+   "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSERQTzBzUzlKMFIwUThJMmZXWnRhTTBVdDM2cTV4dkV0OTZxUzJhT2lfMjFJZDFzeXZGNW5pYnBsWDM5RDZHeW0wUGZRYjRwNUFtV0lhOE9rN0xwc3U0NkhoaGpYbmdzbDh5WlpJdlZRTW1lU0V3OE45OTFMTERycFJR?oc=5",
+   "summary": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen AFP.com",
+   "published": 1796421819,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "9455576357f1c73d",
+   "score": -0.905,
+   "words": [
+    "fall",
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7794d307957dcf5b": {
+   "title": "Elon Musk Declares The AI Singularity Is ‘Here’ As Bitcoin Price Goes Into Sudden Free Fall - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ2lwY3ZtV3QtZkdmcFBiQUw2U1phbnR6b0pJTFh6OWJSSkJqY21MWmRFTjdrN3EwVlBTNm9pMnZQb0U0enhpYnhxcXhqdVN5RjNyc3p1TWNVWmNKbEpiZzloemg5ZkhQXzV0b0xnWUxaNS1FLVVSR2Y0TG5sZHZlVjlzdDAtQ09RWEVXVTVzR2ZOcjZuT2VidHlJa3IzeDh3bkRXeDZGZW4tNEZwSnMxVFRubUtva3RGbzk5RXFhVVNNQ1ZLdmRsQkd5aXo0SktkdDlER2k0clFZMEptRnc?oc=5",
+   "summary": "Elon Musk Declares The AI Singularity Is ‘Here’ As Bitcoin Price Goes Into Sudden Free Fall Forbes",
+   "published": 1796423429,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "7794d307957dcf5b",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d0345a8a9396fe9": {
+   "title": "Ethereum ETH/USDT Drops 1.6% in One Minute on Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DMGdNZGt1ZDNpblQ4SlNZd1RnaHdPRU1oNF9rQ3lORG9SZ1UyX0ZSWGNmZldrb1dkWHVtWC1sMUhmamN2cFQwWFRDemx5c3h0b0RJRw?oc=5",
+   "summary": "Ethereum ETH/USDT Drops 1.6% in One Minute on Binance bloomingbit",
+   "published": 1796424404,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "6d0345a8a9396fe9",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14580d1dcbf0b01f": {
+   "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcGdPSmhwSHAzTWZjTW1YY2lXYW5qQ1VndFpnS1ZBS0JMb2traFdncTdSdDBHUGdicXpEUWsydFFqenZCUEYtc1NZUGtZZ0dmbHRnbGVYZjl2QmtHODhmYXQ4d3hyS2JBeHdRRFFzTHAtUkJuNUlkRUdsbTQ0dDVROV81eDl3V1ViT3dKWWx5dGJJUUduVEkyYnhYWGNHN1dXZzVOOXZRUjZoTWhJME8wWFp3MXczMU9mOUtjMGM2MlBBakJYOFA3R3FpeWNWT01KNEpJV2h0akhFZVl5RlEyaW1wM3hpcnNxS2VsTkFxZTFzMXZQeTF6NXdBNG5DcG5qb0VYcDBsQXZtVFBQQVVBcFkxdXlDUzhQdUdadDV4Wlhxa3lSRXFOVE9BVVVCVktZbkE?oc=5",
+   "summary": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter The Globe and Mail",
+   "published": 1796424220,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "14580d1dcbf0b01f",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "111b694b18391675": {
+   "title": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTElBUm15dUlGZngtbUpNZ09Kem1xd285MmM0bWRfSVFQYWlSVGg3SnJvVTBaMDlCeXhNZmR5d01nWWI4eVhLMlBsMzNVY0NZVVduV0hYemdqMTdNZ0FlU0Q0UTJXUmpleWNqU3BJeTRiMVk1dXh5UE9xV1NZeWtpaHdLTjcxVzkxSGdj?oc=5",
+   "summary": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. Pluang",
+   "published": 1796419673,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "111b694b18391675",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf20b19c4b656dcd": {
+   "title": "What's Behind XRP's Underperformance? Here's Why Dogecoin, Cardano and Shiba Inu Have Held Up Better Than XRP - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTm1UTnpCT3phVFM3dGduV2w1OE84WFZIRnNXTTVZc3hVODhsdnVOVFlQRnAzcFZPV0ZxMXVmWlJOeENPN3VGUHZRTnFpVWI0enRwclVfRkpyVkhVT2pLdF91bmNDWE95aDBJV1pYeHVRcGw0RlBidEEwYVVjM1pkMzVSTUNjZGx4NmZXb0p4X3BDWUhONm5GOTUtRWRST2RTNVBpcS1YVXJDMUxSR0hSRVJ1RW9jNlJOeWhMcHVVR0VzNHEzMUR5WDlpS1BJaW00THNEQUVPT2NxWXVMQzZsN0J6OUJCWXRPUjgxdWV0THFHLVpwYkE?oc=5",
+   "summary": "What's Behind XRP's Underperformance? Here's Why Dogecoin, Cardano and Shiba Inu Have Held Up Better Than XRP 24/7 Wall St.",
+   "published": 1796423820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "bf20b19c4b656dcd",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP",
+    "DOGE",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad5de39fc227dc45": {
+   "title": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORGVhQnMxUG5oMjFIdHNZVkFOaG9fOFZ3T0N2ZnhhMFhhZmtNdEl5TUp6aWlvTWZVZjlYVGJ6NWp3NnNRQWtCZ2tPcGp6dWZqVm9JMGN1a3hFQ2lNS05XeXN6OUVfODUtcWlGMk9LV3Rjd1NhMmxadkk5cXpfdkFRVTk1c29xY1hpNGktUkVxMVkzV0w4SkVWXy1kSXA3NUFyd21yV1dYZ9IBpwFBVV95cUxORGVhQnMxUG5oMjFIdHNZVkFOaG9fOFZ3T0N2ZnhhMFhhZmtNdEl5TUp6aWlvTWZVZjlYVGJ6NWp3NnNRQWtCZ2tPcGp6dWZqVm9JMGN1a3hFQ2lNS05XeXN6OUVfODUtcWlGMk9LV3Rjd1NhMmxadkk5cXpfdkFRVTk1c29xY1hpNGktUkVxMVkzV0w4SkVWXy1kSXA3NUFyd21yV1dYZw?oc=5",
+   "summary": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar Coinpedia",
+   "published": 1796416360,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "ad5de39fc227dc45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6b402373fc170a7b": {
+   "title": "Seven Cardano Teams Join UN Development Projects - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43bWdBMUhjVlptVUtlMHN0MEpsY3U0RUJ2TmxySVBJajByRFBqTXJLVEQxbV92Ylpac1V6aTdkVWJNQ2NRT1NseVJFZ3F1Wi00Y29Rb3doeE1WS2px?oc=5",
+   "summary": "Seven Cardano Teams Join UN Development Projects Cryptonews.net",
+   "published": 1796399914,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "6b402373fc170a7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cf2b619d3c5c0d0": {
+   "title": "Will Cardano break below $0.127 support amid seller dominance and fading rebound potential? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkdsWDl6VENURXlMZWhodFcwRmpZbHQ5bENFRDEzd3MwcHRUUGtsWDJOWjNXbks5aU9LVXJVNjFPMER6WWRrckt0VDg0YUYxN09Id0pGekJpZ0ZsS2kxNTgyMXpLdjdldWxtcHZCTUN6bE0zTHN6T05zV3pGeFBkeDZlZzRNNERSTmlkb0dkV3ZWcFBlRWJfR2VyTTdfdkVsUUNN?oc=5",
+   "summary": "Will Cardano break below $0.127 support amid seller dominance and fading rebound potential? Traders Union",
+   "published": 1796424098,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "1cf2b619d3c5c0d0",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de9525313ac8226e": {
+   "title": "Litecoin Falls 10% In Rout - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ1A4VTdxdHpUOENTQ1dPel9fX1hRY2czNGNUXy1EcGtXOVVwTHJtVHJ5dlByRVFDSG90N3MxTi1Jb3FSQ0ctV1pNU3hqRng3UlhMVkdqMGo5NVJtNVk4cEQ4bDZ6Tzl5cVBMSXpzX01LTjBBS3pJVE15YktSRGo2UkhyZnRrVFFpamJXSA?oc=5",
+   "summary": "Litecoin Falls 10% In Rout Investing.com",
+   "published": 1796424214,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "de9525313ac8226e",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "532ca70f3e0f3a43": {
+   "title": "Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQblJYRnd3Q0pBY18zWmRzX0V2TEdXTkVOTl9FaW1GTWVYZm0zd1dXVGZFOUxLNFNVWWxJVUI3QlRFMzQyMGJWbENpb0pXb2drYWIxSVdNQlNNV0xZc1VRS3FSdEVlUndra2ducENOaWNVQXRsdzFHZ2s2RzMwOWF2dWJOZ18yTVZnMmUwMHRqeUdRUQ?oc=5",
+   "summary": "Litecoin Falls 10.18% In Selloff By Investing.com Investing.com UK",
+   "published": 1796424120,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "532ca70f3e0f3a43",
+   "score": -0.938,
+   "words": [
+    "falls",
+    "selloff"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a7722f1b58f53e8": {
+   "title": "Fast Payout Casinos – Best Instant Withdrawal Casinos Ranked - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0lDVzkwcTEwdWpzTHBFakFWZUZJakU1QXV5VU1PdWJ5S2N4OXNFeHBLV0xvQmVHcktOTlRGTkdfZTRDR213TXRYRFZKWnB4bWF2eXExYkdfcE1zX0FKYVhWdG4wWW9LYUdaM1BfUVNCMDZEbFpNSklDOEtheDZqdThfTHVPSW53aWp5YnRkYUFUVUZxQVRBWS13TVRDSWM?oc=5",
+   "summary": "Fast Payout Casinos – Best Instant Withdrawal Casinos Ranked Houston Press",
+   "published": 1796402908,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796424660,
+   "id": "1a7722f1b58f53e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72c7851c901e4f57": {
+   "title": "Nairobi Securities Exchange explores blockchain adoption with Circle - Mariblock",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONlU2SVhzd2RUSU04WkxOMktSUDZzUHowdUlSdnVYb3RTUDl4NzJVX1lMUDFGUmhkaWcyY0dhX1FIY2xSajkwUnIyYlMzY1FFT3Btekl6WVBVNVJhNk5NV0dSZWpyZUxEaERDcXR2dFlrdXBVemVnQ2wzTENna215OTM4b3pZSEprU2JYaE9IdWs1RmJ4Z2E4WWJNcm1JZ0VNQlNZcQ?oc=5",
+   "summary": "Nairobi Securities Exchange explores blockchain adoption with Circle Mariblock",
+   "published": 1796402372,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796424660,
+   "id": "72c7851c901e4f57",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
