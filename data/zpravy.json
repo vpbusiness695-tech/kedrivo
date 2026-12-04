@@ -1,81 +1,5 @@
 {
  "articles": {
-  "f8a44ad83ec48c96": {
-   "title": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
-   "link": "https://bitcoinist.com/bitcoin-price-december-rally-november-losses/",
-   "summary": "Bitcoin would need to gain roughly 30% from its November close to undo last month’s decline. A closer look at the 13-year seasonal pattern reveals why a green December may not amount to a full recovery.",
-   "published": 1796188912,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796189480,
-   "id": "f8a44ad83ec48c96",
-   "score": 0.62,
-   "words": [
-    "decline",
-    "rally",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "529854c8f8ff3592": {
-   "title": "Fidelity registers Hyperliquid fund trust in Delaware - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOXc4NEpHcTl4Q0dibUdWdzJLNlBnWmhHMHppQXpBVTNKc3ptTzBfMkJOVXU1N3BFVGx4M0JLaEZOY0wwUTRHZnlxM1h5bmhJbDhoX2lOeTFsaFpnRkdGZjNPM3hKNERvbFAteEJRV1piN21oTWpSR2tqbDNsODc5OFFrUC00bUlHU1Ezcm1oMA?oc=5",
-   "summary": "Fidelity registers Hyperliquid fund trust in Delaware grafa.com",
-   "published": 1796189025,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796189480,
-   "id": "529854c8f8ff3592",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b5a554eecf5c8b80": {
-   "title": "Ripple withdrew validator votes on two XRP Ledg... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sYktKUmUzeS0yZkhlY1o5Rk5nakhBU2NubkJyTkFxYzJQNmZtdFE0SUF1RzJ3dnBKd2U5bjZEUFpCMm8xXzkzMlFtMEhobFBQeXZfNlZpTUxNbjY3eTBBd3c2ZHBfd3VlaFRSX0xONy1nS0Ffdzk1NFNB?oc=5",
-   "summary": "Ripple withdrew validator votes on two XRP Ledg... Pluang",
-   "published": 1796189220,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796189480,
-   "id": "b5a554eecf5c8b80",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "053aca0b32960d81": {
-   "title": "Binance's CZ Says Now Is the Best Time to Invest in Crypto Despite AI - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbl9kRWtob0xLZ0d0OEp3Tjg5azBLaGZUdW4tRWh1NEhqc0hKakdKaUtZemh0WXY5SDkzdWdyc2o5dDM2ZGxwUHFnRklIWXhwNmVLWDlDekc2Y3gwdUp2NjFsQmoxbEZxRmJ2ZmwwQzc0aDBJQlB6S0JQYm5OUWdsSnZXd1I?oc=5",
-   "summary": "Binance's CZ Says Now Is the Best Time to Invest in Crypto Despite AI CoinGabbar",
-   "published": 1796188980,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796190064,
-   "id": "053aca0b32960d81",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "daed0cbbd106d804": {
    "title": "Bitcoin Logs Fifth Close Below $60,000 as HYPE Falls Under $70 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQWJSVTEyc0NQSDA1ZVJTMHBIdEc4Q3FGZ011ZF9wZ0hfNHU4RXZlZ1F1cEtremxJcVZ4M2IxVUlNZm5rQjBfYzJjanVQamNWZGdNMU1FYzg0QQ?oc=5",
@@ -96,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "633bcf935d7f1d06": {
-   "title": "Fidelity registers Hyperliquid fund trust in Delaware - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcE15cjZPaHRQczVPclNUaEFBbGhVb1JLSW4xcnU3NE9rbmRoYXlqajdUbEJuNXhPWUxEZVZUa1NqZDNyN2wxdHoxSnhsUVhJOTRBbEFNU2NGUUNVSk4tNl9VZkstd3NaMGJqRXdSODZEUk9kZW9ZTk1RclNSNEhDRWxld0h1VUJtaUZN?oc=5",
-   "summary": "Fidelity registers Hyperliquid fund trust in Delaware grafa.com",
-   "published": 1796189025,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796190064,
-   "id": "633bcf935d7f1d06",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2c89b5edbe51fc29": {
    "title": "Who Is Justin Drake? Ethereum Foundation Researcher - Phemex",
@@ -395,23 +302,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "715f9530185f2b55": {
-   "title": "World Liberty Financial News: WLFI Debt Repaid, $7.43M Loan Remains - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVGtGYmY2VC1YVF9wTWZzd2xYQlBUUC04RG9BSk9RYU1XcUp2dnJONnJzdl84Wm41R29tOGZsMHhxXy1WZ1hFZUlhMmhDUUpkMmJrTjJNb2h4c1Y5Qnh5UDc1Tm5QaHpZaUNzN0dablBRbGFIOVVHRjRvaTlVTXZMLVB5djNxTE94YjF2dg?oc=5",
-   "summary": "World Liberty Financial News: WLFI Debt Repaid, $7.43M Loan Remains CoinGabbar",
-   "published": 1796189400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796192455,
-   "id": "715f9530185f2b55",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3247,25 +3137,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed79e493ad2d1e62": {
-   "title": "Ripple Taps Former Western Union Unit Convera for Stablecoin Payments - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1plRE9WeVlYM3VRLWlDVExwSDVFWlNGTE9Lc0dBeFM4MWtxcjJLMVNHdFQ4YURGTXdBeVUzNks4V29pM0tYNnlUU3lIZ19YcFpqc3VGTDF1cGE4NzNrbXlzeEtUTl9mZEhMUUZxNE9BZ0NQQS1xYTliWGpDQ3dQc0tPTzJET2RWMWxXOE93Wkw0VXc0SnRvel9TcTljQVA2cFFmcThOaU1rcVBsRFVXTQ?oc=5",
-   "summary": "Ripple Taps Former Western Union Unit Convera for Stablecoin Payments CoinMarketCap",
-   "published": 1796189093,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796203870,
-   "id": "ed79e493ad2d1e62",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -31657,7 +31528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b54c9a80d4a4ff9e": {
    "title": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime - bloomingbit",
@@ -32300,7 +32171,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cd73b752a51f189f": {
    "title": "Bitcoin Trades Fed Rate Path, Faces $80K Ceiling: CoinShares - CoinMarketCap",
@@ -39914,7 +39785,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "dbecfb376d21542a": {
    "title": "Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day - Yahoo Finance",
@@ -62641,7 +62512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "926ab4e59822d6df": {
    "title": "Bitcoin Core developers disclose major deadline amid quantum scare - Yahoo Finance Singapore",
@@ -62970,7 +62841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5c04befe2ee57e9f": {
    "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters",
@@ -63675,7 +63546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0d43ed8b6f909f41": {
    "title": "Bitcoin, Ethereum and Zcash: How to Value Cryptocurrency and Blockchain Networks - The Acquirer's Multiple",
@@ -63772,7 +63643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1685c0954e7ce099": {
    "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Yahoo Finance",
@@ -65378,6 +65249,118 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
+  },
+  "9cd4664f695465a4": {
+   "title": "DeepSeek Sets Safety Bar for Open-Weight AI Releases",
+   "link": "https://thedefiant.io/frontier/ai/deepseek-sets-safety-bar-for-open-weight-ai-releases",
+   "summary": "DeepSeek says it remains committed to publishing model weights, but developers who run its models in-house may not get every future upgrade.",
+   "published": 1796361684,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796362277,
+   "id": "9cd4664f695465a4",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f251a00b6e7d9ca7": {
+   "title": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - WDBJ7",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmp5azJ0aXk4TklmcDVyUWh6MVNpRHY4ZVBxN0E0VzJHWU8xMW9acTN4QTMyb0kwMi1qWFJ6cWVJaVpPNUFMQVZtbVJuVVdJTkYwSXBvalFiSlBkaTkwS215enFQRnFCZTBIRTNlR2pnSHdwc28tQWE5WWtYVENweFhVeGptVEVza3NLX3dNUkZKX3d6Vk9wWTRPTzN5MkFWb01QTnEzU3M3TFNESWM0WnNaQlhpTVHSAcsBQVVfeXFMTkkwYktvX3g5aVBlWlNhWm1EemxYS3llZDczUFYtcnowYzBUblNjOHBlYVVJcEhkRWU4SHRJVHpzS2w1eGZWYV94RnBXSFpKeG5sODRpTFU2cVJxTTd3QjZOcmNlZS1QMVBpODlQdjA2ellBdVl3N0htc0lia2hEbHZDTXVRWGllclVBVHRWN0JhV2lnVGpRR0hmTFVRbVRnNUhJdW1UdWtUQTd1eTZiYzE0OVBtUVpBLTYzZWdqMVpTNDJyeElOd3ctYk0?oc=5",
+   "summary": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies WDBJ7",
+   "published": 1796349540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796362277,
+   "id": "f251a00b6e7d9ca7",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6637d627f2514907": {
+   "title": "Cramer Picks Gold for Newborns and Leaves Bitcoin Out - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0FVREJSOEp4bk4zOWpIUVlMRExRUmdDc21WOFJEMFVFSzdkSXJXMmRzQmhrVFFtLWJzYnhBT2o2bzNHLUhnNlg0UHhsd01QZ0VCcGJDcmFLbDE1N1dwX25KV2FBY0NLRVBSWnVpY2RwSVVPMDVGTmxnd1l2V09Udm9jcHhGWWNJdDh1X05qZmFhSkt2UVNualFfUEpVYmRqYVFCUmZR?oc=5",
+   "summary": "Cramer Picks Gold for Newborns and Leaves Bitcoin Out Yahoo Finance",
+   "published": 1796360520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796362277,
+   "id": "6637d627f2514907",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f0e226607fdf5d1": {
+   "title": "Trump Law Makes Data Centers, Bitcoin Miners Pay Grid Costs - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FN0ptc2NuREZQZDJ1ZXVKVFBUSmxIYUlaUWs0WXlWbjI1QlNKQ241R1RjZS1Ga05OZ1dYekRob3o2X2VweTJHcW03em5MWVNhSzFZek5mWEU0bERhX3p3?oc=5",
+   "summary": "Trump Law Makes Data Centers, Bitcoin Miners Pay Grid Costs Bitbo",
+   "published": 1796361600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796362277,
+   "id": "1f0e226607fdf5d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc7032bbcdf3d51a": {
+   "title": "Best Sites Like Bovada: 30 Bovada Alternatives and Sister Sites for US Players (2026) - Sports Gambling Podcast",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVVFTUFORVhRbENOM2Rvckl2NVhxQkhCYng5eFpyN0ZBZHJidG1JbnZVVVRBTTM0MzlLd0pFTVZtR294ak5BNEc3R0xQQXNNeXJ1R1hUWEExWmltTXNPSEhMR3pqM0lLTWtFeWhrWkphT0VQLUZzUXJLWF85YTgtSkNR?oc=5",
+   "summary": "Best Sites Like Bovada: 30 Bovada Alternatives and Sister Sites for US Players (2026) Sports Gambling Podcast",
+   "published": 1796360868,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796362277,
+   "id": "cc7032bbcdf3d51a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a1ef4ec16cd65af": {
+   "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+   "summary": "Today’s Refinance Mortgage Rates | Rates Chart NerdWallet",
+   "published": 1796347585,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796362277,
+   "id": "0a1ef4ec16cd65af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
