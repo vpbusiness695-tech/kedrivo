@@ -3979,16 +3979,16 @@
   "40": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 82,
+   "quality": 84,
    "components": {
-    "shoda zpráv a trendu": 19.6,
+    "shoda zpráv a trendu": 20.6,
     "síla sentimentu": 35.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 7.3
+    "volatilita": 8.0
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 20",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 21",
    "entry": 39.62,
    "sl": 40.44931252902964,
    "tp1": 38.37603120645553,
@@ -4004,12 +4004,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment LTC −0,66 (6 zpráv za 24 h)",
-    "trend: cena 39,40 $ pod 50h průměrem 39,80 $ (−1,00 %)",
-    "RSI 14: 45",
-    "ATR 14 h: 0,5529 $ (1,40 %)",
-    "riziko trhu: 🟡 Střední (50/100)"
+    "trend: cena 39,39 $ pod 50h průměrem 39,80 $ (−1,02 %)",
+    "RSI 14: 44",
+    "ATR 14 h: 0,5141 $ (1,31 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
    ],
-   "reason_short": "„Wallet exploit warning weighs on Litecoin price as downside risk persists - Traders Union“; sentiment LTC −0,66 (6 zpráv za 24 h); trend: cena 39,40 $ pod 50h průměrem 39,80 $; RSI 14: 45",
+   "reason_short": "„Wallet exploit warning weighs on Litecoin price as downside risk persists - Traders Union“; sentiment LTC −0,66 (6 zpráv za 24 h); trend: cena 39,39 $ pod 50h průměrem 39,80 $; RSI 14: 44",
    "news": [
     {
      "title": "Wallet exploit warning weighs on Litecoin price as downside risk persists - Traders Union",
@@ -4028,7 +4028,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 40,45 $ nebo se hodinová svíčka uzavře nad 50h průměrem 39,83 $.",
    "ts": 1796358067,
-   "valid_until": 1796388661,
+   "valid_until": 1796389294,
    "paper": true,
    "trend_ok": true,
    "sma50": 39.827326,
@@ -4076,7 +4076,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 859.25
+    "notional_after": 919.52
    },
    "id": "40",
    "status": "novy",
@@ -4084,7 +4084,7 @@
    "messages": [
     1010
    ],
-   "checked_ts": 1796381461,
+   "checked_ts": 1796382094,
    "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 24, RSI 10\n\nVstup: <b>39,58 $</b>\nStop-loss: <b>40,45 $</b> (1,5 × ATR)\nCíl 1: <b>38,28 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>37,85 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 10,45230 LTC ≈ 413,70 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnFXSTNZdUg2TXFFeEN5eW8xVmlPRkROSk1XZU9rVE1SSHJ4bXRyaDRmUGw4bzBYc2pJcmU3b1JkSFphbW1jX1JSbmRUbkotNFZOUUllc1h6UllyT0NCSXVvWG5YdHhWSTJTT1d5RzRtMVNwMmNoM0R4RnFVTWRxaUd6VDhCN0JPcnRITExONHFTNE1DZ19YbktvWEZpOHJBdE5nYQ?oc=5\">Wallet exploit warning weighs on Litecoin price as downside risk persists - Traders Union</a> (Google News: litecoin, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2JJWEVKeDVPV215NEgtUkZKWWFBc3JZQno5aEZ3TVQwTGRYRGZwUWRHTWtWT0d4ck9vc0w1S1hZM1pNblN1dUVuT2dmaXpZVzRZUU0zT0JvNXFRQVB4eTZ1ME9HVDFaeEtGdFptOF8zQ0RBZjFGMjNfWnhEbFB6M3JTNmhzVnpOeW5aa200WW1vRW0xU040NTVIeXpNdjZkenpQY0pqM2s2WmJEdFFVZFJid1VHUjY5UDZJ?oc=5\">Litecoin settles on multiple successive losses - Analysis - 03-12-2026 - Economies.com</a> (Google News: litecoin, −0,48)\n• sentiment LTC −0,40 (2 zpráv za 24 h)\n• trend: cena 39,58 $ pod 50h průměrem 40,21 $ (−1,56 %)\n• RSI 14: 41\n• ATR 14 h: 0,5782 $ (1,46 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 40,45 $ nebo se hodinová svíčka uzavře nad 50h průměrem 40,21 $.\n⏳ Platí do 07:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 12×, úspěšnost 25 %, průměr −0,43R\n🥈 Druhý nejlepší: XRP short se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796380277
   },
@@ -4206,16 +4206,16 @@
   "42": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 81,
+   "quality": 85,
    "components": {
-    "shoda zpráv a trendu": 22.8,
+    "shoda zpráv a trendu": 25.9,
     "síla sentimentu": 35.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 3.2
+    "volatilita": 4.0
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 23",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 26",
    "entry": 51623,
    "sl": 53177.42724155192,
    "tp1": 49291.359137672116,
@@ -4230,13 +4230,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,54 (192 zpráv za 24 h)",
-    "trend: cena 51 362 $ pod 50h průměrem 52 360 $ (−1,91 %)",
-    "RSI 14: 45",
-    "ATR 14 h: 1 036 $ (2,02 %)",
-    "riziko trhu: 🟡 Střední (50/100)"
+    "sentiment BTC −0,54 (188 zpráv za 24 h)",
+    "trend: cena 51 193 $ pod 50h průměrem 52 357 $ (−2,22 %)",
+    "RSI 14: 43",
+    "ATR 14 h: 974,34 $ (1,90 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
    ],
-   "reason_short": "„Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates “; sentiment BTC −0,54 (192 zpráv za 24 h); trend: cena 51 362 $ pod 50h průměrem 52 360 $; RSI 14: 45",
+   "reason_short": "„Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates “; sentiment BTC −0,54 (188 zpráv za 24 h); trend: cena 51 193 $ pod 50h průměrem 52 357 $; RSI 14: 43",
    "news": [
     {
      "title": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic - Forbes",
@@ -4255,7 +4255,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 53 177 $ nebo se hodinová svíčka uzavře nad 50h průměrem 52 467 $.",
    "ts": 1796373657,
-   "valid_until": 1796388661,
+   "valid_until": 1796389294,
    "paper": true,
    "trend_ok": true,
    "sma50": 52466.615999999995,
@@ -4303,7 +4303,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 609.16
+    "notional_after": 644.05
    },
    "id": "42",
    "status": "novy",
@@ -4311,7 +4311,7 @@
    "messages": [
     1057
    ],
-   "checked_ts": 1796381461,
+   "checked_ts": 1796382094,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>50 876 $</b>\nStop-loss: <b>52 506 $</b> (1,5 × ATR)\nCíl 1: <b>48 431 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>47 616 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 2/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01134 BTC ≈ 576,90 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0x2S2tlM1BEX1VkRWJvS1lFcVRpQ0I1d1JCd2RyaHBVNERtaFZvY0J6UlNEZ1ZQYUoyV0J1VVV4NkhQeE9JMHN3czlBdWYxeWxZdnRVOGs3N0hxNDNsb0taZXRYZXNwWFkyNURXWnZwbko5SHoyY01xZ0k1RnoxamszOFNidmlxTjl4ZmRR?oc=5\">Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance</a> (Google News: bitcoin, −0,92, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdklfRTRLRVE2enQ3THNpa0pQUF9mVjdudnIzNF8xX25fOGUtVHRwMDRxTk5wa1l3TlF3TVlkRHBCaHk4T2VIZEl3dE50dVk3cVpKOE5qakJ5aXdkZlNRX1lrZkZGYzg1Q3BLbDRCR213R1V2dmN5aXJqMFFsNmpiQzNiakV3Z1VtaThXaVVvdVR0VHRlRFpmVUVoRWNqZU5tVGVKMjA3TWVxZ3RPbkl2WnhPMGhmbGliOG94Nk9YN21KdnhKUGhnNTFxYngxaE9DVDJJR3hDMjVXZlNfSmhCQXFLNE1tQ0V1MXlUQw?oc=5\">Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Motley Fool</a> (Google News: bitcoin, −0,99, 5× zdroje)\n• sentiment BTC −0,52 (213 zpráv za 24 h)\n• trend: cena 50 876 $ pod 50h průměrem 52 884 $ (−3,80 %)\n• RSI 14: 33\n• ATR 14 h: 1 087 $ (2,14 %)\n• riziko trhu: 🟡 Střední (50/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 52 506 $ nebo se hodinová svíčka uzavře nad 50h průměrem 52 884 $.\n⏳ Platí do 11:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 5×, úspěšnost 40 %, průměr +0,08R\n🥈 Druhý nejlepší: LTC short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796380277
   },
@@ -4533,28 +4533,32 @@
     "notional_after": 720.75
    },
    "id": "44",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1078
    ],
    "checked_ts": 1796381461,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 30\n\nVstup: <b>0,8264 $</b>\nStop-loss: <b>0,8472 $</b> (1,5 × ATR)\nCíl 1: <b>0,7953 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7850 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 2/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 880,97031 XRP ≈ 728,07 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5NcjMybkpCS3pZMkh2M1BoZEJxUnRzaEJYS05udHNTZm1yRDl5ZUthT3ZWNXVGLUpLbi1ZUWMzVTY4NmxTRkFrRFJkWFBOeGQxREFPSklnZVJ1OUZkLURlMnVDbUpPSGJ2M1B3blJ4c2VhRHJVbmc?oc=5\">XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance</a> (Google News: XRP, −0,97)\n📰 <a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxNREJKQkJiS3NGRDZmWURoMGwxQ1dYYWNOemZKcmhVUUNvQzBaWkNFQTd2QWtIbmZWSkFBN1ZDT09OMnVLVWRtRkRHZDZ0MmZYdkQyX2tqclRmLTBQMlBiaFAwUzJsM2NjemtMLVhkZ05keWxrYXZmcFJtRUJGTlZzVW5ST2w5by1VTnN3WUVHc2c0RkJmZEJKQnBrYTNCUFFWX2IwMGo4anRiX1pwS0tGT3doQjJ3ckwzcnhwRWRqWFRYbHV4ZlpReEtxWkUxUEFmQWdqeWY3TjZsb20tX2J5WUxsQlF0d2w2dkQ5TWl4Q1QzQzhlLVZzYXNYc0FuTmtFeE51aUdNMzhUVnJPaEhTN3h5STBTRk1pamt6MDVKS0dJa1lJX1kyN2hJcVB0SENo?oc=5\">Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, X</a> (Google News: ethereum, −0,89, 4× zdroje)\n• sentiment XRP −0,34 (42 zpráv za 24 h)\n• trend: cena 0,8264 $ pod 50h průměrem 0,8577 $ (−3,65 %)\n• RSI 14: 35\n• ATR 14 h: 0,0138 $ (1,67 %)\n• riziko trhu: 🟡 Střední (55/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,8472 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,8577 $.\n⏳ Platí do 13:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 14×, úspěšnost 36 %, průměr −0,14R\n🥈 Druhý nejlepší: BTC short se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796380859
+   "updated_ts": 1796380859,
+   "invalid_reason": "RSI 28 je přeprodané",
+   "closed_ts": 1796382094,
+   "tracked": true,
+   "trade_id": 34
   },
   "45": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 73,
+   "quality": 77,
    "components": {
-    "shoda zpráv a trendu": 12.2,
+    "shoda zpráv a trendu": 15.2,
     "síla sentimentu": 35.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 6.0
+    "volatilita": 6.6
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 12",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 15",
    "entry": 0.05548,
    "sl": 0.05680484179584915,
    "tp1": 0.05349273730622627,
@@ -4570,12 +4574,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment DOGE −0,61 (14 zpráv za 24 h)",
-    "trend: cena 0,0554 $ pod 50h průměrem 0,0556 $ (−0,26 %)",
-    "RSI 14: 47",
-    "ATR 14 h: 0,0009 $ (1,59 %)",
-    "riziko trhu: 🟡 Střední (50/100)"
+    "trend: cena 0,0553 $ pod 50h průměrem 0,0556 $ (−0,58 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 0,0008 $ (1,51 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
    ],
-   "reason_short": "„Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar“; sentiment DOGE −0,61 (14 zpráv za 24 h); trend: cena 0,0554 $ pod 50h průměrem 0,0556 $; RSI 14: 47",
+   "reason_short": "„Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar“; sentiment DOGE −0,61 (14 zpráv za 24 h); trend: cena 0,0553 $ pod 50h průměrem 0,0556 $; RSI 14: 45",
    "news": [
     {
      "title": "Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar",
@@ -4594,7 +4598,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0568 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0556 $.",
    "ts": 1796380859,
-   "valid_until": 1796388661,
+   "valid_until": 1796389294,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.055577532,
@@ -4642,13 +4646,13 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 762.4
+    "notional_after": 802.99
    },
    "id": "45",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796381461
+   "checked_ts": 1796382094
   }
  }
 }
