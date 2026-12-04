@@ -6,7 +6,7 @@
    "coin": "XRP",
    "direction": "short",
    "entry": 0.833357,
-   "sl": 0.8226603270946728,
+   "sl": 0.8222603270946729,
    "sl_initial": 0.8542173270946729,
    "tp1": 0.8020665093579907,
    "tp2": 0.7916363458106543,
@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796398278,
+   "checked": 1796398859,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.21,
-   "unrealized": 27.51,
-   "last_price": 0.8024,
+   "unrealized": 25.74,
+   "last_price": 0.8063,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 20.02,
    "orig": "papir:20",
    "tp1_ts": 1796398260,
-   "trail_best": 0.8018
+   "trail_best": 0.8014
   },
   {
    "id": 42,
@@ -75,15 +75,15 @@
    "risk_usd": 9.96,
    "notional": 461.63,
    "entry_ts": 1796387474,
-   "checked": 1796398278,
+   "checked": 1796398859,
    "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.98,
-   "unrealized": 13.19,
-   "last_price": 38.5,
+   "unrealized": 11.74,
+   "last_price": 38.75,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -2921,14 +2921,14 @@
   ],
   [
    1796395260,
-   2187.78
+   2184.56
   ]
  ],
  "next_id": 43,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796398278,
-  2187.78
+  1796398859,
+  2184.56
  ]
 }
