@@ -1,28 +1,5 @@
 {
  "articles": {
-  "76a0c1d54447177a": {
-   "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFNFeDNaR2NxdS1GdU9vTFF1Z01BZzIyaE1nRTBrekNGSTBYeGFqLVBjeEJ4Y1ljUC1Pc0xKWW9vXzlUVDI0d1UxaHZneWVGTjZ1OVdQVXczelBkRGNTMmNjT0ZiQ0YwTGhxYlVvMHZoSVdDcFFSR1VZVXpza0E5Yi1vSXZ0SE9oZS02TzlKbzdZYXJsSWRRNjFGcHpxVHA4R3ZfbTNHY21tRDlRTE9teENKQW1McFQwZDlFQm9LS1VhYjlj?oc=5",
-   "summary": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters Investing.com",
-   "published": 1796193168,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "76a0c1d54447177a",
-   "score": -0.834,
-   "words": [
-    "falls",
-    "rate hike",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "faaec50d2cd3f109": {
    "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnRHYUduSTJpR0s2WF9QYlZJNFgyRTF6MXFHcEdOdjFVTmh4dDgwMU5kUjNVMTA2R25sUFllaFdodFJ1d3BTdVE3Tjc5aGxNZ1RoNXJ5SFJUVGZCbFJ0VXI5ZkJjbFZmUVY3MWVNUkpXT2RDNTY1d2hyYjRKN3pSWTQwRW5sUE9aajVLeWM0dFBmM29HNjdZVlJRUXhmYml5bDlUcW80SXhEWEdtUFBoYS1Qbmt0QQ?oc=5",
@@ -62,26 +39,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43bb14c1f2e761e1": {
-   "title": "Ozak AI Listing 2026: Can OZ Keep Its Year-End Launch Pledge? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0o5OHFPdkFjUTloRzRGRi1neUZLQk1EWS1DeE51X09QWEYyUDg3TnRSSmxTT0t6MjJBSGpHaU41c3ZieENEMFgzRGxoVlpMWlBEZktqdjNuMFl1NmFBaUc3Y1QwQmp3a0ZfczhfMFIyd2lnN05Gc1FWcEJ4TjBkOWFyeXFRUUtnN3Fn?oc=5",
-   "summary": "Ozak AI Listing 2026: Can OZ Keep Its Year-End Launch Pledge? CoinGabbar",
-   "published": 1796193120,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796194258,
-   "id": "43bb14c1f2e761e1",
-   "score": 0.751,
-   "words": [
-    "launch",
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -164,27 +121,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6238352a179dfd6c": {
-   "title": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1JTelZuQXJIU2o2OUdlNFY2WEVrSWhIemIwWVByNWFkZmUxdU5EZ2hGNnVJOU1TcUNXS1p1V1VIc0dzaDdZR0hTdDJ4ZVozWTNYYkw5YmFFWFFhbEVZOTg1c2YwcnhfQ0xCX05DNmFLREhtSHhvZ3lvT0N0UUdNMkhlRQ?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE extends relief rally as improving derivatives sentiment clashes with whale selling Mitrade",
-   "published": 1796193488,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796194891,
-   "id": "6238352a179dfd6c",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "2feb17dadcc23ee7": {
    "title": "Dogecoin Rebound Meets Whale Distribution as Derivatives Sentiment Improves - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxZXAxa1JPMlhWYkFaM05tY1Y3Y0UteU1qLUNERFl5cDFzQ0ZYcTNRUF9KYi1tVXNRWVJoWmlJNGppZ0lnLXFRdUdBLU1SUjNzWVM5UEt1Tk1GQQ?oc=5",
@@ -215,25 +151,6 @@
    "kind": "krypto",
    "first_seen": 1796194891,
    "id": "7d0f71c488218e05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4397d98625f5ab4": {
-   "title": "Cardano Price Forecast: ADA steels for a rough December after a 55% yearly rout - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUlCOUx1MU1uUUgycWt2Q05mLWFfejZSZmQ3ZUgtLWlIeTkwbEhrdFZtN0xzY2hOWTBvMHAwWHVsNk01VGNhQVBxdll2aUh5LVJqYnFGdjEzUGg1WldqQ3o1eUtHeVhqZWZBSS1xQ1lQaVRzSW5BTmlwSkRnMGtHaG5iMA?oc=5",
-   "summary": "Cardano Price Forecast: ADA steels for a rough December after a 55% yearly rout Mitrade",
-   "published": 1796193488,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796194891,
-   "id": "d4397d98625f5ab4",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -479,27 +396,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "952ec15c5a6e7777": {
-   "title": "Cryptocurrencies Price Prediction: Cardano, Bitcoin & Solana – Asian Wrap 02 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1JEQzl3dTI2S3dPYTEzMEJ4Q0xFQzg2Xzhpd2Jka3RhQXNZeTBaWVRWMjBrUm9aSlFJY3BScG1sU2N1MThMb2ZLdmQ2ckhBZVFVQXFqVWZRTzM4M0RpVU9VcnRPTjFtTWxxNlBXNlhKeXFzVTMyenlIaDJ5M25DWDlSVDZRb1ZCN0hGbEotbENOZk1SZzNFN0FxaFdSNmdvRWR4NnNMTGJNYW8yTm1aMlZjekZkbUtGTGR2V2VCbzF6WXM0SUxUZVd5eVl2SFFCSzlhTlJ3?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Cardano, Bitcoin & Solana – Asian Wrap 02 December FXStreet",
-   "published": 1796193167,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "952ec15c5a6e7777",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "dabee573196d6d97": {
    "title": "Dogecoin (DOGE) Price Prediction: Price holds near $0.06 as Binance positioning stays long, but momentum is still mixed - blockchain.news",
@@ -1468,23 +1364,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c39a96e5960c57a": {
-   "title": "Salesforce 推出 Missionforce Foundry 平台 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBWk55OS0wbGpCcGEyOC00VkxNVEYwSmZYTGw1M2ctbkcyMDI4Sko2OGc5M3FDYXR3QTU0S25XLVBpUnhuaG5UcnAxWnJtRkVRNGNVTTU1cnA?oc=5",
-   "summary": "Salesforce 推出 Missionforce Foundry 平台 CryptoRank",
-   "published": 1796193565,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796201457,
-   "id": "1c39a96e5960c57a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -23165,23 +23044,6 @@
    "big": false,
    "cluster_size": 21
   },
-  "4a8c6d57d09d85e9": {
-   "title": "Z.AI Tokenized bStocks Price Today | Live ZHIPUB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUEFTSnRQSlItRGFCcHdkamxaZUFpYlpRbGVEQWxxZXhGLWViS1dST1ZGdWZ3R3lTc21jTGhEVjhHWjNNZjhuR1RJMjJEclE5SHJ1Z0xjbjU3RkFmZHVCR2dKa0lyaHBD?oc=5",
-   "summary": "Z.AI Tokenized bStocks Price Today | Live ZHIPUB Price, Chart & Market Data Binance",
-   "published": 1796193374,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796253062,
-   "id": "4a8c6d57d09d85e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "6fb20e4979fc48db": {
    "title": "Binance CEO Apologizes for $6.3B Hack as SAFU Rebuild Faces Delay - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM01iSjRvZ3M4Y0JmbWhzbXRrbnlaX25PN3BNSVJlaFJCTE9LSE9DTElyWHQ0MGh1d1BTZmU2TWVfQkhRLXdmR2NQci1ucENwSVdXajJDUHc1RDJPYVpVQ2g3YUNhVzRVNWVGQXJQR0dRWVU2SDNzUVQ4bU16OHlIclRZUjFMOFVHSy03REFrUDBLa0psMmhkcjhtRXd4YWphTWc?oc=5",
@@ -25840,23 +25702,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796193420,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "843fac16a47e36b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "f8f8e5338c4850f1": {
    "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) - Binance",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdW8tcDZSQWwyS0FJOEdwcV91V0pGZExFWWw1QUozcFhsc2pqMGxUa21ocjgwZG1GdG9YVGYwXzVUSHVJRGlmcHZQNTdsdzk1UklXTzl1ZGRFc1FNOTdpaVBjSENzZFdQdGhCUUNwOF9KekdJSmVyTTNOdlZNdGNMVndnQmdiM21qWWRrTWhHbw?oc=5",
@@ -27365,27 +27210,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "077ddb942f978153": {
-   "title": "Wallets Accumulated as Bitcoin Fell; Options Fear Returned to FTX-Era Levels - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVdKdS1lSUJWaUExS1ZudkpMejlpVnV6ZUlsUVJPcjNpQnAxVDFFcHo4S0Znb1UtZllFc0l3RmdVc2xCYXZ6VjJCYWd2TnZpYklCYldjdktuTGhIN1NxU0hrMEI1c092OWgwMmg4RHk5ZjZlRHdtaGotZVRpWklCWUpaekM1SElCY3QzTzVVWjN3NEE3ZkN3SGphUjJXNllVVy1nUWhVOXQ0NFNXY1JaQUJsU0g?oc=5",
-   "summary": "Wallets Accumulated as Bitcoin Fell; Options Fear Returned to FTX-Era Levels Koin Bülteni",
-   "published": 1796193171,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796271054,
-   "id": "077ddb942f978153",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "384250f0b772d7b8": {
    "title": "U.S. Stocks Mixed as Nvidia, AI Rout Continues - WSJ",
@@ -45615,7 +45439,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6eda3a7e3736b59f": {
    "title": "TSP G Fund Rate: Current Rate and Monthly History - www.myfederalretirement.com",
@@ -46314,7 +46138,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e081c3abc27e06cb": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Lufkin Daily News",
@@ -47617,7 +47441,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "eda9f86047399777": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Richmond Times-Dispatch",
@@ -47959,7 +47783,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "aadb1a15fc309016": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -52800,7 +52624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1c61774db623b14b": {
    "title": "Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Cryptonews.net",
@@ -53571,7 +53395,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "a4d92c5aef8bdec7": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
@@ -61978,7 +61802,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8203c1ccde2b50d0": {
    "title": "Solana Mobile Taps Ledger as First Hardware Partner for Seeker - CoinMarketCap",
@@ -64446,7 +64270,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a36786a582dd7faa": {
    "title": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News",
@@ -65025,6 +64849,120 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c1e2c214bab44fd4": {
+   "title": "Ethereum targets December 8 for post-quantum devnet with 65,536 validators - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NWdHXzA5NVFydy0wQThTT09rS2xaZ1JYeGFOYWdoYTdSN1FMQlcxekYwVExnei1WZFlpR0laY1haUnFzOHV5bDRSUEZZN0VpQlc0bVQzNlo2OEpyd19ueWJoM0RKU3pmNVRNNg?oc=5",
+   "summary": "Ethereum targets December 8 for post-quantum devnet with 65,536 validators Crypto News",
+   "published": 1796366160,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796366460,
+   "id": "c1e2c214bab44fd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5224b99cc1322196": {
+   "title": "Ripple CEO says 2028 is too late for XRP quantum resistance, sets 2027 as top priority - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjdFM0NOZ3RmRXRqS01DcDlENGR4d3NYcXFFYXdpQ2lWX1FTbDNOcDJod3FjcFpucDhtSjVsWDAzY0NmNUtQZ1VKWkNIdTVCcFB0a0xMQUJkc1VkV1NlRV9ERmljb09hNERoYW9VcnZpRnk3b2FoU2ZTbHR3MDRpeVYzdXJmZDZ3X19fRVdLX2xlaF8zMmxSNkNsQlhJLUk2Q1RwZF9EZ2VYeThfcXhwYQ?oc=5",
+   "summary": "Ripple CEO says 2028 is too late for XRP quantum resistance, sets 2027 as top priority 디지털투데이",
+   "published": 1796363692,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796366460,
+   "id": "5224b99cc1322196",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60444f6fa3f78103": {
+   "title": "Dogecoin: Monthly Falling Wedge Breakout - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fQTFZNEdZS3h5NUNsS25lajJJNlNlNWoxcUI3UnhYWkFubUtBVHJhZmc0U0lDSTdVZDgtaklqRk9vQlNUTjR2N2hrMDlQbWhVVEZxMTZjMG1jamRqdV9pbDJFVTRUS095bTNueDcwR3RUZE1nWld5WlljNUxKdw?oc=5",
+   "summary": "Dogecoin: Monthly Falling Wedge Breakout Blockchain News",
+   "published": 1796335140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796366460,
+   "id": "60444f6fa3f78103",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b2c6cb80a1deb88": {
+   "title": "Stable Price Prediction: Upbit Trading Support Sparks Breakout - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MUVLRTg4NFgyWTY4QXVhclZBUG9naERfMzJGUngyanlJLTRsMDRwRVcwSjdZRVdrMGZFdE8tZHRlcmlxeGp3UkVHdkJDSWlHZjZXTUhXZjZ2XzB1dllZUHpJdw?oc=5",
+   "summary": "Stable Price Prediction: Upbit Trading Support Sparks Breakout CoinGabbar",
+   "published": 1796364960,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796366460,
+   "id": "2b2c6cb80a1deb88",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c97eb8b1b146aff2": {
+   "title": "Bitcoin faces no immediate quantum computing threat, OKX executive says - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcW1SLVpNSjB4X2F2R2pVZ0lGNGtYSXhKZ2lrWFhWRkplZUdMM3g2SlVicE5uVTR6RG5WbmZtMDlkaEZEUzhna08yTS1OcTRtaDJCS1daVUM2Sk0?oc=5",
+   "summary": "Bitcoin faces no immediate quantum computing threat, OKX executive says TOKENPOST",
+   "published": 1796329219,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796366460,
+   "id": "c97eb8b1b146aff2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da7fbf052b0587a4": {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Santa Fe New Mexican",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNXE4cnRJZFdqaWR1QUE5NnJicWlvR181SnNwczgyUmVRTF9raEp0eXVoN2hGSkM4SzhRNEZHbWNoVjJlX21YYU5hcDBlTlNwUmg4NXJYTjlFdW9KS3VHTlNaM201djZieHEzOWVYMDY0NTlDZXNRN2lEOG1vczZiNHd3cnplUUxlRzUwU18zS3FtNzFOTzZ3X3JGclpwQzRMaUdDb3hBZmNtZmFZTk51QW1aLWttcTFTclZHTjdhcE9heGRlcmFmWXFzT1NSMHhacVdzTEZ3VEhKRzYyNmNZUEZNVUxmN0JSanp4VHdqTkloTXM?oc=5",
+   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? Santa Fe New Mexican",
+   "published": 1796306411,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796366460,
+   "id": "da7fbf052b0587a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }

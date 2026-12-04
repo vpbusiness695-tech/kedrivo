@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796365875,
+   "checked": 1796366460,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 20.76,
-   "last_price": 51975.5,
+   "unrealized": 14.72,
+   "last_price": 52504.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -59,65 +59,6 @@
    "orig": "papir:17"
   },
   {
-   "id": 34,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.870735,
-   "sl": 0.8511462872926234,
-   "sl_initial": 0.8906812872926234,
-   "tp1": 0.8408155690610649,
-   "tp2": 0.8308424254147533,
-   "tp": 0.8308424254147533,
-   "qty": 463.7622528149941,
-   "qty_open": 231.88112640749705,
-   "risk_usd": 9.82,
-   "notional": 403.81,
-   "entry_ts": 1796337662,
-   "checked": 1796365875,
-   "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
-   "quality": 79,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.94,
-   "unrealized": 13.55,
-   "last_price": 0.8405,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
-   "fees": 0.299392,
-   "slippage": 0.119757,
-   "funding": -0.016152,
-   "funding_ts": 1796342400,
-   "trailing": true,
-   "atr": 0.013297524861748938,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h +1.9 ATR – neshortovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.82,
-   "orig": "papir:18",
-   "tp1_ts": 1796360940,
-   "trail_best": 0.8312
-  },
-  {
    "id": 37,
    "coin": "BNB",
    "direction": "short",
@@ -132,15 +73,15 @@
    "risk_usd": 22.57,
    "notional": 976.61,
    "entry_ts": 1796339463,
-   "checked": 1796365875,
+   "checked": 1796366460,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 18.97,
-   "last_price": 510.78,
+   "unrealized": 9.73,
+   "last_price": 515.71,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -2259,6 +2200,71 @@
    "gross_pnl": -9.27,
    "pnl": -9.85,
    "r": -1.0
+  },
+  {
+   "id": 34,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.870735,
+   "sl": 0.8511462872926234,
+   "sl_initial": 0.8906812872926234,
+   "tp1": 0.8408155690610649,
+   "tp2": 0.8308424254147533,
+   "tp": 0.8308424254147533,
+   "qty": 463.7622528149941,
+   "qty_open": 0.0,
+   "risk_usd": 9.82,
+   "notional": 403.81,
+   "entry_ts": 1796337662,
+   "checked": 1796365875,
+   "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.94,
+   "unrealized": 0.0,
+   "last_price": 0.8405,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+   "fees": 0.398074,
+   "slippage": 0.15923,
+   "funding": -0.016152,
+   "funding_ts": 1796342400,
+   "trailing": true,
+   "atr": 0.013297524861748938,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.9 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.82,
+   "orig": "papir:18",
+   "tp1_ts": 1796360940,
+   "trail_best": 0.8312,
+   "exit": 0.8511462872926234,
+   "exit_ts": 1796366340,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 11.48,
+   "pnl": 10.94,
+   "r": 1.11
   }
  ],
  "equity": [
@@ -2568,14 +2574,14 @@
   ],
   [
    1796364082,
-   2178.93
+   2161.04
   ]
  ],
  "next_id": 38,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796365875,
-  2178.93
+  1796366460,
+  2161.04
  ]
 }
