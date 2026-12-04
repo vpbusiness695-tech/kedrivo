@@ -1,22 +1,5 @@
 {
  "articles": {
-  "2e0963777288aecf": {
-   "title": "House Chair Cites Huang’s ‘Willful Blindness’ on Chips",
-   "link": "https://thedefiant.io/frontier/ai/house-chair-cites-huang-s-willful-blindness-on-chips",
-   "summary": "Rep. Brian Mast said Nvidia’s CEO repeatedly told lawmakers he didn’t know or couldn’t recall. Huang is set to testify publicly Thursday.",
-   "published": 1796178384,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796178674,
-   "id": "2e0963777288aecf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9672b13cbbd8dd28": {
    "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
@@ -527,27 +510,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "f904123bd4ea14bd": {
-   "title": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSGFSZE42N1N1SjItYzMwNU5IYk5lRHpYdExUXzhQU3JXdy1tVjhXTGVmY1JMRk9Va0tLdmhUZjc0eFAydVFkdk9UTzVJSUhtYUVJMHRDSVJ6c2hvUWM5TWVvLTlPOGJCVEVTczgtaWMxRHdhUWFfVDNQMWpuS3AyanVNQW96Z25WaF9wd1BScjF1ZFcyaFVSeFZrSjdGX0hCSWItaGZELW0yeGNyMGFwYnVyNEs1emU5WkJVM3FOZGN3T3d1bXNkNWlUeGU2ZVpjWVd6Vk5xZUQ1RG94endHMUNRWFJDNmdBX055bG5HWGZ1RThiaEVR?oc=5",
-   "summary": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment Proactive financial news",
-   "published": 1796178600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796185256,
-   "id": "f904123bd4ea14bd",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "b8c2b24699236c48": {
    "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge - CryptoSlate",
@@ -1552,27 +1514,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
-  },
-  "abdc4861c939724e": {
-   "title": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFhFdkJVRnhzb2lQQWlScTRnSTdzXzByTE50TlloQzl4RW5XVnRmb2JVbjhBazFCZDJ2T3dCWE9ZQ2pRdTg0YWUxdkRnTkh1aUZpSmh0V3Fqc0d1MVZTbjlUYnJZTkZsZ2h3X2hzalVJMlVDbGd1azB0VjRDV2RqMFozVFlYaDA?oc=5",
-   "summary": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment Yahoo Finance Australia",
-   "published": 1796178600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796190584,
-   "id": "abdc4861c939724e",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "a4667f7807035418": {
@@ -26934,23 +26875,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "a84feed073b98888": {
-   "title": "eToro Hong Kong Dollar Price Today | Live HKDX Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85bWx1ejJVTGtLcWxuWVk5bm0zb1F2LU1OVTAzbUwxby1lNkRTRzRxVGhnVDhEdVNUNmJnYV91d25pMUtHTVVzY2RzX2p3ekpPZ3M3LUJkdUxYX2ctdkowX0xPczVCNjJzdVE?oc=5",
-   "summary": "eToro Hong Kong Dollar Price Today | Live HKDX Price, Chart & Market Data Binance",
-   "published": 1796178660,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796253062,
-   "id": "a84feed073b98888",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6fb20e4979fc48db": {
    "title": "Binance CEO Apologizes for $6.3B Hack as SAFU Rebuild Faces Delay - Coin Edition",
@@ -56646,7 +56570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d904f3c8e7f6cc5": {
    "title": "LINK Posts a -4.15% Move With Turnover at 2.18x Median in CMC Data - CoinMarketCap",
@@ -65014,7 +64938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e21700f457438f6f": {
    "title": "SEC signals broader rules for tokenised securities - grafa.com",
@@ -65122,7 +65046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "926ab4e59822d6df": {
    "title": "Bitcoin Core developers disclose major deadline amid quantum scare - Yahoo Finance Singapore",
@@ -65428,6 +65352,127 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93dbda6eff6068ba": {
+   "title": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - WCTV",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUhLNk5aQ3MyVy11T1gxQThxZXN6Z0Rpb3dvWjgyM2k0ZUFXd0FoTzloclhocTZzb1BwUUkzUGRWeklVLVFCWjhzVncwZU5Zd0FGTmswbnh2VGhkX01UaE8zTWxvUENiWUlzZFpYMlpJdzRueGx0NXhvbDYyc0VrS091TXhYSHFJZExtdWc5MXFGTzNRakJnTlY4RjZGUi1Xc1gzbmE5cFBJM1Y2VW13RlNaU2zSAcgBQVVfeXFMUDZ0TjJiampvVkI2ZGl2MWZSYS00d3NtREE1T2JXQ3lRVW95SGtZRFJYYTZpOTBfd0xIR0x1UmNPSGdKamlxekZwUWVVQWVVcGRMUWhYb2I4aDBWU081ZTZpMmJKYjBEYVZ0MjdXRWYzYmJlNlJsU0Q3WTlzTVB6Vm13TUZvc3VORXR5VTE0elJsTExTSkJlY25ndmpzRnUtSjNHZ0tBVDJsVTFuUHRCWXJ1b1ljNXR6bFFmT2ZiV1pobjd4bkVFZVU?oc=5",
+   "summary": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies WCTV",
+   "published": 1796349540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796351480,
+   "id": "93dbda6eff6068ba",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5c04befe2ee57e9f": {
+   "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+   "summary": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear Reuters",
+   "published": 1796351026,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796351480,
+   "id": "5c04befe2ee57e9f",
+   "score": 0.422,
+   "words": [
+    "fall",
+    "fear",
+    "rally",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b749c8709b6b09c2": {
+   "title": "Ethereum Foundation Explores RAILGUN_Project’s Privacy Tech - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzOG5STmQwU2xNTjJNVUhmeVRNbnJEUml6MjUySFVmVGMzd3FBUWVkRDNOOTVpbDFGQlIyckN3VVU4ZzVOa1F0SGNlaDRMcXlJNlE5Qmt3cWZodw?oc=5",
+   "summary": "Ethereum Foundation Explores RAILGUN_Project’s Privacy Tech Cryptonews.net",
+   "published": 1796351030,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796351480,
+   "id": "b749c8709b6b09c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7750fd6210038e6": {
+   "title": "Dogecoin (DOGE) Price Prediction 2026, 2027 – 2030: Will DOGE Reach 1 Dollar? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95YVE4WTY1TXlZYTlJNE9LUlBINHlST2VBc2VIQnNyb3JyWi1CR21WQjFpeF8xblVfdktjMkI2NUVJb2ZfRHJVVTlKODUzamdDcFNYVGptUHh3dHlpbTlGSWpCNU9Qb3RjZDVHVnozaWw?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction 2026, 2027 – 2030: Will DOGE Reach 1 Dollar? Coinpedia",
+   "published": 1796270518,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796351480,
+   "id": "d7750fd6210038e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a29ad4ee0d8f0241": {
+   "title": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GUjFJb0tqZ2lsZWE4VDFRenFiWENuVmZ1ZzN1aXpxV00wMmJrY2NGZ2k1WjQ1XzAyNUtDWHdtc1NqQlB4RnNVamJibnJHUkFYRF9jWno3M28?oc=5",
+   "summary": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera Cryptonews.net",
+   "published": 1796351014,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796351480,
+   "id": "a29ad4ee0d8f0241",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB",
+    "AVAX",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e8047ebe23a6e8ea": {
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm0tUXNJUjZta0tBdUduQ2drRUhPU2diSnpfelZkdVZpcGZKclpueDlSN3ZkRjY5ZWgtWWduWUIxRGh3dVdlUTl5TVVtWk5WUzVyY01hNmtmck1XWlRmejJNRW8zajBRSXRFZFZfRmRSNFNOR1BEU3lUdTVRbmZLeFpzQ0NjZlVWZjJrYTJYMzEwdU1leTVFM21ySF8tX1BT?oc=5",
+   "summary": "Dollar heads for sixth weekly gain as bets on Fed tightening grow Yahoo Finance",
+   "published": 1796350500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796351480,
+   "id": "e8047ebe23a6e8ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
