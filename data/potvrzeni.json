@@ -22,7 +22,12 @@
    "since": 1796362857,
    "until": 1796370057,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     21
+    ]
+   ]
   },
   "SOL-long": {
    "coin": "SOL",
@@ -110,7 +115,12 @@
    "since": 1796362857,
    "until": 1796370057,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     20
+    ]
+   ]
   },
   "ADA-short": {
    "coin": "ADA",

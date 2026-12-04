@@ -1,43 +1,5 @@
 {
  "articles": {
-  "696c5054471da4b0": {
-   "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVTJSWVB2c0ZpOTdHaWM5aUFzaS0xR0lPNFVsMDRZYXNzanRUb3pRZFI5eFhzWFZ3LTRGMnR3Yi1ESXlhOFVjbWFtZXRNMnN3eHAxV2p0RFdmRU1ZU2ZBZ1Fmd1JkM2pJeW5SUXljcUp6ODd5Y2VtbHkyVlhaMnlNSUxB?oc=5",
-   "summary": "Cardano’s ADA has fallen about 45% in seven wee... Pluang",
-   "published": 1796197835,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "696c5054471da4b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "801e057a13d545e6": {
-   "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTJkcFQwbWVLNVZHZVJTMngxZDZFdkVON1pLX3paYV9JRGoxMzlBTGd2Y1ZHbno3SWhITGpYV3g0SjltZEVfclQzQkpWRnpjTE5STnFXRnFDNjRueEtmQzY0VDJ1MjZHbU5QSC1uUUJjUFdVUDhpR1BzR1VwLVJjaWtfTmptd0JFUG5SZmpzMnJXNzhrRnJ0dk5KZkN1N2FFVE5wZ20tWnRZNEhmU01mVDI5QUw?oc=5",
-   "summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı",
-   "published": 1796197297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796197860,
-   "id": "801e057a13d545e6",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "cad6e5c5c7c8ba91": {
    "title": "RITUAL Surges 778% Ahead of Scheduled Upbit Debut",
    "link": "https://thedefiant.io/news/markets/ritual-surges-778-ahead-of-scheduled-upbit-debut",
@@ -116,25 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 35
-  },
-  "a1136a93a8171779": {
-   "title": "Federal Reserve News Today: What the $99B Injection Means for Crypto? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1V4SnFFN29hWnhla0lWRm9Mc3F0YmhSRTRWR2Jkel85TUJTdDdaWlZWYUtGdjZVZTlfY2F1SDZEcWhLTFFubUtpOWVabXE1NE1MaWxOZTk3Y2V0V2plRUlDTUEwODZ2WUQ0T1ZmOTEzcXg5WGVYOWtUSTdIZVdTRV9jcEQwaHR4YTdldlJCOGhZakxPb0E?oc=5",
-   "summary": "Federal Reserve News Today: What the $99B Injection Means for Crypto? CoinGabbar",
-   "published": 1796197500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796199063,
-   "id": "a1136a93a8171779",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ed24ee01fc67ce19": {
    "title": "Beldex Leads Crypto Gainers as 54 of Top 88 Assets Decline - www.tokenpost.com",
@@ -264,23 +207,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6283f7e2a819ebb6": {
-   "title": "Hong Kong Expands Crypto Rules While Delaying Digital-Asset Standard - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HVU9NZVZsNlBiVHVHUUZVaWpNOHhtV1k4UVNFNnpyZzRlVUw4RkY0ZjNhSGJCaHM5a0JpWmZfbkxTUGhaRzRkYXdIbGV5MGtwRVc5bTR4dlR1SjQ?oc=5",
-   "summary": "Hong Kong Expands Crypto Rules While Delaying Digital-Asset Standard www.tokenpost.com",
-   "published": 1796197748,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796200272,
-   "id": "6283f7e2a819ebb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ecbdff5a055440b7": {
    "title": "Lawmakers Challenge Atkins Rules as Trump-Linked Crypto Faces Scrutiny - www.tokenpost.com",
@@ -417,23 +343,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ee0e259e35ef559a": {
-   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRm5jVmJybTQwQUdCZlVwNmR1Qk9EMXlZTTR1ZUkzTkVmSldVYXhZTmJzUU91VGpNai13U0tfbzF1bTc4cHRtcC1WUWo4V1lUNk12ZmFYaWhGdW1hYml5X21Sa1dnZnRfX2RLb1V5Tm1FNEh3ZFVuSXRTaw?oc=5",
-   "summary": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? AOL.com",
-   "published": 1796197800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796200860,
-   "id": "ee0e259e35ef559a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e71cc249f157e157": {
    "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
@@ -895,23 +804,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c4ea0ab92f331ec9": {
-   "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREIzdmNuajRheUNkcFRGbjNQQkhsWTlMVXJ5N0dzS2hfQkRJbU1uSlU0QzMtNmZnRkg1NHJEdTJScjFLNDdxeUFaUTVjM1VISmhTMDBfM2RsNE5kalN0dGx4US1qR01OWjhDZHVaakhhTFREeVJ1b0FOOVlGOUdzVFNuZ1lIVm5ZTXA5NXFybHlxSkRzQ0N3ZTYyTQ?oc=5",
-   "summary": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? Nasdaq",
-   "published": 1796197800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796202657,
-   "id": "c4ea0ab92f331ec9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "9b5fb81a2ffb3a36": {
    "title": "Nvidia, other AI stocks recover more of their losses - Northwest Arkansas Democrat-Gazette",
@@ -16231,25 +16123,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fdd3edd84f7431d2": {
-   "title": "Binance Announces Listing of Monad $MON with Seed Tag Applied - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFlDOXlFS2dITjhHWlpxUDRUXzZfalRNaUtfWERwZ3RtTkdGcERhb1Z0X3BsUkdJQ2dyaVZUTkoxcnc2N3FISU5vUURPcWNxVHFVNS1DR1FYWEhFNTYybUhJbnd5ZERtQXp6Qm1PYi1ST0hQNGE0dE12MjNXdGliZlVkNGR1cHpYWkFScWV3?oc=5",
-   "summary": "Binance Announces Listing of Monad $MON with Seed Tag Applied Coinfomania",
-   "published": 1796197634,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796238096,
-   "id": "fdd3edd84f7431d2",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "acae0765820d20f8": {
    "title": "Anthropic delays lattice cryptography papers as leaked rumors outrun the research - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hNzFhVVdkV2tIQ1J3ZndYZVNKXzlLSEN0NjRZWHV3dWpQTXl1RmpOc21zVUQ5Sk1wdUhIc1hOZF9BWlI2VzdwQXo2NU1ZSXdEUzMtc25JNVJKRm1NbTdoNHY3aGRKNGJQMUN1RnZJQ0d3MGVxNnVFWGNlb3k?oc=5",
@@ -23235,25 +23108,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0e28f38bc706ef5a": {
-   "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVFEYVQ4aWdtcmxYZ3Fzc1dPaTN1b3BFQlJBencyeko5VXREcjVYZlVOYmpvdnhjRjJnTzNRWW5QRkx5T2taRkFNYUJPandFY184UHZFX3VPNnNTSzJEZm9iVE80VWU2M3VqUTVNbWpQbEZWVnB4bW9oTjVBNDJLVkNpVVY1VHE3alFPWUx1T0ZiQXdfY1pSTDNtRlNlcDN0WnZmM0FpZTBoYXQ3WHU0?oc=5",
-   "summary": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets Anadolu Ajansı",
-   "published": 1796197297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796259061,
-   "id": "0e28f38bc706ef5a",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "0deca7eb8ba125ab": {
    "title": "US Dollar Hits 21-Month High Amid Interest Rate Hike Expectations - Global Banking & Finance Review",
@@ -31836,7 +31690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "301906508b8fb3f3": {
    "title": "Cardano fell 4.91% to about $0.14 as Binance fu... - Pluang",
@@ -44956,7 +44810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "07c8a3bdb9c21c29": {
    "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
@@ -52892,7 +52746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "e572ee8995256dba": {
    "title": "JasmyCoin to EUR (JASMY/EUR) Today | 1 JASMY to EUR Live Rate & Calculator - Binance",
@@ -54561,7 +54415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9da0bcea6025021a": {
    "title": "Convert 100 CHF (Swiss Franc) to LTC (Litecoin) - Bybit",
@@ -59447,7 +59301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9bbcfba1179e6988": {
    "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
@@ -62489,7 +62343,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "41725b156f196824": {
    "title": "Coinbase Tokenized bStocks Price (COINB/USD) Today | Live Price, Market Cap & Chart - Binance",
