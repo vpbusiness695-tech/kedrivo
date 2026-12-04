@@ -16,15 +16,15 @@
    "risk_usd": 11.18,
    "notional": 517.37,
    "entry_ts": 1796405476,
-   "checked": 1796419256,
+   "checked": 1796419868,
    "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.51,
-   "last_price": 5.889,
+   "unrealized": 10.71,
+   "last_price": 5.852,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 11.36,
    "notional": 552.27,
    "entry_ts": 1796418095,
-   "checked": 1796419256,
+   "checked": 1796419868,
    "reason": "„Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forec“; sentiment LINK +0,08 (5 zpráv za 24 h); trend: cena 8,180 $ pod 50h průměrem 8,463 $; RSI 14: 38",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.73,
-   "last_price": 8.119,
+   "unrealized": 7.65,
+   "last_price": 8.061,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2095,14 +2095,14 @@
   ],
   [
    1796418095,
-   2283.33
+   2290.45
   ]
  ],
  "next_id": 31,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796419256,
-  2283.33
+  1796419868,
+  2290.45
  ]
 }
