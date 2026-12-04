@@ -1,22 +1,5 @@
 {
  "articles": {
-  "5e353cb19790aa4a": {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "published": 1796174117,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796174226,
-   "id": "5e353cb19790aa4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "59e7cc0e59b308e3": {
    "title": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkdZYmVLcF9BTVgzN281QkxURy05UmNOVWFzNlJxdnpkemJZZ2dlYkVEaXhyX0VZeTJFOEo4OFlBTnU3bTd3RkpKbVN4RzlpUkVud1VaVDlTM2R3RmpNU3hraGd0RHdoR2hPQWJVaWFCQm9vVGZoRnF2UnRLM0l1N0ZVWUFkVzJ3eUE0NGFR?oc=5",
@@ -69,25 +52,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1115cc0aa2dc855c": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdjZlX3YxZXdzZkhZdWFaekhKUWRrMExuQkg5RzlxTG9ZTk9pbDZsTFNYdHZwaFVUT3B5TGVySmV0YjNJcVpJVzJOTXNNbG84RnRNamhDS2xwUFpFOWdxbnJlMEpzLWpTZUUwOWY5U1ZTSnUwSUFaT3IxTVJtN2oxVkR6MmJJdXZGZHM3bUxPckp2eDV2R09nNVQwcnVKdDBGa3JkaWhsY0VXbkFwcVU2djdweDJuazU0ajlYQUxGb2dTbXhnNjdQZWVJd21oZWc1Q0ExcG9mck5SbnRKWVc1dXRwVVRjaUpnbVJuOEd4S0JMckFvbkx2R1lzLURKV1lxNmlJZGtvbTRVREJoak1ScEVzaWJEMEo4eEUzT0l5bVZUaU4zSDQ5eWhQby1Idw?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796173860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796176253,
-   "id": "1115cc0aa2dc855c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
   },
   "f1125f55717c6e87": {
    "title": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev - Benzinga",
@@ -1327,44 +1291,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e93dca22c8ebd53": {
-   "title": "Stacks invests in Caddy to enhance Bitcoin staking for institutions - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84bHo3NW8tbWtoWGhPSktiOXJkVkRxQmRRcm5WUUZ2RGJ4MGhTbUVJVjBzYmF6VFpqTXlzZGVpRjhwbUZPbjV3Nkx5R0hCZ3lqXy11UnB4S08?oc=5",
-   "summary": "Stacks invests in Caddy to enhance Bitcoin staking for institutions Cryptonews.net",
-   "published": 1796174085,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "1e93dca22c8ebd53",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85c59769272d6f11": {
-   "title": "Solana Wash-Trading Bot Drove 23% of Raydium CLMM Volume: Bitquery - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXlmVlJaWS05TURIdFdmejZqa0VaSTNPbS1Vd3dZRUxaM1EtZmlfZWJPZzBRaG01RS1LSmJrdWw1VWRGWHZ1Mmw3UjBVZUdKVTh1cVZxamQ1eUdsOVhiQ2RkdzFXcGpIRTZqXzFXdS1uakI5R0tmLVlKeEN5T2dZbWZmN2NCZGc?oc=5",
-   "summary": "Solana Wash-Trading Bot Drove 23% of Raydium CLMM Volume: Bitquery CoinMarketCap",
-   "published": 1796174335,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796186459,
-   "id": "85c59769272d6f11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c7222f4820bb4275": {
    "title": "Solana meme coin Warren briefly reached a $3 mi... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3pGSDl6MUxINDNna1ZWTGVKOXlQNkRGSXF2MmZZdlhoenFtYlpDeFVtdVJpTENTRkp2V1JPMEpfS2d4ZWdmVHBBb3pldU54dFRNS0kzMTJReEE3V25LM3k3b1JGNjEzc0p5TWtzMkZuWHh1bVpEcEpWN0pCcEVXdjlhTVI5T0Jtb0Z3RWl3bGY?oc=5",
@@ -1717,25 +1643,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6bd2be156b72402b": {
-   "title": "Russia Rules Out Bitcoin for Reserves as Legal Trading Starts - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUW9RbU1RbmJsMDhBdnVEcVJEb1FveUQ3X29uNkVtQ0tmRmtGUHdVSWhCSXNTcTk3SGM1RGlwZ3BYNFZxbVNzeXNYVHExNFB5bWJmY2R3Q1UxSW41VHlxelcwSEEtOVZRTkdrS3BESzJycmIxRWtYdkFHV19NNnJSbWM3WmVKSXVHNklZNXVJVDhjZw?oc=5",
-   "summary": "Russia Rules Out Bitcoin for Reserves as Legal Trading Starts Altcoin Buzz",
-   "published": 1796173936,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796188258,
-   "id": "6bd2be156b72402b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2585,26 +2492,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "382b7ad438025909": {
-   "title": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZOMWFBa2pwOVJFeXNWN3Q1Y3JyYjZELWcxVi0tVWF5ZkVZYnRSN1p0RGtnTEZ2bVRKOXpXbWF0ZWh1MkZ0UlZiNnZ4MDhsR2g2ZjJDVWlLZzRyQ2FqajlCelF6cTZvYTVkSTd2bXVHTlRpdXhzVlJFZlE5dWtqbjhxTWotdGw4eEt2VzIyLW1uajgtenBtSGI0ZUpyaXUxem9tY1Q5d0hPZmp3czk5VVR6TGFhQQ?oc=5",
-   "summary": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff Bloomberg.com",
-   "published": 1796174340,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796191858,
-   "id": "382b7ad438025909",
-   "score": -0.938,
-   "words": [
-    "drop",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -38191,7 +38078,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6f2d9769dc456ff3": {
    "title": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks - 富途牛牛",
@@ -50366,7 +50253,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2329947413746730": {
    "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
@@ -50696,7 +50583,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dd0f9debeb42ec3a": {
    "title": "Best high-yield savings interest rates today, Thursday, December 3, 2026: Earn up to 4.4% APY - Yahoo Finance",
@@ -51392,7 +51279,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0b1c7f58512f11e1": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - TradingView",
@@ -63711,7 +63598,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "260314949e3a3408": {
    "title": "XRP price at Dec 3, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -65256,6 +65143,144 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "3b41a782c87a6568": {
+   "title": "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORXpmSzZsLVFRdEdxTWoxQnBvMTlxZXhzN2pwMEMzZTBtdkpodTIyMTljWTBwOUpta1dEWW4taE9xRU5ld25telJCVWVYQjN1cnpyTm1QVGhONHByUTNBME5Ha1lMdkhUXzhScG5EX241bm1QalVPZGJndzJiTXFVYTluaXJyelZDZzFoVVRyLV9XaFZ3UnJwVFJLLVc5LUpQQ1U0UG5CYW5kX24xN3ppTVZzdkE5aFBG?oc=5",
+   "summary": "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now Nasdaq",
+   "published": 1796339580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796347296,
+   "id": "3b41a782c87a6568",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18c3a494385474bb": {
+   "title": "Ethereum Recoups 80% of Plunge as Bitcoin Recovers Only 25% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ia3l0dEwzY2hXZ3hvcVhQc2dCblVSb0YtNTZzSzJsWkl0ZjRrc2JaZTdnV3c5SVZSdm5mRU9IOEtEa19MaG5xUTFoUnRXMXNsTWFpYg?oc=5",
+   "summary": "Ethereum Recoups 80% of Plunge as Bitcoin Recovers Only 25% bloomingbit",
+   "published": 1796346732,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796347296,
+   "id": "18c3a494385474bb",
+   "score": -0.537,
+   "words": [
+    "plunge",
+    "recovers"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9029ec922096f65": {
+   "title": "Ripple Accelerates XRP Quantum Security Plans Ahead of 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdUVOc3lFU0VzbTBtRWtQU1V4VS1FejBCOG5KMEMyTEZ0SHlkc3B5SXdDUl9XblBBZDFtaUczZEJGa2FVaWRtSkphZktxWENINzN1WUpGRXd1dw?oc=5",
+   "summary": "Ripple Accelerates XRP Quantum Security Plans Ahead of 2027 Cryptonews.net",
+   "published": 1796347165,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796347296,
+   "id": "c9029ec922096f65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a0c541a1f1c53bc": {
+   "title": "XRP Falls Below $0.84, Its Lowest Price Since November 2024, as Traders Price In Deeper Losses - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXEydmVNZ0c3eTRiLU93dzI4TlpteXc1YWRXTjBpb2JlMi0ydzhFR1RSb21sekV3SmZkWE9kNnlrVTQ1bXZVWnMxWFZXZUdKUzhET2Z3eVZCYlZtTERKYWhLeXFyazdvNEpsM0haOWlOeW5mbEJSTkdWQlBaRUZKWnVjTWFZMUprcVlaUVhEeHIwUExwTlZYZmFXZEJVSTV0djd5aEhURkk1STQ?oc=5",
+   "summary": "XRP Falls Below $0.84, Its Lowest Price Since November 2024, as Traders Price In Deeper Losses PrimeXBT",
+   "published": 1796331722,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796347296,
+   "id": "7a0c541a1f1c53bc",
+   "score": -0.809,
+   "words": [
+    "falls",
+    "losses"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f08b842aea8d7ba4": {
+   "title": "HOSKY at TOKEN2049 Singapore 2026 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LUVpINkppT211SktJcjdJbHZrUTRBMlUteHpqM29HWm53TU9IU2xzMG1DR1QtSUNibWNr?oc=5",
+   "summary": "HOSKY at TOKEN2049 Singapore 2026 Howl.Link",
+   "published": 1796342420,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796347296,
+   "id": "f08b842aea8d7ba4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47c99880dae4b4a1": {
+   "title": "Gold Jumps Above $3,700 On Softer Fed Rate Outlook, US NFP Data Looms - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1seXhYY1RwaVA5Wld2Y1l4dW1BMUhtaE9rOGdJMzlTVGZkSmNrVjVTcjNtVzlUcDBNSUhv?oc=5",
+   "summary": "Gold Jumps Above $3,700 On Softer Fed Rate Outlook, US NFP Data Looms - TalkMarkets Howl.Link",
+   "published": 1796338620,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796347296,
+   "id": "47c99880dae4b4a1",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bbdd1f0915ed7e3d": {
+   "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUS1FTTVZZXpBaUx2eWJOX2JnUzNNeldwTy1jZm1KN0FxcGJ6a1VxNkRPYmlZTmptNlZrazBkZ3ljQWpNSVJyWDJ4UUJxZTB0OWV0eS1XX29faEdHVm9JYktIQVRVSnR6djY0NENpRDliQzZ3cEtQc0VLbGVSSjlsbFVkXzNMdVRTR2lhSlJMNU93MDh4czdQeERaQXVaZEJCZE5GRk53bEk4WXFIbWk4VjQ1ZVJ2a2t1YnRPX0NEUEE3TUZBS1JXVnlyTG9VTVQ3?oc=5",
+   "summary": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify www.tmgm.com",
+   "published": 1796312705,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796347296,
+   "id": "bbdd1f0915ed7e3d",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
