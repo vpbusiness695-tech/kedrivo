@@ -21,13 +21,15 @@
    "direction": "short",
    "since": 1796362857,
    "until": 1796370057,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      21
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
@@ -114,13 +116,15 @@
    "direction": "short",
    "since": 1796362857,
    "until": 1796370057,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      20
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
@@ -147,8 +151,10 @@
    "direction": "short",
    "since": 1796360496,
    "until": 1796367696,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-short": {
    "coin": "LINK",

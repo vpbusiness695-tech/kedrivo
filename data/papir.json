@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796370671,
+   "checked": 1796371290,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.53,
-   "last_price": 0.833357,
+   "unrealized": 4.91,
+   "last_price": 0.8274,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
    "fees": 0.378516,
    "slippage": 0.151406,
-   "funding": 0.0,
-   "funding_ts": 1796370671,
+   "funding": -0.023952,
+   "funding_ts": 1796371200,
    "trailing": false,
    "atr": 0.013906884729781894,
    "shadow_rules": {
@@ -51,8 +51,8 @@
      "why": "BTC za 4 h -1.2 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 20.02
@@ -72,15 +72,15 @@
    "risk_usd": 10.01,
    "notional": 314.88,
    "entry_ts": 1796370671,
-   "checked": 1796370671,
+   "checked": 1796371290,
    "reason": "„Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo “; sentiment BTC −0,52 (218 zpráv za 24 h); trend: cena 50 883 $ pod 50h průměrem 52 996 $; RSI 14: 33",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.22,
-   "last_price": 50883,
+   "unrealized": 2.68,
+   "last_price": 50417.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "news_title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
    "fees": 0.157438,
    "slippage": 0.062975,
-   "funding": 0.0,
-   "funding_ts": 1796370671,
+   "funding": -0.023144,
+   "funding_ts": 1796371200,
    "trailing": false,
    "atr": 1030.3358991744983,
    "shadow_rules": {
@@ -107,8 +107,8 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.01
@@ -1545,14 +1545,14 @@
   ],
   [
    1796367692,
-   2001.54
+   2009.88
   ]
  ],
  "next_id": 22,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796370671,
-  2001.54
+  1796371290,
+  2009.88
  ]
 }
