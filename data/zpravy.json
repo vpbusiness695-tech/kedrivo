@@ -1,47 +1,5 @@
 {
  "articles": {
-  "0f5f76059ef329b4": {
-   "title": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
-   "link": "https://bitcoinist.com/binance-hack-usd1-transfer-recovery/",
-   "summary": "An Etherscan record shows 27.8 million USD1 moving to a Binance-labeled deposit wallet. Matching incoming transfers help explain the balance, but recovery remains unconfirmed.",
-   "published": 1796182480,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796182756,
-   "id": "0f5f76059ef329b4",
-   "score": -0.462,
-   "words": [
-    "hack",
-    "record",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "83f9f85dc34f1cd6": {
-   "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge",
-   "link": "https://cryptoslate.com/bitcoin-fund-loses-16-5-in-november-after-deribit-outage-leaves-it-unable-to-hedge/",
-   "summary": "Hilbert attributes about 13 percentage points to Deribit’s outage, a reminder that a backup venue has to fill the hedge when prices move. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796182826,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796183455,
-   "id": "83f9f85dc34f1cd6",
-   "score": -0.38,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "29f03e0042d11831": {
    "title": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
    "link": "https://bitcoinist.com/ethereum-transfer-coinbase-whale-tracking/",
@@ -210,27 +168,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "b8c2b24699236c48": {
-   "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZm0tS1pXSGhlQVZGa0ZmYzBTeUx1NkVRTXZnR1R0S0gzdXZxdnQ5Y0tiZGo3Y2kwLThqS0txZXRURW03SDBnVEtralMxYTNBdm5PNER4ZG1sRFRWbndDSzZySC0wWXd1UDg3ODUyVFZEcExHX2F5ZUJwNjQ2WnJaQkhTc3VGeGJZcm94Wm9yMk9EME5NSGlpZFUwR3p5Ty1MeXUxbVFrczhZTHM?oc=5",
-   "summary": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge CryptoSlate",
-   "published": 1796182800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796185256,
-   "id": "b8c2b24699236c48",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4ff9091ded068eb9": {
    "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play - CryptoRank",
@@ -1386,26 +1323,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "69f1c2950cc22b2d": {
-   "title": "Binance Hack: $27.8M USD1 Moves, Recovery Unconfirmed - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5ZWhfNVAyTExxMGEzWDhFUmZUeGJTT2YzOUFxSElQSmlqeXBBZVpIeEdQMGlNbldLT2JicDZOdWtFLXBVa01lbnBNaFE1TldqVDRWOGRUeDFUbGM0VE44OHFabF9NSzNJMFJ30gFwQVVfeXFMTmpxWjd6ZERKMGw2ekdJYnFRSW02SUtsZkRYaHY1WHVHY2ctMlVxcTA0TlZBcFlCek9oSm9XQ0RDRG05dUt1Mk5iTmcyc3c0UkpGS3FDRnc1NzVZaF9OYmd0YzNnTGlPTnlETGJFcjlMMA?oc=5",
-   "summary": "Binance Hack: $27.8M USD1 Moves, Recovery Unconfirmed Bitcoinist.com",
-   "published": 1796182480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796191858,
-   "id": "69f1c2950cc22b2d",
-   "score": -0.855,
-   "words": [
-    "hack",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "9903537eb9dc7e8d": {
    "title": "Orbinum Network: Cloudflare for Startups Acceptance Announced - CoinGabbar",
@@ -2870,29 +2787,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "52b6323721f48b51": {
-   "title": "Drift Loses Estimated $200M in Solana Exploit, DRIFT Token Falls 20% - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkJCaVpFUnJFQ1VETURuYWtPc2c2RzlCVnphbzgyX29ERnpLUVFPVHZqbU9veWptODdZSmRORW92SHJxeDBQMXZQdWtGUF9ZVklLTlNmZ2tjUzlBZ0ZhOHF6NVBwZGhfOWNMV0tGSXc5Y2lsM081RDgzQlN3eTlTRWtSZV8xS2lsVkpOTW1kTzdLT2pscFhfOVY2UFU3YllNWjBuWDVFTEpFc3dEOHNXQ1BUOVlMRjRjUDlzdw?oc=5",
-   "summary": "Drift Loses Estimated $200M in Solana Exploit, DRIFT Token Falls 20% CoinMarketCap",
-   "published": 1796182597,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "52b6323721f48b51",
-   "score": -0.996,
-   "words": [
-    "exploit",
-    "falls",
-    "loses"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "70a62d8318fb6b78": {
    "title": "Chainlink (LINK) Price Prediction: $8.90 holds near support as Fidelity’s spot ETF filing adds a fresh catalyst - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWZCTHRTYlRQZzAxM3JiUGxkT0dyOTltTGtRVXQxYlNTVHByaFRtRjRJX0phZFJQVWdlelQzZWw3NlZEQWg3dlVnMkQ1eTJiaEgzcUxHNzBjM1BlVU8tM2NMS2hjYXB2clpDa0pRd2ZDaS1CWFNoYWx3d09sMXJSTzUyb2Q1blJWM09QdVd5MlNEOE5EcDVNenJWdw?oc=5",
@@ -3479,25 +3373,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85ef08a881d32f00": {
-   "title": "Solana's Firedancer Makes Bug Hunters Burn 1 SOL Per Report After AI Flood - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUV6eHJkVFNaamQ3dGZ3T19XMTFtekFmOTYxaGxuX0kzY0xxaC1hZEFEajRVZkh5NEl0ZThyanhpZkEySERvWUNkUmNlRU9yS1JKVVcwOG5Cb2N2WFktNW5HakFZVXV1ckNELTE0OVlxb2tTQzgyTFNMdFc5dHpmUDNRMzBnSUdZZ0dVQ1Z0TXRYRmh2TFhHUXpyQml3eFRrYlhIY2ZxZnpsTk5IQkJlazZIZ2FyQQ?oc=5",
-   "summary": "Solana's Firedancer Makes Bug Hunters Burn 1 SOL Per Report After AI Flood CoinMarketCap",
-   "published": 1796182691,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796199063,
-   "id": "85ef08a881d32f00",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -12812,23 +12687,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2e60cffcb0970a59": {
-   "title": "Brazil Bars Crypto From Regulated Cross-Border Payment Rails - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2p1Qk51SVJ5eS1MWHhTZE8ycmUxZVMtMXdTb0ZydTFVS21zcDlvX3pCNEMtWnpqR2MxazVNLWJJekJOaFd1TURBaXNaVXc1cHRGd0VkSzRpSHNpc3VaZzBaY1B0a08yNU5FZldNcjJXNkhBSEZIY0E1eHN3dmNyeFJJYTU3SjlSSkt3by1HZVUtaGoybVhob2ZtcXhzOHVZZ09DaQ?oc=5",
-   "summary": "Brazil Bars Crypto From Regulated Cross-Border Payment Rails CoinMarketCap",
-   "published": 1796182529,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796221258,
-   "id": "2e60cffcb0970a59",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8b661d7a08caceb1": {
    "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. - The Motley Fool",
@@ -28985,25 +28843,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bfb2f8fdbb5abb99": {
-   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdEVNZTRJbkRlcXdEUUIwRGZsYng0WF9FUVVKdEN2SEpPLWdQeE5EYVBmRktMeHpoY3dlYVFyS2ZxbjhDTXNsRkFxSVVLcmQwZzNBT1lCWQ?oc=5",
-   "summary": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly Cryptonews.net",
-   "published": 1796182365,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796264456,
-   "id": "bfb2f8fdbb5abb99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1fe97a80f2b0f23b": {
    "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTE3SG4tU014RHJlUS0zMURPcDlYSTRFOHhsSzVQLWptLXU0N0l3ZGdjQzFFQ19GWmlmMTJKNlowZUFxM3otNjhNYjVMYS1JSkQybFBKc3hPRWNiSGJUQlY2V0JPTVV2eW5iZkxDSW4tQURWMVRQRFZNVGEzN3hqZDNMSVhScWRpY0tVbmRpYjFwZE0yX1BvSlNuSW4xMmFEcTdFZA?oc=5",
@@ -31401,7 +31240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1ed653829cea1e08": {
    "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - FXStreet",
@@ -31668,7 +31507,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "14cc862ba4e2cc65": {
    "title": "Tokenized Money Market Funds Find a Home on Avalanche - Cryptonews.net",
@@ -40484,7 +40323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "18707317f05387cc": {
    "title": "Dogecoin technical analysis: Eyes on $0.0534 support as price remains under pressure - Traders Union",
@@ -40810,7 +40649,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "fb8b4f13e02aa0dd": {
    "title": "Injective Plans Quantum-Resistant Security for INJ and RWA Markets - CoinGabbar",
@@ -42561,7 +42400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "49b5a3820547a7bf": {
    "title": "Dunamu Kim Resigns: Upbit Co-Founder Steps Down as Naver Deal Stalls - CoinGabbar",
@@ -43680,7 +43519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc6e392d624e00a7": {
    "title": "OZ Community Sale Ends: Will Ozak AI Launch Before 2027? - CoinGabbar",
@@ -44868,7 +44707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "39fe3a31a88c91b6": {
    "title": "Infinity Dao (infinitydao.ai) Price (IDL/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51027,7 +50866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "3e610aaa9bd6c386": {
    "title": "Squid Price (QUID/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51743,7 +51582,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7e83eeeaa61122e7": {
    "title": "PayPal Holdings Inc (Derivatives) to GBP (PYPL/GBP) Today | 1 PYPL to GBP Live Rate & Calculator - Binance",
@@ -51760,7 +51599,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9647a5b84471fdf5": {
    "title": "When will bitcoin rise? Dogecoin co-founder recalls 2015 - 디지털투데이",
@@ -52259,7 +52098,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "17add7f16267377f": {
    "title": "Euro hovers near 20-month lows as hawkish Fed expectations dominate - FXStreet",
@@ -57605,7 +57444,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "d53e3a0c252387d1": {
    "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57641,7 +57480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "e5ec2e18e802d261": {
    "title": "What Could $100 a Month in Dogecoin Be Worth by 2030? - 24/7 Wall St.",
@@ -57889,7 +57728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "b916b6f8f52e1c5c": {
    "title": "JasmyCoin to AUD (JASMY/AUD) Today | 1 JASMY to AUD Live Rate & Calculator - Binance",
@@ -57906,7 +57745,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "613e45036a986574": {
    "title": "Circle launches EURC on Kraken’s Ink network, a... - Pluang",
@@ -58791,7 +58630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "eedf4eeeafd86087": {
    "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - Coinpedia",
@@ -60000,7 +59839,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d95e748d9cb83e36": {
    "title": "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
@@ -60056,7 +59895,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cdc4151315f299bd": {
    "title": "Crypto News Today: Bitcoin Crashes 12% on Quantum Fears - CoinMarketCap",
@@ -63309,7 +63148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "928a9915d49d1ade": {
    "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Cryptonews.net",
@@ -64519,7 +64358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "926ab4e59822d6df": {
    "title": "Bitcoin Core developers disclose major deadline amid quantum scare - Yahoo Finance Singapore",
@@ -64848,7 +64687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5c04befe2ee57e9f": {
    "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters",
@@ -65492,7 +65331,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e270e511a8f3c98c": {
    "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
@@ -65553,7 +65392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0d43ed8b6f909f41": {
    "title": "Bitcoin, Ethereum and Zcash: How to Value Cryptocurrency and Blockchain Networks - The Acquirer's Multiple",
@@ -65630,6 +65469,213 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "dfd8981e7f3b7e85": {
+   "title": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - FOX Carolina News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT29aVWc2SGp1b0VTR2k0dDc4aEpXRzdfZWx6aElpT3NQVkwxaW1DMi04cExjMXVXUFdnQmZfZ2dyWkdZVjhVYVJQeDkxM3hvc0phWUZ6cjVSd3AtRnZLMlkwWnlKOEhON2RKdWxEaERwQzhCbE1SS0tzVDQwaGMxWUlIajBiQVNiY2dzSmVMaVJHZ0VYRDBUT1hqSXQ5ZEIxMTJwVC02U1JadjNzTVZKcnBVNWRwQXhnWUpPVUp5a9IB0wFBVV95cUxQWWp5dE9aNFdSVnBqVWNVMHVzbzk3ZHdLV21kVkRzaU9WQU9VUk1MV29UdGhTZDRnV1JCNzlScFBOM2ZITUdlUG8tcUpvVmtnSVV5d3lsaWhEMUx0LVpHZ0E2ZXpCNXQ2YXh6WHZTQTkzNF9BWXh5SHNHY015ZWNUSjZCSmdRY1N1bkhMVE9RUU91eThSbktGOGtHNUNCeFhmVkh2dkJEOXVTZ05fZ2VYdWp1NXRxWnpLY3Q5Y3VHYV9pdzhzQWQ4VTNKM195bjJzN3hV?oc=5",
+   "summary": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies FOX Carolina News",
+   "published": 1796349540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "dfd8981e7f3b7e85",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1685c0954e7ce099": {
+   "title": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDd4SHREdlVyQ0tpOVQ4MG5QUGxPNTk2djc5cnZSbXB1V2haMU1CZHFPY2d6N3BGVEJObWEzRUpwTW5qdTdfS3dJR3M5cy1JWVp3QUVmZl84VC1lWE50TGF1SmwtNUVuNzQ1RTRGQkhrN0g2N29WT0FKRHZsdkpGdFA1Z2Q1cUVGa0tCS3U5UEprTE5oandjWk94YS1fUQ?oc=5",
+   "summary": "‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC? Yahoo Finance",
+   "published": 1796340609,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "1685c0954e7ce099",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b661a969310a931": {
+   "title": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVFuMldXd0xaMWRrdzdScHN4ZDk3NldldWZMN2dQdlFHUUtmODJpazJCejhKcWd0T29DT012bEVpaUdYTlB6WVlRaGlLT3hZdC1kdEdoUFAwejJiTjAybW5JS29Id0pvSlczTHVrM2lLdGRSQUdiQUZQZjJZdHpBN0lEcV9aV3VCMzBXeUY2WkpaNDZHaTBvZzVkNlFJODB6ZkFpeVRvM2E1WTNC?oc=5",
+   "summary": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic Bloomberg.com",
+   "published": 1796355000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "6b661a969310a931",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b25e05112e7c6ae": {
+   "title": "Bilibili Inc (Derivatives) to NZD (BILI/NZD) Today | 1 BILI to NZD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WUN5UGhWYlNma2dKOE1BNTBXdWdQeXU4QUtOYWd4a1paWWRIRVFJcWY1SUJjdzJvYnZYdnZUc09DOFJVRFU4bDZYUVpzaWVHN1pjRlJtSmRyclRGNjM3WFRxX21JUlkxWnlBUUw2LTJ4UQ?oc=5",
+   "summary": "Bilibili Inc (Derivatives) to NZD (BILI/NZD) Today | 1 BILI to NZD Live Rate & Calculator Binance",
+   "published": 1796285134,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "6b25e05112e7c6ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "d2c370e8f7db58c1": {
+   "title": "Tencent Holdings (Derivatives) to PKR (0700/PKR) Today | 1 0700 to PKR Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZWmpJajBaMFU3S2hxeFFMbXc3MDlBRHowRDBKblVBUnJCOFpidFl1U2x1RlBYcS1NNkRoMWFhZ2Z5cU1jMU5pVzcyYmZCVGhtWURYQTYwbjMzVDJFTFpfN0VTLVRtV1NTVUVSZjQwc0ppN2c0Vnlv?oc=5",
+   "summary": "Tencent Holdings (Derivatives) to PKR (0700/PKR) Today | 1 0700 to PKR Live Rate & Calculator Binance",
+   "published": 1796306768,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "d2c370e8f7db58c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f6343ea41863d2ed": {
+   "title": "Riot Platforms (Backpack) to NZD (RIOT/NZD) Today | 1 RIOT to NZD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OWm5yZFRNV1ZXazB4UDJxeDZjWlM2M2JfWjhrRlV4U09rajVJdkZlUGMybWE1RElHY2NYNUw5ZFF4dUphLTVWT05BeGRfYUE3VHVCdWlMVmhoMzh2VlRsemFiT2VhelR0cE5FQWZkNWc?oc=5",
+   "summary": "Riot Platforms (Backpack) to NZD (RIOT/NZD) Today | 1 RIOT to NZD Live Rate & Calculator Binance",
+   "published": 1796292292,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "f6343ea41863d2ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4f722c42428a7894": {
+   "title": "Rigetti Computing (Derivatives) to AED (RGTI/AED) Today | 1 RGTI to AED Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LNHZhYmpSRjNFUmYtc1dENjRPV2o4Y3BOVzVCMjhWenRaUGRxanlMOUJrN3lYNEs2djZZZW01X3EyWUJqOW1tLXJZWng5d3ZhRTVyY05KeHh4dHFCbFZILXROV1RQZ0JPQmpsNXBrOTE2Y0FnYUhZ?oc=5",
+   "summary": "Rigetti Computing (Derivatives) to AED (RGTI/AED) Today | 1 RGTI to AED Live Rate & Calculator Binance",
+   "published": 1796295926,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "4f722c42428a7894",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "32261cedfd64d7fe": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOWl1OHlKbVpxSVVVYmt4bmduRGg3U01yNXZjT1czSDdLajREQUU5YjRza0d4bEJnMHhnWHZoWThmUlA4T0MxVVZaMmlZZkd1NFB2U05mVWxvblJGQTB2dkZTX3pORENUMVZ0M0h1akx4d0EtZ2EtV1lPMTJaZGpVU0prMmlZWklZNDdiT0FVbzNJU2lYVGtvV1BUc1E4b3pVMmVMdWFUYVVNWlFvdHEyaEVLaC1UU0dKa2NON0gzSWljdVlFU0I5Q0dzc2YxcnRHWmpabm1KVVp5d0tYVFZybG10LVc5eEg5Ui1xUkVQc0ttY1lfU2c?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends www.tmgm.com",
+   "published": 1796269503,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796355667,
+   "id": "32261cedfd64d7fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b88b2e298ca6b6fb": {
+   "title": "Algorand Crypto Surges 30% as Quantum Encryption Concerns Hit - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU1HSWN6N1RwZW01TFp5cV9IYW5nazh3V29IZ3QzQjlXS1A3QjlhMU5VbF91aVBNTTdIUXQ4TFlwNUNDY3piSDlQdzNES1RjNmhwQWl0cUV6QjB4bUZSSVR3U2ROVGstYVBfYjRpb0Fra0l0cTVRbFJydGtKS0pOMldjVVJGMUpGZDlMUXJHeUVmMlFaNlNNdGJFTi1OR1BCV2ZNYU14SFhoenM5UkZqQ2VMbllfb1dDd0E?oc=5",
+   "summary": "Algorand Crypto Surges 30% as Quantum Encryption Concerns Hit The Market Periodical",
+   "published": 1796333411,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796355667,
+   "id": "b88b2e298ca6b6fb",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85e1e5e58633f9f6": {
+   "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+   "summary": "Asian Stocks Fall as Investors Weigh Nvidia Testimony WSJ",
+   "published": 1796354932,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796355667,
+   "id": "85e1e5e58633f9f6",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "963020285f6876c8": {
+   "title": "Trump says Fed chair praises US economy but may push for higher interest rates - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3p6eEs2NUFMUmlvUXdpRWlqdXd0eTZDdkFWRlR6WWkza3B4ZTFXWjQ2MjVmdjZQUlV2M0prTVFrM040aXp3blh5UDRJS1U4dlFLRXF3Qms3SGNmMktlS3JRd190cDNiSy1CVW02OUx6ZzdFR3ctSUZ0dzlkMDFwVi0tNEJSdWZkMGZDa0lCaW40RGI5dUxpVHVCVXd5RElIT3JFNE4zWHplbHRyOHdIYldTTmRGUQ?oc=5",
+   "summary": "Trump says Fed chair praises US economy but may push for higher interest rates Anadolu Ajansı",
+   "published": 1796331237,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796355667,
+   "id": "963020285f6876c8",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
