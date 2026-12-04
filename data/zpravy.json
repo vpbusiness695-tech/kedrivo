@@ -1,86 +1,5 @@
 {
  "articles": {
-  "e78c4c0dd37d0250": {
-   "title": "Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NREhNcm5sSWRJT1dHZ2RWbjB4V29iY1F2cTJURFFLdlV1dHd2ZkNlS1VmR2VZX0xlRWxpYUNPMThGalI1ZjZTRXkxMmJ3dU0wVHdoSW0tRHlPVVBQeHdhME44OGhleTZFdjVLMWdLSnhuMUlxbFlj?oc=5",
-   "summary": "Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder Crypto News",
-   "published": 1796192100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796192455,
-   "id": "e78c4c0dd37d0250",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cd7a98026bb9bf23": {
-   "title": "Cardano price: Foundation panel puts tokenized finance on Blockchain Life agenda - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWFIZEMyQjBlYjgxd19wV0lGbEhrci1pLUYyeXhaRm5DWDZvV2w3S3VQYTFELUZ6dEs2dW16X2ljTC11a0lZV2tDcXhkd01Gc0VsVGw0S1A4UENPZFlmX0pjSUtDRnBjb3FSeHB1Ni0zZHVxc3JWR0s0amE5MkJGUEl2dmdQM05YeXNRbzZYcHYzc0RMZzh0Y1ZfeFBIMUQ3elVVcTNDaXNtd1ZDYTY4MUpBaHdVejVPR0F4cE5OOERFV0V5ekZ1VlJrTVpBNjkxdWlhUndYSHg?oc=5",
-   "summary": "Cardano price: Foundation panel puts tokenized finance on Blockchain Life agenda ad-hoc-news.de",
-   "published": 1796192089,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796192455,
-   "id": "cd7a98026bb9bf23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0055ccf837a0914f": {
-   "title": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0RfYmp4bDZ6OVFVSFpoZGJnMUphQUVmdElyM3FRWnBsM1JnNEM0N0VUY29hekJaaWljZE9wTnd5MS1NUU44a0FaYko3Snl4UVVndlQ5QlR5VVVYbEdrVi1IbmgzOG00LW1lN3Zib29WM1FZRDdLREhSdzBrMUljeENMUUdsZzFsMi1aLXdlRjFfUUxqSWx4RDRJZ19Kb0JINFR4amFjcWotUnVqcHQ5UDdBV0FNUWdKd043aHFFcw?oc=5",
-   "summary": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar SRN News",
-   "published": 1796192209,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796192455,
-   "id": "0055ccf837a0914f",
-   "score": -0.482,
-   "words": [
-    "hawkish",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9acf0990a8418243": {
-   "title": "Warren Buffett Received Bitcoin, Tron Six Years Ago, With No Transfer Record - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BYVp3RDM4WFRVc3ZBa05Ca3JxUXFxeGlUSG1EU2dpc2dXdjg5M082TGdTRU91dHFzTjV2dVljX1hFajRjakNjOEJ0bVlKV0VIbkpxZw?oc=5",
-   "summary": "Warren Buffett Received Bitcoin, Tron Six Years Ago, With No Transfer Record bloomingbit",
-   "published": 1796192408,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796193074,
-   "id": "9acf0990a8418243",
-   "score": -0.305,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b11734f3dd399140": {
    "title": "Binance France Fine Hits €75,000 Over Trade Show Sponsorship - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRXZtSWJFeHNob1VoVHhMVXFvMkl0dXp3THZxVTlKOG9BY0V4S1JoOGFOaldzcVh4d3BrRVlvWFZ4Y1V6UVVEc0MzNEVBblZGTUdQX3N1bF91TGtSVXBSc2wxSnJOS2p0NmJSNjk2c0R0eFZDQWtseWVyZm9qcklkMWdCOUs1dw?oc=5",
@@ -111,25 +30,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6c815ea542778e0": {
-   "title": "Bitcoin price: WisdomTree joins UK crypto register under FCA regime - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1RGVjhsR1h3R09yMXp3SVp5Z3lRMGlweG1IUS1sLTNDQWFELS1PS1JwWGozbVBFSVdDX2c3UE5oaU1wUnNISGtnNnRTaGVJMzA1cm50RnNtOTBpS2Zva1dITUVwclo5N19ad204LWNFanp1c2tKUW1qNVhvZTV0elZpLXRKdWQxR0trYnczUFhKM1lRWW5CTnZGMHc2aU5CSUNFNkNQS0hlVWlBOUxOTUE5SXVjTmR3WTRhYkVuTWNBdjhEN3lv?oc=5",
-   "summary": "Bitcoin price: WisdomTree joins UK crypto register under FCA regime ad-hoc-news.de",
-   "published": 1796192068,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796193074,
-   "id": "f6c815ea542778e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -220,47 +120,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2dfbf36137571c9b": {
-   "title": "Crypto ETF Net Flow: Bitcoin and Ethereum Starts December in Red - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQm1DUVc2Vk1uWURBSWFQdHdnc3dBdnZUMmo5a1RYOUtGeG5Bbk9rZV9QS1UxS2NJYXB1MmNGVWxMMFdLSDBfVC1ncGltWFZqUG55V1Y3V1g4LWJCSUI4XzVGZG5ZcV9RWlRNTGxiQTJiZVZ5R0RlQkY3X3ZVMVRhSkhTSUxkVHhsU3RGLTZuMGVIdw?oc=5",
-   "summary": "Crypto ETF Net Flow: Bitcoin and Ethereum Starts December in Red CoinGabbar",
-   "published": 1796192100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "2dfbf36137571c9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f1314e7452083897": {
-   "title": "Malaysia Bitcoin ETF: What Does the December 2 Bursa Listing Offer? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0V1eUNJLVJqX1ZYWGJ3ZUdIQVdlbG5QS1Z1Mk9YYzF6cS1oM2Z5UnVpQ3JJSWFSeHFkQjF2UE5EVGU4Q1l2M2YwbGRKUWE4TFZ0Z3hjZDJsOEZ4eExyaGItYmtfZnhQN2tNMmpUSkdudDViWTR0RGFaaU0xUkhmLVgyRDIzX2VmejNhNQ?oc=5",
-   "summary": "Malaysia Bitcoin ETF: What Does the December 2 Bursa Listing Offer? CoinGabbar",
-   "published": 1796192400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "f1314e7452083897",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "1dbb5874ac4051f9": {
    "title": "Electrum-LTC Joins DefiLlama's Hack List After Server Swap Attack - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON1A5UzRlT2pxV3hqV1pyOUZzbHYtTGVwRHJqVndURS1pTEtWYmdEVnpMbklNQlQ3cEREd1hLN3dUQkNLQ2pBbi1tT0Zpb2xvQlBlYndjcXd2aUhDUGV5TE1UUmk1SHM4ZWtTUGVEVEg1aFJVX05HMHNzMTFJZUI0d2YzaV9IN2VkVkZKRF9xVTk0d0ctMmFN?oc=5",
@@ -280,23 +139,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "694b201e580638ba": {
-   "title": "British Pound holds steady near 1.3000 as traders brace for US ADP employment release - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlRBOTRGZ05xdGNKbFMzRHdHdkFycm1Qa0xVaEU4NkYydDZOaWVLd2lacklaRTFDblI3bWQtXy0wVm5QVXZVbXpfeWtQd3lfLXJRSkZiWTNRbURJQ1FYNmVVMERpX011c0Q3Vk9VMWI0Y3JGMkg5RjcweHhvZE9RbzlQTzg1LVMzR0xlTzk1eFhrLW5HSzFvSlFUaXU1cFNxYXVqSUpHS3BreW1iQnRfUW5OZkpGeDJWWklVSFA3OG12ZVlkZlE?oc=5",
-   "summary": "British Pound holds steady near 1.3000 as traders brace for US ADP employment release FXStreet",
-   "published": 1796192135,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796193654,
-   "id": "694b201e580638ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "7c60fb2c5b96e525": {
@@ -518,25 +360,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a1cda90e214ebbe": {
-   "title": "Warren Buffett Dies at 96: What He Said About Bitcoin, Crypto - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92bTBGMlA1Q1V4LXl0UVp5Z1MzbXRNRUNHQ21ILWNFOGhHRXhlWHh6ZHpvSUt5azhVYVJ4VG9JZDFROXlUc2MtSEtIOWdHak94RTk1WTF6eUNKNER4U09TRGZNUUFjV3VTUFlXNGJaRXM?oc=5",
-   "summary": "Warren Buffett Dies at 96: What He Said About Bitcoin, Crypto CoinGabbar",
-   "published": 1796192040,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796194891,
-   "id": "7a1cda90e214ebbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -991,27 +814,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80c1efd69b1f385a": {
-   "title": "Ethereum trades lower as sellers maintain control - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkN2eGN1cVBrRkZ0REVNcG1seGFRQ240R0lKT1ZudkJmS3V1bHNQdlJJZ0x0eDZqRl9PUzNsVjRNaFJKOXdaWDdnclNaRHR4UGZOcTRJN1pienA4amdVR3VmeXFnQVNFU0UwdXFLUEJRQndMTTIyX2pPeXpTYjRBczhyRzNFbmJTRExMdW1BNG9XREliMG1yRUJZVEJadzFhV0RFdA?oc=5",
-   "summary": "Ethereum trades lower as sellers maintain control Traders Union",
-   "published": 1796192310,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "80c1efd69b1f385a",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -58859,7 +58661,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "1bf3dc31942e73f5": {
    "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
@@ -59256,7 +59058,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "de2083b5ad34a830": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Midland Daily News",
@@ -59275,7 +59077,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "8b8d6c119c01d778": {
    "title": "Friday's jobs report is expected to show a labor market that's back to slow growth - Yahoo Finance",
@@ -60993,7 +60795,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3bb4cabb80f243dd": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WFTV",
@@ -61012,7 +60814,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3b41a782c87a6568": {
    "title": "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now - Nasdaq",
@@ -61246,7 +61048,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "987d59bf9bcef8a6": {
    "title": "Ringgit Holds Near 4.17 as Dollar Strength and Fed Rate Bets Cap Gains - finance.biggo.com",
@@ -63165,7 +62967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f26f241fd23f59d6": {
    "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - Coinpedia",
@@ -63431,7 +63233,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e53bb84ca499b54b": {
    "title": "Trump Says Fed Chair Warsh Called to Praise Economy, but Signals Rate Hike Still Coming - BigGo Finance",
@@ -64319,7 +64121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0af5053711f6b694": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - Yahoo Finance",
@@ -65319,6 +65121,127 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "ea76324fee0a4323": {
+   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+   "published": 1796364000,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796365262,
+   "id": "ea76324fee0a4323",
+   "score": -0.291,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7ac7380f0d8a2b1": {
+   "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+   "link": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
+   "summary": "Bitcoin has absorbed more of Nvidia’s weakness than its strength. A closer look at earnings, market demand and relative returns reveals what BTC needs to outperform in 2027.",
+   "published": 1796364547,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796365262,
+   "id": "e7ac7380f0d8a2b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce1a450fadc358d5": {
+   "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa085SkZQdHJNU2xpc2ZqQ19nSEdVZi0ybHEtcW9jWC1idmFhT3dhdEwxd1NaSFl3RmtEVWY4Qnc5ejB2cjZkNmVpOGltRE1UOFF3MmVyRTFFeldpM2RoOHhmS0NKem1CSlpXMnhQd1VNbVJuODJ3QlhPVm9PcHR4cHpGWG1oUUNha1Zuell5aF9VYV9nMnREWDhFN29QQzRuRXctRUZOeFc4aTNLNnlPb242NGptMG9QOHF0U242cmpSTGJCenB4RnNMNnpKclFsRUNpLUFLRUtFakZKaTY2TnZwZHFNeHE1MTZKbXBqSlk4UQ?oc=5",
+   "summary": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low www.tmgm.com",
+   "published": 1796365165,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796365262,
+   "id": "ce1a450fadc358d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9668b07b185791a4": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWVJZWUFKMWdmVko4VTcxVDNwZTZMSU44TTV2VzVNSW5oVGlqcUxyT2RtU1hGTng0NjlxY0NYNFJvcnVGakdZM3VSR01MempSdWRENlR1Z2VtYmluNGNwRW43ZEIyR3ZHYnFxeTBGRjljZjdLTVlzNmk5OUlOVlNCUUQ3alU5aXJUcXJONVYwRnBFa2FreEpTX2diM3FsT3N2TWZWNVVqYTgtZXpWM0ZGSHFRLUdWMXJpMm9pb0ZNTlJEbU5iRGdQLU5xUVRzNU92Wk9Ya05oaFByTkd1NzdZREJFZ0ZUbGZIMTlBTnFSdEdwYW5NOVVDQVRtbkk5SG4wM1A5ZkdEak5CUl9RMU43SnBtNU1aS2xtemdCWlAtU1liWG5fNzVpbnRXeTc?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 www.tmgm.com",
+   "published": 1796359373,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796365262,
+   "id": "9668b07b185791a4",
+   "score": -0.905,
+   "words": [
+    "drops",
+    "sinks"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "43f0962ad98ebbe8": {
+   "title": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" - Agenzia Nova",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXZWc0FJOW5zMi1xNWxHQ2lHVVVrN2dpelBubldFRUd5Yi1KZG5SN2N1VkVOZm43b3JkWkpQZUxKSTRUVDBRekJFYXVUV29hSmszN1owbDhhdTUwUTB6LUY3Y19IdEE1b2ZwWTNXOTM2ZXloUHpTRVBFTkdrcjBrd0JnZGZZQTZPSDRpdUNFOXdSWVRpRWt2YTJzNXdvQ3BoUVd3UkdtMFJQOWlMR2JYcGpmZWF0TWF3ZnJLN24xSTZnZEVLTUVBTUdNUHBmVE0?oc=5",
+   "summary": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" Agenzia Nova",
+   "published": 1796299263,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796365262,
+   "id": "43f0962ad98ebbe8",
+   "score": -0.537,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec62cf69a868edd8": {
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Lowell Sun",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SdmxRR2RnbTJHYmdXQTRZMnM3SjlBVFB4NXN1VmVZLWNmTDFjZGQ2TnJBbEFqdmVpMXYxRmNacVo3YnNJdmdqQmN4TjJLckhNX1pOU0FCZ2h1eVZ6YkJsZ3lzcFVETHdzUjBILUpIZVVDVEU?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth Lowell Sun",
+   "published": 1796339722,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796365262,
+   "id": "ec62cf69a868edd8",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 8
   }
  }
 }
