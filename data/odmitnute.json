@@ -1,123 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 58,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.132332,
-   "sl": 0.1349963671472624,
-   "sl_initial": 0.1349963671472624,
-   "tp1": 0.12833544927910642,
-   "tp2": 0.1270032657054752,
-   "tp": 0.1270032657054752,
-   "qty": 6768.900676075543,
-   "qty_open": 6768.900676075543,
-   "risk_usd": 19.3,
-   "notional": 895.74,
-   "entry_ts": 1796416856,
-   "checked": 1796416856,
-   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,65 (8 zpráv za 24 h); trend: cena 0,1316 $ pod 50h průměrem 0,1384 $; RSI 14: 35",
-   "quality": 89,
-   "trend_ok": true,
-   "suggestion_id": "62",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.63,
-   "last_price": 0.132332,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
-   "fees": 0.447871,
-   "slippage": 0.179148,
-   "funding": 0.0,
-   "funding_ts": 1796416856,
-   "trailing": false,
-   "atr": 0.0017762447648415976,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -3.2 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "riziko trhu je 🔴 vysoké (prudký pohyb BTC −5,6 % za hodinu; prudký pohyb ETH −8,1 % za hodinu)"
-  },
-  {
-   "id": 59,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.82,
-   "sl": 5.939845267286273,
-   "sl_initial": 5.939845267286273,
-   "tp1": 5.640232099070592,
-   "tp2": 5.580309465427455,
-   "tp": 5.580309465427455,
-   "qty": 75.35106241704153,
-   "qty_open": 75.35106241704153,
-   "risk_usd": 9.65,
-   "notional": 438.54,
-   "entry_ts": 1796424052,
-   "checked": 1796424052,
-   "reason": "„Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders“; sentiment AVAX −0,29 (5 zpráv za 24 h); trend: cena 5,820 $ pod 50h průměrem 6,088 $; RSI 14: 32",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": "67",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.31,
-   "last_price": 5.82,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders Union",
-   "fees": 0.219272,
-   "slippage": 0.087709,
-   "funding": 0.0,
-   "funding_ts": 1796424052,
-   "trailing": false,
-   "atr": 0.07989684485751498,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "riziko trhu je 🔴 vysoké (prudký pohyb BTC −5,6 % za hodinu; prudký pohyb ETH −8,1 % za hodinu)"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -3610,6 +3493,135 @@
    "gross_pnl": 15.68,
    "pnl": 15.01,
    "r": 1.56
+  },
+  {
+   "id": 58,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.132332,
+   "sl": 0.1349963671472624,
+   "sl_initial": 0.1349963671472624,
+   "tp1": 0.12833544927910642,
+   "tp2": 0.1270032657054752,
+   "tp": 0.1270032657054752,
+   "qty": 6768.900676075543,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 895.74,
+   "entry_ts": 1796416856,
+   "checked": 1796416856,
+   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,65 (8 zpráv za 24 h); trend: cena 0,1316 $ pod 50h průměrem 0,1384 $; RSI 14: 35",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": "62",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.132332,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "fees": 0.90476,
+   "slippage": 0.361903,
+   "funding": 0.0,
+   "funding_ts": 1796416856,
+   "trailing": false,
+   "atr": 0.0017762447648415976,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké (prudký pohyb BTC −5,6 % za hodinu; prudký pohyb ETH −8,1 % za hodinu)",
+   "exit": 0.1349963671472624,
+   "exit_ts": 1796417820,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.03,
+   "pnl": -19.3,
+   "r": -1.0
+  },
+  {
+   "id": 59,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.82,
+   "sl": 5.82,
+   "sl_initial": 5.939845267286273,
+   "tp1": 5.640232099070592,
+   "tp2": 5.580309465427455,
+   "tp": 5.580309465427455,
+   "qty": 75.35106241704153,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 438.54,
+   "entry_ts": 1796424052,
+   "checked": 1796424052,
+   "reason": "„Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders“; sentiment AVAX −0,29 (5 zpráv za 24 h); trend: cena 5,820 $ pod 50h průměrem 6,088 $; RSI 14: 32",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "67",
+   "tp1_hit": true,
+   "partial_pnl": 6.77,
+   "unrealized": 0.0,
+   "last_price": 5.82,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders Union",
+   "fees": 0.430642,
+   "slippage": 0.172257,
+   "funding": 0.0,
+   "funding_ts": 1796424052,
+   "trailing": false,
+   "atr": 0.07989684485751498,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké (prudký pohyb BTC −5,6 % za hodinu; prudký pohyb ETH −8,1 % za hodinu)",
+   "tp1_ts": 1796424420,
+   "exit": 5.580309465427455,
+   "exit_ts": 1796424420,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.8,
+   "pnl": 15.2,
+   "r": 1.58
   }
  ],
  "equity": [
@@ -4003,14 +4015,14 @@
   ],
   [
    1796422259,
-   1993.8
+   1989.7
   ]
  ],
  "next_id": 60,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796424660,
-  1993.8
+  1796425294,
+  1989.7
  ]
 }

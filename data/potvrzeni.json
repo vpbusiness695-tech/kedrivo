@@ -25,8 +25,10 @@
    "direction": "short",
    "since": 1796422259,
    "until": 1796429459,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796425200,
+   "confirm_price": 46015.9
   },
   "BNB-long": {
    "coin": "BNB",
@@ -53,8 +55,10 @@
    "direction": "short",
    "since": 1796424052,
    "until": 1796431252,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796425200,
+   "confirm_price": 5.411
   },
   "SOL-short": {
    "coin": "SOL",
@@ -81,8 +85,10 @@
    "direction": "short",
    "since": 1796418095,
    "until": 1796425295,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796425200,
+   "confirm_price": 0.1221
   },
   "LINK-long": {
    "coin": "LINK",
