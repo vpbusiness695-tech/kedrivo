@@ -1,43 +1,5 @@
 {
  "articles": {
-  "743b79d7c28eb633": {
-   "title": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnZsMkdaTl9sR3czV2twYlJUNnU2emRDR0FGTGRQWG5FdzBWVmwwMHp2WVBqdWE5ZDItVGV5VlhUZHdXOFV0YzY2Ui1aN2dqdXA1UU4tWE1KVEZ4bWFQSHB1VUFGSFptd0FaRmJfVkgtNmpVakdWQ1RxUlJ2eGQwM0h3VG5jb1MyQ1JxdElCSlRGaUZRRldDNzV2cnhRbkRBLUJtcWdRdEVuRzlRMHc?oc=5",
-   "summary": "Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly CryptoSlate",
-   "published": 1796177688,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796178057,
-   "id": "743b79d7c28eb633",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30e6d6b74a4b88dc": {
-   "title": "DOGE Price Back Below $0.06: Should Dogecoin Be Dead? - Coindoo",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43V0NoaFFabV9ldXVRZEFGXzlZOTlIWDFNZDlhMDVhS0VjTm82YXUtNUdrUUtYblhpUHZLQkdfY0UtOWFpVXlQaG5ybzZhTUJ0UHRnT1p0YW1vS19EQzJSdDVJS0xXQi1NcDdTX2RHY2VBX3VsZzVTNWNuQQ?oc=5",
-   "summary": "DOGE Price Back Below $0.06: Should Dogecoin Be Dead? Coindoo",
-   "published": 1796177841,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796178057,
-   "id": "30e6d6b74a4b88dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e0963777288aecf": {
    "title": "House Chair Cites Huang’s ‘Willful Blindness’ on Chips",
    "link": "https://thedefiant.io/frontier/ai/house-chair-cites-huang-s-willful-blindness-on-chips",
@@ -54,79 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "35bebd9d937d54f6": {
-   "title": "Bitcoin Price Slides Under $60K as Whale and Retail Balances Fall - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaS1pblhwMU5VZGwwZkVLemNQcnhtaTRUOEFjU1VSSjI1V2N1S0xrYWJpcHpvWVdXRWxUdzBsMmhlbURTNi1RaVJ2dWZIcVFaVXg3ZGhHLXg?oc=5",
-   "summary": "Bitcoin Price Slides Under $60K as Whale and Retail Balances Fall Cryptonews.net",
-   "published": 1796177865,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796178674,
-   "id": "35bebd9d937d54f6",
-   "score": -0.782,
-   "words": [
-    "fall",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8645f0dd9040610b": {
-   "title": "CeFi Leads Mixed Crypto Sector Performance With 1.73% Gain - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xelZjSWJ6bHkwdVphT1U4bW1yMlNuamsyQ1hLbFRSTnU3bnJnSHI1VFlRcDZfbDl0dGdjcldKeXprWkJQZzV2bXBsRnJtbmhITkg0ejhCQlJQdw?oc=5",
-   "summary": "CeFi Leads Mixed Crypto Sector Performance With 1.73% Gain www.tokenpost.com",
-   "published": 1796177640,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796178674,
-   "id": "8645f0dd9040610b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fd0320c1adab7f0": {
-   "title": "New Zealand Dollar gathers strength despite December Fed hike bets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmc5OUN6T1hRdUY1QXdwRHVvb1dBRFZycHZtd0c0TG5jamdkajJQS1lYSDE4WlNCQllOT0pENmlIS2dXNHdMNlJybVFiZmRSVnJHMWtIdnNYNS16ZXBUOUZ5VEdTdUg0SWZHZFBkdVhBdGNZdENjN3dmOWVwLXZoeDQzX3JjTWpIZTh5dWsydTdzcERyMnZHV0pwV1ZURmR3azZpdkRNNjhsOC1XRnc?oc=5",
-   "summary": "New Zealand Dollar gathers strength despite December Fed hike bets FXStreet",
-   "published": 1796178040,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796178674,
-   "id": "9fd0320c1adab7f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "927b9e3a95da89e2": {
-   "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5",
-   "summary": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking The Motley Fool",
-   "published": 1796177940,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796179854,
-   "id": "927b9e3a95da89e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9672b13cbbd8dd28": {
    "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
@@ -296,23 +185,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8d07aa67b8b5cbdd": {
-   "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-   "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-   "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
-   "published": 1796177957,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796181658,
-   "id": "8d07aa67b8b5cbdd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fd024a6d60300f6f": {
    "title": "LINK: a -4.50% Day and a +2.07% Week Point Different Ways in CMC Data - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUGtoN245M2l1cTU0LWV6NFVESHdTelY4WXpsUkQxUHRzbTJvd01aQUwwRGJnN3pCWUhoTlBMeWpXZWtyZV9wQ05NSWVBbXBhdTdlY1N2c0VGSFIyZmVGZV9OMlREeGFjNS1oZXpqVl8?oc=5",
@@ -429,25 +301,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c1b36afff774cb9b": {
-   "title": "Binji: 17 of 21 CIRG Members Have Contributed to Ethereum Research and Ecosystem - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1p2OWc0SXl1N2x1S0FPQkVSWDR0U3hUS0xJanc2aGlYNERWNFdLQm8wVGFWbnJ0VHlWZi1xcWdtMzJhZWtyZmlUM3BPODIzTnNWeER0dkczWUNfUTlYSnd5Q0VlRzNXaWY2cWFVVEJ5aDdoSWd2Uk9aOC1tVm1wOFhXeXpmMWVnc1JxSl9wbl9fS29CVEg0OEZFdnh3dXZiWjZ5enhJLURIYTNMcFlBamNUR25BYTR1WkVJR3BEcFJwTnBiMXB6alczdnBrMmNXdFIxUmlwRERYdw?oc=5",
-   "summary": "Binji: 17 of 21 CIRG Members Have Contributed to Ethereum Research and Ecosystem TradingView",
-   "published": 1796177520,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796183455,
-   "id": "c1b36afff774cb9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "82937cd7be347004": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -4250,26 +4103,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "727b33f6ac5ad379": {
-   "title": "RLUSD’s $2.8B market cap milestone — Is this good news for XRP or Ethereum? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yOXJiOGR2UG9aQ2VyOWRPdFEyX0V2ZzB4TV9mUXZFTEJEbnhNQnAxOVZoWWo1eVFQc0hLcTR5U0c5by1LbFBYUll4elBRM0s2VW5uQnJJVFQtdw?oc=5",
-   "summary": "RLUSD’s $2.8B market cap milestone — Is this good news for XRP or Ethereum? Cryptonews.net",
-   "published": 1796177884,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796199661,
-   "id": "727b33f6ac5ad379",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -52332,7 +52165,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "aeba76603b39db59": {
    "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
@@ -54271,7 +54104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "063257620c857246": {
    "title": "USD1’s circulating supply fell about 14% from N... - Pluang",
@@ -56093,7 +55926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "d9efdaacd9b38b99": {
    "title": "What Holding an XRP ETF for 5 Years Could Cost You - 24/7 Wall St.",
@@ -57757,7 +57590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "43f5b40116334fb5": {
    "title": "XRP slips below $0.85 for the first time since November 2024 - Crypto Briefing",
@@ -58621,7 +58454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "294223615cce12af": {
    "title": "Ripple Turns to SEC After CLARITY Act Stalls: 'Crypto Rules Can’t Be Torn Up' - Benzinga",
@@ -62321,7 +62154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "2f5a979bf8ee58ea": {
    "title": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role - CoinMarketCap",
@@ -63047,7 +62880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "b323be4ac7087bc9": {
    "title": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off - Cryptonews.net",
@@ -63378,7 +63211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "4a4a1b4b64dac60e": {
    "title": "Dogecoin price on Dec 3, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -63397,7 +63230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "538f005cdffaeb34": {
    "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months - The Block",
@@ -63531,7 +63364,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "009f61f5e3e5e238": {
    "title": "STRK Surges as Starknet Adds New Advisor - Koin Bülteni",
@@ -63736,7 +63569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "b5bc20fa08491e0a": {
    "title": "AI Cracks Crypto? Bitcoin Quantum Threat Puts Markets on Edge - CoinGabbar",
@@ -65450,7 +65283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "338518a3dc24713a": {
    "title": "BlackRock’s Altcoin Analysis: Why Is ETH Supply Rising as Ethereum Grows? - Koin Bülteni",
@@ -65516,6 +65349,81 @@
    "kind": "trhy",
    "first_seen": 1796350264,
    "id": "1829bd1273d767b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cde5565720ce3db9": {
+   "title": "South Korea delays its 22% crypto tax until 2029 but transaction reporting starts in 2027",
+   "link": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/",
+   "summary": "Covered providers would submit pseudonymized 2027 and 2028 transaction records, while residents could claim qualifying losses incurred from 2029. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796350259,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796350858,
+   "id": "cde5565720ce3db9",
+   "score": -0.442,
+   "words": [
+    "delays",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e42c8a49023e0343": {
+   "title": "XRP Price Slips as Evernorth Debuts With 473M Coins From Ripple and Backers - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWxFa09EQWVuR3N2UEIzNGIyTk5Bb21NclFhZGRCN2hvTlpQVW1NeVlkdE9RVmlzSHdSY04xQ3FhVjlCR29saHROeFRzd0VHM1BEX0RYZTlNbmgtRlZwWDVFUGtxbjZuMHhNaFVwcVdGN3JaQVphOVVHUUZ5aDB4UExGT2F4UQ?oc=5",
+   "summary": "XRP Price Slips as Evernorth Debuts With 473M Coins From Ripple and Backers CoinMarketCap",
+   "published": 1796322992,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796350858,
+   "id": "e42c8a49023e0343",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5ce368105b9a844": {
+   "title": "XRP price at Dec 3, 2026 at 10pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGhfeVdyZzdpbFhoS050QzYtb3AwSlZXTnZDcmVMUDUycl9SekRDWXZPWXY5bE13VVJzZUdOdjEtOEt5UHAteEg4LTg0YnFQWjB4bHotckZmOHFrdXF1OFdGSldhWW40R3J6VndETXc1VEFTQTEweF81R3NhOUt2aExnVjE2UjI0SXRLY1Q2Q25HLUJnaFBsMmhuNXVIWlNELVZJWDBXWFMyRTBwUXc?oc=5",
+   "summary": "XRP price at Dec 3, 2026 at 10pm EST Prediction Market Robinhood",
+   "published": 1796349992,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796350858,
+   "id": "c5ce368105b9a844",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "5423ffd1d9e4016c": {
+   "title": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXFSZFFPRnVGSWIySlJCbmtMTDByMURJVVBNUENGTWNUVXhVYnJNb25lWUxBNDhaNVlyYmRLclVYRnNxS0JTRXhZSzg0eVA0SWJQMEVhenRfSTVMY3RIX1htQ1ZZRDdBaTVLY1NTVXRaV1E5aC15Mk9NVGZ0cnRpQUxWVEtfOXQ0M29jdE42Y0pyTXJSVVcwUl9lek0wdw?oc=5",
+   "summary": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says Yahoo Finance",
+   "published": 1796339900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796350858,
+   "id": "5423ffd1d9e4016c",
    "score": 0.0,
    "words": [],
    "coins": [],
