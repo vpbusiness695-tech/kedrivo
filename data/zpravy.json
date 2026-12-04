@@ -1,22 +1,5 @@
 {
  "articles": {
-  "fbce7763626539dd": {
-   "title": "3 Changes AMC Wants to the SEC’s Tokenized Stock Order - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0UtTjB5aHo1eG1mTzA4RTN3emNxM3pfS1BkUTZfMWdDQjVoUnNmNHlZbWJfQ2N4UmxKTmNtSGs0cE1KbWttU1FrZllCUjVTTzdRN09UTlcwTnJ4QlJaS2lDSUxqYlBuRTByS3pZdzJOcHprRHJzcXU1bmxFMnJEbzFydV9sQUVqby1fdTJJaVA5aV9sR3c?oc=5",
-   "summary": "3 Changes AMC Wants to the SEC’s Tokenized Stock Order CryptoRank",
-   "published": 1796255220,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796255453,
-   "id": "fbce7763626539dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "853905a0bf815617": {
    "title": "OpenAI Strikes Deal to Keep Its Models in Grok Build",
    "link": "https://thedefiant.io/frontier/ai/openai-strikes-deal-to-keep-its-models-in-grok-build",
@@ -12825,23 +12808,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ab783ae878e6b31": {
-   "title": "Schwab Opens Crypto to All Clients, Rolls Out Transfers - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTh1Q1hRbUh2c0xtSEZXclJfUG5GTXpMWEQwcHlyYWNVVjAtSjNMNUdBZEhJTXU3aEFhMjUya3pPb3dHVXJsV05QcWxKYUNXUE0zeXc0TmNTejkxdFJlZFBDYURheWJjY056UkdOODlhalJ6N0h5aVhkNXNYMnFLNjQzQ0pOdFRTa2VSTGRMelBvelk?oc=5",
-   "summary": "Schwab Opens Crypto to All Clients, Rolls Out Transfers CoinMarketCap",
-   "published": 1796255381,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796298061,
-   "id": "7ab783ae878e6b31",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -63078,7 +63044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "111b694b18391675": {
    "title": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. - Pluang",
@@ -63369,7 +63335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aafcad2f0ffb603d": {
    "title": "Ethereum Falls 11% In Rout - Investing.com",
@@ -63433,7 +63399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2d87482d0d13f72": {
    "title": "Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper",
@@ -63644,7 +63610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d447051f3eb587d8": {
    "title": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Yahoo Finance",
@@ -64507,6 +64473,229 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f129d2347846f114": {
+   "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
+   "link": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
+   "summary": "A December scan found hybrid key exchange on 52 of 97 retail banking login hosts, a connection upgrade that serves a different purpose from Bitcoin’s spending signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796427630,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "f129d2347846f114",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da2c2fdc8b88c82a": {
+   "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHBjaUpLNmN3RzNPeG9yQkRieXpjbjJvME9KV2pwYXI1cjNyLUNmaFFESm1DbjJVZGd3ekY5ekNrbUVlanlQaDlKQ2dBNmxIQ2w1akxkLWE4eWVQUjRwZVFSUG5MbWdQUEpOSy1QWTBWUm5rUGNsYzBEcHdaSTM1Y0lVSk00bFRFZm81N08wektxVHdXTXlSQV9PcmZFTmczZU9rZ2xHeFd0WVNKZXRWWUJDR3J5aEhtcjNFUlVjYnBKNk5pWG9JWkJ4Z2taNFV4VF9ZdHROaXQ?oc=5",
+   "summary": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin Yahoo Finance",
+   "published": 1796425132,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "da2c2fdc8b88c82a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "091acadc90fca4a5": {
+   "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2VQTnlnVGZkLThSeFp2cktiWnQyaHdkR1l3bVFDTUNQMmRZY3pjalprLUZyQ01ISTRPNG5lOERqelgyNFRuUm5KY0hmWllMOFNFLUxHZXFRMGhtR29VOTJzMHA4M2cyVGd2OUJzQW5KNnBDQmJlV2xPSDdPaVpoM2hPR3puS1p5TUNFUHRpaFAxSjJ1cmlxSk9hQ0xGaldSN3kw?oc=5",
+   "summary": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets PYMNTS.com",
+   "published": 1796424863,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "091acadc90fca4a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db90f0222889a6b7": {
+   "title": "Ethereum Price Forecast: ETH probes $1,512 as post-quantum security takes priority for developers - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORV9HdWtBTEZqQnhGODNFYV9VWXdTR0t5UTVQWHFLZExkT2J4eWo4akk4amY3RzVNS2IyYzBuaHRmTERrVWhZOE5yUEFoS0hmbUNudUpuWk13MUo3RFRsWUtCb0NxdEhReWMzZFFoU29mNUZ0MlQydXNMSWQ4OXJqSlZQZnBsdmxpVWoyZ3JSc21zM0lpSU15bnNNRExSLURSU1BpTDdCNmYwb1BvTjlXeGRXMk11X1NibFBMZGhwT3BYdWlpdU02T2ExeXhfVGxGandCLVJaWDB6dnYwUHByZWIzN2x6OGdhZ21N?oc=5",
+   "summary": "Ethereum Price Forecast: ETH probes $1,512 as post-quantum security takes priority for developers www.tmgm.com",
+   "published": 1796427425,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "db90f0222889a6b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f8a628b29c3fe71f": {
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORzdBb01WblMzbTQtREhjWk5nX0VCZlpGNHBtZHoyc1hJRnFvQnozUU5kTmhtRHFYRFZaVFFZNHZqdk5waGJ5Y2s5ZnNpak00VnpBN001MlhxSUFiTGQ3bzJ4VGRXQUdNX0Y1c19NQ0lZNWdqZnJoREtrd3dqM2tBazNITXM1WmJKZU1yQ1BSMFNoT0JtVW1aNjJZdjJVRGJHMFM5akxIQ2lVV3hDTjE4NUJ1N2NkUnViVzNXNjFRYWo3WXhnNmNXNVo3QkNLZUR3Z1E?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears FXStreet",
+   "published": 1796427440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "f8a628b29c3fe71f",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c15f83e016afb3bd": {
+   "title": "Crypto Today: Bitcoin, Ethereum and XRP fall further as quantum fears persist - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1VGYUczWjZFY2JoNXRuY2hLd3FHbUZ0RkF4NlVsUGY2UDc2cW5PdlpFWGFVUVdKOUJFT25uYTNwdHM0Z3JIcnRhUms2ZkpsUmpxa0lWRUxXVzVldFlGaVU4WXh4cWd2c1JyalpxdERVTS1pSFowU1ZJTThrN3pBNy1VY0Y4WjR2d2E2c0diSzhGRHFoTFVqS0VmSTcwdVRiOXppOWJ0clpzVnZiemNhcFp3NFhreHF4NVFyLW5mOG5xczJSenhINmdDcG9qVGVwX3lMVzBjWjB4V1RRRmc?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum and XRP fall further as quantum fears persist www.tmgm.com",
+   "published": 1796427645,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "c15f83e016afb3bd",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa15d1ec4c3be09b": {
+   "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxON2FjWW5DWG5UZWJGcGhubDRHUnM5MjlTZll0eEhIeTVrSVUwX1hIU0laOGxpQUQ1WndZTndSbWhrUTE5RmJ6WVI0Mkx4a3Vzc0k4UnR3SjRwbk1qM2RWTHFIZllLaHpIQWRrZGtOWjdDT195eFJSM3lhb1FsQjVoMkNVSHhxYkptVEh1eEdQUHB4SmtoVmliYVItanZfMnh2dE5XZmZyc0NUZVRWdGNaZVhVLUpOaGRfeko4THNfWWdwVUczUmFySVJEWG9IZU9EcjQ3ME4zZTViQVVOX0V5SWRHcW1jM2pzajB4NjctRWtsVjRLVzF1alEyNG9HcFl2UlVNWEVrV2pLMGV2N3h6WHozOWR1cFdiWGJnUER0VnJjTW5pMXVIaA?oc=5",
+   "summary": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter The Globe and Mail",
+   "published": 1796424401,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "fa15d1ec4c3be09b",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4737e34943676324": {
+   "title": "XRP Extends Losses as Selling Pressure Outpaces Major Tokens - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wWG9ZS0k3dnozU0pzT01LLUZ5R0VCeTBQbDNuc19rTkh3QkdVcE03UkdnVEZDYnRzTjhSck1WZjJJaDNhN0ZVYk40UlQxNnNlUV8wUFNmb3JTSlZWVXJSc2p5cm12NWh3MVE?oc=5",
+   "summary": "XRP Extends Losses as Selling Pressure Outpaces Major Tokens cwibc.co.id",
+   "published": 1796427660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "4737e34943676324",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "596812c56fdc2b72": {
+   "title": "Charles: \"Midnight & Cardano Safu. Strong Post-Quantum Migration.\" - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5EbWMyWHhXaWpSV2IyNkZIQjd3d1BoWU9EOU8zTzBrbFZEbWFvNEhNNlI3MFJKcThGVjNV?oc=5",
+   "summary": "Charles: \"Midnight & Cardano Safu. Strong Post-Quantum Migration.\" Howl.Link",
+   "published": 1796423585,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796428260,
+   "id": "596812c56fdc2b72",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbc0ddab85ddc2a5": {
+   "title": "Bitwise's Hougan: Bitcoin's Share of the Store-of-Value Market Could Fall to 90% — and Still Win Big - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1VmtaN1pRVjhCYWltaWhRLXR5Z1NVZzJOU3VnYURCaERsN09wQktmVzI1aWhad2F0TDBxRGItRUNjQVZoVkljcmZabWxKbW16VUpOT2wzcUN2OUE?oc=5",
+   "summary": "Bitwise's Hougan: Bitcoin's Share of the Store-of-Value Market Could Fall to 90% — and Still Win Big BigGo Finance",
+   "published": 1796382480,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796428260,
+   "id": "fbc0ddab85ddc2a5",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d247cfc6dbb496a": {
+   "title": "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed’s Hand - Financial Sense",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelhoVGh2NUFQb0lhY2N5TUUtcl9YTjQtZFc0cEVwMl9TdnMxYUhyUzhIbkpKLUZ0Rk9YWFVNRzB3LXVRNDRoMWw0ZmpXUlFzd0M4dUhpQ0VtdVJCbXJGclhjTGtkZ2JHaDg1NlpxTHY3MzlPSWF6dlQzelNndUlKTVNqaHRpbm5hbzNfZXAtV2xVVVhuRmpYY0l0QXNnVE1lSXNIMlZYazJPOWhrZVdTZ01R?oc=5",
+   "summary": "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed’s Hand Financial Sense",
+   "published": 1796427480,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796428260,
+   "id": "4d247cfc6dbb496a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
