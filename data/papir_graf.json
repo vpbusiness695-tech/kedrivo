@@ -16,15 +16,15 @@
    "risk_usd": 22.57,
    "notional": 850.97,
    "entry_ts": 1796337662,
-   "checked": 1796341863,
+   "checked": 1796342497,
    "reason": "„Solana rebounds from $62 as $75 looms over recovery - Crypto News“; sentiment SOL +0,02 (40 zpráv za 24 h); trend: cena 70,35 $ nad 50h průměrem 68,09 $; RSI 14: 67",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -15.47,
-   "last_price": 69.12,
+   "unrealized": -18.1,
+   "last_price": 68.91,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Solana rebounds from $62 as $75 looms over recovery - Crypto News",
    "fees": 0.425486,
    "slippage": 0.170195,
-   "funding": 0.0,
-   "funding_ts": 1796337662,
+   "funding": 0.083355,
+   "funding_ts": 1796342400,
    "trailing": false,
    "atr": 1.1793504548977052,
    "shadow_rules": {
@@ -68,15 +68,15 @@
    "risk_usd": 22.57,
    "notional": 976.61,
    "entry_ts": 1796339463,
-   "checked": 1796341863,
+   "checked": 1796342497,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.53,
-   "last_price": 521.16,
+   "unrealized": 3.06,
+   "last_price": 519.27,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -89,8 +89,8 @@
    "news_title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
    "fees": 0.488304,
    "slippage": 0.195322,
-   "funding": 0.0,
-   "funding_ts": 1796339463,
+   "funding": -0.053651,
+   "funding_ts": 1796342400,
    "trailing": false,
    "atr": 7.540788829813657,
    "shadow_rules": {
@@ -1723,14 +1723,14 @@
   ],
   [
    1796340681,
-   2241.5
+   2242.46
   ]
  ],
  "next_id": 26,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796341863,
-  2241.5
+  1796342497,
+  2242.46
  ]
 }
