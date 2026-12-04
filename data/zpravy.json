@@ -1,120 +1,5 @@
 {
  "articles": {
-  "d046720a529b0980": {
-   "title": "DFlow connected six Solana apps to institutiona... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXhkZkhVSThlYkM3VV92WFBFRlZDbmN6b2RlcEFSZ2NSRUJsOTh5SVJ5SmhOUkxtU3hBelBMUjJYQl85dzBIckp1TTA4S3ptQ3dGQThseXRnMzQ2bExjYTJJZGdhemFBbUw3c1hzVk1ZVDJCSVNKZEV0Rm1xeHFlYVZsZkJ4VFU2Q1d1cnRzX0R0V29v?oc=5",
-   "summary": "DFlow connected six Solana apps to institutiona... Pluang",
-   "published": 1796190680,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796191283,
-   "id": "d046720a529b0980",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afe22f80d7e2853d": {
-   "title": "XRP Ledger delays lending protocol launch after verification finds issues - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlJ2OE55RGx2b3lla0hYd0V3ZDlGNVBGYkNLRDJ1X0lIZGlmanBXT2RhcGNYYTZURzFEd3gwM09tbk1IRWFRazhjLUdsanlzRXQyZlptSUVubDJpc2NRTml1LUVqaU5hdEc5UjB2b0txNmJhbXZhZWRvWlJHTUlUXzZxT3pidU5KLUdpUW9QS08zMWZZQjlUYjJ3?oc=5",
-   "summary": "XRP Ledger delays lending protocol launch after verification finds issues Crypto News",
-   "published": 1796190900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796191283,
-   "id": "afe22f80d7e2853d",
-   "score": -0.075,
-   "words": [
-    "delays",
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1796191200,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796191858,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc5e0860876a9eec": {
-   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sSnI4TjEycFRuUkRhRkZlYktaNmZkaGtra2ZLbzd6MkhMNGF3SVFPemN4UnlJMkV1ZjFnR2FHS0wzY0xUNzc3UU5GRUVUOW90YXRjQnNaR1Q?oc=5",
-   "summary": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more Cryptonews.net",
-   "published": 1796191081,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796191858,
-   "id": "bc5e0860876a9eec",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9903537eb9dc7e8d": {
-   "title": "Orbinum Network: Cloudflare for Startups Acceptance Announced - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DaDBUUVJEank1ellVM0YzU1VhZ3JraklQUE9uWVpDVlhsOWNuVG00VHF3VzMybW1tSWVLNUNMYzhWSHBja1ZQMEN6TkdzblBRM2ltbnFzWlNia1hucFNpcUVVdXlQakhoSTZNdXQ0ZDRvV3c?oc=5",
-   "summary": "Orbinum Network: Cloudflare for Startups Acceptance Announced CoinGabbar",
-   "published": 1796190840,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796191858,
-   "id": "9903537eb9dc7e8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6b2bef8444158cbe": {
-   "title": "Russia, Japan and Spain move to control ‘crypto’ access - CoinGeek",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMXVxTHFjUFV5anVzNXhLRkY3OWx4SldSMmwzREp4YkMyb1JwSXlVUW54WG5sTHpiRUYxWkZLZndkNFRmbWc2MXM1UFNuaHJRSXRlSkNSZHA3QnVqTTF1TExqcXI3cjFpUG1VZEJtRzdmQ3lYTWppa2NUN1U2ZTA?oc=5",
-   "summary": "Russia, Japan and Spain move to control ‘crypto’ access CoinGeek",
-   "published": 1796191200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796191858,
-   "id": "6b2bef8444158cbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e78c4c0dd37d0250": {
    "title": "Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NREhNcm5sSWRJT1dHZ2RWbjB4V29iY1F2cTJURFFLdlV1dHd2ZkNlS1VmR2VZX0xlRWxpYUNPMThGalI1ZjZTRXkxMmJ3dU0wVHdoSW0tRHlPVVBQeHdhME44OGhleTZFdjVLMWdLSnhuMUlxbFlj?oc=5",
@@ -263,28 +148,6 @@
    "score": -0.305,
    "words": [
     "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c61327de2dc7d0ab": {
-   "title": "Bitcoin 15-Minute Up or Down: Results, Odds and Win Rates - DeFi Rate",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xVHpqd0F3MnFCclVFZE1kTXZmQWVCbDF2RTVPaWtoeHpxRnk1T3FvaWdhMl9YNHI5dmcycm82R254YkVNTUt5QWtXd2Q2MW5wZ1BDcVREcw?oc=5",
-   "summary": "Bitcoin 15-Minute Up or Down: Results, Odds and Win Rates DeFi Rate",
-   "published": 1796191120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796193074,
-   "id": "c61327de2dc7d0ab",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
    ],
    "coins": [
     "BTC"
@@ -572,25 +435,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0a0d53dd5a7bad5": {
-   "title": "South Korean Crypto Exchange Bithumb Announces New Altcoin Listing - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fR1F5VzNMLUV2ZFcxU1BudlUzdmh6c0gwVnRVY0x2OGNWR2EwX0pyWTFwYXR4RFpNWGJUQ09oSWUyeUVIRXI4MEVhOHctajZweHY1TXZSTkhvM3l4TWVuVjlHOW1NeGNs?oc=5",
-   "summary": "South Korean Crypto Exchange Bithumb Announces New Altcoin Listing Kriptofoni",
-   "published": 1796190840,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796194258,
-   "id": "e0a0d53dd5a7bad5",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1010,44 +854,6 @@
    "big": false,
    "cluster_size": 36
   },
-  "5df593ad8580791f": {
-   "title": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0xjTHk0eEhJZ2FZRWE4RWk3Y1Z5eFpLcFE0anozWWliUWhweUo4R0pfcXo2UVl5TmVIeHpFSzducU02Q2lLNlRfZElNSjd3WEhrdF9tbVpQaDhaV0xCaWZLdjJfZDR2bjFYUDlFcU5ld2JKSDk3WTJmaElodlE2WnIwc285aWVMVHJ3ajhvWHhMNWR1RlAwOTktZlc4c2ZDLUlDNXVmSnIxWlI1UDlZbV9RUWxhc0o1bXc?oc=5",
-   "summary": "XRP Hits Five-Week High in Profit-Taking as Price Stabilizes TradingView",
-   "published": 1796191260,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "5df593ad8580791f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e35a61c060131c54": {
-   "title": "Convert 1 LIZARDMAX to BNB ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HemhiYW5nUl9sd2J5eVRTa05OOVFHVEVQTWtKZUxuLUxRVVVwU2N4Z1F5c1lFTGRSa0lCeEdqNU1qN3BoWW80NzJkQmI0NWhZU2NySHJLTmNxTENEN0E?oc=5",
-   "summary": "Convert 1 LIZARDMAX to BNB ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) Holder.io",
-   "published": 1796190747,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796195456,
-   "id": "e35a61c060131c54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "4ade45e792159279": {
    "title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXLUJSeTJDaWJWRjhGQ0NzdDZ6cGlxcG8ydGtneFNJNkhqSmx4RllfZ1A4eTJsU3plcFRHTXdweklESWtrODItYkRHb0FKZmZwVGdIa0dLZjF1Zw?oc=5",
@@ -1229,25 +1035,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b8be95db5a5913b9": {
-   "title": "Convert 1 LIZARDMAX to LTC ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53QUowQ2pRQnZqLV9HcG80RkpWVVZVU2kzX0wzMTRHbG9fUzNiLXlOWmZQaFljZHltZE9DRkRDSGVYWWJXT0FVLUNhbDVpWHZWRkdmX2tsUDEtd1BZWlE?oc=5",
-   "summary": "Convert 1 LIZARDMAX to LTC ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) Holder.io",
-   "published": 1796190751,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "b8be95db5a5913b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "d00e72168e1f9b1d": {
    "title": "Cerebras Stock Jumps 17% After Nvidia Deal - www.trendingtopics.eu",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWTRDNU94ZEFwemdUZFAyb250Q0EwbkRkd3UtZlZkZlZVQjNPRXlaXzBqUERlLTI1Vi1zU3I0dEJpUHd5cVpBOXVJblU5TkFSemlVQ1c0YTZDbkNxQXpHOEpZNVlsSldtZ3hONllyb09wbjNtdThF?oc=5",
@@ -1386,23 +1173,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "81a5033359ebe4e1": {
-   "title": "Convert 1 LIZARDMAX to BCH ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BSTdaWFdQZTFNcDZkWEI4YnR3dlZ0VjBVVmh6Mm5tOVZSd0dEZVBZR0ZFTnoyMC1FTDNiV09uR29RamtRU2dmdW41UUlFcDlyYk5mZS05eWZZMUVyY2c?oc=5",
-   "summary": "Convert 1 LIZARDMAX to BCH ‒ Real-Time Lizardmaxxing Conversion (Rank: #10410) Holder.io",
-   "published": 1796190748,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796197260,
-   "id": "81a5033359ebe4e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "76a073da5de38702": {
    "title": "Dogecoin rose above $0.059 as derivatives senti... - Pluang",
@@ -1550,23 +1320,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "8d9d263eefbf581f": {
-   "title": "Convert 1 CONVIK to USD ‒ Real-Time convik by Virtuals Conversion (Rank: #8291) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QN09RaHk2UXF6V3lfc05jTWJqbGU4UGhGdnpZZjZUemkxTkxEMnlaalNGWHN2dUVDR2g1WUtoM3BHNzJRSmNCajlLLWdvczVjcy0wVg?oc=5",
-   "summary": "Convert 1 CONVIK to USD ‒ Real-Time convik by Virtuals Conversion (Rank: #8291) Holder.io",
-   "published": 1796190751,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "8d9d263eefbf581f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "696c5054471da4b0": {
    "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
@@ -8327,25 +8080,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "db78b24b35a4d43b": {
-   "title": "ETH Selling Pressure Tied to Surging Oil Prices, Tom Lee Says - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmVUQk1tc3VYLUFGMTdfNTF4ZUs3c1l6MGZGSXZNclJhS0dIVWIwZEZ0SzBVVmUyeWpOQWF1eENobUhOWGE1MXduXy1tYllmRWdmaXRYLVFnY3dMMVFGNWZoUHZWOGlTV0FsQXN5NDVQTXQxUURNLVRzMTVGRWtueFRIZUY5aHRnODBFcDdGdw?oc=5",
-   "summary": "ETH Selling Pressure Tied to Surging Oil Prices, Tom Lee Says CoinMarketCap",
-   "published": 1796191004,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796217067,
-   "id": "db78b24b35a4d43b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "485e54b0a0ae3bb7": {
    "title": "Solana Mobile burns 2.9 million SKR since October 15 program launch - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczM4bHJNNFp2YU1mM3VhclVaRzF4aTVWZnJCUW5tbkhsNEdVdDBhRlpPSFFSdjJwTEE4cFdFX25nUHB1NkQya2pCWUhTdEZoNk9tdHRUbzhwQ0trSzVhaDZPeWF6cVU0R1BQcXRySTl2NXRyZzViSXVSd2FnVWxXSEwwWU5qWXZOeW44dXBmeFlnWHhYOTBaWDNn?oc=5",
@@ -8514,25 +8248,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "2a5ae0e918179b4e": {
-   "title": "SET Index Extends Losses as Traders Mull Potential Fed Rate Hikes, Middle East Conflict in Focus - kaohoon international",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTM0I2Y19HdDc2RlBISGJyV1Q4eFBuU3NKUUx4bGlReTdjcjV1YnZNdVJQbDdkMWFvN3RHcWZaZ2ptSXhGeE0xbHk4V0xyWW0yQ0RVeTBFb1BUUnVIaDZLVg?oc=5",
-   "summary": "SET Index Extends Losses as Traders Mull Potential Fed Rate Hikes, Middle East Conflict in Focus kaohoon international",
-   "published": 1796191010,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796217067,
-   "id": "2a5ae0e918179b4e",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "bf66396e2278a725": {
@@ -14360,25 +14075,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "bdecf09555142266": {
-   "title": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3ZlSnFscXk2X19pZWxCaHlNMHFtTURpSEtiNGtXMW93SUktS0FqNEU2X0d6LXhOTjdUMFJJZjZFdTFlVkF0OXFyNEpSNnVoaGxQZEdremx2UHRBa1hxT3ZCa25VZXJkT3dkLTRvRnRnWmdxUzh6YlMxZnBJOGM0Zm5xTXFUWEEtWFBDS1R3TllkT3Q4TW5PRGNtRQ?oc=5",
-   "summary": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns AMBCrypto",
-   "published": 1796191202,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "bdecf09555142266",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9141f135db49d8d4": {
    "title": "Solana (SOL) Price Prediction: $72.41 price holds above key support as ETF inflows and bearish December seasonality clash - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjlVWU00dElNQ3NkalRrQktfTWZ5RVk0VGtWV0xGTlQ4SUNPZUpqRXNMT1lZX0R4OVp1akF1ZEVjNDRSUFMwa2FuVUpsZDJrLWhacHFsZVlVaTBFY1JrR3ZfdlZWeUhjS2xHTWozUS1zOUhveC00eHVtSjRwMjVPa3dSd0l6WlFyRXJzbHlHZF9jcHpEaVRaMjUwMno?oc=5",
@@ -16085,23 +15781,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "e25d667f717df095": {
-   "title": "DFlow launched an Equities API linking six Sola... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSW5VTnhaM1JfSXJLQXhaR0F5elhKdnFYSFp3Q3hfQ0tEMkxxd2VKaXo1WkdERjZDeGo1S2VGSXpiUFNpQ3V0S2N5azdjaXJZSVpERW1NemQxTjJYNkwtLVEtQmsweDI1cGhIbnF6UF9oT0cyTmRrMUJtd3Bpd2IzMmdWeTBjWlRxVkNWUHBqbFA0SUE?oc=5",
-   "summary": "DFlow launched an Equities API linking six Sola... Pluang",
-   "published": 1796190679,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796232054,
-   "id": "e25d667f717df095",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "254964f80c053c74": {
    "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now? - The Globe and Mail",
@@ -32412,7 +32091,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e4033f7701c62d22": {
    "title": "Sterling falls below $1.30 for first time since April 2025 - Anadolu Ajansı",
@@ -56062,7 +55741,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "01c354b32602a122": {
    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock - Yahoo Finance",
@@ -56805,7 +56484,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4b45b0814fc5a171": {
    "title": "South Korea Crypto News: 26 Firms Must Report Transfers, BTC Reacts - CoinGabbar",
@@ -64186,7 +63865,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8e66ef3938e4ce64": {
    "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - WTVB",
@@ -65376,6 +65055,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "a36786a582dd7faa": {
+   "title": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jbC1jdFJ5MjcxaEhxNjJhNG5idjR1X055czhqOWc3NXV4NDdfOU5lR0txU2ZDVXdCN3FVdUk1WGtSTFdmNkptcXhnVmZTdC15VklhM2xwRThNZUVLazlkaXlsYkZQalFxc09tMUdTdmZPNDQzLUc4akVISQ?oc=5",
+   "summary": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? Crypto News",
+   "published": 1796363820,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796364082,
+   "id": "a36786a582dd7faa",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24e8ac5140dbf846": {
+   "title": "Starknet Price Prediction: What Next After the 30.88% STRK Gain? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xU0NQWWRyX0RJTWpMMGloRV93bFRaZ08wNjVVOEhITFQ2d1ZBR1NqSkdDWnZhTFVhUVg0ZXlDR3FOM2NTcElnUjBXZVYyUEI3Znd6d1RBdWYwdHhHOElLOGp6Z0pXUQ?oc=5",
+   "summary": "Starknet Price Prediction: What Next After the 30.88% STRK Gain? CoinGabbar",
+   "published": 1796363280,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796364082,
+   "id": "24e8ac5140dbf846",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48190d2594db25ef": {
+   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaVMwYnNlS2VaRmdsWFlXR3lEZzVic0JyTTJDSjVXb05iVy0xcnZDckdoSmhpNUJDdUZTbnFYME1aZDNkc0pMQXdRR0lLSXNrbzRLRGx5M1cwbExqR0RHaEtvVzFwbk9oX1pkaTdEcHBRLWlBcmljSTNTZEZUOTQyak95eEM5cTlqTmFidXRsb200N2xkZV9BMHAzT3JhQUhKZEYwWUtOSE9oZnJrTEVSNWItRkZRd2MzNnRrcDliYzR3RXFBLWpnRzBOZm4zclp0bHA2ZWNVem1WUEJtM2xjdzFRS2J5WVJrb19jcmJB?oc=5",
+   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Business Wire",
+   "published": 1796281200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796364082,
+   "id": "48190d2594db25ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c76fb5aa5691d0de": {
+   "title": "Finansia Recommends Buy on Dip as Tech and Fed Rate Concerns Ease - kaohoon international",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fYXBZaWxEdEZreGw1VmtVTUFtb2NzRWFyWU9OSmdDcFhuRVZzSTd3MHVuWWNHSE1Pb21Sems3eHFTdkxCTzNkZ0xQVy1kOVBZMl9adEpkc0psUDU5YzMxbQ?oc=5",
+   "summary": "Finansia Recommends Buy on Dip as Tech and Fed Rate Concerns Ease kaohoon international",
+   "published": 1796359872,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796364082,
+   "id": "c76fb5aa5691d0de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

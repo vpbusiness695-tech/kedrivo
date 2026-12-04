@@ -16,15 +16,15 @@
    "risk_usd": 22.57,
    "notional": 976.61,
    "entry_ts": 1796339463,
-   "checked": 1796363458,
+   "checked": 1796364082,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 22.28,
-   "last_price": 509.01,
+   "unrealized": 27.01,
+   "last_price": 506.49,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -1750,6 +1750,10 @@
   [
    1796359861,
    2257.12
+  ],
+  [
+   1796364082,
+   2261.85
   ]
  ],
  "next_id": 26,
