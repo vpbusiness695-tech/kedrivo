@@ -19,23 +19,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7fc0654c32739ddb": {
-   "title": "U.S. 10-Year Treasury Yield Breaches 5.06% Again as Bets on Further Fed Tightening Mount - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSGItdG56UUpXWFQxZ0pER2IyOTIzVzF6S0dCTDdZWWxtZ2Z2ZXZ6cVJUMDRaT0tDVGpYRG5raFhqMHkzc2JzZFdEM2NlMjU2TVlTQnNOSU9tT1VMNkRKRGJjakpMaFZtaDd4dWQ5R2NlRzNaUkE?oc=5",
-   "summary": "U.S. 10-Year Treasury Yield Breaches 5.06% Again as Bets on Further Fed Tightening Mount finance.biggo.com",
-   "published": 1796174760,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796175651,
-   "id": "7fc0654c32739ddb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c01f77898b6ac586": {
    "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
    "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -370,25 +353,6 @@
    "id": "8645f0dd9040610b",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d2494570067981f": {
-   "title": "French Senate Increases Cryptocurrency Fines to €50,000 in 2027 Budget Approval - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUt5WE1fRV9zemRxSVZmLVZvWUpha3VZSUlGenBiUnkyWEpsVU5WWlBWamU2OVY5Y2JoV2RvVW9CeDhZWktYam9vWU9DVVBPd0FIbjZ1T0FUWFV1S3lnWS1yeTZpVVdleDNiLU53SXEwX196U3phNFF0Q0dxUUl1MnJRZEJaLWI3d1d6aGdNVm50OGxKOThfSFRQWjM5dHVxQk9ycHExY1Z5Y281c3ZFV1B4QnptSkVxSzFmczRtMEFQZ3poYnBTMHZWMUdzcWlX?oc=5",
-   "summary": "French Senate Increases Cryptocurrency Fines to €50,000 in 2027 Budget Approval WEEX",
-   "published": 1796174994,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796178674,
-   "id": "0d2494570067981f",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -2404,25 +2368,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "14a36d202dec9685": {
-   "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BNXk3d1d6cTFvMnpQekE4Vmh2YS16bTNkX1k5YnVleHpKNDExNmZtR19ROTJrWXFubVFtbFN2b2R1QjN1bXhxaGZnTU5OM0h3R3d2M3FR?oc=5",
-   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796174814,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796191858,
-   "id": "14a36d202dec9685",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "69f1c2950cc22b2d": {
    "title": "Binance Hack: $27.8M USD1 Moves, Recovery Unconfirmed - Bitcoinist.com",
@@ -10215,26 +10160,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "ffcb5dbd16cb4861": {
-   "title": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRG10Y0x2RmZsQmVTN1N5LU5fZ3JJZktSSGdGaFF5SXBIZXVSbDZkM3JSODk1X09nNlpRVE50NHBXRnJIMXJnQnJLOUtiMU5rUkFKeFNLSlAwQm9aNm1UN2IzSHk3VDZneFY4Undtc1M1aFZYZnFXenlSZmRfNm9fbVZYQXc2LTZ1VUg2bm5qNUhQNkp0V0tqRHJJUjVEYjA?oc=5",
-   "summary": "Coinbase Weighs In on Anthropic's Quantum Papers: Bitcoin and Ethereum Stay Safe Yahoo Tech",
-   "published": 1796174760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796214678,
-   "id": "ffcb5dbd16cb4861",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9b6c2288a4af086e": {
    "title": "Raydium Price Rises 64% as Tokenized Stock Trading Shifts to Solana - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFpBckc2SG5HSE1mTXljOFlrd2FTVmZpN0JNc2dLa1dzTENoYzZKNDF2QTQ2VHhObXdpZ2M2YkJ3bldPVzdDU2tGNEJ5VThkTy1MZWpnc0Y4N3ZpMFd6VUlheW9LYlB3NDNOTmoycUx2MkNXamYzVTdmMFVzOVZKWEQxM0cyd2dBVW45R0Jsd1VnN1ZL?oc=5",
@@ -10274,23 +10199,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "97575d920f244445": {
-   "title": "Anthropic and OpenAI Warn Pre-IPO Token Structures Are Invalid - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajdFZ2ZtM0FWVGMxY3laZWhORHRhRWVYU1lqUkFtVkgtV0paN2F3XzBwRTF4LUJ6SjFuU2RXNGZtaGE3aXk5Nm9EQXdydUtSVFBXSXBib2lRQWtwSjlOZVJ5NWJjR1ZWQ094UnhhcXdIcjZKUmE0MHcwMnpfUDNCUDUwMklMVkFOTEE?oc=5",
-   "summary": "Anthropic and OpenAI Warn Pre-IPO Token Structures Are Invalid CoinMarketCap",
-   "published": 1796174937,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796214678,
-   "id": "97575d920f244445",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec9f2bd6a82ddc27": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -17746,30 +17654,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "2650c21c5cdecaf0": {
-   "title": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVJUQW1ZM1NwQmtjWnRKLUpZUzZVbVpOakxETE1ucDU2SGlvMnBrdS1ybjJKUldGb01TdHlHNzVvYThBbFRuUTlBN1ZUV0xwcmlvS05HNVJwbkpYcU1ZNEJpbXZjMGlJS0l2NlpYbzJoSEN5OENiX2xxVy1VNzdmQ3Bwb0hBV3RxSXhrSUhDZXNEdWN4dDVKRUFGVmhJdw?oc=5",
-   "summary": "November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked Bitcoin News",
-   "published": 1796175058,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796228461,
-   "id": "2650c21c5cdecaf0",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "bdecf09555142266": {
    "title": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns - AMBCrypto",
@@ -62989,7 +62873,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1bf3dc31942e73f5": {
    "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates - Fox Business",
@@ -63386,7 +63270,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "de2083b5ad34a830": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Midland Daily News",
@@ -63405,7 +63289,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8b8d6c119c01d778": {
    "title": "Friday's jobs report is expected to show a labor market that's back to slow growth - Yahoo Finance",
@@ -64173,7 +64057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3ff2416103470f45": {
    "title": "Nvidia’s Sinking Stock Takes a Toll on Morale Among Employees - Bloomberg",
@@ -65123,7 +65007,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3bb4cabb80f243dd": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WFTV",
@@ -65142,7 +65026,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3b41a782c87a6568": {
    "title": "Bitcoin Just Hit a 2-Year Low. Warren Buffett Warned Investors About Bitcoin for Years. Here's the Smartest Move Now - Nasdaq",
@@ -65281,6 +65165,148 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "c103ae028ab32b2f": {
+   "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
+   "link": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers/",
+   "summary": "Fresh blocks would show ApeChain processing transactions again, while moving APE through KuCoin depends on its Ethereum or KCC route reopening. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796347200,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796347877,
+   "id": "c103ae028ab32b2f",
+   "score": -0.964,
+   "words": [
+    "exploit",
+    "suspends"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5f242edea6512587": {
+   "title": "Cardano Publishes Post-Quantum Migration Roadmap - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUkwU1V1ZUdzVVlVNWJNampnR1BIdHZJU1duUnZCRmVGa09Uc2dVWGh5dElnQWNIODh5MU9CWDY1TGxzWmJKN2pLMENKU0QzNGNldTJCMUdlNUJQOEtQaVJRclRhNVZkU0M1SUhKSmpkN2ZwUk9LMGN3SVhoS1o3cl9Wd3NnNTV4M1E?oc=5",
+   "summary": "Cardano Publishes Post-Quantum Migration Roadmap KuCoin",
+   "published": 1796347353,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796347877,
+   "id": "5f242edea6512587",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f40c09065f12839f": {
+   "title": "Leios Reaches 1,000 TPS! Charles Unveils Cardano's Gibbon Era! - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yMG1oaS10eWZseXZsdnFJbFpmQlNXc0g2dWtXRmdmYWNjM09vRFB1WFI2SGhoUkRvN1Nz?oc=5",
+   "summary": "Leios Reaches 1,000 TPS! Charles Unveils Cardano's Gibbon Era! Howl.Link",
+   "published": 1796332944,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796347877,
+   "id": "f40c09065f12839f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2cf5cd4b5645635": {
+   "title": "Watch Nvidia’s stock price as Huang faces Congress - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meGN1cDRaemZzUEhFcl9rbFM4SEljRnlJSGpLN3ZmSklFc1R2d2V6MjNTeW9RcFZkSklWVkxfYWlPVmNSZlJhOVE1Z0ZxTWxPWVlfYWh3TmJfdmZhcnpV0gFcQVVfeXFMTm1pT2htcWQ0bGl3S2FMWWkwUGJkdHl1czA0WU5peWg0MjdyWUxodjhRREdGMzVlT243djFmaTRfVjF4T1NrN0pvdXdiV0NaLUdwQkZRaGlIMHlaODM?oc=5",
+   "summary": "Watch Nvidia’s stock price as Huang faces Congress Modern Ghana",
+   "published": 1796346000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796347877,
+   "id": "e2cf5cd4b5645635",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cd3408ac7e2d38a1": {
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - 95.5 WSB",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeC0yVHdMS2VrV0xFajdDc2k0b3B5b0owRHJJX0JFQ2pvS2dmR2hPNEtuU0tmazFYNi1wZXExd3k2dThmVWlVaTlPUDg3NjNKNG5BTjlQZXFwRzBDVmdsY1NNNXZzejVJaVVSTlRzQlJSYUpyUWNRak9Dc3ZlWVZlZHdWOWswSFJHaWVYWEhB0gGiAUFVX3lxTE1nMHJ5aTFaWE9kbWJmSnBoNHFmQmR5R0cwS3RVQks0aTNadHI1OUFlOFhEdU5xZWg3a3pjUEVmZllrZWpWa01ia2NLR3d1YldaV1kwcVJoYkRWLVh6a0xUQmIxS0tuUGZwYmxib0lPRU1POVJHZXRna1hhU19iRklUeUJPYllOXzhnaGVIcHFqTzlhNVVndmxqbnhuMjg1Zm1TQQ?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth 95.5 WSB",
+   "published": 1796337697,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796347877,
+   "id": "cd3408ac7e2d38a1",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "987d59bf9bcef8a6": {
+   "title": "Ringgit Holds Near 4.17 as Dollar Strength and Fed Rate Bets Cap Gains - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQdzB1QXU4MXp5VHpkak9qeUw5UHNjZklqRnFHSkNCamY4LXk3VDEzbkg0M3FXdXJNcTlXYWFCOXl0WkhmcFFyV2hCOGRKaWp4MVJFLVE2Sng0eUZPUFdrODFKZUpqNm95a1Fib3R0S09MNHdBd3c?oc=5",
+   "summary": "Ringgit Holds Near 4.17 as Dollar Strength and Fed Rate Bets Cap Gains finance.biggo.com",
+   "published": 1796347500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796347877,
+   "id": "987d59bf9bcef8a6",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c64a996904223239": {
+   "title": "Hike: Fed Set to Raise Rates Into a Jittery Market - The South Shore Press",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkgzN0h0bnVXSTZ1MFZwVnhNZTJMeTdUS1o2UmN4YllCMTRfZHhwd2FHc0ltX2hVOTNjbE9CSHgzaXoyRkR6UWFfX1NHaEJZSmdZR2dEa1JqRW5kU0RjSmlzd01pWnE3QXRjSXR2dERCMWh5djdtMGN1QmxKQTJjcnBwblpxTWdxSjRNQkJCLV9Hek01SHFDcVlOeDNheFdJ?oc=5",
+   "summary": "Hike: Fed Set to Raise Rates Into a Jittery Market The South Shore Press",
+   "published": 1796344956,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796347877,
+   "id": "c64a996904223239",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e353cb19790aa4a": {
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+   "published": 1796200104,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796347877,
+   "id": "5e353cb19790aa4a"
   }
  }
 }
