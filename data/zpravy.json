@@ -1,102 +1,5 @@
 {
  "articles": {
-  "511f8f0864597f45": {
-   "title": "Ethereum Developers Propose New Lighthouse Security Checks Amid Network Validation Concerns - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1RCUFNoNElBTnJmbXhDbk1mWldQZjlJdkh5ZDdZU1BPOGxUcEtoZFl5bFlDaE1WTVN4UlBpRmFya0pIWVY5MDVxZ1BvcUdJVnFsWndlZmRMWlNibVJlNEFSUnZtLXgxSnQ4Q3pnVTlMNzlTODNCT3lPUVpaY18xa0pBLWk4WTJWZ0s0bDFBd0ZVT0lUVHZjQy1LYUNOajRrdGhYNExhNVd5aTNpaUdyTmJyUQ?oc=5",
-   "summary": "Ethereum Developers Propose New Lighthouse Security Checks Amid Network Validation Concerns CoinGape",
-   "published": 1796233420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796233863,
-   "id": "511f8f0864597f45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "58d2bb9712870481": {
-   "title": "Alpaca Got FINRA Approval To Custody Tokenized Stocks - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzRhOXZyUGhjbmk1RUFTT0hZZHhSdVkzaFEwdUEyblpIdjI2RUp0Z3I4dFRPWmlIcW9pd3NlVDJqTWVjZVlJSlgwM0I4Q2FDdm1mRzF5clJJWWhPNGpDSEhxTFlUNUlmMnIxYUtFOTN0ZG8wUlpfaEVELWFrdmY5bWJR?oc=5",
-   "summary": "Alpaca Got FINRA Approval To Custody Tokenized Stocks DailyCoin",
-   "published": 1796233440,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796233863,
-   "id": "58d2bb9712870481",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89a5a7a6860e76ec": {
-   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMzFaT3pWaHdKcW9Eb0JuVENwWThxRUVjRWxnTUYtQnVyYWNXamFGUWlNdFI5MnRhUkNwS2gxcjdDQ0tfbHMtMDFhMkFnWkR0ZjAwQ2VFVVZMdVd2NE5ETjBuaXlqNEdIcV9BTXVFM1lhcU1DVWtnbjNVak5mUlRqQXU2cVI4TE91dWtQQ0tVZE1KajhoXzk4NFhOaG1UNE1EN1ZteVBnR2lhUU51NEFfY3dNSWRhYU5mdkdzeG5QWEx6azBGNVUyaDIzaDNHTWdlSUFXZ2xFSUd4czR0ajdiTER3WEo?oc=5",
-   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. The Globe and Mail",
-   "published": 1796233394,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796233863,
-   "id": "89a5a7a6860e76ec",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "f927e92cf17b4c8b": {
-   "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd05hdHZuTEpTWVB4dmNkN01UeUtSZF9VQkVpRXVxeWlHVWo5LVFoUmJ0VXQ5Y0FsNUV4VzNxX0hvTUFYY0V0eks3UmhHSXJpV0pNNzJQd2JvenlPeXNvSUNnNDJmTXBRX2YwdWlnelBKRE1EWXhNOGFnYkF5MXRLOFRlWnFXU3ZLU2lrYWF5eDEyam5vZFpmS3VGUVh6TTNmbnI1R21jTndscmhNYzJnczduLURlNzQ?oc=5",
-   "summary": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today Benzinga",
-   "published": 1796233627,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796233863,
-   "id": "f927e92cf17b4c8b",
-   "score": 0.422,
-   "words": [
-    "rallies",
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89fc52da4138e5cf": {
-   "title": "Frozen USD1 from Binance hack returned to exchange",
-   "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
-   "published": 1796233317,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796234489,
-   "id": "89fc52da4138e5cf",
-   "score": -0.994,
-   "words": [
-    "frozen",
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "4141f8aec4c07eec": {
    "title": "B2C2 wins BitLicense for New York OTC crypto trading",
    "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
@@ -135,44 +38,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "dc2cf86e3928bd01": {
-   "title": "This Bitcoin Indicator Marked the 9 Past Bottoms—Now It's 'Time for Number 10' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0N4NDh3N3VjQ2RzLWpydTdwaDl5bzQtT0RBd3pGSEZkSUM4SVYzSzhPN2daUzZ0UXhnZUcwWm9TX3VBTDBZdC1DU0R0ZE8xRDh5UWFSSHVsSVhqSk9Kek9MNWJ0Wm9OMHRQNWNIWHB3WXZCd2xyUXJHc2IxT2c5RGFJWHNiYkdiZFhnd20tNUtNZlJXbjkyRmpBa0JoWFdQajhqMHk1VTJULTMwUVE2QkxrQjVlQ25fSUJReFIyVEZ1SEJHcXAwQzNsazdtMUw5ZUFn?oc=5",
-   "summary": "This Bitcoin Indicator Marked the 9 Past Bottoms—Now It's 'Time for Number 10' Benzinga",
-   "published": 1796233775,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796234489,
-   "id": "dc2cf86e3928bd01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "592dd8b1a51c08a8": {
-   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW1pOF9IZG5Pd0Q0S29rRzhsSlozcnlDdkhJZjRBZ2dYSHg3cmg2em8xNlF0Rm9YOHNQNVNvaE0tOTBrVGdlZHNUVzVSdVJYSzdXcy1RU3ZDdS1WOWZhX1dUUkMxMG9RU1FaeTg2WXMtNnpDNklkTGdNU1J2QW95Q0RaU3lhWnFDVU92VHJuRFE3SlZKekRvdEQ5SG5qUURUVHU0WnVQbWVORGJzRnQ3QUpwdEtXdTBsZDdzYmEtVFJzc2ZqczdtdzR1aE90Z3ZncFNFUkdrTHVQQQ?oc=5",
-   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. The Globe and Mail",
-   "published": 1796233513,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796234489,
-   "id": "592dd8b1a51c08a8",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "4e5c2d7a6ff18c40": {
    "title": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations - FXStreet",
@@ -412,25 +277,6 @@
    ],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fd0d404a9be0e7b1": {
-   "title": "Rep. Stephen Lynch Links Bitcoin to Ransomware Over Regulation Gaps - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZWpCNmNoUk9OZjdVYWk1bkxGcExIYVVMTTRRRlVseXZqMndyRHJUWGlnMzNuOXVCaDlRVEdhN0pBLVFhcUh3bU9mZU1FNkptRzFDNmp1ZmwwTms?oc=5",
-   "summary": "Rep. Stephen Lynch Links Bitcoin to Ransomware Over Regulation Gaps www.tokenpost.com",
-   "published": 1796233757,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796235661,
-   "id": "fd0d404a9be0e7b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -900,25 +746,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b0e55d7ee8e9d2c8": {
-   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM19DRHducUN2OWJtcUI1OVB4SzRFekhHNVJYV3JnUFpEYTBVUFVVYUEzWTlpdXhUeUpmRGJYTzRkNEdXaDgtTnN4NkpkTWpzdjR6QWxyazhuTkh2WEJLb3JPOEdyUXYxcVpCN3pNWjMwSzMwSjVKSWRhSTE2WGRELTZVbGRCdW0xMDFXRDB1N2V4b2ktWG9mSw?oc=5",
-   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. Yahoo Finance",
-   "published": 1796233322,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796237457,
-   "id": "b0e55d7ee8e9d2c8",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "be64a113eb1875a4": {
    "title": "Gaming Giant Trades 79.5 Million Shares for Bitcoin Mining Power - TradingView",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUtid1h4WVVrdUdCbTVDdXg4TnVyV3JQdGVlVmxZaThIcDU4dG5oWTEwY25SSnotOVNoLUVpR043Nm91bm9nZW9GOGtmM2pCamFVbUEtSlExbGxyRmE0QnBSOWhLSTZ4cWo1NHJEcFdfNWZzajg1dFpvMVpPUzFtY1JEVkpQbVZlOGhDeE5EWE9pd1daaXpYUVJJQWlzSFRuTWhoOXdaY0xueEwwemp3VnBsbTlldUNmNHNLd24xOA?oc=5",
@@ -1296,25 +1123,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6d12a4ddf81e1a2e": {
-   "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0tQYnd1dzdFSzJNQ2ZFVU13czNvWTRqcTlXdU9ITmtZaUNvMDcxUHBPRDBpeEJ1MmdYMkdXbjRTSUwta3JkYXBYR0g0ZXBhQm9oa2taSmdHSWROcU5DOE9JakoydmFpUkFNZjhLOEZ1a09PMnpUVUlIeDJ0VnlBZEZSVmFHdw?oc=5",
-   "summary": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243. Nasdaq",
-   "published": 1796233320,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796238658,
-   "id": "6d12a4ddf81e1a2e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "69349c07df0aa359": {
    "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - Yahoo Finance",
@@ -33724,7 +33532,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "16ffcbab4c22365a": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off By Reuters - Investing.com",
@@ -34743,7 +34551,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f30804890854b401": {
    "title": "Today's Mortgage Rates: December 3, 2026 - MONEY",
@@ -43049,7 +42857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "200cdc992ab4c8d0": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Globe and Mail",
@@ -43812,7 +43620,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "04dfb7e6b6dc3f10": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
@@ -44258,7 +44066,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d4fa7ee2163143fa": {
    "title": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
@@ -52608,7 +52416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "74ffc90b7ef9d3e3": {
    "title": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report - Coinpedia",
@@ -56316,7 +56124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99fbb3eab180cb8b": {
    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
@@ -60618,7 +60426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7fb332ed873fb127": {
    "title": "Strategy Slides as Bitcoin Sinks Toward $50,000, Holdings Now 33% Below Cost Basis - Benzinga",
@@ -61320,7 +61128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f97be696c7f58e13": {
    "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven - CNBC",
@@ -63017,7 +62825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ffb28c31f7669ff0": {
    "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - The Motley Fool",
@@ -63038,7 +62846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "356f701b0ad6348d": {
    "title": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k - Bitcoin Magazine",
@@ -63198,6 +63006,182 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ea296a3a59b64397": {
+   "title": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjJZNkdIc05YMGJ0TFhBNEZwM3FoSlM3SE1OTHUzbTN3WnVtOG1zUWY4YVcyS0VUeFI2N0s4OHNIWGo0ZDdvbmhia2I2aDJ4QjU3Z3VUVjdGOFVmSmgtNkx2bFFKR2RXdnVtWEhvai1YbGRWWG5yT0FhVVdScm1Rc3FTcWQySVZoWGpRb3JHNWQ0LVFmSDBkYVE5RlFLcTItUVE?oc=5",
+   "summary": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. Nasdaq",
+   "published": 1796402220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "ea296a3a59b64397",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fea99d9ec37910f4": {
+   "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0FMdmtST1NvLXNEWnJ0aXVRc05HdVN5dFVCQnlUWU96MGllT2dQeVJDeERTRmxyejlWUEdNbzV1SVZpTFN2THRKeWcxZTlBWklfd1VxRHNrVXpxZmY3T28tMTV6ZDJHVU9taktsUV83SGhuVURMcmdteGRuQm03TXFfRlJIaFJWVExSWXhwS3BzVEVoNlBZWTZsODM?oc=5",
+   "summary": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? Yahoo Finance",
+   "published": 1796405119,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "fea99d9ec37910f4",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d3b78307ea3f89cf": {
+   "title": "Bitcoin flirts with breaking $50,000 mark after ‘largest capitulation’ ever - CNBC Africa",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjhrSzVFaWJ4SHk1QUl1bWo0c2FfZTFQRzVWQmRSQjFPVFpIcVlfRXEzZjA2TU1zSXBldWRVem9WZnU2YXhmSlRzOVJZUU1jb2c3ZHgzN2p1ZmlEVWdaMzVsVE9IT2MtQTVEUk1ORVFoOGxMa0RVQkNaUTF5b0FNS0QyQWxtdDIyZ0lWY1hXQXFjQWVhT0ZaZldfTlhRdWdjVTFQekRB?oc=5",
+   "summary": "Bitcoin flirts with breaking $50,000 mark after ‘largest capitulation’ ever CNBC Africa",
+   "published": 1796399956,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "d3b78307ea3f89cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "628d1da8e6d44d55": {
+   "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3?oc=5",
+   "summary": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon Crypto Briefing",
+   "published": 1796406162,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "628d1da8e6d44d55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52a1000c2fe46888": {
+   "title": "Quantum upgrade plans keep Solana facing risk context, with key security infrastructure under review - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmhIOWVaUmxMNXBpWWpNZ296NnlDUnduc0trdkJWWnJabHJhR1BMbUlpWFJHSFVFVWFQZldkcXJpM1NLWlF0T1pPSUJmdzR1bVhFZFZQN3JMOUFQTFNQRnFMaWZ0WnVZOHpUY3NGS2psdm5VX25YYTVDZWI1Yk1wMDNDSUZFM21RT0tvU2hSeC12ZGs2RVlmdVZkVmVWQQ?oc=5",
+   "summary": "Quantum upgrade plans keep Solana facing risk context, with key security infrastructure under review Traders Union",
+   "published": 1796405693,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "52a1000c2fe46888",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f381e602f0dcafd": {
+   "title": "Solana accelerates quantum resistance roadmap with March 2027 mainnet target - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxamg5ZlowaE96dENPeHc2WnNiNUNCY1dCUW1heVRxVU9kMGpJQnRxRHVEamVhM0NYRUpqMXN4bC1HWThob1pmTkRHZFk4WmdkZTNHbkR1dnBEekxR?oc=5",
+   "summary": "Solana accelerates quantum resistance roadmap with March 2027 mainnet target Cryptonews.net",
+   "published": 1796321057,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "9f381e602f0dcafd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9858546b737974e": {
+   "title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4ZjZGY2VFU2xkWi0xQmdjYm9MRVpGRjhJRE1JUFY0SE1wSTlNb0NYWmNORWFzbDI4cnJHLW1EckpSeEFSbUZ4bnZmX1Y4MG45T1lwcUxEN04tV2ljMEplOFdscWVDMXd6TWxqd20tSGxsQ1V4bGp4Skl4YTIwUnN2UWpMeEpzcWlzYTM4NkczZzhBU1dXbVp1SjQyandGQlowenZPZ2hrd2h6Y2JmQXhmdG8?oc=5",
+   "summary": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week CryptoDaily",
+   "published": 1796396400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796406666,
+   "id": "e9858546b737974e",
+   "score": -0.978,
+   "words": [
+    "slides",
+    "stolen"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "803878e4977ac285": {
+   "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) stock price, news, quote and history Yahoo Finance Singapore",
+   "published": 1796396614,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796406666,
+   "id": "803878e4977ac285",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "97e60566b70103d1": {
+   "title": "Why Nvidia Stock Just Dropped Again - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ERC1keUhacXVfdWhMa05ZZnE4dDJEMVJ0SzRJTjZKenFndUQwUXFvM3p3amVwemdNNUlVRGh4UURmX1JnVTNNSmQ3M3lLZndzZGZzYjhZbm82OWJlczltZkRnWTFTWGZEZ1JYS2cyamduMHZqRjBhUXhyX3Q?oc=5",
+   "summary": "Why Nvidia Stock Just Dropped Again The Motley Fool",
+   "published": 1796405102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796406666,
+   "id": "97e60566b70103d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

@@ -59,16 +59,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "ADA-long": {
-   "coin": "ADA",
-   "direction": "long",
-   "since": 1796147458,
-   "until": 1796154658,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
@@ -112,12 +102,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796325665,
-   "until": 1796332865,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796406666,
+   "until": 1796413866,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
