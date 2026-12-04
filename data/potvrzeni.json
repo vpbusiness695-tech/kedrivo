@@ -159,12 +159,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1796389292,
-   "until": 1796396492,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796400528,
+   "until": 1796407728,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
