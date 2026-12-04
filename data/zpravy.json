@@ -1,24 +1,5 @@
 {
  "articles": {
-  "ccec3c9ae15c5486": {
-   "title": "Bitcoin Price Prediction: Can BTC Break $61,400 or Will the Triangle Floor at $58,500 Give Way? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4SWpDUzhqcHdRQlVyY1FWRVp0RHlfWE92bUxQUVNkd1piY2hjaTFFbElpcUVVSmotN2Fkb3ZrU0dpaXlVZ1pUREtjNUZvS3RHb0E1cTZvUG4?oc=5",
-   "summary": "Bitcoin Price Prediction: Can BTC Break $61,400 or Will the Triangle Floor at $58,500 Give Way? Cryptonews.net",
-   "published": 1796248365,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796248891,
-   "id": "ccec3c9ae15c5486",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f6a72cef1cf7b606": {
    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,27 +15,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e9a1245304584412": {
-   "title": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWFIaTNtWTVuRkxjNTRBZDA4N0JnaFI4WGNleENzOUZINGVaQnRUbW9EUEdhZDBTNnk5OWhsUno4eVgwR0JhcmYxSXc1UVczTnJVdklGNExXMTBLQXJTSk5Oajl2ZVZnOXNZWEdTR293Q3o5XzZxZ0dFa2VYOVdDYUQta2J0d1Y0SHQteU9zdHJ3YUFPM1dHSkh0UUNiVTJxeFlSWmdNekVVbi1IMHVBVW5YLThkMXk4bkl1dnVSejhkeDU4OG40?oc=5",
-   "summary": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await Benzinga",
-   "published": 1796248807,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796249464,
-   "id": "e9a1245304584412",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 2
@@ -110,25 +70,6 @@
    "kind": "krypto",
    "first_seen": 1796249464,
    "id": "6adda7383938eb3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96d7aef17d3c1bb5": {
-   "title": "Algorand Bets on Ethereum Coders as ALGO Price Fights Death Cross - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NaGxqVXJzYWdnVS1Kb0MyT0NPM3dCUXhabkplWFphOWhFU3F4bTBIWTBtYjAxWXJ2eWJRLWJOdEVVR3R2RFJ0bFNGQjZiVGJCOUVhRmQycm5VNWc?oc=5",
-   "summary": "Algorand Bets on Ethereum Coders as ALGO Price Fights Death Cross Cryptonews.net",
-   "published": 1796248365,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796249464,
-   "id": "96d7aef17d3c1bb5",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -584,23 +525,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f5984923302d2427": {
-   "title": "Coinbase swipes Peloton chief accounting officer - Banking Dive",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGM1YXhzZjUxbFZnaFE0bmNNVGdkUFBIYTRXNzdvQzktTGxlblJsN2hnRVhJdHZ4X3BSLTk4X3dUajR3MG9TYk80amJwTDJORmVuTGh2d0hSVWxNazR0a0VxTFF6VlljcnUwR1YwYno3MDNEU24xbDlVS0VKOU5wa1V6TUFHMWFpNk84TFMwSk9iS2VUaU5EN0RCenlqTUhJUG9fakxmY1prU2UtXzU4?oc=5",
-   "summary": "Coinbase swipes Peloton chief accounting officer Banking Dive",
-   "published": 1796248408,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796252489,
-   "id": "f5984923302d2427",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6332433614830b2a": {
    "title": "AMD Vs. Nvidia Stock: A Look At Who Has The Edge Heading Into 2027 (NASDAQ:AMD) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXFIS1ZWV3BtajlIM3NhN2cyMi02YldsWHd5emtHMUVOTzhGNkF2MkVkTmpoLUpXd3llNl9saVVEajVhWFRLLVplN2toZnRpVmZWbWEyLVgxVmF4cklDNjRLR1N0ekpnQmFrcnAtVWJxMVYyVk1IT2YzQTBQc0RtVlVZZ0RJaHA5SU5mYllza0l2MjdkSTlVYkQyalRjempDNWRCcG1VLWRXamtiWEtmMFhQUHlfazA2Vk5SNmVyNlFNZw?oc=5",
@@ -617,29 +541,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f2aa937c8aef28a8": {
-   "title": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR05OaUwwQzRLN1Y2X0ZUSHdScUFDdUJEOWhXYXA0NkFQS2pGU0tuMHk1dWxZY1ZpRlpiZUdiM1pPNm9Ra2dWQ1oyVm5sRnBqQUR0Y3gxWERQSlRNRmdtV1J6clJiUHBLOVpKRGNScVVmYk9sTjF1SWJHVFNOZEtoRFVrNmJfa1hPaGVRV0NqcmRYeDc3cWZUZUVPbnN6aVZqVi1icVhEMmlaYUpmVTZoaWkwdF9KMVJkMGd5S1V2NTFfdUdyMFpfaGxFZlZpMHFwQlV5WmRFYXk?oc=5",
-   "summary": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain FXStreet",
-   "published": 1796248571,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796253062,
-   "id": "f2aa937c8aef28a8",
-   "score": 0.221,
-   "words": [
-    "jumps",
-    "recovery",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "cb84c36a7428f8aa": {
    "title": "Is Bitcoin The 'Nasdaq-100 On Steroids'? Not Quite, Bitwise Exec Claims - Benzinga",
@@ -1047,26 +948,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "98ff5d0e30c84090": {
-   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - camdenarknews.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdExEb3g3eklmOXg1S1B2ZzBWd092N3hhcUxyZE90QlBZT0s4TmxIb2l3d041N1Z4c0RPSXZ5NFNXMlc5bC1VTnpxS18xZWgtX1pLSm9NQ0ZHNHZNVGFHdzJjNmJrVjlIZmFXRkVGSjB1MDZGRm9vTTlLOWhpQlBQc011R0hKSk9ReUxKaDlkVGhlQUZPSm5yTldYZUk?oc=5",
-   "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check camdenarknews.com",
-   "published": 1796248800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796254854,
-   "id": "98ff5d0e30c84090",
-   "score": -0.075,
-   "words": [
-    "drop",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "77cf7067a6168ed2": {
    "title": "David Hochberg: What a Fed rate hike means for you - WGN Radio 720",
@@ -1641,27 +1522,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3f65192007a1fda3": {
-   "title": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0VLYTZMWkRIbnJOYUdLV1Y4M25wUnNnaXRaQmJPemlyUGJmQmtXRHF4R0JhMXFLRnlkSm5NdVJQbTBraWUwNzV6S0hGbjZLWjhSTW1aUjBBb1lSbUpQSzFFdDBXcDkwTVBNVFlWc21naXFnNDQwWFVpWDJ3M2tXSlAzZ3RrWDJwd3lja1FuYzBXZVdvLTliSFR0YjhpU18zS0wwV0pMdFBlQTJrTloyYmZxV0NZM1FjNjRfbGQzVDdZRk0?oc=5",
-   "summary": "Bitcoin Eyes Ninth Weekly Loss but $100B in Retirement Demand Await TradingView",
-   "published": 1796248807,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796259061,
-   "id": "3f65192007a1fda3",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ccac6d0baaf4e33c": {
    "title": "What Stellar Would Be Worth at XRP’s Market Cap - 24/7 Wall St.",
@@ -6040,27 +5900,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "07b19ec8217dd56b": {
-   "title": "Dogecoin: MACD Bullish Crossover Mirrors June-July Setup - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVThGR1lCN0JzWGFxQVE3akNIMGpiY01hdmppWXBjQmQtMlljX2R5VTdZMnRfcFRsT01tVDVIZ3MyUGZGZnAtREljUEthOU9pcnZ0dldfeExEY3gzYThJUVZMR3JpNHhIbzJDa2pXV01WOTk4RHRGazRIWTNUTnlIRGZQbFFEWXZOVnZrSGUzcTJZOTg?oc=5",
-   "summary": "Dogecoin: MACD Bullish Crossover Mirrors June-July Setup Blockchain News",
-   "published": 1796248560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "07b19ec8217dd56b",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -44091,7 +43930,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "875600569ca29e58": {
    "title": "ASX Preview: Australian Shares Set to Open Flat on US Fed Rate Hike Bets; Monash IVF Group Reports Cyberattack on IT Systems - Yahoo Finance Australia",
@@ -44148,7 +43987,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "fea0a0f886aa107a": {
    "title": "Building a Bitcoin-native endowment - Alliance magazine",
@@ -44853,7 +44692,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "42fc5c9f9e552bee": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - marketscreener.com",
@@ -44872,7 +44711,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "300956302388899d": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - TradingView",
@@ -44891,7 +44730,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "16a3fd395f1e02ab": {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
@@ -46403,7 +46242,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5ce70ca650bc8557": {
    "title": "PODCAST: Bitcoin's OpenAI problem - Reuters",
@@ -58593,7 +58432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1134f389db457957": {
    "title": "Solana vs Sui | Blockworks Intel - Blockworks",
@@ -61892,7 +61731,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2fb72585a469ca6a": {
    "title": "Nvidia Stock Is Tumbling. Three Problems Are Weighing on the Chip Giant - TradingView",
@@ -62403,7 +62242,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1b1872ca42c4ff9b": {
    "title": "Peso closes at weakest value since April 2025 as Fed rate hike looms - Mexico News Daily",
@@ -62562,7 +62401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d84d9726d4570e4b": {
    "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears - The Information",
@@ -62748,7 +62587,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "edbb074294705dc8": {
    "title": "Job market contracts in November as fed considers rate hike - The San Joaquin Valley Sun",
@@ -62886,7 +62725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ca1e89578a0b3ba0": {
    "title": "Aave App Adds USDC and USDT Deposits From Solana - Cryptonews.net",
@@ -63516,7 +63355,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "33cc402d92f233a9": {
    "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - TradingView",
@@ -63574,6 +63413,294 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "155fe0e1d5575e19": {
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
+   "published": 1796420913,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "155fe0e1d5575e19",
+   "score": -0.862,
+   "words": [
+    "ban",
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d589b19f0a347a01": {
+   "title": "Kraken Prime to add federally chartered custody through Payward National Trust Company",
+   "link": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company",
+   "summary": "Conditional approval by the OCC advances plans to give Kraken Prime clients a federally chartered custody option alongside execution, settlement and yield.",
+   "published": 1796342400,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1796421687,
+   "id": "d589b19f0a347a01",
+   "score": 0.422,
+   "words": [
+    "approval",
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86e527a5d86557b1": {
+   "title": "Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDFzWF9TYUFKa3k0c2lZT25lZEFsRlQzR0VQamw0ZVozMGJfVW14OGI5UmlKbmFMUlZUMEp1MEhpRFE4a0JLbmNRNzNrMTdSaXpVazYxVDAybkMteVVlOHdySks2Tk9mLU5BTUxWeWxIbWM3cW5sQmI2V1JBaFduZXoxbFN6WktzdTRfaEdyMFZpU2xFemc3dUFYTGpVWWM?oc=5",
+   "summary": "Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins Yahoo Finance",
+   "published": 1796407026,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "86e527a5d86557b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e80a42a474b74476": {
+   "title": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTA5dFJTVnpYc2lTeUlQVmM1dkgwYm80dHZlWWsxR1NpSkYtZVZhbmNvXzhSTDBkU0NlbDY4cG03Zmk0Tks3ZzN5dWJnUHNvWFNBWDcwV1g4cndRQWRSdkt4WmF6NXQ1MVhqZEFkSFAtckY2ZXgwR2xDZjkzZVBmTE1FeWZSTUVqUERzQURHS2gyMHd5ZnkxN2tDak5UUVdwelgw?oc=5",
+   "summary": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify Yahoo Finance",
+   "published": 1796416080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "e80a42a474b74476",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00358625ea158c65": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - WNEP",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQLVBWc2E4STVqUWRtNHNDbm50NUZyeUU5WEphODZUVDM2dmVVWDZkMGQxaDFtbXdGWF8wczFHYklybWY0c2c2RWJYQTFtT3piUE9oTDhXTnFSaE1EZzNkazdieWxlWE9GMGFHLXVHMHR1WEJYTkROY01ESEltVi1GSWFxTUU0RGM2MWtIaGx3YXZ0clN3eWxMd2JoVUhISEhRdU5BMEkwUUczX0IwVzR3TkUxSDRaWm1SS1pLTVZlc2ZtRkZjTzFpNG5mcDhSNTFkSGV1UG5xOUV6UGZrSTl4eFlvN0dRa1ZfQzFPSERVcERHVWFFVXU4X2xBQUpXbEdFMXBiUUp6WQ?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply WNEP",
+   "published": 1796417880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "00358625ea158c65",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9af2d85f9da2007d": {
+   "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies - The Journal Gazette",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNTlSeDZiU0xNSnNsTVpRRVg4Y0QyM2JRS3RQbEZLTkMtaFJyV0dhOTNqbzVZeHJlQ2RmSnFJV3I1ZVFKOUZlZWQ4aUhveEJtTy1nV0RqRXl3QzJaZ3ByN0dFQldKVGxBN194TmdkcUhzRFBFSzVDYXd5RTlhbVZPQXpmMHNGUFRMcEpEZ1ZhZW4yaThLc1hXYTBqclZwaE5WcWxudWE4NklWd1Y5emswR0JtZFI0N3BqSXc5QjVwdlZvT2Nua1VzeTB1STl5YjJMdkFZNDhZUUdZOG4tVHZsX2s2S0NiQV9pcUZLSGRQLTJHb09vbEZIUU5CREZGNDlhMGx5Ug?oc=5",
+   "summary": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies The Journal Gazette",
+   "published": 1796413740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "9af2d85f9da2007d",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db1cbebb0b6a3a4e": {
+   "title": "Cardano Founder Charles Hoskinson Warns Satoshi’s Bitcoin Could Be Stolen Amid Quantum Fears - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVFPN2pNOHBWLVlRUWh1eHVmWkVNb3dRajdpNXlUaTh6WnhFMHhaWkVuYTVyeWJKQTN1ZU9GSGtGTnF6WkgtQkxVLTJ1R01fVUE0VFlneFNtSFhjdGQ4akxDVWlOX2xHcXFUMmhUN01DbU4ydzJLNjh6LTFJdmtZVFg0SndDUQ?oc=5",
+   "summary": "Cardano Founder Charles Hoskinson Warns Satoshi’s Bitcoin Could Be Stolen Amid Quantum Fears Kriptofoni",
+   "published": 1796416800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "db1cbebb0b6a3a4e",
+   "score": -0.975,
+   "words": [
+    "stolen",
+    "warns"
+   ],
+   "coins": [
+    "BTC",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2275e034511f39c9": {
+   "title": "LTC at $37.41 Stands Below Its 90-Session Low in the Latest Snapshot - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vM1RaY0lORE1kU25HVkpqZnZGWHBtaW55NFlzVDJWV0l4UGMyZk1YYjF3UFNRQlJValRraTc5X1pjR1lnTHBDM1R5RHNUci1rckdqY0wxZVJlaEVDeFpSTVgtVlRuaTYwVlp4Mk1JLUU?oc=5",
+   "summary": "LTC at $37.41 Stands Below Its 90-Session Low in the Latest Snapshot CoinMarketCap",
+   "published": 1796419980,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796421687,
+   "id": "2275e034511f39c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a260d089940fd37a": {
+   "title": "Nvidia reviews Taiwan AI server shipments for export rule compliance - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NODBMemNWMWxwUmpWQ0FwbEJ5aUoxY3VDeG94bVN3VFFKU3NOTFg2NmU0OXV6dnlXZXVUdVJrVTB1RXJXaXV1YnBlLTd4bjVrSG41M1RhRFE2MnRxY1BlUUQxQ3JabXhlcEJKMkFrd19jaDVXZ3BZSjlsa0w?oc=5",
+   "summary": "Nvidia reviews Taiwan AI server shipments for export rule compliance Crypto Briefing",
+   "published": 1796421322,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796421687,
+   "id": "a260d089940fd37a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe327fc7dbf2991e": {
+   "title": "CFTC Sets a 90-Day Clock for Sports Event Contracts and a 100-Day Backstop - Blockchainreporter",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WVUdYbWJoakJBUnFuZ0IyOE5QMy1ZbWpPZzdTWEh3c2FPUXlLT1dOUW91d1Eyd1dWbzZlOWZ1TzBqR0pTYjRVWk9aa2xOeHFtVjBWRzlPNThmc3FQaGh1ZmI2QVBWQzNtcXVwVDBfOVFocWlHNEVJSnF3MA?oc=5",
+   "summary": "CFTC Sets a 90-Day Clock for Sports Event Contracts and a 100-Day Backstop Blockchainreporter",
+   "published": 1796412291,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796421687,
+   "id": "fe327fc7dbf2991e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4fa8d8c6cc845f2": {
+   "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYnBVcXJMR0tId0EzNGdRbGQta2RpTmdNdzZJZkpuRkNaMDlNZmpZM2xpZWNGWmJWQXFZV3VUWFF3bERsZkNINkYyZEFTaTRxelNrQkk1ZGlhZW9XUXFNNzhVeFpFZGI0QmVxRE1ua2ZhQlN5RERSSDM4b2w2UVpCRWp5NlNHTGF1T0pycHFtc1VYcDNkMk9nbzhldHppSy1wRW9iR0NZSVZTUmpfOWpxbjdEanNOVmFQN2RVR3l1enlKckhmRnpjeFFDd2lJZ0UxZlgwclNpY3g4QkYxal8xWXpoaEx4UFhfb0c5bmlR?oc=5",
+   "summary": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off The Motley Fool",
+   "published": 1796421115,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796421687,
+   "id": "e4fa8d8c6cc845f2",
+   "score": -0.966,
+   "words": [
+    "sell-off",
+    "sinks"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1d8223bdf3b4218f": {
+   "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+   "summary": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh WSJ",
+   "published": 1796419620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796421687,
+   "id": "1d8223bdf3b4218f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b488c6569b3fbd2": {
+   "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN2llaWJSM3g3NFlsTEZzQlRqNmxMMWFkeU9ZYmMydlFIeDNTSk9TcUEwSHpGeVJ0SjRhZWJ2WUxqMUtWcGFoaW5ZU2lsOGhnNk1VR3M2NGtvV2o5bWNDUFNFU0xfTnNEdEluRVV5LVdiUUFSR1hGRmV2aVU3RFFaanlSSDFlSVF2RkNJeHJuTHBTaXN4Z09QVmFOSE1GWmlOU1lzWC1pYWJIQXdvLUxJejdVcm5KTm5ldkh3Tno4UEl1QUNTenRwYjJWYTlyWTl0Mkd0S0I2TmFndkE?oc=5",
+   "summary": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock The Globe and Mail",
+   "published": 1796418510,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796421687,
+   "id": "2b488c6569b3fbd2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "bcec8ee6eca8c469": {
+   "title": "Nvidia turmoil puts tech concentration risk back on advisors' radar - InvestmentNews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43VTNRVG9nVWZZSXR2dkloQnVzVjlxWHc2N2JPMDF6V2psV1JKZ1FLRmxMbHhBSUtsaWtkRlRqMXJGUC11UkhWNklaaC1SMFp6RUFoekYtMzFHcXotdVoyajlubFQwN1NRRzhMNHNnZUI0Smo1X2pj?oc=5",
+   "summary": "Nvidia turmoil puts tech concentration risk back on advisors' radar InvestmentNews",
+   "published": 1796418313,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796421687,
+   "id": "bcec8ee6eca8c469",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc6f971365047d5a": {
+   "title": "Wall St Week Ahead-Fed interest rate outlook set to test US stocks' fragile rebound - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUlTaGdNMTBCcmdoeFdGaUs5VVJzSVhJUUFuNDVqUEFGV08tTEFLNmhEWm1qNDZtVVpxQUJVOUJBeEMtRldaMXY4TDM2VXUtcEJ4QkhZTFBFMEpzbGwzT1FZZjlEUHZfZWFDWV9TNUZMM2ZIMG91OFRqdnYwdW93MTBnN3ZJM2dfT25tbDljOXdPVzhJRmVBc0ZnUDc0cFgzLUxQcVROWXotcEVYWUtJVjdvTzdSeHlUeEx4SnhEZ1VIR3JuczZWUTZVUmpHeXJX?oc=5",
+   "summary": "Wall St Week Ahead-Fed interest rate outlook set to test US stocks' fragile rebound marketscreener.com",
+   "published": 1796418873,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796421687,
+   "id": "dc6f971365047d5a",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }

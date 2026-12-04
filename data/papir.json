@@ -16,15 +16,15 @@
    "risk_usd": 10.2,
    "notional": 486.95,
    "entry_ts": 1796407287,
-   "checked": 1796421061,
+   "checked": 1796421687,
    "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.13,
-   "unrealized": 14.29,
-   "last_price": 474.41,
+   "unrealized": 15.14,
+   "last_price": 472.71,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.28,
    "notional": 457.43,
    "entry_ts": 1796416856,
-   "checked": 1796421061,
+   "checked": 1796421687,
    "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,37 (7 zpráv za 24 h); trend: cena 0,1343 $ pod 50h průměrem 0,1388 $; RSI 14: 37",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.8,
-   "last_price": 0.1325,
+   "unrealized": 5.46,
+   "last_price": 0.1326,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1849,14 +1849,14 @@
   ],
   [
    1796418095,
-   2076.54
+   2077.05
   ]
  ],
  "next_id": 26,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796421061,
-  2076.54
+  1796421687,
+  2077.05
  ]
 }
