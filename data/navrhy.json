@@ -1,5 +1,5 @@
 {
- "next_id": 62,
+ "next_id": 64,
  "items": {
   "1": {
    "coin": "SOL",
@@ -6505,6 +6505,225 @@
    "closed_ts": 1796415067,
    "tracked": true,
    "trade_id": 51
+  },
+  "62": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 78,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 21.3,
+    "RSI": 9.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 7.3
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 21",
+   "entry": 0.134297,
+   "sl": 0.13712576301754525,
+   "tp1": 0.13005385547368215,
+   "tp2": 0.12863947396490952,
+   "tp": 0.12863947396490952,
+   "sl_dist": 0.002828763017545243,
+   "qty": 6393.852675584434,
+   "notional": 858.6752327729628,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ADA −0,37 (7 zpráv za 24 h)",
+    "trend: cena 0,1343 $ pod 50h průměrem 0,1388 $ (−3,26 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,0019 $ (1,40 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
+   ],
+   "reason_short": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,37 (7 zpráv za 24 h); trend: cena 0,1343 $ pod 50h průměrem 0,1388 $; RSI 14: 37",
+   "news": [
+    {
+     "title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4ZjZGY2VFU2xkWi0xQmdjYm9MRVpGRjhJRE1JUFY0SE1wSTlNb0NYWmNORWFzbDI4cnJHLW1EckpSeEFSbUZ4bnZmX1Y4MG45T1lwcUxEN04tV2ljMEplOFdscWVDMXd6TWxqd20tSGxsQ1V4bGp4Skl4YTIwUnN2UWpMeEpzcWlzYTM4NkczZzhBU1dXbVp1SjQyandGQlowenZPZ2hrd2h6Y2JmQXhmdG8?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.978,
+     "count": 1
+    },
+    {
+     "title": "Cardano Founder: Satoshi’s Bitcoin Will ‘Get Stolen,’ Maximalists Can ‘Go to Hell’ - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3Q5SDBoZ3RGR1RJWkxvdk8tOGotWDlRSFh6Q0QzSHNJMnZFYzZBbl92bjdSZENTT3VjNlVKWVdjSFhQSUU2dWFTNXM1N0lWbUJBUi12S3FqNVByTEVZQWg4S1JPcG53TXgyUXZseEN2SERaZ09kRTVUeEZmRXNyeGhmUk5mZGhzN3AzcTYteTJOdlNkcElwVFg5N2gxYm5VN3BzREc2My1VUnZtZzNqd21fWTJwTFh3cHp1YnEwT1didDBmaHJMNHNzd1o5UXFnR2Uw?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.929,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1371 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1388 $.",
+   "ts": 1796416856,
+   "valid_until": 1796424056,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.1388227,
+   "rsi": 37.10843923055443,
+   "signal_type": "zpravy",
+   "atr": 0.0018858420116968286,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 12,
+    "winrate": 41.7,
+    "winrate_low": 22.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 12/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 858.68
+   },
+   "id": "62",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    1214
+   ],
+   "checked_ts": 1796416856,
+   "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>0,1343 $</b>\nStop-loss: <b>0,1371 $</b> (1,5 × ATR)\nCíl 1: <b>0,1301 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1286 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 12/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 393,85268 ADA ≈ 858,68 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4ZjZGY2VFU2xkWi0xQmdjYm9MRVpGRjhJRE1JUFY0SE1wSTlNb0NYWmNORWFzbDI4cnJHLW1EckpSeEFSbUZ4bnZmX1Y4MG45T1lwcUxEN04tV2ljMEplOFdscWVDMXd6TWxqd20tSGxsQ1V4bGp4Skl4YTIwUnN2UWpMeEpzcWlzYTM4NkczZzhBU1dXbVp1SjQyandGQlowenZPZ2hrd2h6Y2JmQXhmdG8?oc=5\">Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily</a> (Google News: cardano, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3Q5SDBoZ3RGR1RJWkxvdk8tOGotWDlRSFh6Q0QzSHNJMnZFYzZBbl92bjdSZENTT3VjNlVKWVdjSFhQSUU2dWFTNXM1N0lWbUJBUi12S3FqNVByTEVZQWg4S1JPcG53TXgyUXZseEN2SERaZ09kRTVUeEZmRXNyeGhmUk5mZGhzN3AzcTYteTJOdlNkcElwVFg5N2gxYm5VN3BzREc2My1VUnZtZzNqd21fWTJwTFh3cHp1YnEwT1didDBmaHJMNHNzd1o5UXFnR2Uw?oc=5\">Cardano Founder: Satoshi’s Bitcoin Will ‘Get Stolen,’ Maximalists Can ‘Go to Hell’ - Benzinga</a> (Google News: cardano, −0,93)\n• sentiment ADA −0,37 (7 zpráv za 24 h)\n• trend: cena 0,1343 $ pod 50h průměrem 0,1388 $ (−3,26 %)\n• RSI 14: 37\n• ATR 14 h: 0,0019 $ (1,40 %)\n• riziko trhu: 🟡 Střední (49/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1371 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1388 $.\n⏳ Platí do 23:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 18×, úspěšnost 44 %, průměr +0,10R\n🥈 Druhý nejlepší: AVAX short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "63": {
+   "coin": "ETH",
+   "direction": "short",
+   "quality": 66,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.0,
+    "RSI": 8.1,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 7.9
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 1532.6,
+   "sl": 1562.846472018505,
+   "tp1": 1487.2302919722422,
+   "tp2": 1472.1070559629898,
+   "tp": 1472.1070559629898,
+   "sl_dist": 30.246472018505102,
+   "qty": 0.29774057564067963,
+   "notional": 456.31720622690557,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ETH +0,04 (45 zpráv za 24 h)",
+    "trend: cena 1 533 $ pod 50h průměrem 1 576 $ (−2,73 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 20,16 $ (1,32 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
+   ],
+   "reason_short": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment ETH +0,04 (45 zpráv za 24 h); trend: cena 1 533 $ pod 50h průměrem 1 576 $; RSI 14: 36",
+   "news": [
+    {
+     "title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOHZ2cmd4ZUFxMF81R0ZKZ2hPdzUxbzdzZGpHS05wOGVYTG5GX0RreWRySnRfRTJ4LWNpc3hzX1ZPUFdDdkZDOE53ZGNPaXZ1YUJ2V1FnLU5tUE45U3gyZmJjcUZ0Smg0elB0NV9VdnhRZ0JZMWc?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.954,
+     "count": 2
+    },
+    {
+     "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOOExXREwtZEpjNGZBZXFDYVNCeUxUR2s4aTNaREZVWTZxWjF2SmJDeWFRbEtEWFVzbjNaazRGS3ZmSmxXbTk3TnJpZlN6WnVETWpkTkozT2VZTl9DR3dQOEdxUDRCRHVkUWxCQjVXM2ZBZWY1bXRSNlhRQWptaW80ZzBKQkw0VERXLW9FUmVudzJPMGlLbHR3ZlJyNm5GTXYxSlFVU3RSVHB2eVpmUEZEYldLdGpIVjducnBoLXctOFMwWllaTVY5dmFUMUM2bTZfLUZBVk1wbkd0VWJsdFViS0ZhWk1SZHVEblEzMkppVlViU19WX05iTDE2cWtJZWY3bGNxSWNMNGNRbnpLdE5heXlRNDE5ZklPQThid25pVmxhMmhi?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.881,
+     "count": 6
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 563 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 576 $.",
+   "ts": 1796416856,
+   "valid_until": 1796424056,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1575.611,
+   "rsi": 36.29054214743941,
+   "signal_type": "zpravy",
+   "atr": 20.1643146790034,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 6,
+    "winrate": 50.0,
+    "winrate_low": 22.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 456.32
+   },
+   "id": "63",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796416856
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 10.2,
    "notional": 486.95,
    "entry_ts": 1796407287,
-   "checked": 1796416280,
+   "checked": 1796416856,
    "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.13,
-   "unrealized": 15.73,
-   "last_price": 471.52,
+   "unrealized": 13.24,
+   "last_price": 476.52,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -57,6 +57,62 @@
    },
    "base_risk_usd": 10.2,
    "tp1_ts": 1796415900
+  },
+  {
+   "id": 25,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.134297,
+   "sl": 0.13712576301754525,
+   "sl_initial": 0.13712576301754525,
+   "tp1": 0.13005385547368215,
+   "tp2": 0.12863947396490952,
+   "tp": 0.12863947396490952,
+   "qty": 3406.118264048289,
+   "qty_open": 3406.118264048289,
+   "risk_usd": 10.28,
+   "notional": 457.43,
+   "entry_ts": 1796416856,
+   "checked": 1796416856,
+   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,37 (7 zpráv za 24 h); trend: cena 0,1343 $ pod 50h průměrem 0,1388 $; RSI 14: 37",
+   "quality": 78,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.32,
+   "last_price": 0.134297,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "fees": 0.228716,
+   "slippage": 0.091486,
+   "funding": 0.0,
+   "funding_ts": 1796416856,
+   "trailing": false,
+   "atr": 0.0018858420116968286,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 10.28
   }
  ],
  "closed": [
@@ -1789,14 +1845,14 @@
   ],
   [
    1796414490,
-   2072.18
+   2069.37
   ]
  ],
- "next_id": 25,
+ "next_id": 26,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796416280,
-  2072.18
+  1796416856,
+  2069.37
  ]
 }
