@@ -1,79 +1,5 @@
 {
  "articles": {
-  "1264cf493f32480d": {
-   "title": "Fitch Expects 'A-' for CoreWeave's $4.33B Meta-Tied Loan",
-   "link": "https://thedefiant.io/frontier/markets/fitch-expects-a-for-coreweave-s-4-33b-meta-tied-loan",
-   "summary": "The Georgia project would repay lenders from Meta’s payments for computing capacity, but cash flow still depends on keeping the chips running.",
-   "published": 1796222045,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796222465,
-   "id": "1264cf493f32480d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc9ac7bbcab16f27": {
-   "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3MtZ2MxY2stUm9KSU9rc1BwcGdvYTMxNFR4WFVxbFZCZkF6MWRfOFlPSU5GRlJ5R1ZoY1FMRUtieU5tcXBoLXplY3Fsc3lRN2dnMjlFNjNUYkpReEJnYlB6VGtSd04tdElIbmNvd2xSYW11SzJyM3NYNTJvSXFLa0VVUEoyQTg3RFNxQ3RBam1fUTFpU0RreW9VckkyMnM5ZkltNlkzZmxWckl3b1dwaTlQbENJVDFGZHNJVmZrLVY2dkk?oc=5",
-   "summary": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now 24/7 Wall St.",
-   "published": 1796221980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796222465,
-   "id": "dc9ac7bbcab16f27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "27443482c914c543": {
-   "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc21lUEZpeGVqLV9GQ2VfWFhMWF8xTV92cmxuUG0zREY3SnNJQ09YeUFRNkJzZXV5SG5kdzBfR3pZS040WG9QYVhtUTl6UXMyMHJpWFdra1hYcVdwTDRzSTB2WW1tc2xxa2FINlJsZnFTei1vRzUtVFZQLWFNU1pZRkNjUW43QmZyRmo2QmpGa2thRlB0ME9j?oc=5",
-   "summary": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now Yahoo Finance",
-   "published": 1796222024,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796222465,
-   "id": "27443482c914c543",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fdf611c1986344f5": {
-   "title": "Dudley urges Fed to consider rate hike to curb overheating economy - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV00zSTVNZW9rdEdtTktZb3FFVHdDam91SXF2di03MXotM21PbEFUYTFCZGFMTktFR1JOYml1SWVfMENGQUM5TjNKMzVoYnZvanB6ZURHM0dtbkdPRGM3YVFWMlc5Tlh4aVVrZ21XWFp2QmtCQmdhU2hzTThaS2tSRVdiSmduU3JXLWNRLTU4WEE0T3FrVS1DcXdn?oc=5",
-   "summary": "Dudley urges Fed to consider rate hike to curb overheating economy Crypto Briefing",
-   "published": 1796222005,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796222465,
-   "id": "fdf611c1986344f5",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "077be717b544df3c": {
    "title": "NFTs and Gaming Explained",
    "link": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
@@ -167,27 +93,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f1321c625090eb6a": {
-   "title": "CoinShares Sees Bitcoin Stuck in $60K-$90K Range Through 2027, With $90K Recovery Possible - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JdWhwZXJIVUJ2RGFnRk0zODZ6VHRjZ3pORnpPNjJHU0RzY19nTENDMTdEZHNmbjItUGV0NXd5cTI5MjRJZ0g1c0N0QWM0dnp5NFFpX2NmalhtWXNYMnhreExtZHFVcFRUaFVTMnJ2ZWtnWjNHd2c?oc=5",
-   "summary": "CoinShares Sees Bitcoin Stuck in $60K-$90K Range Through 2027, With $90K Recovery Possible finance.biggo.com",
-   "published": 1796222100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796223061,
-   "id": "f1321c625090eb6a",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "11c3dceb2bee2056": {
    "title": "Adam Aron Asks SEC to Require Issuer Consent For Tokenized Stocks - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUFuNlR2akoxN0ctcWJCVGplVEFjRnMzOS1xNUtFUkQwVGsybzMxMzhKR3RwOVhfQzhfOHZQNG96ZnI4R19LQXh1TllTb2lrN3VnU3JQRllsZ1hXNnZESGJ3Y0FJbk11WWp0MjE2d3g4c0pVWnl0VTVkU0c2dE90Z3pHd1R1OGZoSW11Rnh4M2lxUQ?oc=5",
@@ -221,43 +126,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "0984468b578b732a": {
-   "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWWxnNV8yaUlGeUxDaHlETWFGZWNMbWVoWVZXSWZla2xNOEZkQ0xOcmZvX191Vl9kYTQtcl9lc3Z1RUdhRUg4cU8wZi1HZWF6ZmlWcFVfVERieHo1Z0pJdlRVUUF2WjU0UFZ2OW9oY0pneVhtOUFQc29lYmpSOXplOXVEbEw4MndTa2t5WU8xUlAwQ2JYOWx2UWZhNHQ1X1gwNTlnNjNzcnBkNm4tNHFrRTM1dkRuckhFQmNjWFo4OG13SF94SU80ZWVzZUNtdkw1bDlFUE9hUWdyN3pEVW5qb0lVd0xpZXliYUxOcDFLT0J5aDhWS2c?oc=5",
-   "summary": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed Idaho State Journal",
-   "published": 1796222283,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796223061,
-   "id": "0984468b578b732a",
-   "score": -0.075,
-   "words": [
-    "drops",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "44bae565e9c6b997": {
-   "title": "Fed: Three rate hikes expected as inflation stays in focus - TD Securities - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnR0VmlFSWk1NmdGUUl2LWxtcGo3dndmVHNWbElsWXJTMTE3QzdPY3h5OFdCV09wY1FtS29sRmRMT09kWWpidXJtdnlOZ3NsNXV4eU5rSExjc1dDcDZzaUFpdTVrZzg2X25uNFhRR0hhaFVMRjMxcm03NFZhbEQ2VVlOb3I3a2ZBNF9VVEVPRHZPSXJDUHpwTGlPSTYwZS1YbUhsQzFuMm56NF9JOFlGZW9saUo?oc=5",
-   "summary": "Fed: Three rate hikes expected as inflation stays in focus - TD Securities FXStreet",
-   "published": 1796222383,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796223061,
-   "id": "44bae565e9c6b997",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "97b86269485978ce": {
    "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
@@ -339,46 +207,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "82bbc5234b16e370": {
-   "title": "Ethereum ETF Redemptions Slump 99.6% as Glamsterdam Testnet Date Set for Dec. 15 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBybjluWVQybzlfTDEyUmJ0SV85S0VLd3RBRWxFLWFaNzJ6VS1WRXJrV012WmJObTM2emdFUHBieEZ5SDR2TzZsSW9oQUdkeWpMWlJaTkphSVkzTzV3aXlSeHc4RmZNNm01SHM4Q1V3aElGX1F0VlE?oc=5",
-   "summary": "Ethereum ETF Redemptions Slump 99.6% as Glamsterdam Testnet Date Set for Dec. 15 BigGo Finance",
-   "published": 1796222100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796223558,
-   "id": "82bbc5234b16e370",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "6663c08056a31454": {
-   "title": "Stellar Tops Solana in Tokenized Treasuries as XLM Holdings Hit $2.11B - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44a1haRzA2a1JsRkE4d0s0amptTjBXMVNodE5wNW04RVR1andOZHpMTnJpY28tWTd3c214bjhsRWJZeGpjblpkcGE1ejJBSVVaX1IyLWtNX0hvRnlPclJOSXAyZElVb3FfR3JpbjVBUjlpMkk2MlE?oc=5",
-   "summary": "Stellar Tops Solana in Tokenized Treasuries as XLM Holdings Hit $2.11B BigGo Finance",
-   "published": 1796222100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796223558,
-   "id": "6663c08056a31454",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7701cfa03d2f82b9": {
    "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOXp1bk13eGI5VEtiMWtpYzRqbzVrRXJyUjlNVVVXZWVFSUEyQjBab0dWNW1Cc09Kb0Q0dHozUFM5VnNNVFk0bGVvblBUNlJUVk1zdnJfbEc3M3ozS1BHZllBeU81YmdEbXcxbHV5VDc2NUUzeENLOVF5el80ZTBNWUVUa0U1U2V1al9BWm9HZjBZdjNUWWcxTnJCa0VTcFlaNmtweFhVSjRldGUzTUZqQVZaS1NzbDdCVWtuVjZRWWdQbzJIR3pySGVQcGotbS16RFBSOGZWSGpsVkM1VXFCYkhYRF83MTdHQW04VTEwZmxtZGk5anNaR3dOZEVSWmJGcGhBekRRYWo1Zw?oc=5",
@@ -395,26 +223,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0143bf4e504e15d2": {
-   "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHFsZUMzOU5uejJfa2hZWGU4VXNVV1RudmVKVVVnTmx0d1VuY05pbXJJbFR2cDN6c3BTZm81ZnA5T0xNRGRWYTNYSV9YU0ZVOTdCTlNSNzFYVGVuRXQ1bHFGRU9BR19PZVNMelZwbjZmNlIySDlmN0J6ZHk1WmlpajhYQjhINTVNSzdfQ04yRk8zWnVabXc4QUpwR0VtbW13eGdPQjRFaEtwMG8wOHdfZmoteW5Wa3ZmLUtEOG5sMjBONFpHVUdmQmktaDQzR1lDZnA3eUdqc2tQNEhWSmx4UHp4M19GRGNBNWIwRTlaQ3FiU2RkWE5F?oc=5",
-   "summary": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed Idaho State Journal",
-   "published": 1796222283,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796223558,
-   "id": "0143bf4e504e15d2",
-   "score": -0.075,
-   "words": [
-    "drops",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "02b0739dae42f290": {
    "title": "Fed: TD Securities expects three rate hikes as inflation remains a key concern - www.tmgm.com",
@@ -602,27 +410,6 @@
    "score": -0.482,
    "words": [
     "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aedf766b340e0551": {
-   "title": "GoMining buys 17 MW Texas Bitcoin mining site for $7 million - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ybElqUEVKcU9YZDBGbHBzdjNmZGJwV2ZVSnZkUnJ5Q0JsRHkxdy1oUS1LcnJnX3lTRy1pWmRCUXhxUWk0N2NsSnE1eGg4LTFXX0VtbWZ5MnlIdExIYkdfdS0tOUd4WWMxQmZuOEtGNG5IQmJ4X1lSSW5fUQ?oc=5",
-   "summary": "GoMining buys 17 MW Texas Bitcoin mining site for $7 million Crypto Briefing",
-   "published": 1796222447,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796224261,
-   "id": "aedf766b340e0551",
-   "score": 0.482,
-   "words": [
-    "buys"
    ],
    "coins": [
     "BTC"
@@ -991,23 +778,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9103ab2f4b324f66": {
-   "title": "Latvijas Banka Issues Two Licenses to Depa Latvia for Crypto - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTFMMG5GMkdMSE5yc2tBMXpYTlQ4blRUVE9qQXhBcFM4aTk4Tk5SYTRoWHVwQjVjQmV1U0pMQWNJMnJObmtKYi1FN2NaYlhMZHZnNjkzLVQ2YUEzdWQ4RzZCc0F5c01DaXRQc29vNXhCa2JRTU9uaXFjRzJWYnM4WFpRNlBCRnU4UzBfZzNn?oc=5",
-   "summary": "Latvijas Banka Issues Two Licenses to Depa Latvia for Crypto Coinfomania",
-   "published": 1796222354,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796224854,
-   "id": "9103ab2f4b324f66",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1f99a3414cf4239e": {
    "title": "Tech stock rebound stalls after US lawmakers grill Nvidia chief - Yahoo Finance",
@@ -1606,23 +1376,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "554b066bfd65a2e7": {
-   "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzM1LXYzMkRzVElpbmZqWVYxSEMwTS1qWVp5VnZaQTFlUjd1cEx3OVg3cThiZkpON25RUmJDYktJVk9uNFNIWFgxaDRkM3N3dEVpUjNycnZkXzE5VXZGTi1ST0twMjNSdXpTeHpXTzBZcmd4Y3Z6Y1hSTkhZRVpXdGtUV044WGpLX0hGTVVRbGxOdzZla3FsRnNNc3NQYTVUMndv?oc=5",
-   "summary": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. Yahoo Finance",
-   "published": 1796222042,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796226659,
-   "id": "554b066bfd65a2e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "4720378ce66e13bd": {
    "title": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOem91QWd1SDB1YmZubUVXa2g2Q1ZRZmVxN1p1eDNZbFJVNGJZak5SdFFTT2lkZzBVZnRQQU9idUxDVmlwSFg0YXpGNW9kbU1vSkdsZWtLUU5JbGJPSjZIRHh6TjNnQS00bU9uOXFwbWpRZDUtZjVROU01OVlKYzFpQW5nSk1HSGYweGltNzIwTktEdXdtMVotbHRibGNkU2ZtTXVLakVPNVZjT20yLVY3SHVQSUNRck9IbUQzZER5eThNVkRudmFsclljcUV6ZTJyUzJr?oc=5",
@@ -2027,23 +1780,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "851d777e90800d2e": {
-   "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYm1uOERTUmRKNDNpRkdpX1lTZncwWXVsOWk5dW4yNTBKRGI2QnU5SHl1d0JYZEFGVHVMNmZNSTdPYXpnN1liSkdXY3FSN09fbmxSa2RhRUZXOGY3UlVpV0psRVZXYlVCUzh0ZG5MY2FJRnM0Rmg4VkozT1RWZm1CVVVQbmt3djZLNWw0dzM0cjY3cXlDRVJlSGJqc3VibldUZnNmU0pZSzUweE51Vjh2R053Z2s1ckg1dFNCZA?oc=5",
-   "summary": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. Nasdaq",
-   "published": 1796222040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796227860,
-   "id": "851d777e90800d2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "e9b6f3223dfeb64c": {
    "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price - Yahoo Finance",
@@ -2613,28 +2349,6 @@
    "id": "125cd32c3d0d011c",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9e1ed36cffc4d311": {
-   "title": "Solana Price Forecast: SOL braces for an uphill battle against December’s bearish track record - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRk9maHlDU1BCTTVlcU1rTTlVeXBtRC1SMFBBNXlyZmcyNklIZk5KdE5oenByQ3RqcHZGZ2dXc1FoWkVoZ25RU01RTjBQWTNpTUlONDl3eTNKV0FENlZ3QW9BMjVydW8xaXoyRFo4bnRUdkNmdVRRVGtkZHBHREVlV05GT0NnR0dIa3lFRURVZjlaVm4yUzZuaTZjZVRlc09iWXctQ0NZNG1UeFkyb0JuZUxpRnhkWjVuQ19fMW53dWhRWEF1bC1JUEpjcVlHOFk2YVdTVGJRVkdwdS1uRUhFaVBCOWhRM1E2V0g0NFRlaw?oc=5",
-   "summary": "Solana Price Forecast: SOL braces for an uphill battle against December’s bearish track record www.tmgm.com",
-   "published": 1796221946,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796229655,
-   "id": "9e1ed36cffc4d311",
-   "score": -0.422,
-   "words": [
-    "bearish",
-    "record"
-   ],
    "coins": [
     "SOL"
    ],
@@ -3331,23 +3045,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "af320aa1bbc7c564": {
-   "title": "Are Options Traders Betting on a Big Move in NVIDIA Stock? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxZMDVrVW5LY0U3SzNMLXYtbXlsZ1gtQUt2WXdwR1dwSk85Y1NLWmp2OXFqM0dGQ2NTUUFNZWgyQUY1S1BaYUhNUndpQ21BVklnQUNib2dmZFVCWDlMR1dPUW5Na0tQakZEUHJhdHR0TU9BcUNxajJmQUJrYTljaTZkeTZCY3lCRkFUcXAxWnllVjRhMDd4dlBVTWxWc0xSUGZjQlZSUUdYSHR3R2dGQ1B5aw?oc=5",
-   "summary": "Are Options Traders Betting on a Big Move in NVIDIA Stock? TradingView",
-   "published": 1796222160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796230827,
-   "id": "af320aa1bbc7c564",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "df7cdd99e48d736d": {
    "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Boston Herald",
@@ -6370,23 +6067,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "18be6075c1d63731": {
-   "title": "Are Options Traders Betting on a Big Move in NVIDIA Stock? - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmlYZTQwNGxRMTU0Sy1LNGZ2T3AwOGJ4LUlXdC1ON0pjOThscWNxd3RjbjkwQm5fOXVheHVyeEQ5cVZWU0hzSVlmOGU3U3lWbnVWQy13dEo1Z3liREV4LWRVeXU5STkyUTZHdnVuaVBhUmM3WjlfRXFpYWlBYmU3ZWFhTWhHUXNy?oc=5",
-   "summary": "Are Options Traders Betting on a Big Move in NVIDIA Stock? Yahoo! Finance Canada",
-   "published": 1796222160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796239256,
-   "id": "18be6075c1d63731",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "a0d687c90f3b199d": {
    "title": "AI Cryptography Threat Not Immediate or Widespread, U.S. Says - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjY3a24xdE5NN3ZkMmxtQm1jS3ZWU0pvbUswRno4RU9jOUE4RUFhSXhFcTVobXd4UUdoMVZmNU5GZG96OEFaM3V2VTU4RlVwUVF1U0VVeEFYSzVVOThkX2p0dzNvbHRMUUNtaHhxd2tlMTBTX21wbEFzbWluRm5IbE1DaldJSnhLbGdBM2xMc2dQeGdVRHpsR0x0anZjYWVHejlpWTFnRGVIWXh1Z05iQXF3MXh1N3hI?oc=5",
@@ -7922,23 +7602,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe16b5dbd7dccb43": {
-   "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnZzUnR1NHJ4TUNZX1FuckRDcXc4M0lvYlU1dDRPVVZ4OEhSdENDSmtIRzZrdnBmNzZ1RFdRTVRWMDZtaXB2cWV2ME9zNTVIUXd0cGFUV0NfNjl3YjFYNEczVmVXUzIzN3doeVd5YnRNX3Fra3pZa0NOQ1hUZDRXcElZdVNvTktGb1pBd1NzTW5YQjFISGxWYzlB?oc=5",
-   "summary": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now Yahoo Finance",
-   "published": 1796222102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796243479,
-   "id": "fe16b5dbd7dccb43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -32939,7 +32602,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "dd0f9debeb42ec3a": {
    "title": "Best high-yield savings interest rates today, Thursday, December 3, 2026: Earn up to 4.4% APY - Yahoo Finance",
@@ -33272,7 +32935,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "e081c3abc27e06cb": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - The Lufkin Daily News",
@@ -33449,7 +33112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a34c3a738c6203d5": {
    "title": "1.28M Wallets Hold Tokenized RWAs on Solana, Up 17x - Cryptonews.net",
@@ -33635,7 +33298,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0b1c7f58512f11e1": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - TradingView",
@@ -34077,7 +33740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "584d978083965b58": {
    "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets - The Block",
@@ -34575,7 +34238,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "eda9f86047399777": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Richmond Times-Dispatch",
@@ -34917,7 +34580,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "aadb1a15fc309016": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -40529,7 +40192,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "a4d92c5aef8bdec7": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
@@ -47636,7 +47299,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c103ae028ab32b2f": {
    "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
@@ -47829,7 +47492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9bbcfba1179e6988": {
    "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
@@ -50941,7 +50604,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9cd4664f695465a4": {
    "title": "DeepSeek Sets Safety Bar for Open-Weight AI Releases",
@@ -52221,7 +51884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aad337ab0fff2a02": {
    "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
@@ -53224,7 +52887,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "3c579d115b6b132a": {
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -55855,7 +55518,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "1aa8924108305e19": {
    "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound - Reuters",
@@ -57699,7 +57362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "678f892b82981b11": {
    "title": "XRP News: BlackRock Reveals How XRP Ledger Beats Ethereum & Solana on Fees - Coinpaper",
@@ -58283,7 +57946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f2bcae89f62d0606": {
    "title": "Buterin Drafts Ethereum Fee Overhaul to Make Quantum-Safe Privacy Affordable - BigGo Finance",
@@ -58871,7 +58534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "984fc112ad31a659": {
    "title": "Allfunds Blockchain and Solana Admit 29 Tokenised Funds to Project Harmonia - FF News",
@@ -59064,7 +58727,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6b4e1bc2f2219d03": {
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
@@ -59085,7 +58748,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "886b899383553a39": {
    "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
@@ -59893,7 +59556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "71d62df56ff80c3a": {
    "title": "Crypto Price Analysis Dec-04: ETH, XRP, ADA, BNB, and HYPE - CryptoPotato",
@@ -60101,7 +59764,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4bfcd83a3e07fe31": {
    "title": "S&P 500 forecast: AI spending and fed rate hikes threaten recovery - www.equiti.com",
@@ -60714,7 +60377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ea3980f9ca0b835d": {
    "title": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap - Cryptonews.net",
@@ -60854,7 +60517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c192e5a961d9cc47": {
    "title": "My 48 hours with the bitcoin believers finding Jesus on the El Salvador coast - The New World | Substack",
@@ -61649,7 +61312,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "916b8ebd7cbc8e57": {
    "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Yahoo Finance",
@@ -61927,7 +61590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c7fb2fe8a1213169": {
    "title": "BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value - BigGo Finance",
@@ -62596,7 +62259,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "10196f4d5359474f": {
    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -62904,6 +62567,231 @@
    "kind": "makro",
    "first_seen": 1796394680,
    "id": "9129f6ad7db060da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0a592b4c651adab": {
+   "title": "What Bitcoin Needs for a 2027 Rebound - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZbnpkZ0hKaUlGN21tamZoZWMxUkI1UGEzbGYwU0xZc2xoR3JoSFhZazZiTHFZX3BtNVFyZVJHbUlSNU5iYksxbEJpZ2IyVi1qNXhhTGJWMDUxV21qazlMOWpBOVA2V3Z0RS1fd21LU1g?oc=5",
+   "summary": "What Bitcoin Needs for a 2027 Rebound Nasdaq",
+   "published": 1796393220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796395260,
+   "id": "f0a592b4c651adab",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3f238ffd52e2ff07": {
+   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRTlnS3RIRVBqTHpzc2kyNnd2YVR1RnJxZzNmM0ROY1AxZGN2UVpBeEE2Q3A4UDNuUkdLT1V3WTVKUHJCTWJndVJiLWhCTTEzVWtUOVVpdm9hQjhqVUVvbHA2RUYxRFFDREJFbEtDM0FueFdXbWROMTlVSUZ5N0Q1RkRTNDNjOGV1c1hGam9BSkcwdDVYcHduZ0xLd1hhdw?oc=5",
+   "summary": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target Yahoo Finance",
+   "published": 1796387255,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796395260,
+   "id": "3f238ffd52e2ff07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2714b3f69cf4adae": {
+   "title": "MSTR's Bitcoin Treasury Expands: Is the Growth Potential Rising? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUUhtTmlfRGxXZVhJZWJpQkF4UGhZMUZsVmRXUDJsdjE2ZUJwUklHY2VaNWNQa0IwMWdVMldOeU04THB2TmwzVkNhUWNXYVc2YXF1eUVzUENWUW5aZ1lieVkxT0JQbkhOLUN4RVktbmZhSi1LamxvcHZER0JwbnJTRjdlNEFXcFR3Nm0zaUVWcU90ZlI0aGpnb092YS1hM3lqeXpjTw?oc=5",
+   "summary": "MSTR's Bitcoin Treasury Expands: Is the Growth Potential Rising? Yahoo Finance",
+   "published": 1796390160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796395260,
+   "id": "2714b3f69cf4adae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e096e961fca034f6": {
+   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVhRUm5RSnJ5b09WTzlSVG8xUEpadG4zN0lxdE9mdndIazlyMDNDTDQzR2RBXzd0cEF1VVh3Wi12SkM1cWRlQkRPTnIxSnYwUTRrN1BONUtjRDlBRU9nZ2VtdHpkX2J2bVVqYVlNZkdkdjR4V1BTZE84Z2RXMkNuX0w3MnIzenRfdnJmS0NhbE14X3laTHZubEZNVGRpZkxycTlhV25MRVlyNFJlTkdvQmdCc1BQQdIBtgFBVV95cUxQeVhRUm5RSnJ5b09WTzlSVG8xUEpadG4zN0lxdE9mdndIazlyMDNDTDQzR2RBXzd0cEF1VVh3Wi12SkM1cWRlQkRPTnIxSnYwUTRrN1BONUtjRDlBRU9nZ2VtdHpkX2J2bVVqYVlNZkdkdjR4V1BTZE84Z2RXMkNuX0w3MnIzenRfdnJmS0NhbE14X3laTHZubEZNVGRpZkxycTlhV25MRVlyNFJlTkdvQmdCc1BQQQ?oc=5",
+   "summary": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 FOREX.com",
+   "published": 1796389890,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796395260,
+   "id": "e096e961fca034f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "83fb56a2ee0d6ace": {
+   "title": "Ethereum ETH (ETH-INR) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uV3pOTDJ1djEya2pxYXZOM1BwNjlfcWNURl9XLVNPRkZvdTlsU3hyaC1Fdms5T1ZmcXJvYW5ZbzM2QlVLYmU5bGNJam1MTkRvaEF0MGVB?oc=5",
+   "summary": "Ethereum ETH (ETH-INR) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796384862,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796395260,
+   "id": "83fb56a2ee0d6ace",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "6cfc9e25f328123e": {
+   "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOHdod1JobTItYkw1UXpkY0EyRXQtSWtnQlNHR2FpOGN6ek8wNU9RU2p4MnF5VGRkZUxVRDBhTnk0ckhUYU1PZVRuRTNIWmFVUlkyaEdZZ0d3Y2x6b3lxSEd5QU4tQ2h4RHNvM2NNUmoyUEZLOFVYVjRlSVlQTERxNHB0RDBoTnp3ak4zUGE0eWZsMjlIUDFhR011YUxRWWs1dUs1MV9qcWdFWjl0ZTNabERMcVNFa0dSQlVuWGViLVdLZkNs?oc=5",
+   "summary": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs TradingView",
+   "published": 1796387606,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796395260,
+   "id": "6cfc9e25f328123e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f08c99dc02963347": {
+   "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamFBX2xXREgzX0hRNEdzdFRoMTN3eTZIRi03bHhBMVF2R09yMmNROWp1OFd2SDNmOUFJQTcycXREaThvZDA1WTd6NXY3OUZKeTNabHR1SWQzVVFwVmlXX3BEUHlWMlJMUURHZG5VekR6dUpya3BMOXlBS2Y4SXh3SUlEOFRPVE5IYzBxemgtV19jbXlycGc?oc=5",
+   "summary": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny Yahoo Finance",
+   "published": 1796394017,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796395260,
+   "id": "f08c99dc02963347",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c02bd9f6d6d6ea9e": {
+   "title": "Fed rate hike still on despite November's job loss - www.mpamag.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlZ2WXhnNUZFQTNTZFJLNGJSN2VvMFJkUnI0WWtTTVZsMkdBRzY5RDExOWFUeDRsYVh3eHZ2S0xnaDBaMTQzSW1NNzZ0dDFtQUJfQ2lZVGlfaGZMOHM5XzZLbVRfSWlBRXFjbS1JYzhzR0hmZ2ptSHM0WVZDcC1mcUpjLUNSY1ZEaU1zaUhLT1FDVkdMcm9Fd2J6WTB5aUR4Wmc1SHRKdEtEaXk3TXRGekN1U001VUU?oc=5",
+   "summary": "Fed rate hike still on despite November's job loss www.mpamag.com",
+   "published": 1796394882,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796395260,
+   "id": "c02bd9f6d6d6ea9e",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c8050f8254b5584e": {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0o4V2V3RTJSQWo0d2VOSHNfNlM1d3VDUkFPNnhPNmhwZ29xUnhGVXgtQ2IyQmJZcHB0QUNJRjBXbjM2Vi02R3lQYXVSTFVyc1BneS14aTljc1BGVk5RdGt0SkZUdGJ1T3Y5d0xYT0lDYm9aTk1KVVZpcjJoU1ZoMmpB?oc=5",
+   "summary": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision Yahoo! Finance Canada",
+   "published": 1796394417,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796395260,
+   "id": "c8050f8254b5584e",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97d89447d5249cad": {
+   "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObGN0Q2pvREU5c01OSUt3MkJhUnRub3dCUEY4Mk1xbGh1LWhRTXN0aEpDSUlnZDVYWDhaa0RMU2h2aVd2NzRJci1XWFhwZlhzZjBFajFKbGczbTZLR2JaTi1pNjFHUTNyalhySlNicEZoc0xCQS1Mdm8tdlIwb0V1YUJCNUNoSXpZamxrNHpGYVl4QUV5cFNaeTluR0R0cWpBRUFiTmVsRmJTczVGS1lEYWE2N2d0aWF4dHNxQlBYdW03MThfMFJTcnROQTFzbjVDUWpRRHpmLUMyNzY1ZnY1SExqNXI0LWhoU0M4eTBoeXJFSE92NTFTZFFncw?oc=5",
+   "summary": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway 24/7 Wall St.",
+   "published": 1796394900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796395260,
+   "id": "97d89447d5249cad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b7ad00ade51bdc7": {
+   "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbmhkYzE5a0VTSzhZUFlFZjIzVWNlR0NXbk0zV0xaZzFYRG5nZjVORC1LOXNrZTducFg1TTMyRTB2cTFpRE5KOV8yNmMta0hwYWx2MzhWSXNqVXFzSmlVY1pVS2g1bDJoUEFPUTJyQnlMOWNMQVRpZEpxb04wSXlzYVY1ZmRqSWpiLVpGTG9UTGx0UEdWVV93N3FoMzVtQTAyQXh6Yk9ma3YxclpKclpjRC12OVRMakhBT1RLQjRqVUxPTm51WVBsWlpIRTEwUQ?oc=5",
+   "summary": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes By Reuters Investing.com",
+   "published": 1796386989,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796395260,
+   "id": "4b7ad00ade51bdc7",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9db289871c4543dc": {
+   "title": "US employers shed jobs in November, surprising forecasters - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXEta2w2QTJvOERSbzc0NkV5TFlQLUx3dURBMWZvODJTLWxIenVtQjRGNGZoS3FQSTJfQjFQaTNyazE5UmZfVnZRUEN6RDcxY09fV2tsMDR4SDhONWhNWXVrUW9WT3BWYmNIdzdrcHlUQUt4VkRhaEtkamNHYUMwTGZpTEhhMEo0em5pUkJ4eWNQMTJvaVBTQVdTZlJoOGRHSHdwNmtfdWw4bEtQM0x6Z0Zn?oc=5",
+   "summary": "US employers shed jobs in November, surprising forecasters USA Today",
+   "published": 1796392099,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796395260,
+   "id": "9db289871c4543dc",
    "score": 0.0,
    "words": [],
    "coins": [],
