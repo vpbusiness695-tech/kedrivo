@@ -1,60 +1,5 @@
 {
  "articles": {
-  "1347d54bbc8e2515": {
-   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-   "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "summary": "",
-   "published": 1796195627,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796196061,
-   "id": "1347d54bbc8e2515",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44b46b4bcc2b7a21": {
-   "title": "BlackRock ETF sheds $398M, Bitcoin price holds near $60,000 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS19xVFI1Nmh2UDJzUVZtU2p0Y2s4QzlacGxqcWZMN2kyTlJMNDlZcW8ydGl5NkFtYmViT2pBTkl6aWlEVENTQ1JjZDVUVHFKalRVLTFISmRVMVBpaFJuazJxcHBXaE9jWnRsRjN5YXYxMHdhd043WWk5VnlRb25iSF9VbW9BYW95U3c?oc=5",
-   "summary": "BlackRock ETF sheds $398M, Bitcoin price holds near $60,000 CryptoTicker.io",
-   "published": 1796195941,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "44b46b4bcc2b7a21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70a62d8318fb6b78": {
-   "title": "Chainlink (LINK) Price Prediction: $8.90 holds near support as Fidelity’s spot ETF filing adds a fresh catalyst - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWZCTHRTYlRQZzAxM3JiUGxkT0dyOTltTGtRVXQxYlNTVHByaFRtRjRJX0phZFJQVWdlelQzZWw3NlZEQWg3dlVnMkQ1eTJiaEgzcUxHNzBjM1BlVU8tM2NMS2hjYXB2clpDa0pRd2ZDaS1CWFNoYWx3d09sMXJSTzUyb2Q1blJWM09QdVd5MlNEOE5EcDVNenJWdw?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $8.90 holds near support as Fidelity’s spot ETF filing adds a fresh catalyst blockchain.news",
-   "published": 1796195760,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796196677,
-   "id": "70a62d8318fb6b78",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8b8d686a7c7ffc3d": {
    "title": "Litecoin Foundation Warns Electrum-LTC Users of Active Exploit Stealing LTC Through Fee Bumps - The Crypto Times",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2k5VVRlOHB2NldaV21SbVpoelp3OWIyckZXSUg5V1pVSnd5ek1WdzBmNFlleFViVFpIZGcwUVQ4alg5azEyRWlhU2xGUkNXME9CNkNJVEd3QnVTZU5OcmpLSXlBM2xpclFlUk1IcVViVEhvS005N3RseTh6c0hwZ0VFTnUwMU5ET1ZiRHQ3TjNTSXIwSlpNZThScTJTLTdFUFpLcTlXSjlPZS1iQ0tmLTlYV2hFMHdWQVhfRGVoUjVzRFZ5dklMcEV5VEQ?oc=5",
@@ -243,25 +188,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "99410503a6264962": {
-   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2NNeWNiZUIzR2d0M2lKcDJzU0RqU3dKb0J2LXZRa0o4d1N6QmdVamFUWjlhOHM2bGJobmtta04yb0F5WFVVUXUxV3M1dDBaUHhKb0ZQZTZnOU9rNGswdGxXaUVCcnZ6NkNXTWZpb0RfSm5RanVXWDB4VV9HZk1MYU43VkRub29FUWhHQ2J1TWxUYTByNE5VMHZhZHpmanZVNVo2MEJn?oc=5",
-   "summary": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. Yahoo Finance",
-   "published": 1796196000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796197860,
-   "id": "99410503a6264962",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "696c5054471da4b0": {
    "title": "Cardano’s ADA has fallen about 45% in seven wee... - Pluang",
@@ -812,23 +738,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9734d4be62e5f353": {
-   "title": "Sui Price Prediction: $0.67 tests support as Binance spot volume thins and derivatives lean slightly long - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmdXR29jck4zVkNVU3lhRGg0NzFLaDdnVVcwczVwNi00c2VvRmNMMHZSMnBFTFV1MGxkV1VSN1BtNDFTTmMzWXRfZkFoN2ExSmFMMEZtQ05BazFzMEg2VFZYWVZRNjNFNE5nYnhqaFVFZDZEOW9uQ2JmWnlYOVpLMXBCTkktQ1Rma3RLc051c3dnbmV4VGdB?oc=5",
-   "summary": "Sui Price Prediction: $0.67 tests support as Binance spot volume thins and derivatives lean slightly long Blockchain News",
-   "published": 1796195820,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796200860,
-   "id": "9734d4be62e5f353",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1557,25 +1466,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c6dec58fc3b0e176": {
-   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3NScHVLV3dWQm5vSGJnSzlLNDNMd0hsSWt6TlVHWThyNnowMkVkNlZTN3JCNlA0TFVpeFFLRGM4N1FvMHRWZTRJUFZRSmFDVFYwaDhDMVRxNFJXTFBuZ2ExVnB4bndmdWV0Q2cxM0pRX2NaS1g3LXU2SzhLUjNCTEltYU9oZlZRTVZWNFVCN3YzMEtGRGZyczFYWlIyRDBBUGRR?oc=5",
-   "summary": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. Nasdaq",
-   "published": 1796196000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796204454,
-   "id": "c6dec58fc3b0e176",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b1aa8dbf12807aca": {
    "title": "Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish - TradingView",
@@ -32831,7 +32721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
@@ -33086,7 +32976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e7c0e1483df8d3fa": {
    "title": "$90K Bitcoin Price Target, $3K Ethereum: What Will It Take to Get There? - CoinMarketCap",
@@ -49860,7 +49750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b07b91349f121c6e": {
    "title": "Nvidia’s Huang Defends $25 Million Ballroom Donation",
@@ -59517,7 +59407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "85b81b55b707c65a": {
    "title": "Breaking News: In a shift, President Trump said in an interview with The New York Times that Republicans should feel free to investigate Nvidia and its CEO, Jensen Huang. https://nyti.ms/4zZhRuQ - Facebook",
@@ -60107,7 +59997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4eccba1d9ad6bb89": {
    "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
@@ -63686,7 +63576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
@@ -64846,6 +64736,215 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "923fa3d39c5d1499": {
+   "title": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
+   "link": "https://cryptoslate.com/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury/",
+   "summary": "The remaining grants treasury could cover 5.7 to 7.4 years at the Dec. 2 ZEC price and two historical spending rates. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796368215,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "923fa3d39c5d1499",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f601968e92bc965a": {
+   "title": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOU85VVFsRVoxbnF4MzJ0dGlqQV9wOHJ3VTdMcTVNT24yUDFicjFTVHVtaHVDOXpLS2hzcFRRMENIWmFCekVXNFRMNFhSdXVBODF1RTVfeEpscFhaaEEtRUl4MHFGSDZIVGJNVEJ5cHJHdnFqUy1qLXAyczdWQTVfbmlmbFpaVEl0OVNtZWZILXRzRDZLbTE5V3owRTJtT05uaUVPS2hFZ2dsWUJRd3NPZXRzTUJsOHNxbHI1MlFxVm1ZQ00?oc=5",
+   "summary": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures TradingView",
+   "published": 1796364300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "f601968e92bc965a",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7badaca62554bf6b": {
+   "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTN2cElPUDF3Ums3TDVyODVVdmpkNEpMN3RGb3ZnNkNMNWhfTDlEWTRtaExWcDJoa1JiVjlpUzZfdkppVWVqVFRuazhFS0pkTGVtVDRPX0h6UmY3Uy0wc08tT2FYeHF5anRrbzRFc0E4OTk1cTNOeFdidThvNWxzR2Q0cDJoQUc0N1k3Tzc4bE9adGhTcDkxaVJ5Vm4tMElLNERGQ09RTHk2TDR3cXJmQ1I2RlZaR1JwaU92YmZSSXQ?oc=5",
+   "summary": "Could someone steal your bitcoin without your keys? The math behind the NSA warning CoinDesk",
+   "published": 1796364343,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "7badaca62554bf6b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ba8c03bd220ab30": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbXlHaENVY3FmQzNfVFo5dEV6UW5WSW5xWnBENDN5Mm84Z3lQTlNKXzVNeG5VZG04bXF3VG5Gc3ZPX05DOGwydk1vaHZIVzJjUW1OQU1vaFBQTGo4anpBRmYwbWRsWHlqRjNkSXJEWDBSR3hzcHVIdTRqUklNNUs1Nm0taERjQXl2bzBzZzl2RzJtcWszZDdveHVkeTR3Tk1UN3VuWWxJT3pEQXdrZjNqanpFNUR5bFBPZ1h1aW45b0ZMZTNWMl96X3lfM25DSVN3WmloN0EybS1ZVGpUbmFETVdMSWtQN1VfTFJqSWNuNVNROGhELWRnOFducHJjcDhaNzlTSjRncmpZeEQ2NDF1cWRwUmppaHZUalNOaEx3?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796357400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "4ba8c03bd220ab30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "baf666d821e00391": {
+   "title": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlgtSkdQTG8xQTJMRmhpV0NvX1F3dEttSjFMMXVGUUZKb3Zzazh6QXhzUkI3ektvcGYxZzJXV0xKZ2ltOEs3Wi1YRnpvVVpPdXBhMzBPeEdYaTVFU2ZRVXRjNTdDcVZVUEdrbkR4WTVkUEF6Q1RHZ3pCLXNKSzdkaGxvcVFCdko5QlBHWkN6aVkyNFlUVmM3UUpQcVNkSTktZUNiOF8zQ1JPZw?oc=5",
+   "summary": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation Moomoo",
+   "published": 1796314941,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "baf666d821e00391",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "276cccfc65fde1c1": {
+   "title": "Bitcoin Falls, $53 Million New Buy: Company That Accumulated 21,000 BTC Is Back in Action - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeEpDRjRfR3k0MjR6ZzRyRURLNE1aVUVtUHk5TGI4Zkk2UjZIZHdXQ1RqYmxRZ3lrelR5NHc1MW9jdFpBTVZnWjdfRlVGUjVOd2gtSk4wanhWTldXX3N1VmFFQjFaUmFlZVBwbmk5dW5Bc29kdDdOS1g2dUFwcU1YMUNheFNZV1BiTnppSHhJUU84UzJhT2sxSnpCME1IQ0w2LVJEbEZPbnV0SVFROGhJSDRKTUhBd2JuSzZuRW1IZldVdw?oc=5",
+   "summary": "Bitcoin Falls, $53 Million New Buy: Company That Accumulated 21,000 BTC Is Back in Action Koin Bülteni",
+   "published": 1796293982,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796368861,
+   "id": "276cccfc65fde1c1",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fab31bd17df54a12": {
+   "title": "Google opens Brazil to crypto exchange ads on December 16 - PPC Land",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONTF0QlVfVkI5RXNlT1F3N0oyc3J5Qlo3bi1XTnk5a2hfLXJVOExCVkNvdllJSmhmVmx6WXVTTWxTcUF3cGhYeUQ4QWx2WVIwcWFwOE9oUXJDeGlBcThTMkRIUy1OdERXdEdtSmZ6WnpITXBjSmZIWjVaci1XdmI4Rg?oc=5",
+   "summary": "Google opens Brazil to crypto exchange ads on December 16 PPC Land",
+   "published": 1796284781,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796368861,
+   "id": "fab31bd17df54a12",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a7352cf47738e2a": {
+   "title": "Who gets paid when stablecoins reach Jamaica? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NuZ0FVbjFRaTRmRmtJS2FXNW91VUNrWU1vYXU2SkZ6NHc1LW5vX0RRVjhUa0kyc3lURDdtQ0JPa19MY1FucWtIbnh4RDkzRm5zSFhZLVBLZVJERmVlUEszQklVbGhUTktvdUc2aVZaRmwzWENuMnJvcUZ1WnNIZ1lJWG5vNFRfQnhxaHFHZTI3eHdDWGFYaWk0YTM4ZGhvV3I3Uk05MVFLQjl0?oc=5",
+   "summary": "Who gets paid when stablecoins reach Jamaica? TradingView",
+   "published": 1796318509,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796368861,
+   "id": "3a7352cf47738e2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a2b4e45dc3a3ffa2": {
+   "title": "Stablecoin AML Compliance: Who Is Responsible for KYC, Monitoring, and Sanctions Screening? - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2VZTHl1QUxsWjJrbXdMUEExQ09oS0FHc0JNTWNnMEN0RTFsdjB4U2RucDRrbUxzOFB2WDFXOVNmZ2FmYnFXSXdQMEVPTU5yRkp0eGQxWHJtX2lHRlZab1ljaUcyUEZScWVEcndTeUNSM3psS3BFd0EzaTBUbFJYd1JiNmFNS0J5NDhxanRXS2Q5UkFGR1ZSYTlWYTJQc2xHd3JUYzl5NlNjNzdZNXNqSVBzWlRNNGxxcjBGcE1IVWVDMUtpR0FHTjc1TVZZVFU?oc=5",
+   "summary": "Stablecoin AML Compliance: Who Is Responsible for KYC, Monitoring, and Sanctions Screening? Bitcoin News",
+   "published": 1796357100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796368861,
+   "id": "a2b4e45dc3a3ffa2",
+   "score": -0.537,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "804f81448603c3a5": {
+   "title": "Espionage, an affair and smuggled AI chips: Nvidia's CEO faced a combative Senate hearing today. Here's what he admitted. - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNU9DQlEtdklib3BIZlBPX1doeXhrcEhSRERRSlZ3MFYzQTh6T0VXZERyWmRSdXJFRk9ONmxpQ3ZvaU9wV3dPOFdXckRLc0pocVl6cTIwR1ozcmNhV0xidnhRZTFmc19XdlJqYnpZeWdmb2lqcTVCV3NSSHduWkxOLThRMGE5Y0V6QUhOcUwtNDBoUC14eVhNUFhpeExGNE1FaDBaRnU4cDdaZW1nZTJ3aG90eEE4Q2tsbjY2clNkUmRON3hBblFXNHl6X1B6NkJ5dTcwY2xiUWJHc1k?oc=5",
+   "summary": "Espionage, an affair and smuggled AI chips: Nvidia's CEO faced a combative Senate hearing today. Here's what he admitted. Facebook",
+   "published": 1796345686,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796368861,
+   "id": "804f81448603c3a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5d7cc57e36b838e5": {
+   "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+   "summary": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited WSJ",
+   "published": 1796368200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796368861,
+   "id": "5d7cc57e36b838e5",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
