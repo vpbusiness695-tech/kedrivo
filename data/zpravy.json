@@ -1,60 +1,5 @@
 {
  "articles": {
-  "16c03ea1549e82e0": {
-   "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-   "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-   "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
-   "published": 1796201471,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796202096,
-   "id": "16c03ea1549e82e0",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4b83845f5f4d772": {
-   "title": "ECB publishes new digital euro progress report",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "summary": "",
-   "published": 1796202000,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796202096,
-   "id": "c4b83845f5f4d772",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ecc88839830002af": {
-   "title": "10-Year Treasury Climbs Above 5%; Fuels Expectations of Fed Rate Increase Next Week - Credit Union Daily",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRFROUU5oc0hqUWljakVuenVkdjVGX0pUS3I4a0lnV1p6dk83RzA4R1l3Zm9kdDhRaEtoUU5acnlKNndnN2l4ODZHY3Jkb28tTlFmSXExNFQtSEU2amozZU1UMDJFTHA1VnFvYVM1bmFmdk44cmRiOTgzdzBtMkduTnpVMzduTDZjMmw4b3oxQlVsbzNlaDFrT0xqUmhjcFc5eHp3a3hvMFQ?oc=5",
-   "summary": "10-Year Treasury Climbs Above 5%; Fuels Expectations of Fed Rate Increase Next Week Credit Union Daily",
-   "published": 1796201803,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796202096,
-   "id": "ecc88839830002af",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "57a89aab0d9db822": {
    "title": "Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWNKejgwM0hLQ0ZfN2VyaHJYeS1uUENDbkZzdDVQM1E1Tm8yWjliM0M4MFZTckp6akF3WEs1SzUtVmNvaFJFSEl0MVVYZXktelRqV3E3b05JTWhQeVFlREl4WVRGSk9yX2RTX0hJcTdsaWExWHFfRmx5MUJ2WWtQRjl1RjFTaFVBUXA1bVlQYkkwRkl5RFZvNnQ5Z2FtWk1hNkpzd3dlWU1ocDk0ZnVr?oc=5",
@@ -68,25 +13,6 @@
    "words": [
     "drop"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "11140c7860710103": {
-   "title": "ARB Price Prediction: Standard Chartered Targets $10 by 2030 - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeEg3b1B5NmhmUmxGM1dQRzB4ME4xOWFRUUFpMGdDN2tvQzVQbDhRYnlBMXNHQzdVMWNvLVcwLTFLcWp4TDJQSEtBVU54TVZBZ0pyeUFDWWozQzdhcWZkeUFRY3hkUjdXNDJmYzlVLXpYNlhmTUlSc0QyV3pxMncyWG5NNWxBaXpvWjQ3Sk1QY2EtUTBnNU5MZG8tUXVSSDNDdWRXZTRB?oc=5",
-   "summary": "ARB Price Prediction: Standard Chartered Targets $10 by 2030 Bitcoin Foundation",
-   "published": 1796202044,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796202657,
-   "id": "11140c7860710103",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -113,23 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "15eaee06e6781cf0": {
-   "title": "Naira Appreciates to N1,380/$1 at NAFEM - Business Post Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNDg5dmNMeDJtMDZkQlU5X3Fib1lIM0trODN1VE9ZcXRyTGpTVnJEYTlLQm1zMW9fS1gwUy05LUR3UWhXSEQ3NkxIR1NrMS02MFpmS09iV1B0TVV6LUk3aDFKTC1uZm1WRTFnbFRhY2Y5RW9DSE0zV05R?oc=5",
-   "summary": "Naira Appreciates to N1,380/$1 at NAFEM Business Post Nigeria",
-   "published": 1796201756,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796202657,
-   "id": "15eaee06e6781cf0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "603bd0ca3ca659bf": {
    "title": "Impax Says December Fed Rate Hike Fully Priced In, Dot Plot Is Key - bloomingbit",
@@ -1211,25 +1120,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e8b26e1bc57f9794": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcmdKZ0trU2w5bmllbzh1bzJVZjVZMWRKVGlxWFZIdFZKWTF3SkJuazZxRzVGWjlZWUxUX3R5MXNkSjFLMU51YzdGTUVieno4Ymh4c3h0cVZiNU5qdWhKMUlqVHptUHJfd2JMNkdYWUkzVHhFNnRERnZCVjVZQ3ZuSHdoYkdxS1JsS1FWVHJ6ZGZXelFZZVBxTHo0Szk0TElWZlE3bjFjbVlKcEJ6LWc0dk83V2ZZclpFSkhzbE1JdWlTR2tGZlVXeVkxSTJkSGpqUFh4QmoyZ1JoUElSRnh2dV9nUkVlN2xFOFVwTnU0dmFaU3VqQ21IU1pwdldGZThmMEdhakhCcGxPTVlEVmZHNE4ydXpBS25UZDRabl9R?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796201869,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796207483,
-   "id": "e8b26e1bc57f9794",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 13
-  },
   "6bca24ccad69a8d4": {
    "title": "XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWU1jcG5ZNmpwZ2xrS1ZzYk5WY2ZGazFvV1FIeXhjSXFkQlEzcEstdGlaNm1nN3VSUUZINXFaaV9QTFFoM0ZhQl82OExaZTVPd1ViZ2pHS1NKV2x2QmUyVkVCb0h1Qk02TUZ4MnFMVnNZbjZjN0tlWUptNTd0ZXNXUUxNelo5LVR5ckVuRHNZX2Z0TG52NDBsNUlVVkRHSWtVeHJzMkFGdDhmdXJZbzF6cWpn?oc=5",
@@ -1308,23 +1198,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "54448adbfa37b883": {
-   "title": "Financial Hype, European Rules and Ukrainian Exceptions - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDQzUFJCYTdIbExMQ1NiY3hSLU16RTdzeEFiZXc5QndlRERzOWVpazJnYTJ6N2J5NWZqbERXa3o5bnJYYU04Vlk3YlFEWWFCSGROMVZqSHFhWFJTRkdmb3p0eFVXZFpXZW5zZ3NfMFVNeTRCdHNNQjRUNkd2aHE3bHlaaC0tbVVEX0E?oc=5",
-   "summary": "Financial Hype, European Rules and Ukrainian Exceptions UA.NEWS",
-   "published": 1796201594,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796207483,
-   "id": "54448adbfa37b883",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "296148fafecc30f7": {
@@ -6105,27 +5978,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c2358eda02af89eb": {
-   "title": "DOGE Open Interest Jumps 4% to $792M, Leaving Dogecoin at a Crossroads. What's Next? - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeExYSGRJUFJKendiZlBlVnNleG1rei1KYW5DNGhJM0lzRVdKRURJV01KX3ZHMzYyZDlHVE51YjF3TDF1NlRqVVlrWjE5NmV6ZEhTTzFSdV8zQmVMQklPT05mMkl2c09IX2kwOWVRTnVMR09qMTNBVXBCaUpScmExb3c2dlg0clU2dzBLLXo3NFVTU0JOajFZVHdEUGlRLW00ekYxSUFROGNpOHhyMW1LX253?oc=5",
-   "summary": "DOGE Open Interest Jumps 4% to $792M, Leaving Dogecoin at a Crossroads. What's Next? CryptoDaily",
-   "published": 1796202000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796218860,
-   "id": "c2358eda02af89eb",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3f1e68f28e29d8c6": {
    "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
@@ -16510,25 +16362,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8e6e4cb60f3db1f9": {
-   "title": "Solana USD (SOL-USD) interactive price chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jbjYzMVF4MUZYQThhYko1SE5mbkpuMEtoLTIwdWVKVkR4cEpaWklYaVRNU2VQY0RVS0QxZXpPbHdzNEZpNGU2SkV3VkVwQWQ5MVBzbVJPal9IN25TVlE?oc=5",
-   "summary": "Solana USD (SOL-USD) interactive price chart Yahoo Finance UK",
-   "published": 1796201935,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "8e6e4cb60f3db1f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "9c846132536c5e44": {
    "title": "Solana Price Forecast: December’s bearish history leaves SOL facing an uphill struggle - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQkd2a3dZNHc3SXEzV3prclhaZUVYSi0zQnE0WURYNHVPYVZ4dzRiRU93LWM4ZDUyMk9WaXJjRjJRSG9ZUXJfeVFFTHFkVHdsV2UxazB1eHNGNWw3dk4xVDFXWkhhSHFuU0VaQ051cU5GZ2U0aUhHMTBQeGNINm8zdGdGWHM2UWRUckJ2WGl4VEVXU2FjRC1GM0dia203UmVEcUx6dGxzTkllRmJJeW9yT0NkSTBYQVRxU0VhS0ZvTmxDN0JRV2hqOU9KRkNRM2NveDV3VzB1ZHpXemFQTmtpU3pNWmtpNWJ5QXJ6Qy1xdE5FdUk?oc=5",
@@ -24659,25 +24492,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "b0a0d22044220c87": {
-   "title": "Ethereum moves its post-quantum plan forward to 2028 and points to AI - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2h2cDh2WGRjTlM1QTh1TFRaRDRUS20xaDVGUEppbkR0clBuX1dlS1NOWE5MRVVNTVE5SzBTaTk3bWo2RUNHUWJORUl5YlYwaHJMOHRvRlZqRVpDaDRtTmp5VFVneFFzWTFpWGZJTzFYMEtmeFRVLWxlX2VTaXgyMGUxaDVjU1U?oc=5",
-   "summary": "Ethereum moves its post-quantum plan forward to 2028 and points to AI Observatorio Blockchain",
-   "published": 1796202000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796271054,
-   "id": "b0a0d22044220c87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0125b6eef2472d3e": {
    "title": "Open USD Stablecoin Goes Live Across Four Chains - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjllLTF3amdpOURUNzBUaG96Z2QwYWN0RElhbjE1OE5SdzdYLWJVN2hSbW9nRWVzQ1BJVWJwem5MODBfMnlxanhzMlFhajdFY0NJVU9iWlhYQ09IaE80RzNQRnZfalhtcUMzeWdRNG03aVBsUWs3T2p0WFo1Y0tRTEJJb1h2RGdPU0FxMFhWdHJFY201?oc=5",
@@ -32528,7 +32342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "abdc66529f548d56": {
    "title": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike - CryptoRank",
@@ -32894,7 +32708,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d40bb4bd51d35fcd": {
    "title": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus - Yahoo Finance",
@@ -34674,7 +34488,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4158ba962b6f64da": {
    "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News - Breaking News, Latest News and Videos",
@@ -42022,7 +41836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "77ea9d4b7fda8849": {
    "title": "FDIC: insurance fund shouldn't rescue stablecoin banks - Cryptonews",
@@ -61291,7 +61105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e1e5056f34ee18d8": {
    "title": "Gold experiences a justified profit-taking– Analysis –04-12-2026 - Economies.com",
@@ -62588,7 +62402,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "96d70ad7e7bf920b": {
    "title": "Bitcoin Miners Grid Costs: Trump Signs H.R. 2347 Into Law - CoinGabbar",
@@ -63942,7 +63756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "71dba0152355f2e8": {
    "title": "XRP price at Dec 4, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -64158,7 +63972,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "056bd101c536d665": {
    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -64333,7 +64147,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e2f32611751dbb71": {
    "title": "Metaplanet May Sell 15% of Its Bitcoin, Scraps 100K BTC Target - Bitbo",
@@ -64876,6 +64690,151 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "4d80229d5482c862": {
+   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
+   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796293980,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796374886,
+   "id": "4d80229d5482c862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7b7948c7a409bcd9": {
+   "title": "ABEL Price Prediction December 2026: Can the Breakout Hold Up? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRHVTdWwzY0JOWlByOWwtYTd4RFFJOFdWNTJBUlhjQ2luQjVackdnMTU3Z0ZzZWVhVWs0ckdGY2FNRVpKS0xzQmlMSHI1MzRVb3pwck4tMnpVbmJQMjNGemJsdmFmTDRzQW5F?oc=5",
+   "summary": "ABEL Price Prediction December 2026: Can the Breakout Hold Up? CoinGabbar",
+   "published": 1796374140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796374886,
+   "id": "7b7948c7a409bcd9",
+   "score": 0.809,
+   "words": [
+    "breakout",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20b1a0eadb7f14cc": {
+   "title": "EVAA Protocol Liquidity Update: Ston.fi Pair and Symbiosis Bridge - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0FVZC13bkczNDRPblRhZVNQYVhtSTR0Z29oVEZKSFdLNTRScVBoOWlJSWxzMTh1eUw0bFF4VDdZNHpSalIzclphbEVMTF9PODZrZnZXeVZfNkc1eGVzaGc0Qng0S0Znd0xOVTZHSWVIZFllUnlNWFBBWm1RTFBvd1dfM29QMFJlN0xKcUxn?oc=5",
+   "summary": "EVAA Protocol Liquidity Update: Ston.fi Pair and Symbiosis Bridge CoinGabbar",
+   "published": 1796374500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796374886,
+   "id": "20b1a0eadb7f14cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33d09fdd4665b066": {
+   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFI0dERkdXE5RGVES3dCNnNKbzAyNThZVGVIMjBfQkxIaDRsY1RBN1lVaGdxaDl3MEdMTTRaaEFWWEhSblp2d3BZN3NuS2NvVFg0VUNhcUVmNWc4X28tVlkwTWtvelotWVI4RXJzYldCUnE2Vko2VlQxWHFZU25pQ0U4SQ?oc=5",
+   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind Yahoo Finance UK",
+   "published": 1796370060,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796374886,
+   "id": "33d09fdd4665b066",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ba9a62e333057857": {
+   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZGhfSjc4a2EyeTk4TUhEX01IT25RR3VyQkFQYmJmZkRhS2kxTGIxdVY2VnBhb1VGX2xoVVAzZWktZklYdGlCR0tzd2VCZkJGbHBKWmFVT2tBN3hJaldYb05UUlJiZjljNndyS1NBM0dvYmhaNlVvTDR1blhYOGhhMlBMVWxwa2tzc1JnNG1lX2JXU0lLSG1zZ2M1elQwMkVKVDFINlI1N19fbFRyTWJVYnF6SVZqeXROb09yOHFGRXBXZFB1M3ZQMjNiODZ0OGtEam9DREdhNlBSeGZfMkJ4Tlo0VThhdEFXcEVOcDBycTYtcmlXWjFhaHp3VTFyMnBXREh4TV9KeFI?oc=5",
+   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind TradingView",
+   "published": 1796370060,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796374886,
+   "id": "ba9a62e333057857",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7d2aa4fbb1791335": {
+   "title": "Nvidia's Stock Is 'Attractive,' and SK Hynix Isn't Headed for the Collapse Markets Are Pricing In, Says Early AI Investor - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGpTU09WZERaOGs3TVlJUWJXdENkWFJQYXJ5eW5NNUFsY284SGpLV2l3NGtwd1dQa1hPUDctaUFVMmxKYklTaE5CRFlpb21TZGtkZ1FtT0REeEt2U2ZvLTM0R0RUelNVekhFaG5uMUFxa1dNU0NSR1llN1J2Sm1VbEpleFlxZU9SU2thcmJZTEtYa25K?oc=5",
+   "summary": "Nvidia's Stock Is 'Attractive,' and SK Hynix Isn't Headed for the Collapse Markets Are Pricing In, Says Early AI Investor 富途牛牛",
+   "published": 1796371860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796374886,
+   "id": "7d2aa4fbb1791335",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "c8c75489c61e4f7f": {
+   "title": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "summary": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls Reuters",
+   "published": 1796372205,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796374886,
+   "id": "c8c75489c61e4f7f",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fce00a3a4c40f425": {
+   "title": "Mortgage rates today, Dec. 4, 2026, rates continue to rise - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qX2dDUDB4OURaVkJfNzRaMTQzcDlfck9raXJJYzUySkxUanVSY3pVeXMzeUxlajU1aWR6N0tLNjNkci11RkdmSklyV3duenVTZnphSkpRMkUxbzQtRWkySVJkWldTLVpFdC1NMjNsTQ?oc=5",
+   "summary": "Mortgage rates today, Dec. 4, 2026, rates continue to rise Fortune",
+   "published": 1796371260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796374886,
+   "id": "fce00a3a4c40f425",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
