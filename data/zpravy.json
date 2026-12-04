@@ -1,129 +1,5 @@
 {
  "articles": {
-  "8cd1d09a3c8de8a2": {
-   "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-   "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-   "summary": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
-   "published": 1796236563,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "8cd1d09a3c8de8a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "db38fb1c6740b858": {
-   "title": "US Urges Faster Cryptography Upgrades as AI Advances",
-   "link": "https://thedefiant.io/frontier/technology/us-urges-faster-cryptography-upgrades-as-ai-advances",
-   "summary": "NSA guidance points operators to secure connections and digital certificates as places to start the shift to post-quantum protections.",
-   "published": 1796236735,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "db38fb1c6740b858",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e7c170648f4a4f0": {
-   "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
-   "link": "https://thedefiant.io/frontier/ai/openai-brings-its-models-to-customer-data-centers-via-aws",
-   "summary": "AWS installs and runs the hardware, while prompts and responses are processed on site. Which models customers can run depends on where they deploy.",
-   "published": 1796236629,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "6e7c170648f4a4f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c88582623ad1d1de": {
-   "title": "California Sues Kalshi to Halt Sports Event Contracts",
-   "link": "https://thedefiant.io/news/regulation/california-sues-kalshi-to-halt-sports-event-contracts",
-   "summary": "California is seeking an injunction, civil penalties and restitution. A separate order bars Kalshi from offering sports contracts to users under 21 in New York going forward.",
-   "published": 1796236506,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "c88582623ad1d1de",
-   "score": -0.896,
-   "words": [
-    "halt",
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "deefe515b5500671": {
-   "title": "Tokenized Openworld shares have traded about 11... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTRLREpYUHBjdmFmdlByeHAySGRFSGdMYm9KRk1ZU1Nvemt1M1NjQ2dpYUM5Z2lqVF9BWUlWZi1yWmNMSjE5MDk3MUR3R3VDMEM2eEd5SVJiYmRPRllaWG5JY1RZSGYwZzBiX3BqS1BjTmFTc0JwX0IzdkktVTRVSnRXM1d3bGh3NmExSWpsMkp6SjNyZmtrSXJUU1hZM2lvVnlySUJn?oc=5",
-   "summary": "Tokenized Openworld shares have traded about 11... Pluang",
-   "published": 1796236527,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "deefe515b5500671",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5dc0490c4269c77f": {
-   "title": "Grayscale Research Head Says Chainlink Is Key Infrastructure for Tokenized Finance - Hokanews",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTJTYUZIUngzbFNlVVlaeFdkZjV1aUhOM25mbHc1YThMYVh1eHRxQjlwcDdIODFUcnd0T3JGZWxOaWEtOGdxZEpMU1NabkdYQ0lDcTRGdDNpUVVIQ3paenVza0N4Y2hHZW5fdHd4ZEQzZnpfR3h1ZWo1SGhsQ3dIdXJR?oc=5",
-   "summary": "Grayscale Research Head Says Chainlink Is Key Infrastructure for Tokenized Finance Hokanews",
-   "published": 1796236320,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "5dc0490c4269c77f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ddc5b29f658e8930": {
-   "title": "Study Explores Link Between AI Use and Wellbeing Among Claude Users - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNEFuV1poRXd0YUJ6NVVWUU14WXhPRkhHczRuaWF1SDRtbmFFOWlsVGdGNE0ybDJYQzRiWHlNY3VzUFVmclloN1c3N2lwZERfa2d3MHdaVXlEWXdUQ1M0aGNZeHlTMmxURnc?oc=5",
-   "summary": "Study Explores Link Between AI Use and Wellbeing Among Claude Users blockchain.news",
-   "published": 1796236417,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796236856,
-   "id": "ddc5b29f658e8930",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f7277d53ee76de1a": {
    "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
    "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
@@ -141,28 +17,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "9f0da90774d26aec": {
-   "title": "BlackRock says institutional Bitcoin ETF adoption keeps growing despite hedge fund exits - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcXpUa2Jjd0hUTlQ2amVCUl9mRzBDLUpNV0kxNFA2YWp4Z2kzbmtfYm5OZzlWd0RhZmlJcTNuRXNldlQzTzBmZGl0NVlpeVA0c2JJZ0NQYXJWZG9va0oxT1NuSDZrbHNuVWRPMkZHM1U3WVQ4ajhIREpBbXpTOGN0ckwyQlA4MHpzMURWVlZfcldValhpejNlV3dHaTBRRW5xZk5LakNRQXpqWHkySEpsV0xHaDZiTVBFTGZYUjlOSmJtUUhsWjdMMFNzSElFbVJBSFJfVk03dE1pZTZUYUc4eDRad01QaDZl?oc=5",
-   "summary": "BlackRock says institutional Bitcoin ETF adoption keeps growing despite hedge fund exits TradingView",
-   "published": 1796236697,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796237457,
-   "id": "9f0da90774d26aec",
-   "score": 0.809,
-   "words": [
-    "adoption",
-    "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "009c576c038c12b3": {
@@ -198,25 +52,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acae0765820d20f8": {
-   "title": "Anthropic delays lattice cryptography papers as leaked rumors outrun the research - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hNzFhVVdkV2tIQ1J3ZndYZVNKXzlLSEN0NjRZWHV3dWpQTXl1RmpOc21zVUQ5Sk1wdUhIc1hOZF9BWlI2VzdwQXo2NU1ZSXdEUzMtc25JNVJKRm1NbTdoNHY3aGRKNGJQMUN1RnZJQ0d3MGVxNnVFWGNlb3k?oc=5",
-   "summary": "Anthropic delays lattice cryptography papers as leaked rumors outrun the research Crypto Briefing",
-   "published": 1796236454,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796238096,
-   "id": "acae0765820d20f8",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -847,27 +682,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dadf035685079c43": {
-   "title": "Bitmine’s Tom Lee argues Ether is ‘hard money’ as the price slides - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQk54eVktX0lfZ3N0aUN0eEFIMnNBOGUtSzFpNVF1S1dqRmRKbklmWUlzcktIMmt3akZEMXpYNjhjS1hmYTdUdEhSSHd3QXNwbk1jSDl1VTZpbU44c3pMT0Vsa3d1UzhHS0I5OA?oc=5",
-   "summary": "Bitmine’s Tom Lee argues Ether is ‘hard money’ as the price slides Crypto Briefing",
-   "published": 1796236752,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796240454,
-   "id": "dadf035685079c43",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -3869,25 +3683,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba66ad2b921d7e4b": {
-   "title": "Solana Treasury Solmate Merges With RockawayX in $2B Deal - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUoyU0NpN3hUd2pJWGltQ3ZoQmVJZExMbGhMREJpYWN3aUY5blB6SEtnY2JNNG82SGV1LW5iMHVJZUQ5Z0VvdkhjR3lTMEJnUjlFeW5KM0FYdlNkLTdhRGpJdHJrTEVzY1pScUl6QVRzMk9NaFZDLW16N1dUek9BY2YyRTFpTkZtS0NLWjZQUWc4Tl82T0w2bkNYa25QbzdrWi1yT3VlRQ?oc=5",
-   "summary": "Solana Treasury Solmate Merges With RockawayX in $2B Deal CoinMarketCap",
-   "published": 1796236277,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796249464,
-   "id": "ba66ad2b921d7e4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -36355,7 +36150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "8a09fb041a2904ef": {
    "title": "What Could $500 Each in Solana, Sui and Avalanche Be Worth by 2029? - 24/7 Wall St.",
@@ -62276,7 +62071,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "88005961a5a96178": {
    "title": "CFTC sets out public-interest test for prediction markets",
@@ -62463,7 +62258,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "188d128c944e1278": {
    "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens - WSJ",
@@ -63054,7 +62849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e80a93423e47e35c": {
    "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
@@ -63401,6 +63196,154 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "f080e9c75843b1b1": {
+   "title": "Why has the stock market’s most famous predictor failed?",
+   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+   "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+   "published": 1796409300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796409663,
+   "id": "f080e9c75843b1b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10b224fd4786eca7": {
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUnNvT18wQVJzTTVEbkVKOVd2TmZiSGZpMFNGTm1yZF9OZDlhYnFjSlpNYkRXOHlOSUJNV2ZFTi1JalM5dUFmN2NJQmotXzAxTHR4ZDBzMzVDZndGUnBDZ1UzNzFxdzJFNzE4NEF2UFdNTmFrMDBWNXUwcC1zcmRZeTBkUXlZbDZ4VGRjZWFWT0NNMHRGbENTNWNsTmdRY2gzbVJWWXAwU2d2NXBtdEtBRXhLZE5NZlpvNnoxSQ?oc=5",
+   "summary": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks The Block",
+   "published": 1796408520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796409663,
+   "id": "10b224fd4786eca7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ebdd1edde319427": {
+   "title": "Blessing in Disguise? Here’s Why Ethereum (ETH) May Explode Soon - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnpEN3hQSzhmRXhSZ1ZCWUhsUjV5RUppTDZLLWtMcVdLM3Y0a2VBWU4zaXBGcm1HdFI5MjZmWnVabGMzQk5KUGg2LWJWZWdZRXpkRDY0VGpxODZObTdmVGduWWZ3TnRSQlkwbmZYY1MzWVZUYzIwV2Q4UHNfc2FaRVg1ZklzYl9UZi1iSFE2dw?oc=5",
+   "summary": "Blessing in Disguise? Here’s Why Ethereum (ETH) May Explode Soon CryptoPotato",
+   "published": 1796408520,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796409663,
+   "id": "1ebdd1edde319427",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3db553424ab6a86d": {
+   "title": "Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZWl6bnB5RzdrMndnVzE0ZEF4VWhkeUUzcE1WVW42TjlhRUtuZmM1SHI2STVEYWo3QnpqbEQtLXZSUXluT3JHWml0ZC1TMFQyU1JjVmdTTl9jRDVZellfWm00RERKdVZ3NkJUeHRFaWJUcE1DTDRDWGV5V2VLZVY4LTdYS3ROenhhOEIzZnAzQktFc3gtU21nbDdZY0lLOTk4ZFhKUzZ4aENjelp0Qm04WDhhbU1LSmo5MkpWbVpidUVBMzVsYTZtR2RBZ0MzS2pZdkh6ekxWaTk0OFlXT19tVFIyMllLbnBrZWdXbUZOOFNlZV8wVWlqeC1oWlJDUVVESkUteWhiLVRtUQ?oc=5",
+   "summary": "Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins TradingView",
+   "published": 1796407026,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796409663,
+   "id": "3db553424ab6a86d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1134f389db457957": {
+   "title": "Solana vs Sui | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UmxCcVhvTWJrWERZaEF5ZWI3ak1TSGFCVnBXT1F2V0Fpd2tUaHR1SnNiS00tbkt5M1hMa1RHV2pISGt4MVYtN19iOGlqXzBpSHhRTjlsRExiX0gt?oc=5",
+   "summary": "Solana vs Sui | Blockworks Intel Blockworks",
+   "published": 1796347040,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796409663,
+   "id": "1134f389db457957",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8852191ecf6ca49": {
+   "title": "Cardano Is Trading Below $0.15: What Would It Take for ADA to Reclaim $0.50? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYUNtNEVwSkNxMnYtRVA2SUhyQWQyNFhGWktpb3VZaGVDRGY0bkhDazJJbTZHeVh0aGRvMUI3UFprVEhabmgwMFpLWERZYWdIWjRISFhLeE1xU1MtdnBvc3lIRkRrNlpvam9JMGFUT3NHMkw0RDRHczdvRlhQQWd5bjV5bkdqYkJGNy1QYldyMVRBeTFXTUdCRWdIZElmWEFjYXFBRXdsSkczMTg0ZTBJelUwTFBMQ0F5UU42UnZkYjBiZ1llVHhfcXpWNA?oc=5",
+   "summary": "Cardano Is Trading Below $0.15: What Would It Take for ADA to Reclaim $0.50? 24/7 Wall St.",
+   "published": 1796409060,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796409663,
+   "id": "a8852191ecf6ca49",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5ac242a4937e679": {
+   "title": "Why Nvidia Stock Just Dropped Again - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NN3pOejdnay0tS21scFotZnpBRjBSdll0NVJrNjUyTjJNUGNVQWNMalBwVWZHMEhYMzQza1hualRjRFdWUEF6OWhCUldfblNDRkNVMnBsQzVhS0JUR0ItbU9lekFpbVNJZUdZMHJiRHpPaWpOWWc?oc=5",
+   "summary": "Why Nvidia Stock Just Dropped Again Nasdaq",
+   "published": 1796406300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796409663,
+   "id": "d5ac242a4937e679",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "26fd42dcc0039d53": {
+   "title": "US Jobs Shock Won't Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1b05RMlU2UnpPLWZJeXBrYzAtU3QxTjNMenNwVWxFVFFZS0pja09VYkxWNXEzc0FqRU5PLUtTQmNNbjM1NGhsOWhFRUUtQ2dYZk9kRGVzZ0hQazRySkdMRGlQRUlpOFhGZmdKaGMzQQ?oc=5",
+   "summary": "US Jobs Shock Won't Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now? BeInCrypto",
+   "published": 1796402040,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796409663,
+   "id": "26fd42dcc0039d53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
