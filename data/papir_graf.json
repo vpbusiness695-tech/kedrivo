@@ -16,15 +16,15 @@
    "risk_usd": 11.18,
    "notional": 517.37,
    "entry_ts": 1796405476,
-   "checked": 1796415655,
+   "checked": 1796416280,
    "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.03,
-   "last_price": 5.883,
+   "unrealized": 13.91,
+   "last_price": 5.815,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2039,14 +2039,14 @@
   ],
   [
    1796414490,
-   2280.12
+   2286.0
   ]
  ],
  "next_id": 30,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796415655,
-  2280.12
+  1796416280,
+  2286.0
  ]
 }
