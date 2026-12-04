@@ -5847,23 +5847,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ba435ed71a19432a": {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "published": 1796181300,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796207483,
-   "id": "ba435ed71a19432a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a03d8369b7870b20": {
    "title": "Glamsterdam upgrade looms as Ethereum holds range: Can ETH attract buyers near current levels? weekly outlook - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHpqRFRrc0U1Y0hVQnl3Zm9ieG5leHBhQkdFdE81OWFGRUp6MVNtWng2Wk1SZ0xnWmRabGVNNjhRTXd5QVMxc2ZUSDc5SFFHSWpGdk9seUZuUk1UUW1CQlAxRFhudXBvWi05TGYzalRuczlxaktpdWh1WWtSQ3luZTdZUnFCQlVTRGtjc0pneVQtalpjWGxtUFd2X3NJMXFHdHJMWA?oc=5",
@@ -11133,23 +11116,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "68e6bc3e8315a8f6": {
-   "title": "Sberbank To Build Crypto Trading Platform by December - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3dJcE9DVlIyVFdiU0hTWndhbWtNVWNuemd2Y3ItWUd5WmJyWk5oMWxSbGtjbDhnakRpSE50WGxiSGt2Mkh0ZngyMTFoMEpMcllxT01WTWZqbWF4dnFzWVB1Um01dGl3YXV4VUdDUDVZdHJrVzdzRjQyZW9qeTJBZFppci1sWUZIZXZOdFhvRmMwUQ?oc=5",
-   "summary": "Sberbank To Build Crypto Trading Platform by December CoinMarketCap",
-   "published": 1796181497,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796218272,
-   "id": "68e6bc3e8315a8f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1fa29bd88e07af80": {
    "title": "Jensen Huang Faced Questions on Capitol Hill. Investors Still Rewarded a Rival for Making a Deal With His Company - Inc.com",
@@ -17198,25 +17164,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e75cc09ef0f52984": {
-   "title": "Solana USD (SOL-USD) Interactive Price Chart - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RT2RBM2pyZy0tTTZaSmctM1dKOFE5WTdrM0lJQXh0OEUyMDg4Y0YtYlUzUDR1TjVXOHNSd2NBNWhfdmFPNDBkOG50M2YyT3o2M1kwR0VFX0lkcWEyT1E?oc=5",
-   "summary": "Solana USD (SOL-USD) Interactive Price Chart - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1796181378,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796229655,
-   "id": "e75cc09ef0f52984",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "18513050b1c7dc60": {
    "title": "Solana Incubator closes Cohort 6 applications D... - Pluang",
@@ -36197,7 +36144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bcc97f47e6dc8d8a": {
    "title": "Convert 1 RRTX to USD ‒ Real-Time RTX Tokenized Stock (Reality) Conversion (Rank: #9250) - Holder.io",
@@ -39510,7 +39457,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "49e80611b71f2fc6": {
    "title": "Dogecoin Price Prediction: Wyckoff Setup Signals a Major DOGE Reversal - CoinGabbar",
@@ -55414,7 +55361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f1e8d5205d56c08b": {
    "title": "Dogecoin price: Polymarket US files amended DOGE contract terms - AD HOC NEWS",
@@ -60053,7 +60000,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d95e748d9cb83e36": {
    "title": "US dollar climbs on Fed rate hike expectations, safe-haven boost - Forex Factory",
@@ -60109,7 +60056,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cdc4151315f299bd": {
    "title": "Crypto News Today: Bitcoin Crashes 12% on Quantum Fears - CoinMarketCap",
@@ -64297,7 +64244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e92eecea914092c6": {
    "title": "Crypto Crash Hits Hard: Market Under $1.90T, XRP at 84.8 Cents - YouTube - Howl.Link",
@@ -64378,7 +64325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bc1841e9e289f632": {
    "title": "Ethereum Can Hit $10K in 2026 on French Banking Crisis — Arthur Hayes - CoinMarketCap",
@@ -65486,6 +65433,66 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "1de4e1296705f110": {
+   "title": "Ethereum Price Forecast: ETH climbs back above $1,600 following liquidations sparked by quantum fears - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTWZORzlFcE5SQ3FtVjc1TExBZEppZ0RkM1RteXhjN2NtLU9aczgycjZBblhuNy1nQ1p0c3VLczBkakItSkhtNWZHQm1nbVc1RDFQWm5SWlduQWpBZkdlWXVYdnZmZ0VvUzFuTXpCUXRHeVlLb2Rfaml2MllVWUJId0VKWHVFU0p6QXlfZy1iUVBQd1R2SUNiRUkzV2ZjN2hsMzM2ckRxWlAtVVlwNU5qdnNRUkoyNkVnMUJBQUdzVW56RFBUZm8xWUt2aDlPWjBYT1M1TmRoOWx1eG9PN25PN3YyNnlrMmx1UzM1cDNlbw?oc=5",
+   "summary": "Ethereum Price Forecast: ETH climbs back above $1,600 following liquidations sparked by quantum fears www.tmgm.com",
+   "published": 1796352525,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796354456,
+   "id": "1de4e1296705f110",
+   "score": -0.291,
+   "words": [
+    "climbs",
+    "liquidations"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f6342628eb6f04f8": {
+   "title": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SODh3ZzFuNWI3a1lzNFVzbzAyUzJCLS00Ml96NFdPeTdIQWhTTkJxUjV1bjU1cms5N0NnMmlhanFqTC1rOUtMbThKWkhnMURsc05XanNRR3gxTUNFMFU5Z0gzc2lZYk1wZlNsZEd3?oc=5",
+   "summary": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval Crypto Briefing",
+   "published": 1796353749,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796354456,
+   "id": "f6342628eb6f04f8",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ea5bcb47025a554": {
+   "title": "Trump says Fed chair praises US economy but may push for higher interest rates - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmlSdlRyeDktZW9LcGdBYTJmbEVWb2t0dlJzYXVyZjI0a0hqQVFTdnZqMGtxTXpBY0FtS2wyNG5mMU9kbzE5bmxpTXBCNEhzM0ZOWXJEa3hfcERNWTQybl9EMFVLYUhrVTNUMXRjbmx1WlFpMl80X2phU05EUmVtTjBMZXVJeFhyanNLd2xCVkRvRDRPb1ZMZG9nRGN0M0tpck5CQ2lMa2c0a2dsTHlvSUpYcXJwbUhpT2lF?oc=5",
+   "summary": "Trump says Fed chair praises US economy but may push for higher interest rates Anadolu Ajansı",
+   "published": 1796331237,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796354456,
+   "id": "3ea5bcb47025a554",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
