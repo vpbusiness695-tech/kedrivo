@@ -1,184 +1,5 @@
 {
  "articles": {
-  "29a06a740d3adaf2": {
-   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-   "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
-   "published": 1796249762,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "29a06a740d3adaf2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e8289fcf7bf010f": {
-   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaGZCMEFKbTBadG9YZUNVMklZU0xuMjJVVDYwaFBXUWt1eE1TdVZzQnBrYVVqWXJuZXVVcUc2M083VFQ1ckJOTDR6MHU5ZXlqR1RCdU8waXp2Qmd4bUUyaGs5RXlqMXlQOHo3bm9jU0xFVHh3N0pWeU9hdUZPNzZqekJuVXduczFha3hsZFhwWVN3Qi1YMFloQ1B4dTdKejhqN0Q5TnNyaExzb0VTSU1SajFxSmp6dS10OWl2cktZS3BOdUFxYkJMcVJiQ2Jrci1JVGl2WlZzZnFIN1pIcGplekdMWHJ0dDlDSC1IYUZsVXBCSUZWQXllSUdWMUxnMGs?oc=5",
-   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Motley Fool",
-   "published": 1796249604,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "0e8289fcf7bf010f",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "c01041f209765d18": {
-   "title": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQmp2SDNmZzR3ZkRfcTZlZWpIemhxNGk5aTNIYUUwWWtKRmV0YlRNc2tnTVJTRW5SdmRtR3k3b3h1cnotRDRnejNuUFhKeXZaaVU0Um5vYURDSm9QZW84cTlFYm9IWEw1Q2RjQXFETjE5c3JIRTAzVkFtdUxSVU1HanR1R0EzNTQydlpWYlBiLXp3NjFHc21vcnQ1czZXd3FRTVF0VFNra0ZYNnV4Y0tZLU9WZmxacTNmdERWV0p2bnZnN2h4ZkZJZDdZdnNrVEhIMDZ4TnpiSVBGSS1Gd0tVdg?oc=5",
-   "summary": "Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain www.tmgm.com",
-   "published": 1796249477,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "c01041f209765d18",
-   "score": 0.221,
-   "words": [
-    "jumps",
-    "recovery",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bd48ffbd77441644": {
-   "title": "BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9laGVtZ3FQREZpc3UzVDBvV1ZPM1I5UTd4QTJOWXBxVDE2LS1XTHd3YzNlaXBoVTU1MzRXQ1VGX09zNVdNd2xZa1lRVnZlRDVYX1J1QUEtTEo2cTAxNmZueV9hdVN6ekNFRTgyQko5am45cXZtdmc?oc=5",
-   "summary": "BlackRock publishes first research report on smart contract blockchains featuring Solana Crypto Briefing",
-   "published": 1796249662,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "bd48ffbd77441644",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6141a558d8d9670": {
-   "title": "Jupiter Lend launched version 2.5 on Solana, ad... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzhJMjgtamd3VEMzVy1SNzU0UHViVUxBUzE0Q3l2TENVem44SFVnQ3VOVTFWVFZPOVlxX2hRMFJOMi1kYTN6ekxWa1VraWxaRWpPSllKUWtSSldNN0FuN2c2QVVXZS1tSGM3d0lLWFRydndFRjZ3R2V3VnAzQ1hIQkloTQ?oc=5",
-   "summary": "Jupiter Lend launched version 2.5 on Solana, ad... Pluang",
-   "published": 1796249621,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "a6141a558d8d9670",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5ed507317461809": {
-   "title": "Jupiter Lend’s Solana v2.5 upgrade adds one-tra... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0dLUTRnVmpBMHFaQ081Ynh1dmt0Sk5VaEVCaVZnX01WVnVxaEVCMHF6MktwclFHV3ZXN2FNbXZVMDhHQWlCMk43YjBLbi1lTjdtcDhGWExFMUNDazYzNEFxSXNVVVRxY3FBQ0FwV2R0WmlFSWpCNWU5YzQ4YTg2elR6dS15SjRyRjNVTFR5TWdOWmRYMVM4UVBfTjM?oc=5",
-   "summary": "Jupiter Lend’s Solana v2.5 upgrade adds one-tra... Pluang",
-   "published": 1796249621,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "a5ed507317461809",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eefcde4cbd2f2fb1": {
-   "title": "XRP price at Dec 2, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUVGaGxOc3FLVExwZnIzZ0tzdERMbk1SMXNWc2t5T3NZUzhYSHJ1OEtUb1VuRkMtQS1iNWJVYUttY0pvcVZWZk9XLU45eWlhdC1hUWI0QVRIWFpVZC1BY3ZlNzRCR1pYMERGRTNFWjhnZjVXNjVHY3JzUXR1Y2JEcHo5bm1CVy1kay1heU9tQkpWTjlUSVJNSkpiX2F4TUJuVXBxdTBqQ05Kcnhh?oc=5",
-   "summary": "XRP price at Dec 2, 2026 at 6pm EST Crypto Prediction Market Robinhood",
-   "published": 1796249640,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "eefcde4cbd2f2fb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 22
-  },
-  "6c2f905d84955e94": {
-   "title": "Dogecoin holds near $0.059 as large holders sel... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjdYSEV4RWt5T1p6Ny1Ia0p0ZVlKeXhSeHBCVWF4d1dWUmluOHhmTGE0Vks2T0ZSU2tpSmk1SE9Va0pJa3Zhb2kyNWFsYjFUNjlvSlByUnViVG4tRFc5bkhsNkRHdTNPc2JkSEFpNElMTjFvUlpEZm1OdlBGT1RZM0xHRlZ3ekE?oc=5",
-   "summary": "Dogecoin holds near $0.059 as large holders sel... Pluang",
-   "published": 1796249621,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796250067,
-   "id": "6c2f905d84955e94",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af10e0a266ab91ea": {
-   "title": "House bill would ban top officials from prediction markets - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rNURQcjl6dkxoUngwalp4bVRVbmcycUdRYWstcnhrTDF0cU9nNkFXYlgtUk5CdmZHLTdhM3NTZ2ZCWUU2d0FFQkI4cWVPZk03emFLeGZtaHFOX3A0bXNtTHRVSUhCTFE5a1hHbGlld0x0R3V4Zk9oYzNhSW92QQ?oc=5",
-   "summary": "House bill would ban top officials from prediction markets Cryptonews",
-   "published": 1796249548,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796250067,
-   "id": "af10e0a266ab91ea",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7f11d2f2f5cef12a": {
    "title": "Crypto’s next $252 billion opportunity could run into an unexpected obstacle from public companies",
    "link": "https://cryptoslate.com/cryptos-next-252-billion-opportunity-could-run-into-an-unexpected-obstacle-from-public-companies/",
@@ -444,26 +265,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 21
-  },
-  "4ff26b36e39c6583": {
-   "title": "Dollar Edges Higher on Fed Rate Hike Expectations - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTREcFZCUXBkNlZMY0RrWUFJVXVaQU4wTVdfT25pd0dmTm5fZkZ4UnJKMzVrZWNySHVLREN6b181bGpNRjFHcm9wUE1nOWN3TGc5VFZ3Nm1nbjk4MlE3aU1BQ04wUURXeDUwZW9NWW9IUFZDLTNVRXJiNS0tUi1UdzN1c2Q?oc=5",
-   "summary": "Dollar Edges Higher on Fed Rate Hike Expectations Nasdaq",
-   "published": 1796249760,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796253062,
-   "id": "4ff26b36e39c6583",
-   "score": -0.751,
-   "words": [
-    "higher",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
   },
   "5ef93ba6b9e711ff": {
    "title": "LayerZero’s ATLAS Trading Engine Goes Live After Two-Day Delay",
@@ -1166,26 +967,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "23a3e3e872bab190": {
-   "title": "Gold: Recovery strengthens even as Fed rate hike risks persist – TD Securities - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUEVzY3NmakNQYWo1RkVycG1GQWEwMHJMdzdySHA0dFpJUnZlNGhrSWJlZUNzbzZad25yaVpXUVRBaUZfWmRJc3dvNDNBdUk5cFdqUGN1U3V2MWViQjIxVzlKcTRGSTRFV3o4TXVjLWhuMS1EUVRLemhCeVFHZFViaHhQMWZMMVNFbHBiTWx2SEU5cGd3WlF0Nmp0Tl90aS1GWEhjN0EtNEpXUUpuLTdsSmdnOERGaHh5UHlHaVZpQXhsQVdvWGVyd3dVQlE?oc=5",
-   "summary": "Gold: Recovery strengthens even as Fed rate hike risks persist – TD Securities www.tmgm.com",
-   "published": 1796249588,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796258463,
-   "id": "23a3e3e872bab190",
-   "score": -0.537,
-   "words": [
-    "rate hike",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "2e73d46635c6b4cd": {
    "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Motley Fool",
@@ -1931,23 +1712,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5dd9cd0b884e3d18": {
-   "title": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EeU9ZdHhQalFfQWtIZ1c4bmpxTHp6MElzVk5sRXlkY2pVVElFM3FmODliNDk3RXhYOFVQMTU3VXV0eEZlVHFuOUIydDNQX2RXQk9TLTZPNjlmVW1ueWc?oc=5",
-   "summary": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1796249603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796262659,
-   "id": "5dd9cd0b884e3d18",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1a1ef143f1ef1fcd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of - Benzinga",
@@ -33229,7 +32993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5ef08841182e30a3": {
    "title": "XRP price at Dec 3, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -33350,7 +33114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f8b491880f19b9e8": {
    "title": "Avalanche Speeds Up Quantum-Resistant Cryptography Plans After NSA Statement, Says AVAX Funds Are Safe - Cryptonews.net",
@@ -34107,7 +33871,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8fd7d557aff5aad9": {
    "title": "Nvidia or Bitcoin: Which Recent Laggard Will Have the Better 2027? - Nasdaq",
@@ -34845,7 +34609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4e10b88622887160": {
    "title": "Cardano founder Charles Hoskinson teases a new era announcement - Cryptonews.net",
@@ -43411,7 +43175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "01d5e28522d5e925": {
    "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Yahoo Finance",
@@ -44035,7 +43799,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3a4ce1c87301fcf8": {
    "title": "Treasury yields move lower as investors await jobs data - CNBC",
@@ -44806,7 +44570,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "07e8b703b789b309": {
    "title": "Gold rose during four of the last five Fed hiking cycles. Here’s what investors are missing - Fortune",
@@ -45293,7 +45057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4fb4d48a2eab7bd2": {
    "title": "Top CD rates Friday, Dec. 4, 2026: Lock in up to up to 5.15% - Fortune",
@@ -63682,6 +63446,235 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f68f815fefa6f361": {
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+   "published": 1796422411,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "f68f815fefa6f361",
+   "score": -0.62,
+   "words": [
+    "down",
+    "fall",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa61acd312e84ce1": {
+   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+   "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+   "summary": "▶ Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796417433,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "aa61acd312e84ce1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f398020fac8c817f": {
+   "title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
+   "link": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
+   "summary": "Nvidia, OpenAI and Anthropic helped shape guidelines that call for testing AI systems before deployment when they could cause severe harm.",
+   "published": 1796422767,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "f398020fac8c817f",
+   "score": 0.245,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7090e4df2f44f1a2": {
+   "title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
+   "link": "https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses",
+   "summary": "The chipmaker expects to file by Dec. 9 and says it is reviewing whether certain shipments in Taiwan complied with US export rules.",
+   "published": 1796422494,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "7090e4df2f44f1a2",
+   "score": -0.291,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fbf3433b3f6f263": {
+   "title": "Charles Hoskinson says Satoshi's Bitcoin will be stolen - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2sxbWQ2d3RIdVRDVWxUV2liY3RJTlpNWG1qQTFzT29IVG1ERkl6bThXSENkMlM1UGphTl9lMlVzOXhtdWY4aFdLVVMtd0Z4b1p6YmpTR0twM3JFMDdUVFJPVmtkWjl5cnAwcEdhbHctNWl1Q3BJb0pFcVhRU1hXRUhMRnVzU1NxV3RaZnpaSFhKWUJUMjZfMERWZEwyeHliREhnN3dRYw?oc=5",
+   "summary": "Charles Hoskinson says Satoshi's Bitcoin will be stolen Yahoo Finance",
+   "published": 1796421600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "9fbf3433b3f6f263",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "978341eaa1f9debd": {
+   "title": "Bitcoin thriller Self Custody heads to TV with Adrian Grenier starring - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRNHU2aHVkME1KZzgwQzBXNTNzSmplYW9mVHpvbFVLMjFhWEhYVWRrLVNtLW1jdmk2RE16dDN5MFVXc283amtGVG8wN2NrTlBXeGZKbnQwQVZLRzNCQndqRFVTLVJRNlRjYWZGakZrM25ZRTk4WGh0QW9WOGdSUQ?oc=5",
+   "summary": "Bitcoin thriller Self Custody heads to TV with Adrian Grenier starring Crypto Briefing",
+   "published": 1796422519,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "978341eaa1f9debd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "149217482e08021f": {
+   "title": "Crypto news: Zcash jumps to $917, can the Bonsai upgrade shield it from quantum computers? - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTkzc2I3ZEkzWjk4d2RGMk1UWXBuUVB4Zkl6VndhcGRvdkpxTl9LeEVoQVhOdXM1Q3JreVczTTg3WFE5Wi1kcFEwdWw4LXo0am4yb29CNmc4U082Rk1rY1FPb3VSQ2ZISG0tZ0Q0MkExc3pfUFVFWGpLZk9uTERoNVN6Q2RvUQ?oc=5",
+   "summary": "Crypto news: Zcash jumps to $917, can the Bonsai upgrade shield it from quantum computers? CryptoTicker.io",
+   "published": 1796358975,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "149217482e08021f",
+   "score": 0.874,
+   "words": [
+    "jumps",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7da6ee37167f1e3f": {
+   "title": "Convert 1000 AED (UAE Dirham) to DOGE (Dogecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZzUtUVVlTkExTVh4Wm1IOWhjTXZvbm5URk9ibUZ1dTBvWVlIU3FIdG9fYnl0M2tpQjlNX05FSGRjcWpqTGhDUmlHRmJxYmE1dld6djdYYjZNckt0WXNV?oc=5",
+   "summary": "Convert 1000 AED (UAE Dirham) to DOGE (Dogecoin) Bybit",
+   "published": 1796342400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "7da6ee37167f1e3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c38c48c5600b7533": {
+   "title": "Convert 0.01 DOGE (Dogecoin) to IDR (Indonesian Rupiah) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pSlVwa29vdzBGR2NUMnFmem5YZmJMbkZMX0REVmpDekxwN3g1QnpMNHJUSnV6OW03UEszMG1GcnZiMmFhdkYzdmhLcnB3b25id2E0UXhiS3FGLXpaS2RR?oc=5",
+   "summary": "Convert 0.01 DOGE (Dogecoin) to IDR (Indonesian Rupiah) Bybit",
+   "published": 1796342400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796422792,
+   "id": "c38c48c5600b7533",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e4d83d1a16bf44cf": {
+   "title": "Jensen Huang Is Becoming Nvidia Stock’s Biggest Risk - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNamFQUmljd19GTDlickx5OTFFM1JFenJhdm94bFJaX2wweDJfNVhMU29tVDRNUEI1Wm9IS0hJbHNCOHJUVkhPc2JrT1k5cU9TbE1LWnR5UEFpd3I3aXFZSmhZa2F6Yks3TnZwZmRMY0hRcldtWlNSaG8wTzBWMlM3WENyc0NMSVNXVFNkUEdrdi1uRk1CUk0zWG5FTWV1OE5SZmsw?oc=5",
+   "summary": "Jensen Huang Is Becoming Nvidia Stock’s Biggest Risk Forbes",
+   "published": 1796421735,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796422792,
+   "id": "e4d83d1a16bf44cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca40458603880265": {
+   "title": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2Z4a05wbmV3Y3AzSXN3YkpZM0pSOXV6cXIxSC0yZXNkYU9zNmtkUVpSRlVHRFduWmhjUTA1eTdicHJrNjdBeVZ4bWFremtwYWNQelllLXR5QWRwQ2tkQl8zWDRlWW1BenR2cGFFYllQeW0weVpoY3F6X2tDbHh2ZTZsNFczV1NkOHVEMXZrYmhJdGhZd2pxbGt5dHh1ODRobW9lYjZhVm5tUTVhU1ZpR0lkVQ?oc=5",
+   "summary": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. Nasdaq",
+   "published": 1796421840,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796422792,
+   "id": "ca40458603880265",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "674384529918c333": {
+   "title": "Jobs weakness could slow pace of Fed rate hikes, says portfolio manager - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNF84bDJ4TmVoeW9aSGRaVWNnY05hdk5lZGU2SzFQYnJuVUpmbk82UjRTTE9aU3MteFUweFgtMjVEQTZhQVFQdnNQQWYwMnJiNEJycWkzRUJmQzRhSHFrZWJ2NFhMUkE?oc=5",
+   "summary": "Jobs weakness could slow pace of Fed rate hikes, says portfolio manager Reuters",
+   "published": 1796422656,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796422792,
+   "id": "674384529918c333",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

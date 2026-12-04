@@ -6509,24 +6509,24 @@
   "62": {
    "coin": "ADA",
    "direction": "short",
-   "quality": 93,
+   "quality": 91,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 35.0,
-    "RSI": 10.0,
+    "RSI": 8.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 7.9
+    "volatilita": 7.7
    },
    "why": "síla sentimentu 35, shoda zpráv a trendu 30",
-   "entry": 0.133313,
-   "sl": 0.13602110967507378,
-   "tp1": 0.1292508354873893,
-   "tp2": 0.1278967806498524,
-   "tp": 0.1278967806498524,
-   "sl_dist": 0.0027081096750737896,
-   "qty": 6663.40184925311,
-   "notional": 888.3180907294799,
+   "entry": 0.132332,
+   "sl": 0.1349963671472624,
+   "tp1": 0.12833544927910642,
+   "tp2": 0.1270032657054752,
+   "tp": 0.1270032657054752,
+   "sl_dist": 0.0026643671472623962,
+   "qty": 6768.900676075543,
+   "notional": 895.7421642664287,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -6534,12 +6534,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ADA −0,65 (8 zpráv za 24 h)",
-    "trend: cena 0,1331 $ pod 50h průměrem 0,1385 $ (−3,91 %)",
-    "RSI 14: 38",
-    "ATR 14 h: 0,0018 $ (1,32 %)",
-    "riziko trhu: 🟡 Střední (47/100)"
+    "trend: cena 0,1323 $ pod 50h průměrem 0,1385 $ (−4,47 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,0018 $ (1,34 %)",
+    "riziko trhu: 🟡 Střední (51/100)"
    ],
-   "reason_short": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,65 (8 zpráv za 24 h); trend: cena 0,1331 $ pod 50h průměrem 0,1385 $; RSI 14: 38",
+   "reason_short": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,65 (8 zpráv za 24 h); trend: cena 0,1323 $ pod 50h průměrem 0,1385 $; RSI 14: 37",
    "news": [
     {
      "title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
@@ -6556,15 +6556,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1360 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1387 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1350 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1385 $.",
    "ts": 1796416856,
-   "valid_until": 1796429459,
+   "valid_until": 1796429992,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.1386806,
-   "rsi": 38.875636992074654,
+   "sma50": 0.13853016,
+   "rsi": 36.55476627337298,
    "signal_type": "zpravy",
-   "atr": 0.001805406450049193,
+   "atr": 0.0017762447648415976,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -6606,7 +6606,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 910.08
+    "notional_after": 895.74
    },
    "id": "62",
    "status": "novy",
@@ -6614,9 +6614,9 @@
    "messages": [
     1214
    ],
-   "checked_ts": 1796422259,
+   "checked_ts": 1796422792,
    "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>0,1343 $</b>\nStop-loss: <b>0,1371 $</b> (1,5 × ATR)\nCíl 1: <b>0,1301 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1286 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 12/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 393,85268 ADA ≈ 858,68 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4ZjZGY2VFU2xkWi0xQmdjYm9MRVpGRjhJRE1JUFY0SE1wSTlNb0NYWmNORWFzbDI4cnJHLW1EckpSeEFSbUZ4bnZmX1Y4MG45T1lwcUxEN04tV2ljMEplOFdscWVDMXd6TWxqd20tSGxsQ1V4bGp4Skl4YTIwUnN2UWpMeEpzcWlzYTM4NkczZzhBU1dXbVp1SjQyandGQlowenZPZ2hrd2h6Y2JmQXhmdG8?oc=5\">Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily</a> (Google News: cardano, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3Q5SDBoZ3RGR1RJWkxvdk8tOGotWDlRSFh6Q0QzSHNJMnZFYzZBbl92bjdSZENTT3VjNlVKWVdjSFhQSUU2dWFTNXM1N0lWbUJBUi12S3FqNVByTEVZQWg4S1JPcG53TXgyUXZseEN2SERaZ09kRTVUeEZmRXNyeGhmUk5mZGhzN3AzcTYteTJOdlNkcElwVFg5N2gxYm5VN3BzREc2My1VUnZtZzNqd21fWTJwTFh3cHp1YnEwT1didDBmaHJMNHNzd1o5UXFnR2Uw?oc=5\">Cardano Founder: Satoshi’s Bitcoin Will ‘Get Stolen,’ Maximalists Can ‘Go to Hell’ - Benzinga</a> (Google News: cardano, −0,93)\n• sentiment ADA −0,37 (7 zpráv za 24 h)\n• trend: cena 0,1343 $ pod 50h průměrem 0,1388 $ (−3,26 %)\n• RSI 14: 37\n• ATR 14 h: 0,0019 $ (1,40 %)\n• riziko trhu: 🟡 Střední (49/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1371 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1388 $.\n⏳ Platí do 23:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 18×, úspěšnost 44 %, průměr +0,10R\n🥈 Druhý nejlepší: AVAX short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796419868
+   "updated_ts": 1796422792
   },
   "63": {
    "coin": "ETH",
@@ -6952,10 +6952,14 @@
     "notional_after": 744.33
    },
    "id": "65",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796422259
+   "checked_ts": 1796422259,
+   "invalid_reason": "RSI 29 je přeprodané",
+   "closed_ts": 1796422792,
+   "tracked": true,
+   "trade_id": 56
   },
   "66": {
    "coin": "ETH",
@@ -7060,10 +7064,14 @@
     "notional_after": 488.4
    },
    "id": "66",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796422259
+   "checked_ts": 1796422259,
+   "invalid_reason": "RSI 28 je přeprodané, skóre kvality 58 < 60",
+   "closed_ts": 1796422792,
+   "tracked": true,
+   "trade_id": 57
   }
  }
 }
