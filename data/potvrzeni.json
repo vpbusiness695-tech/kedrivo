@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796417460,
    "until": 1796424660,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796418000,
+   "confirm_price": 1537.87
   },
   "LTC-short": {
    "coin": "LTC",
@@ -81,17 +83,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796406666,
-   "until": 1796413866,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     25
-    ]
-   ],
-   "confirm_ts": 1796410800,
-   "confirm_price": 0.1347
+   "since": 1796418095,
+   "until": 1796425295,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -128,8 +123,10 @@
    "direction": "short",
    "since": 1796412063,
    "until": 1796419263,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796418000,
+   "confirm_price": 479.42
   },
   "ETH-long": {
    "coin": "ETH",
