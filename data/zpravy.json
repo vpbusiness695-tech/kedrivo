@@ -74,82 +74,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f217052a06deba97": {
-   "title": "Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.",
-   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-   "published": 1796219520,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796220099,
-   "id": "f217052a06deba97",
-   "score": -0.291,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e27b4c7392eaf1a2": {
-   "title": "Metaplanet seeds Nasdaq bitcoin vehicle with $126M in BTC - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGFMekZYV3RLcEtZdFk5THRMRUZ3RWZfSTRYLVhsR1ZQNDdIYkJ5OGxFUjhNdEc0RE0xbkU0WTFQbWZtbWFnN0RKODZHWnJ0ZUt3V2R5OGdTZFVJS3JmU0E5WW5BTnFxZmlwRzRBa2FHVjk0QjhIc05WdV9qRnRrV3BkQ2tGTjdXZDRjcU80am90a01q?oc=5",
-   "summary": "Metaplanet seeds Nasdaq bitcoin vehicle with $126M in BTC Dealroom",
-   "published": 1796219892,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796220099,
-   "id": "e27b4c7392eaf1a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1eb456d1b9bed700": {
-   "title": "Lighter quantum-safe Bitcoin script surfaces with 90 hidden signatures - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHaEtBUFlDSVY1cWdBMVRsU1hySElHaVFrRi1icTFNUWYwc0NMRVVTdXR1WU9ZdHpFTU9zYmlMWE1lQ0VRT3RZTi05SURxXzJaQU9NYnBfS3NmLXNOLU5UTk91OVVvTHE2Z0UwSjVjc1JXUXlmSkxnWFA0OA?oc=5",
-   "summary": "Lighter quantum-safe Bitcoin script surfaces with 90 hidden signatures Crypto Briefing",
-   "published": 1796219584,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796220099,
-   "id": "1eb456d1b9bed700",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b2594dab09e2b141": {
-   "title": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVldsZ1BLcUlNTXZFY1ItWWo2elZ0dEdkTXFBcXBsMnRXYmlyeW5PdEhLS2h6TGE2cTJzSG1Sa0ZJWHE2aHpSSVB3bVM0aXlqS2pUUWFucmdJejcxWHNoUDFkd09heVJDVnloaGpoTnNVWjVEOVAtTi1WdHh3YmR1TkgxYV9wSHJINFFlZWRieXYtdnZXMThNVg?oc=5",
-   "summary": "How Much of Ripple's RLUSD Supply Actually Runs on the XRP Ledger? Coinpaper",
-   "published": 1796219550,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796220099,
-   "id": "b2594dab09e2b141",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d439bf9296e197b6": {
    "title": "67 Companies Object to Third-Party Stock Tokens on OKXICE",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/67-companies-object-to-third-party-stock-tokens-on-okxice",
@@ -245,28 +169,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c365a5eed5d13a2e": {
-   "title": "Ethereum Price Prediction: ETF Outflows Drop 99%, Can ETH Reclaim $2,000? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXVnTzVzX1d3eTB6b2tJeER5MS1QYUtaMHNob0gtRzVVM0RaQUt5dzViaEJJc21NNTZBS3NWOUFDOTdXRWdjVmJYbHFRWUF1WTVxVE5oRWxsenRzT0dKcWZCbkpJajNLU2s4NEhzWDIyVXk1dGJsR05taEhFck9ITnRfZmtwWWx0eWFhTWE0S1ZpTFppWGw1eVd5ekI?oc=5",
-   "summary": "Ethereum Price Prediction: ETF Outflows Drop 99%, Can ETH Reclaim $2,000? Coinpaper",
-   "published": 1796219911,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796220666,
-   "id": "c365a5eed5d13a2e",
-   "score": -0.905,
-   "words": [
-    "drop",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "1326472e5ff2caae": {
@@ -494,27 +396,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "d78526a387e0cb2e": {
-   "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sVEtDWVZpTXdGQ3JFMG5HZk1kMGhtdFBsVV9WMms0U0lGM3ZoeTdBNFZDNGNSWUJFQ3dYNHRZcEd0MVJYRVFFX1hOSmh1N0Y0Z2RhRVRkcjRrOXZBdzBXZ09mdXByRjNIU0tzb19veVdTTXpKRGJXOWhHN2FfQQ?oc=5",
-   "summary": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow CryptoRank",
-   "published": 1796219503,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796221258,
-   "id": "d78526a387e0cb2e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "5c7b0482fbeccbad": {
    "title": "Dogecoin Price Forecast: DOGE relief rally gains ground as stronger derivatives sentiment counters whale selling - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObWdJakhXQURURjNuQ2tCUGJ3RWdVUEdmXzU2VmxneWVWWXBqNHZqZV9tdmdHbi1XSEd5emJQN1NzNzJqdGlrS09SSXZ1ampEb2p6YnFlTDI2VXc1OHF4a3hHemFLaFowSS1YMFB1U1liWU03ZERtTzJKWTNMVUxsQUpSY0FfVzE5ME9MWDZTY3NiS1FVcDI5RGtrNzFyMzNFYXZLSG9KdDdMbkRKYlI5d0pucUJPbkZVWmFwNmtHS1owakROM19oanRfSTBvTjFGZnE1MXQ1czJKQV9WMER4cHRxeWFETWx1SnZoVWt3NlBOaE81WVk4SkVaYmVWcUtyQ215RHJsMXNvdw?oc=5",
@@ -624,26 +505,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6f0b93c3d9dd84bc": {
-   "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
-   "summary": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip The Motley Fool",
-   "published": 1796219702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796221877,
-   "id": "6f0b93c3d9dd84bc",
-   "score": -0.978,
-   "words": [
-    "panic",
-    "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -916,23 +777,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "62f09752e2bf3b3e": {
-   "title": "Own AMD? Watch Chip Stocks, Not Nvidia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1UwV18xVS1CS2E2b09jVXBqN25Wc09vei1PNU01Nks0M2xxX1NDT05Ocjh2ZGF3VHhLVmhlOVkzZ2VaRjdYREE2VFpNTjBWaHdYWnYxeElLZEhMTzVZNDcxT1lmcS1EdEk2ek84UnF3anZOdjRHVWZYUHYwRWRJUm8wenNiZUlRR01DQV9SS0xSa1RM?oc=5",
-   "summary": "Own AMD? Watch Chip Stocks, Not Nvidia Yahoo Finance",
-   "published": 1796219701,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796222465,
-   "id": "62f09752e2bf3b3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fdf611c1986344f5": {
    "title": "Dudley urges Fed to consider rate hike to curb overheating economy - Crypto Briefing",
@@ -6944,25 +6788,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a8a498b728cffe08": {
-   "title": "Solana Adds Native SHA-512 as On-Chain Ed25519 Checks Get Cheaper - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXlvWlR4eUstZjJ3TkdrS0NMRTZBSmxYWFg1STJFUThDMUZmWFBiVGNhbWxaMV9HTFlfaTZ0d2FSLThpNXYyMlRZUl9CZnNaeTVuY181Qk10MFM4THZFaXN1dllpWWtJa3dtekxtM2NoTVh1VEJGc0J0eGplZHlvMW90bmJCMDhhTlBRNkk2Y0djMTlaMnlz?oc=5",
-   "summary": "Solana Adds Native SHA-512 as On-Chain Ed25519 Checks Get Cheaper Altcoin Buzz",
-   "published": 1796219593,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796238096,
-   "id": "a8a498b728cffe08",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "acae0765820d20f8": {
    "title": "Anthropic delays lattice cryptography papers as leaked rumors outrun the research - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hNzFhVVdkV2tIQ1J3ZndYZVNKXzlLSEN0NjRZWHV3dWpQTXl1RmpOc21zVUQ5Sk1wdUhIc1hOZF9BWlI2VzdwQXo2NU1ZSXdEUzMtc25JNVJKRm1NbTdoNHY3aGRKNGJQMUN1RnZJQ0d3MGVxNnVFWGNlb3k?oc=5",
@@ -8539,25 +8364,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "924b123788cef8ea": {
-   "title": "BitGo Transfers Funds to Binance for Asset Recovery - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVMxR1BFNjlfMjBtcFIzOENfQzJQeU9hWC1XN183QVJGbUVqbW9QYVdOVjFrWDdBeTVfMG01SmlGeWtNNTd6ak5RbWtIdFpmV1dkeEJta1RfTHZORWEyazM4Rkp0Tk9UdGxHVHBDZG5CY2dHbG1kbmoycXdwRU9xUjBn?oc=5",
-   "summary": "BitGo Transfers Funds to Binance for Asset Recovery Coinfomania",
-   "published": 1796219825,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796242263,
-   "id": "924b123788cef8ea",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b30cb9c58a2e9912": {
    "title": "My Honest Opinion of Dogecoin - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pcE1OUEVfMGl0cFpUWFZEVXlWZVRMX1hVcjZ6VEd6VHJGLVJfNktxQ3p1NEhIZW82WGhnNDRWRTdMcE52a0hmLTdTTkpaQXBSaHB3eExINXNFSm5wVnBxZmpZR0RkN2tSNzhuZVJwdTNIOE9lQjZZdDdSN1c?oc=5",
@@ -8630,23 +8436,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6a22fa77ee650062": {
-   "title": "South Korea tightens crypto transfer reporting rules from December 3 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1VWemFXc1VOUDFBZGhHc1NTLU0wY1ZIUGlENVZxTVM2UVJ4eWVJcUstX0c3eV9jTXFKYl9WeWxETUJjcm1ySVR0SWp4bTZCZHU0ZGUtcFNhQzNpS3dRSnBBQzh4cnZPQ1VDZnNtbjRjd1BPSXp2Z0RkS2o2YWdfNnVhMXN4QjZBd0NlZEN3ZVdCenhUN1E?oc=5",
-   "summary": "South Korea tightens crypto transfer reporting rules from December 3 Traders Union",
-   "published": 1796219917,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242263,
-   "id": "6a22fa77ee650062",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8c23988d1722aca4": {
    "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
@@ -18833,28 +18622,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30401229062e20a9": {
-   "title": "Record Global Outflows From Bitcoin Funds: What Range Does CoinShares Expect in 2027? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkRDckxBYnRPZnlMRWxTMjloMjNId29ZenBVZl9ocEpIMjhZekpyc2NxZVBRTXM3NUZyU3lJQlNfR01OMWxYR3hxWi0xTEVYaTNFYnpBWUx0cHkwZ19XUjUxaWV0SUM1R1g3ZWNzWHpyNlNWSmZMc0NncGVpc0FNOEx3b1lBbElUUE0wSEg2bGsweE1WWGdkSmRWbFI3dlRRanhPUTVFMnU5QzB6UHplNDhiWUM1NWNoeUVhdW9hWQ?oc=5",
-   "summary": "Record Global Outflows From Bitcoin Funds: What Range Does CoinShares Expect in 2027? Koin Bülteni",
-   "published": 1796219698,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "30401229062e20a9",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -42753,7 +42520,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3a49f44e23987c17": {
    "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy? - Nasdaq",
@@ -49642,7 +49409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "b7f322c69f9947e1": {
    "title": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co - Benzinga",
@@ -55864,7 +55631,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c4ae9b9feac1bd4e": {
    "title": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles to a 2-Year Low - U.S. News & World Report",
@@ -62425,7 +62192,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a106d1ec91a3e339": {
    "title": "Nvidia is giving staff fast-vesting stock grants to avert departures - qz.com",
@@ -62950,7 +62717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "53660629d68d8b93": {
    "title": "Anza CEO Bryan Brink lays out Solana’s plan for a post-quantum future - Crypto Briefing",
@@ -63063,7 +62830,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "27335a5a730d41d7": {
    "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout - Yahoo Finance",
@@ -63179,6 +62946,311 @@
    "kind": "trhy",
    "first_seen": 1796392260,
    "id": "b1dbc236e7ba830f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "426fa7750765de17": {
+   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
+   "published": 1796392140,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "426fa7750765de17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "11ada4761656106d": {
+   "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+   "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
+   "published": 1796392759,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "11ada4761656106d",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4353eab3ce809655": {
+   "title": "Trump Urges Congress to End Hearings on Nvidia’s Huang",
+   "link": "https://thedefiant.io/frontier/ai/trump-urges-congress-to-end-hearings-on-nvidia-s-huang",
+   "summary": "Sen. Elizabeth Warren said she would ask other Senate Banking Committee members about a Justice Department referral after the hearing on AI chip exports.",
+   "published": 1796392469,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "4353eab3ce809655",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af8357d81de8bbd0": {
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+   "published": 1796392500,
+   "source": "SEC",
+   "kind": "regulace",
+   "first_seen": 1796392766,
+   "id": "af8357d81de8bbd0",
+   "score": 0.0,
+   "words": [
+    "charges",
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f99a43e278d0d62f": {
+   "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW1oWWRrVmpKa2QxUHRkbjdqXzhDS1NvaGpTdDJMX1Q0UWVUZEFtY0xISEZaaktsVGlnV3R1bmdoRENOdDcwaTNDMjJWZ3k2QU1SWVlUYm8tLWhLZ1lDZERBZUZfTzYwdTI0M2MxZXprT055Y1FQSUo2RDJldjA5UDFtZ1lnWlF0Qk1lQ2tHNk5PWGVZLWtVOXVqVXlfOXFJTkhuZ01VLWhiOFo5NmVxa2VCTGE?oc=5",
+   "summary": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 Bloomberg.com",
+   "published": 1796391191,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "f99a43e278d0d62f",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "229cda82ab947072": {
+   "title": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVBHOFFBN2FvNnJxWmZtUTFERm11MDRQaGpHNUo4RExIYUhXdHVOODg3b0lGU2x5UnhPYm5EazBvUTM1VjVRUE9SUGh1eFNiZEYwby1YWDFieV9HdTIza29EQXFOY28zLTRPdFZ6cXRodUdGZTVaZkUxZm11VnRLX0plUmxfZXdWM3dBUWNOaEljdkU0SFJFVw?oc=5",
+   "summary": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto Yahoo Finance",
+   "published": 1796387760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "229cda82ab947072",
+   "score": -0.938,
+   "words": [
+    "falls",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7a1a5b6ffa0081e0": {
+   "title": "What Bitcoin Needs for a 2027 Rebound - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlwRkxXM29OcFdvMnJQRWp5WXJVWmRzMkNEUlJBS3FQMmxwem5WaEJDdjNSMTBLeFF5aE93UG55QXI4ZHRnM1RQVHN1WVNIWTRRRlZuNUh6Y2l4UGNuanl3cEZPdjVxd3M1Vmpjak5IMl8wbEdlRDFtTC1kVU9TRnRQQUZoRWM?oc=5",
+   "summary": "What Bitcoin Needs for a 2027 Rebound The Motley Fool",
+   "published": 1796392021,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "7a1a5b6ffa0081e0",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7fb2fe8a1213169": {
+   "title": "BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wUldPM2dsOWtXMFBfa0VHeE1NYWM4NlBYWFdBSG5oQnpTR3l6S2tnOVlHVjdROF9NTE9vQ0xFSUlpQUJVbXA2cHpMb042M08xc1RGekdxZkd2SVRMdnZlNDN4aWRLQXBSbEpkRGxZc2tIQWxPR2c?oc=5",
+   "summary": "BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value BigGo Finance",
+   "published": 1796391300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "c7fb2fe8a1213169",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ca53636dc6568f6": {
+   "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUGw3dC03cTl6c0dRTHMxTjBqWnBMR2V5V3dkSWh0QkpwM0I2OGF3TlFoMVBSZ2FpMTJrVzFVb1phQ0cybkNfOGRmb2VMbHdlWmZHcG81dkFkb3UwaXlfMGtxWVJhRUNKSDZoVkN2S0s?oc=5",
+   "summary": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796336280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "6ca53636dc6568f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cecbb40de9688140": {
+   "title": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaThIVzNiTHZxWVVqekF4RE9xdGZ1dFlCZUhGTG02dlZtdWNjb2VVaVprbW0tZGIyVldpUHdTMTBkVkFWVndaVkdsWXJuRXFiUmpFcHd6M09SQXE3UEQ1bGZlMXhzOTJqZUFTa0dkRm9GUUdQd09ReS16a2RrM0hoUUFJSmJHaXRvbkE?oc=5",
+   "summary": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? CoinGabbar",
+   "published": 1796369220,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "cecbb40de9688140",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72260d250ff20922": {
+   "title": "Charles Hoskinson Unveils Cardano’s Quantum Security Roadmap to Preserve Transaction History - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFRGS0JLQUlWTHJDVjNWaWgzbFBtR0VDSDdrdHZTM0xXSWY5X0QweFpVYU14QVdrV1JFYjgxeDZUUEEwUlM4QmJBeW50RzNVZ0RKRnkwWFFmSTBXdk9wdXAtVk1SeUJyNTNBWGtaOHMwWVVibm1SVXJxdHR6Y1o3MVgxbw?oc=5",
+   "summary": "Charles Hoskinson Unveils Cardano’s Quantum Security Roadmap to Preserve Transaction History Kriptofoni",
+   "published": 1796390400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "72260d250ff20922",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97375bb0c3784178": {
+   "title": "Mark Cuban Questions Chainlink's Multichain Strategy, Says Too Many Blockchains Dilute Crypto - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZEZiUWFHMGhWTEFJM19USTdhSGZyZDFfVEZQOEczRjQ4MVktWngzOXRUWWp6LXZYQXlQaUNUOTN3WnY2MW5Jd1QzVnVkeGxETXd3c1FBRTJiTnVR?oc=5",
+   "summary": "Mark Cuban Questions Chainlink's Multichain Strategy, Says Too Many Blockchains Dilute Crypto Cryptonews.net",
+   "published": 1796392440,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "97375bb0c3784178",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73d10d4be49e4dd9": {
+   "title": "Santiment Ranks Internet Computer and Chainlink Top AI and Big Data Crypto Projects by Development - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GMEZjUWl1SGNqVjB5RFk2WEpDRkFSSzdneWFiSVJud3p3Q1JUWnR6bEFaa0VlLTF4SFpWMW94dGpsa1F2aHJYUmRtMmVnY1N3bnp2dlFrNDM1UQ?oc=5",
+   "summary": "Santiment Ranks Internet Computer and Chainlink Top AI and Big Data Crypto Projects by Development Cryptonews.net",
+   "published": 1796392429,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "73d10d4be49e4dd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b005b7a46785055": {
+   "title": "Bitcoin falls below US$ 54,000, but Zcash surges 25% to US$ 909 - portalcripto.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGxNeTVaLTB6VWc1WTRVUzdvaVNxWWJtSG5ldklSSk5rWXhCNWVHNkZjV01ybk80RmlPRjBCdjhrZDZ5clJ6MVFhUWUzV2ViWUZsNEtzOXdTQ1hMX1QzVDNaOHM3clExOUQ3c0N5REl2Ry1oUTdweXhrSTJuVVlwR3ltRENGaUhVM2ZfSmZNVVFGVklE?oc=5",
+   "summary": "Bitcoin falls below US$ 54,000, but Zcash surges 25% to US$ 909 portalcripto.com.br",
+   "published": 1796380043,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796392766,
+   "id": "9b005b7a46785055",
+   "score": 0.537,
+   "words": [
+    "falls",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbd857235c9a67b6": {
+   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGt1RkxGM0x3YUIxdDJpaDktd0Nsck13clRGWmVJTHdaaXpGa3doaHFlN0VPWmFtZlVLampqMUNnb0Vzd0ZXUTg3eXozX3M0UGo1Zk5LVnl3bG1oRmszX0dUSnkzYTZZUFR5d2ZnczhqSURfRXdWS29GM216WTcxV1U5ZjY4ZEdnRHRkRGg0clotdi1lakM0?oc=5",
+   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? Nasdaq",
+   "published": 1796391300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796392766,
+   "id": "cbd857235c9a67b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3b9747b620524a5b": {
+   "title": "Silver price forecast: fed rate hikes and weaker solar demand pressure prices - Equiti Global",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWng2WjVDM2h1M0V3MTh3LWp1VV9iVzN5dkh6dkl6ZXFHemh1UTE1WlBmaHhoUmJQc0stcHNaZmFSWTcwSXhxVzlmMlIyZ2RZQnZzSlA5ZlZtd0pBMFExclliTER4YnBnZEI0aHhhWnFKUW5XQjNlbEdVWW1RazhqSHE2WnlpUFZvTjBYUllLQUtjV0ZPX293Ng?oc=5",
+   "summary": "Silver price forecast: fed rate hikes and weaker solar demand pressure prices Equiti Global",
+   "published": 1796373702,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796392766,
+   "id": "3b9747b620524a5b",
    "score": 0.0,
    "words": [],
    "coins": [],
