@@ -1,24 +1,5 @@
 {
  "articles": {
-  "59e7cc0e59b308e3": {
-   "title": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZkdZYmVLcF9BTVgzN281QkxURy05UmNOVWFzNlJxdnpkemJZZ2dlYkVEaXhyX0VZeTJFOEo4OFlBTnU3bTd3RkpKbVN4RzlpUkVud1VaVDlTM2R3RmpNU3hraGd0RHdoR2hPQWJVaWFCQm9vVGZoRnF2UnRLM0l1N0ZVWUFkVzJ3eUE0NGFR?oc=5",
-   "summary": "Chainlink adds OpenZeppelin Defender workflows to CRE as LINK trades at $9.13, below key moving averages. Pluang",
-   "published": 1796175378,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796175651,
-   "id": "59e7cc0e59b308e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c01f77898b6ac586": {
    "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
    "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -62,27 +43,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d9f3998df14ffbd": {
-   "title": "XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDVKM2pvRmxEV1JjRnpPZHlTY1F0N0NOb0FqR2lMV0J1RDlMYlA5YVQ0cndMZHNwTzd5eVBOUGxQYjJjdFVjYzk0NWVyV1o4QndCYzgweldxeWdpbHgtTkNiTHpWTDA3bVVNZ1hFSWtfNm5TNlRGQWdlS3U4U2tMdWU3ZGdtNWdkUGJmelZDbWFsOUU1R1ZKVl9EWl9mTmJoZjZWVUZHQk9PWUNUckp1d0V2Zm5JOXNrQW1ySWxGa2pWS3dN?oc=5",
-   "summary": "XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote 디지털투데이",
-   "published": 1796175159,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796176889,
-   "id": "4d9f3998df14ffbd",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb0bc4bc924ad39d": {
    "title": "U.S. spot Solana ETFs took in $1.5 million on D... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZF9jaWRjWmlqd3EwMTRib2cwZjBMNG43NXVVVURfS3JwVWxEc3k4bDlFWlltZHlCXzZrZzR1LUdNeDU5U3M2WnJsRWg5NWpRQlBsNXotS1gtV1dFeDFrd1RxS1BfLVFGTmZrWk9qaTBUbTVNNU0tYW9HTHFKaXNEc2dKcC1aMmFuUU1aYW01cWxVMWFHQnc?oc=5",
@@ -120,23 +80,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "dec25f863338cb76": {
-   "title": "U.S. CFTC moves toward ending over a year of de facto one-person rule, spotlight on crypto regulation shift - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQW50QjNzUXBiUFVQVDV3dGtJY25fb1BFeFdaX0VJbEhJR0pZMFpxSGJhRENRZVp4eUxiWDBwdHcyaDFKRFYzcFRXdWtSdnAyS0l5eHdJMjN3TXVOaV91RnhreXZqcl9uc1VYTlRPM2ZBd2lFOTQwNHYzbjRmdzZGWktXSHdIS1FSQTRNa1p3VUZzUWFFYWtfV09rMHdOdXh5QzBSdTR5NC1YWXdiRURTdmxLbm5wang4MVA0ZHk4VWMtdDdkQ29EWUxWMjNPUFJ3RU1NR3FEUkRmMEM1eTA5b3dRbmo?oc=5",
-   "summary": "U.S. CFTC moves toward ending over a year of de facto one-person rule, spotlight on crypto regulation shift 디지털투데이",
-   "published": 1796175257,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796177460,
-   "id": "dec25f863338cb76",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ad85cadb35d1ed84": {
    "title": "PPP Lawmaker Park Says South Korea’s Digital Asset Bill Gives Regulators Excessive Power - bloomingbit",
@@ -2060,23 +2003,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5f566e180e7a0870": {
-   "title": "Lawmakers Slam Jensen Huang’s ‘Willful Blindness’ After Hourslong Hearing - Time Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWpxZmllOVJCSE5QN3F2MnJTX3J0MWt1T0syaHNYSFdwRVRSYjVLRkhxam0ybVhhSTU1UGVCWnl2RHpVR0ZGT3Z1LVFRM25CMDQ2THZEamJiM1R1NGw2NEpzV2diUkZoaXp0Yk12V1BxajJQSzY0SmJjNWliQjlKVDlBbUZyM0k?oc=5",
-   "summary": "Lawmakers Slam Jensen Huang’s ‘Willful Blindness’ After Hourslong Hearing Time Magazine",
-   "published": 1796175551,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796190064,
-   "id": "5f566e180e7a0870",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "abdc4861c939724e": {
    "title": "On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Yahoo Finance Australia",
@@ -27522,23 +27448,6 @@
    "big": false,
    "cluster_size": 21
   },
-  "0276067fe44f0516": {
-   "title": "Basecat Price (BASECAT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aVlZFMlQ1NHVKVDdtOW1jYWkxR0ViTVdBWV9iaW1xNUl6Wk1NUTFPN0hZaWZESXJreWIzTFdCTmUza25SZW5nR093ZEN6UVNnU0E?oc=5",
-   "summary": "Basecat Price (BASECAT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796175240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796253062,
-   "id": "0276067fe44f0516",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4a8c6d57d09d85e9": {
    "title": "Z.AI Tokenized bStocks Price Today | Live ZHIPUB Price, Chart & Market Data - Binance",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUEFTSnRQSlItRGFCcHdkamxaZUFpYlpRbGVEQWxxZXhGLWViS1dST1ZGdWZ3R3lTc21jTGhEVjhHWjNNZjhuR1RJMjJEclE5SHJ1Z0xjbjU3RkFmZHVCR2dKa0lyaHBD?oc=5",
@@ -37349,7 +37258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a33a7c472d182bf1": {
    "title": "iShares Bitcoin Trust ETF (Derivatives) Price Today | Live IBIT Price, Chart & Market Data - Binance",
@@ -37368,7 +37277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bcc97f47e6dc8d8a": {
    "title": "Convert 1 RRTX to USD ‒ Real-Time RTX Tokenized Stock (Reality) Conversion (Rank: #9250) - Holder.io",
@@ -40681,7 +40590,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "49e80611b71f2fc6": {
    "title": "Dogecoin Price Prediction: Wyckoff Setup Signals a Major DOGE Reversal - CoinGabbar",
@@ -49164,7 +49073,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "77ea9d4b7fda8849": {
    "title": "FDIC: insurance fund shouldn't rescue stablecoin banks - Cryptonews",
@@ -56585,7 +56494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1e8d5205d56c08b": {
    "title": "Dogecoin price: Polymarket US files amended DOGE contract terms - AD HOC NEWS",
@@ -58846,7 +58755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "402b42ac9a2ecb75": {
    "title": "Wrapped Bitcoin to IDR (WBTC/IDR) Today | 1 WBTC to IDR Live Rate & Calculator - Binance",
@@ -60576,7 +60485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19e8385d20e6ca1f": {
    "title": "Hashdex Announces Five New Crypto Additions to NCIQ Multi-Asset Spot ETF - The Manila Times",
@@ -63793,7 +63702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "df1c4a9cc0f8544f": {
    "title": "Dollar rallies for sixth consecutive day amid rate hike expectations - The San Joaquin Valley Sun",
@@ -63885,7 +63794,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1e5363882a859a49": {
    "title": "Bitcoin's $38,000 risk comes with a terrifying AI warning - Yahoo Finance Australia",
@@ -65307,6 +65216,105 @@
    "kind": "trhy",
    "first_seen": 1796347877,
    "id": "5e353cb19790aa4a"
+  },
+  "9e4a58db469bbfb6": {
+   "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+   "summary": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data CoinDesk",
+   "published": 1796333563,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796348460,
+   "id": "9e4a58db469bbfb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d305a2a484bd2ae9": {
+   "title": "Quantum warning sends Bitcoin to $52K - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BeFc4YnJMbU4yLXNtWHZJRFNyZzltaHVqZktiRGlJM202TV8yVm1QUEtidEw2MHlPb3MyTUlSNlY5b2xGbEFmQ0pqRnNRY1dKZUZkWHpSWDR2SXNQczk5TFlzODdHcGZYa2Y2ZlNlOWNUb2g2TXc?oc=5",
+   "summary": "Quantum warning sends Bitcoin to $52K CoinDesk",
+   "published": 1796331306,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796348460,
+   "id": "d305a2a484bd2ae9",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14a36d202dec9685": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BNXk3d1d6cTFvMnpQekE4Vmh2YS16bTNkX1k5YnVleHpKNDExNmZtR19ROTJrWXFubVFtbFN2b2R1QjN1bXhxaGZnTU5OM0h3R3d2M3FR?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796317138,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796348460,
+   "id": "14a36d202dec9685",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "9bbcfba1179e6988": {
+   "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQME5IVHRGV18yakhQUl9nd0s1bW5qa1R3dlZtemM2SEhUQlE4bHRvZEpMTWM2Wm5SMjZRZXR1dUZ3VkRQSnRtdE9TUUV2RHRLbENMY3VxM3dzdEpYbHJVdDVKRkpZOVdpU0RNdV92Qi1LOFhzTkcyWElKVVRrZ1VEZFBwcE1qZGZsR0V1cFZ3ZWZlQTdta3BWNFNYOWhIanV2ajNmeTJXM1hBWUVydVJYZnY1bFVYdTEwODBtSC1NTFYwaTAtbXM4ajF0cnNjbWk4Q2xMaXpYY1gxZHo2NGZZ?oc=5",
+   "summary": "Dunamu co-founder resigns amid South Korean regulatory dispute grafa.com",
+   "published": 1796341524,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796348460,
+   "id": "9bbcfba1179e6988",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a40015aa3a282472": {
+   "title": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia - WJTV",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeF9ycDNYR0JaQUJrZjNjYnVqWHpEd1RXek9zU1ZWUVJ1cVVoVEdNNW1ubGxGT1VhSVpaWWdlekIzVHFXR3RrdDAzbm5fMUw4dTJSSjJpbWUtN0hjWGd0d1ZqQW9ISjloaEhlSWM3Z1pIV21SOVhzTUdtUHF5TVJyV1BPNTVZbDltSm5UaG5Tbll3MFY3NmhsbGtYd2J6aHRkVGfSAacBQVVfeXFMUFZfNnpxOFpKVE5HMDBjX0FWZ3lTaHdJUnhFcUs5ZmJ2RjQwZkRKTkx6SVBNNGJsRWE5SWNlb3Z5SmdyZXhLcWJENnBiLThIODBxcHZTcktiQkItOGx0dElCVXgtODVob0dNM085cC0yLWUxYnZNNWRDSGdnQUpfb2FZQTdQY3llZFNGbnNvV3VTVjk2cUhKclc5S08wYTRlVExXNHVpYzg?oc=5",
+   "summary": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia WJTV",
+   "published": 1796329296,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796348460,
+   "id": "a40015aa3a282472",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }

@@ -2,58 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 24,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 70.35,
-   "sl": 68.58097431765344,
-   "sl_initial": 68.58097431765344,
-   "tp1": 73.00353852351984,
-   "tp2": 73.88805136469311,
-   "tp": 73.88805136469311,
-   "qty": 12.096272735769825,
-   "qty_open": 12.096272735769825,
-   "risk_usd": 22.57,
-   "notional": 850.97,
-   "entry_ts": 1796337662,
-   "checked": 1796347877,
-   "reason": "„Solana rebounds from $62 as $75 looms over recovery - Crypto News“; sentiment SOL +0,02 (40 zpráv za 24 h); trend: cena 70,35 $ nad 50h průměrem 68,09 $; RSI 14: 67",
-   "quality": 73,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.83,
-   "last_price": 69.18,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Solana rebounds from $62 as $75 looms over recovery - Crypto News",
-   "fees": 0.425486,
-   "slippage": 0.170195,
-   "funding": 0.083355,
-   "funding_ts": 1796342400,
-   "trailing": false,
-   "atr": 1.1793504548977052,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.9 ATR"
-    }
-   },
-   "base_risk_usd": 22.57
-  },
-  {
    "id": 25,
    "coin": "BNB",
    "direction": "short",
@@ -68,15 +16,15 @@
    "risk_usd": 22.57,
    "notional": 976.61,
    "entry_ts": 1796339463,
-   "checked": 1796347877,
+   "checked": 1796348460,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.29,
-   "last_price": 521.59,
+   "unrealized": -0.59,
+   "last_price": 521.22,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -1430,6 +1378,64 @@
    "gross_pnl": 17.26,
    "pnl": 16.1,
    "r": 1.46
+  },
+  {
+   "id": 24,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 70.35,
+   "sl": 68.58097431765344,
+   "sl_initial": 68.58097431765344,
+   "tp1": 73.00353852351984,
+   "tp2": 73.88805136469311,
+   "tp": 73.88805136469311,
+   "qty": 12.096272735769825,
+   "qty_open": 0.0,
+   "risk_usd": 22.57,
+   "notional": 850.97,
+   "entry_ts": 1796337662,
+   "checked": 1796347877,
+   "reason": "„Solana rebounds from $62 as $75 looms over recovery - Crypto News“; sentiment SOL +0,02 (40 zpráv za 24 h); trend: cena 70,35 $ nad 50h průměrem 68,09 $; RSI 14: 67",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 69.18,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana rebounds from $62 as $75 looms over recovery - Crypto News",
+   "fees": 0.840273,
+   "slippage": 0.33611,
+   "funding": 0.083355,
+   "funding_ts": 1796342400,
+   "trailing": false,
+   "atr": 1.1793504548977052,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    }
+   },
+   "base_risk_usd": 22.57,
+   "exit": 68.58097431765344,
+   "exit_ts": 1796348040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -21.4,
+   "pnl": -22.66,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -1727,14 +1733,14 @@
   ],
   [
    1796344873,
-   2241.38
+   2234.25
   ]
  ],
  "next_id": 26,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796347877,
-  2241.38
+  1796348460,
+  2234.25
  ]
 }
