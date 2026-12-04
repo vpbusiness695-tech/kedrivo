@@ -16,15 +16,15 @@
    "risk_usd": 10.12,
    "notional": 362.13,
    "entry_ts": 1796406061,
-   "checked": 1796407863,
+   "checked": 1796408464,
    "reason": "„Bitcoin's quantum selloff confuses preparation with a breach - ETF Database“; sentiment BTC −0,45 (152 zpráv za 24 h); trend: cena 50 326 $ pod 50h průměrem 51 962 $; RSI 14: 35",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.08,
-   "last_price": 50002.3,
+   "unrealized": 5.52,
+   "last_price": 49524.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.2,
    "notional": 486.95,
    "entry_ts": 1796407287,
-   "checked": 1796407863,
+   "checked": 1796408464,
    "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.22,
-   "last_price": 487.26,
+   "unrealized": 4.64,
+   "last_price": 484.83,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1773,14 +1773,14 @@
   ],
   [
    1796406666,
-   2044.43
+   2050.29
   ]
  ],
  "next_id": 25,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796407863,
-  2044.43
+  1796408464,
+  2050.29
  ]
 }
