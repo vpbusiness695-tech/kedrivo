@@ -1,112 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 29,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.98,
-   "sl": 6.100801653798563,
-   "sl_initial": 6.100801653798563,
-   "tp1": 5.7987975193021555,
-   "tp2": 5.7383966924028735,
-   "tp": 5.7383966924028735,
-   "qty": 86.51674482575463,
-   "qty_open": 86.51674482575463,
-   "risk_usd": 11.18,
-   "notional": 517.37,
-   "entry_ts": 1796405476,
-   "checked": 1796423476,
-   "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
-   "quality": 89,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 10.97,
-   "last_price": 5.849,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Avalanche price slides below key averages while Emin Sirer highlights network safety - Traders Union",
-   "fees": 0.258685,
-   "slippage": 0.103474,
-   "funding": 0.0,
-   "funding_ts": 1796405476,
-   "trailing": false,
-   "atr": 0.08053443586570892,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.6 ATR"
-    }
-   },
-   "base_risk_usd": 11.18
-  },
-  {
-   "id": 30,
-   "coin": "LINK",
-   "direction": "short",
-   "entry": 8.18,
-   "sl": 8.18,
-   "sl_initial": 8.33670550448155,
-   "tp1": 7.944941743277674,
-   "tp2": 7.866588991036899,
-   "tp": 7.866588991036899,
-   "qty": 67.51434689845964,
-   "qty_open": 33.75717344922982,
-   "risk_usd": 11.36,
-   "notional": 552.27,
-   "entry_ts": 1796418095,
-   "checked": 1796423476,
-   "reason": "„Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forec“; sentiment LINK +0,08 (5 zpráv za 24 h); trend: cena 8,180 $ pod 50h průměrem 8,463 $; RSI 14: 38",
-   "quality": 90,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 7.93,
-   "unrealized": 13.77,
-   "last_price": 7.99,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast - Traders Union",
-   "fees": 0.410233,
-   "slippage": 0.164093,
-   "funding": 0.0,
-   "funding_ts": 1796418095,
-   "trailing": false,
-   "atr": 0.10447033632103356,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.3 ATR"
-    }
-   },
-   "base_risk_usd": 11.36,
-   "tp1_ts": 1796423460
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -1723,6 +1617,124 @@
    "gross_pnl": 36.79,
    "pnl": 35.49,
    "r": 1.59
+  },
+  {
+   "id": 29,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.98,
+   "sl": 5.98,
+   "sl_initial": 6.100801653798563,
+   "tp1": 5.7987975193021555,
+   "tp2": 5.7383966924028735,
+   "tp": 5.7383966924028735,
+   "qty": 86.51674482575463,
+   "qty_open": 0.0,
+   "risk_usd": 11.18,
+   "notional": 517.37,
+   "entry_ts": 1796405476,
+   "checked": 1796423476,
+   "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.84,
+   "unrealized": 0.0,
+   "last_price": 5.849,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche price slides below key averages while Emin Sirer highlights network safety - Traders Union",
+   "fees": 0.508225,
+   "slippage": 0.20329,
+   "funding": 0.0,
+   "funding_ts": 1796405476,
+   "trailing": false,
+   "atr": 0.08053443586570892,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    }
+   },
+   "base_risk_usd": 11.18,
+   "tp1_ts": 1796424052,
+   "exit": 5.7383966924028735,
+   "exit_ts": 1796424052,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 18.29,
+   "pnl": 17.58,
+   "r": 1.57
+  },
+  {
+   "id": 30,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 8.18,
+   "sl": 8.18,
+   "sl_initial": 8.33670550448155,
+   "tp1": 7.944941743277674,
+   "tp2": 7.866588991036899,
+   "tp": 7.866588991036899,
+   "qty": 67.51434689845964,
+   "qty_open": 0.0,
+   "risk_usd": 11.36,
+   "notional": 552.27,
+   "entry_ts": 1796418095,
+   "checked": 1796423476,
+   "reason": "„Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forec“; sentiment LINK +0,08 (5 zpráv za 24 h); trend: cena 8,180 $ pod 50h průměrem 8,463 $; RSI 14: 38",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.93,
+   "unrealized": 0.0,
+   "last_price": 7.99,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast - Traders Union",
+   "fees": 0.54301,
+   "slippage": 0.217204,
+   "funding": 0.0,
+   "funding_ts": 1796418095,
+   "trailing": false,
+   "atr": 0.10447033632103356,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    }
+   },
+   "base_risk_usd": 11.36,
+   "tp1_ts": 1796423460,
+   "exit": 7.866588991036899,
+   "exit_ts": 1796424052,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 18.51,
+   "pnl": 17.75,
+   "r": 1.56
   }
  ],
  "equity": [
@@ -2100,14 +2112,14 @@
   ],
   [
    1796422259,
-   2296.83
+   2307.42
   ]
  ],
  "next_id": 31,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796423476,
-  2296.83
+  1796424052,
+  2307.42
  ]
 }

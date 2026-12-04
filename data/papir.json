@@ -2,86 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 24,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 489.84,
-   "sl": 489.84,
-   "sl_initial": 499.40865969370185,
-   "tp1": 475.4870104594471,
-   "tp2": 470.70268061259617,
-   "tp": 470.70268061259617,
-   "qty": 0.9941055484775141,
-   "qty_open": 0.49705277423875704,
-   "risk_usd": 10.2,
-   "notional": 486.95,
-   "entry_ts": 1796407287,
-   "checked": 1796423476,
-   "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
-   "quality": 85,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 7.13,
-   "unrealized": 14.89,
-   "last_price": 473.21,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
-   "fees": 0.361647,
-   "slippage": 0.144659,
-   "funding": 0.0,
-   "funding_ts": 1796407287,
-   "trailing": false,
-   "atr": 6.37910646246793,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.1 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.2,
-   "tp1_ts": 1796415900
-  },
-  {
    "id": 25,
    "coin": "ADA",
    "direction": "short",
    "entry": 0.134297,
-   "sl": 0.13712576301754525,
+   "sl": 0.134297,
    "sl_initial": 0.13712576301754525,
    "tp1": 0.13005385547368215,
    "tp2": 0.12863947396490952,
    "tp": 0.12863947396490952,
    "qty": 3406.118264048289,
-   "qty_open": 3406.118264048289,
+   "qty_open": 1703.0591320241444,
    "risk_usd": 10.28,
    "notional": 457.43,
    "entry_ts": 1796416856,
-   "checked": 1796423476,
+   "checked": 1796424052,
    "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,37 (7 zpráv za 24 h); trend: cena 0,1343 $ pod 50h průměrem 0,1388 $; RSI 14: 37",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 6.82,
-   "last_price": 0.1322,
+   "tp1_hit": true,
+   "partial_pnl": 7.23,
+   "unrealized": 14.58,
+   "last_price": 0.1297,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -92,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: cardano",
    "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
-   "fees": 0.228716,
-   "slippage": 0.091486,
+   "fees": 0.339461,
+   "slippage": 0.135784,
    "funding": 0.0,
    "funding_ts": 1796416856,
    "trailing": false,
@@ -112,7 +55,8 @@
      "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
     }
    },
-   "base_risk_usd": 10.28
+   "base_risk_usd": 10.28,
+   "tp1_ts": 1796424052
   }
  ],
  "closed": [
@@ -1452,6 +1396,69 @@
    "gross_pnl": 16.82,
    "pnl": 16.32,
    "r": 1.61
+  },
+  {
+   "id": 24,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 489.84,
+   "sl": 489.84,
+   "sl_initial": 499.40865969370185,
+   "tp1": 475.4870104594471,
+   "tp2": 470.70268061259617,
+   "tp": 470.70268061259617,
+   "qty": 0.9941055484775141,
+   "qty_open": 0.0,
+   "risk_usd": 10.2,
+   "notional": 486.95,
+   "entry_ts": 1796407287,
+   "checked": 1796423476,
+   "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.13,
+   "unrealized": 0.0,
+   "last_price": 473.21,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+   "fees": 0.478629,
+   "slippage": 0.191452,
+   "funding": 0.0,
+   "funding_ts": 1796407287,
+   "trailing": false,
+   "atr": 6.37910646246793,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.2,
+   "tp1_ts": 1796415900,
+   "exit": 470.70268061259617,
+   "exit_ts": 1796424000,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.64,
+   "pnl": 15.97,
+   "r": 1.57
   }
  ],
  "equity": [
@@ -1853,14 +1860,14 @@
   ],
   [
    1796422259,
-   2078.16
+   2087.0
   ]
  ],
  "next_id": 26,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796423476,
-  2078.16
+  1796424052,
+  2087.0
  ]
 }

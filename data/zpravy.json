@@ -1,62 +1,5 @@
 {
  "articles": {
-  "741b5203a3079911": {
-   "title": "Trump Media Details $450M in Bitcoin-Backed Loans",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/trump-media-details-450m-in-bitcoin-backed-loans",
-   "summary": "Coinbase Credit and Blockchain.com supplied the loans that helped retire $883.5 million in convertible notes.",
-   "published": 1796250754,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796251262,
-   "id": "741b5203a3079911",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aa9914e75ea73b09": {
-   "title": "Trump Media Details $450M in Bitcoin-Backed Loans - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUG1pN2luNGc4WEc2TFJDZG53SzE1WEhVeTZNNVRLNGk2NTUxYXV5QkpjUUN1bThkaGZ5dnBTZGhnU2QzN1VQaXNEbTUxc25kUnNkSGlHRjVnbzllclotM1VpX3RHcDRHd0NLYkx5czA2TzlmVFlYeUxGMW16YUJpT3ZrMkhtUUVLa2VCNG5YSnZmWk5OYUdmTGJB?oc=5",
-   "summary": "Trump Media Details $450M in Bitcoin-Backed Loans The Defiant",
-   "published": 1796251242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796251262,
-   "id": "aa9914e75ea73b09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "729a10697ee5c933": {
-   "title": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjdaLUFQTUl5ejVXaFVkRGVCUUNnNGNOMlV2MHh0ZXY1aS14dTZIemhxNWw2ZG5CQ1htSXFlbGNtQ3ZlZGp5SURzODZZc2NNVjFOQlZxQmJSaFc1QjljVVpuR0loaXR1cUlwcHhnT20yVDM1dktTQlMzZGZwWXI0SjNhOFlkcmhOZ1B3MlVtZm54UQ?oc=5",
-   "summary": "BlackRock’s first blockchain report highlights Solana’s throughput, low fees and network activity. Pluang",
-   "published": 1796251060,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796251262,
-   "id": "729a10697ee5c933",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c8c6182ee7788ff5": {
    "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
    "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
@@ -73,29 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b82e0d958bd8d16f": {
-   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcC1ZamhFRWhLQUJTVnBSb0lQWmVhdVpGOWZBaUdLTEFGZjZSQVQ2b1dQUVR2dVlWRTNxa0oyN1lnZlRVYTQzZ1poenJmbEs3SU1EWFR6cUxLalRWdDhjOGZoT2ctVjZiVFZQWnlmVmVGT2g1MG44VHVEaThhX1Zrd0NNRDZLeDJOb2JPNnJpMkpXX1FxRk5BVjZsNWc1Yklpc0pyQmdXU1g4Yk55QXhkcjJGVjRON2tsTkl4ZldvMXI2R2RfeEo2YnktaGhYb3NQak80OUdKVm1UXzV1dDhjdGMzMW52OUFwNmpUbGw0VFRzV1VIRXI4enYwWDlYMWUtNTdMUnJ4QS1TbjI0T1FMbC1lYkR5bnc?oc=5",
-   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Globe and Mail",
-   "published": 1796251038,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796251854,
-   "id": "b82e0d958bd8d16f",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f6057810c896c58b": {
    "title": "House Intel Chair Seeks Classified Hearing With Nvidia CEO",
@@ -324,23 +244,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f6cb05a5a1b1e80": {
-   "title": "Bit Digital receives NASDAQ deficiency notice, must regain compliance by June 1, 2027 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIN3RibDVSbmJiRFY4eEJ6ZU90eFNRQ21mUkh1eExDSVlwOTlmRWNETTczcWZlUWFKdWJxay1XVFU1VnZ2eGtrVDdiX1QxeTVEMzB1Wk5wRFI?oc=5",
-   "summary": "Bit Digital receives NASDAQ deficiency notice, must regain compliance by June 1, 2027 Cryptonews.net",
-   "published": 1796251082,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796254271,
-   "id": "2f6cb05a5a1b1e80",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -779,25 +682,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "e9ae0dbf4052a9f2": {
-   "title": "What Could $1,000 in Pepe Be Worth at Its All-Time High? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBMQ2dpcXlIUFJMa2JXeXFESXNXbnh4dlczcmhGSUE2cW5VOW1CMG13eERxWFByLXlkdkhqMWZncWZLOG1YMFdzZWprbE1hZXRXaV9EZmphN2wwNWp2ZlVhOFhna2RXMF96M3cyek5UbVBSV3E4TXNpVTZndVlPNFlWV2p6RUVBZmtuSTBrX1djVEJaV2RwMnplYVlPUTFCUGJ1c2tsaHpCUFVTSmNVWW9jZEM0clk1TEIxVWw2U25lNUpnNG5yWWlucDRZTkN0WmRmbEV3clhkVm0tU3ZpTQ?oc=5",
-   "summary": "What Could $1,000 in Pepe Be Worth at Its All-Time High? 24/7 Wall St.",
-   "published": 1796251200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796258463,
-   "id": "e9ae0dbf4052a9f2",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "a0a78dc75c4ba936": {
    "title": "Nvidia’s board is ready for wrong reset - Breakingviews",
@@ -32875,7 +32759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "f8b491880f19b9e8": {
    "title": "Avalanche Speeds Up Quantum-Resistant Cryptography Plans After NSA Statement, Says AVAX Funds Are Safe - Cryptonews.net",
@@ -54278,7 +54162,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "c7c2593bc1612851": {
    "title": "Fed seen sticking to rate hike next week - SRN News",
@@ -54316,7 +54200,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4f3b96e9f256e866": {
    "title": "CFTC moves to cement sports betting oversight with public interest rule",
@@ -54613,7 +54497,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "32728a3136dbe873": {
    "title": "CME FedWatch: Fed Rate-Hike Probability Holds at 92.6% - TradingView",
@@ -54719,7 +54603,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "cd308209977b9106": {
    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -55437,7 +55321,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "97ea8cd0662b2f63": {
    "title": "Inflation worries driving BoC and Fed interest rate hikes - RBC",
@@ -55507,7 +55391,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "dcb348cb182a8adf": {
    "title": "Why November's lower unemployment rate is actually bad news - Yahoo Finance",
@@ -57534,7 +57418,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f080e9c75843b1b1": {
    "title": "Why has the stock market’s most famous predictor failed?",
@@ -59067,7 +58951,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "02727e929ae9ca34": {
    "title": "Bitcoin developers set a January deadline to go quantum-proof - Yahoo Finance",
@@ -60536,7 +60420,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf21647fe73e5599": {
    "title": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -61513,7 +61397,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "34c5240c116ee10d": {
    "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
@@ -61577,7 +61461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d84d9726d4570e4b": {
    "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears - The Information",
@@ -61901,7 +61785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ca1e89578a0b3ba0": {
    "title": "Aave App Adds USDC and USDT Deposits From Solana - Cryptonews.net",
@@ -62689,7 +62573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9af2d85f9da2007d": {
    "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies - The Journal Gazette",
@@ -62918,7 +62802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6114249da53e758": {
    "title": "OKX Seeks US National Trust Bank Charter for Crypto Custody",
@@ -63232,7 +63116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aa61acd312e84ce1": {
    "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
@@ -63658,6 +63542,233 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "006a2bd0c78a666d": {
+   "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
+   "link": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
+   "summary": "November’s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds.",
+   "published": 1796423484,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "006a2bd0c78a666d",
+   "score": 0.336,
+   "words": [
+    "up",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f956bc8ff0d945ce": {
+   "title": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0FDNzFrOGNHUnJFQkJweklRQkNNUlU1SkN1ZG8ySms5OFh2RkNlOVJVY2dZZUd0VWY4YndFR1lZbVg4NzlnOU4zcWc3X0FKZTVXeUtBN1k2SGVaOGdCT20xbVFHMXNHZ29aZlo0RGhDQlpiSE93cWV3a1JBTkd3RUZtT2JfdnFjWmJoczBuY04tdFBJajVfemd4U2NQcE80Qks3eFVBdE5pQjlkZHJrUmFrUFlQTGhXWnN6Sl9n?oc=5",
+   "summary": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next. The Motley Fool",
+   "published": 1796422276,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "f956bc8ff0d945ce",
+   "score": 0.874,
+   "words": [
+    "record high"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "48871826c885363a": {
+   "title": "Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNm9FVExBaHNOYkxUbEVZWW4wTU84c05ZZ1dUcXBjX3FZeGF3YmNzRG94Szl4NFNKZmZER3gxQnNEcEtxaHZKSmRwZjV1NFJsZHhqS0NxM1c4TG91Z0NyQWMyVDU5QkpVRmtEYTBLLVZwZHZmUmxvcS1PdkMyUlBtbXJmQThaeXQ5SGxGaDk3V2wyam1YRTR6VkJqcDZseXJ0M1JuSmd4dTdFX3M?oc=5",
+   "summary": "Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness Investor's Business Daily",
+   "published": 1796422920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "48871826c885363a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18fa74e0c0843530": {
+   "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM21BM3pOeFE4X3E4Nkg1MjVRSWkzUWNsR0UyU2ZQZUZFYXM4WXFmVlV6X3F6cnVtOEZTaTZJS3dLZmFqVk1zNzV6UW9lWUxoZ19jY0N1REtUOHhUZFZzSnBYOW1CdkRxRDZ1WlhMaU9oMVBHczFsbmFmN3dSQ21rVTMybGlvWGNtSlpSQVZtdWFuU183dWUxYkRLVDNQYXg4NTFHaUFoemdwLTVqVEZGT3NSM3pPNDZoX2c?oc=5",
+   "summary": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion The Block",
+   "published": 1796422380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "18fa74e0c0843530",
+   "score": -0.751,
+   "words": [
+    "fall",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "deaaeef19faa424f": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Stamford Advocate",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1RrLVVRNmpxazFYUVZmQ2ZvT2V4NXh6VzJqQnZUV1M1ejNWSE0yZzg4UlFjNnFEU3NaUW40RmNLNy1iTWViYkVpVUowdk16enFXWjIwN3Flcm1maDk5Y2FISWt3ZzhJZ24wcEdlTVhtZ3NpN3NCRFMzODlUUFFiLXFReHg2YWRLLUlUNTc1MlZGUml4RVBXaVhObGNpMFR3S0hLb0NNV2x0WXFtMnpYQQ?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply Stamford Advocate",
+   "published": 1796418371,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "deaaeef19faa424f",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "026b5fe7da7e52ef": {
+   "title": "Bitcoin Falls Below $48,000 to Lowest Since February 2024 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUt3R1IwV1ZMd2NkLVgybllCTjZ2VUNaZVRBSFEtam5GdmhUTGdSRElObk15RUMySUtjcUpjUTVka2ZhRS1LNjdMNE9YWkpCcXVCU1BHelhydUEyMlpXYm9HbHdKTG9jNDdTTHZzTW1vZFp5bU1Zc0owTmZQVXd1LUotUFJiMHlqSEo4VnBqckE4em9zZWc?oc=5",
+   "summary": "Bitcoin Falls Below $48,000 to Lowest Since February 2024 The Defiant",
+   "published": 1796423381,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "026b5fe7da7e52ef",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "310c84662efff689": {
+   "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNEJQM0JTSjRRdEM0cE1MTGk1RnNIMXVXWHdSUnUxRmhWRVZ5Y0ZlWmN6X2N6MC1fUUxEN3dVSjk0QWd3NlN4MHpmdWhjbGxuOGVEN0xNSGFMazlXMkxlM25HWlZNaHQ4dmIxTlNpVEYzR1htNVdjQnpISTdzNkx4akNNUmV3U0pDUDdwaXdvd014ZHd2UHpoZGVzbXR5bmd0eXpoRlFWQ1A4M1pRM1lTbE51TWJQWEx2NjFaVHhHZm1EM1lKdEZiOU1IMFZSZ3F5Rk52YWpHNHp4Q1hRX0lIQXdNUm1LZk5OeGZKTnZZcE9Fb0hPczJSR3ZoNzNhX3N4a2ZDM0sxSWxKYVk?oc=5",
+   "summary": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off The Globe and Mail",
+   "published": 1796338044,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "310c84662efff689",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "16d263dca4bb2df4": {
+   "title": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXRFUEVKbTZiNGlZcF85VURBZllqM3JISVJ1Q1BjbFVGSjNhWVJoMDZPRS1xUEhEMUM5dXlGUFduOEtRRmp0WFRJTGw5eFNRdVZqUGdFbDRoUVg3alR1OEt0WklDRXpOQURZXzNGR3hKa0dhOTc1VEUtQlFXY1dUZ1diVzUyM0ZGdDQ3aE5nNWZCLTJRdFJTX3hsbzVzajDSAZ8BQVVfeXFMT2V0RVBFSm02YjRpWXBfOVVEQWZZajNySElSdUNQY2xVRkozYVlSaDA2T0UtcVBIRDFDOXV5RlBXbjhLUUZqdFhUSUxsOXhTUXVWalBnRWw0aFFYN2pUdThLdFpJQ0V6TkFEWV8zRkd4SmtHYTk3NVRFLUJRV2NXVGdXYlc1MjNGRnQ0N2hOZzVmQi0yUXRSU194bG81c2ow?oc=5",
+   "summary": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? Coinpedia",
+   "published": 1796416358,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "16d263dca4bb2df4",
+   "score": -0.716,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "c6ecaa22b3fde603": {
+   "title": "Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFBEMVB4RWszTWljWC11Q3RRNFd2bktxa19COFhlbDFFTTFTa1JBRmRPVmpfR0g3MnhvWjdaSG1EeVB4cko5a3owSFJ5TFB2Q3pjdFE0OTlZYm1VTTdvSE1jUm45Zm1WdzhaOFQ0TXl1NHNvTnZBcUg3NU11SFlwTFRqMkRKX1B1bnpNT3dtTUNmeVd2WWx3N1RES2ZTSFc3OWhZd0tR?oc=5",
+   "summary": "Avalanche falls amid sustained seller pressure and oversold technical indicators Traders Union",
+   "published": 1796423142,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796424052,
+   "id": "c6ecaa22b3fde603",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0769a682c5fa3c4": {
+   "title": "Nvidia delays 10-Q filing as stock falls 7.8% - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjZWSzI0bHBjbnc3WUl6djB1X1A3ZXZCVDRFMkw4ZGhMZVpxcHNJaUlISzVhSnY1YXRXZmxSdGVMNHZySjFlck9SakFXZTdObjBfaWRrb2JqZ2xzVFZRWjhyWkJaUWxOQ3A1c2w4d0xSMDBSR0pNZzZqaDBsVng5QQ?oc=5",
+   "summary": "Nvidia delays 10-Q filing as stock falls 7.8% Opening Bell Daily",
+   "published": 1796423844,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796424052,
+   "id": "c0769a682c5fa3c4",
+   "score": -0.782,
+   "words": [
+    "delays",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb92e8c79398ceb1": {
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - The Seattle Times",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUS01VG4tM1o1Nmc5aXZGODNnRjdnWVI2ekN2MTlZeW9nRlRqdTZfVVNSNUVfNjUxdjlOSGJOZ3JON3NVS2hMOTdoTFZlXzVJeXFpMjVJV1Ytc2FnVUZETFZ5RGxYeHEyY0QyeGs5UXF1RzNUYjF5VHRYRzdndU1DTHVuMEF2eDZ6bEU1NlViUlJodk1YcnNzNDgtbGtyZV9MZjU3UlcwUFlrU0pZNndfUS1YN2RvSk9lTmYwN3hPVE1ZSWhLUURVUXdIb2R3c2hHUzVzSjBLVEV2ZGZydVR4cERuUE83aFN1X0dNRHlBamQ5Q3R4dlBvU1JmemtJOU10V1pua0dhSGpacU8yNFFycHJoeDJWMW9TZ29wN0RNLWw?oc=5",
+   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week The Seattle Times",
+   "published": 1796401744,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796424052,
+   "id": "bb92e8c79398ceb1",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 10
   }
  }
 }
