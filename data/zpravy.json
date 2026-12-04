@@ -53939,7 +53939,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9aabe54b434e4019": {
    "title": "Global markets await US interest rate amid pressure on Nvidia - jawlah.co",
@@ -54608,7 +54608,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d416b4a93af6af44": {
    "title": "Markets See Another Fed Hike - The Debate Is Whether It's Needed - Seeking Alpha",
@@ -55853,7 +55853,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "12aedeb05bac6116": {
    "title": "Utility Dividend Stocks Worth Watching Before the Next Fed Rate Decision - Simply Wall St",
@@ -57120,7 +57120,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "10e985019be5bd27": {
    "title": "NSA warning pushes Solana price below $63: will SOL fall under $60? - CryptoTicker.io",
@@ -57339,7 +57339,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0f0703a693d8a037": {
    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
@@ -64519,7 +64519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "926ab4e59822d6df": {
    "title": "Bitcoin Core developers disclose major deadline amid quantum scare - Yahoo Finance Singapore",
@@ -64848,7 +64848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5c04befe2ee57e9f": {
    "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters",
@@ -65493,6 +65493,143 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "e270e511a8f3c98c": {
+   "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
+   "link": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+   "summary": "Bitcoin Magazine NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report The NSA asked OpenAI and Anthropic to pause cryptography research, The New York Times reported, as the FT said the AI findings behind the agency's warning did not break RSA-2048. This post NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report first appeared on Bitcoin Magazine and is written by M",
+   "published": 1796354700,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796355077,
+   "id": "e270e511a8f3c98c",
+   "score": -0.149,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c4358bb3bcb4bcf": {
+   "title": "Bitcoin Update: Is Demand Still Disappearing? - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEx0V3NscF9nOWpkdzFRMGdySm04YllFdmZ0OWE5eDFpQ3VmREpJNVJ5LTV6Ui1Fd2hrQUstU3VidEhwU0dTTlBuTDFJc01wbUIydDVOQXhhUThnNG1pX21DNFgtR2xlU2t1MzNQN2xUX3lKZ0hzSHV3cUhucEZ5X2VFZFJKejZleDZ3bWpNcnZ2VklhV2c?oc=5",
+   "summary": "Bitcoin Update: Is Demand Still Disappearing? StoneX",
+   "published": 1796351013,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796355077,
+   "id": "0c4358bb3bcb4bcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a724de41b7d57a29": {
+   "title": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - KOTA Territory News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXpQRFhjVlVPMFZ3VEt1bUtTXzlaUDJLQkZ0bUkydU04VGpPRGJIUTVHcHpuaTJ1a3lOZFlWTk52Nm1FTmJOdUplR21TQVJadjZnS2twMzF1dVg1YVN0YVdBdzE3UkVxN1pLWDJHSXlTeEdDZXljXzByZUFBWEN3UnRmRXZENWdFdExaakp6UDJhdGFWZHdBQTN0dUNrOTA2N1dFNmtrVEVFUF8tcjlSeWNPajhoYnNy0gHMAUFVX3lxTE1pTVl3dXF6ZERqdUs2SS1ORnlUcWlOWlFSaUt6ZEtHdi1nWFEtZk13bjhUd1NLbHZ3WHJadjI0TjFLQUtkUGUxanBEUWp3Y0h2d3NURlJOZlVhLTlta3NmaWdyT2pKRDNSZ1Nfbjc0eVpaM012ckxHODVTYVhELUVlam9QVlJkOWlzeXZ4MDZidzNVeS1xREpfbFlWWUk1X2MxMjZvV0taamxucUQ5MnpkdDdMelJ2dVF6cnBGNmNnSkJYTVU2OXpsaXhqVw?oc=5",
+   "summary": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies KOTA Territory News",
+   "published": 1796349540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796355077,
+   "id": "a724de41b7d57a29",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0d43ed8b6f909f41": {
+   "title": "Bitcoin, Ethereum and Zcash: How to Value Cryptocurrency and Blockchain Networks - The Acquirer's Multiple",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRjViRDUxZUNOZmRGRXpna19SUTh2RHk5YWdxN0hSMF91T3lQRzgxUmYtOG95d29zLUFiU1l1T1dHWVhYSEYyV1l5dXRIZ3gyNVZqSlp5Sk5CdUlIbC0zeFcxX3ZjYm1uR3gyNXJudExBLWpRUXI5QW0zNHp2aTVrUWlSSk1QRWRmQ3lmUjhhQ1ZZbWpVZDlrMkZlcDYxbVpydFNpYUp3SlZCS3ktNHFuUGdVa3lPc3Ra?oc=5",
+   "summary": "Bitcoin, Ethereum and Zcash: How to Value Cryptocurrency and Blockchain Networks The Acquirer's Multiple",
+   "published": 1796340805,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796355077,
+   "id": "0d43ed8b6f909f41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b6ef685ff8fd246": {
+   "title": "Nvidia Offers Two-Year Vesting Stock Awards to Stem Talent Drain After 39% Slide - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11cFc3RFlfV2sxeEhpQ3NXcWp2alo1NkFaWnhBV0R5TjcyQzFLSlo1YmxsZmVBeDM1YUlRTVdKcm5xX1BfWGhOSVdFZUtfUWd1SzBzRWtReER0WDBoVHRRUnc0X1VEaVhrQmdEY20yMlRiS19aOGc?oc=5",
+   "summary": "Nvidia Offers Two-Year Vesting Stock Awards to Stem Talent Drain After 39% Slide BigGo Finance",
+   "published": 1796353500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796355077,
+   "id": "0b6ef685ff8fd246",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b12f9588e555cf3b": {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Rock Hill Herald",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc0FsSDhDdWYtek9MWWk4UXdjbXNkY051dGVwdTFoN2k0NHRTaXJLTElOaGIwekx5M2J5bDcxUWNRX0UyUUZUck1mX093aHF6dHdGX1dvR0VQNkd0dUM2YUtkNmFmdklid1JPM2JDLU9zVTZmUkdYdUdxTzVWMGhpN2Rfcw?oc=5",
+   "summary": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off Rock Hill Herald",
+   "published": 1796329352,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796355077,
+   "id": "b12f9588e555cf3b",
+   "score": -0.075,
+   "words": [
+    "rallies",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "8d50e04b1418d314": {
+   "title": "When will mortgage rates go down? Rates are still stuck above 7%. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWtlWDVDbFZoV1VuQmdGelZSclA0N3R1Ny05Vnk2bUpaQ3RZWG45aXdnalcybEV4UGs1QXNZVWs3Y0hMak5XMThHeWl1OGZVMlJvU2NSaTNZVGJHMm9uSXZmamdoQnl5VHgtcG5hNElxVS1EZ294SnAwMGlFWjJJTmFrUnZJVEMtWlZtSThmWEY1U3RnSlJkNVZ5RlFiNWdERnBRVmFzbTJKMG1WaVF5QXdQSHZiYlVRS2ptMG1yUnU1NW1ITElqVll4NVQtb2k3a2wzUQ?oc=5",
+   "summary": "When will mortgage rates go down? Rates are still stuck above 7%. Yahoo Finance",
+   "published": 1796333322,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796355077,
+   "id": "8d50e04b1418d314",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
