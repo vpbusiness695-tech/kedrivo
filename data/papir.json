@@ -16,15 +16,15 @@
    "risk_usd": 20.02,
    "notional": 757.03,
    "entry_ts": 1796370671,
-   "checked": 1796386858,
+   "checked": 1796387474,
    "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,43 (38 zpráv za 24 h); trend: cena 0,8334 $ pod 50h průměrem 0,8637 $; RSI 14: 37",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.45,
-   "last_price": 0.8268,
+   "unrealized": 2.18,
+   "last_price": 0.8304,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -58,29 +58,29 @@
    "base_risk_usd": 20.02
   },
   {
-   "id": 21,
-   "coin": "BTC",
+   "id": 22,
+   "coin": "LTC",
    "direction": "short",
-   "entry": 50883,
-   "sl": 52428.50384876175,
-   "sl_initial": 52428.50384876175,
-   "tp1": 48564.74422685738,
-   "tp2": 47791.9923024765,
-   "tp": 47791.9923024765,
-   "qty": 0.006188227511934821,
-   "qty_open": 0.006188227511934821,
-   "risk_usd": 10.01,
-   "notional": 314.88,
-   "entry_ts": 1796370671,
-   "checked": 1796386858,
-   "reason": "„Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo “; sentiment BTC −0,52 (218 zpráv za 24 h); trend: cena 50 883 $ pod 50h průměrem 52 996 $; RSI 14: 33",
-   "quality": 82,
+   "entry": 39.65,
+   "sl": 40.449545847559435,
+   "sl_initial": 40.449545847559435,
+   "tp1": 38.45068122866084,
+   "tp2": 38.050908304881126,
+   "tp": 38.050908304881126,
+   "qty": 11.642553991561064,
+   "qty_open": 11.642553991561064,
+   "risk_usd": 9.96,
+   "notional": 461.63,
+   "entry_ts": 1796387474,
+   "checked": 1796387474,
+   "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
+   "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.61,
-   "last_price": 51919.1,
+   "unrealized": -0.32,
+   "last_price": 39.65,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -89,29 +89,29 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
-   "fees": 0.157438,
-   "slippage": 0.062975,
-   "funding": -0.023144,
-   "funding_ts": 1796371200,
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
+   "fees": 0.230814,
+   "slippage": 0.092325,
+   "funding": 0.0,
+   "funding_ts": 1796387474,
    "trailing": false,
-   "atr": 1030.3358991744983,
+   "atr": 0.5330305650396243,
    "shadow_rules": {
     "A2": {
      "ok": true,
      "why": "denní závěr pod 20denním průměrem"
     },
     "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
+     "ok": false,
+     "why": "BTC za 4 h +1.8 ATR – neshortovat altcoin"
     },
     "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 10.01
+   "base_risk_usd": 9.96
   }
  ],
  "closed": [
@@ -1200,6 +1200,68 @@
    "gross_pnl": 16.19,
    "pnl": 15.65,
    "r": 1.59
+  },
+  {
+   "id": 21,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 50883,
+   "sl": 52428.50384876175,
+   "sl_initial": 52428.50384876175,
+   "tp1": 48564.74422685738,
+   "tp2": 47791.9923024765,
+   "tp": 47791.9923024765,
+   "qty": 0.006188227511934821,
+   "qty_open": 0.0,
+   "risk_usd": 10.01,
+   "notional": 314.88,
+   "entry_ts": 1796370671,
+   "checked": 1796386858,
+   "reason": "„Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo “; sentiment BTC −0,52 (218 zpráv za 24 h); trend: cena 50 883 $ pod 50h průměrem 52 996 $; RSI 14: 33",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 51919.1,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
+   "fees": 0.319658,
+   "slippage": 0.127863,
+   "funding": -0.023144,
+   "funding_ts": 1796371200,
+   "trailing": false,
+   "atr": 1030.3358991744983,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.01,
+   "exit": 52428.50384876175,
+   "exit_ts": 1796387400,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.56,
+   "pnl": -9.98,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -1562,9 +1624,13 @@
   [
    1796383874,
    2001.13
+  ],
+  [
+   1796387474,
+   1994.17
   ]
  ],
- "next_id": 22,
+ "next_id": 23,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
