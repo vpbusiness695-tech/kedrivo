@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 22,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 39.65,
-   "sl": 39.65,
-   "sl_initial": 40.449545847559435,
-   "tp1": 38.45068122866084,
-   "tp2": 38.050908304881126,
-   "tp": 38.050908304881126,
-   "qty": 11.642553991561064,
-   "qty_open": 5.821276995780532,
-   "risk_usd": 9.96,
-   "notional": 461.63,
-   "entry_ts": 1796387474,
-   "checked": 1796406666,
-   "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.98,
-   "unrealized": 13.33,
-   "last_price": 38.48,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
-   "fees": 0.34273,
-   "slippage": 0.137091,
-   "funding": -0.015235,
-   "funding_ts": 1796400000,
-   "trailing": false,
-   "atr": 0.5330305650396243,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h +1.8 ATR – neshortovat altcoin"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 9.96,
-   "tp1_ts": 1796397960
-  },
-  {
    "id": 23,
    "coin": "BTC",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.12,
    "notional": 362.13,
    "entry_ts": 1796406061,
-   "checked": 1796406666,
+   "checked": 1796407287,
    "reason": "„Bitcoin's quantum selloff confuses preparation with a breach - ETF Database“; sentiment BTC −0,45 (152 zpráv za 24 h); trend: cena 50 326 $ pod 50h průměrem 51 962 $; RSI 14: 35",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.06,
-   "last_price": 50298.8,
+   "unrealized": 4.49,
+   "last_price": 49666.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -108,11 +51,67 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.12
+  },
+  {
+   "id": 24,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 489.84,
+   "sl": 499.40865969370185,
+   "sl_initial": 499.40865969370185,
+   "tp1": 475.4870104594471,
+   "tp2": 470.70268061259617,
+   "tp": 470.70268061259617,
+   "qty": 0.9941055484775141,
+   "qty_open": 0.9941055484775141,
+   "risk_usd": 10.2,
+   "notional": 486.95,
+   "entry_ts": 1796407287,
+   "checked": 1796407287,
+   "reason": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,50 (9 zpráv za 24 h); trend: cena 489,84 $ pod 50h průměrem 508,34 $; RSI 14: 31",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.34,
+   "last_price": 489.84,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+   "fees": 0.243476,
+   "slippage": 0.097391,
+   "funding": 0.0,
+   "funding_ts": 1796407287,
+   "trailing": false,
+   "atr": 6.37910646246793,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.1 ATR"
+    },
+    "A4": {
      "ok": null,
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 10.12
+   "base_risk_usd": 10.2
   }
  ],
  "closed": [
@@ -1326,6 +1325,69 @@
    "gross_pnl": 33.16,
    "pnl": 32.15,
    "r": 1.61
+  },
+  {
+   "id": 22,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 39.65,
+   "sl": 39.65,
+   "sl_initial": 40.449545847559435,
+   "tp1": 38.45068122866084,
+   "tp2": 38.050908304881126,
+   "tp": 38.050908304881126,
+   "qty": 11.642553991561064,
+   "qty_open": 0.0,
+   "risk_usd": 9.96,
+   "notional": 461.63,
+   "entry_ts": 1796387474,
+   "checked": 1796406666,
+   "reason": "„Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com“; sentiment LTC −0,67 (5 zpráv za 24 h); trend: cena 39,65 $ pod 50h průměrem 39,78 $; RSI 14: 51",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.98,
+   "unrealized": 0.0,
+   "last_price": 38.48,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
+   "fees": 0.453482,
+   "slippage": 0.181392,
+   "funding": -0.015235,
+   "funding_ts": 1796400000,
+   "trailing": false,
+   "atr": 0.5330305650396243,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.8 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.96,
+   "tp1_ts": 1796397960,
+   "exit": 38.050908304881126,
+   "exit_ts": 1796407287,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.29,
+   "pnl": 15.67,
+   "r": 1.57
   }
  ],
  "equity": [
@@ -1711,14 +1773,14 @@
   ],
   [
    1796406666,
-   2037.73
+   2044.28
   ]
  ],
- "next_id": 24,
+ "next_id": 25,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796406061,
-  2037.48
+  1796407287,
+  2044.28
  ]
 }

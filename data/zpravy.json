@@ -1,63 +1,5 @@
 {
  "articles": {
-  "4141f8aec4c07eec": {
-   "title": "B2C2 wins BitLicense for New York OTC crypto trading",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
-   "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
-   "published": 1796234400,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796234489,
-   "id": "4141f8aec4c07eec",
-   "score": 0.462,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "cf74aeeb1d3eeb1f": {
-   "title": "South Korea Passes Bill to Delay Crypto Tax to 2029",
-   "link": "https://thedefiant.io/news/regulation/south-korea-passes-bill-to-delay-crypto-tax-to-2029",
-   "summary": "The bill would keep the 20% national rate and let resident investors use eligible losses to offset crypto income in the following three tax years.",
-   "published": 1796234357,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796234489,
-   "id": "cf74aeeb1d3eeb1f",
-   "score": -0.442,
-   "words": [
-    "delay",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4e5c2d7a6ff18c40": {
-   "title": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWotalAycUVIZ3pnVVJ0R0VRZm80SE1IQ0FFOGVMbW05SENJOXB4ZUl6R3ZndVdQZmJscVdWTUdwOTlLVUpRNl9tQlg0Y0xWV2hsYUF5TXhjdnNhNzlZVGx6Mm9QX3ljVkVfYWpaeVBBZjM5NDBLb29xLW11Q2VUX1pDTEhyQUZ1emVRZ3RoWV9MTV9KVGdXbTZ2Ui1YN3RTVWt5dFdYaVA1QnZxSTUyakI4d28wVVVsREFLTA?oc=5",
-   "summary": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations FXStreet",
-   "published": 1796234116,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796234489,
-   "id": "4e5c2d7a6ff18c40",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f7a15d427fe473eb": {
    "title": "Perplexity Says AI Agent Failed to Steal Bedrock Keys",
    "link": "https://thedefiant.io/frontier/ai/perplexity-says-ai-agent-failed-to-steal-bedrock-keys",
@@ -110,42 +52,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c48f7e4ab2f62d4c": {
-   "title": "New York Clears B2C2 for Over-the-Counter Crypto Trading With a BitLicense - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTZ1Z0lvOGRFVUxaeEZjY2JSV0l0YWpscE9hUF9tTEg4OG1qMnhwQWJPU041WGNmNTkyUkRwWE9BbUd2YU5WM0lNTWJPQW1VS2h2ZGlJeWlMZXFYZTBacUU3b3RZSGVXTTg0b1g3QkNzVXVsZ2FwUUMxM3pjOGNYN1B6TDVDRkg3VThDRWtXSjBGTGx1eDNYV2pNcU1pQmMtMXRUWkN3?oc=5",
-   "summary": "New York Clears B2C2 for Over-the-Counter Crypto Trading With a BitLicense unchainedcrypto.com",
-   "published": 1796234400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796235066,
-   "id": "c48f7e4ab2f62d4c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "cd26053d6eeb2899": {
-   "title": "B2C2 wins BitLicense for New York OTC crypto trading - The Block",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZS1wR01lXzl2MjFYUXg4RFl4YTNmdHdlUy1vbHgyOGd3T2szRTdrdko1OEduem5XS3dMbE0zVE5WNXlqNzhlNm9CN2RvTzVnLUFCVXZWR3RfdzNXX0syc0V5Q0RidkN1NXFwdVN6OFVsOXJXdU9HU1gwZzVqSVhoaDhVRllTWVFkRnlrVkEtX0FBX3U4RUJBVHJPSUFYNGhrLW1TakpKYmxVZ2J1UGFR?oc=5",
-   "summary": "B2C2 wins BitLicense for New York OTC crypto trading The Block",
-   "published": 1796234400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796235066,
-   "id": "cd26053d6eeb2899",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f7c3b9b05d6804b8": {
    "title": "South Korea Passes Bill to Delay Crypto Tax to 2029 - The Defiant",
@@ -256,28 +162,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78e3d376f9e1fc1c": {
-   "title": "LTC Foundation Warns Older Electrum-Litecoin Wallets Are Being Actively Exploited - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU0I0ZXVwVnVKOTN5aDZPZzljVERJYXBwM3M1M2E5dHZOeGxaMmsxQ09DalltdGZsRk1rX0NPU3RWc2R6dUJjTk0tejVzVjIwUkVSVkd3SEpZUEF2Wm1IQkNudGN2VmF2RkE2aVRlN2kycTJ6RzdxTEhwNHNnRTY1NEh6T1daa2FZQXlPeXdPOHhYdDJyMnFMei14N20zTDhkTVpOUG8za2tXS3JwOHZyRVlyYlRwZw?oc=5",
-   "summary": "LTC Foundation Warns Older Electrum-Litecoin Wallets Are Being Actively Exploited CryptoDaily",
-   "published": 1796234400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796235661,
-   "id": "78e3d376f9e1fc1c",
-   "score": -0.984,
-   "words": [
-    "exploited",
-    "warns"
-   ],
-   "coins": [
-    "LTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -635,23 +519,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "84e446f0a48f5e41": {
-   "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2dMeWtyNTIwbGFiMmVRbFd0OGg1Z1pKTk1vSlJ3Q2dkWW4zUGxvdy1Obml1eFV3a2IzWGx1RkV1UW0tenNjb1Y5b1dXN3lFZkVfRmkxcFdlRVFYbktkOU5QRG9CZ0NfeDBpZEdRbFU0Y1M3ZmFMVEZlR0szeVBYVlh4MzRXVjByWUJacExSQkljdDM4Y1QzdTZDNE50MU9hVTJYRVUwS1F1X2FsY1dBTg?oc=5",
-   "summary": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. The Motley Fool",
-   "published": 1796234401,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796236856,
-   "id": "84e446f0a48f5e41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "eeb4dcbfbe1073b6": {
    "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjNNZzdrNlhSOXNENjY1MjlORjNfblJfOFg0bFdtRWJlS2dMYWtwUXdYLWZhSXJtcHpyWkF6M2JWRWxfY3ZLcHQtVjY3ZGwxZjhVbVlLRzdQOVlGZHJZNkV5VkRLdElQMnlKTjdLd09PTy0xYVRzUjdSWWtWRUs3aE1RX282LTNfMXZRckQ4ZW13eEU?oc=5",
@@ -668,23 +535,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5cba709bbf5bf3a9": {
-   "title": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnJwa29PLTRBMlBlanRUVzh2d2w0d2p0ZlRoeEt3d3Vzdnl5MnVyMEJRakhoZnNBSml1eHFEMjBfTHZVdkNjcEVXcVpvajR3LXBQV2c2Wm1qbW1Nekh1emJhR2RCVFloLUJwS2NYWHNiNmlKMkFSemZvZG9MWHNQTGw0ZXBGVVREeWdVcW9PLXhsbmdrRm9EWDNQcGhvWXFqLWE0a01BTmlnX2M?oc=5",
-   "summary": "Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters. The Motley Fool",
-   "published": 1796234461,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796236856,
-   "id": "5cba709bbf5bf3a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f7277d53ee76de1a": {
    "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
@@ -2166,23 +2016,6 @@
     "rebounds",
     "record"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e69d0dae1e291f1": {
-   "title": "Democrats Open Door to CLARITY Act Revival in 2027 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVmszV09lLXhSM2QzME5ZMWMxRWJzOE9fUGVLVGRUN1UxSEZDSXZvazM5MDloOFJPWVVScVNWZXd3S3VXZUxuWXlOd2lULW1VdXhwcWFENXRCbVdvUGczWWM3SWlzWm5H?oc=5",
-   "summary": "Democrats Open Door to CLARITY Act Revival in 2027 BeInCrypto",
-   "published": 1796234225,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796242263,
-   "id": "3e69d0dae1e291f1",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -6096,25 +5929,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "905e70e99cc3fddc": {
-   "title": "VanEck's Sigel Mocks XRP Subway Ads as Token Marketing Push Widens - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sQUJ6VjZJNUl1ME5yQUNIOTdRWUVHV1pkV3h1MnRNYnZyd0Eta3lvVENYM3JSbERIUkE4SFhjQWt1Zmo2Zi1zamh5N3J5MjJPVnJoOGpRbHdwMTM0MUFZNDAtNURnWDlneUJxVVBGTVJ5VFctckE?oc=5",
-   "summary": "VanEck's Sigel Mocks XRP Subway Ads as Token Marketing Push Widens BigGo Finance",
-   "published": 1796234100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796256093,
-   "id": "905e70e99cc3fddc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "83c55e7f41bdeb3b": {
    "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
@@ -34532,7 +34346,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a4d92c5aef8bdec7": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Globe and Mail",
@@ -47227,7 +47041,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3c579d115b6b132a": {
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -49858,7 +49672,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1aa8924108305e19": {
    "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound - Reuters",
@@ -61030,7 +60844,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8dc2e1e60697f1f7": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Seattle Post-Intelligencer",
@@ -61707,7 +61521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "422241051b6ab338": {
    "title": "StarkWare Targets Mid-January for Starknet Layer 1 Testnet",
@@ -63179,6 +62993,261 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "88005961a5a96178": {
+   "title": "CFTC sets out public-interest test for prediction markets",
+   "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+   "published": 1796406529,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "88005961a5a96178",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba4278eaa69b5485": {
+   "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+   "link": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+   "summary": "Under the Dec. 3 proposal, a registered intermediary would handle customer checks and orders, with collateral held by the clearinghouse or its custodian. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796407201,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "ba4278eaa69b5485",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80398b42373f7145": {
+   "title": "Bitcoin's quantum scare puts investor confidence to the test as price hangs above $50K - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXFCdHdrZTFyWThiaUl5UW9BTGRXc3g4eTN4a2JMS2luTmVoTTBfQTFWeWtnRnpGZDh6cmpCTVJjelZCejJKai1Da0RUQ0dhOTN3TGhSZXhrdE5MUFRzOXoxOFg5UjU4VWVxSnVNVG9lSWhJSnRsTzR6TlRWMDlOOGc1VDQ3c21IcU1pank3ZnJQcnlxcDV1QVBBa2RObl9oQ1NEZktxYURvQ0dfNnpxWDFmbXhpNXpXOE9uYTUtX1AyZlNVTkxXUlYtLTRRemxZSThrc2poZEZuTnRsTWNWcVdR?oc=5",
+   "summary": "Bitcoin's quantum scare puts investor confidence to the test as price hangs above $50K Yahoo Finance",
+   "published": 1796406618,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "80398b42373f7145",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a16b3b372fa1a08": {
+   "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0JodnFuZlVhRkdHQjZwQTRsdHprYmtoUzZuLXRhYXIwWW1IRHh2TkVPNVJuX1g1a2UzRm9ndmFuUUVDWVMwTVl3SWp2dURTS2UycXVnbkdUeFBzMU0zNFFkLXpVOWdXSTlWWWc1djJOWHZGSzIzSkxZSzc0aDc5VzJwQWlvVlhJUFpQQjlEWnJyMjdXbEdETFMweFNrUThMek5IdUlxRTc?oc=5",
+   "summary": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales The Defiant",
+   "published": 1796405679,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "9a16b3b372fa1a08",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6f21c26ca52a55b": {
+   "title": "Bitcoin's Days Are Numbered (Cryptocurrency:BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ta2VVQ0N1SU9hVXV6Q0w3RVpfNlFHY2pGVk9fM0plNm1XZHNGYzlYUEhPZmJCYURQXzZLSF9pSXN2Y004YzI0dkNBMVpVbkdtMWM4eWppTHpvLVNzSl9aM2lfT2JfbkljbFdJdmdTZ2F4ZVFEVkE?oc=5",
+   "summary": "Bitcoin's Days Are Numbered (Cryptocurrency:BTC-USD) Seeking Alpha",
+   "published": 1796402176,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "b6f21c26ca52a55b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79d4a7c62fad8f7f": {
+   "title": "Could Satoshi's Bitcoin Become the Market's Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZDU2Rk9BcV84VGFrdkMzU0hxWW5nQ196NkVja25jZUNWZGh3djJwcDJQVVBvLUluckotbWpOWTFnNnVSZ3k0ZXdOS0FrUE9odUF1ZlI4WHc4LXUtOElXdUdCV0l4TVFQX01HaXdfWnJjNzA0Y3J2bThsMjZYVGpYWjYtdDQ2b21fX2gwS2F0aGs0bXdJUXpLSGpZdl9IM1pQV0Z1NjVqUUVQYmZhanJ2VGVjNkxna09xTjNJR3ZlWi1fWnJXbTFXc2R4NUJMSUc2WmdsXzJkM2s5Q1RyTUFDbXdDRkl0UkZvdHN4SW51X1dWTjNRYjAzUHRRQ3dIc1A3N1Z6OUhvR1JaT1N0bHhwNm40c1Q4dw?oc=5",
+   "summary": "Could Satoshi's Bitcoin Become the Market's Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen? 24/7 Wall St.",
+   "published": 1796407140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "79d4a7c62fad8f7f",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "266643d762ec5395": {
+   "title": "Crypto market value fell 2.84% to $1.88 trillio... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSk1maDgyZTN2OXVGc05KSmdBSG9sbjBPR1hfMmpEM3VSbUJ2M3d6YUhHeHJScmxFdEx5UkduVmJsSkdyeEY3bGkxN3VYWXpUWUZja0ZHXzQ3czNtN0xtRVdxVGJhX1gtaVdhczRMTXZQYUFTazctbmc0ejljX2x6Z01LSVdxTDBhUWRJZ3VySWc?oc=5",
+   "summary": "Crypto market value fell 2.84% to $1.88 trillio... Pluang",
+   "published": 1796390821,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "266643d762ec5395",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bb454fbf56db992": {
+   "title": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZTc2NXcyWTlSOWVDNVNaeGxTenJWZ3RzY1VkV21hVFdVX3I5VzZtWkRGTkJGTUFZZFpULU95cE5oMlNqQV9pcEdFUDQ1cjBXR3AzX1F6T3RTQVU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) Bybit",
+   "published": 1796342400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "8bb454fbf56db992",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7949df316a48e1d1": {
+   "title": "House Democrats Urge OCC, CFTC to Probe World Liberty After USD1 Depeg - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLWVnTnE2eEtjU0VEOUhrRFZrSkNXMzllaHJMbU56dTJFclBZbU05MU4wRUFmN0FpZldianU5U3hJakU3bE44aFhacE5sVWR6Z0JhakhpY3pGRlVtdVJnUVkzZzdaUGVGUWJsSVNxU2pUYlA5RV9ieVNzVTczMHAtSHUtZnR3NTdzMGJyQU10MzNGTnBJS2RB?oc=5",
+   "summary": "House Democrats Urge OCC, CFTC to Probe World Liberty After USD1 Depeg DailyCoin",
+   "published": 1796406960,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796407287,
+   "id": "7949df316a48e1d1",
+   "score": -0.984,
+   "words": [
+    "depeg",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d409215e6048a59b": {
+   "title": "Why Nvidia Stock Just Dropped Again - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMk92NVdoTWNMeTBSWnpSTlk3N09PX3l5bWhLYnpwdzJYbldRR1VMQk1fYTRXTHIzQWUyRzN3OWxBcFh2VFFzZ0Vtei11VnVHZEhuOU85bl9ybWtkZkVsY3Y3LWVsSWR6TTJ4SzFpYUc2UG9PQ2ZOTzNmVnI3VENHWmlGWmJEUXdkQ2tZWk53QmMtaUVaa0xkXy13?oc=5",
+   "summary": "Why Nvidia Stock Just Dropped Again Yahoo Finance",
+   "published": 1796406302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796407287,
+   "id": "d409215e6048a59b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "188d128c944e1278": {
+   "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0tXdzhNdWdqcFFiTGk1YndjZTlGZ3JNZ2JJZzdqZUNraVpmbWl1ZkVpR3g0T3NnVl9FdzE2YVA5c2MwOThLdkI3cTJYZjhfa1A5S1RTMjFtRVdGOVlKYnlMa21XNnhVQ3Fna3ZDV2NaakNEdXNRN3hjcVV0U2ZTaG1WakNZTnJWek0yblB2SXg4OHN5Wk1qc0NRYzN6ZkpoaThPbml3NkgwNFozemNWRVZXQlRsTzBUNWtsVzBn?oc=5",
+   "summary": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens WSJ",
+   "published": 1796406705,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796407287,
+   "id": "188d128c944e1278",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99cc5c525ac43c6b": {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - ABC17NEWS",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGtVYWtQUlM2eEFDUFJIeDRDRTYzcmlWUno0cnJxTzZUTTFKcXExcXdCNklyaEVOUnhTRnl1VHpjWmdNbERtZmJCUkc2Rk1ROWVQYy1qVUZ5TjA2XzlCWE8tOTZxV04wR2Y2cjdUR01sWGc0ZlRUd1dqamVMR25SSURiVElwSWZCanJ1dGN5bWw1bjZYaFBWZ2J6VmdURTg3bUxMWVI1M080ajV0dms1LUVna0RoYzhRck1TMHNxYnppOThFenVoQ0dmank?oc=5",
+   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? ABC17NEWS",
+   "published": 1796407104,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796407287,
+   "id": "99cc5c525ac43c6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "9efd1d7c9843b422": {
+   "title": "Bank of Canada to raise interest rates on December 9 and again next year - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlJaN29UN09TT2hULUFIUnRBTXk1YkRPY0lNbDNEa01iVGRRWXlnMnoxbXM0cWNMckR0SlhrTm80ZTRWWVh1MzFJbTdRY0twVGthRmhqb0doWnBvaEdJcEF3UUM4MWZWekVpY01WcU1NTS1ieHZXZ09VQzFfYXFaRGV6LUstajlKeWxpY3htaXlTYXZ0TzdxbmpRd0ZNX0lfSFZN?oc=5",
+   "summary": "Bank of Canada to raise interest rates on December 9 and again next year Reuters",
+   "published": 1796392979,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796407287,
+   "id": "9efd1d7c9843b422",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "294550eac53c8267": {
+   "title": "President Trump Just Revealed What Kevin Warsh Told Him Privately. Wall Street May Not Like What Comes Next. - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRm5JZUljaVM1WENOczZ1X3FuUUVrYzk4TGU1Vl9jMEpOcTdBZXpJNFhNN0pjVVk1U21zN0E0bzNMM05HR3U4UDYydEFKNzRJeGN5OVJSYzJJUndaVHRoNEpoY05aLUduQTdGd2Frb1d1Zy1WUjF1YjZCOXV4UXNzVEpaekh1RmcxY1B3Q05aWi1LbDR4X3RDbUlxdkE3NlN1U3FNb2N0dGloTHVKckZjUFMtS3NXNnVuWE05UDVtaUJILXJueXZ5ajh2WFp4dU9oUS16dUo4Zm1scHhOb3NpZm50Uzk?oc=5",
+   "summary": "President Trump Just Revealed What Kevin Warsh Told Him Privately. Wall Street May Not Like What Comes Next. 24/7 Wall St.",
+   "published": 1796406780,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796407287,
+   "id": "294550eac53c8267",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

@@ -21,13 +21,15 @@
    "direction": "short",
    "since": 1796396495,
    "until": 1796403695,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      23
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
@@ -141,7 +143,12 @@
    "since": 1796400528,
    "until": 1796407728,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     24
+    ]
+   ]
   },
   "ETH-long": {
    "coin": "ETH",

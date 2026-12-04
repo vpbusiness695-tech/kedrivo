@@ -16,15 +16,15 @@
    "risk_usd": 22.37,
    "notional": 950.16,
    "entry_ts": 1796404865,
-   "checked": 1796406666,
+   "checked": 1796407287,
    "reason": "„DefiTuna shuts down after reimbursing exploit victims drains its treasury - Crypto Briefin“; sentiment SOL −0,07 (11 zpráv za 24 h); trend: cena 64,58 $ pod 50h průměrem 67,29 $; RSI 14: 30",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.6,
-   "last_price": 63.95,
+   "unrealized": 19.64,
+   "last_price": 63.2,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 11.18,
    "notional": 517.37,
    "entry_ts": 1796405476,
-   "checked": 1796406666,
+   "checked": 1796407287,
    "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.71,
-   "last_price": 5.956,
+   "unrealized": 8.64,
+   "last_price": 5.876,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2024,14 +2024,14 @@
   ],
   [
    1796406666,
-   2246.91
+   2264.88
   ]
  ],
  "next_id": 30,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796406061,
-  2241.81
+  1796407287,
+  2264.88
  ]
 }
