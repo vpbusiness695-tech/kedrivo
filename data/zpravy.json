@@ -293,23 +293,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "22aa412e5dc89cb6": {
-   "title": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmNvYnlkeDAxR1o3VEFXVVJqazl3NlJpMlRRM1pJMVpselpMa204U1Y0d0l3QTljMlhzYVNDUEo1MUcxRURvenVKWnNwc0dXWGt2Vk9aU1ZfdmJDWFB4Tm5oanY0ZnRzTmEtMTBheXlLZnBIRnFNTmpBT0FtX3M0N3o3RFp6b0pmRDlFMXAzR1FJeEJS?oc=5",
-   "summary": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built Yahoo Finance",
-   "published": 1796176620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796179854,
-   "id": "22aa412e5dc89cb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9672b13cbbd8dd28": {
    "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
@@ -343,25 +326,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "166093fb00920a07": {
-   "title": "Form 8K VanEck Ethereum ETF For: 1 December By Investing.com - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJEZEw1cjFZV2tTQVg3N1pwTkVUc0JENFA3NXhZallHbjRnaDdnQTVWS1lBdFZ1TzdmTXV3YkhOdjFIMXNkcmFRdXVpMlVCVzNRZ1ZlZjdobjBhMS16dzVNZDlrY05ZeDZ2YUg0R28xempBcGE3RTFGZ1lkSWFtMThsNWl4THRGYjNMYXk4OGEyRVZKVFhzZTVxanlKcm9MeHlNamx3?oc=5",
-   "summary": "Form 8K VanEck Ethereum ETF For: 1 December By Investing.com Investing.com Nigeria",
-   "published": 1796176257,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796180482,
-   "id": "166093fb00920a07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -610,25 +574,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "9c3b637f42496b0a": {
-   "title": "VanEck Ethereum ETF updates index platform composition, replaces OKX with Bybit - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEdCRGtldmRURkM2QWN5YkxpNFpHUUhLcGdad2JJMTRYNk9IVE9ZaTBUMVBvV3hleEFxTTl2d1FLeFhaelZ1RmJ2eXV5RVFCa0hkVTFwLWNTTHo0cW05SWNGQ2xybWxlN3g2a09EX0k4NmYxbGpjNDR0c0NrOC1OQXM4azE2X2dxanpjMnIxMnNZd29idjZMekVGb0ZYVUhMckpTd1Q1Y2FZcWpNSkxxZlBuTEJteGMxby1GaFVnX3M0dHBhOWQ1Z080aDJYS2JldjlJNXNB?oc=5",
-   "summary": "VanEck Ethereum ETF updates index platform composition, replaces OKX with Bybit Investing.com Nigeria",
-   "published": 1796176257,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796182756,
-   "id": "9c3b637f42496b0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "83f9f85dc34f1cd6": {
    "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge",
    "link": "https://cryptoslate.com/bitcoin-fund-loses-16-5-in-november-after-deribit-outage-leaves-it-unable-to-hedge/",
@@ -649,25 +594,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ba14194efde3f4e0": {
-   "title": "Ethereum Whale Transfers 18,500 ETH From GMO Coin to a New Address - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFFjeXVNcHU5dEhheHRnMHhfcEFrR0ZmVm80V3BWa1dNejZNd0RxbktFamkxbFNlWkRGRXNrZ1huMkF0YXo1QzA0WENCVWNxa0kyVGhXUUtlcUlHODhHYWhrOHVLb2Zpd09DdEllNklSV3E4VFV5b2VWdjdpSWxqbk5obkZQaVhWMTBCN0Yyd3MtSjBBTUhtWjQ5XzRmbUNhcTd6V0Y1MG1MOG1hZU03WWhwOEF2VWpGeWREODVlRmlhS1BDWEljSA?oc=5",
-   "summary": "Ethereum Whale Transfers 18,500 ETH From GMO Coin to a New Address TradingView",
-   "published": 1796176325,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796183455,
-   "id": "ba14194efde3f4e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c1b36afff774cb9b": {
    "title": "Binji: 17 of 21 CIRG Members Have Contributed to Ethereum Research and Ecosystem - TradingView",
@@ -52343,7 +52269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cc70f0fb79ea8826": {
    "title": "Bitcoin's Latest Crash Exposes Surprising New Risk - Yahoo Finance",
@@ -60116,7 +60042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "630ee741b86facf5": {
    "title": "Can quantum computers break Bitcoin? What Anthropic's research found - 21Shares",
@@ -64415,7 +64341,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4fe9e6ae91833486": {
    "title": "NBC 6. . “You want us to believe you’re this naive?” Nvidia CEO Jensen Huang was grilled by members of the Senate Banking Committee on Thursday over reports that his company’s microchips were given to the Chinese military. “I don’t mean any disrespect, - Facebook",
@@ -64814,7 +64740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "714d74928ea65bb0": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - The Standard-Speaker",
@@ -65294,7 +65220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e92eecea914092c6": {
    "title": "Crypto Crash Hits Hard: Market Under $1.90T, XRP at 84.8 Cents - YouTube - Howl.Link",
@@ -65331,6 +65257,222 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "644356be0b111b6d": {
+   "title": "Bitcoin tumbles nearly 14% as encryption alert dents sentiment - Courthouse News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXZjbWFzbDZTRWlaVE5xOEpObHRCNkhoR3dsMFVadUhHU0x1c2ZGSHJpZEtBVVdjaWhmOTVqWlRrNjBHeDhMMW9ta1Q5WmlDblZDblpuVTc3X1ZON3FSOUxZRjlMSjd3MjBoME9UeUNsRW1vMGJGTzduMjJMbV81NHNYYlF2UVFaX1B4YkZ2a1ZNbWxnb1Vj?oc=5",
+   "summary": "Bitcoin tumbles nearly 14% as encryption alert dents sentiment Courthouse News",
+   "published": 1796327852,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "644356be0b111b6d",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "886eb50a5653c3cf": {
+   "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdk8zUGQtLTdSeC1NSlVXV2RCempmSXFaRmFzWkh3aHNaMUtjNlVxZFo3SVVNa09YR1V5c3hQX0QwNDZrQkE1dU1kUk1qR1FrQkhNdXFqNzdOQWNLR0l3RVM0cllsVGdiQ2FTZFVlWm1OdU5BQl9xTEVJUGNEUl8wYkJWMTlxcFg2dE5PVG5LU2VFamxUc3VsaXVvRlpyVS1VTkEwWTVIamJlelZIUGJnZHd5VXNUeFlKZG01WHZ3ZmJQN19SYXl6UXRwVG94am81REVPUVZieE1DdklQVXJQWGd4cw?oc=5",
+   "summary": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations FXStreet",
+   "published": 1796347966,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "886eb50a5653c3cf",
+   "score": -0.291,
+   "words": [
+    "liquidations",
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bc1841e9e289f632": {
+   "title": "Ethereum Can Hit $10K in 2026 on French Banking Crisis — Arthur Hayes - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2ZnYnJnRmFid0M5MEx2dkp4OFJidE9vWWI1UzFDSEdMVXppcVdZZDN6T2xmOWd1ZTJvMlRMc3JxVC1lQ191VV9DU3N2QVBla3NINEk0UFZnQnk5cTFfRElHdE5ETGtGcjY5LVZMUGdUaWh1UVFQZnhUMzl3amNveEtfcFZDNVZfcEVPUjl1MFh0N21JV3A3V3pR?oc=5",
+   "summary": "Ethereum Can Hit $10K in 2026 on French Banking Crisis — Arthur Hayes CoinMarketCap",
+   "published": 1796338956,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "bc1841e9e289f632",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5279f5e780fa98c": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of a ‘Sharp Rally’ in Bitcoin Anytime Soon - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MU1I4MEYyNDlhd3dhSGRvS3hBMV9Ddm5yM19qOWliWF9kSU1tUjc3QmYyTHNSS0pPNllvRmtNdUcwUThrUFNhZFAxRGlUSHdDcGtYNU92YmJDbE0?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of a ‘Sharp Rally’ in Bitcoin Anytime Soon Cryptonews.net",
+   "published": 1796274571,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "d5279f5e780fa98c",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ed167a1e976532e": {
+   "title": "Bitcoin and Major Cryptocurrencies Slip Amid Rate Hike Bets - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTd4cDVrMkJZWVlxV3dPN1BDZlVpc2RYSUZaZVNqa1BHZG9IYS1reDBSWk5rRWZucmVUQWpNTTVxVWJSanRtei1nTmlJLWZ3ME54SmljVXN1cE4ybHozc0hoTThxUFBNcm0zNDBmdC1RMWIweUx0Q1kwVGZqSFY4Ym0ySE9ZejJXN1h5bzZ6UjFFMHVYMWIxLQ?oc=5",
+   "summary": "Bitcoin and Major Cryptocurrencies Slip Amid Rate Hike Bets KuCoin",
+   "published": 1796272777,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "0ed167a1e976532e",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "313424af777ccb09": {
+   "title": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZjQ1QmRvZjZ2Y1ZfMW1STXEtcTdrVlpORXhxTEtPV2VfSVVreTJfekhTRlhMUllkZ1Z5NzZWXzdvdWt3bXlRcF9wQkgyT2UteHAzYTN3RERucENRVnJWUmJhWGM2U2pyNE42RE1iaHcyZ3dt?oc=5",
+   "summary": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera Crypto Briefing",
+   "published": 1796349075,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796349689,
+   "id": "313424af777ccb09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB",
+    "AVAX",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e21700f457438f6f": {
+   "title": "SEC signals broader rules for tokenised securities - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlVMdjJDc3p4UXBZY1JETHJCeDV5UFR4am5uNGNCbzdRV3k0YTFnbXhmVFpvLU1yUldpQkx0Qy1LWGlYWWoydDlVZE5oMUM5b3BBZXlDVFNjX1Rkc3BOVVJfQ2dOUmoxTzJPN0lHbDlwS09YdldDMnBOT3VNWDhTdlBVOGFaSjVqQy04?oc=5",
+   "summary": "SEC signals broader rules for tokenised securities grafa.com",
+   "published": 1796345350,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796349689,
+   "id": "e21700f457438f6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7ea5fd134910017e": {
+   "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
+   "summary": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal Yahoo Finance",
+   "published": 1796341570,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796349689,
+   "id": "7ea5fd134910017e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e98c975009793d8f": {
+   "title": "Nvidia gives some staff two-year stock grants as its shares sit far below their peak - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTERMMWFqSW9UMS1Od2pOaUJWM2lCb0ZIVU9NeGtXZ090cVBsZFl1cHA1VXdsYWluTkVkY3dEejZsSkNWdTdqZmNsaFY1V3ZRbUtjZlc4TWZuY25JYlBmUlpGb2ZyblBkWHNrRkxlRUJqamNsZDhiV29yMzBJYjVYNWRwZkttdVhBcmttbUVnVTRuVjlQSXFQZ1JmUlZ6Ymd2NUVKbTh0anZITllYaWUxbkJ3?oc=5",
+   "summary": "Nvidia gives some staff two-year stock grants as its shares sit far below their peak Startup Fortune",
+   "published": 1796349023,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796349689,
+   "id": "e98c975009793d8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8b30d3647f8c505": {
+   "title": "Reuters poll: all 93 economists expect a Fed hike on December 9, and most see another - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTJiU2otZnByWV9QSkgwUGkyZUhOUG9QYzhBeUJzUnZCaFNFbmUxSGl2YnVVYWxPQ1F5czRNLWtuMGFkSkVNNl9yQWlQTEI2endCNVRINXZ2U1dDYnJ5OS0zTVhZUm9Mczc4aXQzd05BYThxZm9PTV81Ujk4QWFUMzBzaHo3NlRrRlBZc2o1U1lvOS1kWkZLRkdycnlQbllfVXBwd21XYkxvOG0xYlI3bQ?oc=5",
+   "summary": "Reuters poll: all 93 economists expect a Fed hike on December 9, and most see another Startup Fortune",
+   "published": 1796349035,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796349689,
+   "id": "d8b30d3647f8c505",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6ba76361b0beef7": {
+   "title": "Platinum falls to about $1,350 an ounce, 30% below its September high, as a surplus forecast meets a Fed hike - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTXBCcFBoX3FwZkZyWERGVUozUm12YThrLW9QNkhWU1BzZG80Yll5NWNpcWo1QlJ0NG9YdDkyRnBWTHFjOUtGRGdSUGstU3kyMVJKUG1PeFQ0cEZuX2doOTVTOWJDTEFvSTJzM1NTdW41U2Y5QTdoRnRzSGFoak80WUJQSFluZjM4al9FUWxmNGFTZlk2bkJXdUpyTVg2eEZDYTF3b0g3bDZiY3FpRlpwTzlhNHVLLUxMSk80dTV5d1ZrWlFqSV9iSFNudHQ?oc=5",
+   "summary": "Platinum falls to about $1,350 an ounce, 30% below its September high, as a surplus forecast meets a Fed hike Startup Fortune",
+   "published": 1796349056,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796349689,
+   "id": "d6ba76361b0beef7",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
