@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796345465,
+   "checked": 1796346114,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.52,
-   "last_price": 53046.9,
+   "unrealized": 8.3,
+   "last_price": 53066.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.82,
    "notional": 403.81,
    "entry_ts": 1796337662,
-   "checked": 1796345465,
+   "checked": 1796346114,
    "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.32,
-   "last_price": 0.863,
+   "unrealized": 2.11,
+   "last_price": 0.8656,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 9.82,
    "notional": 401.16,
    "entry_ts": 1796337662,
-   "checked": 1796345465,
+   "checked": 1796346114,
    "reason": "„Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzing“; sentiment LINK +0,21 (8 zpráv za 24 h); trend: cena 8,730 $ nad 50h průměrem 8,642 $; RSI 14: 61",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.37,
-   "last_price": 8.685,
+   "unrealized": -2.65,
+   "last_price": 8.679,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "BTC za 4 h +1.9 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 19.64
@@ -1389,14 +1389,14 @@
   ],
   [
    1796344873,
-   1973.9
+   1972.19
   ]
  ],
  "next_id": 20,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796345465,
-  1973.9
+  1796346114,
+  1972.19
  ]
 }

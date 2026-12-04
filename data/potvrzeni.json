@@ -131,13 +131,15 @@
    "direction": "long",
    "since": 1796337072,
    "until": 1796344272,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      19
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -174,8 +176,10 @@
    "direction": "long",
    "since": 1796337662,
    "until": 1796344862,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
