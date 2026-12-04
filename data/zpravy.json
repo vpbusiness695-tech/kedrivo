@@ -1,178 +1,5 @@
 {
  "articles": {
-  "bf66396e2278a725": {
-   "title": "Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year",
-   "link": "https://bitcoinmagazine.com/news/sbi-vc-trade-bitcoin-backed-yen-loans",
-   "summary": "Bitcoin Magazine Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year SBI VC Trade, the crypto exchange arm of Japan's SBI Holdings, registered as a money lender and plans to let customers borrow yen against their bitcoin, ether and XRP in 2027. This post Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year first appeared on Bitcoin Magazine and is written by Micah Zimmerma",
-   "published": 1796217600,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "bf66396e2278a725",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "029b7d5403a00cf2": {
-   "title": "Motional Sets Las Vegas Launch for Driverless Uber Rides",
-   "link": "https://thedefiant.io/frontier/technology/motional-sets-las-vegas-launch-for-driverless-uber-rides",
-   "summary": "Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox.",
-   "published": 1796217553,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "029b7d5403a00cf2",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26bec264e6492347": {
-   "title": "Cognex Closes Roughly $500 Million Deal for RealSense",
-   "link": "https://thedefiant.io/frontier/technology/cognex-closes-roughly-500-million-deal-for-realsense",
-   "summary": "The Intel spinout brings depth cameras for robots to Cognex. The companies say they will keep operating separately through 2027.",
-   "published": 1796217420,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "26bec264e6492347",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ca2589ed7a2dc6d": {
-   "title": "‘He wants to play golf’: My husband and I agreed to retire to a condo by the ocean. Now he’s changed his mind",
-   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-   "published": 1796217300,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796217656,
-   "id": "3ca2589ed7a2dc6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8cd4c0abb0ad367": {
-   "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkxxYmU4ZWF4R0VPT3J0WkNzQnFwT0NRc01pTFpzMjZRWnA0RExoMjlpX0haeGU5em9iRkU2T2dfZm9jWkZxYUdwZFF1WW1ObWFWR1V2dU5aMk0zU2lvRWktNGlwaDhmNE5hMDBLS0c3M0ZDYWdkVzlKMW9fTF9WVm5JZkE0NHFIbjFRSDBEX2lld2NXODFCSW5MQ1NJOGxlazZHNjRUdDAwclpjSWZRYVdfWWtXdw?oc=5",
-   "summary": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update Moomoo",
-   "published": 1796217075,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "d8cd4c0abb0ad367",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8953e4e998993e1e": {
-   "title": "Metaplanet - Superplanet's Bitcoin Holdings W - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3NCQTVXcDk5eTFPWkNqa1Fib3F5SjdfcmVRd3oyTDJ4Zllyc1QwajlkbnNxbXFpaGFOZk1ld2NlMFVEaTFIVVp4eEV4akZyamVSQVdkak9sLVY3T0hZaVI0SldtWV9LVnc4OS1IWTNGS2czdXhOeXVYbjV6NHpsTWtIelhub0l1UzhmeTJCZGVaVDROWE5iUFEzYlhKR3JpOVNpZTJ3SWdndw?oc=5",
-   "summary": "Metaplanet - Superplanet's Bitcoin Holdings W Moomoo",
-   "published": 1796217451,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "8953e4e998993e1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b2f30d313ce10f7": {
-   "title": "How to swap XRP to Bitcoin without a centralized exchange - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVGR4V2U5V1h5SkM2cktGZUI3TjQ1LURJRGhWRkQzQmxWNkh2OWx1aEU0RlYweXBiZU1qU2U4SDZrQTVoY1NyTmprUXUzTXpBOHdHTlN6VkRFamVycU1zRGxOYU9IRUZ3X1JXMGVPTFAtekJQWUVzbnl1ZDN5NVZxSWo2VVE?oc=5",
-   "summary": "How to swap XRP to Bitcoin without a centralized exchange Crypto News",
-   "published": 1796217187,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "0b2f30d313ce10f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ce98b26c8cf81d1": {
-   "title": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXRCeUQwb3VhVVRvMGFBRVlQVmhYMldlNkFQblJpQUFYZEdwR2JyNmxuTVNsSWlmRDBKeWNpVHcyNUlhUnpEUGhDLU1TRGdvUmZVa3N6SVEzeE5NR2xrSXJGNFBnVnA5SlRNS0UxZVg4dDVjQXJsMzRhTDk2bTN3ZWZValdvSk03REluS084S09fZlp0dUwtaEZQejhaUUF2OWNoYXRJdlUxS1ptUE9Fc0g2MHhXdnZuQ2hYNUxB?oc=5",
-   "summary": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt Investing.com Canada",
-   "published": 1796217482,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "1ce98b26c8cf81d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "4c5c5ed0f300976b": {
-   "title": "Moving BTC, ETH and USDC In and Out of A Trading Platform Safely - finchannel",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkpDRThEYzhYUDJTdk5nUkpWQk9ZWUtzLUpjNnpOdlF4ZTJUUENKVUdyWmRhbWJtS2lDdFlnUXFsWVo5cElHamdTb1JBM1g4THV2akl4Qy1jZHBEUzlCaThBUHBTOHl4a1pVUHN2WjF6YjF3TkxNM00xdFI5TENFY0hZWjhwN3MwcDJVbW1JV1Y0VEc1ZzVYTXQ3MWNSVzYwRm5INEVEbng4cU5naUI4?oc=5",
-   "summary": "Moving BTC, ETH and USDC In and Out of A Trading Platform Safely finchannel",
-   "published": 1796217342,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796217656,
-   "id": "4c5c5ed0f300976b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "43988fec8f30ec92": {
    "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
    "link": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
@@ -247,67 +74,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c996ce56797b7041": {
-   "title": "Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Tb2l6VUh5OFpkWi1IV0NmelI4dlJoSklvM3lyU09iR2JaQXc3dl9ld2lhOE1DZTY1LWJJMzh4TlcyOVNRTmljMFNPbi1vX2JsZVpwSUxFSlBfMEdTZjg2NTNCOXFHWnJWMzlXVHB0ZjN0dE9MbC02TVd3?oc=5",
-   "summary": "Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year Bitcoin Magazine",
-   "published": 1796217600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796218272,
-   "id": "c996ce56797b7041",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6208c3c0763a17ac": {
-   "title": "Live Updates: Bitcoin Holding Near $60,000 With Interest Rates Back on the Rise - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0RaZHNCTGJ0LWQ2YW9YRjdKTnAwNWVPX2xnSlZlT3p4WUgxUzQxTXVEbHRZYmhPWGVUT3dlMmFncTIwLU5fakVCbl9YV1ZYSzRTWC0xal9ENDJZdHhOOER1ek5Qc1ZjLU5YM21ucThJMDNqVXVQMlNza0NEYVQ3ZldPM0FJQnZiMEVxb2lMSThJWmZaalJkZEZmRU8tNlpUeUV5UzlYOUlscW9j?oc=5",
-   "summary": "Live Updates: Bitcoin Holding Near $60,000 With Interest Rates Back on the Rise Moomoo",
-   "published": 1796217338,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796218272,
-   "id": "6208c3c0763a17ac",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22b5c18defe42e4f": {
-   "title": "Bitcoin News | Bitcoin Stuck Near $60,000 as 10-Year Treasury Yield Climbs Back Above 5% - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MM1FYOTE3amQzNy1FbzhXWHZKdDlFM1FXcF9jMnlDNjRZMGtUMHUyY1NFd2NjQ0RYM3BRbGxwLUFxd2Y1MTVFUWhqYVJwcWFNejhROTl6LXRNSjI3dzF2OTJnRDA?oc=5",
-   "summary": "Bitcoin News | Bitcoin Stuck Near $60,000 as 10-Year Treasury Yield Climbs Back Above 5% Binance",
-   "published": 1796217369,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796218272,
-   "id": "22b5c18defe42e4f",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a1b786dc58a73d4b": {
    "title": "Bitcoin (BTC) and Ethereum (ETH) Short Positions See a Huge Drop! However, This May Not Be a Bullish Signal! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9la3ZyQXpHWF9SMldEdXctQW1vUXNXeGxQU1hIZnZEaS1GYW1YRFVVN3BoQ1paNmtKQ2I4bXQ3U2hlQUVoS3puWEM0VGxBck9LXzQ4dUlCLVQ?oc=5",
@@ -368,25 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "85225b51c99021d9": {
-   "title": "Ripple re-locked 700 million XRP after a 1-bill... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3ZmdFV4QU1LaFZQWk5OVmlGRFU4RG02Z3ZwZk5OeWxpSG5jbUdYd0VUVXFScHBNbzBiaElvSW9Pb013U3Z0VjdaU01vcFdmSGtSN3d3REZWcl9RdktZRHZ0Y2FocERpc2ZRQzRCU0NYcWFBSzR2VmYyd1lmTlM4Vjl5R3JlYWI4Rk1WZE5tZE5ES0dYTHh3eV9n?oc=5",
-   "summary": "Ripple re-locked 700 million XRP after a 1-bill... Pluang",
-   "published": 1796217602,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796218272,
-   "id": "85225b51c99021d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1fa29bd88e07af80": {
    "title": "Jensen Huang Faced Questions on Capitol Hill. Investors Still Rewarded a Rival for Making a Deal With His Company - Inc.com",
@@ -462,27 +209,6 @@
    "big": true,
    "cluster_size": 4
   },
-  "8402e3b4ecb94270": {
-   "title": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZFlJY2FxS0FCMkI2OW1FV3MwX0RCME9iUUdVNVl1Rzd6VXRjY3ptajR6MURfWTNBN2FJaXdQNHA0S2FKSF9Kem9rUkZxUkE2MjN0VE5lUHhoRVBMZEhBSDVXcW9adVlzN3VvbjExaWpLaEcxNTV1ZW9PNFBwdG1rTHhoQm1EVTlqR3NFWGVjTWppMG56anR1N1NheVFTRVFTb2dKVXFKa3Jsb2Q5bkJIdmtCWHpreTJWUkt2OHhNMThGcE90X1RtMkpSdS1LYlc0M0R5blU1NHY?oc=5",
-   "summary": "Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment -- Update marketscreener.com",
-   "published": 1796217463,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796218860,
-   "id": "8402e3b4ecb94270",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "96d8f4609c4cdeda": {
    "title": "Ethereum Tumbles 26% in November as Spot ETF Redemptions Hit $3.11 Billion in Two Months - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VjR3VVN3cnJTY0pacUFYVTRBX2hMYS0xckJiQUNEOEhYSG81ZElTeUdkUEFtX3JwQk1fcFRaMHFFOFZfVFpTb2k2NF82TGdxSmxSY253Mk1sS1ZVTmFTS0lMeTNYSDlrZ1lDRk05ZG94cHBqSXc?oc=5",
@@ -504,25 +230,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "499c652e67801c1e": {
-   "title": "GameSquare sells 97% of Ethereum holdings for $19.3M By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMVRvY0Zoa193b2xOcHpRd2JzY0tMU0VIXzVsMGd2bFNJUnJWN1dKc2hnVHRFc2tXLTJVbks4bHdqN1RmdnRsakk3TjZVZlc5VEY4bXpIYlhTVHJvbEtGckZ0WEV6Umh6Q2gtaUZmQ0xfMUhEOTVkUlVkYUFpQzVobFhPVnI2eW0tZkk5elZzMDNMcng1Sl8yLWhHNVA3UmJlQmtNc2xFWXhpaks3V0FBWjl4bw?oc=5",
-   "summary": "GameSquare sells 97% of Ethereum holdings for $19.3M By Investing.com Investing.com India",
-   "published": 1796217089,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796218860,
-   "id": "499c652e67801c1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "d944ceca83fa3242": {
    "title": "Why Ripple Is Delaying One of the Biggest XRP Ledger Upgrades in Its History - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmJ4UkViQ3pYXzc2VDVRWnV6ZzRHZmVFRXpDUFd5Vmd3R05YSF9rZmdCaHUwTU5BTDBxZmtOR0oyYmpkREhJUllOQVo3eXZwbXQzUmJuSXpOT0VGQUFLRk41MHpjSVJ0UHRBeXMxaVVrVFJEWnQwRkdNbFQwa0ZrLUxHbW01MW5waF9vNWlaXzZTelF6b3k4TXpIMzdtN0IySWxmMmNxUQ?oc=5",
@@ -541,23 +248,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3f1e68f28e29d8c6": {
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNaGRiWFBmSmlXSWpYejZoUFgwQUdDT0VtSUdnak9LUjRJQzJTZS1VLTZyQ3RYMU5WbjVOSFZzMExNTGRDMFB4NndQOFc0TW9xQXNtVDg1NjZ4VVVaZkVHT2E5Qk5lVzlKRjFGZ1ZXcXlYb2JtTG1taW5uSzVqLV9uOUNLb21PUHdoMWoyMFZqU0FOR3hiN0ItdnhJc2NkM2RpZWp3enV5TmVhQmh1MlAtY0VvbHRqdWltOU5TOXp6S3dxN2J5Rl9HdHM5cTJYcHpTZ2dWbVhDQzJycDgyZEdFWjBKVDJLUFdlSEhYYXpmWGhRTi1vaU9jX19mdG1WczNxSHBERE1oMjAzdw?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. The Globe and Mail",
-   "published": 1796217545,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796218860,
-   "id": "3f1e68f28e29d8c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "c6432ccc40196f05": {
    "title": "5 Things You Need to Know About Wednesday’s Markets - Investopedia",
@@ -846,23 +536,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a08a5c4afd490cae": {
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTJldWhnTDNXakRmV3hLU0RDRDM5STdqc2RnQTE3VkV3dHFxQ2w4a05ZNnBvWUs1eEVTOVllSXY3TXBqbFhISW5zNUNtcUtuVmpsX1VLVXJWaXZOSTdpaTJqSUhNMXhHeUN4OGZxOFJuUFRycGt0aWJGbXpBZ3JiNXk1TlF5V2N4TEk1Ti1qSlA3WHFTRDVBTzJFWQ?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. Yahoo Finance",
-   "published": 1796217542,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796219461,
-   "id": "a08a5c4afd490cae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "12fad47065427db6": {
    "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -1323,25 +996,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b49739e76f3f641f": {
-   "title": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress - The Herald Journal",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFFweHJxT1VMSEl0UlFrR0o2UVhfTkpRVnk1N3FFd1ZRaHNENDFWVUFadHdnQm9RTXpHTVY1clNyWVh6MlNpWUhPVE1Kd2xScUdlVEd2Z3g1T1Vqb19oTzFtNWYtNFZRdm1xbklGWkZWbW1DOGlBZmIzbWNtNzNiZmtRakE4VGtjQ1lEZlFxb0Z0T1JzVnJuN2FWQVA0SDVORDdhWVRsNU1SUDVtdTZCeVJFUi1Qcnhwa1IyY2NULVNrY3Q3Q256amtLU2dIU010Q0FydnVnclJ5LVQ5aHlPcU93aw?oc=5",
-   "summary": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress The Herald Journal",
-   "published": 1796217229,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796220666,
-   "id": "b49739e76f3f641f",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1700432f1fc5f96": {
    "title": "Use Nvidia’s Bounce to Exit Above $170—Why $157 Still Carries Too Much Regulatory Risk - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzE3NlZIb05fMFUteFJtRG5kRW1nWFJBSl9YVUl4UUNteWlJS21VZWZVZ2Zub3JPZlNPLUk2WXV2MFhlamM2S0NON0lWdUxtYnFYUWwxeFZCS0xzTkYyeHBlamFUZEllX0RteUlpZHJsOThpM0RtNlRLZURLQ20yT1Z2aDRUbHJCR3I1MjlDNUdKU1l6S2s3RA?oc=5",
@@ -1639,23 +1293,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "f98b8ebe88c3979d": {
-   "title": "Can You Wait Years For Nvidia To Recover? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjEyRFl6WUZFMHpkdFJnbWwxNWhWUFJlelI4UHdlRHR4RmVxNnRlWFNid1hxM3N5WVFWQ0tRSTRHS0hwZFR2YXg0d1Qxd1JjRlVfaTZwZVNBV01adVB5b3ZvWWlTeXZtTlhLSGxGbWpfaTRNaldRUjN2U0hVclhOUWFXc0p2Z3dHbW1CcEFYQTJnUTFSTmNlSEhCaC1vU1N1amw1alZIYWNRc1lJS1dVVg?oc=5",
-   "summary": "Can You Wait Years For Nvidia To Recover? Trefis",
-   "published": 1796217204,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796221258,
-   "id": "f98b8ebe88c3979d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3952921d8bffa167": {
    "title": "COMMENTARY: As Fed tightens, \"real\" rates are still zero - Reuters",
@@ -2306,23 +1943,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "70a9ac6e419c3643": {
-   "title": "Why is NVIDIA stock sliding today? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3BIanZQS2ZpeDlnSkdobFFGN2p6ckw4Tm4zbWhWUVZka1hwUlVickVibDhuVEw4cEl5UFIyc2hieHVNanBzOWphYlJ6WUtaOHRQeUc3WHpxUGhrS19RUGxGZ3VtSmNFNlAxRTN1c2RqVWFDYmV2b2I2YUtpWkFCYk51RGRXTVEyb3p3QWFidGpSRTJzZmJfcmJyYw?oc=5",
-   "summary": "Why is NVIDIA stock sliding today? Investing.com",
-   "published": 1796217168,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796223061,
-   "id": "70a9ac6e419c3643",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "eb1c15fb4a402ca4": {
    "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVHAxRVIwRlQyQjAya2dUV1hqay1VSEp6b3k3dTlDWU52UUJFalBOLXpsX0ZYRFBMSWZzZ0Nuc3EzOU12UUtIU1RpMHN3a0d4c3lQVm93R1c1cFUxNE5oeXY5WEYzMl85TnBybzF2Mnl0X0J2N0tOaFpPMkpyeDdDRVpOa1N6cVpUVDkxcEZaMGJWaEhQVnkxNDE4Si03bG9ZNTZSSjBaM0xqczQ2b1JwOVZLdmx6WFRudnRrMXQ3cjlocTFmQXlHOEVFYm9xZzJzbVpEdW5OTmRsZWdKUS1fUjNadm5iTk9va2tCLWhKdl9LamdMZnFjOTdURWR5ZUEtYWdUNg?oc=5",
@@ -2571,23 +2191,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0732cee37f3726dd": {
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWVrQVg3TzB4ZWJtZTJxMmVILVUxNy1OLTJvXzAzcjRpZXRhQUhYTW9OaHlRY0VMYVl5dWs2aExmc1N2Y3N5bmxtMjZsR2dScUFaTmZmQ05LTnJqaEphN3pzQkhCRm9HSkFWS21VMlliOTlLLXB2bWc2dnVWSWprNW95cG51alBZd2tMb1U1aEROY1BraW9kZTdCWklMU3lmLWtSQ0xiN1EyV2JjQktSNUFBMXI?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. Nasdaq",
-   "published": 1796217540,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796223558,
-   "id": "0732cee37f3726dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "7701cfa03d2f82b9": {
    "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did. - The Globe and Mail",
@@ -3103,23 +2706,6 @@
     "lower",
     "rebound"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "807b085120ddd041": {
-   "title": "Lawmakers accuse Nvidia CEO of 'willful blindness' to national security risks - Scripps News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmNUc29DZzdBX2JEVjZkUzdPeTZYeVNOZVNMdVdSYnVmdVhzQTF4UWw3OGotZm9xT0RfdmEtS3ZZX21lMWh3RnU1NnNFdEw5TmRTYnJxSnlVcXBtMEV2dFhhZzNXX3BpUTFUMWduT0NyS0kwV1FvRF9uRmIxLUZ5OWdiOS1xOWRUdm9pM2hCdjd4c2sxVm10VUNBNHdYdDNjcjg1NnZPQV9PWWx3M1B1YkY4eE1ST3hzT2VhSTFR?oc=5",
-   "summary": "Lawmakers accuse Nvidia CEO of 'willful blindness' to national security risks Scripps News",
-   "published": 1796217347,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796224261,
-   "id": "807b085120ddd041",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -3887,25 +3473,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3caaa49d4791f067": {
-   "title": "Ethereum (ETH) Price Prediction 2026, 2027 – 2030: Can ETH Reach $10k? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLURBMnFKLVJVem5ONzNIQ3FCTWhndDE0RGFfdHFzd29DVnh6OUxTSW9URUFPLUl3VV9CRTVMcG5IMXNPNUVrZEtQV1ROX2Z0cHFfTFNKMHdoQU1wNFpFTlJfSU5sc2VRZ0kxUFRLN0gxY05UdVo2VGJUcmw1U0Y2cVNab9IBiAFBVV95cUxQX2Raek9wbXMzMVVDNm9RZmhKeFlwdTZxdHdVYjBMMDFhQ1R1RW5pYVdaRkRhUTFTNDBDN3Q0TW4talhodmFfQW1oRHpaQ2Z3UTZEdmNrNG95VWstVkhmNWlwN0xqamdpMktxMVZwcFhMZ0JYeDV3cEpYMmRldnNYV1g5TWplTTB0?oc=5",
-   "summary": "Ethereum (ETH) Price Prediction 2026, 2027 – 2030: Can ETH Reach $10k? Coinpedia",
-   "published": 1796217064,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796226659,
-   "id": "3caaa49d4791f067",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b0f26a2cea2c9e79": {
    "title": "Solana Incubator opens final application window for Cohort 6 - Crypto Briefing",
@@ -6124,25 +5691,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0c9e811685267141": {
-   "title": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3lZMlE0ZDU2WmdpeE1MNWFGTTV2bEhYSEYzcVcwN0ZLb0w1WWJ3YkFncDVIN3Rncnc0ZmNPNFZrMW9VOTZVTVZ4SzQ4WkJaWC1FeXltSmtjVEhZVGhueFRUU1hvU0xrMVZ4b0RITWMwcEkwS1lwQ0hrbUhZNlJlR3BUTTZab2N6anRpeVpTQlRrV1d1N1ZzR0cxcmJjbTBjeV9FbWlUeUlMQlRPMXBOTVlKQ29WQW1UeVY3LU93?oc=5",
-   "summary": "GameSquare sells 97% of Ethereum holdings, repays $10.5M in debt Investing.com India",
-   "published": 1796217418,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796232054,
-   "id": "0c9e811685267141",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "254964f80c053c74": {
    "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now? - The Globe and Mail",
@@ -11240,23 +10788,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "b4d3fab0c91eea4f": {
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOenBWWXNsUUozTkRHUXE2Nzk5SHo5MmNGUnJTR2NGMkpLN3NZNHg5bnBxeFZ3SUJPalphSnlIT24tUXdPcW1vaXlnc0o2ZlZnazE4ajhiUVo3Z25HSUFPSFUyLWZoNmJ1ME1JbHBEVTBQWmJ5ZmNIWlVKeHZQaEZ2R0ctMW1fOWM0NmVoWHdJS0k5OEZRSzVIWnNjWWhneTM4Z09WZmVtSGV4UWdGQUJYNEJCOXVoYWkxekJqN0VEWjhpOURIR1QzdU9NQjFMbTVJalZ4al8zWW42THA1Vl9zU0xsWHZGck5DMWpHcm1uMUxCQU5NMVRoUTJKRzRKTXQyaEtOTG9GS2xPLWs?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing. The Globe and Mail",
-   "published": 1796217621,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796244669,
-   "id": "b4d3fab0c91eea4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "7b1cf00c212c6d33": {
    "title": "The Fed Is Expected to Rates Again: Here's What It Means for Savers | Banking Advice | U.S. News - U.S. News & World Report",
@@ -33668,7 +33199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d3d35e5afed5aad9": {
    "title": "Is Nvidia Too Cheap to Ignore in December? - Nasdaq",
@@ -37092,7 +36623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "643f6ea1813745e6": {
    "title": "Market Minute: A Fed rate hike for the holidays - The Real Economy Blog",
@@ -39177,7 +38708,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6e0fb707b260cb38": {
    "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
@@ -41077,7 +40608,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3c971893bbaf2cdb": {
    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Merced Sun-Star",
@@ -45629,7 +45160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "630ee741b86facf5": {
    "title": "Can quantum computers break Bitcoin? What Anthropic's research found - 21Shares",
@@ -46849,7 +46380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dac108c70f85c9f2": {
    "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
@@ -47090,7 +46621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ce531b5fc2f80f20": {
    "title": "Bitcoin hits 2-year low after Big Tech encryption warning - CNBC",
@@ -50696,7 +50227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9bbcfba1179e6988": {
    "title": "Dunamu co-founder resigns amid South Korean regulatory dispute - grafa.com",
@@ -50797,7 +50328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e92eecea914092c6": {
    "title": "Crypto Crash Hits Hard: Market Under $1.90T, XRP at 84.8 Cents - YouTube - Howl.Link",
@@ -50856,7 +50387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "886eb50a5653c3cf": {
    "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - FXStreet",
@@ -50878,7 +50409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bc1841e9e289f632": {
    "title": "Ethereum Can Hit $10K in 2026 on French Banking Crisis — Arthur Hayes - CoinMarketCap",
@@ -52007,7 +51538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f6342628eb6f04f8": {
    "title": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval - Crypto Briefing",
@@ -55360,7 +54891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "570a841a863992d6": {
    "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
@@ -55745,7 +55276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5b441a4f312cff75": {
    "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
@@ -56196,7 +55727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "acbce2127914dc22": {
    "title": "$1,600 Reclaimed: Ethereum Price Forecast as ETH Recovers After Quantum Fears Spark Liquidations - www.tmgm.com",
@@ -58396,7 +57927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ed89f924dc370a8b": {
    "title": "ETH price range on Dec 4, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -58615,7 +58146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c4fb3f50000fbef3": {
    "title": "Solana co-founder Anatoly Yakovenko says Bitcoin is stalling on quantum security - Crypto Briefing",
@@ -60566,7 +60097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "678f892b82981b11": {
    "title": "XRP News: BlackRock Reveals How XRP Ledger Beats Ethereum & Solana on Fees - Coinpaper",
@@ -61150,7 +60681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f2bcae89f62d0606": {
    "title": "Buterin Drafts Ethereum Fee Overhaul to Make Quantum-Safe Privacy Affordable - BigGo Finance",
@@ -61973,7 +61504,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "34833544060e127d": {
    "title": "Bitwise Ethereum Staking ETC (ET32.DE) Seasonal returns chart - Yahoo Finance UK",
@@ -63338,6 +62869,284 @@
    "id": "d83315bbb6c68916",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e8bd37849be77e6": {
+   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+   "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+   "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
+   "published": 1796390267,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "9e8bd37849be77e6",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "41acb1447e5ca0e5": {
+   "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "published": 1796390100,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796390460,
+   "id": "41acb1447e5ca0e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e3d1692f606005e": {
+   "title": "Bitcoin Prices Rebound After AI Security Scare as Industry Says ‘No Immediate’ Risk - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+   "summary": "Bitcoin Prices Rebound After AI Security Scare as Industry Says ‘No Immediate’ Risk Barron's",
+   "published": 1796389920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "1e3d1692f606005e",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b21b4f67de2f66d4": {
+   "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXZiV2tkTmpabnBfTDJpOUg0QjExd0diWHdUcXNJOHlBTUthSFBEdmlHNGFhYkNjSGN6WGMxZjdyN0VhaFp5RlgzTEpreU9XSHNSVDNiaUFJeHRZS3V0U2o3TWNvRk5FeTNUMkdyQTd1RmFiQmZIamlaOUFweGt5aXBYN05jUl85bWRPTnExNkdjdFJnbXVDVWxYZmtlbjFMU3czajdRb21pTjVVajk4WHBPY2cyd1E1aTFZLV9fbw?oc=5",
+   "summary": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think CryptoSlate",
+   "published": 1796386842,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "b21b4f67de2f66d4",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "25603c42c3c5029d": {
+   "title": "About 70% of Ethereum Is Vulnerable to Quantum Attacks, 88.97 Million ETH Within Risk Zone; US Research Firm Publishes Visualization Dashboard - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SY3p5cnhZdnh6NG9fTjdCOFI1bktNZGhPYzlrV3g2OTJyMlJSMkZYOFJFdVhkUmJ1VC1fWnJwaHU5RmFFanNNNGwyQk42Yy02am1Ca3dfWnRaTW9UTDZsT2NzZW5sZzhpLUxYNnE1Qm4xZ2ZTRkE?oc=5",
+   "summary": "About 70% of Ethereum Is Vulnerable to Quantum Attacks, 88.97 Million ETH Within Risk Zone; US Research Firm Publishes Visualization Dashboard BigGo Finance",
+   "published": 1796387100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "25603c42c3c5029d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c84004985e206bd": {
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMnlib0FWVmNySE8ycVB1LVBDaXZUTDZlWUF2STIxZ2ZuYVFqX0NQQ2xPT3lyVGx1ekJrc3kwdTU0Ym9mTHA5OEsyelZxNjEwZGVrMHVCODhWdw?oc=5",
+   "summary": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Cryptonews.net",
+   "published": 1796388899,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "9c84004985e206bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5334d048a0b8618e": {
+   "title": "Ethereum Price Prediction as Second Post-Quantum Devnet Targets December 8 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NTUtZbG53MnNMV21VajYzOUlpaFNYdVNnZkpXLXZ3aUFna0tQczNLRWV6YjZlbDMtYzFTRENWbHBUa2EzRTBBTXI0YkM3YzZnUzNSd2pYV2JXUQ?oc=5",
+   "summary": "Ethereum Price Prediction as Second Post-Quantum Devnet Targets December 8 Cryptonews.net",
+   "published": 1796390314,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "5334d048a0b8618e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a4651c9b4af8c54a": {
+   "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSXVrNXBDdnljQ2hjX0VlUjdteVd5OXFYZUQ4emM2elJYR1JKMzl4U2g0THpCc1VQYW43a1NnRTY5UFpMRlpOMkJfWnJxOEp6d3dPUDlER2JDYmMxOGcwTVNDaWlTU09GRUwwVllwVlVvWVBBY2x5OVNxcjJFelZtUkQtR1dsYUxpUlBZZk9fUFRZdlk3d2xSak1hdmF0bXhMWmcwY0dzYjBjWVRpZkdZRjJUTjJHQUVybnlNeTQtWkk3QmV5VHppRlR0SGRvUHRsTG9MWkJpazdSb3RrWTVPZFhaeENKWUdvOEc4?oc=5",
+   "summary": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations www.tmgm.com",
+   "published": 1796353725,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "a4651c9b4af8c54a",
+   "score": -0.291,
+   "words": [
+    "liquidations",
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3ba7b9a6deb37389": {
+   "title": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYk1xNllLZ0JBb3lwd1hXeTRKQjhMcDM3N1NXbk9YTmw4TFl0c1FCXzlmX280TGItZ3dOYmc5TVpNbnZ3dFNTX1B6amVtUVYzWlZvQkNzeFp0SlVRX0d1NXRmYkgybnV5RTVFTXcyNFNJV3RHRFlPZ3NoNFhYcHdxOWl1Z0NEU0tGNzhHb3pjT1A2eVUzekhFMkQ2YlpqSThOc2x4SjNMRlQ0VDFjYlEtSm9TOHZHSXBGUlE?oc=5",
+   "summary": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps CoinDesk",
+   "published": 1796382070,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "3ba7b9a6deb37389",
+   "score": -0.482,
+   "words": [
+    "buys",
+    "slumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60f08fc1ac6c2eab": {
+   "title": "Mirae Asset Issues 6-Month Tokenized Floating-Rate Notes on Solana - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeExrd3F0c3JuZGdmbTJxY1FxMHRCUHU2WGNwWWc4RHNEek0ydkprcXNvcV85STlfZmVXWTZvZnBMc3ZKelBibkJHZ3NVdUJva01VaXVBQ1U3SDc1cWFmMkhMNHo2bjQ3Wk5nNVY1ODhqOFR1cUZpaTZWbG91eXBrZkRaUTkzQUwyd3JQV0JqV216VzBB?oc=5",
+   "summary": "Mirae Asset Issues 6-Month Tokenized Floating-Rate Notes on Solana CoinMarketCap",
+   "published": 1796336919,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "60f08fc1ac6c2eab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1134d592990f8cd2": {
+   "title": "Crypto ETF News Today: $716M Bitcoin Outflows, ETH Streak Hits 14 Days - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXozbWRtdGxoUDd5ZFMyejVDZVBpYVAtR1N5UEpLWkxIaGQtRUlGcGNGM0R2QVByV0U2M19vYjB6c1RINEdaZm5VNG5uX3ktQk8zN0tidGJMYU9wZ0xrUmRlZjFsX0d0YmYyc1BTMWN4NGtQR0FQS25RQW4yUzFRWmgtaXdVOVU0UzRJMjVKUU8ySmdCSHc?oc=5",
+   "summary": "Crypto ETF News Today: $716M Bitcoin Outflows, ETH Streak Hits 14 Days CoinGabbar",
+   "published": 1796389200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "1134d592990f8cd2",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b8382dd0e2a813c7": {
+   "title": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanJ1ZUVBRmg1ZVJwUnBOOW0ybFJreElwX01xQjFqSXJ6b2lLWkhnZ1ZJZ3lYZVBGMi1zVndkUl8wejEzZWVUS084YngwVDV5R3pzWjBn?oc=5",
+   "summary": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796369935,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "b8382dd0e2a813c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ea3980f9ca0b835d": {
+   "title": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX09pZmhHRENVYW9YZ1ItS2tWNURkcVlkT1FRVFNPYVpqVjJGVUd1TzJ4TnQ5dTE3Y3lKUW91cWVFb1hLby15bFNFZy1WUXZNM1hLbmdJd21sMEE?oc=5",
+   "summary": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap Cryptonews.net",
+   "published": 1796390314,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796390460,
+   "id": "ea3980f9ca0b835d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e3da379016c5c872": {
+   "title": "Nvidia stock falls as China chip investigation deepens - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR09DbXlFUHFjN1lpVENQTjM0Z2ZsVjBxUkVPQTVUNHRzVmZGYnRnakNMUXg1RmtWMjBOaUhHQ3JKNUs2WnVuSndBZGZOQnVWU1lwNkdqT3JFNWd1TVFNa3RxQWQ5NXB3RTlhbjh5UWpJdHR0RDUxb3lXbzdBZTZaNHBQYXRtVVFaa0luSU9B?oc=5",
+   "summary": "Nvidia stock falls as China chip investigation deepens www.equiti.com",
+   "published": 1796384182,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796390460,
+   "id": "e3da379016c5c872",
+   "score": -0.874,
+   "words": [
+    "falls",
+    "investigation"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
