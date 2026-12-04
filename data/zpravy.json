@@ -1,44 +1,5 @@
 {
  "articles": {
-  "5ef93ba6b9e711ff": {
-   "title": "LayerZero’s ATLAS Trading Engine Goes Live After Two-Day Delay",
-   "link": "https://thedefiant.io/news/blockchains/layerzero-s-atlas-trading-engine-goes-live-after-two-day-delay",
-   "summary": "Based’s ATLAS app shows a private beta screen, while the social trading app Globe has announced a phased rollout.",
-   "published": 1796253204,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796253660,
-   "id": "5ef93ba6b9e711ff",
-   "score": -0.291,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0daf015bfc9fd7f2": {
-   "title": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCOFdIdWlwSDJSQllyWjllV1EzZnNGamoyWFktY2FiWi1ON0w5aFh0TjhwYTlLMmlvdFZ0TW9tUnYtM1pYWVAxSFl2WEpuUzZybzFjcHU2a3FyNDUtYlJsbDBZU1JELWxiZEhHZXV1cUo?oc=5",
-   "summary": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security Crypto Briefing",
-   "published": 1796253299,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796253660,
-   "id": "0daf015bfc9fd7f2",
-   "score": 0.905,
-   "words": [
-    "approved",
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc91614a320ab269": {
    "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -494,25 +455,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "438daac7424d204a": {
-   "title": "Dogecoin price on Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXy1GTDZBNFJkeUZ1MjJrMEp0VUJRckpkeUlwdFFQd2NhXzJrSG52UmFJX2l2SXdqbWg3bGR4MGUzcy1UUS1va3psMjRUYVh1cUpzNEJFQTF1Nzh2RHdXVGlLN3pzdFUtRmNXZWp0TDZCbmNQdkpJZEQwWVJRcHBRa290eVJCbVBVem4xME5kQzRyaXFzM29aWHpZQTdqQ3dHVEZFRTNOVHFBb3ZqUHRXT0dtWQ?oc=5",
-   "summary": "Dogecoin price on Dec 2, 2026 at 7pm EST Crypto Prediction Market Robinhood",
-   "published": 1796253126,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796259061,
-   "id": "438daac7424d204a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 21
-  },
   "4efb2b0a86a207b7": {
    "title": "Cardano founder Charles Hoskinson teases a new era announcement - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIakZHR1pKMnhyc0JITWd0bGdHa1VLUFlud3l1TjZaTTU0MGRtM3BGTzVBR1A5VVM1QTNDRXpqZG9icTF5aUVzdGhIblh0aWJyR2V6aG0xT0FSeElRYzFRN1N3VUJzbHRLd0Q3eXZkU0lhS0FVUjM5SlVHV2J3TFU?oc=5",
@@ -738,25 +680,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "d91acfc68df4f775": {
-   "title": "ETH price range on Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVzItNlVJVnFnTktzWm5mdTg5ZTRjOG1rN2xlM2hqRXdjeGpqeldGT2pyNW5iSndfRzRQRmpBYXFBZzFmaWp1bUF0dzg1VDRCZ2gtSW1Jdkh1WVIySjJvZUxEWWUxbFVidng2cy1KcURZSV93ekdwdWpwcURVRDNTNVhBeUtRM19CLTRiVHNBM3lMeUdLVmYxbmV5c2prcHp5VnBHMURKdlM2dE1HN2Y3RkRSam4?oc=5",
-   "summary": "ETH price range on Dec 2, 2026 at 7pm EST Crypto Prediction Market Robinhood",
-   "published": 1796253125,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796260261,
-   "id": "d91acfc68df4f775",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 21
   },
   "8d515eb6a43c0edf": {
    "title": "Vitalik Buterin criticizes cryptography announcements for vagueness - Crypto Briefing",
@@ -48983,7 +48906,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f7b4b53fb2310e18": {
    "title": "The US lost jobs last month, unemployment ticked down - Yahoo Finance",
@@ -59334,7 +59257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "818920da2119c231": {
    "title": "What Is Project Gibbon? Charles Hoskinson Explains #Shorts | Cardano Feed - Howl.Link",
@@ -63850,7 +63773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3a538a9436198e1a": {
    "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
@@ -64363,6 +64286,104 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7bbfec9a19959ef": {
+   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+   "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+   "summary": "▶ Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796421606,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796426295,
+   "id": "b7bbfec9a19959ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43017ab655c51520": {
+   "title": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVVSZ1lfNURnMThqQkEzQ19IVDNjMzVmVTVBNnpFTi11bHVVQW1qaVNfek9FRWtEdXE1TnBMV3RKc251QnRsUWdmelZTM2VlNGFLbXFjYnpSdklqX2lPTm5Pb3dENGVRTlJpV3VEbXFWN1VndFQzNEduNDM5NTktenMzemxISG5ERUZqUEQ1UzdUTDVqczZ2aUpKQU95dFpHbjBFVUZsdnNUYTBKSGw3MVFycXBPaE9Ed0FXS0hzOWE?oc=5",
+   "summary": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400 TradingView",
+   "published": 1796424836,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796426295,
+   "id": "43017ab655c51520",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d94997bc975405c4": {
+   "title": "Charles Hoskinson on Silverfire and Cryptography #Shorts | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yUks1Z25vdTByVHdUbExtUVJfZzh0dFhXdXVFX3hqM2tEdkRlWnhOdTROclR2Zm5tbzMw?oc=5",
+   "summary": "Charles Hoskinson on Silverfire and Cryptography #Shorts | Cardano Feed Howl.Link",
+   "published": 1796400038,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796426295,
+   "id": "d94997bc975405c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1baa9065aa15f10f": {
+   "title": "Chainlink Labs urges CFTC to build oracles into its crypto market framework - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5adk9odHdRMHZIUjlBb1M3ODJrNTd2Ti1JenlYMmthNEU2eEhwQjZBd09Vc0NZLVNjTFR1QXlhczRsWkRLamlnT3dvZmtSajh1X0RUNlplZEpkVjlMU2k5R0xhLWRHTy10a1BEYlUwRTVfeWRNUDJ1bHRfRjM?oc=5",
+   "summary": "Chainlink Labs urges CFTC to build oracles into its crypto market framework Crypto Briefing",
+   "published": 1796425853,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796426295,
+   "id": "1baa9065aa15f10f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d08749372e623ae": {
+   "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5",
+   "summary": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing Investopedia",
+   "published": 1796422645,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796426295,
+   "id": "8d08749372e623ae",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
