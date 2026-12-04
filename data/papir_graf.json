@@ -16,15 +16,15 @@
    "risk_usd": 22.71,
    "notional": 989.98,
    "entry_ts": 1796377258,
-   "checked": 1796377858,
+   "checked": 1796378496,
    "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB −0,07 (8 zpráv za 24 h); trend: cena 498,27 $ pod 50h průměrem 513,57 $; RSI 14: 32",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.35,
-   "last_price": 496.74,
+   "unrealized": 3.92,
+   "last_price": 495.95,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 22.71
+  },
+  {
+   "id": 27,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1545.05,
+   "sl": 1576.0495786148067,
+   "sl_initial": 1576.0495786148067,
+   "tp1": 1498.55063207779,
+   "tp2": 1483.0508427703865,
+   "tp": 1483.0508427703865,
+   "qty": 0.34212966578623855,
+   "qty_open": 0.34212966578623855,
+   "risk_usd": 11.35,
+   "notional": 528.61,
+   "entry_ts": 1796378496,
+   "checked": 1796378496,
+   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment ETH −0,09 (56 zpráv za 24 h); trend: cena 1 545 $ pod 50h průměrem 1 576 $; RSI 14: 36",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.37,
+   "last_price": 1545.05,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "fees": 0.264304,
+   "slippage": 0.105721,
+   "funding": 0.0,
+   "funding_ts": 1796378496,
+   "trailing": false,
+   "atr": 20.6663857432045,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.1 ATR"
+    }
+   },
+   "base_risk_usd": 11.35
   }
  ],
  "closed": [
@@ -1824,14 +1876,14 @@
   ],
   [
    1796375465,
-   2273.02
+   2274.22
   ]
  ],
- "next_id": 27,
+ "next_id": 28,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796377858,
-  2273.02
+  1796378496,
+  2274.22
  ]
 }

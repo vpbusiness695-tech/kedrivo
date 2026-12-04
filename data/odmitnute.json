@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 411.96,
    "entry_ts": 1796353294,
-   "checked": 1796377858,
+   "checked": 1796378496,
    "reason": "„ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers“; sentiment ETH −0,19 (71 zpráv za 24 h); trend: cena 1 590 $ pod 50h průměrem 1 593 $; RSI 14: 45",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "38",
    "tp1_hit": true,
    "partial_pnl": 6.8,
-   "unrealized": 11.72,
-   "last_price": 1548.47,
+   "unrealized": 11.77,
+   "last_price": 1548.1,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 9.65,
    "notional": 383.87,
    "entry_ts": 1796360496,
-   "checked": 1796377858,
+   "checked": 1796378496,
    "reason": "„Dogecoin Price Forecast: Could DOGE be nearing a bottom as the crypto sell-off gathers pac“; sentiment DOGE −0,33 (8 zpráv za 24 h); trend: cena 0,0554 $ pod 50h průměrem 0,0557 $; RSI 14: 42",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "41",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.32,
-   "last_price": 0.05504,
+   "unrealized": 4.22,
+   "last_price": 0.05491,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -117,64 +117,6 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment −0,15), cena je nad 50h průměrem, skóre kvality 31 < 60"
-  },
-  {
-   "id": 31,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.824988,
-   "sl": 0.8460338157212781,
-   "sl_initial": 0.8460338157212781,
-   "tp1": 0.7934192764180831,
-   "tp2": 0.782896368557444,
-   "tp": 0.782896368557444,
-   "qty": 868.8291090906085,
-   "qty_open": 868.8291090906085,
-   "risk_usd": 19.3,
-   "notional": 716.77,
-   "entry_ts": 1796341259,
-   "checked": 1796341259,
-   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,36 (39 zpráv za 24 h); trend: cena 0,8216 $ pod 50h průměrem 0,8576 $; RSI 14: 31",
-   "quality": 79,
-   "trend_ok": true,
-   "suggestion_id": "36",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.5,
-   "last_price": 0.824988,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
-   "fees": 0.358387,
-   "slippage": 0.143355,
-   "funding": 0.0,
-   "funding_ts": 1796341259,
-   "trailing": false,
-   "atr": 0.014030543814185345,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 29 je přeprodané"
   }
  ],
  "closed": [
@@ -1793,6 +1735,70 @@
    "gross_pnl": -18.41,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 31,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.824988,
+   "sl": 0.8460338157212781,
+   "sl_initial": 0.8460338157212781,
+   "tp1": 0.7934192764180831,
+   "tp2": 0.782896368557444,
+   "tp": 0.782896368557444,
+   "qty": 868.8291090906085,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 716.77,
+   "entry_ts": 1796341259,
+   "checked": 1796341259,
+   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment XRP −0,36 (39 zpráv za 24 h); trend: cena 0,8216 $ pod 50h průměrem 0,8576 $; RSI 14: 31",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "36",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.824988,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+   "fees": 0.725916,
+   "slippage": 0.290367,
+   "funding": 0.0,
+   "funding_ts": 1796341259,
+   "trailing": false,
+   "atr": 0.014030543814185345,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané",
+   "exit": 0.8460338157212781,
+   "exit_ts": 1796341800,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.29,
+   "pnl": -19.31,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2138,14 +2144,14 @@
   ],
   [
    1796375465,
-   1686.37
+   1668.01
   ]
  ],
  "next_id": 32,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796377858,
-  1686.37
+  1796378496,
+  1668.01
  ]
 }
