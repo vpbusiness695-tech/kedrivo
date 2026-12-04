@@ -1,120 +1,5 @@
 {
  "articles": {
-  "3ab62c54bdfb2e66": {
-   "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-   "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "summary": "",
-   "published": 1796240881,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796241058,
-   "id": "3ab62c54bdfb2e66",
-   "score": 0.38,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "500eecbf2c9f9590": {
-   "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "summary": "",
-   "published": 1796240518,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796241058,
-   "id": "500eecbf2c9f9590",
-   "score": -0.635,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "3d643f92f868d89e": {
-   "title": "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51RTktcGp2UHQ4Z3NqQ2tjcEZNU2pIaXN1SEY2bGNaQWh2eXZPd3NDdUw1R09Wck80U2dLdFdvcUx1dTk0OEk4MFpNRVZ5SE84cHBQaUNFZEtEck9oTDl6UXhLQklqRE8tcjh0LWhhN055Tzg?oc=5",
-   "summary": "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking Crypto Briefing",
-   "published": 1796240610,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796241058,
-   "id": "3d643f92f868d89e",
-   "score": -0.809,
-   "words": [
-    "drop",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8c42319736455148": {
-   "title": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEZiSzhlQ3VjajJrUi1VUzJrYktqcTRpR0JXRFpubEo5cXJHYnkzaS1WaHY4clFrVmI0S2JfUF9FMGZPYnR3Q1EwdnJCa2hOZ3FQN3BYVlRWZ3FaNmFOVTBaMlhMMDVxNVBEVGJUbnAyb2xrQkpYb1RXMThpSEFUVGdpVDRycnZldnNVTmJxcHFZNGhrOVQ4bE15VUJ0YjZqRTI2MHRibnVsOG1nUDM1QWdSY1FZWG5wMGQ1RDNFLUg?oc=5",
-   "summary": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API 24/7 Wall St.",
-   "published": 1796240640,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796241058,
-   "id": "8c42319736455148",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d65aa07fb9e21649": {
-   "title": "The Game You Left Open: What Happens When Casino Players Switch Screens? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnY1Rm42ejVEbFQ3d0p5eWZKalkySUpyeXRmbDR0WV94cDVvd2VVZVBRbXZaTS1uMGdycEoxdFJSMmFmSm9BRVd3MjFBeFBKM0tMd25MajdIVE9uZHdheDhVTzZMV2hHeGI4SUN1Mmo5ajJqUGdGd3ZFeVREMzVzRFdaV3VLb3lYbnB5VUhEN0dCUUtiQUdLZTA4N1BSdjVSU2F6SnJYT1pEUFV6?oc=5",
-   "summary": "The Game You Left Open: What Happens When Casino Players Switch Screens? DailyCoin",
-   "published": 1796240533,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796241058,
-   "id": "d65aa07fb9e21649",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77b1a0b42d685aa8": {
-   "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - WardsAuto",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQndrQWt0QVpQSDB0dmRHbkVGRjh2NGxta1pjU3loUzdxZ1NWTUxTT2ItVVdlNkFIX1o5LXlIaXpLUFp2WktueTdWaVh4Ty02dGR1NktteDRremo4c3lCUzhrdHNTbms3dWRyMURJYndXUGVLaEdabV9sRjNHcFNiSEI0b1U2a1dMZzdndXQxMG0tX3V0UHJ1em1UbVlmZVo3SU00?oc=5",
-   "summary": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders WardsAuto",
-   "published": 1796240537,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796241058,
-   "id": "77b1a0b42d685aa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6847d4f7bea44d80": {
    "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -152,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cde198f86eca69af": {
-   "title": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy",
-   "link": "https://cryptoslate.com/world-liberty-sacrificed-30-million-in-ethereum-value-to-unwind-its-risky-wlfi-borrowing-strategy/",
-   "summary": "Existing WLFI users can still repay and withdraw, while World Liberty says $7.43 million in separate USD1 debt remains. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796241012,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "cde198f86eca69af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c9a34a1dbce8eb4a": {
    "title": "AWS Previews Trainium3SR to Speed Up AI Inference",
@@ -241,47 +107,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c8f7873fb3c9eed6": {
-   "title": "Solana Moves to Retire V0 Transactions, With No Date Set",
-   "link": "https://thedefiant.io/news/blockchains/solana-moves-to-retire-v0-transactions-with-no-date-set",
-   "summary": "V1 is already live. If Solana activates the proposed change, apps that use V0 lookup tables will have to change how they build transactions.",
-   "published": 1796241057,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "c8f7873fb3c9eed6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "00da50074c80e2ed": {
-   "title": "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0pTOTZVYU1RaTdJYWlqZlB2cGFnVlF5UU9HX2R4amowa0d2TTNDRENwUzQ0TDNBQVB0VjBqeWJSbTJSTVJ0T3NCdnFlWVIwQ2ZJbHg2TzlpTGdqSUNPVmV4c09wWjktcFFENFFaS2lsNkpTaHlOQ1pkR2l3V2VvQmJsTmhHMkppQTZSUnFjMTNXdWRwcHh2NmlObklwWDdPa19rUUE2LUpVektlUWptdzgxekZZT3dMTHFKRTdOYjdMeE12blF4a2phLW1OSWxqb0VB?oc=5",
-   "summary": "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking TradingView",
-   "published": 1796240610,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796241692,
-   "id": "00da50074c80e2ed",
-   "score": -0.809,
-   "words": [
-    "drop",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "31eb0c36848dfaac": {
    "title": "FAA Chief Links Router Install to Nationwide Ground Stop",
@@ -421,25 +246,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "20fa4bb2f08d76d7": {
-   "title": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHJleF9EeTRTUEptTnF4eS1ZcVNqejkteEZTX0o1bFVhXzB6Xy0xc0M2YkQxT0dHRVZ4dGlPblg0dmtuQWxJdHhtbTgycUttRjk1dko4OW53Qi1HZy1mTHJmYXJyV2JxTG0xSFRrX3QzSUp1Si1xdWJrQ3lhUDJlSzhSWnljelkxQ0lEanpVOEt5WktzbDVYSjNQX0tydXVaVWNUWXAzenU1R0FhaTR5TTlMdDVudjBWb2lDYzVGVQ?oc=5",
-   "summary": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy CryptoSlate",
-   "published": 1796241012,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796242263,
-   "id": "20fa4bb2f08d76d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "13ffcfea754bfe32": {
    "title": "Peter Schiff Suggests Solana as Bitcoin Alternative as BTC’s Scarcity Advantage Comes into Question - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS004VHFDbDlBTnphb0NiVnlYLXkwUkhEbUhZQ1AwWEtXdnFEMDBMSndXZ1FHQ21DU19XbHVUQU9XWjB6S2ZkU0VGdDNuY2J4NVVlRkQzZkxGR1BxY3VfRVZ1dGVUMENoM1pYS1VVNnY3TTRKRWZQUW9PNjVXTUVvbVJFSmZZSG9VV2NpVS10b2V0RVBkUEstRUZXc3NneVY4Qk5aQ1B6SjNESzBXWkJPbUJRbHh3OWZZR2EyRnFqUUQ4VGxIVU1fSHp6S29QRC1EcGc?oc=5",
@@ -454,25 +260,6 @@
    "coins": [
     "BTC",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b30cb9c58a2e9912": {
-   "title": "My Honest Opinion of Dogecoin - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pcE1OUEVfMGl0cFpUWFZEVXlWZVRMX1hVcjZ6VEd6VHJGLVJfNktxQ3p1NEhIZW82WGhnNDRWRTdMcE52a0hmLTdTTkpaQXBSaHB3eExINXNFSm5wVnBxZmpZR0RkN2tSNzhuZVJwdTNIOE9lQjZZdDdSN1c?oc=5",
-   "summary": "My Honest Opinion of Dogecoin The Motley Fool",
-   "published": 1796241002,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796242263,
-   "id": "b30cb9c58a2e9912",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -705,27 +492,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d4e998beccc0927e": {
-   "title": "Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DajlpRHhLczlMZDB6aUpIUDloVnQ4YmZYZ0tReHVyT3RYTEpEYXZ6Y2x2MHFPY25POUUzZzFGMk1Namk0X28xZXo1NFdCYXRlSFNSQkkwYy0?oc=5",
-   "summary": "Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? Cryptonews.net",
-   "published": 1796240571,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "d4e998beccc0927e",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f93ac9b15303049": {
    "title": "Why Ripple’s RLUSD Keeps Growing While XRP Falls - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjQxYi03SDV0Qnc4SG52XzA4NVJKZnNYd1VjY2FEZ2JTbG1MbzB5XzFpVTBuYjFZT1RCUVVDQ2d1cTBPeVp6dFhaVnoyQXVrdjd2aDRySFVnNmNjcHdWWW5tNUl2TldCTUVwamlGVE5TLXVra05kTktuSWZEZFNIY2hMMFpxclFFOWRNRG1iMWZqVFc5S1dSSF93U1dpc0pwemFUM1JVVGlpQQ?oc=5",
@@ -744,23 +510,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "425d3940c6c54a03": {
-   "title": "FalconX explores raising fresh capital as it weighs U.S. IPO - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzdaSXVvMTZyOWJJMWxscE5raDdEM2RQbVRKMWd2WXk2MV9rZ3VxaXhBOTBuUGVISWI5NXR5OGFQZkdpN0FrSVU2WVgtakI0eEZIM19kNVZZYUprRy1Kb3NjblZaODBYRTFuRUREdWNEYlo0enJJNTEweng3RENVM21XVXVKVU85Z3NkNk52blNIZ1JVc2lvQW1TV0VacjJCTzU0OVRneU9pbUNYZnFoaEd3ZGFxbUN0NWRLZy1HSWlQZw?oc=5",
-   "summary": "FalconX explores raising fresh capital as it weighs U.S. IPO CoinDesk",
-   "published": 1796240881,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796242863,
-   "id": "425d3940c6c54a03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5477,25 +5226,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9cbf68a8ee0a53c1": {
-   "title": "Solana Co-Founder Says Stablecoins Accounted for Half of Seeker Phone Sales Without Incentives - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDNsWF9JeFJYdzZEVTVnMFZuREVqSWdWbTFZbnkwUllGU1JMcElHN3IzTG82X1FYME5GWGlFaTBpclFxcy1CWjVjRkt6dTA4VkJoM09XRURZcVhKV2NtZy1hRHFyQzFxNHBxaWVob3lxYmV5NGtYak1vRHRPT3JJblR6VFB2a1pHbG1wT2tfY3UtTDFyY2lvZ1VNTlpaa2pNNDlIdWc2UWpPS2Zvb1FTWTRIUXRyQmVQLVMtZ1hlZ1dBZTZ1YVhQU0ZJdUV5cExTZ3RLbFk2dk1TckZGbF9yNjRLMnhqeVNVVTc2alJB?oc=5",
-   "summary": "Solana Co-Founder Says Stablecoins Accounted for Half of Seeker Phone Sales Without Incentives TradingView",
-   "published": 1796240581,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "9cbf68a8ee0a53c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8f8e5338c4850f1": {
    "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) - Binance",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdW8tcDZSQWwyS0FJOEdwcV91V0pGZExFWWw1QUozcFhsc2pqMGxUa21ocjgwZG1GdG9YVGYwXzVUSHVJRGlmcHZQNTdsdzk1UklXTzl1ZGRFc1FNOTdpaVBjSENzZFdQdGhCUUNwOF9KekdJSmVyTTNOdlZNdGNMVndnQmdiM21qWWRrTWhHbw?oc=5",
@@ -6047,25 +5777,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "c95adcb8b8bc5955": {
-   "title": "Traders build $40 million options bet on Fed rate cuts by 2028 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXB5enkya3NhYmhFTWdnSkktU1FrcGpmazVZanUwSkJfNm1LZUF3Q3dPWl9BMXZKRnRGS3d6dGdCT1dwTjAzSTgzRHJKbmJYSXoxRnlITVhGYzNBMkE0NHEyMWVxWUNLaG10TGsyVHV0SXl3cmtYbllLbDQ4VVgycm5zYVlEUkdMTTY5SENCM21qbXU0d0U4YXlSSWtzUjc2Q3JTdE5vTVM0ZHJkSnFHZk5ETldxTzNoLWc1cUVRN3hlOFZzdlV0TWowREU5aDhZN0w2WU81X3VCbDFMcWpCcU9ULXRSd9IB6wFBVV95cUxNWmNwb1JtYU5vWm1QbHBKdFl3UEE4c0NaazNfNTd4UzZYeEdKWTIyT3dJZC03NFNwRHlLTTZjZ0lMazNSbmNHVGVWS3FVWkt2YzN2UTJuN2JYMmxTcVR2NW5SSGI3ZFE5dldNTmswOFduWS1oQUNKaWFJVWVFdnV6SXFNb0NYTmVJMmRQejFUWjlScV9sQXlNSVdRakxJRDNEWWk2ek02OTFSTTdXS1FnS0s2Xzkyb2xaRC1URG14NEozY2NQRGY2QllzXzFaZXAyVjFuNExNTXdWRThFYVFwdWU2N1lzeTI0X2RF?oc=5",
-   "summary": "Traders build $40 million options bet on Fed rate cuts by 2028 The Economic Times",
-   "published": 1796240964,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796268055,
-   "id": "c95adcb8b8bc5955",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "9c5b7cb2b0af9a92": {
@@ -15403,27 +15114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "e4c9c21a18ee940e": {
-   "title": "Why Ethereum's 26% November crash may be just the beginning - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NbEtBZmJva05aeFpOOUxGamZIUEdyaThQbUtNa0hjTzFNMmpMVC1qV2VlUnp4OGFuMlpQalZhckNnRWxJZVRvUm5reE5yZlF0Y01QczVMZE8tQQ?oc=5",
-   "summary": "Why Ethereum's 26% November crash may be just the beginning Cryptonews.net",
-   "published": 1796240995,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796293258,
-   "id": "e4c9c21a18ee940e",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "2f5362f2ce15d4ed": {
    "title": "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears - TradingView",
@@ -27805,23 +27495,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "33cd7b4945a18f5f": {
-   "title": "These Projects Lead AI and Big Data Development! - Santiment",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFltcTc4d2s3enl6N19rNi1VeHZJUEZ0RDZiUTdGbDN5VkZhdFg2bW13cmRHSXhPM1FibmtLT0FkSVIxdmU3QncwRVdJYmFmZXFSY3lCOUh1LWhnWnc1MmhfMEFoUHNaNXlyUzhWRVBRay12ZzEwc1JGUTFiTVowenVIVmZvOVAtWFZhRWJUNmxIR1FXd0pIZw?oc=5",
-   "summary": "These Projects Lead AI and Big Data Development! Santiment",
-   "published": 1796241032,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796316064,
-   "id": "33cd7b4945a18f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9291b6bae616f33b": {
    "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkRkZGp5SkcwR193c0RhZ0lROFVWMWJuZGdGQUFfQXJ5aWlTUDFiN1BSSEltSlg2emQwS1hnRFl4TkRJWnNNWTMtOVdKR2ljRzc5bWtadlAzUWxUcWxQR2txNDJRUlFnSFNsckU0ZjB5dl9odEJLcEtGaVZaTzNPNGNRUGM4d2hwWTFSWEFkdWk3Y2dzNWMtZmpUVG40cXFaTU5oN3RLQlNTeUVvVjlNOUlTbmhrNExHT3c?oc=5",
@@ -39505,7 +39178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4eccba1d9ad6bb89": {
    "title": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations - www.tmgm.com",
@@ -44323,7 +43996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "baf666d821e00391": {
    "title": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation - Moomoo",
@@ -48493,7 +48166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -49166,7 +48839,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "175c173f743f8964": {
    "title": "Is Nvidia Still a Millionaire-Maker Stock? - The Globe and Mail",
@@ -62275,7 +61948,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "a460a349f2e7d493": {
    "title": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears - Investing.com",
@@ -62434,7 +62107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4cf76e6da6717722": {
    "title": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 - Cryptonews.net",
@@ -63433,6 +63106,184 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
+  },
+  "02727e929ae9ca34": {
+   "title": "Bitcoin developers set a January deadline to go quantum-proof - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGtIZkRoZ0x1MHVGQzJ4ejRuQllCR2paWC1lSmxXelQ2S2FoeUkta0xhZTc3b0FIM3JlLWd4clhTcm1wLWRId2RNUUJhSmdqUHBVVGx1OHM3YnRreElxb1M5OGI2b3RCSld1MU5lQWhKbk1FVTNGUFdTMGM5dF9wc1NWR2k1bmQ0bS1rSFhHemlxRm5xdjlCQWRycEFoQUxSbGVzRG1MRko2cGIy?oc=5",
+   "summary": "Bitcoin developers set a January deadline to go quantum-proof Yahoo Finance",
+   "published": 1796405561,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "02727e929ae9ca34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c519017eaf8ad748": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPZ3dHdXRRTERKWnl3WEUyMXVzdUJkalZwaHZwOUk3VmxnU2pUUmFmSzR3NzUwT0FueXNoSlFRWmhVVmJmMThRRkNXY1VZWVZKei10U2l3alJHU0U5OWlzbGZlWi1FSmtBLUowVlJ1VkxDUC02RGpaVmo2cWVrbU55UVBqdnJMcW9ManVVd29BN2Q5QjlBelZZSXdraFRJSDkzNll1YUl1R3NoeHpyZkhES04yUTdtVEJUUkxaeUoyakZwSzJyWTBVMFU1S3pFYWZRV2JCdlEtMDBGX1RXVHJvbFVpRTY2UXJvX2xXdmxXbkRkZVVZZ3diVjhVdkFPeGEzNTJzaHBLTWFoTWlldHdoMk9lZHFCRUswVHpEaXpjYUg5alU5bTRqSlNQdDk5cXNoRllhQXFVZ1F5bnJIMlZqaHcycC03OVVTdjZ3aEVVLWE3blZKU2VqQjZub0RDWDV2ZXZCbDNjd2VEWUpmTkhpeVVRUzNtaXMxa1ZwWjRHZw?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796397900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "c519017eaf8ad748",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "8365f12d9a6c1e0a": {
+   "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0NHR1dfUjAwYjZpRW5lc3RVMGpjS0VFSjlJWVhqUVoyZTZrNUl3OC1jQW14ZmQ0ZDVydGlrWnZYS21jUzZ3TWhBWjAtMVJTUnBOWmpOTXVZNFVDbXdqMFVROE5pM0NXVlVJTENQczMtTjQ3VjQ5RHBnWFZlMEdwSnBYclM2NkFMX2NPTl9MX1BYWE85c2E0a1ZxUEhTSmZDbUdnSGw5bUZFU0dVOGV6V3R5T3NEQzBrZlZCNTVkTmdzcHNWQnNwX1RFTDYyNHJtM3ZZbEpuZXJPQm0weUVCTmFyelBOOTBqcnFCbVRmT1hKcXlqZ0RKX0NlT1M?oc=5",
+   "summary": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP 24/7 Wall St.",
+   "published": 1796413140,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "8365f12d9a6c1e0a",
+   "score": -0.751,
+   "words": [
+    "higher",
+    "rate hike"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "dfc4ec51f803cc74": {
+   "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHRDdDhLR1ZRWFNucTkzQUVkYmdMTThaSDN2dUdiVHRPZnpzR0dnTjJkR0pXMlZhcU93WDVmLWkwTTNsN3l1eHd3VjlSYlNSVjlFLXFfeVlfWUp6SURsN0xGdGY4b2JQeGw0VTRpLUJLYWpjbDRiQWhRR093amI2dUJtR09BcUJSX3lMYnp2YzMyaUtCOVJ1NWU0RFhTbUc0LWRVMQ?oc=5",
+   "summary": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple CryptoPotato",
+   "published": 1796413440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "dfc4ec51f803cc74",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "274d0c2a2122689b": {
+   "title": "Bitcoin's 58% Slide Is a Bet on Quantum Deadlines, Bankless Hosts Say - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nM2szM0RvckpQY2RpU2d3OGZZdDBXT1VBamtMUU53MUJvWDlnbmVvNzl5RzZFUThzWTNXbk5rOGs4S3ptWHh2QnR2b2xOYndIa0N2dVR3dll5aEk?oc=5",
+   "summary": "Bitcoin's 58% Slide Is a Bet on Quantum Deadlines, Bankless Hosts Say BigGo Finance",
+   "published": 1796389680,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "274d0c2a2122689b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17cab2097a041c92": {
+   "title": "XRP News: Ripple Fast-Tracks Quantum Plan as XRP Price Falls Below $0.80 - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRnJ5VkZ5eXRGcDZnYm1wZ0FHSHp3ekZQcEppb1pxdHJrOGtmX1RvQWlSb0FQcDRpQmt5NHRCeGliYXh6RThxTlE0Skdwc2d4RUY4bHZnNk82NlpiNHI4QzNiNEhENFhvd2kwY3pnNFJBa09TVGlPVC1TUjBoSFRHOTJyY0Y0MXdZSTVQVjJCRGVnRU9qbGQxMlIzbnE?oc=5",
+   "summary": "XRP News: Ripple Fast-Tracks Quantum Plan as XRP Price Falls Below $0.80 FinanceFeeds",
+   "published": 1796411168,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796413860,
+   "id": "17cab2097a041c92",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad76a0d4ab64ff16": {
+   "title": "What’s Next With Nvidia Stock? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTXJKdjZVN3hEYVRwVzBTOUI2d1U5cnNhUmFkc1lPeVlLV1dlUVpCaDRXUzU1cklHMWw2TGxEWTNYb19SekhUSmNmSl9HemxhbzkycDVMOURwc3FPemNaX0xsUWRRQnh4SWhqaFVjeVN0bHBGLUk0MXo4U25CNG1aemx2Skp6ZVJqOHMyY2ZSVFVUWU11VXZ5Y0pOTDlFZXVOZzJyMWRmYjJReVljRFg3ZTRFeklHZTFEWGhwWlk3U2xONUpxT2RDYmg4YWE1dFBmOElmSA?oc=5",
+   "summary": "What’s Next With Nvidia Stock? Trefis",
+   "published": 1796376481,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796413860,
+   "id": "ad76a0d4ab64ff16",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3234fa8660f1878": {
+   "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - Boston Herald",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEFtSVkxZXFTSm5OeVRmcF9CZWU3TXJjN2dkOTRKTzZqU2R2RUlZN3M1Ni1MUFA2VS1pTUx4bXBYWDl0cGJyZk1pZTRxQnFxNDlfdkUyWS05Zy1ubDZ1ZlJSZXJwSzNYZjVnWTNONWNiMkdFc3VhMDBfTmRtODIxYkRKRnVRNE9fQ0E?oc=5",
+   "summary": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports Boston Herald",
+   "published": 1796407362,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796413860,
+   "id": "a3234fa8660f1878",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "70f660e9cd7810bf": {
+   "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - Capital Gazette",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWRoS0ZYWE1xcXJXYUhMakFTaXZhaUlKalJ0ZFNwZDhDQ0FMMXJXNldVZzVDcThtM1FGMFpSZXVUTlZOREFOVDhDZDloUEQwcDhsYVRzdHczdWd6cjRuMTRQbjF0ODFLVkxCQ251YWdWMXRiNTlNVWVtZ2lheFdlM3UybXZuRC1WNDQybQ?oc=5",
+   "summary": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports Capital Gazette",
+   "published": 1796407329,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796413860,
+   "id": "70f660e9cd7810bf",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
