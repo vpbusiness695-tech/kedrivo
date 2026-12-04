@@ -16,15 +16,15 @@
    "risk_usd": 19.64,
    "notional": 614.84,
    "entry_ts": 1796337662,
-   "checked": 1796362277,
+   "checked": 1796362857,
    "reason": "„Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears“; sentiment BTC −0,53 (242 zpráv za 24 h); trend: cena 53 827 $ pod 50h průměrem 55 501 $; RSI 14: 52",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 22.42,
-   "last_price": 51830.2,
+   "unrealized": 23.43,
+   "last_price": 51742.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.82,
    "notional": 403.81,
    "entry_ts": 1796337662,
-   "checked": 1796362277,
+   "checked": 1796362857,
    "reason": "„Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's“; sentiment XRP −0,39 (35 zpráv za 24 h); trend: cena 0,8707 $ pod 50h průměrem 0,8924 $; RSI 14: 49",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.94,
-   "unrealized": 12.69,
-   "last_price": 0.8442,
+   "unrealized": 13.41,
+   "last_price": 0.8411,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1412,14 +1412,14 @@
   ],
   [
    1796359861,
-   1989.69
+   1991.42
   ]
  ],
  "next_id": 20,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796362277,
-  1989.69
+  1796362857,
+  1991.42
  ]
 }

@@ -1,26 +1,5 @@
 {
  "articles": {
-  "daed0cbbd106d804": {
-   "title": "Bitcoin Logs Fifth Close Below $60,000 as HYPE Falls Under $70 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQWJSVTEyc0NQSDA1ZVJTMHBIdEc4Q3FGZ011ZF9wZ0hfNHU4RXZlZ1F1cEtremxJcVZ4M2IxVUlNZm5rQjBfYzJjanVQamNWZGdNMU1FYzg0QQ?oc=5",
-   "summary": "Bitcoin Logs Fifth Close Below $60,000 as HYPE Falls Under $70 www.tokenpost.com",
-   "published": 1796189569,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796190064,
-   "id": "daed0cbbd106d804",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2c89b5edbe51fc29": {
    "title": "Who Is Justin Drake? Ethereum Foundation Researcher - Phemex",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR2dDZzNKM01kOGVDbDN5WHB4Wkx4SHQ1NWQ2RG9lVUV0WC1NdlAyd1p5NTdkVV9DT194MGNCQXU0dWp0X3JFMHl5VGJROU5VWEE4WkpwNW8yUQ?oc=5",
@@ -563,25 +542,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6eb64f0b02a29bd8": {
-   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaWp4QmlMeHpzY25IVUJIRVlnYVlrS3ZQU19qOU5wS2R3WUxlcWpwTnZWYmNPTFFxTjZsVURxeDZWRGVveUZXSGVTM2pQb05rN25lS0NjSlctd3lxNnZpR0ZVS2V5dTRBT29QaThMVUlWVjJsM1NhcWwtdmtiVlBRNlA1QTd6cVg0Rm12SklwYmY1VDkxQmlDNEpaV09adlhMQlE3dkpjTTBDdHpTRFZFWklKU0lpRG1oeF9SRkRCT09tX2VNbUZXVGlkeUdUQXRrLVlPVW1jNWZ3elhDaDkwd1lZYmZuZUdseXpNaXgxTFpPRkhaYU5kc3pFelRPS3RSamlTTW1qaDVFcjl4Z3Axa2RLZVFfcFluRGhJeA?oc=5",
-   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
-   "published": 1796189552,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796193654,
-   "id": "6eb64f0b02a29bd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 13
   },
   "2dfbf36137571c9b": {
    "title": "Crypto ETF Net Flow: Bitcoin and Ethereum Starts December in Red - CoinGabbar",
@@ -35063,7 +35023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ed5ae057ee20921f": {
    "title": "Dogecoin: Monthly Breakdown Mirrors 2015, 2020 Cycles - blockchain.news",
@@ -51932,7 +51892,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9aabe54b434e4019": {
    "title": "Global markets await US interest rate amid pressure on Nvidia - jawlah.co",
@@ -52601,7 +52561,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d416b4a93af6af44": {
    "title": "Markets See Another Fed Hike - The Debate Is Whether It's Needed - Seeking Alpha",
@@ -53846,7 +53806,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "12aedeb05bac6116": {
    "title": "Utility Dividend Stocks Worth Watching Before the Next Fed Rate Decision - Simply Wall St",
@@ -55113,7 +55073,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "10e985019be5bd27": {
    "title": "NSA warning pushes Solana price below $63: will SOL fall under $60? - CryptoTicker.io",
@@ -55332,7 +55292,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0f0703a693d8a037": {
    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
@@ -58728,7 +58688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e5d14f05c5100205": {
    "title": "Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap",
@@ -63603,7 +63563,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8d50e04b1418d314": {
    "title": "When will mortgage rates go down? Rates are still stuck above 7%. - Yahoo Finance",
@@ -65361,6 +65321,119 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7a7038ff3aa6e6e9": {
+   "title": "Axelar Network Governance Proposal to End 23 Chain Integrations - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c1RreW5xWThaU3pySlF4am5WbkQ4WmtxR0NHQ1cwd2NCVWVIQWd3OVUxbTktVmlzMnJrcU1UVVpBNm1jb2hhR3FvWjhkTm9iTklSb2xwYlFHR0VaWC1mREpTbWc3WFR4bGdzaUl1SG5ERVIzWi1fS2kzREx5OGM?oc=5",
+   "summary": "Axelar Network Governance Proposal to End 23 Chain Integrations CoinGabbar",
+   "published": 1796362500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796362857,
+   "id": "7a7038ff3aa6e6e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f3ce7149e4fdb74": {
+   "title": "Solana New Update: How Will Anza Secure Assets by March 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcFVjVWtHajB4TUVhaTdVMmVPZDZyMEMyQmpWWHk5MzZrR2ZkX0pOeVlyNFZPZEN1UFQycURMbFVUTWVOdDNjR1Nndi1SMmpySXY0aTlKcDkzZElubmR6aWw1dmdFcHRVZjVnQXBtYU1KTHhJLUJRNlVmcHg?oc=5",
+   "summary": "Solana New Update: How Will Anza Secure Assets by March 2027? CoinGabbar",
+   "published": 1796362200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796362857,
+   "id": "0f3ce7149e4fdb74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec3a43546b7f4dc0": {
+   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjJyaXV5VXhmMnF4WGE2UEhZbWxYX1JuQldka0J5WGtwbnJTR0NlRHFpUlZTNzFoU0ZRSk1sYkpYZGwyRHRpTUc3UF9Ycm1VZFllTGp6eDlHWjdqNjFodl9SRHhHZU9DOU5PUkc2aDJWQk1FU2M4M0hBQkhMMGZ2UElkVklHdnpCQ1RKcV9sVVJnSjNvNjJnVnNDNzh2bk5ZbHB2Nw?oc=5",
+   "summary": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR) Yahoo Finance",
+   "published": 1796361240,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796362857,
+   "id": "ec3a43546b7f4dc0",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3772353f694f3a35": {
+   "title": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
+   "summary": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist CNBC",
+   "published": 1796362628,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796362857,
+   "id": "3772353f694f3a35",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3294b3fcb34fce09": {
+   "title": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMjFsT3RuMjAyXzFOeVJrVzEtUGVPM1paSm1wVGJjMkFNSW55c3NUNTI1Zm5yRF9meEFiSHdaNUFtUGozeUp2dWJEZDVVMFctbGtvcjJnaUdWdmZMNm91czB0S09vR2xZWDNZODJMZ3RYRDVYZmc?oc=5",
+   "summary": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 finance.biggo.com",
+   "published": 1796362500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796362857,
+   "id": "3294b3fcb34fce09",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "be1976e15c8ea088": {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Sacramento Bee",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0UG1kdVhrSFUzNmRIN1FQSVY1UTh2b3JSbGNmM2RReTNYUEd4M1UtbDVwMmNBTE1CRkxxZkZCUXk4S3lHVUJKZ2hwNlJiV01iNEJyQUp3UURWZUlmdXhveFRQXzBmT2g4M25kLW9sSDQtMHBnOG9OalJJTQ?oc=5",
+   "summary": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off Sacramento Bee",
+   "published": 1796319431,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796362857,
+   "id": "be1976e15c8ea088",
+   "score": -0.075,
+   "words": [
+    "rallies",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
