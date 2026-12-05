@@ -1,22 +1,5 @@
 {
  "articles": {
-  "c6628c8bbda69549": {
-   "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
-   "summary": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why Fortune",
-   "published": 1796269620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796269863,
-   "id": "c6628c8bbda69549",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0b922ee49740ea8f": {
    "title": "BlackRock Highlights Solana in Its First Smart Contract Report - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rVzJYT24zUGZKZllXMzVYMUw4WFRRZmJiRnBYSWdUV1ZuQl9laE1SY3Btb3IzMTFnVE0yZjFBY2RGNEg0RzBzWFRYdlowVGpDM2xJY2dYb3JlbnZ2?oc=5",
@@ -54,59 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7fa9e2683447ca66": {
-   "title": "ApeChain Exploit: How 1 APE Turned Into 268M and Shook APE Price - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUNCSERaNTVza2Njcmw5WkpGWDNESHY0SjB4UW5CWXNIQzZ6QXpYQ1hxaGh3cTdkdlF4YnkzTENKNnZ4YTdqa2JLNVlZUjlZMTVJckhra3VRVGFwLTVWaGdpUHRjN0x4Wjh4RXctUHA3WV9vVVJpcDU4ZEdlVkdXNEhPZVItMlNTb0VlUHpIVTE0MXdmckx6Ug?oc=5",
-   "summary": "ApeChain Exploit: How 1 APE Turned Into 268M and Shook APE Price CoinGabbar",
-   "published": 1796269500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "7fa9e2683447ca66",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "eb0e810841f290d2": {
-   "title": "Crypto Scams Hit 32% of French Investors Who Track Holdings Daily - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yeFhHVXVobGpnWncwY2RuNkJOWkp0cHdmNjhjRTNLdGtoSXBhNXN6b0dwZGhaZmNYS2xLSHN4UmQ1S3djMEVNTE1ibFppZDFqZkJlTWlyWkQ5b3FXc2EtdzhNWW9JbUpldDNhc29pckZxN2p2RHZITEdDWQ?oc=5",
-   "summary": "Crypto Scams Hit 32% of French Investors Who Track Holdings Daily CryptoRank",
-   "published": 1796269697,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796270494,
-   "id": "eb0e810841f290d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "217a7e0cb58ff2e9": {
-   "title": "Lawmaker Min Byung-deok Says South Korea’s Digital Asset Basic Act Prioritizes Regulation Over Innovation, Urges Presidential Policy Body - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQno2bmdfRi1PSWpSLTlsOXJQNlM0LVpGQXVlNjI3bGp2VVVIUHpzV2xaUjMxRHpwNUJSVFM4RDJRX2pVMlMtZFR5ZjU1cWlZRmhfbQ?oc=5",
-   "summary": "Lawmaker Min Byung-deok Says South Korea’s Digital Asset Basic Act Prioritizes Regulation Over Innovation, Urges Presidential Policy Body bloomingbit",
-   "published": 1796269852,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796270494,
-   "id": "217a7e0cb58ff2e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9c6e9a7cdea8bea2": {
    "title": "What the NSA’s Post-Quantum Push Means for Bitcoin",
@@ -337,27 +267,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "1243dc0a7f98449c": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQktxTzhPQTFNMzBiaFh5NEIzaHRxUXkxY1VtTTRydXlVLWNDNDJ4SE1WUGNNa2ZPelpxbDlfVlRIWkZMUWNyV3lHY3hMbVJOVW00b1dlTWE3bGxsbk9XNDQwSEoyNG56akdYcDVtSXNzWDBYTlJKaWZaelZDRVF3RVQzN2tjenNKVm9qZjVvMzdZVGIxYS14b0pSZWlQRFJJY1g0MWV0ZlI3dnYxMnBGaG9XcHM5ZkhNbHY3aGF2Qy1FRDhjNExFOHhDdWItQmJwVmFGeDNsUmE5bUFtUjV4LTkwM0ZUZ2FSM1k5ZENJM1RUd1ZIRUE?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends www.tmgm.com",
-   "published": 1796269501,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "1243dc0a7f98449c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1ed653829cea1e08": {
    "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUW9XT1lLRmtrX3drbjNnMmF3cHR1b2FWS2tNU0Z6VzFFbUFQTWJ2dUtLazZPcmh4alJfaXR1RkpnTXY5UGI0c0lGdUg2UVM2MGc5dkVSTzBta3AxWU9INDNCbktiNmh1OWVfTk14a0JwM3I4dFNtamZMSlBRUXFacGxNUzZRdEVUY3JHNnJPOUNoM21PSFdud0RfVi0wRnlkaHM4RnVVMnBCR1VTSTRxd01jRWh4RXI1UnVCUWNhZElYRTh1Y2hGaFpyOXpDNEl5X1FYSEtQS3F0VFpLRFBFTE1lOG1Xc0kyeXc?oc=5",
@@ -530,27 +439,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4bbda950b787340a": {
-   "title": "Top Altcoins Price Forecast: Extended consolidation brings mixed signals for Ripple, Cardano and Solana - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONlBhdGNLMU9fS2xCOHRtSTZuYVUtcEpvRDVPNi1aUGZlRkRDaUg0MnBOZ2Y5Z2ZTWjNHeVZ2blNHVnc3QnM2bDlBdlVRWkxHVGlUS2F5THhzX0lrdnNybWVDSGpzQkRZclVwNzVmY3RCdWtYUlZMdWRRQXJEYVlaMERuc09oclpEYXViN2kxQWVQQXhlUHZvdktjUXdjU3BObXFLWFFqWE5QZEVQbmt5MmlaZmNCU01EVllGRjNZUjAzZDlhMl9GWHJPQ2VVeUE5dXA4Q282WGNIdnA4NGRUV29WbGMtSUtHWnlRZU1hQ2xDUHc?oc=5",
-   "summary": "Top Altcoins Price Forecast: Extended consolidation brings mixed signals for Ripple, Cardano and Solana www.tmgm.com",
-   "published": 1796269383,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796274659,
-   "id": "4bbda950b787340a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "14cc862ba4e2cc65": {
    "title": "Tokenized Money Market Funds Find a Home on Avalanche - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hWHFmelMyQzhVYXpMWXRSWEJWVHE0QXBvY0pjeUtCRXNLVFp5UE1ORXd2VWFMRXR4WHFtMkZyeHBERHo3UXF4UTAwUmxwcHJRM0hZQQ?oc=5",
@@ -568,26 +456,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "65d9050eeaae58e1": {
-   "title": "ECB Seeks Ban on Indirect Stablecoin Yields, MiCA Reserve Overhaul - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2pNeU9PenBiUFhJZkhMQXJyUnBBWHk1MGw0R25PT25NXzhFOTAxM3NhcGpBSW5NS1BDY3lac3NaNmFZNl9yLUstc3NoczJaRjdBcldBbWgzenFwNE5JTHpXWjVMMDYzWXdZdWZOTThwQWVuRzZUaHk3c2prV043YXhzRmNvLThkbWVya2hZT3VKSkZPcmJ1UW41SXRuMHJ2M3F1YXYtVTJoLXc?oc=5",
-   "summary": "ECB Seeks Ban on Indirect Stablecoin Yields, MiCA Reserve Overhaul CoinMarketCap",
-   "published": 1796269457,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796274659,
-   "id": "65d9050eeaae58e1",
-   "score": -0.782,
-   "words": [
-    "ban",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "6c0a6be31716a9fc": {
@@ -720,28 +588,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2922a39bd78ea932": {
-   "title": "Solana Foundation Launches DvP Settlement With JPMorgan Input - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVN2RW9lRkxQMHdmNlpMTkZtLU5lWWRaRGhmZ3lJVmtwUlRya1dCcnhocU1td1B4YkM4N3RURGpYUzZQMDJ5c3NoaWZ4bjcwMU1ja0xtdjFVb1hUNmR1MkdjMHU5SVBmRmJwZEtVY3JXOU5mZFU4NHZjajJHVFJBb3BDUDQta0pBODNoWjZR?oc=5",
-   "summary": "Solana Foundation Launches DvP Settlement With JPMorgan Input CoinMarketCap",
-   "published": 1796269456,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796275878,
-   "id": "2922a39bd78ea932",
-   "score": 0.751,
-   "words": [
-    "launches",
-    "settlement"
-   ],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -988,23 +834,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dd6aa995f9696a02": {
-   "title": "CFTC Unveils Crypto Trading Rules Aimed at Preventing Another FTX - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUEtUnV5cnYzS0h0a0g0eWlhZE1ydFA2cWw1WVRHLUpEWEtMUUtmbEFUSVViUS1uTkdkcUR4clF6MlVLOFExc1hVRTRmYzVmSDVLOUFxTnlkQXJuVWtGYjZGLU92QWh5eC1jWmRJbERoZ2xmQ2JvU0lsRDd6QWhUUC11cnJxTi1DenVCLTBBU2FFQlFiS2FDOUdkb0pUdkdtSUpSbDZvZkVFVU0?oc=5",
-   "summary": "CFTC Unveils Crypto Trading Rules Aimed at Preventing Another FTX CoinMarketCap",
-   "published": 1796269457,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796276464,
-   "id": "dd6aa995f9696a02",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2134,29 +1963,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9f2f57a732abebcf": {
-   "title": "'BTC Still Has Room To Catch Up': Bitcoin's $80K Breakout Draws Institutional Demand - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVlDSG1YM19EVWZsTnIzeXg2R3lxZVdQWFI5YVZRUko4MWpnN2x0VUMySmswcFlUeHc2RkpYTXFiWU9wSXlIaktmcE1VdTYzSjlSSE1hbWM3XzZoYldHOVVJLXdsWU1ycUNqaFowV2xpRkpvTWlkeVBKSkNpem1BRHhvR2h6NE1Ka0FmSHdhZ1ZnQWhDLUo1eDVwT1FMZFBmZ0xIOWdJcldjM1VhQmE3SndqRVZPcmp1RWV6U2JiMEF5MVpOMUE?oc=5",
-   "summary": "'BTC Still Has Room To Catch Up': Bitcoin's $80K Breakout Draws Institutional Demand CoinMarketCap",
-   "published": 1796269457,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796279478,
-   "id": "9f2f57a732abebcf",
-   "score": 0.905,
-   "words": [
-    "breakout",
-    "institutional",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eec483228b5c42c3": {
    "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
@@ -2296,23 +2102,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48cb871534ba1a4f": {
-   "title": "Vietnam Proposes Digital Assets as Loan Collateral - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTDhvX2RRR3FQWkZvdHZDQzhJak9ZSml5ZEM0QWFtanBxRHJHMnhQSFNwRE5QOGYta2FsdWFRZmlPbW9iYm44M1lpenhNWTNwWjlycXhZcVA5N1JqZUR3Q09FQVhnaEtIY0paTDJZVTFuX3dDb19wQjhCQzdzWGY4RGxiS1dLNzQ?oc=5",
-   "summary": "Vietnam Proposes Digital Assets as Loan Collateral CoinMarketCap",
-   "published": 1796269289,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796280063,
-   "id": "48cb871534ba1a4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -21897,25 +21686,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5a39435fe537cd00": {
-   "title": "French Crypto Holders Tracking Daily Report 32% Scam Victimization - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMk5qLWlQQkgyZzZLWjF6SXBzZEJUMEw5cDJwYS1pekhndW4zTWZVdVNoMmNKUzYwXzBFdGFHUWhSM3dKd2M2dVJhV0VSUFNTcWotTC1Yb2p2RTA?oc=5",
-   "summary": "French Crypto Holders Tracking Daily Report 32% Scam Victimization TOKENPOST",
-   "published": 1796269500,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796320893,
-   "id": "5a39435fe537cd00",
-   "score": -0.874,
-   "words": [
-    "scam"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "247f3665b7541b09": {
    "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDlfX0owZ3Q5TnJnMnFHMU9acGNvZjhwNGZlVFZCbS1YV014X25nbTAyeUJYb3NJbE1va0dSZDJWVHpSaUJNR2R5Q2lJdUY5akZKMGpPQnNONTg1VTVXclVGSnY0V2wzUGpDMnl4TEZZSlQ2MlJnSGdVSWNXWnFvbUZzNUVxUFBLbHc2MVAxSFZXWkxmNHI1YWNNcnBucDdvOEZtT3JFcDAwb3hZOHpod0VxMnVYUUV3SVhWZ0NuR01OalVuM0lVSnp1dlBOZw?oc=5",
@@ -32297,27 +32067,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "32261cedfd64d7fe": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOWl1OHlKbVpxSVVVYmt4bmduRGg3U01yNXZjT1czSDdLajREQUU5YjRza0d4bEJnMHhnWHZoWThmUlA4T0MxVVZaMmlZZkd1NFB2U05mVWxvblJGQTB2dkZTX3pORENUMVZ0M0h1akx4d0EtZ2EtV1lPMTJaZGpVU0prMmlZWklZNDdiT0FVbzNJU2lYVGtvV1BUc1E4b3pVMmVMdWFUYVVNWlFvdHEyaEVLaC1UU0dKa2NON0gzSWljdVlFU0I5Q0dzc2YxcnRHWmpabm1KVVp5d0tYVFZybG10LVc5eEg5Ui1xUkVQc0ttY1lfU2c?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends www.tmgm.com",
-   "published": 1796269503,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796355667,
-   "id": "32261cedfd64d7fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "b88b2e298ca6b6fb": {
    "title": "Algorand Crypto Surges 30% as Quantum Encryption Concerns Hit - The Market Periodical",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU1HSWN6N1RwZW01TFp5cV9IYW5nazh3V29IZ3QzQjlXS1A3QjlhMU5VbF91aVBNTTdIUXQ4TFlwNUNDY3piSDlQdzNES1RjNmhwQWl0cUV6QjB4bUZSSVR3U2ROVGstYVBfYjRpb0Fra0l0cTVRbFJydGtKS0pOMldjVVJGMUpGZDlMUXJHeUVmMlFaNlNNdGJFTi1OR1BCV2ZNYU14SFhoenM5UkZqQ2VMbllfb1dDd0E?oc=5",
@@ -32492,7 +32241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f26f241fd23f59d6": {
    "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - Coinpedia",
@@ -33646,7 +33395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0af5053711f6b694": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - Yahoo Finance",
@@ -34728,7 +34477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "43f0962ad98ebbe8": {
    "title": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" - Agenzia Nova",
@@ -35268,7 +35017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1bdbcc303fa448f4": {
    "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
@@ -40728,7 +40477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7bc2a1a461bbe979": {
    "title": "Gnoland Mainnet Upgrade: v1.8.1 Rolls Out With No Halt - CoinGabbar",
@@ -63388,7 +63137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ec3336f8d07f2993": {
    "title": "News Explorer — Solana Foundation Turns Heads With 'Don't Waste Time With Crypto' Ads - Decrypt",
@@ -63945,6 +63694,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "7e1c42668aa71755": {
+   "title": "Bitcoin Falls Below $42,000 Before Rebounding to $45,000",
+   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000",
+   "summary": "Bitcoin touched $41,679 on Coinbase and $41,666 on Bitstamp in the same minute Friday, about 22% below where it traded a day earlier.",
+   "published": 1796442328,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796442660,
+   "id": "7e1c42668aa71755",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4291b9860298c9e5": {
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5RmpETVZMS2pXWFp4aTlDYWwtUE9EbTdoZXpHVGR1aGRZUVpKemZWbUZuNTkxUDFyRHZPMHd6VV9QbGR1SVU3Nzh5dFJxT3NyVzN2clVCTUhFZ1BWVldia0QxSEJjaVprVnBNNWl5cVQxVzJQTk1RY1NB?oc=5",
+   "summary": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Bitcoin Magazine",
+   "published": 1796438037,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796442660,
+   "id": "4291b9860298c9e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5f1d425ee92fddf7": {
+   "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRkYm15R01VUGNQVHc2M0xjeTF0dW9SN3luNlNfMk83WnpmVzBqeHd3T2pPUDQ0cVM3T3NXT1Y4MG1VLUxrZ2pEeTBXdk1nX1NMV3F4MHh0VXhtMlpkY05GWkpvRTJReFQ0emNjc2JDSFVrUU1qckZydGxNSWJhLVZnVGw3VlhNMVVTaVFCckRyZGNDTjNrOXBNMUpnOElyeUpNc0lmVEU3bWRoeG9yYll2MFNZeUFRa2c?oc=5",
+   "summary": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 CryptoRank",
+   "published": 1796367372,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796442660,
+   "id": "5f1d425ee92fddf7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "af9a23f3b19beedf": {
+   "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
+   "summary": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock Yahoo Finance",
+   "published": 1796440440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796442660,
+   "id": "af9a23f3b19beedf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
