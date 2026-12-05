@@ -1,111 +1,5 @@
 {
  "articles": {
-  "e92668122d221a0a": {
-   "title": "Mistral Adds AI Watermarks and a Public File Checker",
-   "link": "https://thedefiant.io/frontier/ai/mistral-adds-ai-watermarks-and-a-public-file-checker",
-   "summary": "Vibe marks eligible output automatically. Marking is opt-in in Studio and the API, and anyone can upload a supported file to check for Mistral’s marks.",
-   "published": 1796289989,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796290277,
-   "id": "e92668122d221a0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "875082cd37e35e65": {
-   "title": "Satoshi-era Bitcoin wallets awaken after 17 years as BTC plunges 7% - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVhBbUk3Mm1XX3pGREJaVTNMUTJKSndsejN1bG0xbTg5MHZfSHVxT1NHVDJGV0VNMWdmVDNHSG9udGtsT1BMUGRPTjlhT1VVaGhFZjlpOG9ZSEtlOWhsOXFLd2xtcmRzaUtZNzFnYWN6VkVZMnZEaW9vMnA2ZkFRM052S1NvM2lWMUhaUlNFX0E?oc=5",
-   "summary": "Satoshi-era Bitcoin wallets awaken after 17 years as BTC plunges 7% Crypto News",
-   "published": 1796290016,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796290277,
-   "id": "875082cd37e35e65",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae580c1e05d9b8ce": {
-   "title": "Solana Developers Target March 2027 Mainnet Launch for Post-Quantum Asset Security - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3FyazB6d3QwSDVyUk11V0Nab2VFUC1EcFdtb21nSnAyNUd3NXVsRk95UlkzS2FkUmR2SkRXbXlad0g1UlA2MHBwWGhaTFU5ZjB2TFdXU2VVMU9mOFNHc3N0eVRvNmJsWDYwanZ2SGFPSHZNaXRka2lWYm5aZzJUTC1hVDJsem1JaEpxM3lzWFJhM0oxeGh6Y1ozOEdvN08zYnM0SEc5cw?oc=5",
-   "summary": "Solana Developers Target March 2027 Mainnet Launch for Post-Quantum Asset Security CoinGape",
-   "published": 1796289839,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796290277,
-   "id": "ae580c1e05d9b8ce",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b44cd097666fee87": {
-   "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-   "summary": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
-   "published": 1796290260,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796290867,
-   "id": "b44cd097666fee87",
-   "score": -0.442,
-   "words": [
-    "jump",
-    "slumps",
-    "up",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "02f1cbb0da867aa5": {
-   "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3N2N3o2Ui1aNExSWEpBMC1NNE1wS2duMHRSUWtuOEZxSDMyWkEyUDBpaFdjTl9TblBfX0U0LU9MbGdhM2VteUNBWDhMT1pkdU51cHhFOGFoZ0dBWkI1RTRpeXB5OHBleUliNkx6NVpPbnlRLXVOTjFSR3h6X1hJLXE5U0pCVHlCTGk3VE1MSzZNNjdrLUp4elFNWVRFZTYwbkRUQ21ScXNHYUQ0RE9RcS14UGZEZ2tVQVlGdnFXV3o5Q0U?oc=5",
-   "summary": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger MarketWatch",
-   "published": 1796290260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796290867,
-   "id": "02f1cbb0da867aa5",
-   "score": -0.678,
-   "words": [
-    "jump",
-    "slumps",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ae2ff1444bef56c4": {
    "title": "Elon Musk says Bitcoin is safe “for now” as he explains SpaceX’s quantum statement omission - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWXliVHB6OTBjc1hOaEJUQTVvTTVObjRHRGJsNjg4RWxHMl9KYTRKZDdPUU14eXJlVnJDM1ptZlZHMFFNUW1wNjR4a2d4OVVyU0Q0N3U0bFBvRmtHaVBwZThSa0RpcW5CTG0zMGdJZzJaOHZJdWtfbDNaSE0?oc=5",
@@ -124,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6b53e9efe4c87e03": {
-   "title": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEV4d0xOeFB1bXRvODZzS2pmODh4d2JyVlRKdEphWG9UOEs3TG5CSndjSDBvRC1QUG56Y3NqejJIOW01dWJ5WDVNQmtydkJOYVlZNVJjTUJBRW5QU3pXX0JLdVZLTVQxZXpnQzE2WldDamF0ek9hSkZkN2FzY3dBYzBMbTVzRVI2TDBDMWlLR1JiQjFzTl9RUGR5ekIwMkNoNFBpallIRHJOMjZJWW4xLUFtWlBTVUQ0MGt2cWIweW9WcTA2WS1uMA?oc=5",
-   "summary": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike TradingView",
-   "published": 1796289923,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796290867,
-   "id": "6b53e9efe4c87e03",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9be89fe8c3a43ae3": {
    "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease - Benzinga",
@@ -200,44 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "61ab14bf646d002a": {
-   "title": "Better Buy: Dogecoin or Shiba Inu? The Answer Might Surprise You. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDgxSkszendKZXZOVzkweFZIR1JWcVdyclA4NnFsOU9LM1ZUaUY5QU5vVVZuT0xtQUZLV1pyYXZFNGhHSm94aER3TFhBUDdLODBwY1pkMUJHclY0WUpmSU4ySkhienhvUFFlN2FtbkhMc1h1WWUtR3g3Um9BaHQzVVc1NjlnMXpQRjFsSlNLVkxSTW9MTUJBdUVaWmp4QWs?oc=5",
-   "summary": "Better Buy: Dogecoin or Shiba Inu? The Answer Might Surprise You. The Motley Fool",
-   "published": 1796290142,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796290867,
-   "id": "61ab14bf646d002a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8272b0e292f2fed": {
-   "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - LancasterOnline",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeUdSMFUyekpTMlR2TjNCdm8zRHJ4TXprajhseTBNeVNFZTI0WjN0OGE3aUt5cldFVTY0QzN6dnhBLUJRQlhfenppbS1LMGxONUt2VUZKZHZ2eGNueXU2dmIySWVpcEoydUVDd0hSclVPM2ZyMXZmRWhaOVlJeDNIeFRtVU5vR21qbUZrdzF2R25wQkJDQldhQU54WHdERmlNYk4tbmg4TmRxelhYNUJvU01aM0tUZEsyOWZndmptZ2owRzdtZUZaVlpzaldFNFZNMURsQ2tJNmhwdDdOa0RRLWpkUVJUajBkc1FQX2hXSGIzeHJlbE9kNmhzUG9hQQ?oc=5",
-   "summary": "World stocks are mostly higher as the Nvidia inquiry widens in the US LancasterOnline",
-   "published": 1796290200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796290867,
-   "id": "c8272b0e292f2fed",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "642cb6bab26d4ebe": {
    "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease - Yahoo Finance",
@@ -533,27 +370,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "29c8cbc0cb985ae9": {
-   "title": "Why Is Cardano Crashing Today? ADA Drop Reasons And What Comes Next - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2lteEF5TDVtTkQ5SVJNdkt0ZE1TUFFCX0txbzJ0M2JodlZqWnRMU2dsRVlVUkZtakZHVkcwWGowWEpudGlvbDJIRnMxN1lWOVRLWHVEUjItTUx0NWRBS0U2OER0YmxyblBxYjVTT3BsWUxqdThYQ3FxZkNTY1JMU3kzYjRVVVlzM3MweWZPLTFTQQ?oc=5",
-   "summary": "Why Is Cardano Crashing Today? ADA Drop Reasons And What Comes Next CoinGabbar",
-   "published": 1796290200,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796292084,
-   "id": "29c8cbc0cb985ae9",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fc333679333e729": {
    "title": "South Korea Requires Registration for Cross-Border Crypto Transfers - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk85eGdQYzZBeGc5TGllQUIzVjV0SnFjMk9jWlZCWlAxM09EX1dYR25sU09YenJsdVBWTVIzRTJMcF9MWGlPb2sxRzlXb05FM016MmVUV0lKN0x5UWhrdXlwU3lHVVE1UTdORnpGd3dla0tJb1k4UlBhOGlCanZXNVQwQVFNTHhsMTJna1VWQjlaZ0o5bGhRTjRn?oc=5",
@@ -771,25 +587,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "49e80611b71f2fc6": {
-   "title": "Dogecoin Price Prediction: Wyckoff Setup Signals a Major DOGE Reversal - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUk9qc2doeVJseDlYNXVwWEhYY0JDZEhjOTZyT2duQTdieTVlTENPQzFXNnNPR0cwRUZmZ2cwM0ViOXQ2OUl3ZUEzS3VYT0pWSFo2Wm9IZ3h5enVJMVNyLW1qQWZxQ3lCS2hCS2R1MFliOWNGWDdaSkhXS2lxR2tyVzJwdWQ4a2tNNkE?oc=5",
-   "summary": "Dogecoin Price Prediction: Wyckoff Setup Signals a Major DOGE Reversal CoinGabbar",
-   "published": 1796289840,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796292658,
-   "id": "49e80611b71f2fc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a7842f8f1d0dc44a": {
    "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm00UTYxdnNfazVmWnUyZ2hjdjVsNW5sR1djb2FRQ2o3dzBmUEdONnMwak5wd2p5NXVfZlFuTHo4Nm00RGN0dGFZVUNRNmNUY3J5dUxocmNSMXE4ejhRWHFXUU5LTERTNmh3RGRaRmZRMU52T0FCbk5lNVUtcUhzNDFLNkpsOHlQYjY3TERZVUltTGN2Z1hvX0hGcW1mQnE4MEE?oc=5",
@@ -806,25 +603,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "34949daec14c60aa": {
-   "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - Post Register",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVThVYTFtNF9xVFNrRl85YjFZWGRWWUc5N1BBaTQwZjBySlpsZjlyX09uWnR4Yll0OTFBWFY4SVQ4b1RfdFJudmhkR2gyRkJ3MjRKYkJHX1Mwemd6SXZ2TlQzV1R6Zkp0cVBsbXJLMVVqNlQ5YkZBM0hXY3VBN0dBR2lzZlBhMjVuWUhfQTRCcEVuSVJFTzB1MU9HZXd3cmVITXN5d1VLaXBfMUc5WlVLeVE1cFFGZzF5Tm5kOFhGSVdPb25TeTktb3drMG9RQnlkbUZ4MkpZa2RmdGt1YWNOenpTN2E2V2RMN0doUnJ3?oc=5",
-   "summary": "World stocks are mostly higher as the Nvidia inquiry widens in the US Post Register",
-   "published": 1796290200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796292658,
-   "id": "34949daec14c60aa",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "7924c557324f7913": {
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
@@ -971,25 +749,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2f5362f2ce15d4ed": {
-   "title": "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORElvUFc4WDNfR1J2SWxLSUFOcGRxUk9MMU5TdGFyY091ekxWLTBDMVQ2OVhjcVpZdXhuQjdNSVNNOV9QdWpwa2VaZEtTRFV1bm5GOGVjS3ZmYzRmVzh0cXMzbmNBU3J0X0R6UDUyMkgwTnZnQ1FZVDFLaGZfWndSMHAwaTJVZklyOC1CMkg3QTMtb2FLYk96b296ZWdncEF0YUZCdHI0dkRkcTBkcUJBSGY2MG5iMFhNZ2YwYlNFNGQzRGNkMy1tV1VnQnRSYWppa0Vr?oc=5",
-   "summary": "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears TradingView",
-   "published": 1796289699,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796293258,
-   "id": "2f5362f2ce15d4ed",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c3e0f46d2b797e71": {
    "title": "Crypto market drops below $2T as Bitcoin slumps on quantum alarm - MLQ.ai",
@@ -2346,25 +2105,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "d6ccac25e69e8581": {
-   "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - Oskaloosa Herald",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEdNQlBJX3pnMTdiQmZ2NEtHYU4xSW5TSXM3MVpIMTdxNVpzSE5XbTJHNmZXUHFqek1NZEM0T2tjUkVHbk1VMUd4dUxDZXdOTlVKX0FlaXlqcGgwcWRVT1lRQUdoMFJzWU5nTllyQ3VEX2hOQklYYmhud2F2NFZHQ1RiUVVXWWRGT1hSRUJTaXVkUEt0RjFna2dmTnViS0tlSElkc2FfWG5HUVlKYTdObmJhOUlRYllLRzcxSGFSamVrQzlNNl9TWlptWlhzbUl4bFBpLUF5NFhjeHZnLUZCQzNIYldiNFZNUXZLeXcwZ1J6MzBTZVh3?oc=5",
-   "summary": "World stocks are mostly higher as the Nvidia inquiry widens in the US Oskaloosa Herald",
-   "published": 1796290200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796296263,
-   "id": "d6ccac25e69e8581",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6cca4296d7ffe5cc": {
    "title": "Cargill: Fair warning: Interest rate caps will be a bipartisan economic disaster - WyomingNews.com",
@@ -14427,25 +14167,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1796289900,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796321467,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "f1e8d5205d56c08b": {
    "title": "Dogecoin price: Polymarket US files amended DOGE contract terms - AD HOC NEWS",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjFOZ1h0VnRPZ1lpSV9yT3RlOVpOakR5cFdCQTFQbGxUeTBlRmNqVnU5cUJ6YVM3MVFIODlxZlEzQVRVdmExVUpQY1U4a19ZRldtVmdvSnVaNDFnMFF5bENtMklDbGJGdDZiSEs2V1NQVWhjZXVYSkxoSjNNM1ZHOEtKTnVLSGZyNkhCOUtydGFjSHBxZXItYnJCRVlUSU5EUXM4N0tfVFJZZlFVX3RGNzRBRUxjRGgwOTJGbk1DV2JWZw?oc=5",
@@ -16265,28 +15986,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a30cb41a3d6df409": {
-   "title": "Bitcoin ETFs Snap 10-Day Outflow Streak With $190M Inflows - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTdwU3o2TXFMamU2NGY1bzJUVFYzWVpFUHZTWW1KOHpvaGkzeDlDQlJzSVRHLWNuaGRzNVN6QjdydXRmdGZBd29nSUxjeXZFQk5QbkJNZVhlMnlvT2Y5N3pRTWh2SGZRaTV3OUZZcXl3YWg0SnU1Z3JhNm1HSjl2d1lKT1RTY25xRlVwWDlEVGtZN1RvLW1ieWtERjBwTmN1SlhB?oc=5",
-   "summary": "Bitcoin ETFs Snap 10-Day Outflow Streak With $190M Inflows The Market Periodical",
-   "published": 1796289870,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796326874,
-   "id": "a30cb41a3d6df409",
-   "score": 0.149,
-   "words": [
-    "inflows",
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -30446,7 +30145,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c4edc8124a7d7639": {
    "title": "Wall St Week Ahead-Fed interest rate outlook set to test US stock market's rebound - www.marketscreener.com",
@@ -30862,7 +30561,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3a4ce1c87301fcf8": {
    "title": "Treasury yields move lower as investors await jobs data - CNBC",
@@ -32120,7 +31819,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4fb4d48a2eab7bd2": {
    "title": "Top CD rates Friday, Dec. 4, 2026: Lock in up to up to 5.15% - Fortune",
@@ -32817,7 +32516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f2bcae89f62d0606": {
    "title": "Buterin Drafts Ethereum Fee Overhaul to Make Quantum-Safe Privacy Affordable - BigGo Finance",
@@ -33331,7 +33030,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2af2f4f14bbff877": {
    "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
@@ -34871,7 +34570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a6e3a3ca28405b65": {
    "title": "XRP price at Dec 4, 2026 at 9am EST Prediction Market - Robinhood",
@@ -36173,7 +35872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "916b8ebd7cbc8e57": {
    "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Yahoo Finance",
@@ -37531,7 +37230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6cfc9e25f328123e": {
    "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - TradingView",
@@ -48548,7 +48247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4deac0e224bd4029": {
    "title": "BNB struggles while oversold conditions and prevailing sellers cap any recovery attempts - Traders Union",
@@ -52664,7 +52363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52681,7 +52380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
@@ -55107,7 +54806,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "09e21757026cf51d": {
    "title": "Chainlink fell 8.03% in four hours to $7.46, ex... - Pluang",
@@ -56029,7 +55728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "83712f32e720a6f3": {
    "title": "Intersect weekly update #140 Dec 4, 2026 – Intersect | Building Together to Drive Cardano Forward - Intersect MBO",
@@ -56590,7 +56289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8e05b9608855659c": {
    "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
@@ -57372,7 +57071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bd96754275060576": {
    "title": "Pump.fun Block0 Fee Goes Live at 1% for New Coins - CoinGabbar",
@@ -59654,6 +59353,159 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "e49e0d62a93c1e01": {
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcF83Z0NTamZ1THY5THJNLW9jTHhYYTg2NmJmQS1SODhoMEU5elk0X1JISUNLSlBOalZubHp4Ml8tcndXby1NSTNQQTIyUzRRZTUzNjBFSVU5YWt6d1BHMEtSQnA1TVU5aEVzRU8zTHhoMDJTTVJYSDRRWUJIYUtDdDZKRDQ3d1NlWFRRc2lYYnpSVGFfbEx1N2FaYVVpTHR2YWhDTE01dnRxYmtUS29SR285OGF1Z2I1Q2dVdXRQNA?oc=5",
+   "summary": "Lottura unveils blockchain-based transparent global lottery powered by crypto CoinDesk",
+   "published": 1796461200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "e49e0d62a93c1e01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "081cf7d6576b2410": {
+   "title": "Why is Solana price down 14.9% today? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXVnYkEwTmRmOTZvaGx5RXlySzhDN01rV0VDM3UtX1d2b2VROEYxMjZ6OWYzTlhoYU85SnBzdWxlMWZodDJaUTdFME0zdFBKenZFRTZWN1A3ajV0LXhGM0Vud2FaRVJ3VjNDaHQ2MU8xbUNKRXZGUGRJd3drU2Q5VDliTFpkaWNsWU5HZjV1YzJhMTZCSkNJajlvVmk?oc=5",
+   "summary": "Why is Solana price down 14.9% today? Traders Union",
+   "published": 1796462432,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "081cf7d6576b2410",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8f3c1b09c3f388a": {
+   "title": "What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcDRlTGUyQmxfUlJibm5CUlRGV2RFZFhVSzFDNzJuMHV5bjluaGNUOVVuckxGek1QWXRNR0VidjM0MEdzRkJtcmU5dmptOVdxbU83YTlsbDcxajhXNld4dndjZFhBdFdheXRDN2pGZGt5cUR6LW9kWHEzV2dmalZ2MVBiYnFnOVRxbVBNQURuRnNCNnVrbDdBWWlyWFItU2Nodk1DZUhCU2tHMmYzX09WeU9ZREJhRTF4SUloWlNLZjk0NnlmblF2Y2ptNTBRRmRmalpCQllZWlVkeTFpT1hKUDJnQWxTdlo0RlAwYXVRcw?oc=5",
+   "summary": "What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. The Globe and Mail",
+   "published": 1796377978,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "b8f3c1b09c3f388a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "304464c75c665df8": {
+   "title": "How XRP and Multiple Stablecoins May Interact in Cross-Border Payments - The Sheboygan Press",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzF2dC11NlMzbkxuV1pMWHI2RGY5WFduM2dvQVdZY1VFbl90YU8weGloMFZhMnA2dXhwV0hhS1RacDM3TG1oQlFqbDZrdS1NRzNyRExTT1ZGOXBTd3g3RzJqZ1IwNmNMQW5IVE9rRFZpOEZBVE9EdkZ2d3RIYnQtWDJmZjl2WWxSYWNzRnktcDJieUVqNVFRUEZMU1dhaThDT05nUkdHTTZjdFpXUVNhSGlnVU91Zy1tU1ZyRVZXYmdZNHZlVU9HQXppMWxSLWVwSjlBYUNnYmxIM0JGcGxjVU9mM3ppNzRaV1F3bFZQODg?oc=5",
+   "summary": "How XRP and Multiple Stablecoins May Interact in Cross-Border Payments The Sheboygan Press",
+   "published": 1796410260,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "304464c75c665df8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d54b76d59bd6103": {
+   "title": "Elon Musk dismisses immediate quantum threats to Bitcoin - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFM2WVFpemhUZ3FIeWxmSGVWVnZIRFU3dUtaek04aThVS2w3UWlZbmgzeWpEOGdjWVpEelJxbzZQSXNEU1RLTHBxT3ItNElTa2w3cGFRZllPZHJBaDFFcGlrTnVQQW9XbmVzRFdvUzczN3NuSFA0cFJxR2JXMnVVUkRoM281ZWJRQ0dCMA?oc=5",
+   "summary": "Elon Musk dismisses immediate quantum threats to Bitcoin Crypto Briefing",
+   "published": 1796445059,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "9d54b76d59bd6103",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c75d643719c4f5d1": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1796418060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "c75d643719c4f5d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d485b6401b59a65f": {
+   "title": "Mike McGlone Says Dogecoin Should Go to Zero Before Bitcoin Bottoms - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XZXdDampmTDhfRWdJVjdqeDM2VndMbDFtdk1DY3oxcVN1RlJYMmhRcEgyYlp3Y0paeFlzaEVZMERPZVdGR3FwSlB6TTBuSWxvZWwzeUx6MWFvQQ?oc=5",
+   "summary": "Mike McGlone Says Dogecoin Should Go to Zero Before Bitcoin Bottoms www.tokenpost.com",
+   "published": 1796461535,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796463076,
+   "id": "d485b6401b59a65f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9f470c99ddf7f9e": {
+   "title": "Nvidia workers confront scandal, stock losses and poaching - New Hampshire Union Leader",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ05TUU43SlJXVkhnRnItVFpLaXV2VnBUT0NnSFg1TE1LcElOOVZVTWMySTlEM1dRSUV2R1pIdjZEcmhzcnFEUmVhR2x4UmNQTWlTbS03WHMybEZ1NTdPZDVqd1A0aXQ1dGo5a1JBUmpVQXN5dXR3ajRvZUJuWU9EQ0RIQlgwR3otbjFrWVptSFZCTHMwSmpxS1FkTW80Q2hDQ3BScC1GbkhraXFfaTE0WDFHbw?oc=5",
+   "summary": "Nvidia workers confront scandal, stock losses and poaching New Hampshire Union Leader",
+   "published": 1796430932,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796463076,
+   "id": "e9f470c99ddf7f9e",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
