@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 541.84,
    "entry_ts": 1796443286,
-   "checked": 1796445660,
+   "checked": 1796446251,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "68",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.72,
-   "last_price": 44612.4,
+   "unrealized": -4.68,
+   "last_price": 44445.8,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,7 +74,7 @@
    "risk_usd": 9.65,
    "notional": 251.9,
    "entry_ts": 1796443286,
-   "checked": 1796445660,
+   "checked": 1796446251,
    "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,30 (13 zpráv za 24 h); trend: cena 0,1190 $ pod 50h průměrem 0,1334 $; RSI 14: 32",
    "quality": 62,
    "trend_ok": true,
@@ -132,15 +132,15 @@
    "risk_usd": 9.65,
    "notional": 275.75,
    "entry_ts": 1796443286,
-   "checked": 1796445660,
+   "checked": 1796446251,
    "reason": "„Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders“; sentiment AVAX −0,32 (4 zpráv za 24 h); trend: cena 5,360 $ pod 50h průměrem 5,889 $; RSI 14: 32",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "70",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.0,
-   "last_price": 5.434,
+   "unrealized": -3.38,
+   "last_price": 5.422,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -4214,14 +4214,14 @@
   ],
   [
    1796445660,
-   1974.49
+   1977.15
   ]
  ],
  "next_id": 63,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796445071,
-  1972.77
+  1796446251,
+  1977.15
  ]
 }

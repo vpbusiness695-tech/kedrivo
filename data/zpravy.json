@@ -1,75 +1,5 @@
 {
  "articles": {
-  "7c1bc7fafa7a2731": {
-   "title": "Cloudflare CEO Flags RSA and Elliptic-Curve Risks",
-   "link": "https://thedefiant.io/news/security/cloudflare-ceo-flags-rsa-and-elliptic-curve-risks",
-   "summary": "Matthew Prince urged a move to post-quantum standards. US officials said recent AI advances posed no immediate and widespread threat to the cryptography implicated in industry disclosures, but did not name the algorithms.",
-   "published": 1796273104,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "7c1bc7fafa7a2731",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed1e8153b72f5b7d": {
-   "title": "US Prediction Market Ban Targets Congress, but Faces a Separate Test",
-   "link": "https://bitcoinist.com/us-prediction-market-ban-insider-trading/",
-   "summary": "A proposed US prediction market ban targets senior officials. A separate congressional stock-trading vote exposes the distinction between proposed restrictions and adopted legislation.",
-   "published": 1796273235,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "ed1e8153b72f5b7d",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1fe3f5faffa487a5": {
-   "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
-   "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
-   "summary": "The Dec. 3 rules require advance registration and bring covered cross-border and certain self-hosted wallet transfers into foreign-exchange reporting. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796273417,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796274090,
-   "id": "1fe3f5faffa487a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ca466eec8f5af224": {
-   "title": "Telcoin Network Mainnet: Genesis Is Live, but Can Users Access It Yet? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29PVmFrVkl2MjFPVldFQTJNOVMtZWllbVNaZnRqd2tYaWtkS0l1NVM0a0s1M3VoZVBoV1V1bW9VaC1NMWZMSVJWYmhlWVhGQU00U3ZJWWtFTWhBdFZvcy1vQmxIZlNibngtLUFUWGhZOE80RGJ2dkNHVlNSbENxSzJlbk1BWkNPVWs3VUNoUQ?oc=5",
-   "summary": "Telcoin Network Mainnet: Genesis Is Live, but Can Users Access It Yet? CoinGabbar",
-   "published": 1796273100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796274090,
-   "id": "ca466eec8f5af224",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3bbf2d0285038132": {
    "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
    "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
@@ -262,27 +192,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "5db5408d170f8b84": {
-   "title": "Ripple XRP escrow balance down to 30.8 billion tokens after December release - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmk5ZVRTOWdIS3NiQkVjOE1zckNYZ1g1U0VQRFNGcVJzSUlsWWc2RXJkS1JpTHZheGN4cGpHQlVvRkc0QTRXc3lJOFZSX3YwUWdabFV5UlcxOGIxUmNiZU1lSEp2UFBUSE5USnBSc2p3NXM5UHJaQ3dtdU5TeDMtRkN1Q1BTSG41eVMwWktON1ZBMlhET3Q4bFVwTzNEd2hjMmJERTNKTjl3R2pZc2NFVHQwSUxWODV3dG4zVU9TaVpjR0RfaEZJ?oc=5",
-   "summary": "Ripple XRP escrow balance down to 30.8 billion tokens after December release 디지털투데이",
-   "published": 1796272897,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "5db5408d170f8b84",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "24c49a3dbeea2af9": {
    "title": "Arthur Hayes AI Bailout Prediction: Pain Before a Crypto Boost - CoinGabbar",
@@ -1057,26 +966,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "01eea6f45e7fa5d1": {
-   "title": "Binance Restores 95% of $6.3B Hack Losses as Withdrawals Resume in Phases - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJuX2psUDdQeXRST0tfakZiaDc2WUZoVEU4NThVS0tzSEtrQm1JT3FQTXNWUVloR3NubkRoRHRkeTA2OUVDRHJ4S0RpUHMzamI2X280MmVIdXBBLTJPcTJsM2FsRDdLUjYxRlJtdG5rd19PbmdhRnF5SmtpcWVkYk5TbUo2d1F1U2xFZjVtVmVsNEpxUEppMlNyMldaczlsV1V5VlY4bDc?oc=5",
-   "summary": "Binance Restores 95% of $6.3B Hack Losses as Withdrawals Resume in Phases CoinMarketCap",
-   "published": 1796272995,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "01eea6f45e7fa5d1",
-   "score": -0.984,
-   "words": [
-    "hack",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "77e746d81e6f10b8": {
    "title": "SEC Tokenized Stocks Panel Today: Innovation Exemption Under Review - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUs1RlNvb2w4aHRkU1J5X1RRZ1RYNFZvLVViMy1rVVJnV01iVnVCNTBwNFV3cDR0QzNFR0ZDWVA3UGVBbzJaT19yMTBUaDc5bW9LRG5zWW5hSkpWV1pLT2tIS2Y5WWd0Wm13bzBhdmVRWmhZWTFBOWFnTWstdG5TdjhaQ1F5VDRiOXB3?oc=5",
@@ -1578,27 +1467,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1aaccacd3d924f20": {
-   "title": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLUt0d3MzNlM5RGs5UEw0Qzd5OEpFalNsb3R3dXpuX0Fhc3ZZWHVoZGxxZHpQYVM0Z3BiMDBpaVhFYm51RzJVb0V2TFlMZlpzYkJHVy1SaTBiRTRWVDAzR1FfcTNvQ0ozTU9KejBtWHhSb0t2QndSNTJRRnliRy1QN3hOVVJOVGp4QXhBRHUzWlA5S3Fo?oc=5",
-   "summary": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade CoinMarketCap",
-   "published": 1796272996,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "1aaccacd3d924f20",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "af90b9425fafef5e": {
    "title": "What's behind Litecoin's latest 7.0% price pullback? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3g3cVFlN0U5Q2VoXzZCRGVIX3BFTFhkVWhXUXlIOTVxRkRRNmJlQk9SRnVDaXl5c3QxeGxUN2pmdmY2Rm1KSjEzNHREWjNHLUdGaDVTYmh0ZlVJOW4wRlpuakRNazhyMGFLb050MFZFZzd3eEpjYl93VEJkbVcyZnc2NDlvaXdLaC1tLXEzT1h5WkFFUDN5a3JxbVV5c3JVUEE?oc=5",
@@ -1912,27 +1780,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6dc674abc7fcd9fc": {
-   "title": "Bitmine Buys 28,086 ETH, Nears 5% of Ethereum's Total Supply - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa21kWldEeUFlYUhiWVFNelQ3eUcyeklwSk01bG5IZ2prRVM2QjRWMVRTWGNxZTRvdVphd3QxcVRtb251WEk0anRGQ2FFZE9EVUdXZnlsYW56ZkFEQk9iX3FCSzJWVnZyNjB3QVpFOVMyNWlaYnpSSlJkaVJUYTBhNE9hV1dWci1yVENIUWt1dDE?oc=5",
-   "summary": "Bitmine Buys 28,086 ETH, Nears 5% of Ethereum's Total Supply CoinMarketCap",
-   "published": 1796272995,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796280652,
-   "id": "6dc674abc7fcd9fc",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a2116efcf374afc": {
    "title": "Ripple and Stellar outlook: XRP and XLM face further downside risk as buyers struggle to take charge - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVjFkWHBUa25nM28yN3psS1I1ZUh4QnNIdm5mMldqTVBwb3RnelJzSDkwOWdqZ0k2VVNmWlViWFozdlhETm0wTDQyYkR2bGplOUZxSV9hZGNkWVlIZkN3c1JNVUxGVkhwMlBneDl6RWw5M2JpS0wxd0dmSm42dTFlUUZMRFF1aHlQOE0tZW5PU3FpMW96WTROdHJWZHd2SXl2NXQxS25ZYnNIN013LTM5NWZtMktIYzZkSmpCbUxOMl9IVjNqdVBWdm5KcGNNMjBFTnZBOUFRZnFYejNMRWlzeDdUQVEtVlk2RTRKN1NKWjRUaHVTOUE?oc=5",
@@ -1971,23 +1818,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "45bfb608954484ff": {
-   "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHJSV0pPczhLeDFPWlVsRVlOVXlsc2FyajFXbXRLWUpHM3VsVG5hcVdjYkJLZENpZE9rM1lUelozbnlxUWhtWDg0YXQ4UF93TDBuUk1WN1NOMDM3eDVxc1Z4NzViUEY0VU5ocWxSWF9BNXptT3QtUHBUZHFhQTVIYUxLUl9oSWV0YzJPUndjX01uMm01YjR6SjBRLW1wa2N5RElTbHpqTkVndHRZZDloWGZB?oc=5",
-   "summary": "South Korea makes unregistered cross-border crypto transfer services a criminal offense CryptoSlate",
-   "published": 1796273400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796280652,
-   "id": "45bfb608954484ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "005715b28d41562a": {
    "title": "Singapore Regulator Says Crypto Deposit-Insurance Compensation Is Inappropriate - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZkZhUklUcjBoM1lkQ1RoMEhIRWxEdUhHMk91MUtzdFpBZ1dHYlBSYWxEdUliUTdSbllsbVpyb2ZwYmhzVG9IaGROLUIyT2NVWnFIMWJXcjFMQkE?oc=5",
@@ -2021,47 +1851,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cd73b752a51f189f": {
-   "title": "Bitcoin Trades Fed Rate Path, Faces $80K Ceiling: CoinShares - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNIR3JpSkIzZzJCTjA5T0owYmVVdzNrRmNlaHNSTlJDTnFwbmNyM0o3ZEoyNm9sUmxyVVhJWGIwc1FGNTNBRHhJRjNtNDVNOTBGMFRkRUhxYVNBYWJQNi1BSXNTZFJOWngxeFliRDZ4UWlLd3A5TXUtLTdLaHNPcVhSNl8xc0MwV2pTRlNldVAxVlAwcHZnYWZjWjZUVnpfd056bWF3d1Q?oc=5",
-   "summary": "Bitcoin Trades Fed Rate Path, Faces $80K Ceiling: CoinShares CoinMarketCap",
-   "published": 1796272996,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796280652,
-   "id": "cd73b752a51f189f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a25fa70f7692a66d": {
-   "title": "Bitcoin Holds Near $80K as Fed Rate Hike Odds Jump to 60% - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2JXejVuYnFLUVlqNHhnaU55UXJ2aEtOTzNFU1dCODAwVXJxVkRLWG5MeFJaSkNVcDNVNWlyVTJvRnVJNURNZlFjZ0ZiVjBWNkFJc2tnak1FVF9uVUpLRzg2NjVxV0RNanZqN0dnbU9vODBobDFrd3NaTE5USkNZTUNxay1iY3JHWWZWLXY2RGRUVlBTaHVTdmszNWVHczlBRjBxbF80d0pHV3ZobGtv?oc=5",
-   "summary": "Bitcoin Holds Near $80K as Fed Rate Hike Odds Jump to 60% CoinMarketCap",
-   "published": 1796272995,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796280652,
-   "id": "a25fa70f7692a66d",
-   "score": -0.422,
-   "words": [
-    "jump",
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "f9517e3f4250b540": {
    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
@@ -2490,27 +2279,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7a5ad1e04d18d074": {
-   "title": "Polymarket Launches 15-Minute Gold and Silver Markets Priced by Chainlink - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2otMnpkR3NSMUxMSFNsbXZmOEE4NzB0aVk3a3c3N1ZtdTduN19VMzBPRVRZTWFoNTVIQUF3NFFjU3lUdzF0UThzeUY3S2JGMEI0c2JCT3VQS3FXbXM5V2JpNGpHZjVCV2pkSVV6Z1dyX1VLbnhkcXZNT1lVU19oYXUyX3p6dW9HankzWTBqVFZuS3hVQThZ?oc=5",
-   "summary": "Polymarket Launches 15-Minute Gold and Silver Markets Priced by Chainlink CoinMarketCap",
-   "published": 1796272995,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796281861,
-   "id": "7a5ad1e04d18d074",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e3f2a280f44305b5": {
    "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - City AM",
@@ -32744,7 +32512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0af5053711f6b694": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - Yahoo Finance",
@@ -34366,7 +34134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1bdbcc303fa448f4": {
    "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
@@ -38845,7 +38613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -39826,7 +39594,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7bc2a1a461bbe979": {
    "title": "Gnoland Mainnet Upgrade: v1.8.1 Rolls Out With No Halt - CoinGabbar",
@@ -51794,7 +51562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bdea89bbc13778a0": {
    "title": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53822,7 +53590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -60568,7 +60336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2869009967c866ec": {
    "title": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 - www.tokenpost.com",
@@ -60939,7 +60707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eb1be659554271b7": {
    "title": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips - Crypto Briefing",
@@ -61851,7 +61619,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -62027,7 +61795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4669b9ae825539e0": {
    "title": "Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
@@ -62541,7 +62309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d426cae320cb482e": {
    "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing - Yahoo Finance",
@@ -63537,6 +63305,80 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "473948531d4c2b01": {
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+   "published": 1796445060,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796446251,
+   "id": "473948531d4c2b01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c4221bedead5144": {
+   "title": "OpenAI Research Chief Says It Has Not Proved P=BQP",
+   "link": "https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp",
+   "summary": "Mark Chen said the rumor should not distract from US guidance to move critical systems to quantum-resistant cryptography first.",
+   "published": 1796445811,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796446251,
+   "id": "1c4221bedead5144",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0dd9d87a8563dcb": {
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90U0w0UUwta1VacldQVlNYQWpwLXdYZmxzOFMzWmFPX2dXQTZrempTZ3E2SlNYNDZwTTlVU3VZMWZwY2F2TGNIWXViOGdQc2p0dU9JQ2FrMGhPb1Q2NDhsUHA5MjRJSGFpQlZNcWxsN09Cc1MwWTh3VA?oc=5",
+   "summary": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Bitcoin Magazine",
+   "published": 1796435400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796446251,
+   "id": "f0dd9d87a8563dcb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e68ba493fb0c2dd": {
+   "title": "Solana fell 4.09% in four hours to $62.14, exte... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0ZmFKSzJUQ0VVSVVHZUF4bFNfTFFCSDNPcmdGTWNaeTVmTzFjdFJlYk5BLTR2Si1RQlVmdllpWkdnSGVOUEdfaE9YVmFjQzg4SXJsX1NrUHViTUk3S0NqMUhtbXVra0NWSWh4VGgxUU9fcXdpMGdxUHRB?oc=5",
+   "summary": "Solana fell 4.09% in four hours to $62.14, exte... Pluang",
+   "published": 1796440768,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796446251,
+   "id": "3e68ba493fb0c2dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
