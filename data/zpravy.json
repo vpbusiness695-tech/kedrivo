@@ -1,124 +1,5 @@
 {
  "articles": {
-  "02469e22b047fccb": {
-   "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-   "summary": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
-   "published": 1796294713,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "02469e22b047fccb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "61997cb925425361": {
-   "title": "Why Is Bitcoin Dropping? BTC Falls 11% to $53K - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHVvdUpYaUtvTjVSdGIyeWsyWmJqdHV5c3pwQ3Boc05VaWxwMUlSRTFydnlZSFpoR05kZUp5aFUzZTZRaGVnZjltM3p3VTBZNGZ5aEpUcV9RMDctZUhWbmV4dGs2VWJ5bGhZRVo2VjVuMjN1SVlpZHlES0ZSVEN3ZF9VM0w4TFhORU16cXN6LWpTbzJKVFNiT0VadTFldkVVYWxTWmI3SV8?oc=5",
-   "summary": "Why Is Bitcoin Dropping? BTC Falls 11% to $53K Bitcoin Foundation",
-   "published": 1796294753,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "61997cb925425361",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7fbd8cd43b8be931": {
-   "title": "Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFJoWFdtaGRqZnRkN0RXQ2poUEFMZGNjd2JFVmNQNVZfNnRTenhJU2czejVxMWNXWi1VNVpsc29YcThnbFE1bWdFcEduTk5lQ0dpaW52MVBNZ19UY0lBSFZlMXFoVzdDTzR2alBMNW1iaGJnaWlJSnRiWF9oNWdlWTVvOWgwTEs1ZnE0LUxzMXh4MVVITW9zRVRmb0tHa2NpU242aE1oY0xrTmg0ZWxNOHlJSlBjQTlQTEZJVlhZQk0?oc=5",
-   "summary": "Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption Anadolu Ajansı",
-   "published": 1796294466,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "7fbd8cd43b8be931",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c8138874cbc9044": {
-   "title": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHhEYVFyNmJVelVrcXBoTjEycVYtdmxwS1d2dm9Dcy1yRmlYa3hvRGZYU212QVBwcGo1dkY5N1NPS1RnZ3NSQXh3OWZVbTd3RVpuUVF6cExUc0p1X3JUMVpqTGJ5aS1xYzUwdzJKcFlVYnJYRHZRNDdrcFVVR1lGbkZzMUM4M0NlZWd3Q2QtZFAwOS1SVUFnT0RVR0d4YjVIOVdkYjlyRjRDbUkxanpaQ2VTU1NneWVpejU3NTVxZXVjUkdsZGhoLVVKUnR2a3NfV1E?oc=5",
-   "summary": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? The Motley Fool",
-   "published": 1796294702,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "7c8138874cbc9044",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "24a8c3af2a13f047": {
-   "title": "Elon Musk says Bitcoin is safe 'for now' as cryptography concerns spread - The Block",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFJGd1hrYi1MNmItcUlLOXdzR19fd1hXczhrQWdZbmZ2UUZrYkpYUFdwRlJUajlvdVh5ZGxoeHc1R2JtUnBmRnpUcmJZTjI5RTFDVDJjdEktYWZjRUJDQzRzUHQtSEdYa1dBYlhfNHRZaWc4bjhfVmNEZlF6WVNaWkNwNVByYTBwVy1jOE5PRy1ha1NEcGZ1LXBIQlFBVno4Q1REZnQtMXBRcEg5bFJ5ZXB0WXZDTGlMRjNCMW5XOFJLZlQwTF9V?oc=5",
-   "summary": "Elon Musk says Bitcoin is safe 'for now' as cryptography concerns spread The Block",
-   "published": 1796294700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "24a8c3af2a13f047",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d0c11f4b3d1b054d": {
-   "title": "Solidus Labs Powers Real-Time Surveillance for BingX EU’s MiCAR Compliance - FF News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2E1NlpVNVQtNDdrUmFYbGFKSHBMcS12RTRySlZIRTh4dzZDWXROLXV1TmI2aUwxNG9kSDdzbm9mbUlhMENfak8xTHJVeFg0SHhocDRuM1BwNFo4Slc2YWZiSTdLa1dFT1d2R0pCTkhTWkxXdGJIbXRYSzI4WEd2dXJrOFBqXzdRSEJHS3hteDNoMXdhQVFyRm05NG83TVZ6?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance for BingX EU’s MiCAR Compliance FF News",
-   "published": 1796294616,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796295057,
-   "id": "d0c11f4b3d1b054d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "7bd06d26f298f5e2": {
    "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
    "link": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/",
@@ -194,66 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "77c87f771a0b24e7": {
-   "title": "Trump-Backed USD1 Supply Falls 14% as Ripple's RLUSD Gains Ground - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmpXSlhXS0RVTmdiclExc0V4RHFvXzBWZnM2d0NEZllJSU91RmpHME56LXlkWTlmNUNfekRLejQzbHdLdWxlR3FQVGFQNVdtTEVpQ0dZVzJmdTZQajh1cWlQZ3hYNFpfZmd3SGZFTzh2QmJWMVk5NG1LRU5RNV9SNW9ZcnlHMzFTdE1nc2VESkRhNmpPSzU0dg?oc=5",
-   "summary": "Trump-Backed USD1 Supply Falls 14% as Ripple's RLUSD Gains Ground Coinpaper",
-   "published": 1796294977,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796295700,
-   "id": "77c87f771a0b24e7",
-   "score": -0.0,
-   "words": [
-    "falls",
-    "gains"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47ad5085e0ccee9d": {
-   "title": "ATOSHI Security Breach Update: Team Says Affected Wallets Secured - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGRJcUk1MTRJWkhkYktLbEtJR3pyZWhDd09VcERzSEdBOVBnMV8tMUh6dFpwdHFSd3hkUWFrYzgzTUE4TXVfbmFNMzF6c0JFUVp2Wnl6YnA4LUppa0RrY3lpa1MzNEFzVkZfbjFtZDVwYnAwT0hXSHRjMjhKenBzVWNENmktZw?oc=5",
-   "summary": "ATOSHI Security Breach Update: Team Says Affected Wallets Secured CoinGabbar",
-   "published": 1796295000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796295700,
-   "id": "47ad5085e0ccee9d",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48af7c1134fa15f5": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLVdnVF93WTltc2g3MmFnb0JKTnNPaE1UMGpIOWQ0TFFyUFQtVG9HY25HdjBPVVRDNXJtYVlFQS0wcXM5WlNGNXgtd3FORVB5QWpROXg2RkpOdmRkRjA4LVkwaVp4RVhmMmJWQ0Y4MUdRck1NcWVpYUVrQzI1aVYybmNRM1FIdmNxdThKTWwwQk5PczZIT2dQbkctbWthXzl0cUhGSXR0UmlFS0wxTjRteUJheEktOFhzVzdJejJkdnVWWGpmWDJFVDRzVzJGT0hZZGJTUDNLQmtaTF9kZmY2UzdFeTUzLUpnTlhCM3lsbGJCTGZKZzNFRmdlNEhUd1pGeFhwWnF4cDA1ZHQ1?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 The Globe and Mail",
-   "published": 1796294949,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796295700,
-   "id": "48af7c1134fa15f5",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "0768f5a05f497f85": {
    "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
@@ -540,25 +361,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b5ae7081aa87afac": {
-   "title": "Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNXdJLXRGREZ6b05LUE5FUDhfenpnX2hsMy1qNngwb0hHMHVQY0ZIRUNDRmFtbzRXdUpDYnJkYUt0cGN4OVUzaG5Lc3l6dkwyWl9vbFBnRDRpeWlWUW9vN2JORWNUMkk0VVEyU1ZKVktNSXRzM1dlTDlBSjJuZ3lhUkJwSGFuRlRtUklTUS1RZ1JkZHhJRFFwSUtDVXBaY1dsdlE?oc=5",
-   "summary": "Justin Sun Paid $4.6M to Dine With Warren Buffett — He Brought Bitcoin CCN.com",
-   "published": 1796294695,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796296861,
-   "id": "b5ae7081aa87afac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4cfdb44c64972397": {
    "title": "Ethereum Nears 90 Session Low as ETH Falls to 1574 Dollars - cwibc.co.id",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aUVExNW9jNV83SXhOTU5ZcU9XZkI3S2pjT0VzQXdlV2dkSXgtLW5PWWZISTFiM1JvQ2hLTW0wb3IxRHlySURmRjI5LUh3R2xMY01ENGpIck5manNFRVlkUDB3?oc=5",
@@ -611,25 +413,6 @@
    "score": 0.834,
    "words": [
     "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "daeaaf9a78ff5301": {
-   "title": "Nvidia Stock Premarket Today: NVDA Drops Below $149 Before Senate Hearing - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGtTWmh4eGF4VjlTRld4NUJ5MmxyTlozMHVZWGZDTzlJaEg5OVA0UnV6ekQzeTVNZW1fMm9vMVZnYklveFhnVlJSNjRXeDVuTkctel9pOTVRU3B5aUJKVThvbWhfRWZGdm0xZ3QzOG1fbDhaNnNKOTdpMXZVUzlWM3RnRGNlZmpkb2Y0M1dfd1JZcUV0czNyT18yaElrUWtBUEd6WC1Hb1ZWRWU0SGlhZtIBtgFBVV95cUxPX2pzYi1ubXJfZktXOWFlNVlTWFdZY1lDd0V4TGZBaU9WZ1JzbF9MUjFOWl9CSm5oc3FfeDBCemlZb1VPZVFDOUVRcmlCc19WSGpjYVgwa0NfTGNsR2lmT05OaDIxS3V0Y0ZkLXZGZEVBWWNNRzd5X1BfaFIyUzBNU01xTHlpSWhCUDVkMS05QWJUTWJoRlBJUmJ4Tlk1V1ZTSHR3dWh1dGxnQzdqR0VraHh6TEtwdw?oc=5",
-   "summary": "Nvidia Stock Premarket Today: NVDA Drops Below $149 Before Senate Hearing Coinpedia",
-   "published": 1796294845,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796296861,
-   "id": "daeaaf9a78ff5301",
-   "score": -0.537,
-   "words": [
-    "drops"
    ],
    "coins": [],
    "macro": false,
@@ -1171,25 +954,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "9491841c2f6b2e41": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPV0VqVHNCNUZlTm9xRFhTZV9velNRMTlWQWRFb05pbDFDRW1ldlRfRHdMeFJxVUFHZVlYMy1rTmN4cHJqOUtJRXYzSmh1eEVkT2I1OFhWNjBEYU9SQ2VRZkk3ZVhfX1BGNVVxUVVkU2N6bnBoa0RMd2VCLXBLSURBb2ZkOGc5UzNRV3lGaUNtd1J1SnFaYnBWRXNpejg4TmNqSXItSFpVQTJOd3hYRHBRYXpjSndlMHB2RmR0Y3h5MGhsTjluY1ZWejZiZzJLUjhpVkJJTlQ1Q2NiWW05QlN2Q0xlOTNYQ1lwQzZZRF9ranhJZlhiQXVuVEZPWUx1d0s0cG5maQ?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 The Globe and Mail",
-   "published": 1796294568,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796298061,
-   "id": "9491841c2f6b2e41",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "a41c0ef5f0758ec7": {
    "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - شبكة تواصل الإخبارية",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95MXB3T1Zkd2s1NUNNS1VaMHoyd09PLTFIVUM5Z0VGbGM4OVREeWs2akJ0ZVpwTlNiN3ZvZU5DeFZLeFRtYkRMOWJadEMzbWlyRjBJ?oc=5",
@@ -1410,25 +1174,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f200e4d4ed4aea73": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOXJxeTJLZGpYTEp0ME13ZkQ4NDBPb3M1NlJjUmotYzdPWURPQ2RoZjU5WjFsN2MwU1pLZzNVczJhSl91QThrVjRIdjRqUDFEdGdjN0RUOWNXN29BT1dSVDBXdUR0Y0tMcUFOVWg0T3ZCd0NrbmxHSVVhOEl1X3o3WHdmNkU3ak9FOHhmTy1CanA0SXpVby1veVZPRkJsN0Q0LUg3MGZmQVJaUkxDcEFDSXk2NGJlbUF2eVlhOTNwNm1ORjd1NG9OV3hzYVhsNHl5dm1taS13SHBRLWNwbl9lTDVzYWdIUWhOQ0lCLUQtT19MOVBKVE4tbEJSaDB4RDZOZnhGWEJFVFZ0UDh5aUQ4?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 The Globe and Mail",
-   "published": 1796294509,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796298661,
-   "id": "f200e4d4ed4aea73",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "bb524d9999215689": {
    "title": "Stablecoin Supply Dropped By $14.6 Billion During the Past Month. If History Is Any Guide, This Happens Next. - The Globe and Mail",
@@ -4878,25 +4623,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3b60c95ed4b8b731": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMHFURTViU1BrV0s2UjY1YUFWUHBOVUxqcXh1YkttVXl4XzhhTmhYVDFSY1RsTFBUMk5oZkRIVTdJQUVEN2l1Tzk3WTVLelM3Ul92ZXFRU3U0QVhDZE51OWU1Y2dpRTlVNmN6OXVTNk9xb01MOEZEVjNEanhCZXZnN0pOTkFXaEZJanV3dnduTVVrNllpTld2bVM5QzRHTjNZV05YSmFMeDc3QXRtNU8yektEUVhzdVc4Z0RXVU1jQ2xabjYtQmpYNGo1aUZTMldLemlxNDVmbm55TEpMTjBlQzBUVFp2MEhHNTI0RlV3Smo0WTBRNEtNQ0xEVEE5RXdiSGZJNDNuODRMOUhCMnc?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 The Globe and Mail",
-   "published": 1796294575,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796305858,
-   "id": "3b60c95ed4b8b731",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "99ddf07d784af0b1": {
    "title": "U.S. Jobless Claims Unexpectedly Keep Falling - WSJ",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPci00enFjWjlMRDQtYU5hTHFTZ0xLc3luVUh1cEJPSnh2VzVVQmJWOTctOThrbURJZGU0YmVIZG1razE4UjVwdjJ3eU1ta19Bb2N1RjktTHdpN3pUZC1kTTkxWjZKcU9DWFlxZmVSS2U2QnBpWGJPdjRmLTRLbzBwUTB0bGxWZkUwVndaeDVZSQ?oc=5",
@@ -6334,25 +6060,6 @@
    ],
    "coins": [
     "BTC",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6480e424dcd56cea": {
-   "title": "Governance Hour #15: Deep Dive Into Cardano Global Evens 2027 Proposal - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Hb1d2MzFjcFRiNjFTckdyUGVWUmVSeDVYME5WNWRhcEtScjFOWm9qZ0pWMHh6aUV0TURJ?oc=5",
-   "summary": "Governance Hour #15: Deep Dive Into Cardano Global Evens 2027 Proposal Howl.Link",
-   "published": 1796294478,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "6480e424dcd56cea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "ADA"
    ],
    "macro": false,
@@ -8064,25 +7771,6 @@
     "plunge"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b50870fa06844b2e": {
-   "title": "Midnight Crypto At Ethereum's Size: $12.32 A NIGHT Coin - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoZDN0dFRJb0dNSmdfN1QtMmxHd3ZYa195Ulc3VUYtMGJSTFlIRWJVRWMzRVNpcXc0cE5r?oc=5",
-   "summary": "Midnight Crypto At Ethereum's Size: $12.32 A NIGHT Coin Howl.Link",
-   "published": 1796294732,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796312465,
-   "id": "b50870fa06844b2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -55913,7 +55601,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "239538e6b1f89644": {
    "title": "Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly from leveraged longs. - Pluang",
@@ -58013,7 +57701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5d2e7aa50adb215d": {
    "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity - Yahoo Finance",
@@ -58049,7 +57737,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "258b2896c0289964": {
    "title": "Inflation worries driving BoC and Fed interest rate hikes - Forex Factory",
@@ -58549,6 +58237,150 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e2a9a3c041177157": {
+   "title": "Bitcoin’s Original Block 1 Mining Reward Is Still Unspent",
+   "link": "https://thedefiant.io/news/blockchains/bitcoin-s-original-block-1-mining-reward-is-still-unspent",
+   "summary": "The 50 BTC that moved Friday came from Block 31,371, mined on Christmas Eve 2009.",
+   "published": 1796467276,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "e2a9a3c041177157",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3616ff5e8d81812e": {
+   "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report) - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlVzTk02WndjcDdjSUhHZmZQUHMydm9hM3ludnA3MWJzRkpyUzJWY2xab0xfQ01OUmhQZE1VbU9zY2lGMnVDNERodV8taVVOSk5tOC1lUlZrOG1rcFBQT05JeUN1NDlFNUZieXE4QmN2Wk9fWnB1MlozUkVWdE9JTUZacFM0U2s4NDQ2YWZ4M180Vk1MSEtSbjdUTkZCYUtsVEE3TQ?oc=5",
+   "summary": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report) CryptoPotato",
+   "published": 1796457180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "3616ff5e8d81812e",
+   "score": -0.929,
+   "words": [
+    "collapses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07d1a26f7f93b347": {
+   "title": "OKX Commits $10 Million to Quantum-Proof Crypto, Urges Rivals to Match - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84RjZHajA3VWlWWi1ka2FzaFJsWXduM21YVWJ0ZGNETkFqSGo4SjVkVEpFMGNGejAyajZ3NkwwQ1VJUEdLUHJkeGRlWGRRbFplQldjRXc1SGZmSzRGcnVXR0dpTkR0Wkh5TnpXdUVkVThmdWFzbVE?oc=5",
+   "summary": "OKX Commits $10 Million to Quantum-Proof Crypto, Urges Rivals to Match BigGo Finance",
+   "published": 1796466900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "07d1a26f7f93b347",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "286048f2ddccfadf": {
+   "title": "WBR Price, WBR Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeV9TS216NmdzNV9ZN1h6UTVfX0hwYy1MZDI4cEs5RlBXNDZkRlB3RnRJMmdhSVdqYmxicmQ5SUFEaU55WGc2V1lyUkJHb1ZHLThhalNQbzV2aFozaEFPUk9ISmcxNWpnYzU5WVM4NUdpRm1OZDVpaTVDM2NLVDdyS0tob0FkSWpZU0VkWEhIQ2tjQnZSY1E?oc=5",
+   "summary": "WBR Price, WBR Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796465044,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "286048f2ddccfadf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e684abe19ba555a": {
+   "title": "Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0N2TE95YnVCeHlxVkthei1lQ1prN2hiN0lIX0Rpd3NRclZaLXdqYXVocDEyNnE1QXZfUUJ0OFRoTDdFbGlIc0oxam9Na2t3R3FxVUtGbk9vS0ZZRGV1Ymt4UENEQWNfRXZDcTR6TVVKN3ltYnJrcWQ4VHlYYVJueDRpWmxZcmV1Sk4yQXI0OFdVeFR4NzRscHZNN0JjV3g4X2V1X0l1UQ?oc=5",
+   "summary": "Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black Business Post Nigeria",
+   "published": 1796467401,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "9e684abe19ba555a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "407c5597ba6df67e": {
+   "title": "Binance Quantum Plan Pairs Cold-Wallet Moves with $10M Pledge - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREdEQlQ4bkZtNTB3RVFwYXRxQjlyM2dwNTl1UEVWbF9PWGFuclVzbndWVlg1NDdTMTVlSkw0d2czNW83RjBJdXY3dFJER0VTYlh1dmRFSGduQm1GdTRrTjBxd1QxZUlLSlhLVld4LW13akFfdEJrb1hzTkxjaHZSSzFOVVljc284bDhZQw?oc=5",
+   "summary": "Binance Quantum Plan Pairs Cold-Wallet Moves with $10M Pledge Blockonomi",
+   "published": 1796466707,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796467861,
+   "id": "407c5597ba6df67e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "249bc01b292c0efa": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVhxVy1VV3g2QVFqX3YwZ041YUFsdW1qUmxUR1ZDUldzN2xRQ3dCZS1LRmxEV3pyZGRwTHhLRTdCd1EyOVl5SS1qQzNQRDlXNEZKTEd2b2ZNT1pGRVJjeFlyRERCTldXU0hna2VNeUxObTkxbVpTOV90OXRuYTR4RHVYWU1nWHBSX3pYU0JaeWl1ODJ2YkxOVVlpbFE3WVlR?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 Yahoo Finance",
+   "published": 1796466002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796467861,
+   "id": "249bc01b292c0efa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9599c0905e1edfe8": {
+   "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFFpMTRuU0xybHNnd1NmYXo0RUFfdVQ2MnJFeUU4UFBjT21YbFBtZlo3QnJhYnA2SS1hcDdvajlpVHBvaDE0X1E2WV81MmJidjFXSXZ3RTJ6dGpRWjlqYUVzb2t3NFRIV3Ztay1ZLS01R0lsSC1uMDRaUVd1cUhlNHBUMnpVb3VDaGxhNkZ5Q1daLWVJRE8zRTZ0WkI?oc=5",
+   "summary": "Eyes turn to Fed rate decision after surprise US job losses Anadolu Ajansı",
+   "published": 1796465176,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796467861,
+   "id": "9599c0905e1edfe8",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
