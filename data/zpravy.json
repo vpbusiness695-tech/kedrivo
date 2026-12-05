@@ -1,82 +1,5 @@
 {
  "articles": {
-  "2e6fcf8c5123debd": {
-   "title": "SlowMist Finds Malware Lure in Qwen Lookalike on Ollama",
-   "link": "https://thedefiant.io/frontier/ai/slowmist-finds-malware-lure-in-qwen-lookalike-on-ollama",
-   "summary": "Three related Hugging Face repositories were disabled by Dec. 1, but the Ollama listing was still public on Dec. 3 and showed 506 downloads.",
-   "published": 1796286590,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796286668,
-   "id": "2e6fcf8c5123debd",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a822f6054618fb0": {
-   "title": "Zcash Post-Quantum Cryptography Push Speeds Up After NSA Advisory - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTF6bk1sd1lZYmpGRWNZbFREV0pjV2tIa1lQX25VMzNYRlc0UjZMWUpqVWZYTDFvSWRFSUJTa0hmQ3VrVkZtaHZNMl9xSlpJTDBJOV9nNVMwNkt2X2FQalNwVkRxb2g4dTZfVV9mdDNIR0ZYNkZfR0N3ZE9pZWljYXI5OFdHem5R?oc=5",
-   "summary": "Zcash Post-Quantum Cryptography Push Speeds Up After NSA Advisory CoinGabbar",
-   "published": 1796286300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796286668,
-   "id": "2a822f6054618fb0",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4533927aec0fc7b9": {
-   "title": "AI financial risks constrain Fed’s rate path, says GlobalData TS Lombard - Private Banker International",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS01Y294WGpTMXd0LWo5a3hzd2dzTkVqU2lQSkQ2VHhsV0c5eGVkeFFGV2NQVFpUUXJjSHhqV0VodktEWllNWnR6ckhVNDhBOTlsc1d0LUNNM2lKOGh3ODVoQnhoS01xS3FlZHZzYmF5bHV1dllscTRzWllsbnJ2ck50dGlnTHkwc2FuaEpmaUZ3RVhFM3hZ?oc=5",
-   "summary": "AI financial risks constrain Fed’s rate path, says GlobalData TS Lombard Private Banker International",
-   "published": 1796286084,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796286668,
-   "id": "4533927aec0fc7b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a0d9f0bf5421bf54": {
-   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
-   "published": 1796286063,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "a0d9f0bf5421bf54",
-   "score": 0.05,
-   "words": [
-    "liquidations",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4931d1d97092030a": {
    "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
    "link": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
@@ -117,48 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8a4597d2b163ce27": {
-   "title": "Bitcoin falls more than 6% as quantum security concerns weigh on crypto - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNW8zLWFrUWN3N3JNa3BGWl9QQ0hhLXVmc1R2TEdlZnFjd3ZZRThwTjJPRV9MbTJfcEttazg0aG1pTk9HVnQ4TVA5T0tjTWJmSVhVd005RWVidkpjSmFRZGlaRWJrek1JLXlWVXRLZ3ZKa1J2MDN0SkRqU2dFY1FEa25BU2E4S3JsWXNIaHk1WE9TeVpyMDRlTW11MjlPOGRya0U0alo5RTUwTUduelJoWA?oc=5",
-   "summary": "Bitcoin falls more than 6% as quantum security concerns weigh on crypto Anadolu Ajansı",
-   "published": 1796286633,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "8a4597d2b163ce27",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5cb6b1bd19c3f53d": {
-   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREZrMkZYMEhBZUMwNm1QcFlnemI3Q3N3R19XcjBKcjVoUnZfT3otbnJGdmNOeGpoVU9UMTkyTmZOcDQ4VVpvckU2T3d4VW1yVXJkOG0zSW9KYzFOdlpBYWpUR2YyT1VpRDdNRUhoSkJTbk1uQU5INzNwX3VNTW1feG9vcEFuQ25rNUJqMmtoT1pHZjYzMlRsZXd0dENFTmNodzk1Y3VTTF9MalRPNk1JWGtFeUp3UjJmaGZmbm9xa0JmRjNkblFxTg?oc=5",
-   "summary": "Bitcoin breaks below $56K after NSA urges quantum security upgrade TradingView",
-   "published": 1796286063,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "5cb6b1bd19c3f53d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0c2e16cff349bd6c": {
    "title": "Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline - Coinpedia",
@@ -260,46 +141,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d9497720949722f4": {
-   "title": "Solana price prediction: Break below $66 could extend the selloff - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2lGQVFQbm45c19VN21RUE9VWnZlU0NWV2U0LXJvalRfUC1sNmx6RzZFeVY2cFppQ09LNnJzMXktXzdHeDdxYmJESnFjSHFYMW5FRHVCYkZGLVU3bk9rOXBLWkNRTDBRaHNkS2RCNlZjVlJPLXFaZzBxRkl1NlNIMjFGYmdUdnNQT19pN0FmSklCTFptUk03Rnhta3hfa2FqTEE?oc=5",
-   "summary": "Solana price prediction: Break below $66 could extend the selloff Traders Union",
-   "published": 1796286543,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "d9497720949722f4",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5729ed5a1ae0f631": {
-   "title": "Solana targets post-quantum asset security rollout by March 2027 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTFmT1ZqdEZ2VXh5aFROZFhkSFZoSjFrNTVEMDZEdDFvaGlxc2xiYTJzdUZFYzFGRzNBaDFzREpvSE9aUjkxY01VbjR5THlJQzhodXVPaXlmdjZyUGhGbGprem9kNGlLUnhyT0VLZW5ZWVZRUmJXc01KY1ctLS16aEs0TjNKcTJtLUc2VFJHOFBnSzNmTUN3YmhXcE9wQQ?oc=5",
-   "summary": "Solana targets post-quantum asset security rollout by March 2027 Traders Union",
-   "published": 1796286512,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "5729ed5a1ae0f631",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e5a8faab38c38238": {
    "title": "Solana drops around 8.5% after institutional inflow volatility and tokenized equity growth - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnRXOHpLX3dCcnVCWEtGTVlsU1MzVHE4VTNYa043bnlrbWI1aWlBZEs5TFBGWmNqNld1b2JyMkNVbExSUE5aQmF3eUd6MjV1b1F4OEZuVFpSQXBOYThSSXgzM2VweTlVUC1FalFHTHRXN09jd1hjS0VydWxiUFUxcGNfWHZBQzNvTTZYVVB2TFVRR2xxX1VWdzJjU1hfUlk?oc=5",
@@ -316,27 +157,6 @@
     "institutional"
    ],
    "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3abcfb12236d7c58": {
-   "title": "Anders Larsson: Potential tech failure could impact SWIFT, Bitcoin, Ethereum, Solana, and HTTPS - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbHMzWDB3emswT01UTkdKcFBSQjZQeWpQOUxkVFBFZy02bE9mNjM0ajV2NlJxSXI2OFY3Q3NpSU9PalBWTG9iWWZQejh2RW5sY245RmxubFpPQk1nQ21sd3Q0bVFvUHdFM1JYb0c0REdBLWpwRy14NFJnTG1PeTRnU0h2STNlMS16NThJ?oc=5",
-   "summary": "Anders Larsson: Potential tech failure could impact SWIFT, Bitcoin, Ethereum, Solana, and HTTPS Traders Union",
-   "published": 1796286633,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "3abcfb12236d7c58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
     "SOL"
    ],
    "macro": false,
@@ -380,26 +200,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "89c0c3fd380e67ba": {
-   "title": "Coinbase Says Ethereum Leads Bitcoin in Quantum Security Plans - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RX3ZuR0Fqc3d4SzNrTk1VSjU0UG5HRng4VHBVcnlsR2ZneU9wOHB6Umg3Z3NDOGI1cEdvNzd4Xy1DV25pQndja2Y1emZjWThCaFl0OXhuYXFXemx2LXphSXFERnB5VTA?oc=5",
-   "summary": "Coinbase Says Ethereum Leads Bitcoin in Quantum Security Plans cwibc.co.id",
-   "published": 1796286116,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796288487,
-   "id": "89c0c3fd380e67ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b7c0261141722ca1": {
    "title": "Solana Announces Quantum-Resistant Upgrade Roadmap: On-Chain Assets Protected in March 2027, Consensus Mechanism Upgrad… - 深潮TechFlow",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3BIbFg4WUY5ZEg1TjViRlFQUDhjdTRQbWZ4OTgzbTduU1RIeDFQVFZsdjlTekZGUC1ObVdQTDBlZ1RfcS1Ebml4blZuWW9rTElGYUVxQXdQdE8xcXVlUHZwV0trOWk4U3VMb3I0eEYySVl2TEE0Y1UzTmlPMk1jMmxZcw?oc=5",
@@ -437,25 +237,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a1632c72b44a0d7": {
-   "title": "XRP fell 5% below $0.90 as Ripple outlined plans to accelerate quantum-resistant security work on the XRP Ledger. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEFWU2E0TWNNcTVkOFEyT3BET2xRdkFpMjJhd2RWd2M3bklSUm1qLWlrbWlNU3pqWlhDZUdhVms0anJLelhCYkktZ0hHbHhaVTVXdGIyM1Bfazl6RlRnQk12bzUySjdkNndkcE1zNXBYSFIycUtxNS1YQjFfM2swQVZkOVFHdVVkTG9IazFQdnI3RHAzSUJzWE9ZUQ?oc=5",
-   "summary": "XRP fell 5% below $0.90 as Ripple outlined plans to accelerate quantum-resistant security work on the XRP Ledger. Pluang",
-   "published": 1796286555,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796289059,
-   "id": "0a1632c72b44a0d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -2116,27 +1897,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8a6f0c357d6aa979": {
-   "title": "Solana Launches On-Chain Governance, Sets Entry at 100K SOL - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUFWS3Y2djFMV2dmLVBDYnNCVVVjeGExRnZjak9TTUZ3ZngxUEZPcWNFN1JlUEl4cjlZNGhaeTVUMzNDNVcxTnVORXFwRXVvMlhGSGpaa0VRTnE0LWZsMnRUSkt1ZVhtdFNJOU9Xb09UdkY0bE9wUFRGTi00cGZqMHRlUUp5ejdJR0ctNS1PMlNVeGFGY2tXOTRmSlRlUFE?oc=5",
-   "summary": "Solana Launches On-Chain Governance, Sets Entry at 100K SOL CoinMarketCap",
-   "published": 1796286532,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796293258,
-   "id": "8a6f0c357d6aa979",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c3e0f46d2b797e71": {
    "title": "Crypto market drops below $2T as Bitcoin slumps on quantum alarm - MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWhFdzl3UVA5OHFReGRtN1pqbVlDZGcxZU1UcGVPaERuYWpXSkxiZ0s5Y2RTOWd6MWRqSWJ5eDE4UWhFQlAwdzlBRlctYTRIMFQ2QVV6Z1VhTjVia1BPSDN2WFpTLUVMRFlVcHpSNW83dTVTLTd4RnpsTk5tLWhVMnVLeFUzRTNYdDZQYw?oc=5",
@@ -2968,27 +2728,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "055388e6bd10880b": {
-   "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDRickNkb0NGdmpSSVVLUU9VMnRVb3d4a2RPTlpVd1diYnU0QkdUVWtkOXhCcDEtaUdia2hLVlRtTU12Zm1YNTJHYUNKeHhEd0Flb2RWRWFZRWlmdGt0Z0ZCR0tYVVBKTDV6TlpwVkltZGo2MVVGeEZCQlRqbGh4OXJ5d1dYM0oyTnU5OUFlSWhhbFlaNjh0VHlleGxUX2p0UzYxYnFVWllLZGNnZVpPNmxzMFVMakc0VVRGSjdtOFdSeWg0UTJQSkU0Zw?oc=5",
-   "summary": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support TradingView",
-   "published": 1796286617,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "055388e6bd10880b",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "413c0160e148853d": {
    "title": "Why is crypto market crashing? - FXStreet",
@@ -6442,25 +6181,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5411f8ef8046224e": {
-   "title": "Nearly 17 Years of Silence Broken: Six Bitcoin Miner Wallets Become Active - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjBRbFQ0S2E4S084UXV6TjhWNG1yWVFlcjZwbk8zNEJqTURtWWFUblZZbFZaaHV3OU9URXp3aC1ZWjNSSTFMNGRySFVYUmpha19FSml3MTVaTmplUmY0QnJTenUyazFMSWZBR0lIU2J2MkNUZlhrSjVCaGlmU3NwSHloNjNUWUpCWEZoejNaNi1iekRiejNlUlhFR1JKamZVZ3dyaFBvaGgtQ19vTnRsTkNn?oc=5",
-   "summary": "Nearly 17 Years of Silence Broken: Six Bitcoin Miner Wallets Become Active Koin Bülteni",
-   "published": 1796286127,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "5411f8ef8046224e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -32009,7 +31729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e8514c6a06cc512f": {
    "title": "Ethereum Price Near $1.5K: Vitalik Says Quantum-Safe Privacy Is the Hard Part - The Crypto Times",
@@ -32852,7 +32572,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -45117,7 +44837,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "97e60566b70103d1": {
    "title": "Why Nvidia Stock Just Dropped Again - The Motley Fool",
@@ -47829,7 +47549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -50665,7 +50385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "40c3891fa7b3cb3b": {
    "title": "Bitcoin Below $50K? What Is Driving 2026 Year-End Market Fear? - CoinGabbar",
@@ -55858,7 +55578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -57653,7 +57373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -58612,7 +58332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3ded4a5d6821a439": {
    "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
@@ -59671,7 +59391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "7dff33cb1bb90815": {
    "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
@@ -60294,7 +60014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "aba44f7f62ed2b1b": {
    "title": "Ethereum software teams back dropping a transaction safeguard from Hegotá - FinancialContent",
@@ -60474,7 +60194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5513322e9126ec56": {
    "title": "California sues Kalshi, at least the 14th state to do so - Cryptonews",
@@ -60508,6 +60228,83 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbd27079a8cfdd0b": {
+   "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
+   "link": "https://thedefiant.io/news/hacks/nftstrategy-exploit-drains-three-vaults-344-chimpers-frozen",
+   "summary": "Ethereum records show a net loss of 362 Chimpers, 35 Quirkies and 13 Sweeps. The freeze blocked transfers without returning the NFTs to the strategy.",
+   "published": 1796458988,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796459471,
+   "id": "fbd27079a8cfdd0b",
+   "score": -0.984,
+   "words": [
+    "exploit",
+    "freeze",
+    "frozen",
+    "loss"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b1e3bdfb45daea6d": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQc2ZfWGpwMlh4MWRIRkRxQWU1cm1EdnZiRWVSMnVMRGxUSFdieU0zdTduNmNEZUV1aERxZjJHMDJNRVlubGx2Z01DSllaN1RwQ1RHdHBZQkoyMG5KTG9LcV9HcENkczU3MmotNTBMWjd6ZVNsUnhyQ2Z3dWVwWVFJQTcyQ0hlQXdJQjItLVZRU3JmRVBrUmV0cGpqYjBfYkJqSVVNSlRyQ0JhclNITVZQMTV3aXpHRzlPbGRFVF9faWR1Vm1LclFKYnpKS2xhT3Y0OTJGMi1hWnpWa1l1OURqSlBvVzl3aTZDbjFGd2Q0S3hvVXJpTWl3NTh2eUtYLTBOUmk1TmVFNEpvVDl6R29iSy1pQ2gyaVV1RHNsbUVvSUF0ZDBtYUtSVDN2bHhPMUxlOGx3bGVfN3l2SGY3MmN6cHFrTzU1TXdiNy1lSm5RaWJYNE5MaHlPSW9oYk9mMlRZM2pKVDJRby1Xemp5amc?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796446780,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796459471,
+   "id": "b1e3bdfb45daea6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "ff068284fae6156d": {
+   "title": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHdONTVLS1M3eUtLU0Nock9Ta2s5Qks0YThhVm1sRU5ZY3BXcDl0cE1TU1drNzZ1RXJSMl9reDg0WDVwd1ZkTmxuMzVZZ0o0dVh0akw3b2owRUFKbi1vUlRnLWlvWnpmVXpRNDhiYUN6dmpHVHFOUWk2Tk5yNlpSV3JFVGw0YlRGenE4Qg?oc=5",
+   "summary": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained CoinGabbar",
+   "published": 1796454600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796459471,
+   "id": "ff068284fae6156d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "434d39e0167f2f8f": {
+   "title": "SEC Chairman Signals Broader Tokenized Securities Rulemaking - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GclJIZmZ1ajZIOXdsX0tubC1Nb1JIR0l2Umk2TGcyTGY4XzhhVFc4Ym5QeVh6VGJKSUJyMW5Uem1HRGxxV1h6dnd1RVNnV1lHamROUmRIZnRuQUk?oc=5",
+   "summary": "SEC Chairman Signals Broader Tokenized Securities Rulemaking www.tokenpost.com",
+   "published": 1796458714,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796459471,
+   "id": "434d39e0167f2f8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
