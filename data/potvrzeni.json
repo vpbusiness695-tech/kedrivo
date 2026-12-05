@@ -13,12 +13,10 @@
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
-   "since": 1796463076,
-   "until": 1796470276,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796468400,
-   "confirm_price": 33.59
+   "since": 1796479857,
+   "until": 1796487057,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
