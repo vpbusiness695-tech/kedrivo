@@ -39,12 +39,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1796454093,
-   "until": 1796461293,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796465456,
+   "until": 1796472656,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
@@ -65,12 +63,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796454093,
-   "until": 1796461293,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796465456,
+   "until": 1796472656,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
