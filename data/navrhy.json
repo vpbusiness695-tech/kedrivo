@@ -7634,13 +7634,17 @@
     "notional_after": 549.5
    },
    "id": "71",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1314
    ],
    "checked_ts": 1796452274,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>44 729 $</b>\nStop-loss: <b>46 237 $</b> (1,5 × ATR)\nCíl 1: <b>42 467 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 714 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01228 BTC ≈ 549,43 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000\">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour</a> (Bitcoin Magazine, −0,96, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUI3UEtmR045WWh0NGVKZHEtZlV1c2g1V1Jyd2R4RTRFdHY2SGtHemVSZ0lhMHF2czB0ZlR4TktlWXlHcVFZNy03MkNTS3hBeWJjRFAwaDd3RndRRWJWYWV1QzczM19VZGhjUmFsTFQ3aTNzb3Nwc1kzeXdlMl9qdTlURXJvU0FOemMtaTZqNDBEbDAtdkVnS2NaTVlxV1RVdmhBYjRaSUZMTnRJblpZX05FVXJicklhOHJ3Q0daMA?oc=5\">Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto </a> (Google News: bitcoin, −0,93, 5× zdroje)\n• sentiment BTC −0,55 (175 zpráv za 24 h)\n• trend: cena 44 729 $ pod 50h průměrem 48 723 $ (−8,20 %)\n• RSI 14: 37\n• ATR 14 h: 1 005 $ (2,25 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 46 237 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 723 $.\n⏳ Platí do 09:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 7×, úspěšnost 43 %, průměr +0,14R\n🥈 Druhý nejlepší: SOL short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>44 729 $</b>\nStop-loss: <b>46 237 $</b> (1,5 × ATR)\nCíl 1: <b>42 467 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 714 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01228 BTC ≈ 549,43 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000\">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour</a> (Bitcoin Magazine, −0,96, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUI3UEtmR045WWh0NGVKZHEtZlV1c2g1V1Jyd2R4RTRFdHY2SGtHemVSZ0lhMHF2czB0ZlR4TktlWXlHcVFZNy03MkNTS3hBeWJjRFAwaDd3RndRRWJWYWV1QzczM19VZGhjUmFsTFQ3aTNzb3Nwc1kzeXdlMl9qdTlURXJvU0FOemMtaTZqNDBEbDAtdkVnS2NaTVlxV1RVdmhBYjRaSUZMTnRJblpZX05FVXJicklhOHJ3Q0daMA?oc=5\">Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto </a> (Google News: bitcoin, −0,93, 5× zdroje)\n• sentiment BTC −0,55 (175 zpráv za 24 h)\n• trend: cena 44 729 $ pod 50h průměrem 48 723 $ (−8,20 %)\n• RSI 14: 37\n• ATR 14 h: 1 005 $ (2,25 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 46 237 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 723 $.\n⏳ Platí do 09:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 7×, úspěšnost 43 %, průměr +0,14R\n🥈 Druhý nejlepší: SOL short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 63
   },
   "72": {
    "coin": "SOL",
@@ -7745,13 +7749,17 @@
     "notional_after": 530.83
    },
    "id": "72",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1317
    ],
    "checked_ts": 1796452274,
-   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>57,66 $</b>\nStop-loss: <b>59,67 $</b> (1,5 × ATR)\nCíl 1: <b>54,64 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>53,63 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 9,20627 SOL ≈ 530,83 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dZUHVWaXJEbDNWcVltTzVBMFRRX2ZBVHpIR2pCS3NqRmlVdHY0SkpvMW9OaDZSR3p6c0cyY01WODl6cWNCVmFqU3BfNEYtcThkU1BMeUxVTlpfeDlZeXZRekxxd29VMFBHQVZ1UTlncVN6WFlHcDNjeThNV3laRTJJOEh3QVJqZG5r?oc=5\">Solana crash: Solana price falls below $60 - CryptoTicker.io</a> (Google News: BNB, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSnY4TDBXRGFoQkhjWmcwTU1iVnppa0VRNTFTMi0tRUkwU3VSNkJzeUduWnJJRlhRQUZMTTFNd1hmSmxIeVNBN0Y5a2RZb3REY1JNUEZRaEtfNGxlb1FhU0hTckNzRkIwdFpEV0t6aGRuU2k3aFZVd2NQSW5aQQ?oc=5\">Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in position</a> (Google News: solana, −0,97)\n• sentiment SOL −0,45 (22 zpráv za 24 h)\n• trend: cena 57,66 $ pod 50h průměrem 62,58 $ (−7,86 %)\n• RSI 14: 39\n• ATR 14 h: 1,343 $ (2,33 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59,67 $ nebo se hodinová svíčka uzavře nad 50h průměrem 62,58 $.\n⏳ Platí do 09:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 20×, úspěšnost 50 %, průměr +0,25R\n🥈 Druhý nejlepší: BTC short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>57,66 $</b>\nStop-loss: <b>59,67 $</b> (1,5 × ATR)\nCíl 1: <b>54,64 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>53,63 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 9,20627 SOL ≈ 530,83 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dZUHVWaXJEbDNWcVltTzVBMFRRX2ZBVHpIR2pCS3NqRmlVdHY0SkpvMW9OaDZSR3p6c0cyY01WODl6cWNCVmFqU3BfNEYtcThkU1BMeUxVTlpfeDlZeXZRekxxd29VMFBHQVZ1UTlncVN6WFlHcDNjeThNV3laRTJJOEh3QVJqZG5r?oc=5\">Solana crash: Solana price falls below $60 - CryptoTicker.io</a> (Google News: BNB, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSnY4TDBXRGFoQkhjWmcwTU1iVnppa0VRNTFTMi0tRUkwU3VSNkJzeUduWnJJRlhRQUZMTTFNd1hmSmxIeVNBN0Y5a2RZb3REY1JNUEZRaEtfNGxlb1FhU0hTckNzRkIwdFpEV0t6aGRuU2k3aFZVd2NQSW5aQQ?oc=5\">Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in position</a> (Google News: solana, −0,97)\n• sentiment SOL −0,45 (22 zpráv za 24 h)\n• trend: cena 57,66 $ pod 50h průměrem 62,58 $ (−7,86 %)\n• RSI 14: 39\n• ATR 14 h: 1,343 $ (2,33 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59,67 $ nebo se hodinová svíčka uzavře nad 50h průměrem 62,58 $.\n⏳ Platí do 09:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 20×, úspěšnost 50 %, průměr +0,25R\n🥈 Druhý nejlepší: BTC short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 64
   },
   "73": {
    "coin": "ETH",
@@ -7856,10 +7864,14 @@
     "notional_after": 654.61
    },
    "id": "73",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 65
   },
   "74": {
    "coin": "LTC",
@@ -7964,10 +7976,14 @@
     "notional_after": 595.18
    },
    "id": "74",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 66
   },
   "75": {
    "coin": "XRP",
@@ -8072,10 +8088,14 @@
     "notional_after": 538.31
    },
    "id": "75",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 67
   },
   "76": {
    "coin": "ADA",
@@ -8180,10 +8200,14 @@
     "notional_after": 526.79
    },
    "id": "76",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 68
   },
   "77": {
    "coin": "AVAX",
@@ -8288,10 +8312,14 @@
     "notional_after": 286.62
    },
    "id": "77",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 69
   },
   "78": {
    "coin": "DOGE",
@@ -8396,10 +8424,14 @@
     "notional_after": 253.64
    },
    "id": "78",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 70
   },
   "79": {
    "coin": "BNB",
@@ -8504,10 +8536,14 @@
     "notional_after": 604.54
    },
    "id": "79",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796452274
+   "checked_ts": 1796452274,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796452859,
+   "tracked": true,
+   "trade_id": 71
   }
  }
 }
