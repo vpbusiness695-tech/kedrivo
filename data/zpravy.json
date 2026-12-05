@@ -1,119 +1,5 @@
 {
  "articles": {
-  "6c0a6be31716a9fc": {
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-   "summary": "",
-   "published": 1796274883,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "6c0a6be31716a9fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6ce59c469700c794": {
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWTR5a0VTOFZoR3Rud3d2M1gwNkIzbzNWbExucDdoQzUtWFNYT0licHFNaTVsRm1pZ1NKNEdvbXRndjZiWmQ4azAzTTR5SHBZQVljVXNIblZDZi1JajViN2g1ZGdjMGVibW9UV2lTY1otSTlYMlZqVlRFRG5qeGlwYWM0TmlTR3h4bktpaGM1M0t3aUNFRjF2THFtdjg3a0tnZEpfQ1NMUHFFRUhMYUR3TEFmWHhZSy0tdzFWeVNBTGJ0RURudmZVZkd4eUZ4Zw?oc=5",
-   "summary": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan CoinDesk",
-   "published": 1796274883,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "6ce59c469700c794",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a51c8547ce5a343d": {
-   "title": "Bitcoin made more gains on days when Nasdaq-100 remained flat — Bitwise - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSHJYREY0cjJ5VzdReWpJX3E4X2d1bGNJcmIycU10c3BoMkpEd3NHejltejQ4RXFZSTFQN0twZ0E4YlJ1T2hYcW9hRVhPU0NReC02V2laWEVEajFGekgtdXlHbk9VU05MSTJ0QmxjMGMtQW9udXlGX1ZEUE9FXy15bnJWSnVwOW8zeFM2R2VGOFJuUWg2ZTVtYkl4QW13bDhvQzNyRERtd2pCa3k4N18yV01VNmd0VDVVb0pwbHowdnhDaEh3bTVJNV9EZzgweW5GckxpNQ?oc=5",
-   "summary": "Bitcoin made more gains on days when Nasdaq-100 remained flat — Bitwise www.tmgm.com",
-   "published": 1796275171,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "a51c8547ce5a343d",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b41676c4c5bb8b49": {
-   "title": "Miner (1MgMKp...1o6v6F, Bitcoin) - Arkham",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqRnYzME43M0FJNFdhUVVjSVMzNi1TbWpiSGpIUEdZM2tyNVNwdmpNdmJEejA1WnJUMlBieHVDWk01dEc5MGJEbFEzWENNbmtxU3lNUlBqRVpUaW9sQlJWVGllMUMya1ZuTDdzQVFxM253akNkOFNv?oc=5",
-   "summary": "Miner (1MgMKp...1o6v6F, Bitcoin) Arkham",
-   "published": 1796274771,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "b41676c4c5bb8b49",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cebcbe762c1cb517": {
-   "title": "XRP price at Dec 3, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGNPbWZKX2JoczYyWnQ2dndqZFRnZlNhbDF5aEpEVFAyaUN3VFN1ZUpaMDRpdzVtYlZhX19LSW0yM1ItaGVIQUZ1WVFOOE41cFJmdzFYdlhWSjNySUtZUURkbTQ0UFBlUkMwd0dwcHNUdVJOWDFEMG5DWlFXVFFkZjQwZFFvVndtWDNuaXIxMUcxbmZOeElxSDhXNkdRX0VKRHlsRzJDYjBrZDlD?oc=5",
-   "summary": "XRP price at Dec 3, 2026 at 1am EST Crypto Prediction Market Robinhood",
-   "published": 1796274714,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "cebcbe762c1cb517",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 28
-  },
-  "b0e9529e7e023573": {
-   "title": "CTC Chain Security Incident: 1 Billion Unbacked USD1 Minted - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlV5UWw2aVdwR3c2MjhtWDN5YTF0QVpVSnFVUGtTZDNGQmczVHZJRWNtOWtWMDlzM25oVDk2dEJncUVwR2FPR0xSWk9mcVlhU0xIMTJwY3gyTWF4M3dna1dYY3hCWEdadUhoVHJKSkRwWUsxVnhoek9XdVJTX3VSVDMzTm5INWVC?oc=5",
-   "summary": "CTC Chain Security Incident: 1 Billion Unbacked USD1 Minted CoinGabbar",
-   "published": 1796275200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796275878,
-   "id": "b0e9529e7e023573",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e29220ff44da1cb4": {
    "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - WKMG",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajR4M21IWGd4Q2ptYm1HUGNSOEJySEt5bmJfbTBjU2xpOEkyaVB2RE45SEdpaTl2YTQ4c0gtNWZjalJOWmlBN0RLZXl4N3BGc3dvTlJPLVptNl9YNVdEX3pyVlRsWjMyNG9PTGZndlU5YjE5R1RVSUdSOTNrZFNLZkR4MjNrTUotRTVCWmlGVWVRUlNyQU1sZVZRMGk2RFpsZkVqXy0wTVRENUNkSFFOVg?oc=5",
@@ -172,25 +58,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b62484437f8e7644": {
-   "title": "Ripple Withdraws XRP Ledger Lending Votes After Security Review - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemhkbWZJQndqM3Zfa3RndmFBSHd5TnVjV0Q0SmhORGlpMV9tRHIzeGlIalRVYl9jWkxDX0lSaVpvaG9ZMnk5VU1oa2xQcF96MGJSVHlYOFBiU29tYXZLVnh1enlBRVNISUZ4MnZJYXpyczFhMldPdE45dEJWTWtOdERrUm5uWWZ1UXNhbjU4b01ZREU2SkY0RzZFVHpiTF9GUmtJ?oc=5",
-   "summary": "Ripple Withdraws XRP Ledger Lending Votes After Security Review CryptoRank",
-   "published": 1796275240,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "b62484437f8e7644",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f8f3c38a800ec31": {
    "title": "Flare's Wrapped XRP Tops 145 Million Tokens as 83% Flows Into DeFi - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYjAtR0pJR1prakNlbmpmTWdrcW9oaW9HVTYtd0VEQUIzclFlcjZUUkdpVWdlVjJGalFlOGVQeklVSm5SbnY2WEd3TnNOUUV5cmpDMGxzMTJfcE10SEZrVDFvdGtWdzEyWmhleloxcUFFVG5Ic3c?oc=5",
@@ -226,25 +93,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3faf50f1f319efb0": {
-   "title": "FIGHT Price Prediction: Can the Bithumb Listing Clear $0.02879? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NczBReUVXbGFfYUZPd05VS1pQckhQaHZFLTN4NFV2d3YwSXJieGJxOVdUX0JqSndrNEdzOEQ3cHo5VlRqQlIwemV0MEtLTDQwaEQ1alRCY0lNMmhnWi1Fby1B?oc=5",
-   "summary": "FIGHT Price Prediction: Can the Bithumb Listing Clear $0.02879? CoinGabbar",
-   "published": 1796275020,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "3faf50f1f319efb0",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -478,23 +326,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa2c409d6ef3633a": {
-   "title": "Jensen Huang's Return Boosts Nvidia Stock - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFB4S21pREx0V2pULUdLUkMwTGxWWk9SZm1EWmx3cEpZdHlEMzZqQkhhM2QwWEhabEZVYWoxejRIUF9OSTRmM1VhaWxuc3dQaFdQb2xueGF4OWNsTTRUM2NNWGxRUmdKZGxPaG00X0lNWnhDQmZoU1c4N0R6WGhVcXFiTnBDX2ZFLTRJbC05aTI?oc=5",
-   "summary": "Jensen Huang's Return Boosts Nvidia Stock Briefs Finance",
-   "published": 1796275013,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796277061,
-   "id": "fa2c409d6ef3633a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -957,25 +788,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "875ff459eddc134e": {
-   "title": "Dogecoin price on Dec 3, 2026 at 1am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmxPaFpSSjhJVDRNZU9BUkY1YTZLdDRNdTROZHFSTG13U2pPU1dUZ1doaDd2Ym54SUZORlZ4V05KeklVaEdCN0tWbHdqbnJZVExJLXN1NnJCVTdmV3J1dFZOa05ENXA3bE44MUpZdXpiQTJTVEVjQnhGWkVuQlc1R1JJbGxsWEswOXg4N2RINzBNTFNtOTNyeVp3cmlZbmNkZkZpaEl0YmlNYUk1cU92THpVbw?oc=5",
-   "summary": "Dogecoin price on Dec 3, 2026 at 1am EST Prediction Market Robinhood",
-   "published": 1796274718,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "875ff459eddc134e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 28
   },
   "e4c78ff32112a395": {
    "title": "Bitcoin Nears ‘Death Cross’ as Moving Averages Signal Market Pressure - www.tokenpost.com",
@@ -1757,25 +1569,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1b8c3be79cad5108": {
-   "title": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckZjRHlzTE1ZV2pCc3lVbFhCOGZqenRfaDFYSUFBaUpzTFlNZmx5UVZ5SUpHQk9pTzRBVFk0SVMwTEd6dG1XNkhURHAwcTlfZ0hJUlNaVnBpcHZvaVdkTWdvMnNua1dMY0xMTFM4T3VJZ0VPbkZob2VLVEMwVUR4RVVsWGdTeEtETUJlRGxNbC02SzkweDREakRRNXlqUQ?oc=5",
-   "summary": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years The Defiant",
-   "published": 1796274720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "1b8c3be79cad5108",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "12cbbae7501f772b": {
    "title": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million - bloomingbit",
@@ -6021,25 +5814,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "30656f99cca1dc5d": {
-   "title": "STOXX Ethereum I (A7TT.Z) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FR0xiYXp1OW01YmNLeWNhUU9lVTFwQ1kyMWNLTDNCc2lBWWE5UUcxV0NVcTk3d1FDV0ZGWkEwRlpIekR6YnE1WTBibDB6M1dQaHF0UmJNVXBNYXRNSHd0V25YNFA?oc=5",
-   "summary": "STOXX Ethereum I (A7TT.Z) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796275134,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796292658,
-   "id": "30656f99cca1dc5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5bf4421790baa877": {
    "title": "Pera Wallet v8 Lets Holders Manage ERC-20 Tokens Alongside Algorand Assets - TradingView",
@@ -19934,27 +19708,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87787da021c5ac6b": {
-   "title": "Ethereum Spot ETFs See $498,700 in Outflows, Extending Streak to 12 Days - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2Z1RE5CbWJtYlRzRzBtdnoxcWViM081NFJ0bjE2Y1ZLZ180Mml0NXZzWWRqMVVjeGdqZjNvaTJrUXYteXRZWFpnRmZOZHRsMFJ4S3J0WlZQX2EwZHNVdG13bzhZYWlJVWlwSVpEdWl0bjNmUktPbVoxNE0yTnFwMnktZ0NvdnhJVFh6cHZ1TEo1VDlDSTBySjF6M19Nc05wdlMxcHI2Rl93NGhmeHkxdE44Yi03Z3Fmb19zYnhZTThCdUowUFRCSDYtbUpyQQ?oc=5",
-   "summary": "Ethereum Spot ETFs See $498,700 in Outflows, Extending Streak to 12 Days TradingView",
-   "published": 1796274900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796319667,
-   "id": "87787da021c5ac6b",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ef3cb2b6163d369": {
    "title": "StarkWare Targets January Testnet for Post-Quantum Chain - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHp4bUNBMkUyTDlUSzhyWGxVZno0ejcyVEpZWmpKcUtrNkJvOXYwaDRpS2xORUxfT3gxNXFJUFRmRjF6bUc2MEp0bXNsbXFFZ3RMYmJjMlJQeEc2ZE1fQmU5NVhiR0prRVAzUnRQWDYwZjl5VVNSeU5oOEVVeG1ka1d5WHRmSDZnUUpjMnBzQ0EtRm94bFE2Z242SQ?oc=5",
@@ -21696,23 +21449,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43d4da5b97727a2f": {
-   "title": "Sui Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFdXprN05hZDUxSTRXYjhCR29IRTB2Rm03WFhNbmVkTGRVOWZ2UnhXSVZna2Z1TlIzdDJ3NnY5OHdqR0Y0WjhfOHRHaC1SRlJaMDBFZ1hBU20tcW9QQjRSa2UxQ2Vyb2JSbFVJLWROeXNTOHlRMHY3VzNkMHg?oc=5",
-   "summary": "Sui Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond LiteFinance",
-   "published": 1796275009,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796323274,
-   "id": "43d4da5b97727a2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -26659,23 +26395,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "2f5a979bf8ee58ea": {
-   "title": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlVDUW9reFYzRm1MWno1bkJwcGcyR2Y3SkFoSUNTRjZRaG01TVhZYzRTek9ucUlmckFpX2FqRTd0UjY0R2o5TDhIVTJSYVRhWFZ4Rk9XYlJnakQ0Q2laM3ZvNUZ4Q1QtUE5NMExhWVhwdVVQUGpWWXI2Z2FSNGhoWUZfOWFicVJ0UzBWXzRFVQ?oc=5",
-   "summary": "JPMorgan Dropped Polymarket as Client in 2025, Eyes IPO Role CoinMarketCap",
-   "published": 1796274984,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796338259,
-   "id": "2f5a979bf8ee58ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c1f24498843bed71": {
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - Idaho State Journal",
@@ -39121,7 +38840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7bc2a1a461bbe979": {
    "title": "Gnoland Mainnet Upgrade: v1.8.1 Rolls Out With No Halt - CoinGabbar",
@@ -58348,7 +58067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f67c5f91880964e4": {
    "title": "Ethereum Price Forecast: ETH tests $1,512 as developers prioritize post-quantum security - FXStreet",
@@ -63207,6 +62926,81 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "8db10b35252524cb": {
+   "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
+   "link": "https://thedefiant.io/frontier/ai/aws-brings-anthropic-s-claude-into-customer-data-centers",
+   "summary": "Claude’s prompts and responses stay on-site, but AWS still installs and operates the equipment. The models on offer vary by location.",
+   "published": 1796447458,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796448054,
+   "id": "8db10b35252524cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "703d88807d635711": {
+   "title": "Binance Coin Jumps 2.01% in One Hour to Reach $438 on Dec. 5 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81UU5zbkpaSGJEU3ZlUG1CTDZydE15ZmVtaGJha2xQVlBPQnZ4dzBhRzNFclV0UTNOSEx2a3p5Q0pNc2hHb0V2bkZDZUhtVWxoeGcyRUNaMTF6QQ?oc=5",
+   "summary": "Binance Coin Jumps 2.01% in One Hour to Reach $438 on Dec. 5 www.tokenpost.com",
+   "published": 1796446983,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796448054,
+   "id": "703d88807d635711",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4039893e629efbf7": {
+   "title": "OCC National Trust: Kraken Parent Wins Conditional Charter Approval - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDh5V24zcVZlMzhXQl83WVpiSlNpVFpmUkZxZkxBNFliaWpWaW03blg0NGV2eEJMTktZVkNoMzhoMjg2SUFRSVdIU28zbFoyWjZtZS04Q3JWQmUzX0ZVWlRxUUFadnlsUWJMcGtQMVk4OGt4VUppNmxqbnIwSTl1XzJUY2ZCYkJwY1h2XzBFS0x4UGhmWW80?oc=5",
+   "summary": "OCC National Trust: Kraken Parent Wins Conditional Charter Approval CoinGabbar",
+   "published": 1796446800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796448054,
+   "id": "4039893e629efbf7",
+   "score": 0.905,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8d0777c0a67cb22": {
+   "title": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXNRQ1VFSTI2R20zc1NESndxSXFhNjF3b1BFSFVPTUxoU2pvcEpYYlJUa2FzM05QSS11UVQybWw5Wnl0UEpmbEYyemluT3NHOFlCR1JsV2VpN3psdEVMNHRYYmhGM2VOTEJfM1V5ZWxQcXZBZ3JGdXRPYUViMTRhZFVORFB4clcxS2txUmFPNllSYm5CdkE?oc=5",
+   "summary": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking Yahoo Finance",
+   "published": 1796403900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796448054,
+   "id": "a8d0777c0a67cb22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
