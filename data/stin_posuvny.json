@@ -16,15 +16,15 @@
    "risk_usd": 20.89,
    "notional": 586.34,
    "entry_ts": 1796443286,
-   "checked": 1796461859,
+   "checked": 1796462465,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -13.44,
-   "last_price": 45074.6,
+   "unrealized": -5.38,
+   "last_price": 44468.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.44,
    "notional": 287.31,
    "entry_ts": 1796451653,
-   "checked": 1796461859,
+   "checked": 1796462465,
    "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.17,
-   "last_price": 57.2,
+   "unrealized": 4.51,
+   "last_price": 56.73,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -3493,14 +3493,14 @@
   ],
   [
    1796461859,
-   2373.49
+   2383.89
   ]
  ],
  "next_id": 51,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796461023,
-  2369.76
+  1796462465,
+  2383.89
  ]
 }
