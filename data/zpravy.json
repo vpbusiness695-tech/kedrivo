@@ -1,29 +1,5 @@
 {
  "articles": {
-  "1a1ef143f1ef1fcd": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORW8ydnJYb05QWlhLbnp2NGlKbkxwcDNmLW9fX2RGX1dsMjJQSHI3czFmWmR5WmNtNnlCMGtxbjVYT2pDYXFwVGZoUDkxWHpOdmNtZUdFNFUxWHdOcDNReWZQTXJPRVdNcHNFbVo3bEVVemVwWlJuWWgtN000TTNNcGEta1d3a0YyTTR6ZkswYWlNMW9HMmVaSWhUcHIxbFQ0S3ZxVkhjdw?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of Benzinga",
-   "published": 1796262881,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796263285,
-   "id": "1a1ef143f1ef1fcd",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "3f32857221dcb1e9": {
    "title": "U.S. spot Solana ETFs recorded zero net flows W... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUpkeU1fbllNcHpiQ2x2cGg2OEJCNEM5N1FBcFAteWFIUUFaUUh1QV9lX3VvQ1ZrVFRTMms4emNabFQwTnZkMHdydVJjZFNjT2RZQmNLX2RpMV9zYzQ2amVJbkRiTm50aFZxaXlJZ2taSlBuR3loV1UyMG9ROU1UUw?oc=5",
@@ -19080,25 +19056,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b63a4f8df417fc57": {
-   "title": "Spark Power Surge: $50B Borrowed, $408M Repaid In 24H - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QUEFWd0l2QXZqUENjTTNuQ0dJN01CM3NFTE1xQ2xwUWZERC0xYmVFamlFM2ZhZDRtWUExdVI3R0JjTEtMZFV6WldyYTBrenROV1d1Qmd2UWFGSkk1NEpOTlhUMkJXTU1XcFRPel94X0U?oc=5",
-   "summary": "Spark Power Surge: $50B Borrowed, $408M Repaid In 24H TronWeekly",
-   "published": 1796263200,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796311877,
-   "id": "b63a4f8df417fc57",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "184fb798d52c48e7": {
    "title": "Cathie Wood delivers a stark prediction for Nvidia stock - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkVyZzNmdXk4WEJDbVdqWXN5bmN4TTBzMmYwdWVFbW9JOV9LalBEWmtQQ1pOVXdZelJ6TzJCUHl0bU0zWmVFSGFGYjM0aVZCVFZnVXFPYTRDUTkyd2l4eE9DOE5oVFVpbXhsQUYyRXRvT0xtUFBabEUtdmdVdFI5c1NHa0JTaWZMYWVlMlpMRjZmNnc2RmxoRUpNVXhBWFhJUVM4?oc=5",
@@ -23486,23 +23443,6 @@
    "kind": "regulace",
    "first_seen": 1796320893,
    "id": "f3460da130e47507",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae18ce897cc58dda": {
-   "title": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028 - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wRlBLZzFUZm02bEFDeUluMTJfUFdSTEVMZXREdHFlY0x0a3hERGJ4b0ZCVFhtWlFmUkVWUnJWZy04WWpfUnVOZFZ4dV9oQmVsRkV6VmRCeDFIVkE?oc=5",
-   "summary": "Kazakhstan Drafts Crypto Tax Exemption for Sales Through 2028 TOKENPOST",
-   "published": 1796263140,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796320893,
-   "id": "ae18ce897cc58dda",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -33101,7 +33041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e8047ebe23a6e8ea": {
    "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Yahoo Finance",
@@ -48116,7 +48056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "add1b46df58a853d": {
    "title": "Ripple's CEO, Brad Garlinghouse, has announced that it will shift its target date for quantum-resistant XRP Ledger (XRPL) from 2028 to 2027, as the company becomes more concerned about developments in cryptography and quantum computing. - Cryptopolitan",
@@ -50727,7 +50667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "95deea3421a50171": {
    "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - The Globe and Mail",
@@ -52414,7 +52354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "cf2cddf2ced83a9e": {
    "title": "Ripple Makes XRP Quantum-Resistance Top Priority for 2027 - CoinCodex",
@@ -54033,7 +53973,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "c0adb24d36098886": {
    "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades - CryptoSlate",
@@ -54498,7 +54438,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e812952a398fe4fe": {
    "title": "As Bitcoin stumbles, Zcash surges 27% as it accelerates a quantum-resistant upgrade - Fortune",
@@ -55604,7 +55544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "018c847811d9ed60": {
    "title": "XRP’s RSI sits at 24.7, but no reversal is confirmed - Cryptonews.net",
@@ -56244,7 +56184,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "723725c10e2093e0": {
    "title": "What's Next With Nvidia Stock? - Yahoo Finance",
@@ -56908,7 +56848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "a497394b43a36395": {
    "title": "BREW Price (BREW/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58235,7 +58175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6d08f4c73796088c": {
    "title": "Mercado Bitcoin Targets Dec. 17 to Restore Bitcoin (BTC) Withdrawals - Cryptonews.net",
@@ -58478,7 +58418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "11182cafa2e56997": {
    "title": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -58538,7 +58478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "1657a79843cbd270": {
    "title": "Cardano Price Crashes As Top Cryptocurrencies Bleed - MarketForces Africa",
@@ -59633,7 +59573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "c5aa958e8079b667": {
    "title": "Hyperliquid makes post-quantum migration its top priority, ties plan to Ethereum - CryptoRank",
@@ -59747,7 +59687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "2a657e7c3d09e4cc": {
    "title": "Dogecoin price forecast: Range-bound trade likely as downside risk stays elevated - Traders Union",
@@ -60331,7 +60271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "684f6c2fb86b9694": {
    "title": "What Would It Take for XRP to Get Back to $2 After the Crypto Crash? - 24/7 Wall St.",
@@ -62064,7 +62004,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "25e2fb40bc0e44ba": {
    "title": "Ripple Labs Will Speed Up the Shift to Post-quantum Cryptography Amid an NSA Warning - Incrypted",
@@ -63413,7 +63353,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cba2151bdba450a1": {
    "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance",
@@ -63531,7 +63471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b13bc972112ae86d": {
    "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily",
@@ -63818,7 +63758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "bc053125b61566a5": {
    "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
@@ -64165,7 +64105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5119f8f604d9afdf": {
    "title": "USDT Market Cap Reaches $172 Billion, Surpassing Ethereum - TradingView",
@@ -64244,7 +64184,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9cd1993b57ce5067": {
    "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
@@ -64521,6 +64461,244 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f87602b5a4695673": {
+   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
+   "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+   "summary": "Bitcoin Magazine Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff first appeared on Bitcoin Magazine and is written by Micah Z",
+   "published": 1796436000,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "f87602b5a4695673",
+   "score": -0.954,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ec0349aea6f12f3": {
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+   "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+   "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796435400,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "5ec0349aea6f12f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4669b9ae825539e0": {
+   "title": "Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+   "link": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
+   "summary": "The two assets traded places repeatedly on Friday as ether’s price fell nearly 15% in about a day and USDT’s estimated supply edged lower.",
+   "published": 1796435607,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "4669b9ae825539e0",
+   "score": -0.678,
+   "words": [
+    "lower",
+    "selloff"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0e16be40456272c": {
+   "title": "Bitcoin breaks key $50,000 level and dips lower as quantum computing fears mount - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2o3UThfc0xnMmpNei1HcTM2emptYlAzSUV6QS1idFNob2tTZ0drNUNuWGxnWHprZjFpXzVsUkh6RTF4MGxYNjZpWnZxNmtIdGQ1cUxwd0pQVGg2ZXk0SXlrR05KRElEeGFVX2U2aGF3WXUtanhDRFR5VG1JeXVvYkp2M2VDX2E0Zk5iWkt3dEs3cGliYU5UME01dXFOMjZnSFlzT1lVSjJBT2trUms0WGRfQjNxSWZFcFNZLVBzUEpyZGNGWjVtYjlNWF91aWVVbUEwQ3lrRTUtUQ?oc=5",
+   "summary": "Bitcoin breaks key $50,000 level and dips lower as quantum computing fears mount Yahoo Finance",
+   "published": 1796416754,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "d0e16be40456272c",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3a8dcd0f83a981ab": {
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZEdoeFBkbWRFUmQtZ25CT3JWV3oxWUlWU3J5eUFTcEtIMzJGRjJ2Zy1aSW92MWo5OGZzVlpuWm8wY2RIVTRhakJLYzRrQUZZQldWZXotQlFZa3F6ZE04eUFGZ2U1UDBneXFqUTE0WGhWLUl1RWc?oc=5",
+   "summary": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour Bitcoin Magazine",
+   "published": 1796434241,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "3a8dcd0f83a981ab",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "08b0ccc94b262f59": {
+   "title": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0swcDVsR1c5QUZYNFMyZzVSYUtScmZOUlg1QWtnTDhBS2E3N3pGY19aS2pnUm9VN19BVTI0bkRZTW9lNWN4VmU4NFpXN3ZhTXNNWWxmYWt6T3ZlMVdjNnI3Y2FPR2V4bzhmVTFna3ZYWEF4OG9vVXU3SmU5STRaQnQ2dmk3Sk1kbk1SUm9zbFlLZw?oc=5",
+   "summary": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies CryptoPotato",
+   "published": 1796432700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "08b0ccc94b262f59",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5fdb7748e7bd395": {
+   "title": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+   "summary": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets Yahoo Finance",
+   "published": 1796431980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "f5fdb7748e7bd395",
+   "score": -0.874,
+   "words": [
+    "plummets"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9fd3a6e23dab31aa": {
+   "title": "Dogecoin price on Dec 4, 2026 at 6pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3JiaGYwQmlrSlV4ejh3SDJnbk50VVFVNWlJSVl5WTZhMGhMSmdtZUwxMU1kSUtIOTJKMmVyMmpodl9ncEREZ0lJaXRjNFNIZ2RoYVduY0w2MmNybndXZmdVQUVWNGFjdDR6UGxCX2NGb1hXYnFTVjgyVHRlYm44UzJ1Q0xnclBiTzJiQWpJNWVaWm1GaF9wVmxWSEd2NFNsRVM1cThGa01BNjJ3OG4tcndxRQ?oc=5",
+   "summary": "Dogecoin price on Dec 4, 2026 at 6pm EST Prediction Market Robinhood",
+   "published": 1796421819,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "9fd3a6e23dab31aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "e577093afc3d6935": {
+   "title": "Polkadot (DOT) Price Prediction: $0.61 tests support as momentum stays oversold and futures positioning turns long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclhabjJCN3JDamJuNDJxYkxQREVLTXpPU1dSSEVtTmN2dGdxZnJtWVlfMDZUTFB3U3pkTzNuaFR4Z1FoajZLeDE2RU9iZG1MczRjYmUyZUFVVW5Ma295dS11d2lLdW5KdWZFVG5Pc1A4YWFoNWFvcW5ZUGRLc2wyTzJ4RU9nY0Q2VTh4M1c5ak1RUzlBNEp4VXZB?oc=5",
+   "summary": "Polkadot (DOT) Price Prediction: $0.61 tests support as momentum stays oversold and futures positioning turns long Blockchain News",
+   "published": 1796369220,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "e577093afc3d6935",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2001bc1f9f356677": {
+   "title": "Ethereum Upgrade Plans Shift as Transaction Signatures Take Center Stage - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblJmcnB0M1RoOWk1X2tTMzJOaDV0cWZUSmhKY191ckhHQ05GZUpHVFJNb2dhUFd4U0tEWFZhQkV6MkgwX1pHc29zaEhicEJ6T3pmN0tjQ3dBZXp0QWF0WlEwS0x0MkVDLUtyN1pZNjRyV2M2MC1PeEx5MERmcEhpYlF3N2dyYVpyZG5iTm53Qmo2S09zWnlCbGVIZUM2NGdnNktaczFxR245amJiNTM2Ng?oc=5",
+   "summary": "Ethereum Upgrade Plans Shift as Transaction Signatures Take Center Stage Koin Bülteni",
+   "published": 1796398148,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796436087,
+   "id": "2001bc1f9f356677",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f6d981ad58cf30f": {
+   "title": "96 Blog Posts To Learn About Digital Assets - HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFdjaVNjQ0ZlWVJXY0JXbDZKVi0xdjEwVGRJUjRlQVoxUVhoR1NuTXpmRlBzSnJXbEhoTUVEQjFXNFZrVm5uTDV1Z19FMmRKNmN5cWpsNW5vbnZxN25lSGdaMnNMa0x5NDFaN1l6b0hZTmY2TjctbjJOQ19tTUR4TUF1bw?oc=5",
+   "summary": "96 Blog Posts To Learn About Digital Assets HackerNoon",
+   "published": 1796434985,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796436087,
+   "id": "9f6d981ad58cf30f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c512180ec7223b1": {
+   "title": "Prime Rate – The Fed’s Top Rate Plus 3, and Your Card & HELOC Follow - Money Crashers",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBWlEyMFo0UG4zYkk1bXVkZl9jREdIYTZZS1lxRTJDSmRBVnNOcDRjdXlDNFJVZjVxNEhscEswZEM4ekNjNE1zS2owb09IVkY1WUJF?oc=5",
+   "summary": "Prime Rate – The Fed’s Top Rate Plus 3, and Your Card & HELOC Follow Money Crashers",
+   "published": 1796432400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796436087,
+   "id": "6c512180ec7223b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
