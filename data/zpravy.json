@@ -1,116 +1,5 @@
 {
  "articles": {
-  "0768f5a05f497f85": {
-   "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
-   "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-   "summary": "He also cited the South Korean government's proposal to cap major shareholders' stake in crypto exchanges as another reason for his departure.",
-   "published": 1796295810,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796296263,
-   "id": "0768f5a05f497f85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "567cf4bd7443f42d": {
-   "title": "Circle, Coinbase and Strategy Fall Before the US Open",
-   "link": "https://thedefiant.io/converge/markets/circle-coinbase-and-strategy-fall-before-the-us-open",
-   "summary": "Strategy fell nearly 16% before the US open. A federal warning urged faster security upgrades but did not report a break of Bitcoin’s transaction safeguards.",
-   "published": 1796295793,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796296263,
-   "id": "567cf4bd7443f42d",
-   "score": -0.422,
-   "words": [
-    "fall",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d60dbb295c392244": {
-   "title": "Bitcoin Has Lost 52 Percent of Its Value. One Expert Predicts a Far Bigger Reversal in 2027 - Inc.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmF5QlN6STZiUHh6RE1TY1FyOFlVQnlrM3FPSFA5YVBFNlMzS1NVZFNnalpuRnl0b2tMYXJteUExR2I4RFA1by1DRVlxN0dqYmM5LUczMW1HMzJuaFFCX0RuZGtQdzE0M2xENjR4OVpqakdZWmstcWcydlBQdVRpMVJEcWVfNmljVVlPc0VzNFNNYlU5NFJ6TF8yMWhCTGRraFhVN3dBY3FYbWpBdTRZ?oc=5",
-   "summary": "Bitcoin Has Lost 52 Percent of Its Value. One Expert Predicts a Far Bigger Reversal in 2027 Inc.com",
-   "published": 1796295954,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796296263,
-   "id": "d60dbb295c392244",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c10acf153844b4fc": {
-   "title": "Solana fell 2.39% as $12.29 million in long pos... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2ltME5oZl8wTHRPbmFQa3JkbUFlQVExLTBMaEJlOFFYNm9xS2NkOEtEMXJ2NEJEaF9zU01xWkMxSHh0Q1RoU0hDUDJhMV9MakJXcFpOMFJHMmZuRng3ZEJIQkRsRWlfS3J3aDA2d2FYd3JLN3ZTLUtTSXpWSENhbHo3aEZpV3hBalBTYmpPQmVhV0J4Nnc?oc=5",
-   "summary": "Solana fell 2.39% as $12.29 million in long pos... Pluang",
-   "published": 1796296020,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796296263,
-   "id": "c10acf153844b4fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f9c5a68eb7023f38": {
-   "title": "Upbit co-founder to resign over 'excessive' regulations blocking innovation in South Korea: report - The Block",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEkxNmc3M3RYLTVSbDhzNHJfZEJQRmJHR3JwcWM3SUtZMXFSTDRFVzBMR1JINjVjOUlnZzluaXR2VWVKcU4tT2VTNWM4N09Eb1o2alpuNjBYenhxMnJxWGhIeUVkOVpPaVItMUdCMVNLWXpwdmtFYkZxa1Y0VnZxNENUeHRVUG5JU1oyTA?oc=5",
-   "summary": "Upbit co-founder to resign over 'excessive' regulations blocking innovation in South Korea: report The Block",
-   "published": 1796295780,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796296263,
-   "id": "f9c5a68eb7023f38",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a0fdf930772be6b1": {
-   "title": "Why is NVIDIA stock sliding today? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0hibTRob2ZwYXhYZ0VnNXVrazdxaEJMbGxGcnh3Y3g3NURrRlNzbWtvOVRsUjNEVThKaEotUUJsUFltWmJsQWtqbENSeURwNS1LU0QzY0diMDVXT2pnaWZyTjFvRGFxNmhKTklGU3l5cElaVnhaNF9GQTg5NDFRdWpNZ0N6T1BUSjZOXzhjTWpLUENNYzFOejRfYw?oc=5",
-   "summary": "Why is NVIDIA stock sliding today? Investing.com",
-   "published": 1796296231,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796296263,
-   "id": "a0fdf930772be6b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "1412349d18b5bd5b": {
    "title": "South Korea delays crypto income tax for fourth time",
    "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
@@ -160,66 +49,6 @@
    "id": "047252bb9f527a39",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0719df2bec8cf56": {
-   "title": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWlBZRkY2d1BkQzVZX01MQWN6NDBKTE12ZTBtQjllVEpwZDRmc2llOWt5QWQ1RVhrY2tqVTRfcER2MjRSV2pwVGNCajREU29KVFlUU0NOUGFzY3dNcjZiZ1FMUi1FWi10QUx0azl1MTZfWVgxY3hxb2pORjRhSk9SZVgwODd2Qk03bVFzX3h2d2FwQzFoQzlvZjRZdkpzZUlJNDZTcmZ4cFRTNWUtTVNTRUlPd2Zya1NjOENDOTJCcHV1cXljNXF0ZUV3VnZ6LTduX2VxSEZkTmNXeUl3MjliQTVHRzFMNGFSSGtIdHdUcF9OOEJmM29lZVcyVjZ0a05WRkhVYVdfUmdSVHhp?oc=5",
-   "summary": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? The Globe and Mail",
-   "published": 1796295949,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796296861,
-   "id": "d0719df2bec8cf56",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "57f2909c639dbb4d": {
-   "title": "XRP price at Dec 3, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmdSQ2MzV19iYnR3eVphUllTOF9FdGtqNFI4TVp3bV9lajN6QmhmRlVKMjlNV0lfLW55MTBsMDdhZkpYQjk1UEdfZllMMDZXZGtzQ1k2enBXVDY0THN2QXBvdkRMbFg5d28ySmd2WTFlZEJjeDVJeVoxWVhpa280aWlsb2JWb3FmeVFHeFVwTEhUV3Z4Xy1FNGc1dTNzaHhBVUctX3FIckx2SEZt?oc=5",
-   "summary": "XRP price at Dec 3, 2026 at 7am EST Crypto Prediction Market Robinhood",
-   "published": 1796295874,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796296861,
-   "id": "57f2909c639dbb4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
-  },
-  "3db31819313fbe95": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVzIyZjVtcGI2cEw3SWc1LWxXSzZTUlhVRDdzdE15LURxdWRHUWh4V25Sc0dqck92blhDd3lSTzZZYjZITnZCTVh1bTl2RlpKWmJ6TERuako1UmFCYzlndjRxOEJpekltR0hDUXhZZG1fNUpTb3ZtR0d5M0FrTXMtbDNGWGtEU2ZxcW50UWxveFRoaUVhbXd3MmhONDJ2amZPUm05QkNuajNMdW14N1p1T2ZzN2V2U2lwNXQtMURwNXBhMFVxbkJMa0JJcG1SckhSTExWNVRIM2hfaE1QSXVBQzhsSjhYTDhQdXFOemc3MWlOai1BTFkwckNCT0kyUHd3SUxTaUc3ZDU5aFE?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 The Globe and Mail",
-   "published": 1796296010,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796296861,
-   "id": "3db31819313fbe95",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -297,28 +126,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4d26a5b4156701a7": {
-   "title": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhpNk1aU2YwYTc2ZE1zZ0g3VVAwRTdzOFNjYzgyUWhqd1J3dDREYWpSb1JScFh0STFyWmNzMkM5Y0cyOGRDNVN5NE1VNDVjRjN3Yi1tRHhPWlNlVEEyeGZ0OWgxYUFQSWNCUTAwTlV6TVMzdy1NMF9YckhnVW9ENGptWkpROC1KNU9zX0Z6VnByOVNKQlhUdg?oc=5",
-   "summary": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? Yahoo Finance",
-   "published": 1796295902,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796297482,
-   "id": "4d26a5b4156701a7",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "6ac9a9dbc5114351": {
    "title": "Bitcoin slumps over 10% on US encryption alert - Yahoo Finance UK",
@@ -442,25 +249,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5309854ea9529588": {
-   "title": "Crypto Market Crash Amid Post-Quantum News: Will Fed Decision Save? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWDZDS1VIekhjV2ZINFExbUpxQmY5NjlUcGxEUDgzM0QwNEUtUG5yek9MdUdZRG1JUWR3aklpRzRjZi1zRmpmc1dhVjZQQVNMNE5oM3M5bkh3aVQ4bG9jUlNvRVA5YURrVEhZSEtQak5TNjlPR201WmFJUnBnUnBzLVZhQUxuRzNnMFhHS3NJeXN2QQ?oc=5",
-   "summary": "Crypto Market Crash Amid Post-Quantum News: Will Fed Decision Save? CoinGabbar",
-   "published": 1796296200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796297482,
-   "id": "5309854ea9529588",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7ec2e5ceb2a4c4b1": {
    "title": "Avalanche technical analysis: Oversold indicators cap downside but no trend reversal yet - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDUtdGg3X3VPRUN6blhEWmdnNm4wWS16NnV6LW1qNkprdU5zcFhfdGdmUWR0dzRpWTZQVERvcUtKSm5lVEpmZkNRYXlzX2NKRWF2VUVHcUNka0Q4RWhuREJ0TllNTy0wSWlaT1BCWW5pY1VZU19aZXVFOFJ3MUpybnMwYmoyS0Q5T0ZoMXFhbThFZmtVSFlBR3gxSEoybElnWTFYeQ?oc=5",
@@ -501,25 +289,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "4975898d2db7f773": {
-   "title": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFo5UmQ3S1YtUnVKZ1hLUzR0cDhaZ2VlcFFmNk9XcXhhalJ2ZW5SeGUxQTVFaUJuWEZiN2xyM1JBbVQwVS1saUtDY1JRd0p5NzZNdGJna2F5ckd5akNNcmRuc1VaQnNYSDFENFd3eDdKWlBJMC1sZmxQNF9IV2ZtbkNxN2NxV05JMTZEZmdRMlhadlUtcDRxRQ?oc=5",
-   "summary": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now? Yahoo Finance",
-   "published": 1796295792,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796297482,
-   "id": "4975898d2db7f773",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d346791c916569a7": {
    "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
@@ -1829,27 +1598,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "227489f81cb1362f": {
-   "title": "Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2ZQZk9BbjZIWWp4NThueVcwaHE3cFZrTjU3Mlp4TDJhSG80enI4ck5tcjFYbVp4SHdObFVXaXE4UXJvM04wREFQMXpuNEhqUHdzU0Rlc0pWZzQyNEYwSV80WFFQNmhmMWlnSGdXdHA4VWlmNTlSQmZiejhhMXR2ZlVHZWgxcjNBSW1XM3BFeGZyQ05mcG00RkMwVHZ5QnVRVjFYb3oyWG13RXZuLVlrWHR2OTZHRzh0VjY1WTlpa1VJMWNJUl81QVNkS2c4c1k?oc=5",
-   "summary": "Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? investingLive",
-   "published": 1796296121,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "227489f81cb1362f",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -4020,28 +3768,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ced0572c4b06e09d": {
-   "title": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUx6MEZZTk1VU3I2Zk9SOUw4RUNyTjM1M1RMQVo0RXV6WUtVdHQ4Yzh6ZlBuSEI5NVEzTWkxMVMzUlNSNXd1cDdsMkdBeWZPaGR2MUNaX2JhbmtVaGV0UHJwLUpsRFlILS1ydkx0ZVJWU211dWtUaW1lZC13aXoyMk0tTzRmU0x3UTA4SEx5cVVSV0NXdFNHb1RUZl94dWhLdXBn?oc=5",
-   "summary": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? Nasdaq",
-   "published": 1796295900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "ced0572c4b06e09d",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b757e500f03fc9b9": {
    "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning - DW.com",
@@ -8784,23 +8510,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e6b56df02b337914": {
-   "title": "Rigetti Computing (Derivatives) to PHP (RGTI/PHP) Today | 1 RGTI to PHP Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnbFNaZl9yaHdtaU1pX3FnN1VoVUwzRWFJczg5UlZRbVUteGlXSjU1VTFWUTA4MXprSEZINkxybXFaWWsyQ1dHMWY2YjFDOHlXLVNSTmtPVC12cU1lMi1jUmdQNWdrbzRDMC1pVy1qZmRtX1VyR2N3?oc=5",
-   "summary": "Rigetti Computing (Derivatives) to PHP (RGTI/PHP) Today | 1 RGTI to PHP Live Rate & Calculator Binance",
-   "published": 1796295931,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796315472,
-   "id": "e6b56df02b337914",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "17add7f16267377f": {
    "title": "Euro hovers near 20-month lows as hawkish Fed expectations dominate - FXStreet",
@@ -14831,25 +14540,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "f1d7f0f91e45f4a2": {
-   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZHo5SkE0c2o3TFpTSHY5YVJ4QlhBcEdfaFVhRFZwZThjUjYxNVMwR2Q5Ujh4Q0xJamlkbTdOYk5mR28tZURrSUJQb2lZVVZYR2ZyY0VB?oc=5",
-   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796295808,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796331692,
-   "id": "f1d7f0f91e45f4a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "28251d90a503cd52": {
    "title": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington - CNBC",
@@ -20992,23 +20682,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4f722c42428a7894": {
-   "title": "Rigetti Computing (Derivatives) to AED (RGTI/AED) Today | 1 RGTI to AED Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LNHZhYmpSRjNFUmYtc1dENjRPV2o4Y3BOVzVCMjhWenRaUGRxanlMOUJrN3lYNEs2djZZZW01X3EyWUJqOW1tLXJZWng5d3ZhRTVyY05KeHh4dHFCbFZILXROV1RQZ0JPQmpsNXBrOTE2Y0FnYUhZ?oc=5",
-   "summary": "Rigetti Computing (Derivatives) to AED (RGTI/AED) Today | 1 RGTI to AED Live Rate & Calculator Binance",
-   "published": 1796295926,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796355667,
-   "id": "4f722c42428a7894",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "b88b2e298ca6b6fb": {
    "title": "Algorand Crypto Surges 30% as Quantum Encryption Concerns Hit - The Market Periodical",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU1HSWN6N1RwZW01TFp5cV9IYW5nazh3V29IZ3QzQjlXS1A3QjlhMU5VbF91aVBNTTdIUXQ4TFlwNUNDY3piSDlQdzNES1RjNmhwQWl0cUV6QjB4bUZSSVR3U2ROVGstYVBfYjRpb0Fra0l0cTVRbFJydGtKS0pOMldjVVJGMUpGZDlMUXJHeUVmMlFaNlNNdGJFTi1OR1BCV2ZNYU14SFhoenM5UkZqQ2VMbllfb1dDd0E?oc=5",
@@ -25757,23 +25430,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3277a871cf200112": {
-   "title": "Rigetti Computing (Derivatives) to USD (RGTI/USD) Today | 1 RGTI to USD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UnpUdmdaNXdxLTZNWExqbFhVTkprMm95UVNqZTY3X2pkQVRGYkZsWlNFdmZ0Zmt6YlBjWGI3M0ptYkRqSmdJTGtRU3JQVE9YZ0ZmbklEU0l0NHlXRHBSd29RS18zSkNIVFphZjg0NzUyNVdMQTd3?oc=5",
-   "summary": "Rigetti Computing (Derivatives) to USD (RGTI/USD) Today | 1 RGTI to USD Live Rate & Calculator Binance",
-   "published": 1796295927,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796374264,
-   "id": "3277a871cf200112",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "d1b11b2fa4cc4126": {
    "title": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade - Pintu",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ta05ac3R1ZVdHcFYtX2xpT1NkMUdaNmFMbkE0MVVwNmtYeWltaGRFZFhobWc5RHNKNzRhUlhqNUFncUJQRllaTld1a09mMFFaa09mZnZBSjFpV0lpQWN5bnNRUmE0anBweTA2aHlqTkxKTXdOT190RV9BeWFXdw?oc=5",
@@ -28087,23 +27743,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eb7fd1de36202172": {
-   "title": "Rigetti Computing (Derivatives) to THB (RGTI/THB) Today | 1 RGTI to THB Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42eHJqVmJ1VXVzMXBoWWxDZzdKTWYzOTBTVk56ZXFRUkk3cjNxY3dKVUtIQWNvUVhLUl9LSW9GcjFMMU1DMmRXLWdyUEplUUtSX051b2FodTBKVVpKaEVMbWdVZUZ4Y0Y2SDduRmlzUEp1TlFLcUJV?oc=5",
-   "summary": "Rigetti Computing (Derivatives) to THB (RGTI/THB) Today | 1 RGTI to THB Live Rate & Calculator Binance",
-   "published": 1796295927,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "eb7fd1de36202172",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "48e517b75d6d0dea": {
    "title": "Lam Research Corp (Derivatives) to IDR (LRCX/IDR) Today | 1 LRCX to IDR Live Rate & Calculator - Binance",
@@ -32239,7 +31878,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "de39c4bb3f7aacae": {
    "title": "BlackRock says L2 fee sharing may enhance Ether value accrual - Crypto Briefing",
@@ -49134,7 +48773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9db8d50b3e1b4dc0": {
    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000 - The Block",
@@ -51854,7 +51493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "09e21757026cf51d": {
    "title": "Chainlink fell 8.03% in four hours to $7.46, ex... - Pluang",
@@ -52280,7 +51919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52632,7 +52271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "257e3d4d9f809115": {
    "title": "Binance Coin Drops 5.63% as Derivatives Pressure Builds - www.tokenpost.com",
@@ -53185,7 +52824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "2b3beb7e7c7bbd7a": {
    "title": "BNB fell 5.63% to $483.77 in 24 hours, below ke... - Pluang",
@@ -53679,7 +53318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f3c891d824dbb841": {
    "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - www.tmgm.com",
@@ -54565,7 +54204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "9807e0827443bf19": {
    "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
@@ -54605,7 +54244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "49be5ecee90eb775": {
    "title": "Bitcoin fell 15.02% in 24 hours to $44,628, whi... - Pluang",
@@ -55717,7 +55356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "ea3189a985d26800": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - The Globe and Mail",
@@ -56292,7 +55931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f0e8c7e3fe900d3d": {
    "title": "Solana News Today: What Does the Kyle Samani SOL Transfer Show? - CoinGabbar",
@@ -57087,7 +56726,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "389eeef734ced09f": {
    "title": "Ether Hits Lowest Since January 2023 on Coinbase",
@@ -57189,7 +56828,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "3c7d331e3bc558d5": {
    "title": "Pepeto Listing Date and Price: What Do Five Planned Exchanges Mean? - CoinGabbar",
@@ -57589,7 +57228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "aefd7d5e569016e4": {
    "title": "XRP fell 24% to $0.6461 on Friday, its lowest s... - Pluang",
@@ -58066,6 +57705,234 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "928a9ef306a7a466": {
+   "title": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkFQME9HeWFGWE5hMlRiQlhDQjJVRXVKV2lyZXYwRXFNT2k4SExOSkNLdFh0YTM5NzRMRHZBOENER1NCQnVnZDhuT3BsMWptUHoxQ0lCdTE1NVhXUWF6S3BaUXdJdlRBYlBxamJMeGZ3eVMwVGp0b25kVGg1WWNEYkt5LWhJaDVmY084OGZkaw?oc=5",
+   "summary": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2 Bitcoin News",
+   "published": 1796459462,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "928a9ef306a7a466",
+   "score": -0.149,
+   "words": [
+    "fear",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06f6e033b92d47ba": {
+   "title": "Crypto Liquidation Today Hits $3.91 Billion as Bitcoin Crashes to $42K - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQkVJLVVHWm9zbVVqZHQ1Q19CcGtXaTJFYmwxSkZPOFIxZFhlSEpJWExEUUJUZDdmcDhLb2FJN3otYnUxekFuQlc0R1NHVXVJNjFkdmx6c2RYYjk0WnFmSjNkYlJVVjktNEo4RUFPbG5nTTR6ejhxbkE5Sk8xdno4bUJtYlBJSjJ6MW1wdXIzM3ZSVTM5VGlRUFY3cFI3c3dST2t6aWpjY3d2V2xESzY1a09NT2w4TWQ1aV81Qk5uS2lGakx0V3JV?oc=5",
+   "summary": "Crypto Liquidation Today Hits $3.91 Billion as Bitcoin Crashes to $42K TradingView",
+   "published": 1796451780,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "06f6e033b92d47ba",
+   "score": -0.988,
+   "words": [
+    "crashes",
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "96b91a7ef5180335": {
+   "title": "Arbitrum and Ethereum Align on Post-Quantum Migration, Prefer SPHINCS Scheme - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVBlWHc2VmE1Y19lSkVuRWRsb0E2U1FLX21DdWV2TnFkM3Y5RlQ4X3k3Q3A4c3pFMUtoQkxVNmZxalVFeVJFU0lhTGlYSGhPY1JjdHd3OW5RUW9pbVpISFlxdnJrVXExd1M0Vi1nd0doRDdsMGNKdTEzTmpSX05NLUMwMi00YlhHVnF1ekNJZG5MMmhFR3ltREU0TnhqekpaalFNa3VqMUIzVS1vS1E?oc=5",
+   "summary": "Arbitrum and Ethereum Align on Post-Quantum Migration, Prefer SPHINCS Scheme KuCoin",
+   "published": 1796464554,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "96b91a7ef5180335",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b40002ba32a5f085": {
+   "title": "Forward Industries Chairman and early Solana investor Kyle Samani (@KyleSamani) appears to have sold 157,542 $Solana (SOL.CC)$ ($9.73M). He deposited 157,542 $Solana (SOL.CC)$ ($9.73M) into #FalconX and then received 9.65M $USD Coin (USD - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVhrVl9WemVxQXVOQXlnSzZBS3FJWEwyb2M0YmlDTlVtUFJmV2tkVVlQN21hRDFzdDZXazhlRG9pWmNyUGNtazh5eFlLcU9URklTNXVBamVQQW9ReDllUEN4dmh5OFNjZTJWY0FxYWFIdVBjSXVsalNNTE5pR0hRXzhOSDJhVzJwa3FmQmwxOEJrYVBTRWZtbnpJZFEwWGNyRkZBVVdjRVh0SjlqV0NsWk1kdlM3YXRtMmVZVG4xX3VQbEJGbkRKSnJ3?oc=5",
+   "summary": "Forward Industries Chairman and early Solana investor Kyle Samani (@KyleSamani) appears to have sold 157,542 $Solana (SOL.CC)$ ($9.73M). He deposited 157,542 $Solana (SOL.CC)$ ($9.73M) into #FalconX and then received 9.65M $USD Coin (USD Moomoo",
+   "published": 1796442142,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "b40002ba32a5f085",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9f87ac0ec53753b": {
+   "title": "XRP price at Dec 5, 2026 at 7am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDB0QW1WcUxQeS02S2lOYzFwN21fdHJ4Y3ZMWlVSS1VmcU9NanBLQTRNR1ppY19zMl9pYW1FbmlzVXJWRnZWQ25OTEV3QTltZjRpZ0FzV3NuTnQybVd3M3ZhSXdHbms3TGNIYjhvcnpaTzE2TndyeGhVWXYzX2g2SUVscVhCUUN4VUhEOUp6S19OSk9yY09KaHJlRHJOZkpIekdUV21neE16RmFy?oc=5",
+   "summary": "XRP price at Dec 5, 2026 at 7am EST Prediction Market Robinhood",
+   "published": 1796468670,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "f9f87ac0ec53753b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "a8217e149b5ea4ff": {
+   "title": "XRP Could See Another Price Surge in 2027 - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03UENvSjM2LTZXSUprb2Qya2J0bVNSQ0VETGtpaHFObjZFQ2otVDM0X05lZ1RXeVROcnA2eXV6MXVnQ3FZTlV3TkdWX252c0lGd0tFMEFmUUhiaktY?oc=5",
+   "summary": "XRP Could See Another Price Surge in 2027 Demokratis.co.id",
+   "published": 1796432618,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "a8217e149b5ea4ff",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5aab407deca98bad": {
+   "title": "Dogecoin Price Today | Live DOGE Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NcjBJSTVtVGhRS3M3akNKUEhFVlQwVzFuLW02ajdRbEJjVS1iR2Z0QWJpb0RXcG9pMlJIRk5rb21IT3JCb1VsQ1I2c01scDM2bS1pSXhPbw?oc=5",
+   "summary": "Dogecoin Price Today | Live DOGE Price, Chart & Market Data Binance",
+   "published": 1796448480,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "5aab407deca98bad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "ae7853204226bdfb": {
+   "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XRms5YnV0azNmVFN6UmlKUTV2WXI4X1lLQ0ZOOHBWUWNHek9BUkFpVWg5OS1uYkFzUFc5aGRxQk1jWGZIeVBGdHZRRUp1VGo1Wl9v?oc=5",
+   "summary": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796428260,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "ae7853204226bdfb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "43490abe2ed789b2": {
+   "title": "Convert 1 INR (Indian Rupee) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00RmtpZ2xFbjVtWXhaYUI1VGh6VUFRWGpzYWpELWZDbHl5YjNra1p2aGZhcTR3empxUUhSSmFJbl9zYTNmTlM1bnJHdjU2dm03NVI4eGZ1aGlaUQ?oc=5",
+   "summary": "Convert 1 INR (Indian Rupee) to LTC (Litecoin) Bybit",
+   "published": 1796428800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796469061,
+   "id": "43490abe2ed789b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a7746e3a8c3cf32": {
+   "title": "The US Senate is moving forward with nominations for the SEC and CFTC - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Z0VCdTBKQ202cVpSSDlldFo1S0ZyTk5DamFVOUlKb3F3eDdKUUJHWGFZa2ZJbmc5a2NTeVNfQUJjbjFYTTI1UFJrVG01RFJqU0JtWnBHb1JOU2t2VW0wR2xMRU1FUG92NHcyU3FrSQ?oc=5",
+   "summary": "The US Senate is moving forward with nominations for the SEC and CFTC Bit2Me News",
+   "published": 1796454000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796469061,
+   "id": "1a7746e3a8c3cf32",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb32e1cdcb456064": {
+   "title": "When a Crypto License Is Required – Activity-Based Legal Analysis - OfficeChai",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1A3UXg4X3UwY2gzYlNZaHR1YUN2WEdUdDBWQmJPajhTQURHY01NZnppeFo2NFFZSy1zLXhqRXFPejkzRms3VERYcWtfOG5XQ1o1U1BUTlZWZjY5NXNvQUFXM3J2VjFKbHE0QW1Ua0pjbjhRR21sbzFqWlJMbXZfaExSUm5vaXhaMGVLN3RyTGZYVmlJYTdoZjNEV1BWckxpQXBJ?oc=5",
+   "summary": "When a Crypto License Is Required – Activity-Based Legal Analysis OfficeChai",
+   "published": 1796468434,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796469061,
+   "id": "bb32e1cdcb456064",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58c0a8c82f1b8424": {
+   "title": "Suze Orman declared she wasn’t selling her Nvidia stake — until Jensen Huang returned. Still, she’s keeping most of it - MoneyWise.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlUwX21lU1djdTNTb2lDZzJfOTQwVnM0ZGxqM2RaSjZ4c3RxSWszR0RBUnYtUUxKVnVPRkVMSG9IR3lmek5IOGpxZ3RTUWl3ZjVyY1VnT2xrUXpmQXhRSEVYbE0yWkExcV9PS2QySDE1U3VfVXAwN25WNjBuMFpsT3kxYjhRS3d0VFpVNVRB?oc=5",
+   "summary": "Suze Orman declared she wasn’t selling her Nvidia stake — until Jensen Huang returned. Still, she’s keeping most of it MoneyWise.com",
+   "published": 1796468496,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796469061,
+   "id": "58c0a8c82f1b8424",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
