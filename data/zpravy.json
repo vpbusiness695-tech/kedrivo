@@ -1,68 +1,5 @@
 {
  "articles": {
-  "4931d1d97092030a": {
-   "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
-   "link": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
-   "summary": "The Dec. 15 Hoodi test includes a higher validator exit limit that could cut roughly a week from the queue for a comparable wave of new requests. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796287202,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "4931d1d97092030a",
-   "score": 0.442,
-   "words": [
-    "higher",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5336860e0db6b3d0": {
-   "title": "Dormant Bitcoin Wallets Stir. The Quantum Risk Goes Much Deeper",
-   "link": "https://bitcoinist.com/bitcoin-quantum-risk-dormant-wallets/",
-   "summary": "Six early Bitcoin mining wallets show tiny outgoing transfers. The larger security question is how Bitcoin can protect millions of coins with exposed public keys.",
-   "published": 1796286918,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "5336860e0db6b3d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c2e16cff349bd6c": {
-   "title": "Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQenN1eHdhNWpMa1Z1WkxDRHIyelM2a1JSZmtEbEJkbTVNcEQxbmpJUGNWTmZkQ1luTjN3UmpJS2xUUXZpS2FXazJEenBLdm5yZXNuNElaZ3h1TVJLR2M5NVFQVTdjZm1GbkNDLUVGTW5wZnAtSzFmQ3lqdkJMUjJhOFg0QzZCZWszRjdLVUpqaXlrQThjWWNGUldzYkE4QWI1b0Y1WEhyQTLSAa4BQVVfeXFMTjNrVlByZkN0Sk9UWWotX1pkdXBlRDIyam1MVV9WRjhrVWFwc0x6MW50S3pfX3d5ckZ4SnNIeENDTlpXS0VpZ0FCSUphcTR2SjBPT3lEeEwwLWlvY1ZRXzRaTnlDUHZHQlUyaUhReVRualNxT0FHcGV1Q1c1RjFTOGlKajZtVy1PQ0J4djU3N0M1VFpPa3R6dnVpUHRiT2dzM2hnRmFVMUN6ZWVMemVB?oc=5",
-   "summary": "Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline Coinpedia",
-   "published": 1796286761,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "0c2e16cff349bd6c",
-   "score": 0.537,
-   "words": [
-    "beats"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a7dbaa28d79d6dbb": {
    "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0xBYkJOUVNpd3hIX3JCLVdUa2JrZ3JZR3RXQVlvMnBlSHUydVo2eU9ONngwSkROcWVZa3ZMVEdWeElBTFJvS05tSC1jazRmX2lQTW5KQmkxbmNWaUYwaTBmNkhSS2lXSGVOb0lsdmd0TEZKNmtwV2U5aklxa3JxYjlFMHNPaFp6RWNEVllTM3NRazNlYWlZMUpqQ25aWTlOOVA5azZnWVpCeXJLQndvNVdqU092bmNfZnhwQw?oc=5",
@@ -82,25 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "af55b834fa0db1f2": {
-   "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRoVkhTVkpYTXd1QjJEX191QjNJX0pvYjBhQW5jMGpFOWVSejJUQWstR1IxRmp0VEpGWUdheEJuLU91UW5JU3JuR0h5cVhUYkV6WEc2UFFHLVBKZ1hiWVdObHlUVGI0bGFJcEVxY19UcFJGZ05GZGZBUmZCMjJud0U3ZndEcUZtLUtkU21IVjd1S3hnLVhpaE9xSC1ZdXllRzk1ckRUN0YxaHNY?oc=5",
-   "summary": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch CryptoPotato",
-   "published": 1796287020,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "af55b834fa0db1f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5370a11b8022562a": {
    "title": "Binance USD1 transfer: Ethereum records show route - NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWhTbGNQZmtYYnEybFRNc29ObF9pMS1qWmdkS0VRb2pZdGRMZFFwWTJrWkRjNWtEQVB1MmZxNkJxYlR3OGJ5SU8wRWFySWx0cWlKbXRBQXNCUHdMZzBweWF0Ql91T2ZtU3hibVR5VzR3bkQ4TzRDbV9iRk9LTUI4eWpIc0Q0NFl3SVVLMmpIelFaNTdwaGMxYWVMQnhkUTVOZ0E?oc=5",
@@ -114,50 +32,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c706ae09d44dce42": {
-   "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakNlTTl0WkNZdDRRNFI2VWJ3SDA0cDdTSEhSLVdtM3RmRlBuSEhGYXRpaWZuUDhJTEkzN3B0dE1ZSk5fQ3VrclpQc29NUjAtOWwzTHZObW1Ld0NTTzNxSk13Z3VubnVTWVlOT1JXdU5Od3JGTFJEUnFmd1hBaTJqNTJCQlZvRk0wekdFVDdscG10S2tBMWNoWENJS2pJbFVIcExrWGJJQlVqdw?oc=5",
-   "summary": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade CryptoSlate",
-   "published": 1796287202,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "c706ae09d44dce42",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e5a8faab38c38238": {
-   "title": "Solana drops around 8.5% after institutional inflow volatility and tokenized equity growth - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnRXOHpLX3dCcnVCWEtGTVlsU1MzVHE4VTNYa043bnlrbWI1aWlBZEs5TFBGWmNqNld1b2JyMkNVbExSUE5aQmF3eUd6MjV1b1F4OEZuVFpSQXBOYThSSXgzM2VweTlVUC1FalFHTHRXN09jd1hjS0VydWxiUFUxcGNfWHZBQzNvTTZYVVB2TFVRR2xxX1VWdzJjU1hfUlk?oc=5",
-   "summary": "Solana drops around 8.5% after institutional inflow volatility and tokenized equity growth Traders Union",
-   "published": 1796287057,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "e5a8faab38c38238",
-   "score": 0.482,
-   "words": [
-    "drops",
-    "inflow",
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -704,27 +578,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "71ea216f8818b838": {
-   "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3ljRjZaTmtEOXlTcWUzRDBmSjRPc2QtRTU5eDBpM0xEU01nWHc2QTNNN1pKYTVITk1sbHhUTHl1dXFtQW82Z2tQQ3lsanJ1Sng2MjVxeWo3LThoY1JkcnRfRXdqYjdTS2c3VVpYN3l2YVl5UGxCbGtjNXpZd0ozUEhLUkZUcXlpQjQ2WGJQNnlYRjRoaHZJT2l5WGg0clnSAaQBQVVfeXFMTVhJdm1BRXFERjdHTHpjU1M0c3N3VVFQajZaSkNndk00RnpSTzlwQW5FMFFpZkV0WjVOUV93Z3BCcTVnVTFQbVRkZ2Znb2NTUFotQWRLTXlhOF9LVVJOUWNKQnBKYUdhc0dfWk9RMW5KY1poTl82aUlkMXVUQnBINHppZHdjMG5jcldUZDlwT01VUVE4ZTBqVTNqX1VoMUZZdXpqck4?oc=5",
-   "summary": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support Coinpedia",
-   "published": 1796286915,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796290277,
-   "id": "71ea216f8818b838",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ae580c1e05d9b8ce": {
    "title": "Solana Developers Target March 2027 Mainnet Launch for Post-Quantum Asset Security - CoinGape",
@@ -1575,27 +1428,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6d5a439e10da7c68": {
-   "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWEl2bUFFcURGN0dMemNTUzRzc3dVUVBqNlpKQ2d2TTRGelJPOXBBbkUwUWlmRXRaNU5RX3dncEJxNWdVMVBtVGRnZmdvY1NQWi1BZEtNeWE4X0tVUk5RY0pCcEphR2FzR19aT1ExbkpjWmhOXzZpSWQxdVRCcEg0emlkd2MwbmNyV1RkOXBPTVVRUThlMGpVM2pfVWgxRll1empyTtIBpAFBVV95cUxNWEl2bUFFcURGN0dMemNTUzRzc3dVUVBqNlpKQ2d2TTRGelJPOXBBbkUwUWlmRXRaNU5RX3dncEJxNWdVMVBtVGRnZmdvY1NQWi1BZEtNeWE4X0tVUk5RY0pCcEphR2FzR19aT1ExbkpjWmhOXzZpSWQxdVRCcEg0emlkd2MwbmNyV1RkOXBPTVVRUThlMGpVM2pfVWgxRll1empyTg?oc=5",
-   "summary": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support Coinpedia",
-   "published": 1796286915,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796292658,
-   "id": "6d5a439e10da7c68",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "96cfa2c1533e8282": {
    "title": "XRP price at Dec 3, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -13909,25 +13741,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "da78ba5850f91388": {
-   "title": "Cardano: Leios Testnet Reaches 200 TxkB/s Throughput - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0RGdk53bG9NWnY2QlV3aFIwdmlqQjdwT2Z4NnM4eUgzQm1FSVRiTTJVdkU3cjFFQ2I2VS0xNndyVFlaX0VMdjV6Q1BUS2dqdk56NndkWk9KUzVxUlBFU1FWSXhHS1hoSUhxSk4tNDhJc3hJMEJvLW1fMWsyVGIzNDY3b1BsOVpLTVd2YzVn?oc=5",
-   "summary": "Cardano: Leios Testnet Reaches 200 TxkB/s Throughput Blockchain News",
-   "published": 1796287080,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796317867,
-   "id": "da78ba5850f91388",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c461ac838e6d5ae": {
    "title": "Litecoin settles on multiple successive losses - Analysis - 03-12-2026 - Economies.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2JJWEVKeDVPV215NEgtUkZKWWFBc3JZQno5aEZ3TVQwTGRYRGZwUWRHTWtWT0d4ck9vc0w1S1hZM1pNblN1dUVuT2dmaXpZVzRZUU0zT0JvNXFRQVB4eTZ1ME9HVDFaeEtGdFptOF8zQ0RBZjFGMjNfWnhEbFB6M3JTNmhzVnpOeW5aa200WW1vRW0xU040NTVIeXpNdjZkenpQY0pqM2s2WmJEdFFVZFJid1VHUjY5UDZJ?oc=5",
@@ -18903,25 +18716,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b45b0814fc5a171": {
-   "title": "South Korea Crypto News: 26 Firms Must Report Transfers, BTC Reacts - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeU95S25qVkx1NEhSSElxTHFFUlNCUmJDOHpXUjVvLWdOa1BUU3Z0SWgxZWZPZ2pIUDRaWV9QZWItakt0M2dOaDBSeDg5Mmx6OGVYVllXZTRURk5qUC1XZ0tIM0xxdy1JemJTZ1Vpa2FkUTJOZUNIYmdHemlvS2lsa3o3OGxvRDVUUGtyd3hENElBRW1a?oc=5",
-   "summary": "South Korea Crypto News: 26 Firms Must Report Transfers, BTC Reacts CoinGabbar",
-   "published": 1796287200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796331059,
-   "id": "4b45b0814fc5a171",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -31550,7 +31344,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "875600569ca29e58": {
    "title": "ASX Preview: Australian Shares Set to Open Flat on US Fed Rate Hike Bets; Monash IVF Group Reports Cyberattack on IT Systems - Yahoo Finance Australia",
@@ -31607,7 +31401,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fea0a0f886aa107a": {
    "title": "Building a Bitcoin-native endowment - Alliance magazine",
@@ -32331,7 +32125,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "300956302388899d": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - TradingView",
@@ -51320,7 +51114,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c4d1c3235ce14e38": {
    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -60308,6 +60102,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b3212893aa8e5d36": {
+   "title": "Binance Plans Cold-Wallet Move to Cut Quantum Risk",
+   "link": "https://thedefiant.io/news/security/binance-plans-cold-wallet-move-to-cut-quantum-risk",
+   "summary": "The exchange says customers don’t need to move funds. It also pledged at least $10 million for research, tools and trials to help blockchains upgrade.",
+   "published": 1796459898,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "b3212893aa8e5d36",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56a3b0675c4e91af": {
+   "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTNOOFdXWUVTbUhSWEU2MGNpSFdpSXE4SkZFLTBjc09tcFBzdXotSDlHbnJ5Q1F2elpCcDRkbU1FTWJFVFNOMkNhVVFCQXpFM3VOZEgzY0pZd1NRd1BsVk9fOE1HM21hRlhiWnFqc2VhS0VaZUU5YTVHOXN5MnFQNC1jYWFqSU9ELVJtUTJYRWJzRHVTdlJ0ZQ?oc=5",
+   "summary": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease Yahoo Finance",
+   "published": 1796423408,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "56a3b0675c4e91af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8068d352439a1a2c": {
+   "title": "Solana’s quantum bet – Is the market seriously underpricing SOL? - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZllyZjhTTVhxb1dZWlhubzdoQ1h4ZGJaZnYxYm51UWpYV2lCMkZIclNWejRsSUVIN0d2Q1Z2RWt0UmNpc0FqUzY4akNnUzVrMG1FMjVWaFZsYk9WZmxBY3JuOUw1X0VIUHgwREFncnlFcTNMNVQtdTZ2YVlQRlFXczUzQ25oRmdqaXVZ?oc=5",
+   "summary": "Solana’s quantum bet – Is the market seriously underpricing SOL? AMBCrypto",
+   "published": 1796403615,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "8068d352439a1a2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0c78e21f3707525": {
+   "title": "Solana (SOL) Price Prediction: Standard Chartered trims its end-2026 target to $250 as SOL breaks to $57.54 - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3dNM05XUlpta2p1U3JocUVyMU1JcmFxS214LUE3SEItS0pSVHh1V1BnOXd2OGdnUnB0WGhiVDBnc1JYMk5TSTkyaGZCRWdiRU9CQmEzVmJRaWZSUXNmU1VaVXJkY3BUUWdRSmhWbmFjUDlwZVc3N3ZIZjJTdjIyVzRtOUcyNkxXakFWS0JCTXF2aVczMlFTR1VOTjFueWg0X3BQQk9B?oc=5",
+   "summary": "Solana (SOL) Price Prediction: Standard Chartered trims its end-2026 target to $250 as SOL breaks to $57.54 Blockchain News",
+   "published": 1796454300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "a0c78e21f3707525",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fca849c2512a30b7": {
+   "title": "Bitcoin tumbles 14% to $45,358.29, trading 47.62% below its 90-day high - CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDTDdtdlVQMjc4QjJ5RDl0LTJhamQ0ZklDODU0cjlabi1PREQ4d3NsOGtzNGpJamJCN0VKLXJ1NEVQb1FYQjJPQ080SU1PN3RiVllRNGZ3RzV1REVGNkNzNDNZUEZ0QQ?oc=5",
+   "summary": "Bitcoin tumbles 14% to $45,358.29, trading 47.62% below its 90-day high CEO Economy",
+   "published": 1796430600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "fca849c2512a30b7",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb13f16a09abde84": {
+   "title": "Crypto Liquidations Hit $3.9B: What Triggered the Market Crash? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTkhudjNBOUVGaXNfanEtMjlVUklXT2Z3WHU1eWhfX3pWaFAwcHg0YUYwbjBSVzR1cGtBR3FOMng5Vmo3RnRma1VQRldzWk5pRy1oc1NSR0daMTR2OWswNlFYRXZQNzFTN1VyX0R1SHNrTVYtUUpldG9BSEVpcWpmeXdCRjlzcXhNSDJDZ19mOA?oc=5",
+   "summary": "Crypto Liquidations Hit $3.9B: What Triggered the Market Crash? CoinGabbar",
+   "published": 1796459400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796460055,
+   "id": "fb13f16a09abde84",
+   "score": -0.991,
+   "words": [
+    "crash",
+    "liquidations"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "09ff8a99f8eb19d6": {
+   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ2NGR1pDTW94MjdrcTZ6dG9CbGVNLTBrOTM1Q1dGLVZnQUs0cWRTOUp0VFJfTHZycjF6M2VXZnRBVFJQajl6N3VhN3NIekJUbC1YMWxLLXN2ZXlsVU0tYjV3anlaQW1BQjRDaUFaYmNMT09TWHhWZHhLemhTUTg3Rkw4TWtoWDF4QmJiSC1HUmNoZXlzQXFoNnVxVUh1bEFMWUI3ZW96ejYxYWR0X05CbzcwN1BHalZKRjREU3FOdE1EU3dQQXR4MEZ0Tk5PSEd1TV9qVGdIUlJDYUJuNUVlSkhqZmJ4UEZYUXp2alBWQTfSAfYBQVVfeXFMT2tLS3N1UnpuQVdWUjJTdFEzWE1jdW1lQXBMbjI0XzI4eS1qeHN0ZHJiRmdDSFhTemJ1Y01samdPa0xiU1JMdHg3UUlYSEFuRl8yeDNMVVlqOFJhVkI2Uy1YYUZ5STB4SjZ5RHhHcWJRWlpEM19jX3JyYnlFS1FvdWpUVmM1c200NkJtS2RMLVhjQ0s0WFA3dXZVNk1qbDNVQnMxQVZ5QkdRZ1ZmeVl6bl91dDVqa1d0V0E1d253UW56dWZucHkwOHdjTkZQalBkaE4yell1RHFwZVFocm5OZjBlUFFsZkhGLTAwUC1qUmEyeEJpMERB?oc=5",
+   "summary": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound The Economic Times",
+   "published": 1796442191,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796460055,
+   "id": "09ff8a99f8eb19d6",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
