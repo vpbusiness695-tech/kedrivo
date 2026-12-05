@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 541.84,
    "entry_ts": 1796443286,
-   "checked": 1796448054,
+   "checked": 1796448671,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "68",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -10.92,
-   "last_price": 44953.9,
+   "unrealized": -10.34,
+   "last_price": 44906.9,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -60,64 +60,6 @@
    "reject_reason": "riziko trhu je 🔴 vysoké"
   },
   {
-   "id": 61,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.118961,
-   "sl": 0.12334895456788803,
-   "sl_initial": 0.12334895456788803,
-   "tp1": 0.11237906814816795,
-   "tp2": 0.11018509086422394,
-   "tp": 0.11018509086422394,
-   "qty": 2117.5202459441657,
-   "qty_open": 2117.5202459441657,
-   "risk_usd": 9.65,
-   "notional": 251.9,
-   "entry_ts": 1796443286,
-   "checked": 1796448054,
-   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,30 (13 zpráv za 24 h); trend: cena 0,1190 $ pod 50h průměrem 0,1334 $; RSI 14: 32",
-   "quality": 62,
-   "trend_ok": true,
-   "suggestion_id": "69",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.52,
-   "last_price": 0.1229,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
-   "fees": 0.125951,
-   "slippage": 0.05038,
-   "funding": 0.0,
-   "funding_ts": 1796443286,
-   "trailing": false,
-   "atr": 0.002925303045258685,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.3 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "riziko trhu je 🔴 vysoké"
-  },
-  {
    "id": 62,
    "coin": "AVAX",
    "direction": "short",
@@ -132,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 275.75,
    "entry_ts": 1796443286,
-   "checked": 1796448054,
+   "checked": 1796448671,
    "reason": "„Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders“; sentiment AVAX −0,32 (4 zpráv za 24 h); trend: cena 5,360 $ pod 50h průměrem 5,889 $; RSI 14: 32",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "70",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.01,
-   "last_price": 5.512,
+   "unrealized": -6.93,
+   "last_price": 5.491,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -3797,6 +3739,70 @@
    "gross_pnl": 15.8,
    "pnl": 15.2,
    "r": 1.58
+  },
+  {
+   "id": 61,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.118961,
+   "sl": 0.12334895456788803,
+   "sl_initial": 0.12334895456788803,
+   "tp1": 0.11237906814816795,
+   "tp2": 0.11018509086422394,
+   "tp": 0.11018509086422394,
+   "qty": 2117.5202459441657,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 251.9,
+   "entry_ts": 1796443286,
+   "checked": 1796448054,
+   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,30 (13 zpráv za 24 h); trend: cena 0,1190 $ pod 50h průměrem 0,1334 $; RSI 14: 32",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": "69",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.1229,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "fees": 0.256548,
+   "slippage": 0.102619,
+   "funding": 0.0,
+   "funding_ts": 1796443286,
+   "trailing": false,
+   "atr": 0.002925303045258685,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké",
+   "exit": 0.12334895456788803,
+   "exit_ts": 1796448180,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.29,
+   "pnl": -9.65,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -4214,14 +4220,14 @@
   ],
   [
    1796445660,
-   1962.25
+   1962.78
   ]
  ],
  "next_id": 63,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796448054,
-  1962.25
+  1796448671,
+  1962.78
  ]
 }

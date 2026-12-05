@@ -16,15 +16,15 @@
    "risk_usd": 20.89,
    "notional": 586.34,
    "entry_ts": 1796443286,
-   "checked": 1796448054,
+   "checked": 1796448671,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.82,
-   "last_price": 44953.9,
+   "unrealized": -11.19,
+   "last_price": 44906.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1946,14 +1946,14 @@
   ],
   [
    1796445660,
-   2076.84
+   2077.47
   ]
  ],
  "next_id": 27,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796448054,
-  2076.84
+  1796448671,
+  2077.47
  ]
 }

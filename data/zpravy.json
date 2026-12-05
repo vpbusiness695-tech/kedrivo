@@ -1,156 +1,5 @@
 {
  "articles": {
-  "e29220ff44da1cb4": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - WKMG",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajR4M21IWGd4Q2ptYm1HUGNSOEJySEt5bmJfbTBjU2xpOEkyaVB2RE45SEdpaTl2YTQ4c0gtNWZjalJOWmlBN0RLZXl4N3BGc3dvTlJPLVptNl9YNVdEX3pyVlRsWjMyNG9PTGZndlU5YjE5R1RVSUdSOTNrZFNLZkR4MjNrTUotRTVCWmlGVWVRUlNyQU1sZVZRMGk2RFpsZkVqXy0wTVRENUNkSFFOVg?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US WKMG",
-   "published": 1796275536,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796275878,
-   "id": "e29220ff44da1cb4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "d5ab4481ab90c09e": {
-   "title": "Metaplanet Turns Super League Into A Bitcoin-Fueled Subsidiary - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVNabzVDNkRJX2tYYjV0MmJKVXJLQzlXUEF5V1BlZWw0NHNEdDczR0wyQ3lpZGVNSUg3eWw1R1A5T0ZXbTlIZ0lkRDlKM3Z1ZXl1WkhqYVp4RDBFaGJ4cGgtWUlfYkxXbll4anRxbHo3REpFTlJ4ZzYya1ZXQUxfUUp0d3RBbkRQRWpvTWRlR2RUQ0RiQ3c?oc=5",
-   "summary": "Metaplanet Turns Super League Into A Bitcoin-Fueled Subsidiary Finimize",
-   "published": 1796275379,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "d5ab4481ab90c09e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "994d83e90d026ec9": {
-   "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbUkzVW14V0dMcFQ3RTI2RGxXQlhIMG14MlhyZkw5Nl9yaS1STzdMLVJjSlcwMnRmMnpLanY0bHA4MmJNcWVwWjZOVW15OHFnVHJYeEhWRUFGa0dUQ3hOSTNINGZQbUg0dGZlNENjS2tDUXlnakQ1eEFzM0dHZUJfUkc5eHRDRjFOQXFSOWFyRk1QaUJlV2JCTHV3cHg4ZEFwdTFNRldqSFlDY09KbmpQeWZhR2JacDU2dk9BUTI0NXNvdUh5cWEwRTVTNnRIZko2aXpkTWEwWUI5cDg3RUx0VGJ6U2s4SjR5aEtjVFZPQzY5N1FhNDdtZFN2Wkx2QTl5LWtMLVZsLURxUkN3V2puSy1idXotZFMyZzZj?oc=5",
-   "summary": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ TradingView",
-   "published": 1796275860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "994d83e90d026ec9",
-   "score": -0.422,
-   "words": [
-    "accumulate",
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1f8f3c38a800ec31": {
-   "title": "Flare's Wrapped XRP Tops 145 Million Tokens as 83% Flows Into DeFi - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYjAtR0pJR1prakNlbmpmTWdrcW9oaW9HVTYtd0VEQUIzclFlcjZUUkdpVWdlVjJGalFlOGVQeklVSm5SbnY2WEd3TnNOUUV5cmpDMGxzMTJfcE10SEZrVDFvdGtWdzEyWmhleloxcUFFVG5Ic3c?oc=5",
-   "summary": "Flare's Wrapped XRP Tops 145 Million Tokens as 83% Flows Into DeFi BigGo Finance",
-   "published": 1796275500,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "1f8f3c38a800ec31",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e472d02e71a6964": {
-   "title": "Solana News Today: SOL Tops Daily Active Addresses in Figure 4 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQWJUMkxnMFB2UEpjXzgzSTZERDRrbHktOTFqX0g1YjRyM2F5UlNKMTlFN3locE40NWlNRm9nOWRHclh6Vlo2VG0xREt3UU0tT1h4cExkRzFIU0U?oc=5",
-   "summary": "Solana News Today: SOL Tops Daily Active Addresses in Figure 4 CoinGabbar",
-   "published": 1796275800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "8e472d02e71a6964",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db511672b68dbea2": {
-   "title": "Vitalik Buterin Vagueposting Criticism Targets Crypto Researchers - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyMTZRcFpUeUJpTEQ5RjlLNnBvUWRELVFCejNBbl9VMDU2bUtLM3F0QlhVdGtNZ0FzbXJ4eUw2dWpWMER1WWw4M0wyRjg1ZkdSX3NhbUNIV2s0Qk5FazBsZzZYYzN1VmdNcVlXX09BeWZRMFhjdENV?oc=5",
-   "summary": "Vitalik Buterin Vagueposting Criticism Targets Crypto Researchers CoinGabbar",
-   "published": 1796275500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "db511672b68dbea2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d9cbf39b738e61f": {
-   "title": "Chainlink Price Eyes Recovery As Fidelity Fund Tops $25M - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTW5yUDI4cGp2dW5Udi1vV290MVd5NzV3SWZmblZsMU5qU29SaU5HRTJVaFpFVkQwZ3QzRXJQc0ZJZjE3Y01iUFZMa25QRWFZWi1QZDhVMWtLR29DZzhGR3lVQTY4TEx2WlNwbUhNdjF2M2xwZkFrdg?oc=5",
-   "summary": "Chainlink Price Eyes Recovery As Fidelity Fund Tops $25M TronWeekly",
-   "published": 1796275800,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796276464,
-   "id": "5d9cbf39b738e61f",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "898a9f2a0d801944": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - WRAL",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEJlTVFrdEJVUUZZUWNKeTN6RXUyTk1QU0NxMjlqTTJUWkhyaWlIdnlmcjNmZGNVa3luYXB3SEpxREtCZUwyNmhsbWk0eWcwa2FmbkNhRWpCV3VPZzA5X211dEtuRWtZaDVfNkF6Q09hSWhUNXpNNl9WTHNGbVJHdFpkZ2pGZ1ZIRFhfZzBUY19Bb0xFQllFQ1M3WXJSZw?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US WRAL",
-   "published": 1796275832,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796276464,
-   "id": "898a9f2a0d801944",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "dff2a03d95844336": {
    "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
@@ -219,25 +68,6 @@
    "kind": "krypto",
    "first_seen": 1796277061,
    "id": "8451bdf4a83e807b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82fc08c28743a11d": {
-   "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027 - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTZqdFdkaS1YZnF0eTcyUmpzT1YtVzV3aG5tOGljMnpudmZNYnVnX0JUTG52dmE2YUlucXYtUmw0ejlBdlpiQmROeVVwZFdrWUs1WUgxVFk4QWhRUjJmdG12OWZKMlFPR3B5Qi10bUxpTTFUSGdxREl4SWVDUFNXRXNzQ3pESVBudnFRZGlXUWx0WnJqOVVuLVZ6Tk9NM3R4c0YzektWYkxua1lLaVdnNzB0UWlFTzZSaloxMW9KX29iSDJQcVNWXy0zUFFjT1dCZ2J3aVdtQVYxZw?oc=5",
-   "summary": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027 Investing.com",
-   "published": 1796275384,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "82fc08c28743a11d",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -456,27 +286,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "11ace37267cb1126": {
-   "title": "Bitcoin Breaks Below $58,000 in Earlier Trading With 2.90% Intraday Drop - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XV1ZhbnJlX3BBektjY3puOWtiZS1KQk9uVWRvUlpqQ0tTd2N0U3JDTUdtXzZNZEQzOGhNVkxIVVY2emo4ZDNfdFAwQ1BUSHR1Qm43QkVOaXh3UQ?oc=5",
-   "summary": "Bitcoin Breaks Below $58,000 in Earlier Trading With 2.90% Intraday Drop www.tokenpost.com",
-   "published": 1796275695,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796277690,
-   "id": "11ace37267cb1126",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0f57122dbbd1f5e7": {
    "title": "Fidelity Tokenized Fund Tops $25 Million as LINK Derivatives Fade - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUGpkX1R2OUl0QW9TZTJMVUxZUnhvLUNVUFpMUHIzQ0ZWNlp2SXpnZWNuSzMydHFOV3RFeEVjUlcycmhSZkczYXpEa0wwaF9FaE56RnZGUWtMU1E?oc=5",
@@ -495,78 +304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b224700d21a6128a": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - News4JAX",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1JWVElxalBPbHRpYjFkR2RuTnFzRUx6LTFMWElnOFVYUUVSNFJWQUxNd0hKblgyTmhFSnhDY0M2cmlsQzZPcGVmd2JMNUtFU3FSdGxYbWFGMjhYSnVnYzdwQVJVSi1ES1BKN2VZcjMweVN5anV0UEpJbWNRbmtyR3ItRzBpNXJwajFsUHFRTDZxZ211UUx6azVTUFBVbExJRnVlRzZ0UGM0V28?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US News4JAX",
-   "published": 1796275536,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796277690,
-   "id": "b224700d21a6128a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "daed3508fd43c654": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Post Register",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd0o1ZU5TV09TSkdtTmJROHNMd1EySmIxRmx4dUh3bWc0YllrQWljeW1BMVBORWItQXYtcHE3MGdEQmdWT0k3c3p3ZkZ3bDY0SjNCWEs0djh1T1RGYXQ2WTJ3bDNpTjdfQXAwcm4wUDdoby14SFpoVnJPTnNKX2pmTkFOQW4xR3hsSjVvR2ZlbHRWQmt1ZmxweEZidldBREt3U3A1QndVOWo4djN3ZWp5Wl84Qy16TUVoRkFPU2ZFY3otSzBNZ3E0aTNQVHFCVDNha2xJNlN1QkdycnZxRm8xblk3aw?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Post Register",
-   "published": 1796275537,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796277690,
-   "id": "daed3508fd43c654",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9e09b6d84b91f0f6": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - cecildaily.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUnlyNlk4enhuaXZFQkR2eHpBUWFDY05jM3RZZjV6TWV3MVVnR2hXd2JnY2o1S0ptWUh5d2thVThVcVJLZElmMV85cUhEOXJxTkI3bjZ1czNBcWs3Ri1lQWkwNVhpWUtUNVRXWl9SYkV6enQyT0hwTDhxWXFZYVBSNVRmVUdmd01Xa0xRbTVuYW5LdmFNclRmVlB3UzhPbnJHVE5pLW82SVNrVlQtVkFXaExXU1VOTUNWUU92MnNIdWczYVdpZHl6VXRIbE9YSFNGWGw2YmI3UzFBekY5b0Zjcg?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US cecildaily.com",
-   "published": 1796275537,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796277690,
-   "id": "9e09b6d84b91f0f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "a7646488420fed04": {
-   "title": "Bitcoin Falls Below $58,000 as Selling Intensifies - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KaTZaRXBtYkZQTFVSYU16N2NVaGg0VHRQSmc2MjAtc0NSb0xvck5WNFRFTDh5RnhnZTEtaUlqRUYzakRkRnBTY3ZtSDdORFpidm1ERw?oc=5",
-   "summary": "Bitcoin Falls Below $58,000 as Selling Intensifies bloomingbit",
-   "published": 1796275525,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "a7646488420fed04",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "35da9a32d0e6a426": {
    "title": "BlackRock Report: Hyperliquid Tops Blockchain Revenue Rankings, Generating 3.6 Times Ethereum’s Revenue - Kriptofoni",
@@ -643,23 +380,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8b38cb15358c148a": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Bozeman Daily Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMl9GU2t1Yld4Z0gycUNSbm9YVkxFU2V0ZHhOOGpPNW5rMWp5QTA5cU1zQUxTeXRGZkpObmo1akU4SXBGcDZLdGstOXJIX2ZNUXpkQlI0ODZpdmJVQ1NyT0JacHJ5UzFiRlg2UFNGNGRhNkxvczZiODVaWm54YnRjNUN1SVFkZGk5VTdiM3JyeGdyZWQwUVN1QnJfLTMzMmkwM1hQVDl6akZ6dGFzY21HLXRVX1Z6YmdmMmp0M2k5aXV6amRMam1EY2llcmJ4Wi1uODN6alAzeWRRcWRTcmJNUFpoWFFpZHdUcU5oMVByRVJmZG9Eb1E?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Bozeman Daily Chronicle",
-   "published": 1796275537,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796278262,
-   "id": "8b38cb15358c148a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "729c46e9c0748f2c": {
    "title": "Metaplanet’s 2,100 BTC transfer reveals a hidden risk in corporate Bitcoin treasury rankings",
@@ -926,23 +646,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1c0904d74a25942f": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Oskaloosa Herald",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX0pWSEJDbXdtQ1BNMG5OSFN0YndMRWc5RDRPQWtTX0t4UkNVM1MtRnlMWFh6VW5tamY5cjYzamhmMUkwbHlpbXYtWmZ0VndPeGpNOWV1NlRlTkNKcHlmOVhYMnJUNmIwS29MTlpXZFRFVm5FOUdjTXNmcmJjZXFrZXJqNmRBanlMZ3VBNENJMF9KcmJnV1lwdkNBRjF0eWNfNkNaSURHTV9UdjE3NjVTX3hOREtwdVZXQ1ZPMHozU2o4QmZBMmkwbF8zQkhxN0FkLWU2MWV2UnFvZm9pMERPbGE4aTI1dDhNc1A1VQ?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Oskaloosa Herald",
-   "published": 1796275537,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796278868,
-   "id": "1c0904d74a25942f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "5bdf3f9ae22adea8": {
    "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTEt6ekNjRHdHb19QcGgxNm5lVFEyT19kMHZmRHRHTHoyWjlQZHVSZVFMbXg4d1FJMEhDdzdpWjZpRE1vRk45akJ0VDloMUd0NDR1NVNYdHhjdTBSRU9VbmNCY0t3QXp3MGNyWmJ4bDgyU01KV2VIN3k0SXVZSm5kNG5Qc1RBNVdLS3E1MVlQcWRUWm43LVFFNzFIWjhpQy1fQm93Tk9iVXVWQjREVTkwS1hNbGZEV0hpR0NyelVVdngyd3VaeW1QWFZUQ202ZEtiaDVNV0oxU0NlN3VSdDVCYjIxMF9QN19xOWJmNlg3MTBUelVYUGVIeXYzTQ?oc=5",
@@ -959,28 +662,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "72de038b94220abe": {
-   "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0czNm5EeXk0QWpvclF3NE0zQk56NXM5UWF5blZjMUxEcHpoMnQ1VmZhdGlCWGw1VFE2Zm9JdVgySjN6ZWFFaFNMSk43WFlORThxNGMxa0F6YTI5eWp3cENST0NQZzFCX0lYNUV4eTRwSkpUVXNzM2pNZHROQkplMUpKaS1wa1FOQzBMempscWRGckRx?oc=5",
-   "summary": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ Yahoo Finance",
-   "published": 1796275860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "72de038b94220abe",
-   "score": -0.422,
-   "words": [
-    "accumulate",
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a0bea79fcd1e18b5": {
    "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 - The Defiant",
@@ -1668,23 +1349,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bdc4f1723afed657": {
-   "title": "CMA's crypto analytics system advances as Kenya builds virtual asset regulatory framework - TechTrendsKE",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEhmZ3M3aW9rWG1JZm8zSy1fdnJFR0l3WmVmcDR6YXpQLV9SZ05JVWZhRVg3bF9TQmlmb3drV3JBbDA0cEV3Z2duQ1VqVkJQTi1GcV9hZEt0RnB4dkJMZ2dXYnZHSzMyZ1lia2hmcFF1UHotVUlZRWdzU0IwRGxYSg?oc=5",
-   "summary": "CMA's crypto analytics system advances as Kenya builds virtual asset regulatory framework TechTrendsKE",
-   "published": 1796275772,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796281292,
-   "id": "bdc4f1723afed657",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "26ffa0491f0fc548": {
    "title": "Huang decisions: Students weigh in on Nvidia scandal - The Stanford Daily",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUm1YQy1IYjlLT3o5UVFxRGprRDd2TkJycnJGZEVlNHJsMFZzaEcxb1A1aDVvdzY2TXE0MVpEdno4ZTUyb2VMbWYtdEdxdGp2US13cTdpUWhIa1RPR1BteTNjd3RnV0xlY2xETXFhOWRsZkV0UzBuT3NVV19wQ0lIUg?oc=5",
@@ -2034,23 +1698,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e510344c0502db94": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnNVNzdjQVZLUFN2RlBQMVBqYzNuZlp6b2JVc2pzM2ZTTmVFTmtCcURGQjhESW50b1hLM0RGSks0X1N0MlduY0h0WGJ6TUlDX2dvWjF4Q0h2emFud2pIeEpuQzRUcW84akpPLXBWZmdZMmxvbXg0Wnp0QTVEMDIyNW5NSGVSZHNzenNwaGtpUjczMXRLSlBXeElwVUFWS2FLcWVwRFpud3A?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Yahoo Finance",
-   "published": 1796275500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796282451,
-   "id": "e510344c0502db94",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "3faf34ad9e8e8730": {
    "title": "Sterling falls below $1.30 for first time since April 2025 - Anadolu Ajansı",
@@ -2633,23 +2280,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6f1b9481d5fbd3ab": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - CTPost",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3hEZ0dRdUZrM1RUdWZSSHRzeE0tTkFNVE0tRHlqYWJKOGd4ZGpKbkYya3dxUnB2YS00ZlRWV3pfeU84SmwySkI0elA0ZXBhZHdtRmRDbHdVNEtWNEY4Q01UNC0yYnJRQjVva1pnLUMtVHVmNTYzQm84eVc0elR5TVR4RXRGM0RSdnFXaWlvY2JGbmZ5V0R1eGRXWE40LWVz?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US CTPost",
-   "published": 1796275814,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796284258,
-   "id": "6f1b9481d5fbd3ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "4e30cd19c3d723a5": {
    "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Centre Daily Times",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0RPYTMxT1NfMGhhMjZON19rUVdWTkloaVRPZ1lGUi01amRGXzFDVUpWaVlnbFpaWi16ZExGTmtNMkFlM0JPTFdqUzZ2Q200NW9qbTJoOVRiNVFTdW9nQTFodGVqeUdjanFLYTR5ZDFid0NYUks4UVNXTS1oM0wzY1N3?oc=5",
@@ -3033,23 +2663,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0bd61361f70c72f7": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US AP News",
-   "published": 1796275500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796285456,
-   "id": "0bd61361f70c72f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "b704e5ff86d7359c": {
    "title": "Mortgage rates Thursday, Dec. 3, 2026 - Fortune",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5",
@@ -3364,25 +2977,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cb24ddcc528341f0": {
-   "title": "Bitwise Physical Ethereum ETC (ZETH.SW) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VMVc0VzhEZXJoeXNVc25qWDV5ODVtaXp6X0pGNTF1TS02eXNhUjhjaVQxRkVrN1hlNk4xeWVxY1dnQktSOGs4b1Q0dU43cnZXWWlTelZTZjV6YTI4LWRrTHFVUEM1dw?oc=5",
-   "summary": "Bitwise Physical Ethereum ETC (ZETH.SW) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796275538,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796286668,
-   "id": "cb24ddcc528341f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a822f6054618fb0": {
    "title": "Zcash Post-Quantum Cryptography Push Speeds Up After NSA Advisory - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTF6bk1sd1lZYmpGRWNZbFREV0pjV2tIa1lQX25VMzNYRlc0UjZMWUpqVWZYTDFvSWRFSUJTa0hmQ3VrVkZtaHZNMl9xSlpJTDBJOV9nNVMwNkt2X2FQalNwVkRxb2g4dTZfVV9mdDNIR0ZYNkZfR0N3ZE9pZWljYXI5OFdHem5R?oc=5",
@@ -3420,23 +3014,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ee7806d970850cc4": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - ClickOnDetroit | WDIV Local 4",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGFrMjFCMmExbGRaSjZIc3k3TlFiYnJHTGpFcEJ1TXZ1VWxlRXpLZElLSnRLc0Q3TkVEeDk2WGw0cnB1dzZ1by1QSDZEMkVtbzhRYkR6NDZISVdMcWc2WU9yY2NrcENzRGVhVXZPTTNsUUpYLS1qLURZQ3dwcFVOeDRhU2pQWjRCUXRNRGZLRGtNTUhPaE13djJJNVBuRFhDMlhGMFV0Nmg5dmg4Y1NvWW4yTQ?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US ClickOnDetroit | WDIV Local 4",
-   "published": 1796275536,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796286668,
-   "id": "ee7806d970850cc4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "4533927aec0fc7b9": {
    "title": "AI financial risks constrain Fed’s rate path, says GlobalData TS Lombard - Private Banker International",
@@ -3805,44 +3382,6 @@
     "XRP"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "607676b017c8f270": {
-   "title": "Asian Stocks Are Mixed as the Nvidia Inquiry Widens in the US - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTVZQTBkSWZBQW1CU05ubF84VEZ5XzVXSWd1c0NxSWh1OXBiWE9hMVFoc0VUanV4cmlRZ045UmJEWXJ2c1FGS0tyWkZjbE8xYWE3eUNYaEVyNlZ3cHVhaUtmeDNmQzNLMi0yVmljQTVOQk8wY2Flc3hlbnpQSHBSM1JFMkZWX0t6N3Atd3NkT3RELXdtZjEyT3hMb1JuSFdPUDJyNnlqZjBOTkJhM1VyeHBNSzhYZ2FTTXc?oc=5",
-   "summary": "Asian Stocks Are Mixed as the Nvidia Inquiry Widens in the US U.S. News & World Report",
-   "published": 1796275500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796287266,
-   "id": "607676b017c8f270",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "0bafe0b9c5eb3d7b": {
-   "title": "Fed rate-hike fears push Bitcoin price down to $58,700 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeC1Ccjh5UlF2MXFybGJHLXdzRU01T09zV0dvVENkVUF2REo0MDBzM0diUzRPdGFKSWxCRXNPYkJfVy1oeUJHbkRvdGdaczFFeUE1eE1KSEVIdFM0YzlOMm5hbjNpUFR1QUdXN3ZuUW5mUlpfRzhhdktib3g3ckNvQzJR?oc=5",
-   "summary": "Fed rate-hike fears push Bitcoin price down to $58,700 CryptoTicker.io",
-   "published": 1796275868,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796287266,
-   "id": "0bafe0b9c5eb3d7b",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -9743,25 +9282,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e56197ad40eed39d": {
-   "title": "Litecoin Cash JPY (LCC-JPY) Seasonal returns chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UDQyY2k5UF9hOHBzMVZ1Q050NEZlc1d6YTdxNTlCVXB2OUdKcVBQQkVoenNRQVVvUnpEU1RIXzU1elIwXzNJdTVkX3BtNEtENjBxZVVfWDEweFl5VFduYlVXdTRwdw?oc=5",
-   "summary": "Litecoin Cash JPY (LCC-JPY) Seasonal returns chart Yahoo Finance UK",
-   "published": 1796275737,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796300466,
-   "id": "e56197ad40eed39d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b9cc18e6b25f1e4": {
    "title": "'More pain for Nvidia share price ahead' if China sales restricted | Market Talk - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OLVlublVCUGRkSlB3Y0ZyNlJCd0dXYVZGdjdvNzluOWxCUG9nemtvcXdyLW1DcVFfRDA5LTRuUXF2bHFHQm1rRmozaENBd2hjVWZIYWtVVGRCb0NxR2pXNks4aFBpUGM?oc=5",
@@ -10819,25 +10339,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b79f7914bfaa73cb": {
-   "title": "Trump Media’s Bitcoin Collateral Changed Hands: Lender Can Sell Without Notice - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjN0cHlJZndYUTZwN2NuRmdfMXFXZTQ5WjRnX2Z3azJUX3d1bFpjbjhqZ2xNeU54WGV4SmU5LVdEN1diYnI3TXZoLTh3b2dSNzNGbkJ0QlR2TUVtaU5PSGNfeVhacExTWGZmSkE5SUZuenN3N3hXZUNvMTdDOGI3ZUpBN0JvdDhTUHZRbkdiODktVmU2THR4ZW5MS2lyX3pyLUlYWTRydUFLNUVRU1V5VjhZa0Zqdw?oc=5",
-   "summary": "Trump Media’s Bitcoin Collateral Changed Hands: Lender Can Sell Without Notice Koin Bülteni",
-   "published": 1796275553,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "b79f7914bfaa73cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -18353,23 +17854,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bcae81a3de196e45": {
-   "title": "Zero-Knowledge Proof KYC: Can Crypto Meet AML Rules Safely? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uRDFPX2tlSy1zRTJNWEowYW9DeS1tblVoRzFzd2lldW9ia2VBVFphUlNGS0pTeWY1V1M4QlZOQVRpSk5PMklDbUI4WnVQSEtIWjRPaFkyb2JBSDlTODY1RE9XRE5WSHpKWURmZWFnSEpVTDBrSmRMVQ?oc=5",
-   "summary": "Zero-Knowledge Proof KYC: Can Crypto Meet AML Rules Safely? CoinGabbar",
-   "published": 1796275800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796317299,
-   "id": "bcae81a3de196e45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -34250,7 +33734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bf044e903db88604": {
    "title": "Why Is Crypto Down Today: Market Value Falls Below $2 Trillion as Bitcoin Drops 9% - Bitcoin Foundation",
@@ -36608,7 +36092,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5d4fe0ed4dc5b430": {
    "title": "Kioxia Submits Confidential Draft for US Stock Listing",
@@ -37992,7 +37476,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1eb9fee5bcd6c036": {
    "title": "New US Law Makes AI Centers, Crypto Mines Pay Grid Costs - Briefs Finance",
@@ -45171,7 +44655,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -45188,7 +44672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7653c7f221d91889": {
    "title": "Naira Slumps to N1,384.56/$1 at Official Market - Business Post Nigeria",
@@ -62996,6 +62480,99 @@
    "id": "a8d0777c0a67cb22",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cba2d9cff666bacb": {
+   "title": "Dogecoin Price Today | Live DOGE Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WcG9wNHk5aUhUTGFCOHBhUmVWelQ0dlV3MUVmWF9FUS1lR0daU2tEaDRLWXNVLTJuX183aENfTTV3ZHk0c0ZxYWhuV0UtRGlJREtXNkRKMA?oc=5",
+   "summary": "Dogecoin Price Today | Live DOGE Price, Chart & Market Data Binance",
+   "published": 1796400759,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796448671,
+   "id": "cba2d9cff666bacb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "8e05b9608855659c": {
+   "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZW9JeU9fekVValRybjY0Zng5M2xkVE4zS1NpS1lOYkp1a3RjMnBXRGpzZ2FXb0c3NE1yUTVPWmJLbk04TnMtWE5XRDJzckVHRzV2cXFNdmUzT0FGWmFmeFJkeXB3NkVqMnRzWk1GTVVMdU5TSDhPTFJ0QnZ6bzhvMzhubW9xQ0tkMHVn?oc=5",
+   "summary": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? CoinGabbar",
+   "published": 1796447700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796448671,
+   "id": "8e05b9608855659c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44ed5e01edd03d8d": {
+   "title": "Zcash Post Quantum Security Plan Speeds Up After NSA Guidance - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYms2VVlhVnpYNWxuOVZRcFZvcnMyc2lsZXZaZHdaclM0S2Z1MTdtTURNV0p0SHZKaTUwT1ZORFlzTURCOUxEbzN0dGVjODhzM21SMlJUaV9QZEt0WWp6enhLVVdyTkJvT3hCWWZPMVJvSzVEY1B0dzdhY2VrRk5EMURYejIwd0RGYUE?oc=5",
+   "summary": "Zcash Post Quantum Security Plan Speeds Up After NSA Guidance CoinGabbar",
+   "published": 1796448300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796448671,
+   "id": "44ed5e01edd03d8d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e8ce82315e6277e": {
+   "title": "Crypto Is In FULL Panic Mode... The ONE Thing Holders Need To See Right Now - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kVlBDOVRuYUFWaXd4QjJWNEVWa0ozSHdEa1JnSUxlQVBQVUg1Q1g3aE9ycGp1VWJObWx3?oc=5",
+   "summary": "Crypto Is In FULL Panic Mode... The ONE Thing Holders Need To See Right Now Howl.Link",
+   "published": 1796442621,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796448671,
+   "id": "8e8ce82315e6277e",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c95cb011cb717aa5": {
+   "title": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5",
+   "summary": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue Benzinga",
+   "published": 1796448178,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796448671,
+   "id": "c95cb011cb717aa5",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
