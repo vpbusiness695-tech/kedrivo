@@ -1,24 +1,5 @@
 {
  "articles": {
-  "83dca1c14d14312c": {
-   "title": "Russian Authorities Raid Hidden Crypto Farm and Seize 138 Bitcoin Miners - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdFFQalNhaGxKenJrM2tDSWU2b0pqc3Q3emRCTmZKMVcwWm9VS3JlaHFUQ21EQURvT19sd3pUbmxFR0lfNDFSczF4ZXk1REx4NWVLNnN4MA?oc=5",
-   "summary": "Russian Authorities Raid Hidden Crypto Farm and Seize 138 Bitcoin Miners Cryptonews.net",
-   "published": 1796265214,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796265660,
-   "id": "83dca1c14d14312c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb02a747c54f84d8": {
    "title": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted",
    "link": "https://thedefiant.io/news/hacks/yuga-labs-pledges-138-million-ape-as-apechain-stays-halted",
@@ -35,23 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3235add546546d10": {
-   "title": "Why is the 10-year Treasury yield above 5%? Job openings, factory data and oil pushed it to 5.08% - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXlqMFlGMnpVbjM1WlM0X09URzhrbkNhd2pvSTZxeFFmRmJWc2RRV3RacjVvXzk1T0p3UXBmdVhBQ0N1Z0FPaDltQVd1eW9LTHVnOWRfa1NxOGR1djVIUjRMNkVjaUFaNnBKeER3Tk93QlJKaWw1YjVSVUdqVVJ1Rk5qOHZfS1c0X0tIX3Y0WWtDV00tNTR5Q25BUlVuTEVfV1RqRXJLMnVJN01nd2ZmT1E1RW5SZw?oc=5",
-   "summary": "Why is the 10-year Treasury yield above 5%? Job openings, factory data and oil pushed it to 5.08% Nacionale",
-   "published": 1796265588,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796266264,
-   "id": "3235add546546d10",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -190,25 +154,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0c8d20b86ff58f38": {
-   "title": "Litecoin Draws More Than 30 Accelerator Applications as LTC Faces Pressure - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndVVSTWF6ZC1tMG5jSjBOLWNBaWNFR0NTSEw1QW82MHNNVldkOHBGUHBNRW8zMGhueDY4RDVVZVRzZ3p5aUZPSDdjaXBYX0JkbU5jMmI2Y1U4dw?oc=5",
-   "summary": "Litecoin Draws More Than 30 Accelerator Applications as LTC Faces Pressure www.tokenpost.com",
-   "published": 1796265240,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796268055,
-   "id": "0c8d20b86ff58f38",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "be8f6d48235390d3": {
    "title": "Crypto ATM ban push spreads across U.S.; will Ohio join? - 디지털투데이",
@@ -2382,25 +2327,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ff2ee2567be86e77": {
-   "title": "Zk.money Privacy Wallet Returns to Ethereum After Three-Year Absence - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTjdBY0xUX0JVcmJTbDdmbjc3QkgzZ3pEMGhkUDJLQ3VfWFRDbWlldzRLNDhNc3ZRb0ZDZWMwSGFUVTFqM2sxWk9YXzJVS0h1a1FoZG1sWlQtZDN2RzlxNmYzZFFBRVN1SGt2cHdRcURhSm5FQ3BfcTYzVkFkVk04Uml4a05ZMGVyRExDZGpDcEVxYzAtSko1NnpyemIzYTZEQjRFNGEwdkR6b2ZRTmc?oc=5",
-   "summary": "Zk.money Privacy Wallet Returns to Ethereum After Three-Year Absence CoinMarketCap",
-   "published": 1796265195,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "ff2ee2567be86e77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c42570c1315c5bcb": {
    "title": "Bitmine Nears 6M ETH With $334M Staking Revenue Forecast - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXV3ek5tV0YxRVB3cmgtODRldUdUcktiSDU4ZDlKMGdVN05IYzlOcFB1Vll2emZPVVViX25vRngtUG45alloeWV1Q201SVNRTTNNQkFDN1ZZSzRTbUZXblRHUlRjX0VfNl9Nak0yT3VOb1BDeDFia1R6TEVWYlJpUXh0Z3lfTDBuSjdTY2JQb0VvbU9iWF82elpBMDhSdEFVS2s4SGRB?oc=5",
@@ -4390,23 +4316,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ed0b75e28e5203e": {
-   "title": "Gold holds steady as focus shifts to US payrolls report - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-   "summary": "Gold holds steady as focus shifts to US payrolls report Reuters",
-   "published": 1796265180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796283067,
-   "id": "4ed0b75e28e5203e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -14310,23 +14219,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e40599456f26879": {
-   "title": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3lpWjEwTE9rbjNpTDR6V2dhZWwzeU5CVG5NeUdRT1FRM0RoUUVsS3lxaTNmcjFoQWZxYjVPRXlubE84U3JlU1NXM2J2dWVFLXlTTXNreG1BWGNNTi1qMGhvcXBUa01yRWZ2MXZCbEpWY3pfWUZ6ejRlQ3NGcEhsZFA2cDlSZnNLcUZ1YlQ0Skl6VjIxQXJUNVg0b0tJd0tLa04tT1FnaGZqcXJJX1E?oc=5",
-   "summary": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome Reuters",
-   "published": 1796265240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796303463,
-   "id": "3e40599456f26879",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -54636,7 +54528,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a460a349f2e7d493": {
    "title": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears - Investing.com",
@@ -55952,7 +55844,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "70f660e9cd7810bf": {
    "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - Capital Gazette",
@@ -55971,7 +55863,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "183a455647a3df07": {
    "title": "Token Terminal to acquire Artemis’s crypto data business",
@@ -58220,7 +58112,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "774d512565aaa1c3": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - News-Times",
@@ -58821,7 +58713,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "02eb54e6531764a6": {
    "title": "US jobs decline clouds outlook for Fed rate hikes beyond next week - The Economic Times",
@@ -63996,7 +63888,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f87602b5a4695673": {
    "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
@@ -64570,6 +64462,86 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5f3991ebef2c517b": {
+   "title": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXowTzVSOTAyQXpsYzdLNFh3clFpc1NJWmF1YkRmSHloVmhMc201WW1UX1ZOdFBSTXg3alBGRHVzNTkyVmI0MmZMdkxUSTBrZHMtQVRCbGd5YmhsTzFvS3BYdHE5T2gzRUhxQU1sSl9xd29ZeW50TVlsQ0FwbVdEYTd1X3oteEVGNUh0UjVlLUdvREhZSjZoQWhaYTNQSEFHYlI4b2g5QW5BWVV4bVZQR2ZLYWs4dUN0N1E?oc=5",
+   "summary": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters The Block",
+   "published": 1796435280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796438460,
+   "id": "5f3991ebef2c517b",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d220ceb420a4f1e1": {
+   "title": "Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2hqY3YzX2xSS25aYjlaOTJ1MFQza1RJSXN3T0JBS05Bekd1amRqaU5rQndXWnZJbjVDd2MxdHJvSmRnUnZqcXpUVHczUjRxZHFlQ0xpN1ktNVk2eVJKMllvdVJWOGhRRFZuYzhzVGRXWWFwbE05WFd5SUxGdGowMzdhQmtSczcwNDBoTXhTNTJpSzNRUFlaZ0RVNXk1a0t3SVp6UlN4SUNYTzROWC1JUHRGZnY2RFAxX2cxU3NDRFFsajYwT0NvUg?oc=5",
+   "summary": "Ethereum drops to $1,413.95, a fresh 52-week low 24/7 Wall St.",
+   "published": 1796438212,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796438460,
+   "id": "d220ceb420a4f1e1",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a63df589cbc2699": {
+   "title": "A Fed rate hike could send Chile's dollar exchange rate toward 1,100 pesos if the central bank stays out of the market - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xc09YTXR5ZzZ1a2lXRG5LNzVLemgzTHRIa0JNMHZ0c05WRzVyaV9ubEprRlRRekxQb0I0YWRrRWVQZXZralVDMjJCMGplbWx1UzhVRF9xN2RUbFZjR1ZjVkI3ZEhtekl3Qk5HdFV0eHlCTllEZ2RSeUZBclNKUQ?oc=5",
+   "summary": "A Fed rate hike could send Chile's dollar exchange rate toward 1,100 pesos if the central bank stays out of the market Latin Times",
+   "published": 1796437804,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796438460,
+   "id": "0a63df589cbc2699",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "59e2f845cd0efb5d": {
+   "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - The Virginian-Pilot",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTV9mY1Flelk5cE1vR1lfUURpeHRIOEY1djRMaFFtMUJ6SGtCdGJUUDhIZEpJUGtBM1g3N25pRTRYaWloSHQ2TjFvSnQ3dlI3TndDNzlMaVJGWTBVUE5vREs0QkZsTVVWRjVGS1ZuT1BGWEJIY1EyUXFWZmxTc0RHalBBNVV1ZFh3?oc=5",
+   "summary": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports The Virginian-Pilot",
+   "published": 1796407375,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796438460,
+   "id": "59e2f845cd0efb5d",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
