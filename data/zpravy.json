@@ -1,26 +1,5 @@
 {
  "articles": {
-  "8339178802b00745": {
-   "title": "Solana Targets March 2027 for Post-Quantum Asset Security",
-   "link": "https://thedefiant.io/news/blockchains/solana-targets-march-2027-for-post-quantum-asset-security",
-   "summary": "The first phase would let holders register quantum-resistant backup keys. A separate upgrade for validator signatures is targeted for the end of 2027.",
-   "published": 1796284149,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796284258,
-   "id": "8339178802b00745",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "938b3fb92d34035c": {
    "title": "Ethereum price prediction: Could quantum security fears push ETH to new 2026 low? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnpzcU52emltSlg3YzBHRkNtZmJXNDFmMUFtQkYtYS1CRzV2OGViME9DTVMzXzEzVDcxM29yb2V6MG05R3lUdkEzRl9lT2xYWk1CNU1fZ3VsdWtOYmZKUVg0QXlzcV92RE9OSFBqMk93eExWQ3RTSEp0ZjJEa21mcUdFN2QtcUNDNUUzM3VNelJZX0JYOWFERmdR?oc=5",
@@ -38,28 +17,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c81037058193e22e": {
-   "title": "Ethereum Extends Losses as ETF Outflows Weigh on Prices - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5Q3pIZ3doc3BoN3BrUjRNbFFxeUFuUkhwcl8yaUxaTFhoTzJPckFIeXhfdUNkVVNmZWR2ZzI0TjdjMlFVVXdYaFhVSEk3REh6YkZoVjliNXJWSzA3Y1c5eQ?oc=5",
-   "summary": "Ethereum Extends Losses as ETF Outflows Weigh on Prices cwibc.co.id",
-   "published": 1796284196,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796284884,
-   "id": "c81037058193e22e",
-   "score": -0.891,
-   "words": [
-    "losses",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "405812c4b4163dc1": {
@@ -118,25 +75,6 @@
    "words": [
     "buys"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b37007a3b3e96d4": {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin May Have Already Bottomed in Current Market Cycle - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObDJ0OUFwbEdsVDg5cnVDN0NLLVNKLXNQczhEWXg3S1gwSWZnajNhYnlmMHRwLWJwZ0ZoQ0s0ZFh6bDlkcDdZbVhWOXBzakRjbUItRWY3UzlFRzQxWTZpSFVvWlBxWlkyM2wyTWRKZDRRUnE4cjdPYWJmTGdCLTFlb1N3WUw0QVZGZkRRS0pPUlhHOEZPN3lxZGpXYlFpR0dtT25fWlNvbXlScGp6UVY1R3U3VFk0LWY2?oc=5",
-   "summary": "Coinbase CEO Brian Armstrong Says Bitcoin May Have Already Bottomed in Current Market Cycle FinanceFeeds",
-   "published": 1796283673,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796285456,
-   "id": "9b37007a3b3e96d4",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -252,25 +190,6 @@
    "score": -0.537,
    "words": [
     "slides"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eada3695656d4bfa": {
-   "title": "Stocks Rally for Sixth Day as Nvidia and Fed Concerns Weigh - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFBlYmZXb002ZTdWUGlibnhNNWpkRFBpRGp1Y0FvZUNwLUk3eEJkWFNpVDFOTUs5Yk5PeU5IYXpVcUo0SGcyaktoaGFrMXZlVUY3blVwQzBtcnUwb3ZDbjZteW43eVlwel8xWWdSajRpNGdMVmZtMW9tM3p0eV9kX2JOa3g0LUcwSUZjVFJHRkxCQUFWMm8ybFFaR1duRTBzTlpj?oc=5",
-   "summary": "Stocks Rally for Sixth Day as Nvidia and Fed Concerns Weigh Global Banking & Finance Review",
-   "published": 1796283675,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796285456,
-   "id": "eada3695656d4bfa",
-   "score": 0.782,
-   "words": [
-    "rally"
    ],
    "coins": [],
    "macro": true,
@@ -681,29 +600,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6ee841df828b4f05": {
-   "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOVZ6aFVQNUdnR3NJVHlFcmlJTUpkNkY1NTNZN0trVlZodlVCUkxIQTB4RDFBd2ZjY2FSS1dQVkNRcjl2YUtuejRsSnEzc002Wng3bXhINllaNzEtUlpxMGNMTWxPdmdfSWppSDFqdVFra0dyQ2ViRk8xZ1E4eEVFRVREcEtsX1dNLUZ1Qi1CRy1NQTV5VjhhSHA5YmRxclFKTngyanZLdDF3NUlvWEktT1FvMDN2UkpqRmxHMURpTlFobkxpNHBvcUpWUGxqS0J3Rmw5QVp2eFhMTlRQcHN3eGdLY2V4cW83NFRmUm5GUVRnd09IN2MyUEhnc2YyMG05ODU1VGc3bnpiWGxBbjFONG9BRkJEQzZPQVFUU3loTWlldw?oc=5",
-   "summary": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? The Globe and Mail",
-   "published": 1796283783,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "6ee841df828b4f05",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0c2e16cff349bd6c": {
    "title": "Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline - Coinpedia",
@@ -3761,25 +3657,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1d6a86ad8f53c831": {
-   "title": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUlkekh2LTNyLVNmOFViWGRKZU05WWVQVmIxVzdLMTQzbVFNMEtIYi0yRWVuRXdhM0FrT3hud0d2NC0tXzR0U0lRWlF1UDBZczBIYWRRMWhBM3NHUUhsZERiUGxEM25zdE1yT2ZNVUVmWFJPYjhDcFlKaUpGYnM5SjI0TnZzNHZJZkRYWXBOMk5LT1NNb2c?oc=5",
-   "summary": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era CryptoPotato",
-   "published": 1796284080,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "1d6a86ad8f53c831",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d0c11f4b3d1b054d": {
    "title": "Solidus Labs Powers Real-Time Surveillance for BingX EU’s MiCAR Compliance - FF News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2E1NlpVNVQtNDdrUmFYbGFKSHBMcS12RTRySlZIRTh4dzZDWXROLXV1TmI2aUwxNG9kSDdzbm9mbUlhMENfak8xTHJVeFg0SHhocDRuM1BwNFo4Slc2YWZiSTdLa1dFT1d2R0pCTkhTWkxXdGJIbXRYSzI4WEd2dXJrOFBqXzdRSEJHS3hteDNoMXdhQVFyRm05NG83TVZ6?oc=5",
@@ -5327,27 +5204,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c4c60269bf0f64a6": {
-   "title": "NSA Cryptography Warning: What’s Known About Bitcoin Wallets? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRllGVGdmbUl5ZnV2ZnpDQTkzbVlTeFRldXM4dE9NS2ZteF9VSm5xUk43MG13S0kxeTM2YXJDczZYOEhwQ2NWVWdkdFAzSnRvNThneEJrUk1YYUdRQWR1QmM5eHNXcDk1cGVQb2ttYWYyS3puZFFPS1d0UjZJeHppYnVobXZkRzE3TTVNdHlQSWxQaS1fQ2NCWEZDcUE0Zw?oc=5",
-   "summary": "NSA Cryptography Warning: What’s Known About Bitcoin Wallets? Koin Bülteni",
-   "published": 1796284059,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796298661,
-   "id": "c4c60269bf0f64a6",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2752980fdf73fe68": {
    "title": "BingX EU selects Solidus Labs for Market Surveillance and Transaction Monitoring - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTFvTEM2TkVZcVVpT2UycnYxXzJraEpUS1NITnJaWXVrNlk0RkpsbGVhUlE1SnN0MDVkTnJyZFVVZ1ctM1lNeVdRam1JWGtZTnZNcnRaWGxzcTdfZ0JwMnBaOUlONTY5UjVWZUMwMldHTG1lc1d1ZjBlUUpwS2g0S2huWEwxVmd1SktuQWY3ZkE4cjVscUp3T2NQOGNuQ0VxeUp1YVhHQ3hEQWlYWHpWdg?oc=5",
@@ -5383,25 +5239,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "21eb1fba788905e2": {
-   "title": "Most US stocks up, but Nvidia holds market back - Northwest Arkansas Democrat-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ293bTZKU0hJOXN2NG5YbG5OcW1JNGRoR1kyR1p6Z0g3MTFoaDhUWlRoTFhKS2dxaXI2d1RUMHg1Nk5yRzgzVkRrZWtZOHFSUWFmQUFWbEczUEFlV3FEZVdXM1hVN052MXJyOVlwMlFMcGJsQlRVN2xINk8yUnNIeHVnTVJuV29rUWFZRk5fS2tsby1n?oc=5",
-   "summary": "Most US stocks up, but Nvidia holds market back Northwest Arkansas Democrat-Gazette",
-   "published": 1796283960,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796298661,
-   "id": "21eb1fba788905e2",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2434e17196d026dd": {
    "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC",
@@ -14009,25 +13846,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "edc85e1ce28b56a8": {
-   "title": "Solana Plans to Bring Post-Quantum Asset Security to Mainnet by March 31, 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXV0c2pMbmo0d3NLYU9WNHNJUGJCSExyTjZFMkhhc1ZrRVRfY3ZqcElVUEZkalgxR2hQUlItT3d2eXFzb3ZEVkVYT3pvbERHX19MZHNCeU9UY3FEdUxRZVg4V1RwcWRFSV9ERW5GdmtveldrTUItZkg3ZGozcE8xQUJCREZwMU0zcnNlcFVRNFhGN3I1SXdiSWhrcmVqZk8zcWpSU0JjRlI3S1FpZDNya3JXcFFOWEVlc3pzTkdWbVRRR2xuRWp1LXFRN2ExWUFGWGxJZ2drRQ?oc=5",
-   "summary": "Solana Plans to Bring Post-Quantum Asset Security to Mainnet by March 31, 2027 TradingView",
-   "published": 1796283780,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796316064,
-   "id": "edc85e1ce28b56a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "fbe8da1188dd2164": {
    "title": "Dogecoin Price Forecast: Is DOGE close to bottoming as crypto sell-off accelerates? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0VZWVlLZzl2aE5FbldoWDF5UkczZTlDUjFwRUh3Zk9Nd2dyQ1M4M2lfd18wWGhadHQ5cno0OEl6TGY2cTdxNnNFOEhtbTRMMHR4R0s3dU45d3Y2RVZ5UjN1Zm5UN0x1ZXEwMFBrMnFwQ204a0o4LWZxYlVRdUNYNGp2VFlTQ1loVFlPZUZzVG5BZTNKTW93UWdaQjI3S3p4ZHFUSmRLRk0tQ2tMVS1WWVl1bVN2UjRjTGxZdjUwd0FWOHJ6NVZhUk81cDF3eWIxcnFIelZoXzI?oc=5",
@@ -16310,26 +16128,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7bd13c1b4d0a18e4": {
-   "title": "Ethereum ETH (ETH-BTC) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MLVY3Z295d3VtLWpxcXN2ZmF4b1NqSmFDS2h6QkZmMTdSWFQ2OTFFV0JYN3RMS3FTVmJWT2s2QkJtYW9OTG5qVl9feXJsSzNsS0wwb0ln?oc=5",
-   "summary": "Ethereum ETH (ETH-BTC) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796284016,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796320893,
-   "id": "7bd13c1b4d0a18e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "2cd5c98fd123963c": {
    "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1RDclc1eW5rb0JmREJUOUJqcGdTRV9BYVltRVZkcWY3ejVIYnVpV0hsWlYzeno2WUMwT25oM3M3MWVhbDBwc0ZpRFczVnZIM2tmQlJxUVY3VDJ5VFVhR01jOHBNTjV0RDNGZWc3S3VQVnpZWmNvbzZqQzMtMUxQSGFlQzlQamktTzh5UlhMelo4elRrRUhMTWUyc2YyVV9yb3R1bWtCWE5MRnVNaHpIbGhPbzdiTXlOSnFIMmJZa3JzajJGUWc?oc=5",
@@ -17974,27 +17772,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6e4e4600b7064368": {
-   "title": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmtLZE5DRDE5MVJIaXE5U3BpcGFhaU0yaVlUTTZ1ZjlkY05FNTZLZFlucXEtbWc0eHpDUmM0VmpUSjQ3T3FqbU5KbkxEMWotMVU5TlJ2Z0NmaWxhZEVrWmFCcTZieGJLajBxOFpjMFVaOU1xdHZ0c0QtTmtKZW5pUnlyWFpxQXF1bjRB?oc=5",
-   "summary": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum CoinMarketCap",
-   "published": 1796283772,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796325063,
-   "id": "6e4e4600b7064368",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bbed5da8dba527bc": {
    "title": "Dogecoin price on Dec 3, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -31029,7 +30806,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "323f6a453eb7ada1": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - Yahoo Finance",
@@ -31050,7 +30827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "57a86898cbad34d9": {
    "title": "XRP price at Dec 4, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -51708,7 +51485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "40c3891fa7b3cb3b": {
    "title": "Bitcoin Below $50K? What Is Driving 2026 Year-End Market Fear? - CoinGabbar",
@@ -60762,6 +60539,105 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "2d5ee07484c73ed0": {
+   "title": "Ethereum price rebounds from $1,500, but a more dangerous signal is emerging - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzczhvSTJLc3NsZV9xcXNyS0YtRHJ6MVY3OTh4VWFJaWl5MVIyT1BJU0tGMi1wSHBGemtEM25qV2Y5aUtNanQwSzZXemZiM2o5bng2TTUwMmhFQQ?oc=5",
+   "summary": "Ethereum price rebounds from $1,500, but a more dangerous signal is emerging Cryptonews.net",
+   "published": 1796392444,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796457055,
+   "id": "2d5ee07484c73ed0",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b1e0ab7f7f8edf1": {
+   "title": "Bitcoin Crash: Why Did BTC Price Slide Under $42,000 on Dec 5, 2026? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRHMta0x5QXpUWWxxRHJQRjc0RnhpSTU3ZEFxX0wtVlgxRlJPMkdlb2IwR3RqVHl2REVvMGNndXZQUC1ZU1NHUUZCMUh6UXRlTDB1MWN6UEw4WlJaZHV4Vmo2UERIMnQtTWZpMS1BY1lUTVRiTXQ0eENKeGVqcjZaNktKQk1jems?oc=5",
+   "summary": "Bitcoin Crash: Why Did BTC Price Slide Under $42,000 on Dec 5, 2026? CoinGabbar",
+   "published": 1796455500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796457055,
+   "id": "8b1e0ab7f7f8edf1",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "639852ef728a33db": {
+   "title": "Cardano (ADA) Price Prediction: $0.12 tests support as bearish trend meets oversold signals - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHRGMWlBOGxKQThpUFRrNk5yQnN5MlBXd0RYdGlSMjVISk00ZXB2aGRQdXZuSkttRl9qd3gtb1VESTNKTy1VNEUtb3NKVkFXSTZFODl2bG5MaFNCMTJRbmFfWXN6Yk14VVY5bXNkeWt2RVRlQ1RHYkRKLU5STGlFdzZRcVdlNU9nUnJURGlXa0l3NGx0S2V5Ug?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.12 tests support as bearish trend meets oversold signals blockchain.news",
+   "published": 1796454540,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796457055,
+   "id": "639852ef728a33db",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5bea28be6e4335a": {
+   "title": "Litecoin price prediction: Downside remains dominant unless $30.96 support holds - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUZxeEhPd1ZoRVREQlNwbnk5a0YzcHlfUHY3SXdjUnhleXNqLWZab0twNG1sVGhnTUNGbDl2aC1ZYkVkakdqLUFOWG5BYWZVaUNzdXkzbHdSSjFjUm1aODdZV3lWUjVmQzJpVDVGMW54d0dhTUZNQ2VrSmNzWXBnME11MlJTeXR6WDIzRU43Rl9Ta3I1LTFYM292R0k4d2JrSDZrcF9uNA?oc=5",
+   "summary": "Litecoin price prediction: Downside remains dominant unless $30.96 support holds Traders Union",
+   "published": 1796455708,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796457055,
+   "id": "e5bea28be6e4335a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfe6ffa688ab1a8c": {
+   "title": "SemiAnalysis says more than 1.5 GW of restricted Nvidia chips reached China - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44UXlveWlLS3JXM0R6RklUcHBGQlhXcDl6ZmJIajhneDNaSGhfYV9rR0Z5djk0QWpPbzJqbFBnZTdQTlVtR1o2bm55QldMN2htd0U5ZEZ5ZFE3WUZ6ejVXN1Z1RDFPNnFwZlR6V3hwOVg0a1ZQUDZzQ293?oc=5",
+   "summary": "SemiAnalysis says more than 1.5 GW of restricted Nvidia chips reached China Crypto Briefing",
+   "published": 1796423168,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796457055,
+   "id": "bfe6ffa688ab1a8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
