@@ -24,16 +24,6 @@
    "status": null,
    "trades": []
   },
-  "BNB-long": {
-   "coin": "BNB",
-   "direction": "long",
-   "since": 1796199063,
-   "until": 1796206263,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
