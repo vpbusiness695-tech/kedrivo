@@ -1,6 +1,63 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 26,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44096,
+   "sl": 45603.99711279847,
+   "sl_initial": 45603.99711279847,
+   "tp1": 41834.004330802294,
+   "tp2": 41080.005774403064,
+   "tp": 41080.005774403064,
+   "qty": 0.013296900551763902,
+   "qty_open": 0.013296900551763902,
+   "risk_usd": 20.89,
+   "notional": 586.34,
+   "entry_ts": 1796443286,
+   "checked": 1796443286,
+   "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.41,
+   "last_price": 44096,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
+   "fees": 0.29317,
+   "slippage": 0.117268,
+   "funding": 0.0,
+   "funding_ts": 1796443286,
+   "trailing": false,
+   "atr": 1005.3314085323124,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.89
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -1885,14 +1942,14 @@
   ],
   [
    1796442058,
-   2088.66
+   2088.25
   ]
  ],
- "next_id": 26,
+ "next_id": 27,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796442660,
-  2088.66
+  1796443286,
+  2088.25
  ]
 }

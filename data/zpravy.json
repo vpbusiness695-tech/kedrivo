@@ -1,43 +1,5 @@
 {
  "articles": {
-  "0b922ee49740ea8f": {
-   "title": "BlackRock Highlights Solana in Its First Smart Contract Report - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rVzJYT24zUGZKZllXMzVYMUw4WFRRZmJiRnBYSWdUV1ZuQl9laE1SY3Btb3IzMTFnVE0yZjFBY2RGNEg0RzBzWFRYdlowVGpDM2xJY2dYb3JlbnZ2?oc=5",
-   "summary": "BlackRock Highlights Solana in Its First Smart Contract Report Cryptonews.net",
-   "published": 1796270014,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "0b922ee49740ea8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64b24a8cc12e1b6f": {
-   "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHdMSjJZejc2c3VvWWhnSFRHZWtMbndNQWxoZ2hhY1VlSXo0VmVVNFRkQW9UMVFMZkktcFhab29GdnZPS1Zwa1ZYSXh3blVYRGpCTUY1b0VpOV9YUE9zSkVaZEZvdURRUVFyc1F4SEdLa2hfWDg1TzE4VmI5U2dyQ19pTTJHR0lfQWVMYWRUVWNGWlU0N1lRZWtzMFRxc3Z2eWdfZm5CN19rSHJxQXU4RmU0cUluU1ZUb0lpek51RngwZ1FSU25ydlZYNjBZX1ZzRFRFelpEaw?oc=5",
-   "summary": "Is 250,000 Dogecoin Enough to Retire On by 2040? 24/7 Wall St.",
-   "published": 1796270160,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "64b24a8cc12e1b6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9c6e9a7cdea8bea2": {
    "title": "What the NSA’s Post-Quantum Push Means for Bitcoin",
    "link": "https://thedefiant.io/news/security/what-the-nsa-s-post-quantum-push-means-for-bitcoin",
@@ -72,25 +34,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3b63489c8702426e": {
-   "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVVCdl91UDRjbk5CZ01aeG5mbkZYb1dKSFlpRUhiZUZTVWc3U0RrMjRPRkVjNzZPc3lpaExWSlMtbmRteUppR1NjNnhwd2JmMU9ES0tJUEFRci1LaEgxM1dxUVFaQ3ZSRmdPMEhXcG8tNTd3SFZibXVYYTZGWGk4TUVxN3p0cy1Zb1Q0ZmNHM05mYmxHV3dxTXp4ZVlQWkpoMkd4MTlxQVM?oc=5",
-   "summary": "Is 250,000 Dogecoin Enough to Retire On by 2040? 24/7 Wall St.",
-   "published": 1796270160,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796271054,
-   "id": "3b63489c8702426e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -246,27 +189,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "5da62360f64b0db3": {
-   "title": "Binance serves $6.3B hack suspects court orders via Bitcoin dust - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53ZHc0VC1ub3V4Mlo4UThDZ0tTeTFuMWllbmw4bFhuTjgxLWFnWnM2NklRODl0bmFEUFdWSjloV3hXT2YyeTVBQ2xOaGk2cUpKOG80b0RQaw?oc=5",
-   "summary": "Binance serves $6.3B hack suspects court orders via Bitcoin dust Cryptonews.net",
-   "published": 1796270052,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "5da62360f64b0db3",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "1ed653829cea1e08": {
    "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUW9XT1lLRmtrX3drbjNnMmF3cHR1b2FWS2tNU0Z6VzFFbUFQTWJ2dUtLazZPcmh4alJfaXR1RkpnTXY5UGI0c0lGdUg2UVM2MGc5dkVSTzBta3AxWU9INDNCbktiNmh1OWVfTk14a0JwM3I4dFNtamZMSlBRUXFacGxNUzZRdEVUY3JHNnJPOUNoM21PSFdud0RfVi0wRnlkaHM4RnVVMnBCR1VTSTRxd01jRWh4RXI1UnVCUWNhZElYRTh1Y2hGaFpyOXpDNEl5X1FYSEtQS3F0VFpLRFBFTE1lOG1Xc0kyeXc?oc=5",
@@ -304,27 +226,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d738c2bb9fbe5e50": {
-   "title": "REALITY CHECK | An Average Bitcoin ETF Investor Now Facing ~25% Loss - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1U1RCQzBVSzE1VzFlSDkzWlZDMFFrSTlIanFBR1RWWW9vX2lqaEFRZ2hvOW1fTWFjalZqaWVqU1JhY1RKcmZ6OHhkdkRsTjR0SVl2N01aTThYWHJpWS1HSnROZThiNEVLY2c?oc=5",
-   "summary": "REALITY CHECK | An Average Bitcoin ETF Investor Now Facing ~25% Loss BitKE",
-   "published": 1796270458,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796274090,
-   "id": "d738c2bb9fbe5e50",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "ca466eec8f5af224": {
    "title": "Telcoin Network Mainnet: Genesis Is Live, but Can Users Access It Yet? - CoinGabbar",
@@ -3199,23 +3100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a9fa274cc190bd70": {
-   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-   "summary": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "published": 1796270279,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796283067,
-   "id": "a9fa274cc190bd70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "60bcc17f88e4213f": {
    "title": "Bitcoin Falls to $56K as Fed Rate-Hike Bets Return and Trump Media Pledges Coins to Offshore Lender - BigGo Finance",
@@ -32162,27 +32046,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cfd37d905447de95": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEU2NUxxUzk4SFBsSGI3SzA1MHVYT2VCWGU0VGR3djYyMWFQcFEza05zV3RWcGJpM0V4TlVNaXM3N200LTJQMkpiR2dlc002M3NSWHZQQ1JrT0h0U1RkQ2RTeFdiYWdsN0tYU0szTWpoUDV2cmdXUndFWkUtSmo5ZkNhWQ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends Mitrade",
-   "published": 1796270031,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796356260,
-   "id": "cfd37d905447de95",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6940ef4e05264ad3": {
    "title": "NVIDIA Issues Accelerated Vesting Stock Awards to Employees to Prevent Talent Attrition Amid Turbulence - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUZid3VmNFRoWl9mR1Y5UnE0SjhOd2VOc3R4QmNOUXdVUXBBQ1F6RzYzY3JiTlFadFZwZmlDTWdVY3N5RUN0djk1WmtKUGZRelMtNW9oUVNZV2QyRFJjMlRpMmxaaGowNjdQNkFVdmE4ZEdEWmd6dlhrRlNkTmtMTGNXZDllSHhiM2IzdnpVeERQOTA5MmdPMWllY3d5SEZVdG4yYU9PSU03OGRDa3hNcUczWWg?oc=5",
@@ -32707,7 +32570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8ba3856f9e42df7f": {
    "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Yahoo Finance",
@@ -32729,7 +32592,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "926dda6a23d2ba5c": {
    "title": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says - Cryptonews.net",
@@ -33337,7 +33200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b88d5764843e0d40": {
    "title": "Hashdex’s Nasdaq-listed crypto ETF adds five tokens, expanding its holdings from nine to 14. - Pluang",
@@ -33395,7 +33258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0af5053711f6b694": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - Yahoo Finance",
@@ -33433,7 +33296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "40f4dcfebdceb9f5": {
    "title": "Ripple brings forward XRP Ledger quantum security upgrades - Traders Union",
@@ -34477,7 +34340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "43f0962ad98ebbe8": {
    "title": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" - Agenzia Nova",
@@ -35017,7 +34880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1bdbcc303fa448f4": {
    "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
@@ -37649,7 +37512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "afa97bb7c5760623": {
    "title": "XRP price at Dec 4, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -40477,7 +40340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7bc2a1a461bbe979": {
    "title": "Gnoland Mainnet Upgrade: v1.8.1 Rolls Out With No Halt - CoinGabbar",
@@ -56985,7 +56848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ff7cb3a9c1acccaf": {
    "title": "Bitcoin Taps $50,000 - Core Devs Promise a January 2027 Post-Quantum Plan as OpenAI - Decrypt",
@@ -60080,7 +59943,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "48f86e09c33aacc0": {
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com",
@@ -60713,7 +60576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1e74f22c0f6a11d2": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63752,7 +63615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "af9a23f3b19beedf": {
    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
@@ -63767,6 +63630,68 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e49c2887f3ec20a5": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - NBC 5 Dallas-Fort Worth",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEJGV3dmZkhDSUtWV3k3X2JDUUttWkFLbzYxS1c2NzNfRUdaQjR2d0NCMGI2QmI5Yjl4Z2hpbkhOejNJYXJKWlUzUmkwWlJhNlRjaGk1SlN6TExLaUhiVFFwaldYckgxUTRsNXZzU0N2NUxmUld2WGM3ODRGZWc3VmU2UzhxOXhRQURGZXY1Zk9QbEM5Tks2ZDRuUzBnWU9JUGVmalhvU2NINzU5U1HSAbYBQVVfeXFMT1o3YzU2Yi1uaFh6cTN4WnJOTG5ueTRfVldJdVVDR3RGUk5yOVNjTWZrSnZiX0VfTUJLTndFLWtUNzNvb1NDVGRTWmw3ZDBfTDk2QWZTVjF2bEF1T3JIcGVzcGhEZDVqbXdkY1pMRDRjS3F6YnlwQmNzTk5XLVNGUTlERlUtbG1BbjNOU0tYYTUyTHNFX1pTVURNM0E3Wmg2eWlXOWM0YkF6N0hFWnlTTWJCNGJjbnc?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply NBC 5 Dallas-Fort Worth",
+   "published": 1796439071,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796443286,
+   "id": "e49c2887f3ec20a5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1cedace0788e6055": {
+   "title": "Solana attracts institutional interest as memecoin era gives way to tokenized funds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FdDZkRXRKQktvZ19pOUNuNThnSGt3Z1B6cjlKUHU0Uk5yTEQxZDdheG84STRSc1czS2gxUUJhdUhaa1lvVWxOMDloR0ZnbVdmSnRnZ2s0azY?oc=5",
+   "summary": "Solana attracts institutional interest as memecoin era gives way to tokenized funds Cryptonews.net",
+   "published": 1796420614,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796443286,
+   "id": "1cedace0788e6055",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "56ae83a7223b97da": {
+   "title": "Gold gains as traders mull Fed rate path after weak jobs data - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnk2NlJwMG5DYzhHb0JhQk9EY2NqRXgyZENCMDluOFZ0UlBPTnlkVGYzODBzLXVQekpSQWxHRE1fMlZhVVpabWxBc1QwYzFnRWlJVkRqYUdhQmI1TEZKRjViVnJ4a1psREpQcEJuSHM1bE1sQmZRdldoMEJKeWg1WDhHM0lfVjBsaG1DenRrMjlrcVUwZkxFY25jS2xDQXNjR3p4cTFTNXc?oc=5",
+   "summary": "Gold gains as traders mull Fed rate path after weak jobs data The Business Times",
+   "published": 1796441820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796443286,
+   "id": "56ae83a7223b97da",
+   "score": 0.149,
+   "words": [
+    "gains",
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

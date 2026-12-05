@@ -24,7 +24,12 @@
    "since": 1796440860,
    "until": 1796448060,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     26
+    ]
+   ]
   },
   "BNB-long": {
    "coin": "BNB",
@@ -49,12 +54,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1796424052,
-   "until": 1796431252,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796425200,
-   "confirm_price": 5.411
+   "since": 1796443286,
+   "until": 1796450486,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
@@ -75,12 +78,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796418095,
-   "until": 1796425295,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796425200,
-   "confirm_price": 0.1221
+   "since": 1796443286,
+   "until": 1796450486,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
