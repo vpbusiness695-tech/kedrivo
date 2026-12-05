@@ -1,8 +1,8 @@
 {
- "last_level": "yellow",
+ "last_level": "red",
  "suggested": {},
  "limit_alerts": {},
- "last_run": 1796470272,
+ "last_run": 1796470787,
  "last_hourly": "2026-12-05 12",
  "config_version": "v6.0",
  "config_hash": "3ec029463c0d",

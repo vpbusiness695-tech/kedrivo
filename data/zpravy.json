@@ -1,66 +1,5 @@
 {
  "articles": {
-  "8f8c4b02d38ee3dc": {
-   "title": "Bitcoin sinks to two-year low after NSA warning on AI and cryptography - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1E2d0o3WTJ5ek11Y0E1ZHFoY0NZY2oxWEVFNFJWTkpORXkwSnVnTzNoZmRSTHA3YUhKY0xCQmpYeHEyVHI1MW1jTVFHVm4xS0FGVWVfd0ZRaWk3NkxuazRKcXgwY2tDUnQxQXdVT05qckc3S1d5TUotaVgzNmk0emNrc2JOMm51VzZzV3lvbUVoUFpJc3BjdTR1NDlmdFozUjJEQS1nc2tScGRkVDQxVEhISk4zREpnSm95dg?oc=5",
-   "summary": "Bitcoin sinks to two-year low after NSA warning on AI and cryptography Euronews.com",
-   "published": 1796297911,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796298061,
-   "id": "8f8c4b02d38ee3dc",
-   "score": -0.874,
-   "words": [
-    "sinks",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c040678475b7fbf4": {
-   "title": "Could Japan's New XRP-Backed Lending Service Reduce XRP Selling Pressure? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXdBd2VYbXVqLWJKRU9LZW90QU5GSll4am4wTDF4S3pySVNJWDg4NVR6LVA5MlVIZXlzX1I5RUtFdnYwSDJZVWdpbWg1bXJnT29ObmlVSllZOFBQN2NEbDUyTlpWc2M1ZU9HQVQxamFzUm9wZEljNjhCYTZvQU5zWXRicHJ5ejAyUTI3bVN5N2FYbDZiYTZnelEtdUxBTE5XeHc?oc=5",
-   "summary": "Could Japan's New XRP-Backed Lending Service Reduce XRP Selling Pressure? Coinpaper",
-   "published": 1796297978,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796298061,
-   "id": "c040678475b7fbf4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a41c0ef5f0758ec7": {
-   "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95MXB3T1Zkd2s1NUNNS1VaMHoyd09PLTFIVUM5Z0VGbGM4OVREeWs2akJ0ZVpwTlNiN3ZvZU5DeFZLeFRtYkRMOWJadEMzbWlyRjBJ?oc=5",
-   "summary": "Dollar rallies on Fed rate hike bets; holds above 160 yen شبكة تواصل الإخبارية",
-   "published": 1796297576,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796298061,
-   "id": "a41c0ef5f0758ec7",
-   "score": -0.149,
-   "words": [
-    "rallies",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "7b430bd297c978ee": {
    "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
@@ -120,25 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "3d2c1fe66dd33b69": {
-   "title": "Binance Coin technical analysis: Support test at $505.4 as selling dominates - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1JyTHlsMUZaeWg4NHdDZGE1QkxuQTZiVHdXRDFXSE9uSjY0b0dZZXU5aEhraVlDU1JwNHM0SnN6UTVnVHJhc18yRm1wNjJvMjJWbmtaRklQaTFHZVBFVEhaNE02c3o5Szk1b2dJcU9fMmxTVC1iYWtpUXVuMnplcXFuM0ZIejdzb1o4RFl0QzBudUVUV0tWYmYtRjdmUnM?oc=5",
-   "summary": "Binance Coin technical analysis: Support test at $505.4 as selling dominates Traders Union",
-   "published": 1796297915,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796298661,
-   "id": "3d2c1fe66dd33b69",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "49b5a3820547a7bf": {
    "title": "Dunamu Kim Resigns: Upbit Co-Founder Steps Down as Naver Deal Stalls - CoinGabbar",
@@ -377,50 +297,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "61472a4bffd8501d": {
-   "title": "Bitcoin Whale Transactions Hit 10-Month High as Santiment Sees Early Signs of Recovery - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVZYYlAxLTZ1MVRHZ0tuTGdPMnZScVVTdVhfTmVxMzNXdHBjdEFoek9FaG5WNmd0QmItV2lfSmh4SUxsU1ZPVndpbnVWN0xFSS02UHlYLXVZak9NWW80RHJjQW81ZXg0SVBCSC10elRkcElTOEFWSXEyendYeHdZTHE1bi15QlUxZm9ITkJCSW95YVpDc3ZrSXZvZ2t5Qmc?oc=5",
-   "summary": "Bitcoin Whale Transactions Hit 10-Month High as Santiment Sees Early Signs of Recovery Yahoo Finance",
-   "published": 1796297537,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "61472a4bffd8501d",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7822494b42515e4": {
-   "title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamNtb3h6SFIxNHViWmQ3WDFpblhlYnRNRFM2VmtiV0M3YkVBSVFpdTg0dDVILTRUaGl2cGJadkxFczNyeXZ2T1FIMzlZcEd2VzZ0SVNuNXFQdFF1enVEUWw1YnNXdHFSNTkyaTJkcjNLZTUtMFVnNzlJSFBSZ3g0MDkzeHNlVTl5NWZxNUJfa1BLZTRISkE3SlBB?oc=5",
-   "summary": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’ Yahoo Finance",
-   "published": 1796297648,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "c7822494b42515e4",
-   "score": -0.986,
-   "words": [
-    "crashes",
-    "liquidations",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "b1fec1ee0f9f2dda": {
    "title": "Bitcoin slips below $56,000 amid quantum security jitters and Fed rate fears - Plataforma Media",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWpILXcyUE5qQW9TMXB5UW02MHhhZENEc2RzcWtNeHJnaFc1NE5FbEcyX3BKazJmSk0zdHg4elNnNmhJNzFFUVhXeFFQVlRnNEFfM25ISjBNamR2Rm91UDg3NFQ2UkNzb2R5UmdYM0p6SThNMkk0WEJFYV81aGphelRsQlM0M29HQ1BGTjg1cC1jZFl3OXZaTTNOQk8zUEpEOTJVcGhLQ1B5US1aei12SFhCTGt6bWp5X29PSkZ3?oc=5",
@@ -526,27 +402,6 @@
    "score": -0.716,
    "words": [
     "outflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4a0828c8c680f4ec": {
-   "title": "XRP Price Crash Today - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40eEwyUmNCeUE3SEx1US12c0hHaTRRSS1RUXhXQkF4QTc4aElTT0NXOExEck0xVUg2NVVCdWxDVXhETEJzN0RiYnlTOURkb2UwOWlZeHNfMzJsSnFaUVBrYnZlZHVHX3pUN1VXUFU4SFRNTFHSAXNBVV95cUxONHhMMlJjQnlBN0hMdVEtdnNIR2k0UUktUVF4V0JBeEE3OGhJU09DVzhMRHJNMVVINjVVQnVsQ1V4RExCczdEYmJ5UzlEZG9lMDlpWXhzXzMybEpxWlFQa2J2ZWR1R196VDdVV1BVOEhUTUxR?oc=5",
-   "summary": "XRP Price Crash Today Coinpedia",
-   "published": 1796297648,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "4a0828c8c680f4ec",
-   "score": -0.929,
-   "words": [
-    "crash"
    ],
    "coins": [
     "XRP"
@@ -789,23 +644,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cabc0b802e20af72": {
-   "title": "Buy Crypto with no Fees - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KM0pBTFhWOFFWTlNRci13b0ZyRHBuYXBQd3g1X0xNdkM3NXBPd29tUmhMSmRRS0JsRHFTeWgtNU0yWjA?oc=5",
-   "summary": "Buy Crypto with no Fees Bleap",
-   "published": 1796297691,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796300466,
-   "id": "cabc0b802e20af72",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab6ac0769e45f911": {
    "title": "AVAX Sellers Push Below $6 as Aave Readies an Avalanche RWA Hub - CryptoDaily",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFNZNWxESnJUN3h3QzVfampiMXBMZUZXSFNjVGdyRVFSQzI3a0l5NHJNUS0tNVZlc0Ffa1YzVC0tN3ViY01TSm5oRjNTa1BZSXkxeGdYN3dES19vQS1Bcnp3RkMyM0JISUdKZURobTBaRnpnaTVFYW4xSF9rYWNkS2lhSDA4Skx1Wk9kOWRaT3l3X1NlTEo4djJOdEw?oc=5",
@@ -900,27 +738,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8840cd27a96c2f9d": {
-   "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamlzemJ5TTBDTXl5REd2Y01DR2xfZ2ZiZUdSeVo4Z2Jkd3Rwa0dkTzdSaTR0UWJNWTBhangyZGRycC1GdURWVUt5ZkNLTXByU1ZEa1ZOWV9ZTTVfMDFxR21tSTlyblk1OWl6M3k5RDZjYUw4SXdmWjNBZkRGWEV6RmplUXgtZWlqb1Zv0gGLAUFVX3lxTE1qaXN6YnlNMENNeXlER3ZjTUNHbF9nZmJlR1J5WjhnYmR3dHBrR2RPN1JpNHRRYk1ZMGFqeDJkZHJwLUZ1RFZVS3lmQ0tNcHJTVkRrVk5ZX1lNNV8wMXFHbW1JOXJuWTU5aXozeTlENmNhTDhJd2ZaM0FmREZYRXpGamVReC1laWpvVm8?oc=5",
-   "summary": "Why Ethereum Price Drops Despite 36.4% Staking Ratio Coinpedia",
-   "published": 1796297741,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "8840cd27a96c2f9d",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "01e0899951199ed4": {
    "title": "Ethereum Falls 10% In Selloff - Investing.com",
@@ -46917,7 +46734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "14580d1dcbf0b01f": {
    "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
@@ -47645,7 +47462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e6af46e7a1d2a4f0": {
    "title": "Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK",
@@ -57259,6 +57076,254 @@
     "BTC",
     "ADA"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e701b6af084a3637": {
+   "title": "Elon Musk’s Message on Bitcoin Price Crash - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXdBaWJjbm5IeXlWNHV6ck1yMWkxVVlQaHR6OUxKbUhhWHdCNjBBMm1nMDJISXdEMDNsbG9vb2lqamRvX3F3dXhyaFFReG1xMWtjM3hOcV9DVjBlYk9OYXV4bUY3aU1LY0ZQWlJlYXp6SVBzQncwaHMwUWlLVVdSWERtMW9hVFR30gGOAUFVX3lxTE9lNkxFYVEtVG5iSnNaRVF6dXpaX3o2V2hjUUVFRWx5QjBKTlR6cEZ5R2tJbDJKNER4LTdwNXBkQXgzaTBBZVcxZ2lDd09JY0NCQ3Q0RjdETHRZcVRCWlNLZGw4RzNKRWZTV2dtNVY4blNoLUVhcHpIdktXNTJTcTR4a2ozUWtZYWhDZkQtVkE?oc=5",
+   "summary": "Elon Musk’s Message on Bitcoin Price Crash Coinpedia",
+   "published": 1796467934,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "e701b6af084a3637",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1f0e37fc7a2a4a70": {
+   "title": "What did Elon Musk say about Bitcoin? He called it 'engineered scarcity' as the price fell - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmtPZ3EyY0ZCTldXeC1qbGhHcUJYcXVqNFJvNEtPb0x0LW5WbVdldUJUUVhFcXZlTW10UWJRRFd4N2hfZVZ6RFZOdUhKRTdxdkJ6U2xvcHJHTWY1TW5WcDdnRlBLVFRmSWtXZmloM3RTdVpkMy04QjhwMDJyN1M5SkpKeXJKVzZZSXZxaDFWUlZaRDM0TFAzTW1JSUszeDlIaXN6Uko3aEZjSnBHRU1vd3VR?oc=5",
+   "summary": "What did Elon Musk say about Bitcoin? He called it 'engineered scarcity' as the price fell Nacionale",
+   "published": 1796467722,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "1f0e37fc7a2a4a70",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c8b4c0677dd9742": {
+   "title": "Bitcoin Price Drops 1.09% in One Minute on Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JM0dxUkNEclJtS21QMFBOVzNPamRYRTJvQWlZczgxS1JKMzBhanQyLU5DdzFpZ1duY05kbDFzUkRsUFJJdzZ5WlFveEVwOEVyUmZ4Ug?oc=5",
+   "summary": "Bitcoin Price Drops 1.09% in One Minute on Binance bloomingbit",
+   "published": 1796467956,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "3c8b4c0677dd9742",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ee309c926f9ddf65": {
+   "title": "Campus Team Shrinks Ethereum Validator Certificates To 0.8MB - Quantum Zeitgeist",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkFMUnBsNXUtT1JvQ2gxZFlIZG9rUC1qRDVXOU0wV0tYeFhWSG9FOHkyQmVNVGRmUjc1amhNNXhZU0NWZG9IVXdCckVRRTNabkpPaXlYanNDWEpKRmJyaHVlTGZnRDdIMUZZOThMal8wV3lhSU1hQTI3S2h1X2g2LTNqRWNsLURv?oc=5",
+   "summary": "Campus Team Shrinks Ethereum Validator Certificates To 0.8MB Quantum Zeitgeist",
+   "published": 1796467830,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "ee309c926f9ddf65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a96f7a19c2332e43": {
+   "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEZPRjFBaVBLZFBvbHQ2ODNubHo4QnlPT0xMZ3FULW5yYXNrZWZzcGVEdHl2TUp4aTcxTHhzYktmYm9zbXFZWU1vZFJZYkpTWUlPN05jLVowUzNJemNUUU5oNzNXZDhXR0NYVDlKMjVIeUI2QnplV2dGRlhSU2wyRU9zY243cnp5ZXJkQXVUNklCS3R1WlEzMFA2SHB5WDZQ?oc=5",
+   "summary": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? CryptoRank",
+   "published": 1796470634,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "a96f7a19c2332e43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "753956aab464cfbe": {
+   "title": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfTnQzUl9sTmh3TkpUX19oWl9VVTBBeS03TF9xUk1wNzF4RnJaakZaMGdJakRSRU5LQzJaRDBGYzd2RWFNMTU3U21YVDROcDdhV0hNOEduRm0?oc=5",
+   "summary": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina Cryptonews.net",
+   "published": 1796415260,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "753956aab464cfbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ca71be8dff71b12": {
+   "title": "Dogecoin price Today at 8:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3V0NfRFMySmJZbFB1dUFOeHJEOE5qS3laNnFwY0FoemRiOGFXRW5FLVlYZDJWZUFOdXNNUm5TSFdjbGVKQ2pEQmoya0RGVkxtczBickU0ejAxMk1wbzVjQ0NYMUlncFlkdU5mX2ZHZ1I5NGsw?oc=5",
+   "summary": "Dogecoin price Today at 8:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1796470593,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "0ca71be8dff71b12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e97f3bfd2830d48a": {
+   "title": "Is the Remittix Launch Update Enough to Confirm an RTX Listing? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4dmE5RjV4T1BIZDQ0bHYtQkxfSnRqeFhET01rbjRYNUlVdDd3M18wRGszWEE0NlJWZTZNa3hCYlpjLXZ3Sk5vd3NWeklUMy1uMExXdU5HRlZZNGxsOTFZY21OOG4yUVF3NHVnR19OMDB4SXF0b2VRYzF3?oc=5",
+   "summary": "Is the Remittix Launch Update Enough to Confirm an RTX Listing? CoinGabbar",
+   "published": 1796469300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "e97f3bfd2830d48a",
+   "score": 0.751,
+   "words": [
+    "launch",
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06e01b130692920d": {
+   "title": "Pi Network News Today: PI Hits Weekly Low Despite AI Agents Update - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVppUUl5RDdLYnkxRWhXS3A2enZBT0xOdzNkZUM1TTZVZ3lGN29PWHZUTmJnTC0xaWpnV2dacENhRUlMY0diSUZOdDU2cHY3WUtqVFhFS3hxd1o5UWJCcG9VVzV4SnFSamJMNnMtVUJ4UmhmYzJQZ0hUN21SNU5wRkNlMXJVQTg?oc=5",
+   "summary": "Pi Network News Today: PI Hits Weekly Low Despite AI Agents Update CoinGabbar",
+   "published": 1796464800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "06e01b130692920d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c531a0e7b67c776": {
+   "title": "Litecoin price Today at 6:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PS25tQmhhQXpOb2lLa2drejB5Zi1raFlyLUhFRENNMlJaNWN5alJxSmlmM3VQSDNsZlBZNHlmbEJHaklqT216VUtQVGpQbHlXbk1zbndqdE84TV9NdnZ4emQ3UWx3QTVJZ2tTOFk1WTNpSDY4?oc=5",
+   "summary": "Litecoin price Today at 6:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1796470585,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "2c531a0e7b67c776",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "576060b0d2728f4e": {
+   "title": "Team Falcons vs. Aurora Gaming - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNW94a2NEYjRlOUg1QXM3YXdzak94aXBwZlo3WU9saHFmTTJjSTFMbkNoaVdYal9ta1ZTSDV4Z0tIV0MtYmp2OC1QeldaNWNDVXZhdUhGeWhsSnI5SUFqWF9sWFJ1eG15T0NLUnpaUjVVQkRYVEx0Vjln?oc=5",
+   "summary": "Team Falcons vs. Aurora Gaming Coinbase",
+   "published": 1796404200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "576060b0d2728f4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fc252caa40efc97": {
+   "title": "Cardano and Cosmos rose more than 11% on Dec. 5, recovering from lower levels during the session. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXU4UWlwTm9vTkVOenlxaWhrTm5jUDdyd0pkUWtjU191a3NMZU9PNTYxVmxhSlkwdXVscUdBdW9vSFdFb0JrbWFzMjZTdVBLNnBkcjU5T08zTUtJSTFOZmdZV1hwaXJSYXl4X2VGSUl2bFBCMlY2VEFjb056S0k0TWtNd1hIcC10eWxlekxXODV0ZU84WGIxeHY4OTk5NlE?oc=5",
+   "summary": "Cardano and Cosmos rose more than 11% on Dec. 5, recovering from lower levels during the session. Pluang",
+   "published": 1796466563,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796470787,
+   "id": "2fc252caa40efc97",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "116a561ba9d8d54c": {
+   "title": "Perpetuals Are Futures, Not Swaps, Hyperliquid Group Tells Court - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96cUUtZDUtcElQNlAwY09SQm0yS1FzNWdVbXJ1OWVzanhtOF9wVzRQdlRDZVI3N2Y3R3JrN1V0YlNKdGdPRTJ4Z01xdW5yZXBfLXhwalJsR0RVMFNYWThlZjFsUW5PUW8xN1J3X0ZuYzVPQjhFeWc?oc=5",
+   "summary": "Perpetuals Are Futures, Not Swaps, Hyperliquid Group Tells Court Altcoin Buzz",
+   "published": 1796458848,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796470787,
+   "id": "116a561ba9d8d54c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
