@@ -1,66 +1,5 @@
 {
  "articles": {
-  "ab6392c1241b086d": {
-   "title": "Cardano Foundation names AD Labs a Community In... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3hBYzkxWkVjdERIX0lzNEZleVhGdlpjZEN3QTBEVVZjTnI2Ri1xR1lQcUs1ZkNIbGpqTURhazhWckNrMm9qQklKWlFDY0YwRnV3RzY2Y2hZLTg3RDVHUDVyM2RfYUdaSkRzLU5wVk9UZFFSb2FzdHBfMzN2dFdGOU9JWE9FNnBxcDJNMHNzbXJSUQ?oc=5",
-   "summary": "Cardano Foundation names AD Labs a Community In... Pluang",
-   "published": 1796260941,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796261473,
-   "id": "ab6392c1241b086d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba1a4cd8c855a0fd": {
-   "title": "Russia Restricts Crypto Purchases as A7A5 Trading Volume Falls 96% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15TWlHdVMyUUMyUTk5MGVrNkt2ZHNud283VlVidGZ1OU5meTVMNlItOTRMdHVIa3hvVW9haGpNM3VSQU9mTk1rMFRoZkY2b00yd1hIbnZiWkRETU0?oc=5",
-   "summary": "Russia Restricts Crypto Purchases as A7A5 Trading Volume Falls 96% www.tokenpost.com",
-   "published": 1796260920,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796261473,
-   "id": "ba1a4cd8c855a0fd",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54476a0decbcf714": {
-   "title": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FeVRSRjVGOWFwSjFjVkJpRjJlZDVUYmYwSGk3UHltLTNCS0luLWpBOXh6MVdoTF9wSVl4b3lrMFBFV1pIU29pVkRCbXFVQTNQQzVXVlVkNlRDX0R6ajIwWEJTWlpzdFVNSG4tSlBB?oc=5",
-   "summary": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash Crypto Briefing",
-   "published": 1796261082,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796261473,
-   "id": "54476a0decbcf714",
-   "score": -0.751,
-   "words": [
-    "crash",
-    "reserve",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "0e082b28b47b0c38": {
    "title": "What $1,000 in Shiba Inu or Dogecoin 3 Years Ago Is Worth Now - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWW1ZRW1aaHZKMnkyV3pXNGF2ejc4MEY0YTYtbDJuMDBXNlFSVHhxY2xiMklCREU1SFhhNEhxeUdlcjRXcHBRWnh0X3E5dkQ4ZGRIb0NkYVdrSTVxV2ZtTmI2QzZOcHRPTjlqLVpBMDdQTmVlVlRhZnNQZ3hiUGhKc1FkVFgtdzJDNTM1RF9uSDl4dkNnMFN1OEt6b0twRmlVdElzQWxOT1Voc3ZwOEFsaU10dFBCWWRtSkg1ZFdCTnNYMWViendPWV9WS2t2bkEycVhocGRiQktsNU00aG4tcFlEWVE1TVNn?oc=5",
@@ -97,46 +36,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "626bdae3a1cb0970": {
-   "title": "South Korea Requires 26 Crypto Transfer Firms to Report Records - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yNVdMNHMyRm54MzhacC0zd2pSYTZKRlVNZUFvTDcyYkNOMWx1ZVdUdUhPeVJhTTV1WXczR2FZY3hnM3FXdk9Ia0ZOakdiNmFJTUt1aFVYd2ZPbkE?oc=5",
-   "summary": "South Korea Requires 26 Crypto Transfer Firms to Report Records www.tokenpost.com",
-   "published": 1796261100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796262058,
-   "id": "626bdae3a1cb0970",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ced3284b50bb0e4": {
-   "title": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXhOdHp6eFVZYnlubTZpZ3BOZzB0M215c0piUVNQV1otcWhVVl9OREQ4NHcwSUZGS3Y0RThGQXh1QkZJZHBCRHB3RzJwSEdQYlI5cnphQ3lLOUQwemk3WUNqZVo5ZER1NDlwWWJVTUJQZm80aVlQbFFnTVJFTHVsanBKTmN6V1dmdWxLaERiSVRabGV6X2pMbzJGdmdXckNuVWd6QnUwMTl2UU9qZWduSjN6Y19hbENnRld5VzA4ZERIU1k?oc=5",
-   "summary": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash TradingView",
-   "published": 1796261040,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796262058,
-   "id": "5ced3284b50bb0e4",
-   "score": -0.751,
-   "words": [
-    "crash",
-    "reserve",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "afb4173ec933afe9": {
@@ -6531,25 +6430,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "087bf7343addb3b0": {
-   "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Bellingham Herald",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0RxeEhHYnJ6dHBYczgxSFJyaXZWMlRBeW1tcEYzYTZwN1ZhQmQwaWtGQWZ1X3NTRjN1bHY3YXhLOWtBTFdQMVVXRXgtWEpRRjJ3Uk5KLXN1MWlTU2FqVUVMSGExXzBEZ0R1QVY2NzZnaDZ2Y1BHa0JIdXBwT3FjeUpiUkUzckVQ?oc=5",
-   "summary": "Dollar climbs as traders bet on US growth, interest rate hikes Bellingham Herald",
-   "published": 1796261468,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796286668,
-   "id": "087bf7343addb3b0",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "6f2d9769dc456ff3": {
@@ -26075,28 +25955,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "395b3d003b4e9f3d": {
-   "title": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkdFZnN6dDhBZll3UFd4TXN3enJkMGd2cjdyVkI0QUVrdEY3Z1ZBa2I4Sl9xVU5pUkFHeGNTTUowQTRYNDVTNzBmc3plcnBzOFVEWW84TFBEV05kdVhIRm9EdXVkOXlxX0owV2gxdmRPeVh5ZnlEUWhtRkVzaEVpSFZoZkVaNV9BSWtjTFNtLWtJX2NnTTBVdzBkbmk1VVlqRVk3cWt3?oc=5",
-   "summary": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning Bitcoin News",
-   "published": 1796261400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796326874,
-   "id": "395b3d003b4e9f3d",
-   "score": -0.97,
-   "words": [
-    "crash",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e26e252d4ff0402d": {
    "title": "China moves to stop people falling for humanoid robots as companion androids go on sale - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WZ1RzRkNGMElnanlHemVRX2FvM1lNRlBxTGM4aDRNaDhWZUNGRnFyZHdzeUxPOFVMQm4weVhOallmNmtXMTBveVdoR05NRnU0alJBSkFjY1lWUlJQNWJTa1llaVFhWGRpUUh4ZFh2MTFNaU5hbUd5VA?oc=5",
@@ -31992,25 +31850,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "4e10b88622887160": {
-   "title": "Cardano founder Charles Hoskinson teases a new era announcement - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQlJhTnRBRjJvS2VBQlpGMGxSZkJlTXAzOVhpZHQyUVA2SkpCQ3hZbDBXSVNqTC0wZlFfUW54RlFwTzNTajNrajc4M3gzWXBPdU5NX0RuQUdYdw?oc=5",
-   "summary": "Cardano founder Charles Hoskinson teases a new era announcement Cryptonews.net",
-   "published": 1796260965,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796345465,
-   "id": "4e10b88622887160",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "38a69b9a7cc45705": {
    "title": "Upbit parent Dunamu’s co-founder resigns, citing regulation and Naver merger delays - PrimeXBT",
@@ -38339,7 +38178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "17d220558e6ad493": {
    "title": "Avalanche Tests $6.11 Support as Oversold Signals Meet Mixed Derivatives - www.tokenpost.com",
@@ -38840,7 +38679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6071091fc2020d03": {
    "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The Herald Journal",
@@ -55210,7 +55049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3db553424ab6a86d": {
    "title": "Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins - TradingView",
@@ -64592,6 +64431,108 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f022a1c88943c172": {
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+   "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour first appeared on Bitcoin Magazine and is written by Mi",
+   "published": 1796434191,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796434273,
+   "id": "f022a1c88943c172",
+   "score": -0.987,
+   "words": [
+    "crash",
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9cd1993b57ce5067": {
+   "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
+   "link": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
+   "summary": "The two wallets still had about 140,088 wrapped ether pledged on Aave and owed a combined 158.2 million USDT after the latest wave.",
+   "published": 1796434221,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796434273,
+   "id": "9cd1993b57ce5067",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36b1b02a254fbbf1": {
+   "title": "Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+   "link": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+   "summary": "Ether fell 13.4% over the same 24 hours. The selloff left the crypto market about 62% below its October 2025 daily high.",
+   "published": 1796433743,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796434273,
+   "id": "36b1b02a254fbbf1",
+   "score": -0.65,
+   "words": [
+    "drops",
+    "selloff"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da3fc03113b9111d": {
+   "title": "Blessing in Disguise? Here’s Why Ethereum (ETH) May Explode Soon - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVS1vNjB3SkxHbmNNZE1RTkpPT0NPampXRTM3TDVOWm10OE9fYWJMRENmc21yclNNbWRGSk1ZSUpNM1hOazFBQ1VjYWFiM1lPeUpLZkNsa1M1bmpDZlFUSDRPR1M0T1VTV2E4Qkdrdnc4V3dMa1VBenl3c3Z1ZVA3akRaSENLaVIyNGhJT3QtRm10aDRrb2xrYU5qX183cUE?oc=5",
+   "summary": "Blessing in Disguise? Here’s Why Ethereum (ETH) May Explode Soon CryptoRank",
+   "published": 1796409228,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796434273,
+   "id": "da3fc03113b9111d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "421ee213fc93a8c3": {
+   "title": "Binance Warns Android Users: Saved Passwords May Be at Risk - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1ZidlRtcUVaNl82TU10ZS1CcFRwMUVUTDZsUVY4UXAtTERSelk2ejhkWTNRaE1GRUpZWEhUUTJ6RXQweElKdXRVQjFFV2hUVUJtbHpZVDE0V0tQdGZ2ZlJtT1N6RHlwT3NseHFUN29ZbWN5YVhvcHdGcjFybEtBaFFWUHVET3UzTUF3NVlqTmhaMWY2UXpqMDJWeDd2dw?oc=5",
+   "summary": "Binance Warns Android Users: Saved Passwords May Be at Risk Koin Bülteni",
+   "published": 1796406312,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796434273,
+   "id": "421ee213fc93a8c3",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
