@@ -103,7 +103,8 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 6. **Hodinový vs. denní graf** (zpětný test od 30. 11. 2026): na stejných 12 měsících prodělal hodinový graf
    87,6 % účtu (propad 89,6 %), denní skončil na +0,3 % (propad 17,6 %, ~128 obchodů/rok místo ~1 460, náklady 6 % hrubého
    zisku místo 21 % na ověření). Denní graf ale zatím nevydělává (ověření −0,4 %). Rozhodnutí, jestli na denní přejít,
-   je na mně – živý běh se zatím nemění.
+   je na mně – živý běh se zatím nemění. Od 7. 12. 2026 běží naživo papírový účet „Papír – denní graf“
+   (jen papír, mně se nic nenavrhuje); rozhodnout po 30 uzavřených obchodech (odhad 2–3 měsíce).
 
 ## 4. Změny pravidel (záznam)
 | Datum | Změna | Proč | Na základě |

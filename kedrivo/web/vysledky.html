@@ -29,9 +29,9 @@
   const D = K.D, R = D.results;
   const main = document.getElementById("main");
   if (!R) { main.innerHTML = '<div class="empty">Data zatím nejsou k dispozici.</div>'; return; }
-  const NAMES = { papir: "Papírový účet", moje: "Můj účet", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf" };
+  const NAMES = { papir: "Papírový účet", moje: "Můj účet", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf", papir_denni: "Papír – denní graf" };
   let tab = (location.hash || "#papir").slice(1);
-  if (!["papir", "moje", "papir_graf", "porovnani", "davkovani", "analyzy"].includes(tab)) tab = "papir";
+  if (!["papir", "moje", "papir_graf", "papir_denni", "porovnani", "davkovani", "analyzy"].includes(tab)) tab = "papir";
   const V6 = D.v6 || {};
 
   const few = (r) => r.reliable ? "" : ' <span class="gray-note">málo dat</span>';
@@ -163,7 +163,7 @@
     const tbl = (head, rows) => `<div class="tablewrap"><table><thead><tr>${head.map((h, i) => `<th class="${i ? "r" : ""}">${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
     // B4 BTC
     const hold = V6.btc_hold || {};
-    const holdRows = ["papir", "papir_graf", "moje"].filter((k) => hold[k]).map((k) => { const h = hold[k];
+    const holdRows = ["papir", "papir_graf", "papir_denni", "moje"].filter((k) => hold[k]).map((k) => { const h = hold[k];
       return `<tr><td><b>${NAMES[k]}</b></td><td class="r num ${K.cls(h.account_pnl)}">${K.usd(h.account_pnl, true)}</td><td class="r num ${K.cls(h.hold_pnl)}">${K.usd(h.hold_pnl, true)} (${K.pct(h.hold_pct, 1)})</td><td class="r num ${K.cls(h.diff_pct)}">${K.pct(h.diff_pct, 1)}</td></tr>`; });
     const btcCard = `<div class="card flush"><div class="label" style="padding:14px 18px 0">Srovnání s držením BTC za 2 000 $ od startu účtu</div>${holdRows.length ? tbl(["Účet", "Výsledek účtu", "Držení BTC", "Rozdíl"], holdRows) : '<div class="empty">Zatím málo dat.</div>'}</div>`;
     // B3 riziko krachu
@@ -218,7 +218,7 @@
     if (tab === "davkovani") { body.innerHTML = sizingTab(); return; }
     if (tab === "analyzy") { body.innerHTML = analyzyTab(); return; }
     if (tab === "porovnani") {
-      const rows = ["papir", "papir_graf", "moje", "odmitnute"].filter((k) => R[k]).map((k) => ({ k, r: R[k] }));
+      const rows = ["papir", "papir_graf", "papir_denni", "moje", "odmitnute"].filter((k) => R[k]).map((k) => ({ k, r: R[k] }));
       body.innerHTML = `<div class="card"><div class="label">Křivka kapitálu – papír vs. můj účet</div><div class="chartbox" id="eq"></div>
           <div class="legend" style="margin-top:8px"><span><b style="color:#4c8dff">━</b> papírový</span><span><b style="color:#23a979">━</b> můj</span><span><b class="muted">┄</b> start</span></div></div>
         <div class="card flush tablewrap" style="margin-top:16px"><table><thead><tr><th>Účet</th><th class="r">Kapitál</th><th class="r">Od startu</th><th class="r">Obchodů</th><th class="r">Úspěšnost</th><th class="r">Průměr R</th><th class="r">Profit factor</th><th class="r">Max. pokles</th></tr></thead><tbody>
@@ -233,7 +233,8 @@
     const r = R[tab];
     if (!r) { body.innerHTML = '<div class="card"><div class="empty">Účet zatím nemá data.</div></div>'; return; }
     const grafNote = tab === "papir_graf" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv). Tobě se tyto návrhy neposílají – zpětný test na ověřovacích datech ukázal ztrátu. Tady se ověřuje, jestli naživo dopadají stejně jako ve <a href="backtest.html">zpětném testu</a>.</div>' : "";
-    body.innerHTML = `${grafNote}${btcLine(tab)}<div class="grid cols-2">${headCard(r, tab)}${statsCard(r)}</div>
+    const denniNote = tab === "papir_denni" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet na <b>denním grafu</b> (spuštěn 7. 12. 2026): jednou denně po půlnoci UTC hledá návrhy „jen z grafu“ na denních svíčkách, obchod drží nejvýš 10 dní. Tobě se nic nenavrhuje. Ve zpětném testu měl mnohem menší propad a náklady než hodinový graf, ale zisk kolem nuly – tady se ověřuje naživo. Obchodů bude málo (zhruba 2–3 týdně).</div>' : "";
+    body.innerHTML = `${grafNote}${denniNote}${btcLine(tab)}<div class="grid cols-2">${headCard(r, tab)}${statsCard(r)}</div>
       <div class="card" style="margin-top:16px"><div class="label">Křivka kapitálu <span class="muted" style="text-transform:none;letter-spacing:0">(šedá = držení BTC za stejný kapitál)</span></div><div class="chartbox" id="eq"></div>
         <div class="label" style="margin-top:14px">Pokles od maxima (%)</div><div class="chartbox sm" id="dd"></div></div>
       ${breakdowns(r)}
@@ -266,7 +267,7 @@
     ch.timeScale().fitContent();
   }
   main.innerHTML = `<h1>Výsledky</h1>
-    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="papir_graf">Papír – jen graf</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button><button data-t="davkovani">Dávkování</button><button data-t="analyzy">Analýzy</button></div>
+    <div class="tabs"><button data-t="papir">Papírový účet</button><button data-t="papir_graf">Papír – jen graf</button><button data-t="papir_denni">Papír – denní graf</button><button data-t="moje">Můj účet</button><button data-t="porovnani">Porovnání</button><button data-t="davkovani">Dávkování</button><button data-t="analyzy">Analýzy</button></div>
     <div id="body"></div>
     <p class="foot-note">Jen čísla z uzavřených obchodů. Do 30 obchodů je to šum – „pár výher vypadá jako talent“.</p>`;
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => { tab = b.dataset.t; history.replaceState(null, "", "#" + tab); render(); }));

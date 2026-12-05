@@ -28,15 +28,17 @@
   const D = K.D;
   if (!D.books) return;
   const B = D.books, S = D.stats;
-  const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf" };
+  const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf", papir_denni: "Papír – denní graf" };
   const NOTES = {
     moje: "Návrhy, které jsi přijal tlačítkem ✅ Beru. Kedrivo hlídá stop-loss a cíle a po cíli 1 připomene posun SL na vstup.",
     papir_graf: "Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv) – tobě se nenavrhují, tady se ověřuje, jestli naživo dopadají jako ve zpětném testu.",
+    papir_denni: "Samostatný papírový účet na denním grafu: jednou denně po půlnoci UTC hledá návrhy „jen z grafu“ na denních svíčkách, časový stop 10 dní. Tobě se nenavrhuje – ověřuje, jestli denní graf naživo dopadá jako ve zpětném testu.",
     papir: "Automatické obchody na všech sledovaných mincích podle stejných pravidel jako návrhy (s limitem korelace a celkového rizika). Po cíli 1 se polovina zavře a SL jde na vstup.",
     odmitnute: "Návrhy, které jsi odmítl (❌ Neberu), nechal vypršet nebo které přestaly platit dřív, než jsi rozhodl. Kedrivo dopočítává, jak by dopadly.",
   };
   const card = (k) => {
     const s = S[k];
+    if (!s || !B[k]) return "";
     return `<div class="card"><div class="label">${NAMES[k]}</div>
       <div class="value num ${K.cls(s.realized)}">${K.usd(s.realized, true)}</div>
       <div class="sub num">${s.trades} uzavřených · otevřeno ${s.open}</div>
@@ -48,15 +50,15 @@
       </div></div>`;
   };
   const rows = (k) => [...B[k].open, ...B[k].closed].sort((a, b) => b.entry_ts - a.entry_ts).slice(0, 60);
-  const sec = (k) => `<h2>${NAMES[k]}</h2><p class="hint" style="margin:-4px 0 10px">${NOTES[k]}</p>
+  const sec = (k) => !B[k] ? "" : `<h2>${NAMES[k]}</h2><p class="hint" style="margin:-4px 0 10px">${NOTES[k]}</p>
     <div class="card flush">${K.tradeTable(rows(k), { id: k === "moje", empty: k === "moje" ? "Zatím žádný. Návrh přijmeš v Telegramu tlačítkem ✅ Beru." : "Zatím žádné." })}</div>`;
   const eq = D.equity || [];
   document.getElementById("main").innerHTML = `
     <h1>Obchody</h1>
-    <div class="grid cols-4">${card("moje")}${card("papir")}${card("papir_graf")}${card("odmitnute")}</div>
+    <div class="grid cols-4">${card("moje")}${card("papir")}${card("papir_graf")}${card("papir_denni")}${card("odmitnute")}</div>
     <div class="card" style="margin-top:16px"><div class="label">Křivka papírového účtu</div>
       <div style="margin-top:8px">${K.sparkline(eq, { color: "var(--accent)", minRange: 40, hlines: [[2000, "#2e3744"]] })}</div></div>
-    ${sec("moje")}${sec("papir")}${sec("papir_graf")}${sec("odmitnute")}
+    ${sec("moje")}${sec("papir")}${sec("papir_graf")}${sec("papir_denni")}${sec("odmitnute")}
     <p class="foot-note">Deníky ke stažení v repozitáři: data/denik_moje.csv, data/denik_papir.csv, data/denik_odmitnute.csv (otevře Excel).</p>`;
 })();
 </script>

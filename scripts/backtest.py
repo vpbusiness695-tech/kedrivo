@@ -246,26 +246,20 @@ def _book(capital):
 def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
     """Návrhy přesně jako naživo – jen bez zpráv (sentiment neutrální → návrhy „jen z grafu“).
 
+    Stejná funkce (kedrivo.daily.chart_signals) obchoduje naživo účet „Papír – denní graf“.
     Verze 6: rctx = data pro pravidla A2/A3 (stejná funkce rules.check jako naživo); hist = svíčky do T pro A4.
     """
-    sent = dict(SENT_NEUTRAL)
-    sent["coins"] = {s: {"score": 0.0, "n": 0, "top": None} for s in cfg.COINS}
-    extra = {"fng": _fng_at(fng, close_ts)}
-    mrisk = risk.market_risk(ind_all, sent, close_ts, [], extra)
-    limits = risk.account_limits(book, close_ts, "papír")
+    from kedrivo import daily
     state = book.setdefault("_calib_state", {})
-    table, _ = sizing.calibrate(book, state)
-    guard = sizing.guard_active(book, limits)
-    ev = signals.evaluate(ind_all, sent, mrisk, close_ts, limits["capital"], book,
-                          limit_blocks=limits["blocks"], table=table, guard=guard, rctx=rctx)
-    valid = ev["valid"]
+    entries, ev, mrisk = daily.chart_signals(ind_all, close_ts, book, _fng_at(fng, close_ts), state, rctx=rctx)
     if cfg.PRICE_CONFIRM_ENABLED:
         # A4: v backtestu nejsou zprávy, proto se potvrzení zkouší na grafových návrzích (stejná logika jako naživo)
+        limits = risk.account_limits(book, close_ts, "papír")
         store = book.setdefault("_a4", {"pending": {}})
         pend = {p["coin"] for p in store["pending"].values() if p["status"] is None}
         rules.a4_update(store, {s: (hist or {}).get(s, []) for s in pend}, close_ts)
-        valid = [s for s in valid if rules.a4_gate(store, s, close_ts)[0] == "allow"]
-    entries = signals.paper_entries(book, valid, limits, ev["market_blocks"], 1.0, close_ts)
+        valid = [s for s in ev["valid"] if rules.a4_gate(store, s, close_ts)[0] == "allow"]
+        entries = signals.paper_entries(book, valid, limits, ev["market_blocks"], 1.0, close_ts)
     return entries, ev, mrisk
 
 

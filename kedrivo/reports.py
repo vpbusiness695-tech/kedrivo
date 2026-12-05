@@ -7,7 +7,8 @@ from .risk import _musd
 from .util import fmt_dt, fmt_time, local, num, pct, price, usd
 
 DIR = {"long": "LONG 📈", "short": "SHORT 📉"}
-BOOK_CZ = {"papir": "Papír", "moje": "Moje", "odmitnute": "Odmítnuté", "papir_graf": "Papír – jen graf"}
+BOOK_CZ = {"papir": "Papír", "moje": "Moje", "odmitnute": "Odmítnuté", "papir_graf": "Papír – jen graf",
+           "papir_denni": "Papír – denní graf"}
 
 
 def _sent_word(s):
@@ -188,7 +189,8 @@ def trades_block(ctx):
                 icon = "✅" if t["pnl"] > 0 else "➖" if t["pnl"] == 0 else "❌"
                 out.append(f"{icon} uzavřeno: {t['coin']} {t['direction'].upper()} ({t['exit_reason']}) {usd(t['pnl'], True)}")
     for t in ctx.get("opened", []):
-        out.append(f"🆕 otevřeno: {t['coin']} {t['direction'].upper()} @ {price(t['entry'])}")
+        tag = " (denní graf)" if t.get("timeframe") == "1D" else ""
+        out.append(f"🆕 otevřeno{tag}: {t['coin']} {t['direction'].upper()} @ {price(t['entry'])}")
     wr = f"{num(st['winrate'], 0)} %" if st["winrate"] is not None else "–"
     out.append(f"Hodina {usd(st['pnl_hour'], True)} · Den {usd(st['pnl_day'], True)} · Celkem {usd(st['pnl_total'], True)}")
     out.append(f"Účet {usd(st['equity'])} · Úspěšnost {wr} ({st['trades']}) · Max. propad {num(st['max_dd'], 1)} %")
@@ -200,6 +202,11 @@ def trades_block(ctx):
         go = ctx["books"]["papir_graf"]["open"]
         out.append(f"Papír – jen graf: {usd(sg['equity'])} ({usd(sg['pnl_day'], True)} dnes) · otevřeno {len(go)}"
                    f" · uzavřeno {sg['trades']}")
+    sd = ctx["stats"].get("papir_denni")
+    if sd:
+        do = ctx["books"]["papir_denni"]["open"]
+        out.append(f"Papír – denní graf: {usd(sd['equity'])} ({usd(sd['pnl_day'], True)} dnes) · otevřeno {len(do)}"
+                   f" · uzavřeno {sd['trades']}")
     return out
 
 
@@ -327,7 +334,7 @@ def _book_stats_line(name, st):
 
 def vysledky(ctx):
     lines = ["<b>📊 Výsledky: papír vs. moje vs. odmítnuté</b>"]
-    for kind in ("papir", "papir_graf", "moje", "odmitnute"):
+    for kind in ("papir", "papir_graf", "papir_denni", "moje", "odmitnute"):
         if kind in ctx["stats"]:
             lines.append(_book_stats_line(BOOK_CZ[kind], ctx["stats"][kind]))
     so, sm = ctx["stats"]["odmitnute"], ctx["stats"]["moje"]
