@@ -1,99 +1,5 @@
 {
  "articles": {
-  "f9517e3f4250b540": {
-   "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-   "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-   "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
-   "published": 1796280860,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "f9517e3f4250b540",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fe20c1932f6473d": {
-   "title": "Next Technology Sells About 22% of Its Bitcoin Reserve",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/next-technology-sells-about-22-of-its-bitcoin-reserve",
-   "summary": "The Nasdaq-listed company took in about 76.58 million USDT after fees and says it plans to use the proceeds for AI development and other corporate purposes.",
-   "published": 1796281159,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "9fe20c1932f6473d",
-   "score": 0.291,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6326d25607a1e4d2": {
-   "title": "Two 2009 Bitcoin Mining Rewards Move After Nearly 17 Years",
-   "link": "https://thedefiant.io/news/blockchains/two-2009-bitcoin-mining-rewards-move-after-nearly-17-years",
-   "summary": "The two 50 BTC rewards moved to separate addresses 22 minutes apart. At least four more early mining rewards moved overnight.",
-   "published": 1796280973,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "6326d25607a1e4d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b64242abb4af5346": {
-   "title": "BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFo4emxSM3N6Tnh0UG16bk1jRlk0bkZpdTJLc18wOTdCNFV0cWkxSTFjbnZWX0h6X0YtZXVPQjQzMDdPeWFFWUMwZDhYMDhucEp5eHE3SWYxR3BQcGQwVFpqWmlaU1NRVUNNZVF5TDQ3dGpwbU5KNlI5UUd6YTYybnhPeHNyYTVXbi1YQ3NIMFR4MGpPU2FlS1R0bnE0eDNHWTRWZmQtVTRMR21CUjZ4OG13NC0?oc=5",
-   "summary": "BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON KuCoin",
-   "published": 1796281210,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "b64242abb4af5346",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26ffa0491f0fc548": {
-   "title": "Huang decisions: Students weigh in on Nvidia scandal - The Stanford Daily",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUm1YQy1IYjlLT3o5UVFxRGprRDd2TkJycnJGZEVlNHJsMFZzaEcxb1A1aDVvdzY2TXE0MVpEdno4ZTUyb2VMbWYtdEdxdGp2US13cTdpUWhIa1RPR1BteTNjd3RnV0xlY2xETXFhOWRsZkV0UzBuT3NVV19wQ0lIUg?oc=5",
-   "summary": "Huang decisions: Students weigh in on Nvidia scandal The Stanford Daily",
-   "published": 1796280894,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796281292,
-   "id": "26ffa0491f0fc548",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a91d6eea9f07b175": {
    "title": "Top Six Reasons Why Bitcoin Price Is Crashing Today? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUJ3X3pBRzhubHZrS0dkQnAzamhKaTJQTDJxTlplRS10TTBKbHR4bWhqUVVreWF3QWRKelE5RFFXcEcxU2x5Zm5fYW1pZU1QbUs2ZXZnenZrb2dwVWhDcjlYSHprQWNOb2FFbnhXZFdrRnVWZFE0ejlGMWRFRFM3QdIBhgFBVV95cUxNNmo0RGE0MUNTNm40VFdhMVlqLWk1ZGVYb2RGQm40cjJSMkVjYXE3MHN6dnFPSTdJb0JwNDNSQXlEVEhFbWI2UTBEcmFmSGljbW5rX3JlSDA4N2tqLTR1dXlNaF9Ga3hfREk3b2RCQ3VTMF9YYm4zT2kxVzNHNFJMQ1o2WG5Ydw?oc=5",
@@ -110,101 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b80112ac1ed5537c": {
-   "title": "ApeChain halts operations after $9.87 million ApeCoin exploit - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnBYWWJwNzRHR083dmJEREtpYWltVXhzVjBraWJITXFfZTFSWGlNcWdIWXFTbUNuT2Z5TXJjWkxIM0RoZkZ1d3ZEZlZ2WnNXVlNyMVpQQzgxM0p0SG05M1JIeE51REpxbFNSRmJlV0pDa19rbW90c2ZFcGhwRWxDdHFJVjBRdnY5?oc=5",
-   "summary": "ApeChain halts operations after $9.87 million ApeCoin exploit Crypto News",
-   "published": 1796280900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796281861,
-   "id": "b80112ac1ed5537c",
-   "score": -0.994,
-   "words": [
-    "exploit",
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "a442f03537c57559": {
-   "title": "Binance Presale, \"CHiiiD Coin\" to Challenge WhatsApp, Telegram, & CashApp - Issuewire.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU92NGQzekJwcXI3VjVnWWloejFWdGFwNk1ZdjFnYk5HelRQWGNDRVo5dlU1UXdMemtsNTZIcE01QWFYSjdPSGN6QWtFeGtVek84R2doUzBEZzhid2ZZdFVXaTRjSHZnNF83OHYwVE1rTHRkbGY5ZDNpSjQtaXlmQjVKRnlpenVxQ0YwdHNuZDh3YXdfc3ZXR04ycjV3V3B0YmFyRGVNbHQ4WDFXN2c?oc=5",
-   "summary": "Binance Presale, \"CHiiiD Coin\" to Challenge WhatsApp, Telegram, & CashApp Issuewire.com",
-   "published": 1796280729,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796281861,
-   "id": "a442f03537c57559",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5de1a187b5a74d6b": {
-   "title": "Bitcoin News Today: Is Quantum Fear Behind a BTC Price Drop? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HTlJxWF90ZS1JaUxhS3RyNVVuYU5zQlRCbGhFVy1ibnloX0NRYXYyTlI4OTdXNzlWMmNybmtRcDItdDhxWEV5Qm1CQ0lNWWpsbERnZkVpQS1PZjlC?oc=5",
-   "summary": "Bitcoin News Today: Is Quantum Fear Behind a BTC Price Drop? CoinGabbar",
-   "published": 1796281200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796281861,
-   "id": "5de1a187b5a74d6b",
-   "score": -0.834,
-   "words": [
-    "drop",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3f2a280f44305b5": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - City AM",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNFN5QWx2Q3U3bURXUzNEQ0pxT2tfYXJPYXF0WVNuY3NpZXctbTA2azhLaFlaNXBISkN0ZG91cVRBU0U3Ni1oeTRKcThyXzhVbGJQM0hoejR1M0FCd0VjbWY3RUMxTVlTTDRIN19ncl9vcWd0Zk1nbjdoWV9Ed1hCVnlzOU8tZnVwdVlrTVFFOVZodmYxdFk2WUJPTWljb3d0cXBzVTcxdjRnYzdlUHBRWlRWSmJHdlo4eFltdHdMLXN1QQ?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License City AM",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796281861,
-   "id": "e3f2a280f44305b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "e4033f7701c62d22": {
-   "title": "Sterling falls below $1.30 for first time since April 2025 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb1RDb2l3MUVUVUlIdkYzeUhHam02NEhFaFloUWxHQ1Q4ZC1NZXBwRXBubm1xdGJPYU1VV3hTX1hPc3FSdE4yeklwSDZLYnlVZ2ZlLWxsMjV2cm50VGVKcVFfZV9MWWpjOTlVUVU0UTRGQ1ZwaUpuXy1RU3RmeFIwYktsVzluYjdRemszZ0JOcHRKc1Q5cXV5Yy1OSVg0UQ?oc=5",
-   "summary": "Sterling falls below $1.30 for first time since April 2025 Anadolu Ajansı",
-   "published": 1796281242,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796281861,
-   "id": "e4033f7701c62d22",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -285,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3faf34ad9e8e8730": {
-   "title": "Sterling falls below $1.30 for first time since April 2025 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkJ2Slh4ZXJwN1dMMU9ZWGI5WFhPR3hIUGU5TFlyS3E1ZmJiUnpFbUVlVkdtSlZTaFkyXzFXWHZ0MlN1cUF3V2NQT2FFM0Q1MURPTEc0RlRGYUxQeUNzWHpoc3UwQjhCYjA0bnI2T2V6LWFfWmxxbzA5Ql9DOTVvN3FUd0lPRkhUbE0xV1FXYjNYVDhwRE5XUQ?oc=5",
-   "summary": "Sterling falls below $1.30 for first time since April 2025 Anadolu Ajansı",
-   "published": 1796281242,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796282451,
-   "id": "3faf34ad9e8e8730",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ac8d036ed28674b0": {
    "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
@@ -398,23 +190,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "792401aa74400786": {
-   "title": "Nvidia Risk Rattles AI Investment Frenzy as Global Markets Brace for Fed's December FOMC - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BZ3NNSG14Slk5ZllrMUNJQTlSeWNaUXVldnhYRkhCSm9WMzRsem82Rm5NU1k1aU5pZnZ2c0tXajJVV0ZNd05NM2JNUEVRT1drd28wWVduYW5jRTRPRGR2VkFjbHc2UlQwbFFwOWQ3MXJjcHJuNVE?oc=5",
-   "summary": "Nvidia Risk Rattles AI Investment Frenzy as Global Markets Brace for Fed's December FOMC BigGo Finance",
-   "published": 1796280960,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796283067,
-   "id": "792401aa74400786",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -518,27 +293,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c63bd6a0423045e": {
-   "title": "Elon Musk Says Your Bitcoin Is Safe “For Now” As Cloudflare CEO Warns - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1J3V0pnZkRWV0xqWEoxWnROSTBJSkd1ZkpPRHhjZXY4OUN0bzFYSkdPYm9KZHZMeTcwTlJLUmRnM0RaMVBQUmlZUUcyeXZZMEZPNjlISDV1eTFCSWZPU09LSEVPd0x2OHlCakJJRlJjLXJETU01eTBWYWltN3g3amhBNWljWnlpalBDdzIzclVaVi1hM0RnVmN1OWtDRGI0OE5KVVNlaGoya2PSAbABQVVfeXFMUDZndXJ6bEdrTVhTUFBPa1VqVWFFN0lMWkFHcVNBOVlZUEpUUEp0ZXQ1Uk9xS01ucEp1VUtuLXZueDVyY0JzXzJLN3l6bmJSSVppMW0zMmwtcThNSlBJMFpzU1FUZ3hsSFFfa3BFY3NnWV9wNjBQcjluOUtpcFJhNjI5bjFnQ21mWjJvQk95UjdUd0VrVzVwaUFwbEJqMXB2cTlyeGdUQTFNTHN6ZGVTOVk?oc=5",
-   "summary": "Elon Musk Says Your Bitcoin Is Safe “For Now” As Cloudflare CEO Warns Coinpedia",
-   "published": 1796280928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796283661,
-   "id": "2c63bd6a0423045e",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -986,28 +740,6 @@
    "id": "9b37007a3b3e96d4",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ac8123fc1c974bb": {
-   "title": "Bitcoin Drops Below 60000 as AI Stock Selloff Hits Crypto - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWHNSS0Qzc1hWSnJXOHlVYTJJQjFTNUthVENxdExRTDlYTXpuQjJxb080YnBsZlRIS1IyWFJvdDhfRmhoZ3J2WUdYeDV5V3JnTnlwTnpCZ0NpRWt1SEJDajZpcw?oc=5",
-   "summary": "Bitcoin Drops Below 60000 as AI Stock Selloff Hits Crypto cwibc.co.id",
-   "published": 1796280969,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796285456,
-   "id": "0ac8123fc1c974bb",
-   "score": -0.938,
-   "words": [
-    "drops",
-    "selloff"
-   ],
    "coins": [
     "BTC"
    ],
@@ -2195,23 +1927,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "504909607b23b174": {
-   "title": "South Korea requires crypto transfers to be declared - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEprdHp0a3htNS1tZUxadEFUWmZtZzBMa2c3Ukd6WXJXVWNlSGdhZjJlU1lfN0tEYldpbFVGNTViWVFWNjlTczVSYTc3aXJRTk1DMU9WZFVId21qSThKVW9fTU94UGIydmpMR1BqQWZWR0J5U19TcHJHRHAwRnR0T3hnVEJDcDRQeUlib096X1BIZEtOMVJXR1VxTXBIQQ?oc=5",
-   "summary": "South Korea requires crypto transfers to be declared Observatorio Blockchain",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796289059,
-   "id": "504909607b23b174",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "627e4ddc806e5b9c": {
    "title": "Democrats’ Midterm Sweep Stalls Crypto’s Market Structure Bill, but Stablecoin Rules Are Already Set - TechBullion",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0czbXdEdU05ODhDUF9hNEZQdDJ0dk5VdGpBQWpENDZJSnRYQV9tRFhYMGxPZTYxR1k4WXA3bFJ1LXV0T0QtaTdxRGtkSDhPdEZjZUpUOHl3ZzFkMnVQMWc1ZlY3bW8wSDNISVZsaVI4NC1hQjQ2V2xOQXNVeUxJdkNhNUlUZUVJTUU1SzRqYkF5a0cxQ1lMdmg1T0VULUxPNl9lOGF0azBGalZEZG9sMWhfbXh3VngwLUdTSktKTQ?oc=5",
@@ -3124,26 +2839,6 @@
    "id": "d40bb4bd51d35fcd",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7de091fb2d95624e": {
-   "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Jackson Hole News&Guide",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFRrREMxR0FtSG5SSU1xQkZqbnBQaTVScGJLYnp0SmJSRkxTaFUzOXhJRC1Nbjg3SHhTTTNsNmlhM091Nkg1TENKSVpTS19jbWR1eHI4Q25RamtjTmhtRVNrT0hiYm5CSUg5UmRrTXJKcHBPdnBSVVJBSDc4RHFsb1d3ZTE1a29Mc1hucm1GT3k5OVNxVUlfQkNOdV9RVWVzbVRueEwyUGxIek90TTZQdVJCdEZpdnVMVGRoUlVQLVR4cmxrV1JDdERfVURrLVg4ZDJLTnhFZ3I3VjZLMGg3UXdIMGp0M2dlWXVPR1BGSWFGWnhhb2IwNEZYeUVSZHFjYWFlUl93YjRBN05UU0c1RVotY2I?oc=5",
-   "summary": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check Jackson Hole News&Guide",
-   "published": 1796281200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796291463,
-   "id": "7de091fb2d95624e",
-   "score": -0.075,
-   "words": [
-    "drop",
-    "rises"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -5404,23 +5099,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "fd0dbcc7acc997e2": {
-   "title": "Hyperliquid Policy Group Urges EU To Classify Perpetuals Under MiFID - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS19lMUlyOGR4VVFmOHlZVkNheVVySExybUFmYjZuQjJiS2Y3QlhscWZZd21lU011NDB5Rk54MGc0bTJCWUM5WmtXVjJ6WU40bTk3M3MwMlBHZ3EwcjhpRVYtSmdDWnRXOW1pQ2NWLVRzbFBWQ0l5bWc0eUlydDJFS1YzZDVUUWNraEZoWkJfcGYzam5ua1F2TkZnMlF0OHduQ2ktU1BRcEN1RnZSSkNB?oc=5",
-   "summary": "Hyperliquid Policy Group Urges EU To Classify Perpetuals Under MiFID CoinMarketCap",
-   "published": 1796281221,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796296263,
-   "id": "fd0dbcc7acc997e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b37a85447cd9ca21": {
    "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - Yahoo Finance",
@@ -7947,25 +7625,6 @@
    "id": "919aa2f29e59b978",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ffcb072699b21397": {
-   "title": "Singapore Says Crypto Unsuitable for Retail Investors, Rejects Deposit Insurance-Style Compensation - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iRkJLTmRaUk54ckRvZkRrNENyTFlSRFZQX254Y2tMMURTZlpybllwUklzMFZNdndabUhRZ2wyVHpjU3Y0OE16dF9MenV6bFB1Y21Cbg?oc=5",
-   "summary": "Singapore Says Crypto Unsuitable for Retail Investors, Rejects Deposit Insurance-Style Compensation bloomingbit",
-   "published": 1796280686,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796301671,
-   "id": "ffcb072699b21397",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -12637,29 +12296,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4b28586a793dceaf": {
-   "title": "Ethereum, Solana, Avalanche Are Booming, so Why Are Prices Down 50%? - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUdvMkx4V3VJcWNWb0dLcVBvc2NsWG96OFl3SXZvbTJoVEhaTElSS25UcnlZem4tR25adUV4aE0yUDhQcDNjS3JwOERtYmpMN045X1hFNkpxVEJhLTJ5N0gtNEYwZTRfZm5hczlQMklDdkJfaEZaOFlDNW16alJVbXFWOTl0NVpFcjAwRDEyR3BEUEpjNklld2txdnBEM1ROSVE?oc=5",
-   "summary": "Ethereum, Solana, Avalanche Are Booming, so Why Are Prices Down 50%? CoinMarketCap",
-   "published": 1796281171,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796310092,
-   "id": "4b28586a793dceaf",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH",
-    "SOL",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f5ee27b166ff80d5": {
    "title": "Jupiter adds Plume Vaults’ nOPAL strategy to its Solana Vaults Beta for USDC lending - Crypto Briefing",
@@ -20900,23 +20536,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "70365268bb37c068": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - STT Info",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ29iS3Bxb2RsaFNKdnZNRTVob3VBOTM0aVRGS2JBRHNwZ3hWaWtTMHctRjc1ZlJfWFg3S1pwQjdwbndXUjE2eGxBRHdYSmhLV1QtTVpVWjNPcExabXRCcG9rc25UbDF1WTBLZnMwNWVGZmxmN1VWeVVVM2l2TF9WUUoxcVpCU2pMSm1CcGRWQ0o3VjBrdGN1bmpaaTZxdVlxdVlDQUhmOFZsaF9iY1g5NTZFakpqT0FpN3dJQXhEQ24wMHRNN2syQzlWVlRLUGFNMmhobGI4bTdmWHBUcm5FUlYtV3k1bWZqZnA2bmRlMG9nbUZtcXppTjFRQnBfdw?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License STT Info",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796329256,
-   "id": "70365268bb37c068",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "01c354b32602a122": {
    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBOWVY5Y3A3bVN1aGxGeFNub05jSlowa3ZnVS1UbEVWdGgxZVQ4V0FIUUVoYXlsSklicV83MnNWbVg5bXVfYXlra0lfck5CeDBNeHlYTlJqZmVFM2h3UFNNZjRQeVJyVVZDT0dXMjdKSS14SkNjTDFZNk83eHhaRkc1dEdJNE1HazR4RjU5WFlvb0oybUxJMWhRQTVFcGtLcmxDbVJxQkdodw?oc=5",
@@ -21600,23 +21219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6a37d5172107bef1": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - STT Info",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcUNXdHpCa202N1VwZlhjZE54OXlzMXI1R1ViNmhQZF90alZrX3daVHBMTXc0RjFacWxVaUpUdkF1NUwyQTZ5QUlDc3o4RmJ4aXgwTXZNcTNMYjJzMFJkSWw4RHp4cTFkN3pPNU5WelBNUGwtbEtBbDNzdVBWMkxrblFSMDRKc2lRN0MyN0FER2ZFa2dIUHBUVkxrV0pUVHZaX3V0QVdSUkV1OGJObFhiUHZmd21IcDRtOXVwU3ppbkoxRFdZX2lSZkd4Ujk2X1dzdFJwUF9SVlJ5ZHBJcEdIeXFXcGhYSEtrOG5pQklJcGtRX0k?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License STT Info",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796331059,
-   "id": "6a37d5172107bef1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "4b45b0814fc5a171": {
    "title": "South Korea Crypto News: 26 Firms Must Report Transfers, BTC Reacts - CoinGabbar",
@@ -28680,23 +28282,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a0006d39ba4ba60a": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcWNZcFhBSnY4emNBUzNPandDbjFNTndUaXc0eEFYZDRFS0tsZlhKdVBEUUxrWFRaV1ptOFJVOWxIUkx1MWJnYVNpR1BuRk1GUEZwcF95WmV0SHBCd3pwZkRFYklzRUVoRE45UzhCclA2ajFaU0wwbVA1U011WWp1cDYzbFB3ZlZITGY0S0lvSGtHMU1qMjNoLUMwOXRZVWtDbmlVMWw2V2lPajZhYXZsWVJ1NzR2ZkR1NjU4R0Z1REwtNTBoZm12aGRGNy1oVWF2TndGaEJUdW9NOUhlVmVTWVNuaXJyQWgweEYxTzExY1R3VEVjWEg4N0hfZjVjYkhyLXIyMHFoN19WbThKaEFSRDZBLWtJcnZzOTc1V19FbUUxM0RBOHFyUWxMc2M3djRZTkF3ZGtOdkpQZ2NtMTJ3T1pXN01GLThhWXRNRDRldUQ5NjZRbEh1ZHhVQXhWUnRQMUUzZi1vV1lPbUYzT28zcHhEeUpKU0J5YnhhbmlOVVNhMEQ5a2VlSFVIMlNqSExNSlRxUFVmUVRiODVUV3l6WDQyZ25WaFhHb1dxcXhkdGJ5dGJBNy15M2s2X25nM2NJMmNFV3hWcHh3SUhSTnlQWA?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Business Wire",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796358677,
-   "id": "a0006d39ba4ba60a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "8e66ef3938e4ce64": {
    "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - WTVB",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXl1LWlLRExELS04ZGRNRzhjb3lDZkVQdnlIVUM2dmg1QjQwcFJudUlIOU1lLTdlMzJZaVZZSnNSNHk0bm45QjV1VUU5dFk2SWNVY2hiQTRLeFRXaFhOU3YtMjhWaE9uaDRvV05LVm5oQU5tdmk1UlJzdUhnd3Z4XzlLWnl1U2ZEbnJVcTRTQkxSQWQzYWtHcFpuU1hodVh0?oc=5",
@@ -29923,23 +29508,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "48190d2594db25ef": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaVMwYnNlS2VaRmdsWFlXR3lEZzVic0JyTTJDSjVXb05iVy0xcnZDckdoSmhpNUJDdUZTbnFYME1aZDNkc0pMQXdRR0lLSXNrbzRLRGx5M1cwbExqR0RHaEtvVzFwbk9oX1pkaTdEcHBRLWlBcmljSTNTZEZUOTQyak95eEM5cTlqTmFidXRsb200N2xkZV9BMHAzT3JhQUhKZEYwWUtOSE9oZnJrTEVSNWItRkZRd2MzNnRrcDliYzR3RXFBLWpnRzBOZm4zclp0bHA2ZWNVem1WUEJtM2xjdzFRS2J5WVJrb19jcmJB?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Business Wire",
-   "published": 1796281200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796364082,
-   "id": "48190d2594db25ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "c76fb5aa5691d0de": {
    "title": "Finansia Recommends Buy on Dip as Tech and Fed Rate Concerns Ease - kaohoon international",
@@ -34901,7 +34469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "40e37a6621b7dc02": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - Nasdaq",
@@ -39223,7 +38791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e3da379016c5c872": {
    "title": "Nvidia stock falls as China chip investigation deepens - www.equiti.com",
@@ -61502,7 +61070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7e2ac1c48d1502e7": {
    "title": "Solana technical analysis: Seller pressure threatens $52.92 support - Traders Union",
@@ -61579,6 +61147,121 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f59775076bdf4a22": {
+   "title": "Bitcoin ETFs Wipe Out All Their Gains Since Launch - ETF.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEg5enpIbFVmZy1tZS1kRy1wOTRlV3M0Tlk1N3F5Y000SFFicTI0QXZqdDBZZ0ZaMzU3czQ2RzBUWGtwZ213eklUM0tJWUZyVl9qamp0OVRrWUpVTjdkV0RKbXJwc3FoQ0ZrQmZTS1N2OF9JVm84VzNqOGRPTHJUVkpZQ1VzdkJXV3c?oc=5",
+   "summary": "Bitcoin ETFs Wipe Out All Their Gains Since Launch ETF.com",
+   "published": 1796453500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "f59775076bdf4a22",
+   "score": 0.751,
+   "words": [
+    "gains",
+    "launch"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4bfaaba970c83cad": {
+   "title": "Bitcoin Plunged to Its Lowest Level since the Start of 2024 - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmxUREZvT2VnbEpGSGNvSEptSGVmTllOdnFEcVNkODd3SXJtRG5GMVVXUlBjeWdhNWJneWxOaUdxb2ltWjZ4UlV5c0NWeFlWUlg0dlRQOGpuSThSVW43UGxNMG90T0c4MlBUS2QyUHVuMndELVZLUmpNMkZ5TmlkWURfOU5LWC1yZFh2RlFn?oc=5",
+   "summary": "Bitcoin Plunged to Its Lowest Level since the Start of 2024 Incrypted",
+   "published": 1796452049,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "4bfaaba970c83cad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf2daf5b951ba965": {
+   "title": "Anza plans two Solana post-quantum upgrades for 2027, with asset protection targeted by March 31. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEN3Qkpoc3BoaFdFNFdCajl2YzBKVkQ0bWptcDVIT253dU1EeVhVTktIaU9BU2VEcE9rVGxDLXBzY3ZkdEhBNVBCZEthMndnMUphM2hUZlpNT0RFNTBKSjJETUV6LVJ6VGdibERqdEJ6WGd3MXMxZDFPc1BwYjBWdzF4bw?oc=5",
+   "summary": "Anza plans two Solana post-quantum upgrades for 2027, with asset protection targeted by March 31. Pluang",
+   "published": 1796423796,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "cf2daf5b951ba965",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed6e0e8eca019f62": {
+   "title": "CFTC Event Contracts Rule Finalized: What Changes Now - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGV2VhWUtGNFBQRFN5cE5Qc3BrdG4wT3NGQmRhczVseW5qRkJ2a0NfUTE1bzRBR0R4eHhqQ1l0azNZdmdpNG12U2lCYml0OXNJYk5oRlFZSHJwLXRrSzZTb1FjMWtzR21OQTlzZ1Y0cGVDVm8?oc=5",
+   "summary": "CFTC Event Contracts Rule Finalized: What Changes Now CoinGabbar",
+   "published": 1796452560,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "ed6e0e8eca019f62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d04af45e614eee6e": {
+   "title": "Metaplanet Bitcoin Transfer: Firm May Sell 15% of Its Bitcoin Holdings - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUhLZFJiZHY2anR2RDVBTE5OemhTTndnWS1QY2NBR0tQeXM2NDZnRXlfeVBuZW5KejJ0QWRqQTJMOXNGSVNNQWJtX0szcFctMFZ1RDhhbjBwMGlOV2pRbmt6NXI4NzFMeHFERmRad1R4TXFkbHhwT1B0cE4tclItNXpCb3ZjTWk2WHAtVGRsVml6WmszTU1R?oc=5",
+   "summary": "Metaplanet Bitcoin Transfer: Firm May Sell 15% of Its Bitcoin Holdings CoinGabbar",
+   "published": 1796453100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "d04af45e614eee6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f651da5c941c7a5d": {
+   "title": "A $183 Million Fortune From Bitcoin’s Early Years Moves - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVIzY19iVkF4Ujl5N2ttVllscVNPNzRiYUM0V1lQYTJETUR4NVMweG96Q3dUTnZNZ3NTWjZKMnpKVGpGeW5vWHRhbWJRXzIwZWEzTjY3aHBuRV9kUnRzQ0pzMkJ4akJVRHktWmRxTThIY0RvUGhsR2xQN2QxVlJMRWpxbEl3X3hpNTFnMGlhRm1QclZOd0Vv?oc=5",
+   "summary": "A $183 Million Fortune From Bitcoin’s Early Years Moves Koin Bülteni",
+   "published": 1796384410,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796454093,
+   "id": "f651da5c941c7a5d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796445071,
    "until": 1796452271,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
@@ -47,8 +49,8 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1796443286,
-   "until": 1796450486,
+   "since": 1796454093,
+   "until": 1796461293,
    "status": null,
    "trades": []
   },
@@ -71,8 +73,8 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796443286,
-   "until": 1796450486,
+   "since": 1796454093,
+   "until": 1796461293,
    "status": null,
    "trades": []
   },
@@ -99,16 +101,20 @@
    "direction": "short",
    "since": 1796444457,
    "until": 1796451657,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
    "since": 1796446251,
    "until": 1796453451,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
