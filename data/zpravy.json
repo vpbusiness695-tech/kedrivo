@@ -1,41 +1,5 @@
 {
  "articles": {
-  "afb4173ec933afe9": {
-   "title": "California becomes 14th state to sue Kalshi over sports contracts",
-   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
-   "published": 1796262114,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796262659,
-   "id": "afb4173ec933afe9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "881ae96714d07a36": {
-   "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-   "summary": "Asian market rebound battles into sixth day as Nvidia and Fed loom large Reuters",
-   "published": 1796262240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796262659,
-   "id": "881ae96714d07a36",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "1a1ef143f1ef1fcd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORW8ydnJYb05QWlhLbnp2NGlKbkxwcDNmLW9fX2RGX1dsMjJQSHI3czFmWmR5WmNtNnlCMGtxbjVYT2pDYXFwVGZoUDkxWHpOdmNtZUdFNFUxWHdOcDNReWZQTXJPRVdNcHNFbVo3bEVVemVwWlJuWWgtN000TTNNcGEta1d3a0YyTTR6ZkswYWlNMW9HMmVaSWhUcHIxbFQ0S3ZxVkhjdw?oc=5",
@@ -345,25 +309,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6effa43aa6c86401": {
-   "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3NLVVJPRnNRbjVVTWFXN0d4OFhZU1F3d1VJWGdQUGtyX19NNGZHS25haVo5dWdKeGlZU1o5VlZuMUZUX3JDcmVyVldjSmV3Qy1Dd1loMmFYenE0YkpsTFRSSWhRR3lmTlFoZUdGcE5xYThZNUdGejIxRVhoYjFERFpsUmE1U00xSzdpWmZMQ2o1WlR6Z0tKczZMZF8yOU5kVFhZRmRDbEpsdw?oc=5",
-   "summary": "Asian market rebound battles into sixth day as Nvidia and Fed loom large Yahoo Finance",
-   "published": 1796262420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796265660,
-   "id": "6effa43aa6c86401",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "eb02a747c54f84d8": {
    "title": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted",
@@ -1227,23 +1172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0125b6eef2472d3e": {
-   "title": "Open USD Stablecoin Goes Live Across Four Chains - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjllLTF3amdpOURUNzBUaG96Z2QwYWN0RElhbjE1OE5SdzdYLWJVN2hSbW9nRWVzQ1BJVWJwem5MODBfMnlxanhzMlFhajdFY0NJVU9iWlhYQ09IaE80RzNQRnZfalhtcUMzeWdRNG03aVBsUWs3T2p0WFo1Y0tRTEJJb1h2RGdPU0FxMFhWdHJFY201?oc=5",
-   "summary": "Open USD Stablecoin Goes Live Across Four Chains CoinMarketCap",
-   "published": 1796262475,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796271054,
-   "id": "0125b6eef2472d3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3b63489c8702426e": {
    "title": "Is 250,000 Dogecoin Enough to Retire On by 2040? - 24/7 Wall St.",
@@ -33696,7 +33624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f6342628eb6f04f8": {
    "title": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval - Crypto Briefing",
@@ -45190,7 +45118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3ba7b9a6deb37389": {
    "title": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps - CoinDesk",
@@ -64572,6 +64500,27 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab31356438b0468e": {
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
+   "published": 1796435310,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796435354,
+   "id": "ab31356438b0468e",
+   "score": -0.38,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
