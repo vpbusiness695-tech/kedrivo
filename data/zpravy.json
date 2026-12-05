@@ -1,62 +1,5 @@
 {
  "articles": {
-  "8e2bfda309657f4f": {
-   "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
-   "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-   "summary": "",
-   "published": 1796288187,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796288487,
-   "id": "8e2bfda309657f4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8ea4527de4658121": {
-   "title": "Buterin Calls Crypto Research 'Toxic Social Game' as Anthropic Lattice Papers Spark Disclosure Fight - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlMmNUdEphNGVQUEpwZU8xRTVfT3VibV9FaG9UQnZsUmtndERLaS1BbEdWZm9GRVdhVmpveHBmdGJhQ2tCMlNiUTJ0MFFEbTZOZzJ0QldJMzRGVDBSWlgzNVY4SmpHNWJsY3VGYy1mc2xhOFk5T1E?oc=5",
-   "summary": "Buterin Calls Crypto Research 'Toxic Social Game' as Anthropic Lattice Papers Spark Disclosure Fight BigGo Finance",
-   "published": 1796288100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796288487,
-   "id": "8ea4527de4658121",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7c0261141722ca1": {
-   "title": "Solana Announces Quantum-Resistant Upgrade Roadmap: On-Chain Assets Protected in March 2027, Consensus Mechanism Upgrad… - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3BIbFg4WUY5ZEg1TjViRlFQUDhjdTRQbWZ4OTgzbTduU1RIeDFQVFZsdjlTekZGUC1ObVdQTDBlZ1RfcS1Ebml4blZuWW9rTElGYUVxQXdQdE8xcXVlUHZwV0trOWk4U3VMb3I0eEYySVl2TEE0Y1UzTmlPMk1jMmxZcw?oc=5",
-   "summary": "Solana Announces Quantum-Resistant Upgrade Roadmap: On-Chain Assets Protected in March 2027, Consensus Mechanism Upgrad… 深潮TechFlow",
-   "published": 1796288047,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796288487,
-   "id": "b7c0261141722ca1",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2fc52a28e24b5499": {
    "title": "AI Cryptography Warning Sends Bitcoin Down to $56,000 - www.trendingtopics.eu",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYUU5RzRORFR6NU9XdUZUWVpIajFJc0FZdm5Mdk5HR1Bkb280NWdNR1lnY1k3YUkzaWFNdUpzQVN2SGR4QjdVbGxpTjBhTW5OWUNyS1V5OW9YbGlLeFdzR1p4b2ZPNmhpd3piSWhOUVI2RUFkVGFEOUZJRXZsZDlPeklB?oc=5",
@@ -157,23 +100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4e54793dac149adb": {
-   "title": "$10,000 Invested in Nvidia in December Could Be Worth This Much in 5 Years - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFVWaVkyQkVvVjR0SUpFXzdoTXFNTmZtT3hzMF82ZmVtcHVUVlc2UDdWMzMzVUlKaGtpWVVRUHVqMHNnVXhEaHAtUWp6Z3lxMEtEMm1HVGdXYVZqUFdENUFCbTlDbm5kOVpxQ0JQSXNqWmFQd3k1Mzl1b2FvV1c0QkoyWkpFbUMydmZGQTR1cGVrSDg0Q0VVUnNhRFIwMGU2THl2aUR4cw?oc=5",
-   "summary": "$10,000 Invested in Nvidia in December Could Be Worth This Much in 5 Years The Motley Fool",
-   "published": 1796288102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796289059,
-   "id": "4e54793dac149adb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "d18e2df4820da9c6": {
    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
@@ -371,25 +297,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "371a7cc1fa88b3e9": {
-   "title": "Memecoin Price Prediction: 79.86% Gain After Upbit Listing - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQTY0dS05WUtZckstdzFaXzZjWXVHajEyNjNDbnVDTGcyX0I4SFNPRUgwNjk0N2pjbzZDMW9uQ3pIRVdOZ1ZsQmF0ZkJ6Q3lPTFBNbkR0MUxfeHdHSzhEUkp1TF9ydw?oc=5",
-   "summary": "Memecoin Price Prediction: 79.86% Gain After Upbit Listing CoinGabbar",
-   "published": 1796288220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796289662,
-   "id": "371a7cc1fa88b3e9",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2cc4388f94aee038": {
    "title": "No Comeback? 15% Nvidia Broke This $1 Million Plan - Trefis",
@@ -32248,7 +32155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -47225,7 +47132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -55254,7 +55161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -57049,7 +56956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -58008,7 +57915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "3ded4a5d6821a439": {
    "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
@@ -59067,7 +58974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "7dff33cb1bb90815": {
    "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
@@ -59690,7 +59597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "aba44f7f62ed2b1b": {
    "title": "Ethereum software teams back dropping a transaction safeguard from Hegotá - FinancialContent",
@@ -59949,7 +59856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "ff068284fae6156d": {
    "title": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar",
@@ -60179,7 +60086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "8bcf24ffab0c0c89": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
@@ -60243,6 +60150,61 @@
    "kind": "trhy",
    "first_seen": 1796460659,
    "id": "6cd06eebcdbd03d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a952e62303ac3dd9": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM1hwRGxETk1wbnFKcUphRG4tbmNHQTMyTVpPUDdNb0NRbTJZZDB5U0lTbEFJeDl3RGdGTE8wMHhfRVpKeUVtVk92cFBBMVgxWUw1UVVMRTJYWFFiX1NEemZUTlMzMS1oQXRvUFU4VDhBVzNnYk1hajdFN0syWXZqQzhQeXpLUmwwQUVsMmF0azc2NmdrN0F0NkdKQW1GTzNNaDBTX0tkRGtGaF9fdG1MN3ZhYVBMVUhfVWJlSHJ4d2hZUld5U3cyQVZJZG1aaWZuR0Nwd003a3p0NU5KRUlya2NvOW5hZWpLSWQ3X3NISjFNU1g3aUhRdmtDNWFKRHo1QXl3MnIwREppcXBzQ2VNR2lWNlk4WUkwVjZPc0drcmMyYTFUSGlHZHpZYkNzZw?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796456983,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796461023,
+   "id": "a952e62303ac3dd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "46156da64ae2a280": {
+   "title": "Solana developers target post-quantum asset pro... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSk5PekUxSVVIY0JEOHBHWjRLdkc4WTJNUklod0lWblgtTFRZUHdtWkFBQjdXb0EwRDFqUTg5WmdLd1VPXzlfOUNjVThDbm0tYkhFMk9lOUx6Mk5qc2dJb19FYzVESFN6dzIxblYwbno1RTZGOWVsejBhZF95UmJEMW1BclNDX2ZvWjRBQjdn?oc=5",
+   "summary": "Solana developers target post-quantum asset pro... Pluang",
+   "published": 1796460647,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796461023,
+   "id": "46156da64ae2a280",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac2fa3d246eb7c33": {
+   "title": "RAY!!! WE DID IT!!! - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2TERJcVlzUm9WcFA5M3Rubk8ySUFxWXo1a0VIdGZaN3BlZ1JkbnM2Z0VobWxzT2NKbncwMDE4Nzk0Y0U4ZkhEbzJJa19zYi1RR2JCSS11NTFMMGE2VWdjRmd4YU1FWW4tMklmanZ4OW9fTGdwemc?oc=5",
+   "summary": "RAY!!! WE DID IT!!! Moomoo",
+   "published": 1796385960,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796461023,
+   "id": "ac2fa3d246eb7c33",
    "score": 0.0,
    "words": [],
    "coins": [],
