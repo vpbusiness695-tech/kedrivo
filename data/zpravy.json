@@ -1,64 +1,5 @@
 {
  "articles": {
-  "d36e0fc683566045": {
-   "title": "Strategy Shares Slide 14.5%, More Than Bitcoin",
-   "link": "https://thedefiant.io/converge/markets/strategy-shares-slide-14-5-more-than-bitcoin",
-   "summary": "The stock touched $68.02 before the US open, below any regular-session low since February 2024. Strategy used stock sales to fund part of its latest disclosed bitcoin purchase.",
-   "published": 1796307836,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796308270,
-   "id": "d36e0fc683566045",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "627f1aa10d7851db": {
-   "title": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
-   "link": "https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade",
-   "summary": "The Dec. 15 Hoodi test comes six weeks before the target, giving affected app teams a chance to test fixes for the new gas rules.",
-   "published": 1796307688,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796308270,
-   "id": "627f1aa10d7851db",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "152ef71b4e8de7db": {
-   "title": "XRPL operators abort on-chain lending at the eleventh hour - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk5uQ0xaTTRLUGlVLVJSRGVQR3lCYzQwMmdLRlh5MW1PQXktWjBqeHpUb1dOZERSZElLV0JaSEc4eWhrRURMeF85VWpxd09USEN1WWktTnlzaHhFb2hGc19uaFlhYjdzUnE1LXRRSi1raFZUOFNXeG1BRDNNVmhnX3pSaHhPNEhkMld2TU1wd0d0SDFXZWdwSDRzb2I?oc=5",
-   "summary": "XRPL operators abort on-chain lending at the eleventh hour CryptoRank",
-   "published": 1796307864,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796308270,
-   "id": "152ef71b4e8de7db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3bea004dd4055744": {
    "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
    "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
@@ -99,28 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "43d4c84105dcc374": {
-   "title": "Bitcoin Crashes 15% as Bernstein Warns ‘Doing Nothing Is Not a Choice Anymore’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNEk1TXJPa2VwRVRKak5tWWZwelBUVUdvVnhPSXNEMld0RUdvYnIyYk1xRzhrN0w0M21QWkQwLVU1VzlaLXpzOVRVSm5ZV3ZiOFgyR2xWdjVud3dkYXdtYmNWcjA3UFN3cjFBc3h3TUROcjV3TXNzV2tmc185WGk4WE1Cbk81clVSczF5c09USjJWM1RxeF90MjdmU2M1NTRxdFNIQXA5S3phTENlSE03cmhwTmdrZElDUTlRZElnTkpueHlRTWJ6SjRkWEx1M0FHZzdr?oc=5",
-   "summary": "Bitcoin Crashes 15% as Bernstein Warns ‘Doing Nothing Is Not a Choice Anymore’ Benzinga",
-   "published": 1796308210,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "43d4c84105dcc374",
-   "score": -0.975,
-   "words": [
-    "crashes",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ebaeca788c961f60": {
    "title": "Bitcoin plunges 13% as quantum security worries grow - CNBC Africa",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnBJN3RWcDlTSWZLMnBRT3dkYi1BZnBCa0dkdlM3Yzd3VVNULXN0ZF9PbEdOS3dfdVRTQzVzZU16NmZoTV8xU2ROaEJrUU5EbTA2aUE1Q2s1NE9zS3Q4N053SlRzRHVfcmR6X09CRU14NHowbFVHdjFCczJPNlpwNC1fdU1tQWhnX0prMA?oc=5",
@@ -142,27 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "80eb09c26a362f62": {
-   "title": "Ethereum Price Analysis: What’s Next for ETH After Massive Crash to $1.5K? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcldDNDVwQUg1SUtnSGlFZERMQlBzUzdLRXZOTkFmRGY2UVJjNmVJdUw3eW9TeGVzZmxDM0FMQXZDY1plN1NzeGllZjIyM21wYXNRa1VIRUlTbVRJVlYzMktGanFsVy1naG1zeV83XzhfaTJNRWQ0c1FzQ0IwS20tRGJWZ2dFRnlKRzF4YWFQVnRydXg5ZS1yLVNDcTVmNUxjeFVMSmtVYTNrejNB?oc=5",
-   "summary": "Ethereum Price Analysis: What’s Next for ETH After Massive Crash to $1.5K? CryptoRank",
-   "published": 1796307861,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "80eb09c26a362f62",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "3e41ef091cb985c2": {
    "title": "Solana and other blockchains accelerate preparations for quantum threats - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmUtd0xibkFoZW1adGt6dG0zdmJSOE1OMWJXWWF3RE44NC1Fc2RDTnA0VVBXX3hPNTZGMFVtRXNIZDA2ZG1McVNNek5uWGxNTVJBN2pqN0tnQ0UySEZRaHR0YWRwcF9lUE1XMjRVTDBfa3BoVWdNZ0JVMTR1UzVJZ3dRQlRXNWV2N1hVRDFMWUR5SzVDYXZB?oc=5",
@@ -182,25 +80,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "56d2f442e02360b3": {
-   "title": "Wedbush Has a Bullish Message for Nvidia Stock Fans - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpYUFFuUlQzVlg2YlFTem1EbnpMcVRjUno1ZG5pX010amUzd0tTZk5FWWhIeEo0QUFZOEZlSXlybUR5eUtBUzFYLWFWWG5ENFNHSWNITm5wMHJkNzZGSTF5YWVMb3hZT1FpekJEakhWYUdFS1pwZFFHX1JCcVJWTE5lWUFLNE03SE0xbU1wZmVDSW82WHdEV2lUSGFOVW90WVN0VzdwR2dLdlNkaEF5cg?oc=5",
-   "summary": "Wedbush Has a Bullish Message for Nvidia Stock Fans TradingView",
-   "published": 1796307921,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796308865,
-   "id": "56d2f442e02360b3",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a42fb0b8592986a9": {
    "title": "Fed rate decisions since the 1980s: What happened to stocks next? - Athens The News Courier",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1iODR1UjkxeGtVelh1cm01eExvbFNic1RxVTdqLXdHODN1ZkRoZXVuVTVyVG0wY3FQOFVZRU5kQjdyM0RJa2NQR01YalJfTXdneGdwUmt0UGpJd043RTNGQVFab3hOZ1hzSU14TEh1Y2tsazdzdWNoeHRrUG1YTHFwUTR4ZUhFWG15QzN4OVlKd21jcE1jMzJtaGM0LVR4?oc=5",
@@ -217,23 +96,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "6eda3a7e3736b59f": {
-   "title": "TSP G Fund Rate: Current Rate and Monthly History - www.myfederalretirement.com",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZHRFUTVsdXFsQ0VqalVNOHpPUmNIRnVTaFNfU0F3aHVrVG5aZGFGek5wekhCN1NqdXZYLS1XTkRhWVZLQ1BEbWw4WHFzc2cyT1hYMXBkYTFuQ3NKbGFEZVlR?oc=5",
-   "summary": "TSP G Fund Rate: Current Rate and Monthly History www.myfederalretirement.com",
-   "published": 1796307775,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796308865,
-   "id": "6eda3a7e3736b59f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0b4eebc3f456eb88": {
    "title": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - Mitrade",
@@ -390,25 +252,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d9e8487ad1397c67": {
-   "title": "How Ethereum has changed digital transactions, and what it means for Western New York - Buffalo News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjAwTTRKN0dsMnU4VGVXem53LUxPRkRPcUl3WC1wNjhuTmNMeTZpYjdwNjE5Q0gySTFrVm1IdmRsYVFaM00yQUlGYklKOTBRYi16VjQ3Mk1BUk1fNFluak04NDE3UW9zMDVDUnZocnVsOXZYcG1yR2tXQ3ZEelEtWWp6blVzN2ZEOVozM3dpYVdIQ0stMDRj?oc=5",
-   "summary": "How Ethereum has changed digital transactions, and what it means for Western New York Buffalo News",
-   "published": 1796308080,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796309462,
-   "id": "d9e8487ad1397c67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "15a34a4c59551e00": {
    "title": "Chainlink’s hourly RSI hits 21 as bearish trend leaves rebound in doubt - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KdnFDN0JZMFFYb0dvbXlBVGNrVlU5a0NXVkVoNGhYbl9uTnFJUEZLaWxZd3RjYXVuX2Qwdm8yOGRHLTdVTlcyLU93Ti1HRGhDNm4wVm5HRG04a00?oc=5",
@@ -488,25 +331,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
-  },
-  "cfef07cb8fded487": {
-   "title": "How much further can the US Dollar rally go? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmVEWE8zbFJHWjdBRGY0b09KX05tNUJvVzZ2V2xUQ3g2SkdGZmF1eDlaTUFtMlJPVGpNZnJZbEpkc1VDVU9CWl9GQk9YVHJCa1ZEV1cwMDJrbXE1WkF5eWJLb1pvSVZub1NuQ0JMTkR3MGtkUXpiLXVEZldJYmxtUXU0eDhtcmNqN2c5Wm1WLW9tX1FMRzExYThYNWdyVU43MHpfQkVJUW1hWUl0eGc?oc=5",
-   "summary": "How much further can the US Dollar rally go? FXStreet",
-   "published": 1796307901,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796309462,
-   "id": "cfef07cb8fded487",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "52721ce2e66d4418": {
    "title": "Four Aave Loans Face Liquidation Near $1,400 Ether",
@@ -924,23 +748,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "28ec5682dafe4c11": {
-   "title": "ChatGPT Predicts What 250 Million Shiba Inu Could Be Worth by 2031 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0RBS28xdnBjNTJ1Y3p4djhxS0dFTTZ1NHFVVGJkZTB2S3BkM3hZVW9OeG42S3BLbHd2MTk3LURHUFpTcnBvT3lFMDFvZEZPN2xwYnpEaWp1MjF4YmRPZHVJNFpZMlZLNE4zQlhsdkZNRnV1RUJHcjlROWhVY3JySzU5TEM2YjFNWS1PVlhkQVR4aURlSlc2TWtWSWJNRGw2ZGRYN0xaNy1hNWozampWMWo5UUNtQ2gtVUZXMXRmZnFwYmM?oc=5",
-   "summary": "ChatGPT Predicts What 250 Million Shiba Inu Could Be Worth by 2031 24/7 Wall St.",
-   "published": 1796307780,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796310662,
-   "id": "28ec5682dafe4c11",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5ab06b0e1f0129e3": {
    "title": "Crypto Bans vs Regulation: 10 Bans, 45 Legal Countries - FinanceFeeds",
@@ -1785,23 +1592,6 @@
    "words": [
     "launch"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57498dc485124aeb": {
-   "title": "Crypto Is Crashing On A Quantum Scare... It's ORCHESTRATED (Look What Altcoins Just Did) - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wWlBoRVZCNVNZQWhHczl6bVFuZF8tdHhkYXVsS1VEdzhsQ1lCWTFfVFpVN29PMFphMGU0?oc=5",
-   "summary": "Crypto Is Crashing On A Quantum Scare... It's ORCHESTRATED (Look What Altcoins Just Did) Howl.Link",
-   "published": 1796308018,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796312941,
-   "id": "57498dc485124aeb",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -3975,23 +3765,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "9aabe54b434e4019": {
-   "title": "Global markets await US interest rate amid pressure on Nvidia - jawlah.co",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAyZjI1THJQNjJGRExlQkFhTjlZM19NMjE3R294MFR5aDNiZzZJSVExcUd5alFMdV9QMVotaGtDSQ?oc=5",
-   "summary": "Global markets await US interest rate amid pressure on Nvidia jawlah.co",
-   "published": 1796307846,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796318462,
-   "id": "9aabe54b434e4019",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "24b8ee026737c999": {
    "title": "Who gets paid when stablecoins reach Jamaica?",
@@ -10087,25 +9860,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5b908bae21a8a1d7": {
-   "title": "Solana debuts native SHA-512 in its signature technology - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnNvM2tEZUJGeWZvRlFBSmhBcmUxamdlSnJnVmRFd0FQdWhyQkxxOExqaThHRlJwcFJCV3BmUzlpZF9lRkZBcWxDX1hwcy1EUm5BUXk3Ty1Jbk5VNmJ4a1BwQUVOcGJoWkFqSE1zMXJHMlBfWGwyMjFPWTFpWTNHakZEaEh6TXFOakdFb1dXUlRKdw?oc=5",
-   "summary": "Solana debuts native SHA-512 in its signature technology Observatorio Blockchain",
-   "published": 1796308200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796337662,
-   "id": "5b908bae21a8a1d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "773919521886add4": {
    "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock - CNBC",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
@@ -10331,26 +10085,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "01d6d1a0c544d0ca": {
-   "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdFdKT3kxZEVnVlhyc0I5cTNpeTZDM3kwUWNxa0JyVlFrWW1XeThZbFB2dDVMVmlXNFdfNzBJU09faTZIS3EyOFhDRUJaOEJXeHExcGgwRzRwLWwwNXMzMXpMYVE4UVhaUmVZM0pKa0w1S1R5U3BXYnlQWkNKRzZFbnVTaF9NUC1pZzJvVmhSWmFOMG9hMXQwbHIzUmVVdTZaZ05CYlNUZw?oc=5",
-   "summary": "Dollar rallies on Fed rate hike bets; holds above 160 yen Kitco",
-   "published": 1796308022,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796338259,
-   "id": "01d6d1a0c544d0ca",
-   "score": -0.149,
-   "words": [
-    "rallies",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b5a2c374c9a57a71": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - WRAL",
@@ -33580,7 +33314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0c9ed7648825911b": {
    "title": "Bitcoin continues its free fall, hovers near $50,000 after plummeting more than 12% amid fears that AI and quantum computing could weaken its encryption - voz.us",
@@ -46319,7 +46053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a6e07b9b15710c42": {
    "title": "Fed rate hike seen next week, with two on tap in 2027 - The Economic Times",
@@ -54016,6 +53750,101 @@
    ],
    "coins": [
     "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f57509c3f373acf0": {
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+   "published": 1796480580,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796481074,
+   "id": "f57509c3f373acf0",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f47e44a287a9bf43": {
+   "title": "Binance Word of the Day Answers Today, December 6, 2026 - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmVyMERUQzVuc0lJY0VoSjVVNlFVUVhaYlJueUZPX1hjTDVpWld4WEdhT3F1RVpoQUVmbXdaUTFhTVFpU3RLS25sbWVoY3MtS0N5SmVEUWlLNERvdUd2YTRaMEsySi0xcjRudEtpck50UFhiTWtLX3oxT19DSmNrYmt3NFR1UlZjZUdR?oc=5",
+   "summary": "Binance Word of the Day Answers Today, December 6, 2026 Hokanews",
+   "published": 1796480460,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796481074,
+   "id": "f47e44a287a9bf43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a6804703b85b1d1": {
+   "title": "Dogecoin perpetual futures fell 22.27% in 24 ho... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdS10WXM2djZwVHp2NlYyVlg4ZWVTUE9QR1Z1R3NlYXZhZGlvRTlqSFJ6b09Ib0c3cmw5SThQSlYzdXBub042U0ZXZXRwaEtKNldyNWhvdDZGdXVnWlJUdk1Zd1V6Uy1kdUtjRV8wamZzX1AyMkNDRFFxZ3dFVjFoTlVVVkNNaURkbnRLb2JoOVhHSEZQNXBsWndFQ0xOeG1x?oc=5",
+   "summary": "Dogecoin perpetual futures fell 22.27% in 24 ho... Pluang",
+   "published": 1796480658,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796481074,
+   "id": "8a6804703b85b1d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd4b8b80dc0b7c38": {
+   "title": "Dogecoin Surges 4.41% in One Hour to Reach $0.04406 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HSkpfVU9jb0U2RWY1N1FYd044RE9hdUVYWnZldUtSdVkyeVlrVnZNc0tBLW5FamR4ZnZnS2ltYlFVVFk0dy1tdXR5VThvWUpncWFWR3o1czhxZw?oc=5",
+   "summary": "Dogecoin Surges 4.41% in One Hour to Reach $0.04406 www.tokenpost.com",
+   "published": 1796479999,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796481074,
+   "id": "dd4b8b80dc0b7c38",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2450d5950ec6ac0": {
+   "title": "Ethereum Price Tests $1,500 as Second Post-Quantum Devnet Nears - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckxYTzBsNm1tUmlMUHVWS0RvcjhrcHdBS0NuRDV2NHNhbW03MzV5YUV4MlFWQnJManB0OTZWN2pqVmJ5U3pYYmlyRmVGRW10VW5EcDF6VDVlRGU5Z2pBMEM3TEdsTkZJTVJWSWxZbHZ1VXJ4U2VOWHJYNXRkdS02ekVjeDE5bXlITXphbDBLZ21yMDhvZ1FYc3NFUUR2cnBZVlNQZGlMU1Y?oc=5",
+   "summary": "Ethereum Price Tests $1,500 as Second Post-Quantum Devnet Nears The Market Periodical",
+   "published": 1796412603,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796481074,
+   "id": "e2450d5950ec6ac0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
    ],
    "macro": false,
    "crypto": true,
