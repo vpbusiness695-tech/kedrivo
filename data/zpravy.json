@@ -1,26 +1,5 @@
 {
  "articles": {
-  "c70035f2f0619c88": {
-   "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSlkzM3U5dWdmQ0IwMFdaRFZCUGJjQ2lIWHNxcE96cmVTc2ZXQkdkMk5FRGk0ODh2WE5pSjZWWkVneEE0RDlFUW9jWERYbmpRNWJBbEpucUE5bFFNd016NjVHWURoMklyTUlUOXUxcHFCaUV1anoxVFk1OHZqd0hKMkhta3VJaEZMMGVYLVQ5Smw5cDlHbDkweEpCaTlkYXYwZXRFaUhEWm1NM2dzT1dWb2R0cElZMDBHMFJGUktwQ0laQlRrUWptb05TQzZNRTl2VGQ2VWpvempuRTJ5Sk1UNEhoXzh3Wmh5djNPc19VLVQwSVR6X2c?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control www.tmgm.com",
-   "published": 1796271788,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796272272,
-   "id": "c70035f2f0619c88",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "158dfeece7b1641f": {
    "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
    "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
@@ -3677,25 +3656,6 @@
     "drops",
     "selloff"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d30543fbba7e1918": {
-   "title": "Crypto Industry Raises $17.8B in 2026 Despite Fewer Deals, Bitcoin Slide - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUhkMjU3RndvdWpqaWxaWVluaE1Ib2pmSGlnd1ZkaENmdHo1dThkV1NCWXBnODBmTHNaRkN6Q2pxb1d4eXFLcEU4YXlRQy1pM2pya0l3c053clFXYjByeTJJY3dNNC12cWVIMWdaUWNWc05DWFNOOUhWSFNBR1kya2JBaWc3bEdsb0Y1aw?oc=5",
-   "summary": "Crypto Industry Raises $17.8B in 2026 Despite Fewer Deals, Bitcoin Slide Bitcoin News",
-   "published": 1796272200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796285456,
-   "id": "d30543fbba7e1918",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -11958,26 +11918,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
-  },
-  "9ab8fafbd3981489": {
-   "title": "Dollar Edges Higher on Fed Rate Hike Expectations - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjlCZC1td2NmQWNSb18xS1pYcFcxMURUUXJrbmZKUzBEblVGR1ZkLXZvdTk1TUVtUWhxVGY5dDNrbWt5SW10dmQtVXphbUJSZHRKWmg2X1NJc05QMmotb01zazNTakpPMTIxTUhKd2VDRVB6ZXhIeTdYelRkQmRPSENtYjhvMDNxcEROcFJrc0J4OEEwTzVOdjZWZkZrUVlZdXZZbGNXZzlmbU0?oc=5",
-   "summary": "Dollar Edges Higher on Fed Rate Hike Expectations TradingView",
-   "published": 1796272185,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796302261,
-   "id": "9ab8fafbd3981489",
-   "score": -0.751,
-   "words": [
-    "higher",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
   },
   "6e2ed4879df4ac66": {
    "title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
@@ -63539,6 +63479,51 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "d956f0314ce096e3": {
+   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5",
+   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? Coinpedia",
+   "published": 1796444727,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796445071,
+   "id": "d956f0314ce096e3",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "865c720ad39ff1fc": {
+   "title": "Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSnY4TDBXRGFoQkhjWmcwTU1iVnppa0VRNTFTMi0tRUkwU3VSNkJzeUduWnJJRlhRQUZMTTFNd1hmSmxIeVNBN0Y5a2RZb3REY1JNUEZRaEtfNGxlb1FhU0hTckNzRkIwdFpEV0t6aGRuU2k3aFZVd2NQSW5aQQ?oc=5",
+   "summary": "Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. Pluang",
+   "published": 1796444260,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796445071,
+   "id": "865c720ad39ff1fc",
+   "score": -0.975,
+   "words": [
+    "liquidated",
+    "selloff"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
