@@ -1,41 +1,5 @@
 {
  "articles": {
-  "8e578aeac39e8c65": {
-   "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5",
-   "summary": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. The Motley Fool",
-   "published": 1796257260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796257873,
-   "id": "8e578aeac39e8c65",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "a0a78dc75c4ba936": {
-   "title": "Nvidia’s board is ready for wrong reset - Breakingviews",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVlUWThueEg3MjFhbUxvZHBrY28xbW9wTk5pMERtVHZ0Q2pxM0NFWG5NZmdmMmpuSVRvN3BFNlJEOUh3MnoyUWVxdUl5blZQc1Z6Zm9WbDVMUnhnbnJPQkxsN2owaGc5Q2pZZ1ZKS29PQ3h3enhvZTh0TkZWWnZINU1sV19DTEFCSlB0ZkVCWG0xSjRFc1JlNk5Ub1UzTG8?oc=5",
-   "summary": "Nvidia’s board is ready for wrong reset Breakingviews",
-   "published": 1796257350,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796258463,
-   "id": "a0a78dc75c4ba936",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e73d46635c6b4cd": {
    "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFd2bFlDMmdxZUpldklSZHJ6OVVxei1hNk1Iclc5QmVDVGsyV0MxdDYyZ1BUWUFIUXY1UnFHdE5XbkpHM2tLTmxNR25zaFltS2hvRXNfSDhHalYtc2w5S09KVjEyZ29kX1ljMWRDZjNNVGxRVnNsMEVVZUhWa2VhcjFhbGtlbHgzcktNd25jVFh4eVk?oc=5",
@@ -710,27 +674,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "8ceb4e6f3e04cced": {
-   "title": "Gold Rebounds Above $3,650 As Weak US ADP Payrolls Data Tempers Rate Hike Bets - TalkMarkets - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZTU9KMzFyTWpraER0UVk3cVgyRHFfNnRUMUdzZW13VVV1Z3EydUNKd3hJd29XbjZ0T0c4?oc=5",
-   "summary": "Gold Rebounds Above $3,650 As Weak US ADP Payrolls Data Tempers Rate Hike Bets - TalkMarkets Howl.Link",
-   "published": 1796257800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796263860,
-   "id": "8ceb4e6f3e04cced",
-   "score": -0.716,
-   "words": [
-    "rate hike",
-    "rebounds",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "def5b9f0dd00a375": {
@@ -1465,27 +1408,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "52199b822bd4dc0d": {
-   "title": "Bitcoin Tests $68,000 Resistance as Crypto Bill Odds Rise - IG",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORy1JUXY3VzJ5aEJKVjJSRXRfYjBvZms1dU9yUEZoUWtRSi1sZjhBQmtlQldEM2phSnViU2NBdTFSUHM0QXR2MHFjb2s3RTJEV1VnZ2wtZkZGQTQ3OHNGQjMyTHl3WjlieUtDbGxIb01HWUkxTGZtWjVONkdUSk1YOENHd0ZFWkFHUHFaMUs3X3hLM0lMUTdudlAxanFDRXhjNzhoZTBRbzM0UQ?oc=5",
-   "summary": "Bitcoin Tests $68,000 Resistance as Crypto Bill Odds Rise IG",
-   "published": 1796257504,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796268455,
-   "id": "52199b822bd4dc0d",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ec28fafbb9eb7b20": {
    "title": "Cash is getting tight again and the Dollar Index is rallying",
    "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
@@ -2122,25 +2044,6 @@
    "words": [
     "institutional"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d99c4a022e76ede3": {
-   "title": "Warren Buffett's Top 5 Lessons for Bitcoin Holders - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmF1bnpvb2VPbnNZU1hMYUUzWURGN1dpUElYOF9nUnNqX1h3NmJyd1pnVzR3aDhTUlV6MGkyaFJEYUI5ZXJtc0tFTFZVTG1paXFhZVpwRHRzNnpoWjRJTkdOcHNxY2lOckx3Vmtoak1MS3Z6eVJfdjRxZ2VIdWNGRS12dXFIZG8?oc=5",
-   "summary": "Warren Buffett's Top 5 Lessons for Bitcoin Holders Bitcoin News",
-   "published": 1796257825,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796271658,
-   "id": "d99c4a022e76ede3",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -18476,27 +18379,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "7507bc5309682fc7": {
-   "title": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXdPNmFMd1ZSMmUxenpmWkdHaUdHUXpZc3U3b2szZzMwQllXSnk5endNUy15VlZPS0FfZW43NzQ4S3p6bjlQVXpXQ2s4YUxNYTJldEcyai1VSjFZWjBvaWViU1Z5YTZ6NDhnUzZDV0VfXzBJNjdCSnBGUjB0SHFielZ2NTlnQUtYcV92SzFrTC1pdmRGcGxCQVh3?oc=5",
-   "summary": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade The Defiant",
-   "published": 1796257691,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "7507bc5309682fc7",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3e41ef091cb985c2": {
    "title": "Solana and other blockchains accelerate preparations for quantum threats - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmUtd0xibkFoZW1adGt6dG0zdmJSOE1OMWJXWWF3RE44NC1Fc2RDTnA0VVBXX3hPNTZGMFVtRXNIZDA2ZG1McVNNek5uWGxNTVJBN2pqN0tnQ0UySEZRaHR0YWRwcF9lUE1XMjRVTDBfa3BoVWdNZ0JVMTR1UzVJZ3dRQlRXNWV2N1hVRDFMWUR5SzVDYXZB?oc=5",
@@ -34313,7 +34195,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5b974ba72a0b4a6d": {
    "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
@@ -36910,7 +36792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "57c832d31689c4be": {
    "title": "XRP price at Dec 3, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -53810,7 +53692,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ff748f5f517ea49": {
    "title": "Nvidia's November 2026 stock slide compared with two earlier drops - qz.com",
@@ -55674,7 +55556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e812952a398fe4fe": {
    "title": "As Bitcoin stumbles, Zcash surges 27% as it accelerates a quantum-resistant upgrade - Fortune",
@@ -64684,6 +64566,99 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4dc8a6d75d3b6793": {
+   "title": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5",
+   "summary": "Bitcoin plunges below $43,000 as quantum computing fears mount Yahoo Finance",
+   "published": 1796428625,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796430674,
+   "id": "4dc8a6d75d3b6793",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b13bc972112ae86d": {
+   "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjFpUDdOc2lWeUxKVUZQWkEtdWpUTVJtSmhHUlhsTXJ6UzFZVFJ0WThhTVR6TXdTcm84bVVVRE5TRzA2T0hyVUU0ZElDRUVHT1BLMEJucEFkQ25DZk1BSHZRVWN0S09TbWNDaWttcS1pWHV6LWN6T0R1SmdMVThiT2drX3RtWXNIWVZ0Mzl1OU9nN2x5dXVyWHFR?oc=5",
+   "summary": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy Investor's Business Daily",
+   "published": 1796429760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796430674,
+   "id": "b13bc972112ae86d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5f6cbe9919d0e2c": {
+   "title": "FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year - Dust2.us",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTFPR0ttc1cyeGZ4YUFwMTl6WXZIaHdKOHYwQU9MdXdybVpjRDJ4QTlNcmxfYmpwaVd4Sm5Nek02bXJpTEl4RXBlV2lkSlBkOXEyb3dZcXRHNkNjWmFSUEp4VUdwSFRnQ3pUa3ZfaUlLcXVZSk8xOThxOVBrVGhOV3BIUk91TzNGVk9nWjh3T0U4UjRJQ2JpWVRJUFJQVTJXVU5TTEZPRGYwOHg4cS1mZzYyTjllQmNzRHZfeGdSSnFzM25iRmJzekN2eElpNlZBV3pF?oc=5",
+   "summary": "FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year Dust2.us",
+   "published": 1796430022,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796430674,
+   "id": "a5f6cbe9919d0e2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82838362cd64826": {
+   "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXFwLUtiN0NOQ3pSX0tzWFJWQVBnR3JrcVBSUWtCY183T2xwbDlrdXZlUWdHZ2RZTGc0TzdEMTA0QWF3M2Zxb1QyMGVPQjZ4cDhlb3YtUm43cE45aVE2UGFIelhhS0N3d0xERjhLeWduYjh2NDNCMDllcFowMC1DcFVxT1o1ZzhkVUFxMTRxemExejh6WUpka2tXV1JqRmRKd3I1TDdWeFE4RndpQTRqZ0N1N2M?oc=5",
+   "summary": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting The Motley Fool",
+   "published": 1796428800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796430674,
+   "id": "b82838362cd64826",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78a2107628af7c4a": {
+   "title": "Nvidia Stock Is Plunging on Reports of a Delayed 10-Q. Here's Why Investors Should Be Concerned. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVk1PR2M2Xzc2ZkItWklPTTRlN0VhM3E5NnVpdm50LV9Rc2RmdC1TWl9uWUhEUGR1NWMzNFJnY3lzU25oQ3ZWbHNtV1lpeXBXeE9YZGlkNTFmR3JpMTJPNXlscWhyVU9GS3pCOC1KQS10a3NwcGdCcXlHSGQ5cXJxbGRFd3k2bHBkem1rR3RveV82dzZQNFhXSnd5aERlQjJ6ckp4dA?oc=5",
+   "summary": "Nvidia Stock Is Plunging on Reports of a Delayed 10-Q. Here's Why Investors Should Be Concerned. Yahoo Finance",
+   "published": 1796402840,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796430674,
+   "id": "78a2107628af7c4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2
