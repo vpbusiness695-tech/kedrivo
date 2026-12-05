@@ -1,43 +1,5 @@
 {
  "articles": {
-  "a7dbaa28d79d6dbb": {
-   "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0xBYkJOUVNpd3hIX3JCLVdUa2JrZ3JZR3RXQVlvMnBlSHUydVo2eU9ONngwSkROcWVZa3ZMVEdWeElBTFJvS05tSC1jazRmX2lQTW5KQmkxbmNWaUYwaTBmNkhSS2lXSGVOb0lsdmd0TEZKNmtwV2U5aklxa3JxYjlFMHNPaFp6RWNEVllTM3NRazNlYWlZMUpqQ25aWTlOOVA5azZnWVpCeXJLQndvNVdqU092bmNfZnhwQw?oc=5",
-   "summary": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch CryptoRank",
-   "published": 1796287495,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "a7dbaa28d79d6dbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5370a11b8022562a": {
-   "title": "Binance USD1 transfer: Ethereum records show route - NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWhTbGNQZmtYYnEybFRNc29ObF9pMS1qWmdkS0VRb2pZdGRMZFFwWTJrWkRjNWtEQVB1MmZxNkJxYlR3OGJ5SU8wRWFySWx0cWlKbXRBQXNCUHdMZzBweWF0Ql91T2ZtU3hibVR5VzR3bkQ4TzRDbV9iRk9LTUI4eWpIc0Q0NFl3SVVLMmpIelFaNTdwaGMxYWVMQnhkUTVOZ0E?oc=5",
-   "summary": "Binance USD1 transfer: Ethereum records show route NeoTeo",
-   "published": 1796287759,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "5370a11b8022562a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e2bfda309657f4f": {
    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
    "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
@@ -194,25 +156,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "6aaa68de4e158006": {
-   "title": "Kalshi Illegal Gambling Lawsuit in California's Regulatory Battle - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjcUQtVzJKVWQ1alN5eWRHNjNNV0NGbHp5b1MzNHZ5Mno4WXh1ME1OYzczYlZYeHBFVVdwcWVsRC1UVmpORGRDeFNvOW5oVTVrSFpsekZQbFR1OGxvVXRmb3ctN2VBZlBBZTQycnVNcm0yVXRqRnl3eS16c18?oc=5",
-   "summary": "Kalshi Illegal Gambling Lawsuit in California's Regulatory Battle The Cryptonomist",
-   "published": 1796287291,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796289059,
-   "id": "6aaa68de4e158006",
-   "score": -0.809,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "4e54793dac149adb": {
@@ -901,25 +844,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "fbf71af1e7e078d1": {
-   "title": "Gold Pauses After 2% Surge as Traders Brace for Jobs Report and a Near-Certain Fed Hike - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mYTNUU21FQWtlRERXRlFLUmdEeHkxd1JDM3o3OXFsOENKMVFrVDdVcVRGMkhCS3Y0MWYxajdJakhpdEU5VHQ3TjQzYUt3RnJrXzJ6ejlvd3FScDFpeUR0MnFNS2UtSXAxdXprUEJEWTFBcnc1WHc?oc=5",
-   "summary": "Gold Pauses After 2% Surge as Traders Brace for Jobs Report and a Near-Certain Fed Hike BigGo Finance",
-   "published": 1796287500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796290867,
-   "id": "fbf71af1e7e078d1",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "642cb6bab26d4ebe": {
    "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease - Yahoo Finance",
@@ -14505,27 +14429,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fd9a2aeff8ba2f4e": {
-   "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3ljRjZaTmtEOXlTcWUzRDBmSjRPc2QtRTU5eDBpM0xEU01nWHc2QTNNN1pKYTVITk1sbHhUTHl1dXFtQW82Z2tQQ3lsanJ1Sng2MjVxeWo3LThoY1JkcnRfRXdqYjdTS2c3VVpYN3l2YVl5UGxCbGtjNXpZd0ozUEhLUkZUcXlpQjQ2WGJQNnlYRjRoaHZJT2l5WGg0clnSAdsBQVVfeXFMT2FWYldLOW1MaGNLMUZidFpSbVdYQ2N1Zzh0cFNyeDlkdGN4U0xBbElmM0FhTzJCWkZ4S25xZGN1RENyN28yRHRVaXByVzItWHJqckdEQXhmdmZIVFhhYjJfLWtaMDZHYUJjeGhsSGM2VXlZZnhZdExHY21fOFA4RmhYeVBOeTcySFZoSDRIcUNDdzNkYUZwdVFDYXY1NlQtR0xMbGduU2txbmNwNDZLZmtDRlE4UkJqTHFoU2ozUWxWdENkS25VS2VSYmM0YXY1QS03amtZeGNmM1Fv?oc=5",
-   "summary": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support Coinpedia",
-   "published": 1796287606,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796319667,
-   "id": "fd9a2aeff8ba2f4e",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ef3cb2b6163d369": {
    "title": "StarkWare Targets January Testnet for Post-Quantum Chain - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHp4bUNBMkUyTDlUSzhyWGxVZno0ejcyVEpZWmpKcUtrNkJvOXYwaDRpS2xORUxfT3gxNXFJUFRmRjF6bUc2MEp0bXNsbXFFZ3RMYmJjMlJQeEc2ZE1fQmU5NVhiR0prRVAzUnRQWDYwZjl5VVNSeU5oOEVVeG1ka1d5WHRmSDZnUUpjMnBzQ0EtRm94bFE2Z242SQ?oc=5",
@@ -17018,27 +16921,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "c95a04d294e78fec": {
-   "title": "Solana Price Analysis: Bearish Trend Test - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0JPdU9HSFUwLTZyMHNfcFBpM3VKRnRJZ2trYmU5cU1vczhRU0lhbGlXWU5tN1hXMmNXMDRSUDAyLXdNRWRJWGdHb1hwSGxudFJDeWc0cFpadThraTV1M0NzVk5VYlRHeVQ5VmJRUFBOWlMzdE5lQ2VxWF90azhmRmJKVGVxYVdwV2VsLURsQmh4SGc?oc=5",
-   "summary": "Solana Price Analysis: Bearish Trend Test The Cryptonomist",
-   "published": 1796287825,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796326280,
-   "id": "c95a04d294e78fec",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "baed34807f245699": {
    "title": "Solana Targets Post-Quantum Asset Security by March 2027 - The Crypto Times",
@@ -32366,7 +32248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -37265,7 +37147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "11ada4761656106d": {
    "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
@@ -40354,7 +40236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "39d3c61c73f8ffae": {
    "title": "Convert 10000 HUF (Hungarian Forint) to LTC (Litecoin) - Bybit",
@@ -47343,7 +47225,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -55372,7 +55254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -56469,7 +56351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57167,7 +57049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -58126,7 +58008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "3ded4a5d6821a439": {
    "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
@@ -59185,7 +59067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "7dff33cb1bb90815": {
    "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
@@ -59808,7 +59690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "aba44f7f62ed2b1b": {
    "title": "Ethereum software teams back dropping a transaction safeguard from Hegotá - FinancialContent",
@@ -60067,7 +59949,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ff068284fae6156d": {
    "title": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar",
@@ -60238,6 +60120,136 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "20e5f2cc7169e017": {
+   "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+   "link": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
+   "summary": "During December 1999, the Federal Reserve Bank of New York pushed roughly $20 billion in physical currency into circulation, setting a single-month record as commercial banks packed their vaults ahead of New Year's weekend. Financial executives feared anxious depositors might rush to withdraw cash because nobody knew for certain whether older banking software, originally coded… Read the full story",
+   "published": 1796460041,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "20e5f2cc7169e017",
+   "score": 0.537,
+   "words": [
+    "record",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ad99a844d640afc": {
+   "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures",
+   "link": "https://thedefiant.io/news/blockchains/base-targets-q1-2027-for-quantum-resistant-signatures",
+   "summary": "The Ethereum Layer 2 aims to upgrade its core network by midyear and says users don’t need to move funds or change wallets now.",
+   "published": 1796460085,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "9ad99a844d640afc",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "def04bc10ef997a8": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRmZaalFaUU84Y2ZxMUxJM29xbFIyQWRKMGo1TlJIX2FRTmJRNFNlYmxaWTdnaThndmNWdE82bWhkOWZVZkJwRnh4NF9LV1g1QjNJZ21xay1RZS0xb2tfU0s1dXpZNGxCdjdVbWM1NlZ1ZnNYMjllb0xmU25XSjVaYlAwMWVUb0Z1UkY2Y2EzOTZOTTVSaEZQb2JYQ0NYb2NSS3Y0ejdwMVRjNHhvREVQMWFOc0wtMjlraTdpYld4QTF1UndDUXVxb1B6SW5ZT0t6OVdsa01vcGVtVm01a3hhSEhaaHpVeHpIVkRCOHZrM0hQaFgxWk45SWducHU1OUlvNmVrY2hXRTQySk1ycEk0cm01NUN6R0VVN3QwUDZDelBSVHFNQllBUVRhUWs?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796457634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "def04bc10ef997a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "8bcf24ffab0c0c89": {
+   "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzVacUUxSkZyaEV0Q3NkTi1SSFFWZUI4aUo5LWtOSC1wZmpPak9VcW1fNmducVBrQ0ZodzNialJpdHRqVTZveWo0Rm5EdWY2M2psemE3a0lIMFlVMnFHTkhsSzVPcGFoYlZjekFETjR3eVBjYlBnRVdIeXpOa3dUU1dJay0tX01mSnZFUE9PT2QzcDM3S1U0?oc=5",
+   "summary": "Base Targets Q1 2027 for Quantum-Resistant Signatures The Defiant",
+   "published": 1796460404,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "8bcf24ffab0c0c89",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ae5bf9f8bf4d1d7": {
+   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWJQWWJPVkhqMHZSVEtyZFpLTFk3LUNVMjdmYThGMlFWMERhZ1NUMG5abjBNQ3NGaTdmbXJGQnFFMXYwblc2LXBIdjVZNWtfdlBxYkpzRVVJQVpOVm5CQ0J6bTZfZ3h0c2JCZl9nLXh3ZzVwbzMxbVFYN2xBQUpkcGFqM3FmSXlGUjNsMGJ6djhNa01zc3JndWVPVHB1dHJLT05naXA5eXZkUXN0VkRiTXRTX0g5TkRjX2tZM1ozaU9TVVZQQVp6aUJTT2ZDVHQwcEZHVXBxdkpId2Zx?oc=5",
+   "summary": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats marketscreener.com",
+   "published": 1796460037,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "1ae5bf9f8bf4d1d7",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9df6401359560940": {
+   "title": "Starknet Price Prediction December 2026: What Could Move STRK - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlpvTzlyejBuMGNiLVZkNzRMN1FwaDlrbkNZWnkzaXRlYUZTRThIWE1OZEVDeWhXNkJNcGpLMlFHYWFhOUxSaTF5Sm5COWwtOXo4dXhLZlZNZV9pcElCc0JkZk9qZERXdHl0aExlcUpPQThZbjAyQ0JsXzIwc3YyZzZ2V1RrVmFT?oc=5",
+   "summary": "Starknet Price Prediction December 2026: What Could Move STRK CoinGabbar",
+   "published": 1796458740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796460659,
+   "id": "9df6401359560940",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cd06eebcdbd03d7": {
+   "title": "Nvidia Stock $138.81: First Late 10-Q Since 2006, Due Dec 9 - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEdXQk55N3VRc3IxWktvR253TWxJUUNySEVseGlSbXVkekx2Q25WcEFtRUVVNWdjcGRMMTdtd2JrVE5QVGgxbnRPVFZkR254Q3RpSi1razJNanNxdUFEc2lrelo3el9iNXd5TGVGMUZPT3lCelpxRGhkQ1poTzRhQjhuZVFpYWZ3ZWxhWENfeHZGRkRUVHBfUk5NZkY3RE1kVFNLQnNQSnZhVmtLMmxvUlVjMVVJQQ?oc=5",
+   "summary": "Nvidia Stock $138.81: First Late 10-Q Since 2006, Due Dec 9 FinanceFeeds",
+   "published": 1796453462,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796460659,
+   "id": "6cd06eebcdbd03d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
