@@ -40,26 +40,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "82d310b6793d56ea": {
-   "title": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmJiVmd4QW1EeEV6aURCOUo0dmVHRWJjbFBYUWtzYlpYRUZkVl9GOW53TXBtbnVSX2JaRTc4dEduX3pTcHFfeU5qN0l2S0ZSRHJrYzRqa2lrLVg5R2htOGc3SEZ6dFdYVWV4WjZFQVdmQ05yWXM1N1Z3Mi1QSGV0QlFCNHZReE81d1BzaHJKaFpJQVdnekEyWnVhcGxydjcydnVBbEFqS3QzYTAzUndqeEp4N2JJQUo5VzZHVC0zZTgwNUJaVHhmcWxpanlsVFU?oc=5",
-   "summary": "AI Price Prediction: Claude’s 2028 Targets for Hedera, Chainlink and Avalanche 24/7 Wall St.",
-   "published": 1796266080,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796266889,
-   "id": "82d310b6793d56ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "804d866926869902": {
    "title": "Exchange Ownership Cap in Digital Asset Bill Amounts to Fire-Sale Confiscation, Hurts Korea Venture Ecosystem - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2REJsTnYyUkVON3U5ckJ4ZTJMQWpFSk1jNFh5Rzh1Sk9QSm0xSGU1cXBhYUhOTXp2VFpBSmFCcVk1ZlpubmsxeVI5T1JvNUl6S2E4Qg?oc=5",
@@ -97,23 +77,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "553ad9bc786ef7b8": {
-   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVWstYVZNZFRpdkRORmluR3I5ekg2aXJIbG10Zlo2MzJ4VUNWZTVQVVNUUEF3QXplWkpSVzFoWkxvc1FnQzNIajhiN2dBWWMyRzV4LUd5SFdxLV9wRVZNNDZNQjNBclRLMF9ZMzZFZzluTnBqVzFnaUtwWE9scXBidmw5Y0sxT1hJZnU2aHZ6U09BdFNDRXI5QTVISTdCVERMQ2lEckdwanNQWC1ZSVRWbUo4aFM4cEFDX3FBNDg3eEpaNTEydm5JMFpLV0JYbE40OTRxN0daQk1NN3lleEp3SGJPYWkzT0RiYnlTWXR3UVBGS01GYXlhT09zY05xMXNaRENDcWd0bThjeTZvNkZueXBkbjZBMGpHbTdHQnlLTW55cUNpd2c4STByZw?oc=5",
-   "summary": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention TradingView",
-   "published": 1796266020,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796267461,
-   "id": "553ad9bc786ef7b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c041c2dd89e6c28e": {
    "title": "Metaplanet Bitcoin Treasury Deal Gives It Rights to 381 Million More Shares",
@@ -154,42 +117,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "be8f6d48235390d3": {
-   "title": "Crypto ATM ban push spreads across U.S.; will Ohio join? - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWN5QjMzcXJVRUpzbDJsSmJqalliRTB6UzBOTFJGNFZHYlJnRkVEYVFqQ0FSa1NmaW1WNG83MHhndHRUZXhoNFZMT3doemVCek1OOEtCOHplRzdsOUpQejhGS0EwSnZseTlMd25DNWhRRzBOdHRacTZGOXRoVEVTSWZhUHR5MTdtbVdsekhVSnF4a21fX2ZIcmliN1k2Qmc?oc=5",
-   "summary": "Crypto ATM ban push spreads across U.S.; will Ohio join? 디지털투데이",
-   "published": 1796266075,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796268055,
-   "id": "be8f6d48235390d3",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "9c5b7cb2b0af9a92": {
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-   "published": 1796265870,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796268055,
-   "id": "9c5b7cb2b0af9a92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e2519da463546937": {
    "title": "Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions - BigGo Finance",
@@ -862,29 +789,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c7233255d06671f4": {
-   "title": "VanEck Drops Gemini as Custodian for Its Bitcoin, Ethereum and Solana ETFs - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFUzMXM0WFBvaDhaQ0hIaW9BWlJpTDQ1TmJ5WDgxMWVkMkFfNVRCenQ1ZWJMVFZYaXNRRUs1NElxYmMwbS1Wd2NOUE9YSUNibkIycVRoY2drQVh5Tk5kTU96RGUzSDhCS05wcjNpQU1aUlJ0YXc4d0FSNXhpWnYzamdiRDdTSnBxd2FWVmozV0ozNGE4b1Y5WHVtWjU4eF9tLVE?oc=5",
-   "summary": "VanEck Drops Gemini as Custodian for Its Bitcoin, Ethereum and Solana ETFs CoinMarketCap",
-   "published": 1796265922,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796272272,
-   "id": "c7233255d06671f4",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c70035f2f0619c88": {
    "title": "Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSlkzM3U5dWdmQ0IwMFdaRFZCUGJjQ2lIWHNxcE96cmVTc2ZXQkdkMk5FRGk0ODh2WE5pSjZWWkVneEE0RDlFUW9jWERYbmpRNWJBbEpucUE5bFFNd016NjVHWURoMklyTUlUOXUxcHFCaUV1anoxVFk1OHZqd0hKMkhta3VJaEZMMGVYLVQ5Smw5cDlHbDkweEpCaTlkYXYwZXRFaUhEWm1NM2dzT1dWb2R0cElZMDBHMFJGUktwQ0laQlRrUWptb05TQzZNRTl2VGQ2VWpvempuRTJ5Sk1UNEhoXzh3Wmh5djNPc19VLVQwSVR6X2c?oc=5",
@@ -923,23 +827,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9acc5f8f37ee4ae4": {
-   "title": "SEC and CFTC Signal Swift Crypto Rulemaking After CLARITY Act Fails - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkRoS3BXcWtrTjYyY0Y5d2VoX0JkTEtfZUxRVlFQWU5lOEoyTVdFVjM4UUhaWUhDNjBkckl6TXN1S3M0Q09wZjM3ZDlxeXpLZFlRRlp6d09OMGlqakR1U25VeUw1cHh5TXYwbHNoYVRSQmlzWk5OWEZtQTZyQnV4SllGV0pFV3VnSlVsYVRrMkN5WE9ZUHo1SkZveFp4ckpTdUxYVlQyZF94eVpGaEE?oc=5",
-   "summary": "SEC and CFTC Signal Swift Crypto Rulemaking After CLARITY Act Fails CoinMarketCap",
-   "published": 1796265735,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796272272,
-   "id": "9acc5f8f37ee4ae4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1433,27 +1320,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60b48c9db6fee1ed": {
-   "title": "CHAD preferred stock raised enough funds to buy over 590 SOL, up from over 230 SOL in an earlier update. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGNrN1hURnlqWjBNTXdoc0ZBOGV5NVFpNXM4MUNLNTg3azdQazFER0NEYy1rZXJWZlRKemcwcVFkLVVjSXFHS0lrQ2dYb0xWbzU2TUxZMThJaGdTQWFkeXhNVEttOGZHU296N3RVYnR6Rm9xSUdnM3VYc2pGQm9TaG9OMzlqRlB0c1F4eGp5Nlc?oc=5",
-   "summary": "CHAD preferred stock raised enough funds to buy over 590 SOL, up from over 230 SOL in an earlier update. Pluang",
-   "published": 1796265733,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796275259,
-   "id": "60b48c9db6fee1ed",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -6548,25 +6414,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5931b4082ef986a4": {
-   "title": "BitMine Adds $238M in Ethereum for 3rd Straight Week - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWi1zX0paMWlndmpKcnJxRWUzMndNbzEyZzJRV0ZDSVB4bTZWRWo2LUV3cW9ZUmhRTWpUVlNNWFZBOW9NUUwwYzFOSUVCVUtnd1R3Z2VwYXRsTFVSVHN5N3BnN3dzM21vVjJkbnpTaWhuRTd2aVJTRy10SWtnZkV5UkhoLUJReXJxeGFoblRpWDRCS3lWaVhr?oc=5",
-   "summary": "BitMine Adds $238M in Ethereum for 3rd Straight Week CoinMarketCap",
-   "published": 1796266039,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796289059,
-   "id": "5931b4082ef986a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -64542,6 +64389,23 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "3bcc2e0622f811cc": {
+   "title": "MrAli_(@AhmedAli0001)'s insights - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0dVpiemZyRHplcFcyakxRU08wVnpZaE1tMlZfdjAyMlRuRGIzZF90cHlUWG9hWTRFWUNXTFFzY2ZaVG54SWNFQVhOc0ZxSUlEMU12WVlKamgxWVE1TkVFNERKdU0?oc=5",
+   "summary": "MrAli_(@AhmedAli0001)'s insights Binance",
+   "published": 1796425163,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796438889,
+   "id": "3bcc2e0622f811cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
