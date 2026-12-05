@@ -16,15 +16,15 @@
    "risk_usd": 20.89,
    "notional": 586.34,
    "entry_ts": 1796443286,
-   "checked": 1796474274,
+   "checked": 1796475059,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 15.04,
-   "unrealized": 24.63,
-   "last_price": 42560.0,
+   "unrealized": 28.69,
+   "last_price": 41949.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -63,25 +63,25 @@
    "coin": "SOL",
    "direction": "short",
    "entry": 57.68,
-   "sl": 59.694426622848184,
+   "sl": 57.68,
    "sl_initial": 59.694426622848184,
    "tp1": 54.65836006572773,
    "tp2": 53.65114675430364,
    "tp": 53.65114675430364,
    "qty": 4.981091376189019,
-   "qty_open": 4.981091376189019,
+   "qty_open": 2.4905456880945094,
    "risk_usd": 10.44,
    "notional": 287.31,
    "entry_ts": 1796451653,
-   "checked": 1796474274,
+   "checked": 1796475059,
    "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 11.78,
-   "last_price": 55.27,
+   "tp1_hit": true,
+   "partial_pnl": 7.53,
+   "unrealized": 14.96,
+   "last_price": 54.57,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -92,8 +92,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: BNB",
    "news_title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
-   "fees": 0.143655,
-   "slippage": 0.057462,
+   "fees": 0.21172,
+   "slippage": 0.084688,
    "funding": 0.02298,
    "funding_ts": 1796457600,
    "trailing": false,
@@ -112,7 +112,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 10.44
+   "base_risk_usd": 10.44,
+   "tp1_ts": 1796474940
   }
  ],
  "closed": [
@@ -2031,14 +2032,14 @@
   ],
   [
    1796473874,
-   2125.07
+   2132.31
   ]
  ],
  "next_id": 28,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796474274,
-  2125.07
+  1796475059,
+  2132.31
  ]
 }
