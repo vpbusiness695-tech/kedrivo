@@ -1,85 +1,5 @@
 {
  "articles": {
-  "1751fb3c9a1111bb": {
-   "title": "Dogecoin gained 9.7% in a week and is testing r... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWxCemhwYUZOTGdReWctYXNkUXljR2pZT21rNERObWV2YUFuZjN0Q0tROXFQRnFFQjQ4TkVVdWFqUFhWVGlHblBMWHRyMEZ3dm9JYmJXbFlPOU45MXY2SG5BVm9obE9TcnExOEQ5aXZOQU9hMkpuN0wxb3M2YngwRFRRaEtxM09OVHc?oc=5",
-   "summary": "Dogecoin gained 9.7% in a week and is testing r... Pluang",
-   "published": 1796264686,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "1751fb3c9a1111bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd19bbb90de5180a": {
-   "title": "Tatra banka Launches Crypto Trading for Five Assets in Slovakia - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zN3A4aGk4OXc0ZkcxSXBpdmdSdEdDUlN6QWRrSWRhZXByNW5ra2MwdU5mOUd1UHllUXd2WUtwWjE2UklKTE94cTVhc2dheS1wbk5aR0ZRTGU?oc=5",
-   "summary": "Tatra banka Launches Crypto Trading for Five Assets in Slovakia www.tokenpost.com",
-   "published": 1796264460,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "cd19bbb90de5180a",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "255c7e0ef3c17d49": {
-   "title": "Litecoin Price Targets Powerful Recovery As 30+ Teams Apply - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5seTZQZEdtQm1vVkh6YjUtLXpJMWNSUVhLRmpOU3BkOWNXcXcwSzdsTk1oU0lMcTdmT3BuQVM5YmJZOHlERV91Y3V4ek5ER0pmRVlFQXlkNkJ0ZjJjNDZXcDZtbDdDcGVjSklib3Vnam4xa0Raamw1bC12VGc?oc=5",
-   "summary": "Litecoin Price Targets Powerful Recovery As 30+ Teams Apply TronWeekly",
-   "published": 1796265000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "255c7e0ef3c17d49",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "803a6d7bddb53985": {
-   "title": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52YWZsV3JoOGZWVDBZUUp6TGNvNVNRTjItVGVVa3d5Z3l1QVZMRWpkMmNQc0NydjZDTldqMEtqSzc5UldzMmIwS0dqbG9HQmpJVDROSmpxbVZkNDJaR3lJZ24yZ2ZhR0w4aVVqY1pjVFFfTEI0bFE?oc=5",
-   "summary": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B finance.biggo.com",
-   "published": 1796264820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796265660,
-   "id": "803a6d7bddb53985",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "83dca1c14d14312c": {
    "title": "Russian Authorities Raid Hidden Crypto Farm and Seize 138 Bitcoin Miners - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdFFQalNhaGxKenJrM2tDSWU2b0pqc3Q3emRCTmZKMVcwWm9VS3JlaHFUQ21EQURvT19sd3pUbmxFR0lfNDFSczF4ZXk1REx4NWVLNnN4MA?oc=5",
@@ -96,23 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28c745217a66ec34": {
-   "title": "Lawmaker Park Min-kyu Says 388 Provisions in Digital Asset Basic Act Are Delegated to Subordinate Rules, Urges FSC to Submit Enforcement Decree - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XbFUyenpSMzJ2X1Y1LUhfQ0FISjFsS2JsRW8yMkE0eC1Va0VFM2NzNzBvN3Y2NjhSc0pQQ19hMUJJY1dEbXRoMDhWOXhYMTF1b1dnSw?oc=5",
-   "summary": "Lawmaker Park Min-kyu Says 388 Provisions in Digital Asset Basic Act Are Delegated to Subordinate Rules, Urges FSC to Submit Enforcement Decree bloomingbit",
-   "published": 1796265007,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796265660,
-   "id": "28c745217a66ec34",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -974,27 +877,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "aee33008107c9fef": {
-   "title": "On the Chain: Bitcoin slips below US$60,000 as institutional selling extends into December - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa1NjN29waW9BNmpKQjRfbE5xSHBzWHk4NU9KemFlU1ZKWWlYLVpOX2JBYmV0Q3hFSkNDeDNsNjJyeU9Hb2VLSkdNS3lqaDhaaUlqbmNtOV9pcUNabXdEZjA3RVRYZC16NTV6ZVF0b0o5X08wc21YR1RTbG5EajZpS1FnVlZ6TEEyTmtnSzN1UjhRQ2tFeWJrUjFjekNzT3RVek5POHZpc2RCZnBlNXFubHNkaVIwTUZqWWRkNHFwMEN6dTVjVjVoeVc2S0lsM3Q2Qjg5OFVSZlFPMndOR1dVSDhPbE5UanVQS3FZTGVSS21Ddw?oc=5",
-   "summary": "On the Chain: Bitcoin slips below US$60,000 as institutional selling extends into December Proactive financial news",
-   "published": 1796265000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796271658,
-   "id": "aee33008107c9fef",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d7f03042a9c2b5a7": {
    "title": "Bitcoin on 3 December: What the Spot and Perpetual Data Show - Phemex",
@@ -50615,7 +50497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53921,7 +53803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bdea89bbc13778a0": {
    "title": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56517,7 +56399,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -62206,7 +62088,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -62223,7 +62105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
@@ -62695,7 +62577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2869009967c866ec": {
    "title": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 - www.tokenpost.com",
@@ -63066,7 +62948,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eb1be659554271b7": {
    "title": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips - Crypto Briefing",
@@ -64589,6 +64471,99 @@
    "score": 0.716,
    "words": [
     "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e1800f33f375e21": {
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+   "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+   "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by ",
+   "published": 1796437800,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796437872,
+   "id": "7e1800f33f375e21",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec3336f8d07f2993": {
+   "title": "News Explorer — Solana Foundation Turns Heads With 'Don't Waste Time With Crypto' Ads - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbXBMVUx1NzZldS12cFluZjRTOGJSUDZ1RXQ3RmR1X284ZmYwZnZ6ZWJCSy1nQi1OZDNMMjFzdThBNF9RWW4xaHp0c0I4eFhnMjFqNjRhb0dyUTNSMXlyYjRyM2dIQQ?oc=5",
+   "summary": "News Explorer — Solana Foundation Turns Heads With 'Don't Waste Time With Crypto' Ads Decrypt",
+   "published": 1796393241,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796437872,
+   "id": "ec3336f8d07f2993",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8de03eb422ca979b": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xVzZBNlBjUHJndUFsNW5qZmlVSkp4amZzMnpGM2F3cWF6ZDV3ZE1IaEFtcm5UZDBTT3lQdTJBSzVSNVUzSUc1MllKRDE0QnpjcmkzUnRGYVRCVlpwTDBfWjczUQ?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796430851,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796437872,
+   "id": "8de03eb422ca979b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "09e21757026cf51d": {
+   "title": "Chainlink fell 8.03% in four hours to $7.46, ex... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1oOXpxMmRETnljUmhQWDlRbGZvbm5hTTJQUGJuZGs3cVJ3US1kVFpFcjlNdGhXZkdJalppUDZSVzhaRlI2c2pVNHFUNEZRTjZGS0M4bGszVk5aanZ6STk0Vm0zX2tYbmFabnltNFZJNVhfNW5tblBhZmp5UjBUQzhESzVWMkNyUHgtd0F3Tkd5RFBXclhnZTNVLXh5aG1uT2hXZ29B?oc=5",
+   "summary": "Chainlink fell 8.03% in four hours to $7.46, ex... Pluang",
+   "published": 1796435377,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796437872,
+   "id": "09e21757026cf51d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d426cae320cb482e": {
+   "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXhQc3F2MUJTcEdCdklXYnFqNHdEcUtaT3ZnQmktNWZDRUNzaGloenQ2WFlEaU9YLTJGZV80eXZyeXN5SnBYaVBEN3NYTm1kd0FYR3FHT2dtM1ExTlRQQnhudlZxdTJXSndjMzV3YUt2RHl4RktuQkJYWkNGeEd4UkhDcml2bndITjJKRng5b1NKR1lmd3BN?oc=5",
+   "summary": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing Yahoo Finance",
+   "published": 1796431020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796437872,
+   "id": "d426cae320cb482e",
+   "score": 0.221,
+   "words": [
+    "up"
    ],
    "coins": [],
    "macro": false,
