@@ -1,61 +1,5 @@
 {
  "articles": {
-  "d1e1a0f885061483": {
-   "title": "When AI Becomes Crypto’s Top Threat, How Can Bitcoin, Ethereum, and Zcash Save Themselves? - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOWxmSnVIUG1PMmJEMVdna3UzT0xpUVBXYzUtandra1hzQllibzFqcHpvTUs3Si15ektkd2Ywb2U4MHBySjBkOENFSld5VGd4RXIyOFBSdW1vMW5SVkFhTGJxX3BwcEhCVTVETjhncDd3Y3Ew?oc=5",
-   "summary": "When AI Becomes Crypto’s Top Threat, How Can Bitcoin, Ethereum, and Zcash Save Themselves? 深潮TechFlow",
-   "published": 1796268427,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "d1e1a0f885061483",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd4fb30628e841b9": {
-   "title": "Litecoin Accelerator Draws Over 30 Applicants - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbE5QVlBxbVV5Rl91eExMWXZpU2RYRm91QVZUc1NxRWl1S3pha1pWYlpfOFQzTHh2OUdtTTdfS1loZU81RVVRcjhrejI5TzZVY1JuczhQYjhzU014cWtCNVczcHpDRENZblR1OGFUTWZwRUx0bTlfU0tSQTR4R0E1eFpnYVk2UWdybllzNQ?oc=5",
-   "summary": "Litecoin Accelerator Draws Over 30 Applicants Wisevoter",
-   "published": 1796268299,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "cd4fb30628e841b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec28fafbb9eb7b20": {
-   "title": "Cash is getting tight again and the Dollar Index is rallying",
-   "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-   "summary": "",
-   "published": 1796268630,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "ec28fafbb9eb7b20",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6aeeb22247fde7e2": {
    "title": "GameSquare Sold 97% of Its Ethereum Treasury After Yield Fell Short",
    "link": "https://bitcoinist.com/gamesquare-ethereum-treasury-yield-debt/",
@@ -86,25 +30,6 @@
    "kind": "krypto",
    "first_seen": 1796269257,
    "id": "bda9f10aa37c97af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ebea80f768e1422": {
-   "title": "Solana developers merged a proposal to retire V... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjFjQUtHcVRsbndxUXVjNWE5dy1xdFpuTW8teWZOaUhqWWFoWVRyYlhzdVZfSWVLZ19SMUdfRU1MQ1FvMEo5NXdYd1cwWnJ2VEJ6MmEyTFQ3Rmd0S2VyUEJvUlhGSnRlaFZwN3lEOHdjR1BtZFJESy1FZVpXb2draGVZcjFQZ21Vdk1iNjdhRmNMOTVnOVlJV3czTFd6Qi1RRFdtbVVHSQ?oc=5",
-   "summary": "Solana developers merged a proposal to retire V... Pluang",
-   "published": 1796268300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "7ebea80f768e1422",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -247,23 +172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c1e6198bd6660b4c": {
-   "title": "Polygon Fast Confirmations Bring 200ms Payment Signals to Crypto Apps - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOExyTmtkOHhrWjdhaUkweFFULTRiMnloRUF2RUJCdDlBRFd2M001Vy0xcWpOZ0N4R1g3OUxBMi01NmtwaXN4a19XZTN5MDZ6ckNqZzZGUDNXa1gtSTVsZmJMVEFoLV9nWVlpa1RkblVuYlI2d1BXbzJYWGszX1dELVlld3FNYjQ1bUFuN0Fn?oc=5",
-   "summary": "Polygon Fast Confirmations Bring 200ms Payment Signals to Crypto Apps CoinGabbar",
-   "published": 1796268600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "c1e6198bd6660b4c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7fa9e2683447ca66": {
    "title": "ApeChain Exploit: How 1 APE Turned Into 268M and Shook APE Price - CoinGabbar",
@@ -13413,23 +13321,6 @@
    "kind": "regulace",
    "first_seen": 1796303463,
    "id": "650789ddce6f4d1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b10019fe115c32de": {
-   "title": "PPP Lawmaker Park Sung-hoon Says Exchange Ownership Cap in Digital Asset Bill Violates Property Rights, Disadvantages Korean Firms - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sR3RKczUta09tRkJRZWJDRUR3SkZnbVY1SU8xNk51OWNPSzBTTzAtUGVKQXVVdUI0NklkNUtEbTFoalAwUVJjUmNaMGJnUkZZZEVrSQ?oc=5",
-   "summary": "PPP Lawmaker Park Sung-hoon Says Exchange Ownership Cap in Digital Asset Bill Violates Property Rights, Disadvantages Korean Firms bloomingbit",
-   "published": 1796268096,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796303463,
-   "id": "b10019fe115c32de",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -47307,7 +47198,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f86f4e5da14dc01b": {
    "title": "River price today, RIVER to USD live price, marketcap and chart - CoinMarketCap",
@@ -56602,7 +56493,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3a6d47b672900c39": {
    "title": "Charles Hoskinson on Cardano's Crypto Agility #Shorts | Cardano Feed - Howl.Link",
@@ -61246,7 +61137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -62410,7 +62301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0c936b76f25f4db": {
    "title": "Ethereum Joins XRP in Race to Become Quantum-Safe Before Bitcoin - CryptoRank",
@@ -64076,6 +63967,99 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94c92a6121102dc9": {
+   "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+   "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+   "summary": "The signers are acting as individuals. Their planned proposals cover a signature scheme, Bitcoin Script rules and at least one new output type. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796441442,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796441467,
+   "id": "94c92a6121102dc9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce08448484ef8e13": {
+   "title": "WisdomTree Physical Ethereum ETC (WETH.PA) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1acFRXbG1hTHZtSWJ6YUlfRF85bXMzWFhrVTNHNjFCVVNxb1FKREx2bkoxdk9WQTN6dEUxT2R6TW5PVlRWUXJYZmdfbTZxdmxfdGhjYmV2LXo3cW5idkdrS0Jqc2tXQQ?oc=5",
+   "summary": "WisdomTree Physical Ethereum ETC (WETH.PA) Seasonal returns chart Yahoo Finance UK",
+   "published": 1796427141,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796441467,
+   "id": "ce08448484ef8e13",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c7f6140845f0a15": {
+   "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuSDBMeEpkUHl0WVBWcC1mNVNPQnRkdnpVczZVX2RvclJJaVBRcVF5d0Vqb0tBUkJ4WmtQZnlHb21jbWFaeGs1OXkyZE9FWk1f?oc=5",
+   "summary": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796382720,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796441467,
+   "id": "1c7f6140845f0a15",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "51750b17e90c26b7": {
+   "title": "At $0.12, ADA Is Close to the Prior High-Low Boundary in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRzgtekVDeXJkelJ0ZkpQRVAwZTExSVlMbkRydDM4b0JGaXJ3QlpqTzYwRHcwSTNXaERGRlB2SnFoUXdRc1ZSczVmZ1FvRGU2S1oyVEVLY0gtQlQ5U2Q0OUlYRXlsQW96Z0RUb1VlNXA?oc=5",
+   "summary": "At $0.12, ADA Is Close to the Prior High-Low Boundary in CMC Data CoinMarketCap",
+   "published": 1796437980,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796441467,
+   "id": "51750b17e90c26b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87a854f634862a1e": {
+   "title": "Cardano published a post-quantum migration road... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYZHVRTzNQSDFhZTgzVEozVlUxNl9nV0FMcmFKQlVIaG90ZUJWOGZpYjNZano1aTNtTnl6SG5wNHo1a0g4WGVZZFdBR3FUb2JuWGJNeGpuZHl2V1VjdV9wQ3h0WEhaWjhxOTdzTU9ncHZNOFd5MVJ3cQ?oc=5",
+   "summary": "Cardano published a post-quantum migration road... Pluang",
+   "published": 1796440652,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796441467,
+   "id": "87a854f634862a1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
