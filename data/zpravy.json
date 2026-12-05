@@ -1,24 +1,5 @@
 {
  "articles": {
-  "df2c900b0956fd0a": {
-   "title": "What Dogecoin Did After Two Consecutive Losing Months - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkRqUVlLY1RHT1FvMHhtMFVHRUhYeW54eUMzTnlIbEt0Z2ZTX2JoemtSVVJYTF9xdFhFTHdaV1FaeU5ndEhKWGk5Vzl2ZWxCVXZKWGJhTkhzU2dvQ1I1QWpjV1ZBWElsN0VROHhIY2U4QVNzMk93d2JLbGxiLUJmc2tQWmlUbERnTzFyMjdsOEhhc2d6bHp6NTA2WjU5Z1RVZUpsY1dTODNLMUFqSk1HaHR3?oc=5",
-   "summary": "What Dogecoin Did After Two Consecutive Losing Months 24/7 Wall St.",
-   "published": 1796260800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796261473,
-   "id": "df2c900b0956fd0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab6392c1241b086d": {
    "title": "Cardano Foundation names AD Labs a Community In... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3hBYzkxWkVjdERIX0lzNEZleVhGdlpjZEN3QTBEVVZjTnI2Ri1xR1lQcUs1ZkNIbGpqTURhazhWckNrMm9qQklKWlFDY0YwRnV3RzY2Y2hZLTg3RDVHUDVyM2RfYUdaSkRzLU5wVk9UZFFSb2FzdHBfMzN2dFdGOU9JWE9FNnBxcDJNMHNzbXJSUQ?oc=5",
@@ -1478,25 +1459,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6ea74643ae03531c": {
-   "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Idaho Statesman",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXdRc1NkbEVUTnRYS2RYWE9oQlA1VmJZRlpnZUNITDNxRExsUFZKWE40bGkxVUc5a0d2ZldGcXlleEtUZ3M4amJHUzNDcElNZldFU1ptb0x1Z3o0WFlSX1BIcW1PY3ZLTG5vem5CVlRSSGhXdUctaUFMa0tBZEJyd0ZIczdEQQ?oc=5",
-   "summary": "Dollar climbs as traders bet on US growth, interest rate hikes Idaho Statesman",
-   "published": 1796260270,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796271054,
-   "id": "6ea74643ae03531c",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3425fb5c52d049c8": {
    "title": "Apple, Google and OpenAI Back Faster Post-Quantum Shift",
    "link": "https://thedefiant.io/frontier/technology/apple-google-and-openai-back-faster-post-quantum-shift",
@@ -1513,27 +1475,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e37b04f0a82e425b": {
-   "title": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDRNbUFNbWdSV0Jid2Rsa0JjRVhhYlVwd1l2MXVUamlwcWV5eVhZb0VUUDlTdURkUEN6YlhrbGNGbEhzUll6NW1UZjZkQ3V5eXVtUlE3andCXzZTUWg0d3d5NmVRQVM1MkphdHVmbU5peXduUjlHUkpxZzFYUXZWa0t6ZVZhRHluZUpuVUVvZDNnR01TZ3k1d3hzMkNuYjZLWkFnazA5X1hTakFDS0Uwdm9R?oc=5",
-   "summary": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex Bitcoin News",
-   "published": 1796260667,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796271658,
-   "id": "e37b04f0a82e425b",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "aee33008107c9fef": {
    "title": "On the Chain: Bitcoin slips below US$60,000 as institutional selling extends into December - Proactive financial news",
@@ -37638,7 +37579,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "baf666d821e00391": {
    "title": "NEW: \"Solana is going post-Quantum: Lands on Mainnet by March 2027\" - Solana Foundation - Moomoo",
@@ -41808,7 +41749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -48563,7 +48504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "37e52cb96e99c370": {
    "title": "Bitcoin $4B Capitulation Unfolds: Next Key Level in Sight - DailyCoin",
@@ -55749,7 +55690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4cf76e6da6717722": {
    "title": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 - Cryptonews.net",
@@ -56785,7 +56726,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -63512,7 +63453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b773481083b8b8d2": {
    "title": "Solana fell 3.51% in four hours to $65.14, exte... - Pluang",
@@ -63841,7 +63782,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cba2151bdba450a1": {
    "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance",
@@ -64556,6 +64497,101 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "03c6c68c4f405f8e": {
+   "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
+   "summary": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says Reuters",
+   "published": 1796427001,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796433661,
+   "id": "03c6c68c4f405f8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cac99e846def3f13": {
+   "title": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUw0alRYWVl1VjZOV0lkMnZNSHhsaUg3eVd0bi0zcXZ6Y0N0RmhHdEJZZ19YRFVyTzFfTWFzRDh1bHcwTVEyYlVfQlhkaFppV3Q0OWtHaF9IdEN5NExmZlVyd2haenJfekdBeWYyVXkwUVFkel9rTlcxWkxFQTBrRjNEcGRfeUlvWHhKdC1Uc1ZJY0JqVWV6NXJmcE5paUswenYyVVdUNkFRbzNxSzNmZHVJUjJUTHV6UWpFZ2htVVM1QlF2MjB6M2FrX3BJZw?oc=5",
+   "summary": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets 24/7 Wall St.",
+   "published": 1796431980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796433661,
+   "id": "cac99e846def3f13",
+   "score": -0.874,
+   "words": [
+    "plummets"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5119f8f604d9afdf": {
+   "title": "USDT Market Cap Reaches $172 Billion, Surpassing Ethereum - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVI2MkJJZzZkRXhpeElVV296b0h5S1RJWGpzY3p2bVdvM01aRXhWcjVXRmRTb0tGRFZaVVR1RnNMNzluaDRyZk9sWVcyZjEwaHQ3VWdORkotaE1KWFd6TzY1cTFISkt1NHEwV3pwWGtlSHZkcUxPLS0xc1NfTGxDQlhZa192OGVXZk85VXByTURDRnROaHZFNnNIanFnS1lvZ3dMNmRFUVVkUVNCb2VGQ3BHcTEydDA5TkE?oc=5",
+   "summary": "USDT Market Cap Reaches $172 Billion, Surpassing Ethereum TradingView",
+   "published": 1796425540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796433661,
+   "id": "5119f8f604d9afdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e5b333a4c8dcdcc": {
+   "title": "Ethereum ICO Participant 0xC033 Transfers All 3,000 ETH After More Than 11 Years, With a 5,032x Return - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZm9GcTNOOWV3SXpMWUw5bnVya0xVdm9VMmNZYWdwQ295bDNqcHQ2eXZMRksxdTU5SkpMTFdISk9ubnJvemVoRjNSdzZkbmRaVS14dE9PMUo4Q0NtaFltNlVKWFdoTE0zM2VoYWMweWhCZmFjNEpIMmpEMVcwUWplbnppMW1CaGR4UUIzaGZjQ3B6NnItNlBNX1lsRmhXcDd2UjJSSmhuSW5ZLVNqVXprdnh5TnNfX1VWNUxhaUdMNGR4WUgwbHVMbUtJNGFmZ05rQm5Ub1FmcFVBa0xLUzlHdVBzR2NUYVFJZzB6ZnU2VHJtdG9YTGVR?oc=5",
+   "summary": "Ethereum ICO Participant 0xC033 Transfers All 3,000 ETH After More Than 11 Years, With a 5,032x Return TradingView",
+   "published": 1796400855,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796433661,
+   "id": "9e5b333a4c8dcdcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a612ba19b87c23d5": {
+   "title": "Ripple’s CEO, Brad Garlinghouse, has announced that it will shift its target date for quantum-resistant XRP Ledger (XRPL) from 2028 to 2027, as the company becomes more concerned about developments in cryptography and quantum computing - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQMVdpQkV0TEFCUDc1MW85Qzh3ZHlQWDMzVlBVSFJyQTl6RndaSmR1T0o5VWhvd2RxV19IT1BER3RraUhTakQ1LTN6NVJmMzc1eU1BM29sSG5jV00zaU1ydkFseThZTExieUlqX0RScFRhOFh4YWM2MHBiYy1LNkN0UkFQZURiSnVzN1pKVUx3U0xKX0wzbm5VNG14UFV5Nm1wNE9vSDJYYUppd3lwc2ZNQVhNXzRQWHE1aDY3NWpXczNtQkZ2dWwyZHdzaGR3QUVzOUJDaFNHOVNTSklUWGxaNGNOQ0VpNWl6c2JxYlBrUnZiVnZNdkkwU05GME1lcjZ5Ul9YcWluQ3N1cE1wZDIxMnVjS2dOWXI1a1BzX0F4dENHRTFuWHZKMEdqV0FQNVpmTmFxOWE5eXN3Mlk2WlJBOVZCbnhXdzR0WDdDVkhsYUs?oc=5",
+   "summary": "Ripple’s CEO, Brad Garlinghouse, has announced that it will shift its target date for quantum-resistant XRP Ledger (XRPL) from 2028 to 2027, as the company becomes more concerned about developments in cryptography and quantum computing CryptoRank",
+   "published": 1796428312,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796433661,
+   "id": "a612ba19b87c23d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
