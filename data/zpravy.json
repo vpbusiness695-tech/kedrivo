@@ -107,47 +107,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f09d0e9620e86336": {
-   "title": "EOS Falls 10% In Rout",
-   "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-10-in-rout-5063757",
-   "summary": "",
-   "published": 1796290861,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796292084,
-   "id": "f09d0e9620e86336",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8bb98948227b7d89": {
-   "title": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSnNMQVBmRTlSdURyOHBGVHZPOC0zd0pOWmtOdkVHOVhWQ0c3b0R2QlFPOGpENjRQaHRWaFM0TVhXTENWSzUwU241aDhWSlo0dzZqc0JINkZYakNscnhwVHJWNUJjMWV0cThRc2NRdmRLaXl2Vk1SWDljS0tqdFR2VnRvaGlyNmg3MG9NZFpkdFhWWHRFMkRqLWhqcWgybEdSM1lWeG15WWpsX1hfYTRVOTVUVGttWXJobjJDYzd0elpiZw?oc=5",
-   "summary": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B Anadolu Ajansı",
-   "published": 1796291318,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796292084,
-   "id": "8bb98948227b7d89",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4d63b88c07be0967": {
    "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns - The Block",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkRHQWZmN0xWWlpycFphcDJFV1hqSXZHaEVzZFE4UjI2ZjJsZjZBWDE3d1VsUERGMUdFaW5fa0xjcldOaG8xRDJMX09zelhuSlJJWGxyRzM1V3NtT2NaRlkyUDVoRE50SHNhZG9IYlJZZnhmelBXZVRncjBhaXNGOE5yZDBPaTJQUnQwMXFyazRianpzbG5nMmN3MUNiWFBPTGR6Y2ZjNk8ycmtncjI4?oc=5",
@@ -168,45 +127,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "eae42ea0c2e65669": {
-   "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNXl6OHZEMUFhdWxCSDg3MUMzajZqbkcxVGpUeXFaWW56aUhHZjNvT3JUY1RiaHNTWmN5Z3drZzktdlFQS2JXUk5BNVBRWGxYXzd1c21uWmdmWkh0UWJ3STRoQXBfR2t4elJ6dA?oc=5",
-   "summary": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? BeInCrypto",
-   "published": 1796291100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796292084,
-   "id": "eae42ea0c2e65669",
-   "score": -0.891,
-   "words": [
-    "crashes",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7fc333679333e729": {
-   "title": "South Korea Requires Registration for Cross-Border Crypto Transfers - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk85eGdQYzZBeGc5TGllQUIzVjV0SnFjMk9jWlZCWlAxM09EX1dYR25sU09YenJsdVBWTVIzRTJMcF9MWGlPb2sxRzlXb05FM016MmVUV0lKN0x5UWhrdXlwU3lHVVE1UTdORnpGd3dla0tJb1k4UlBhOGlCanZXNVQwQVFNTHhsMTJna1VWQjlaZ0o5bGhRTjRn?oc=5",
-   "summary": "South Korea Requires Registration for Cross-Border Crypto Transfers Altcoin Buzz",
-   "published": 1796291258,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796292084,
-   "id": "7fc333679333e729",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8507a11bbdaaf6de": {
    "title": "GCrypto Confirms Support For Self-Custody Wallet Transfers - BitPinas",
@@ -713,28 +633,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8917a054bc57d3a2": {
-   "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGVFTTFsVHJuSUZoUXkyT2F4WHY1YVZBcmZuVXJOSlphMXgzdGxISGF5QVVaSDEyc3NLTlBjREd5Ml8yYW9NT0ltR2xQa1o3VXBKM08zZnpldFFlU2tpWFliLVlIdXp6ZVFRRFp6aUJGWWVhNnZTbWlzVHRqMW1IbTR2Mndobl9lZ3JoMGlRTnBWZHpYenNvQQ?oc=5",
-   "summary": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? Yahoo Finance",
-   "published": 1796291148,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796293877,
-   "id": "8917a054bc57d3a2",
-   "score": -0.891,
-   "words": [
-    "crashes",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "86d1ee96d3b6d609": {
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM19oakRTQVRTVlJMN09fTUxBaC05d09WVkFPeHJZOUFXT3BIcUZydmJ5ZEJpTVVXbGxiV0xwV2tKSHFfNEpMSWZ3eEc5RjBwbVp6aktiemFvVEJyNWFVTGRDSFB1a3Rnd1dfQ3pldklpQzUwMnBkY2hHWDZZbmlCdlhxTmU1V2RLbnZxc08zTW5Ya0ZOYmZRNmV0THZRT2s?oc=5",
@@ -873,25 +771,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
-  },
-  "3ec2828d6ad38248": {
-   "title": "Nasdaq Futures Edge Lower Ahead of Nvidia CEO's Senate Hearing and Key US Jobs Data This Week - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdkFsWko4OVM3cmQyOHN3SVdHYThvajNsTnNoMmNVUnNRQ1BCc2V1SHJZLTAwZENJSVJjSWRVZlJNdlVZZmRrMGhxemdLSjEyVVZHdHZNcmVxWUdLNzhZTUdSUV92WW5zRHFPdmRvc0dGSy0zdHlmTXh0ZGhuejJwMTdnc3RTa2JBZkNFYWVrRnJsSDc0a25HdGJrVzBCN2o4dnJjdVV6WXZtRU12YTdmZEsyXzdJa3dGMTJ2WmRqQ1pudw?oc=5",
-   "summary": "Nasdaq Futures Edge Lower Ahead of Nvidia CEO's Senate Hearing and Key US Jobs Data This Week Kotak Neo",
-   "published": 1796291000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796293877,
-   "id": "3ec2828d6ad38248",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bb23a3641af33a06": {
    "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
@@ -1724,28 +1603,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "02fb39a31c9ea142": {
-   "title": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHJFNWQ5NDBsNl9qQmhDcS1vZFpjSjFaQkVyWW1CNy0zODl0Z2gzQ20zcGpZWk5OX1kxdFZ6Mmp2aEJJUTJOalcwVEtLTkhPUFFEdUF2Z25NMDQweW5rdWl0VVhDNlZYdTVnTTJRZ3JJME01eENCXzBlYVBJWnJKTGtQQjlUZ1cxWjN4anhIYkZXYVNMVEtVUDl5NXBFQTZ0UVRIWXU4VlFFSDBMZGRlRTdxM1NWcFR4eDRiSkh3?oc=5",
-   "summary": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B Anadolu Ajansı",
-   "published": 1796291318,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796296263,
-   "id": "02fb39a31c9ea142",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c10acf153844b4fc": {
    "title": "Solana fell 2.39% as $12.29 million in long pos... - Pluang",
@@ -2921,23 +2778,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "2434e17196d026dd": {
-   "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42YUdGS3VxbmZLWUt4Z21tR2JtMXRQZ1hwRWZEcFZiRTZnOHctUWZEaGtQOEt6ZmtfRmUtOWpPZzlJNktKRlZQWHZVVGtTcDRKUmJiMGJJZFNfYm5YZkt3dGRkRkM4cWd1VzhhRnZqSdIBdEFVX3lxTFB3R2FLSVU0bHg1bjdMc0VJUERHZHNlX2JNUllQYjdfMEtyYXRuYTVhUG95b2x2TkNZQzdoU19LMW93MXpxNlVLcHNCOTdwS3JvRzRQZE1XYUdOX3Z3ZVRyOWxsS0ZZT0x4Vi15ZEdlZGZacHpi?oc=5",
-   "summary": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision CNBC",
-   "published": 1796291299,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796298661,
-   "id": "2434e17196d026dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "bb524d9999215689": {
    "title": "Stablecoin Supply Dropped By $14.6 Billion During the Past Month. If History Is Any Guide, This Happens Next. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPX0FmbjhRNEJoVUxwZF82bVRPRGpPNkVoMXB6SW82YUNyem44V0ZTY0V6NVl6SWxCRTNFS3JNYUY1ZE8yV2VUS213T2E4LTFSQngtWWc2aG9fbWotUHlmblNMQ21vaThsZ2c2RnVRWEJvWFZQa1VwTndfck1PT2thRGQ0UDNVbTQ3b05VMG96SjhTV1hkS0F6ajNVT29YNmtXRWcxMy1ZZXdWdmpYRlBCSE5HVmdZZW9tYkhGM3owOFpublRVT2pua3hSVS1NM1ZtbTB2S01lV3FUZXo4RldNaHhJNjNGSGt0OUxoNTZObEtwanI0TjFhZmloYV8taXBwYVlFQ2hfXzJXQjdGdXpiRGhRN1BCZWVKUTZKTg?oc=5",
@@ -3030,23 +2870,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "d6db6e8237c0c465": {
-   "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3R2FLSVU0bHg1bjdMc0VJUERHZHNlX2JNUllQYjdfMEtyYXRuYTVhUG95b2x2TkNZQzdoU19LMW93MXpxNlVLcHNCOTdwS3JvRzRQZE1XYUdOX3Z3ZVRyOWxsS0ZZT0x4Vi15ZEdlZGZacHpi0gF0QVVfeXFMUHdHYUtJVTRseDVuN0xzRUlQREdkc2VfYk1SWVBiN18wS3JhdG5hNWFQb3lvbHZOQ1lDN2hTX0sxb3cxenE2VUtwc0I5N3BLcm9HNFBkTVdhR05fdndlVHI5bGxLRllPTHhWLXlkR2VkZlpwemI?oc=5",
-   "summary": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision CNBC",
-   "published": 1796291299,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796299293,
-   "id": "d6db6e8237c0c465",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "63debb1355d28853": {
    "title": "Why is bitcoin down today? It fell below $53,000 on AI encryption fears and Fed rate-hike bets - Nacionale",
@@ -5163,25 +4986,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7f5640a058afb830": {
-   "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
-   "summary": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday WSJ",
-   "published": 1796291220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796303463,
-   "id": "7f5640a058afb830",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8227151f5fc07f22": {
    "title": "Bitcoin plunges after encryption warnings - Semafor",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXFGdWRuMERvRUliUkt3T2NpR0M5XzlaQW9jTFpiZmc4cVRqOWJUUkVSMm1Xb09Ga2cxV0JLTWJvdlNzeHg0Z3NJdzU1cUtHRGY0ZkxtSHh2VmYwVmtfaVlCbmRiemxGRzFSUGdkaGdCSzN3QVp3TnFMUnprbWc3elNJVzQtMFdxTGFpUA?oc=5",
@@ -5832,25 +5636,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2d0a3a87de21e726": {
-   "title": "Solana Plans to Implement Post-Quantum Asset Protection on Mainnet by March 2027 - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlp3cFpLZTcwUFMwQjlfVkFxN19Na21KMVczX21XZUE0RHdVR0RtdlhXMm9VSUhLaWlORWNYOWRFb2d0ck9WZFhiZ1RWb0JydHV0Z0FCZnVrSU1hTFI4Vk05cDlQV2kzZjhNaVRqMTZHbExDdWMyOTZtSVlOUlJPb3ZoT2ZLc0VDNENWd0FQbElSRjd5dFd3UUVaa3RsenNILXlaSEhNMXpMZw?oc=5",
-   "summary": "Solana Plans to Implement Post-Quantum Asset Protection on Mainnet by March 2027 Incrypted",
-   "published": 1796291088,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "2d0a3a87de21e726",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "62e71409673edfb7": {
    "title": "XRPL operators abort on-chain lending at the eleventh hour - Protos | Informed crypto news",
@@ -29873,7 +29658,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c4edc8124a7d7639": {
    "title": "Wall St Week Ahead-Fed interest rate outlook set to test US stock market's rebound - www.marketscreener.com",
@@ -59520,6 +59305,105 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "38e9e8c73f68a188": {
+   "title": "Binance co-CEO Teng: Quantum computers not a threat to Bitcoin, Ethereum - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1c3d1pHU3pVb0ZSSDRlR0pOU2VVU1ViWWE2TUluMURneHpGSDJJZjAxSGRoVXh2OXlyYW1TQ2VhOTNEUnloOEt2amNvMTUwNW9OTVhCa1g0U3JxZ0s1YXBfbi1xQWhZd2NuM0Y3ZFYzZ3FMZll3bGFjRWlYcXE4bFBpZ2NWX3VueXQ4bGpITUZZQndYZ2I0bHdPLW40a3M?oc=5",
+   "summary": "Binance co-CEO Teng: Quantum computers not a threat to Bitcoin, Ethereum Crypto Briefing",
+   "published": 1796463719,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796464135,
+   "id": "38e9e8c73f68a188",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8b3b03a1da057ac": {
+   "title": "Binance Founder CZ Backs Bitcoin, Says Holding Pays Off - Coindoo",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbkdXSmRhZHZiR1YyRUN3dy1zZmpMQlhGR1hXNk1uTEE0ZmVMS3Eyb0NKU0plX1FON2dUUVNueHNXTmdiY1NZN2Rqa082bmZwMXNMSkRBMDlmNXFZTE5CZGwtb2lCVFdXZU9JbC1xb1licjRrT1hMXzc0cS1zeDZROA?oc=5",
+   "summary": "Binance Founder CZ Backs Bitcoin, Says Holding Pays Off Coindoo",
+   "published": 1796463959,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796464135,
+   "id": "b8b3b03a1da057ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00b0133a20f0b082": {
+   "title": "Mike McGlone Says DOGE Should Go to Zero So Bitcoin Can Find a Bottom - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWtFTmk3SlV5bjQ4U0RqM05JNy1CZ1BaZEd6ODhTSG5YUk9zQkJLN1Fyblo3M0dBTGFSMzdWV2RteU0xWFdqLXppYnAwdW1xNXI2aGplc242b3gyTGJfYmdyMjJqWnBmN2pMRGVFQ2ZzaENQdmNZWGRURXFrWU43bUVKVlpTaDI1R05Jak1JMWxmZFJ0M2lJVHJGTThrU19kMXdZWk9n?oc=5",
+   "summary": "Mike McGlone Says DOGE Should Go to Zero So Bitcoin Can Find a Bottom CryptoDaily",
+   "published": 1796461200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796464135,
+   "id": "00b0133a20f0b082",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a35373dfce24aa90": {
+   "title": "XRP News Today: Sharp Price Drop Meets a Major Ledger Security Update - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONEhDZW1ReFlwb1RJOTlidElkQ1FqMXNyb2RoR3QyV0txQWpwQXRQZ05qQ0lJQWtWWVVyLTBsQ3FDNmd5akxxS0d3OGFSaXc1bjdHclRSS25xTXlQbkFzNEduMnB1VHF1UzNLVUdNelFuTGtqTF9iQkdMekJ3S1EzUWFPTFFoY1JUOXc?oc=5",
+   "summary": "XRP News Today: Sharp Price Drop Meets a Major Ledger Security Update CoinGabbar",
+   "published": 1796463000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796464135,
+   "id": "a35373dfce24aa90",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7d4a91b132820b1": {
+   "title": "Second-Largest Bitcoin Company Backs Off: Nearly $1 Billion in Transfers Draws Attention - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGFNREFTbjJEWURGSmU4aDJzVTY0ak1xOXlQbVZVNk45Zmhoam1MWVBUS3ZiZ29HbWRSWFlSTmpqOFhGYXpiVTJuY3YxWVZhTHZKNEpaeVROWDRzQ29oVndQVDBWYkFPUnkydmpxeFlfVDR1eUVQZVZTVnRuckN2a1NUNUREVWlScm11aFdIWnlUWng1YTZBUFhURTY1R0hhT0htUmdZV2IzczdzMGpoTm43WE9NVW9RRE01NUd5eGRLZ0E?oc=5",
+   "summary": "Second-Largest Bitcoin Company Backs Off: Nearly $1 Billion in Transfers Draws Attention Koin Bülteni",
+   "published": 1796433300,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796464135,
+   "id": "d7d4a91b132820b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
