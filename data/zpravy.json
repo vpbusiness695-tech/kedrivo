@@ -1,43 +1,5 @@
 {
  "articles": {
-  "2e73d46635c6b4cd": {
-   "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFd2bFlDMmdxZUpldklSZHJ6OVVxei1hNk1Iclc5QmVDVGsyV0MxdDYyZ1BUWUFIUXY1UnFHdE5XbkpHM2tLTmxNR25zaFltS2hvRXNfSDhHalYtc2w5S09KVjEyZ29kX1ljMWRDZjNNVGxRVnNsMEVVZUhWa2VhcjFhbGtlbHgzcktNd25jVFh4eVk?oc=5",
-   "summary": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. The Motley Fool",
-   "published": 1796258280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796259061,
-   "id": "2e73d46635c6b4cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "ccac6d0baaf4e33c": {
-   "title": "What Stellar Would Be Worth at XRP’s Market Cap - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1ZwV0hDbDR0N0I4NnBnbkRyeGcyUlAyTDRKT2txaFRNdk1mWV9BS2t4a2xteVRDcXVaSDRYcUd0ZDJhZUhTdFRTY0VxbW1oSlg2N1laNFd0enVUTXcwbjVjbXZsbFFoQkUyRWlydlhUVWF1d1ZyMG1RbENNSUxXVWFPOGZwempMTW5KLVB6QTk5YlZCTTRqYkhrTFFOVUxwb0tNMVR5cDI?oc=5",
-   "summary": "What Stellar Would Be Worth at XRP’s Market Cap 24/7 Wall St.",
-   "published": 1796258340,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796259061,
-   "id": "ccac6d0baaf4e33c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "4efb2b0a86a207b7": {
    "title": "Cardano founder Charles Hoskinson teases a new era announcement - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIakZHR1pKMnhyc0JITWd0bGdHa1VLUFlud3l1TjZaTTU0MGRtM3BGTzVBR1A5VVM1QTNDRXpqZG9icTF5aUVzdGhIblh0aWJyR2V6aG0xT0FSeElRYzFRN1N3VUJzbHRLd0Q3eXZkU0lhS0FVUjM5SlVHV2J3TFU?oc=5",
@@ -1578,25 +1540,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a2cc99c24b93f5f5": {
-   "title": "BlackRock’s Seven-Chain Revenue Table: Hyperliquid at $748M, Ethereum at $207M - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJc2dldmhhY3NYMUpuS01JT1VzQkRPSmliT1lodnMwMjJHQ2lmZ1JCa2JYZm1HSDMtSTdnS0NtazJZWU1pbENralEzZzRaLTdZaWtmNXlQVmpfdw?oc=5",
-   "summary": "BlackRock’s Seven-Chain Revenue Table: Hyperliquid at $748M, Ethereum at $207M Cryptonews.net",
-   "published": 1796258100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "a2cc99c24b93f5f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7b5063b5136d3f6a": {
    "title": "Where are Ripple, Cardano, Solana price heading now? - FXStreet",
@@ -4142,25 +4085,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ee5afe25aeb17543": {
-   "title": "Dollar rallies on US growth, interest rate bets - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
-   "summary": "Dollar rallies on US growth, interest rate bets Reuters",
-   "published": 1796258400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796278868,
-   "id": "ee5afe25aeb17543",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "72de038b94220abe": {
    "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’ - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0czNm5EeXk0QWpvclF3NE0zQk56NXM5UWF5blZjMUxEcHpoMnQ1VmZhdGlCWGw1VFE2Zm9JdVgySjN6ZWFFaFNMSk43WFlORThxNGMxa0F6YTI5eWp3cENST0NQZzFCX0lYNUV4eTRwSkpUVXNzM2pNZHROQkplMUpKaS1wa1FOQzBMempscWRGckRx?oc=5",
@@ -5159,25 +5083,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "bcd00cc1a503a3d8": {
-   "title": "Dollar climbs as traders bet on US growth, interest rate hikes - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2FTSlc4NzQ0NkZGN2hPNWx6VHlpU3JPLVNQOE5aaTZFczh0bHFHd1pSNlMtOFFoLV9jdVh4UzZESGJOSkVBeUFOOEwzQ0U0aW5nZFF1RnFmOEttZmhiRk82R0hFSW1PMHJERV9GQk9OUkNUVjY1aEhIUS1zcXY4R0ZpLVBSMUdCY1NCRm1rdVo5cGJOZDNCUGhCSVhOUQ?oc=5",
-   "summary": "Dollar climbs as traders bet on US growth, interest rate hikes Yahoo Finance",
-   "published": 1796258400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796281292,
-   "id": "bcd00cc1a503a3d8",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "664990fd507d34aa": {
    "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure - Bloomberg.com",
@@ -35730,7 +35635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "a0006d39ba4ba60a": {
    "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Business Wire",
@@ -36375,7 +36280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "40f4dcfebdceb9f5": {
    "title": "Ripple brings forward XRP Ledger quantum security upgrades - Traders Union",
@@ -36394,7 +36299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7869959eb15591c0": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -36830,7 +36735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4f3b3d6c7d5cc6e4": {
    "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37763,7 +37668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "aad337ab0fff2a02": {
    "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
@@ -40591,7 +40496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "afa97bb7c5760623": {
    "title": "XRP price at Dec 4, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -45208,7 +45113,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2dee1a76f9616265": {
    "title": "Tokenized stock holders on Solana surge 25.3x to 2.2 million - Crypto Briefing",
@@ -48558,7 +48463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "f08c99dc02963347": {
    "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny - Yahoo Finance",
@@ -50261,7 +50166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b0c84c3a27c91d8a": {
    "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
@@ -51025,7 +50930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a01d2e6fc1ab109c": {
    "title": "Dormant Ethereum pre-mine address wakes up after 11.4 years holding 3,000 ETH - Crypto Briefing",
@@ -63302,7 +63207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8d08749372e623ae": {
    "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
@@ -63767,7 +63672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d2bfd492a7ceb6b": {
    "title": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody - bloomingbit",
@@ -64644,7 +64549,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "78a2107628af7c4a": {
    "title": "Nvidia Stock Is Plunging on Reports of a Delayed 10-Q. Here's Why Investors Should Be Concerned. - Yahoo Finance",
@@ -64655,6 +64560,99 @@
    "kind": "trhy",
    "first_seen": 1796430674,
    "id": "78a2107628af7c4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cdb5c83adc957d04": {
+   "title": "Hyperliquid's $748M Revenue Tops Ethereum, Solana, BNB Chain Combined - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TN2phQ0hYc01laUk0Z2wxelVWZ3dHUTJQanpsc2N3QmE3cDZTeWh2dXh0QUVnUjVCdUEtSXZUVG1aem82NzdpaVVUdURQN0VmRTNleQ?oc=5",
+   "summary": "Hyperliquid's $748M Revenue Tops Ethereum, Solana, BNB Chain Combined Cryptonews.net",
+   "published": 1796358260,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796431259,
+   "id": "cdb5c83adc957d04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32d7507f9b590f52": {
+   "title": "Chainlink Labs urges CFTC to build oracles into its crypto market framework - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GWVBsLUVtbDFoSzA0cnhIaS0wTl96SjFhRVdXSzBzaDRGU21rTnVFb05Ic0xjS2dBd1QzUmpkN1dIVnR1UEtQTjhJVEFYdjFwZy1ZT0tn?oc=5",
+   "summary": "Chainlink Labs urges CFTC to build oracles into its crypto market framework Cryptonews.net",
+   "published": 1796427268,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796431259,
+   "id": "32d7507f9b590f52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d6b16d759ea49196": {
+   "title": "Binance deputy CCO calls for equal regulation of crypto exchanges and banks - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pbHM1X0l6LTJVUlNTSFRITWU3OC1wcENHb2VSNG91ajJyelVDYjFGbU1aSWRWZVFQVE01X3RxVW54MXhpaUZGUVcwWHFWY3VLNmQ4QUQ4MA?oc=5",
+   "summary": "Binance deputy CCO calls for equal regulation of crypto exchanges and banks 헤럴드경제",
+   "published": 1796425206,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796431259,
+   "id": "d6b16d759ea49196",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db3da513a5d41c8b": {
+   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
+   "summary": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know? Yahoo Finance",
+   "published": 1796426959,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796431259,
+   "id": "db3da513a5d41c8b",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d41ede058befe1b2": {
+   "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzNmZmF3V2U0ZDZsbDBWdVpSLVZiWjl4LVNZd0VCRlRGc0JVbzkxUXlMWDJ6MzFIbnp2b2pmVThkT0RYX0lmWC0xbDhOZHFmRVJvaGdncjE2Y21VUG5CWF9COFdYODBsN2EyTzdsamxxVmRQekQxM0JFTVZUV2RaZFpEWEhkX2h4SjZjMkFreG9LS282cVE?oc=5",
+   "summary": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting Yahoo Finance",
+   "published": 1796430000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796431259,
+   "id": "d41ede058befe1b2",
    "score": 0.0,
    "words": [],
    "coins": [],
