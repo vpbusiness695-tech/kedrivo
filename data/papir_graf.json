@@ -16,15 +16,15 @@
    "risk_usd": 23.07,
    "notional": 722.01,
    "entry_ts": 1796463657,
-   "checked": 1796469654,
+   "checked": 1796470272,
    "reason": "„Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com“; sentiment LINK +0,01 (7 zpráv za 24 h); trend: cena 7,490 $ pod 50h průměrem 7,984 $; RSI 14: 39",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.18,
-   "last_price": 7.431,
+   "unrealized": 3.35,
+   "last_price": 7.45,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2210,6 +2210,10 @@
   [
    1796466055,
    2312.6
+  ],
+  [
+   1796470272,
+   2310.77
   ]
  ],
  "next_id": 32,
