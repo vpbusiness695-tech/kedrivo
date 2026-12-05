@@ -1,22 +1,5 @@
 {
  "articles": {
-  "0ac44375bda813b0": {
-   "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHpwOWpjb0ZSRXlKUFA2cXhNSGxlRVBpdldvVjgzanRVM3lPOU1UblNFOVdWNHNOd1RaaklWQUhWYUNsSVdadzZWZ0FfZDdLQWViWkg2WkhRS1ZqQjVFQ2hWU0tXV1F2VThuaGJUX202NXFIeVdhaUttZFUybjhjcmlOTmRnckZwMVhDajdXS1YyeWZHRUNqdmFSOGo1ekxWX0pDUklyYUhuSWZVY29mM1g4TU84LWZOWUVNVWtEdDExRjZGeGxNU3hseXZBRlk?oc=5",
-   "summary": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029 The Motley Fool",
-   "published": 1796298902,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796299293,
-   "id": "0ac44375bda813b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "dbe8d4680c04dbcd": {
    "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
    "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37,162 +20,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b78a480d4834899c": {
-   "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe",
-   "summary": "The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.",
-   "published": 1796299200,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "b78a480d4834899c",
-   "score": 0.572,
-   "words": [
-    "buys",
-    "integration",
-    "partners"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "033d5664e59a50fa": {
-   "title": "Current price of Bitcoin for Dec. 3, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWWGNKbW5rR1dLUklLV3l3VVZRVTMxeXNQM0owWk13d2dCSXdCVUlKSWh4QnREWnNmTVdlUF9ZNWdXOFJvdFVoMVJlNE94ZG1rWWpFeHVndDMzdVg2VkhtNXhrMWtqSU0?oc=5",
-   "summary": "Current price of Bitcoin for Dec. 3, 2026 Fortune",
-   "published": 1796299200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "033d5664e59a50fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "957915c565d84068": {
-   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUlCcnBjNGpYQTRzVGU5TjBCMWJUUFp6emRUODItbXIyS0FzLXc2TmxiUmxJOGVUSjljRGhlZW02ZXlkVVFhdXpnVFp6aHhXS0Zfa29ybm9CTlB6OVphalhiTUJBOXJsTXBMbk9CVjNRY2xwQnQtMkhnQko1NUxDN2NSbldBY3JMMVNlUFdqbGtlclFkSFBJLV9FVzQ4Z9IBowFBVV95cUxOejVTLUxtb3BldmFSUW1wYW1NWFdxQjZEYXJTQWhMbWhUWFFYMWhLZ3FZYTA4WEVsTDRKNXdiZWNmM2tsb1l0cUVoRWFDdlkzNXhtTmRnYlZmNGNJTnVhZzgwdVVnbUFud2V5UE44UzZCT3BFWHZsdi1kS3Z5dy1SNUZ1Y1hlUmNaZHJJRlNpZU4ybFQtTFdwYzh4M0xKU1VyWjJz?oc=5",
-   "summary": "Bitcoin vs. AI: Inside the high-stakes competition for capital CNBC",
-   "published": 1796299201,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "957915c565d84068",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "706d0cd8618e43e3": {
-   "title": "Bitcoin plunges 12% on warnings of AI threatening encryption - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVG9oQUN1NFpLSlZsRXByMFRnVkZaSHJidjJIYUZVRzdVR1FGMThwMndQVGg2OGlHbTM5ZHhxVmlfTXVzb3FHQzA0U0dkd1d5aG16SmN4T0kwYUoxSlN3MnFqd3FCa0ZDN3dkVEg4LWJEb19WcFF4UUl6QjFzb3ZQeDNkTWRiSjF5M3U0RmdpLXNhU2RNVERsVVdZaHBmY1FfQWdR?oc=5",
-   "summary": "Bitcoin plunges 12% on warnings of AI threatening encryption Business Insider",
-   "published": 1796298840,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "706d0cd8618e43e3",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b1fec1ee0f9f2dda": {
-   "title": "Bitcoin slips below $56,000 amid quantum security jitters and Fed rate fears - Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWpILXcyUE5qQW9TMXB5UW02MHhhZENEc2RzcWtNeHJnaFc1NE5FbEcyX3BKazJmSk0zdHg4elNnNmhJNzFFUVhXeFFQVlRnNEFfM25ISjBNamR2Rm91UDg3NFQ2UkNzb2R5UmdYM0p6SThNMkk0WEJFYV81aGphelRsQlM0M29HQ1BGTjg1cC1jZFl3OXZaTTNOQk8zUEpEOTJVcGhLQ1B5US1aei12SFhCTGt6bWp5X29PSkZ3?oc=5",
-   "summary": "Bitcoin slips below $56,000 amid quantum security jitters and Fed rate fears Plataforma Media",
-   "published": 1796299006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "b1fec1ee0f9f2dda",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd9bff68a5ad91c9": {
-   "title": "Current price of Ethereum for Dec. 3, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ed2J6bmFMMHk3UTl3VGsxTU9LaHFnQTV3TUNiTUNhWnZCSnlzT05yREdhMHg5ZDBKMlBWUHYwT1JTWXFBeWVFOFhmdjVQazFCUjJGNl9adDhXSG16WWFYUm1JNFl3M3RY?oc=5",
-   "summary": "Current price of Ethereum for Dec. 3, 2026 Fortune",
-   "published": 1796299200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "cd9bff68a5ad91c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "1114cfcfb985319d": {
-   "title": "Key facts: ETF outflows; 1B XRP unlock; XRP Ledger post-quantum plan - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSEdCVmlVZlpIdlFGZmpvV1FFTkFodldiSzdOby1EYmJYX19RbndWTVp0OXpTbW5aWlJhWi02eWVMMXdNTmZwbU5yYjZqWWZHZm1TYk1sUnBBVEpGMkxfUGdiRFF3XzY4UDZNSjVKVlZYSnFtcUFZZWhyVHZBNEFqZi1YdGNhVkNZS052b21wWTh3bXlCZWZreldlMDNVWGN1Q3FrblZwNWJTcDZXQkdzc0dBS01ZMmJYNVcwekFVeEJfRElVT0E?oc=5",
-   "summary": "Key facts: ETF outflows; 1B XRP unlock; XRP Ledger post-quantum plan TradingView",
-   "published": 1796299200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796299859,
-   "id": "1114cfcfb985319d",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "170c29be73e1dc97": {
-   "title": "Dollar One-Week Volatility Breaks 8% Ahead of Nonfarm Payrolls and Fed Decision; Hedging Costs Hit Eight-Month High - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14WWVhMXVib3NTSkFiOGl1OGlmaGtYTkZ2cjdxZXoyQ0F3dDN6OTcyNGFGTkJIZWFvN2NzYzlEUWhyTHNhc0dVbXdVdkJyUzhXazduekZrSVhFR0VzanZCbmhJWVFQOVV2VlZFWFJPQUs3ellYQ3c?oc=5",
-   "summary": "Dollar One-Week Volatility Breaks 8% Ahead of Nonfarm Payrolls and Fed Decision; Hedging Costs Hit Eight-Month High BigGo Finance",
-   "published": 1796298900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796299859,
-   "id": "170c29be73e1dc97",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -359,25 +186,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dc6e392d624e00a7": {
-   "title": "OZ Community Sale Ends: Will Ozak AI Launch Before 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhyRmhEMjNDb1ROc3B3ano4X3JpZHE2cFJ5ekYtZGszSzRHeFlGVWExUFJIMG1MU3ZBaHZ0bnpmOVdJekpoSWV0YzNZcEZldVJpMGRmdGdSVDU5ZVJ0NkpnQTViZ0pTQnVZMEoyZC1mNkp6d092QU1ycnNKV0IwdDFPa2IzVkpFa09BNg?oc=5",
-   "summary": "OZ Community Sale Ends: Will Ozak AI Launch Before 2027? CoinGabbar",
-   "published": 1796298900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796300466,
-   "id": "dc6e392d624e00a7",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6c5b48bfdd9c5219": {
    "title": "USDT on Morpho Midnight Opens the Door to Fixed-Rate Products - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92WTdNTXphN3JwcTVXZEx1THg4ODZTcDJiYk5uUEQ0TnJzU2pPUk1tNGxSM0RMUVhRNXhUaEl4ZFQ5dVZRaWNpMjlVTGVrSTBiZjNaTGUwQlVvMzRNaVQ4MXJoTnBjekI3LXRRYWpn?oc=5",
@@ -392,25 +200,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab6ac0769e45f911": {
-   "title": "AVAX Sellers Push Below $6 as Aave Readies an Avalanche RWA Hub - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFNZNWxESnJUN3h3QzVfampiMXBMZUZXSFNjVGdyRVFSQzI3a0l5NHJNUS0tNVZlc0Ffa1YzVC0tN3ViY01TSm5oRjNTa1BZSXkxeGdYN3dES19vQS1Bcnp3RkMyM0JISUdKZURobTBaRnpnaTVFYW4xSF9rYWNkS2lhSDA4Skx1Wk9kOWRaT3l3X1NlTEo4djJOdEw?oc=5",
-   "summary": "AVAX Sellers Push Below $6 as Aave Readies an Avalanche RWA Hub CryptoDaily",
-   "published": 1796299200,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796300466,
-   "id": "ab6ac0769e45f911",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -709,27 +498,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96bb7c1b363f542a": {
-   "title": "Bitcoin selloff puts two-year trendline under pressure - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZi1ueTdOVF9nUTd6b0E1TlVHRnJIS2RPcHowV0laWFJ3c0tVSTgzbElpaFJ3aWJxdzBHRE9mWUJHc1lKeUw3SXhvTUxKV05YRzZqaTh4a2k2VGhHTmtzbUVWWk5rb2JoREVBc2ZKYk1xaGlKWlVaNTg4VnBBbm9VcDVLdlFSREpFd0FCSklIMGlMMHczUUJfUFVNdU11d3htbzJnNk82Y2w1dDBIVzBBYVpzMFlIWVBV?oc=5",
-   "summary": "Bitcoin selloff puts two-year trendline under pressure TradingView",
-   "published": 1796298847,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796301671,
-   "id": "96bb7c1b363f542a",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -2363,27 +2131,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "96c3b1c1a8550997": {
-   "title": "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUpkeFRnVWtjYTVnT3ExcFRiNUpyNkNUczA5ZFN1N2F0SEdqNTNNVy1ycGVmbzBOa05kYlRCRWdMNFdUakhtVkNtMVJiZ2ZEVjZMbV9jRVVEVVBhOG81LVdDZ1BmOGNXLWtBalNIdkdST0VPdVk3UXN1N0p2UXZuU1JrZ25LbUZXcjdadG1YTG52eUVzbVEwamlUZ9IBoAFBVV95cUxQYktiWG84dDZrSURBbEM4R2FJTG80Mnp6MXl1Z0hVb0dXWVZiMXFIODloM0RzVVozRnJxbFJwSDhvam1zTXF5WXNUMFRKX0RVT2J2VzZJajk0bV9RY3VWWFp4XzRTWVZOMFJ5VVp3akJJdkd6YTFZSFRLaHRIeHdtN0NSNXFXaVpvS0xlZS13dUcwWUZINWhDLUFOMTRqRXo5?oc=5",
-   "summary": "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next Coinpedia",
-   "published": 1796298698,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796305261,
-   "id": "96c3b1c1a8550997",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "11ff6c412eeb6b3c": {
@@ -16514,23 +16261,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2e01570903287f14": {
-   "title": "Upbit's Parent Co-Founder Files Resignation Amid Regulatory Hurdles - menafn",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZDBsQjA5N3hWNEtrdGR1dkZKY1lLU1gxU1RoV1hJbnN2TWMxdkdvekdicjM0TDNFRWpHdEtvOWtVU2xSTTRWWVJnWXNMbEljb2tuWVVKNm9LT1liZHhVM2FFQWt5cUZmdk9tTHJvd1FNQk14MUJiR2xLaWdhWmNOYmtuN1o5Y25oc2R5eEVuUjA1dUgzc01VUHBubDg?oc=5",
-   "summary": "Upbit's Parent Co-Founder Files Resignation Amid Regulatory Hurdles menafn",
-   "published": 1796299212,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796343068,
-   "id": "2e01570903287f14",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1da17e4a139621ab": {
    "title": "Watch Nvidia’s stock price as Huang faces Congress | CNN Business - CNN",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlU1M0Z1NDBSQmpGczZIcXRLeFA4TFlJdGgyQkZvTHRyY2R4WmxxTG1zUWVZYmN0ajQzc2NBMnhkZzZvdFRYb1BESEtsamlva3BJMTRuZ0NFVmEyYUFRNGRTcHdtUzVDVjVfaUtkTnhuVWJsYmpXX1lfQkY1UERsVVVPX2p5bURVNFBzUE9mVC04SjNpVDFZQkx3Yy1UMGlfbnhKSGQzckJtS00?oc=5",
@@ -21574,25 +21304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "43f0962ad98ebbe8": {
-   "title": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" - Agenzia Nova",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXZWc0FJOW5zMi1xNWxHQ2lHVVVrN2dpelBubldFRUd5Yi1KZG5SN2N1VkVOZm43b3JkWkpQZUxKSTRUVDBRekJFYXVUV29hSmszN1owbDhhdTUwUTB6LUY3Y19IdEE1b2ZwWTNXOTM2ZXloUHpTRVBFTkdrcjBrd0JnZGZZQTZPSDRpdUNFOXdSWVRpRWt2YTJzNXdvQ3BoUVd3UkdtMFJQOWlMR2JYcGpmZWF0TWF3ZnJLN24xSTZnZEVLTUVBTUdNUHBmVE0?oc=5",
-   "summary": "PoliMi's Portal to Nova: \"Cryptocurrencies ease Russian sanctions, but not dependence on the dollar.\" Agenzia Nova",
-   "published": 1796299263,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796365262,
-   "id": "43f0962ad98ebbe8",
-   "score": -0.537,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec62cf69a868edd8": {
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Lowell Sun",
@@ -47660,7 +47371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51025,7 +50736,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "83712f32e720a6f3": {
    "title": "Intersect weekly update #140 Dec 4, 2026 – Intersect | Building Together to Drive Cardano Forward - Intersect MBO",
@@ -51586,7 +51297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8e05b9608855659c": {
    "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
@@ -54763,7 +54474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d485b6401b59a65f": {
    "title": "Mike McGlone Says Dogecoin Should Go to Zero Before Bitcoin Bottoms - www.tokenpost.com",
@@ -54921,7 +54632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "bdda994e2ba8953f": {
    "title": "OKX Quantum Fund News Today: Star Xu Calls Out Rivals, OKB Price Next? - CoinGabbar",
@@ -56457,7 +56168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ae7853204226bdfb": {
    "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56785,7 +56496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "753956aab464cfbe": {
    "title": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina - Cryptonews.net",
@@ -57100,6 +56811,44 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "188861bb5a0668ae": {
+   "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaEh2WDZWU20wakxWMGwwT1FCMUxzOTY4S1hGZlUtdjZueVhscVZGWld6S3N4cEIzN3lFOV9BT3FKMFFWbW9OYnRJcm43enpCM0NWeU1GQm5XSFVEcGpaWmJ2UGZOS3lvUlkzTHFOYkFLYy1wSmJyYnZub1VYUF9jNG9TMXJVVG5rQ2NuQjNsTGs?oc=5",
+   "summary": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? CryptoPotato",
+   "published": 1796469900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796472086,
+   "id": "188861bb5a0668ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a6dd406e18145e0e": {
+   "title": "WLFI Price Crashes 74% in a Week Amidst Unusual Token Movement - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWTdkQWxrNzY3ZEcxQmo3a2oyS0tXRFQzOXVZbXBRcjRxNlJuTW12OHN3c0EyMm1BUWd5YWE2LS1mdTNISUJfLV83cmVVXzdSNV9QdG43Y1FwV3FrQzF1UWVZd00xWTFzYWZSRW9jWkZTblVoSXZrbDJISDl4RnI0Z2pzWDQ4NmN1aWE2RkxlYjQzX3dTQVJCLUJHRExSeWlsR2FWT2RyUi1SbkpyZjZDMEIzXzl3WlRM?oc=5",
+   "summary": "WLFI Price Crashes 74% in a Week Amidst Unusual Token Movement The Market Periodical",
+   "published": 1796389203,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796472086,
+   "id": "a6dd406e18145e0e",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
