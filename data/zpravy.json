@@ -1,24 +1,5 @@
 {
  "articles": {
-  "41d41284e9cfbbb8": {
-   "title": "El Salvador surpasses US in Bitcoin per capita holdings - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzWEZDVGJTcHM3U0RIbkpzR1lJSUpZQUJVZXJlSEZYYTh6T2JqN2ZTZGtMNTlCWWtLWDNxMXNoLWk5a2R2akZWSmdCdWpFUjB5QzdaZEhJZmtYZDFSMnR1eTBrY0k5S2N2OENHYXF3?oc=5",
-   "summary": "El Salvador surpasses US in Bitcoin per capita holdings Crypto Briefing",
-   "published": 1796256795,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796257264,
-   "id": "41d41284e9cfbbb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8e578aeac39e8c65": {
    "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5",
@@ -4552,27 +4533,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05d5107e04b7dbfc": {
-   "title": "Ether Machine Scraps SPAC Merger, Drops $1.5B Ethereum Fund - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdEdVWE1jNnE4SlZaZGRFdUdwNTJhSGk1M1FUb3g4V2V1ZjNWd3JhUW1oYzB0bHFJNnJvNnRXN1M1M1VZVk44WmNQS1MwaE1mSlg4bVo1Ni1hY1JVMTlJSWMyazUyM1lVb0JTYXRYQjB5aENPNkw0LXBrRGdhdFEtVWJLTC1sRHBVeW5FX1VZTFlYU3F4MEp6b1BTY2VNZVA0TVFuak9raw?oc=5",
-   "summary": "Ether Machine Scraps SPAC Merger, Drops $1.5B Ethereum Fund CoinMarketCap",
-   "published": 1796257175,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796280063,
-   "id": "05d5107e04b7dbfc",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "520c20d0dca460d9": {
    "title": "BlackRock’s first Layer 1 report praised Solana, but SOL remains below key moving averages with support near $66. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEdnT2Z2LWxYMXlkOUtVOTJTM3pKVUtfclJIRlJsOTVVQ2ZIUGc3cGk1a2JVbXNiUjNiNHFZc0FJNWdzOUNBZUhITThPMlY5X20yNXJOdWdLYUxXNkhaUWg2TS01ZERPMFJCYmR6YVlPYkx6Z09TNWtCZ203ZTZ5UkJnck9YZmMtcWM0dHJkYmZ5WFZERUI1UGdwYk5aUQ?oc=5",
@@ -7685,25 +7645,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed5ae057ee20921f": {
-   "title": "Dogecoin: Monthly Breakdown Mirrors 2015, 2020 Cycles - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdy1FMmkweGZaT3JaVTBOdG8yM25UUE5vMElqaVkxdk9OTUlpNDBWWlF0X0FXLUhHa2hIOWxKX05pSzA1QWNCMXhuTmZVc3RGWW9ia2ladFJ0UXZfSlRiZkp6ZUdqNjkzNVdKaWFwbExvQzVhb2wtZk9mNU9kZ0dXdGJ0ZXZHd3pNd0xNempB?oc=5",
-   "summary": "Dogecoin: Monthly Breakdown Mirrors 2015, 2020 Cycles blockchain.news",
-   "published": 1796257080,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "ed5ae057ee20921f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -52258,7 +52199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55564,7 +55505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bdea89bbc13778a0": {
    "title": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58160,7 +58101,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -61075,7 +61016,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "155fe0e1d5575e19": {
    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -63849,7 +63790,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63866,7 +63807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
@@ -64338,7 +64279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2869009967c866ec": {
    "title": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 - www.tokenpost.com",
@@ -64606,6 +64547,141 @@
    "id": "acab963a45f91bdc",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "82ada0b8b3c84aa7": {
+   "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
+   "summary": "Arkham labeled the recipient of 150 BTC as a Binance deposit address. Most of the bitcoin went to a different address that Arkham does not identify.",
+   "published": 1796429727,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796430052,
+   "id": "82ada0b8b3c84aa7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba9c7e96cbde09ce": {
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
+   "summary": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan CoinDesk",
+   "published": 1796428360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796430052,
+   "id": "ba9c7e96cbde09ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cba2151bdba450a1": {
+   "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkVkak1vUTdPeUVwSG9QSXltU3FPd2R4ckNpSllNRFYyQVVfMnE5SG04aTZWcC1sbHRjU1ZYeXpPZWxrTFBUR05ad1Jhakhwclg3Z0JwMTNhYVdyN3V0ZzFtVUxkX0QzLUpFNXk1LVhLOTh4SXVXbEpLeXdDZkRiREt4WFF4N3ZYZGJicE5YQ2FlUGw0cEFXaW4wYVBLaWh4?oc=5",
+   "summary": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater Yahoo Finance",
+   "published": 1796428800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796430052,
+   "id": "cba2151bdba450a1",
+   "score": -0.966,
+   "words": [
+    "panic",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3934827d9963003c": {
+   "title": "BNB Chain, Solana, Zcash advance post-quantum security plans - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYk9BSmpfRGdkRGVvQjRicndBclFsYVpmdXJRM2UtNjRteDdaNmNGVXZQcXoxZU1uN2hDODZtR0FQU0RTYldBU3oxUDhJLTdMZGtabkxxTGF6TllHcF9CZS1XSE5PRmNPTVR4akJ6RWpkN3JyRWVzTUhqZDByMFlMMS1GZVBPMWI2ZGM4Zk51LVFoYWNPRnlsRlcyak9McEdEa3ZmcFp5VFJwS0hpRzRXdjRoX3JNMTM5SlVhUEctMGM3RkVNa2c?oc=5",
+   "summary": "BNB Chain, Solana, Zcash advance post-quantum security plans www.tmgm.com",
+   "published": 1796343686,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796430052,
+   "id": "3934827d9963003c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ccfbe183be58dbe6": {
+   "title": "Solana fell 7.91% in four hours to $57.48, exte... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUQ1Q2FyakRnOEVwTUc2TklfMjhBLUlQcThsSW5HenVOWEdueEc0dGRHRjhkNmR1cWJwR29RUnhRaWo0MVk4N3htSXFfajJncS14dGJIb3Q5YWd4dVRuSWxnbWpOblUtZ0dNMTQtandwYlQ2aUdsY0FGTk1FNDdyV0ZhLTVjM080YWNSREhENkREMUZBQngyOTg0M2RDVjU5?oc=5",
+   "summary": "Solana fell 7.91% in four hours to $57.48, exte... Pluang",
+   "published": 1796429448,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796430052,
+   "id": "ccfbe183be58dbe6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eb1be659554271b7": {
+   "title": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZUl9SN2paOU81VUZTVHFyQmpzVzdxTUxGQW9Fcm5XM3NOajNFYjVXc1lGT3FMYnJvNWhKRFdadHdhczM4TlVhSExKcTVsc1FLZENoRkgwMnRyNUxtdW52U2NyNV8yby1zREJBNmYyMA?oc=5",
+   "summary": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips Crypto Briefing",
+   "published": 1796429721,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796430052,
+   "id": "eb1be659554271b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c060ec96d67692b8": {
+   "title": "Fed interest rate outlook set to test US stocks' fragile rebound - Charlotte Observer",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRTc3SjRPSTdGN1R2NEdpNllGek9VMGUybVRQVU9jOUM1S1FoalJZbFltelc3SUF2ekp1VnhkVlFtVjA4UXdOLUtwdGlJd253Q1ZOQ3ZUdmk4Mkw4UHcwRHZqNTZaSEZwTDJBZ19TUnlJekdwSHM3MA?oc=5",
+   "summary": "Fed interest rate outlook set to test US stocks' fragile rebound Charlotte Observer",
+   "published": 1796419140,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796430052,
+   "id": "c060ec96d67692b8",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
