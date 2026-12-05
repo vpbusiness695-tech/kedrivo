@@ -1,130 +1,5 @@
 {
  "articles": {
-  "bb23a3641af33a06": {
-   "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-   "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-   "published": 1796294280,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796294454,
-   "id": "bb23a3641af33a06",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b584210fb316be0a": {
-   "title": "Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVJCSHVWWnQ5M3k2TWszeUUzNjJDWFNUcWswSkpnR19ERnNkNU9HdlMxRHBEcWN6RE04TW9pRWFGWU1uY01iclVkOUJwQ1VjaURsU3FROGo1c3dpSW5CdnlOWjZUWFYyX3IwR3VBUGhEZ1pnX2pQSE9yTkhKQ0JMQ1o5SmRBeDlUY3dvQTkzLW9iUDV3d1hQRnY5eVA5bUdWcjktNDZoWEtZdkxVM0hEVEZDUm1ndmlqYlhnRkd0YXJabGtJMURmcm12ei04ZW92ck9z?oc=5",
-   "summary": "Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption CoinDesk",
-   "published": 1796293952,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "b584210fb316be0a",
-   "score": -0.716,
-   "words": [
-    "adoption",
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d36c179ca9bbaae3": {
-   "title": "Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVE3cnJEN0d6MXlnSy1kTnpiQXk3dEdaRTZwdnRSb1g1M3lLRDJYVXJIYjRNdFRaWjkwclFnUVZpNU9GTjY1R1Z5S1RvOXJadEhqUGN0Y2JXRnBzWU5VaktLT1g5dzJkM2RDNndkdnhKWVdQZ1pFdjE3bW1kX1B3NEtZZFdmdFdfWkQ0dEVSYXo5QUkzS3NJa29KYWx6T1RUMnV6WEhna203Rlg4TVl4d2gzcW1iZW5wS3BJeHdBWDVDbngtdkE?oc=5",
-   "summary": "Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption Anadolu Ajansı",
-   "published": 1796294200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "d36c179ca9bbaae3",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "70e06f0a4e27ae1c": {
-   "title": "Investor Caution, U.S. Rate-Rise Bets Drag Bitcoin Lower -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejFDLUYwYUc2Y3RDa2VSSy1uM3pJY3NPWnotOXRldkdscnp3akpBa1BqVnAzUlFsMnlfMUFGTnlhSzBBSTBlVWdaNVg0TjFSaHFIQnc1clVVbDM2VWdGcG55YzJBMncxYzlsU3NYOVhhUkthR3VaenNrZG1DZDZnNUxZUkVpSVltTm9iNTFiWW13MXRfZWlTZ3d0MTRaQkVPaUhfVGhoTQ?oc=5",
-   "summary": "Investor Caution, U.S. Rate-Rise Bets Drag Bitcoin Lower -- Market Talk Moomoo",
-   "published": 1796294400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "70e06f0a4e27ae1c",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f06ff2a803544a7d": {
-   "title": "Algorand’s ALGO Jumps 21% in Four Hours as Bitcoin Slides - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekFCaFZxMlRxUEhqV3M4S2NfR185TWVpRUlaWHh6RkNERkxsbnRWdWdkQXU4bzBrR3dYVWJxemJ3dFFzUm5HckxubnlET1dwbVduanJfdWV3XzdxRjU3UUxMMmVFWmh3c3dScGV5SzJGcmpqc01RWFdoVERtTGZCN3pHSlBDeHVsUUZzOFgxVWFNRVNrMmc?oc=5",
-   "summary": "Algorand’s ALGO Jumps 21% in Four Hours as Bitcoin Slides The Defiant",
-   "published": 1796294010,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "f06ff2a803544a7d",
-   "score": 0.149,
-   "words": [
-    "jumps",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5069f4744363804d": {
-   "title": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVGJTM0MxdDg1d05jeWVsNTh3UFVGUXJZZEJUSjVMTkxHTlJzX3pYci1NdHRNNTJSZllQd1FhamhHa0E4bjMxcVI5d1IzcDE2bGNETnhXSnRrR0U0bXlXb1RNU1NvSWlOeldFYzdncExSVEpDWmd1dWR0TQ?oc=5",
-   "summary": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash Crypto News",
-   "published": 1796293904,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "5069f4744363804d",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "02469e22b047fccb": {
    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
@@ -227,23 +102,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "413c0160e148853d": {
-   "title": "Why is crypto market crashing? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHBfV05IM1V0SE9aVDI3Y3NNYjNPb1YweXZTSHRuTWpDVjgtNkpiVm1mWnU5SWVoREkzT2pWeXRLSmJBNndDSjNScTdlUFpfeU5jU3JCWmhobmh1RHlvZWJjZ1dyenRfMkt2b19ZYTdDaC1SZzRPeTlBVC1MWWxmd09pWnh0bFM1T2wyN2JIbjRsUzhsSEphM3ZseENyVnJEM0NnUWxfckdibVFRamZPVGY2OXg?oc=5",
-   "summary": "Why is crypto market crashing? FXStreet",
-   "published": 1796294094,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796295057,
-   "id": "413c0160e148853d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0c11f4b3d1b054d": {
    "title": "Solidus Labs Powers Real-Time Surveillance for BingX EU’s MiCAR Compliance - FF News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2E1NlpVNVQtNDdrUmFYbGFKSHBMcS12RTRySlZIRTh4dzZDWXROLXV1TmI2aUwxNG9kSDdzbm9mbUlhMENfak8xTHJVeFg0SHhocDRuM1BwNFo4Slc2YWZiSTdLa1dFT1d2R0pCTkhTWkxXdGJIbXRYSzI4WEd2dXJrOFBqXzdRSEJHS3hteDNoMXdhQVFyRm05NG83TVZ6?oc=5",
@@ -312,25 +170,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cab6123e09fbd6c2": {
-   "title": "Strategy: Bitcoin At Book Value, After The Forced Sellers Have Left (NASDAQ:MSTR) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzlaTUxPNGg1cEctSUYxUlNsTXhOaTFISFE3MFpYZTdNSmM1aU9IS1pQbXlmV3ZiVGs1SHc4SW1fTzNTeldxblpOWWpDM1RCdVpZc2t6MzBTZGlNR3V5VWVCUU9XRFFVcjR1SUZOYjBMWnFBZ085X24xcXYtZzBGZ0NPeDc2R1JQSVAxeDhfMDBGYjVRZXRsTThOQnhZRHJHemhqV0RVbWJKZw?oc=5",
-   "summary": "Strategy: Bitcoin At Book Value, After The Forced Sellers Have Left (NASDAQ:MSTR) Seeking Alpha",
-   "published": 1796294419,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796295700,
-   "id": "cab6123e09fbd6c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -587,25 +426,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "b37a85447cd9ca21": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGdhaENld3Z6RG1fTjMyaC1JWE1OVUFLeTNGYmN5cll1N2oyNGtSamZnVW50dGFRS0ZNX0F2bWdKQUFLbmNwUHg5V01PbVBTTVhtZGRad2QtdmVZcnpTTEd5SUUxWDNGOHo1aVV3N0VVbHdCOUE1YVNsSm9GUF9Na1V6RW96WnkzNlhoamk4LXIzdTlXNWQ5akFOclY4LWhjdkFCZUhYZjNHeGhUV3JJ?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 Yahoo Finance",
-   "published": 1796294342,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796296263,
-   "id": "b37a85447cd9ca21",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "a0fdf930772be6b1": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -2601,25 +2421,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "88f04d825a5401f7": {
-   "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3dQVFR4WWFMeGp0M2JfVFVfdzduUTFIMjBUZFVTLUVrdkgzQV85MzNDWmYyS2N2YkRPUk5zWmNFVmpIUmtETG1CbERORm1kZnF6WTBRUDZDRS11ajY5cVd2bTE4VWZtS3NjNC1vSEJ5aUJTMG5STlZqOVNDX1ljcXpUam5YQjR3MmRKUTVfSjZkc1ZmNTJoUjFiamh6dFdUclNXQkhzM21tbzhMMDkwVWhwbw?oc=5",
-   "summary": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 Nasdaq",
-   "published": 1796294340,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796301073,
-   "id": "88f04d825a5401f7",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "60ffe82d15275e62": {
    "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony - Yahoo Finance",
@@ -10191,25 +9992,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "1ca8f7e3ee6ba339": {
-   "title": "Euro, British Pound Sink to 1-Year-8-Month Lows vs. Dollar on Fed Rate Hike Expectations - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12V0taMU5DQndFMFVseWRRMUtBdzFJNVRWMkswVEVQX3VYUjJETmR6RzJ1VkxIOWg2b25XeGxVVHFzSFpQTENsWHRNZHg0dEh6LTFSSTFGdnFSYnMybE1ueFplY0hFSXI1WlVOMjZFNEZ4VE81UFE?oc=5",
-   "summary": "Euro, British Pound Sink to 1-Year-8-Month Lows vs. Dollar on Fed Rate Hike Expectations BigGo Finance",
-   "published": 1796294160,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796316656,
-   "id": "1ca8f7e3ee6ba339",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "7b68cc2a690b3df9": {
    "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
@@ -25067,27 +24849,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "276cccfc65fde1c1": {
-   "title": "Bitcoin Falls, $53 Million New Buy: Company That Accumulated 21,000 BTC Is Back in Action - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeEpDRjRfR3k0MjR6ZzRyRURLNE1aVUVtUHk5TGI4Zkk2UjZIZHdXQ1RqYmxRZ3lrelR5NHc1MW9jdFpBTVZnWjdfRlVGUjVOd2gtSk4wanhWTldXX3N1VmFFQjFaUmFlZVBwbmk5dW5Bc29kdDdOS1g2dUFwcU1YMUNheFNZV1BiTnppSHhJUU84UzJhT2sxSnpCME1IQ0w2LVJEbEZPbnV0SVFROGhJSDRKTUhBd2JuSzZuRW1IZldVdw?oc=5",
-   "summary": "Bitcoin Falls, $53 Million New Buy: Company That Accumulated 21,000 BTC Is Back in Action Koin Bülteni",
-   "published": 1796293982,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796368861,
-   "id": "276cccfc65fde1c1",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a7352cf47738e2a": {
    "title": "Who gets paid when stablecoins reach Jamaica? - TradingView",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NuZ0FVbjFRaTRmRmtJS2FXNW91VUNrWU1vYXU2SkZ6NHc1LW5vX0RRVjhUa0kyc3lURDdtQ0JPa19MY1FucWtIbnh4RDkzRm5zSFhZLVBLZVJERmVlUEszQklVbGhUTktvdUc2aVZaRmwzWENuMnJvcUZ1WnNIZ1lJWG5vNFRfQnhxaHFHZTI3eHdDWGFYaWk0YTM4ZGhvV3I3Uk05MVFLQjl0?oc=5",
@@ -26645,25 +26406,6 @@
    "big": false,
    "cluster_size": 32
   },
-  "7d3258454ed0272c": {
-   "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbWtSdkpVcUxIT1ZMZ05najZPaWhhbGo5SURPa0k0OUdoTlpBbndCNTMwbTZ3TmpfajBhR3VyQlJTdmU3NmdmcVdGS1FDSjBBTDlVWlZn?oc=5",
-   "summary": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796294368,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796373657,
-   "id": "7d3258454ed0272c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "aab5d79a6db9eeac": {
    "title": "Sui Price Prediction: $0.64 tests the $0.63 pivot as derivatives lean long and trend stays weak - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzhJMWlOSGd3MUEtdmpNY3hueEFlM09icUlEOERGWHItRDhDbjVyTkJ1MG5waU9WOHVxMGpmQzRSQk85LURNWDdjampYT29qVXBpU2RrNXpEWm5xU2ZxWjlDa040bkUyYTN5UjdlalhIbnJVQ2hxVFVobU1haFUzZ1NON1ZQSS1QcGlGSFVR?oc=5",
@@ -26774,23 +26516,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "4d80229d5482c862": {
-   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
-   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796293980,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796374886,
-   "id": "4d80229d5482c862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 5
   },
@@ -38007,7 +37732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7f2368133b47b482": {
    "title": "Ethereum’s Second Post-Quantum Devnet Expected to Launch December 8 - TradingView",
@@ -40752,7 +40477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a46423d617947db4": {
    "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters - Reuters",
@@ -41212,7 +40937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0c02a69f375fa641": {
    "title": "Charles Hoskinson Warns Quantum Computers Could Steal 1.1 Million BTC - KuCoin",
@@ -51293,7 +51018,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "4dc8a6d75d3b6793": {
    "title": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
@@ -56684,7 +56409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d769f04edf0b8b57": {
    "title": "XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -58750,6 +58475,80 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "a84af7db7905aafe": {
+   "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGRWNGVmQmUyZ0hsQU05VFhPZGNUQzhseFhJc3dkNVc2QTNiRWtPVmlTUlZzRTB5OHptQlBlTDdnMUQyYUtmVWN0c24tWmlnUkRrWllRRHNpSWpFclp6RUY2bEYweTFMSTdzQWhNMnJhMmlDakRaSmpNWG9ENk1pUzRBcjZIRlk2Y0VTeElzMDlqcGR5UEo5TU5oTDdnb1A3RmJZ?oc=5",
+   "summary": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens Yahoo Finance",
+   "published": 1796458301,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796467257,
+   "id": "a84af7db7905aafe",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8681dda51734b94": {
+   "title": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcV82bnVwTmR4ZldpODkzV3o1TU5PcWRxTHhUZk9uZmZTcHk3VGJQRHQ3RTRxQ2RpM2dUdzl1ZGIxZlpraDZGVEhVN1BSMXZpaTlSUVJNZkI1eWZTMkFnd1IxZWdnWkUzbVFOT096dDJJTnhFMHNwYQ?oc=5",
+   "summary": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 Cryptonews",
+   "published": 1796466784,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796467257,
+   "id": "a8681dda51734b94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22ce85a7cda151e7": {
+   "title": "Programmable Shutdown: V4 Hook Platform Closes After Five Months - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2c2gzUjNyY1ZCMnRtWnVRbWNsay10X1cyZXdDSW5EdkJQV2tCNTh3eUQxYUg4Ny1GeTI1d3RHM0hVOU1ZVUU5WG5weTRwM3FhbGdfRmxGUnBNeTY5YlhrUlZsVUMxV21EVGRaYw?oc=5",
+   "summary": "Programmable Shutdown: V4 Hook Platform Closes After Five Months CoinGabbar",
+   "published": 1796466600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796467257,
+   "id": "22ce85a7cda151e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1655933b6ce2f85": {
+   "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5",
+   "summary": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead CNBC",
+   "published": 1796417803,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796467257,
+   "id": "c1655933b6ce2f85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
