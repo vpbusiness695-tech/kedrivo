@@ -1,60 +1,5 @@
 {
  "articles": {
-  "81e8f7a3e87a1cab": {
-   "title": "Lutnick Agrees to Public Senate Hearing on Nvidia Chips",
-   "link": "https://thedefiant.io/frontier/ai/lutnick-agrees-to-public-senate-hearing-on-nvidia-chips",
-   "summary": "The Dec. 17 appearance replaces a closed-door interview. Axios reported that the full Senate Banking Committee will hear from the commerce secretary, but the questioning format is still unsettled.",
-   "published": 1796259650,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796259688,
-   "id": "81e8f7a3e87a1cab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "832156bdc7f95d2d": {
-   "title": "US Private Data Center Construction Hits Record $105.2 Billion Pace",
-   "link": "https://thedefiant.io/frontier/ai/us-private-data-center-construction-hits-record-105-2-billion-pace",
-   "summary": "In October, private construction spending nearly doubled year over year for data centers but fell 10.1% for general offices.",
-   "published": 1796259439,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796259688,
-   "id": "832156bdc7f95d2d",
-   "score": 0.291,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3c8f7b50c2d8f1d": {
-   "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUI4aWM3ejN0cC02TmQ5NTRLYUVFUi1kM1dNQWtwRHhLSk1vWS1Ncnd3d1U0UVRYWm52M3daSnhCUlFXQ3lSTV9Sa2ZscTFzT1BtNTF6X2VFaFg0Qm1wMkpKX0MzSExuNTNhNUZVNzNWZ19EN3RBeGdOS3gtZ19QSkhfSTM3ZkpzNGo4MF9zajdLZUM4VzlCMWM3SkdEVnU5aXpJcTE0cw?oc=5",
-   "summary": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday WSJ",
-   "published": 1796259600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796260261,
-   "id": "c3c8f7b50c2d8f1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bcb4245d1b979594": {
    "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRmlFajZLQjRudDh6Ync5ZEJDdElaQmlfWmdQczZrS3RaR095cjRVdnoxcTQtSGFUN0FKclFJbnB2S2tteExvWW1hTFphT2FWMVpiN2JRRjlRXy1KZXpzMi01aXlFNXlUZDVtZkRHVDlyZ3ZoWGIxdFRabWJwQkJQc041NUdNc08wYnB5bFZCbWdHMmd2TGJFQUp5M3VLUlVwSmhIWUlmSEtOOEFZcXdUS3JhYnhtRi1nNlEtR2dKYW8wMVhUQUpEVkJYc2RrRFhOQWI3R09YODhWOHN4amZrOGJSWUUxZWM?oc=5",
@@ -66,85 +11,6 @@
    "id": "bcb4245d1b979594",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8d515eb6a43c0edf": {
-   "title": "Vitalik Buterin criticizes cryptography announcements for vagueness - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXRhMTFvLXliMV9SWUlvT0tRM1FBSUVFRHhhdzd0YkhVMmIxLUlaSy16TUdkT0VzX0RkOGM4MWVKRFZJRjh0ZXZzbDlJSExqcWZFZTU1NmVvdHlpODVjbW1lSVBkQjQ1ZnBHMFNodkg5bFFERWpoT0daX2s5UFRmeFBxTWY?oc=5",
-   "summary": "Vitalik Buterin criticizes cryptography announcements for vagueness Crypto Briefing",
-   "published": 1796259539,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796260261,
-   "id": "8d515eb6a43c0edf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3af8836d3325342": {
-   "title": "Dogecoin eyes $0.061 short squeeze – Breakout or rejection for DOGE? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNk9pRW5kb1IwRUhKWVR1SUlSd1N5YXhfSmJWOUR5RHdwZzJlRjhoY1dJcTNBWjRvRnZna09YQXlocDl3MEJ1b2trVXNtSnU0VmJwRFd1ak43dlFWbGhlRi1lamJUbV8ydW9rZUhoc296SXFzQl9xdWJ3Z2FmYTlfRFgwTm9pTDBVb3ZfYk5UdHM?oc=5",
-   "summary": "Dogecoin eyes $0.061 short squeeze – Breakout or rejection for DOGE? AMBCrypto",
-   "published": 1796259659,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796260261,
-   "id": "b3af8836d3325342",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "861b9cacf29c9a61": {
-   "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcURWd3F0NEdVZXRGX08xcURhM0N4R2F3RnRFc1JrT3RYTEFDOVZyRl95VldBdHN2Qzg1ZGdoNDBvN01HSTc4MFd5YzdaZ3FTbnBYLWRSM2JOZDlCY3JTUEtJS1k5NExWV3htZDB0a2JHc0xvOFZFeU9aTFFRZ25QempZQ1FaVXRaYi1EY1pHcy0yQzg1U0lKUEF3bw?oc=5",
-   "summary": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. Yahoo Finance",
-   "published": 1796259480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796260863,
-   "id": "861b9cacf29c9a61",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b4ee17b721662b87": {
-   "title": "Bitcoin Posts Eighth Straight Weekly Loss, Second-Longest Streak on Record; Four Bottoming Signals Flash and $54,000 Line Becomes Key - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHUkI1ZUZJQm4tOWVIcXRFSW9WSTZCUHBjVldSVEtaOGtfZHlsaWd1ajFsUFNkRTc5R3o1RWY0SG1WZlg3RWRJdnVpSS1fekx5a3cxZXAyWGxTOG5Wc0cwYllUbjB3STlzSmtGcTdnNVlPV0dkc0E?oc=5",
-   "summary": "Bitcoin Posts Eighth Straight Weekly Loss, Second-Longest Streak on Record; Four Bottoming Signals Flash and $54,000 Line Becomes Key BigGo Finance",
-   "published": 1796259420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796260863,
-   "id": "b4ee17b721662b87",
-   "score": -0.0,
-   "words": [
-    "loss",
-    "record"
-   ],
    "coins": [
     "BTC"
    ],
@@ -326,43 +192,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2b9a628ad1a9a100": {
-   "title": "India’s RBI Set For a Second Consecutive Interest-Rate Hike - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3psNlVCcjNsckNVSWtXdTZvcHJHOVg5dVU5S1REV2tGSDFSTXNqcGZlWmYtU3JfSldsYS1DTGFfTlZjMzQ1QWxyX1NzckRGWENBZmFjQkFRV1plWkhyNGZUby1mWU5pa2FMUXUtMjdWblpBemlOZFRNMDJWa09qSW9Bb2tSLTIxLS1kNXRoMTJ1NmhYQU95eXJacVo3OUpleHJBTFN4QTB2dTFzd3Y4?oc=5",
-   "summary": "India’s RBI Set For a Second Consecutive Interest-Rate Hike Bloomberg.com",
-   "published": 1796259600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796262058,
-   "id": "2b9a628ad1a9a100",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b31b239b35ce704f": {
-   "title": "Global Gold Prices Jump $52/oz Despite Fed Rate Hike Expectations - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFlXeW55R08tSDFVX0NiUkEwbHZTNUxZb251YVdwM3NtbkNBa1NXSGVUZ1gwdnFTcFNfVjczN1RSZnBYYVdiS1E2c08wT0VIWElXSG1TUm9fSmRFQXN4WWl1OUNiR3lmMURnT1M4VWhMelp3Rnc?oc=5",
-   "summary": "Global Gold Prices Jump $52/oz Despite Fed Rate Hike Expectations BigGo Finance",
-   "published": 1796259360,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796262058,
-   "id": "b31b239b35ce704f",
-   "score": -0.422,
-   "words": [
-    "jump",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "5ced3284b50bb0e4": {
    "title": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXhOdHp6eFVZYnlubTZpZ3BOZzB0M215c0piUVNQV1otcWhVVl9OREQ4NHcwSUZGS3Y0RThGQXh1QkZJZHBCRHB3RzJwSEdQYlI5cnphQ3lLOUQwemk3WUNqZVo5ZER1NDlwWWJVTUJQZm80aVlQbFFnTVJFTHVsanBKTmN6V1dmdWxLaERiSVRabGV6X2pMbzJGdmdXckNuVWd6QnUwMTl2UU9qZWduSjN6Y19hbENnRld5VzA4ZERIU1k?oc=5",
@@ -444,25 +273,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "c356d26a5456aec3": {
-   "title": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUX00wMFhvTUUwOU9SQU1iM19QOFJhTjVwb3ljWmtPdkZ1YUhDYlpjOW55Zk4tbTBfZ09KX2l3U3gyTGJpLTlBNHFMWUNkYnBwSmxfVjJEZHJLQWlrcUNn?oc=5",
-   "summary": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) Bybit",
-   "published": 1796259240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796263285,
-   "id": "c356d26a5456aec3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "3f32857221dcb1e9": {
@@ -715,25 +525,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "553a0969e40f06ca": {
-   "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGZSeV9Xb0J6UHVzS1lsblBvbF9ZckNDaTVjUnlsWjZuYnZwWDA0dGpoRlpjNjlyUUpXa2JOckF3eGprM1dfVDNpMXppZGNMMUtlbTltbElFRUs3S0pFUk1HM05CN0d4UnJPU08xM3dKM1FhblpmR2RGQWwtSDZRS0NMWEIzUnN5VExhR1BpTzY1RWIxN2c?oc=5",
-   "summary": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. Nasdaq",
-   "published": 1796259480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796265660,
-   "id": "553a0969e40f06ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "803a6d7bddb53985": {
    "title": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B - finance.biggo.com",
@@ -1840,44 +1631,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "87477760a35a2804": {
-   "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaDhuNHlxV2k5QVM4WjU0YjdUS0o5cFlFaFkwN09seXZIbURHM3Nwd1JzZnV6Y1ZsSmphMG5UVG1GczQ5THNkSHh4cUhxRzdZTWhMY0pZX2FyRGVBUmU1MjZOWGR6MkpwT2FFQ2xUYmllbEgweDRreWxjNFpoWVN2NWNvYzMzeHRvcEZIbllrY0lDdk9FN0ppZkdXWWE4QW9uaWdqakw0YnhRRWg0Vl92emlFMEI3MldrdmtPUGV5ZWhLdm14cDdyMXZpWXdoQUlTSTJXWmRETXRRZ3huTFlQNEc3TmxneV9JaUxv?oc=5",
-   "summary": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't. The Globe and Mail",
-   "published": 1796259499,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796271658,
-   "id": "87477760a35a2804",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "719df6464e891fb2": {
-   "title": "ETH price range on Dec 2, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3VtVUhsT0MwaDAyV2h5SjJoMEFqR29uQVRqN1p1LUI2eUJ6bDNQZC1iVlVmYTREdEpKR2lEcld6Ml9wbjltcU9ydTR2aE50VFk3UUp5MW1ZbzBwZC05bGo1XzR2dHlqcXRCa0JGNFNjNHgwcy1xTnEycVd4Z0FPUEswTEEwSzBKNUVvV0tfc19QNktFOXRLRXNZVHdiQmNsYlNPajc2LTVaQ21DMUVuR1hnSUs?oc=5",
-   "summary": "ETH price range on Dec 2, 2026 at 8pm EST Crypto Prediction Market Robinhood",
-   "published": 1796259600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796271658,
-   "id": "719df6464e891fb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 19
   },
   "b811ac2c30ab0e5d": {
    "title": "What Cardano Would Be Worth at Solana’s Market Cap - 24/7 Wall St.",
@@ -34123,7 +33876,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d267dcc0ffbd671c": {
    "title": "Fed Rate Hike Expectations Fuel Dollar Index Surge to 21-Month High; Euro and Pound Fall for Seventh Straight Session - BigGo Finance",
@@ -43088,7 +42841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cb28451ad9758e1e": {
    "title": "3 Top Price Predictions: Bitcoin (BTC) falls to lowest since August 2024, Ethereum (ETH) retreats to April 2025 levels, Ripple (XRP) slides to November 2024 levels - www.tmgm.com",
@@ -62067,7 +61820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "111b694b18391675": {
    "title": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. - Pluang",
@@ -62422,7 +62175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a2d87482d0d13f72": {
    "title": "Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper",
@@ -62633,7 +62386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d447051f3eb587d8": {
    "title": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Yahoo Finance",
@@ -63641,7 +63394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4737e34943676324": {
    "title": "XRP Extends Losses as Selling Pressure Outpaces Major Tokens - cwibc.co.id",
@@ -63959,7 +63712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eeeb24fa53cddd4c": {
    "title": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure - Demokratis.co.id",
@@ -63978,7 +63731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0eb48c129802a3ad": {
    "title": "Nvidia probe examines Jay Puri’s ties to former Super Micro executive - Crypto Briefing",
@@ -64570,6 +64323,178 @@
    "crypto": true,
    "big": false,
    "cluster_size": 14
+  },
+  "bc053125b61566a5": {
+   "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+   "link": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+   "summary": "On the original first due date, Maple’s marks put the tighter loan about a 2.2% XRP decline from its reported trigger if balances stayed fixed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796431811,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796432489,
+   "id": "bc053125b61566a5",
+   "score": -0.173,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "510d42c4fe3cf711": {
+   "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNZU4wdWVOWVE1OG1OQUYyT1BKWEdidjBVMEpIcDMxUFlXZnVQQXpLeHZDeGJ6YWh5UlFmemtpY3p2eEZEeWJyWTlwVVBHSFVvNGVOQlh2QWNYeVc5TVV6NGNBVC1DRUU2T2NILVV3MGYtc0Vfamowb2x3VUVUeElYbFkwbmpzTHlBTDRXelduaTRIVS1rdkR1cE1ZRnJZQ3VDMlgyaC1WU2d6U0hQVkRLc0V4LTduWEdLXzY1Mzcya1l4WjhRMXMzQmxhVjhmX3ltMXNFYlBUaVNSUm1DTFpFVnZxWWRfRzUtcWxGRG1HQ25BLTUtTndyMHc3NG9qYUJfNlV0MFJHRjI2aF95S1ltZXRKbU96d05TaVc4emJDdDFqMEN5cTJZTHJMdzhjQzdoTGh3?oc=5",
+   "summary": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter The Globe and Mail",
+   "published": 1796424638,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796432489,
+   "id": "510d42c4fe3cf711",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7de6ebeb28e03eba": {
+   "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’ - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQk5ERjlJOXJGbTY5ZWx2eFdac2h2WTZQT2RPbVZRQkZTZnhJdFlJM2NyZl93YXg1VjlwQkFpOHpFc0pOY21PMVlsY1dsNUlxa3pKOWN2RmJTOWxuYnB5bEFlamhmSVhCbm9IcjNaTUxHaVVjeDBOY3U0d29FSXRMUUYxVTROWXFkaGhFWV80N3ZIaG1XQWlYcml1RkFIbW9Na0FzVEQ0ZVpjblhtR09RM1lmcGE1R1h4WVBqQ1RjekpHUQ?oc=5",
+   "summary": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’ CoinDesk",
+   "published": 1796377281,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796432489,
+   "id": "7de6ebeb28e03eba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "479a458676040725": {
+   "title": "Can XRP Become Quantum-Safe Before Bitcoin? Ripple CEO Outlines 2027 Priority - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUdtMEFscmJvdzY1TVdiZmlYRXF6UTd5N25La3A0ZVZsZVk3eEs2OFA5YzlYTjFwWFhaTG5ZaXNHcmZKT0Q4OS1tRm1EWnYza2NQblRRZU1hckdiOVN4bllUY3NoUWdEWll5VEVFTXcwd19zOEFkdzNzZGM4WWxKbC16OG5ubDAyWU9TQUh2R2JhTy1DMUlYTV9rMFFBVzJlb2xZMk9pMmpxVUNoUHh4X1B1VmY?oc=5",
+   "summary": "Can XRP Become Quantum-Safe Before Bitcoin? Ripple CEO Outlines 2027 Priority CryptoRank",
+   "published": 1796428314,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796432489,
+   "id": "479a458676040725",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cb5dd56859e7a4e2": {
+   "title": "XRP Could Surge in 2027 as Its Ecosystem Expands - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ycTBwQVdSWXZydE85cWJVWlF6MldGdlJ5UW1JTS1DVUpuUVVTWUgxM2tQNWpiTHRIVWI5S1FwVjBHTGJqUlpKTVlwazVvVkhEUXZzYkI5Ykx6VEtweS1IWQ?oc=5",
+   "summary": "XRP Could Surge in 2027 as Its Ecosystem Expands cwibc.co.id",
+   "published": 1796430889,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796432489,
+   "id": "cb5dd56859e7a4e2",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f610257041b8bdf1": {
+   "title": "France brings crypto perpetuals under CFD rules - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjI1ZXkyYXNaQ1R0OGRkdE5ucmRhai1FdE54WlZjY0lWUmFoWnpaSThXQW8zam1iRnNOS1N2Q0hzcDd3UVN2TTVLWE9lZDh3Tm9nZFBpTktUclZvWlJ5eEpoLWwxbXZtVXE4WW05WmFISGlMVTBacTdaUDhKd3RLblBWWVU0cDZ5TzBWOVQ3NGw?oc=5",
+   "summary": "France brings crypto perpetuals under CFD rules Observatorio Blockchain",
+   "published": 1796421600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796432489,
+   "id": "f610257041b8bdf1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12a6365d60b42f88": {
+   "title": "Iran blocks withdrawals for three days at eight exchanges - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzQzTm9STEpnQ1BDUEhPYmJwc2EyMGg1ZXg4WUV6MTg1M2t3bHhmWGgwT1doOXBQVjZXSnB2RmZIX0JlbHpyQXRNalVfSHRiQjFIeWRycDVxNXA3Zzd1ZWFMVlB3X3dHS1pldndWbWg2S2MyWk9XUTlIZFdYQWg3UDVQaDhNMzJCNWVkREk4U2gzN1hlSV81Xw?oc=5",
+   "summary": "Iran blocks withdrawals for three days at eight exchanges Observatorio Blockchain",
+   "published": 1796385600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796432489,
+   "id": "12a6365d60b42f88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5b0ebb3e070f209": {
+   "title": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure - SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13OFo1QXprX3BkWHItNWVTSy1DazJ3YVFjVC1LNk1LNFVKUW1JUjFJODh5d2pZZmdfTnpTMFZIYVF2VkpPMU9Lc0ZrY3Y2eGFBcFVWUTUyak5Ja01rSjlKSmRiaWxRWXVZNnlvRVZB?oc=5",
+   "summary": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure SuaraGarut.ID",
+   "published": 1796428260,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796432489,
+   "id": "c5b0ebb3e070f209",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4b22cf59aa981b9b": {
+   "title": "November’s Weak Jobs Report Seen Slowing 2027 Rate Hikes - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakx0anE4d1V4d2prUmhob01CRUtEUk84RTBLQkVla19GTHZkalRUTVhYejRLNFFHS2dOR1pNVzRZRnc0MmV6OXRvNUN5Z2NPOTkzMXYycVI0RkZXVnMyZEV1a1BReTRIb2taeEVqbTZGMGRiTlJEdUdWck53UmVBeGZ6bDRtY2ptNThMMW81Mmx4NU9pZXc?oc=5",
+   "summary": "November’s Weak Jobs Report Seen Slowing 2027 Rate Hikes Morningstar",
+   "published": 1796413989,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796432489,
+   "id": "4b22cf59aa981b9b",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
