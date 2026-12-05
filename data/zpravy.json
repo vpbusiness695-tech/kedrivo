@@ -1,108 +1,5 @@
 {
  "articles": {
-  "370f087b539e40ab": {
-   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-   "summary": "Analysts urged Bitcoin developers to swiftly agree on how to upgrade the network against future quantum attacks.",
-   "published": 1796300484,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "370f087b539e40ab",
-   "score": -0.885,
-   "words": [
-    "liquidations",
-    "plunges",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "2cba47b4397e6a0b": {
-   "title": "House Lawmakers Say Nvidia Lawyer Contradicted Huang",
-   "link": "https://thedefiant.io/frontier/regulation/house-lawmakers-say-nvidia-lawyer-contradicted-huang",
-   "summary": "Ahead of the CEO’s public Senate hearing, House lawmakers raised questions about how Nvidia screened chip buyers and whether it verified where H200 chips shipped to China ended up.",
-   "published": 1796300745,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "2cba47b4397e6a0b",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3fd23675c9dafe47": {
-   "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
-   "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
-   "summary": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
-   "published": 1796300880,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796301073,
-   "id": "3fd23675c9dafe47",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80e0c9b996b148d0": {
-   "title": "Ethereum Falls 10.08% In Selloff By Investing.com - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDhaMzRIb2lOcjdUR3djbWp0WDlud1g4OUgyUWN5YVBRdkE2aXZWclRDZXRwUk96dzZHV0o4RzExM1E4WFhrOEFyTkcwcHMxdHc0NHozUTlhNGViY3ZWeVQ4Rjh4LWtTbjJVM2Q4V3doblZSMDdBMW9hWk1iQ3VaX1JrYzY1VnpoWFRsbkptUWJsUQ?oc=5",
-   "summary": "Ethereum Falls 10.08% In Selloff By Investing.com Investing.com Australia",
-   "published": 1796300520,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "80e0c9b996b148d0",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "selloff"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2016ed9b951fa95a": {
-   "title": "Bitcoin Plunges 14% in Single Day to Lowest Since August 2024 as Nearly 220,000 Crypto Traders Liquidated - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlVIekdFeENaY0E1bkR1b2VaWUUtYzM0T1dGV2ljXy1CaFdfZzlUTHlncmRvdzdoUm1zcEpjc01JSlJJV19rYWo5T28ydlNiX3RZbl9IdUFNaktrbnZCZXBRNDBUWVJZZTFTelRjUmhBcU5PaW9PSnpIekUxcmdkZ3A4di1Xa3EyUVE0MkMtZF9OdHVhVlVIdU02RW1QMHFTVkppVVJXS1podFE3?oc=5",
-   "summary": "Bitcoin Plunges 14% in Single Day to Lowest Since August 2024 as Nearly 220,000 Crypto Traders Liquidated TradingKey",
-   "published": 1796300862,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796301073,
-   "id": "2016ed9b951fa95a",
-   "score": -0.984,
-   "words": [
-    "liquidated",
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3620a124fdc2cb0c": {
    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
@@ -167,25 +64,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3f16f56d5eee9f0b": {
-   "title": "Solana ecosystem expands tokenization, payments ties in November - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2Ric3o4N25zZGJUQkZVZTNrMHFvMnU2dzIzTHhtSkhIMVdBUmVQSS1GejFVamx6TWlQenJLa3d2UVVyZVA3SXI0bnhoMHcxU193LWJBRFVZWTJDeV9VYVp6Qk1iU3dJc0hnMjN4WUdiYjF0QWR0dEpKNjVGNzNJU3VlYlVVR1BsMGxTc214a3NrMHk1Nk16TGUwSUUwZGZWY3B1Qw?oc=5",
-   "summary": "Solana ecosystem expands tokenization, payments ties in November Traders Union",
-   "published": 1796300974,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796301671,
-   "id": "3f16f56d5eee9f0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6cd96279481e0bb1": {
    "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares - CNBC",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
@@ -201,59 +79,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22f7824d66dce09e": {
-   "title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNC1yb2tZTDRmWHdhdHoyLWpaTU5QdGs3RldHaENwYklRSnVMYkFmSFNBZk45aGNDR1hMNXFFbjQ1d2VsanMxMFJwMGd3NC00RnNXT2dqVDQycTA?oc=5",
-   "summary": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock Fox Business",
-   "published": 1796300832,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796301671,
-   "id": "22f7824d66dce09e",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f9730d6b9246f68": {
-   "title": "Buying NVIDIA shares: order types and volatility considerations - Technology Org",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RxTDhUM3JsQW9qaHY5TzZTcEFqcVludWNTVWxoMktKbGJNcDRPQnRkSHBueDVVQ3ljXzRyMU9URXo2QnJlMlJPRGljOThOTTJ6ODllWXIyWGpweWJrcnF0SU5ldy1vamNGN3dYZnJtR1A5Snp3M1JjeHN6QmR4SURJY2JIN3FEZXJSYldqSnJRaDB3eDVXanZmWk1FbEZlYlBV?oc=5",
-   "summary": "Buying NVIDIA shares: order types and volatility considerations Technology Org",
-   "published": 1796301008,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796301671,
-   "id": "9f9730d6b9246f68",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d42054a3f10f64a": {
-   "title": "Morning Call Sheet: Nvidia scrutiny, Fed rate outlook and AI risks - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3prUHRyckVwNU1Yc0k1aTlWU1c3R3BuVkRLam5XSzgxU3FtQkQtLU5xTW02WDNTV2VmcURPeUdQdmhQM2hSOHMtSDE3Z0RaRmVXYlF5WFdZMlN3d01HSjBPVlI4dFllQlQzcE9VSG0temstUHpqek9Mc3BvX0RUZ0lManNaN2RoZ3hKbjB6TnRkRWY0MF9Tc3k0WFZnQVV5eVE0MEhZWVV3c1E?oc=5",
-   "summary": "Morning Call Sheet: Nvidia scrutiny, Fed rate outlook and AI risks CNBC",
-   "published": 1796300939,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796301671,
-   "id": "7d42054a3f10f64a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -372,28 +197,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5a26cf8eb651bc4d": {
-   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDJEU3hlLWhHNEMxUUlFcEhEaHpGS0NFS194cDk3bzVIQ2pLbG5pUHdlR0RRWlhxRGFZS1d5NG1ZV1VMV08xY1JIMHJWclZoTU9Jd3N5OHo5Z1pHT0tZLXNmUzNRbUI4QTFZNVY5NUlxSGhmQU85NElBTjlxa3VQUG1hZXBfVXFwOTRhZWFkUzZ0d0pkSkdnLUFTV0RrNzBOZ0xnOXBoYkRDek1qOUNVcGUxNDhqaWdhbFlGWEFIbGRsS2REeVVVS1poWERxd0g2S2RKYQ?oc=5",
-   "summary": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion The Block",
-   "published": 1796300460,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "5a26cf8eb651bc4d",
-   "score": -0.984,
-   "words": [
-    "liquidations",
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "26fe91e1bceb3aa5": {
    "title": "S&P 500 and Bitcoin outlook: AI worries and crypto sell-off test risk appetite - FOREX.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU0pzcFUycFBuUVBzdDRsWE1Pay1ERWk0Mkoya3ZqeG1NSFAzTlJoVVY0cnlqNkVKelRONmlCalFkcHFydUpxaWgtTk5IR0I2cG1LX2tuRk9WZGY1UFI3bFVPcFhMT0ZnUUNYeFRmV3Z2WEZUODVubGZ5SXBDbDRNWldSTjV6bkkxUGVJMlFvYm1CdklzekNJODJ5X3BKSVU2MFRoc1RVd0VPZk9aLXdWd1JaWTVBSTlPa19pWFRQajU?oc=5",
@@ -406,28 +209,6 @@
    "score": -0.809,
    "words": [
     "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52e8c3d4b4e4dd5e": {
-   "title": "Cryptopocalypse: Fear of Decryption Drags Bitcoin Down 13% - www.trendingtopics.eu",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hZGx0czZ6YV9EWHpMeXk5bVlvc19IVEdXMy1kR3NibzNla2RMTlhVSUJBSzdNbnRXRG8zUl9SREdwQ2hxNFljRXNUaWE2T3NGVXhOdHlNTjFwZEhTNkdmWXo0U2lZTENwcHoxZkpCZmlnZk9ZTHJRMlhB?oc=5",
-   "summary": "Cryptopocalypse: Fear of Decryption Drags Bitcoin Down 13% www.trendingtopics.eu",
-   "published": 1796301072,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "52e8c3d4b4e4dd5e",
-   "score": -0.678,
-   "words": [
-    "down",
-    "fear"
    ],
    "coins": [
     "BTC"
@@ -802,27 +583,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d6002cc3599859f7": {
-   "title": "Bitcoin Crashed Over an AI Warning That Never Said It Was Broken - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXVtSi1ZRkMxcElrTjg4SmFmUFNydS1tb1Z4dHBXdVpHSFVQRUhJeHlrMXZvQ1A2OTJXN0xTaHp5c3RNd3dVZEd2cS02V0tyaW93Vk0xSElDODUyN2V5VTlCUEtLVXltZVdrczRjWVVlbzJ4R2RYQVRtTC1qdFhDWXU1UU1qU3pPNTVuMnNCX29jd1RkTkYtNTI1cTM?oc=5",
-   "summary": "Bitcoin Crashed Over an AI Warning That Never Said It Was Broken Yahoo Finance",
-   "published": 1796301057,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796302891,
-   "id": "d6002cc3599859f7",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "154d1b06ea9e7e24": {
    "title": "Bitcoin Plunges to $51,000: How Much Lower Can It Go? - Benzinga",
@@ -1222,40 +982,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "c02292d3d116cf30": {
-   "title": "What Happens To Index Funds When AI Giants Lose Trillions? Lessons From Nvidia - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN2F3bUVvQUFUYmswY3d3TkxVTXFPa3NpekJfdWNlMEdiMEQ0T0E5bm5keDBpVkN4ZGhNOFdVTDlqZXdsQVZMdFBtOGJTRmQtU2RiV2VMWmlFU2FuV1laaXVINy13Tk1FcG5YclVQUTZveDgyTGpscUhqNlpKcGlMT1hDQlpYTnVQakt2OGs1b2N3WG9kRVVWM2lNb0g?oc=5",
-   "summary": "What Happens To Index Funds When AI Giants Lose Trillions? Lessons From Nvidia Forbes",
-   "published": 1796301000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796303463,
-   "id": "c02292d3d116cf30",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f51944f4b4f112b2": {
-   "title": "Prediction: Nvidia Will Be Worth $260 by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3ZzSXU2YVI3QmhnaWc4MFR2dXMtS01jaG52dk5MblB6YndkdDE2MGxXNjN2UkQ3ZTdwejJtN3ZrLWVxVkpFUzZsUE5mTTdTakR6VmFzQXl3cVZkZlh1eTVGRmVwNElOYTBweG9kQ0NfLTJGaWhRTzdvUF9hRkRaRFNRVnZQUU4xSVBYRFRLMWZvSTlJOE9tSzlGM3UzR2Z3SHc?oc=5",
-   "summary": "Prediction: Nvidia Will Be Worth $260 by the End of 2027 The Motley Fool",
-   "published": 1796301002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796303463,
-   "id": "f51944f4b4f112b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e037930f593fb24f": {
    "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path - Bloomberg.com",
@@ -1957,28 +1683,6 @@
    "score": -0.537,
    "words": [
     "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "466e18500fd8c9bf": {
-   "title": "MSTR Stock Crashes 16% as Bitcoin Plunge Exposes Strategy - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjlMOWd1bVp2MFNieHh3S1g5TWpKaFFLdnE2aTlvM2psa3M0NC15aUtJVkVSOUVPdmZsVExuWFJuVjRWbS12RVlhWWNINzFYQThacmp0NEc2OVZXMGxmeEFtcHhzZDNDSUZHdjhTY0tOTVk0cDBjbUN0YW1UTjQ5MmVjMVJhTVBvV3lxc9IBkgFBVV95cUxNYXFDUDFCbkZyOWRjNGxUVkJmSy02ejFiTmM3ZlYyT19wWmJhbDNtQTZmSWhud3hjX2V2ZkRMb01CV1JlcVpUUXlVeWZLVktQaG16SndNdVROcXlxVkMtS2JzTmlWdmN6MGdWcnhETjZCclNtcFJFZF9aMG1MYm41TkJaZmZOM0QzS0I1TU8yTkQzUQ?oc=5",
-   "summary": "MSTR Stock Crashes 16% as Bitcoin Plunge Exposes Strategy Coinpedia",
-   "published": 1796301025,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "466e18500fd8c9bf",
-   "score": -0.995,
-   "words": [
-    "crashes",
-    "plunge"
    ],
    "coins": [
     "BTC"
@@ -3397,27 +3101,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "94927ab7a9a4bf0c": {
-   "title": "Bitcoin is down nearly 60% from its peak. Is it time to buy the dip or wait? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUFqeVMwa0lkWWYzYTRmMS1LUWYyQkFmYWxaVnVJQ2VudzhteDM4OG9xalVLUGY5alAzTDMybkNRNGpnWVhEN3g5NUFKZ2JSLS1hY0ZOOU8xVnNzNGs2emcwSm5NV29CZ2tzdGo5QkN6WGk4Wmh1aklJS0VtQU5LTkgzM3JzNnZiWUNKQ3RPY3lWOXlCNnNUUlhkMXhrY0Z5Q1F5N011a2JkWlVrTWpDV1hmRTktdw?oc=5",
-   "summary": "Bitcoin is down nearly 60% from its peak. Is it time to buy the dip or wait? investingLive",
-   "published": 1796300819,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "94927ab7a9a4bf0c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fa8a1a586e06056f": {
    "title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOXMxbUdYVkE3WUlJaHdZby1NS3VxRnNzZFVweU5zNVF4elpKa2JEaFZ4Q1REVElsZmlCUGx3aXJNdUpCeHRTS3Fzc0pZQnhjS2Zrb0JNdk9oU3F4Y2lUNHlnS1kxNGY3NW5IeWlHY2YxR2tZeXBvMDZwbTFodDQ?oc=5",
@@ -3618,25 +3301,6 @@
    "score": 0.716,
    "words": [
     "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a0c4a70f871ddfd": {
-   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "summary": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop Forbes",
-   "published": 1796301000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796308865,
-   "id": "5a0c4a70f871ddfd",
-   "score": -0.537,
-   "words": [
-    "drop"
    ],
    "coins": [],
    "macro": false,
@@ -4282,23 +3946,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "1076c95492c39d2b": {
-   "title": "Compare Today’s Mortgage Rates - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
-   "summary": "Compare Today’s Mortgage Rates Forbes",
-   "published": 1796301000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796310092,
-   "id": "1076c95492c39d2b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "445793f0ffee5348": {
    "title": "Cloudflare Moves Full Post-Quantum Deadline Up to 2027",
@@ -28400,7 +28047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8cbb44804ca9f6d3": {
    "title": "Ripple moves its XRP quantum-safety upgrade tar... - Pluang",
@@ -33088,7 +32735,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "95d8a2a710fb70f3": {
    "title": "Soft November jobs report complicates Fed math - Charlotte Observer",
@@ -35573,7 +35220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1ec38e5b07c1e150": {
    "title": "Nasdaq index (Derivatives) Price Today | Live IXIC Price, Chart & Market Data - Binance",
@@ -36548,7 +36195,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "a33fe22f0d96138c": {
    "title": "Ethereum Foundation Urges Operators to Review Keys - The Defiant",
@@ -55930,7 +55577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ee309c926f9ddf65": {
    "title": "Campus Team Shrinks Ethereum Validator Certificates To 0.8MB - Quantum Zeitgeist",
@@ -56718,6 +56365,88 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "8e0037bd427248e5": {
+   "title": "Ethereum Jumps 2.09% in One Minute on Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOVjFfc01jUFdNRFg0X3Yyalp5WlNGc1EzTzMtRVV1ODYwYzRHRi14OFJ4NUhqaWhXbUNKYkpmbml2bXpoRG90clB2WHZ3OV90Ukl4bg?oc=5",
+   "summary": "Ethereum Jumps 2.09% in One Minute on Binance bloomingbit",
+   "published": 1796467050,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796473874,
+   "id": "8e0037bd427248e5",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f0d06196fce9b4fc": {
+   "title": "Crypto: Giants Accelerate Their Post-Quantum Transition Amid Bitcoin's Decline - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXNzeGk3UGJNaWJPdVVVYkdZRHhNTUVxY0NtSmozT0Z2Z1JKaFNMTV9JNUVRTkhrNkY4dHU3alRSN1hUZ0NnUk93SjBYa1ktc3FfaHN6c2hvbm10VmdSaXB6QkRPT201R200VE02OC11MnQ2by1VRVVKRmFWbXk4SFdyUkY2WjZUNDlDTWFyalhud3Zab1ZBMGllY0JESm5maE45WVc3d2FvY193RnFn?oc=5",
+   "summary": "Crypto: Giants Accelerate Their Post-Quantum Transition Amid Bitcoin's Decline Cointribune",
+   "published": 1796473327,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796473874,
+   "id": "f0d06196fce9b4fc",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f089cb766d97ab0": {
+   "title": "Billy Markus says Bitcoin’s current selloff dif... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGtjR2RmUlBiTVJKTmd6anJudm5PWUQyY0pRRHVNUE5ZQndsWVRnbFpvSUJ5bzdKeHFpRzNkLTMyTFVyNUdjTXhmZHM3ODA1emdNdGdQUDRmWUdwZVZGNkhhTktpS21BdG1zWVBZdmk1bkJNaXhTMV9GbVFGODB3dHNwNnkxWm5VV09TTy13eUNOYTdxdlcwQV9FUlV0ajB6QzVtZC1Pdzg?oc=5",
+   "summary": "Billy Markus says Bitcoin’s current selloff dif... Pluang",
+   "published": 1796471510,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796473874,
+   "id": "3f089cb766d97ab0",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "321958d6ae3ae070": {
+   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYmhOUE5IdUpOYWczUi1qaGctOGF2eFd1aUI3RkwtUi1TZ0pjLXMxWi05V3FlcVRGVXlCcnJsRW9TZlM3Y3FlaWgyRW9mYVVJaFE2Q1dOSzUyVGpySElvQTJFSjA1a1U0X3AxUVAwMFVzS1NRUFMwcENkOVRKSnd3YV9JWkYyeDgyUjdXMGwwYTdMYnVwZjBBd0hrM21nbHhsSHJEekdJYm01bTVyNzBLdEJuNlRPd3ZyVkpOT1ZTZTBfal9Jbkx5ZmNneF9uZw?oc=5",
+   "summary": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% Yahoo Finance Singapore",
+   "published": 1796473665,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796473874,
+   "id": "321958d6ae3ae070",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
