@@ -174,3 +174,13 @@ a stejný kód na denních svíčkách** (`scripts/backtest.py`: `to_daily`, `si
 Verdikt zpětného testu teď rozhoduje podle průměrného R **i** výsledku v dolarech (limit celkového rizika zmenšuje
 obchody otevřené vedle jiných, takže kladné průměrné R může být ztráta v dolarech).
 Živý běh se nemění – jen porovnání na stránce Zpětný test.
+
+## Doplněk 7. 12. 2026: Papír – denní graf naživo
+Nová kniha `papir_denni` (`data/papir_denni.json`, deník `data/denik_papir_denni.csv`) a modul `kedrivo/daily.py`:
+- jednou za UTC den (první běh po 00:00 UTC, stav v `data/denni_stav.json`) stáhne 205 uzavřených denních svíček
+  OKX (`1Dutc`) pro všech 10 mincí a spočítá ukazatele stejně jako zpětný test (`indicators_daily`);
+- návrhy dává `daily.chart_signals` – **stejná funkce volá i zpětný test** (`scripts/backtest.default_signals`),
+  ověřeno, že výsledky zpětného testu se refaktorem nezměnily;
+- vstup hned za aktuální cenu (= otevření dne), úrovně posunuté o rozdíl jako ve zpětném testu; časový stop 10 dní;
+  stop-loss a cíle hlídá běžná kontrola obchodů každých 10 minut (naživo přesněji než denní svíčka ve zpětném testu);
+- vlastní limity a kalibrace dávkování (z vlastních obchodů); tobě se nic nenavrhuje, Telegram jen hlásí 🆕 otevření.

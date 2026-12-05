@@ -27,6 +27,8 @@ BOOKS = {
     "odmitnute": {"file": "odmitnute.json", "journal": "denik_odmitnute.csv", "nazev": "Odmítnuté návrhy"},
     # verze 5: samostatný papírový účet jen pro návrhy „jen z grafu“ (živý protějšek zpětného testu)
     "papir_graf": {"file": "papir_graf.json", "journal": "denik_papir_graf.csv", "nazev": "Papír – jen graf"},
+    # 7. 12. 2026: papírový účet na denním grafu (stejná pravidla jako zpětný test „denní graf“)
+    "papir_denni": {"file": "papir_denni.json", "journal": "denik_papir_denni.csv", "nazev": "Papír – denní graf"},
     # verze 6 / A1 ve stínu: kopie papírových obchodů s posuvným stop-lossem (jen pro porovnání)
     "stin_posuvny": {"file": "stin_posuvny.json", "journal": "denik_stin_posuvny.csv", "nazev": "Stín – posuvný stop",
                      "hidden": True},

@@ -3,7 +3,7 @@ import os
 import sys
 import traceback
 
-from . import (alarms, bot, dashboard, emails, health, insights, journal, macro, market_extra, news, news_reuse,
+from . import (alarms, bot, daily, dashboard, emails, health, insights, journal, macro, market_extra, news, news_reuse,
                notify, prices, reports, results, risk, rules, sentiment, signals, sizing, storage, trades)
 from . import config as cfg
 from .config import (MIN_RUN_GAP_MIN, IMPORTANT_NEWS_MAX_AGE_H, IMPORTANT_NEWS_SCORE, MACRO_ALERT_MIN, MORNING_HOUR,
@@ -156,6 +156,12 @@ def run(now=None):
                     sh = trades.new_trade(books["stin_posuvny"], ps, now, "stin")
                     sh["trailing"], sh["orig"] = True, f"{kind}:{t_new['id']}"
                 opened.append(t_new)
+        # Papír – denní graf: jednou denně po půlnoci UTC, návrhy z denních svíček (tobě se nic nenavrhuje)
+        try:
+            opened += daily.run(books["papir_denni"], ind, extra.get("fng"), now, warnings)
+        except Exception as exc:
+            traceback.print_exc()
+            warnings.append(f"Papír – denní graf: {exc}")
     limits = _limits(books, now)
 
     day0 = risk._day_start(now)
@@ -174,7 +180,7 @@ def run(now=None):
            "hour_stats": insights.hour_stats(books["papir"]), "hours_blocked": sorted(hours_blocked),
            "source_weights": src_store,
            "btc_hold": {k: insights.btc_hold(books[k], _btc_series(market), now, ind.get("BTC", {}).get("price"))
-                        for k in ("papir", "moje", "papir_graf")}}
+                        for k in ("papir", "moje", "papir_graf", "papir_denni")}}
     sent_reg = notify.Sent(now)
 
     # 7) odpovědi bota
