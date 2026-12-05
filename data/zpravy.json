@@ -21,103 +21,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8e864c6f29283217": {
-   "title": "Crypto prices sink as US tech companies sound quantum-security alarm - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-   "summary": "Crypto prices sink as US tech companies sound quantum-security alarm Reuters",
-   "published": 1796283360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796284258,
-   "id": "8e864c6f29283217",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "944753fe4af2f354": {
-   "title": "Malaysia's First Spot Bitcoin ETF Debuts on Thin Trading - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXZOVVpiV19fbDlqakJOd3Q2R0REcDJTY1gwZHVKUmljYldjaGhFangyaUk1Y0RIUmNHeF9lRVhOdklKZ0lpNEtNeVBoR1E0T3B0QWVVZ0NVQWlEVTMxdXdGalNyTWctamVmUWRxbkNIeW1NbDdRcEhpR3FpanhvbThlVWYxZHNYbFpVSUhLbnVLOXNGVHc?oc=5",
-   "summary": "Malaysia's First Spot Bitcoin ETF Debuts on Thin Trading Blockhead",
-   "published": 1796283206,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796284258,
-   "id": "944753fe4af2f354",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d13278c2bb4e0faf": {
-   "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5",
-   "summary": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears Crypto News",
-   "published": 1796283420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796284258,
-   "id": "d13278c2bb4e0faf",
-   "score": -0.978,
-   "words": [
-    "crashes",
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ffb8afe791a961d0": {
-   "title": "Can Quantum Computers Steal Bitcoin? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaUgtX2xJUVE4ZzU5WjNiRzFZelJDaFlQMm9TbjYxM1dOQi1WcjNaZ09YX09XcnJfcmhfek5udWZvcmNuMGQyc0pCYUxKNWUyNno1Y1JJLU9hZWM3ekVvNkk5NG5YQVhnMGtQTS05THE4LURkR0syUkthWE1rcjFzStIBhgFBVV95cUxNV3lUTWNmd0RPemdXNWtKUDVVanowNWk5b3gyMm9yUjlMdEQ4X014SFlIRzR0a2lXWHlDNGtXeW5mQ2ttSGsxMVJTNmRzT3RXXy1RS19Yc01GUk9CeEZpT2hjTW11RmhRRFpRVTdPdWVqZ0VrNGM0Uk5aaXZHSGpEYjdvOUpjQQ?oc=5",
-   "summary": "Can Quantum Computers Steal Bitcoin? Coinpedia",
-   "published": 1796283442,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796284258,
-   "id": "ffb8afe791a961d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5eb85faa4ce5f935": {
-   "title": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYU5sQ2pNQXNFcWdQYWp3bUpPekY1QXlORTBFTWZnQ2Q4cEdkaTFQVXE2QUd6U2hKc1VaUWpaVUEzSU1vS2docDZxLXNmWGNKOTdXdFF3ai1VMXNnYkJVb0NheFUyX2dRek9pYVR4Znl1UlJ6cHRjNjJzRHhGVTFaMXMzd0ctWTQ1QmpDTzZnXzBEQldheG91Zzd5YUJCSTdkeTdyb2gycU14alF5OTk1NmdEcXMtcE5ReGt3Ug?oc=5",
-   "summary": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks www.marketscreener.com",
-   "published": 1796283556,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796284258,
-   "id": "5eb85faa4ce5f935",
-   "score": -0.809,
-   "words": [
-    "down",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "938b3fb92d34035c": {
    "title": "Ethereum price prediction: Could quantum security fears push ETH to new 2026 low? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnpzcU52emltSlg3YzBHRkNtZmJXNDFmMUFtQkYtYS1CRzV2OGViME9DTVMzXzEzVDcxM29yb2V6MG05R3lUdkEzRl9lT2xYWk1CNU1fZ3VsdWtOYmZKUVg0QXlzcV92RE9OSFBqMk93eExWQ3RTSEp0ZjJEa21mcUdFN2QtcUNDNUUzM3VNelJZX0JYOWFERmdR?oc=5",
@@ -234,27 +137,6 @@
    "id": "9b37007a3b3e96d4",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4f745c06731f10cf": {
-   "title": "Why Is Bitcoin Falling? Cryptocurrency Market Sell-Off Intensifies - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnYzNDlTV1ZraTJwYnh0dmJKWEFtd2NlSUlKRTBjM1ZSZldnckdYWlc2OEdZbzZ2Q2tlaFlFOWt0WHlxYUtkSWpBN0VNMlhhYjJHMTI2bDFHaHF4UTVFaFJ5d0FKY080ZzMwb240MVp3cm00TGNRejlvZk5UcjJJT29XOEx5R0Z4OG1STkNDeEJmVDhiOW9GZ3BNU0I?oc=5",
-   "summary": "Why Is Bitcoin Falling? Cryptocurrency Market Sell-Off Intensifies Kriptofoni",
-   "published": 1796283609,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796285456,
-   "id": "4f745c06731f10cf",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
    "coins": [
     "BTC"
    ],
@@ -653,26 +535,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6f2d9769dc456ff3": {
-   "title": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTU1HbFFHWFRfS2MzZ1V1alhqUlFWTUxRZWdfV2NWQnpjRG5PUmllN0wyeUdqNGM3UHJjTTZaWW9wM3JIMG9Nbllaalp3T3QwRnFEdWs5bDVxRHhlR0ZmUUlNM0VEd2lVakdHd0xCeWRwQkpINkpoWkY5R0QyWWt2VEsyNGtDTm9BUTR2ZzRuWW91OWRiMlF2R3p5dkt6Zw?oc=5",
-   "summary": "Fresh Chip Scrutiny, Hawkish Fed Rate Bets Bear Down on China Stocks 富途牛牛",
-   "published": 1796283485,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796286668,
-   "id": "6f2d9769dc456ff3",
-   "score": -0.809,
-   "words": [
-    "down",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a0d9f0bf5421bf54": {
    "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
    "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -820,25 +682,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "78d2bfd870c648f4": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOWnV5d2dYZXlIQWJLZktnekVSemxfczczTXc5allTRWpzRDBNTEtyMUFhNWZaYjlCOGRMVXRKa3RKTHZkRWlWWVBpM1RMNFl3VUtWUFNoeklXMm5iYlptSk5NbzBuYkNnSGxabW5ZNEFaUnV1U05VUDB3RmdvSy1sMzNvcnZhRlNVYkNWSmxNUkp0RDV2Y2ZldXN5OElnZkZpUDBnWFV3TThUWG5aTzFpYVNiYVV0VE1kZTZpN3BseEJSZFRZSFVoMGkwd0trbDlSOUE0ZzJmR0hhYjV2ejR5aW1ocGdBLVY4a2VfbUNNSzR2OEo0bnlhcGtfQVU5T2FLbHNKeVNBMzZXVWhqMTI4NVhjdWRiZW81OFV1WTd2SjI5LUlvWlE2UzhSckRjeTQ5blZIendCbDdmb216NDBrdHYwZjFCanlHaGY1cDN0bnlEbERpNy1iUDdtdVJSbkhfQ192UldTTm1MRVZ2NUp3bk42aE9zZXZaSHJzOQ?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1796283552,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "78d2bfd870c648f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "6ee841df828b4f05": {
    "title": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOVZ6aFVQNUdnR3NJVHlFcmlJTUpkNkY1NTNZN0trVlZodlVCUkxIQTB4RDFBd2ZjY2FSS1dQVkNRcjl2YUtuejRsSnEzc002Wng3bXhINllaNzEtUlpxMGNMTWxPdmdfSWppSDFqdVFra0dyQ2ViRk8xZ1E4eEVFRVREcEtsX1dNLUZ1Qi1CRy1NQTV5VjhhSHA5YmRxclFKTngyanZLdDF3NUlvWEktT1FvMDN2UkpqRmxHMURpTlFobkxpNHBvcUpWUGxqS0J3Rmw5QVp2eFhMTlRQcHN3eGdLY2V4cW83NFRmUm5GUVRnd09IN2MyUEhnc2YyMG05ODU1VGc3bnpiWGxBbjFONG9BRkJEQzZPQVFUU3loTWlldw?oc=5",
@@ -903,25 +746,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23f173e892d84236": {
-   "title": "XRP's $0.89 Quote Sits Beside an Observed Range Boundary in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIQTVpemE4MW4xLUc4NHQyRklJMTZSbm5UdlFCQUZLdnh4Z08wQkhpT0l5cnJzRndnTS1jZnRqNm80UWNwVklvWURXLU9xSUt5Wkl6SkpfTGZxM0VNbDZ0RjZSdFduQmJpUTNJdUZPU3k?oc=5",
-   "summary": "XRP's $0.89 Quote Sits Beside an Observed Range Boundary in CMC Data CoinMarketCap",
-   "published": 1796283180,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796287266,
-   "id": "23f173e892d84236",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1a9a1c6b19f4cbbc": {
    "title": "Bitcoin Falls Below $57,000 Amid Quantum Threat Concerns - ForkLog",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSURQR1lyRDdpMll3NGM3Tk1BU2RwVDlET2U5R0cwT3NJOU8wMTNvSW82ak5lNDJEbV9GM0ZrQTFxWExDeFR5TDgtNXpiMm5OTHBxVWVTZ2NqZUFwWnFXdW1qRXZFZWlfOVptc1ZpQzMteUNEQzZDTmM1TFNSR2NwX2VkenI?oc=5",
@@ -942,25 +766,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eded28ecd548c18f": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQTC0tbTJXcHNWbDJFY2NIZ1M3ZkE5WnQ0Wm1DM1pKQ1p4NGtRWmZpV0hZV3Bna2ZUeTRhNmd6TExBa0ZXaXpGS3cwT1FiZWVnWlhVS0FXQTR3MlhSZTRodWt5TXlpQzhwWGJ2ZkhIdVRLWnBSaGNCSjBqQkZmckVQc0trcXJVeU8zaWh6cVpyend1ZXBid2FsVy14SnJwNVFoQlVlV0p6ZE1zZXVCajhwLXVGaW5KYWdzWjFoWnNDekNaWXNLNmdZbU9tUFo1RmZVUVBjaDVKcmtVVVQ4czVJSEJsNU5yN2kzV0hFWGh4b2ptUVRBYWhHQlN1cWdPUTVEOUZLVjUyNlVuMVNBaGI4dW5Wczl5Q1QzeVBoYWVyWDZaNmQ2SldsbDg4a01qS2p2d1k2ZHdMdFJhU25COWdET3JwU1NHNUJCaUpDazB5UDVPeVdad0dJckMxZWxOVkxlSXdUN0VBRlhaQQ?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1796283500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796287854,
-   "id": "eded28ecd548c18f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "a7dbaa28d79d6dbb": {
    "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch - CryptoRank",
@@ -1195,27 +1000,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d56d4fe8a7ea8f2": {
-   "title": "Binance Coin Falls 4.57% in Four Hours to $536 on Dec. 3 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYTd0MlBZRU9aWnJoMlJXdkVwSC1XdjZJd3MyOG90YmMxbUg4RnZMOG1NMTNTdjl6ai1ta3ZLeTNXckp6cXk5alMtSlB2TzhGRDJuOXdBUWxFZw?oc=5",
-   "summary": "Binance Coin Falls 4.57% in Four Hours to $536 on Dec. 3 www.tokenpost.com",
-   "published": 1796283217,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796288487,
-   "id": "5d56d4fe8a7ea8f2",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -7502,25 +7286,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f00c1e2455289e4d": {
-   "title": "Upbit Issues Trading Warning for This Altcoin: Deposits Suspended! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUEFVemJMR1NGZWxEYjliQVZjUFJVcjc4aHJZbG11VXVhdmhjZ1JpVV9SaFJLcmJYMXRhZTZjdkpVU2hudjNGV09SVVVWb3g0eEdNbmNqdkU0SW1BTGhZbTlaQkxKejRLMXJLWnRndDNoSmxEbWVVb3d6b2UxMWxxS1V0UmdHbi1hMDFZSG1xbl9jUkJiVWtQSFhxUFZaeEhhWjdsTGVZSUQ?oc=5",
-   "summary": "Upbit Issues Trading Warning for This Altcoin: Deposits Suspended! Koin Bülteni",
-   "published": 1796283159,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "f00c1e2455289e4d",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "730ae25a0142e8ad": {
    "title": "11 Best Crypto Exchanges in December 2026: Fees, Safety & Rankings - Coin Bureau",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53VEFZSk9zaUxmVkEzcDQ2X0NCay03X1NKZjlBUWhuRU04Y25xQ3hYZENCSmFjZ3FGdVRWNkNYN1ZNZzA1eWpNcTNHSkU4c003c1JsbUZlRWtKLWNseVVKcg?oc=5",
@@ -8191,23 +7956,6 @@
    "coins": [
     "AVAX"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "650789ddce6f4d1a": {
-   "title": "AFM reminds firms of rules for public crypto-asset offers - Norton Rose Fulbright",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3JVOU9FSmo0UlZGTU90T1VEQWx6MmlqdkdQVWt1SS14TWRmVmE4UFFWNkh4VExZQURldmFQZGd2U3JyMnRvX2wtQUdwZnBFb2F4S2piZXVhd09CYjRNQjQzMTBGZFNqajl0dEtpeFpMUHYwVktzOFRoXzNLMlhXajktVnJmcjBUVTQxbEU3QWdLRTJYTmhsdnBkMUw1Q1Bhdk93LWozZmdkaEV2NWRpQ3RGUUJwOGFtVV9QTjVMb0t6NndYaldJSlJKMVdnbzQ?oc=5",
-   "summary": "AFM reminds firms of rules for public crypto-asset offers Norton Rose Fulbright",
-   "published": 1796283227,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796303463,
-   "id": "650789ddce6f4d1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -34147,7 +33895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -34950,7 +34698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "678f892b82981b11": {
    "title": "XRP News: BlackRock Reveals How XRP Ledger Beats Ethereum & Solana on Fees - Coinpaper",
@@ -35534,7 +35282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f2bcae89f62d0606": {
    "title": "Buterin Drafts Ethereum Fee Overhaul to Make Quantum-Safe Privacy Affordable - BigGo Finance",
@@ -38890,7 +38638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "916b8ebd7cbc8e57": {
    "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Yahoo Finance",
@@ -40248,7 +39996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "6cfc9e25f328123e": {
    "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - TradingView",
@@ -49124,7 +48872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -51265,7 +51013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "4deac0e224bd4029": {
    "title": "BNB struggles while oversold conditions and prevailing sellers cap any recovery attempts - Traders Union",
@@ -57153,7 +56901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -58948,7 +58696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -59907,7 +59655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3ded4a5d6821a439": {
    "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
@@ -60089,7 +59837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "bd96754275060576": {
    "title": "Pump.fun Block0 Fee Goes Live at 1% for New Coins - CoinGabbar",
@@ -60931,6 +60679,90 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "23bef8589fea3c3d": {
+   "title": "TSMC Says Arizona Investment Remains $265 Billion",
+   "link": "https://thedefiant.io/frontier/technology/tsmc-says-arizona-investment-remains-265-billion",
+   "summary": "The chipmaker broke ground on its fifth Phoenix factory and said the $100 billion cited at the ceremony was already part of its July plan.",
+   "published": 1796456410,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796456460,
+   "id": "23bef8589fea3c3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0d8c4a177203a8d": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOLXBteTkyNjZmYVFsYjMzeF91X1lUdUF6US1kUzJUR25Na0tZZ0pqVTdsc0xyX0ZiV0FyRl9lNVR3bE5CX2ZWb2NSOFQwY1RYNDRmWkY3ckMwWVNCNm1HWkJPUS1USE5RUlg4M1gyOEFUM0lEcTBDQXdzVzFiSXk1VXBsek15VGZVaWZvZnhjNWY1U1hzYzc4U19ZOXVDSVhFUE9hbmZUSFg1Tnk4b0RHcnViUFlZNVpRUjVTVEtmQjhmVV9xVkFPSFlmUTZDSXNEMUhpcUZrU21XZl85cmVnOHpFSTZFRDQ1SWNaUU5pRzJRaEZwa1JYZlFBeVlLOUlHc1U5UGxvMHVHWTVRdzlJdDg2WWVWc0RKcVZ1bFBTNnE4bEVLemExUWZvejZ3aVBVNXlRcEpvRUZtUzlLaGpz?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796443533,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796456460,
+   "id": "b0d8c4a177203a8d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "7dff33cb1bb90815": {
+   "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjNYeG56WnBESDlyUVBUNEp0UzRnTmFZS1Z0OFhYbXdlSWdMMTM1WUNuNHRwR2VKVTFsUUtjQVRaT0JuYmJxZzRra0xQWEt3M2FtakJnRVRNa0R2Q1BkU3VSdkhSaHJCMGZVRmhxSkxsZE5GeEE1TVBLWGQ2Ni1INC1tVzF1RlJXU3Y2UTd3VFVZaFRtMWQzYllaRTVBOHJrYWhNbjNyZ2hsOGNrbDJlUUhKUjktOUctSm9YUdIBvAFBVV95cUxQbjNYeG56WnBESDlyUVBUNEp0UzRnTmFZS1Z0OFhYbXdlSWdMMTM1WUNuNHRwR2VKVTFsUUtjQVRaT0JuYmJxZzRra0xQWEt3M2FtakJnRVRNa0R2Q1BkU3VSdkhSaHJCMGZVRmhxSkxsZE5GeEE1TVBLWGQ2Ni1INC1tVzF1RlJXU3Y2UTd3VFVZaFRtMWQzYllaRTVBOHJrYWhNbjNyZ2hsOGNrbDJlUUhKUjktOUctSm9YUQ?oc=5",
+   "summary": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse Coinpedia",
+   "published": 1796454437,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796456460,
+   "id": "7dff33cb1bb90815",
+   "score": -1.0,
+   "words": [
+    "collapse",
+    "crash",
+    "plunges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7894c8ca1ca3a32f": {
+   "title": "Ethereum falls below $1,400 as quantum warning and liquidations fuel crypto rout - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDdoWDBsMnV0MXE4dzB5cFRXb0ZJOVZhRGp3TlE4eDY3ZDV4Tnl2UXlhTS1VdzN1ZGhua0FCNXY3a3JrSVNFX3ptTXhyUGw3UWxIbDFYZnMzRi1Ec2IyWUZRVG1wN05FdEw2clkxVkMyRUlwN1hCdGIxVXVmcUtkcjdiZ2pqQTNHUU9ZN2c3c2ozcDRES2E1YW14bHZhMmNzWFQxbV9oQ18?oc=5",
+   "summary": "Ethereum falls below $1,400 as quantum warning and liquidations fuel crypto rout PrimeXBT",
+   "published": 1796425361,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796456460,
+   "id": "7894c8ca1ca3a32f",
+   "score": -0.97,
+   "words": [
+    "falls",
+    "liquidations",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
