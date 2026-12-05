@@ -1,123 +1,5 @@
 {
  "articles": {
-  "6aeeb22247fde7e2": {
-   "title": "GameSquare Sold 97% of Its Ethereum Treasury After Yield Fell Short",
-   "link": "https://bitcoinist.com/gamesquare-ethereum-treasury-yield-debt/",
-   "summary": "GameSquare’s $19.3 million Ethereum sell-off exposes the financial risks behind its original treasury strategy, from disappointing onchain yields to costly ETH-backed debt.",
-   "published": 1796268859,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "6aeeb22247fde7e2",
-   "score": -0.358,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bda9f10aa37c97af": {
-   "title": "Solana Enables Built-in SHA-512 Hash Function, Reducing Processing Costs - Iolite（アイオライト）",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZmNsOFY0TW56MjRsaTBoajkzSS16MW9TSUZIbzNiMjdqYWhqNnNGWlh6WENzc1VaWWJhVkwzeEt4N2ZoV0hteEpNSmJiWWVZZUhVNw?oc=5",
-   "summary": "Solana Enables Built-in SHA-512 Hash Function, Reducing Processing Costs Iolite（アイオライト）",
-   "published": 1796268733,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "bda9f10aa37c97af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39605688d5c4caa1": {
-   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity",
-   "link": "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
-   "summary": "The first notice covers roughly 60% of the mining capacity American Bitcoin operated with Hut 8, and restarting those miners depends on replacement power. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796269256,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "39605688d5c4caa1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "23afd9b5771e5e5b": {
-   "title": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXpxVjNqMzBoVlZVNHM3bFEyWU5XcWVEQXl6NjBhb18tUlV1QWJfeThUMGxweWZoRVRUN0lfV24tc0c5Rjg4dlJwa2xDMHdtcC1zOUI3Wk02LTdtYzBYaGxjUUVKU0dGTEI2TEprTW5sWDN2T3ZIZmpQeWRKUTFxWkJ1cW9sMFFENmxKWXl6aE41bVhnOHFDZ2ZaQjFvMzM0ZERmU3NXR3Zqd0pVWnJEMmprbW9STzdqeU5V?oc=5",
-   "summary": "American Bitcoin faces a January mining deadline as Hut 8 pursues a $7.2 billion AI opportunity CryptoSlate",
-   "published": 1796269200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "23afd9b5771e5e5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7b5063b5136d3f6a": {
-   "title": "Where are Ripple, Cardano, Solana price heading now? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWl0dm5QRWNlMjZKaGduY1NjR1ZWd0R2MVBweC10MV96R0V3NXh0cDh6X2hhd2pqRWItY0dNWHpESkE3SkRTaUVBWE42TlpiQm5ISE95ZXV3Sm9GQnk1dUtLek9aTjZVNTNXWjNQQms1Sm5idUVSWU9UNW42S19TZzZfWFdUVS0tdzMwQ0ZtQ2JtYzRPb2FnRUpTMEhqS0t6QUlaUmFvaUJGVWpsblp3X1BORFFsMHJEdVpydXJGWGdJaXQ2QjlYNlIwR0NMWFFPRmhEMG8xWWZHc292SWlwbHIxV3pqTXo4VXc?oc=5",
-   "summary": "Where are Ripple, Cardano, Solana price heading now? FXStreet",
-   "published": 1796268998,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "7b5063b5136d3f6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1efb28429c56c07": {
-   "title": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDcE1kZ2t6a25ORTlMNmI3LUdJamd2Yjd5RzFPQW9Pb09WdktRUzNDY2thSy1qcjhrN1hBaXVGNmVUTUVTYTM3aDZJTjlhU2NfUi1Rd0FBUno3SnV0ak5GampNaEpsYlVYbC1jZTlPV3lOVEZETTR2Zg?oc=5",
-   "summary": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction CryptoRank",
-   "published": 1796269217,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796269863,
-   "id": "e1efb28429c56c07",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "c6628c8bbda69549": {
    "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why - Fortune",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
@@ -2753,27 +2635,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "248a56604d6bd2e8": {
-   "title": "🚨 GOLD SURGES! Weak US Jobs Data vs FED RATE HIKE – Is a Massive Reversal Coming - YouTube",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XZHRxQ0hJOWZUM213Nmd1WjJLdnVURXZ3RHRDYWxvNW1fbmNoNXd0RlZBNVhCSGtTRjM5SDZsMHdDdw?oc=5",
-   "summary": "🚨 GOLD SURGES! Weak US Jobs Data vs FED RATE HIKE – Is a Massive Reversal Coming YouTube",
-   "published": 1796269248,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796280652,
-   "id": "248a56604d6bd2e8",
-   "score": -0.422,
-   "words": [
-    "rate hike",
-    "surges",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": true,
    "cluster_size": 1
   },
@@ -12609,23 +12470,6 @@
    "kind": "regulace",
    "first_seen": 1796302261,
    "id": "730ae25a0142e8ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dccb798958737291": {
-   "title": "Russia’s Central Bank Proposes Crypto Reports for Some Companies From 2028 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bd21sUm11eVoxT3pUWkc3U2ZfMDRTNWRkVTdsLUl2OXktVUp6aE5za0tyRllwckt3TUFtWk1wZzM2TGlyb2twcjY1czBSaWNIZThvTFI4OFB3czQ?oc=5",
-   "summary": "Russia’s Central Bank Proposes Crypto Reports for Some Companies From 2028 www.tokenpost.com",
-   "published": 1796269020,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796302261,
-   "id": "dccb798958737291",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -56682,7 +56526,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2fb72585a469ca6a": {
    "title": "Nvidia Stock Is Tumbling. Three Problems Are Weighing on the Chip Giant - TradingView",
@@ -57193,7 +57037,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1b1872ca42c4ff9b": {
    "title": "Peso closes at weakest value since April 2025 as Fed rate hike looms - Mexico News Daily",
@@ -57538,7 +57382,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "edbb074294705dc8": {
    "title": "Job market contracts in November as fed considers rate hike - The San Joaquin Valley Sun",
@@ -58306,7 +58150,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "33cc402d92f233a9": {
    "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - TradingView",
@@ -58615,7 +58459,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bcec8ee6eca8c469": {
    "title": "Nvidia turmoil puts tech concentration risk back on advisors' radar - InvestmentNews",
@@ -59360,7 +59204,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7217dd5d028ad77a": {
    "title": "Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
@@ -64062,6 +63906,45 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "c452853b2e2e80e9": {
+   "title": "Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff",
+   "link": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
+   "summary": "The BVIV index hit 146.56, above its FTX-era high of 111.89, before retreating to about 105 late Friday.",
+   "published": 1796441626,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796442058,
+   "id": "c452853b2e2e80e9",
+   "score": -0.422,
+   "words": [
+    "record",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cc2183eb6eb4825": {
+   "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3BoU0lrMWppYjZCMnBaR0tUM2lTaVhTNmswWnNZQ2hIVmNWSUlXSW0tRFFQUUhTOFhJT1FQU19RYmxCSFp5SFFfajcxYzF1OGVPOVF2YU5ENmo4Vk9pVlRKNV9zN1pFWmtjUDJOM0kwX21JQ1hVVkNIcHhYZk1uXzNUeW9aNXpMdlE?oc=5",
+   "summary": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock Nasdaq",
+   "published": 1796418000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796442058,
+   "id": "7cc2183eb6eb4825",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
