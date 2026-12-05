@@ -5,24 +5,30 @@
    "direction": "short",
    "since": 1796466675,
    "until": 1796473875,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 1399.5
   },
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
    "since": 1796463076,
    "until": 1796470276,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 33.59
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
    "since": 1796463076,
    "until": 1796470276,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 44120.9
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -63,8 +69,10 @@
    "direction": "short",
    "since": 1796465456,
    "until": 1796472656,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 0.1206
   },
   "LINK-long": {
    "coin": "LINK",
@@ -81,8 +89,10 @@
    "direction": "short",
    "since": 1796462465,
    "until": 1796469665,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 0.04503
   },
   "LINK-short": {
    "coin": "LINK",
@@ -99,8 +109,10 @@
    "direction": "short",
    "since": 1796467861,
    "until": 1796475061,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796468400,
+   "confirm_price": 436.21
   },
   "ETH-long": {
    "coin": "ETH",
