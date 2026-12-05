@@ -78,65 +78,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3aa0822e3669f115": {
-   "title": "When Is Altseason? Crypto’s 433 Day Wait Is Not Over - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hc2hLbVFzX0lwLUhiUWFXYnJCbE9YZ2VtM3NQRWh4bkhySEJSUHBvNHBndFdTSDRqM25CQjRDYTYtc1psUng1ODk2a05sdm9jRjNLRFdlanE4X25kZHh3S1ZSZm1SRm5xRG9GXw?oc=5",
-   "summary": "When Is Altseason? Crypto’s 433 Day Wait Is Not Over CryptoRank",
-   "published": 1796276258,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "3aa0822e3669f115",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0bcd31ffff1c3117": {
-   "title": "US Spot Ether ETFs Extend Net Outflows to 12th Straight Session, With $8.2 Million Exiting - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QU2NJVVpFeFpFUTVPMmpBeE9SOHB2QTZsSS1rUV9CQTRNZldBMGlYM0ltcjlPN0hTek1XcEdOS1hWczJENFY1c1Mtc3BQTTRHYUtHRA?oc=5",
-   "summary": "US Spot Ether ETFs Extend Net Outflows to 12th Straight Session, With $8.2 Million Exiting bloomingbit",
-   "published": 1796276167,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "0bcd31ffff1c3117",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81865af9818c3e88": {
-   "title": "BNB Drops 2.65% in One Hour to $548 in Spot Trading - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WUmpMRlNkVk5hRjRpeTA2YXhsQWhtdWlYZU1KeHlib001Nk5JRWM5OWg3dkFfRlNGb2FycnE4M1BvWTl5V0NzWHhuTWdaSWYxVE5iNFZScm52dw?oc=5",
-   "summary": "BNB Drops 2.65% in One Hour to $548 in Spot Trading www.tokenpost.com",
-   "published": 1796275878,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "81865af9818c3e88",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9b9592d9dbe579aa": {
    "title": "Bitcoin fell below $58,000, while XRP, Dogecoin and Avalanche also declined. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEdKdGlWTGhhSDY2MWp5b0V0LWg2c1pVaWZhVGw1WkxacUMxWVYyUkhqeHhxVjdWVTZtN01VcTd6dU9UZkNHYVRkTGxpNGhhQ2JfSXBhU216NVJOd3FHdUw2Q2JFOUZiRFIxWEotQTR0U2wxOV9zOUZBRUFvazRjS1Ayd1RDM3dFdkEwZg?oc=5",
@@ -179,27 +120,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 4
-  },
-  "e967e1b789e96cf4": {
-   "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-   "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
-   "published": 1796276400,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796277690,
-   "id": "e967e1b789e96cf4",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1a9e0fb091e456aa": {
    "title": "Bitcoin Slides Below $58,000 as Encryption Rumors Swirl",
@@ -264,66 +184,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87e0881626487426": {
-   "title": "Avalanche Drops 3.6% in One Hour to $6.21 Amid $280,000 Long Liquidations - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PakMyY2RtRkt5TG16QU9meFg3ei1VSGZCRmxHa2NHTUZ0aTRfMWpfaXE5Sm1pSUNzSm9TNGdxZEp2Z3pNdzJyTjZUdkEydzFIYU1mUzNXWWZNdw?oc=5",
-   "summary": "Avalanche Drops 3.6% in One Hour to $6.21 Amid $280,000 Long Liquidations www.tokenpost.com",
-   "published": 1796276006,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796277690,
-   "id": "87e0881626487426",
-   "score": -0.929,
-   "words": [
-    "drops",
-    "liquidations"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0f57122dbbd1f5e7": {
-   "title": "Fidelity Tokenized Fund Tops $25 Million as LINK Derivatives Fade - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EUGpkX1R2OUl0QW9TZTJMVUxZUnhvLUNVUFpMUHIzQ0ZWNlp2SXpnZWNuSzMydHFOV3RFeEVjUlcycmhSZkczYXpEa0wwaF9FaE56RnZGUWtMU1E?oc=5",
-   "summary": "Fidelity Tokenized Fund Tops $25 Million as LINK Derivatives Fade www.tokenpost.com",
-   "published": 1796276044,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796277690,
-   "id": "0f57122dbbd1f5e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "35da9a32d0e6a426": {
-   "title": "BlackRock Report: Hyperliquid Tops Blockchain Revenue Rankings, Generating 3.6 Times Ethereum’s Revenue - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbkRTMVRMUGZwdm9idDgzWHBfcFpIcmZPVnR0VFBQYVFqWDkxWkJ6eXYxa3FzZlhDR3l1VE1KLW9nRUVyT3dMQ0h5M19Fb0xFMldoMm5nems2cllsdmxmZExScHhDcEJHSWF6RmJ5T0hwX256Z0ZlWU1TTFZvcmJoN05PNlpGRmM?oc=5",
-   "summary": "BlackRock Report: Hyperliquid Tops Blockchain Revenue Rankings, Generating 3.6 Times Ethereum’s Revenue Kriptofoni",
-   "published": 1796275980,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "35da9a32d0e6a426",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a6f19ee84539e7aa": {
    "title": "BlackRock’s first Solana research highlights its lead in blockchain activity - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmNaMkFIQkg0QkZGaUptTHFVS0dmTUI3NnlOUGluc2VVdFBfN0NmNWd5b3JFRHY3UjhIajNEZHZvZ3FXVkVLNVJJSnFuZlJuYTNiZXROZ3c1b0NmN0VXQ0VuVUJiTTZtWWNNR01JZHJmLUlfMHpEXzU5OGFWeG1rT3Q3aWFZb21TRVEyeENsSDZ3c25UNkNTUFh4WGE?oc=5",
@@ -340,23 +200,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77e746d81e6f10b8": {
-   "title": "SEC Tokenized Stocks Panel Today: Innovation Exemption Under Review - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUs1RlNvb2w4aHRkU1J5X1RRZ1RYNFZvLVViMy1rVVJnV01iVnVCNTBwNFV3cDR0QzNFR0ZDWVA3UGVBbzJaT19yMTBUaDc5bW9LRG5zWW5hSkpWV1pLT2tIS2Y5WWd0Wm13bzBhdmVRWmhZWTFBOWFnTWstdG5TdjhaQ1F5VDRiOXB3?oc=5",
-   "summary": "SEC Tokenized Stocks Panel Today: Innovation Exemption Under Review CoinGabbar",
-   "published": 1796276100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "77e746d81e6f10b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -549,25 +392,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "911f68cd49796032": {
-   "title": "GameSquare sold 97% of ETH treasury at $2,050, Eyes Stablecoins - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJSm9sWkx3MEVKOENKYjdTQTVfbGVYSEdhZWZhbUlVNllVbjAyRU5VMmJQVHVLOVdrSTBhbkhCTW8xdDFYT29ndVpsZGR0VFIwdU1nRkRiX19lem5mS1JyLTR2VnU5OXRhVHBvTl85elBwMkVpUGZsWA?oc=5",
-   "summary": "GameSquare sold 97% of ETH treasury at $2,050, Eyes Stablecoins CoinGabbar",
-   "published": 1796276400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "911f68cd49796032",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56442bebfecca0a6": {
    "title": "Klever Security Incident: 67.76M KLV Moved in Cloud Breach - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTEs4QkZvTGZaeUJReHM1bmJ1dWtUWWVybm1RRWNndjBMQmtUWUV4OXNjNlpCeW81RDNlVVpZZThBQTFpcXNCUGhXVTZTeVBtbXBGdkJLVURQaXp4dFRxbWJuRUtzZlFIME1xZ3VlSmdPZmFzYk0tTW9oZV9YdWk4dQ?oc=5",
@@ -624,42 +448,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df58a06c9707e666": {
-   "title": "LTC's $40.77 Quote Sits Beside an Observed Range Boundary in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nS3BrXzdjaVA4YlpuWXg2UHNTcHBKSUx2V1BReG00OXNhSXd3cDB1eFVSN2ZfdHl1OWJydy05Q3AwQVY2UTNURmJaQUlKYTl2Y0tWM2JWOFZHMzktSzRTV19pb3JwMWY0Xzk0ZHFfdTk?oc=5",
-   "summary": "LTC's $40.77 Quote Sits Beside an Observed Range Boundary in CMC Data CoinMarketCap",
-   "published": 1796275980,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "df58a06c9707e666",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5bdf3f9ae22adea8": {
-   "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTEt6ekNjRHdHb19QcGgxNm5lVFEyT19kMHZmRHRHTHoyWjlQZHVSZVFMbXg4d1FJMEhDdzdpWjZpRE1vRk45akJ0VDloMUd0NDR1NVNYdHhjdTBSRU9VbmNCY0t3QXp3MGNyWmJ4bDgyU01KV2VIN3k0SXVZSm5kNG5Qc1RBNVdLS3E1MVlQcWRUWm43LVFFNzFIWjhpQy1fQm93Tk9iVXVWQjREVTkwS1hNbGZEV0hpR0NyelVVdngyd3VaeW1QWFZUQ202ZEtiaDVNV0oxU0NlN3VSdDVCYjIxMF9QN19xOWJmNlg3MTBUelVYUGVIeXYzTQ?oc=5",
-   "summary": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models TradingView",
-   "published": 1796276220,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796278868,
-   "id": "5bdf3f9ae22adea8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1250,27 +1038,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "12cbbae7501f772b": {
-   "title": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TRThfUzhXdW9pUnJpWTRKM2lLTnVSRzE0dDZWWW4yNU50Z2JfdllLcVMteHJ5QS1iWUNGWnl5cEJpTldlazNXY0ZyTUd0RG5FTkZ0Xw?oc=5",
-   "summary": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million bloomingbit",
-   "published": 1796276088,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "12cbbae7501f772b",
-   "score": 0.635,
-   "words": [
-    "inflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b64242abb4af5346": {
    "title": "BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON - KuCoin",
@@ -32222,7 +31989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "5c5cf17eea9ae931": {
    "title": "$3,700 breached as gold rallies on softer Fed rate outlook; US NFP looms - www.tmgm.com",
@@ -34456,7 +34223,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "16f4912f7e12e9f2": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - Nasdaq",
@@ -35146,7 +34913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "40912374ac5e401a": {
    "title": "Why rumors of AI breakthroughs have bitcoin spooked - Reuters",
@@ -62576,6 +62343,48 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad00dd9432308668": {
+   "title": "Cardano News Today: ADA Crash Despite Hoskinson’s Post-Quantum Plan - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3YtbWM5X3VTUmZVdmZ3WDJoUlVoTVh2dFFVbExPWlNQVm82Q3JaQzRwOGdmeHhLdEJ3WHF4Y09Mdy1Zd1luTXM5cGh5emlhX25DUGVvN05PRkxmSTljT2E0TXNJYUxMNGRXd294ZlBYRk0zV0RJcGhrUW1ielVvcUphTncyZDh6emJPbDk2ZlBCQQ?oc=5",
+   "summary": "Cardano News Today: ADA Crash Despite Hoskinson’s Post-Quantum Plan CoinGabbar",
+   "published": 1796448060,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796449259,
+   "id": "ad00dd9432308668",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e6e847530d525d18": {
+   "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2JXNE16S3NSc29LamFIay0ycXlOVDlZR1ZxUEp3T2R4ZHRic3BoZmdDRnFtWDNNSnUteXBQRVlZLXY2MmQybWdoLWs5OFNmX3E5Yl9BQXEzOW9Qa3R2OFhlZWV6aEFkQjhvS1M1cnhRN29rZ1UxZTFQMFYyWEkzbzBsVVdtUV9uN3lmZkdXUGxZTGh1Q0FnRkJoaEVDNzF6d3N1aW5xSEQ5R1k?oc=5",
+   "summary": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud Bitcoin News",
+   "published": 1796437800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796449259,
+   "id": "e6e847530d525d18",
+   "score": -0.905,
+   "words": [
+    "fraud"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
