@@ -1,83 +1,5 @@
 {
  "articles": {
-  "eb02a747c54f84d8": {
-   "title": "Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted",
-   "link": "https://thedefiant.io/news/hacks/yuga-labs-pledges-138-million-ape-as-apechain-stays-halted",
-   "summary": "Yuga’s CEO said the company would use its own tokens to back the APE released on Ethereum. He did not announce payouts to holders or stakers.",
-   "published": 1796266117,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796266264,
-   "id": "eb02a747c54f84d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "100fb9b9a5c1e4e3": {
-   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUVRalpWT1Z4Y1VJTF9UeURua0RWalZlYS1ERlYtUkpoSDhyaVhXWkNjOEZYaTBXOS16Q1EyRXpwcXZoMUlWdXQtblMydVNPeS1LR2xGTThWYlczal96MkIyRFliZXZvNTVHN05iclFLN0VHUEZfRXpGWVJlamZDYmc3Q2g5V1IySG1NaHBUdHJrRzZXTzlsVVN2Ymc3d1BtWnBYLWFXOU5mVnhBNkx6M01oWXpsR2NtMnZB?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
-   "published": 1796266200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796266889,
-   "id": "100fb9b9a5c1e4e3",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "804d866926869902": {
-   "title": "Exchange Ownership Cap in Digital Asset Bill Amounts to Fire-Sale Confiscation, Hurts Korea Venture Ecosystem - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2REJsTnYyUkVON3U5ckJ4ZTJMQWpFSk1jNFh5Rzh1Sk9QSm0xSGU1cXBhYUhOTXp2VFpBSmFCcVk1ZlpubmsxeVI5T1JvNUl6S2E4Qg?oc=5",
-   "summary": "Exchange Ownership Cap in Digital Asset Bill Amounts to Fire-Sale Confiscation, Hurts Korea Venture Ecosystem bloomingbit",
-   "published": 1796266654,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796266889,
-   "id": "804d866926869902",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9256ecaa1392cc79": {
-   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVRiNktkRFVoenFKQnB6ZXJGaFdHWHdLcXRMSVE1bkpLM1p2MGpsa2NHVzAzZnludU9ZYzRwR3g1SS05SnhVZ2NtQktPc3VjeFptQTMxZ1NNMkh6RTFUR2JvYTNUTDVaRDdvb0RwSkY0aTFST2VjLVJvVVFNOFpaT0h2UFJhMHBfMUtCamZYUE9lVzFSSDBLQl9VYUtUZU1Fd3JxcmJ2b1pXRnczSDhaNjVJUQ?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
-   "published": 1796266200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796267461,
-   "id": "9256ecaa1392cc79",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "c041c2dd89e6c28e": {
    "title": "Metaplanet Bitcoin Treasury Deal Gives It Rights to 381 Million More Shares",
    "link": "https://bitcoinist.com/metaplanet-bitcoin-treasury-warrants/",
@@ -118,48 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e2519da463546937": {
-   "title": "Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uMUU1aFQydW9HNVRZeHh4NHV1Q0NHWVRGeGJtbm1uVVU3MFRkazZ2R1dzT0pGQy0yaW9aR3YxZW8tZG5SZERzNU9YcGE1RWRnby1MWGptQVp0UG5vSVdBcHBmVjBTRUFXSWd1a3Iyd3lmblN1d1E?oc=5",
-   "summary": "Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions BigGo Finance",
-   "published": 1796266680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "e2519da463546937",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "427683a2d67d28d5": {
-   "title": "Hyperliquid's $748M Revenue Tops Ethereum, Solana and BNB Chain Combined, BlackRock Says - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YOFZza0tWZTlhNldueFo3a3FuQ1FTZ3czaWNHN3RlVlhCRFBJMDU5LXBzTEJTbUZ6LVFHYW96cTdmVzRaV2FIYlBUdUp3ZXZCb0hRTzJhLTFNaDBCSnlCTDBkNy0ySlhvRlpHYlJqaDAtbXRUbmc?oc=5",
-   "summary": "Hyperliquid's $748M Revenue Tops Ethereum, Solana and BNB Chain Combined, BlackRock Says BigGo Finance",
-   "published": 1796266620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "427683a2d67d28d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d1e1a0f885061483": {
    "title": "When AI Becomes Crypto’s Top Threat, How Can Bitcoin, Ethereum, and Zcash Save Themselves? - 深潮TechFlow",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOWxmSnVIUG1PMmJEMVdna3UzT0xpUVBXYzUtandra1hzQllibzFqcHpvTUs3Si15ektkd2Ywb2U4MHBySjBkOENFSld5VGd4RXIyOFBSdW1vMW5SVkFhTGJxX3BwcEhCVTVETjhncDd3Y3Ew?oc=5",
@@ -198,27 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 14
-  },
-  "33a03728c92504ec": {
-   "title": "RLUSD market cap grows to $2.8 billion, raising questions over Ripple institutional strategy shift from XRP - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYk1UeDBJRkpUMFgxdHJ2dUJacThibTdLWmRqckRYQ2tEYWxkTnNTX3lHLWJTeF9CWXN1amJ6QXBlUTdsd2h5ZUxrSTcyajdYalJkaEtyVXZBMEJIWGVtSVhuM29oNnY1Mm5qYzA2ME1YYTdmWVNUcTlwN0FfMXJpVm5MOXJhanh1YzFPSFV3YTYxYmFva2tHdFZKRzM1NlBJTXFHaHFLWGxxb2VVd1owc1lXYWFMMHRoajZ2eEVMalAyWHlBQ3I4SHR3?oc=5",
-   "summary": "RLUSD market cap grows to $2.8 billion, raising questions over Ripple institutional strategy shift from XRP 디지털투데이",
-   "published": 1796266096,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "33a03728c92504ec",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1a8d5c7755462af1": {
    "title": "Crypto.com Staked ETH to USD (CDCETH/USD) Today | 1 CDCETH to USD Live Rate & Calculator - Binance",
@@ -296,27 +155,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aafa96d79b48689a": {
-   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZldGQU5hSDVYYVR3TWRxbnFVeWREeEdNTGp5WW9MbnNWZzRUd3Z3S3VFX1I4R2EwR3VIVnJCWUpFcVBzS25IMHRNUFYxeTg0elBKT3RBclpnX0NSRFBDUjQtbFdkOGtjZlJCM0puWXhBSTlCRW1KVU54NlZPbUdNQ2JzUGoyeHRpbmcyY0g4VFAzc2VPVGxoWjFuWjJOV1B6NzNzdi1mT000OXFMLWZXclJUSQ?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
-   "published": 1796266200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "aafa96d79b48689a",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "bda9f10aa37c97af": {
    "title": "Solana Enables Built-in SHA-512 Hash Function, Reducing Processing Costs - Iolite（アイオライト）",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZmNsOFY0TW56MjRsaTBoajkzSS16MW9TSUZIbzNiMjdqYWhqNnNGWlh6WENzc1VaWWJhVkwzeEt4N2ZoV0hteEpNSmJiWWVZZUhVNw?oc=5",
@@ -352,42 +190,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2eb087f2d2ef3c5c": {
-   "title": "Cardano's Hoskinson Promises 'New Era' Speech Tied to NSA Quantum Guidance - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZE1PdWY5X1RuY3JvSWQwN0t2RHJNek9YLVp2RjdnT205eTlRSzUwWGJSd3dpNkVQcW1aN3U5a0FFRlEwQTUtWjk3YUtjazdiWENsckhTc3NlTHlfaXpldjRUV21haDAwc3N5cjV5MENZWkVfSlE?oc=5",
-   "summary": "Cardano's Hoskinson Promises 'New Era' Speech Tied to NSA Quantum Guidance BigGo Finance",
-   "published": 1796266620,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796269257,
-   "id": "2eb087f2d2ef3c5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69f2fc50c0f22fa0": {
-   "title": "Citigroup Changes Its Tune: Fed Tightening Isn't Over, With 25-Basis-Point Hikes in Both December and January - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HRlVnSjk4dFIyWklzb0loaTFObkduSDUxMjlldi1GQVU5anE1QlNfWTF0OGZNVkJnbndDcjVhWHVNZG40dW01TXRYVy1PbG1jajhoc09GQWtON2l5QmFXQ0ZlSGNtNHBUSFpBRXhhRFBiR2IteXc?oc=5",
-   "summary": "Citigroup Changes Its Tune: Fed Tightening Isn't Over, With 25-Basis-Point Hikes in Both December and January BigGo Finance",
-   "published": 1796266500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796269257,
-   "id": "69f2fc50c0f22fa0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -506,48 +308,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "891c6f640d60f526": {
-   "title": "Cryptocurrencies: Bitcoin Falls 23% In November - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclg3NHFWUlphbFAyUkhqWFVNeHk0aVBocDU2YkY4b0d1Wm9GWFFZWDdSaEZUQ1JsLWY5MWE3bDJRTXlBOUUyWmFoSVprRFV2UktPNlAzNFU0QlpvSVVxemtjRE1nYVVtT00zczZEenNrQkFqM0t4WTdwdGx3Z1dNbzlFOHBCeE55alJMMWxmS1FGbkZuUUpHM213?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Falls 23% In November Seeking Alpha",
-   "published": 1796266200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "891c6f640d60f526",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "4b2d96e922a41084": {
-   "title": "‘The Mother Of All Financial Crises’—$41 Trillion Fed ‘Error’ Predicted To Trigger Massive 2027 Gold And Bitcoin Price Crash - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd09TSlVieUxMZEV3ZFJ2VUY3R0txU2FZVHVmdVZNQ1owbEM0WkR6RjFibG45RVBlTHUzZjJWTnZCcGdORlhSWkRjTWZxMWdwVjZnTjBlR1g5U0RXTzk3R3daWXYtUzdkR1FjYmE5Z0M3dlRvSk1ENDhWZUIyXzRjWHU5UW1XOTIzck1SMkNXNTVMNVhMcFdNckR2NER5eTItV2FIb0tUR09sTHJRNnlNNkJIWElkTXBHOExfRF96LVlBOEZ2d3dTR05IcEJfWmtPWjIxdjcwTS1IYS1tTVptY21Nd3JMdHlnblpyMTNTN0t4NVhqbHhwSl82dmxxMU9CdUdvQi1R?oc=5",
-   "summary": "‘The Mother Of All Financial Crises’—$41 Trillion Fed ‘Error’ Predicted To Trigger Massive 2027 Gold And Bitcoin Price Crash Forbes",
-   "published": 1796266519,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796270494,
-   "id": "4b2d96e922a41084",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "0b922ee49740ea8f": {
    "title": "BlackRock Highlights Solana in Its First Smart Contract Report - Cryptonews.net",
@@ -716,23 +476,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "384250f0b772d7b8": {
-   "title": "U.S. Stocks Mixed as Nvidia, AI Rout Continues - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdEWUhGNDRFUGdCb3hwQ0E2a3g5QTZsUUp3aUQzYU0zS055eUlLdXBfeFI1bUV2elNXMm1najVWVGhaR0owN2lwUlRIZWtqbWZXR0JkVXdNSGRzbVBEbTZjQVFFRkpWZ21SZS1BTlppZTcyQ2gwakZmaGFvOWZMdDVWOW15REZraEZWeU5YenVHdw?oc=5",
-   "summary": "U.S. Stocks Mixed as Nvidia, AI Rout Continues WSJ",
-   "published": 1796266177,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796271054,
-   "id": "384250f0b772d7b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3425fb5c52d049c8": {
    "title": "Apple, Google and OpenAI Back Faster Post-Quantum Shift",
    "link": "https://thedefiant.io/frontier/technology/apple-google-and-openai-back-faster-post-quantum-shift",
@@ -809,26 +552,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "e4732396dc18d52f": {
-   "title": "XRPL sees RLUSD balances surge as accounts fall and trade sizes grow - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkdQOWFCZENyMmR4ZW5NWXhVbk5tcFlPZjZBbVI2OHhldVlOT085alZhTmZXd2dnWTUzOUlkTUtaQlBBNHZreFhGX1I5XzNpSzVXSGFVVVFuaENiNkhXNWpfdUJLaW5EaW12Z21DYmNMYmZGTVBCS3AtSmRqaGtDYXNKNUV5bzRKUnNFckNuY2RDdnRuRVdPaHpTVzctbTVRYVQzVGp1WDRRbnQ1WXc?oc=5",
-   "summary": "XRPL sees RLUSD balances surge as accounts fall and trade sizes grow 디지털투데이",
-   "published": 1796266123,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796272272,
-   "id": "e4732396dc18d52f",
-   "score": 0.635,
-   "words": [
-    "fall",
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4b27c1b731d67592": {
    "title": "What If The Jobless Rate Is Heading To 3.5% Or Less In 2027? - Yardeni QuickTakes",
@@ -1230,23 +953,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "6e3797dc9d318b7e": {
-   "title": "Best high-yield savings accounts for December 2026 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTF4ZzBDSzM0SDUyWXNYckVyWHVsYmlGR25RVG1sX0hCX0tSdTZqbjlVczJBNkZNM2xFZkJxM3p2NGVLdjFwMVQ3SHp3eEtpWi1CclA4UDVtc1k3dlR1ZDNxWkFXWU5JenFDZUhuSHdycHhTSHJMNmF1NTQ5c2VGOExaa0t2VTFtSHIzQw?oc=5",
-   "summary": "Best high-yield savings accounts for December 2026 Yahoo Finance",
-   "published": 1796266688,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796274659,
-   "id": "6e3797dc9d318b7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6c0a6be31716a9fc": {
    "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
@@ -11119,25 +10825,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7c9e61eb9580ecda": {
-   "title": "IMF Warns Stablecoins Risk Monetary Sovereignty in Emerging Markets - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWhLcTY2MkFpSk1QQlQ4QThxZUVWdTJ1Q053RXNjRWVTZGw2ZU1IWXBKMm1SZXJiTXdTMllCNTFXamZXOTBOMUxpTXY3b0FYVmVYWlg0UGlETldjU0E0RXlHd2J4bTNOc2o1c2VVdkVIaFZBXzd6RGd6OExTckphVXpNZ0RKTUk2SGxlNWFjeG1saUJDQTA4Q2l6WUt2WnBVUjR6V0xGUEQ3UQ?oc=5",
-   "summary": "IMF Warns Stablecoins Risk Monetary Sovereignty in Emerging Markets CoinMarketCap",
-   "published": 1796266416,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796298661,
-   "id": "7c9e61eb9580ecda",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2752980fdf73fe68": {
    "title": "BingX EU selects Solidus Labs for Market Surveillance and Transaction Monitoring - Cryptopolitan",
@@ -28562,25 +28249,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d2fd79b226300c0d": {
-   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WYkV6RkhwMFQ1VllLLTdCSFZidUVwRVVoWnlNeUtEMkxzWmxhWlhlVmE5SWRjUERFOUppV2JxSmlsZFBTOXVIODh0WXlydUhxUlpKbHp3?oc=5",
-   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796266795,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796337072,
-   "id": "d2fd79b226300c0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "8350e91a7478c8b7": {
    "title": "Dogecoin rose 4.05% in one hour to $0.05755 as of 4:25 p.m. ET on Dec. 3. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1NNamM2Y3NueGVOQ0tqWHk2U0JkOHpndzlQbmExcW8wd3NVM1ItU3pRaF8wNjdacWQ4VnBuWUhwc1BJSE15UlNxZ3hBcTVMTDJnVWU3Mll2ZEJEZ0Y4NkthcFdRQ2RrcEpCTko2SENIZEVzRHRFZFJMQ1JUNGFLTC1McjMyRGRYaVBPVGJNd2M?oc=5",
@@ -37048,7 +36716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b009b3ff9a96ac1": {
    "title": "Ethereum to Launch Quantum-Resistant Signature Testnet pq-devnet-2 on Dec. 8 With 65,536 Validators - bloomingbit",
@@ -38727,7 +38395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3b6f4954a6643fc7": {
    "title": "Ripple Makes Quantum Resistance for XRP Ledger Top Priority for 2027 - bloomingbit",
@@ -44034,7 +43702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a6e3a3ca28405b65": {
    "title": "XRP price at Dec 4, 2026 at 9am EST Prediction Market - Robinhood",
@@ -62082,7 +61750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa15d1ec4c3be09b": {
    "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Globe and Mail",
@@ -62518,7 +62186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "20ffcd188a30b584": {
    "title": "Open interest fell across five major crypto per... - Pluang",
@@ -64399,6 +64067,86 @@
    "kind": "krypto",
    "first_seen": 1796438889,
    "id": "3bcc2e0622f811cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63e5730e41f629cc": {
+   "title": "Bitcoin, Ethereum, XRP fall further as quantum fears persist: Crypto Today - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYl8tRmc5UTNpa2xHU2JaTmROTUpmcWdkMk4yblBTaDJNVTg2QUVsM09ndDhmMFRhZ3psVVBTUWx0dENqckhvdVVWRFBuRVE1a1phUWNvNGRSSjVmd2RfLTc2RzE0QmM2Q2dvUGcxQXE3Y2p0YzhnMWdQbndxQXZyX2ZlZVR5N2xkUVVIN3FMYkU5YldRbG9aelBRdmo4Y0tzY3VBTW9IU1lrNlRhLXd6cXBNX19hVVFHNTl5X25GSmRLT1BObVhvMnVIRUJ6aVkyTUxXRFQtZjJwZFU?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP fall further as quantum fears persist: Crypto Today www.tmgm.com",
+   "published": 1796430108,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796439696,
+   "id": "63e5730e41f629cc",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "63b210581be8ed6a": {
+   "title": "XRP Falls to 0.80 Dollars as Ripple Accelerates Quantum Defense - Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41dW1MYlJUZ09BMG1QeGxFd3VRendIYUpkc2w2S2VWeW1aMndFQUppQWtPVWo0S3VIUTJNamwyTHY1LTZPdHRMVEx4VDIwWnhlNmxwTEhwRzZreFptTzNCa3VJSzByVG9GWDQ3Q1U2RGxJMHM1Q1E?oc=5",
+   "summary": "XRP Falls to 0.80 Dollars as Ripple Accelerates Quantum Defense Limapagi",
+   "published": 1796430153,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796439696,
+   "id": "63b210581be8ed6a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0f549dcd616c7ed": {
+   "title": "What Happens When Your Bitcoin Key Stops Working? – OpEd - Eurasia Review",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnlVZHkzQW1yVG9EaUZLU2xrQVc2VDFlblBoMDBQVVdZR1Bhc2FIdVVLd2JZQUxMeVFpMkllMldaNmZVbWVzaTA1Z3RDVW1YNEViOXB0bUZ6a1k0U2lNWWRsNV8wXzloM2VLczF4RzRudW90cmp3SVBMYnJZa2JVNjByX2FDS1ZkcnJBbGl2dUd2VzY5VmZCbw?oc=5",
+   "summary": "What Happens When Your Bitcoin Key Stops Working? – OpEd Eurasia Review",
+   "published": 1796431086,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796439696,
+   "id": "f0f549dcd616c7ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c5b7cb2b0af9a92": {
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+   "published": 1796377604,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796439696,
+   "id": "9c5b7cb2b0af9a92",
    "score": 0.0,
    "words": [],
    "coins": [],
