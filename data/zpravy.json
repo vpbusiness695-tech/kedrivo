@@ -64,25 +64,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6cd96279481e0bb1": {
-   "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
-   "summary": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares CNBC",
-   "published": 1796301203,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796301671,
-   "id": "6cd96279481e0bb1",
-   "score": -0.874,
-   "words": [
-    "crackdown"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "27904a883b055d18": {
    "title": "Apple, Google and OpenAI Back NSA’s Urgent Push for Post-Quantum Encryption",
    "link": "https://bitcoinmagazine.com/news/tech-giants-back-nsa-post-quantum-push",
@@ -168,25 +149,6 @@
    "kind": "krypto",
    "first_seen": 1796302261,
    "id": "cf754addbcd828c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa36775ca524ca43": {
-   "title": "Bitcoin finds a place in Cross River’s lending playbook - Tearsheet",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXh4ODU1MGRpM0ZZUVdJR1lCZ0JEcnh4dXFnMGdWNC1CTWw2cTRwUVVXcDk1cGlhekdScnppU0pwa29QTnd0MFVRYlFtdzU5bExlRUZHTloyM3pETFhEWU1kbFh4VmlyWi1SdklrVjJKMmxwLUJKV2RvUXFQeEFBdE1Fa3FCNnZoaUtqYw?oc=5",
-   "summary": "Bitcoin finds a place in Cross River’s lending playbook Tearsheet",
-   "published": 1796301469,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "fa36775ca524ca43",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1420,26 +1382,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1f07f089f2f011ea": {
-   "title": "Euro falls to its lowest since April 2025 on a sixth straight weekly loss - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXI2OGFibTVpTzRwUUI0SnJtV3pYY0twR3RUemtGV3VuZE55d2NQWlcxSGIybGhkT2hmemtPSWRYWU83UFdwbHRGVnVvNk5YU2JCMXhESGZCak9xcGtQTllTU0JjUnRQMTd1TjZGdEFmWVljNnkwYTk0TVZuX1RqVVlfYVJkZDNSelhlWDVHLXlqd1pQTVI4UXZrcElVT3V3U2FRYWNxdENJUXJjcUcxYXVwOHY2OWI4ckhFOQ?oc=5",
-   "summary": "Euro falls to its lowest since April 2025 on a sixth straight weekly loss FXStreet",
-   "published": 1796301325,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796304687,
-   "id": "1f07f089f2f011ea",
-   "score": -0.782,
-   "words": [
-    "falls",
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "11ff6c412eeb6b3c": {
    "title": "Trump Media Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com - Forbes",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbml4NTFvZzY5aF9TODJISWp0RkswdnBpSFFpbkFzR1IxWVdoRnhuVDREYTAtR2VmUXNHSnZsSFlYV0hMcGF6c29kdUJWNXJQeHozQVdWb3ZKM0w2SFFhdEw0VjY1RWNBbThXSVVCTkRndExHcGRJRHh2UHFVWTlQY3ZXYUZqRXpwVDVkUVNqRWFZMmRWTkRoTjFmSUVHY1ZZMFNlOHlNbDlNbkc3Tk9EY1hrcGtDcDNxVnc?oc=5",
@@ -2447,27 +2389,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "18c971d45a27bb23": {
-   "title": "Bitcoin Price Forecast: BTC slips to a new yearly low as crypto liquidations exceed $1.80 billion - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUHV1Vi1UMTItY1pYSGk3c2RxVFBBMXEteHQxeWU4bXpIWXNzTVJ5X2NwTlhLR2hFOFFoTmlXOFQzNHVVWFF2ZzFUcjduY0RyZXdNRkhzTkNOUHVuZHBqam5IRkoxdldrVG9LWnF1czRPQ2pKYUdVanFOU2JXaU5SU1dIYmFLdnhNTHNsakJpMEl4Mlh1aVhCNGoxSzBlVTNvcW5jU19idWtJenJMZWlZZUlyVUxWRGR2cXh3dUtfVXFaREJPazMwVHRSYjFjM05jMnRvS0c4a292ZjNzaGlpUTNqeGd0emZ4b3c?oc=5",
-   "summary": "Bitcoin Price Forecast: BTC slips to a new yearly low as crypto liquidations exceed $1.80 billion FXStreet",
-   "published": 1796301220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796307063,
-   "id": "18c971d45a27bb23",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "64900639d1704385": {
@@ -50701,7 +50622,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 1
   },
   "a21afcc4bf3e0f86": {
    "title": "Cronos Holders Vote on Plan to Burn 50 Billion CRO",
@@ -56447,7 +56368,189 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "ac775fe656d63d78": {
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+   "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+   "published": 1796473800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796474274,
+   "id": "ac775fe656d63d78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e473d8c02412b90": {
+   "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGZELVNtemRSOGg5S2s1V1pQVUtnWXlPM1lKZlplRmptYURLUmZONXFaTUMyYTdabVc3MXY2M3gwSlBmdzZHOG0xRmNaM0F3V3NWY0tFWmgySWp4UVktNkU5cWcwVTdmRVg4SVBORWZWVlhTaHU5OWFQOEpHTnltXzBic0ExZ1p2c2xLSGlLaktPcllsa2NiTzFjQ1dTRWs0NEpSRVptbk5Ra1BsYTR5NG9BTGs0MTBjNTFsSVctVWFKRHVkTmNackRza1Yxakk?oc=5",
+   "summary": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover Bloomberg",
+   "published": 1796473807,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796474274,
+   "id": "1e473d8c02412b90",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "6eb7b885c6ce6ef1": {
+   "title": "Key facts: XRP Ledger moves quantum target to 2027; tests ML-DSA - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1hkWXI1T0FGakZJRTZlVVpleFp3SGxqTzRMejA2cnpudHRRNk5hd0dsQU0xMmE4UlRhVjIyUDI1R2ZUTmZaWVFKMHZfaDR3U2lxeWt1OGpLc202SlhPZ2hMWWJaYkdwQXAxWTNlRVFYa3VKRGZLbE50cEI0bmdFdEl4TlVZWVdleE9xMEx0SVpNcGdtYjZKRkhoUk52YUtkWEVDc2szWnJNQ21yS1VDSEtNSnJ3SlFTNVVOSEhIcGlJUQ?oc=5",
+   "summary": "Key facts: XRP Ledger moves quantum target to 2027; tests ML-DSA TradingView",
+   "published": 1796472000,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796474274,
+   "id": "6eb7b885c6ce6ef1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b54835e31d3d7bb": {
+   "title": "XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3Z3SnF0S290Y3FtRE1rZVphbl9xcmZvRWZYb1BQc2JDQUhvLThYN3ZHMFB6QlF1MXgzM0xYWHVEOUVISGFFOHhCYUF3VWRKREctQl8zSGZZLWJMOHhyTlhGczVzVm5aRWxWSFJUajFFYjZaRHpHV0hub0pfcGZHekRNTUdBRkgzVDZwS2I5RUdWX0dNTDBJWWVoeDdPVER6Q2pRR1M3azJKR3pJaG1FOWt3?oc=5",
+   "summary": "XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals TradingView",
+   "published": 1796469488,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796474274,
+   "id": "7b54835e31d3d7bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1300f975da5c8bdc": {
+   "title": "NEAR Price Forecast: Can the Fidelity S-1 Filing Lift Demand? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVBqQThLcHh3b2JsU25iTXZQWFJuNGE1VWdCc0hqTmFRSGNVajgzS2F0X01mbzh0R1IzMm45MmVJY1Q5Zjg1N2VibURoWTBOMjRMSTFBeTBvTllzMVh3b2pMbE9ZV3hEdVZKVFNSaklMc1hLVUYzSFNfWU1VUHVSam56TWpjR2s?oc=5",
+   "summary": "NEAR Price Forecast: Can the Fidelity S-1 Filing Lift Demand? CoinGabbar",
+   "published": 1796463960,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796474274,
+   "id": "1300f975da5c8bdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ba740f177def29d": {
+   "title": "CLARITY Act Update: Senate Status, Odds & Timeline (Dec. 2026) - DeFi Rate",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91YXhSM21VdVBsU1Y5dlpKQUlHTGFpQWU1X3NtdC1wa3RzSGJtMFhKWTlDd3dOVzdRNmNUbm83cF9mWVgwRGtkTFN6bWwzSVU?oc=5",
+   "summary": "CLARITY Act Update: Senate Status, Odds & Timeline (Dec. 2026) DeFi Rate",
+   "published": 1796468387,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796474274,
+   "id": "6ba740f177def29d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7279af88a2aec32d": {
+   "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHdKS3ZreGxhbkpDTWJVUS1LOUhwVTRsTVJjTnNiSmhhY3NXLWVTa0U4MDVhbEM4dGdwTUJmNmh4VG5kRk9hVUM2bUxWZzVRZjBJTmxELWMwRi1HLUZ2Sy1oNUNoWFNmeUIyd3RUaWpUS0pORndCRGtvbVFQc3Q2WFV2VzJPWHFsajFERjloaTBwSkVEeVZ4dU5jbFhqLXPSAZ8BQVVfeXFMTlR3Skt2a3hsYW5KQ01iVVEtSzlIcFU0bE1SY05zYkpoYWNzVy1lU2tFODA1YWxDOHRncE1CZjZoeFRuZEZPYVVDNm1MVmc1UWYwSU5sRC1jMEYtRy1GdkstaDVDaFhTZnlCMnd0VGlqVEtKTkZ3QkRrb21RUHN0NlhVdlcyT1hxbGoxREY5aGkwcEpFRHlWeHVOY2xYai1z?oc=5",
+   "summary": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs Coinpedia",
+   "published": 1796388033,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796474274,
+   "id": "7279af88a2aec32d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7b787b36a560f418": {
+   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
+   "summary": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% Yahoo Finance",
+   "published": 1796473665,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796474274,
+   "id": "7b787b36a560f418",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5e18cb55d7519695": {
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
+   "summary": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street MarketWatch",
+   "published": 1796473800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796474274,
+   "id": "5e18cb55d7519695",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fb03d74b91f9472e": {
+   "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - Mainline Media News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHVYdVF6UUEyaThvWFgtNVdQLUpQc0RwUnd5a3RTR0g0UXhYZDZsZHRMV3BUM1VJa3pkRml3R1N5YnZWeTZvR0ZJbWVrbEw2SE5yeXFpMHp3ZEZhMzVIcEZKUVFpZGZlbEpxYUZyMHpYbXNULTJpNThmejlhUnBpXy1aSWZ0YmZsWUctd0h3MFc?oc=5",
+   "summary": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports Mainline Media News",
+   "published": 1796407335,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796474274,
+   "id": "fb03d74b91f9472e",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
