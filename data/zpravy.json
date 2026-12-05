@@ -1,24 +1,5 @@
 {
  "articles": {
-  "c041c2dd89e6c28e": {
-   "title": "Metaplanet Bitcoin Treasury Deal Gives It Rights to 381 Million More Shares",
-   "link": "https://bitcoinist.com/metaplanet-bitcoin-treasury-warrants/",
-   "summary": "Metaplanet’s US Bitcoin treasury opens a second financing channel through Nasdaq. Its 381 million share warrants reveal the scale of its ambitions and the implications for shareholders.",
-   "published": 1796267971,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796268055,
-   "id": "c041c2dd89e6c28e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d1e1a0f885061483": {
    "title": "When AI Becomes Crypto’s Top Threat, How Can Bitcoin, Ethereum, and Zcash Save Themselves? - 深潮TechFlow",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOWxmSnVIUG1PMmJEMVdna3UzT0xpUVBXYzUtandra1hzQllibzFqcHpvTUs3Si15ektkd2Ywb2U4MHBySjBkOENFSld5VGd4RXIyOFBSdW1vMW5SVkFhTGJxX3BwcEhCVTVETjhncDd3Y3Ew?oc=5",
@@ -565,25 +546,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "f7af821ea5d70627": {
-   "title": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlZNUEVVTndkYjhRQWpBdXJwTzJXQ1NSTHM3clFQM01tNkpJTE0zM3ZFMlZMZUxtZ1ZwVHd5Um05dWZMMThpb3hIMGN1ckREYzRoLWY3V3hUNXJ2bFVDZ3hVUHdvNXU5R2dFZzl2T0d6ckhWRUZyR2o0NHNwWHZkM1h4YWhFekZ1bFJZTURiRFBMb2ZrUnY0MGg0N1UzV01qQU5aeEUxZ0JWOWVNN0hOcFNTMHdQNjV5RXlZYWZjQQ?oc=5",
-   "summary": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction TradingView",
-   "published": 1796267460,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "f7af821ea5d70627",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "1243dc0a7f98449c": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, Solana flash mixed signals as consolidation extends - www.tmgm.com",
@@ -4587,25 +4549,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "492e1e3d15a1fcb0": {
-   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
-   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
-   "published": 1796268036,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796285456,
-   "id": "492e1e3d15a1fcb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "a33a7c472d182bf1": {
    "title": "iShares Bitcoin Trust ETF (Derivatives) Price Today | Live IBIT Price, Chart & Market Data - Binance",
@@ -63232,7 +63175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5ec0349aea6f12f3": {
    "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
@@ -64015,6 +63958,121 @@
    "words": [
     "loses"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fad7e07534a70116": {
+   "title": "OKX Offers $10 Million or More for Proposed Quantum Fund",
+   "link": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
+   "summary": "Founder and CEO Star Xu asked Coinbase, Kraken and Binance to help create a fund for Bitcoin, Ethereum and other developers to build quantum-resistant upgrades.",
+   "published": 1796440327,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796440860,
+   "id": "fad7e07534a70116",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b8c64a77b96442e": {
+   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uOTNoMWdfWWhfU1FCYVp6ZmREdFZOOHU0TEp1T3lHWnNtcFUzNERrQm1jLXlBTkVuV0FpQ05BakJ2VG1NVG1Dd1pmdjJfLUd3b3FzclRCOHI1Mm04Sjh1ZWhydkhvV25XX1B4TGU1VkRPNy1pVzVEekJQcmI?oc=5",
+   "summary": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff Bitcoin Magazine",
+   "published": 1796436000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796440860,
+   "id": "0b8c64a77b96442e",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "274ea6add15cd026": {
+   "title": "Cardano draft proposes a phased shift to post-q... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDVmVDRwZHVUUHhaTnNBRTFnSVFJeWV4MzMtVEoyVDFCYTY0RWkyelRCZjYwMGU4bE9fQWJPZE14NURGNXM1TXgxcFBvam81ZFBObG5LRHNvUUstdUpHY2R0M1FEalFPQ29DbUpIclJYa3RKcGJqUlA5MU80UkJYWE5iaHItWkI1bEo2RQ?oc=5",
+   "summary": "Cardano draft proposes a phased shift to post-q... Pluang",
+   "published": 1796424165,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796440860,
+   "id": "274ea6add15cd026",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f61df56998eb0fab": {
+   "title": "ADA fell about 6% in seven days as sellers held control, though momentum signals suggest selling may be tiring. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVN6VUJGM2N0anJSelMwaUhCb09EX0sxY1NPZGdWTmtCWnliOXRlTUUxZmZOUFVtcnRZb015ZjNxRTlqZlhUQ05tM1JRSW1Bcm16eEQ3Y2ZyWnBObk9jUnZhY05laWp4d0lnaFRPZmIyT1JQZF9iS1J1MG9NZ3gwMDg4YWV5UWdveG1CbEpB?oc=5",
+   "summary": "ADA fell about 6% in seven days as sellers held control, though momentum signals suggest selling may be tiring. Pluang",
+   "published": 1796418080,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796440860,
+   "id": "f61df56998eb0fab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "512c6d61decbdafc": {
+   "title": "Chainlink rose 3.36% in one hour to $8.77 on De... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzdpNDQzMHVOWnh4VU5mZFJSejFHZHh0eTY3SFNyMkdxY1F0WUt2bXV4Q0NRVktPTWlZdll5ZG85d0ppQXJseVFicGtlYnVya2hGQldka0QycHhoTEk4QlZHb2M3Nk1aRFBNSEprSFRkTzdubVRDdzduWFBvakxnNGxJZU5mWFpDZnlYMG9fVndJSGpR?oc=5",
+   "summary": "Chainlink rose 3.36% in one hour to $8.77 on De... Pluang",
+   "published": 1796440647,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796440860,
+   "id": "512c6d61decbdafc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70fbe0589dae18c7": {
+   "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElVQ0x1VzNaQUp1TEMxOXQxX2hWQzJ0TE9zMWxRdWswSkxrREJKaFZoUXpCemU2bEFLazdSX2Uxb19VQ2VhdTZmUjV6UXpXNjNBc1FObkhNZlJkZWlaRUROUmZnZUsxaGY3R2RUdlhsVWVKRVkyZTVBU2JMUDlwSzNTMXBsSTYtcHBtZzFIMDBBQnRjWGdfMWI5ZERTbTZka05lU0pQc3MxM0hC?oc=5",
+   "summary": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions WSJ",
+   "published": 1796408220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796440860,
+   "id": "70fbe0589dae18c7",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
