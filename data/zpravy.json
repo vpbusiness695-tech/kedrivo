@@ -1,41 +1,5 @@
 {
  "articles": {
-  "158dfeece7b1641f": {
-   "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-   "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-   "summary": "",
-   "published": 1796272335,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796272865,
-   "id": "158dfeece7b1641f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17d3ae0bad807eb1": {
-   "title": "3 Cryptos That Could Recover Their 2026 Losses in 2027 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU1jYmltS0VhbzdZUVB1V1liOXlrRlVRTnZDajlzMHNiclNlOEhuVmJ2a09nY2NUZkFNUzdTNDB6UVVUZUNVWWluVnBjUkY0LXVuSFhfdzZEUk1CYVJWR0ZUZEtpUkxhNFhVanFTWFZyNHhOSVMyMkZnaGY4WnRqdXdzLXJwVzBkV2xqY3BfSm1QX0dKMnREYWJJYU1yT2FLMDI3Zks0T3FxdFpPYjJKdk5wNA?oc=5",
-   "summary": "3 Cryptos That Could Recover Their 2026 Losses in 2027 24/7 Wall St.",
-   "published": 1796272680,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796272865,
-   "id": "17d3ae0bad807eb1",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c1bc7fafa7a2731": {
    "title": "Cloudflare CEO Flags RSA and Elliptic-Curve Risks",
    "link": "https://thedefiant.io/news/security/cloudflare-ceo-flags-rsa-and-elliptic-curve-risks",
@@ -2099,26 +2063,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "19fb9c2713771967": {
-   "title": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPclkyZk9uMjk1dUR6ZlN6Uy1kVHZlUjA3cU5pZ2NuZW1TSnYtRjV0NlZ4ZWNTaS1CMmhiQmdtcVZjS2lBYnFUaUxMN3N1a1ZFcDJ4SWRMa1JpR2VtclA4eFphWnFzZFQ4R3hXNzk5U2FUSWd1Q0lOSmNlbmhWSWtqeHEyZWk3ZDJxeVdmNzl4ajV2aW5SNU9IdUM1TUtPcDdaY2k5U1V0QTZoaUJBOUtCTm1kR1BJTm1KcUJPQW5uazRnTW5BanRIRUhaUEdBaXdZZlVDVjh6djhtczU4elVfQnI0bGd3RngxVGdqOFVmd3J1ZVc0dk9mMlZpdTBXajJOdUhWakhtcll1bzhDdkhlMExrcjd2a2owdEdmR1NzSnlCMVFWZzNkYVUyRmM?oc=5",
-   "summary": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone TradingView",
-   "published": 1796272500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796280652,
-   "id": "19fb9c2713771967",
-   "score": -0.891,
-   "words": [
-    "hawkish",
-    "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f9517e3f4250b540": {
    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
    "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
@@ -2624,25 +2568,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "24e5b6bdfadf1539": {
-   "title": "Solana Backs Kazakhstan’s $6B Crypto City Push - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTUZaN0VLZGlvc3RUZ25NOXZwUkRmM19rVG83VWIyWENaUXdBSkhobTNZR1NZeUg1ZmpiMFpaYkJyOHp5ZzUtNHlsMVNiS1RiOHZyc2hpUlN6Q1YwbS1fcVg3TmI2UTBkTm9FQTZ3VHdIMmRkeTdmVVBZUm9VMjIyd0czY3JBYXdfMURrMllB?oc=5",
-   "summary": "Solana Backs Kazakhstan’s $6B Crypto City Push CoinMarketCap",
-   "published": 1796272609,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796282451,
-   "id": "24e5b6bdfadf1539",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "1a8b40dd30d06776": {
@@ -4894,26 +4819,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5938d3613564c9af": {
-   "title": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQ0dqbnBqcUhLbkRGUDdDWVljWjlYNmNNTTFjUThMWVQ4MGNvUVhvbnBqQlFkWXVaN2xOd0Q3ZXhVMUw1UjRacXdlVlZybDc2OEdfS3RRSGRCenlHeUE1eWcyRkd6ckJlQUFRUmVpaVZBSjdONENqM3daakpDZXVTblBrTGFrSU9KQXVsNERHTTZkSjdhTHp6S1hYMVNJWFhFaUJMZ0hvUEhSZjBfb3NDUG1RU2VBenJnU1g3bXlraFp1RUpTS24wclRVeEk0ZjNoR3JKWDJZa2JJczRGbUNrckVJcHpKeU02aDVERUhwVGIya2Z5UVk4bHJDeU5sRzVOMkxQeFVTdUx1SHNQTDg3Z05CNDY4Rmc?oc=5",
-   "summary": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone Stocktwits",
-   "published": 1796272696,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796287854,
-   "id": "5938d3613564c9af",
-   "score": -0.891,
-   "words": [
-    "hawkish",
-    "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "8e2bfda309657f4f": {
    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
@@ -9425,26 +9330,6 @@
    "words": [
     "rallies",
     "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9f0f8ea5c791c549": {
-   "title": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNX3dPMUZ2RmltNm92aUduSDExTHZ0RzR1M09BdXlPeFI2ZjRXUEVDdXgzN0toZ3J2NmlaQUc2c1VqVmVvZUhWMGJQZkNzTGU4OFZDWkdIUFR4Z3hyS3Q3ZG9fZ05nVTRYcm9VeFVXbDFfWUhvYmRWOGNZWTVuM0FTQWlMY3NPcXVMM2pPZFR3blBNMDBBUlFtak1FQjNsc0phendZdm1paFRSTEVDVFBsa28yeWdLSEtpZF94Z0FESExQUnJLaktvdmdDcnBIa3NDLVhpTXRyMDd3SU9BVENLZ19YdDVndHEtR0U3dTRsRUJKRUNZMXJZekl4RWhNS3dmVnZSa0FwN1U0YVBwUHRhWGRNSQ?oc=5",
-   "summary": "Economist Steve Hanke Warns Fed Tightening Could Burst AI Bubble And Slow Economy, CIBC’s Chris Harvey Sees Less Hawkish Tone TradingView",
-   "published": 1796272500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796298061,
-   "id": "9f0f8ea5c791c549",
-   "score": -0.891,
-   "words": [
-    "hawkish",
-    "warns"
    ],
    "coins": [],
    "macro": true,
@@ -30203,27 +30088,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0ed167a1e976532e": {
-   "title": "Bitcoin and Major Cryptocurrencies Slip Amid Rate Hike Bets - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTd4cDVrMkJZWVlxV3dPN1BDZlVpc2RYSUZaZVNqa1BHZG9IYS1reDBSWk5rRWZucmVUQWpNTTVxVWJSanRtei1nTmlJLWZ3ME54SmljVXN1cE4ybHozc0hoTThxUFBNcm0zNDBmdC1RMWIweUx0Q1kwVGZqSFY4Ym0ySE9ZejJXN1h5bzZ6UjFFMHVYMWIxLQ?oc=5",
-   "summary": "Bitcoin and Major Cryptocurrencies Slip Amid Rate Hike Bets KuCoin",
-   "published": 1796272777,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796349689,
-   "id": "0ed167a1e976532e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "313424af777ccb09": {
    "title": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZjQ1QmRvZjZ2Y1ZfMW1STXEtcTdrVlpORXhxTEtPV2VfSVVreTJfekhTRlhMUllkZ1Z5NzZWXzdvdWt3bXlRcF9wQkgyT2UteHAzYTN3RERucENRVnJWUmJhWGM2U2pyNE42RE1iaHcyZ3dt?oc=5",
@@ -32490,7 +32354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5dead17d3594afc6": {
    "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point - Yahoo Finance",
@@ -32648,7 +32512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4529913378cbed6c": {
    "title": "XRPUSD|XRP|Price:0.858|Chg%:+0.001 - TradingKey",
@@ -32724,7 +32588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ef2fc84bfa404e7f": {
    "title": "Most Asian stocks build on gains, bitcoin extends losses after rout - Yahoo Finance",
@@ -32765,7 +32629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0c66241cc51f1d80": {
    "title": "XRP price at Dec 4, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -32899,7 +32763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0029d6f540dc724f": {
    "title": "Ripple CEO Makes XRP Quantum Security a Top Priority for 2027 - Cryptonews.net",
@@ -38515,7 +38379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f21fac6b6ff0464e": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Globe and Mail",
@@ -38534,7 +38398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "58999573fa34d90a": {
    "title": "XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance",
@@ -46871,7 +46735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c4cac43b1049adc2": {
    "title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
@@ -48624,7 +48488,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54526,7 +54390,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -60232,7 +60096,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
@@ -62658,7 +62522,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "09e21757026cf51d": {
    "title": "Chainlink fell 8.03% in four hours to $7.46, ex... - Pluang",
@@ -63101,7 +62965,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "51750b17e90c26b7": {
    "title": "At $0.12, ADA Is Close to the Prior High-Low Boundary in CMC Data - CoinMarketCap",
@@ -63522,6 +63386,155 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d679039fa79d8226": {
+   "title": "Ethereum client teams back dropping FOCIL from the Hegotá upgrade - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qNGdyaGs3UUlCTTJzUVkyZ3pKckY1NUNLZnhHR1FXRDdWUXp6YUN4c2VNZzdGY3pKdTRGa2tTRk1md3UzRG9YVEFSN19oZ0ktUk1vLWpWWVg3Zw?oc=5",
+   "summary": "Ethereum client teams back dropping FOCIL from the Hegotá upgrade Cryptonews.net",
+   "published": 1796404114,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796445660,
+   "id": "d679039fa79d8226",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc2217ee1f180cfd": {
+   "title": "Tether Briefly Overtakes Ether in Market Cap as Quantum-Driven Crypto Rout Reorders Rankings - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1idFhJZ3o2S1hpbV8xTy1ObzMtTTQ5WlgwNmR1TjdKWFBfbjNXTjhtYnF3a1NCSWR6dEtpOVIxNWkyY3loTWt3X1dIODJsS2NmendPMQ?oc=5",
+   "summary": "Tether Briefly Overtakes Ether in Market Cap as Quantum-Driven Crypto Rout Reorders Rankings bloomingbit",
+   "published": 1796425216,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796445660,
+   "id": "cc2217ee1f180cfd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dbe90cb84e1760a": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796423433,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796445660,
+   "id": "5dbe90cb84e1760a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "83712f32e720a6f3": {
+   "title": "Intersect weekly update #140 Dec 4, 2026 – Intersect | Building Together to Drive Cardano Forward - Intersect MBO",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43X3o4TFV5eFlOMXdzQ0pPNGVqUTQwdmpQWThEVHBKVTJFTjltTURkdmJPaGdBeElxQVdCclBhSllFcDVZQmM1eE9LeGhFSXBweXhCaV9Kck9uVUhhQlFzZDhKMHAySFhPeC1SaTVtay0tZw?oc=5",
+   "summary": "Intersect weekly update #140 Dec 4, 2026 – Intersect | Building Together to Drive Cardano Forward Intersect MBO",
+   "published": 1796423020,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796445660,
+   "id": "83712f32e720a6f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f13a046dd32bf33": {
+   "title": "Bithumb to End Trading Support for an Altcoin - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWEgyU3pEb1drd0g5WXByRG03eFY3UG52bnBlbWR3VUc4dnV0aVJMTlFrQVlPbUU3TElkUkdRYVVjWG03VDFaRHdLbG0zRy1nODJTWTh1di1WYkFfMVVLOEJoeFI5cm1vdzJEWjRER3lxQ3czdkxaa2liQlo1Nl90d1p5XzlOdlNmaUZRYUhUTQ?oc=5",
+   "summary": "Bithumb to End Trading Support for an Altcoin Koin Bülteni",
+   "published": 1796367719,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796445660,
+   "id": "0f13a046dd32bf33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "095f8d96d6f6fbf7": {
+   "title": "JPMorgan's CEO Jamie Dimon Demands Bank Rules for Stablecoin Yield - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkRKdEp3M0RlNFY2WVdHaVBUZ1VDVXNVRG1mUzR6amlBdmhBWkhaSmxFcXU4RUFBenhoVGJ1YXptYy16SmNNU2xFQ2d5MmdTVElfOU1XaDJnWEhfOWNaUlVEcDN3UnA1NlYwejNuOEZIQXk5VkVwU0xkcW5sUmpsOG1ZV0FQc0RNM2dhbnV2T2RqazA0eTBEWVh5Y3dPOWhGTlhpMXdpaHBEdWs?oc=5",
+   "summary": "JPMorgan's CEO Jamie Dimon Demands Bank Rules for Stablecoin Yield CoinMarketCap",
+   "published": 1796424136,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796445660,
+   "id": "095f8d96d6f6fbf7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de2822aae25c673a": {
+   "title": "Bitcoin falls as NSA warning and regulatory debate pressure the crypto market - portalcripto.com.br",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1oyNjJOM0FoWWFKNjhLS2IxNXFHMW1yUmxaYnRrTUxvZ1N6c0wxVU0zWEgyQVNSVTRPc2NHbmdCYkdYNHlSZ1hPU3JtZlVneVdWQUJoZGNJVGloSGhGajJLa3NkS1lkMzMxQjRKQkZ3TnhteVVjMkt3ZWdPeGN4OHJwc1pFMnVCR2JRQlNjU3lIY0d0a3Q4OFNwTlViVl9yNE9QMjJpSnhGSF84?oc=5",
+   "summary": "Bitcoin falls as NSA warning and regulatory debate pressure the crypto market portalcripto.com.br",
+   "published": 1796442505,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796445660,
+   "id": "de2822aae25c673a",
+   "score": -0.782,
+   "words": [
+    "falls",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73bf1966b1850fed": {
+   "title": "Nvidia Lays Out Internal Failures in Communications and Controls - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFpEY2hoZUR0V3B0djdlc1NvUG9DU0Raakc2NFN5N1M5TVE1MUpUckNValN1VnlPaDNNeTctRDBtRTV1RjdYbktWM0pQM2FDTTM5Mmk1ZFA2aEh6RVJVY0x6cHBBQmUwNnBzMDdxWElWSmdmbGRpeEttbzlJZFcyQkFR?oc=5",
+   "summary": "Nvidia Lays Out Internal Failures in Communications and Controls The New York Times",
+   "published": 1796428601,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796445660,
+   "id": "73bf1966b1850fed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
