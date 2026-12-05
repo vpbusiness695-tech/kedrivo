@@ -16,15 +16,15 @@
    "risk_usd": 20.89,
    "notional": 586.34,
    "entry_ts": 1796443286,
-   "checked": 1796451057,
+   "checked": 1796451653,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.44,
-   "last_price": 44700.1,
+   "unrealized": -8.38,
+   "last_price": 44695.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 20.89
+  },
+  {
+   "id": 27,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 57.68,
+   "sl": 59.694426622848184,
+   "sl_initial": 59.694426622848184,
+   "tp1": 54.65836006572773,
+   "tp2": 53.65114675430364,
+   "tp": 53.65114675430364,
+   "qty": 4.981091376189019,
+   "qty_open": 4.981091376189019,
+   "risk_usd": 10.44,
+   "notional": 287.31,
+   "entry_ts": 1796451653,
+   "checked": 1796451653,
+   "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.2,
+   "last_price": 57.68,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
+   "fees": 0.143655,
+   "slippage": 0.057462,
+   "funding": 0.0,
+   "funding_ts": 1796451653,
+   "trailing": false,
+   "atr": 1.3429510818987869,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.44
   }
  ],
  "closed": [
@@ -1950,14 +2006,14 @@
   ],
   [
    1796449855,
-   2080.22
+   2080.08
   ]
  ],
- "next_id": 27,
+ "next_id": 28,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796451057,
-  2080.22
+  1796451653,
+  2080.08
  ]
 }

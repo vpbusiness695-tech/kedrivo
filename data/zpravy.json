@@ -1,95 +1,5 @@
 {
  "articles": {
-  "f94d36bc05a5c646": {
-   "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600",
-   "link": "https://thedefiant.io/news/markets/bitcoin-slides-below-57-000-as-ether-breaks-1-600",
-   "summary": "Both fell more than 5% over 24 hours. CoinGlass tracked about $389 million in derivatives liquidations in one hour, almost all from bets on rising prices.",
-   "published": 1796278788,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "f94d36bc05a5c646",
-   "score": -0.635,
-   "words": [
-    "liquidations",
-    "slides"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "487119b981e22dc6": {
-   "title": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind",
-   "link": "https://thedefiant.io/news/markets/bitcoin-drops-below-57-000-as-leveraged-longs-unwind",
-   "summary": "CoinGlass tracked about $247 million in forced closures of bullish bitcoin and ether positions in one hour. Bitcoin stayed above its November low on Coinbase.",
-   "published": 1796278350,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "487119b981e22dc6",
-   "score": -0.1,
-   "words": [
-    "bullish",
-    "drops"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a23c3aa70b9a4e05": {
-   "title": "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWJ2V3h3QzQwaXZmTVk4V0lhT2pXcnNndXIwam5VNkhjY3UyUkpBaVFIQ2hUbmhJcTRHUjYwWDRBSFRTRnVrM1pkX1hFVWV1V2U0M0RUNzJQaEpVRnNyM3N5LXY0LU41VmUtRE5HMktXUXRWUXVkUnpTZzN2R3NaMWNMcHdYWGZDLXVHZ192OFdSbXNMa1pxODdIVmNiazUyM0J2OURrTmVDM2M?oc=5",
-   "summary": "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh Around Prague",
-   "published": 1796278360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "a23c3aa70b9a4e05",
-   "score": -0.954,
-   "words": [
-    "down",
-    "falls",
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "77cef180c557fee8": {
-   "title": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUw1VWYwMS1scGxVamVQX1FTR21EME1HbGcxbDJxazBYN2o0NlRMY2hITGIzTUMxZ1JTeHpIUEdrM09zbV9MZ2tkWXBMeEZzeHduT0diTGhVTmdxeFhPWFRFclFYWFBNdDY4NG1GVEdRZHdaTnJ5eEhaRUVfYlRPVTFscm5VLUlDZkh2ZUdYb0o?oc=5",
-   "summary": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind The Defiant",
-   "published": 1796278786,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796278868,
-   "id": "77cef180c557fee8",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a0bea79fcd1e18b5": {
    "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUi1xVEZuUmVIT29kUEJwT3hubDQwbjc2WjZwTGp5ODVSRW9RNTVWQWRkSEdKN2JpSGEzQU5Ob0lfTjlqZi10UjV6LUM4cHRIS2o2N3NyQ05qLWJyMWlkc21mMmJYQ2N4d2NhR3RsRDhSLVZlNXY5dG5SaDRPX2k3WmhGYUl0dktnbzVyQw?oc=5",
@@ -134,28 +44,6 @@
    "big": true,
    "cluster_size": 3
   },
-  "88d647a9f36e9792": {
-   "title": "Bitcoin Falls Below $57,000, Extending Losses - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LS3RvbUNuSHRINWV6aTlibVpVWVh1dTE4MGxoQXdtRnFQeXROYk5TckFvZXRobEhZZHlpM25UZ21PYW5JaTVHMFRMSUVFQXdhOU13aw?oc=5",
-   "summary": "Bitcoin Falls Below $57,000, Extending Losses bloomingbit",
-   "published": 1796278636,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "88d647a9f36e9792",
-   "score": -0.809,
-   "words": [
-    "falls",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b54c9a80d4a4ff9e": {
    "title": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84NzZUQm5pZDRBb01HYm9iNjFDMjJrcEhBRFE1cHJpQTdXZmJyM3lNUjdZR21vSi1SWFZHQ2poRnFYZU92UGJzY1I2NlVpY2x0WEFlVQ?oc=5",
@@ -171,44 +59,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55c05270458e42cb": {
-   "title": "H100 Group Will Hold At Least 3,000 Bitcoin in Long-Term Reserves - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fR1FPVjViMUJha3QyUW9hcDhPYWVMeXI5MGZENWNkWV85QUR1ZVF0Z1FMdU1MdGxYUU13Um9CMkpTZEhlQTd0TzJLZEVQbGpwbzU3X2w2Y3U?oc=5",
-   "summary": "H100 Group Will Hold At Least 3,000 Bitcoin in Long-Term Reserves Cryptonews.net",
-   "published": 1796278456,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "55c05270458e42cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af90b9425fafef5e": {
-   "title": "What's behind Litecoin's latest 7.0% price pullback? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3g3cVFlN0U5Q2VoXzZCRGVIX3BFTFhkVWhXUXlIOTVxRkRRNmJlQk9SRnVDaXl5c3QxeGxUN2pmdmY2Rm1KSjEzNHREWjNHLUdGaDVTYmh0ZlVJOW4wRlpuakRNazhyMGFLb050MFZFZzd3eEpjYl93VEJkbVcyZnc2NDlvaXdLaC1tLXEzT1h5WkFFUDN5a3JxbVV5c3JVUEE?oc=5",
-   "summary": "What's behind Litecoin's latest 7.0% price pullback? Traders Union",
-   "published": 1796278609,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "af90b9425fafef5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -278,25 +128,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "99ce07a22e57b628": {
-   "title": "Bitcoin hovers under $60,000 as US jobs report caution builds - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcGVQemROMUEzUEpISUZBbWRNOUhwdmdwNE9VOEdDWkZ0eVRSUDFTc0t5bW9OV1prczkzbDFtODhBOGQ1Nnl4Y0ctdEJmcWMzaXZMRUt4NlMteVo4QkFfWHp6d0NvTnFROFdlT09SOUVheG1KcVdQNnNkd0tzdHpLQkpSd1ZlclJydVRCOE9QVGlha090aEtaRXFPcFJtVDFkTEhBOGs1MmJPamY3bGU1N2VvZDhERGhVZnRJMXh3NGpiLXdnclFIeW44QQ?oc=5",
-   "summary": "Bitcoin hovers under $60,000 as US jobs report caution builds FXStreet",
-   "published": 1796278389,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796280063,
-   "id": "99ce07a22e57b628",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "520c20d0dca460d9": {
@@ -408,42 +239,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48332233a0282ed5": {
-   "title": "55% yearly slide: Cardano price forecast as ADA braces for a tough December - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTm1ZM05CZElFQWhGY2pFOFE3STctX1dsYnpqcFBVdFgwUE5Od2hfQlAyWnFVc0cxVHI4anNtZFlSRUVSWDQ3R29KNEd3SUc0MDV2TUN4bUVWOVVTYWhudDM2Ym9EWFlQVnU0NHpXemZfdnJVbDVBTEJTUVJ1cW5TM241bHEwbVMxTzZJTWNibFIyTHZHcWRGX1pEUXlrZHpjd2JkblhiM243cjZmZ0xGVDZOWG1hTDVoTmNHVk9qUFJSbXVTSDBMZnBoVVhZNF9BS2plU2ZFYk0xUlhn?oc=5",
-   "summary": "55% yearly slide: Cardano price forecast as ADA braces for a tough December www.tmgm.com",
-   "published": 1796278529,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796280652,
-   "id": "48332233a0282ed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "005715b28d41562a": {
-   "title": "Singapore Regulator Says Crypto Deposit-Insurance Compensation Is Inappropriate - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZkZhUklUcjBoM1lkQ1RoMEhIRWxEdUhHMk91MUtzdFpBZ1dHYlBSYWxEdUliUTdSbllsbVpyb2ZwYmhzVG9IaGROLUIyT2NVWnFIMWJXcjFMQkE?oc=5",
-   "summary": "Singapore Regulator Says Crypto Deposit-Insurance Compensation Is Inappropriate www.tokenpost.com",
-   "published": 1796278779,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796280652,
-   "id": "005715b28d41562a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -779,25 +574,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ec95fa1d9f580b05": {
-   "title": "Cardano Price Forecast: ADA steels for a rough December after a 55% yearly rout - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXY2MEk3UzdTZ0JLcGp5cVdPNEcxaTRQOGtRT1l4aFVVNS1hVDlxa0Q3VmNYdk5CV2RhTWdhTGpyeUowaHY3aTlLQlhfWnRCRnZsSDVZU1NTem9FWG5kNW0xU3FpSERpa1d6S09pSkp4SkJERWdDb2ZmWTZDUVlJMV9NbFdtOVhUN3FIYlBnQncwUFU0cDB1OGljeFVieUQzNVJWcTE1cWZ0UmdRRGpDcmJvWGNzTjkwcDR4UVdBbTlHSHdrbkRpMk1pYjZ4R1F6ek83MV92dG9IQmM?oc=5",
-   "summary": "Cardano Price Forecast: ADA steels for a rough December after a 55% yearly rout www.tmgm.com",
-   "published": 1796278267,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796281861,
-   "id": "ec95fa1d9f580b05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e3f2a280f44305b5": {
    "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - City AM",
@@ -5552,23 +5328,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "677f1447682d0d70": {
-   "title": "\"Applied Optoelectronics Tokenized Stock (Robinhood)\" price data - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk1NcnZKbmFVUU9EVmlBNUU4UDY0YnhDU0xrOGtRV3JFVHVQWVdsNUVHV09oOVpMQlllOXdZMFNQenJVM0FjTjh5ZVZtb0tuN3lNM01yV0NtalFiVkJKMThQZE5TQTQ1akU4OXhjV2YzYUdtTWEyMjBDbGItVG9hRU4wTXVyS1Rx?oc=5",
-   "summary": "\"Applied Optoelectronics Tokenized Stock (Robinhood)\" price data CryptoDaily",
-   "published": 1796278501,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "677f1447682d0d70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -32965,7 +32724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "667d53e5f047e2a2": {
    "title": "Ripple CEO Says Quantum Threat Is Real, Accelerates XRP Security Roadmap to 2027 - FinanceFeeds",
@@ -61729,7 +61488,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6e07b9b15710c42": {
    "title": "Fed rate hike seen next week, with two on tap in 2027 - The Economic Times",
@@ -61917,7 +61676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0544b1fee6adc8c8": {
    "title": "XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -61955,7 +61714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b40bc86fc56630f6": {
    "title": "Cardano’s ADA rose 3.98% in an hour to $0.1437, while remaining down 1.84% over 24 hours. - Pluang",
@@ -61998,6 +61757,161 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "ff00d3529002ee96": {
+   "title": "Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjQ0cW5sM0tpdE1hODAzWjVDYlBxY0s3OVZITmlWczVYdGxpN1FrNUd3bXpmUUVZRHdHTkllOExNZENJaXJ3eEctb09fNEJBMG9MelEyYjBveDVoeTZ4eDNQeUxILWtiU1JSRGJQbkpDbFNka0RvTm00czNiSllGeHRhNE92eFFIUWgwN3NPRHRnSk8tQzk5b29EcXF2OHhuYzhTZnln?oc=5",
+   "summary": "Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff Bitcoin Foundation",
+   "published": 1796450689,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "ff00d3529002ee96",
+   "score": -0.588,
+   "words": [
+    "record",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e818f2801fe0e4d7": {
+   "title": "Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0lfOXM1UzBQRU1FclFTOXFZNlQ0dF9ONXAzbnBlM1dPQkQ4TTZfempQbzF3V0JkMTJRTkpzRThRV2k3NWJnV2VkckQ4RWZ0VmV5UWNYSUlQVU5oc2otczczNzVhMl9ST0JBVHlXODMxQ2tQUzdENzV4emJxOTllbTB4V2xfOGxKVE5TTzRnRXVLWnpwal9oS2U5Y1E4Q0E5dTdCMm9GelJLX2cz?oc=5",
+   "summary": "Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits Bitcoin Foundation",
+   "published": 1796450689,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "e818f2801fe0e4d7",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc07980c03f4b983": {
+   "title": "XDC advances post-quantum security as XOne goes live on Ethereum devnet - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0M5OU9EX3pqRmViWlhydHlIUTB4a0I1a2M2R0R4OXVmMnMyRDJ2Tm9Od3VlMzJmMFFQSE1zZjBmaHBacnZZelV3M04tcmkwOXI3WGd3bVFWQ2VDSUNLSzBfeFdQa2hYNzhuWU13RHA4RklnN0RTSUg2WlJ4SmNEN0g2WDRza0dxdE5OUmdBLTVwa2UwNDFNQzdOX21sLXAyZmQzYg?oc=5",
+   "summary": "XDC advances post-quantum security as XOne goes live on Ethereum devnet Cryptopolitan",
+   "published": 1796450306,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "bc07980c03f4b983",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b75abf746f20b5c": {
+   "title": "BNB price forecast: High downside risk as sellers dominate - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlZzaGJkaFIyZ2ZCRjVCYlVZczRReWJxb2M1eURlTU1ZRDNxcDVYSTJ4UmRfSVo4d2luU3RlU1JxdEk0clctVHE0LTZmVG56NF9sZGhPeUphWjB4bVdjaUkwQU1TWlpubnlCMFlaN3hUNFpCdUtuMldMMWFIYWl2bHJ0ck1ZTEVoTDd5UTVmcFJHdlFzZzJTMVc4eXdBYndR?oc=5",
+   "summary": "BNB price forecast: High downside risk as sellers dominate Traders Union",
+   "published": 1796450607,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "9b75abf746f20b5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e78328edacc7a641": {
+   "title": "DOGECOIN (DOGE) – Trading Setup | Entry, Support & Resistance Analysis 📊 - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qV3FVMG8ySjlUenVxX3lfMTYwbVVYU0hSVzc5eDEyQk1XU3VLMUpabjVYMEhoekJRMEZkcjJkVGw2b1g0YWVBNHF6YXVBMEQ3ZGRNQnY4bEg5S1V0eExBVmxodkg?oc=5",
+   "summary": "DOGECOIN (DOGE) – Trading Setup | Entry, Support & Resistance Analysis 📊 Binance",
+   "published": 1796394552,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "e78328edacc7a641",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6498b7651cd29854": {
+   "title": "Dogecoin Price Prediction: Is DOGE Long-Term Downtrend Getting Worse? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXdZY1FVb2h4RHAzMGFjTGplQ2FhYlZ6WlQ4eTZXZFBMVWZPbnVvRTVtQnBNdzU3bnMyMmZEaDZUZDlKR2EtSFBuX0RmSzEwR1Y0Yy1JVE1fSU1ycXM4andpcWMwNXR2N0xMTFgwY2hSalBOQU53UFVYVUo0c3E2cGNzdy1xR2M?oc=5",
+   "summary": "Dogecoin Price Prediction: Is DOGE Long-Term Downtrend Getting Worse? CoinGabbar",
+   "published": 1796450760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "6498b7651cd29854",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f786a25c9773aa1": {
+   "title": "Why Bitcoin's ETF dominance is facing new competition - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnU0SjBCM0tmR1oyNTZNV01lZ291MFZuLVh4c011dnpMNm8tbTAwa3FGQWNsNDFUVjN0WDVqbmFERlhSOUllOGN0Q2ctNDlmcFFQaFRRbkJmaHFkZjc3MFNGc2kxYXNIZzVWS3RrMDBIM29jT1NyYjFRX19id2VYcVJfVXdoc25fQ0ZV?oc=5",
+   "summary": "Why Bitcoin's ETF dominance is facing new competition grafa.com",
+   "published": 1796421600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "8f786a25c9773aa1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce380595a4afd4c5": {
+   "title": "Fidelity Expands Crypto Footprint With Filings for NEAR, HYPE ETFs - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdzFDQ2xEdU1EX0tqYnZaaHBMTnJab0VNRkJ2bVFGdHRvRTE2UElxQkozUjV0cUdKbmwwVzhZUUUzeXo0dmlVNUdDQVZWNldRNnAxTGVuMGFsaUFLZ3BQMFR4TUxmSTFDLVFBb2k3MU9ocFZsNmc?oc=5",
+   "summary": "Fidelity Expands Crypto Footprint With Filings for NEAR, HYPE ETFs BigGo Finance",
+   "published": 1796448300,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796451653,
+   "id": "ce380595a4afd4c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
