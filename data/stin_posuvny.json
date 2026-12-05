@@ -1,125 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 49,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 44096,
-   "sl": 42295.09711279847,
-   "sl_initial": 45603.99711279847,
-   "tp1": 41834.004330802294,
-   "tp2": 41080.005774403064,
-   "tp": 41080.005774403064,
-   "qty": 0.013296900551763902,
-   "qty_open": 0.006648450275881951,
-   "risk_usd": 20.89,
-   "notional": 586.34,
-   "entry_ts": 1796443286,
-   "checked": 1796478059,
-   "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
-   "quality": 79,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 15.04,
-   "unrealized": 29.02,
-   "last_price": 41900.8,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
-   "fees": 0.432236,
-   "slippage": 0.172894,
-   "funding": 0.014034,
-   "funding_ts": 1796457600,
-   "trailing": true,
-   "atr": 1005.3314085323124,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.89,
-   "orig": "papir:26",
-   "tp1_ts": 1796473874,
-   "trail_best": 40787.1
-  },
-  {
-   "id": 50,
-   "coin": "SOL",
-   "direction": "short",
-   "entry": 57.68,
-   "sl": 55.04442662284818,
-   "sl_initial": 59.694426622848184,
-   "tp1": 54.65836006572773,
-   "tp2": 53.65114675430364,
-   "tp": 53.65114675430364,
-   "qty": 4.981091376189019,
-   "qty_open": 2.4905456880945094,
-   "risk_usd": 10.44,
-   "notional": 287.31,
-   "entry_ts": 1796451653,
-   "checked": 1796478059,
-   "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 7.53,
-   "unrealized": 15.63,
-   "last_price": 54.3,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
-   "fees": 0.21172,
-   "slippage": 0.084688,
-   "funding": 0.02298,
-   "funding_ts": 1796457600,
-   "trailing": true,
-   "atr": 1.3429510818987869,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.4 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.44,
-   "orig": "papir:27",
-   "tp1_ts": 1796474940,
-   "trail_best": 53.03
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -3149,6 +3030,136 @@
    "gross_pnl": 35.64,
    "pnl": 34.65,
    "r": 1.5
+  },
+  {
+   "id": 49,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44096,
+   "sl": 42295.09711279847,
+   "sl_initial": 45603.99711279847,
+   "tp1": 41834.004330802294,
+   "tp2": 41080.005774403064,
+   "tp": 41080.005774403064,
+   "qty": 0.013296900551763902,
+   "qty_open": 0.0,
+   "risk_usd": 20.89,
+   "notional": 586.34,
+   "entry_ts": 1796443286,
+   "checked": 1796478059,
+   "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.04,
+   "unrealized": 0.0,
+   "last_price": 41900.8,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
+   "fees": 0.572834,
+   "slippage": 0.229133,
+   "funding": 0.014034,
+   "funding_ts": 1796457600,
+   "trailing": true,
+   "atr": 1005.3314085323124,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.89,
+   "orig": "papir:26",
+   "tp1_ts": 1796473874,
+   "trail_best": 40787.1,
+   "exit": 42295.09711279847,
+   "exit_ts": 1796478300,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 27.01,
+   "pnl": 26.19,
+   "r": 1.25
+  },
+  {
+   "id": 50,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 57.68,
+   "sl": 55.04442662284818,
+   "sl_initial": 59.694426622848184,
+   "tp1": 54.65836006572773,
+   "tp2": 53.65114675430364,
+   "tp": 53.65114675430364,
+   "qty": 4.981091376189019,
+   "qty_open": 0.0,
+   "risk_usd": 10.44,
+   "notional": 287.31,
+   "entry_ts": 1796451653,
+   "checked": 1796478059,
+   "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.53,
+   "unrealized": 0.0,
+   "last_price": 54.3,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
+   "fees": 0.280265,
+   "slippage": 0.112106,
+   "funding": 0.02298,
+   "funding_ts": 1796457600,
+   "trailing": true,
+   "atr": 1.3429510818987869,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.44,
+   "orig": "papir:27",
+   "tp1_ts": 1796474940,
+   "trail_best": 53.03,
+   "exit": 55.04442662284818,
+   "exit_ts": 1796478420,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 14.09,
+   "pnl": 13.67,
+   "r": 1.31
   }
  ],
  "equity": [
@@ -3574,14 +3585,14 @@
   ],
   [
    1796477475,
-   2464.06
+   2459.27
   ]
  ],
  "next_id": 52,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796478059,
-  2464.06
+  1796478573,
+  2459.27
  ]
 }

@@ -1,125 +1,5 @@
 {
  "articles": {
-  "6cd52277806417bf": {
-   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "summary": "",
-   "published": 1796305502,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "6cd52277806417bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef3edc76bf6a5749": {
-   "title": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
-   "summary": "Bitcoin Magazine Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023 The bitcoin price fell below its realized price of about $52,850 on Thursday, leaving the average coin underwater for the first time since early 2023. This post Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023 first appeared on Bitcoin Magazine and is written by Micah Zimmerman",
-   "published": 1796305500,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "ef3edc76bf6a5749",
-   "score": -0.834,
-   "words": [
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b757e500f03fc9b9": {
-   "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
-   "summary": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning DW.com",
-   "published": 1796305611,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "b757e500f03fc9b9",
-   "score": -0.918,
-   "words": [
-    "tumble",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be348c5b11612987": {
-   "title": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYno1S21FeFE3Unk1WkRHNkFEQ1VDUGpId0t5SVJXZUlvaHRqTEM3TmhHY0pFcDBwT3I4VVZFRnY4V2YzNGhsLWk3VE1Nenltc1I2RlJQa1ZmX1Q4WHBPbHh1UkI4X0tXRndYVXdSWGcydDEwdlJKUndwaUJtM3pWV3AwZ3ZoSUhJN1pPNmZTLURpRXhoZk90SUJwdjl6WVBvbkdmWktVYkV1TFB5U0E3VmNRZy1Ua21qMVdhclQ5cDRQOUdVd0E?oc=5",
-   "summary": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? Benzinga",
-   "published": 1796305507,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "be348c5b11612987",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "64a53efa46e11cf6": {
-   "title": "What Would It Take for Dogecoin to Get Back to 25 Cents? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk9rRTI2RWVyRW5qeTVXWDRJajdsT1Q1bXdQTExqU05Fcms5bEkzcy1uUkN0WjYxdkZMNXM1TFAxR241TDdxaFlVMHZvcWpabzJENXVSMEM1MjFqdnB2d09HTlQ4SkRzX2VocWtDcThKam5WbXIxbW1JT0F3TnY4cExwWU91WFdjWFVJenFsdklxR1NKSFAtVC16MGhWakJ6QVlkbW5OQTNfSXMyY1pEVkpxVTM?oc=5",
-   "summary": "What Would It Take for Dogecoin to Get Back to 25 Cents? 24/7 Wall St.",
-   "published": 1796305560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "64a53efa46e11cf6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99ddf07d784af0b1": {
-   "title": "U.S. Jobless Claims Unexpectedly Keep Falling - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPci00enFjWjlMRDQtYU5hTHFTZ0xLc3luVUh1cEJPSnh2VzVVQmJWOTctOThrbURJZGU0YmVIZG1razE4UjVwdjJ3eU1ta19Bb2N1RjktTHdpN3pUZC1kTTkxWjZKcU9DWFlxZmVSS2U2QnBpWGJPdjRmLTRLbzBwUTB0bGxWZkUwVndaeDVZSQ?oc=5",
-   "summary": "U.S. Jobless Claims Unexpectedly Keep Falling WSJ",
-   "published": 1796305680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796305858,
-   "id": "99ddf07d784af0b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2173375fb9339074": {
    "title": "Sequoia backs new crypto trading platform Twilight",
    "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
@@ -132,28 +12,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "97e9384337877c28": {
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
-   "published": 1796305561,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796306494,
-   "id": "97e9384337877c28",
-   "score": -0.1,
-   "words": [
-    "recovery",
-    "warning"
-   ],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -266,27 +124,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c7b1f80afddd01f2": {
-   "title": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023 - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83SmJDcWxieUJabV80Zzdmek9FaXVGbTI1ZDY4c3BJNjdSdFhOd2lsNFVuc1BFLTlFQ2JfRXJCU0Q4Uy1zTnFiTEJSRW94by1NOWp4dHRxc21BbGplU2dxeDRWUU1TdG1kT2ZLdWhCbmd0LWpJSWZDMFZn?oc=5",
-   "summary": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023 Bitcoin Magazine",
-   "published": 1796305500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796306494,
-   "id": "c7b1f80afddd01f2",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e18bb97e93174d8a": {
    "title": "Bitcoin’s Quantum Nightmare Hammers Holders - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2R0OXc2dHAwZHZZWVlHTXVqUmJqd2pKWVJvNkZhQXViZjZSa2ZTTXpCTUlJc0N3b2JubzNZSVBLeDJIcnFsMllETENFUk95SHYwRjNhRkZRcDY5eGRUUXZQUEMxUUNFNTNxc3UxNk13TEdhLTVFdDB6WHBOa09EejlOdVJma2VpZVZoS1Rra3ZQa01XUFNYa2N5bkhNT3ZlVFZPU1ZlbzNtc3JTREVYS3pKVGR1QkJJMUJaSnFnazRwRlRPS0txeEJUeWVOZGVvVzZMU0tlZXI1OEMzSjI4SG9n?oc=5",
@@ -305,27 +142,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d174669f3172026b": {
-   "title": "Bitcoin (BTC/USDT) Jumps 1.01% in One Minute on Binance - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42eDRrTW5WREJmOWx3LVZyd1VrdFZsVmUxRUx6aVUzQUZxR3ljb3pabFpjMW1fb0NhdzJQWW9uVHpKS2VpZVNLSVFKb3c4MWU3cE1SRA?oc=5",
-   "summary": "Bitcoin (BTC/USDT) Jumps 1.01% in One Minute on Binance bloomingbit",
-   "published": 1796305541,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796306494,
-   "id": "d174669f3172026b",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a695d795932d2a23": {
    "title": "Tom Lee Sees Ethereum Opportunity in Musk's Encryption Warning - BitMine Immersion (NYSE:BMNR) - Benzinga",
@@ -575,25 +391,6 @@
    "id": "6f328599d3e19c9f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9853f7a20b08a3c2": {
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVHpUdVpCal93SDVaRzNwdlNockN6UFF4cVU3OHlhaGMyN29iLTlBVUxvS0JYc0NNcTBuOE5mTXFzVDRlXzRSZVoxVDRXZTRWYTVYbVg3eXFjWE1aQkJ2QkFLaGEwQXRLaEpnd2ozZmhVaHhuQmtFVFMtWkthcExqTHVqSVNVMm50ZHVfUUVQemNmZkFYTjhHYjQtT19MQ3ZsbzQxbHBJRFlsZHhGSE0tcnBJU05wdkc3MmkwODczWHJGQjFvYUotdw?oc=5",
-   "summary": "Crypto teams set timelines for quantum defenses after NSA warning TradingView",
-   "published": 1796305561,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796307063,
-   "id": "9853f7a20b08a3c2",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -3186,30 +2983,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "cc3102eaf8d7c653": {
-   "title": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUFLMENKTFVQS0F2NkUwZmE2VTRRY2VVRV9ZT2xnYjVUUjJGN0o0VE0wdXNJQTU5aGNUQlE4bG5MblE4ZkZDR1NSX3FtTWE2d0lMcDNXWkdPQ1BaNmVHUW41QU42c1R1OEVyMmczeTZYSUJtZmlscHotV3FUZXdreWpvelllQ2RCb0k2MTBlN2lnaFJ3bU4zS1FYRzNZSW9sSm5MdENRYVpkWXJrRVhUZzBQRG1mVnRobmNmR3Zkc2I4QWs?oc=5",
-   "summary": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning? TradingView",
-   "published": 1796305507,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796313686,
-   "id": "cc3102eaf8d7c653",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "69886ece4c45e553": {
    "title": "Dormant Ethereum wallet sends $11.43M in ETH to Coinbase - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zTE9mOHYwSlE0ZE14YmpSR1RrLWltcUtRUDZPMGpBclRuOGNhaktYRWNrdGlqUUhNcUs0MzRTSi1LNWlVM0dyQ1NmTWlONDc5X3FaX29IMmY2US1yWXBCUWNCazlBWmRpUjhjTUtn?oc=5",
@@ -5043,27 +4816,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7c461ac838e6d5ae": {
-   "title": "Litecoin settles on multiple successive losses - Analysis - 03-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2JJWEVKeDVPV215NEgtUkZKWWFBc3JZQno5aEZ3TVQwTGRYRGZwUWRHTWtWT0d4ck9vc0w1S1hZM1pNblN1dUVuT2dmaXpZVzRZUU0zT0JvNXFRQVB4eTZ1ME9HVDFaeEtGdFptOF8zQ0RBZjFGMjNfWnhEbFB6M3JTNmhzVnpOeW5aa200WW1vRW0xU040NTVIeXpNdjZkenpQY0pqM2s2WmJEdFFVZFJid1VHUjY5UDZJ?oc=5",
-   "summary": "Litecoin settles on multiple successive losses - Analysis - 03-12-2026 Economies.com",
-   "published": 1796305620,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796317867,
-   "id": "7c461ac838e6d5ae",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1b8c87f9b5a6632e": {
    "title": "Strategy (MSTR) Stock Hits Lowest Level Since 2024 - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVXBRLTVSOGtsWmd1QTdIalNwVVVOd0RSaVZldm1ZYVVzWG9ZZVRmRE5qTm5ONk9OVGthdy0xMlJwV2hsTWFCOTY2cDNLckJUT25pYk9BS25JbVZFWDJLNUg3UEQtU0xwbnNrVFprYTNEb3RfdWZRWldNb2E5cGROR2lWN3k3OFE?oc=5",
@@ -6173,23 +5925,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4bad1ac1e838c52": {
-   "title": "Polygon adds rival Base to payments stack despite zero fees for POL token - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVFXQTllWjlWVWZVQUhRNzhaOWNHUEpmVW5tWDlGTFM0dEZLYUo4Z0paNXkxZ1ZrWF9zeDMzNmxMSVNTR3N5b3lwOHBkUVhOdzM1d2hiUWNZbll4UTBsZVMxaFQ1Q0JUbnFTQTZZSG1qeVAxZVhEdnBlNFYyRWlSb2JqMWhpV3lpd3RzVmxMMEFhd0phRUtJcTRwc21hNlF5ZDA2X3JlbDRmanBfYWNEMUpISEQ2WDFJNWp6MG13?oc=5",
-   "summary": "Polygon adds rival Base to payments stack despite zero fees for POL token CoinDesk",
-   "published": 1796305502,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796320893,
-   "id": "d4bad1ac1e838c52",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -28698,7 +28433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3f238ffd52e2ff07": {
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target - Yahoo Finance",
@@ -34402,7 +34137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e048588556cfa2c0": {
    "title": "Bitcoin is testing $50,000: Will it rebound or crash out? - New York Post",
@@ -36496,7 +36231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3855e1123840e9f0": {
    "title": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow - CNBC",
@@ -37650,7 +37385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -45679,7 +45414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -47474,7 +47209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -48433,7 +48168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "3ded4a5d6821a439": {
    "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
@@ -49492,7 +49227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "7dff33cb1bb90815": {
    "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
@@ -50115,7 +49850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "aba44f7f62ed2b1b": {
    "title": "Ethereum software teams back dropping a transaction safeguard from Hegotá - FinancialContent",
@@ -50374,7 +50109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "ff068284fae6156d": {
    "title": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar",
@@ -50604,7 +50339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8bcf24ffab0c0c89": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
@@ -50693,7 +50428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "46156da64ae2a280": {
    "title": "Solana developers target post-quantum asset pro... - Pluang",
@@ -53462,7 +53197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "9ec259ca8a78998a": {
    "title": "ETH price range on Dec 5, 2026 at 7am EST Prediction Market - Robinhood",
@@ -53714,7 +53449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "059a5f6617addaa0": {
    "title": "ETH price range on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -54329,7 +54064,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "97f8566c6b8dd821": {
    "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
@@ -54863,7 +54598,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "0dc2dbf229127d8d": {
    "title": "Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper",
@@ -55165,6 +54900,88 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a3be6ce36900abda": {
+   "title": "Crypto Market Crash: Bitcoin, ETH, XRP, BNB & Solana Lose Over 50% in 2026 - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU29KUEluVHpTN2YzaW1wdU5RbUhtXzh5UmI1UEJkS1IwVHh3NnR5UVNZeVkxNV9DYVB3NGpaVFVJUUpRb0dmX3ZnRGNBNDcxbGxLWUYzV3JjVnVnMDA4WHNKOWdMMi00ZDJOSmd1MjZ1eVNIRlFVYUJxb2ZSYU9ReEZ5NWJHaXh2emdBVmFnUnpoRTB1VzJpajNEd2R6cXdrNUo2amZxMA?oc=5",
+   "summary": "Crypto Market Crash: Bitcoin, ETH, XRP, BNB & Solana Lose Over 50% in 2026 Coinpaper",
+   "published": 1796478348,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796478573,
+   "id": "a3be6ce36900abda",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c6db8fc136c06462": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPcTRMUlNOMDdzWUhkSWd6SmxjaUtERWUtVlJLX21LN2FGWmpmT0R1eXdZcGV5LVRGSmN1UHJpUE95eHh5QXAxTG9EN2JYZ083UHVXOXVvX1BibnNMWGFyLVZGUGRvOHZtWnVIUkxRMGZUWEJlVldRWGhkUWxFcWhFdnYwcm5fenRkaHpkV2pudWFTTVJ1b1BBZWpwdklLMWFrNUdGdDhwMEt5WjdWVGVfdlV6U2Z4Y1RieUwyRVlYUkdrTUc2Um1fcEtpUEtQd1BpVjBCZEVBcjJfSHFpVnpOWjAwdjlSTHRLQVZVWFdhdWc2ZklRaDRoN09LMzROV2RhVHBrTW5GT0RxSFdFZmxJQVpKeklWVjVpLVhxZndZQ0xIYnVsM2dZa3FBaHczanRaMl9LNlJvY1I1SUFuRDhhSURoRkwyQ1RiM29IMjRSY1JUOVpIQm9SNzFhMUgzaDVHRzdKVTFwSDhuaDRw?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1796471036,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796478573,
+   "id": "c6db8fc136c06462",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2a9146acd2318a8": {
+   "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNYzlNMEM1NDZwMmY0TklrOUtpMmk5Tzl6dHhvbzdmY0RUMFhmbzVacTRoVkEyaXZzc1dQWGt3dUcyUWQyQm9NQVprSXVqNUFvWS04UmRLaDZtTlFla1lobVB3U3VHNUYyVVoyZDBsb3VfUTN2MUFpekJ6cDNNZzdOZWNpMHlKdkJOcXlTRTNCUmcxM2NCU0VicW45WWFpRWg3QU0tUFVVb19CTnVTUEdkX0xtOGlnZWJRdTBzMlV2TUxJVmtxNmdOcFBrdzhXSGxoeWprZ3F0czctbnV0dm1IczRrZ2h6bXJRcGdvdThiOGtpUmtFTTlGOFBmckJGTV9XNEpoNF9WOXFxbmpuSDlsUUc2TkpUUU9lQm9IdG1LUktzVm5BLWtTZHBkNzdVbUNjNHdVei0xVmpNbUhYSXhIOHpGSmtlTlNsa3NZdWlHU1NMSVNmMFBMU0RBcndmNTBjVHFVNFVkVmN0R2pQVXJXMw?oc=5",
+   "summary": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News Moomoo",
+   "published": 1796418000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796478573,
+   "id": "a2a9146acd2318a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 13
+  },
+  "d43d67675743b9f3": {
+   "title": "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcG5vWHEtWTVDaW9XQXF0YUZaLU1ibDJSSGIzcWRVNDRqaDRHcEtKd2xzcFNrMElqXzRQMzlPZmVpYjdZcGpvbG5ILXo5RmtHZkJ3TmVEQmtwUmY2X3l2d0lLQ3JKOTVteUplcDEzWEtOMHNfZ1RHZVF3S0Fvazl4UndfWi1rQTdUWGNEODZ5aHpoRlNvMmpEVXJfY0k?oc=5",
+   "summary": "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years Yahoo Finance",
+   "published": 1796470356,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796478573,
+   "id": "d43d67675743b9f3",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

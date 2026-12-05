@@ -23,32 +23,26 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796463076,
-   "until": 1796470276,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796468400,
-   "confirm_price": 44120.9
+   "since": 1796478573,
+   "until": 1796485773,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1796465456,
-   "until": 1796472656,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796478573,
+   "until": 1796485773,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796463076,
-   "until": 1796470276,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796478573,
+   "until": 1796485773,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
@@ -61,12 +55,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796465456,
-   "until": 1796472656,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796468400,
-   "confirm_price": 0.1206
+   "since": 1796478573,
+   "until": 1796485773,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -81,12 +73,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1796462465,
-   "until": 1796469665,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796468400,
-   "confirm_price": 0.04503
+   "since": 1796478573,
+   "until": 1796485773,
+   "status": null,
+   "trades": []
   },
   "LINK-short": {
    "coin": "LINK",
