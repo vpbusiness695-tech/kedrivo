@@ -7295,13 +7295,17 @@
     "notional_after": 541.84
    },
    "id": "68",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1291
    ],
    "checked_ts": 1796443286,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>44 096 $</b>\nStop-loss: <b>45 604 $</b> (1,5 × ATR)\nCíl 1: <b>41 834 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 080 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01229 BTC ≈ 541,84 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi1yRFNlaUNkdlZScFAxM3JmVm5GUTNpQmVIaGpQRzhBYS1pbmFkNWYtZUI0VXNpVzBVMERpYWxObjFmTVRmOEJpampMWWhxY0c5TWoxLWJyOGc1dkZ0OE5udmx2OGxDTk83MkRDSUlaVlFYeHpwWC1RRWljSW9hUlZIVVpIaWQ2eG05S3QwblBreEU3TUl1bmpYWlJWYjEtU093c1RIeFZBZm9I?oc=5\">Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News</a> (Google News: bitcoin, −0,96)\n📰 <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000\">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour</a> (Bitcoin Magazine, −0,96, 2× zdroje)\n• sentiment BTC −0,53 (183 zpráv za 24 h)\n• trend: cena 44 096 $ pod 50h průměrem 49 462 $ (−10,85 %)\n• RSI 14: 31\n• ATR 14 h: 1 005 $ (2,28 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 45 604 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 462 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 7×, úspěšnost 43 %, průměr +0,14R\n🥈 Druhý nejlepší: LTC short se skóre 71 – RSI 26 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>44 096 $</b>\nStop-loss: <b>45 604 $</b> (1,5 × ATR)\nCíl 1: <b>41 834 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 080 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01229 BTC ≈ 541,84 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi1yRFNlaUNkdlZScFAxM3JmVm5GUTNpQmVIaGpQRzhBYS1pbmFkNWYtZUI0VXNpVzBVMERpYWxObjFmTVRmOEJpampMWWhxY0c5TWoxLWJyOGc1dkZ0OE5udmx2OGxDTk83MkRDSUlaVlFYeHpwWC1RRWljSW9hUlZIVVpIaWQ2eG05S3QwblBreEU3TUl1bmpYWlJWYjEtU093c1RIeFZBZm9I?oc=5\">Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News</a> (Google News: bitcoin, −0,96)\n📰 <a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000\">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour</a> (Bitcoin Magazine, −0,96, 2× zdroje)\n• sentiment BTC −0,53 (183 zpráv za 24 h)\n• trend: cena 44 096 $ pod 50h průměrem 49 462 $ (−10,85 %)\n• RSI 14: 31\n• ATR 14 h: 1 005 $ (2,28 %)\n• riziko trhu: 🟡 Střední (58/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 45 604 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 462 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 7×, úspěšnost 43 %, průměr +0,14R\n🥈 Druhý nejlepší: LTC short se skóre 71 – RSI 26 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796443856,
+   "tracked": true,
+   "trade_id": 60
   },
   "69": {
    "coin": "ADA",
@@ -7406,10 +7410,14 @@
     "notional_after": 251.9
    },
    "id": "69",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796443286
+   "checked_ts": 1796443286,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796443856,
+   "tracked": true,
+   "trade_id": 61
   },
   "70": {
    "coin": "AVAX",
@@ -7514,10 +7522,14 @@
     "notional_after": 275.75
    },
    "id": "70",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796443286
+   "checked_ts": 1796443286,
+   "invalid_reason": "riziko trhu je 🔴 vysoké",
+   "closed_ts": 1796443856,
+   "tracked": true,
+   "trade_id": 62
   }
  }
 }

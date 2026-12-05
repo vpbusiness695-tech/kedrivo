@@ -1,6 +1,181 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 60,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44096,
+   "sl": 45603.99711279847,
+   "sl_initial": 45603.99711279847,
+   "tp1": 41834.004330802294,
+   "tp2": 41080.005774403064,
+   "tp": 41080.005774403064,
+   "qty": 0.012287788630024561,
+   "qty_open": 0.012287788630024561,
+   "risk_usd": 19.3,
+   "notional": 541.84,
+   "entry_ts": 1796443286,
+   "checked": 1796443286,
+   "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "68",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.38,
+   "last_price": 44096,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
+   "fees": 0.270921,
+   "slippage": 0.108368,
+   "funding": 0.0,
+   "funding_ts": 1796443286,
+   "trailing": false,
+   "atr": 1005.3314085323124,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  },
+  {
+   "id": 61,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.118961,
+   "sl": 0.12334895456788803,
+   "sl_initial": 0.12334895456788803,
+   "tp1": 0.11237906814816795,
+   "tp2": 0.11018509086422394,
+   "tp": 0.11018509086422394,
+   "qty": 2117.5202459441657,
+   "qty_open": 2117.5202459441657,
+   "risk_usd": 9.65,
+   "notional": 251.9,
+   "entry_ts": 1796443286,
+   "checked": 1796443286,
+   "reason": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,30 (13 zpráv za 24 h); trend: cena 0,1190 $ pod 50h průměrem 0,1334 $; RSI 14: 32",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": "69",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.18,
+   "last_price": 0.118961,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "fees": 0.125951,
+   "slippage": 0.05038,
+   "funding": 0.0,
+   "funding_ts": 1796443286,
+   "trailing": false,
+   "atr": 0.002925303045258685,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  },
+  {
+   "id": 62,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.36,
+   "sl": 5.539958417771941,
+   "sl_initial": 5.539958417771941,
+   "tp1": 5.090062373342089,
+   "tp2": 5.000083164456119,
+   "tp": 5.000083164456119,
+   "qty": 51.446414507384006,
+   "qty_open": 51.446414507384006,
+   "risk_usd": 9.65,
+   "notional": 275.75,
+   "entry_ts": 1796443286,
+   "checked": 1796443286,
+   "reason": "„Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders“; sentiment AVAX −0,32 (4 zpráv za 24 h); trend: cena 5,360 $ pod 50h průměrem 5,889 $; RSI 14: 32",
+   "quality": 60,
+   "trend_ok": true,
+   "suggestion_id": "70",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.19,
+   "last_price": 5.36,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders Union",
+   "fees": 0.137876,
+   "slippage": 0.055151,
+   "funding": 0.0,
+   "funding_ts": 1796443286,
+   "trailing": false,
+   "atr": 0.11997227851462702,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "riziko trhu je 🔴 vysoké"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -4038,11 +4213,11 @@
    1989.7
   ]
  ],
- "next_id": 60,
+ "next_id": 63,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796443286,
+  1796443856,
   1989.7
  ]
 }
