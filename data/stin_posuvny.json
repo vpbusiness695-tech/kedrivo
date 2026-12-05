@@ -6,7 +6,7 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 44096,
-   "sl": 42689.79711279847,
+   "sl": 42295.09711279847,
    "sl_initial": 45603.99711279847,
    "tp1": 41834.004330802294,
    "tp2": 41080.005774403064,
@@ -16,15 +16,15 @@
    "risk_usd": 20.89,
    "notional": 586.34,
    "entry_ts": 1796443286,
-   "checked": 1796475692,
+   "checked": 1796476262,
    "reason": "„Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News“; sentiment BTC −0,53 (183 zpráv za 24 h); trend: cena 44 096 $ pod 50h průměrem 49 462 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 15.04,
-   "unrealized": 32.16,
-   "last_price": 41428.4,
+   "unrealized": 33.07,
+   "last_price": 41290.4,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,14 +58,14 @@
    "base_risk_usd": 20.89,
    "orig": "papir:26",
    "tp1_ts": 1796473874,
-   "trail_best": 41181.8
+   "trail_best": 40787.1
   },
   {
    "id": 50,
    "coin": "SOL",
    "direction": "short",
    "entry": 57.68,
-   "sl": 55.60442662284818,
+   "sl": 55.04442662284818,
    "sl_initial": 59.694426622848184,
    "tp1": 54.65836006572773,
    "tp2": 53.65114675430364,
@@ -75,15 +75,15 @@
    "risk_usd": 10.44,
    "notional": 287.31,
    "entry_ts": 1796451653,
-   "checked": 1796475692,
+   "checked": 1796476262,
    "reason": "„Solana crash: Solana price falls below $60 - CryptoTicker.io“; sentiment SOL −0,45 (22 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 62,80 $; RSI 14: 39",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.53,
-   "unrealized": 16.65,
-   "last_price": 53.89,
+   "unrealized": 17.6,
+   "last_price": 53.51,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -117,14 +117,14 @@
    "base_risk_usd": 10.44,
    "orig": "papir:27",
    "tp1_ts": 1796474940,
-   "trail_best": 53.59
+   "trail_best": 53.03
   },
   {
    "id": 51,
    "coin": "LINK",
    "direction": "short",
    "entry": 7.49,
-   "sl": 7.180720003079906,
+   "sl": 7.093720003079906,
    "sl_initial": 7.718720003079906,
    "tp1": 7.1469199953801406,
    "tp2": 7.032559993840187,
@@ -134,15 +134,15 @@
    "risk_usd": 23.07,
    "notional": 722.01,
    "entry_ts": 1796463657,
-   "checked": 1796475692,
+   "checked": 1796476262,
    "reason": "„Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com“; sentiment LINK +0,01 (7 zpráv za 24 h); trend: cena 7,490 $ pod 50h průměrem 7,984 $; RSI 14: 39",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 16.54,
-   "unrealized": 39.41,
-   "last_price": 7.0,
+   "unrealized": 41.58,
+   "last_price": 6.955,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -172,7 +172,7 @@
    "base_risk_usd": 23.07,
    "orig": "papir_graf:31",
    "tp1_ts": 1796473980,
-   "trail_best": 6.952
+   "trail_best": 6.865
   }
  ],
  "closed": [
@@ -3564,14 +3564,14 @@
   ],
   [
    1796473874,
-   2472.98
+   2477.01
   ]
  ],
  "next_id": 52,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796475692,
-  2472.98
+  1796476262,
+  2477.01
  ]
 }
