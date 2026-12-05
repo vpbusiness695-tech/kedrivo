@@ -1,126 +1,5 @@
 {
  "articles": {
-  "dff2a03d95844336": {
-   "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-   "summary": "",
-   "published": 1796276709,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "dff2a03d95844336",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dfbce8f7660f9eeb": {
-   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
-   "published": 1796276766,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "dfbce8f7660f9eeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bd15ea508d382b2d": {
-   "title": "Foxconn Confirms Server Breach, Says Operations Normal",
-   "link": "https://thedefiant.io/frontier/technology/foxconn-confirms-server-breach-says-operations-normal",
-   "summary": "WhiteArmor claims it stole 55 GB of data and demanded $15 million in bitcoin. Foxconn has not confirmed the scope of the alleged theft.",
-   "published": 1796276523,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "bd15ea508d382b2d",
-   "score": -0.716,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8451bdf4a83e807b": {
-   "title": "Who Is Jimmy Song? Bitcoin Developer and Educator - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PMEhoZzNibDJUS05lbWJkSnVLM09QaDNQTlEtTzNRcmxrYjR0TGJ6cVMwNk93YVdLNHByelJrLXB6N1poSkYxM0huVVJ2RWxMWUlVS1Vybw?oc=5",
-   "summary": "Who Is Jimmy Song? Bitcoin Developer and Educator Phemex",
-   "published": 1796276753,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "8451bdf4a83e807b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b9592d9dbe579aa": {
-   "title": "Bitcoin fell below $58,000, while XRP, Dogecoin and Avalanche also declined. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEdKdGlWTGhhSDY2MWp5b0V0LWg2c1pVaWZhVGw1WkxacUMxWVYyUkhqeHhxVjdWVTZtN01VcTd6dU9UZkNHYVRkTGxpNGhhQ2JfSXBhU216NVJOd3FHdUw2Q2JFOUZiRFIxWEotQTR0U2wxOV9zOUZBRUFvazRjS1Ayd1RDM3dFdkEwZg?oc=5",
-   "summary": "Bitcoin fell below $58,000, while XRP, Dogecoin and Avalanche also declined. Pluang",
-   "published": 1796277031,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796277061,
-   "id": "9b9592d9dbe579aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP",
-    "DOGE",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7027972d5d624e75": {
-   "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUtHaW5yNlY0MUI1UE1HYjZ1UWhzdzA1c3FZNVkyeFZrNTd4TGY5Z0ZmUF9FZ042WG9yTENGaGxvWTU1VVJUdTdoS3lZVWpDenUzS0pzQWI5Z1hWQjZSQzctWXBDNzlGaGM5bTNvbzBkTHR5U01kQWtsaGZLa3E5Y0ZodDV4QnhSX1hocVhCNzhlUkZFd1czY0kwTTVmV1VKTTgyVUJ5dmszcldMekx0ZUNTOFYxazA?oc=5",
-   "summary": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns CoinDesk",
-   "published": 1796276709,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796277061,
-   "id": "7027972d5d624e75",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
   "1a9e0fb091e456aa": {
    "title": "Bitcoin Slides Below $58,000 as Encryption Rumors Swirl",
    "link": "https://thedefiant.io/news/markets/bitcoin-slides-below-58-000-as-encryption-rumors-swirl",
@@ -195,27 +74,6 @@
    "id": "a6f19ee84539e7aa",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "853ebbae68861915": {
-   "title": "Is the Solana Price Prediction Bullish After SIMD-0512 News? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54YU1Qd3Q4VWFjWEgyd051enhKVTFWbFdiNG1VMVlKNHVjZUhEYVVhdU5KbWRSeGREUkl3YWk2bkNoTXFRWTdqNmh2VVdDWGR1N1lHczZSUXNwb2FVUkFEQ1RSRQ?oc=5",
-   "summary": "Is the Solana Price Prediction Bullish After SIMD-0512 News? CoinGabbar",
-   "published": 1796276880,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796278262,
-   "id": "853ebbae68861915",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
    "coins": [
     "SOL"
    ],
@@ -718,23 +576,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "adeed4aa1d84cf43": {
-   "title": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony. - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQei16U1NSVm9SSmFHbWIzMTYzNHZBZmp2MmtlaWVkTEthZUtNbEtETjlxbnNBRmpRbDVmSjctZk94aDE5UnZudDRiZFdkdGR5QUNId1ZWeGFiVllCZ3Q5ejJLelpuclU0WmFTLVZ5QWNhWThLamhvUWJWbEFCelhSdzVVa1h2N3BVcVpUNi1TZy1QcXJ4RDViZWtBRlcza3pwSlZHXzBoSQ?oc=5",
-   "summary": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony. Business Insider",
-   "published": 1796276460,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796280063,
-   "id": "adeed4aa1d84cf43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "af3021cb63ec0df3": {
    "title": "NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM3dQMDBCaFpKd2wwRXg0NlRMcEhTaENNN2xnNjg5bmdRaUF4TEp2YWF5OWsyXzVxNWlYQmo2VlFIUE9OdDRiVFZveTZtMUlwS0ZLRlppdlBaWF9ZRTJvRFpDM0lyZVBoeGVCMTBFOHAyOG56RG9PLXg4WmtaVjlFSUFIN1BTbzBTNHJUMjQwQ2dkVjF5VHg1TTVQNWoxaWpGWUNtdXlfRGFPQUJ6d3o3eHFTeWNJbF9Qc1NqWUlOTWdwcGxnVHl4Ri0wS2VESlhFVmpuWEdoQ19yTjBrR0pmNg?oc=5",
@@ -830,27 +671,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "34f6c60c84865113": {
-   "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVBqbl9FRUVlRGJzZUd5YkREU0ZpTThGdXFsY3c3dUs1ekNDbXhEWTQ5cVVDc0U0cWRYZ3FFaHZfMl94YUFqcjFoM05va2sxdGxJR3pyeXlVcXlreUFBanZ5S2NsRkZRamFzNHhJSnVSLWEtbkRNTS1hQkJoVWJWX2d6bTdTQUVpa3BjN2swdV9MU1lIazNzWnAxZ1BXRjF2YVFRYlhMUklrYnhzSWFaaVBnTndsTnpWOHFN?oc=5",
-   "summary": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns CoinDesk",
-   "published": 1796276709,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796280652,
-   "id": "34f6c60c84865113",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
   "fc127af5523f794e": {
    "title": "Hyperliquid Tops Chain Revenue: $748M, 3.6x Ethereum - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVdrYmxONGo1Mi1vVHI0QXFLUXZPalo2Ui1iSnh4S0MteGdRT0N2MmpOSGVOMF9QazN3Nkxta1R5VWpjM3RaOW5qc1RCaENPRklGbXQwM3J4RFBDdGN5RVdHVk8xZHJjOWQ0bXU4WGdPTGpfRFloNmQycmxjb1M4cDF1WVA0YmQ2RnlnQW83X1pkbzE0NnBn?oc=5",
@@ -924,23 +744,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8610808fd0a79620": {
-   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - Jacksonville Journal-Courier",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2VFZTZvY0tSbXM5b0xfeHQ5cHhKZVBPM0FhbzExZUR5RUtFc3hlRzhvbk4wS1NQTDZqaUdaZHhiZXY2Vi1oWGU5REl5ZVIyRzNIVnpGQ0UzX2stNDhuWEdDd1NyelVNX21Tcl9nN0VjVk9XOVNjVXZQV2lYaUNtWGNfaWRYWUY2UVlBX2RERnY2UzEwd19JMk5Dd28xQ1dmNlZxVHlCWU5lSDBGUlE?oc=5",
-   "summary": "Asian stocks are mixed as the Nvidia inquiry widens in the US Jacksonville Journal-Courier",
-   "published": 1796276838,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796280652,
-   "id": "8610808fd0a79620",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f9517e3f4250b540": {
    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
@@ -3683,27 +3486,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "3373ccb9606c6f5f": {
-   "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZpblhiVXNETXN0ZFk4c1hWRkJoQ3QyeF9TRm9pT2lPMzQtQUIxcF9YYlZnekJTSWFxT2hueUI3a3Zpd3hncGNQT3pyLXBsZzRmNDhHSG9qeERVT1FxRGhLeS13Y1lDWFFKT1pYVkZOR1AxR2ZxclJzQ0JDdTdOcTJlYmtLMzdMSGlWdThZcmlrSm1mT0RiVHk4RXEyRTdpM0pFMks0VzR3QzNRQjVfZFhSMnVlZFdnZm4w?oc=5",
-   "summary": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns CoinDesk",
-   "published": 1796276709,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796289059,
-   "id": "3373ccb9606c6f5f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
   "d18e2df4820da9c6": {
    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3993,27 +3775,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "ee85a7a879425056": {
-   "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWdHRTAycWhjZUZ2VlZiTEJITjVLNHRaM0dMRnhYd3ItMzZqcGcxNElGbzgzektfTUpmMjJacm40YWI5Y2x4Z0ZIUncyUmZfZkQ4OFZxUzZPMHdvWnRaUndYeVMxcEhoVFVMdDIycFVWNmJvUEw1Q0trZXBYTHZ2NG83NzJEVmY1VEdIdDhSTjlHbHhDbTUyS0VBQnBGck5hT0xvRmRUUmVELVhkazJaZmo3YjRkZ2VLQ3pR?oc=5",
-   "summary": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns CoinDesk",
-   "published": 1796276709,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796289662,
-   "id": "ee85a7a879425056",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
   },
   "c61b161ad9b08486": {
    "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
@@ -9561,25 +9322,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e6a1a8a6a79ffbfd": {
-   "title": "ECB Blocks Push To Ease Euro Stablecoin Reserve Rules - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSEd5ejlvUzJ4ai0tTlZ1eUNhUEJGSXRSS0lETTNTcWNPc3N3cmZTSjF4ZjNhWEVtVzFnejRaWW5RWXlpbUtNbFJpdnF1dFVLMWhuS2RqRms4VWZWeFZHMjRJeFd3WDNEM2U0eHczWk9ROHZIX3FLLXFlMHltaTVJNjdaSUpRSVRN?oc=5",
-   "summary": "ECB Blocks Push To Ease Euro Stablecoin Reserve Rules CoinMarketCap",
-   "published": 1796276809,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796301671,
-   "id": "e6a1a8a6a79ffbfd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6cd96279481e0bb1": {
    "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares - CNBC",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
@@ -10142,28 +9884,6 @@
    "id": "5411f8ef8046224e",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aabf55cb1faeb091": {
-   "title": "Bitcoin ETF Outflows End After 10 Days: BlackRock Leads Rebound - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHJoZnlZRWt6enBfWHNpSVNybFFxbS1vSlp2YXprTFhNSXZ0XzMzcmwtUXEyY3NvTHNBTUF3Ri1fY0VsOXBMM3NKRTJ4OWtPUW11OWlVVzFkNG90ak1SNTJ3eUpGRW1Zb3NGNC0xVFA2X0pyV3BmcUk0V2hLVFVfTE5JaTdLWHFfa0Q4aE94bWt0dzNrbVNESHVEQzhwa1ZnaF9Z?oc=5",
-   "summary": "Bitcoin ETF Outflows End After 10 Days: BlackRock Leads Rebound Koin Bülteni",
-   "published": 1796276986,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "aabf55cb1faeb091",
-   "score": -0.149,
-   "words": [
-    "outflows",
-    "rebound"
-   ],
    "coins": [
     "BTC"
    ],
@@ -34223,7 +33943,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "16f4912f7e12e9f2": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - Nasdaq",
@@ -34913,7 +34633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "40912374ac5e401a": {
    "title": "Why rumors of AI breakthroughs have bitcoin spooked - Reuters",
@@ -49838,7 +49558,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ba07020cf25aec52": {
    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -62015,7 +61735,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d9e70135b2275724": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
@@ -62387,6 +62107,44 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "4f72fa8986643146": {
+   "title": "XRP/USDT – Technical Analysis | Entry, Support & Resistance - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jM2F0YmU2N2tyR3dGNGRmZjdUX19GV1hqYW5ST29tekRFX0tPN2dma1FmSmxTT0x4UkR0YTZHQXhYZDBzajdtYTkzMVgxeVlYVGRUSjhRaXpUT3daRFF5ZXAyams?oc=5",
+   "summary": "XRP/USDT – Technical Analysis | Entry, Support & Resistance Binance",
+   "published": 1796434144,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796449855,
+   "id": "4f72fa8986643146",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6e07b9b15710c42": {
+   "title": "Fed rate hike seen next week, with two on tap in 2027 - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVEZ4VFVtSXpTMnI4THBDdUFYQnRHejhTR2FBWmt6OWZZLU82ODVLQzdTODM4OHh0MHpVVVRLbHNhUW9IaTdjQW5DaWM0dHh1SVd5MjNJNm1QZWxjZDZvVFlYWVo2d2dPb25VNXA1UTBIekNaazBwVldHOGg0RXpJRDR4eVhqOVQ3YWx6TEY2aW00WlZuN0FsOXFKVkZLU2llNjJCNnUwaEN3RjBEN2oyMW85bk9zOXQ1ME9uYm1VeEQxdzVHTTdINtIBzgFBVV95cUxPb29tRkl2ald1aVpZQ21VUjczU2UteXE1WUxleHRhd3FsWnRldWt5d2dRak1LYURkSzlLU3oxMzdmUzNWbThlcm9FWVBmQzBIRjRXY0tjSmdLeUpZV1JvWEpEMDFWSlJTWHlYbGt1T3REbjc0TG1DRGZvTXVaNXVXb3JqUHRhMWxnNXZlX080dGpjcTU1MU9xSVFUUDhsTXRCNFZrUmo3ZHgzYXhpRTB3ZElwaW1MSVFGMHJyYVlmNkdYWm1Xamp2UjlnSkp5QQ?oc=5",
+   "summary": "Fed rate hike seen next week, with two on tap in 2027 The Economic Times",
+   "published": 1796442856,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796449855,
+   "id": "a6e07b9b15710c42",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
