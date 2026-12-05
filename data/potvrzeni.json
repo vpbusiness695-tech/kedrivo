@@ -11,27 +11,18 @@
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
-   "since": 1796441467,
-   "until": 1796448667,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796452274,
+   "until": 1796459474,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796440860,
-   "until": 1796448060,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     26
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796452274,
+   "until": 1796459474,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",
@@ -64,17 +55,10 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796441467,
-   "until": 1796448667,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     27
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796452274,
+   "until": 1796459474,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",

@@ -1,114 +1,5 @@
 {
  "articles": {
-  "a0bea79fcd1e18b5": {
-   "title": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUi1xVEZuUmVIT29kUEJwT3hubDQwbjc2WjZwTGp5ODVSRW9RNTVWQWRkSEdKN2JpSGEzQU5Ob0lfTjlqZi10UjV6LUM4cHRIS2o2N3NyQ05qLWJyMWlkc21mMmJYQ2N4d2NhR3RsRDhSLVZlNXY5dG5SaDRPX2k3WmhGYUl0dktnbzVyQw?oc=5",
-   "summary": "Bitcoin Slides Below $57,000 as Ether Breaks $1,600 The Defiant",
-   "published": 1796278853,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "a0bea79fcd1e18b5",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5664b44ab45bcc42": {
-   "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZkU1J1U0tQd2p0aEpKaGxwXzhDZzJUZmFxR0lMV0hSbVNxbWp3NEY1enhVWUNuOFZEVC1xeHJFdi1XcjktR2tZY0VDZ1M2MlZmdm94WVlMUGhHM1lENjUxNjM0XzMyYVVVOFVVNTZ6eU5OVmpLdDNxamNEcXFnMnZPTGpWTjdRbGg2RjhYZXp3RS1SZXZmTGFTQTNQdzJHVDFBb2llaFBSVUpEX0lILU1BTE1QUENrenNCN3h3?oc=5",
-   "summary": "Bitcoin slides to 56k as rate hike fears quash crypto appetite Investing.com",
-   "published": 1796279284,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "5664b44ab45bcc42",
-   "score": -0.947,
-   "words": [
-    "rate hike",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "b54c9a80d4a4ff9e": {
-   "title": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84NzZUQm5pZDRBb01HYm9iNjFDMjJrcEhBRFE1cHJpQTdXZmJyM3lNUjdZR21vSi1SWFZHQ2poRnFYZU92UGJzY1I2NlVpY2x0WEFlVQ?oc=5",
-   "summary": "Metaplanet, Facing a $1.75 Billion Unrealized Loss, Transfers 2,100 Bitcoin to Coinbase Prime bloomingbit",
-   "published": 1796279016,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796279478,
-   "id": "b54c9a80d4a4ff9e",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eec483228b5c42c3": {
-   "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
-   "summary": "",
-   "published": 1796278867,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796280063,
-   "id": "eec483228b5c42c3",
-   "score": -0.834,
-   "words": [
-    "rate hike",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "79b389ae9c8d9d0a": {
-   "title": "‘Significant Threat’—Panic Suddenly Sweeps Bitcoin And Crypto As Elon Musk Issues ‘Very Important’ NSA Update Warning - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN00zRW9ISW5iWDl2YWdGV1pzODNidVlyWEZzeC16cTNyalh3dG1lMkxENEFBRXl2cm5ra2sweldoeURjTGJXblQ0LU5UNW5XZF83dkNsaWNEeDRUU0RYNS04dFgyN0hseENoc3o1QjhFUllNMnd2UDRsZjYtX1lWajNSbDNpYW41S1hoR3VPbjVEcG42Q3JibkRJQ2I2UkNoM1B6cWNoTFllRUpPZVU1SlNTVXk4WDVJcVAxaEdYQXBoMnJmZHhkRU1LakY4OVJHcW5CQm9SQ2xqa1p0SGZaamZDT1JxNnkySnVUWFo4R1FMcXpUQjlEekJwdURpZw?oc=5",
-   "summary": "‘Significant Threat’—Panic Suddenly Sweeps Bitcoin And Crypto As Elon Musk Issues ‘Very Important’ NSA Update Warning Forbes",
-   "published": 1796278928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796280063,
-   "id": "79b389ae9c8d9d0a",
-   "score": -0.918,
-   "words": [
-    "panic",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "74d5a467f03755e6": {
    "title": "Bitcoin slips under $59,000 as whales shed 40,000 BTC, outweighing $190M ETF rebound - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLSGhtSnY1ajljR2lwUWU2Vm9KbHZnay00TWNPdGFNVW1TcVRCY0NBbWQxR2wweUFlYkZ3Rm9ndEI1YVZxdDY3bnBVLVRQcGNfemRFYm5VeGw4QXJfLXlaOElGRXVvdVo2LTg2MXdZTFE3M2hTMVE?oc=5",
@@ -130,44 +21,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "520c20d0dca460d9": {
-   "title": "BlackRock’s first Layer 1 report praised Solana, but SOL remains below key moving averages with support near $66. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEdnT2Z2LWxYMXlkOUtVOTJTM3pKVUtfclJIRlJsOTVVQ2ZIUGc3cGk1a2JVbXNiUjNiNHFZc0FJNWdzOUNBZUhITThPMlY5X20yNXJOdWdLYUxXNkhaUWg2TS01ZERPMFJCYmR6YVlPYkx6Z09TNWtCZ203ZTZ5UkJnck9YZmMtcWM0dHJkYmZ5WFZERUI1UGdwYk5aUQ?oc=5",
-   "summary": "BlackRock’s first Layer 1 report praised Solana, but SOL remains below key moving averages with support near $66. Pluang",
-   "published": 1796279068,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796280063,
-   "id": "520c20d0dca460d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1858111c695f329": {
-   "title": "Seize Bitcoin Miners: Russia Removes 155 Rigs in Two Power Theft Raids - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdlNDNnduRDVsYUZ5VktUVFVlMHdEMEI2QktNVUJvZnJ6NmxqR2ZhdVRsWjVqUDJ0Nll2YUhJTzBKOTB6MDdkYUFDZXljTndYQTRXTEYxNDJuUUxGeDRSV3hIZ09lbmRqdWJ4NUo0VXl3YS1ObVlnMjRmX2EwVVgtYmNMV0h1T2ppRl9TS2F0b2pBZw?oc=5",
-   "summary": "Seize Bitcoin Miners: Russia Removes 155 Rigs in Two Power Theft Raids CoinGabbar",
-   "published": 1796279400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796280063,
-   "id": "a1858111c695f329",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d235ec9a3dbf5497": {
    "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Charlotte Observer",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamVuWk5FM0NIaWd1b2pZVmdMWGpGbHJ3UmlQQ2JwOEY4eVB2XzcyUi1wM0JWb3lpMmFXRkI0dHIwS3AxVUh4YjNPUTRYT0U4VC1aN0U3YkVadUZZMHhrMlFZOFpmcG13eFdpMlR5X2ZqUXRZbGlEN29tM0czbUI4X29XdXNxcWlEcXc?oc=5",
@@ -186,25 +39,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "29d76b6d819f867f": {
-   "title": "Tokyo FX: Dollar-Yen Firm in Upper 160s as Fed Rate Hike Expectations Support Dollar Buying - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eb0xWWnZLczF3NE5hRkVMUk1nZ1p4WmlLUVRlMnJZeEJ2aE16RmVubmVWY0tlcTQ1d19NZmpLZ2ZZczFNejEybW92Z1hVQV9EQWlYZWZLemJ0Vk9kci1jMVdGbjlhbVVfUDA1dmJqUlpqWXUwY0E?oc=5",
-   "summary": "Tokyo FX: Dollar-Yen Firm in Upper 160s as Fed Rate Hike Expectations Support Dollar Buying finance.biggo.com",
-   "published": 1796279100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796280063,
-   "id": "29d76b6d819f867f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "faabb0317bf28eb6": {
    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
@@ -382,25 +216,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cbd0cbb9d8ebd51f": {
-   "title": "BlackRock Solana Report Reveals 3.4 Billion Transactions - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlNQWFBPeEx3X1VMbGNKbEk0M0x2SnA0dFNMeE9HblFNT3hPcW1JRkk3MXl4TFcxTjVDTm81YnZVSVpwZVBSQV9FYUdYcXQ1cnh2aHRIbjZMZGZ6T1NsRU8xY3czeHo5Ump3b3ZSbEJVOEJCVTIyVTl6cGFnQVZ0bW93Z3Y?oc=5",
-   "summary": "BlackRock Solana Report Reveals 3.4 Billion Transactions CoinGabbar",
-   "published": 1796279460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796281292,
-   "id": "cbd0cbb9d8ebd51f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f171e64004ee1bac": {
    "title": "SPK Tokenomics Proposal: How Will Buybacks Reward stSPK Holders? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVVqbkd3eWl5bmdOTk9hWmVXanFLZEtrY3k5d3dVUWFkZ1RxTXFQZ010b1QzeTRpM2FyRkttYWl3LUR0bzlWU245aDB3MzdnMGZWRThMbnlxN2VybThMNi1sXzFGcjd5OXg4R3BJUU1UdERDNVhqRENLNXV1c2dDR2s1LWVRS2s?oc=5",
@@ -434,25 +249,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7df592e47f22c6e5": {
-   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Tacoma News Tribune",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNk9Fd2xyY1VnZmdSSXFsdnlJRnFhdE41dWltNzBLUkQwVktaMmdNZWpTeXVDbnlvR0FFZ2xpenU3Y2lsSWVwNTBfQWFIVVZiWWVtNFpWdnNXaEdtdXFsejl4S09jVFFLQkxaeUg2SXYyZjZjbG16NGs0ZWJDQTVFeWRSN0Nxdw?oc=5",
-   "summary": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood Tacoma News Tribune",
-   "published": 1796278980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796281292,
-   "id": "7df592e47f22c6e5",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "664990fd507d34aa": {
    "title": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure - Bloomberg.com",
@@ -1677,25 +1473,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d506b464947ed55d": {
-   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Wichita Eagle",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CRFpnbUV4MHF1QV9HWmFHZEZHS215b2RuWmp1WGlsQjAzRzV2UEhlbmowR0pKWHAxTkFjcHJNMHdpY3pXMS1pckFmM0F6cVhILTN6ZEtYalB6cG44Z0VFSWZ5cVlRbmVxOEJTUTI3N2VvQnFLUkNxTGlSVQ?oc=5",
-   "summary": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood Wichita Eagle",
-   "published": 1796278980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796285456,
-   "id": "d506b464947ed55d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b704e5ff86d7359c": {
    "title": "Mortgage rates Thursday, Dec. 3, 2026 - Fortune",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5",
@@ -2024,25 +1801,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17b20ed21c702a1b": {
-   "title": "Ethena Pay Goes Live in 48 Countries With 6% Yield and AVAX Cashback - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZExQVjZyak82RU12dTRaRTRLQTJvdUtFcVRFSjI0bGVCOE1UVndpN0hvUEdfY3JySl9DYU9felp2TGQySV9QUkxUY05LUHNiWTE4UkZ6T2JvV1VKdWd0SUdFYm13UHJpOEtwUjRWTGZjYnhfRnNTN0hlX2d5aFI5MTN6Z1dBXzR1eFVaRmtBckhKZUo5YTdTWmN1VnFrUFZpMHpqQ3pxS3JCYkVtSm9OYUQ0NnlBX0E?oc=5",
-   "summary": "Ethena Pay Goes Live in 48 Countries With 6% Yield and AVAX Cashback CoinMarketCap",
-   "published": 1796279247,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796286668,
-   "id": "17b20ed21c702a1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -23520,25 +23278,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "632a95b2fee11316": {
-   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zekhMWk9oUEVpNmdEYUN0QzlBNy1QX2FSU19ZSmdwU2toVjQ5WUJnSnNEQjdHb3VWZnJUazYzWHBEODhtQTBHZmdTVFh2ZlROMzFjdkNB?oc=5",
-   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796279175,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796334657,
-   "id": "632a95b2fee11316",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "b01ca5b3bd5837ce": {
    "title": "Cardano’s ADA Jumps 3.98% in One Hour to Reach $0.1437 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fbGFmUll6RDVUTkNMNmkxSjVYaW1wX05aMTVSOE8xSHBXNEZHc2hONkwtUzNJTzRCVGtXUnRVUjBwekhLcXFhWTl0dVlfNXNpOEtzMmRJMHZqUQ?oc=5",
@@ -36193,7 +35932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ec453750baddbae5": {
    "title": "Why is NVIDIA stock sliding today? - Investing.com",
@@ -37982,7 +37721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ca45782551d80f3": {
    "title": "Dogecoin Holds Above Nov. 21 Low After $7.48 Million Liquidations - www.tokenpost.com",
@@ -42313,7 +42052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f08c99dc02963347": {
    "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny - Yahoo Finance",
@@ -44016,7 +43755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b0c84c3a27c91d8a": {
    "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
@@ -44780,7 +44519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a01d2e6fc1ab109c": {
    "title": "Dormant Ethereum pre-mine address wakes up after 11.4 years holding 3,000 ETH - Crypto Briefing",
@@ -51170,7 +50909,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8365f12d9a6c1e0a": {
    "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
@@ -59199,7 +58938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -60994,7 +60733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -61910,6 +61649,145 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "008dd5bacab15027": {
+   "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
+   "link": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
+   "summary": "Execution-client representatives backed removing FOCIL from Hegotá, leaving the timing of the inclusion rule up for consensus-layer review. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796452207,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "008dd5bacab15027",
+   "score": 0.075,
+   "words": [
+    "loses",
+    "up",
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e8afceb96f0492d": {
+   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMDlFa2NrcHNXeXlTSHUyazlNRkxwMnpmb0tzeWVIdGRwTHRKRmVHWFp4NUxkaWZ0UVRMcGJKRnRjN2pudEQxOVhneVpub0ZGMHViX1A2bkh3WGFNUDZ5a0tpYi1NMGJtVjg4MXlGTU1jVUNKcWRXYTVXRktsRDNJV2dycjRTYmJTdm5qQk1ZQ1JJRElURkRLbGV6dWFwY3pjVmFpNFRTVmZsMXViRVBrQm1icEQ2ZjBTZEtVRkc0c2w1MWhRaTBCRGNuTGRyNkJOM2pMLU5IOG8yYWo4THVDbzFqNElibGFONm1GUVFjbnR1N2REUEV2R1hhY2dFZVVJdHM1S0d3Q29fck5OaC1sRUV1LVpremVKZVRPU2tzaVRCbUU?oc=5",
+   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
+   "published": 1796396959,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "2e8afceb96f0492d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3ded4a5d6821a439": {
+   "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoN2N3YWZsTzJ3STZHc1JNTEc0N1RJcGdLeUFFUlJya2xPWE1LMmdKWHVEdTB5cU5uSWwtakU5eHJqb2x4dUg2MTB4ZGxPaGtsYUZkYkszTDBQNWc?oc=5",
+   "summary": "Nvidia drags tech lower, and crypto follows it down the stairs Cryptonews.net",
+   "published": 1796402014,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "3ded4a5d6821a439",
+   "score": -0.422,
+   "words": [
+    "down",
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89697fc0b55edecb": {
+   "title": "BNB price: Binance opens Season 14 spot trading tournament with 400 BNB vouchers - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTDdnNE9mSjJhc3p4QjlqR1hseEFsTVc4LXg5ZUJfMXZ2YkIxWUVTZDVwOXZUcGFxeFY1MXRuVTI3eGdmcVRiZVhNZEFicDk4enNGeUtXT3U3eWQ0QnlxcjhPeWFPTUx0Q3g3elA4blF1MWxqN2dJVWd1YXF6RGY3WTRxSEdEU0JRbU5jTDVVR3VQZVU3SkVVc2J1OHkwS0E5ZzlGZ2Y5XzhtbUZUUFFUVndtM3Qwa2psZzlsVHJzejAwS3lzT1ZFSWtzUGJITlhfZTZleVRjZWM?oc=5",
+   "summary": "BNB price: Binance opens Season 14 spot trading tournament with 400 BNB vouchers AD HOC NEWS",
+   "published": 1796450574,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "89697fc0b55edecb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51e3e89685e47100": {
+   "title": "BNB Price Prediction: Can $398.64 Support Hold After BTC Crash? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmRHNzZmendWYWpMQktQTXRzNWhvS0tCblJzUEdRZV8yR0kwOEhmOTJqVTRDb2RvVF9zM2NXNnIzNFoyVU11SmNvSEQtcWRkbjRhRmtCM0VQY0JuQkVyb2xOcEJUUWZkSXlRWG0xRlVsaGpOSnlUWURISHVUSlBzUHhBbG80UU1fckhj?oc=5",
+   "summary": "BNB Price Prediction: Can $398.64 Support Hold After BTC Crash? CoinGabbar",
+   "published": 1796451180,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "51e3e89685e47100",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "51cb6f30bd1367b5": {
+   "title": "Chainlink price: Chainlink Labs urges CFTC to address oracle infrastructure - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdFNZTmFQWkp6Uk9uWUY1dWdZWDBPSjlVTE5MWXkzMDJjdC1SUjE4QmFxTnR1bExGZHU5YzZQQlhhSDFsdkE0bVItenBBeDdhYXhnUWhZUkRFN0swUUN4QXpiZWtLSW1ld1liQXNEVmhXUHdXZFBMU3NmZmZkTXNWbWZYZno5SGtwdmFFdDNNOXZ4TjltM2hSMW1mdEhySk9mOEZ2U1BZSnpNT0djTzV4a1NzVEduU05CLXYybWhVd29BOXN4R2VjN3BYdGpPMDY4dnc?oc=5",
+   "summary": "Chainlink price: Chainlink Labs urges CFTC to address oracle infrastructure AD HOC NEWS",
+   "published": 1796450805,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796452274,
+   "id": "51cb6f30bd1367b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "992c86be3cc231d6": {
+   "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkZRV2FucjBQRFc0RUpCbVRoOVFKaUltMF9RUGNEc0NtSk9ucERmQzNSLTVDYWItaGo1QWxfOFJlVnJ4R3NCXzkzVThDd0dWdi1kaWlvdkVaNmVnMmVjXzd6YTV5SVVER3k4YmpRNmpEQi1uSnEtS19Fdnh6YzI1bGJ2cThEZGY2bjlnWDhXNkRqbjhVTXY0eQ?oc=5",
+   "summary": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs Yahoo Finance",
+   "published": 1796424729,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796452274,
+   "id": "992c86be3cc231d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
