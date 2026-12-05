@@ -1,62 +1,5 @@
 {
  "articles": {
-  "3f32857221dcb1e9": {
-   "title": "U.S. spot Solana ETFs recorded zero net flows W... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUpkeU1fbllNcHpiQ2x2cGg2OEJCNEM5N1FBcFAteWFIUUFaUUh1QV9lX3VvQ1ZrVFRTMms4emNabFQwTnZkMHdydVJjZFNjT2RZQmNLX2RpMV9zYzQ2amVJbkRiTm50aFZxaXlJZ2taSlBuR3loV1UyMG9ROU1UUw?oc=5",
-   "summary": "U.S. spot Solana ETFs recorded zero net flows W... Pluang",
-   "published": 1796263485,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796263860,
-   "id": "3f32857221dcb1e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d5a811184444a6d": {
-   "title": "How Much XRP Could Fund $1,000 in Monthly Retirement Income? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFVDWnJCdW9TOVBlV2JYMUNuQzNTcy13TmJMRjZkWUpnekk2Z2c4YzdQTDM1R2NkMXBVTWM2dXV4Vm9jWnZ1dENnUnB6TFZKU0JFTmVJU1RPSS1Rb3hTSXRpdGpyMWVWNjV0eXk2QWd4eXE2N3pFZ0lhamdsZTJvTUJ5TGQ2ZWRtLUN5WU50N3JIeDV3QlhnaUNTTE0tSTV5b2NmUXpQa3owNTZ0UEJrem53Z0hSRmc?oc=5",
-   "summary": "How Much XRP Could Fund $1,000 in Monthly Retirement Income? 24/7 Wall St.",
-   "published": 1796263380,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796263860,
-   "id": "3d5a811184444a6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "def5b9f0dd00a375": {
-   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork",
-   "link": "https://cryptoslate.com/bitcoin-gets-a-new-quantum-defense-that-costs-just-3-in-computing-power-and-needs-no-fork/",
-   "summary": "Oren Yomtov’s PQB design uses existing Bitcoin rules and requires sending the lock and the spend directly to a willing miner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796263857,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796264456,
-   "id": "def5b9f0dd00a375",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e07c9848f36132f8": {
    "title": "Bitcoin Gains But Stays Shy of $60,000 -- Market Talk - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NFN2NxdENQQkZSWi12dEdYUXMwY2pxWXVaYkFGaktpbDNERmJVNHJWTFVDc01RQi0xRkwwbHN5eVAtVlR5WEJkZFd0bUpFNUNod1plYkZ4cVJybWMyb05nRDRGTzlGTDJvTEt4d2RneWljbXpHQTFVZ0EybTQ0Q2MyU0RFcjdwYl9ObEV6b2NRYllwTVV3?oc=5",
@@ -78,25 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5e52ff9a4d62894e": {
-   "title": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzJFN01kdko5a1JxR1dVclpfN1pYWHJGa1hfNkdSdXlfZ21BRFI0eWVHNEpEek9PbUlsWFAtdnRLOFNLT2Vwd0RHMjN4UkZOd1I5WjVNdXB3SzhwUXI2aTh2VEFnT1VwNFlpTEJqQnB0WjVlVWJmXzdyaVE4M1VIS0VvYmdpVUZHeEhDNTVlV0w2TXJmOV9VbFJPdHBmZTJKMGtkZEdXNlFyMVA3MUktVEJ0UEg?oc=5",
-   "summary": "Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork CryptoSlate",
-   "published": 1796263800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796264456,
-   "id": "5e52ff9a4d62894e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1fe97a80f2b0f23b": {
    "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTE3SG4tU014RHJlUS0zMURPcDlYSTRFOHhsSzVQLWptLXU0N0l3ZGdjQzFFQ19GWmlmMTJKNlowZUFxM3otNjhNYjVMYS1JSkQybFBKc3hPRWNiSGJUQlY2V0JPTVV2eW5iZkxDSW4tQURWMVRQRFZNVGEzN3hqZDNMSVhScWRpY0tVbmRpYjFwZE0yX1BvSlNuSW4xMmFEcTdFZA?oc=5",
@@ -116,40 +40,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "f8f8e5338c4850f1": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdW8tcDZSQWwyS0FJOEdwcV91V0pGZExFWWw1QUozcFhsc2pqMGxUa21ocjgwZG1GdG9YVGYwXzVUSHVJRGlmcHZQNTdsdzk1UklXTzl1ZGRFc1FNOTdpaVBjSENzZFdQdGhCUUNwOF9KekdJSmVyTTNOdlZNdGNMVndnQmdiM21qWWRrTWhHbw?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to South African Rand (ZAR) Binance",
-   "published": 1796263746,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "f8f8e5338c4850f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "388976faca12f2c1": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Swiss Franc (CHF) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVRQM2Zfdk1DRUdVRUw2emUwV21Md2p2djVJZjlFQzMxdENxVVdKM3ZaUFBPSWd6ZEZLT1Nlc2RDNUh0Y2tGSThZWEE3THhVWVBWSEllT1FVdW9HS2xCR1BYRXduN1lrOTh2ZnowSDVnbVVpRFJNQlU1aklibVFsUXN3RXc2WF9QY19WSlBvOA?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Swiss Franc (CHF) Binance",
-   "published": 1796263743,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796265072,
-   "id": "388976faca12f2c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "1751fb3c9a1111bb": {
    "title": "Dogecoin gained 9.7% in a week and is testing r... - Pluang",
@@ -420,25 +310,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "11230187f4d6c019": {
-   "title": "ETH price range on Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzVjcjdOdVRlVm92WDNFVzE2OEFDZlhyLVpCaXl4M0VhY3dFcGFZNjk2SFBIWDNWSWV4bjhLdFVDOXJsY2Q0M1JBemJwdjJ0d18yYjFSUERzblJSXzlHVU44Zi1uNXdTSkI4NWtJZFR0Sy1FTEVNY3I4SlNXaFlRTlpYaFFHM0NZTGRsYjBBdW5JZDRGM0l1VDJWU244X1dRa0FUVHJKU2ppVzhjRGxDSkVGa2hhUQ?oc=5",
-   "summary": "ETH price range on Dec 2, 2026 at 10pm EST Crypto Prediction Market Robinhood",
-   "published": 1796263640,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796267461,
-   "id": "11230187f4d6c019",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
-  },
   "553ad9bc786ef7b8": {
    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVWstYVZNZFRpdkRORmluR3I5ekg2aXJIbG10Zlo2MzJ4VUNWZTVQVVNUUEF3QXplWkpSVzFoWkxvc1FnQzNIajhiN2dBWWMyRzV4LUd5SFdxLV9wRVZNNDZNQjNBclRLMF9ZMzZFZzluTnBqVzFnaUtwWE9scXBidmw5Y0sxT1hJZnU2aHZ6U09BdFNDRXI5QTVISTdCVERMQ2lEckdwanNQWC1ZSVRWbUo4aFM4cEFDX3FBNDg3eEpaNTEydm5JMFpLV0JYbE40OTRxN0daQk1NN3lleEp3SGJPYWkzT0RiYnlTWXR3UVBGS01GYXlhT09zY05xMXNaRENDcWd0bThjeTZvNkZueXBkbjZBMGpHbTdHQnlLTW55cUNpd2c4STByZw?oc=5",
@@ -671,25 +542,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "b5a4a3aebd71d609": {
-   "title": "Dogecoin price on Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOejRLclloaDVZSGM4MG9DOFZhc1dmcE5HSlI1bzdZTC1rcEg3c2NGQWhnUVlkWWllczdnTDJ5MUdxZW4tN05Ua2N5LThnWnNEQzY3dzFMcU9peG5weHBXWnl2ai1FdDFUcFVIRXo1OUtwYktBVXBxRlZScTE1RzdzSFVGb0ZnbnVWS1JodGNTamhSVktnYmZLaGxaem1aanlLWnFYQmxjOTkxb1N2UUJfTG1SRFI?oc=5",
-   "summary": "Dogecoin price on Dec 2, 2026 at 10pm EST Crypto Prediction Market Robinhood",
-   "published": 1796263641,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796268455,
-   "id": "b5a4a3aebd71d609",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
   },
   "cd4fb30628e841b9": {
    "title": "Litecoin Accelerator Draws Over 30 Applicants - Wisevoter",
@@ -1532,23 +1384,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "69c1fd55985ede43": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Philippine Peso (PHP) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGtONHVGakRlaFF1YmZjNklUYy0yQXVBYW5NMnJOZTF5UkJGV2tSYVZTZWlMaHNpWENZM3RFWVJjMFd4ZVUtWC1JN1VvZ3JXbU1fS0xxTGRDdWxMcUN1UlVDU2xFdzktazRqNnpKemIyWnhaSGpUdzlGd0pYOXkyYmJOMlJjRFhQdTVQSDFxNA?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Philippine Peso (PHP) Binance",
-   "published": 1796263744,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796273464,
-   "id": "69c1fd55985ede43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "1fe3f5faffa487a5": {
    "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
@@ -9667,25 +9502,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1f89e931530236df": {
-   "title": "XRP price at Dec 2, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWhlTzNicXd4SnptbVBtMlJMdmNWX0tiNmFSMlhuQjBselFoakpVdUN3QWpjTTNPY085YW9lS2NHM0lHUGdTSEs5OHJwUVdCMXRyS0RPWVpvSjI3SXlJNmlKSkVTczVEeTBfVFpMdGg4QUNTVENILTNUeVdxTm1zellHWDVhWE02LURXMHB1Vy1kSER3R2NCQkpaMFZJXzczbHFCOFhpbGVneXNsZkE?oc=5",
-   "summary": "XRP price at Dec 2, 2026 at 10pm EST Crypto Prediction Market Robinhood",
-   "published": 1796263641,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796294454,
-   "id": "1f89e931530236df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
   },
   "759d9eba4eb56cd7": {
    "title": "Uniswap v4 to USD (UV4/USD) Today | 1 UV4 to USD Live Rate & Calculator - Binance",
@@ -18390,23 +18206,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "37b4d4e0ad094296": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Thai Baht (THB) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmMzZlVwUjA2bDJ1dld1dWlFeTlScVJlV2h1SjdBR2tkbGNma0g0TVA4X0UybG1fTVotRTVuN0ZzSHFya1NpMEZtcDFLb3BEVGtfTHU1Qm4yX2Fmam44cW1PRzh2NGVDV2tMUWNyLUJ1eTNuZzJfMGJmT3NpVHB2MlZua2hMa0FtNExjc2RDMA?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Thai Baht (THB) Binance",
-   "published": 1796263748,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796310662,
-   "id": "37b4d4e0ad094296",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "28ec5682dafe4c11": {
    "title": "ChatGPT Predicts What 250 Million Shiba Inu Could Be Worth by 2031 - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0RBS28xdnBjNTJ1Y3p4djhxS0dFTTZ1NHFVVGJkZTB2S3BkM3hZVW9OeG42S3BLbHd2MTk3LURHUFpTcnBvT3lFMDFvZEZPN2xwYnpEaWp1MjF4YmRPZHVJNFpZMlZLNE4zQlhsdkZNRnV1RUJHcjlROWhVY3JySzU5TEM2YjFNWS1PVlhkQVR4aURlSlc2TWtWSWJNRGw2ZGRYN0xaNy1hNWozampWMWo5UUNtQ2gtVUZXMXRmZnFwYmM?oc=5",
@@ -18687,23 +18486,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7b50f4bf2748a22e": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Vietnamese Dong (VND) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWGZSbmtGN1FySWY1VDVvNDJVMjVCei1OYVVjalFZaVhVb1Q2S3NEbXFiUGJPTFNaS2k2cWZQSDJseVpnVkZXSy15SU9hNlBaSmNkMDVyWnRCdXk2bWNWOWdpaGZHUmwybDktU3dROW03eWZKakVwLTVuNzgxM3Y2dEpWRG5vbnVIaGhwYnV6cw?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Vietnamese Dong (VND) Binance",
-   "published": 1796263756,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796311256,
-   "id": "7b50f4bf2748a22e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -19300,57 +19082,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "83313aaeaf3e37c0": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to United Arab Emirates Dirham (AED) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUNHY2kyZXd6bmZQMXh0Xy1JYTh1UWVyeTExSGJwTDhFeU40c3FPQkRfVzJKLURSWW1sQmtCTE9qUWhaRGNBZW1DVnVBckFGazh2RkJxQVNzRExGaWNFVkdZcTJsQ2F4ZmFuX0xfazZoVEExOEdSdENFRWR3VFgyam81R1RMY1NFcUpiOFdtNA?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to United Arab Emirates Dirham (AED) Binance",
-   "published": 1796263750,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796312465,
-   "id": "83313aaeaf3e37c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2ea09485ef1c8f13": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to New Zealand Dollar (NZD) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWV1Uko3VFN2WHpZdy1VbnlpMEFfSDNYMi0xS25BNkNYSEFOSkFucTFJMjFuUXNBOUk1OHUzY3JISHNSQ3FRR2VDQzFONTFyaWhsemVhZlZKS25KcFl0UG1rTzlQQ0lnMDBVVkRodnlsZG0xZGNmQzJiODhHRHluQXROX0VWOEFCa3pUUl9Ncw?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to New Zealand Dollar (NZD) Binance",
-   "published": 1796263745,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796312465,
-   "id": "2ea09485ef1c8f13",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "f1c482d1478d8124": {
-   "title": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Pakistani Rupee (PKR) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEMzVkpZYThQT3R2b2dDcHphX2xKQ3M2MDJnVWNzMlNma096VkE0SlRadW5FSU1XZmFzclV5Vjkxc3ZIeFg0aEU4MEpJUHNQQUgwUVZnNktMV0FSZjhfZC1WbnZCMU5ueFo2X2pLTlJ5SlhaVHJZRE5ieUt1cWh6UVNUZjBNclJySElqMnVjaw?oc=5",
-   "summary": "Wrapped Coinbase Global tokenized stock (Backed) (WBCOIN) to Pakistani Rupee (PKR) Binance",
-   "published": 1796263747,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796312465,
-   "id": "f1c482d1478d8124",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "80c0b35728673a3a": {
    "title": "Wick Flips And Chop Tested On 3 Years Of Bitcoin Price Action | Market Maker Playbook 25 | Cardano Feed - Howl.Link",
@@ -33523,7 +33254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "2866bf2ed08bd6a5": {
    "title": "Cardano Dominates TOKEN2049: 2,037 Contacts, 101 Leads - TronWeekly",
@@ -34179,7 +33910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "b862a5ee65986d81": {
    "title": "Binance Co-Founder ‘CZ’ Urges Crypto Security Upgrades as BNB Chain Sets Quantum Test Timeline - kaohoon international",
@@ -34238,7 +33969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "f01992d821ebca5e": {
    "title": "Top 15 California Online Casinos in 2026 - Sports Gambling Podcast",
@@ -35123,7 +34854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "1abd0c7228642143": {
    "title": "Cardano Price: Midnight Banking And $0.15 Reclaim - TronWeekly",
@@ -36088,7 +35819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "a12b66e864e69cbf": {
    "title": "Convert 1 BRöTCHEN to USD ‒ Real-Time Brötchen Conversion (Rank: #10699) - Holder.io",
@@ -36141,7 +35872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "dc7c628afd38ef0f": {
    "title": "Adclear-Linked Firms See Creator Content Rise Eightfold as Risk Warnings Fail - www.tokenpost.com",
@@ -37999,7 +37730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "78bdd45ef46e3761": {
    "title": "XRP Still Uses Keys Quantum Computers Could Break: Should Holders Worry? - BeInCrypto",
@@ -38494,7 +38225,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "01a21f10ea8c4cd5": {
    "title": "Ripple withdrew support for XRP Ledger lending; no new launch date has been announced. - Pluang",
@@ -38764,7 +38495,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -39492,7 +39223,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "bc7cdcb544665f09": {
    "title": "TRON (TRX) Price Prediction: $0.28 tests lower-band support as futures buying meets bearish trend structure - Blockchain News",
@@ -39568,7 +39299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "442f3532fa462faf": {
    "title": "What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. - Nasdaq",
@@ -39972,7 +39703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "2cf4ae39dbf7321c": {
    "title": "XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? - TradingView",
@@ -40599,7 +40330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "9dc244e482e085dc": {
    "title": "Dogecoin longs took $7.8 million of $8.6 millio... - Pluang",
@@ -42165,7 +41896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "4b153ab8ffb9e56f": {
    "title": "Is Bitcoin Reaching a Bottom? Bloomberg Analyst Mike McGlone Answers by Using DOGE and SHIB as Examples! - Bitcoin Sistemi",
@@ -42783,7 +42514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -44742,7 +44473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "8fe7ba2efd91e7e0": {
    "title": "Solana Foundation Joins Tokenized Securities Framework - Cryptonews.net",
@@ -44780,7 +44511,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "71b49054cc0a3465": {
    "title": "Ether, XRP, ADA, BNB and HYPE Test Key Chart Levels After Losses - www.tokenpost.com",
@@ -46044,7 +45775,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "b2d3085e1e1ec7b1": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -47123,7 +46854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -47180,7 +46911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "800276213fc9d0f7": {
    "title": "Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share - Cryptonews.net",
@@ -49047,7 +48778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 23
+   "cluster_size": 21
   },
   "23d67c4acf47ef6a": {
    "title": "Cardano News Today Hoskinson Sounds Quantum Alarm as ADA Holds $0.1395 - CoinGabbar",
@@ -62727,7 +62458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "091acadc90fca4a5": {
    "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets - PYMNTS.com",
@@ -64699,6 +64430,88 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c58c6b7b97814b69": {
+   "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
+   "summary": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor Yahoo Finance",
+   "published": 1796435160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436659,
+   "id": "c58c6b7b97814b69",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "722d97b3a374b2a4": {
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
+   "summary": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says CoinDesk",
+   "published": 1796434380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796436659,
+   "id": "722d97b3a374b2a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0be5e32ea087735e": {
+   "title": "Bitcoin Falls Below $50,000: Critical Threshold for Trump Media’s $200 Million Loan - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFhMUkRmelR3bmFXMVdjYnZqSXd2VS1nTllwSDVnVU9tUjI0MklUREpjYm05eXliNlM3ZGgwRGM3OC1iZExuNUVqX1Q0S1h6REpUczJoMUhsZXFVSlJ4bTFGa2hBLV9pLVNaS2VWVEFJR2IwckZPYnJKS0xkYlJScDJyRGJvY3lvU3hyVXk0OGF1RzFVbWlib1paeGlYSHZRYkg4NWh1NEd5LVFDLU5TaUk1d1d3a0Jh?oc=5",
+   "summary": "Bitcoin Falls Below $50,000: Critical Threshold for Trump Media’s $200 Million Loan Koin Bülteni",
+   "published": 1796416661,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796436659,
+   "id": "0be5e32ea087735e",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b85934def74eab80": {
+   "title": "Bitcoin Falls Below $50,000 for First Time Since March 2024 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWZ5Mnk1S0ltZVdzWXhGUXZGd0tDQlEtTFp5OGJkQ2VrME95LUZhT1lNZjBnSkkwZkF4QWZkNnRiSGVSTW02SWx5Wm0wNm5TNWJWSDc1MXRBOHl0eWNIRlhZNXRSMTUzb253bklUQTB3SjBBdXJmQWF6SC12MmltQnFPWl96ZVJzRWthMFB1YkdlVk5BWXFDZ2RWUVc?oc=5",
+   "summary": "Bitcoin Falls Below $50,000 for First Time Since March 2024 Koin Bülteni",
+   "published": 1796410956,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796436659,
+   "id": "b85934def74eab80",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
