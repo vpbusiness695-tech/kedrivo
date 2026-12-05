@@ -1,46 +1,5 @@
 {
  "articles": {
-  "e07c9848f36132f8": {
-   "title": "Bitcoin Gains But Stays Shy of $60,000 -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2NFN2NxdENQQkZSWi12dEdYUXMwY2pxWXVaYkFGaktpbDNERmJVNHJWTFVDc01RQi0xRkwwbHN5eVAtVlR5WEJkZFd0bUpFNUNod1plYkZ4cVJybWMyb05nRDRGTzlGTDJvTEt4d2RneWljbXpHQTFVZ0EybTQ0Q2MyU0RFcjdwYl9ObEV6b2NRYllwTVV3?oc=5",
-   "summary": "Bitcoin Gains But Stays Shy of $60,000 -- Market Talk Moomoo",
-   "published": 1796264353,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796264456,
-   "id": "e07c9848f36132f8",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1fe97a80f2b0f23b": {
-   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTE3SG4tU014RHJlUS0zMURPcDlYSTRFOHhsSzVQLWptLXU0N0l3ZGdjQzFFQ19GWmlmMTJKNlowZUFxM3otNjhNYjVMYS1JSkQybFBKc3hPRWNiSGJUQlY2V0JPTVV2eW5iZkxDSW4tQURWMVRQRFZNVGEzN3hqZDNMSVhScWRpY0tVbmRpYjFwZE0yX1BvSlNuSW4xMmFEcTdFZA?oc=5",
-   "summary": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook Moomoo",
-   "published": 1796263869,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796264456,
-   "id": "1fe97a80f2b0f23b",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "1751fb3c9a1111bb": {
    "title": "Dogecoin gained 9.7% in a week and is testing r... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWxCemhwYUZOTGdReWctYXNkUXljR2pZT21rNERObWV2YUFuZjN0Q0tROXFQRnFFQjQ4TkVVdWFqUFhWVGlHblBMWHRyMEZ3dm9JYmJXbFlPOU45MXY2SG5BVm9obE9TcnExOEQ5aXZOQU9hMkpuN0wxb3M2YngwRFRRaEtxM09OVHc?oc=5",
@@ -99,25 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "582f404b2e8724a7": {
-   "title": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOdmFfZ25ILVJhdUswUTJfRHRDWjgwR3NxaFU4NlVUbDlHLVFxVlFyTEc3M1NxYzdsd2tEX2VhZXJUZEpfYm10bl9Benh1NGVYcFBFaUNzcl9LTXVsUG9sN3JHdFN3RlcxNldUa0pzOXNGNGdZNC10OWxmbWc5ejY1SzB4YjdvZ09ITFM5eGtPVURMRl9RbXBYZllLWW1BaEVRZW52ZGJQWVQyUTBoY0NFLXNnRFdDNmpZZ1lTeDBpcW42SWYyOWFlQ0tlelB0a1dhNHBLcWRoMGhham1haTMweURKY1pmVFZWdlRmZE5jczFubmNZdUNSMnFhcG81RHg4SHRZSm5VUTI3TmpoWkZOWmY5a0pzMm5mM3RPVkFUandjRTNsbVFiV1lGbFJiQnV1aUh0OXZsdnlpQnFCVWVCWlgtNUhoT2xpdkN0ZVM2WU01a3RITk0xSg?oc=5",
-   "summary": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh BusinessToday Malaysia",
-   "published": 1796264195,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796265072,
-   "id": "582f404b2e8724a7",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "803a6d7bddb53985": {
    "title": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B - finance.biggo.com",
@@ -194,25 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4a85e90ba548912d": {
-   "title": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWI0MzRfMGtDV01MTC1vcnFIVlZvMHBzVWRfUkhSN1RTbG9rZzM2NGpWT1Q4NndZajdnY3V6OHdyLUU5Zk9zMXBwa3BpSG5RT2k0TXJSTFFja016YWZQMVlUUG9kRFFuWkFFRDUteEs1MVJTY1hqQ0JjN3duaUY5OFg1TFpick9KaGhuQzAyWTdpLXkxYUM4ampTbVpjeFc2aTZ4c2JQMlNERVlRWElhZ1hmbHlHeGxpNm53?oc=5",
-   "summary": "Asian Stocks Extend Rally For Sixth Day, But Nvidia And Fed Rate Bets Weigh BusinessToday Malaysia",
-   "published": 1796264195,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796266264,
-   "id": "4a85e90ba548912d",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "3235add546546d10": {
    "title": "Why is the 10-year Treasury yield above 5%? Job openings, factory data and oil pushed it to 5.08% - Nacionale",
@@ -55728,7 +55649,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6ec389298e2dd6d7": {
    "title": "BlackRock research found XRP Ledger’s average f... - Pluang",
@@ -58500,7 +58421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "d84d9726d4570e4b": {
    "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears - The Information",
@@ -58824,7 +58745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "ca1e89578a0b3ba0": {
    "title": "Aave App Adds USDC and USDT Deposits From Solana - Cryptonews.net",
@@ -59612,7 +59533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "9af2d85f9da2007d": {
    "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies - The Journal Gazette",
@@ -60683,7 +60604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "026b5fe7da7e52ef": {
    "title": "Bitcoin Falls Below $48,000 to Lowest Since February 2024 - The Defiant",
@@ -61635,7 +61556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "48f86e09c33aacc0": {
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com",
@@ -62226,7 +62147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "ac4e3f76348697b7": {
    "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Los Angeles Daily News",
@@ -62247,7 +62168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "b3a785f99400607f": {
    "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Times Union",
@@ -62268,7 +62189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "1e74f22c0f6a11d2": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -64512,6 +64433,166 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "386a71f051e95247": {
+   "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
+   "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+   "summary": "BSOL normally settles accepted redemptions in two business days and can seek a third-party SOL swap if unstaking threatens that deadline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796436622,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "386a71f051e95247",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36cde07e1614a665": {
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVy01SG1kUGJSN2xYYkt6bVN4bUdJWjJhM2x5bTMzeUlIN2VJSTQyM216UTRfTkNyUUFEc09oSW1hMFl0bDVSZUdINXM5dFJ1bVFkazRtMzdLaUdMbWk3N1BnRUNGYW9HSlU3ajlXMlJ4cDVIRDNkeGlPWmswU0xtVzFmQ09RcGsycUJYcXFqTkNTaXFNakEtN2c0dzdXUTNLOWh6WXA4SmY5MkQ4U3ZIUEZFNWd2MEZKYXc?oc=5",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply AP News",
+   "published": 1796418567,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "36cde07e1614a665",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "f40bad7874900f71": {
+   "title": "How Much Financial Cushion Does Strategy Have After Bitcoin’s Crash Below $52,000? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPellOdmV3c2ZlcEdwdWhBb3B6V1NaOXQ2QV91NUw5SGg3a2ZPcXo1UVlMcHIxanhfQ1lzWmZNVXgxVG1UOXAtRms0MDg5SU12SVp4azlkdV9pSWNhOFF6YUVKN3NFaXRsNzdidi1aOHd4VlR6cnpaTFVjT3NfQTlvSWEySkVyYUN5d3hYZFlFWWZ5SUpqNjlXUFlGRDlacVZRLTJz?oc=5",
+   "summary": "How Much Financial Cushion Does Strategy Have After Bitcoin’s Crash Below $52,000? Yahoo Finance",
+   "published": 1796409465,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "f40bad7874900f71",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "42cedb1e250e07b0": {
+   "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOFBJdTZPZHlJc1hNaEFGbVpFSjE5dkktTHVYMTFaX0Q2c0JpTEVLbm52cVYxMnBkTThuOXR4RHVVUFlDSEV2eEU0VE5ZUVVHUFJVYkkyUThGYUNPNUVpUDZRZW1CYWcyanR5NjhxOFBYUUo2ZDVDd0FOdF9reGs?oc=5",
+   "summary": "Stocks Slump as the Rout in Tech and Bitcoin Deepens Nasdaq",
+   "published": 1796430240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "42cedb1e250e07b0",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ef4b815a2d6c767": {
+   "title": "Why Ethereum Now Plans to Protect Against ‘PQAI’ — AI and Quantum Computers - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFV5eVo4YVhDYXVPT1VBLWlmZmdYM3RnVUpMVTR3S2hjSnVPa3dHbjJwc3hOb0xLYXNQTFR0Z2lCSEhBRDY0ZF9OT29mZ3BCcUNXTHZkb3NVYVRXVmpLQzBld1otaV9rRlpVVXFIRVlCQU9xcm9HSkhZc0VFaHd3V1BJSDBZZE9DVVN3dHdvdk5LSVQzdXpCSVQtRTRSNmNvd0E?oc=5",
+   "summary": "Why Ethereum Now Plans to Protect Against ‘PQAI’ — AI and Quantum Computers unchainedcrypto.com",
+   "published": 1796411700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "4ef4b815a2d6c767",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f68b82a01056ad68": {
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0RzTXdmQkE3ME1EdG1aZHVFSkVPbEdDakhranF6LUZLZzdJVzhaMjEzM3c5M01vQlRyTUJ4TnFMaVBNQnllYnRQMVVOTjJzV3Y5M2FZVkFBQ0lHRFlteWtibUtHekJVV3VXdEF0c0JxczgtNTZCTkNGWW1zcUVQcHQxYlRCNU1ubWZCbmlyaV81SHcwbXBNcTNvQjZub3NpQl9WUnhuUmpJTTRoaVRVV3RxTlFQZDFBNHEwUjlwUW5ka09LRS00U0NSMEhaWGp6UVZr?oc=5",
+   "summary": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed CoinDesk",
+   "published": 1796436660,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "f68b82a01056ad68",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c41cb0c2a72e7da": {
+   "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUt4UUVIdjM3cHllczZJaVRMRXFVUzQxQnRRMTIycHoxY0I0Ti1xZ0FJTk13VTd5ckJIRUFJeWdiOHh1MGZPRkdid3hLTDVyU0NJS2l2MTVIUExjbERFSld4UVpqUjR0SnBBVDdzT1JON0x1aHlQZFl0M3ZmMS15dmY0WEVzSVV5bl92N1lpOFJScW4yOVNqNjVmNlAwOXdLcGFwTmpQZ21YLUE?oc=5",
+   "summary": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked CryptoSlate",
+   "published": 1796436600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "4c41cb0c2a72e7da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "78c41e9b77ae8d24": {
+   "title": "US Approves New Rule for Prediction Markets: Sports Contracts Under Scrutiny - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1FPMEZhLVI4RFRvLUdHMDRSMHE5UVNKcnU5dlNFWDNhcHdrMUoxNWhlbUdMQU1lOTN4ek83QWJCLThEamE3Y1REZ0VVaTZSY2ZCV01veUJGTEhDYTN2RWpUNFg4ZTZhZC13R3NfbjFETmpGOEF3Ym1CbzE5VTFOMXhBalR6bWRsUEFudGhpUVNLQm80RS1UZ0hDcFlGaWU2blB0OWxFN1hiMEFZZzRvU01MZzg?oc=5",
+   "summary": "US Approves New Rule for Prediction Markets: Sports Contracts Under Scrutiny Koin Bülteni",
+   "published": 1796403792,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796437254,
+   "id": "78c41e9b77ae8d24",
+   "score": 0.716,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
