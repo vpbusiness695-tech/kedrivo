@@ -1,5 +1,5 @@
 {
- "next_id": 91,
+ "next_id": 98,
  "items": {
   "1": {
    "coin": "SOL",
@@ -9819,6 +9819,765 @@
    "closed_ts": 1796467861,
    "tracked": true,
    "trade_id": 73
+  },
+  "91": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 87,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 35.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 1.6
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 30",
+   "entry": 0.733669,
+   "sl": 0.7585838830259248,
+   "tp1": 0.6962966754611127,
+   "tp2": 0.6838392339481503,
+   "tp": 0.6838392339481503,
+   "sl_dist": 0.024914883025924855,
+   "qty": 743.5247099613385,
+   "notional": 545.5010304326253,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment XRP −0,43 (39 zpráv za 24 h)",
+    "trend: cena 0,7337 $ pod 50h průměrem 0,7637 $ (−3,93 %)",
+    "RSI 14: 43",
+    "ATR 14 h: 0,0166 $ (2,26 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpe“; sentiment XRP −0,43 (39 zpráv za 24 h); trend: cena 0,7337 $ pod 50h průměrem 0,7637 $; RSI 14: 43",
+   "news": [
+    {
+     "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
+     "source": "Google News: XRP",
+     "score": -1.0,
+     "count": 2
+    },
+    {
+     "title": "Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXdUaG9qeDlFTFMwSGwwSUFKOHdaSk9sREJGWm5wN1JBYzJwcWw3cFRBSFFMQmV2RVZ6OTM3QjZWU216SlNtMUNMelVubkdvMndEbExTOTlQYnhIVG1ybFYxVGFHdnUxbndyWVdXeHFNeU5yNFBSUFlyeVdOUG9lNXMwNHd0TnBIZTdydlFlaDNNV0FUTE9mNjVn?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.834,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7586 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7637 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7637195800000001,
+   "rsi": 43.42676695858989,
+   "signal_type": "zpravy",
+   "atr": 0.016609922017283237,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 6,
+    "winrate": 66.7,
+    "winrate_low": 34.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 545.5
+   },
+   "id": "91",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    1396
+   ],
+   "checked_ts": 1796471452,
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>87</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,7337 $</b>\nStop-loss: <b>0,7586 $</b> (1,5 × ATR)\nCíl 1: <b>0,6963 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,6838 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 743,52471 XRP ≈ 545,50 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5\">Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia</a> (Google News: XRP, −1,00, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXdUaG9qeDlFTFMwSGwwSUFKOHdaSk9sREJGWm5wN1JBYzJwcWw3cFRBSFFMQmV2RVZ6OTM3QjZWU216SlNtMUNMelVubkdvMndEbExTOTlQYnhIVG1ybFYxVGFHdnUxbndyWVdXeHFNeU5yNFBSUFlyeVdOUG9lNXMwNHd0TnBIZTdydlFlaDNNV0FUTE9mNjVn?oc=5\">Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK</a> (Google News: ethereum, −0,83, 2× zdroje)\n• sentiment XRP −0,43 (39 zpráv za 24 h)\n• trend: cena 0,7337 $ pod 50h průměrem 0,7637 $ (−3,93 %)\n• RSI 14: 43\n• ATR 14 h: 0,0166 $ (2,26 %)\n• riziko trhu: 🟡 Střední (50/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7586 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7637 $.\n⏳ Platí do 14:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 20×, úspěšnost 50 %, průměr +0,25R\n🥈 Druhý nejlepší: ETH short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "92": {
+   "coin": "ETH",
+   "direction": "short",
+   "quality": 82,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 33.3,
+    "RSI": 4.9,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 4.0
+   },
+   "why": "síla sentimentu 33, shoda zpráv a trendu 30",
+   "entry": 1378.25,
+   "sl": 1417.5690301071381,
+   "tp1": 1319.2714548392928,
+   "tp2": 1299.6119397857237,
+   "tp": 1299.6119397857237,
+   "sl_dist": 39.31903010713816,
+   "qty": 0.46761923720752674,
+   "notional": 644.4962136812737,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ETH −0,40 (47 zpráv za 24 h)",
+    "trend: cena 1 378 $ pod 50h průměrem 1 469 $ (−6,16 %)",
+    "RSI 14: 33",
+    "ATR 14 h: 26,21 $ (1,90 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpe“; sentiment ETH −0,40 (47 zpráv za 24 h); trend: cena 1 378 $ pod 50h průměrem 1 469 $; RSI 14: 33",
+   "news": [
+    {
+     "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
+     "source": "Google News: XRP",
+     "score": -1.0,
+     "count": 2
+    },
+    {
+     "title": "Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXdUaG9qeDlFTFMwSGwwSUFKOHdaSk9sREJGWm5wN1JBYzJwcWw3cFRBSFFMQmV2RVZ6OTM3QjZWU216SlNtMUNMelVubkdvMndEbExTOTlQYnhIVG1ybFYxVGFHdnUxbndyWVdXeHFNeU5yNFBSUFlyeVdOUG9lNXMwNHd0TnBIZTdydlFlaDNNV0FUTE9mNjVn?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.834,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 418 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 469 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1468.7266,
+   "rsi": 33.34726668782491,
+   "signal_type": "zpravy",
+   "atr": 26.21268673809211,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 6,
+    "winrate": 66.7,
+    "winrate_low": 34.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 644.5
+   },
+   "id": "92",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
+  },
+  "93": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 80,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 35.0,
+    "RSI": 4.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 1.0
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 30",
+   "entry": 43297,
+   "sl": 44819.96112494873,
+   "tp1": 41012.558312576904,
+   "tp2": 40251.077750102544,
+   "tp": 40251.077750102544,
+   "sl_dist": 1522.9611249487298,
+   "qty": 0.012180346000691617,
+   "notional": 527.3724407919449,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC −0,52 (176 zpráv za 24 h)",
+    "trend: cena 43 297 $ pod 50h průměrem 47 293 $ (−8,45 %)",
+    "RSI 14: 33",
+    "ATR 14 h: 1 015 $ (2,34 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpe“; sentiment BTC −0,52 (176 zpráv za 24 h); trend: cena 43 297 $ pod 50h průměrem 47 293 $; RSI 14: 33",
+   "news": [
+    {
+     "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
+     "source": "Google News: XRP",
+     "score": -1.0,
+     "count": 2
+    },
+    {
+     "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+     "source": "Bitcoin Magazine",
+     "score": -0.958,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 820 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 293 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 47292.962,
+   "rsi": 32.587596520832435,
+   "signal_type": "zpravy",
+   "atr": 1015.3074166324866,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 6,
+    "winrate": 66.7,
+    "winrate_low": 34.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 527.37
+   },
+   "id": "93",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
+  },
+  "94": {
+   "coin": "AVAX",
+   "direction": "short",
+   "quality": 77,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 27.7,
+    "RSI": 7.1,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 2.1
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 5.35,
+   "sl": 5.524994279986461,
+   "tp1": 5.087508580020308,
+   "tp2": 5.000011440027078,
+   "tp": 5.000011440027078,
+   "sl_dist": 0.17499427998646117,
+   "qty": 105.69980164292932,
+   "notional": 565.4939387896718,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment AVAX −0,59 (4 zpráv za 24 h)",
+    "trend: cena 5,350 $ pod 50h průměrem 5,677 $ (−5,75 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 0,1167 $ (2,18 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Avalanche price outlook: Bearish technical setup signals risk of further declines - Trader“; sentiment AVAX −0,59 (4 zpráv za 24 h); trend: cena 5,350 $ pod 50h průměrem 5,677 $; RSI 14: 35",
+   "news": [
+    {
+     "title": "Avalanche price outlook: Bearish technical setup signals risk of further declines - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeS1RY0RsWjgtazZncHlLdGZISnZrNUl3NEVkem9zdGlldWZ4TW85SjlOcExVbVd6d3JHcGVUWEw4NjZMaWRSX3VGa0M1UzlrVmtFT0FfYkJoZ1g3UWxOSUc1OHhvSTNLWlB1b0tubThvQ1YzeDFrZ21fN1p3aWNOM3VMTWZEdk5TS0hSc0dkZW1MT1c0NWcyQU1BdUtrbkpOa2dR?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.891,
+     "count": 1
+    },
+    {
+     "title": "Avalanche falls amid sustained seller pressure and oversold technical indicators - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFBEMVB4RWszTWljWC11Q3RRNFd2bktxa19COFhlbDFFTTFTa1JBRmRPVmpfR0g3MnhvWjdaSG1EeVB4cko5a3owSFJ5TFB2Q3pjdFE0OTlZYm1VTTdvSE1jUm45Zm1WdzhaOFQ0TXl1NHNvTnZBcUg3NU11SFlwTFRqMkRKX1B1bnpNT3dtTUNmeVd2WWx3N1RES2ZTSFc3OWhZd0tR?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,525 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,677 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 5.6766366,
+   "rsi": 35.35889987909026,
+   "signal_type": "zpravy",
+   "atr": 0.11666285332430745,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 13,
+    "winrate": 46.2,
+    "winrate_low": 26.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 13/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche price outlook: Bearish technical setup signals risk of further declines - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 565.49
+   },
+   "id": "94",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
+  },
+  "95": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 68,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 18.1,
+    "RSI": 8.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 1.3
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
+   "entry": 0.119308,
+   "sl": 0.12344366440429477,
+   "tp1": 0.11310450339355783,
+   "tp2": 0.11103667119141045,
+   "tp": 0.11103667119141045,
+   "sl_dist": 0.004135664404294779,
+   "qty": 2241.4462881440836,
+   "notional": 267.4224737458943,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ADA −0,31 (17 zpráv za 24 h)",
+    "trend: cena 0,1193 $ pod 50h průměrem 0,1283 $ (−6,98 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,0028 $ (2,31 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - Cryp“; sentiment ADA −0,31 (17 zpráv za 24 h); trend: cena 0,1193 $ pod 50h průměrem 0,1283 $; RSI 14: 37",
+   "news": [
+    {
+     "title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4ZjZGY2VFU2xkWi0xQmdjYm9MRVpGRjhJRE1JUFY0SE1wSTlNb0NYWmNORWFzbDI4cnJHLW1EckpSeEFSbUZ4bnZmX1Y4MG45T1lwcUxEN04tV2ljMEplOFdscWVDMXd6TWxqd20tSGxsQ1V4bGp4Skl4YTIwUnN2UWpMeEpzcWlzYTM4NkczZzhBU1dXbVp1SjQyandGQlowenZPZ2hrd2h6Y2JmQXhmdG8?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.954,
+     "count": 2
+    },
+    {
+     "title": "Cardano Founder Charles Hoskinson Warns Satoshi’s Bitcoin Could Be Stolen Amid Quantum Fears - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVFPN2pNOHBWLVlRUWh1eHVmWkVNb3dRajdpNXlUaTh6WnhFMHhaWkVuYTVyeWJKQTN1ZU9GSGtGTnF6WkgtQkxVLTJ1R01fVUE0VFlneFNtSFhjdGQ4akxDVWlOX2xHcXFUMmhUN01DbU4ydzJLNjh6LTFJdmtZVFg0SndDUQ?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.975,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1234 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1283 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12826718,
+   "rsi": 36.606690198726916,
+   "signal_type": "zpravy",
+   "atr": 0.002757109602863186,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 6,
+    "winrate": 50.0,
+    "winrate_low": 22.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 267.42
+   },
+   "id": "95",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
+  },
+  "96": {
+   "coin": "SOL",
+   "direction": "short",
+   "quality": 63,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 19.9,
+    "RSI": 1.8,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 1.6
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 20",
+   "entry": 56.38,
+   "sl": 58.288219204740905,
+   "tp1": 53.51767119288865,
+   "tp2": 52.563561590518205,
+   "tp": 52.563561590518205,
+   "sl_dist": 1.9082192047409006,
+   "qty": 4.853313198902016,
+   "notional": 273.6297981540957,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment SOL −0,17 (24 zpráv za 24 h)",
+    "trend: cena 56,38 $ pod 50h průměrem 60,77 $ (−7,23 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 1,272 $ (2,26 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly“; sentiment SOL −0,17 (24 zpráv za 24 h); trend: cena 56,38 $ pod 50h průměrem 60,77 $; RSI 14: 31",
+   "news": [
+    {
+     "title": "Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly from leveraged longs. - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFhWZ0t1bDA2WkZBZ0doano2VEcwNkpWYUR5d1pfNnRHTWRtU3E3cXlGdzg5MmRkX2dfMUtDYXU1X1BQOExrT0NfSWRJZ2xYY2R1bTBRWW1vT3kxLWU2MkF3cDJDV0hDTG1tU1RKcHFCTDJUZFJyUUZLM0JYVmhCNUNRVFNDVTlEYTk4?oc=5",
+     "source": "Google News: solana",
+     "score": -0.782,
+     "count": 1
+    },
+    {
+     "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dZUHVWaXJEbDNWcVltTzVBMFRRX2ZBVHpIR2pCS3NqRmlVdHY0SkpvMW9OaDZSR3p6c0cyY01WODl6cWNCVmFqU3BfNEYtcThkU1BMeUxVTlpfeDlZeXZRekxxd29VMFBHQVZ1UTlncVN6WFlHcDNjeThNV3laRTJJOEh3QVJqZG5r?oc=5",
+     "source": "Google News: BNB",
+     "score": -0.978,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 58,29 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60,77 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 60.773455999999996,
+   "rsi": 30.543825743993324,
+   "signal_type": "zpravy",
+   "atr": 1.2721461364939337,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 6,
+    "winrate": 50.0,
+    "winrate_low": 22.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly from leveraged longs. - Pluang",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 273.63
+   },
+   "id": "96",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
+  },
+  "97": {
+   "coin": "BNB",
+   "direction": "short",
+   "quality": 63,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 12.5,
+    "RSI": 7.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 2.7
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 12",
+   "entry": 430.78,
+   "sl": 444.29264605797454,
+   "tp1": 410.5110309130381,
+   "tp2": 403.75470788405084,
+   "tp": 403.75470788405084,
+   "sl_dist": 13.512646057974571,
+   "qty": 0.6832294134618904,
+   "notional": 294.32156673111314,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BNB −0,04 (12 zpráv za 24 h)",
+    "trend: cena 430,78 $ pod 50h průměrem 462,43 $ (−6,85 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 9,008 $ (2,09 %)",
+    "riziko trhu: 🟡 Střední (50/100)"
+   ],
+   "reason_short": "„Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says “; sentiment BNB −0,04 (12 zpráv za 24 h); trend: cena 430,78 $ pod 50h průměrem 462,43 $; RSI 14: 36",
+   "news": [
+    {
+     "title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOHZ2cmd4ZUFxMF81R0ZKZ2hPdzUxbzdzZGpHS05wOGVYTG5GX0RreWRySnRfRTJ4LWNpc3hzX1ZPUFdDdkZDOE53ZGNPaXZ1YUJ2V1FnLU5tUE45U3gyZmJjcUZ0Smg0elB0NV9VdnhRZ0JZMWc?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.954,
+     "count": 2
+    },
+    {
+     "title": "BNB Price Prediction: Can $398.64 Support Hold After BTC Crash? - CoinGabbar",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmRHNzZmendWYWpMQktQTXRzNWhvS0tCblJzUEdRZV8yR0kwOEhmOTJqVTRDb2RvVF9zM2NXNnIzNFoyVU11SmNvSEQtcWRkbjRhRmtCM0VQY0JuQkVyb2xOcEJUUWZkSXlRWG0xRlVsaGpOSnlUWURISHVUSlBzUHhBbG80UU1fckhj?oc=5",
+     "source": "Google News: BNB",
+     "score": -0.929,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 444,29 $ nebo se hodinová svíčka uzavře nad 50h průměrem 462,43 $.",
+   "ts": 1796471452,
+   "valid_until": 1796478652,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 462.43358,
+   "rsi": 35.75081132470122,
+   "signal_type": "zpravy",
+   "atr": 9.00843070531638,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 6,
+    "winrate": 50.0,
+    "winrate_low": 22.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 294.32
+   },
+   "id": "97",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1796471452
   }
  }
 }
