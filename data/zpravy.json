@@ -1,199 +1,5 @@
 {
  "articles": {
-  "5896a937004f699e": {
-   "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
-   "link": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum",
-   "summary": "Bitcoin Magazine Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears Cybersecurity and quantum computing stocks rallied in premarket trading Thursday while bitcoin, Strategy and Coinbase sank, after the NSA and eight tech giants urged a fast move to post-quantum encryption. This post Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears first appeared on Bitcoin",
-   "published": 1796304600,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "5896a937004f699e",
-   "score": -0.197,
-   "words": [
-    "jump",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "98c756814caf409b": {
-   "title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
-   "summary": "Bitcoin Magazine Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears Bitcoin's crash pushed hashprice down nearly 30% in a month, while MARA, Core Scientific and CleanSpark took on billions in new secured debt to build power and AI businesses. This post Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears fi",
-   "published": 1796304300,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "98c756814caf409b",
-   "score": -0.999,
-   "words": [
-    "crash",
-    "crashes",
-    "down",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d90ac31c37fabb0": {
-   "title": "Rune Christensen Says He’s Leaving Sky Frontier Foundation Board",
-   "link": "https://thedefiant.io/news/people/rune-christensen-says-he-s-leaving-sky-frontier-foundation-board",
-   "summary": "The Sky co-founder said he accepted an advisory role. The stUSDS lending pool showed about $113 million in liquidity Thursday, up from zero Monday morning.",
-   "published": 1796304367,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "3d90ac31c37fabb0",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c060bc54fd58d85d": {
-   "title": "Sweden Pauses Grid Approvals for Large Power Users",
-   "link": "https://thedefiant.io/frontier/infrastructure/sweden-pauses-grid-approvals-for-large-power-users",
-   "summary": "Data centers are among the projects that could wait longer for power. The grid operator will make an exception for projects that enable enough new generation in the same area to match their demand.",
-   "published": 1796304103,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "c060bc54fd58d85d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e53efd04931bdaf": {
-   "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-   "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-   "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-   "published": 1796304600,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796304687,
-   "id": "3e53efd04931bdaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f63b2d4082c3f89e": {
-   "title": "Solana Price Prediction: SOL Crashes 11% as Bitcoin-Led Selloff Deepens - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2JFTk5MOFJqTXFYVXM5Q2VWQ1hFOFdGekl4YlpvZDRwWFFOLUpqTWFudXpDdmlqaDZIM0llaXRVbnlnUWdwMGRnc2hVcXozajFMaU5XSTZoOFdJTmNjY042VUlpdXJaR29oVFREQWc0UXR2TzVYT0lGWVhaUWJTdWhoMTRsNzBobWRpUnhNTm96OWxXSC1JNTljc2lnQQ?oc=5",
-   "summary": "Solana Price Prediction: SOL Crashes 11% as Bitcoin-Led Selloff Deepens Coinpaper",
-   "published": 1796304280,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "f63b2d4082c3f89e",
-   "score": -0.992,
-   "words": [
-    "crashes",
-    "selloff"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62e71409673edfb7": {
-   "title": "XRPL operators abort on-chain lending at the eleventh hour - Protos | Informed crypto news",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVFLa2J0cG5CZGVJSms4b21VQkFWQzBRaFNndDN4QzR6alVNSjVmalBaY0djXzY4bUxTcUdJSHMxbFFHYk5vTjU4cVVVejk1dUFGeGhENW0yN1MtbjltRllyTEtveEo1eEhwVmMySm9CUm44UUZHdzFkV1JQV0FKRFlSd2Q?oc=5",
-   "summary": "XRPL operators abort on-chain lending at the eleventh hour Protos | Informed crypto news",
-   "published": 1796304418,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "62e71409673edfb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d0eedf23566db64b": {
-   "title": "Ethereum Foundation-linked address swaps 3,300 ETH for about $4.95M in USDS - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xTU91c2dSM0oydzFyUS14VHdNZkpZdi1YR1hacnV2NXAtVTYzWWg2UEo4eVFtSUZsd0V2UFJYWlVTYkpVeHRNVGZ3bDJEYWlyTTA3cDBrVnFyTWlTcmhoeHUtcWI1VXRzWWE5OTc3M0NMbU5rTVE?oc=5",
-   "summary": "Ethereum Foundation-linked address swaps 3,300 ETH for about $4.95M in USDS Crypto Briefing",
-   "published": 1796304202,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796305261,
-   "id": "d0eedf23566db64b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e46c40f13445f087": {
-   "title": "Wallet Linked to Ethereum Foundation Sells 2,800 ETH Worth $4.2 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tNXdodEVXQVNlNEl5NVFkSXY5MWpJMmJjak9qNjVDNTBBTTZWQlVLT0RVd2o3S2RDQXhqdTdjS3drcE9uOVNneTlXMGVCLWJTTHR1Mw?oc=5",
-   "summary": "Wallet Linked to Ethereum Foundation Sells 2,800 ETH Worth $4.2 Million bloomingbit",
-   "published": 1796304195,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796305261,
-   "id": "e46c40f13445f087",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5c629ac99137805e": {
-   "title": "3 credit card debt mistakes to fix in 2027 - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZampvNXl2dUJHNy1TYlE0LWFlellVM0kzMFRtVmFud0dyYzlUbXl3OVMwbHAzQUtjajVDMy0zUWJmS3hncGhsSWVMdXNqaXBEN2psbmJwUW5abFAxNEFseFVBVHZfN1FBUnJRaGtwTWNwSUk5b2pMbkd3?oc=5",
-   "summary": "3 credit card debt mistakes to fix in 2027 CBS News",
-   "published": 1796304230,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796305261,
-   "id": "5c629ac99137805e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6cd52277806417bf": {
    "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
    "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
@@ -299,27 +105,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fd75f282f7cc68e6": {
-   "title": "Why Ethereum Price Drops Despite 36.4% Staking Ratio - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnBYVDNVakFKYkptdHYtcDEyT2VVSVVEZlVxTjZrNG5WeHV6V29ncDVJdWZaUHVaek80NDN6dDlEOHF6TEVWYWF4MC10c3ZnNEhDRkFvQzlOSXZtU0FFcGZTOG9ScWdKMWdocW02NkFkU0FrWldlX1NzUE02YU9BQlg4TGdMWEZPTGhWVVo0dEZWUkE?oc=5",
-   "summary": "Why Ethereum Price Drops Despite 36.4% Staking Ratio CryptoRank",
-   "published": 1796304364,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796305858,
-   "id": "fd75f282f7cc68e6",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7413e56a4509b709": {
    "title": "Why Is Solana Up Today? It Isn't: SOL Trades at $63.78 as Quantum Fears Deepen the Crypto Sell-Off - Around Prague",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamZFT3NudVg4ZVc4dVBVMGVCeFNXR0tpZHloTXd0cFhJT2JFSFVKTXAyVGowQjJpSVRQanFBMHo2T2JmMmthU3c2WDRCVzVuMXB6THBWaF9Za1lPT01UYjNObnpDRW91bkFMU2tiOEVScGNna3lmWC1VS2duMjBLVEJySU9pS0h5bkFpdnJhTHJJTFM4TGtrT0dGa3h5c3U3bXY0cGVBVWptU3N5dzZJdi0yT1k?oc=5",
@@ -413,23 +198,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "42acbd00ea121f83": {
-   "title": "5 Things Investors Need to Know About Thursday’s Markets - Investopedia",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnU5d1FjSDZkUWNTbmNVU2R4TFZVSVUxaTJBUlQ5cmJ2NFczaXBNVkJlZW9ybmtGcEN4NzFXNG1JaTZHT0pzSjE0d3V2cVd3MFJyaHBDRjVCckpiVzlJY0FmUFAtNnF2cW51andEeFFxdnV6YTVTSnJNWndpdDRKX0JPcmM5TUZCYWtHaA?oc=5",
-   "summary": "5 Things Investors Need to Know About Thursday’s Markets Investopedia",
-   "published": 1796304586,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796305858,
-   "id": "42acbd00ea121f83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "99ddf07d784af0b1": {
    "title": "U.S. Jobless Claims Unexpectedly Keep Falling - WSJ",
@@ -594,27 +362,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3d1c7f15f92013a9": {
-   "title": "Bitcoin bloodbath: Crypto is crashing after urgent warning stirs fears of an encryption nightmare scenario - Fast Company",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0dkTllkOHhka1QteFpya0V5MkJDVmtlcGJMSmxPbkFPUW9vNlZGU0xrTUJIenFYU01wNXhfcVpQRERZUGdFN0p5aGFhMVpxaHktaThiSzF3NW1BenE0TUpzQTM2Z0tpd2w1MjhVOFhsazdWSl9jTXFyckpLbENfaXNTeFcyaXJDUW5TTGQ3S1RXQmVoNVJCRFJvMGlXbHRGaC0xTw?oc=5",
-   "summary": "Bitcoin bloodbath: Crypto is crashing after urgent warning stirs fears of an encryption nightmare scenario Fast Company",
-   "published": 1796304266,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796306494,
-   "id": "3d1c7f15f92013a9",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c7b1f80afddd01f2": {
    "title": "Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023 - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83SmJDcWxieUJabV80Zzdmek9FaXVGbTI1ZDY4c3BJNjdSdFhOd2lsNFVuc1BFLTlFQ2JfRXJCU0Q4Uy1zTnFiTEJSRW94by1NOWp4dHRxc21BbGplU2dxeDRWUU1TdG1kT2ZLdWhCbmd0LWpJSWZDMFZn?oc=5",
@@ -635,27 +382,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c6eca68163f7cfdf": {
-   "title": "Bitcoin price tumbles to 2-year lows. Is it an investing opportunity? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYjZaSG40eDhONUFIUVpQWUNEU3pFc0RzZjlNLWxPNjliekJvZnBXZ3VGdG4ycHpHdXFCYmNXNUc3b2hoYlhMN0lsM09CUHlHVVpEbGFPZ3VzWkRBd3FTUlg3andhaDN2aUNpWlJwRUJlTHFjSDUwbG1YNGJCNGF5NEc2cl93SWZIaEktVi10blRBRHZ2eGZ2WHZhU2Y5ZkNNaFkwenhCZHhISTZFYmJ0Y3dlX0l5OXlOLUdaYzZIbGM2eVFiZS1VVmdGLVdIRm4xX2lpODlYd21aZk0?oc=5",
-   "summary": "Bitcoin price tumbles to 2-year lows. Is it an investing opportunity? Yahoo Finance",
-   "published": 1796304613,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796306494,
-   "id": "c6eca68163f7cfdf",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e18bb97e93174d8a": {
    "title": "Bitcoin’s Quantum Nightmare Hammers Holders - Bloomberg.com",
@@ -1276,28 +1002,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f58b4104e5ae55c1": {
-   "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTA1N0d0NzBQM0dBSGFEWm5LZllJdU9aejlGOHZjUXBRWDY4SG96UGRPbVlKMFB1RGd1R0dDSmlDbGhZNHN0S3hHV3ZrTk80YmcwTWNmRTRnd0k2ck9xWmVDVFJfbGtwLVF0dTF6em1yUWJzREpxUkZQTDQ4T3VSdXJaVzRPN2djZkNr?oc=5",
-   "summary": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears Bitcoin Magazine",
-   "published": 1796304600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796308270,
-   "id": "f58b4104e5ae55c1",
-   "score": -0.149,
-   "words": [
-    "jump",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "152ef71b4e8de7db": {
    "title": "XRPL operators abort on-chain lending at the eleventh hour - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk5uQ0xaTTRLUGlVLVJSRGVQR3lCYzQwMmdLRlh5MW1PQXktWjBqeHpUb1dOZERSZElLV0JaSEc4eWhrRURMeF85VWpxd09USEN1WWktTnlzaHhFb2hGc19uaFlhYjdzUnE1LXRRSi1raFZUOFNXeG1BRDNNVmhnX3pSaHhPNEhkMld2TU1wd0d0SDFXZWdwSDRzb2I?oc=5",
@@ -1379,23 +1083,6 @@
    "words": [
     "lower"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f552562b20887189": {
-   "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2h5a18zYXNrZ2NhWVJmWUxoVW0zYWtCcmpueGxKVVdyNVhKWlg4SER1LXp1N2lXcnBLc2x4RkVqVkY1bzlUY0dXeVFfMmxfLTNhUmNpWUpnYnJZYk9WZ0REMzFPUUlnb0tneG1aZ0RjQVF2NHg0dFFscEg3SDVFZjJBR2U2U2lqcFE?oc=5",
-   "summary": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more CNBC",
-   "published": 1796304195,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796308270,
-   "id": "f552562b20887189",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1600,27 +1287,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e91142e1869d7d4": {
-   "title": "Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVkU1MFlkVlZRdUg0UEFRaGhwT3UyQzk3VVloSmhWSHEwYTFDak9NdEZZc09zSldCUENVNFlJTE5waV91TElYWnJBc2p5cVc5RXVmVlZZbkFuaWdad0hnRnBHLXpYRUNrelc2NFN2RkQxT01xMmp5Q3NSMy1aY1U5Mk9WZnBuT1BSZi1PLVBkSUpuRjQzdU1uZW1rbC1PSjlabk5yTUdJZHdUWFdvMFpuQnVTYUxTUnpJNlI3eG5LVV8wUWcyLUdvSWRZcFpObHBKNHAyQ3FCN0UwZ3kyLVc2SzBrVQ?oc=5",
-   "summary": "Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge TradingView",
-   "published": 1796304615,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796308865,
-   "id": "3e91142e1869d7d4",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -5432,25 +5098,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "756635eac3a6b149": {
-   "title": "Blackrock Leads Bitcoin ETF Flow Reversal as Price Tanks Below $57K - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzNVRUppeWxUdlRwM1VSZkl6aW5FYW9wd3RiUEczel9SZkpfdFp2S2lJcEZQUmZUakNma0dHWHEyNGhPampNZ3V1eTBIRDVhdGdIT1NmcFJrdHYxTS13YnNCam9UdU15M0NPVHI1b0dxZXJHbHZmbVJQd2xfbGkwdjB3aDMtRGgtZGRJbGk1SWhSdE12MlRwcXhYWHdhUmlUeGxHcFFaYw?oc=5",
-   "summary": "Blackrock Leads Bitcoin ETF Flow Reversal as Price Tanks Below $57K Bitcoin News",
-   "published": 1796304629,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796317867,
-   "id": "756635eac3a6b149",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -9437,27 +9084,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ca6fc0b4b03a3ee2": {
-   "title": "XRP Slips Under $0.90 as ETF Inflows and Record-Low RSI Hint at a Turn - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtc2NObVNiemx2amNFOXRoalp5SDZUd3d3bk5WWTZXSURIa21LMXh1eC1hQ1ZXMjZwVkJ3RUpTQXh3R1JXTlBmU3F2NnZ1TmNZS21pc19fajZubktBUmFpRG5ORXZ3YlRQX0RJN0VKaEtndmxOWWc?oc=5",
-   "summary": "XRP Slips Under $0.90 as ETF Inflows and Record-Low RSI Hint at a Turn BigGo Finance",
-   "published": 1796304360,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796329256,
-   "id": "ca6fc0b4b03a3ee2",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "01c354b32602a122": {
    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBOWVY5Y3A3bVN1aGxGeFNub05jSlowa3ZnVS1UbEVWdGgxZVQ4V0FIUUVoYXlsSklicV83MnNWbVg5bXVfYXlra0lfck5CeDBNeHlYTlJqZmVFM2h3UFNNZjRQeVJyVVZDT0dXMjdKSS14SkNjTDFZNk83eHhaRkc1dEdJNE1HazR4RjU5WFlvb0oybUxJMWhRQTVFcGtLcmxDbVJxQkdodw?oc=5",
@@ -11223,23 +10849,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "90497f696ef6f818": {
-   "title": "Thunes to Buy Januar, Adds EU Stablecoin Rails - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlhhSU5qZTBsWFBCekVHTmhZSkhNSVBDUll4QW1qaURLRG1VUTNQWDZJakwybjhMcHJyaW9fSnZCNkdteFRjaUZWRWJoRnpWZXdQSGp5THpIT1pSN0NIdjB5d2tqYjlLSUlxanRENUFmenRNbE1pUW5RTnJmeFhSeHVJeTZuSUlFNmktam5maUtTdw?oc=5",
-   "summary": "Thunes to Buy Januar, Adds EU Stablecoin Rails Briefs Finance",
-   "published": 1796304600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796334657,
-   "id": "90497f696ef6f818",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4d66416d5f6c95c0": {
    "title": "Is Nvidia Stock a Buy Right Now? - The Motley Fool",
@@ -23367,25 +22976,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dd3dd31fcd34a2dc": {
-   "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50LVFpOUw1dGxIV0ljVnhKTnN2S1hjdXFNSk5MR1ExclF1Q0JMT2ZWYTlxbHpzeU9xamprQlpMSFdQZmdvdEVuS0FqUmpienpnWlQ1OW5OaHdQd0hSZVFXRHRFSGE4S2xFVW1yRVp0UjVBYU1CcWR6eV9CZXY?oc=5",
-   "summary": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test CryptoRank",
-   "published": 1796304141,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796381461,
-   "id": "dd3dd31fcd34a2dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ffd5666a276716a9": {
    "title": "Dogecoin price today, DOGE to USD live price, marketcap and chart - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93SzZpMjNOdzJGUzFMb2M5d0tFanJQYXhFUjczUTJ4Q3RWSG5sdG5oMmZHZlhfOU56VkJPWEx2Y2owUndYVm9DNExTenNSNDZIRTVOaXNBM0JuZw?oc=5",
@@ -28135,7 +27725,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "426fa7750765de17": {
    "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
@@ -28752,7 +28342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cac5f6dafaaf6036": {
    "title": "ethPandaOps Sets Dec. 7 Launch Target for Ethereum (ETH) Quantum-Resistant Devnet - Cryptonews.net",
@@ -29204,7 +28794,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "edf56d9bb0160de0": {
    "title": "How much regulatory risk does Nvidia face after Huang’s Senate testimony? - Yahoo Finance",
@@ -30548,7 +30138,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f86f4e5da14dc01b": {
    "title": "River price today, RIVER to USD live price, marketcap and chart - CoinMarketCap",
@@ -32407,7 +31997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f7ad07d9be7700b3": {
    "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
@@ -42043,7 +41633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a6114249da53e758": {
    "title": "OKX Seeks US National Trust Bank Charter for Crypto Custody",
@@ -42906,7 +42496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "310c84662efff689": {
    "title": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Globe and Mail",
@@ -44487,7 +44077,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6e69d0ba811f5436": {
    "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45267,7 +44857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba9c7e96cbde09ce": {
    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
@@ -46095,7 +45685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f022a1c88943c172": {
    "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
@@ -47852,7 +47442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "83712f32e720a6f3": {
    "title": "Intersect weekly update #140 Dec 4, 2026 – Intersect | Building Together to Drive Cardano Forward - Intersect MBO",
@@ -48413,7 +48003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "8e05b9608855659c": {
    "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
@@ -51590,7 +51180,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d485b6401b59a65f": {
    "title": "Mike McGlone Says Dogecoin Should Go to Zero Before Bitcoin Bottoms - www.tokenpost.com",
@@ -51748,7 +51338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bdda994e2ba8953f": {
    "title": "OKX Quantum Fund News Today: Star Xu Calls Out Rivals, OKB Price Next? - CoinGabbar",
@@ -52184,7 +51774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "281b261f25a2edae": {
    "title": "Solana Slips 5.8% to $64.75 as Second Straight $70 Breakout Attempt Fizzles - finance.biggo.com",
@@ -53284,7 +52874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "ae7853204226bdfb": {
    "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55231,6 +54821,126 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67d58af290fd8a65": {
+   "title": "Ether Hits Lowest Coinbase Price Since January 2023",
+   "link": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023",
+   "summary": "Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also fell below its Friday low on the exchange.",
+   "published": 1796477276,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "67d58af290fd8a65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc3b3c4cd4653255": {
+   "title": "Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024",
+   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024",
+   "summary": "Saturday’s drop undercut Friday’s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute.",
+   "published": 1796477006,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "cc3b3c4cd4653255",
+   "score": -0.537,
+   "words": [
+    "drop",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8f6a5114b31c4afc": {
+   "title": "Bitcoin down 13.8% at $41,399 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
+   "summary": "Bitcoin down 13.8% at $41,399 Reuters",
+   "published": 1796476515,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "8f6a5114b31c4afc",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c7182da877eab6a": {
+   "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMldoWl9oSmhuSnRqQlQ4bmRCRkdtNElHRVlEcHIwc1VGXzBZNFU5c2J6aXE5ZUl3X3FsdzJCOG9uNHpXSlJHUFEzNm9DVGh4bVBMV3JWeEVxeF84dGxqd3hxcGc1akdQM1dPNmtqMDd4ZDRLZW82TEZKaVU0ODBwSy0zdFM4ZEdKSkp4NFYxNlc0SHZJVXg5LV91c1JtMzlUYTRuMVFOQ3M?oc=5",
+   "summary": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin The Defiant",
+   "published": 1796473121,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "9c7182da877eab6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1041d20fda1c31e2": {
+   "title": "Bitcoin down 13.8% at $41,399 - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZG5HWjdacGVqNWVPVG81VGsxVnpFWWtJNWIzVno5WFBscGczb0V5anFXeTY4NloyM1NpX0JtY0ViU3pveFhCX2hMZzJ2Zjd5Mk9FSkZ1Wi1fMXM2VkdKUkgta1h0QQ?oc=5",
+   "summary": "Bitcoin down 13.8% at $41,399 The Mighty 790 KFGO",
+   "published": 1796477378,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "1041d20fda1c31e2",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d365d5dcd555739": {
+   "title": "BlackRock's First Blockchain Report Ranks 7 Networks, and the Leader Isn't the Cheapest - Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZlYxR2dHd1RPcUtaem5nTmFTaEpfWF9MRXppbE1jWm1KVGlPN2l6c05WX05udURmYUlWMFR5YjZvTk5lWVQzc3Z1aWdCQjFQMzBmRHFQbnNYbmVqMXVkM2pFNTVUR0Q5Y1hGTHlrQTA3RGo1T2tXMzVCMFhSZw?oc=5",
+   "summary": "BlackRock's First Blockchain Report Ranks 7 Networks, and the Leader Isn't the Cheapest Memeburn",
+   "published": 1796476940,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796477475,
+   "id": "7d365d5dcd555739",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
