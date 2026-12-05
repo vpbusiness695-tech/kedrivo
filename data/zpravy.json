@@ -1,24 +1,5 @@
 {
  "articles": {
-  "710988799fe027fe": {
-   "title": "BlackRock’s report cited Solana’s fit for tokenized stocks as SOL traded near support at $66.42. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnM3NFkwWnYtYWtRRUNyZkFUN0s4RHp0X1FzdV84MVpFSGJHZTBuV3V6TzZIc1JYbktmbnM5cVlrQzgzNk1sM19WOXZyeHBIYk5BaUxZNWlWSjFXZTdqeW5YWHhmV3lEVnFnQzZMLTRiQWh0WlZVTDBYcm9ZM1ZDUjVfTEJ2S1JlTDJBN2owaTJ6Q3Z3cFhQbw?oc=5",
-   "summary": "BlackRock’s report cited Solana’s fit for tokenized stocks as SOL traded near support at $66.42. Pluang",
-   "published": 1796281974,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796282451,
-   "id": "710988799fe027fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ac8d036ed28674b0": {
    "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
@@ -35,40 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e719622ff06c47b7": {
-   "title": "Stop Insider Trading Act: Will Congress Be Forced to Sell Stocks? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRpNjdxQVRqTlNJUm5FVFdtMEFPdU5WcDhFVExEbXY4djZMS3pRSVdFSVpoOFpFSXJzMjJ6aUo1Q0huaU91Z2hhS2RDYUVnd0dYRE5JX3VpZmp6ZzUtRHpnWnFhel9nUjRTU0hVRGJnck9WeW5Lc0FuTlI4YUNPOGx6dEU4QllqU2ZNaWdfSm9ienBUeEE?oc=5",
-   "summary": "Stop Insider Trading Act: Will Congress Be Forced to Sell Stocks? CoinGabbar",
-   "published": 1796282100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796283067,
-   "id": "e719622ff06c47b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4acf3230070bcdf8": {
-   "title": "Ozak AI Presale Is Over, So Why Does OZ Still Have No Price? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWZHN0FMTVlDNkVXZDVTQnBRYjh3T3p4a2pfY2RUUTVYWXVhdFkxdW1MRnFfemduU2E5Q0lfMjNULURoLUFseURLVkFkazIxRXI1SlRwYmx2ZjhQc21jc2VuODVTcGFqak0tWEhJTGc1SW1JT0Y3ck52X1hidTdCLUk0UHN0QQ?oc=5",
-   "summary": "Ozak AI Presale Is Over, So Why Does OZ Still Have No Price? CoinGabbar",
-   "published": 1796282100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796283067,
-   "id": "4acf3230070bcdf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -177,27 +124,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b8be8d5b951d67cf": {
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOC1ncUg2OHFVaGhqUXhLbUFPdlUtREd5NWRjS0d1XzVQai1HNkhlY3BEeVRqUlJ1OWFycXdpVmM0ejlpQkFHWHduTUYzTkU2cm53c3JuTTk?oc=5",
-   "summary": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk Cryptonews.net",
-   "published": 1796282361,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796283661,
-   "id": "b8be8d5b951d67cf",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c599adb0b04744f7": {
    "title": "A claim that Ripple will move $5 billion in XRP to Solana remains unconfirmed; the arrangement involves wrapped XRP. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmM2QTh3Rk9hMFhSeWZBYWlHOS10cVpwRFNzWGRXSUtOOVRocVNBOEVkQTl2bHFra1pDZXppN2ZvTHBVOVJRdE5yb21CaU5DTXFQbFlMbFlrU3VlWE9oUHZOV3ZEdG91cFlFRU1pSlFHNFhiaXNwaEJBeDg2UHJJa2xaVGJFMUVpVGRCOVh5SDY0SlVrUVlMVzBB?oc=5",
@@ -232,42 +158,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f686591247b2245b": {
-   "title": "Telegram Eliminating Sleeves: Latest X Post Draws Attention - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IVmczMTZsZUVBVFB4cHJBZ29malFzVXE3ZlQ4Yjg0Y2ZFbDVOZHpQdDRFekNaSVMwQkhOeXdBcWk1Wk0tOVloRWFOczMtekphYzQzNFI1VmZRcW9WcjNZOGdQemxiRVhjV3c?oc=5",
-   "summary": "Telegram Eliminating Sleeves: Latest X Post Draws Attention CoinGabbar",
-   "published": 1796282400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796283661,
-   "id": "f686591247b2245b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5331262c60e6bf6f": {
-   "title": "Chainlink (LINK) Price Prediction: $8.64 price slips under key moving averages as futures buyers stay net long - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVhtRVJ2eC1PQzItLTg3MUx4Qko1R0YySzdwdTliMXZCQlRoZXU0U1ZyTVJUMUhFVzdRWXpOUXcwMkZmakViTmt5RWY4YUNkRXFIS0hOQ1AzNng4YlMwdjRFcWk3OGRuQnl0bkZZenRBaGRrSzNLRlZ3QlJzNXVfMUVvN0dHdmt2U0tNeENvV1dfNkZ6ZXB3RW9nZnNiWTEyNEw4?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $8.64 price slips under key moving averages as futures buyers stay net long Blockchain News",
-   "published": 1796282160,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796283661,
-   "id": "5331262c60e6bf6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -442,25 +332,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d917b716cba0c4de": {
-   "title": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONktBNDdyN2JkdVduUk1CZXdWZXdqYlA4Vy1xQmdfa1FyNHZ3QjVhRlYxYkRNNFI0ZlZjcFNKTnQ5cWpGMFk1UmhUQnlHa2EwM3k2QXJrbk1TbnNULXpNOW1KUEZoV1hCMUNIY25BaC01QUxUX3RzVFQyb094ZzdNWXdFZ1pqdzRvYVJSb3RLUDJIZ1BqUGNwUUFfd0NtZkZGSjFXYmtzVko3a194bVdFZ09lQzBwbmVxX28tMW9tYkIxS2VHUDJyUVpvTy1RREs0cFBvWjRZdWgxMmZYLThuVUhfeEFlUW1FTFI0?oc=5",
-   "summary": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC Proactive financial news",
-   "published": 1796282100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796284884,
-   "id": "d917b716cba0c4de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -2120,25 +1991,6 @@
    "words": [
     "sinks"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5ff989ad893f3243": {
-   "title": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEFEa2h1aGhfVU1jTXpxaXk5a1VwdzBlVFJTekw0TXIyWG5tOUtOWm16b2FZU1RTQm55SktWR1BMbmlFc2U4bWN5eFJQZ19WMHdKNkhsYjVMNkQ2WnNmMlh6YWlBNGZpeU5kOE5iN3RhQWJ3cG9vSXQyTl9wcm1fcTVJT1R3ZHFXQV81MjdJZV91bHc?oc=5",
-   "summary": "Connecting Excellence doubles in size with first deal as Bitcoin holdings top 81 BTC Yahoo! Finance Canada",
-   "published": 1796282100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796290277,
-   "id": "5ff989ad893f3243",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -7945,25 +7797,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aac1b882b89128de": {
-   "title": "Nasdaq-Listed Company Sells 1,300 Bitcoin to Fund AI - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUpiNmJHV2tseGFvNFIxZEc5T0owdnRxNnkwVko4MVBvRFdNUXNPTmZMLVFycURfQWRMN05YZ0RGM0ZxWUpoOFNHNGFZYzByR0NTN2xmSUVFU2JORnhUUWw1aWpCcWxsdTFxU1d4MnQtajY2dnlSX2diMnIweFNUamQ2NTVKSUlTZVNtY3pfU1FvWXd3?oc=5",
-   "summary": "Nasdaq-Listed Company Sells 1,300 Bitcoin to Fund AI Koin Bülteni",
-   "published": 1796282259,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796302261,
-   "id": "aac1b882b89128de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5411f8ef8046224e": {
    "title": "Nearly 17 Years of Silence Broken: Six Bitcoin Miner Wallets Become Active - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjBRbFQ0S2E4S084UXV6TjhWNG1yWVFlcjZwbk8zNEJqTURtWWFUblZZbFZaaHV3OU9URXp3aC1ZWjNSSTFMNGRySFVYUmpha19FSml3MTVaTmplUmY0QnJTenUyazFMSWZBR0lIU2J2MkNUZlhrSjVCaGlmU3NwSHloNjNUWUpCWEZoejNaNi1iekRiejNlUlhFR1JKamZVZ3dyaFBvaGgtQ19vTnRsTkNn?oc=5",
@@ -9269,25 +9102,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4166fcc25bb0900c": {
-   "title": "Sui Price Prediction: $0.63 holds near support as Binance derivatives stay balanced but trend remains bearish - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUhEUm5DaHZ0N3NIUllwaEFYcEJRcEM2YmNJLV9iOXZlSHNzNzBHV2ZpMkEwd1pqSF9Zd29mOXlyOTd2TDdacERXb2VISEVhSGpIV1FiNFREV0xNMHl3VzEzMFk1dVdzd0tXdEUwNW5TbnRqR2l5TWJlRmtxaGtmT1JkVWVrOXMtVWxMQkd6cTBZXzNJYV80?oc=5",
-   "summary": "Sui Price Prediction: $0.63 holds near support as Binance derivatives stay balanced but trend remains bearish Blockchain News",
-   "published": 1796282280,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796304687,
-   "id": "4166fcc25bb0900c",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -31874,7 +31688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "01a21f10ea8c4cd5": {
    "title": "Ripple withdrew support for XRP Ledger lending; no new launch date has been announced. - Pluang",
@@ -32144,7 +31958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -32872,7 +32686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "bc7cdcb544665f09": {
    "title": "TRON (TRX) Price Prediction: $0.28 tests lower-band support as futures buying meets bearish trend structure - Blockchain News",
@@ -32948,7 +32762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "442f3532fa462faf": {
    "title": "What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. - Nasdaq",
@@ -33552,7 +33366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "c4fb3f50000fbef3": {
    "title": "Solana co-founder Anatoly Yakovenko says Bitcoin is stalling on quantum security - Crypto Briefing",
@@ -33979,7 +33793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "9dc244e482e085dc": {
    "title": "Dogecoin longs took $7.8 million of $8.6 millio... - Pluang",
@@ -35545,7 +35359,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "4b153ab8ffb9e56f": {
    "title": "Is Bitcoin Reaching a Bottom? Bloomberg Analyst Mike McGlone Answers by Using DOGE and SHIB as Examples! - Bitcoin Sistemi",
@@ -36163,7 +35977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "de6dca89a4b7286e": {
    "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
@@ -38122,7 +37936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "8fe7ba2efd91e7e0": {
    "title": "Solana Foundation Joins Tokenized Securities Framework - Cryptonews.net",
@@ -38160,7 +37974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "71b49054cc0a3465": {
    "title": "Ether, XRP, ADA, BNB and HYPE Test Key Chart Levels After Losses - www.tokenpost.com",
@@ -38397,7 +38211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5334d048a0b8618e": {
    "title": "Ethereum Price Prediction as Second Post-Quantum Devnet Targets December 8 - Cryptonews.net",
@@ -39424,7 +39238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "b2d3085e1e1ec7b1": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -40503,7 +40317,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -40560,7 +40374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "800276213fc9d0f7": {
    "title": "Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share - Cryptonews.net",
@@ -41436,7 +41250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "add1b46df58a853d": {
    "title": "Ripple's CEO, Brad Garlinghouse, has announced that it will shift its target date for quantum-resistant XRP Ledger (XRPL) from 2028 to 2027, as the company becomes more concerned about developments in cryptography and quantum computing. - Cryptopolitan",
@@ -42427,7 +42241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "23d67c4acf47ef6a": {
    "title": "Cardano News Today Hoskinson Sounds Quantum Alarm as ADA Holds $0.1395 - CoinGabbar",
@@ -44047,7 +43861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "95deea3421a50171": {
    "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - The Globe and Mail",
@@ -45734,7 +45548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "cf2cddf2ced83a9e": {
    "title": "Ripple Makes XRP Quantum-Resistance Top Priority for 2027 - CoinCodex",
@@ -47353,7 +47167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "c0adb24d36098886": {
    "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades - CryptoSlate",
@@ -48924,7 +48738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "018c847811d9ed60": {
    "title": "XRP’s RSI sits at 24.7, but no reversal is confirmed - Cryptonews.net",
@@ -49564,7 +49378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "723725c10e2093e0": {
    "title": "What's Next With Nvidia Stock? - Yahoo Finance",
@@ -50228,7 +50042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "a497394b43a36395": {
    "title": "BREW Price (BREW/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51555,7 +51369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "6d08f4c73796088c": {
    "title": "Mercado Bitcoin Targets Dec. 17 to Restore Bitcoin (BTC) Withdrawals - Cryptonews.net",
@@ -51798,7 +51612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "11182cafa2e56997": {
    "title": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -51858,7 +51672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "1657a79843cbd270": {
    "title": "Cardano Price Crashes As Top Cryptocurrencies Bleed - MarketForces Africa",
@@ -53067,7 +52881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "2a657e7c3d09e4cc": {
    "title": "Dogecoin price forecast: Range-bound trade likely as downside risk stays elevated - Traders Union",
@@ -53651,7 +53465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "684f6c2fb86b9694": {
    "title": "What Would It Take for XRP to Get Back to $2 After the Crypto Crash? - 24/7 Wall St.",
@@ -55384,7 +55198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "25e2fb40bc0e44ba": {
    "title": "Ripple Labs Will Speed Up the Shift to Post-quantum Cryptography Amid an NSA Warning - Incrypted",
@@ -57138,7 +56952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "bc053125b61566a5": {
    "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
@@ -58008,7 +57822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "e577093afc3d6935": {
    "title": "Polkadot (DOT) Price Prediction: $0.61 tests support as momentum stays oversold and futures positioning turns long - Blockchain News",
@@ -59155,7 +58969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "257e3d4d9f809115": {
    "title": "Binance Coin Drops 5.63% as Derivatives Pressure Builds - www.tokenpost.com",
@@ -59708,7 +59522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "2b3beb7e7c7bbd7a": {
    "title": "BNB fell 5.63% to $483.77 in 24 hours, below ke... - Pluang",
@@ -60109,7 +59923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "79379888208f5d3e": {
    "title": "INK Network Distribution: What Changes With Phase 2 on December 11? - CoinGabbar",
@@ -60202,7 +60016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 32
   },
   "f3c891d824dbb841": {
    "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - www.tmgm.com",
@@ -61205,6 +61019,169 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "c688f1c57f392a10": {
+   "title": "Monero Drops 24% as Bitcoin, Ether and Zcash Slide",
+   "link": "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide",
+   "summary": "The privacy coin touched a 2026 low of $261.31 on Kraken, a week after breaking below $400.",
+   "published": 1796455113,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "c688f1c57f392a10",
+   "score": -0.38,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c90ef6fca51b4303": {
+   "title": "Saylor's paper loss on bitcoin hits $27 billion - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamhPQWNSclQ1Ui1oMVkyajdGQWt1blk2aEJnUDhWZXlUU2Zzd1pPSmhtMGo3S3g2LXBtUlBVRDhST3dScWZDbXVxdjNWcnlicDcwb1ZSeWFiSmM5S2dqdU5ZYnZDeEhfWmd6U1VoOTFpVDhyWFpyY2VTa2Jhd0E0VW5zSjRES21lc2Nub1U5MEdrQkluTGl4bTJzNEg?oc=5",
+   "summary": "Saylor's paper loss on bitcoin hits $27 billion Yahoo Finance",
+   "published": 1796451480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "c90ef6fca51b4303",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c462a48d42473d6": {
+   "title": "Bitcoin Dropped to $41,690 Last Night: USDT Surpassed Ethereum in Market Cap - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mQ0lqUjBtZTdrTXhnY1F0OXVGVWtjWV91bUlFakl4SFUtN3EySjVCMEZDdUZHb091clhrMjdFV0lwZTQ4YjJRUkJUZFdIUVgyNEJmMUF0STY?oc=5",
+   "summary": "Bitcoin Dropped to $41,690 Last Night: USDT Surpassed Ethereum in Market Cap Cryptonews.net",
+   "published": 1796455163,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "7c462a48d42473d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2839763943de68d4": {
+   "title": "Ripple News Today: Why Is XRP Crashing So Hard This Week? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlpvaHF2ckNGenJZT2RjYnNZSjVxY1J3MzhIZ1FDbFNQdnlZZnVUS3diMUYyMVBYdFhJVHRfcHUwNjhHRUNnZjBWc2ZQYTdJVkNJaUJoSWdnYjFwOWxIZTcxaVI2ZmdSSHFLN2I1NDVOUTNSdm9QN0RwUm5wWDc1QXBfenpVdkFHRlVzQ2xQLWVyNFlhNEg0U0p0Y9IBoAFBVV95cUxOV09lMXNHOV8zbC03UGFkRjAxSnhzbkVCdU1sLWVaMzZ1cng0MFA1bDhFNWlXNGV3bmxnME5CSXloZlZzSUxjY3NfRkZUMmZUN0VBM2xqUjZTYm1TR0dyRTVMWk1pRjhwZzBEZzJRTUhiZGMtMWFaZjlyV0t5aXlfS183YWxRVFNZWTZTa3Z3aTU0RWk0WHY4MjRUelZjdWQ0?oc=5",
+   "summary": "Ripple News Today: Why Is XRP Crashing So Hard This Week? Coinpedia",
+   "published": 1796453657,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "2839763943de68d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e37eec573fe6027b": {
+   "title": "Dogecoin (DOGE) Price Prediction: Bears still own the trend as DOGE holds $0.05 after a 17.19% drop - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1lVTzJGVXZzaVZxOHpvVVJHUmFrU1NxamQwNGtoMHJ6bVR5R29ZUHhXa0l6dUtZMDFiSFgxQ2NXN0tWUlpUenVISl9LZEU5VWhBTHFFUUVuTW5MMG5QVlR4akJXMjYwNGcweDhyYUVPd3ZaME1DcFJxZEFvRFFUdEhnQmdZVkxhS01udFJSbnJ4UQ?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Bears still own the trend as DOGE holds $0.05 after a 17.19% drop Blockchain News",
+   "published": 1796454480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "e37eec573fe6027b",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e9df1993c6181a4": {
+   "title": "Avalanche (AVAX) Price Prediction: Breaks $5.56 pivot as derivatives lean long, but spot trend remains weak - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYW5WejVDXzRaMlhYaFQxMFJjckNpUVdvX1FST2R1V0tuby1mODQ5c0tjaDItSlVrNkpJTFgyT2FwTTRlNjByRFRidHk3QjZicjdpbjVfdU9xVUdRZVdHMEhTd1pCaTJ1R01jVDVXSXdnMnRSYnpucDc5aWZiaFlfcFN4eERPMGFISzBlQmFHSldFZ1ZyR2hlbUlYeUI?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: Breaks $5.56 pivot as derivatives lean long, but spot trend remains weak blockchain.news",
+   "published": 1796454720,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "0e9df1993c6181a4",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fce5ccdcb3b1874a": {
+   "title": "Chainlink (LINK) Price Prediction: $7.54 tests support as Binance futures positioning firms up while trend stays bearish - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnZId2VXYW5mblVrUmtXTU95aFhaaVNGejhkSU1FUFZQQUJJVndIQVRrRlN2V214Rk4wQkQzWElwd1JkVS16QTlyZm01MzJVWC1XOVlaQXBOeUpiZ3JQRnk0bnZwVDYxTjNWVEs2dkdjd3lvaWNKTVBpaUdpWUlyMXJnQ25pSFF6c196UHpNcUZ6dmVSSGNJZnFKYUQ?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.54 tests support as Binance futures positioning firms up while trend stays bearish blockchain.news",
+   "published": 1796454600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796455257,
+   "id": "fce5ccdcb3b1874a",
+   "score": -0.588,
+   "words": [
+    "bearish",
+    "up"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6773f147d9768bc2": {
+   "title": "Kraken Stock Perps Go Live With 6.5x Leverage on Tesla and SpaceX - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMDJaV3pxdldHc1h3REVKSTE0SG9DbTNpSlk0cDNFSGg2NHpielRxazZySkNYU0lkSHFNVEl1Y3dzWnpHd2V3SEVDY0hIbEQ4Y3poSVZvODFnN25OY2Job3lDUXViZEVGaU5kRnV2MHlGdw?oc=5",
+   "summary": "Kraken Stock Perps Go Live With 6.5x Leverage on Tesla and SpaceX Altcoin Buzz",
+   "published": 1796451306,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796455257,
+   "id": "6773f147d9768bc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
