@@ -1,39 +1,5 @@
 {
  "articles": {
-  "1e30ad4441229c13": {
-   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
-   "link": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
-   "summary": "The Apache 2.0 release scored 25 on Artificial Analysis’s Intelligence Index and averaged $0.55 per task in the firm’s benchmark.",
-   "published": 1796426934,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796427078,
-   "id": "1e30ad4441229c13",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f71e59d060a584e0": {
-   "title": "Kraken parent Payward applies to OCC for national trust bank charter - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hR1ZaZW9rSjNqYVA0N1dUd2pGb3Jja0NoRmMxMUFRZThObXQya1dQSlhvcjNJZDhXWFFnSGlpNWYtU3JKS1gxZkMtei1BeF9VR1Bsbm1hbWNCSlZlVXd6SWtHN0ZraFoxTERBT1ZOVXNxcGxZcVlXZG5YNDU?oc=5",
-   "summary": "Kraken parent Payward applies to OCC for national trust bank charter Crypto Briefing",
-   "published": 1796426600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796427078,
-   "id": "f71e59d060a584e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8ed245600aa08868": {
    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
    "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
@@ -52,46 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "498cc453d0f167b3": {
-   "title": "Chainlink urges the CFTC to include oracle infr... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGR4WUdYS1ZfTURNaXVrWXpuQnhUVUpPZWxJUVVqdW1UeHhHcnNUTHdQS2x4S3pMLV9hQXFIdWdJYXM4Wjc4S3NPUXBjNG5wd2g3RmxzTTVqOXV5MGNyMW16NlNSb2JxSHFiOGhTVWhOeUxVcDJPWmhpbnVvWGx1bE45OEdyMzZ4T212dVN2SDd6dw?oc=5",
-   "summary": "Chainlink urges the CFTC to include oracle infr... Pluang",
-   "published": 1796426679,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "498cc453d0f167b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d2bfd492a7ceb6b": {
-   "title": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CbjJxUkRzMGFwRFdYN3Fjb1RyZXVYNFdsdzhKR2QtbFFwS1oyWWUyMFFINGRYbVlnVjJsUDFSVldtYi1tUDlKck0wanhJMm5TYXRQdQ?oc=5",
-   "summary": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody bloomingbit",
-   "published": 1796426983,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796427654,
-   "id": "9d2bfd492a7ceb6b",
-   "score": 0.954,
-   "words": [
-    "approval",
-    "institutional",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f129d2347846f114": {
    "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
@@ -676,25 +602,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "db3da513a5d41c8b": {
-   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
-   "summary": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know? Yahoo Finance",
-   "published": 1796426959,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796431259,
-   "id": "db3da513a5d41c8b",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d41ede058befe1b2": {
    "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzNmZmF3V2U0ZDZsbDBWdVpSLVZiWjl4LVNZd0VCRlRGc0JVbzkxUXlMWDJ6MzFIbnp2b2pmVThkT0RYX0lmWC0xbDhOZHFmRVJvaGdncjE2Y21VUG5CWF9COFdYODBsN2EyTzdsamxxVmRQekQxM0JFTVZUV2RaZFpEWEhkX2h4SjZjMkFreG9LS282cVE?oc=5",
@@ -934,23 +841,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "03c6c68c4f405f8e": {
-   "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-   "summary": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says Reuters",
-   "published": 1796427001,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796433661,
-   "id": "03c6c68c4f405f8e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "cac99e846def3f13": {
    "title": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - 24/7 Wall St.",
@@ -2604,23 +2494,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
-  },
-  "e928d820cff5216b": {
-   "title": "Kraken parent Payward gets OCC nod for national trust bank charter - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjBwMjZNLVlsRWlFbERRNWdNc01kM3lFTW16anNBWmkwNXJXa3JHd19TRTdlTnF5c0JScERlcWhHc0dKd282aVhWaFZKMGkxUEU4VWVJVG1IQ201dTV2V0xldHZ2RERTdXMwaU9YT202QUFTcmo3WHY0RlBBWEEzYlpIY2lJZG1oR1RKSUEwbVpESzJOSzlJXzFB?oc=5",
-   "summary": "Kraken parent Payward gets OCC nod for national trust bank charter Crypto Briefing",
-   "published": 1796426473,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796450480,
-   "id": "e928d820cff5216b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a3c72db316f993b6": {
    "title": "Dogecoin price on Dec 4, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -8639,27 +8512,6 @@
    ],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bcf33c0eea02938e": {
-   "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdldSVWswejh5U1ZBVE5pY0RUQXFGNHUxUk9Ga1Joa3NQODcweU5pRjlBZEI2NzNMNWo0S2R6SXc1WDBETU4yMVM1WTlPdWxmTWtPMHdwbXRPUlVCU0daZmFDZnNiX2FxWURmZmZXYk5KaWFfWUtFbnZRR3Q0VkRaakNfNy1VcU5JekRham4zcTdadw?oc=5",
-   "summary": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out Cryptonews",
-   "published": 1796426842,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796478059,
-   "id": "bcf33c0eea02938e",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -31921,7 +31773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "775a4a30b7de2287": {
    "title": "Dogecoin price on Dec 6, 2026 at 10am EST Prediction Market - Robinhood",
@@ -35834,7 +35686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -36794,7 +36646,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2c13c88615fa701c": {
    "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
@@ -40489,7 +40341,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -40822,7 +40674,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "7621cdc51b6524f1": {
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
@@ -42583,7 +42435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29ca8c901b63d724": {
    "title": "Wall Street Sees Gold as a Beneficiary of Bitcoin's Quantum Quake - The Dark Side Of The Boom",
@@ -43653,6 +43505,153 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b056ba3a9a06b6db": {
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "published": 1796599098,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "b056ba3a9a06b6db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a208f612f497219": {
+   "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+   "link": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
+   "summary": "BlackRock’s ETHA accounted for about 79% of the net withdrawals. Ether fell to $1,242 on Coinbase on Saturday before rebounding.",
+   "published": 1796599645,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "2a208f612f497219",
+   "score": -0.537,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4be3faae5a65b652": {
+   "title": "Convert 1 SOL (Solana) to CLP (Chilean Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEbVNjWTRlY1F5UW9fa2RhSnVaUU9MaGV4ZVZfbWk2b1hQRGxDWDFJZEdkbHdrM0FiTGxnenpMUjIwVFZkOVFXWENqamdKNFRrYVdLTFNNQVduQQ?oc=5",
+   "summary": "Convert 1 SOL (Solana) to CLP (Chilean Peso) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "4be3faae5a65b652",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "792859f33a1a48ec": {
+   "title": "Convert 0.01 SOL (Solana) to EUR (EUR) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jaHJVQTFGYWluWElDdG1hU0VLOTFsckFpNklENlNwVXVXaWI5S1hGY3g0Q1oyZDJzU3VlLW9Nd3VHb2lQRW9tbXJJem5Pd3hiTFdFcWw2UjVhWWJsbGc?oc=5",
+   "summary": "Convert 0.01 SOL (Solana) to EUR (EUR) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "792859f33a1a48ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cbcec3b05061de37": {
+   "title": "MercadoLibre Tokenized bStocks Price Today | Live MELIB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNGlWb242RFpRU1QxU3VDSVA0Qi1PMy0tSnEwaFYySXlCc2R2MjVMdnFONGZzSFZrd1RYeXY1Um81YXFtZEFlSlU1RUY4eC01Q2NObnUtdEpHQmVEUGhtWE5pVGJRNDJsOGJ1Y19YbF80VExr?oc=5",
+   "summary": "MercadoLibre Tokenized bStocks Price Today | Live MELIB Price, Chart & Market Data Binance",
+   "published": 1796535600,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "cbcec3b05061de37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "467e40ca7a38b447": {
+   "title": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3pKVFJvZjg4WXdlRlhhMjRzYTBma0ZrWTFlWmRLakNGT1ViMGY5ME40Z0IxSzdsVTVkRlVLVWg3RlpFWjhVeUFncVVqa2NlTlBSV1I5ajhRRW5oYTJveWhXQXpzd2dIeGt2V3VPUi1Zc0U5WFA0bFZIWWNVRm5DRU1R?oc=5",
+   "summary": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin CryptoTicker.io",
+   "published": 1796599165,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796599879,
+   "id": "467e40ca7a38b447",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7cd58bc423a0e53": {
+   "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEh2VjczWkdDYzBKUE1vYVVyalJzMXN4dDB3UkZPd3U5Y1pzM3otYnM3cWUtbGV0ak9YNHFnV0x4alVleDdkZENzWkRrRDRwYnpabkxwa3dyTW9lSk4xUDBoSWdXa01rdWZ3dU1zWjNwSGZya0FLTG1EWGtDZ0pXYmZWbXhnaU9BTTlOMHlzTjZTSmFZNllYaXh3anUyX3F1MmNvUkZGUEI?oc=5",
+   "summary": "Kraken clears a federal hurdle to offer fund managers a second US custody option CryptoSlate",
+   "published": 1796595021,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796599879,
+   "id": "b7cd58bc423a0e53",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "56c9b46adaf1ce49": {
+   "title": "Dear Nvidia Stock Fans, Mark Your Calendars for December 17 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3hBVE5KTlRNTnRFMnlQdlNEX2RWb2QwMERtdHI2ZDBrcFo1b25TQk5oZG1VU0VLUFpfbTZFSXZRVXhUYlFUcjd6NEx4eV9sWll6d3pPV0RIbmkxQVBabWN3bVdvdFI3UmtvNkM2SkZhWFdOdV9lMFo1LUJLQWgySERlMEdmalkzS3BNZjdWRU1hdWJVMEhZ?oc=5",
+   "summary": "Dear Nvidia Stock Fans, Mark Your Calendars for December 17 Yahoo Finance",
+   "published": 1796576703,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796599879,
+   "id": "56c9b46adaf1ce49",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
