@@ -1,81 +1,5 @@
 {
  "articles": {
-  "052b85ecce189711": {
-   "title": "A new memory stock could soon be headed to the U.S. market",
-   "link": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
-   "summary": "Japan’s Kioxia is targeting a U.S. listing, following in SK Hynix’s footsteps.",
-   "published": 1796394540,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796394680,
-   "id": "052b85ecce189711",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "31c5c46c8f84d3b0": {
-   "title": "Could Bitcoin’s biggest strength become its biggest weakness? BCA explains",
-   "link": "https://www.investing.com/news/cryptocurrency-news/could-bitcoins-biggest-strength-become-its-biggest-weakness-bca-explains-5067534",
-   "summary": "",
-   "published": 1796394108,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796394680,
-   "id": "31c5c46c8f84d3b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "800276213fc9d0f7": {
-   "title": "Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDN0tta2NuWjk0U2dOV3dSZmlITHdkMHVfTFBQWHJXck9HdXBuRHNraEJnWEktaXhyRmlrSDlYdjdaOTZtNGx5bVBzcExndEtieFJtZjBVQ1g?oc=5",
-   "summary": "Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share Cryptonews.net",
-   "published": 1796394514,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796394680,
-   "id": "800276213fc9d0f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a0ac111100ac05d": {
-   "title": "Nvidia Reportedly Delays Filing After Huang's Senate Grilling - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
-   "summary": "Nvidia Reportedly Delays Filing After Huang's Senate Grilling Investor's Business Daily",
-   "published": 1796394180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796394680,
-   "id": "4a0ac111100ac05d",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c02bd9f6d6d6ea9e": {
    "title": "Fed rate hike still on despite November's job loss - www.mpamag.com",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlZ2WXhnNUZFQTNTZFJLNGJSN2VvMFJkUnI0WWtTTVZsMkdBRzY5RDExOWFUeDRsYVh3eHZ2S0xnaDBaMTQzSW1NNzZ0dDFtQUJfQ2lZVGlfaGZMOHM5XzZLbVRfSWlBRXFjbS1JYzhzR0hmZ2ptSHM0WVZDcC1mcUpjLUNSY1ZEaU1zaUhLT1FDVkdMcm9Fd2J6WTB5aUR4Wmc1SHRKdEtEaXk3TXRGekN1U001VUU?oc=5",
@@ -94,25 +18,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "c8050f8254b5584e": {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0o4V2V3RTJSQWo0d2VOSHNfNlM1d3VDUkFPNnhPNmhwZ29xUnhGVXgtQ2IyQmJZcHB0QUNJRjBXbjM2Vi02R3lQYXVSTFVyc1BneS14aTljc1BGVk5RdGt0SkZUdGJ1T3Y5d0xYT0lDYm9aTk1KVVZpcjJoU1ZoMmpB?oc=5",
-   "summary": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision Yahoo! Finance Canada",
-   "published": 1796394417,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796395260,
-   "id": "c8050f8254b5584e",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "97d89447d5249cad": {
@@ -498,25 +403,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0d1a5a2c97bf3560": {
-   "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5",
-   "summary": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q Barron's",
-   "published": 1796394240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796397058,
-   "id": "0d1a5a2c97bf3560",
-   "score": -0.874,
-   "words": [
-    "plummets"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "de2c0285411cf0f0": {
    "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
@@ -815,23 +701,6 @@
    "kind": "makro",
    "first_seen": 1796397656,
    "id": "e357cb509b185e72",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "95d8a2a710fb70f3": {
-   "title": "Soft November jobs report complicates Fed math - Charlotte Observer",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfUGhCNWYxWDE1ajJUVzh0SHpoQjRGVEcxekVXYkZzYWxIcWJMSmNEZ213N1hPZ0ktYWJwOG9IbzlxZUt0N3JlWnZMd3FoQW91NGJuUnZCaXBHRXl1U0hTVXNUZkZsc3I1elpVS0llLUV6RVB6emdCUQ?oc=5",
-   "summary": "Soft November jobs report complicates Fed math Charlotte Observer",
-   "published": 1796394190,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796397656,
-   "id": "95d8a2a710fb70f3",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1199,25 +1068,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a58ac129d0a42ae3": {
-   "title": "SEC Fines Nasdaq $8M for Violating Listing Rule in Microcap IPO Reviews - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxQlM1QWtYRnNtMjJpYXRGbUJGOEhsdnBEZGZWR1hobzhycFpUR2RKc2F0RE1GRmMzbFUtWUlRVEtCQ2phTUtxOElweUJpc1ZyMnFVbW9FRTFCQXotS0lXa1hfcjJERDFtcEctWERMRDhZSEotcmhGWllVOA?oc=5",
-   "summary": "SEC Fines Nasdaq $8M for Violating Listing Rule in Microcap IPO Reviews Blockchain News",
-   "published": 1796394449,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796398859,
-   "id": "a58ac129d0a42ae3",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f9fae91a19cc9ab0": {
    "title": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging. - Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVE04LVVMSjU2WVA4UXRZWFF3ZUxyU0d4MzY4OG1rNDF6QU1CQ0R3M21tNUt5MG9EcTAyaGNnbHdFSHA4OTVhcjB2MlllTzI3MDA1cGNwZktFZmNLOS02QWJoUmxUSW4wbURYaENGUHN5YS1lRVo2LVhrQnpxUjdoZ2piY2JMMGc?oc=5",
@@ -1443,25 +1293,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5c9f59a25fdc0c13": {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5",
-   "summary": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision BBC",
-   "published": 1796394127,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796399456,
-   "id": "5c9f59a25fdc0c13",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "876498662041972c": {
    "title": "Surprise Jobs Report Won’t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson - TradingView",
@@ -1807,25 +1638,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df30214a5fb44f30": {
-   "title": "How Cardano Could Power Payments Between AI Agents - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DdDB3ODB4UGY1anB4UmhlZUhkTGpZOWI1LWR1WHNlak5WNkVVb3Exb2U3ZVBMSnZUVnpZ?oc=5",
-   "summary": "How Cardano Could Power Payments Between AI Agents Howl.Link",
-   "published": 1796394457,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796400528,
-   "id": "df30214a5fb44f30",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -15898,25 +15710,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e78328edacc7a641": {
-   "title": "DOGECOIN (DOGE) – Trading Setup | Entry, Support & Resistance Analysis 📊 - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qV3FVMG8ySjlUenVxX3lfMTYwbVVYU0hSVzc5eDEyQk1XU3VLMUpabjVYMEhoekJRMEZkcjJkVGw2b1g0YWVBNHF6YXVBMEQ3ZGRNQnY4bEg5S1V0eExBVmxodkg?oc=5",
-   "summary": "DOGECOIN (DOGE) – Trading Setup | Entry, Support & Resistance Analysis 📊 Binance",
-   "published": 1796394552,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796451653,
-   "id": "e78328edacc7a641",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6498b7651cd29854": {
    "title": "Dogecoin Price Prediction: Is DOGE Long-Term Downtrend Getting Worse? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVXdZY1FVb2h4RHAzMGFjTGplQ2FhYlZ6WlQ4eTZXZFBMVWZPbnVvRTVtQnBNdzU3bnMyMmZEaDZUZDlKR2EtSFBuX0RmSzEwR1Y0Yy1JVE1fSU1ycXM4andpcWMwNXR2N0xMTFgwY2hSalBOQU53UFVYVUo0c3E2cGNzdy1xR2M?oc=5",
@@ -23362,7 +23155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -26970,7 +26763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "538d996098a991cc": {
    "title": "Convert 1 KZT (Kazakhstani Tenge) to LTC (Litecoin) - Bybit",
@@ -37091,7 +36884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
@@ -38771,7 +38564,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "66bbeab3d5519fa2": {
    "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
@@ -41761,7 +41554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8877b33e2e165951": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
@@ -42107,7 +41900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dac16e079b16b3a3": {
    "title": "GDollar Price, GDLR Price, Live Charts, and Marketcap - Coinbase Canada - Coinbase",
@@ -43813,7 +43606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c159e3686093983d": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Globe and Mail",
@@ -45817,7 +45610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ee9776b31d29e6ac": {
    "title": "Convert 1 RSTRL to USD ‒ Real-Time Sterling Infrastructure Tokenized Stock (Reality) Conversion (Rank: #11678) - Holder.io",
@@ -46427,7 +46220,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "16415a5c55859ee1": {
    "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News",
@@ -46564,6 +46357,198 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "d38af7bfe0ed6880": {
+   "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+   "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+   "summary": "The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected.",
+   "published": 1796566935,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "d38af7bfe0ed6880",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ca2589ed7a2dc6d": {
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "published": 1796488200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796567468,
+   "id": "3ca2589ed7a2dc6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f15317d0adf366d9": {
+   "title": "Ethereum Feb 27 (ETHG27.CME) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VWXJoWElFZXJWT1BvUzlWZHdtWmxKQnk2MUlNWVJPWk5oRWJFU0pZWmo5VGRrRzROWHVkRUVtaXlDX3hIZ0pOenpMSC1pMHllRjhzY2g2Y29GQQ?oc=5",
+   "summary": "Ethereum Feb 27 (ETHG27.CME) stock price, news, quote and history Yahoo Finance UK",
+   "published": 1796561770,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "f15317d0adf366d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50ee079b9f31e637": {
+   "title": "Aave USDC Borrow Rate Rises After 350 Million Exit - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2NTVHpGWTdPVHpfVmphYWh1UFgtLUc4dlY1NmxRcmF1Z1Ixc1BzUWtZZHFiNVVLU3ZnbEJLNTZQMEFhSTRRVnBScFYwa1h1ci16a2JjMFplVmFmRkxTSWJPNUE3NDJRM21nQkJsUV9lX1htSW4yWUNaVHNhMVMwaXMwZGRYSlMzSWc?oc=5",
+   "summary": "Aave USDC Borrow Rate Rises After 350 Million Exit The Defiant",
+   "published": 1796566725,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "50ee079b9f31e637",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6eb30ff37029cc43": {
+   "title": "Ethereum Classic price forecast: Upside favoured if $4.97 resistance breaks - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGVKdTBLOGgyWHViVk9iaVpxcXByWHZEUWk3Mm4xV0UzaEFLMHZIUWNZdjBFOWp3UUtNcXNiaDc2RjYtdnkzeGZ4blFvX3g5WkRBVnlSTVFSbWthOU5Fa3FPUjl4d0thc0dTanlSNW9yRnhMVWlrdkZJbDZKSW4tWFQ4N2pnQTdHYmpTT3U1a1hBNmtVbTRpYmpQN0hUUHZkMjcw?oc=5",
+   "summary": "Ethereum Classic price forecast: Upside favoured if $4.97 resistance breaks Traders Union",
+   "published": 1796566948,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "6eb30ff37029cc43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b000aa357975ff7": {
+   "title": "Ethereum warns BN254 vulnerability raises risks for SNARK-based applications - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzhCbXhOM0pMd1RfdXhxZTNSbXozenBnR0RxaXpoQ0VJWXpPLVJvWlZmc0dhX1pZQTBkdTJsSDJrYWozYlFlenRfS1pLa2FFNldnS0Vud1doTHcwSlNpREJKSWdnV1hpbU1QcnAwa19VVFFsU2loOWU4b3UwVjZETURzZEFJUWxvSEhVdjhTTHFmX1hMclhQYV9mSm51YzlrVGc?oc=5",
+   "summary": "Ethereum warns BN254 vulnerability raises risks for SNARK-based applications Traders Union",
+   "published": 1796566935,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "8b000aa357975ff7",
+   "score": -0.905,
+   "words": [
+    "vulnerability",
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2745a55fe3348131": {
+   "title": "Convert 0.1 SOL (Solana) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UdlJSTi0zMGVyTk1hOWtCZHdTcEE0NlFKb2RqcDFIMWI2NjJoR0t3NHRHZjZKOVp5TFo3OVJHQ2xTWUZwWElCTDF3VXhxQW9EZjRxdlZ2QW5FaVI4?oc=5",
+   "summary": "Convert 0.1 SOL (Solana) to USD (United States Dollar) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "2745a55fe3348131",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "03f79d1f4a4d76aa": {
+   "title": "Convert 1000 GBP (GBP) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaUkRYVXdzOXRjNllhS3lSa0tlOHlSRzJSVkN2UFFibHhFUUxjYnJ1THA5LUVkaVk4TWRzanJlTEtmM3djTDNSWVl2N04tMU56Z05ud1R1eUszUVRSTmc?oc=5",
+   "summary": "Convert 1000 GBP (GBP) to SOL (Solana) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796567468,
+   "id": "03f79d1f4a4d76aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d6bac31411c454f1": {
+   "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVkw0Q1VqQ0JsWUxsTmlFN3dYdWpLYk9mSDBWVjhobkdXTk9Yc1ZNc3kyRUVXTnAyN3d6MlRST25WeUR1azg?oc=5",
+   "summary": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 Yahoo Finance",
+   "published": 1796565300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796567468,
+   "id": "d6bac31411c454f1",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ded2072aa57b708": {
+   "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEFXR1p0VGtrQS1wcFRzRXctU0hYY2R5TDZ4WUV4VTQyajQtTTM0QzVDTEh6T0p3S0V1WG1VRjlHVFAzR09UdFBmcGNHM2VNTXZtQWk1bGhaRUl3cHBOenE5RUxnS0hsVHBIV0Uyb1JhdVZfV2xFZjd0S2VHYlFpUTdGdHMydTZLRVEyS1hxSkIyYnoyRTlHdkNONXFHWjVrb1d3VDZ0aUpDYU1BRHVHcVU4VmlaeWp6NDI0OFh3?oc=5",
+   "summary": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike Bloomberg",
+   "published": 1796515200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796567468,
+   "id": "1ded2072aa57b708",
+   "score": -0.929,
+   "words": [
+    "rate hike",
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
