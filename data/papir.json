@@ -16,15 +16,15 @@
    "risk_usd": 10.59,
    "notional": 412.64,
    "entry_ts": 1796536889,
-   "checked": 1796551855,
+   "checked": 1796552459,
    "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.45,
-   "last_price": 32.84,
+   "unrealized": -6.99,
+   "last_price": 33.12,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -2304,14 +2304,14 @@
   ],
   [
    1796551855,
-   2104.53
+   2100.99
   ]
  ],
  "next_id": 31,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796551280,
-  2101.87
+  1796552459,
+  2100.99
  ]
 }

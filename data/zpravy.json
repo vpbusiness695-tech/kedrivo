@@ -1,68 +1,5 @@
 {
  "articles": {
-  "30c3a4f8d696fd0b": {
-   "title": "AI Trade Has the Best Panic and Paranoia Now, Not Bitcoin - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjRPMkk2eWMySGRPQVRsMGpHTzlSMUtfOXVFYWN2dG5aaFBlQldTVU93X3FIOVZ6NkxFZUhWeWlzWnJkQkl2YXhueDFXSFc5RktmSFhPeEliYmUzekFkbjJGTWpxeVdmWlQtMnFhWExGUDAyRmp5VzZvUlMtNkh4T0lOM2RsLVpCR29jN2hkbGJ0Y3l3WHphZUFseXM1XzRKZVN2MTdkeWUyaXVPS2pv?oc=5",
-   "summary": "AI Trade Has the Best Panic and Paranoia Now, Not Bitcoin Bloomberg.com",
-   "published": 1796379317,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "30c3a4f8d696fd0b",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e3a3c84c449ef9d": {
-   "title": "XRP price at Dec 4, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY18wdXhLSkZBVVd5Y3dUbDgxX1J0VExvdGxhaFBOdWZ3Vy1WRnI4TUNmUHEzaHA1SndEYTJlWmdoRVQ3TlR1U3lNWGpXSnVWaWJkZkoxbWlucFo3LXNTNzY1ajI2Qmh0MjFpakdvR3VpNXdxRUdidjBXemdPX21MOWdNNjJmakNaMDgyN3MxLUc1U2ZycjFTNUkyVm42dTAtZUxuTE04TFBZNWRJ?oc=5",
-   "summary": "XRP price at Dec 4, 2026 at 6am EST Crypto Prediction Market Robinhood",
-   "published": 1796379156,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "6e3a3c84c449ef9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 24
-  },
-  "bc61b5cf944f72d8": {
-   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYlB4YlAxQmFrMWNyb0cybnIxa3ZVRmRaQ1hRdHZOTVJiTXU4M3JHZU54QzBVQUhoalRGTFJONDNOWlpuZE1zMHVhNEJTT08zQWxDLUo5eUJPUmJVSXA3b08yeGpyRUliT21pVl9FMXF2ODNxTmNiYWJLZnBWMUdvekw5djA3bDVOamo5c2hnaVl3cDdsQm1mRUtYOWVrWjdMcF90TVdvQ1pYaUgzbjVjQ2xSb21CZUNzdGZjS1JtMnM?oc=5",
-   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? CryptoRank",
-   "published": 1796379318,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796380277,
-   "id": "bc61b5cf944f72d8",
-   "score": -0.96,
-   "words": [
-    "falls",
-    "lower",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "58999573fa34d90a": {
    "title": "XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NcjMybkpCS3pZMkh2M1BoZEJxUnRzaEJYS05udHNTZm1yRDl5ZUthT3ZWNXVGLUpLbi1ZUWMzVTY4NmxTRkFrRFJkWFBOeGQxREFPSklnZVJ1OUZkLURlMnVDbUpPSGJ2M1B3blJ4c2VhRHJVbmc?oc=5",
@@ -107,23 +44,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e2f15052f7d773c": {
-   "title": "Japan Regulator Bars 山吹 Audit Firm From Signing New Audit Contracts for Six Months - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkanBDcWJOaHMyVzlNZUp1UUx2S3lfc2N0UVhUS3kyUl9XS3BpSl82cEg2V3RWSjh5VXFjMkZVNjhUelVWeUF3WkpSUk1uU3FsZ0tiLUhwSE94anc?oc=5",
-   "summary": "Japan Regulator Bars 山吹 Audit Firm From Signing New Audit Contracts for Six Months www.tokenpost.com",
-   "published": 1796379182,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796380277,
-   "id": "1e2f15052f7d773c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "16a3fd395f1e02ab": {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
@@ -138,23 +58,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4bef0050461c84a5": {
-   "title": "1 Top Cryptocurrency to Buy Before January 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvXzJOUzRnaHZ5b21NOXk2Ykt5aldvRE1IMnBaVkJtOS1RMWZPcTlZSVotUm1CM1I5OFVsRGxWX21OaHJFcGcwQ0NzOEJ4aTlZOTFvRzU0Z2FwbGZKSGFPUElJUkRoVFJSdUdDUlZDbXNGSGZ4VlRMaA?oc=5",
-   "summary": "1 Top Cryptocurrency to Buy Before January 2027 Nasdaq",
-   "published": 1796379600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "4bef0050461c84a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -6930,26 +6833,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "469aec510c197440": {
-   "title": "Ethereum BTC (ETH-BTC) interactive price chart – Yahoo Finance - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWEVTMnVfZTNFdkF5cEhybk1VN3lyeFRIeHhSdXE4SDd2UHc4d3F2S3FIaU9hVGpmUkRTZXI4TF9yd3ExS0FkZm56QzJtNzNxeVNuWkdZM2xOUUplc2c?oc=5",
-   "summary": "Ethereum BTC (ETH-BTC) interactive price chart – Yahoo Finance Yahoo Finance Singapore",
-   "published": 1796379135,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796399456,
-   "id": "469aec510c197440",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9bc706cef148e29c": {
    "title": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWt6WXdmbm8zNzFqdzhTYV9tZFRRSk5ZdWVWbXZndjZYbkNOVXRXVzlfWXdXVHdTa2c5ekRfZF96ODFPQXBOcFJudEtuWUpmMlc3SC02ZTdCZlpIYnJaaWxqLVhkeFpOT0JtMHNkYkFUSkpIWFM4UFMyODhtSU1ZUktNRTQzOF95WnBzbVpjWWV1Z0d5VW1PYzdiaGtJNWNLTThFQUNiM1IzV0J4VHIzaVdWdVd6VldrMGJ3WWFrcDFWSFZEY0ZnVDdIRllCSk9T?oc=5",
@@ -8521,23 +8404,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
-  },
-  "c5c14a4e2da694d3": {
-   "title": "Fed rate decisions since the 1980s: What happened to stocks next? - KVIA",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUNYQ0dQQl8yckRMZVZNTExWWWt1eGVQckp6QlZUbnhMb08wcXlCQlBDbGl2SXUyUzg3X21QUkpqbVRCd01jYkMxdkkyQm9sMVhuZ0NqOV9KeVNfNFg4WlRhejdJcURZRUNpU1kySE9HRVZFYTJWWmtvazBKU0dfUk1YUlhabUtUajkyRnNTb1NTQ1JuSHQyMlpvbXVGTDRGZ1h0NUc1b3J4Vy1CcjJWcC1Wc1p4bGk1MHNsV3hEYy1ac2Jjcnc?oc=5",
-   "summary": "Fed rate decisions since the 1980s: What happened to stocks next? KVIA",
-   "published": 1796379094,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796402456,
-   "id": "c5c14a4e2da694d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8dc2e1e60697f1f7": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Seattle Post-Intelligencer",
@@ -12041,29 +11907,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "33a4fd41587fce39": {
-   "title": "Ethereum Gains 9% Against Bitcoin in Best Crash Day Since 2019 - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMktDSWhEWE8yOGNlN1kya1ZVNHpRR0tGbVNlcTRuRWY4TDBmTGRlTXpkRFF2MXFDeWhCcGNhOVR1MmxXa19KZ2VqWlRMM2VuR0M2ZGlWa0NiaFpPWjBjVmlNdnVDWVhHNjRPU3ZpUVB4RXlMS3VFWXlIMFhaX1pXR0VJQV8?oc=5",
-   "summary": "Ethereum Gains 9% Against Bitcoin in Best Crash Day Since 2019 CoinMarketCap",
-   "published": 1796379651,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796410882,
-   "id": "33a4fd41587fce39",
-   "score": -0.782,
-   "words": [
-    "crash",
-    "gains"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "48024a59ce5e6b6d": {
    "title": "Bitcoin Today: Price Falls Below $50,000 - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd19KRzIxY3RrZGV5QWV6bGZ1RmNhNUlIeW4tSlJkc3ZjcGRaOC1lMDhxdXpNLWJDeXBpM2pGYU1IN2VvM1l4NUIwM093VFkzcEluRWJMbzQ4dElyZzdCU3NrMDJEVG8zV2Y2X2NDVlNvRk1UVXRlb3NncE9SamJXdVNXMk9VV0tKR2pzTFE4X0IxWU45?oc=5",
@@ -14388,25 +14231,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796379600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3a6d47b672900c39": {
    "title": "Charles Hoskinson on Cardano's Crypto Agility #Shorts | Cardano Feed - Howl.Link",
@@ -44851,7 +44675,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7efd11ef057c22de": {
    "title": "US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus - Dosya Haber",
@@ -45474,7 +45298,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f2a62f3de5876a2c": {
    "title": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports - Digg",
@@ -48731,6 +48555,104 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "3a949ad222b3f0a7": {
+   "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+   "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+   "summary": "TAO holders can opt into three signing schemes for native transactions. OpenTensor’s Dec. 5 post gave no date for the network-wide migration.",
+   "published": 1796552166,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796552459,
+   "id": "3a949ad222b3f0a7",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c756fc6d246c7d7a": {
+   "title": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFplS1ZnV3JhWThtTTVVZERmSzFiVTFWcEw2b1pFVEtXM2J3N0hSM1pKS293NlhZcGp3REdNWTZvREhLcndiQnpGWFlDTjc1TmJXSU1mdkdfVGNFRWxVUnEzUFJOdWhTdTVjQXQ1QnJsdFZackVycEhHMUFkdFQ0SzhfdnVHMUp3SmVnTTV3dlRaWmFtVHRMcUFEZUJRakdqNUxfdmhjdWdHOU9telZvcUcyQXJpSEM3WjVjVkRUSmktSGZSV3lmYw?oc=5",
+   "summary": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario Bitcoin Foundation",
+   "published": 1796551216,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796552459,
+   "id": "c756fc6d246c7d7a",
+   "score": -0.716,
+   "words": [
+    "rejects"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2765504972f36f38": {
+   "title": "SOL Rebounds 4% as Solana Takes 42% of On-Chain Stock Trading, but Bears Lurk - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYU91c1dLbWVjTS1zbUhScllKaDlJeVdxbEpkR216Zndla2twbFZtTWYwMXRMN3ZocHNyU1ozZXhvbl9yZGNDRW9pUXNqamZvS25FNFdNYW15M0puOVI2by1uM3hkeWZPZkVIbHlLWHdLTjNDQ3V2N0hsZ25paGFCZGZzSFlPbDlqYVJNc0ZrQ3V1RDdaWHpjemxvWVR6NE5GWTI2bVNRVDZEZWZ3?oc=5",
+   "summary": "SOL Rebounds 4% as Solana Takes 42% of On-Chain Stock Trading, but Bears Lurk CryptoDaily",
+   "published": 1796533200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796552459,
+   "id": "2765504972f36f38",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8e25bb9aca8779c": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOFFPeGt3b3I1ZEVTbER2enk3Z0F0QWM0NlZoeUViVVpCWXh2Qk9rRnV3WlMxZnBPNmJxQ29lbUpiSm14bktRVVV3OVNBN2lDNHFYbk9xSDFnN1RVUGV6aG9oQzRMTDIycVIydVhhQWRTcjBoS1VPMzQ4RXRrZVVCYlg2MkdRajRreW9DLXVBLXprMmZOT21SY0x4WDhKU0hYVGVVOExUR0VKVUctSFVRdkF6bkpCZUZENlZBbjEtWFc3VmhRVW85QW5JcWdWUExmTjN2SDdJN080LVp5LWdYWXVSb1c?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 The Globe and Mail",
+   "published": 1796470371,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796552459,
+   "id": "c8e25bb9aca8779c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "27896d497f3e40fd": {
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "summary": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects WSJ",
+   "published": 1796550502,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796552459,
+   "id": "27896d497f3e40fd",
+   "score": 0.782,
+   "words": [
+    "gains",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
