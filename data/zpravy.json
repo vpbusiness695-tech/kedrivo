@@ -98,25 +98,6 @@
    "big": false,
    "cluster_size": 24
   },
-  "b862a5ee65986d81": {
-   "title": "Binance Co-Founder ‘CZ’ Urges Crypto Security Upgrades as BNB Chain Sets Quantum Test Timeline - kaohoon international",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBobFN2UUpoRmxSUEx4eVBUTm5Zby16T0JzWXFWSTVydUJ2c19fdk1kWEdxdlNmSnRmdHBudS1YREdmeGNGY3BjejdLQUlCYUhfZE5Sckx4YmUyYXBjVXRyZQ?oc=5",
-   "summary": "Binance Co-Founder ‘CZ’ Urges Crypto Security Upgrades as BNB Chain Sets Quantum Test Timeline kaohoon international",
-   "published": 1796355302,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796357457,
-   "id": "b862a5ee65986d81",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "965fbb28e651f389": {
    "title": "BNB Chain Maps Four-Phase Quantum Security Upgrade For BSC - TronWeekly",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMjZtc2dxWHVPOTNMZUpJeWllNzY2SmZhcW9TcnliVjhDSXAxYlB2VFhJQU14SzRER1lyZFQ3c3ZNdGtFSnY0UWVqQXJaMFMzM2oyOGRDTUl1ZUxERzBiY2d6MmxWMmtRQ3RuakI2SkpLb2ppckxhNF9R?oc=5",
@@ -28823,7 +28804,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "865c720ad39ff1fc": {
    "title": "Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. - Pluang",
@@ -29127,7 +29108,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ef60981d52877427": {
    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning - Cryptonews.net",
@@ -29231,7 +29212,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "047532216691c13e": {
    "title": "Hyperliquid Unveils Post-Quantum Plan as Security Fears Shake Crypto Market - Bitcoin News",
@@ -30183,7 +30164,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aef4e66139f7b080": {
    "title": "Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - CryptoSlate",
@@ -37435,7 +37416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2252d3d561789b0b": {
    "title": "Ethereum to GBP (ETH/GBP) Today | 1 ETH to GBP Live Rate & Calculator - Binance",
@@ -48905,7 +48886,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c5c20ae522f09ba4": {
    "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - Yahoo Finance",
@@ -49489,7 +49470,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ed28a213c15c2b3c": {
    "title": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
@@ -49694,7 +49675,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "20d705fdee09488f": {
    "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009 - CryptoSlate",
@@ -50167,7 +50148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "00af19d893788e27": {
    "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Globe and Mail",
@@ -50186,7 +50167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a5bb18c852387444": {
    "title": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All - Cryptonews.net",
@@ -50322,6 +50303,248 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "39298ca8d2f07302": {
+   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVVwQldnaGR4RjRhSWZTSnFrV0J4cEk3TkdLNWJaZG5KcW56V0IzeTJGWEhtZ2p6djBDbXdUVmlhVnowMzg0OHU4ZE9femRJbjdEUk1HRWdvMTVvc3VwWVZjVHY5R3V0V2xfYVZWRF9qTjQxazhZeG0wU19Ua0VCOFFWbHZYa1lodHduMnBIdVk4aEE?oc=5",
+   "summary": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? Nasdaq",
+   "published": 1796525940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "39298ca8d2f07302",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c7c930eff40723e5": {
+   "title": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0FXUi1pSmMxLVVUMDB3Mk1zbG12bzhWQXRxZV9QYjNVbTBwR3k4M3lRdU1md3FtLXhoN19yeU5VLUdidm13MzNRc2M1MjVzNFhfYjZTdHJzM0o4T3hrTTcxX2FES3E0Ny1UckhrSW5BUnA0cU9oUExHUHlhbzZoMjNEWXdmSEVsSE8xQXV6cWVDd0dteldDTXhod1pWUFNZWnQ0amh2Rm4yY29sbFU5YVBacXRPR0wtdk0wUGREUTcwT3lv?oc=5",
+   "summary": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout Korea JoongAng Daily",
+   "published": 1796527789,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "c7c930eff40723e5",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27893f5e2aa50319": {
+   "title": "NSA Warning Sends Bitcoin Tumbling - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmxTSWZyMnc2V2x2QTBoa3pvc3pacXFLX21NRTVQTFkzeEtNc0dBYkU5dDQwR3l2eWZsc1B3RnQyTktHWGx6a3dwSkd1NFFSY1BuNWdXTnE3UEZsYmZUYnE2LVFOdXp3OTBGVFNWaFBoM1ZaZ09hTmJBdVB1a3AyMUlPRk9CQlVjdmNiYm9oR3E5dw?oc=5",
+   "summary": "NSA Warning Sends Bitcoin Tumbling Briefs Finance",
+   "published": 1796527740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "27893f5e2aa50319",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ebacbac14ea5822": {
+   "title": "Bitcoin Drops Below $50,000 Amid Panic - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVBfX05vb0lsaHN5UkdJRGZSMThvLW9Va3JNYlhTN19laUxWUE9BalVIUFFUaWRVNFNUVFJaa1FYbmw2OTNDeVVydkw5WjJCS1VKQThnOHhUalFNOE9WUGI1RmZ5RXk0STVrUkxBQ0dvX0dUT1ZycC1id0JSYmhHbUhtQkxKMUZoUFRXd0RuQ2lkQQ?oc=5",
+   "summary": "Bitcoin Drops Below $50,000 Amid Panic Briefs Finance",
+   "published": 1796528280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "4ebacbac14ea5822",
+   "score": -0.938,
+   "words": [
+    "drops",
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "93c063cb5b616766": {
+   "title": "Trump Media's $200M Bitcoin Loan at Risk - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHZUS21XZ2tXXzRjQ3QxQVFMUGg3c2JzZG5DcTV1UmpxR052Ym8zMHdwWk15UnpPenZ2dGREWU9zVW53SHJHSWZtUGVaaXdnaUczQUlhUVowTXFNQUhCUFYxWXRLaDV2azg4ZVdCUUUyQmdFRnF0M1NON1M1bnNFenM4NWZUUkRrQklaT0p6emx5UQ?oc=5",
+   "summary": "Trump Media's $200M Bitcoin Loan at Risk Briefs Finance",
+   "published": 1796527440,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "93c063cb5b616766",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f66359fc2d27fe9b": {
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWIzZ3paVEVybVp1UVNndFZKa1YzYjVTWWhiTGZMSVZaVVN3SHZqeGRPdEg1a1NTOXRIM1VDOEhYZS1ZZlhXRlBRVHRZd0liV3k0QnNJOU96eDRWa1RvbjBZR3RCUVRyeTlTMVluVFlPT0M1UFJaNzc3dFNvVFNHQXZZNlZBNjdfVXkyc01Lc1JQRU5vdlpMeE1KMWF4Mno0eUVBUjFMNTJMY2pLbWhz?oc=5",
+   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Motley Fool",
+   "published": 1796527560,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "f66359fc2d27fe9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bf083fae9a503c1": {
+   "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3XzFXckxBa3FsS1p4SkRhUU9YYU5CdTdaRHlWTFRpNnlMRGM0dVgwWEh6TzFXNlJOdW00Y0cyT2tBWm8wWlJwa3pxb25vUWRkdkc2eWRLOUM0d1dVNHZ2QWFXZG9LUVpiR2NRVkVwOWlqNEpyZHc?oc=5",
+   "summary": "Ethereum leads the blockchain push toward quantum-safe cryptography Crypto Briefing",
+   "published": 1796527908,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "7bf083fae9a503c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "035e260701b24f18": {
+   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHhHckRCRS16R2x6bGlXU19ZcWp0cHVMdkNBTVA4WmV4cXV4SDNVbjRNRnBYa1lQaHZFclFzUk51d2JSVVVnWHlTS3NqU3FheFBnTDJOTmhjeko3R2NnUUFMUnFQZThiakJ0M3d2MmhHMXlPelFZWEpWYnQzcEszWUJ2Mm9RTDRkNnBVR21aaTZWUzhOWE9YTUtaTTg1QnJqdXVsQjlTVmtydjBEMnlDcE4yRnZEbF9HVFVrbFhCZEdTZXFvcFRlMm9iMA?oc=5",
+   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? TradingView",
+   "published": 1796444760,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "035e260701b24f18",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 5
+  },
+  "1f804a63cdbeebe1": {
+   "title": "Binance Coin Rises 4.15% in Four Hours to Reach $441 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1RmJGSlhQR0M0aFNIVzFyQV9scGZZdDBDSW5zMXZpXzRzaVJCWDd2c1hGYnpqc0JMWjhrT3RKTGtPR0pULVhaVGx2dWh5bmM5Y0IteDBnZlF1UQ?oc=5",
+   "summary": "Binance Coin Rises 4.15% in Four Hours to Reach $441 www.tokenpost.com",
+   "published": 1796527080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "1f804a63cdbeebe1",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fb7f464ebaaa82f": {
+   "title": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHp2b3kwbC13UmRROGRVU0dTWmsxOF9DZXFkWWc1c1VwSDVocVQ4U0x5Zk1JaFlJdkZDRHVhUjJUUGwydmJiQ25rNDEzTGNCRHlGZDA4SGRMNlgyVTJrVW1BbDZYbzhLRE5XVDhhOEpHUjlLNXRvcFQtd3Y1ZWF4Nk9xbGNueWtiUW5EU2VRdkpCMTg2dXVfY0xNeUctUFBEdUZHV1ZPUXRJNng4UTF6NkhMQmRPUDM3?oc=5",
+   "summary": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash TradingView",
+   "published": 1796515260,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796528457,
+   "id": "1fb7f464ebaaa82f",
+   "score": -0.978,
+   "words": [
+    "crash",
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "407179c0378ca3de": {
+   "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDJYV19hQnV0RjVaQ1NvWW1zWThtdW9yZ2VGM3hPM3pkTG1NcjNleDBtc2hFTzFHeUFBaWhwSnQyQi13TVVFVWZ2ZXRoZVI2ZWpVRVgxYVVFb3AwSTRKZ2w2WUtiY2Z0aU92LWV0cEJuMDVZbVJfRTRwQ3hhdmlKSmRNQXJmdmdPa2dwMGlhc29KMElzQlU3Qmg0TkJLMzVPZ2d6V2hMakk?oc=5",
+   "summary": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule Bitcoin News",
+   "published": 1796517000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796528457,
+   "id": "407179c0378ca3de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91b4ac2f0ee04b9d": {
+   "title": "US Federal Reserve Expected To Raise Rates As Inflation Bites - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0pGS1N0VWY5VnQ3Q0tCQXk0LTBGWEtHMnZtcmF5V2EtMG5WTEg5UmljRXZwck0tYTJ2cm5CTmFWTl9TTmsxMlVXSVVQYUNycDBidDJsUDFmUmJ5NkxyOFVjOThZMVFpNUdjcC12OC14UDE4b0JwWVdRdVJ6V3Jpb0FlejJqU3NDazc5M0FoQmd1dWxzRU9JRjYtUmpRSkNo?oc=5",
+   "summary": "US Federal Reserve Expected To Raise Rates As Inflation Bites Barron's",
+   "published": 1796520180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796528457,
+   "id": "91b4ac2f0ee04b9d",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
