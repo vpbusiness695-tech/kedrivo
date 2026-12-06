@@ -16,15 +16,15 @@
    "risk_usd": 24.01,
    "notional": 1041.97,
    "entry_ts": 1796565056,
-   "checked": 1796573453,
+   "checked": 1796574057,
    "reason": "„Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com“; sentiment ADA −0,09 (9 zpráv za 24 h); trend: cena 0,1261 $ nad 50h průměrem 0,1216 $; RSI 14: 63",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 16.93,
-   "unrealized": 30.69,
-   "last_price": 0.1297,
+   "unrealized": 32.34,
+   "last_price": 0.1301,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 12.01,
    "notional": 575.78,
    "entry_ts": 1796566256,
-   "checked": 1796573453,
+   "checked": 1796574057,
    "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.48,
-   "last_price": 0.781,
+   "unrealized": 11.25,
+   "last_price": 0.7847,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2547,14 +2547,14 @@
   ],
   [
    1796571075,
-   2440.19
+   2444.61
   ]
  ],
  "next_id": 36,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796573453,
-  2440.19
+  1796574057,
+  2444.61
  ]
 }
