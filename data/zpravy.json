@@ -1,26 +1,5 @@
 {
  "articles": {
-  "4737e34943676324": {
-   "title": "XRP Extends Losses as Selling Pressure Outpaces Major Tokens - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wWG9ZS0k3dnozU0pzT01LLUZ5R0VCeTBQbDNuc19rTkh3QkdVcE03UkdnVEZDYnRzTjhSck1WZjJJaDNhN0ZVYk40UlQxNnNlUV8wUFNmb3JTSlZWVXJSc2p5cm12NWh3MVE?oc=5",
-   "summary": "XRP Extends Losses as Selling Pressure Outpaces Major Tokens cwibc.co.id",
-   "published": 1796427660,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796428260,
-   "id": "4737e34943676324",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "06df6c7669d9392f": {
    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
    "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
@@ -75,70 +54,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2869009967c866ec": {
-   "title": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSG14LS1xME4tNk10QlI0SS03bzJOSV8xaU41YjN0NGFHdnpPU2NmU2RaMW1BWGFIUlhOMUQ4Snh5b24zRWJTR1hzT3FsZWZLZHVFdWRCY1o2dw?oc=5",
-   "summary": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 www.tokenpost.com",
-   "published": 1796427812,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796428889,
-   "id": "2869009967c866ec",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "342f6fb347eba0b7": {
-   "title": "Dogecoin Drops 8.04% in One Hour as Daily Loss Reaches 16.70% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aS2U0WlhXa1J5d1JCRmxSZE4teXJwNEtrWExMakpHV29nU1h3VmFsMHEweWc4MUhtMlVZN3ZaRUxYQTZreWJtVjVLY2ZXM3pZdE5UOHM4Q05JUQ?oc=5",
-   "summary": "Dogecoin Drops 8.04% in One Hour as Daily Loss Reaches 16.70% www.tokenpost.com",
-   "published": 1796427816,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796428889,
-   "id": "342f6fb347eba0b7",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "loss"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b4412587e2eeae84": {
-   "title": "Litecoin Drops 11.57% in Four Hours to $33.85 as Longs Liquidate - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Y3FNRmxyd2dlNUpFSUJQWlZqSDJQY1QtTTN1dkJpMFhXV215blI1N0p1MHRYcjNrZEhRMkZfTGUxX19VbVZJUXdCYzZhUWo3aDNNRFdUS0hMQQ?oc=5",
-   "summary": "Litecoin Drops 11.57% in Four Hours to $33.85 as Longs Liquidate www.tokenpost.com",
-   "published": 1796428044,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796428889,
-   "id": "b4412587e2eeae84",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "11497c2885b7b57c": {
    "title": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure - cwibc.co.id",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LSm5VU0V3VEh2ZGRCTEFvV0dnek1UdG9wcURIc05sQTEtRzdHUGtwczZyWUJmT0t4cVAzTXFZcWl6cWNWMHFub19NYmFKUlp0Z2I0WUd1clFIQlJGaVZRWExWRnBuUQ?oc=5",
@@ -148,25 +63,6 @@
    "kind": "regulace",
    "first_seen": 1796428889,
    "id": "11497c2885b7b57c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "eeeb24fa53cddd4c": {
-   "title": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure - Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLY3lpTTNUcVdPOVhYS1ZCOEMyWGlEd0ZQMHhyWXJCcDMyM1NqVlZRRGp5VUNaY202d2Y5aE1iTm9TWm1naUoyRDhMRVRPdUhPVXRpN2kyNi1mZG52NFVLSHpDeDJ1OUZmRjJMWGlSUzhZdlhtblRsWjBB?oc=5",
-   "summary": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure Demokratis.co.id",
-   "published": 1796428140,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796428889,
-   "id": "eeeb24fa53cddd4c",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -443,29 +339,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "837b71b30aa155f5": {
-   "title": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ29GMl8xZFBPR2RzbnRPSUFtOXZBZWg1OWhKUkFMX2xOSUFubGg2YWs1Z09sczkyUTUxcEl3MDdWRmFHZjFtV2haSjBVXy1wWklYY1dJWkEyelVEVlhPMnBHbUhIYS1XbG5NYl9DcS15ejVXNnhfQV9ibzlVYnlSelcwOVU1b1NCSXJMUVB5Wmh5aThhVjlPdmFiS1dGLWlyZXJEcmhQSkpKLVB4ckxTRVgtNWlXZHNNejAzajRfQlBpNGgycWNHYVBrRGU4Wlp2SWxVUFNZcU5Edw?oc=5",
-   "summary": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears www.tmgm.com",
-   "published": 1796428082,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796431857,
-   "id": "837b71b30aa155f5",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c0c936b76f25f4db": {
    "title": "Ethereum Joins XRP in Race to Become Quantum-Safe Before Bitcoin - CryptoRank",
@@ -4819,23 +4692,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "768ae470c8585a52": {
-   "title": "Economists see more Fed rate hikes as inflation nears twice target - www.indiagazette.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5",
-   "summary": "Economists see more Fed rate hikes as inflation nears twice target www.indiagazette.com",
-   "published": 1796427900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796463657,
-   "id": "768ae470c8585a52",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c41261f7f40fdd06": {
    "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision - The South Shore Press",
@@ -18448,29 +18304,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "021f80de1513a9de": {
-   "title": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcVNRNE9NcDhXeDBpSGZfcURHdW1MNFpSdXQ4NndGeWRxem9RTzVwaUJCUGFsS0tUMWUzQmZuUkJJVGVmX3U5amNJNkYxQnc1MThxOFp2QWFOQm03XzI4RlhFczAzWEl4RENReE14WnRWVVBKSTRaTkl0UmlOTUdSdzRvVQ?oc=5",
-   "summary": "Crypto Today: Bitcoin, Ethereum, XRP extend losses amid lingering quantum fears Mitrade",
-   "published": 1796428224,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796514489,
-   "id": "021f80de1513a9de",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "c555e8f9153528b9": {
    "title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXFPZHpra2dWWlhPWU5CdXhaeU42ajhGTVdDeUh2R2ROTHg3YWd3T0ZWTFBWNlV6LXJqUnNaMGVydmdXT1pZSDBnSWVzMXJTNkpIalB3R2ladEg3bkVxS0hGRU5jSDZJejIzZ0ozbFl1VjgwTDY0RHdfME95ektTT281dDl1cm9ON1NNN2NFdjI5dw?oc=5",
@@ -24559,7 +24392,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bfa744a3a2cdbfdc": {
    "title": "Dogecoin Co-Founder Weighs In On Bitcoin's Latest Crash - Cointribune",
@@ -29247,7 +29080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "709390d5cd54d37c": {
    "title": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - TIKR.com",
@@ -29926,7 +29759,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "64c90e161f2680f5": {
    "title": "Bitcoin Investors Realize Record $4 Billion In Single-Day Losses As Fed Rate-Hike Odds Climb - TalkMarkets - Howl.Link",
@@ -35200,7 +35033,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3aaa7273475f7074": {
    "title": "Trump urges Fed to deliver 'giant' rate cut - Breakingthenews.net",
@@ -40163,7 +39996,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea710f935bdbf7a5": {
    "title": "HORN to USD Price today: Live rate the horn stays on in US Dollar (Rank: #11616) - Holder.io",
@@ -43481,6 +43314,226 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d73ae73104ce50ce": {
+   "title": "Crypto crisis: Cybersecurity scare has digital currencies reeling - Boston Herald",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczl1RUEyYXdpbTV3ZWs1RXQxb0lTc3A2U2xBbmxUWW5KZWNLcm1oS0dLY1NJTzJtTHBpTjRIMXNuLVFOWnB3RjUyUzhMYmlSR2hHcjVWWW9Ldll1cmRUZ0Iyc2UtOXlsVTB5aml2UlREY3lHSmh2TWRtWnlMMlcxYTZ5WHEwX2ZGaDhmVjJNR3dFMGdRVmdxZ0VtSHJ2eldQUzlWaXd1LWU?oc=5",
+   "summary": "Crypto crisis: Cybersecurity scare has digital currencies reeling Boston Herald",
+   "published": 1796600410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796601057,
+   "id": "d73ae73104ce50ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "785280e1e7cc9c07": {
+   "title": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZzhwNUo3bjJDWjFxN29KZEI2dGRHSHlvZjVlWU8zNDRoazgzSE9ONW5jdmhqcERUaFY2MDRPNjY5TjgyVUdHZEE5WFFHS3BaSDdaaVpzZXpBRVJZaDVkeVpaell6dmJVaFhEUTVud3Bmc0RQQzRXY2xhZnNldHlSWDdrVzg1dUl2S2Z0TU5OUldfSG1Xbng4WmtlbnJ5b3VtMDY3WGpaNjhWQjdzeTJmS1hHajdLU2w3aW5FdXJlTTRiTkotTWRyOUJXeWFRaFM3Y0RtQmhOQXdVWFR4Z3RMZU9odW1LdUE5OVE?oc=5",
+   "summary": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? 24/7 Wall St.",
+   "published": 1796600820,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796601057,
+   "id": "785280e1e7cc9c07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d785e6a1598ec4e": {
+   "title": "Bithumb Holds 'Take-Profit Double-Up' Event, Awarding Points Equal to Trading Profits - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMC01QVA5YUU3ZXpZemRYWEtMcWRhWjRDQVdTaERiMHVrMG1BQV8wSVROV1NpakFsUWlrYkdxNFMxbzVqNTNjZzdkOGVBQ19Ta1haT2JlX0hodVRKUExVaGhuOHZxdXZDQnlqbnRn?oc=5",
+   "summary": "Bithumb Holds 'Take-Profit Double-Up' Event, Awarding Points Equal to Trading Profits 아시아경제",
+   "published": 1796599505,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796601057,
+   "id": "4d785e6a1598ec4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fba0115dfe5e42ef": {
+   "title": "4 AI Stocks I'd Be Buying Headed Into 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOG1Xci16Wkt2d0M1aENlcHNIdVZIcld3aG9MYTZLZmtoX3JOQWNZM0JTRXpKQ0JnOFhwZU9TSlhWZzJELXptbXFkeE1ORmRieXhlc016VDVoWVlReVBOVlJ6RGxaWUVmUGZPR1hDOHByVkJaX25EUXgxQ29vZHBmMTRuLVdramVCT3hjNGRR?oc=5",
+   "summary": "4 AI Stocks I'd Be Buying Headed Into 2027 The Motley Fool",
+   "published": 1796556182,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796601057,
+   "id": "fba0115dfe5e42ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8a1fe2d2df8104a3": {
+   "title": "KOSPI Rebound Tested as Fed Rate Decision Looms - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXY0UFN1ZFhlUEozQTNYdjZjTVVSdUZvRXNnbEJLem1GQld2dU51dC1iVWxlclJDLUhUakNRcXZqTUFXYk5jS2xmcy15ZTdPSVpUV1ZXcVJ6a2kzUktscDY5dFhBbjlEYkFNM3FTN2R6WVFJd0tfMFFwem9DczBLSHE2aG5GNXRScmY2bW9R?oc=5",
+   "summary": "KOSPI Rebound Tested as Fed Rate Decision Looms 조선일보",
+   "published": 1796600952,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "8a1fe2d2df8104a3",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ded4fa15e5dbfea3": {
+   "title": "Trump presses Fed for a big rate cut - India Tribune - Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHh0VHdDSDlscDJkamFLMzBBRks0blJTZnVxREJrVGtTX2ItYWI4SExkWENpY0k2eGFUTUNHY1lUSWRRZ01GNDB1a2M2R1BQMEtoakdzQ0dfNXlXR0Zxd1k4ZU5kQXNnaWxJdGtra2JjcXg4TkxGaER1Ym9HbFkxSEZfR1UyRzN4b2c?oc=5",
+   "summary": "Trump presses Fed for a big rate cut India Tribune - Chicago",
+   "published": 1796589297,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "ded4fa15e5dbfea3",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "cbc80ae278bdce5e": {
+   "title": "November jobs report dents 2027 Fed rate bets as December hike stays on track - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblNtWHE2UFdYLTlJTHFBaVM0R2RfbEhoR0YyUE1NZHJpcXhwaGdtQzAzd1MtZjBRdGxXc3BWckFlWG5UQ2NlTHJvVzhqUi1BTnMzTzNxdG9BMms0Q0owTndjX2lrNDllb1lCSkNWSmdXYTBNUHluZm94djFQWVFjei1UZC1ndXdVNzZ5NTI5eHB6V0pKY3ZJcWt0WDBiQktiWGtyVg?oc=5",
+   "summary": "November jobs report dents 2027 Fed rate bets as December hike stays on track JournalArta",
+   "published": 1796594558,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "cbc80ae278bdce5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8fa2ded2c7290bfd": {
+   "title": "U.S. Interest Rate Predictions for Next Year Split Widest Since 2023: 'Surpassing 5%' vs. 'Falling Below 4%' - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pdm9xb3BZRTN5N2RjNi1DTnR5ek1sVTduam95Yy0wblhITlZiejRlYmJVY3M5SFQ0NlVidk5nR1hhZWpERXctN2o4a19zOWwtTFl3MndaT2xmRy1nenZSQ2RZVVctODZwRnhzcDFB?oc=5",
+   "summary": "U.S. Interest Rate Predictions for Next Year Split Widest Since 2023: 'Surpassing 5%' vs. 'Falling Below 4%' news.sbs.co.kr",
+   "published": 1796600617,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "8fa2ded2c7290bfd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7ad5b224ba681a8": {
+   "title": "Fed Set to Debate Rate Rise as Warsh Faces Trump Pressure - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5waHpBTXdUNXRQT1I1eG1ETVRscGdDNUl3dm1vVUVkeGdoNzRIelE5UVI3bnp5WVZnMHJOVVNFV0szRG16LTJVWTc5dWRXc0R4enN4TTFWMFluWVgxQjBLS3V2bFNlS2FsaGFQTzJJYTdfSlhnNndqbVNPWjkzalk?oc=5",
+   "summary": "Fed Set to Debate Rate Rise as Warsh Faces Trump Pressure JournalArta",
+   "published": 1796594030,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "f7ad5b224ba681a8",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83c5f3682f2d5549": {
+   "title": "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDQ5clM0QnI1NlpNdmZsaWgzYzJPanA1RDhzc0lJVVNLUDRmLTJSS1dCTVczR1NaazJTNzRhQmJLS01xbmVTbGcwcVVfLTJxODVzN0g1bG1zVjBhNDd6NjRSaUJDWXlLUlhxZkxka3dwRFJqaW1xM2I4NmdXa3RoNS1XZ2hRUmpQOVZlblhuMGk?oc=5",
+   "summary": "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike JournalArta",
+   "published": 1796593697,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "83c5f3682f2d5549",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5ba3232898abb06b": {
+   "title": "US Homeowners Cling to 3% Mortgages as 7.2% Rates Freeze Sales - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXNzS1M0dDI2cklNWmJIMmYyNVhHT21tWl9YSzk1OFAwRWMxa3lwOExPY2drQjNkVjJXQWV0SEtOcWMzd3R3NmhfR2ViX01SYmUySGctUUJ5TV9VX3JQMElJRFRPQzNTdWVLSEwzNWpSSzRoSU5RSTZ4YjV4YkxVR2I3djdXQ1ljTkpRdDltRXgzTzlldEN6YXZHMzZkenNVQXFJX0JR?oc=5",
+   "summary": "US Homeowners Cling to 3% Mortgages as 7.2% Rates Freeze Sales JournalArta",
+   "published": 1796594657,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "5ba3232898abb06b",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "739fcfa1bb10ec72": {
+   "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnNvQTVhNml6WW5hTmNBaTlPNnFsUC1YXy13czRMc0Z3bTZsX3VjdGozbDBDYnJlX2NxY0g4WktDdk54Z3AtX2dSN1hjYVRBVDV3NHZ5TmM3THdYN1VvWVBhZXZ2UldPN1p2YnlHZmc4eG54cjBOMmJkaTR2Qm92TWotdHBqcm1JSWxnQmI5NnZFMHBYNU80UndCX3RSZWNBSzZSWk5YcHZtWHlmOUZOSE9oenI3bUxQM2t5bENmdGotcm_SAVZBVV95cUxQT2gtQWFpT1JlZzl3b0xqbHBjWGVVdE1WMjdoN2ZTek5BOXM4YnpWQjdQdFhqeVJmajNhdzVMNms1WFBxNkQ5dlpUcmd1Q25iMjhVcWpGZw?oc=5",
+   "summary": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound Business Recorder",
+   "published": 1796600608,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796601057,
+   "id": "739fcfa1bb10ec72",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
