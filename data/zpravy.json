@@ -1,24 +1,5 @@
 {
  "articles": {
-  "c1e2c214bab44fd4": {
-   "title": "Ethereum targets December 8 for post-quantum devnet with 65,536 validators - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NWdHXzA5NVFydy0wQThTT09rS2xaZ1JYeGFOYWdoYTdSN1FMQlcxekYwVExnei1WZFlpR0laY1haUnFzOHV5bDRSUEZZN0VpQlc0bVQzNlo2OEpyd19ueWJoM0RKU3pmNVRNNg?oc=5",
-   "summary": "Ethereum targets December 8 for post-quantum devnet with 65,536 validators Crypto News",
-   "published": 1796366160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796366460,
-   "id": "c1e2c214bab44fd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "844881bc275f2513": {
    "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
    "link": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
@@ -58,27 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f1d6b4387a2c310f": {
-   "title": "XRP Tumbles Below $0.85 as Quantum Fears Wipe $200 Billion From Crypto - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1cDNfMjVMeVFfbjVVbHFsNHhNRTY1UEIzTkt5UWhVVU0yZVFQeWZXOTFwdHhHVUFVbUx4LU1CUTNxMVpUUl9KaTVOS0pNM1ZKclRDVThmQ3FnMUF2ZGEtQUtNQlpScDBmUW1Ra3dDRnBWM2tuSEE?oc=5",
-   "summary": "XRP Tumbles Below $0.85 as Quantum Fears Wipe $200 Billion From Crypto BigGo Finance",
-   "published": 1796366100,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796367055,
-   "id": "f1d6b4387a2c310f",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "aad337ab0fff2a02": {
    "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
@@ -717,25 +677,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ca093425d09ccba": {
-   "title": "SOL Volume Reaches 3.39x Its Historical Median in the Latest Snapshot - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tdWpLT19ZbjBTcXJLZmFpdWdZYmpHR0NFT2t2NUtodFY4WjFsYlhXdmpnYk95cWRHNWlFaTBhSFpHbm1JWDY4LWtrdXd0SFZMdGZiVWkyVWYwVDVnSzFrLXp0SlROM1B0MTFONWxxS3Y?oc=5",
-   "summary": "SOL Volume Reaches 3.39x Its Historical Median in the Latest Snapshot CoinMarketCap",
-   "published": 1796365980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "3ca093425d09ccba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -28161,7 +28102,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ee962dec8bb57aa0": {
    "title": "US Nonfarm Payrolls Dip, Fed Rate Hike Expected But Future Path Uncertain - Shanghai Metals Market",
@@ -28843,7 +28784,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "36cd82baf345bbc2": {
    "title": "USD/CAD faces Canada CPI ahead of Fed rate decision - FOREX.com",
@@ -30853,7 +30794,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9654fd2df2bfef7c": {
    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
@@ -34924,7 +34865,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "211b79545f716c86": {
    "title": "Platinum surplus forecast meets Fed rate hike - Startup Fortune",
@@ -49812,7 +49753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1e6d346226ba26ce": {
    "title": "ETH price range on Dec 6, 2026 at 1am EST Prediction Market - Robinhood",
@@ -50221,6 +50162,122 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcbf9c5c945cb365": {
+   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently",
+   "link": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
+   "summary": "Kalshi’s NFL filings show why an official game statistic could qualify for federal review while a coaching announcement may fall outside the gaming test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796538618,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796539260,
+   "id": "bcbf9c5c945cb365",
+   "score": -0.149,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54947d641cbeb04a": {
+   "title": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWtDMFF5SnU4Y3NsQ2p5MTN1NXNiaS1WalJIXzQ1Vy1yX2I5WGNmdEhPX21XdFBXTG5rYnVmU3c5T2R6TWlLZkhqSmliVndyWFFWY0ZYSEQtNzlYeWhpLXAxaGZFMWpEMnhlT2ZvS0UzdXdZRkJUcld4dTZCLUxEa2s2Ym9xRjdqMGFTbFM1RjdmN05aYUVUOVJqU256SHVuSml1MEZ0VUxsQ1FRQ3lJLWpablRfc1JCWlk5VXhLUUlMWXQxYkE?oc=5",
+   "summary": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover? TradingView",
+   "published": 1796528760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796539260,
+   "id": "54947d641cbeb04a",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87e0104b573edd8a": {
+   "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzRyMTBDOFBxaGNVV2paNFQzbGNydGpCNUQ3SDA5UGgzTjFUVE41cEd2eFNtdFpHN0RidHF1RGhqM0tkSWFuV3QwT29ZZUtHRnlJZC1RYUhvNTRKTk0zU3Y5aFNPeXRiLW1KdUVVZ2kwSUw3bzdPS1pPek1PeUlnQl9uWUM1R2NTTUFPamUzNGpZbFVZQ1pKTHYtaGc2blU4SEJaMGdGT0tGYUxnNDdjdHkwbF8xY29WWWJrMTJ6bVM0bWhBOEcxMl9uVGZHV29C?oc=5",
+   "summary": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market Investing.com",
+   "published": 1796536118,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796539260,
+   "id": "87e0104b573edd8a",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "004dccc4ed2d7053": {
+   "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGtUY2pJNElIcjBqc19zaXJKU2diVzRuSFZ6U1J1OE9RNUNlOGdwZlB2cUxib1pUR2EtUDFON2doQ3BkZkxHWHNIaGUwTHkxenlVX1UyWnFiWlZDOEFzbHp1dVcyTmt1QnlJX1U1WmxMOFdCZl9UNmFjY2JrLTVEdjNraXNidVRmR1lHa3RJS2pWNUZMVEVVSlNIcHZaZC1Jemc?oc=5",
+   "summary": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge Traders Union",
+   "published": 1796538933,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796539260,
+   "id": "004dccc4ed2d7053",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b12c1a9c58d85e0": {
+   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtiOHB4ckpQWjN0MWRUenVidTRRMU1mODcxdnROZ0RxQnVuYzhiMC1FUDd6c2lNU2oyS0tMMHVsZGNtaDByRTVnbDJtNndhaW1oOTh3empRQU5CX2JVSDkyUFRuSnEtbTJUTURKMjZfUmFSWW1wNGxkRXRHb3FiWk50ZFYzRTRaZWlldjZLTHRwTVRqeENVem9R?oc=5",
+   "summary": "Why the CFTC treats NFL touchdowns and stadium attendance differently CryptoSlate",
+   "published": 1796538600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796539260,
+   "id": "2b12c1a9c58d85e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca8c4051ce7b3d5f": {
+   "title": "Inflation bites: US Fed expected to raise interest rates - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RQ?oc=5",
+   "summary": "Inflation bites: US Fed expected to raise interest rates Gulf News",
+   "published": 1796532203,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796539260,
+   "id": "ca8c4051ce7b3d5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
