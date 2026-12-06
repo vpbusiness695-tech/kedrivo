@@ -1,126 +1,5 @@
 {
  "articles": {
-  "430818fac7dc4999": {
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "summary": "",
-   "published": 1796357782,
-   "source": "CoinDesk",
-   "kind": "krypto",
-   "first_seen": 1796358067,
-   "id": "430818fac7dc4999",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2991a8020a7f1c71": {
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDVLeHpyQUt1cThKT05fQVZaNmFYbWdfZzRSWXIxTk9JWUVrbzBKWEtXX1VkdkZWTUlFUGZqR1JnMDF3NGRZN091bkxCYnJKWEZLMVpjQWZ5WktGQXpOT1BSSWxBUlBoLXBmLW1zdG9xMFpCX3I1c3ZFcktDTHdmRU1heWJGTzY4YXFlRW9sOTdNRUtRQmRBRG1rSl9FRDRVdUhXdmE4N1BUdUdWYUR1OEo5TllwaVRGZk1ycW02Yw?oc=5",
-   "summary": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target CoinDesk",
-   "published": 1796357760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796358067,
-   "id": "2991a8020a7f1c71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2f2946bf5005a2f0": {
-   "title": "Lido Co-Founder Linked to $59 Million in stETH Transfers - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLekRHM3NqLVRtZG9hbUN4YnNjWDBidkVDTkVPc0lVNFBxMHh0eWgwNXQ1Z1lfWmw0b3dURi1KTEZWYm5xNnMzSURZSzFrS191TUg0VGY0VjNsSGxyT3ZDeHBJQ3FtMng0dUIzRmZ0R1BlNVBQVWRr?oc=5",
-   "summary": "Lido Co-Founder Linked to $59 Million in stETH Transfers CryptoRank",
-   "published": 1796357482,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796358067,
-   "id": "2f2946bf5005a2f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4fa7ee2163143fa": {
-   "title": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
-   "link": "https://bitcoinist.com/bitcoin-whale-binance-loss/",
-   "summary": "A Bitcoin whale returned roughly 500 BTC to Binance after its reported position fell in value. Bitcoinist examines the wallet history, the potential sale loss and what the deposit can tell us about selling pressure.",
-   "published": 1796357984,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "d4fa7ee2163143fa",
-   "score": -0.462,
-   "words": [
-    "loss",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f5a60dcde9ea85ea": {
-   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2xDYWhJNXo2dmUtYjRMUUhHVmx6ZjQwR1BwT0RWYU4xR25NNzV4c09mN3pkY0FpMGdRQ0pROHJRYVlrVkRSckxtY01jdEMtSFNtUGduS0hOQWRaODZhWmVCOG1Dbjg3OFZ5eUJ4ZFZSclU1QnNuazFvUjFwZGZZako2M0IxVzJYanAzMUhR?oc=5",
-   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell Nasdaq",
-   "published": 1796357820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "f5a60dcde9ea85ea",
-   "score": -0.947,
-   "words": [
-    "plunge",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8ba3856f9e42df7f": {
-   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEFncGpod3dJV05UUTVyTW5Delk5X3NhREFMTU1IVVpfYWpFNmdTRUpMLW1fLUtDS01iaXVLVEdCNWRFaWFNSE9IZTZaanhqNlBwVUcyT3BQRzZXYW4td1dZa192SG5ZdW43VVQtTGVIMDZqMmNkSmx1UGFXSXJ4TFVhZXdKWU5oUHppcnRXWW9EdlN4UGxGcmhHel9yRXA3YlFkRQ?oc=5",
-   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell Yahoo Finance",
-   "published": 1796357820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "8ba3856f9e42df7f",
-   "score": -0.947,
-   "words": [
-    "plunge",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "926dda6a23d2ba5c": {
    "title": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tM1BQZ0h6WDlyWXpwUVRwMG1DeUhHT1F0MW5mYWlzSUVrU0tLZlRFaHQ4UkRxc1RpbDdpM1llbUJxN2FlaDdtaHVrdV9ROTA3YjFDU0ExMWJ5Zw?oc=5",
@@ -821,23 +700,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08e4ee697bdbb0c4": {
-   "title": "Dunamu Co-Founder Offers Resignation as $11 Billion Naver Deal Awaits Review - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BU2FXQ05OdGFiQWlhQl9TX2xidlFhVXBJcjJ0cE4zeXpEc3hDRkk3NFNoTm5SRzJzbHJtM1IwTUlMYkN5OUdBMm50NWxNMTFfRlZXUl96WDc?oc=5",
-   "summary": "Dunamu Co-Founder Offers Resignation as $11 Billion Naver Deal Awaits Review www.tokenpost.com",
-   "published": 1796357580,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796363458,
-   "id": "08e4ee697bdbb0c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -13474,28 +13336,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e7baff3338a5a443": {
-   "title": "Solana, Ethereum, BNB Chain Accelerate Post-Quantum Plans as Cryptography Fears Sink Bitcoin - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWnlsYU9ibHRjYUI2dTIzU01Qa045REpnMWRjSnJ0WnlmTV9GYWJnTjdTY1FyT2ZqMk1UVUZzRkMwenFUSHF0OUxUZTB2dEkwYWRDZjB2TnJyTGdwczFuV0Z3eFI1RndsVHVOVU1sckZwNlNiai0wdUk2UTQwMkNvcjJ4X184UV9uNUVEYjg2SzRWbXp1OHQ4eHBHc3FXTm5mUjJzZ3lIUzF1djl1NzJVZTNNODIxR1R2d3Fqbl9jNUtRcDh1Y01mTnRkbWQ3RFhXbkN3U09ZRjV0VnhodDRZTFl2ajNqOXoz?oc=5",
-   "summary": "Solana, Ethereum, BNB Chain Accelerate Post-Quantum Plans as Cryptography Fears Sink Bitcoin TradingView",
-   "published": 1796357700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796400528,
-   "id": "e7baff3338a5a443",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6bacdb85a4a1e09": {
    "title": "Calls led Ethereum, Solana and XRP options open... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVdDhBWmw1Z2N6WHFvSlVWOG9rU3RMSUNyYUJVRXlMWEF5aDZNVG9DSHNWUjhRQjN0c0hZRHVjZjFtakY1VG92YjEzQkVZWmVEOURNcUtGd0ZtS3RRcGZzWGd6TU9MdkwxMDBmMEVTaldlTF92TUNmdkRR?oc=5",
@@ -14415,27 +14255,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fc3e32a5a2287271": {
-   "title": "'Crypto Is Fighting the Fed': Solana Co-Founder Calls Panic an Opportunity for Upgrades - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lUWY1d1RIazNjbDd5aVBaMlk3OUVpeEY0cllwU0pKdzFLejZEcGdOZjZHVnFnRzk1SHg1WlJnaTdKN1pOcVRXYUt3WEptTlhoYXR0ZUMzdDM?oc=5",
-   "summary": "'Crypto Is Fighting the Fed': Solana Co-Founder Calls Panic an Opportunity for Upgrades Cryptonews.net",
-   "published": 1796357772,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796402456,
-   "id": "fc3e32a5a2287271",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b8ce29f86bdcfa02": {
    "title": "Solana fell 5.83% to $64.75 on Binance as Novem... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OUDZwNFZuaWNabDB5ckVUYkdJdE9rVjFrUkplbXloQnptQlk4anBqQnJXcThKQTVzQkx2RWlWeENHaGdzaHRGbW5pWmxwM3B6Z1hOdjlERzRmbUROUkxSWFk1SmNOc2MyYWZCWXBMTW1rVFZ2T0YzTnVqcXc?oc=5",
@@ -14804,27 +14623,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bdbbc6130d6dca2d": {
-   "title": "BlackRock: Hyperliquid Generated $748 Million, More Than Ethereum, Solana, and BNB Chain Combined - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdTRKZ3VhRHZwZkdUeTA2V05LUEtoTjZZRVVsbGZQSWZWQTU4S1BfTnMtYlJKN0VfRGVZdWtqVTFRUFJ4NnhsUllzNXVxX2RSaEVSWmg2U1QtYjZMVzBkem9rN0QweVNEYlFhMEpScEMwaC1VQWdZY1JPaThXdUVFNXBfeHdLRU1XRUNkQUQyQjNiNGVWeDZsSWxvSG5BcEJuSnV1dTVsR2NNeTJNdnlyUC1uSUhqS08wSnpPczFnVDFKWHJCZUxLdkg1Y0loS3lvZ285MEdaX1dnZ29DLTVQczE4SVZjN014d0hV?oc=5",
-   "summary": "BlackRock: Hyperliquid Generated $748 Million, More Than Ethereum, Solana, and BNB Chain Combined TradingView",
-   "published": 1796357760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796403060,
-   "id": "bdbbc6130d6dca2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7ca1442b1b9306a4": {
    "title": "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports - Benzinga",
@@ -38326,7 +38124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "26a70dfc10b55c6e": {
    "title": "Bitcoin Downside Protection Is Most Expensive Since FTX Collapse, Last Seen Near 2022 Lows - Koin Bülteni",
@@ -38409,7 +38207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ecbb8d09f8a3563e": {
    "title": "Nvidia’s key partner linked to Chinese government and military, CBS reports - Crypto Briefing",
@@ -41166,7 +40964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a12380c9eabe3f51": {
    "title": "CLARITY Act Falls 11 Votes Short as Senate Debate Never Opens - Altcoin Buzz",
@@ -47133,7 +46931,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "146a94bd929099c5": {
    "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance",
@@ -49254,7 +49052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "20d705fdee09488f": {
    "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009 - CryptoSlate",
@@ -49591,7 +49389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "10f7e9b05b183151": {
    "title": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing",
@@ -49746,7 +49544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a5bb18c852387444": {
    "title": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All - Cryptonews.net",
@@ -49784,7 +49582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7030f822801d55b5": {
    "title": "Ripple Accelerates Quantum-Safe Plan for XRP - Briefs Finance",
@@ -49900,7 +49698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c7c930eff40723e5": {
    "title": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily",
@@ -49942,7 +49740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4ebacbac14ea5822": {
    "title": "Bitcoin Drops Below $50,000 Amid Panic - Briefs Finance",
@@ -50002,7 +49800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7bf083fae9a503c1": {
    "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
@@ -50199,7 +49997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8cb4780ce4079348": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - AOL.com",
@@ -50258,7 +50056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "08c7e6e0957c6894": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - AOL.com",
@@ -50277,7 +50075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "173ec87fc2bb7f04": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -50493,7 +50291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7d751a6ca3790d77": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -50512,7 +50310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ed69be3e2109fc1f": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -50627,6 +50425,199 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce6634b249985101": {
+   "title": "NSA AI Warning Sends Bitcoin Tumbling - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUc5QlNPSVZldXphRG1Iam5fRTJaRVZZaWVNNl82OXIxSURZb2hjbTZjVlU4NTFveEZtUzcxbk9XcHo1Q3RFXzNIZkxuYW53QW02STYwdGg2NENUU1NpelJZb3JaLVhZUEpseWJyLXpHbUxGMEVFdlpBUnBDcnJPZ0R4OVFwVHVrYzFobG11VDlVUQ?oc=5",
+   "summary": "NSA AI Warning Sends Bitcoin Tumbling Briefs Finance",
+   "published": 1796530200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "ce6634b249985101",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "436ac36df0c7feba": {
+   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVzhFOUR3N3Juc0V3RTBQU2lRNXJBRTNYNU02eXlPTW1jaHc1Nld4MFFxQlNGdW5vT182VFdTRmlaSkQ2eGFXX1JDVlBoOHFJcm1WUktiRmRFNUt4REdXZGtqX2h5d1dac3phZl9seEJBMmZhYjk0LWNwdWtnVHpjbmZtYmJtaWdfMW8wcnRiSzdZS1ZJRlVzVGd3c3NWd1lzZm12aGlyUXhPdi1uNTRJd3phY25BM2sxQ1ByaWk1dGZ3S0xWSFB0TUlvMXZIVGh2cmxnWDhHY0h4RWpqQ09VZ0NWc21ZNEhDWHN3Uk8yZnVGbUVja09V?oc=5",
+   "summary": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? The Globe and Mail",
+   "published": 1796526369,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "436ac36df0c7feba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d7b10039f84523e8": {
+   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0tSSU9yNm5DNkcxTkFHMW51bFR5eWhKY0RVc1AyZ0lySjMzeFJBbTZWbm5vallJbVVocm0tdy0yclRKZzdOLUQyQzRUaGpjMjEwNHNVT0dBQ1lHTzVpWkJWTGMwRjJfamRpVzAxUVM4X0lpVHN3V3JTeTdWdUJPWklXMDZYNVEwdEJ4VEZLRzZNTjhLNUZ1VFkwUXRuRll6MHp4R0tqSUJKb1BGZDlkSEtyYUdVV3QtdEp2M1Z3?oc=5",
+   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
+   "published": 1796527664,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "d7b10039f84523e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d9ecf52de06d3346": {
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRC1EUWktMmtOZWYtUEZpcVA1ektvSDVRYlhST1ZmSEJ1UGFmYjNUVGFBb1RHc0hrQzBrVGsxU01BeGZoUEZRVEpPNGxWUU1OQ3pFR0RHbGVDclQ2R05CV0h4M2VlR21LOVY2bFgwT1BNZWlHWFFlc3hITVFIY25PSzgtWDFSVlIxVFhFUHM3SFE0Zy1RUUhNOTRna1B1R01UWHduLTVILUd1QUM5SkdkTXI1SEstNV82QVhzdHNKUDlJTVhkTmEtQ2lPUEdkVkZjbklxZ3NjNzNKUHE3Z04tcGxJbDd0NGM?oc=5",
+   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Globe and Mail",
+   "published": 1796528775,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "d9ecf52de06d3346",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d8efeeb8d7b7aaad": {
+   "title": "Solana handled 42% of tracked tokenized stock t... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XRzhCUWFUZzBDZ2k2WTJ0TzR3bE1GMDkyN3F0SEdoX2FORmo1dnhsT1FqQ0ZLUEg2SVJ1TXU3enRLZGdRRncwVEt3QWFndXZidDdnOG1Nc05kOG1xMFNJZFEzWEpLb2IwbWtkd25sMG1rc3hkbEFaenJrWQ?oc=5",
+   "summary": "Solana handled 42% of tracked tokenized stock t... Pluang",
+   "published": 1796529933,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "d8efeeb8d7b7aaad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e32e10cf819cb0ea": {
+   "title": "Ripple Accelerates Quantum Defense Plans - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2pQeDlORm9BbHdlX2ZseXgzNS13LTRHOEtibFFSWXhfcnBwbHRDR2FnYlI4Z2o4aHdFemZPT25WWmtUYjVqN0tsQ2VnSUM5NGtFVVN0clliNTdjU2lhWFJZOXNZRGFGWWxtU1h5Rl9VcmlYeGY4UmxqbklKMUFkZGtUaEtqVmhmSE5rcWxpSDlIQQ?oc=5",
+   "summary": "Ripple Accelerates Quantum Defense Plans Briefs Finance",
+   "published": 1796530440,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "e32e10cf819cb0ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c42f4b4ba6a9f01": {
+   "title": "Ripple moved its XRP Ledger quantum-defense tar... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qN0Ftd3Fka28xU0ZZTVVIQ0FWdXcyRHVFMXNlMmtJaGlkTGtHZzNQdFpCVU9yWTAxcHd5cU1yNnpQZEdBeDNfNm5KaDJHWFlkeXlkb1VhUjlvV0JmR1Vzd3ZpY0l3dnl3eUdUay1BclRNRnowdHppUUsxUFlJblE?oc=5",
+   "summary": "Ripple moved its XRP Ledger quantum-defense tar... Pluang",
+   "published": 1796529933,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "7c42f4b4ba6a9f01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "126c51a7d18a84bb": {
+   "title": "Binance to Move Cold Wallets, Pledge $10 Million Against Quantum Risks - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGhRNU0yQ2tndVpPREI5OWx2NFkweHhjaWRmdzBKaUZQbUJDaWFEOGJjUU9nNzRqaHVQd1JwZjBWMFRWUmp6OGgwb2xQVzlUVHBfYnZ5VHltcEFwWWUyaUgzZndEa2tnQUhia1dkMXpua0N0RnE3dXRoWmVxeFkxMmVUeFZQQzFraEkzZHJyTU5fZW5hWk1MTkRUVGtLWktzSjFGYlg0Z251WW8?oc=5",
+   "summary": "Binance to Move Cold Wallets, Pledge $10 Million Against Quantum Risks Koin Bülteni",
+   "published": 1796507688,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "126c51a7d18a84bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c71584f506bc3a63": {
+   "title": "Bitcoin’s Loss Record Lasted One Day: $9 Billion in Two Days - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVRTdjQ4MWVYMGZXRTl4T3pReWFGNnMxbFBVN3BzY0FPZ1luVEFsOFpkbVhLX3ZaOEp0SGVxMEIwZXB4aEthbWxvWEU2bUtXcGw1TEJvNktuZVVtd0x1dEdoeHJpT2wtbFNvTk5JOHVQTW5qcUFWM3IxUUJKYlhvSFkwMk5MRHJUMHBTWlpscEw1SkhVeHRYTlc3OHM?oc=5",
+   "summary": "Bitcoin’s Loss Record Lasted One Day: $9 Billion in Two Days Koin Bülteni",
+   "published": 1796500527,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796530852,
+   "id": "c71584f506bc3a63",
+   "score": -0.0,
+   "words": [
+    "loss",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee3b77038c4df612": {
+   "title": "Nvidia Board Probes CEO as Company Delays Quarterly Report - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZGpfR1VmMFIycXlkM2xtZkt1TjZ2Mko3T25jaGEyRXRRenJBVUY0M0M1MjVBeWIxUTdZZS1BWXRTbG4xa1BFdExvVlJVSjNXNy1nOXZlQW5wdmE5eU0xU1poX1BmV2w5ejhla2F2YkpiNGRYblFZd2VoWGpsNFZ6NA?oc=5",
+   "summary": "Nvidia Board Probes CEO as Company Delays Quarterly Report Altcoin Buzz",
+   "published": 1796530236,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796530852,
+   "id": "ee3b77038c4df612",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
