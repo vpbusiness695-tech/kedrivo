@@ -15,13 +15,15 @@
    "direction": "short",
    "since": 1796536253,
    "until": 1796543453,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      30
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-short": {
    "coin": "BTC",

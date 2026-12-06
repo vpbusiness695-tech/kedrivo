@@ -1,125 +1,5 @@
 {
  "articles": {
-  "3c579d115b6b132a": {
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
-   "published": 1796370752,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "3c579d115b6b132a",
-   "score": -0.38,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9caccbf09ff387d8": {
-   "title": "Bitcoin Falls on Mounting Encryption Security Concerns - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
-   "summary": "Bitcoin Falls on Mounting Encryption Security Concerns WSJ",
-   "published": 1796371080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "9caccbf09ff387d8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bf044e903db88604": {
-   "title": "Why Is Crypto Down Today: Market Value Falls Below $2 Trillion as Bitcoin Drops 9% - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkY1S0h4M0ZCaS12M2I2QVBMZ2tvVFhsRDIySGFOaFZHMjRSSUtVLVh3dkJxTVZnaEdSeHdUWXNuM1BPT0dvTFdSZHZFRGFnRTVpcGpPR0kzY0Via0xlNGNjOGZfZDhyMzRRSFFtTThZbnptWHRGeUxxdkVuQTRnd2Q2OVQ1SWo5Qk50aUJxaUdPN21wWjRJay1yMXhyRnY1RlA4RnBIbFFScG1DMUFEYXJRMFNLX1RoNUd3VnFUcjE?oc=5",
-   "summary": "Why Is Crypto Down Today: Market Value Falls Below $2 Trillion as Bitcoin Drops 9% Bitcoin Foundation",
-   "published": 1796371040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "bf044e903db88604",
-   "score": -0.891,
-   "words": [
-    "down",
-    "drops",
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e0ed989a7aa1ff1": {
-   "title": "Can a quantum-safe blockchain still depend on a vulnerable bridge? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlpsMUE3eXFUaXFscExSenEyNnJZZXRBY0RCYmF1Y0N2cEhkb0VUMmlMbTh6MDVPT1FnUVZQU01Dd3VNX202cXFmQ1dIN0pxRnJ0Wk5WaWFSSExEdWZkQ3h5WTUzdkhOcndkOWtudEJDOHBEZGtUaFJtZzhMNnBNdE0yN29hZ3MyWmZodnIwQQ?oc=5",
-   "summary": "Can a quantum-safe blockchain still depend on a vulnerable bridge? Crypto News",
-   "published": 1796370840,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "8e0ed989a7aa1ff1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90178a9185309a59": {
-   "title": "XRP Price Forecast: Yearly low for XRP as Ripple CEO Garlinghouse discusses quantum threats - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOHJlVE5KVlp3TDJ5TFVJNmwxTGVrNEwxQjl5UHU5cFZRd3RLbFZrTERuTVJqUzhuQUNPOW90NUs5bFNCNVVBZHdLbHVVLTVxU1BTSGN5UGtobV81aEJJNGk5OEptUEJLaWN5cHJ3NTR2c05FRVhlNDdFekpiYWFEODM3NTVzTjFJeVBVc2VZdGJmTUtmTHpyVjNtWHZEclZMamFpSFBwcmdma1ZFLUt3cmtqNXRwYUpTNVdCLVd0aWN3Y3VMa29qTVFVYVVhOWxGOUJjM0ZkOGd6cFZ5MFRNTWV2SFBLdkxLLTV5SURzOA?oc=5",
-   "summary": "XRP Price Forecast: Yearly low for XRP as Ripple CEO Garlinghouse discusses quantum threats www.tmgm.com",
-   "published": 1796370721,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "90178a9185309a59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "667d53e5f047e2a2": {
-   "title": "Ripple CEO Says Quantum Threat Is Real, Accelerates XRP Security Roadmap to 2027 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjhBcjd3WFRCR0hYX3lvUXQ4ck1MNnNSbnBvZG5TUVZkS0FBejBCRTAtUzNOQ1YyS0IzRTk5QXlJRGNuOERZRF9XTlRTY0V4MmZETDM4c3BxWlUtblM1LVlwSVNFcVVtcFo2dTlIV3I4S21yR2NweGgyRS1JRWRrb2dGNGpyeVlHdEs4Z2wya0xHRUpmNkZNRW10eTJNNjFkVXhNYWM0V1k?oc=5",
-   "summary": "Ripple CEO Says Quantum Threat Is Real, Accelerates XRP Security Roadmap to 2027 FinanceFeeds",
-   "published": 1796370839,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "667d53e5f047e2a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a5c3615ae12b27e": {
    "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
    "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
@@ -2410,27 +2290,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6010732fec330959": {
-   "title": "Outflows From Spot Bitcoin ETFs Exceeded $715 Million — The Highest Level Since May 2026 - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDd5aDhBdE1YVkNlS0NMQzd2UDJiS2dUdkNHMTl5VnJ6NTVfQVpITXVGd01QbEctYmpOckZXZ3h6VmdiVzV3TmJKX1FBUWI1NUlwRGZGUHNtanNPMTFkT2kzdEhMS2k4REdDbFJOZjYwMUg5YXdxY1I5eXp5N2pjZHZDbnZfRjZlWjhNblNpd0lZZmwyNDY4NlBscGk5Y3JxN2RlWExYRkRKU0tZeWVQWg?oc=5",
-   "summary": "Outflows From Spot Bitcoin ETFs Exceeded $715 Million — The Highest Level Since May 2026 Incrypted",
-   "published": 1796370806,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796381461,
-   "id": "6010732fec330959",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3e028b67501b88a5": {
    "title": "Grok AI Predicts Solana Reversal to $181 by 2027 - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95MFpuVDlzM1JiX1RQdndCWWo0RDZtbWRucmVnSWNzc29pLUMzV3p2X3oxWUZOQXFKTy1Sbk45eGRHSldRWXFmNTFoeWhPekVvVUdQYmVNUHpoRDY1S09NTmVRRFJSZVpoamRoVmIxT2Vucmw3V0lKMw?oc=5",
@@ -2701,26 +2560,6 @@
    "score": 0.537,
    "words": [
     "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d5281baf6bec6ee3": {
-   "title": "Trump urges Fed rate cuts despite strong US jobs market - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXp4RnJIdVVlZC1OZl9XN2RmZnJzajU5c01Ha1FlUFZkUXhQU3U2TlJUT2xYS0tRS1I2YWY4TzdNcW9tdTJ6ajhJYkNvQ0oxVjI4a0cydFFEcThtbjFxYllKVnB6ZmM3RWVodzlXMmY5dzh0ZE5ka2VTams1ZWkzQ3VfemxlVzdkWThfb2VFcDNleVZ5YldTN0ktYnNodUhCTzZIRGRUaUxVQ0VSY2xaOEJoM1MyaGZPMnVwUlZ1RTNHTnV4ZWlXV0JoallKa2F2cjJOVXEwUFc3QXlRV1HSAeMBQVVfeXFMTlM1NEw4Nl84czdlSjRXWGkyTGdVVFRCM216Mlk5V0JPOUtCMVNlQUtKQ2xZb0FtNThFV3VMT2pWTFhMZGlQOWcwNThkamFFU3NKQlVGdXlUSUV6REswTzZzY2RiOEwtbmxIVGdmcjNoNDFhQ3p1V3lNMXJZbTJTRVpfVlJ0X1FqSnc5VTRfcTUzMnhfcDd0ZGZtQ3JtRnd5UnJCOUdkWWJNcTVoTHNsdVBvVldwY2JwMFNTZi0wdVVqSUFRejZTbDRXaVlxNXJyaV9ESmJIR1M2VEx3SVpSLU5RVTg?oc=5",
-   "summary": "Trump urges Fed rate cuts despite strong US jobs market The Economic Times",
-   "published": 1796371079,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382094,
-   "id": "d5281baf6bec6ee3",
-   "score": 0.918,
-   "words": [
-    "rate cuts",
-    "strong"
    ],
    "coins": [],
    "macro": true,
@@ -28202,7 +28041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "8bcf24ffab0c0c89": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
@@ -32461,7 +32300,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "0dc2dbf229127d8d": {
    "title": "Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper",
@@ -32806,7 +32645,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "a2a9146acd2318a8": {
    "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News - Moomoo",
@@ -35397,7 +35236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "40bf112ea4560590": {
    "title": "Virtune Staked Ethereum ETP (SE0020541639.SG) Seasonal returns chart - Yahoo Finance UK",
@@ -35540,7 +35379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "a7164a94aa533f48": {
    "title": "Could XRP Fall Below 50 Cents? ChatGPT, Claude AI and Grok Weigh In - 24/7 Wall St.",
@@ -37647,7 +37486,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3ada0435c0ca342a": {
    "title": "JusToken Completes $10 Million Series A Funding, with Ripple and Visa Participating - KuCoin",
@@ -39789,7 +39628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1260f8a32f89fe36": {
    "title": "Solana DeFi sees $33M liquidations amid market selloff - Crypto Briefing",
@@ -48741,7 +48580,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "68413ef28149f6e8": {
    "title": "Crypto Market Cap Falls 2.36% as Liquidations Reach $696.8 Million - www.tokenpost.com",
@@ -48935,7 +48774,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6dea1076426973d0": {
    "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
@@ -49434,7 +49273,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9c55a003d9254084": {
    "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
@@ -49945,6 +49784,84 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "73b2a86ec8519d75": {
+   "title": "Onchain data suggests Kyle Samani sold 157,542 SOL through FalconX, while SOL trades below key technical levels. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW9ZUWx6TUc3ai11RG5xcC1lODN3d09ocmNuaXlENkFzUngyWkdaSzZWUFZnNXlENEpPQXdQZmthaGpjTnB0Q1F6cFFtQ1ZwV0xud09pWXl2QlRSSEVmWG4xYk94dXhNLTFyUXZiMF9jeXVMNko1ODhSUnpYX2twUmtsSEtWaHpPQUI3Z1ZWNjBzS0Jkc3Jn?oc=5",
+   "summary": "Onchain data suggests Kyle Samani sold 157,542 SOL through FalconX, while SOL trades below key technical levels. Pluang",
+   "published": 1796506561,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796543995,
+   "id": "73b2a86ec8519d75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dcbca680860f199": {
+   "title": "NAKA Rises 11.01% in One Hour as Bitcoin, Ether Decline - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xd0lPdTZEb0loS1JrMDdQQ3lSSmRxR2FDYXlzSG9uNjBJdDZBU0FDN2t2NE5NeV82ZGRCd3RuQ1ZERjI1YTVpcGJDcTlLa1FobVBTZndTZGhWUQ?oc=5",
+   "summary": "NAKA Rises 11.01% in One Hour as Bitcoin, Ether Decline www.tokenpost.com",
+   "published": 1796533533,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796543995,
+   "id": "7dcbca680860f199",
+   "score": 0.0,
+   "words": [
+    "decline",
+    "rises"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10823d5b44b465c9": {
+   "title": "Gold prices recovered more than 6% in the week, Fed's decision will orient the market - Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVDV3Y2dMYTdydjJ0OHVBMldiMno1NFExTDFqcFhuWWViUGM3dG1JeU5RQTZMUF93Z201YVY1ZTIzRlhJTlVpbVZhNU9fYktpXzV4c2NPT1pnM3Zab01FdU9Qa0xmLTBNQmgyV2l1MDROMHV1X3ZYX09PSzFfVG14clBwXzZqWWJJcy1PMkhvZTFpX3ZMMHl5eFJ1V3ZKcEVjRVhMWEVNTU52WC10cmpXczVIeUh0RTVCTk91T0JvRGxKNkVJWjN3aA?oc=5",
+   "summary": "Gold prices recovered more than 6% in the week, Fed's decision will orient the market Laodong.vn",
+   "published": 1796543167,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796543995,
+   "id": "10823d5b44b465c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1729659993d1c4f7": {
+   "title": "Trump humiliated as Federal Reserve expected to raise interest rates - TAG24 NEWS USA INC",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEZra3V6M1pPbnBsQlc3TWJyMC1yYWFMLWYwejZXMnVDLUxmQ2R2ZG9NMXliM2NEa3dsbUtDS0ZTS2M0ekhjZ2g4b2xnZWhXcW1tNVFuTGg5RGFmNnVMNTJ2OE9PQzlzdUUwNXByYzg2RU1wRllsNnhzQTFNQkJTb0hHeE1USDkzc2xRNzAzb0hETVdwOFlTVGVIb1ZNSk9QMTdpcUNpSWZXdVRFRnV0U3hHeHg1bUVzcjBhNElEb2tWalVMcDU5dlJ3NERKQdIB0wFBVV95cUxQYl9vcjdsX3psR2xtTkxtYTN2OEJNRG16ajlHTjRYU3o5ZFF4bjh0YWtiTEJBMm1LYktCN0F5dklMSTROdkFxay1MbWg3Z2V1TjZ2STdJaHhEZU5KcDlLbWRiMXhjdEl2bUhueERSRTZNMVQ0c0NYQk5fSEZDd0VYR2NaSUY4dmRqZDFNUTd1bzJRYWM3cW1aeU5hZVpxc0hMQVJ2VVJUelhxdXd6X0JtMlUtMWp6bjZ0M0dOY1U4cEhmdnU1LUczbE5SR1RBSi15UHdr?oc=5",
+   "summary": "Trump humiliated as Federal Reserve expected to raise interest rates TAG24 NEWS USA INC",
+   "published": 1796543516,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796543995,
+   "id": "1729659993d1c4f7",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
