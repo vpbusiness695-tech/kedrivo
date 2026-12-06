@@ -16,15 +16,15 @@
    "risk_usd": 10.7,
    "notional": 289.83,
    "entry_ts": 1796505068,
-   "checked": 1796528457,
+   "checked": 1796529058,
    "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.2,
-   "last_price": 44283.9,
+   "unrealized": -6.53,
+   "last_price": 44184.7,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -3758,14 +3758,14 @@
   ],
   [
    1796528457,
-   2430.66
+   2431.33
   ]
  ],
  "next_id": 54,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796527862,
-  2429.41
+  1796529058,
+  2431.33
  ]
 }
