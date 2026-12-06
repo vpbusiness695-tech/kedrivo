@@ -16,15 +16,15 @@
    "risk_usd": 12.01,
    "notional": 575.78,
    "entry_ts": 1796566256,
-   "checked": 1796596273,
+   "checked": 1796596861,
    "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.1,
-   "last_price": 0.7698,
+   "unrealized": -2.3,
+   "last_price": 0.7666,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 12.01,
    "notional": 643.72,
    "entry_ts": 1796586651,
-   "checked": 1796596273,
+   "checked": 1796596861,
    "reason": "„Chainlink gains ground as oversold conditions limit further selling - Traders Union“; sentiment LINK −0,09 (4 zpráv za 24 h); trend: cena 7,550 $ nad 50h průměrem 7,401 $; RSI 14: 56",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.16,
-   "last_price": 7.53,
+   "unrealized": -7.02,
+   "last_price": 7.473,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -4249,14 +4249,14 @@
   ],
   [
    1796596273,
-   2503.06
+   2495.8
   ]
  ],
  "next_id": 61,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796595656,
-  2504.57
+  1796596861,
+  2495.8
  ]
 }
