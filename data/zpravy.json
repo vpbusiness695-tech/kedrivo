@@ -17,65 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e47c51b3bd611fa8": {
-   "title": "FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
-   "link": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
-   "summary": "The order’s terms are unchanged. MEXC says its services are operating normally and it will keep working with the agency with help from US counsel.",
-   "published": 1796426367,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796427078,
-   "id": "e47c51b3bd611fa8",
-   "score": -0.291,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "562b5f77f1b8a4d3": {
-   "title": "BNB Jenner hard fork on December 8: what changes - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVXVOemF5LWhfdE01V2V5UlAwR01aNmJsVzNjcHlrY2NDQmhyMC01YUN3VmFGM3BOeExoeWFGcjhrTko2SURsTzVKN0M1MnZJY1VBWXpWX281eUNmZVQ1OTdCT1hCSFhVT2c?oc=5",
-   "summary": "BNB Jenner hard fork on December 8: what changes CryptoTicker.io",
-   "published": 1796426106,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796427078,
-   "id": "562b5f77f1b8a4d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4fd67d0b166b8c35": {
-   "title": "Dogecoin or Shiba Inu: Which Meme Coin Faces the Tougher Road Back to Its All-Time High? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjJuSkRLSy1OUW5WNTJBU2lsRU0zUTdpS3Q3SF82d0RLV0lpVWxoY3p4YWsxSXpKZ2JGcThaeExhM2R6VkkxWjBtelpRcGFpNHJFSFJRTDl0eUZRcWIydGR6dzhRZFFCWld5ZTZHa3EtUkQ3MXBqMXE4d0FCWDBhRU9KbUNfajJrQzNjUldZWllqUXlQd3BXcGlTcWpnVDJWd0drMWxJNEdNRXBtLUg3V0stNlJFN2hReWo1R2dNLUpsRnlhbGc3ajUzUG1NaEFJV3oxeWNNZGhraXJHSmc?oc=5",
-   "summary": "Dogecoin or Shiba Inu: Which Meme Coin Faces the Tougher Road Back to Its All-Time High? 24/7 Wall St.",
-   "published": 1796426220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796427078,
-   "id": "4fd67d0b166b8c35",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f71e59d060a584e0": {
    "title": "Kraken parent Payward applies to OCC for national trust bank charter - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hR1ZaZW9rSjNqYVA0N1dUd2pGb3Jja0NoRmMxMUFRZThObXQya1dQSlhvcjNJZDhXWFFnSGlpNWYtU3JKS1gxZkMtei1BeF9VR1Bsbm1hbWNCSlZlVXd6SWtHN0ZraFoxTERBT1ZOVXNxcGxZcVlXZG5YNDU?oc=5",
@@ -131,25 +72,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df0f2a37110ba348": {
-   "title": "Chainlink Labs Urges CFTC to Address Oracles in Market Framework - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kVEVlYnRkRmk1M0dfTklXcmppMEFjMzEwalUzZnBEemwtVHNhZFFNSkRvekYyWjQ3blNHTDlVMjduUEN5RkJPOGhGckdFb2hyMmJLOW5BRm1WUVE?oc=5",
-   "summary": "Chainlink Labs Urges CFTC to Address Oracles in Market Framework www.tokenpost.com",
-   "published": 1796426149,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "df0f2a37110ba348",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9d2bfd492a7ceb6b": {
    "title": "Kraken Parent Payward Wins Conditional US Approval for National Trust Bank, Expanding Institutional Custody - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CbjJxUkRzMGFwRFdYN3Fjb1RyZXVYNFdsdzhKR2QtbFFwS1oyWWUyMFFINGRYbVlnVjJsUDFSVldtYi1tUDlKck0wanhJMm5TYXRQdQ?oc=5",
@@ -165,23 +87,6 @@
     "institutional",
     "wins"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e460a5d643505f12": {
-   "title": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmFoN3dWbVdWMF9SakxOSV9OZ2F1MUtJTUNheE9TT0RoVG5CaHI1NFp1OS1DQ1dtNHFmU3U5bkptQy1GY3hWeEgtd3RQSnprQTd1NGZvZ1RROWR2S0JnSEdnZ18tTEF2bk1sVUZERXZlcVE4NXdSOWNCdHIzd05rQ3BJbFZyVGU0YV83MkdvODA2eng3V0FTTnhUNDA0X29ZODhnR3FLWlZmQnZxdmhCaV93S2ZwTnRyblRpa29sSExmOTJGdDdn?oc=5",
-   "summary": "Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. The Motley Fool",
-   "published": 1796426102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796427654,
-   "id": "e460a5d643505f12",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1191,23 +1096,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d90dfc9be798d399": {
-   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnhhVHlZakdEdUFCUl9fSFJtSU1fVkdrQ0pSaHRhWEt5M05ia3QzUEVpMzZya1dYSzBLcFplVnlSU2VzMzlVRE4wYi1NVEgzemJEVld1WWdqZTM4Sk81UTJPY3d3aDRvMTZuWVlEREVva19OOUpwNzhKR20tOVhoWDVKVlh5OEpmMTJyVUVSS2syb1NCWGVVSHlfOFBxV28?oc=5",
-   "summary": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs Yahoo Finance",
-   "published": 1796426390,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796434863,
-   "id": "d90dfc9be798d399",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25727,7 +25615,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "76c2cbeddccdf783": {
    "title": "US Federal Reserve expected to raise rates by 25 basis points to combat inflation - TRT World",
@@ -43667,6 +43555,97 @@
    "kind": "makro",
    "first_seen": 1796598659,
    "id": "56c7a4619941b030",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c39b0af726328e7": {
+   "title": "Outlook for Bitcoin and oil prices after major market swings - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU1Tc0pyZkYxcU9jaHZYLThHM2M3SVdXdGdYVldraWIyd1h3TGlKdUVYTmd1RHFfMjJjNnY1c29pdFdVUDZhdk10V0NzY1JSMDd4VmNqeDcxdlYxZkRFbEFwMVItVVhkaW9VemtpVGVVZ1lSckt2a1RiaXlmR2txSk9mLUR2LWZVdWVZ?oc=5",
+   "summary": "Outlook for Bitcoin and oil prices after major market swings Ticker News",
+   "published": 1796598751,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796599259,
+   "id": "4c39b0af726328e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "385efe567084e08a": {
+   "title": "Dogecoin Leads Five Crypto Markets With 12.73% Open-Interest Gain - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3cHh4dWlyTXlfbEZpQmJZZ1ZybmI1ODJIN3dWeE4ycmo3ekJoTUNMa0xKTmRtelNhSC16cElCdlJsZ2hqMUxLVlV5WWJqY3kzNm80M1ZqcHdaQQ?oc=5",
+   "summary": "Dogecoin Leads Five Crypto Markets With 12.73% Open-Interest Gain www.tokenpost.com",
+   "published": 1796598410,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796599259,
+   "id": "385efe567084e08a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f02995f4f389fa8": {
+   "title": "French DeFi Liability Plan Risks Pushing Users Off Licensed Platforms - Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3NZNlpsNGE1cngwZENmeTRmTmJSVU9OYkcxMm9aVjFNUHlmQnRlTHNyMHpndlJSQ2Z6b2pMeW5IZ3l6N2xOdnoxYVpVVTUzQkFDa3RyRDVMVmROWDR0TVN4aXdOaTRFU2czV0h2RF9NSGhNeXBmcG5GWV9mWnB3RXBWTXJTT2ZPTVpiLUNMY2w2TWd1R21zanMzYmVQTTJSeUdETWhLTU9oR3dtdlRnX2ZB?oc=5",
+   "summary": "French DeFi Liability Plan Risks Pushing Users Off Licensed Platforms Dosya Haber",
+   "published": 1796581688,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796599259,
+   "id": "0f02995f4f389fa8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7881c4daabcaa66": {
+   "title": "US Stocks Lose Nearly $1 Trillion as Nvidia, AMD and Broadcom Plunge on OpenAI Revenue Concerns - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZmlaOGJQX096TXJweDk5aVNhYUJoZmp2cENHeE91N0FBYVczaDR1STBrQTI0Z2s2ckJyN2dOUmdfdERUU0htQkJjUGVRU2RvaXhrRTlhNU9aT1RCVnhSdEhIdUJTc1hmTjhmMXF2NHJmRjF3cERnTGpEdWdVM1c2ZlZOV1Q2SnRrWlpHRm84NFNnWndvV3VMMUNXLTltaEdJcTk4SDZDZVhqUWNQaElsbDVLeVI1TTF2Y2d1b3p4MU1UQ0xaZGpLbTE4QmhiUUlRZzdJLVpaMVpvQQ?oc=5",
+   "summary": "US Stocks Lose Nearly $1 Trillion as Nvidia, AMD and Broadcom Plunge on OpenAI Revenue Concerns Crowdfund Insider",
+   "published": 1796593594,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796599259,
+   "id": "d7881c4daabcaa66",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfac9b3fd86ba8e2": {
+   "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
+   "summary": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data Fortune",
+   "published": 1796597700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796599259,
+   "id": "dfac9b3fd86ba8e2",
    "score": 0.0,
    "words": [],
    "coins": [],
