@@ -1,107 +1,5 @@
 {
  "articles": {
-  "1149c69cb2df1e98": {
-   "title": "Bitcoin Just Hit $50,000. Don't Let Fear Determine Your Next Investing Move. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeThaeUpJUnpBaFFYaHhDQ1ByMFNXMEdTN3F0OVNwYkVJdGVIYngzY3hOU3pVRm9lWDZtLVRaU3ZJQlhHTlNlRmFiSUw0MGllUl9ZSFBiNEVTclNla3YtWm1OUUotMGxKQy03OHJlYW1xQVk0YmdzZ2lJTGhhYzVkQ2pjakxfdEhHeGU4VV9pOGdXQ181a3N1bHF1LUV1bGIwZ3JRaDlBMVdtcmV3NEZBZU41R3FIbmgwSEVv?oc=5",
-   "summary": "Bitcoin Just Hit $50,000. Don't Let Fear Determine Your Next Investing Move. The Motley Fool",
-   "published": 1796416879,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "1149c69cb2df1e98",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "29ad484a8d5877de": {
-   "title": "High Point bitcoin mine could become AI data center. How much power would it use? - wfmynews2.com",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQb0hqaHFkRUVCcXROa1NaUDlhaUhSN0tPY25MazlTUUxHMEVwRjhBNUJNME5KU2tWcGJ4MzhJQlQwb3lJeUdIV1VRdWRfSzJRWHVkUlRiR2hvd2xCMTMyNWp0MzUzNThKTVl2cFBQa1NWUmJ4VFhXcXZqVGg5amJMcEhjTUs1UkNMYlprVXc0dWtMTERiV2lENzdYNzJVTWlwOUtCR09fbmdaal80eWFDWElha2VIYzREall1TGVWUm12N2RCVmw5UUJzTWZnSEEycUo0aklSNG1SMzluM2xNUVVPdDQ4VnhvdHU5SDdFTHYydlhrSm42bzNXckRKVjZTdVQ1M0ttOEdkZmVw?oc=5",
-   "summary": "High Point bitcoin mine could become AI data center. How much power would it use? wfmynews2.com",
-   "published": 1796416860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "29ad484a8d5877de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e392ccc2ad1c42a0": {
-   "title": "XRP Lost 10% To $0.76 As Bitcoin Falls Rapidly - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yZ3NZTVd6MXRNWWYzazh5blU5WHpNOUtkOV80N1BpTGJCWl8wVEZobzNWQ19iblktRkpqSGI1VzAtM0loRDNRSXhlM0tXRDJzdHN0TzFhTmN5MmFzRHE0MFVVd3BGb1E5SE9ENjZzTDdpa3pWMEZHTDFoaw?oc=5",
-   "summary": "XRP Lost 10% To $0.76 As Bitcoin Falls Rapidly MarketForces Africa",
-   "published": 1796417034,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "e392ccc2ad1c42a0",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b2686ad0c23419cc": {
-   "title": "Litecoin drops almost 7% after extended technical weakness and heavy selling - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYl9rUGxUWUVwaFdNd3kwVVVhckUyOXBNYXhwN3l2cm5TenNpVUhoekRkN3hfS1JDbkZ5TFhBTXFvdFZEMzNLTUdyZG1FWkJPZnpzQnREREl3ZUh0RE0zSmtLaEZpZFdWbDVnakpFYVZwTnhiV3pWWEs5SjExWTNZQkNXeWRuTVEtY1EzeTZ0OEdabW01ZEVCbThjcXpVLVc4NjFkTkJ3?oc=5",
-   "summary": "Litecoin drops almost 7% after extended technical weakness and heavy selling Traders Union",
-   "published": 1796417025,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "b2686ad0c23419cc",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9c4e583768140fb": {
-   "title": "What’s Behind Elon Musk’s “Your Bitcoin Is Safe” Notice - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BcS1weTlOb1pnVzNBbldLY2ZkcUhnTWplTVFBLVJJWlAtNEJad0JRMFVCUEwyXzY4eTJ0d0pKbU5YT2k4dmZFZmkzM3ZTMnR3dTFyck1xdUF3aGJEaTBRSEVNcGdsckxrTC1TNlFLbmwtZ01ZSkdaT1I2RGdIaXM?oc=5",
-   "summary": "What’s Behind Elon Musk’s “Your Bitcoin Is Safe” Notice DailyCoin",
-   "published": 1796417160,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "f9c4e583768140fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c3423da01473d214": {
    "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BMWRZUUtENnlwaTFlZFZoclRqaGtud1laUVFKekRxR2FVMS1Xc2JxeUxwMTMyb251aXRXMVk1N2FyazRGR2RzeXhLTmVKakg4SFptUnBsLTRlUQ?oc=5",
@@ -115,25 +13,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d08f4c73796088c": {
-   "title": "Mercado Bitcoin Targets Dec. 17 to Restore Bitcoin (BTC) Withdrawals - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oRm93WFR1TG9tU2Vkb1BMTEZiekFUNy1BZXphcEhUMXV1XzNsMml4ZXYwNVNLaDQzX2p3NzdqajlBd0g1RmdINGd1OEN3YzljTDU0MjFLVQ?oc=5",
-   "summary": "Mercado Bitcoin Targets Dec. 17 to Restore Bitcoin (BTC) Withdrawals Cryptonews.net",
-   "published": 1796417335,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796418095,
-   "id": "6d08f4c73796088c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -313,25 +192,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "1b1872ca42c4ff9b": {
-   "title": "Peso closes at weakest value since April 2025 as Fed rate hike looms - Mexico News Daily",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkx6SjdvSXBOcm5QWV92dzVjR05XZzF5MVZWRnUzQU5QQ3BqSFZQYnFaRXN5TUNraGtZeGpiVjJ0NDVReUFMWDAwU1d2UnlvQzlzdjBtazhwR0RTamgtaVJmTmFtWnFiaHFxbnUzTUw3ZXQzZzczWEF1WFVfTEoydkNwSjZJbmo3Y1BJQ09vbGlwbWhGM2JQek5wQWdXQQ?oc=5",
-   "summary": "Peso closes at weakest value since April 2025 as Fed rate hike looms Mexico News Daily",
-   "published": 1796417323,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796418660,
-   "id": "1b1872ca42c4ff9b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "f40ce8500e9f4136": {
    "title": "Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ROMWs4SHNnN1M4SWF5bHk4TDlYR0tER3hTNGRBSG1oTjFhUHM1ejZsamx3TE8wbWtLQkpoSjlnbG9IZXhjLVBFY3Q0M1BYVU04NDhPRVcxWVFsaTlsUnotdC04MHVvcVVMQm1ZZ3BpNzZiY0ZWTmdFUklJMmR2ZzljOE5hMzdVYVE?oc=5",
@@ -373,25 +233,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "d84d9726d4570e4b": {
-   "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears - The Information",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEhRamxNTzd0QVRudTJrM1g0em5Bd0prYVZyUFgtcDB5cUtEdG5nUXlUSnJWNEVUaTBsTVFiXzVmekRYWmlFNGF2ZktHQ0VfbmVVLS1SOVNQb1FCcWZtS1VDZlE1aEtqUEZpRGUyaEtQT3hPMjgwVWNHTkljSS1qVnZHLWpIbnM?oc=5",
-   "summary": "Bitcoin Fell Below $50,000 on Cybersecurity Fears The Information",
-   "published": 1796417100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796419256,
-   "id": "d84d9726d4570e4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "57cc4f470813f4fe": {
    "title": "Solana attracts institutional interest as memecoin era gives way to tokenized funds - Crypto Briefing",
@@ -729,25 +570,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "975b2a8fdae25d2b": {
-   "title": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTzJwU0Nhc2hLWUFtTGI5Smxvc29vMTdFdm11V1lHTnNGdWZCT1NVaFlxb3U0YUlGeGFiOV9oZ05BWllLTEZ3VjQ2X2VGVzBkRHRlVkNDQi1iM3FjXy0tYVo3WnNXaUdkRjhXbEpUeUtjMjZDNDFtLVFzUEMyakNoM1E2Rk1iaGFnVzdqWjNPREdvc1RMbzNzSkpPakNfZjkzNlFzVUp0dGEwcWZoTEhDQ0pB?oc=5",
-   "summary": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031 The Motley Fool",
-   "published": 1796417258,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "975b2a8fdae25d2b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1291,25 +1113,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "aa61acd312e84ce1": {
-   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
-   "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
-   "summary": "▶ Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796417433,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796422792,
-   "id": "aa61acd312e84ce1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f398020fac8c817f": {
    "title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
@@ -2246,31 +2049,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a2d87482d0d13f72": {
-   "title": "Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1JUdFVsUXFPUHdCUzlwNFpCUHJ1MkcxNndCRWhpM0xTR01qMFVUaEl6Q3c5SkoyQ0hYUFVhNlFnZGFzeEI4MzVrNXpfSWxNWEtMa3VYRFlRaDU4eXRJajFVWWpWN056ekFoaTdwZ1B6RWJDa1drVDV2RkRINFhiTlNyRGpYMEpYUTl6OUY0ZnlGMXc?oc=5",
-   "summary": "Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% Coinpaper",
-   "published": 1796417125,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796425294,
-   "id": "a2d87482d0d13f72",
-   "score": -0.891,
-   "words": [
-    "crashes",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "04f6f1efaf4ce96b": {
    "title": "Cardano (ADA) Drops 7.9% in One Hour to $0.1222, Down 14.25% Daily - www.tokenpost.com",
@@ -3484,25 +3262,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b773481083b8b8d2": {
-   "title": "Solana fell 3.51% in four hours to $65.14, exte... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTG93Qm8wczlReXU0cVptazJZclhMeHdKRjk5ZjVYSmpIV2JLODluNDRLNTdxSHpfR3g4VlFVU21wdHBmMTRkdV9HVHZpVnRBRERaNy12bG5Xd2dKZkQtN3JhNVh1UkQwbmpxUHdkb3JjVF9pV3hxakpUMA?oc=5",
-   "summary": "Solana fell 3.51% in four hours to $65.14, exte... Pluang",
-   "published": 1796417204,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796428889,
-   "id": "b773481083b8b8d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "2869009967c866ec": {
    "title": "Binance Coin Drops 7.08% in One Hour to $431 on Dec. 5 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSG14LS1xME4tNk10QlI0SS03bzJOSV8xaU41YjN0NGFHdnpPU2NmU2RaMW1BWGFIUlhOMUQ4Snh5b24zRWJTR1hzT3FsZWZLZHVFdWRCY1o2dw?oc=5",
@@ -4494,25 +4253,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "deba0ef102f9a1ad": {
-   "title": "Solana Foundation Executive: Tokenized RWAs Need Memecoins’ Market Education - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQk9UOW1MaG1QTVhLdGVGN1N4cDJCR2l6WXNuV1BpM1N4S0RMT19ta05mZjNWSGN5Mm52T1RsYTR4RHM4YjlNUHkzaGFMeXJnNmdKMnhPYVpuZi1pcFhFb0JmMGM4dDZLUklkWDFXeUNaUFN5MW9uaWVESWFmWndrcWZuZkE3M3EwQTVtSV9kWmM5RGJCcjU5aW56eEpwOWE2S1BNOThuRkRkV1l0b3R3cUVsdGwzeklwTUEwWmpNNEUwZzZwZWUzUWJESzNIZzdiSTZV?oc=5",
-   "summary": "Solana Foundation Executive: Tokenized RWAs Need Memecoins’ Market Education TradingView",
-   "published": 1796417445,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796434863,
-   "id": "deba0ef102f9a1ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -44952,7 +44692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b854a6af4eb98acb": {
    "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing",
@@ -45011,7 +44751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b1c9c52200ecbb02": {
    "title": "How Much Money Is Actually Tokenized on the XRP Ledger? - 24/7 Wall St.",
@@ -45099,6 +44839,163 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "13fdfd969ffbd19a": {
+   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+   "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+   "summary": "Espresso’s SegWit spend went through ordinary relay, and its 17-second laptop benchmark came from a separate test of the legacy design. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796589607,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "13fdfd969ffbd19a",
+   "score": -0.273,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94d415151c3f727c": {
+   "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
+   "summary": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? Yahoo Finance",
+   "published": 1796587200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "94d415151c3f727c",
+   "score": 0.97,
+   "words": [
+    "climbs",
+    "rate cut"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9d4d6f17ac6c1304": {
+   "title": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veTB6cFRoU0FhRmVTNm1xQ0thNzlQbDB6eDlobElxRy1uZElBUTlBTWo4YnBraHhqRXhMeHNPZDZ0QXI4c3JPLWVzNF90MGRIa1dranRIZkFGMlk?oc=5",
+   "summary": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound Cryptonews.net",
+   "published": 1796589815,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "9d4d6f17ac6c1304",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "371de9df6ca14712": {
+   "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTdxSXZyLVFGV2wtanllNW5GUTJQVGtkTFMyWW5lelYxdEpsZjRZOUFFTWtacGFzWGdZR1BmZjdIdTAwbVpoSGh3cUtHSFFTRmZ0X004NFkxTGVWWTZTbF9kM3BYaU9LOUl3Vmp4N1hMcV9rRGZvWlRKSnd3TnN1RA?oc=5",
+   "summary": "Bitcoin Core developers prioritize post-quantum signature proposals by January Crypto Briefing",
+   "published": 1796587890,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "371de9df6ca14712",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "34b5bc23ec79cbc1": {
+   "title": "Quant Network Issues No Quantum Threat Statement as QNT Remains an Ethereum ERC-20 Token - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpU2tXNUN1bDBNNDhFUjRaVGNGbDFnUjJRRVM5eUhzaTFDYzdweGV3ZndXMGZ4blh1TE1HcF8wYU1PVnllWklsUHFvSzJuaWp0WlVfUXFvWDduQQ?oc=5",
+   "summary": "Quant Network Issues No Quantum Threat Statement as QNT Remains an Ethereum ERC-20 Token Cryptonews.net",
+   "published": 1796589869,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "34b5bc23ec79cbc1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1db9b623f68af1b5": {
+   "title": "How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0RHam9IdnAwYTdDeWZYTERDWjIzZ1NnLXdISml3X3pKWkNuYWU2T0NUdUZsMUE5dl9OUk5rS0NkbGdRMTVJVUFLX0dfMUlqWmx3RktRekp6MUNvbW8wblVuendxMzJWWmNSZFNDUXctUGRHNTNHXzBpajU4WEcwM2ZtYVR4RDVmZzlLQndBa3paT2VJbFBkR0ZUNUVOdXFjblNYcTlqNTBYS3JPaEZYdjRkQTRnVUthQnhOdWhSQUQ3ZFJrWmZBXw?oc=5",
+   "summary": "How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep? 24/7 Wall St.",
+   "published": 1796589540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "1db9b623f68af1b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "566ab00aa779f734": {
+   "title": "ADA's Biggest One-Day Gain Since September Still Leaves It 96% Below Its Peak - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGFMeE9TanJ3MDVyNGtkN3pTTkVfRnUyZTFuS1lKelBISWV0UEZoZVRjU1pWVnlZclZtblR6ai1VVVpmLVdjaFYwV0lVQmNkRmc2SGNTODVsU0xoVTl0d180VjJWVlBTTHp5QXFCUzZvRTdhdHF3NGQtRWJIR0MxT3pabXhIdzkwRkhYNHpiZUlQQmhyaFNPSEFKQTlYbU5xRmt6Y1JHMWV0NFA0cHc?oc=5",
+   "summary": "ADA's Biggest One-Day Gain Since September Still Leaves It 96% Below Its Peak CryptoDaily",
+   "published": 1796580000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796590254,
+   "id": "566ab00aa779f734",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc132e51690afd88": {
+   "title": "TO Books, Inc. (500A.T) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ252WTVLZmx0UnhTdE03MFBndjV1UndnNFhoVzM5LVF4WDhCb2trYlV0UjN3anNFNnlna1FZTHR2Q0lUMkNRSkxFUWNSMkI3WjFGTjdDTWgxSmNF?oc=5",
+   "summary": "TO Books, Inc. (500A.T) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796576046,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796590254,
+   "id": "bc132e51690afd88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
