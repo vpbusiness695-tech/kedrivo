@@ -1,43 +1,5 @@
 {
  "articles": {
-  "8ce4ae552dd597ac": {
-   "title": "Ripple is accelerating plans to make XRP quantu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5FVVZHdWhZSVlCLWVDRThSbU9NN3Vxcjh3Q244eVkzUEhoV250R296QWdYcGY4TGl5dFc0cDRTWTFZQ3lmV3JqOHdXelJGOFNEOVFlR040ZjFJZ25KU3g1VTFoUTJMbDhLbzRRaWUySWJCeEN6MmZsNVM0UzJSTXNB?oc=5",
-   "summary": "Ripple is accelerating plans to make XRP quantu... Pluang",
-   "published": 1796363100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796363458,
-   "id": "8ce4ae552dd597ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "995372287e6440f2": {
-   "title": "Cardano Price Highlights Financial Progress as Midnight Expands Banking Access - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Cd2dkdUp2dnRTa2pwaEI3WkY0LXgxSlpTTWZma01KOUREMTl1cmZwWWtvX2ZyazJwRzRN?oc=5",
-   "summary": "Cardano Price Highlights Financial Progress as Midnight Expands Banking Access Howl.Link",
-   "published": 1796363025,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796363458,
-   "id": "995372287e6440f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a36786a582dd7faa": {
    "title": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jbC1jdFJ5MjcxaEhxNjJhNG5idjR1X055czhqOWc3NXV4NDdfOU5lR0txU2ZDVXdCN3FVdUk1WGtSTFdmNkptcXhnVmZTdC15VklhM2xwRThNZUVLazlkaXlsYkZQalFxc09tMUdTdmZPNDQzLUc4akVISQ?oc=5",
@@ -56,23 +18,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "24e8ac5140dbf846": {
-   "title": "Starknet Price Prediction: What Next After the 30.88% STRK Gain? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xU0NQWWRyX0RJTWpMMGloRV93bFRaZ08wNjVVOEhITFQ2d1ZBR1NqSkdDWnZhTFVhUVg0ZXlDR3FOM2NTcElnUjBXZVYyUEI3Znd6d1RBdWYwdHhHOElLOGp6Z0pXUQ?oc=5",
-   "summary": "Starknet Price Prediction: What Next After the 30.88% STRK Gain? CoinGabbar",
-   "published": 1796363280,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796364082,
-   "id": "24e8ac5140dbf846",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -210,28 +155,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e1fa8839acde6a90": {
-   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Norwalk Hour",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0xDTFRFeVVENFRHYVlGRDJzUDJIR1EzclM1QjJUUGZkbUtOV0RLMDhsdDVVQ2VveTZQdUhWc0ZMT1BPSGpTVFhqR3ZfVENGVkt5c0xMOXdtb3FZYlh3MG5IbnFOa1Zja1p6R0htY0hac1JsNHo1OUJiNXZSWXdlS1VmNldDV0g2dXFuaEZ0M015dk9Lb1hLVlRBbHNwVVd0dkZzSg?oc=5",
-   "summary": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low Norwalk Hour",
-   "published": 1796362940,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796364654,
-   "id": "e1fa8839acde6a90",
-   "score": -0.918,
-   "words": [
-    "fall",
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ea76324fee0a4323": {
    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
@@ -6743,23 +6666,6 @@
    "kind": "trhy",
    "first_seen": 1796388500,
    "id": "4024e9bb3d124a88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e2827ede534a449": {
-   "title": "Gold slips as sturdy dollar reinforces pressure ahead of U.S. jobs data - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmNKd1VkYnpiVFotazVUMW1KNEZkUEdmOUdadnV4R0JoM0ZCalBaelpqdTZPX2VQLTlqWnBBUkFrOXMzWW9sQU1YQ0c1R1RhcW5BREo5eGt1eUFQMWYzM0c0Nzl2N2RQczE5MEhNMUlNOEhuU2lfeUhLV1Z6OUMwTFNDTkVnRU93T29HUmx5d3BuX0HSAZgBQVVfeXFMT1hGUE5SLVJVQjh4eGFYczFrT0x4NzRyNGhSSVJxM1dTMHFaYzlLRERaT1o4bkJDVGNMdVJObzJWcHFEbndybVkwMmg2VGJfcXVKQmMxR3dzbGdRWGNuVVU0MnJlaWlNdTRqYWpzVVZ5bDdXaGRLZjNqU3ZpQzBaUlJGcWNoZTR5WW9iREZwZWxTNTV2UmtER3Q?oc=5",
-   "summary": "Gold slips as sturdy dollar reinforces pressure ahead of U.S. jobs data CNBC",
-   "published": 1796362918,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796388500,
-   "id": "1e2827ede534a449",
    "score": 0.0,
    "words": [],
    "coins": [],
