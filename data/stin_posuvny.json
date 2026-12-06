@@ -16,15 +16,15 @@
    "risk_usd": 12.01,
    "notional": 575.78,
    "entry_ts": 1796566256,
-   "checked": 1796578680,
+   "checked": 1796579459,
    "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.31,
-   "last_price": 0.7781,
+   "unrealized": 2.27,
+   "last_price": 0.7727,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -4177,6 +4177,10 @@
   [
    1796575251,
    2511.43
+  ],
+  [
+   1796579459,
+   2507.39
   ]
  ],
  "next_id": 60,
