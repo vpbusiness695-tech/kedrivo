@@ -1,46 +1,5 @@
 {
  "articles": {
-  "04dfb7e6b6dc3f10": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNREJKQkJiS3NGRDZmWURoMGwxQ1dYYWNOemZKcmhVUUNvQzBaWkNFQTd2QWtIbmZWSkFBN1ZDT09OMnVLVWRtRkRHZDZ0MmZYdkQyX2tqclRmLTBQMlBiaFAwUzJsM2NjemtMLVhkZ05keWxrYXZmcFJtRUJGTlZzVW5ST2w5by1VTnN3WUVHc2c0RkJmZEJKQnBrYTNCUFFWX2IwMGo4anRiX1pwS0tGT3doQjJ3ckwzcnhwRWRqWFRYbHV4ZlpReEtxWkUxUEFmQWdqeWY3TjZsb20tX2J5WUxsQlF0d2w2dkQ5TWl4Q1QzQzhlLVZzYXNYc0FuTmtFeE51aUdNMzhUVnJPaEhTN3h5STBTRk1pamt6MDVKS0dJa1lJX1kyN2hJcVB0SENo?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 www.tmgm.com",
-   "published": 1796356481,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796356894,
-   "id": "04dfb7e6b6dc3f10",
-   "score": -0.905,
-   "words": [
-    "drops",
-    "sinks"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "8304d536fc9279af": {
-   "title": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwS0t0SkVLZXNRYnc0MzZwZTdZbzM2c21PUFlxdUFFOVlEdUx5M0pyVGZJMWtJaFRUR3JjdXFzcV8xcmdZa0NYMWpPeGRVYmRfZXFGUHV0Tm5udGp4b2lmYkhVZlR1YmwyTm8tbEFIN2F5REFpaU1KOQ?oc=5",
-   "summary": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK CryptoRank",
-   "published": 1796356879,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796357457,
-   "id": "8304d536fc9279af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "37ec3ae1f3a8b71a": {
    "title": "XRP price at Dec 4, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFNOd0tCM2RiZGN2NFVOMFZDZGozRGhWOUFwM2laVldFR3Q2RUNGZk9PbHplV3dqX0lKMTI3aVpxN2h5QTIyNld3ZHU4ZlNNODVMWWtBb0VFS2ZRWmp4bkJQNjU3RGR5Q1k4SVltWU44RTBmT01IeWY2NkRucmdvRzU5TF94ZnVmTmJjT1pNZHdyVDhpOEZ1RWtYTTZzV3lBWlp2T0VfM3hnRXVUaHc?oc=5",
@@ -60,27 +19,6 @@
    "big": false,
    "cluster_size": 24
   },
-  "965fbb28e651f389": {
-   "title": "BNB Chain Maps Four-Phase Quantum Security Upgrade For BSC - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMjZtc2dxWHVPOTNMZUpJeWllNzY2SmZhcW9TcnliVjhDSXAxYlB2VFhJQU14SzRER1lyZFQ3c3ZNdGtFSnY0UWVqQXJaMFMzM2oyOGRDTUl1ZUxERzBiY2d6MmxWMmtRQ3RuakI2SkpLb2ppckxhNF9R?oc=5",
-   "summary": "BNB Chain Maps Four-Phase Quantum Security Upgrade For BSC TronWeekly",
-   "published": 1796356800,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796357457,
-   "id": "965fbb28e651f389",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3bbcb756c11427b6": {
    "title": "Dogecoin price on Dec 4, 2026 at 12am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWGF4TTZiWS1IZm0tOGVMVTZXYlp3SmhKTlJpNG5NSEVWSWZYOE9yZ3lscjhqSFpjel9xMmZKUWJyamdwZlJmUEFNYkNnQXZtckJPTnhLZXJZLVJlalZjbGdWRDVlaWxTNkEwdnNYTVZLTXUxSmo1UER0YzVDRnM1b05teUlWaTg2cjRBNDJFZGFxM3dXWTJBSGN6WmNFQlU1aWNBZThLTjJkMjh2eXc0bUtZclY?oc=5",
@@ -99,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "447b178f0a6fd16a": {
-   "title": "Litecoin is trading below a major level – $39.50 is LTC’s last support - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVZJalFtaHFZUE0zSVFnLUtxOUxFbXdocEtKUmdZRFBZTk9ia1NBZGJkeFRvbE10LTVEWlVDWjFXMVplYmhaRl9MYkdqLXlNLTJCb3VUTXZYbEpfd3psVVpqVG5FVlNBMTF1bHVFcFVpZDdsUkpadEotWWRjYzIyY2JBUWRNYXFCVlVDWHlaR3JnaTQ?oc=5",
-   "summary": "Litecoin is trading below a major level – $39.50 is LTC’s last support AMBCrypto",
-   "published": 1796356841,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796357457,
-   "id": "447b178f0a6fd16a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "430818fac7dc4999": {
    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
@@ -280,25 +199,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ada280c678008223": {
-   "title": "Ripple CEO Makes XRP Quantum Security a Top Priority for 2027 - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MnlFSG15c1NHdjlkYndaNzg1dlp6SFpTVlRQU0wtWDZmRVREelM3WW8zX01UbjQtaFU1S21rRjBCMjE3SGxDZkNKenZSODNwNTRxMlFhVUs4eGc2WXNDNS1PMTZ4QTJZcUJkSDFNSHVrQWE0ZFE?oc=5",
-   "summary": "Ripple CEO Makes XRP Quantum Security a Top Priority for 2027 Cryptopolitan",
-   "published": 1796356301,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "ada280c678008223",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e204aa79674c21a2": {
    "title": "Wall Street Banks Bullish on 2027 U.S. Treasuries; Goldman Sachs Sees 10-Year Yield Falling to 4.6% - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JZzAyVlZwV2Fmanlwd2o4WTVpZmNGY0VQZ29kS3NmMjdPRGF5cHF3RXRack1LRzc3SUtKLUdXRXVlSFhXZ2dHWkdiVGljdjBFOHU0UldNU1ZnWmdmTjZQUlRFR1kwNWQzS1p0N01XS3pZWjMycUE?oc=5",
@@ -340,28 +240,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "cfa2889133a76215": {
-   "title": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2xPaFlUOG1YUjczZDVwd0pMcFdNSWt4UDFGZzhYNEE5RGNGR0FpY3VxTEdsckJPTjd4X1hrdW9nUURLVTVxczg3Q1Jma0hGQVk4MFhtVld1d3dmNnc5cXd6MFFGOFlVWlF5RVFsTG16Y3FYVDNNZXdLYVRfanE4MjdRb3labXEwTlBwNVFVUVQ1RmFHQXVWZzY0bGNlZTJ5bG1uSXF5MA?oc=5",
-   "summary": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell The Motley Fool",
-   "published": 1796356699,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796359261,
-   "id": "cfa2889133a76215",
-   "score": -0.947,
-   "words": [
-    "plunge",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b2329e742ecf727b": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Motley Fool",
@@ -1720,25 +1598,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ba2e7fd9787637dd": {
-   "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUgtblZrMUZyWlotQnJQOEM4VUNWaVZTM2dQa3BPZ2JSdk1EYm1lbHpmZ1hUZHU3U29iNzFBYXV2WW0tSUxRemEwNVkyS0xoZGdxNkdhbnJVVnpzUUJfVDJFQXlYUG5taW55R1RhdXFMdE5RX1N2MjZTaGY0MDZMSkJCdVZTSGxfZWV5Mmc3ZjJFaGZEdHVsUWl4WnoyS2dkMHJEMjczNmI5dm5hc1pRZkdn0gGyAUFVX3lxTE4tSC1uVmsxRnJaWi1CclA4QzhVQ1ZpVlMzZ1BrcE9nYlJ2TURibWVsemZnWFRkdTdTb2I3MUFhdXZZbS1JTFF6YTA1WTJLTGhkZ3E2R2FuclVWenNRQl9UMkVBeVhQbm1pbnlHVGF1cUx0TlFfU3YyNlNoZjQwNkxKQkJ1VlNIbF9lZXkyZzdmMkVoZkR0dWxRaXhaejJLZ2QwckQyNzM2Yjl2bmFzWlFmR2c?oc=5",
-   "summary": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 Coinpedia",
-   "published": 1796356594,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "ba2e7fd9787637dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e13ab7d36d5f4543": {
    "title": "Ripple Moves XRP Post-Quantum Upgrade Forward to 2027; CEO Says 2028 'Won't Be Soon Enough' - BigGo Finance",
@@ -45640,7 +45499,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5f4a6c15f612d5e8": {
    "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Globe and Mail",
@@ -46206,7 +46065,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "8d51166f0471d92f": {
    "title": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash - Yahoo Finance",
@@ -49911,7 +49770,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "659e4ce17142892e": {
    "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster - New York Post",
@@ -50280,7 +50139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "7bf083fae9a503c1": {
    "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
@@ -50498,7 +50357,180 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 3
+  },
+  "2f1d8000c4fd5d72": {
+   "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
+   "link": "https://bitcoinist.com/algorand-price-quantum-security/",
+   "summary": "Algorand has rallied nearly 50% in three days, bringing its quantum-resistant technology into focus. But how much of the network is actually protected?",
+   "published": 1796529122,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "2f1d8000c4fd5d72",
+   "score": 0.462,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edd73d117d18bdb9": {
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
+   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? Yahoo Finance",
+   "published": 1796528760,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "edd73d117d18bdb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "08c7e6e0957c6894": {
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RdWdTc2x3a1dpazdzQ1pKdXdLNjNHS2pfdzQzdWlEeERaQk5VVGJpamFzSUpUSTI2NUZWWXc3M1dlSk9Yc1d4OFNNTFltTVNhS2tKMDNBNTNTQU5fOS1TR05UdXd6M2p0MWZheVdmSTRRNXZfYkpEWUZLaU5jY1E?oc=5",
+   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? AOL.com",
+   "published": 1796528760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "08c7e6e0957c6894",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "173ec87fc2bb7f04": {
+   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm9lLXBqUmx2OG9HamtfTTJkeEdXcmUtU0Z2U0Y4MjF0RzM4aEN2VlVUZ2RteE0yME5ZTDlHQm5ic19GQ09BMURVQjhPamYzVmpHaFd0THE3YUNieXpLNEVrRElvRzFybUZiWVBXLUZwdEQ0QWNJaEFuTDBZMktDVkZYeVdlSERhdFF6NkUyOU1uTlZTUFhlU0lPZ1prME15QU44Z0hrcTM3MlJDUTM3c1h3aHcyZ05vSExMblU5S0dXNVd2Y2ltVkdVNUFCbTV3RVdISGpPQQ?oc=5",
+   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? The Globe and Mail",
+   "published": 1796528180,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "173ec87fc2bb7f04",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "606556594d633ce8": {
+   "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdEpQNW5TVzFxQU1na0lZbzk2clZEeFdLbjVhM2tkYzdHaGlZUFp2bUNOLUdKN3B4RnVSUmVqRS05b1dkYmVHNG9zVXNGX2NiUHFyM0JTVTBqdw?oc=5",
+   "summary": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump Cryptonews.net",
+   "published": 1796444914,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "606556594d633ce8",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85b1b9116efd780f": {
+   "title": "BNB (Binance Coin) Price Analysis – Entry, Support & Resistance Levels - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5weHprRk11a2o0Y2hyRk1TQlYwSFFtb1dXTWJ2ZWt3Z281T1Y3NG44ZjJ5WUd5cVJBVC1iM3lBRWRUVW9yQU9xY3B6WHVValVqMHFOTi1pczh1aGQ3TWhYNFpMc3g?oc=5",
+   "summary": "BNB (Binance Coin) Price Analysis – Entry, Support & Resistance Levels Binance",
+   "published": 1796473837,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796529683,
+   "id": "85b1b9116efd780f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebc192006b27847a": {
+   "title": "FinCEN Delays MEXC Transfer Restrictions to Jan. 9, 2027 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03UDRTemhPMUNWWXlJXzZqRFk3ZUtVZHNtSVJfMXZIeEpTVVBVYjJtMlktNVdTVEZIM25sSl9zZEV0NzRMcGVtQW94U1lHekc0dm9lYXZXUGEtaDg?oc=5",
+   "summary": "FinCEN Delays MEXC Transfer Restrictions to Jan. 9, 2027 www.tokenpost.com",
+   "published": 1796528220,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796529683,
+   "id": "ebc192006b27847a",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
+  },
+  "360da288bbf201d9": {
+   "title": "Gold seen volatile Dec; Fed outlook to dictate direction - Informist",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnFqX2ltQW5FbTcyZnV1X3FJTC1mQkRPdDAweWhVdF9oYllyQzN0QUMwRmZkWDZiZXVERTZHd2p2LWltcnNzcFZsbURObzNVZEs5dzZnYXNrTU1SbkZJb3kxcnl2TzBjcFBhVXF3UjZXbWx6QmpVRThGSy14anNtYW5PZDlRLWUzV3BscS1ZTWtJS1ZzdFhqVkNHaHMzUUlDMjdmUVBncUd6MG1lSzNpMURSNFROVTRL?oc=5",
+   "summary": "Gold seen volatile Dec; Fed outlook to dictate direction Informist",
+   "published": 1796444181,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796529683,
+   "id": "360da288bbf201d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e482cfce245df000": {
+   "title": "Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42M2ZlQnVGNExJWlpSc3hETGlVSHBNQWJvcTEwMm5PZk9kUUNZQWFMckU0TFV4RUxKbHBlOHRNbHhKQUphQ2c3dmk5NEw5aWN5bWtGQ25tcDRQUQ?oc=5",
+   "summary": "Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week www.tokenpost.com",
+   "published": 1796522820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796529683,
+   "id": "e482cfce245df000",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
