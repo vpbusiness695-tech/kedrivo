@@ -1,159 +1,5 @@
 {
  "articles": {
-  "4f638bd45c841042": {
-   "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-   "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
-   "published": 1796381541,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796382094,
-   "id": "4f638bd45c841042",
-   "score": 0.336,
-   "words": [
-    "buys"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39e86fb787d06600": {
-   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI's Revenue Stalled at $50 Billion - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORm1HcTNzZTR4Y0NYVnlkaDBwMUxTakM1R1JQZzNvN0hXazh1NzdNQUowSmN1dzh6YUFiNVFfWXpsd291WDJKTHI1RFNDQWhnTDdPTXZFNlVQd3A4UzBEc003SHpLamk2SFRqeXF2elU0b0g5NmIzVHF1WlVmb2VCVEpFLXIySFFUUWZpOXNTZElzUFlWY3VaT2haeHk5ZW14RVhkbV93VjUzOFF6cmtUUG9tNEM2MHVYbjh3eUFzd3ZIcnRNNVFmajNsLXVMbHZ3c1MwTVpIWWhhT05DNXk3UE9zSndpSzlfWFFPc19SZklibnFpLXRmNG9zR21KVzhwLUY2TGx4blNQcWdj?oc=5",
-   "summary": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI's Revenue Stalled at $50 Billion 24/7 Wall St.",
-   "published": 1796381580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796382094,
-   "id": "39e86fb787d06600",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e026cc8f0a01385d": {
-   "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5",
-   "summary": "Strong US labor market allows Fed to prioritize inflation control with rate hikes Crypto Briefing",
-   "published": 1796381521,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382094,
-   "id": "e026cc8f0a01385d",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b4026374ce823d59": {
-   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
-   "published": 1796381661,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796382659,
-   "id": "b4026374ce823d59",
-   "score": -0.173,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "21e174ed1edee756": {
-   "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
-   "link": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
-   "summary": "The 8:30 a.m. ET jobs report will test market expectations for a further Federal Reserve rate hike in January. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796382031,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796382659,
-   "id": "21e174ed1edee756",
-   "score": -0.537,
-   "words": [
-    "losses",
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4fb4d48a2eab7bd2": {
-   "title": "Top CD rates Friday, Dec. 4, 2026: Lock in up to up to 5.15% - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qVHBxTWJlM3RCRTd4d3A1aHpOMXpTRXJlek9QcjJtbnFfM1hVeGh0cGdtRGw1eXRjVExoX1Q5a3JTUjExN2ptVjZGaHczMzExMVFia2ZVazRvdEE?oc=5",
-   "summary": "Top CD rates Friday, Dec. 4, 2026: Lock in up to up to 5.15% Fortune",
-   "published": 1796382060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382659,
-   "id": "4fb4d48a2eab7bd2",
-   "score": 0.422,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8284120602315465": {
-   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2pYMVZHS2NsRnNIUFQ0X0I4RW52TTA1S3ZWMnJrNU5wbEU3eVJuZVNwRTdBYWVla2ZRYzVtSGhGNzd4czFRUUgyT3daUmotenRUSEZLZGlPUjUzVGJwNlRhd0tiSVoyVWRBeU1IS1BUUXJoa05RaFRrbjRVenVmMElJbElBalFKZVNHMlkwNnhPSTY2OUN5eGV5ckdUNmhWT2o1TlEybElIem1XY1hyWWZJMHgzeGg4eGM3QWNzZ0lscWU2LWZQYUV1RkQ?oc=5",
-   "summary": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. The Motley Fool",
-   "published": 1796382002,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382659,
-   "id": "8284120602315465",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "d0b6c695be239451": {
-   "title": "Trendy na CoinGecko: Bitcoin (BTC), EVAA Protocol (EVAA), Starknet (STRK), Solana (SOL), Quantum Resistant Ledger (QRL), Ethereum (ETH), NEAR Protocol (NEAR)",
-   "link": "https://www.coingecko.com/en/highlights/trending-crypto",
-   "summary": "Nejhledanější mince za posledních 24 h (bez sentimentu).",
-   "published": 1796382000,
-   "source": "CoinGecko trending",
-   "kind": "trend",
-   "first_seen": 1796382659,
-   "id": "d0b6c695be239451",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "big": false
-  },
   "e9f862d08d14c9b2": {
    "title": "Dogecoin Price Prediction: Can DOGE Hold Above $0.05?",
    "link": "https://bitcoinist.com/dogecoin-price-prediction-five-cent-support/",
@@ -170,25 +16,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "435362bbc55fd1b9": {
-   "title": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Scraps 100,000 BTC Target - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXJwNTRPUlpNM3FvX0lXSDR0Z2hkRDJVanJVNGxlYkV1TkVEU1J5bFllWDVsaHVIaXJaYllhay1XZ090ZEhhTHpCY3B0bjJvR0ZaUnRKYTVQSnJjU0QxaDRyLVI3NnkzNVFZcGVjRk1BQVFYdDRuSXZqU0dtUmRFSTZKeXhnTjJiMWxDZF80b3RpcEp6N0Z5SVJldw?oc=5",
-   "summary": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Scraps 100,000 BTC Target Yahoo Finance",
-   "published": 1796381536,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796383259,
-   "id": "435362bbc55fd1b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -443,27 +270,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "86f2ed9d6045f85d": {
-   "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMUNONVh3djNTNXVwaVRuWGxXYVpRVzFNaGFmekdiSjd3a0Q3aGpaWThZZ0tZMWlsNER4LTF5Z1FNNk8yU0k4eWdCOWtEVDJ2eEc5WFpOeVpfZnhXaDFiSDlmRXFhNmNOTkxWU0g2dGJHemhUNGRRem9tbEM2eE9LNEszUnZZa21vTHppem50dy1zaHpKajRPU2V0VjFCdW1sUFQ3akZoTmdhbmhQaC1obzRhSmlDSXhEU2xSRTVvd2lFZVppZzY3ZkxwbzlOb1ZYVTU1Znl6ZG9uZllKSWYyZ3Zkb04?oc=5",
-   "summary": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls Yahoo Finance",
-   "published": 1796381548,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796384324,
-   "id": "86f2ed9d6045f85d",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fb01d9fdeed3e46": {
    "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU5tc2JrMjJoRlpoZ29iYkJLdTBIWEx5NndpajhvOVlHT1l0WnB5MXNGaXpDZ0Rid2FDNUszNjRZazNCamVnMFhXRk5Zdm1NYWxxM2ZvNV9rSkxqQzJQVmd3ZE1TXzJfd0lYWVR3VDBMNk90dEgtLTBuYU5QQVJFTjhIR0VPc1d2TjIzUG1hd1JUTEFoSGQtMnJPS0ExRkJySnJaTzR2SUw?oc=5",
@@ -565,25 +371,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4ee2bfef17b32c9d": {
-   "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzdVSmg1dzd5blVScHktcWo3d2pVY09KYU1MNE82R0dsMHlZaTM1cEh6cmlYNldVNDVDcGxybnFHUEpJdTJSZlZabTZVUW92cFlBYzFwXzhwZ1Y0bVlnUmxobzBELXQxLW56X1JCYXVGWkRGQXlDb19IamtCdDhHVlhuNW1vVk9VajNUZFJyek85QTcyMnRr?oc=5",
-   "summary": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion Yahoo Finance",
-   "published": 1796381580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796384324,
-   "id": "4ee2bfef17b32c9d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5ce70ca650bc8557": {
    "title": "PODCAST: Bitcoin's OpenAI problem - Reuters",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1BWaDZTUHdPRHh1UnI3cXBQa1NMTmJ3dTJ4SElaMWU2QW4yMXZHdG9JODl0YlQycW9SdGdVcm91ZzZ4dTZxVmFXU1Jldk5lc0o4RjFsaUFuX1RncHdtZHA1d1lOWVJOeXlRdWdyTTJVaTFLcnp3dFA5alpaUWZKWVczcEtQRERCMXdXOXRael9aUQ?oc=5",
@@ -631,25 +418,6 @@
    "kind": "krypto",
    "first_seen": 1796385056,
    "id": "f2bcae89f62d0606",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54e401263298056e": {
-   "title": "Ethereum’s quantum-safe devnet grows to 182 nodes from 20 - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRMXphY1IxOXBtckFVNmI5b2k4dUlzT2UzQnNqTU9JMkNGQnRXTWRISGVOV044bjZ5cTlZT2tCZDNIWjNDWTF3VVhxOUZJN1FXdHlJMkpBMnZHMzhNaGxmOXNORDVyUDRTYkhDRjF5eFRwbzFtUlJpaA?oc=5",
-   "summary": "Ethereum’s quantum-safe devnet grows to 182 nodes from 20 Cryptopolitan",
-   "published": 1796382029,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796385056,
-   "id": "54e401263298056e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -713,23 +481,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "83e1b936bda86f4b": {
-   "title": "Economists See Fed Hiking Twice More Over Coming Months - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0Exc1VqMjZBcEpCOUN1d0Nqb2E5Yk9FR09FbF8xY3F5dGEtRmtOVzl5Ynhwa3ppUWRYZHM0c1NocFMxaE1zdXF5YVNObm5LWUtUWmtYVGlMRElyaWgzS09VcVQ0OFd4WWJoWm1iZTExTS1aMVRuRm5MNXR6QVVydHh0d3N1R2NBMm1pbnVrbTBJWjRmX2ZQTlpTajA?oc=5",
-   "summary": "Economists See Fed Hiking Twice More Over Coming Months Yahoo Finance",
-   "published": 1796382000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796385056,
-   "id": "83e1b936bda86f4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 2
@@ -1340,27 +1091,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a7082fd72534936a": {
-   "title": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNamFBZTVzUWpleXRiMEN6NW9rUjRQeTR4Y0Q1WE11dlZzcXVlUGlmSkV0SEVQQXpiMmtrcFp2RHJvVEpGQjZJbjlTYVhONy1Vek02UDNZcXU5TG9vc3BZWTUzQUdfUHcweUhDYXpZUGIzRklqblBHQ3BrSFFxMHVCb0F5ZGw5WlZGeENNTUlHYktmRkxrMmdFc2ZaekVkZXcyVERIR21fUGRxN1RyUlhCampLM1RCdDVpQTNmZ2wwVjdqOWJrTDRiU2xlSm5QLU0?oc=5",
-   "summary": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up Yahoo Finance",
-   "published": 1796382000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "a7082fd72534936a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c3d5aee56aa899cd": {
    "title": "World’s 2nd-largest corporate Bitcoin holder may sell about 15% of its holdings - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMlE3VG9ldGo1Ml9fbGl2WVg0UThCdnA1V0ZSakNNbmN5UkpzY3ZaaXNMclNiSE1sZ1RkWldyQTJYei1nRDY1UE5HUDFYaDlKSmhSTWlQS25oNGtvU1Fick1Wd2lpaTUtMGdPYXZTUElnWHl6N1BXMWVyVVlYWkNOV1ZWbzlqc2dsenlRbmN1aDhOSU1vcXpnRkpiblVxZ1ZDalUxVFNXemJXbE5neU0yMGxxNVVuZ2VVWHRj?oc=5",
@@ -1557,28 +1287,6 @@
    "score": -0.422,
    "words": [
     "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34325fdc374e8084": {
-   "title": "Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2xPUHBONUdtcW4wLWhzMWdNd0JsVXY3N0lIVDlGX3h4ekt4cEJwNGdQb3ZjUmdiZTNvb09qakFVd2RyMFlabmZmR1BodGc1R3E2c2VBSTMyQ0RDVnk4UkxJc2pnczFJYWxDQzZEemc0UnRWRHFVZzBKVkVJeGw0ZTFHa1AtUUZKdUU1Wk84M0Fhb0NHeGRoWQ?oc=5",
-   "summary": "Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins Yahoo Finance",
-   "published": 1796381820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "34325fdc374e8084",
-   "score": -0.678,
-   "words": [
-    "down",
-    "falls"
    ],
    "coins": [
     "BTC"
@@ -2144,27 +1852,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d0bfbbba408abf34": {
-   "title": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXVFajJkODNCOEhJSVM0VWpDYjd2OHJEZDRhYU9SM1Y1dkpSdkhXdndHekVFRDdDclJ0cW1EWlFOaHlDZ1JNYTN6VG9UMVd6dzVNdHNyckR4TTJndnozWnpqUURGQjdFWWtNMjh3d1dVWFM2dHZhZWVDSjlKd1JzbGtnVF9kd0FicjhKZVNqM1pjdkd2U2taWUFiTHg4MlFGX3BOTm94a093ZmpsWERBNW1ETnJOX1ZNeUVJ?oc=5",
-   "summary": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up Yahoo! Finance Canada",
-   "published": 1796382000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "d0bfbbba408abf34",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1589b8f21d1f3b6c": {
    "title": "Ethereum Joins XRP in Race to Become Quantum-Safe Before Bitcoin - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3AzQVNOcE9OeEgzX1RjbEdTSW5oeHpoZVFlWEpSX0w4YkJ0ZnVBbllVRjd4a2p1bTVGRTZfVkFNbHVfQlZxNFlXMWg5MlZ0UU1QVUJzcXAydGRyT250RUMwWXB1VmlFZDZPRmNKaU10cC1pbWR2QjVwbGptdGNMVF9ValppVlhqdjJUZVE0d3ZLNnB0REM0?oc=5",
@@ -2475,26 +2162,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ba7b9a6deb37389": {
-   "title": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYk1xNllLZ0JBb3lwd1hXeTRKQjhMcDM3N1NXbk9YTmw4TFl0c1FCXzlmX280TGItZ3dOYmc5TVpNbnZ3dFNTX1B6amVtUVYzWlZvQkNzeFp0SlVRX0d1NXRmYkgybnV5RTVFTXcyNFNJV3RHRFlPZ3NoNFhYcHdxOWl1Z0NEU0tGNzhHb3pjT1A2eVUzekhFMkQ2YlpqSThOc2x4SjNMRlQ0VDFjYlEtSm9TOHZHSXBGUlE?oc=5",
-   "summary": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps CoinDesk",
-   "published": 1796382070,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796390460,
-   "id": "3ba7b9a6deb37389",
-   "score": -0.482,
-   "words": [
-    "buys",
-    "slumps"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -6106,27 +5773,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ed424018aff217ef": {
-   "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks - Yakima Herald-Republic",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNlJuWEU2NzZLWVNyYmNMaWEzZkE3WGR3MjRWbTJIVXVXTXRSNDVmeTRXQVozaXd1X0pZa1lJdDVLVENQalJyUjVERnFZMV9KSE1FN253Uk92U2hCdEFPLWhlNTVWTHlKLXBGWFFxM2V6YVhEOWJiaXBWVUZkNVE0aWM2LUFzR2pvMkpnQVpnakdkd1FrRWFlRmZzTTczWGtHOC1EakNXZGl0MHFMcmU4ZmJaQnBRTHFza0R5aEtSa096SDloYlNpbzA3T3B4TWdaa29OTWRvODhVT1QtLWxObHJLdEhUemxac2N6ODVTOTUyMjZPWGxlMTZraVl6eGFpbE15Q213N3FDejlmM19UUzhKVGExQdIBmwJBVV95cUxQSmc2U2Q1X2s2M0llWmpXMVg0TFBoc3VGclhHTmpLcTcteG1zTHBEc0hENGNkM1BRbl9XODBCb0JZczRBaDA1ajBzM1MyN29iRjh2bEk4WXZRT3p6RFZFXzRSTWFZTzR5V2dfaHNYM0V6Y2M3VkdtLXhwR3dIZndyME8yWFJrSmE5TmxqT3BYYzZOenV6VnFxdm5meHdJa2NwcDNwTTVRZElud1VTdVNMS28xdExfcEl5YXBmMzI4WmRMSXJpSFgyRlB5WW1YWmhTb3ZyQ1NDeUFiZ055bjYyNEZyVTh0dGZyWjJVT2NVbTZ4VkVTUy1GQVNWdkVoQ0dENU9DcEo1ZmlEb3g1WmF4Zko2bHhkSmpqQkhB?oc=5",
-   "summary": "World shares are mixed, while bitcoin tumbles on worries over encryption risks Yakima Herald-Republic",
-   "published": 1796381542,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796398859,
-   "id": "ed424018aff217ef",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5862c72a85daf270": {
    "title": "Ethereum client teams back dropping FOCIL from the Hegotá upgrade - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZG9zQ0dVb29xTEc1dDlQV0hucnNnbHN5eXBYcm9pUWFGb3loZUZ6Ql83TE91Mm5WelRWQlNQaXBNRm55ZWxGNkNaclZGUWp1WGJ3YXZTZkJRWEU1ZmFCSEw0SUZpd3V2RDdlRjRxUzk2R3kwWW8tNQ?oc=5",
@@ -9239,23 +8885,6 @@
    "kind": "regulace",
    "first_seen": 1796404865,
    "id": "58856834a6ff5566",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bfd30b4a0c44542e": {
-   "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS19LMTNqT2FCRm4zb1JKYmxSeHpWdEJDN1Q1aXQzUnExQ29VSjRlc2RCcXladzc4akl4c2RjUmgxZThBaC1aRjVSYXl1elRmckJ4SW5feUZSLUhMU2I0V0U3b1I2VGlXSzczSEJ0c1FYeEtiY1h3VG45WndNLU8tdmN5akZmX2d6aV8xNU5ZUGkteVVjZF9zVA?oc=5",
-   "summary": "With Jensen Huang Back, Should You Buy Nvidia Before 2027? Yahoo Finance",
-   "published": 1796382001,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796404865,
-   "id": "bfd30b4a0c44542e",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -28001,7 +27630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d7d8957c869f872d": {
    "title": "Aave V3 and V4 Saw Under $1 in New Bad Debt: Report - The Defiant",
@@ -28202,7 +27831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "18e5e700531a13fb": {
    "title": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls - Morningstar",
@@ -31274,7 +30903,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c304f8658a470e75": {
    "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance",
@@ -48535,6 +48164,42 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b827d63d58bf490": {
+   "title": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50LUNPTEFtSm1BVV8zTEw0NXZBWkJvTFlWb2ZYdlJmSVdOb3ZLUTRCdmtmS3lWeXBSNFRVUGwzcmNHRTJzQ0FsX2M4SVlzT3czX0dhS01LOU44MnM?oc=5",
+   "summary": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) Bybit",
+   "published": 1796515200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796554877,
+   "id": "5b827d63d58bf490",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d23e0dcdcf343d1a": {
+   "title": "The Fed Will Still Hike Despite Disappointing Nonfarm: 6K Jobs Lost - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xReEtMYktwNDJwbEFqOUxBdFlUQk5ZZWtwaEJHQnNNaGM5QTc5d19ReURVTjJWYlNZMzBCQ0QzRXRIR1IzSHhTYlc5RnQ2b21wenJrV2dLYkRPWmdLdXZhS2NCTDc1QTBFaDRCSHVpUWRwSGsxRldZUlhWQjBIaXZ1UXE1VURjMVZ0anNFTlJmZnNpUXphSWxiVzB2TzM5Mm1abTBrOElJRlE?oc=5",
+   "summary": "The Fed Will Still Hike Despite Disappointing Nonfarm: 6K Jobs Lost JournalArta",
+   "published": 1796549350,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796554877,
+   "id": "d23e0dcdcf343d1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
