@@ -154,6 +154,14 @@
    "until": 1796571656,
    "status": null,
    "trades": []
+  },
+  "BTC-long": {
+   "coin": "BTC",
+   "direction": "long",
+   "since": 1796565056,
+   "until": 1796572256,
+   "status": null,
+   "trades": []
   }
  }
 }
