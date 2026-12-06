@@ -16,15 +16,15 @@
    "risk_usd": 10.59,
    "notional": 412.64,
    "entry_ts": 1796536889,
-   "checked": 1796558483,
+   "checked": 1796559055,
    "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.47,
-   "last_price": 33.0,
+   "unrealized": -6.74,
+   "last_price": 33.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.54,
    "notional": 531.68,
    "entry_ts": 1796556056,
-   "checked": 1796558483,
+   "checked": 1796559055,
    "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.49,
-   "last_price": 0.747,
+   "unrealized": 0.35,
+   "last_price": 0.751,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -2364,14 +2364,14 @@
   ],
   [
    1796556056,
-   2100.02
+   2101.59
   ]
  ],
  "next_id": 32,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796558483,
-  2100.02
+  1796559055,
+  2101.59
  ]
 }
