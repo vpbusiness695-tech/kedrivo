@@ -175,12 +175,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1796587279,
-   "until": 1796594479,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796590800,
-   "confirm_price": 34.69
+   "since": 1796598088,
+   "until": 1796605288,
+   "status": null,
+   "trades": []
   }
  }
 }
