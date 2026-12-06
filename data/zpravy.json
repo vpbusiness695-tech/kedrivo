@@ -80,25 +80,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "96d70ad7e7bf920b": {
-   "title": "Bitcoin Miners Grid Costs: Trump Signs H.R. 2347 Into Law - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEdETloxcjlZRnRjSkVESUtTRVpweE1pSWVQcGh0SUtCT2tuakJmX2xzbFlONENPMFVqa2dSa3ZMZldFdlhZVHZPYjZsdUJ2OXNUYWpGNkVUeDlGWnhJU2p3Y1VmQldMcmRLdmlob1dCblJEb0NMRG5JZjhmbFowNjhoWmRrQQ?oc=5",
-   "summary": "Bitcoin Miners Grid Costs: Trump Signs H.R. 2347 Into Law CoinGabbar",
-   "published": 1796365380,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796367055,
-   "id": "96d70ad7e7bf920b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "aad337ab0fff2a02": {
    "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnR6YTRENzRfUVpNRWhLYTBjUFhrMEllVE1sRnRoMTBTS1hBUW85bXdNamRfSXBmNklabWQ2ajN3TU81ek9yY3BpXzVvMy1DXzRjZGhIT2hFVzg4TWNjWjl1WUk1VXdFZ2Vrc3ZManphZ3prWUxxclJQelBGd1IxcGlfMm9CZWZfU1pOeHg1aWRnbkpvRVRnYmdLemRkSndVRVJpWjgxM3oxYzBiTzdycF81ZmlhcXY4RER4dnRpUGZTMHdoWWF4ZkI5R1d5dw?oc=5",
@@ -171,47 +152,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e13ab7d36d5f4543": {
-   "title": "Ripple Moves XRP Post-Quantum Upgrade Forward to 2027; CEO Says 2028 'Won't Be Soon Enough' - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JaHhKREV0WVdaWHRKRGdJdkRLV1VpX0d6MTYtOHh6RjhVTXMzN3NLWGpuXzE2UnZTS21iekpTM1FaaWhRMzhCQWdlY3cxOVVYc1lhSHBaTDJSb2NETnlYZ19RejdwUTBHbHlZbG1DdmJxcWdZSUE?oc=5",
-   "summary": "Ripple Moves XRP Post-Quantum Upgrade Forward to 2027; CEO Says 2028 'Won't Be Soon Enough' BigGo Finance",
-   "published": 1796365500,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "e13ab7d36d5f4543",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d24b434c8ac64b70": {
-   "title": "Cryptocurrencies Price Prediction: Ripple, Starnet & Bitcoin – Asian Wrap 04 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVGpMVFprcnFPN0pWakU4MU85NVp1eEoxQ0xKWGFTZzlOUkxKV2VGNVpvbVdGaVpvcTVoNGVLR1lpODI1RjU4dmlTZlNKek1SN2RxT0VoR1FuYmZXMUpyVjBBZzdHTm9ndXlWdExReFNSVkRnMW5wMU1xQ202bEFDdS1QTGNYTURrcGJ1M05kVDE1RUJvZUFRUDJuN3BaNjNWamh6RXROMXB6MGtMNC01aThVRmxCQ243Tl9XNnd0Q2ZXcDdzUUpaeGRpM0Z5dmt4b1NPNFBR?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Ripple, Starnet & Bitcoin – Asian Wrap 04 December FXStreet",
-   "published": 1796365813,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "d24b434c8ac64b70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1bdbcc303fa448f4": {
    "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5Z0FmdTRqQWVzY0VZWElIT1gzamVFbnpadTdwd3pFamdsVW1hYi15aWhoU043VlN0ZFNlWndBYzJjR0ZNeENnMlYtZUZLS3NXdTkyX3dMQ0FrWnpRZEp3ZlVDelAyODdSZ0ZWTHZfUzU1cDNBSDFfYWdmM0YtUdIBgwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNcw?oc=5",
@@ -230,23 +170,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b94072d22c0eb718": {
-   "title": "Zenora Network Genesis NFT: Rarity, Rewards and Utility Explained - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEtfSnlubXVnWlk1akV2Um1nQ3QxNkRON20zWVJQMkVqVXJVUWVRN0l4bjZwM2VyOW1STDRDVk1zYU0tekN4dW80NGZwdV9NdEdqLU5pUkhRS1dyN0d2WFFyTzVkcTVpY0E0QllDUmgtM3hZd2xtQ01iS2pRLUd0RURoREJiRG1KNEQzU2RpblFRWE1hQy1Haw?oc=5",
-   "summary": "Zenora Network Genesis NFT: Rarity, Rewards and Utility Explained CoinGabbar",
-   "published": 1796365800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "b94072d22c0eb718",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "47fdb70c49d33e1b": {
    "title": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap - CoinGape",
@@ -502,27 +425,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "846219f1dfbad35c": {
-   "title": "Bitcoin Ethereum Solana Target 2027-2029 Mainnet Deployments For Post-Quantum Signatures - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOci04ck1RS0l6ZDdfbFlNdVVRcXJJN1ZxX1ZOUXdIZll1M2VNRWF0YzhWSFBZNHRGMjlLV1lncXAyODlYb3U2Qlg3MGdCYzJfWHhyemoybHo5eFdjVUdvVGhNVWZ5SGJkekRLSEtFZjhGbDNlWHRUSHF4WFV2c2VQc0ZrR3dZX0ZaeVhqZktseC1ENUF6OXpIZUttWi16c2wxc2JhbmtnM3NLMWNLTGtiSHN4bUpnU1g1RUpveEVQNGViVktSVnh3?oc=5",
-   "summary": "Bitcoin Ethereum Solana Target 2027-2029 Mainnet Deployments For Post-Quantum Signatures OneBullEx",
-   "published": 1796365299,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "846219f1dfbad35c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5d3d9def2832040c": {
    "title": "Chainlink (LINK) Price Prediction: $8.52 tests support as bearish moving averages cap recovery - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1NUMUU5YWE0dzlpSVBweGhuUHdudElQOS1lYmJOTXBKa0RJN1pHamJkTVNhYzZHaVhTNVI4WXZleS1XZGpfbHZZbS1IaW1oNVBRb0RiaDdnZWZ5ekZsbnFGbnZUeTRpclIzc1ZkWTRqQU9FcEVaUFRmQnNENGE2a3RjMUVHZ2Fpc3dOaDNRR2pXVFpzQ3NPa2otNA?oc=5",
@@ -564,25 +466,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "310c49b23594ba59": {
-   "title": "MEXC RUJI Delisting Likely on December 14, 110K Tokens Announced - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9id3B6NnpYS19YZkN6S3E0YXZySF8zeVhGY0xuejBnVldOZEtyVUxIRG9kX2I0MHhvUy1aS3hwWDVxYTl1b08ySHctbHVRZ1VCbmp0czYyalhjNldfS04xaEgxV0F3TVJmTmJOTjJ3?oc=5",
-   "summary": "MEXC RUJI Delisting Likely on December 14, 110K Tokens Announced CoinGabbar",
-   "published": 1796365680,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "310c49b23594ba59",
-   "score": -0.874,
-   "words": [
-    "delisting"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "f7fcc4c2aef9a530": {
@@ -1185,25 +1068,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f450548b1fd91ebf": {
-   "title": "Solana Developers Detail Post-Quantum Upgrades Slated For 2027 - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1FyWU5KaG1pYU41Y1Rvb096SnFOM01CVWpSbFF3VlFHMFdyUE9kR1ZHZWR6bS1KV3p5ZUl3cE80b1FEcElxNlZWRHF4N0xpcWNneG9yMk9YUE5JYlZLdEN5czJqMlVXMTFZc3Uyd0V0Z2NFLTF1dHF4TEFMTFVqMk1xMU1hWUJPYlR0anJYa0c4X2NYYlUwY2RDanVtSVFvWVJLRw?oc=5",
-   "summary": "Solana Developers Detail Post-Quantum Upgrades Slated For 2027 OneBullEx",
-   "published": 1796365297,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796372465,
-   "id": "f450548b1fd91ebf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8726844c7f6f4dd0": {
    "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
@@ -3022,25 +2886,6 @@
    "words": [
     "launch"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f78c1551f5104334": {
-   "title": "Vitalik Buterin Says Ethereum’s Post-Quantum Wallet Shift for Users Will Be ‘Fairly Simple’ - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDZscFV1dGtYQkhzV19ldTJidm5tRHd4SFJNb0w2QWJFODd1eDlyVEVZNFlENEFEMGY5OHpMSy1seUQ2MEJhYVoyT2l3MUU5ZEtRVjRMWWc4Q1l2MU1SSHJCZXFxOWxCNHBidGtxQkJReXhmeEg2czQ5RFFYekZ1XzdMOEpLYWJIa3RHTUdOMlV4YjJFRDhOR2F5aksxM1R0U051YUM4U29kazU5WmJuZHVxZjZmQk45TzNr?oc=5",
-   "summary": "Vitalik Buterin Says Ethereum’s Post-Quantum Wallet Shift for Users Will Be ‘Fairly Simple’ The Crypto Times",
-   "published": 1796365667,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "f78c1551f5104334",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -43269,7 +43114,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "78021ac820c49d50": {
    "title": "Cardano price: Amaru launches 150,000 ADA operator incentive program - AD HOC NEWS",
@@ -47409,7 +47254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "33793aefe67943b1": {
    "title": "ETH price range on Dec 5, 2026 at 10pm EST Prediction Market - Robinhood",
@@ -50281,6 +50126,101 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f2a127a8829621c": {
+   "title": "GDollar Price, GDLR Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0FoQWtBaFgyZTdLd3NyMVBoNjl5S2E5eFhXcWV0R2ptYTFQYmViNkpyY0VaZjVGSHV3LXF4cUpwcEIzcHVqb19TWUVBQ09NZWl3Z3I2ZDhrUTNPa3Z4dC1mNkNVTUhJRXlGTlNOd3NJUWlReTU5M0FKZG1tNU92QlNJOVhhQnBLLW9wNmpHRnVSRG5aWWl0V0dhSHI?oc=5",
+   "summary": "GDollar Price, GDLR Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796534787,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796538668,
+   "id": "8f2a127a8829621c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "68413ef28149f6e8": {
+   "title": "Crypto Market Cap Falls 2.36% as Liquidations Reach $696.8 Million - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcE13NjVoaVRUZUF5ZHBKaXBlT0Q1YWk5bE1nUGRmM0pTaVhPel94VmZNamkyYkhyUDE4S2szcG9pdnhiTTJ3NnY1N25UcDZwUTlKa0p4QzMxQQ?oc=5",
+   "summary": "Crypto Market Cap Falls 2.36% as Liquidations Reach $696.8 Million www.tokenpost.com",
+   "published": 1796533527,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796538668,
+   "id": "68413ef28149f6e8",
+   "score": -0.929,
+   "words": [
+    "falls",
+    "liquidations"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "488e7a0f0406717a": {
+   "title": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzIwYlJmV1hleGh0WUhWam1kdHVHRUo1ZXQ3U2pmYzF2ZGFrNzlfN010QWFFY1JhbVhvbWxwamhKUVhxQ1FTVzZ1cmt4WjQ3R0dVcFphUVhJeU1ZX01KenMtb1I3dDlOSTJkUDRHRmFGX21zd2c3MjZfSTVzQV9EMFl1T05IcXF5akhiVHRseG5pWkdlUGEzVQ?oc=5",
+   "summary": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 Traders Union",
+   "published": 1796538212,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796538668,
+   "id": "488e7a0f0406717a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3358c5f040113ba4": {
+   "title": "Dogecoin hit its lowest price since March 2021 as its co-founder cited concerns over cryptographic algorithms. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzdjUlN4ZWtLOHFEUzJDcV9VNldleXotejAycFNRUU9fakxFeGh3S2ZzRGVieThxTllZWXdKTWtNcHJNWm1EYllqd0laakRLdS1INDEyVGpCUGJZbl82QkZoME9QMUVjY3BjUFVpTnJudmI5YXF4YXo0TWV6M0UtN1psRUU5dzZpQWNqeGh4MmVMeXI4OXViVlhxblZQN2Vr?oc=5",
+   "summary": "Dogecoin hit its lowest price since March 2021 as its co-founder cited concerns over cryptographic algorithms. Pluang",
+   "published": 1796538303,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796538668,
+   "id": "3358c5f040113ba4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a6ad4964875ddc7": {
+   "title": "Dow Jones: Nvidia Sell-Off and Weak Jobs Data Put 49,900 in Focus - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONVltcGdkWDBRS2VoaGtFNHFKWWQ1eVFMWG10V1l1U0F5LVBtSENxY0lYd3JTb002UHZ3TmtQQXZCamlpdHJJV2hENVJOaDFMVGxEQmdVOWN5WGp4aVFaNUxNX00yRlFQV09HdXNmODVIVml1a084djYxUWVVM3JUYms2cHgydDZEZVdVVjc5aTJJOTJtcjg5UkZJdjZDb3Z2YjQ3ai02WEVmZG94Vm9BZ2FCNTI?oc=5",
+   "summary": "Dow Jones: Nvidia Sell-Off and Weak Jobs Data Put 49,900 in Focus FXEmpire",
+   "published": 1796538296,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796538668,
+   "id": "4a6ad4964875ddc7",
+   "score": -0.918,
+   "words": [
+    "sell-off",
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
