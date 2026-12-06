@@ -1,0 +1,43 @@
+{
+ "last_day": 1796515200,
+ "calib": {
+  "60–69": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  },
+  "70–79": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  },
+  "80+": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  },
+  "graf 60–69": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  },
+  "graf 70–79": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  },
+  "graf 80+": {
+   "phase": "A",
+   "neg_streak": 0,
+   "forced_a": false
+  }
+ },
+ "log": [
+  {
+   "day": 1796515200,
+   "valid": 0,
+   "opened": 0,
+   "risk": "Nízké"
+  }
+ ]
+}

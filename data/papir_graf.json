@@ -1,0 +1,2288 @@
+{
+ "start_capital": 2000.0,
+ "open": [],
+ "closed": [
+  {
+   "id": 2,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 9.09,
+   "sl": 9.199622881593783,
+   "sl_initial": 9.199622881593783,
+   "tp1": 8.925565677609326,
+   "tp2": 8.870754236812434,
+   "tp": 8.870754236812434,
+   "qty": 326.72900313340284,
+   "qty_open": 0.0,
+   "risk_usd": 40.0,
+   "notional": 2969.97,
+   "entry_ts": 1796062862,
+   "checked": 1796076086,
+   "reason": "„Chainlink to drop CCIP support for 11 blockchains as LINK price falls below $9 - Crypto Ne“; sentiment LINK −0,04 (9 zpráv za 24 h); trend: cena 9,090 $ pod 50h průměrem 9,125 $; RSI 14: 49",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 9.141,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v5.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink to drop CCIP support for 11 blockchains as LINK price falls below $9 - Crypto News",
+   "fees": 2.987875,
+   "slippage": 1.19515,
+   "funding": 0.0,
+   "funding_ts": 1796062862,
+   "base_risk_usd": 40.0,
+   "exit": 9.199622881593783,
+   "exit_ts": 1796076660,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -35.82,
+   "pnl": -40.0,
+   "r": -1.0
+  },
+  {
+   "id": 1,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.057986,
+   "sl": 0.057986,
+   "sl_initial": 0.05726801955290307,
+   "tp1": 0.05906297067064541,
+   "tp2": 0.059421960894193875,
+   "tp": 0.059421960894193875,
+   "qty": 50083.99958292016,
+   "qty_open": 0.0,
+   "risk_usd": 40.0,
+   "notional": 2904.17,
+   "entry_ts": 1796062862,
+   "checked": 1796080259,
+   "reason": "„Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar“; sentiment DOGE +0,04 (10 zpráv za 24 h); trend: cena 0,0580 $ nad 50h průměrem 0,0572 $; RSI 14: 55",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 26.97,
+   "unrealized": 0.0,
+   "last_price": 0.05912,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v5.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Price Prediction: Will December Bring Back the Memecoin Rally - CoinGabbar",
+   "fees": 2.935634,
+   "slippage": 1.174254,
+   "funding": 0.0,
+   "funding_ts": 1796062862,
+   "base_risk_usd": 40.0,
+   "tp1_ts": 1796077080,
+   "exit": 0.059421960894193875,
+   "exit_ts": 1796080500,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 62.93,
+   "pnl": 58.82,
+   "r": 1.47
+  },
+  {
+   "id": 3,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.146976,
+   "sl": 0.146976,
+   "sl_initial": 0.1451468789017162,
+   "tp1": 0.1497196816474257,
+   "tp2": 0.1506342421965676,
+   "tp": 0.1506342421965676,
+   "qty": 19854.572563041154,
+   "qty_open": 0.0,
+   "risk_usd": 40.38,
+   "notional": 2918.15,
+   "entry_ts": 1796084460,
+   "checked": 1796091052,
+   "reason": "„Cardano partners launch free open-source tool t... - Pluang“; sentiment ADA −0,04 (15 zpráv za 24 h); trend: cena 0,1470 $ nad 50h průměrem 0,1439 $; RSI 14: 65",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 27.24,
+   "unrealized": 0.0,
+   "last_price": 0.1498,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano partners launch free open-source tool t... - Pluang",
+   "fees": 2.949923,
+   "slippage": 1.179969,
+   "funding": 0.0,
+   "funding_ts": 1796084460,
+   "trailing": false,
+   "atr": 0.00121941406552253,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.5 ATR"
+    }
+   },
+   "base_risk_usd": 40.38,
+   "tp1_ts": 1796091052,
+   "exit": 0.1506342421965676,
+   "exit_ts": 1796091540,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 63.56,
+   "pnl": 59.43,
+   "r": 1.47
+  },
+  {
+   "id": 4,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1658.17,
+   "sl": 1658.17,
+   "sl_initial": 1640.5620804900454,
+   "tp1": 1684.581879264932,
+   "tp2": 1693.3858390199093,
+   "tp": 1693.3858390199093,
+   "qty": 1.0136148816832347,
+   "qty_open": 0.0,
+   "risk_usd": 20.19,
+   "notional": 1680.75,
+   "entry_ts": 1796088061,
+   "checked": 1796091052,
+   "reason": "„Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times“; sentiment ETH −0,07 (48 zpráv za 24 h); trend: cena 1 658 $ nad 50h průměrem 1 652 $; RSI 14: 56",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.39,
+   "unrealized": 0.0,
+   "last_price": 1670.23,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times",
+   "fees": 1.696362,
+   "slippage": 0.678545,
+   "funding": 0.0,
+   "funding_ts": 1796088061,
+   "trailing": false,
+   "atr": 11.738613006636403,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    }
+   },
+   "base_risk_usd": 20.19,
+   "tp1_ts": 1796091600,
+   "exit": 1693.3858390199093,
+   "exit_ts": 1796091659,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 31.24,
+   "pnl": 28.87,
+   "r": 1.43
+  },
+  {
+   "id": 7,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 44.08,
+   "sl": 43.559280909684766,
+   "sl_initial": 43.559280909684766,
+   "tp1": 44.86107863547284,
+   "tp2": 45.121438180630456,
+   "tp": 45.121438180630456,
+   "qty": 18.10033462867128,
+   "qty_open": 0.0,
+   "risk_usd": 10.54,
+   "notional": 797.86,
+   "entry_ts": 1796093460,
+   "checked": 1796106058,
+   "reason": "sentiment; sentiment LTC −0,05 (0 zpráv za 24 h); trend: cena 44,08 $ nad 50h průměrem 43,46 $; RSI 14: 63",
+   "quality": 94,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43.64,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 0.79315,
+   "slippage": 0.317261,
+   "funding": 0.0,
+   "funding_ts": 1796093460,
+   "trailing": false,
+   "atr": 0.3471460602101531,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.5 ATR"
+    }
+   },
+   "base_risk_usd": 10.54,
+   "exit": 43.559280909684766,
+   "exit_ts": 1796106300,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.43,
+   "pnl": -10.54,
+   "r": -1.0
+  },
+  {
+   "id": 5,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1677.87,
+   "sl": 1677.87,
+   "sl_initial": 1659.4951954798673,
+   "tp1": 1705.4322067801988,
+   "tp2": 1714.619609040265,
+   "tp": 1714.619609040265,
+   "qty": 2.0347873628553454,
+   "qty_open": 0.0,
+   "risk_usd": 42.14,
+   "notional": 3414.11,
+   "entry_ts": 1796091659,
+   "checked": 1796115692,
+   "reason": "„Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times“; sentiment ETH −0,10 (47 zpráv za 24 h); trend: cena 1 678 $ nad 50h průměrem 1 653 $; RSI 14: 64",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 28.04,
+   "unrealized": 0.0,
+   "last_price": 1704.75,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Price Struggles Below $1,700 as 215M Wallets Reach Record High - The Crypto Times",
+   "fees": 3.446824,
+   "slippage": 1.37873,
+   "funding": 0.028063,
+   "funding_ts": 1796112000,
+   "trailing": false,
+   "atr": 12.2498696800884,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.0 ATR"
+    }
+   },
+   "base_risk_usd": 42.14,
+   "tp1_ts": 1796095873,
+   "exit": 1714.619609040265,
+   "exit_ts": 1796115960,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 65.43,
+   "pnl": 60.58,
+   "r": 1.44
+  },
+  {
+   "id": 9,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 43.27,
+   "sl": 43.75715914316639,
+   "sl_initial": 43.75715914316639,
+   "tp1": 42.539261285250426,
+   "tp2": 42.295681713667236,
+   "tp": 42.295681713667236,
+   "qty": 68.19188064581687,
+   "qty_open": 0.0,
+   "risk_usd": 37.37,
+   "notional": 2950.66,
+   "entry_ts": 1796112661,
+   "checked": 1796115692,
+   "reason": "sentiment; sentiment LTC −0,03 (0 zpráv za 24 h); trend: cena 43,27 $ pod 50h průměrem 43,46 $; RSI 14: 42",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43.61,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 2.967272,
+   "slippage": 1.18691,
+   "funding": 0.0,
+   "funding_ts": 1796112661,
+   "trailing": false,
+   "atr": 0.32477276211092265,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    }
+   },
+   "base_risk_usd": 37.37,
+   "exit": 43.75715914316639,
+   "exit_ts": 1796115960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.22,
+   "pnl": -37.37,
+   "r": -1.0
+  },
+  {
+   "id": 6,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 59964,
+   "sl": 59964,
+   "sl_initial": 59347.27609361515,
+   "tp1": 60889.08585957727,
+   "tp2": 61197.44781276969,
+   "tp": 61197.44781276969,
+   "qty": 0.03009131989909859,
+   "qty_open": 0.0,
+   "risk_usd": 21.07,
+   "notional": 1804.4,
+   "entry_ts": 1796091659,
+   "checked": 1796117471,
+   "reason": "„Bitcoin: Santa Claus Rally, or Coal for Christmas?“; sentiment BTC −0,09 (150 zpráv za 24 h); trend: cena 59 964 $ nad 50h průměrem 59 411 $; RSI 14: 63",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.92,
+   "unrealized": 0.0,
+   "last_price": 61096.7,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+   "fees": 1.820634,
+   "slippage": 0.728253,
+   "funding": 0.118185,
+   "funding_ts": 1796112000,
+   "trailing": false,
+   "atr": 411.1492709232311,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    }
+   },
+   "base_risk_usd": 21.07,
+   "tp1_ts": 1796112240,
+   "exit": 61197.44781276969,
+   "exit_ts": 1796117640,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 32.48,
+   "pnl": 29.81,
+   "r": 1.41
+  },
+  {
+   "id": 10,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 9.38,
+   "sl": 9.27813961629318,
+   "sl_initial": 9.27813961629318,
+   "tp1": 9.532790575560233,
+   "tp2": 9.583720767413643,
+   "tp": 9.583720767413643,
+   "qty": 92.22807397350547,
+   "qty_open": 0.0,
+   "risk_usd": 10.6,
+   "notional": 865.1,
+   "entry_ts": 1796116257,
+   "checked": 1796125864,
+   "reason": "„LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDa“; sentiment LINK +0,09 (9 zpráv za 24 h); trend: cena 9,380 $ nad 50h průměrem 9,166 $; RSI 14: 65",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 9.281,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow - CryptoDaily",
+   "fees": 0.860402,
+   "slippage": 0.344161,
+   "funding": 0.0,
+   "funding_ts": 1796116257,
+   "trailing": false,
+   "atr": 0.06790692247121405,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.3 ATR"
+    }
+   },
+   "base_risk_usd": 10.6,
+   "exit": 9.27813961629318,
+   "exit_ts": 1796126040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.39,
+   "pnl": -10.59,
+   "r": -1.0
+  },
+  {
+   "id": 11,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 43.69,
+   "sl": 43.18726261863805,
+   "sl_initial": 43.18726261863805,
+   "tp1": 44.44410607204291,
+   "tp2": 44.69547476272388,
+   "tp": 44.69547476272388,
+   "qty": 19.071904987916437,
+   "qty_open": 0.0,
+   "risk_usd": 10.75,
+   "notional": 833.25,
+   "entry_ts": 1796117849,
+   "checked": 1796131271,
+   "reason": "sentiment; sentiment LTC −0,02 (0 zpráv za 24 h); trend: cena 43,69 $ nad 50h průměrem 43,46 $; RSI 14: 52",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43.25,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 0.828458,
+   "slippage": 0.331383,
+   "funding": 0.0,
+   "funding_ts": 1796117849,
+   "trailing": false,
+   "atr": 0.3351582542412954,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.4 ATR"
+    }
+   },
+   "base_risk_usd": 10.75,
+   "exit": 43.18726261863805,
+   "exit_ts": 1796131380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.59,
+   "pnl": -10.75,
+   "r": -1.0
+  },
+  {
+   "id": 12,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1708.45,
+   "sl": 1692.0333317129755,
+   "sl_initial": 1692.0333317129755,
+   "tp1": 1733.0750024305369,
+   "tp2": 1741.2833365740494,
+   "tp": 1741.2833365740494,
+   "qty": 0.5689762320486822,
+   "qty_open": 0.0,
+   "risk_usd": 10.7,
+   "notional": 972.07,
+   "entry_ts": 1796126480,
+   "checked": 1796133687,
+   "reason": "„Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap“; sentiment ETH +0,09 (59 zpráv za 24 h); trend: cena 1 708 $ nad 50h průměrem 1 666 $; RSI 14: 69",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1695.47,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap",
+   "fees": 0.967397,
+   "slippage": 0.386958,
+   "funding": 0.0,
+   "funding_ts": 1796126480,
+   "trailing": false,
+   "atr": 10.94444552468307,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.5 ATR"
+    }
+   },
+   "base_risk_usd": 10.7,
+   "exit": 1692.0333317129755,
+   "exit_ts": 1796134260,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.34,
+   "pnl": -10.69,
+   "r": -1.0
+  },
+  {
+   "id": 8,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.059208,
+   "sl": 0.05843991471805275,
+   "sl_initial": 0.05843991471805275,
+   "tp1": 0.060360127922920864,
+   "tp2": 0.06074417056389449,
+   "tp": 0.06074417056389449,
+   "qty": 12326.459853122558,
+   "qty_open": 0.0,
+   "risk_usd": 10.48,
+   "notional": 729.83,
+   "entry_ts": 1796106676,
+   "checked": 1796135481,
+   "reason": "„Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap“; sentiment DOGE −0,05 (14 zpráv za 24 h); trend: cena 0,0592 $ nad 50h průměrem 0,0583 $; RSI 14: 52",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.0587,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Rises 3.4% Amid Market Rebound and Technical Breakout - CoinMarketCap",
+   "fees": 0.725092,
+   "slippage": 0.290036,
+   "funding": 0.054141,
+   "funding_ts": 1796112000,
+   "trailing": false,
+   "atr": 0.0005120568546314958,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.7 ATR"
+    }
+   },
+   "base_risk_usd": 10.48,
+   "exit": 0.05843991471805275,
+   "exit_ts": 1796135940,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.47,
+   "pnl": -10.54,
+   "r": -1.01
+  },
+  {
+   "id": 13,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 43.2,
+   "sl": 43.67221585447164,
+   "sl_initial": 43.67221585447164,
+   "tp1": 42.49167621829255,
+   "tp2": 42.25556829105673,
+   "tp": 42.25556829105673,
+   "qty": 79.855706124917,
+   "qty_open": 0.0,
+   "risk_usd": 42.57,
+   "notional": 3449.77,
+   "entry_ts": 1796131871,
+   "checked": 1796150452,
+   "reason": "sentiment; sentiment LTC +0,02 (0 zpráv za 24 h); trend: cena 43,20 $ pod 50h průměrem 43,46 $; RSI 14: 39",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43.41,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 3.468621,
+   "slippage": 1.387448,
+   "funding": -0.189051,
+   "funding_ts": 1796140800,
+   "trailing": false,
+   "atr": 0.31481056964775733,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    }
+   },
+   "base_risk_usd": 42.57,
+   "exit": 43.67221585447164,
+   "exit_ts": 1796150880,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -37.71,
+   "pnl": -42.38,
+   "r": -1.0
+  },
+  {
+   "id": 15,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.148193,
+   "sl": 0.148193,
+   "sl_initial": 0.14975930968818085,
+   "tp1": 0.14584353546772869,
+   "tp2": 0.14506038062363827,
+   "tp": 0.14506038062363827,
+   "qty": 11372.277577359398,
+   "qty_open": 0.0,
+   "risk_usd": 20.18,
+   "notional": 1685.29,
+   "entry_ts": 1796221258,
+   "checked": 1796247655,
+   "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment ADA +0,02 (12 zpráv za 24 h); trend: cena 0,1482 $ pod 50h průměrem 0,1492 $; RSI 14: 46",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.36,
+   "unrealized": 0.0,
+   "last_price": 0.1458,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "fees": 1.669706,
+   "slippage": 0.667882,
+   "funding": -0.167627,
+   "funding_ts": 1796227200,
+   "trailing": false,
+   "atr": 0.0010442064587872443,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    }
+   },
+   "base_risk_usd": 20.18,
+   "tp1_ts": 1796237340,
+   "exit": 0.14506038062363827,
+   "exit_ts": 1796247960,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 31.17,
+   "pnl": 29.0,
+   "r": 1.44
+  },
+  {
+   "id": 17,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 558.72,
+   "sl": 562.7758973105987,
+   "sl_initial": 562.7758973105987,
+   "tp1": 552.636154034102,
+   "tp2": 550.6082053788026,
+   "tp": 550.6082053788026,
+   "qty": 2.162439609155361,
+   "qty_open": 0.0,
+   "risk_usd": 10.47,
+   "notional": 1208.2,
+   "entry_ts": 1796254271,
+   "checked": 1796261473,
+   "reason": "sentiment; sentiment BNB −0,07 (0 zpráv za 24 h); trend: cena 558,72 $ pod 50h průměrem 564,56 $; RSI 14: 34",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 562.09,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 1.212583,
+   "slippage": 0.485034,
+   "funding": -0.081083,
+   "funding_ts": 1796256000,
+   "trailing": false,
+   "atr": 2.703931540399136,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.2 ATR"
+    }
+   },
+   "base_risk_usd": 10.47,
+   "exit": 562.7758973105987,
+   "exit_ts": 1796261640,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.77,
+   "pnl": -10.39,
+   "r": -0.99
+  },
+  {
+   "id": 16,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.145749,
+   "sl": 0.145749,
+   "sl_initial": 0.14741249573583318,
+   "tp1": 0.14325375639625024,
+   "tp2": 0.14242200852833364,
+   "tp": 0.14242200852833364,
+   "qty": 11203.725370246702,
+   "qty_open": 0.0,
+   "risk_usd": 20.94,
+   "notional": 1632.93,
+   "entry_ts": 1796248891,
+   "checked": 1796269257,
+   "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,04 (12 zpráv za 24 h); trend: cena 0,1457 $ pod 50h průměrem 0,1481 $; RSI 14: 33",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.98,
+   "unrealized": 0.0,
+   "last_price": 0.1453,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar",
+   "fees": 1.625943,
+   "slippage": 0.650377,
+   "funding": -0.080443,
+   "funding_ts": 1796256000,
+   "trailing": false,
+   "atr": 0.0011089971572221158,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    }
+   },
+   "base_risk_usd": 20.94,
+   "tp1_ts": 1796253780,
+   "exit": 0.145749,
+   "exit_ts": 1796269860,
+   "exit_reason": "break-even",
+   "gross_pnl": 13.98,
+   "pnl": 11.78,
+   "r": 0.56
+  },
+  {
+   "id": 14,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.937603,
+   "sl": 0.937603,
+   "sl_initial": 0.9448723989319294,
+   "tp1": 0.9266989016021058,
+   "tp2": 0.923064202136141,
+   "tp": 0.923064202136141,
+   "qty": 4808.706956972599,
+   "qty_open": 0.0,
+   "risk_usd": 41.29,
+   "notional": 4508.66,
+   "entry_ts": 1796220666,
+   "checked": 1796272865,
+   "reason": "„The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.“; sentiment XRP −0,04 (41 zpráv za 24 h); trend: cena 0,9376 $ pod 50h průměrem 0,9475 $; RSI 14: 39",
+   "quality": 100,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 26.22,
+   "unrealized": 0.0,
+   "last_price": 0.9272,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "fees": 4.478071,
+   "slippage": 1.791229,
+   "funding": -0.227573,
+   "funding_ts": 1796256000,
+   "trailing": false,
+   "atr": 0.0048462659546196565,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    }
+   },
+   "base_risk_usd": 41.29,
+   "tp1_ts": 1796253720,
+   "exit": 0.923064202136141,
+   "exit_ts": 1796273280,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 61.18,
+   "pnl": 55.14,
+   "r": 1.34
+  },
+  {
+   "id": 18,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 561.94,
+   "sl": 561.94,
+   "sl_initial": 565.9402953828319,
+   "tp1": 555.9395569257523,
+   "tp2": 553.9394092343363,
+   "tp": 553.9394092343363,
+   "qty": 2.174678440925954,
+   "qty_open": 0.0,
+   "risk_usd": 10.42,
+   "notional": 1222.04,
+   "entry_ts": 1796262058,
+   "checked": 1796274659,
+   "reason": "sentiment; sentiment BNB −0,07 (0 zpráv za 24 h); trend: cena 561,94 $ pod 50h průměrem 564,21 $; RSI 14: 48",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.52,
+   "unrealized": 0.0,
+   "last_price": 557.37,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 1.214426,
+   "slippage": 0.485771,
+   "funding": 0.0,
+   "funding_ts": 1796262058,
+   "trailing": false,
+   "atr": 2.6668635885545804,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    }
+   },
+   "base_risk_usd": 10.42,
+   "tp1_ts": 1796275020,
+   "exit": 553.9394092343363,
+   "exit_ts": 1796275259,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.22,
+   "pnl": 13.52,
+   "r": 1.3
+  },
+  {
+   "id": 19,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.145389,
+   "sl": 0.145389,
+   "sl_initial": 0.14702099784870637,
+   "tp1": 0.14294100322694042,
+   "tp2": 0.14212500430258726,
+   "tp": 0.14212500430258726,
+   "qty": 5703.31922537859,
+   "qty_open": 0.0,
+   "risk_usd": 10.48,
+   "notional": 829.2,
+   "entry_ts": 1796269863,
+   "checked": 1796275259,
+   "reason": "„Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar“; sentiment ADA −0,06 (11 zpráv za 24 h); trend: cena 0,1454 $ pod 50h průměrem 0,1471 $; RSI 14: 46",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.98,
+   "unrealized": 0.0,
+   "last_price": 0.1428,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Cardano News Today: ADA Price Crash 2.5% on Two Closing Deadlines - CoinGabbar",
+   "fees": 0.821056,
+   "slippage": 0.328422,
+   "funding": 0.0,
+   "funding_ts": 1796269863,
+   "trailing": false,
+   "atr": 0.0010879985658042476,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.2 ATR – neshortovat altcoin"
+    }
+   },
+   "base_risk_usd": 10.48,
+   "tp1_ts": 1796275259,
+   "exit": 0.14212500430258726,
+   "exit_ts": 1796275560,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.29,
+   "pnl": 15.14,
+   "r": 1.44
+  },
+  {
+   "id": 20,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 8.85,
+   "sl": 8.85,
+   "sl_initial": 8.933199804787376,
+   "tp1": 8.725200292818934,
+   "tp2": 8.683600390425246,
+   "tp": 8.683600390425246,
+   "qty": 112.40062501286249,
+   "qty_open": 0.0,
+   "risk_usd": 10.75,
+   "notional": 994.75,
+   "entry_ts": 1796273464,
+   "checked": 1796275259,
+   "reason": "sentiment; sentiment LINK −0,08 (0 zpráv za 24 h); trend: cena 8,850 $ pod 50h průměrem 8,924 $; RSI 14: 41",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.01,
+   "unrealized": 0.0,
+   "last_price": 8.774,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 0.986563,
+   "slippage": 0.394625,
+   "funding": 0.0,
+   "funding_ts": 1796273464,
+   "trailing": false,
+   "atr": 0.05546653652491756,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    }
+   },
+   "base_risk_usd": 10.75,
+   "tp1_ts": 1796275800,
+   "exit": 8.683600390425246,
+   "exit_ts": 1796275800,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.36,
+   "pnl": 14.98,
+   "r": 1.39
+  },
+  {
+   "id": 21,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 554.66,
+   "sl": 554.66,
+   "sl_initial": 558.9387148609866,
+   "tp1": 548.2419277085199,
+   "tp2": 546.1025702780266,
+   "tp": 546.1025702780266,
+   "qty": 2.138789957637423,
+   "qty_open": 0.0,
+   "risk_usd": 10.82,
+   "notional": 1186.3,
+   "entry_ts": 1796275259,
+   "checked": 1796276464,
+   "reason": "sentiment; sentiment BNB −0,08 (0 zpráv za 24 h); trend: cena 554,66 $ pod 50h průměrem 563,79 $; RSI 14: 32",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.86,
+   "unrealized": 0.0,
+   "last_price": 548.25,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 1.178295,
+   "slippage": 0.471317,
+   "funding": 0.0,
+   "funding_ts": 1796275259,
+   "trailing": false,
+   "atr": 2.852476573991111,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.5 ATR"
+    }
+   },
+   "base_risk_usd": 10.82,
+   "tp1_ts": 1796275800,
+   "exit": 546.1025702780266,
+   "exit_ts": 1796277060,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.01,
+   "pnl": 14.36,
+   "r": 1.33
+  },
+  {
+   "id": 22,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.141543,
+   "sl": 0.141543,
+   "sl_initial": 0.14364794973690484,
+   "tp1": 0.13838557539464277,
+   "tp2": 0.13733310052619035,
+   "tp": 0.13733310052619035,
+   "qty": 9581.688379562687,
+   "qty_open": 0.0,
+   "risk_usd": 22.08,
+   "notional": 1356.22,
+   "entry_ts": 1796279478,
+   "checked": 1796290277,
+   "reason": "„Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com“; sentiment ADA −0,01 (10 zpráv za 24 h); trend: cena 0,1415 $ pod 50h průměrem 0,1466 $; RSI 14: 33",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.13,
+   "unrealized": 0.0,
+   "last_price": 0.1395,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano’s ADA Falls 55% Year to Date After November’s 23% Drop - www.tokenpost.com",
+   "fees": 1.338573,
+   "slippage": 0.535429,
+   "funding": 0.205225,
+   "funding_ts": 1796284800,
+   "trailing": false,
+   "atr": 0.0014032998246032173,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -4.4 ATR"
+    }
+   },
+   "base_risk_usd": 22.08,
+   "tp1_ts": 1796290620,
+   "exit": 0.13733310052619035,
+   "exit_ts": 1796290680,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 35.3,
+   "pnl": 33.22,
+   "r": 1.5
+  },
+  {
+   "id": 23,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.90377,
+   "sl": 0.90377,
+   "sl_initial": 0.9144076967656092,
+   "tp1": 0.8878134548515861,
+   "tp2": 0.8824946064687815,
+   "tp": 0.8824946064687815,
+   "qty": 926.9949280424117,
+   "qty_open": 0.0,
+   "risk_usd": 11.04,
+   "notional": 837.79,
+   "entry_ts": 1796286668,
+   "checked": 1796290277,
+   "reason": "„XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa“; sentiment XRP −0,01 (26 zpráv za 24 h); trend: cena 0,9038 $ pod 50h průměrem 0,9313 $; RSI 14: 30",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.4,
+   "unrealized": 0.0,
+   "last_price": 0.892,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
+   "fees": 0.829162,
+   "slippage": 0.331665,
+   "funding": 0.0,
+   "funding_ts": 1796286668,
+   "trailing": false,
+   "atr": 0.007091797843739481,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -6.3 ATR"
+    }
+   },
+   "base_risk_usd": 11.04,
+   "tp1_ts": 1796290680,
+   "exit": 0.8824946064687815,
+   "exit_ts": 1796290800,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 17.26,
+   "pnl": 16.1,
+   "r": 1.46
+  },
+  {
+   "id": 24,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 70.35,
+   "sl": 68.58097431765344,
+   "sl_initial": 68.58097431765344,
+   "tp1": 73.00353852351984,
+   "tp2": 73.88805136469311,
+   "tp": 73.88805136469311,
+   "qty": 12.096272735769825,
+   "qty_open": 0.0,
+   "risk_usd": 22.57,
+   "notional": 850.97,
+   "entry_ts": 1796337662,
+   "checked": 1796347877,
+   "reason": "„Solana rebounds from $62 as $75 looms over recovery - Crypto News“; sentiment SOL +0,02 (40 zpráv za 24 h); trend: cena 70,35 $ nad 50h průměrem 68,09 $; RSI 14: 67",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 69.18,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana rebounds from $62 as $75 looms over recovery - Crypto News",
+   "fees": 0.840273,
+   "slippage": 0.33611,
+   "funding": 0.083355,
+   "funding_ts": 1796342400,
+   "trailing": false,
+   "atr": 1.1793504548977052,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.9 ATR"
+    }
+   },
+   "base_risk_usd": 22.57,
+   "exit": 68.58097431765344,
+   "exit_ts": 1796348040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -21.4,
+   "pnl": -22.66,
+   "r": -1.0
+  },
+  {
+   "id": 25,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 521.24,
+   "sl": 521.24,
+   "sl_initial": 532.5511832447205,
+   "tp1": 504.27322513291926,
+   "tp2": 498.617633510559,
+   "tp": 498.617633510559,
+   "qty": 1.8736248040570849,
+   "qty_open": 0.0,
+   "risk_usd": 22.57,
+   "notional": 976.61,
+   "entry_ts": 1796339463,
+   "checked": 1796372465,
+   "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB +0,03 (9 zpráv za 24 h); trend: cena 521,24 $ pod 50h průměrem 532,97 $; RSI 14: 51",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.89,
+   "unrealized": 0.0,
+   "last_price": 502.31,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
+   "fees": 0.958065,
+   "slippage": 0.383226,
+   "funding": -0.091628,
+   "funding_ts": 1796371200,
+   "trailing": false,
+   "atr": 7.540788829813657,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.6 ATR – neshortovat altcoin"
+    }
+   },
+   "base_risk_usd": 22.57,
+   "tp1_ts": 1796370660,
+   "exit": 498.617633510559,
+   "exit_ts": 1796372820,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 37.08,
+   "pnl": 35.83,
+   "r": 1.59
+  },
+  {
+   "id": 27,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1545.05,
+   "sl": 1576.0495786148067,
+   "sl_initial": 1576.0495786148067,
+   "tp1": 1498.55063207779,
+   "tp2": 1483.0508427703865,
+   "tp": 1483.0508427703865,
+   "qty": 0.34212966578623855,
+   "qty_open": 0.0,
+   "risk_usd": 11.35,
+   "notional": 528.61,
+   "entry_ts": 1796378496,
+   "checked": 1796379662,
+   "reason": "„Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH“; sentiment ETH −0,09 (56 zpráv za 24 h); trend: cena 1 545 $ pod 50h průměrem 1 576 $; RSI 14: 36",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1558.25,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "fees": 0.533911,
+   "slippage": 0.213564,
+   "funding": 0.0,
+   "funding_ts": 1796378496,
+   "trailing": false,
+   "atr": 20.6663857432045,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.1 ATR"
+    }
+   },
+   "base_risk_usd": 11.35,
+   "exit": 1576.0495786148067,
+   "exit_ts": 1796379780,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.61,
+   "pnl": -11.36,
+   "r": -1.0
+  },
+  {
+   "id": 26,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 498.27,
+   "sl": 508.99346685122276,
+   "sl_initial": 508.99346685122276,
+   "tp1": 482.18479972316584,
+   "tp2": 476.8230662975544,
+   "tp": 476.8230662975544,
+   "qty": 1.9868397531429416,
+   "qty_open": 0.0,
+   "risk_usd": 22.71,
+   "notional": 989.98,
+   "entry_ts": 1796377258,
+   "checked": 1796386858,
+   "reason": "„BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Perio“; sentiment BNB −0,07 (8 zpráv za 24 h); trend: cena 498,27 $ pod 50h průměrem 513,57 $; RSI 14: 32",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 505.61,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "BNB Price Prediction as Binance Receives Frozen Funds After Crypto Hack - The Market Periodical",
+   "fees": 1.000635,
+   "slippage": 0.400255,
+   "funding": 0.0,
+   "funding_ts": 1796377258,
+   "trailing": false,
+   "atr": 7.148977900815188,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.6 ATR"
+    }
+   },
+   "base_risk_usd": 22.71,
+   "exit": 508.99346685122276,
+   "exit_ts": 1796387400,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -21.31,
+   "pnl": -22.71,
+   "r": -1.0
+  },
+  {
+   "id": 28,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 64.58,
+   "sl": 64.58,
+   "sl_initial": 66.00874431180725,
+   "tp1": 62.43688353228913,
+   "tp2": 61.72251137638551,
+   "tp": 61.72251137638551,
+   "qty": 14.712959480379467,
+   "qty_open": 0.0,
+   "risk_usd": 22.37,
+   "notional": 950.16,
+   "entry_ts": 1796404865,
+   "checked": 1796413860,
+   "reason": "„DefiTuna shuts down after reimbursing exploit victims drains its treasury - Crypto Briefin“; sentiment SOL −0,07 (11 zpráv za 24 h); trend: cena 64,58 $ pod 50h průměrem 67,29 $; RSI 14: 30",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.77,
+   "unrealized": 0.0,
+   "last_price": 62.42,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "DefiTuna shuts down after reimbursing exploit victims drains its treasury - Crypto Briefing",
+   "fees": 0.931769,
+   "slippage": 0.372708,
+   "funding": 0.0,
+   "funding_ts": 1796404865,
+   "trailing": false,
+   "atr": 0.9524962078714957,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.4 ATR"
+    }
+   },
+   "base_risk_usd": 22.37,
+   "tp1_ts": 1796410500,
+   "exit": 61.72251137638551,
+   "exit_ts": 1796414490,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 36.79,
+   "pnl": 35.49,
+   "r": 1.59
+  },
+  {
+   "id": 29,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.98,
+   "sl": 5.98,
+   "sl_initial": 6.100801653798563,
+   "tp1": 5.7987975193021555,
+   "tp2": 5.7383966924028735,
+   "tp": 5.7383966924028735,
+   "qty": 86.51674482575463,
+   "qty_open": 0.0,
+   "risk_usd": 11.18,
+   "notional": 517.37,
+   "entry_ts": 1796405476,
+   "checked": 1796423476,
+   "reason": "„Avalanche price slides below key averages while Emin Sirer highlights network safety - Tra“; sentiment AVAX +0,04 (6 zpráv za 24 h); trend: cena 5,980 $ pod 50h průměrem 6,144 $; RSI 14: 39",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.84,
+   "unrealized": 0.0,
+   "last_price": 5.849,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche price slides below key averages while Emin Sirer highlights network safety - Traders Union",
+   "fees": 0.508225,
+   "slippage": 0.20329,
+   "funding": 0.0,
+   "funding_ts": 1796405476,
+   "trailing": false,
+   "atr": 0.08053443586570892,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    }
+   },
+   "base_risk_usd": 11.18,
+   "tp1_ts": 1796424052,
+   "exit": 5.7383966924028735,
+   "exit_ts": 1796424052,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 18.29,
+   "pnl": 17.58,
+   "r": 1.57
+  },
+  {
+   "id": 30,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 8.18,
+   "sl": 8.18,
+   "sl_initial": 8.33670550448155,
+   "tp1": 7.944941743277674,
+   "tp2": 7.866588991036899,
+   "tp": 7.866588991036899,
+   "qty": 67.51434689845964,
+   "qty_open": 0.0,
+   "risk_usd": 11.36,
+   "notional": 552.27,
+   "entry_ts": 1796418095,
+   "checked": 1796423476,
+   "reason": "„Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forec“; sentiment LINK +0,08 (5 zpráv za 24 h); trend: cena 8,180 $ pod 50h průměrem 8,463 $; RSI 14: 38",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.93,
+   "unrealized": 0.0,
+   "last_price": 7.99,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast - Traders Union",
+   "fees": 0.54301,
+   "slippage": 0.217204,
+   "funding": 0.0,
+   "funding_ts": 1796418095,
+   "trailing": false,
+   "atr": 0.10447033632103356,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    }
+   },
+   "base_risk_usd": 11.36,
+   "tp1_ts": 1796423460,
+   "exit": 7.866588991036899,
+   "exit_ts": 1796424052,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 18.51,
+   "pnl": 17.75,
+   "r": 1.56
+  },
+  {
+   "id": 31,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.49,
+   "sl": 7.49,
+   "sl_initial": 7.718720003079906,
+   "tp1": 7.1469199953801406,
+   "tp2": 7.032559993840187,
+   "tp": 7.032559993840187,
+   "qty": 96.39710601171055,
+   "qty_open": 0.0,
+   "risk_usd": 23.07,
+   "notional": 722.01,
+   "entry_ts": 1796463657,
+   "checked": 1796475059,
+   "reason": "„Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com“; sentiment LINK +0,01 (7 zpráv za 24 h); trend: cena 7,490 $ pod 50h průměrem 7,984 $; RSI 14: 39",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 16.54,
+   "unrealized": 0.0,
+   "last_price": 7.102,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
+   "fees": 0.702723,
+   "slippage": 0.281089,
+   "funding": 0.0,
+   "funding_ts": 1796463657,
+   "trailing": false,
+   "atr": 0.15248000205327097,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    }
+   },
+   "base_risk_usd": 23.07,
+   "tp1_ts": 1796473980,
+   "exit": 7.032559993840187,
+   "exit_ts": 1796475300,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 38.59,
+   "pnl": 37.61,
+   "r": 1.63
+  }
+ ],
+ "equity": [
+  [
+   1796060450,
+   1995.03
+  ],
+  [
+   1796064053,
+   2013.46
+  ],
+  [
+   1796068260,
+   1999.94
+  ],
+  [
+   1796071860,
+   1997.05
+  ],
+  [
+   1796075460,
+   2006.54
+  ],
+  [
+   1796079685,
+   2018.82
+  ],
+  [
+   1796083285,
+   2019.24
+  ],
+  [
+   1796086886,
+   2044.63
+  ],
+  [
+   1796091052,
+   2136.85
+  ],
+  [
+   1796094655,
+   2170.77
+  ],
+  [
+   1796098859,
+   2161.88
+  ],
+  [
+   1796102460,
+   2155.2
+  ],
+  [
+   1796106676,
+   2161.84
+  ],
+  [
+   1796110858,
+   2153.41
+  ],
+  [
+   1796114476,
+   2149.08
+  ],
+  [
+   1796118666,
+   2143.35
+  ],
+  [
+   1796122889,
+   2140.43
+  ],
+  [
+   1796127056,
+   2141.75
+  ],
+  [
+   1796130656,
+   2134.12
+  ],
+  [
+   1796134260,
+   2109.41
+  ],
+  [
+   1796137869,
+   2078.45
+  ],
+  [
+   1796142059,
+   2096.82
+  ],
+  [
+   1796145660,
+   2100.81
+  ],
+  [
+   1796149263,
+   2064.65
+  ],
+  [
+   1796152868,
+   2064.65
+  ],
+  [
+   1796157082,
+   2064.65
+  ],
+  [
+   1796161254,
+   2064.65
+  ],
+  [
+   1796164854,
+   2064.65
+  ],
+  [
+   1796168454,
+   2064.65
+  ],
+  [
+   1796172056,
+   2064.65
+  ],
+  [
+   1796176253,
+   2064.65
+  ],
+  [
+   1796179854,
+   2064.65
+  ],
+  [
+   1796183455,
+   2064.65
+  ],
+  [
+   1796187058,
+   2064.65
+  ],
+  [
+   1796191283,
+   2064.65
+  ],
+  [
+   1796194891,
+   2064.65
+  ],
+  [
+   1796199063,
+   2064.65
+  ],
+  [
+   1796203260,
+   2064.65
+  ],
+  [
+   1796206864,
+   2064.65
+  ],
+  [
+   1796211074,
+   2064.65
+  ],
+  [
+   1796214678,
+   2064.65
+  ],
+  [
+   1796218860,
+   2042.49
+  ],
+  [
+   1796222465,
+   2085.13
+  ],
+  [
+   1796226065,
+   2084.64
+  ],
+  [
+   1796230261,
+   2065.71
+  ],
+  [
+   1796233863,
+   2098.73
+  ],
+  [
+   1796238096,
+   2062.18
+  ],
+  [
+   1796242263,
+   2078.01
+  ],
+  [
+   1796246460,
+   2113.17
+  ],
+  [
+   1796250067,
+   2161.54
+  ],
+  [
+   1796254271,
+   2154.77
+  ],
+  [
+   1796257873,
+   2149.68
+  ],
+  [
+   1796261473,
+   2143.83
+  ],
+  [
+   1796265660,
+   2136.98
+  ],
+  [
+   1796269863,
+   2147.03
+  ],
+  [
+   1796273464,
+   2208.18
+  ],
+  [
+   1796277690,
+   2214.35
+  ],
+  [
+   1796281292,
+   2219.89
+  ],
+  [
+   1796285456,
+   2213.5
+  ],
+  [
+   1796289059,
+   2257.5
+  ],
+  [
+   1796293258,
+   2257.5
+  ],
+  [
+   1796296861,
+   2257.5
+  ],
+  [
+   1796300466,
+   2257.5
+  ],
+  [
+   1796304687,
+   2257.5
+  ],
+  [
+   1796308865,
+   2257.5
+  ],
+  [
+   1796312465,
+   2257.5
+  ],
+  [
+   1796316656,
+   2257.5
+  ],
+  [
+   1796320893,
+   2257.5
+  ],
+  [
+   1796325063,
+   2257.5
+  ],
+  [
+   1796329256,
+   2257.5
+  ],
+  [
+   1796332862,
+   2257.5
+  ],
+  [
+   1796337072,
+   2242.93
+  ],
+  [
+   1796340681,
+   2240.72
+  ],
+  [
+   1796344873,
+   2234.25
+  ],
+  [
+   1796349051,
+   2248.62
+  ],
+  [
+   1796352658,
+   2244.46
+  ],
+  [
+   1796356260,
+   2257.5
+  ],
+  [
+   1796359861,
+   2257.12
+  ],
+  [
+   1796364082,
+   2255.18
+  ],
+  [
+   1796367692,
+   2267.79
+  ],
+  [
+   1796371860,
+   2270.67
+  ],
+  [
+   1796375465,
+   2274.49
+  ],
+  [
+   1796379662,
+   2256.09
+  ],
+  [
+   1796383874,
+   2244.03
+  ],
+  [
+   1796387474,
+   2236.6
+  ],
+  [
+   1796391660,
+   2236.6
+  ],
+  [
+   1796395260,
+   2236.6
+  ],
+  [
+   1796399456,
+   2236.6
+  ],
+  [
+   1796403060,
+   2241.81
+  ],
+  [
+   1796406666,
+   2261.45
+  ],
+  [
+   1796410882,
+   2268.55
+  ],
+  [
+   1796414490,
+   2275.97
+  ],
+  [
+   1796418095,
+   2292.75
+  ],
+  [
+   1796422259,
+   2307.42
+  ],
+  [
+   1796425859,
+   2307.42
+  ],
+  [
+   1796429461,
+   2307.42
+  ],
+  [
+   1796433661,
+   2307.42
+  ],
+  [
+   1796437872,
+   2307.42
+  ],
+  [
+   1796442058,
+   2307.42
+  ],
+  [
+   1796445660,
+   2307.42
+  ],
+  [
+   1796449855,
+   2307.42
+  ],
+  [
+   1796453464,
+   2307.42
+  ],
+  [
+   1796457690,
+   2307.42
+  ],
+  [
+   1796461859,
+   2301.03
+  ],
+  [
+   1796466055,
+   2312.6
+  ],
+  [
+   1796470272,
+   2325.42
+  ],
+  [
+   1796473874,
+   2345.03
+  ],
+  [
+   1796477475,
+   2345.03
+  ],
+  [
+   1796481658,
+   2345.03
+  ],
+  [
+   1796485261,
+   2345.03
+  ],
+  [
+   1796489457,
+   2345.03
+  ],
+  [
+   1796493680,
+   2345.03
+  ],
+  [
+   1796497284,
+   2345.03
+  ],
+  [
+   1796501456,
+   2345.03
+  ],
+  [
+   1796505068,
+   2345.03
+  ],
+  [
+   1796509256,
+   2345.03
+  ],
+  [
+   1796512864,
+   2345.03
+  ],
+  [
+   1796517073,
+   2345.03
+  ],
+  [
+   1796520675,
+   2345.03
+  ],
+  [
+   1796524282,
+   2345.03
+  ]
+ ],
+ "next_id": 32,
+ "streak_reset": 1796134260,
+ "pause_until": 1796220660,
+ "equity_last": [
+  1796527862,
+  2345.03
+ ]
+}

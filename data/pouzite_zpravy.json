@@ -1,0 +1,222 @@
+{
+ "papir": [
+  {
+   "key": "bitcoin spot etfs see 5 7 billion outflows in november zcash litecoin xrp at risk",
+   "title": "Bitcoin spot ETFs see $5.7 billion outflows in November; Zcash, Litecoin, XRP at risk - 디지털투데이",
+   "coin": "LTC",
+   "direction": "short",
+   "ts": 1796059250,
+   "trade_id": 4
+  },
+  {
+   "key": "tokenized equity holders on solana jump 26 9 to a record 2 2 million",
+   "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
+   "coin": "SOL",
+   "direction": "long",
+   "ts": 1796059250,
+   "trade_id": 5
+  },
+  {
+   "key": "trader who nailed 2018 bitcoin crash admits his model is broken",
+   "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796071262,
+   "trade_id": 6
+  },
+  {
+   "key": "avalanche targets institutional finance with to",
+   "title": "Avalanche targets institutional finance with to... - Pluang",
+   "coin": "AVAX",
+   "direction": "long",
+   "ts": 1796076086,
+   "trade_id": 7
+  },
+  {
+   "key": "anthropic s ai bombshell has already hit bitcoin as traders brace for 2 trillion crypto price crash",
+   "title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796076666,
+   "trade_id": 8
+  },
+  {
+   "key": "xrp news today 2 87b rlusd supply surges as xrp price rebounds",
+   "title": "XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar",
+   "coin": "XRP",
+   "direction": "long",
+   "ts": 1796077259,
+   "trade_id": 9
+  },
+  {
+   "key": "litecoin foundation warns of electrum ltc wallet flaw",
+   "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
+   "coin": "LTC",
+   "direction": "short",
+   "ts": 1796166650,
+   "trade_id": 10
+  },
+  {
+   "key": "interview with solana co founders surviving the ftx collapse to bring global stocks on chain",
+   "title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
+   "coin": "SOL",
+   "direction": "short",
+   "ts": 1796166650,
+   "trade_id": 11
+  },
+  {
+   "key": "binance targets 23 000 bitcoin wallets with court notices linked to 6 4 billion hack",
+   "title": "Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796166650,
+   "trade_id": 12
+  },
+  {
+   "key": "xrp price prediction is a crash below 0 80 before december 31 2026 imminent",
+   "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
+   "coin": "XRP",
+   "direction": "short",
+   "ts": 1796184078,
+   "trade_id": 13
+  },
+  {
+   "key": "crypto markets mixed on tuesday evening as bnb leads gains",
+   "title": "Crypto Markets Mixed on Tuesday Evening as BNB Leads Gains - Business Upturn",
+   "coin": "BNB",
+   "direction": "long",
+   "ts": 1796184078,
+   "trade_id": 14
+  },
+  {
+   "key": "the xrp price that would signal the sell off is over",
+   "title": "The XRP Price That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+   "coin": "ADA",
+   "direction": "short",
+   "ts": 1796188258,
+   "trade_id": 15
+  },
+  {
+   "key": "cardano falls 4 91 as binance futures positioning leans long",
+   "title": "Cardano Falls 4.91% as Binance Futures Positioning Leans Long - www.tokenpost.com",
+   "coin": "ADA",
+   "direction": "short",
+   "ts": 1796286668,
+   "trade_id": 16
+  },
+  {
+   "key": "strive asst stock sinks 20 as crypto stocks crash on quantum fears",
+   "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796337662,
+   "trade_id": 17
+  },
+  {
+   "key": "bitcoin crash ethereum xrp mstr stock slump after big tech ai warning",
+   "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
+   "coin": "XRP",
+   "direction": "short",
+   "ts": 1796337662,
+   "trade_id": 18
+  },
+  {
+   "key": "chainlink is down 83 from its record high could link still reach 100 by 2030",
+   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
+   "coin": "LINK",
+   "direction": "long",
+   "ts": 1796337662,
+   "trade_id": 19
+  },
+  {
+   "key": "top 3 price prediction bitcoin ethereum ripple btc hits lowest since august 2024 eth sinks to april 2025 levels xrp drops to november 2024",
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
+   "coin": "XRP",
+   "direction": "short",
+   "ts": 1796370671,
+   "trade_id": 20
+  },
+  {
+   "key": "asian shares fall after us stocks zigzag while bitcoin tumbles past a 2 year low",
+   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796370671,
+   "trade_id": 21
+  },
+  {
+   "key": "litecoin slips to 39 59 as bearish trend meets mixed derivatives",
+   "title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
+   "coin": "LTC",
+   "direction": "short",
+   "ts": 1796387474,
+   "trade_id": 22
+  },
+  {
+   "key": "bitcoin s quantum selloff confuses preparation with a breach",
+   "title": "Bitcoin's quantum selloff confuses preparation with a breach - ETF Database",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796406061,
+   "trade_id": 23
+  },
+  {
+   "key": "maverick protocol hit by suspected 180k exploit on ethereum and bnb chain tenarmor says",
+   "title": "Maverick Protocol Hit by Suspected $180K Exploit on Ethereum and BNB Chain, TenArmor Says - finance.biggo.com",
+   "coin": "BNB",
+   "direction": "short",
+   "ts": 1796407287,
+   "trade_id": 24
+  },
+  {
+   "key": "charles hoskinson says satoshi s coins will get stolen yet ada slides 6 in a week",
+   "title": "Charles Hoskinson Says Satoshi's Coins Will Get Stolen, Yet ADA Slides 6% in a Week - CryptoDaily",
+   "coin": "ADA",
+   "direction": "short",
+   "ts": 1796416856,
+   "trade_id": 25
+  },
+  {
+   "key": "bitcoin price sinks to 41 666 as 3 62b in liquidations shake markets",
+   "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796443286,
+   "trade_id": 26
+  },
+  {
+   "key": "solana crash solana price falls below 60",
+   "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
+   "coin": "SOL",
+   "direction": "short",
+   "ts": 1796451653,
+   "trade_id": 27
+  },
+  {
+   "key": "ethereum price crashes 19 below 1 300 as eth liquidations reach 780m",
+   "title": "Ethereum Price Crashes 19% Below $1,300 as ETH Liquidations Reach $780M - The Crypto Times",
+   "coin": "ETH",
+   "direction": "short",
+   "ts": 1796505068,
+   "trade_id": 28
+  },
+  {
+   "key": "dogecoin co founder explains why this bitcoin crash is different from previous ones",
+   "title": "Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796505068,
+   "trade_id": 29
+  }
+ ],
+ "moje": [
+  {
+   "key": "trader who nailed 2018 bitcoin crash admits his model is broken",
+   "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796073071,
+   "trade_id": 5
+  }
+ ]
+}

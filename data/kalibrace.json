@@ -1,0 +1,32 @@
+{
+ "60–69": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ },
+ "70–79": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ },
+ "80+": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ },
+ "graf 60–69": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ },
+ "graf 70–79": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ },
+ "graf 80+": {
+  "phase": "A",
+  "neg_streak": 0,
+  "forced_a": false
+ }
+}

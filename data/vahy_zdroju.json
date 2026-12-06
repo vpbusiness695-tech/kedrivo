@@ -1,0 +1,71 @@
+{
+ "sources": {
+  "Google News: solana": {
+   "n": 2,
+   "avg_r": -1.0,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: litecoin": {
+   "n": 3,
+   "avg_r": 0.38,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: bitcoin": {
+   "n": 6,
+   "avg_r": 0.307,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: avalanche": {
+   "n": 1,
+   "avg_r": 1.45,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: dogecoin": {
+   "n": 2,
+   "avg_r": 0.955,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: BNB": {
+   "n": 2,
+   "avg_r": 0.325,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: XRP": {
+   "n": 2,
+   "avg_r": -1.0,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: cardano": {
+   "n": 2,
+   "avg_r": 1.545,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: chainlink": {
+   "n": 1,
+   "avg_r": -1.0,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Bitcoin Magazine": {
+   "n": 1,
+   "avg_r": 1.63,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: ethereum": {
+   "n": 2,
+   "avg_r": 1.59,
+   "target": 1.0,
+   "weight": 1.0
+  }
+ },
+ "day": "2026-12-06"
+}
