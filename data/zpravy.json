@@ -1,24 +1,5 @@
 {
  "articles": {
-  "39b5456f49fecac4": {
-   "title": "Cardano founder Charles Hoskinson outlined a dr... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWi1RWENLLW90ejN6M3hHZzZNWGhEZW1rTWw3aGdyMm1ZWC0tTExzc08yTWc0Q0tRazVnRXR6cE5GSm80SEdjWE5OWnpoS0E1bmw3MElrVHY5RXczZ3dvZGRUY2xRZXk0cXVoaFJLLWxoOEIxbE9QcTdjWmJHTmw2czVSdThjRE0yRkFz?oc=5",
-   "summary": "Cardano founder Charles Hoskinson outlined a dr... Pluang",
-   "published": 1796369492,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "39b5456f49fecac4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3c579d115b6b132a": {
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -200,25 +181,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "17d220558e6ad493": {
-   "title": "Avalanche Tests $6.11 Support as Oversold Signals Meet Mixed Derivatives - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IQWFxMkVmM29UMDhPUjNKZDF0bnhob05GNlhOcWFIcEhpblhsMUUxTm4xcGI5eUttcWh3SEpHc1EybHhQOUVpNGhDUmtpNFg4SzZjTWJhakM1QQ?oc=5",
-   "summary": "Avalanche Tests $6.11 Support as Oversold Signals Meet Mixed Derivatives www.tokenpost.com",
-   "published": 1796369670,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "17d220558e6ad493",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4631fd805c4a0b15": {
    "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenktODRiREJOWDV4RGQtLWY1MUI1ajc0TmhEdmxkcS00Ykdqd1pFeFZHaHRnaDVDSG5vMW9vS2x3MDhJZTBBRmhUX29KOFY5d3lObTVBTEdscDNWbldsWHhuYm1HNTB4eTliUEYzeFJXY0FhbzJlV1BqMTVEWlBJdl90ZndjZw?oc=5",
@@ -235,46 +197,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "33461a8450109b4e": {
-   "title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKTTlGRHdwYThvRFQtczAzbm1GVzN1NElIbGlEeF9DVVdiMXNHaDF2UHlMY0xnSVZaTzZEX2V5TnZtZDVnNDlJelhjUHpROU53VEluQUNfaEh2Zw?oc=5",
-   "summary": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives www.tokenpost.com",
-   "published": 1796369745,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796371860,
-   "id": "33461a8450109b4e",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6040880fc5461d99": {
-   "title": "Eric Balchunas Analyzes ETF Impact on Bitcoin, Key - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xeWU5YV9wbmRXTTkyOVlDUkROMkFlLWppRUdQeWJGTlQwVEtaTHRpWU8zTHBjaEJFWDFpOU5MWVBUQXc4bElZMktuRHhjRldjQkZkVU4teHFDYXVCTmxvd3Q3MnUxcnEtZXpqYmhTeENHMjY2bUN2Y1RXQ3d0MUU?oc=5",
-   "summary": "Eric Balchunas Analyzes ETF Impact on Bitcoin, Key Coinfomania",
-   "published": 1796369722,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796371860,
-   "id": "6040880fc5461d99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2a5c3615ae12b27e": {
    "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
@@ -3047,27 +2969,6 @@
    "id": "e6e164e5fbbdd919",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1d14cd0937e5857": {
-   "title": "Ether Slides Toward $1,560 as Quantum Jitters Grip Crypto; Buterin Offers Defense Blueprint - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yRGRjaTNHZWtGWWRmdnFBOFFyeTB6VlBqajBKa1JwVVNRNmNuYUJyeXp3dmdaSHUtRUN2SGNuZzBaLXM2Rjh1UEdQOTJleGxIdzVOWERoMDFJMlNkLW5vbTRtb0F0QUMwWVVqYlBEMnFMQ3pTMFE?oc=5",
-   "summary": "Ether Slides Toward $1,560 as Quantum Jitters Grip Crypto; Buterin Offers Defense Blueprint BigGo Finance",
-   "published": 1796369700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796382659,
-   "id": "c1d14cd0937e5857",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
    "coins": [
     "ETH"
    ],
@@ -5904,25 +5805,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "b8382dd0e2a813c7": {
-   "title": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanJ1ZUVBRmg1ZVJwUnBOOW0ybFJreElwX01xQjFqSXJ6b2lLWkhnZ1ZJZ3lYZVBGMi1zVndkUl8wejEzZWVUS084YngwVDV5R3pzWjBn?oc=5",
-   "summary": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796369935,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796390460,
-   "id": "b8382dd0e2a813c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ea3980f9ca0b835d": {
    "title": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap - Cryptonews.net",
@@ -27922,7 +27804,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2cd4342f7c73d916": {
    "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock - Yahoo Finance",
@@ -33529,7 +33411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c2f7160dcdddef28": {
    "title": "Cardano’s ADA Approaches 10-Cent Support After Broad Crypto Sell-Off - www.tokenpost.com",
@@ -45926,7 +45808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "394a7b79773f7643": {
    "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Motley Fool",
@@ -48408,7 +48290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29ed8eeda8271deb": {
    "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - Yahoo Finance",
@@ -49887,6 +49769,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "326c6f37873c1934": {
+   "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
+   "link": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/",
+   "summary": "Blockchain.com’s agreement gives the Truth Social parent 12 hours to restore its loan-to-value ratio to 74% or lower after notice. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796542239,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "326c6f37873c1934",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5514c848a0e999cc": {
+   "title": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQXBMbG9QQ09ZZjQ5UVRqTHBXclZ0TFYzNjZlUEVrT0NlbjdTMUVGTFIxaHBfaEJPOC1HNTNtRHQxNUk1LUFaM3N6SXJZcUJtTEgzZmptM0YyeWVyX0hjMHFaNllMM09VQUEzWFBFMWtWZlQxSUttT2RUOGVTTHBpUjRFWHBEWXVXTFgzU2JocEZvRlJPVWk5RHJMVVRtVkR2d1ppMEpBVUI?oc=5",
+   "summary": "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash TheStreet",
+   "published": 1796493722,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "5514c848a0e999cc",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "af1d866fce5d24f9": {
+   "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVTdLd1dDVHdHZEhlNlgtTnI5SlM1aWVWSjZSWTZEZ1g2Wkk2V0tOSU4zZndYZWNEQ1g0Q0lyZXAtMjVYRGl4bjZVekZhdURfLW9XSDBHd1Nlb3RmSDEzSDF4OVU1Z000NVJv?oc=5",
+   "summary": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness BeInCrypto",
+   "published": 1796520117,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "af1d866fce5d24f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6fc1ff1fa8ca30fc": {
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wMVFIQ2phZHBqcDdCNGs4MG9pQVpjQkdkNW5OSTQyZmc4N3pVTEloTzJjWWc5YllIUmFDU1VNZFQxV0ZPZDFDbjlQdVpUaUNDOXc?oc=5",
+   "summary": "META_TITLE_QUOTE Yahoo Finance",
+   "published": 1796490509,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "6fc1ff1fa8ca30fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "37d394e746165d88": {
+   "title": "Solana (SOL) Five-Year Price Forecast: Can It Reach $1,000 by 2030? - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMHZ1TExSMW1GSVpRSzVYalpyalpwd0tSVHZBZWJ6YnhhbFd4NHFWU3FUUFFuV2pVRWVJLUJIS0R1VFdXamRlVkRoOGRvbE0tTlNmYlNiQXZxeEEzMDhQNjdReVRfUGhKc0htUUVkbzc2S253THhJWmY0VDhZOEdZaXBwQVRHaElfcUpFSEh4SFRNcXpQdThZT1daTzVVLTRKLTZNVWtKTnFCOVBXQm5XLXdraU1kOWcwcDl4a3kwLW16Q0ZOaHdaV3FpWjQ2UFF3VzN1TVdhdS0zVTg5b0xPcGVwaXd3RUhtZGtfR2luZjlkWE5p?oc=5",
+   "summary": "Solana (SOL) Five-Year Price Forecast: Can It Reach $1,000 by 2030? TradingKey",
+   "published": 1796481717,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "37d394e746165d88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d2c51efdbbfb1400": {
+   "title": "Solana rose 2.46% in one hour to $57.05 but rem... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjZ5TGhCZG0xVmhEdnhFS1Q5S1RKVFFrRjFtWXZfU1BhcVRJclViaU1nNlVZMlhuM1FadjFsTUJTSnNEVlFONVNGMjZ1VmNEcjlxNkU2VU5pNzRzMm5uRE9QaC1ldlpDQ0hWSDE2c29RaU0wUnRYWVlYbXNoeTB6ejZVSUd0dw?oc=5",
+   "summary": "Solana rose 2.46% in one hour to $57.05 but rem... Pluang",
+   "published": 1796517395,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "d2c51efdbbfb1400",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f29712d7cbd4e716": {
+   "title": "Convert 1 RROK to USD ‒ Real-Time Rockwell Automation Tokenized Stock (Reality) Conversion (Rank: #11781) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzYnJtS0dSREdkcU45UHdselZRYm9hUjB5ZGdjTWNTTUVyLUtLbnpvTXpJcC15allxS283R09vcWN2aGxvZmVaMW9YY0F2cFY3dEE?oc=5",
+   "summary": "Convert 1 RROK to USD ‒ Real-Time Rockwell Automation Tokenized Stock (Reality) Conversion (Rank: #11781) Holder.io",
+   "published": 1796536016,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "f29712d7cbd4e716",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfa744a3a2cdbfdc": {
+   "title": "Dogecoin Co-Founder Weighs In On Bitcoin's Latest Crash - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHZYYldQRXk2S0VqTjJZWkw0V1ZJMGNGQ05xTEM0MkFjR0VyMXlWLWYwNHBHa3ZpaW9rM1ViZVVfdUVqLWVSOFc5akh1T1pOR0I2ZjN3bXRyTlptWWhLQ1Jzc21nUHV6Q3lEOXhheWpsWFB1NDVsVlo2allhUHZBX2hENEM0eE1yemFKb3FuSQ?oc=5",
+   "summary": "Dogecoin Co-Founder Weighs In On Bitcoin's Latest Crash Cointribune",
+   "published": 1796493900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796542854,
+   "id": "bfa744a3a2cdbfdc",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2bc758de0bcd88ea": {
+   "title": "Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEFkdGpQdFhHcERXcldBOHozUEplTUh2aFlIRzgxQTNJRDh1X2tfLU0xMVlTcmJaeWd6eUZ1akhDXzl6SVNYa3Q3VGJvblBMWExmUlRBRXFMUFZNRGlyNTZXemJ3elp3SGtRN1lBa1JlbDFpNm8zUzBEQzlhdGxxeWZITmpqUGllbkRvYm1Jblh3MW9xMGtjdkRaVVVsQ0t0cWp5Q1VQRW1WTGhIVGp1a1VDaFhEUm9MaGFF?oc=5",
+   "summary": "Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens Bitcoin News",
+   "published": 1796531400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796542854,
+   "id": "2bc758de0bcd88ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a61f49f35eb5d6c7": {
+   "title": "O'Leary's 5% Rule Meets the S&P 500: Apple, Nvidia and Microsoft Each Breach the Cap in a $1 Million Retirement Account - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzX0Z6amJKUmpXU3huX3RFamZLTmtPNmhTUmh3MnR2eDNFdWZOQWd5T293MnZwVzRYZjY5SC1hSTVBMnBBYm5oemZNN1diMVZCeF9VdXNkaTJDOEIyMDRXTjFqY1hMQVViT1VmV0hjUVBLdlBwR3c?oc=5",
+   "summary": "O'Leary's 5% Rule Meets the S&P 500: Apple, Nvidia and Microsoft Each Breach the Cap in a $1 Million Retirement Account BigGo Finance",
+   "published": 1796533500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796542854,
+   "id": "a61f49f35eb5d6c7",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
