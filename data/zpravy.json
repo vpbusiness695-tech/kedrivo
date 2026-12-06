@@ -1,86 +1,5 @@
 {
  "articles": {
-  "51ac4b46700eaaab": {
-   "title": "Bitcoin Rises After US Payrolls Fall by 6,000",
-   "link": "https://thedefiant.io/news/markets/bitcoin-rises-after-us-payrolls-fall-by-6-000",
-   "summary": "Unemployment edged down to 4.0%, and traders on Kalshi still favored a quarter-point Fed hike next week.",
-   "published": 1796391621,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "51ac4b46700eaaab",
-   "score": -0.025,
-   "words": [
-    "down",
-    "fall",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fce9bd14671cdad3": {
-   "title": "Token Terminal to Buy Artemis’s Crypto Data Business",
-   "link": "https://thedefiant.io/news/infrastructure/token-terminal-to-buy-artemis-s-crypto-data-business",
-   "summary": "Artemis’s crypto data customers will move to Token Terminal, while Artemis stays independent and focuses on investing tools.",
-   "published": 1796391594,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "fce9bd14671cdad3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ea82a95f500ec1ef": {
-   "title": "Solana weekly forecast: Decline reaches oversold territory with rebound risk - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3BzSVF4X0szVTdmOHRocHhaQ2R5ZVl5a2dIZWtiY2JTWTg3S3ExX1dVSzFsWGdiRzNpc1NfZ3JkUWFBVUVpWG9RNTJVZXZ0S09pUGtRSkctNmtKbmRCX2dPdzYyeTZoU1FzUFFhdWR4VjJndmVLMV85ZmVrcjQ5YUx5c3Jsdk1IYkdYZUpRWWg1YzlHRmxDWkZkRVVKQnF0?oc=5",
-   "summary": "Solana weekly forecast: Decline reaches oversold territory with rebound risk Traders Union",
-   "published": 1796391155,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "ea82a95f500ec1ef",
-   "score": 0.221,
-   "words": [
-    "decline",
-    "rebound"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8d314c810a649f1": {
-   "title": "Crypto weekly recap: bitcoin −10%, ETFs −$1.12 billion - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVF2WWlBNlRZYlVXSUR1elQxZUh6eEtSbzN0bUdXZ2FqNVhFWnpXVU5rM3U1VFVjRk42VDJpbXFmM0ZNTDVVT1NSN3FpUlZySDkxS0o3bEZtMi12dUxzeGZOYXBQN0N0bmxyTGktNmtpelBJS0s5bl9KRzIyUk8tWWJPMUxSaURH?oc=5",
-   "summary": "Crypto weekly recap: bitcoin −10%, ETFs −$1.12 billion CryptoTicker.io",
-   "published": 1796391234,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "f8d314c810a649f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fcb49762fd4c219b": {
    "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
    "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
@@ -116,132 +35,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "53660629d68d8b93": {
-   "title": "Anza CEO Bryan Brink lays out Solana’s plan for a post-quantum future - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kMU1nVWRmNmRWa3Bjd2wxWXdtN3EwRlBkVDk5UzZ6RHVnQl9aRlZLRHFXeVFQeldYdThKeXZaUjFDUktDNk45eVRWN1o1Vm5CNXhLTFBZeWc4WVAzbkNVUVdjX2N1ckNXQzVsSDVMMkdNUQ?oc=5",
-   "summary": "Anza CEO Bryan Brink lays out Solana’s plan for a post-quantum future Crypto Briefing",
-   "published": 1796391380,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796392260,
-   "id": "53660629d68d8b93",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b0a4b2e107b319a": {
-   "title": "USDU expands to Solana, enabling transfers betw... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3dwUjcwai1Ia3RsOGVsZ0NnNi1zdkVYZU41MVNqUTNmYnVYSmI1aGtZTVhVbmV6d1g2aDR3aFdRei1oS3JFNDNzbW9NX2g1akJhMFdkaUFGNEF0NURpVjRvVFlsSXJmQjhCdEZmb1BwYXJ3ZFQxTW1fRUluX2tZX0J2UTBDMlRib1prcXdBLWJESHc?oc=5",
-   "summary": "USDU expands to Solana, enabling transfers betw... Pluang",
-   "published": 1796391443,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796392260,
-   "id": "0b0a4b2e107b319a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "916b8ebd7cbc8e57": {
-   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC1rTWs1RWQ1U1N2RFhad1dSLWJQTENHa1ZVdmc0MF9vc1BPTjAtTFhYMUZpOGh1M09Nb185ZUR1bkIxb1F2S1p5LXBsTEwzQ2V3aGJrYnk0MXBwMlhZRlEwNTFsLXdaNEJoQjgwRnZIRkRCSXBtNV9pM1FFal9HVGdwUXpYQ1RZY2E4X0M4aWZHUGpabWRR?oc=5",
-   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? Yahoo Finance",
-   "published": 1796391301,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796392260,
-   "id": "916b8ebd7cbc8e57",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "e7077517a9163398": {
-   "title": "Nvidia Stock: The Huang Handicap Is Now 9.2x (NASDAQ:NVDA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWU1b2JRLTgtSlJVb21WdlBRN0FPOFBKTzRjRXZkYmp5TW01Q2R2RVRZbVpqOWV3WGY2OHNia1lPZThEcGdNcmJlT3dkblU3cXVFWTI4NFhpQk0xcUt5TlNwekhCZm05bmF5cUFoUEFKMzZDX1ZNdVZVQkNmYmt4R2FBcWU?oc=5",
-   "summary": "Nvidia Stock: The Huang Handicap Is Now 9.2x (NASDAQ:NVDA) Seeking Alpha",
-   "published": 1796391489,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796392260,
-   "id": "e7077517a9163398",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd64cc654260ddd1": {
-   "title": "US unexpectedly lost jobs in November, report shows - ABC30 Fresno",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3AxYlZNU2Z0RVpFUGZqRXY1R3JRQkJBQjFxUmo1cVZWOUVfdHJKQVB6U2ZEdTBReXc0NW5UcEMyaElVV21SSmVSWDNUc3Zra1BqbE5KQUNzUjRkSjJpUmpHZjdaVlFHM2NCY3dEYkFtZ2pBeHBzSXMwM2Etb3dXN3NQTEY2dDVYTU1lMXF6S19tV0NVamxrcHJuV3FOeWZu?oc=5",
-   "summary": "US unexpectedly lost jobs in November, report shows ABC30 Fresno",
-   "published": 1796391614,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796392260,
-   "id": "bd64cc654260ddd1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "52ae6f7db20f8889": {
-   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
-   "summary": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets Bloomberg.com",
-   "published": 1796391604,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796392260,
-   "id": "52ae6f7db20f8889",
-   "score": 0.0,
-   "words": [
-    "rise",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86722f4093fee1a2": {
-   "title": "Traders trim bets on 2027 Fed rate hikes after jobs data - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOW0zNVEtT05FNndNREo4SWJ2Q3poRHNIMk5jdWNFU0pZazhGM0RPNWZ1UW9pRWJ4a1U2anV5R3d4TTJPdnFVQU00VF9DLS0wZ0lvZHM1YnJBZXdTZWRsakRsblhWSjRXSkJVWnVMUzZ3aDZPaTQ5LTlaSVlKWGhrWjl3M1ZiTUUxSWlUeE5xSV9CZjFob1hOeWFvMFVWX2NWaWt5WWt2eTVQSHBreWc?oc=5",
-   "summary": "Traders trim bets on 2027 Fed rate hikes after jobs data marketscreener.com",
-   "published": 1796391604,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796392260,
-   "id": "86722f4093fee1a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -337,27 +130,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f99a43e278d0d62f": {
-   "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW1oWWRrVmpKa2QxUHRkbjdqXzhDS1NvaGpTdDJMX1Q0UWVUZEFtY0xISEZaaktsVGlnV3R1bmdoRENOdDcwaTNDMjJWZ3k2QU1SWVlUYm8tLWhLZ1lDZERBZUZfTzYwdTI0M2MxZXprT055Y1FQSUo2RDJldjA5UDFtZ1lnWlF0Qk1lQ2tHNk5PWGVZLWtVOXVqVXlfOXFJTkhuZ01VLWhiOFo5NmVxa2VCTGE?oc=5",
-   "summary": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 Bloomberg.com",
-   "published": 1796391191,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796392766,
-   "id": "f99a43e278d0d62f",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7a1a5b6ffa0081e0": {
    "title": "What Bitcoin Needs for a 2027 Rebound - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlwRkxXM29OcFdvMnJQRWp5WXJVWmRzMkNEUlJBS3FQMmxwem5WaEJDdjNSMTBLeFF5aE93UG55QXI4ZHRnM1RQVHN1WVNIWTRRRlZuNUh6Y2l4UGNuanl3cEZPdjVxd3M1Vmpjak5IMl8wbEdlRDFtTC1kVU9TRnRQQUZoRWM?oc=5",
@@ -378,25 +150,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c7fb2fe8a1213169": {
-   "title": "BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wUldPM2dsOWtXMFBfa0VHeE1NYWM4NlBYWFdBSG5oQnpTR3l6S2tnOVlHVjdROF9NTE9vQ0xFSUlpQUJVbXA2cHpMb042M08xc1RGekdxZkd2SVRMdnZlNDN4aWRLQXBSbEpkRGxZc2tIQWxPR2c?oc=5",
-   "summary": "BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value BigGo Finance",
-   "published": 1796391300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796392766,
-   "id": "c7fb2fe8a1213169",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "97375bb0c3784178": {
    "title": "Mark Cuban Questions Chainlink's Multichain Strategy, Says Too Many Blockchains Dilute Crypto - Cryptonews.net",
@@ -435,23 +188,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cbd857235c9a67b6": {
-   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGt1RkxGM0x3YUIxdDJpaDktd0Nsck13clRGWmVJTHdaaXpGa3doaHFlN0VPWmFtZlVLampqMUNnb0Vzd0ZXUTg3eXozX3M0UGo1Zk5LVnl3bG1oRmszX0dUSnkzYTZZUFR5d2ZnczhqSURfRXdWS29GM216WTcxV1U5ZjY4ZEdnRHRkRGg0clotdi1lakM0?oc=5",
-   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? Nasdaq",
-   "published": 1796391300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796392766,
-   "id": "cbd857235c9a67b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "dcff31ce6f6a42ba": {
    "title": "NIST Backs Post-Quantum Standards, Urges Faster Shift",
@@ -551,25 +287,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "f7b4b53fb2310e18": {
-   "title": "The US lost jobs last month, unemployment ticked down - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0RURHB3S2c3cHFKZEplczFZX1N3ODIyTnRSa1NCWlVxcld4QTFDN0VBemJxYnJXeWtYWTBnRzByOUY4UVBHZGZFbk1TRWVmUkVoQmFnS2FLV29TMjNYNTAwRHljLXRzM0F2WFpQQVJva2ZqWWJVaVJtaFY0SVNfX2I2SENyNC1EQ0NQQnFfbXhJV0dWUFg3cUp1LXpwWGhyOG1YdnBLXzl2Z3FtS1E?oc=5",
-   "summary": "The US lost jobs last month, unemployment ticked down Yahoo Finance",
-   "published": 1796391389,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796393462,
-   "id": "f7b4b53fb2310e18",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "506cf92f07ea7e6c": {
@@ -814,25 +531,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "90b41f80535eb0ba": {
-   "title": "USDU expands to Solana, enabling eligible profe... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTdqQmpiamhIOUJ2XzlMWHljclNxVGtXTXl3NnFxd2RtNkFJME9UU2hkLWFHWlplM2JSYmZROFhJSC1jX3RsYi1kRFNMOHAtbUF5OHdRMHZ6UUtDR1ZDcDVRZGkxODFkQktQQ2UzVFZCYnZCdWhNbzBSWUZHNkIyUHFGSFp1cHpO?oc=5",
-   "summary": "USDU expands to Solana, enabling eligible profe... Pluang",
-   "published": 1796391296,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796394680,
-   "id": "90b41f80535eb0ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1287,27 +985,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "569f7ef0400bb05c": {
-   "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlVpZFlCV2h5clhfeHFUSkFMOXVZT1dSTG9QVVNCNTdsWVVuYUV2enNhVTZMMlRqZmktZHB1VjIzNEpfQlpYY1ZCNDBvZmZKR2dsT05OWTFQakNuempDZFpsVzZGdElEUFhVbDZKejI5Nzk2NGdmQ0NzOFRCZXNZb3BxaGhXdlA1cXVVVjdEaw?oc=5",
-   "summary": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 Yahoo Finance UK",
-   "published": 1796391191,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796396495,
-   "id": "569f7ef0400bb05c",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -1799,25 +1476,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2833337756fa39c7": {
-   "title": "US Loses Jobs In November, Missing Expectations Ahead Of Fed Meeting - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEp1Vjhic3BtQVYwU1lpdzFkcUlTYlpxRFVyeVBoal9FWDh6NFlScmdzRUo3Mml3MVhlZllGaFlDTG05S3c1UWJCUEZEekZ4WGZLZksyMG9DTTBuWFhid0otenQwcmpjZFVUaWhSTkVZZ2xWVUljZGNGdG44ei1ib1RwNnFfV05Ta09YbUQtSFVXSGc2RGJBbl9xam5xcGZfbjJka1VHODU?oc=5",
-   "summary": "US Loses Jobs In November, Missing Expectations Ahead Of Fed Meeting Barron's",
-   "published": 1796391120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796397058,
-   "id": "2833337756fa39c7",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f55c501e145f0a4a": {
    "title": "Here’s What the November Jobs Report Says About the US Labor Market - Investopedia",
@@ -3745,23 +3403,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "eb30bcec8dcbb7e0": {
-   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdnB6YzVNUG54LXFRTEYxU3RqSkhZcFZkRHhvd0EzdzNXdGx5VVU2S0pBM3dBUDBucUJwQjU1UVhrZFZTWVNWRy1aV2NkMk45cjdONFpxRmZoekRyX3VXd3FUaVExdDNad3VqWVVYN1hlaWI3bEgzbVM2UThCbW16X016REhYM21GWWUwV1pqc3h0c2pheV84dmo0cFRsWmlvOUFfXzFMcm1Xa1FjdUdLTjZmSlBtSG1lRGVsNzIzaVcxbnpsRE9SbWEtMENOZ01ORm5ZcFBGY2UzMmdwS3VaWXY0QU42dWc?oc=5",
-   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? The Globe and Mail",
-   "published": 1796391633,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796401877,
-   "id": "eb30bcec8dcbb7e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "8537caa4a80b1fff": {
    "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that? - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
@@ -4279,23 +3920,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fd5cdeac5edf333f": {
-   "title": "Traders trim bets on 2027 Fed rate hikes after jobs data - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaVA4M2JERl9rd1pFYzBocmdGT3BfcTF2SnVkWE9nTXZYcEZmNGtLQ0U0V28yazA1VXZDZ054N0gwZ21GTFR4Z0VOYjIydEZpQ3hJSWQxMk1GRks5V2xwMXh3SzB3UEl3bGlseVRsRHJMQkV1WHRtd0pQcUVKSjlVWFNTUkxLb0hvTXlERWhMR3JTenZFcTB0OUxOaDR2aVVlN2FCWHJTNGN0ZFlpMWN6OUZWdTBmb3NxbGNmdFRlbTRFX0Fw?oc=5",
-   "summary": "Traders trim bets on 2027 Fed rate hikes after jobs data TradingView",
-   "published": 1796391124,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796403060,
-   "id": "fd5cdeac5edf333f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2318d8ab6511df29": {
    "title": "Soft November jobs report complicates Fed math - Centre Daily Times",
@@ -13539,23 +13163,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "1e74f22c0f6a11d2": {
-   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMm9PV1djaTBiTlg2bDQ5dXdZOFJZUG0tLWE5dXJxbmdyaEt5bFA0U193ZlRCRS0tMUJma2x1NVJZd3V6dWhpU0JFcHVKY1dzb0hTRw?oc=5",
-   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796391120,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "1e74f22c0f6a11d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
@@ -24859,7 +24466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "49de5bb68c23d8bb": {
    "title": "Chainlink Jumps 3.87% In One Hour To $7.24 On Binance - www.tokenpost.com",
@@ -29625,7 +29232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 6
   },
   "7ea766258f0afa4f": {
    "title": "Dogecoin Price Prediction: How Low Can DOGE Go After a 22% Crash? - CryptoRank",
@@ -29646,7 +29253,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2ac7b79236a22e17": {
    "title": "ADA broke 20 cents in 2021 and soared 464% - Howl.Link",
@@ -32544,7 +32151,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6111af3ef3fe3079": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Motley Fool",
@@ -32750,7 +32357,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca47f1e58267918c": {
    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
@@ -39244,7 +38851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6a05e5884dbd178": {
    "title": "Why Is Solana Price Going Down? SOL Crashes 17% - The Crypto Times",
@@ -39552,7 +39159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ba8b8baeed4a492": {
    "title": "Tether's reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - TradingView",
@@ -39795,7 +39402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1e6d346226ba26ce": {
    "title": "ETH price range on Dec 6, 2026 at 1am EST Prediction Market - Robinhood",
@@ -40074,7 +39681,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6bfbc308b57f2a32": {
    "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
@@ -40267,7 +39874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "004dccc4ed2d7053": {
    "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
@@ -40990,7 +40597,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "326c6f37873c1934": {
    "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
@@ -42472,7 +42079,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 6
   },
   "3715b49ec239e5b6": {
    "title": "Dogecoin price: Core contributor opens post-quantum spending design discussion - AD HOC NEWS",
@@ -42908,7 +42515,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 10
   },
   "d36176fc8220a658": {
    "title": "Dogecoin’s quantum-protection plan remains a dr... - Pluang",
@@ -42997,7 +42604,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 10
   },
   "c5620cdfac866f2c": {
    "title": "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss - Livemint",
@@ -43433,7 +43040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3af874e5fc9382c7": {
    "title": "SOL: a +4.39% Day and a -14.58% Week Point Different Ways in CMC Data - CoinMarketCap",
@@ -44474,7 +44081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c0b61d5ad11dc644": {
    "title": "Ethereum Classic (ETC) Price Today | Quotes & News - Moomoo",
@@ -44548,7 +44155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "dd14a7979eb3c3a3": {
    "title": "Convert 1 CARNAGE to USD ‒ Real-Time CARNAGE Conversion (Rank: #11133) - Holder.io",
@@ -46340,7 +45947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 10
   },
   "f4621c9037cf719e": {
    "title": "Solana rebounds about 12% from a recent low nea... - Pluang",
@@ -46975,7 +46582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 6
   },
   "46c23bbc2bf5420b": {
    "title": "Litecoin to EUR (LTC/EUR) Today | 1 LTC to EUR Live Rate & Calculator - Binance",
@@ -47014,6 +46621,497 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "4d238f8a14f30942": {
+   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+   "summary": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 StoneX",
+   "published": 1796554578,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "4d238f8a14f30942",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5e5db0525cd2611": {
+   "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXpHSGlreTZXU0YtdTQwUEx4MlI0eFBOVnp3N3R6WTZZalVwUndVN2JYcm5fY2JNQmwxMTFIaTBHb2owV0ozWHFkZjBjZWZiR1pKWHFRcFBteDlnRG5SYVVjTFUzVnpHVS1kUmpVNWsyNjRlU25TdFlIU3U0YWdOTFpFZHRtUmRldEtxSFo1c1FJdUZFajl3VFd3a0tuUQ?oc=5",
+   "summary": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market Yahoo Finance",
+   "published": 1796537040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "d5e5db0525cd2611",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "db08de78de173b00": {
+   "title": "Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSTlqQzg3SWFtVTg1MnhKSlpQbzBTSFEtdUw2R0czZlF2U3B3ZDJDeXFmTGR2WUVwT3JIU3VfUDViWS1WR3VoUXp2a01va0xKbGRvbHdVUVMzMFBZRGtGcDR6RUNxTFhGbWxCMEl1SWdSMHRHdzJEYnhlZm9LZzAzYmdMZGFnR3lJRkJjQWswR2FTbTk0anNhcXBRbFBVTmUyMlpUMFcxa0VHcnoyN0dVbEVndVJfdWRTbDZCU3p0eTF5VmMxWTdtNE9nSE1wT0NHUVdZ?oc=5",
+   "summary": "Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency) Seeking Alpha",
+   "published": 1796562928,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "db08de78de173b00",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "592a2401fd6a6d76": {
+   "title": "Ethereum’s Ether Jumps 1.53% in One Hour to Reach $1,417 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQktyT0hreW5scmVocmI0cW5TeTJWOWJaWk5SRnJsNTRwcnNSaG9nQTdCNmplWlJNa2NpMVlOTkZiaDRFVWNCS2hhYTZHWDhCb3BBNHJFcHprUQ?oc=5",
+   "summary": "Ethereum’s Ether Jumps 1.53% in One Hour to Reach $1,417 www.tokenpost.com",
+   "published": 1796552569,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "592a2401fd6a6d76",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d5171ed5e055cc9d": {
+   "title": "Ethereum Breaks Above $1,400, Reaching $1,403 on Binance Spot - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pc19nRkhCSmxGSjdOa2dIcTJqMUJveVhianItSzd4M3RqM0FpVzRCLXgxOFFfSHliaEtFdXV3bDZaUVI3VXQ5VTBRdlJtME5hVlAxNjVQdWRhQQ?oc=5",
+   "summary": "Ethereum Breaks Above $1,400, Reaching $1,403 on Binance Spot www.tokenpost.com",
+   "published": 1796544202,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "d5171ed5e055cc9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcad14d3c5ad649d": {
+   "title": "Ethereum Sets December 2029 Target for Quantum-Resistant Infrastructure - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51SjJZQm81NTV0bU4xQ2drcEhIZE5PMnNZLU5tMTNZcjR0NWhiSVN0ZXNJNDRzNUpZTUhENEJxWWpSaEstc2V5NGdnV0NGZ2I2ZUFmLVU5N2w0U1E?oc=5",
+   "summary": "Ethereum Sets December 2029 Target for Quantum-Resistant Infrastructure www.tokenpost.com",
+   "published": 1796528220,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "fcad14d3c5ad649d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d1b2d939881ae57": {
+   "title": "Ethereum Breaks Above $1,350 as Ether Reaches $1,353 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ENlg0R2hCcGVlQXI1TkpWUnpzTmFvZkg2YmE2RTl6c1dCMm9uLTV4QjV5RUNOSU9Xd2p4MzZKMGk5TnBoYlF1MV91T2ltODNLRTlidmgwb29qdw?oc=5",
+   "summary": "Ethereum Breaks Above $1,350 as Ether Reaches $1,353 www.tokenpost.com",
+   "published": 1796522580,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "4d1b2d939881ae57",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82e3854ee75e09ec": {
+   "title": "Ethereum Exit Queue Surpasses Entry Queue for First Time Since Dec. 2025 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFa3lNQUVVUVp4ZzRDVWZfRDlUZU5FSElhYTZfVmtOZDgyb21aUUNvc3V5QmJTRVlvd29raHJzNXIyc0UyVTVhQll6NW1TVXAwMzBLc05icUh5dw?oc=5",
+   "summary": "Ethereum Exit Queue Surpasses Entry Queue for First Time Since Dec. 2025 www.tokenpost.com",
+   "published": 1796521260,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "82e3854ee75e09ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fd356e9f18b8f4f": {
+   "title": "Cathie Wood Says Bitcoin, Ethereum Are Advancing Quantum Resistance - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZTB4Y2ZSejNXQXJrZzk0d3JNdnVSUVhSUkVrNzFBTS10LTVEOHFwdUQ3MC1QY3BwMWJCV3BUT1Jqd0kxdlJzVExRTUp3VjFrcmo5aDJpUEVIa0E?oc=5",
+   "summary": "Cathie Wood Says Bitcoin, Ethereum Are Advancing Quantum Resistance www.tokenpost.com",
+   "published": 1796517060,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "1fd356e9f18b8f4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "197dec8224df2371": {
+   "title": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4YXo5WkVnY2sxODloeEszZXpzMFFZM2x2ZEUyMzB5aXRsZFlvVG94TTUyRXJVRkx1dWFqcDlFc2EzelVwS05RMW1kT3VqYlVnSk1ONjJBOVZMck0?oc=5",
+   "summary": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration TOKENPOST",
+   "published": 1796527440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "197dec8224df2371",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "05c270d4fd84eebd": {
+   "title": "Researcher Proposes Ethereum Accounts Migrate to Quantum-Resistant Signatures Without New Addresses - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTDVlM2JzRE8xeDl0UWlIMjFscXJGd2FEOW9ZREFTc3kzZFNmR1NuTXJSLVlxZ2tOVmxoOHdTSEJNcl9RN1NReFlTUE54LXZRX3pMTXBoWE5oSEU?oc=5",
+   "summary": "Researcher Proposes Ethereum Accounts Migrate to Quantum-Resistant Signatures Without New Addresses www.tokenpost.com",
+   "published": 1796517240,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "05c270d4fd84eebd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a50d4709373b9520": {
+   "title": "Ethereum to INR (ETH/INR) Today | 1 ETH to INR Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ONEg0czdGaFNVSWlPXzNFbUw2WVBnbW15OWZHMUxEOGlkQ3RSQW51TEVzR3VPbHRReTVSdWt6ZDd3Y3ZISS1IRzNrZk1XWEsxUHhlT0l2UHVxbW1H?oc=5",
+   "summary": "Ethereum to INR (ETH/INR) Today | 1 ETH to INR Live Rate & Calculator Binance",
+   "published": 1796554288,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "a50d4709373b9520",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "722f66bfcb646121": {
+   "title": "Ethereum Whale Buys 14,056 ETH as Price Holds Near $1,322 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PeHZ3bTJZTHZEQXVraFVUc3lDcGlMNUxLZElhUDB3bXc3c3BqaHlJX0ZvbWtpLWhISl9HUFBad1ZuZ3B1NzMwa2h0WWNaZW5XZGlsYXc5eGctUQ?oc=5",
+   "summary": "Ethereum Whale Buys 14,056 ETH as Price Holds Near $1,322 www.tokenpost.com",
+   "published": 1796501050,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "722f66bfcb646121",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0154df81bf6d2ff": {
+   "title": "Minerva Mainnet Goes Live With Post-Quantum Proof of Work - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuVUFQMmY1SkVSdUJWUzdCb0hMYkNyanFqQV9GVVRsOWpWVHhwejk0c3JJc1l5MHRZQWtWNFFaUWFWekZrWmJZeE9peE1OZl9aa05GdlRsYnNwdlE?oc=5",
+   "summary": "Minerva Mainnet Goes Live With Post-Quantum Proof of Work www.tokenpost.com",
+   "published": 1796548669,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "b0154df81bf6d2ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0bc88663fd94e7c": {
+   "title": "[Satoshi Index] Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Ease From 82% to 69% Short as Ethereum Long Share Rises - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94X0dxSS1nN3JMOTJ2ZnZTcVV3RmViWGVqTU5iOGxkYzVWWVVLVnJ6bWdyZFhqTjUtX0Q2b3hCZ2FpclJBRGVxSXFqczV5emxGcXVLaE5SblNwQQ?oc=5",
+   "summary": "[Satoshi Index] Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Ease From 82% to 69% Short as Ethereum Long Share Rises www.tokenpost.com",
+   "published": 1796547622,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "d0bc88663fd94e7c",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15e83d09c575823a": {
+   "title": "Four Issuers Control 73% of Expanding Tokenized Treasury Market - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKYmNkQ3dCekg2aUMyb3RBMy05anAxamV3S0UxU3FLTnZRWDgyVlM4OV82eXA3N0VfSWdhSnYtazhNazg5ZDJqalBWWEpxTXFpaUEwMmVQcXppUQ?oc=5",
+   "summary": "Four Issuers Control 73% of Expanding Tokenized Treasury Market www.tokenpost.com",
+   "published": 1796548686,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "15e83d09c575823a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c80168e2d253b4b": {
+   "title": "Solana processed $13.4 billion in tokenized-sto... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjljVThaM3N0UkZIc2pzbUhOMnY5Q0FhcVd0QXQ3ZFNNVkd6MXNmVjRCWVM4N2RjTWhRMkJXMXhOOVFyR1h3N25wNzJHT1FwSm9ZaWptMWFHS1FRRDliQVdHOXV3RTVlaDJlSHIxQzVmOXBscXh5OEdiVkdwZ2xFMGFlZXhwQWpZM0R6aEkzUQ?oc=5",
+   "summary": "Solana processed $13.4 billion in tokenized-sto... Pluang",
+   "published": 1796563132,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "3c80168e2d253b4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0ffae34388cc6f4": {
+   "title": "Solana price prediction: SOL 16% above its three-year low - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1Z5T3ZWYWdwc2k4RDlSMzNEYmlzMGwyNXptR2tkeS1ERHFMMk5jNkkwZFA0RFhmYzZzWWp1VVpqSkFOdHcxemVmUEhaUklobVFwZGdUMnZKVXFibk8zell3S2xfcEdXOF9PbEJ3RHRZZ1BqX3RscUcxUDZfVUd5WWszdkhlc3pYSWc?oc=5",
+   "summary": "Solana price prediction: SOL 16% above its three-year low CryptoTicker.io",
+   "published": 1796562909,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "e0ffae34388cc6f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cc5f2dd613e2319": {
+   "title": "The Graph to BRL (GRT/BRL) Today | 1 GRT to BRL Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51SEdySTlheWUtWlhYbGtvbzNRUzdRTUxKaG1FUDNBRjFIZVlnM0FIRUhzUkJpeVlQa3hZam9nU01qenh4MkVGZl83MEw5d29VSVZaZU41QUNPYXdPQVE?oc=5",
+   "summary": "The Graph to BRL (GRT/BRL) Today | 1 GRT to BRL Live Rate & Calculator Binance",
+   "published": 1796482626,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "1cc5f2dd613e2319",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "716ba5376bd98847": {
+   "title": "Chainlink to USD (LINK/USD) Today | 1 LINK to USD Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ka1NBM011bzkxTF82bHE0eUJ6YlBWeGhSeWJrcnFIZnJvTHUxMzJ0R1drYTMzYV8tOFU1QjdlNzItNU40M0ltSDFfSVB6VDZXNE5xRmwtMVh0VkR3cGc?oc=5",
+   "summary": "Chainlink to USD (LINK/USD) Today | 1 LINK to USD Live Rate & Calculator Binance",
+   "published": 1796559002,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796564456,
+   "id": "716ba5376bd98847",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "08437bbe3e54b1d9": {
+   "title": "Raoul Pal: Crypto sector has overcome hacks, criticism, regulatory hurdles, and major market drops - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSV9NbzE1bDRnRDBDRGpBTEhQczJmenNkdUZ4VkN5NnpHcHVpQlM2aEFTTnNGQUhFZDllMDgzMzVJVm5EdkdzcWk1X255ZDJjVFIyamg5RkJkdno1cmVDbVdMRF9ZVGFOYWtzVVhmV3FOZzVTYjMwTk9OTlBDNkI2cjEtSkNLbWNxMlpaaVZ0QmNUUnNrRmJVZERGOWM?oc=5",
+   "summary": "Raoul Pal: Crypto sector has overcome hacks, criticism, regulatory hurdles, and major market drops Traders Union",
+   "published": 1796562979,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796564456,
+   "id": "08437bbe3e54b1d9",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71bed10d18090609": {
+   "title": "Asia Crypto Developments Include South Korea FX Rule Taking Effect - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lbGxsSUZxUFl4eDhuN3ZFb0tlX01HSVpmOXB1ZWpleDhhS1N3NDhyaTQ2bjg5cUt4a2JKdDdqbXdmNHZ5REpoR1NkZFhTV0RDNmJXWm9WNU5SbHM?oc=5",
+   "summary": "Asia Crypto Developments Include South Korea FX Rule Taking Effect www.tokenpost.com",
+   "published": 1796563257,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796564456,
+   "id": "71bed10d18090609",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9af05602b664a001": {
+   "title": "Trump’s Top Economist Calls Nvidia’s Feynman “100 Times Faster Than the Blackwells.” That’s a Problem for CoreWeave - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQi1WRzFrdHlKb1NLd1ZONms0YWlUVzl0dXFzYXZBQ21XQTc5YjMybEVkUS1NYldZazhpVk9NdXl4MVJQbHdMZXB4MnhWS0xOTFN1REJSdTNpZGVxMjRPSHF6d25aWmZFV0szSjdUaWNKSmgtYXk3YnJZZ08zdzJFakZXTjN2SWdHV29WX2IyTE13V2RFamhOQ2ZOZVFzTnZfOHhWNXlHYnVfcGdzVzlvRG1Cdkp5Y212b0gyTnhkOXI1NzA0amQ1cGZ4Q3BkZlFUakd1LVRoLXNvVzFaTzlwUmZrTHRQRTlNS2tTSC1ramJNMTdWZ3lJWjBiMm1pbU41dk43MEZvOA?oc=5",
+   "summary": "Trump’s Top Economist Calls Nvidia’s Feynman “100 Times Faster Than the Blackwells.” That’s a Problem for CoreWeave TIKR.com",
+   "published": 1796562305,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796564456,
+   "id": "9af05602b664a001",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b1c5324131d4b25": {
+   "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
+   "summary": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs FXEmpire",
+   "published": 1796563334,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796564456,
+   "id": "0b1c5324131d4b25",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23206a43ca933ed8": {
+   "title": "Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now? - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOak96Wjc5VHNIRDk1QW5VNzFSbXRjdHdTbkJKbkJxSmxVN1haaGIwaTBTN2ZJVmVwNmg5REtCS3FDY0xNeXFHTkJiMzZLRGdLeXVaNTc4Nzd5YmExTHctcUIwRWpLZk5MSkQxOEpGa2x3WVliSWdzbUxxUGZ4Um53WWFZd3BTZUktOEpQeXNIRjlBZjJfZnlFVXFnWQ?oc=5",
+   "summary": "Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now? Seeking Alpha",
+   "published": 1796558400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796564456,
+   "id": "23206a43ca933ed8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80e3fd8c3839e517": {
+   "title": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9saXJZRlZKT3VjNEJ5TWhKM01NT2pGUi14eFZrbGVPa001Sk5ZbWtiNDBLZ1NocnF6SktNUVgxWE1HYkN4WkRUb3U3VUhCbWMyNWV3?oc=5",
+   "summary": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes شبكة تواصل الإخبارية",
+   "published": 1796522598,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796564456,
+   "id": "80e3fd8c3839e517",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
