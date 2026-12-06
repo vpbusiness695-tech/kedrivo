@@ -1,5 +1,5 @@
 {
- "next_id": 129,
+ "next_id": 130,
  "items": {
   "1": {
    "coin": "SOL",
@@ -14126,6 +14126,117 @@
    "closed_ts": 1796548856,
    "tracked": true,
    "trade_id": 120
+  },
+  "129": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 68,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 8.5
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 0.749985,
+   "sl": 0.7361577325559941,
+   "tp1": 0.7707259011660088,
+   "tp2": 0.7776395348880116,
+   "tp": 0.7776395348880116,
+   "sl_dist": 0.013827267444005826,
+   "qty": 649.1142611564649,
+   "notional": 486.8259591534313,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment XRP −0,05 (21 zpráv za 24 h)",
+    "trend: cena 0,7500 $ nad 50h průměrem 0,7358 $ (+1,93 %)",
+    "RSI 14: 60",
+    "ATR 14 h: 0,0092 $ (1,23 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
+   ],
+   "reason_short": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
+   "news": [
+    {
+     "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.537,
+     "count": 2
+    },
+    {
+     "title": "XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7362 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.",
+   "ts": 1796556056,
+   "valid_until": 1796563256,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7358153199999999,
+   "rsi": 59.56375157957701,
+   "signal_type": "zpravy",
+   "atr": 0.009218178296003883,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 6,
+    "winrate": 50.0,
+    "winrate_low": 22.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 6/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 486.83
+   },
+   "id": "129",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    1647
+   ],
+   "checked_ts": 1796556056,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>0,7500 $</b>\nStop-loss: <b>0,7362 $</b> (1,5 × ATR)\nCíl 1: <b>0,7707 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7776 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 649,11426 XRP ≈ 486,83 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5\">Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato</a> (Google News: XRP, +0,54, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5\">XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView</a> (Google News: XRP, +0,72)\n• sentiment XRP −0,05 (21 zpráv za 24 h)\n• trend: cena 0,7500 $ nad 50h průměrem 0,7358 $ (+1,93 %)\n• RSI 14: 60\n• ATR 14 h: 0,0092 $ (1,23 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7362 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.\n⏳ Platí do 14:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: AVAX long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

@@ -117,6 +117,19 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "XRP-long": {
+   "coin": "XRP",
+   "direction": "long",
+   "since": 1796556056,
+   "until": 1796563256,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     31
+    ]
+   ]
   }
  }
 }
