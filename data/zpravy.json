@@ -1,81 +1,5 @@
 {
  "articles": {
-  "844881bc275f2513": {
-   "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
-   "link": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
-   "summary": "BlackRock and Fidelity led the withdrawals a day after the funds broke a 10-session outflow streak.",
-   "published": 1796366642,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796367055,
-   "id": "844881bc275f2513",
-   "score": -0.245,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83a13f887932004f": {
-   "title": "3,700 Bitcoin From Early Mining Rewards Move to SegWit",
-   "link": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
-   "summary": "The roughly $195 million transfer went to an address Arkham did not label as an exchange. The coins had moved before, unlike a separate batch of 1,350 BTC spent this week.",
-   "published": 1796366504,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796367055,
-   "id": "83a13f887932004f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aad337ab0fff2a02": {
-   "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnR6YTRENzRfUVpNRWhLYTBjUFhrMEllVE1sRnRoMTBTS1hBUW85bXdNamRfSXBmNklabWQ2ajN3TU81ek9yY3BpXzVvMy1DXzRjZGhIT2hFVzg4TWNjWjl1WUk1VXdFZ2Vrc3ZManphZ3prWUxxclJQelBGd1IxcGlfMm9CZWZfU1pOeHg1aWRnbkpvRVRnYmdLemRkSndVRVJpWjgxM3oxYzBiTzdycF81ZmlhcXY4RER4dnRpUGZTMHdoWWF4ZkI5R1d5dw?oc=5",
-   "summary": "Hoskinson outlines post-quantum plans for Cardano grafa.com",
-   "published": 1796366797,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796367055,
-   "id": "aad337ab0fff2a02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "cba9e6e3b0be4dbf": {
-   "title": "Crypto Regulation Trends to Expect in 2027 - FintechNews CH",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUJ1RjdCdURiZjEzVG1IdDZON2NmWVlIbXY2a25scTI0Y1RCMGZ6TkZnTFlrU09FQVp4LVRYNDNkenJzX0RBbjhVV2pHd0RlYllBRDZxa3VMcWx0RFB2QTlDSi1iMU5DdmlKQlNkX2pPcUlWZU5LSC1jcTNLWERteDZYX3pOUjlreFNWbUp3OVYtbXdXT0E?oc=5",
-   "summary": "Crypto Regulation Trends to Expect in 2027 FintechNews CH",
-   "published": 1796366717,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796367055,
-   "id": "cba9e6e3b0be4dbf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "486d6e17dc72cab5": {
    "title": "TensorLean Study Finds 66 Bugs in AI GPU Kernels",
    "link": "https://thedefiant.io/frontier/ai/tensorlean-study-finds-66-bugs-in-ai-gpu-kernels",
@@ -90,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36427681e55dadb8": {
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGdFN19QX1YzbTcxcVViRnFBY29HSzVybENvdXN3Sk1sN1l1dEtjYnUzc0pFazFsWHo3X1h0QnB6aWlhaXVJbk5PRk55X2t4SnJ3Q3VGSkppVFNVeG5YUWRQOU1kVXhSYmhDeWxrZWI0RDR6Qm5JV1RkM2c2ZExxNDNEN3ZITzlBeHA3Sl9sYkRKVEFZaHk5T21yYlZ2M1lqTnJQcDNMRE5IRnc?oc=5",
-   "summary": "Quantum scare makes bitcoin nearly 3 times more risky than gold CoinDesk",
-   "published": 1796366887,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "36427681e55dadb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -149,48 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "570a841a863992d6": {
-   "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0Q0R25ZYkQ4RVZpbDB5TzIwY1Rsay0wQVJEcnFnSHFPdlJkVHZtNjZtRHFmb3RKQnFOYThUNTFjd1N1UVRHVC0zUjdiejliNlcwdEt1Y3RUbWJ2bXJUT0pRenpaWHY0N0NLTkszX25wS3hqcU90R2xMbUdfQW0yTmtBQkRxUQ?oc=5",
-   "summary": "Hoskinson outlines post-quantum plans for Cardano grafa.com",
-   "published": 1796366990,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "570a841a863992d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "42b9d65c70845f74": {
-   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUU51dGRzWHlGY0VxRTdTN3NISkJyWFJoM0tGeVBfa2VDcmR1SGp5OURKU2hudWhxVHczTVNvSmVhWERGaFlxS0huTF9seXVGTS1UOFJ6cHBzSktWU3NmR25LS1dTb0ZkYmthRnZLa2pQLWZLMXk1czduRkpzdnBpVmNtc3FfajVmMmx0R1YxaF9Cdmk2eXZ0b2cyZDVJNGI3MlVSNUJURU9veDA1U1k5eF8xd0pfTFRlOWt2Uk5DMHTSAcYBQVVfeXFMT0FOTlg5TGJHTnJkX2ZnR24xTHNhdkJyNnVoWTVrUDg3andlVTJfakdIbkFOZENkLVFKaTZaUG1QYjJFblhLSnJEZ01WSkdndzNmWEFyZWV2YVJoOW0tN0dFLTVoZU5LQm9DSzloaC1qYVNNOVZvVjctRTdfbkVMekhVWlp2UGpTLXBQSVdYM2ROQXVWeldDcTBKS0hkdWJOZTRSREQxLWFNZ1V6S3hPTE1Dc3ZuSkEtQUNyMzRULXhHbXprb1Jn?oc=5",
-   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? Coinpedia",
-   "published": 1796366932,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796368256,
-   "id": "42b9d65c70845f74",
-   "score": -0.96,
-   "words": [
-    "falls",
-    "lower",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "c94bbf878fb3a375": {
    "title": "BNB slides around 6.5% as momentum indicators confirm bearish pressure and heightened volatility - Traders Union",
@@ -427,25 +290,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "f7fcc4c2aef9a530": {
-   "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFloUEtuOHFEYklFaWpLYmc3NkY1NTYxSE5XWS1FWkE3M1lOTHFMU3dORUJXWFB6X0pQMWJwTk41OVJGMFFKSHFhdjN4dlpNQlFVaWl4V3BvQWliSTVDWUpSWG9aQWZxTnBrMEczdzlyRjc4UDd1TUV4ZkVlRVFMcGhBaDJ6UlJDQzZZN19ibFJLejNNeS1NUXRJZ1pZVlFIWDVFQ0lHY21hZnFrLUh0cEo1cw?oc=5",
-   "summary": "Hoskinson outlines post-quantum plans for Cardano grafa.com",
-   "published": 1796366797,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "f7fcc4c2aef9a530",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "39b5456f49fecac4": {
    "title": "Cardano founder Charles Hoskinson outlined a dr... - Pluang",
@@ -18005,29 +17849,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fd87e92c9fb03164": {
-   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUU51dGRzWHlGY0VxRTdTN3NISkJyWFJoM0tGeVBfa2VDcmR1SGp5OURKU2hudWhxVHczTVNvSmVhWERGaFlxS0huTF9seXVGTS1UOFJ6cHBzSktWU3NmR25LS1dTb0ZkYmthRnZLa2pQLWZLMXk1czduRkpzdnBpVmNtc3FfajVmMmx0R1YxaF9Cdmk2eXZ0b2cyZDVJNGI3MlVSNUJURU9veDA1U1k5eF8xd0pfTFRlOWt2Uk5DMHTSAfwBQVVfeXFMUDJGUXUwcUUzam90Umh2NnZPZ2EzM1gybUROcnl2LVlNOU1fbmk4V2ppUjlyaE1SSk9ZSUVFdXBPd19CY0Ytb1JMdnZob0tIU3JfVV9mSF8zbG9ZcG01cVIyT0RsN19waHhtRXM3S2RRaWpKNHBYWnhlNHE2eGJxSGpCRjA2akFjUlAyckdXV0w1V09EM0dyN29pVDc5RlU4Yk5VcmNHcjhKSkxscUhHbVBaTnBZY196dDFlblN1Wk43RUtvZmkxZGgtbjQ5SlJLSU95RGhVMkhiOElRMWMyeGZtZHVEclJybU52ZnBJUzF0bnl2RVBGTFoxS09R?oc=5",
-   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? Coinpedia",
-   "published": 1796366880,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "fd87e92c9fb03164",
-   "score": -0.96,
-   "words": [
-    "falls",
-    "lower",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "5da79fbfde63dbe5": {
    "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpPOFZ2TUM3clQ2WDlUR2Z0TTlvVk1pNVNqRGE3X2k1Tmc2UFdESlY4dTVrb0xPOFNqaEQ3dFY1MW95YlhiOE9DTjUzU0tJdlVzVldSYVBxbzh6ai1WYnU1WWVoRGdWR01vZktrVk0xZUlIT2xqcTRKTFNzYnc5SW1UdE5rSTBQeGY1NlFuVUVDT0hZRkw0eGVHVklLM3NNZlJBVkR3dTZXR01LQ1E?oc=5",
@@ -27119,25 +26940,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "f3c891d824dbb841": {
-   "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQXzhGYUZfamFfNEtJSkxEUjRtTlVBTU5IMzNoTk9vSVdINnZWLThBaFotWEJiS2VHZ0w5ZUlGeXBxQWkwQkNTWUNBY2ZneXpFeGwzMmJfb3RUSTBiMkhfcW9sLXIzYVBHY3lpNzA3TkVzdWp5ZGNJMGRnelNCMVFyM3kycENSYU81ck5QNjFGTTl6T2VHWFdDeTFZc3lPTkNYUXBVZVNmU0NNSWc0STE2RnZ2MWJxY3dVNjctclJaYkN1M1ptcXpZRzF4OHhTYnNmMGVvWWRGY1JJOElPVDdEaDBkeWVXM25PT1ZnUjRn?oc=5",
-   "summary": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low www.tmgm.com",
-   "published": 1796366767,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796451057,
-   "id": "f3c891d824dbb841",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b40bc86fc56630f6": {
    "title": "Cardano’s ADA rose 3.98% in an hour to $0.1437, while remaining down 1.84% over 24 hours. - Pluang",
@@ -49085,7 +48887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5b5f89923372e55d": {
    "title": "US Markets Expand to 23-Hour Trading; Nvidia Slides - Briefs Finance",
@@ -49451,7 +49253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "078fc9f539c4640b": {
    "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance",
@@ -49489,7 +49291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1e2d54a97ba6f338": {
    "title": "Strategy’s Bitcoin Paper Loss Swells to $26.8 Billion; Shares Close at 34-Month Low - bloomingbit",
@@ -50274,6 +50076,138 @@
    "kind": "makro",
    "first_seen": 1796539260,
    "id": "ca8c4051ce7b3d5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6dea1076426973d0": {
+   "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
+   "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
+   "summary": "Michael Saylor’s Strategy is sitting on roughly $27.5 billion in unrealized Bitcoin losses. Its latest disclosures show how it is managing cash and preferred stock payments.",
+   "published": 1796539175,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796539860,
+   "id": "6dea1076426973d0",
+   "score": -0.442,
+   "words": [
+    "loss",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3709e8cd128c6ea3": {
+   "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
+   "summary": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support BeInCrypto",
+   "published": 1796532919,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796539860,
+   "id": "3709e8cd128c6ea3",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb9af342816dffa2": {
+   "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDRDR0JhRzNkUzhEd1BaQ1NZbjVYR0p3QXduSVJYTmZFTVczWU1tMndSaTN3aGlrX05YZ05FRnNwV2UzSHJYeUYtNTMxVnVxWFE3bkJSVVNWTFVPTzVxX1dMYlV3V2JYU0d6Y0M4VFVZSTItbC00cVZRN2M1RkFGXzdNdnFXME9FNjh6eGROOVRwM2RNdUZ4OFlQM3ZxODFaRlpwcTdHQmZMNlBOa0tjVHBSbjRCZzlvUkg3b1ZuVjdBU29UVm1mUWYybFFubS1uSFZqS3lWcUxhVEVqeVJycVA0QnM?oc=5",
+   "summary": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. The Globe and Mail",
+   "published": 1796534602,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796539860,
+   "id": "eb9af342816dffa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "aa2a147f3f082bf6": {
+   "title": "数据：BTC 突破 44000 美元 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hLUx2UlZfaXVLRTZGVklwME16Mk1pYm5fOHBfdVdHQTZ2NzY5VlBLWExTaGlpeGRVdUkzUjJYUlpsZXNudnpDVjRXZHhLLWRWLW9CbzFVbW8?oc=5",
+   "summary": "数据：BTC 突破 44000 美元 CryptoRank",
+   "published": 1796502529,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796539860,
+   "id": "aa2a147f3f082bf6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d5fb4d49c3f2b52": {
+   "title": "Foreign players question Korea's crypto rules - The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQaFNCY1drempTQ3BHbTdUeUVfMnUtM0tIQ2U0emFwYUJ1T1k4MnZvODBXenpXZ0syWVhrczRNUU1QUmNtVDR6emM0d1MtOTVTakRSNlBIdw?oc=5",
+   "summary": "Foreign players question Korea's crypto rules The Korea Herald",
+   "published": 1796538289,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796539860,
+   "id": "1d5fb4d49c3f2b52",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82ea88185a71de48": {
+   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmFORVRKV1BsTHJIZG1EWW1xWUoxbk5zalJiTG5ybEVaOHVoamJCSTdwejZlNEJkUkdrTkVoNnEyV2RWWlJIam43eDRpWFJqb01vU1BvUXBwNlh5b2c0NUt3YUhGTDlDR085R0QzYzNxaWJmNDNtMEhzX09Ndy0tWS03elhCeVJYcVdsTmFzV3RCVFUtTnRPM0xBT0Y2ZmlObXA4WnZHcG1lWWM1OGs2SkJHd25ibHg2bXFhTWw2X2FDLVNBYW4zXy1fWEMwQkstYUR1Y2RrdUhybmJhN2NyRDFGNEUxUQ?oc=5",
+   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? The Motley Fool",
+   "published": 1796539082,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796539860,
+   "id": "82ea88185a71de48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab2f8789db0c1cc8": {
+   "title": "DUHP: Interest Rate Resilience Without Sacrificing AI Exposure - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkZsSWN4ZVN4RHZmMHJNU1QzVG5HejNvS2xLQjlDMU91Vjc3QVAwYU9IOTQ2dGZKcUU3UFNVc29nOHpOR01EQjZmWGRtZzRSaF9JS21yMVRHMzdMa2hxdEIzeHNBekhxaWxPMGhxWk42dlRfejV6MGtfZk9SSTdZc0ZaWEc5MktmZkdEQ3kwbkZmMXNmOVhkVlV4QVdqRG4zRkdaVQ?oc=5",
+   "summary": "DUHP: Interest Rate Resilience Without Sacrificing AI Exposure Seeking Alpha",
+   "published": 1796530276,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796539860,
+   "id": "ab2f8789db0c1cc8",
    "score": 0.0,
    "words": [],
    "coins": [],
