@@ -1,45 +1,5 @@
 {
  "articles": {
-  "6941d4c187bcf773": {
-   "title": "Binance Coin Price Crashes Below $500 to Two Year Low: How Low Can BNB Go? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvVGNQNVp4S3hHaWV0WHV3X1d3NnNvT1VaOXYwX01xUW1aVy13R1RFdHg2MEoyTUV5blpINktPNHBjYUhYbXJ3cmUtUlkwYWl1djAyaUpsaG83R1U?oc=5",
-   "summary": "Binance Coin Price Crashes Below $500 to Two Year Low: How Low Can BNB Go? Cryptonews.net",
-   "published": 1796401898,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796402456,
-   "id": "6941d4c187bcf773",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8dc2e1e60697f1f7": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Seattle Post-Intelligencer",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXoydWU0MDhqOFJ3WEx5dFM0dTlzaElvLTZHaFZsSDFLTkNWbTFkUVVDRXNoa054bUl5MDY5VDBGUXd3SHUwcWE1QnRQSHloUlYzTE53MW5WY19jQ3Bsdy02UzdfTnJnbV9PRGJLYmZ6V190WWJ4d2d4ZlBlamI1WHpkdU1iR2FEVmhSMXJWVmZOQ1RJ?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week Seattle Post-Intelligencer",
-   "published": 1796402022,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796402456,
-   "id": "8dc2e1e60697f1f7",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "4f3b96e9f256e866": {
    "title": "CFTC moves to cement sports betting oversight with public interest rule",
    "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
@@ -54,44 +14,6 @@
     "approved",
     "war"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "07e576964e05dcf2": {
-   "title": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTQ5Y21qaGVMVjFua0NEdWN5ZHdDSmE1TkxqcFNmWVVQNkJ3RmhTcjNicFdTQzJZVlRMbkxCNFdqRURQNWJjLXZsR2VoMFEtZUhiV2FDN1JsQVNKRzRMbUtqdThDZ2FXeGNpajZLWGhqaFJfMmJzM05BY2liSDl6M1VxbmRRU21hZlFjbEd6Z1pRXy1y?oc=5",
-   "summary": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. Yahoo Finance",
-   "published": 1796402222,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796403060,
-   "id": "07e576964e05dcf2",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f97be696c7f58e13": {
-   "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVFVOZmF2dmZGbEhXMnJRbVRib0VpNlVjem1ESWZ5LTV3VVJkZVo2WFNoQTE4X1FxR0FJMDBaYlBrWXhCMHdTX2xTenZjWlQyTnZuRDA5RTlERXc2YlRLbThZRU5KZXFxODNGQTZUbHRzcFFXUndz?oc=5",
-   "summary": "Forget digital gold: AI encryption risks may make bullion the only true safe haven CNBC",
-   "published": 1796401903,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796403060,
-   "id": "f97be696c7f58e13",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -569,25 +491,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4287fe254e5cc8d6": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - CTPost",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2RRMDFyOV9HUFFRU2I3VWoyRXZXYlR2UTVPdjhVYWpSTHg3azJTUlRXdTU3TmhVTW5IMFNiSDJLS1AxRzdMak8tamR1Skg1MTcyVU5naUJxUW1BNWptQkdJTzdvQVR6b1FLX2h2Tlh6a19GOXMxU1N4YWdsS2RFTkJhdWNrQ0JnV0p5M2NMVlhxMFFDcW5lVFFxbzFOZkk?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week CTPost",
-   "published": 1796402167,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796404261,
-   "id": "4287fe254e5cc8d6",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
   },
   "97ea8cd0662b2f63": {
    "title": "Inflation worries driving BoC and Fed interest rate hikes - RBC",
@@ -1136,27 +1039,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ea296a3a59b64397": {
-   "title": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjJZNkdIc05YMGJ0TFhBNEZwM3FoSlM3SE1OTHUzbTN3WnVtOG1zUWY4YVcyS0VUeFI2N0s4OHNIWGo0ZDdvbmhia2I2aDJ4QjU3Z3VUVjdGOFVmSmgtNkx2bFFKR2RXdnVtWEhvai1YbGRWWG5yT0FhVVdScm1Rc3FTcWQySVZoWGpRb3JHNWQ0LVFmSDBkYVE5RlFLcTItUVE?oc=5",
-   "summary": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. Nasdaq",
-   "published": 1796402220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796406666,
-   "id": "ea296a3a59b64397",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fea99d9ec37910f4": {
    "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0FMdmtST1NvLXNEWnJ0aXVRc05HdVN5dFVCQnlUWU96MGllT2dQeVJDeERTRmxyejlWUEdNbzV1SVZpTFN2THRKeWcxZTlBWklfd1VxRHNrVXpxZmY3T28tMTV6ZDJHVU9taktsUV83SGhuVURMcmdteGRuQm03TXFfRlJIaFJWVExSWXhwS3BzVEVoNlBZWTZsODM?oc=5",
@@ -1299,25 +1181,6 @@
    "kind": "krypto",
    "first_seen": 1796407287,
    "id": "9a16b3b372fa1a08",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6f21c26ca52a55b": {
-   "title": "Bitcoin's Days Are Numbered (Cryptocurrency:BTC-USD) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ta2VVQ0N1SU9hVXV6Q0w3RVpfNlFHY2pGVk9fM0plNm1XZHNGYzlYUEhPZmJCYURQXzZLSF9pSXN2Y004YzI0dkNBMVpVbkdtMWM4eWppTHpvLVNzSl9aM2lfT2JfbkljbFdJdmdTZ2F4ZVFEVkE?oc=5",
-   "summary": "Bitcoin's Days Are Numbered (Cryptocurrency:BTC-USD) Seeking Alpha",
-   "published": 1796402176,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796407287,
-   "id": "b6f21c26ca52a55b",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1671,27 +1534,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6a917c57c7c27461": {
-   "title": "Bitcoin price news: BTC falls under $50,000 for first time since early 2024 - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFhMblhSazJsWlF3dlJ3MGUyZVEtd0ZISXhKTWQxMjQ2T19pQjRiWWtjd0Z2ajZLZXpHWFlwdVNJaEZIb2t1YXVrZnhaaEU3XzFPNVN3c2lxODVVbmtkM01LcUxvQVJjcU5EWV9jelNUT0drc2RTTHZ3blhiOE9xZ0J4UE9UMl9rS3J3NnhOUi1rMk90dmREandHNVhFaDFIcUQxSGktcmw5a2V3WVVxTG1EYTF1aHB2STh1V2ZlUWM4VEJfWGc?oc=5",
-   "summary": "Bitcoin price news: BTC falls under $50,000 for first time since early 2024 CoinDesk",
-   "published": 1796402407,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796408464,
-   "id": "6a917c57c7c27461",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "eb6598d25feb79ed": {
    "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine",
@@ -2205,25 +2047,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "26fd42dcc0039d53": {
-   "title": "US Jobs Shock Won't Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1b05RMlU2UnpPLWZJeXBrYzAtU3QxTjNMenNwVWxFVFFZS0pja09VYkxWNXEzc0FqRU5PLUtTQmNNbjM1NGhsOWhFRUUtQ2dYZk9kRGVzZ0hQazRySkdMRGlQRUlpOFhGZmdKaGMzQQ?oc=5",
-   "summary": "US Jobs Shock Won't Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now? BeInCrypto",
-   "published": 1796402040,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796409663,
-   "id": "26fd42dcc0039d53",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "928d192134844c98": {
    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
@@ -5113,25 +4936,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "774d512565aaa1c3": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - News-Times",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzdZQWZob0hpSkhOSnhsZ2pTYlZkNDFuLUE2dHhKX05Kc0k0aFhoRFIyNTZIUWRyTXZpVEVGeEdYeDNKdkxNemNIQWNBd0U4Si0zam42ZDRJcXRZVXpyYXl1V3pzOHE3aktvN2h1bURCc2xab2lrN0dscVpVcFlwVmF2QlFReG1HRU1pbWpVemVzNlNFajFKbF9WaUk3b29tY0RJ?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week News-Times",
-   "published": 1796402018,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796418660,
-   "id": "774d512565aaa1c3",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "34c5240c116ee10d": {
    "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
    "link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
@@ -5758,27 +5562,6 @@
    "id": "975b2a8fdae25d2b",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48b85425bb746a46": {
-   "title": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - WFLX",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3h1QzVUTTZ1TFJVU0V5ZWlhRkZpUS1YbUZ4RzV6bVpZUzZiRllUS01HZzVYbFJSa3BPSmRsWFBvN3djQ3FNMWRLUWZQVkdmU1BvX3NWbWxyNHhIYVlaX1l5ZUtzSzZTUGtDU0c5OUp6VFlIWDdENXZ4Z3BqQ2VuMC1vTURvWWdtVE5rRzVBVVFUSk9INURKS1dlWFJmQ2gxMU4tR0NMVEVnSkNKd1JqVldCNmZMUdIBygFBVV95cUxQeDNOa1RhcDhIaFhLQTNReTdrNk4zMFFOYkZINVBDYy1fTnpub3U1UlhsaExUbk5BV3dYdm8ySld0aEhBbU4zTWdPWl9WRmZXQk9FRGxqWEwzcTN0YUFZZEFFdldHV3FpdzN2YXliTEpmVENLSmtTbDZlcVJqdFh6Yk5KaWg3UW03dWlpZXJFVE9pSy1lS3pwTTh3al95bDRPbWhYVmxfVEwzUWtRNEFMbWhuang1ZGVieWFHck02aHBGRF90eDJzSVVR?oc=5",
-   "summary": "Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies WFLX",
-   "published": 1796402398,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "48b85425bb746a46",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
    "coins": [
     "BTC"
    ],
@@ -7375,25 +7158,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "72c7851c901e4f57": {
-   "title": "Nairobi Securities Exchange explores blockchain adoption with Circle - Mariblock",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONlU2SVhzd2RUSU04WkxOMktSUDZzUHowdUlSdnVYb3RTUDl4NzJVX1lMUDFGUmhkaWcyY0dhX1FIY2xSajkwUnIyYlMzY1FFT3Btekl6WVBVNVJhNk5NV0dSZWpyZUxEaERDcXR2dFlrdXBVemVnQ2wzTENna215OTM4b3pZSEprU2JYaE9IdWs1RmJ4Z2E4WWJNcm1JZ0VNQlNZcQ?oc=5",
-   "summary": "Nairobi Securities Exchange explores blockchain adoption with Circle Mariblock",
-   "published": 1796402372,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796424660,
-   "id": "72c7851c901e4f57",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -12327,26 +12091,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3ded4a5d6821a439": {
-   "title": "Nvidia drags tech lower, and crypto follows it down the stairs - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoN2N3YWZsTzJ3STZHc1JNTEc0N1RJcGdLeUFFUlJya2xPWE1LMmdKWHVEdTB5cU5uSWwtakU5eHJqb2x4dUg2MTB4ZGxPaGtsYUZkYkszTDBQNWc?oc=5",
-   "summary": "Nvidia drags tech lower, and crypto follows it down the stairs Cryptonews.net",
-   "published": 1796402014,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796452274,
-   "id": "3ded4a5d6821a439",
-   "score": -0.422,
-   "words": [
-    "down",
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "89697fc0b55edecb": {
    "title": "BNB price: Binance opens Season 14 spot trading tournament with 400 BNB vouchers - AD HOC NEWS",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTDdnNE9mSjJhc3p4QjlqR1hseEFsTVc4LXg5ZUJfMXZ2YkIxWUVTZDVwOXZUcGFxeFY1MXRuVTI3eGdmcVRiZVhNZEFicDk4enNGeUtXT3U3eWQ0QnlxcjhPeWFPTUx0Q3g3elA4blF1MWxqN2dJVWd1YXF6RGY3WTRxSEdEU0JRbU5jTDVVR3VQZVU3SkVVc2J1OHkwS0E5ZzlGZ2Y5XzhtbUZUUFFUVndtM3Qwa2psZzlsVHJzejAwS3lzT1ZFSWtzUGJITlhfZTZleVRjZWM?oc=5",
@@ -17041,27 +16785,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "d7cd822ed65c0afb": {
-   "title": "Ripple CEO Warns of Quantum Threat, Moves XRP Ledger Protection Timeline to 2027 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUlQdE9GS2JZQzlndFRmNmREOVc2R1ZkQjJ6b0pqdWxxQ0tfMkhZcGhFYkJQUEozT0NocTN3dWtPUkhNRFV5TTY5NXZsZ2I0Vlo1MmtFcS1JNDMydGl1R1JscVhfVzhCN1FxSjVtMzhGM1AzUHNIaVZFNVBhVm5oOUN4alBsMjZEZWhjZEtfbkFDQnMySXFJWjVlLUdwcktSR3RGcTN3enB4QWZjek1UdFQ1dGt6VHZS?oc=5",
-   "summary": "Ripple CEO Warns of Quantum Threat, Moves XRP Ledger Protection Timeline to 2027 CryptoRank",
-   "published": 1796402243,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796472655,
-   "id": "d7cd822ed65c0afb",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fb2141c2a568cddd": {
    "title": "XRP Reclaims 72 Cents After 33 Percent Weekly Decline - cwibc.co.id",
@@ -22868,7 +22591,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0d0151d7188ccb6b": {
    "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares - Yahoo Finance",
@@ -22922,7 +22645,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "13bd78576b9a39b7": {
    "title": "OpenAI and Anthropic Say AI Tests Found Cryptography Flaws",
@@ -23532,7 +23255,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a57618ecd00d5ec1": {
    "title": "traders betting on fed rate cut in december - Startup Fortune",
@@ -31574,7 +31297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2a96e692ad88c1bd": {
    "title": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk - Crypto Briefing",
@@ -37653,7 +37376,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ca0a38eed1fe9de3": {
    "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
@@ -43626,7 +43349,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9edb86bcab422b78": {
    "title": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial - TIKR.com",
@@ -44129,7 +43852,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e55f2f8ef6f5d9d4": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com",
@@ -44440,7 +44163,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ce936bca8f840d50": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com Canada",
@@ -45474,7 +45197,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "45ea87f979c4e2b1": {
    "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. - The Motley Fool",
@@ -45734,6 +45457,213 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b0041342ebcbecee": {
+   "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
+   "summary": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week CoinDesk",
+   "published": 1796574683,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796575251,
+   "id": "b0041342ebcbecee",
+   "score": 0.635,
+   "words": [
+    "fear",
+    "record high"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "97271059aa0416f9": {
+   "title": "Sparrow Wallet Bitcoin Core Setup: 12 Steps, 90 Min - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGpwYkhQYUZpQkxQTDM1Z0pXNVhlSjBYcFJmcDlrSTVKUWl2cE05anFZUkpCUEZDVkFpS19aajZmN1FTV3VtMEU3Y3RqYTZxMlhoSlR6eWNUWjc0NHZTQW10aGt3ZWZseE1QbnAweFBfdmtuRUJWTnV0RW1pRjRlUjhSb3ZXVlVHemdlNm9hWk4wMWM5QWc?oc=5",
+   "summary": "Sparrow Wallet Bitcoin Core Setup: 12 Steps, 90 Min shattered.io",
+   "published": 1796574857,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796575251,
+   "id": "97271059aa0416f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13e8e6c607ffbd71": {
+   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
+   "published": 1796544012,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796575251,
+   "id": "13e8e6c607ffbd71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a571b98ee351575": {
+   "title": "BN254 Security Warning: Tornado Cash, RAILGUN at Risk - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUZ5V3lKcVpQbElPSVdXaVU1TmxfR0lNMXZ0V2ZKMXM4V3hGTzI3QTF3VGlhRnRKd0pUbWx0T0MxdzZPeDNLTkpqaWhGWnQ1ak9sWDNmbDg2NWk3empvMW1FUlJmQTJwcDFLV3lKVm11NkVaNUItY0pvQ0pWUHhuMFNzNG1vWW5Zbkplc3FxZzNSTFpYQ3JOcTRYckhFUQ?oc=5",
+   "summary": "BN254 Security Warning: Tornado Cash, RAILGUN at Risk shattered.io",
+   "published": 1796574857,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796575251,
+   "id": "7a571b98ee351575",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a409bd1e6e575af": {
+   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeUo3UjlZcWNqR3RGY2RqMG1ISE9WWDRibVdaSThPUV9feHdqOTBweXhCcG5KQjB0bVljLWpmSk9VZ1F3V054bkUtc29WSXZsZGozV3lvM2tvbjZtNlJvQTY3RVJVWElBalJ6MEdqNFlGN2VjWU9IaGxub0lRc3ZrQkhmQ0RTVV9iSC11bWJ3eDhTNmZ6WDZaRTJ2RVFVN192OWdDNFNKaWthMTFVOG14V0FCWVpDZWZib1lOMHIxZ1FWQ295aHpTMW0ydFUzcmhLTWhUcmRMSzdzWC00VGVRaHNrSHZ5aVZaTmNuZ3dWM3hCN1p3ZUE?oc=5",
+   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock The Globe and Mail",
+   "published": 1796574629,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796575251,
+   "id": "6a409bd1e6e575af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b720ebd48f051ea9": {
+   "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaGJLSXJiWE5lY2dPTHZLbnZsV2h5S3IxOUdoYXRBcHNpSUpzalFZSU94ZmJ6RDZWTFhYSUJxWndqTmJWQTYtUzhHMTVobDJmaFRYbFdQNkpvamwxcU1aSTdQT0ZaYnRpQ1NCSk80X0J0WjBJbk5jNHBjVGlBNWU2ckVGSGVId2F3TjZwS01vZDVITTdxcGlWRHp6WDBZbHlYQ3BPSElKMkxBdjQ5WktRVTg4a0Q0NnVp?oc=5",
+   "summary": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives Seeking Alpha",
+   "published": 1796575110,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796575251,
+   "id": "b720ebd48f051ea9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56112c980dcac004": {
+   "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdm45a1JpRkpwUzFZNThZRkI3U2h5VGVUdXlycjUtaDZYdHNyUTRaWkQ3d3dLV0NRRjdPZHNvcEtaSGtXeVV5TV9tbzlOYVhRWkpWbFd4Z0NLUExtZUJYaTc1cWlCY1NzeDQxY1J3Y1pVaFgtWmJ6V1ZKeUw5LWJNdklGYThJcmI0Z1d6VFE4ZFpWNmM5SFFpVkhaNi1VcGVtRHRjY1U3R3FhRFp6MS1sSGlXOGt4YWVaOUs0RXF1UlJPbk5hVVlsSTJMOENVZDg1Vi1DX2xuWQ?oc=5",
+   "summary": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. The Globe and Mail",
+   "published": 1796570722,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796575251,
+   "id": "56112c980dcac004",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "893e1d14abf9c0aa": {
+   "title": "Trump calls for a 'giant' Fed rate cut this week (DXY:) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZlpMQzl1UVhqODNsVzdOTTR6VmhOZk5pSzBZZHF6X1lwOVNBTGhwbjVjeGJFdnJPZmw3c2ZBSWduSWpCempCRFlqX0lQUDJ5U3ZncGV4VzY1M1RwbmhQVE10ZUo1V1lRZ0hDNE83S1FYal9qTFlLQnpQUm5ucmhxWlVNWHBIby1nLW03M1dySlNGZzN4VHNOZl9YTDFvWXRTN3d5d181UEgzZXYyMXEweE91MkNvMXVwd3M4TFZ3V3hMY0Ixc3VHaktxUkF2dnlEbzRaMG9tUnQ4WkNEWXZvNFV1NA?oc=5",
+   "summary": "Trump calls for a 'giant' Fed rate cut this week (DXY:) Seeking Alpha",
+   "published": 1796574554,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796575251,
+   "id": "893e1d14abf9c0aa",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "11c7f4631841b75c": {
+   "title": "Trump pressures Fed for rate cuts as market expects hike - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnZrZ1pscmRKTmVKemljRTltclpZSndaenZUemM5cklSTElNbjRNX3A5YmpMalppa1ZFY3E4bmYyVHd3OFBmcy1EWUd3eU1RSHBXenZqQjQ2aHNYc1Rwa0hpQmt3WS04OV9UV2E5LWRDMzRsZGdnYVM5LUs5RzFVUUpHQ1FsVnhZTXROQQ?oc=5",
+   "summary": "Trump pressures Fed for rate cuts as market expects hike Crypto Briefing",
+   "published": 1796575110,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796575251,
+   "id": "11c7f4631841b75c",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed11d7f063f06f42": {
+   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0pTOUFXQm1iYzFNNVZsLVdpUnRPQ1dYSVJXRThxUE5ROUJaeUhUa3BJbl9HYmNuVlFLdXlaLWpOcTBMSFZuQWg0Z3YwcER3bFpsczJIQnlOVVJnYjdnc19VUHNoTV9VamZtaXpvSTRLd3JVNGRJV3RTNC1FMnl2U3JsTngtMnpyOUJaQ3k5MkY5cV81aGxJSVBURHV5UTQwcVhhYzJjUVZBa2ZEYUJ2T2dUbE1PT2J5TkkxMkdqTVZaQzlpWUJFelROMk5FTjdUa3NWOHRnZDU2QVR5MWlUSU15WTVIelh6TnlEQTZ0bXB5R0VTTmc?oc=5",
+   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? The Globe and Mail",
+   "published": 1796570297,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796575251,
+   "id": "ed11d7f063f06f42",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "97f356462ba798e4": {
+   "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOak1iT1lBRVBMdnRCN1FLRFNGVWNTdHhzTmdZbUNHTlZJNGRUSXNyZnlic3h6dTZPUE5pLVNoRDcta2VONWFsSFBSYlNQTzlYLW91MFhOM1Zha09fZmZRWXowZFlDc3p4ek5VaWc2MHhDM0pScUJMdy1oWjZiUlM5VzVB?oc=5",
+   "summary": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. AOL.com",
+   "published": 1796492402,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796575251,
+   "id": "97f356462ba798e4",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
