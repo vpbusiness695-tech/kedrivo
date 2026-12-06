@@ -1,49 +1,5 @@
 {
  "articles": {
-  "58999573fa34d90a": {
-   "title": "XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NcjMybkpCS3pZMkh2M1BoZEJxUnRzaEJYS05udHNTZm1yRDl5ZUthT3ZWNXVGLUpLbi1ZUWMzVTY4NmxTRkFrRFJkWFBOeGQxREFPSklnZVJ1OUZkLURlMnVDbUpPSGJ2M1B3blJ4c2VhRHJVbmc?oc=5",
-   "summary": "XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations BigGo Finance",
-   "published": 1796379900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796380277,
-   "id": "58999573fa34d90a",
-   "score": -0.97,
-   "words": [
-    "liquidations",
-    "slides",
-    "warning"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e1918a79d0ce8d37": {
-   "title": "XRP Ledger Payment Volume Jumps 584% as Funds Shift on Encryption Concerns - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HR1BhZUV3UTNsZ0JNWW5PRGJFVGszRUtMMTZxVmhEZVRnWERpNlZjRnI4N3dsbUZQcFhVODJuNnVDc3YwN3BBNGV6dGVYb0lvaEVmaQ?oc=5",
-   "summary": "XRP Ledger Payment Volume Jumps 584% as Funds Shift on Encryption Concerns bloomingbit",
-   "published": 1796379984,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796380277,
-   "id": "e1918a79d0ce8d37",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "16a3fd395f1e02ab": {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
@@ -59,67 +15,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "5a50bfff02f309ce": {
-   "title": "Crypto Plunge: AI Goes From Bitcoin’s Protector to Its Predator - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFUTTBSNUxvZVZibU1KS3ByclJYRDJSNFZrUkVCcUdlcW9kbEVEMDlzYm9hUFFVOWotRld4WHpiSVAzd3ZjX25FRVhHNFpIT1NhVFhFVVYxaEVVRm9HUXBhLVNIb2RmaGpZRmpRXzRubnZFT09BUWxYQzVtV1dTLTFMMHBGeUM0UU42c2hGcnRVcnpCdVBMUUJZSW8tT2JTZmZ3anprV3A1RXNwWHF0LVhDYnZWT00?oc=5",
-   "summary": "Crypto Plunge: AI Goes From Bitcoin’s Protector to Its Predator Bloomberg.com",
-   "published": 1796380225,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "5a50bfff02f309ce",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6be7ea50e540ae6d": {
-   "title": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03OEtKbXdhNVlpTy1KYlI1WVpLNDBNeFFmTDdTaDRxODg4UlZVWHMxcnRYRlBfYWF2bm1MM3VOYTFJT19admVNWDdhdExWVmFNUU9zLWRZRDRFVFBlSm9rS1Fac01OVVE?oc=5",
-   "summary": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs Reuters",
-   "published": 1796379834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "6be7ea50e540ae6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84b2b3ea52759807": {
-   "title": "Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHlqMzZhRFVPdC1LSkZTUElFT0JoalIwUERDeVpKRUwtWDdQTTA3UElmZS1fMWRnWGRJcEpmNmgxNDZKZVg4aS1nalFhT2EyNnpsdFNJY1lLbDQ4UEIwQW1VS21wb0FIS0R2VnQ5SnNQRGlxVFNwUThDeWJiTUFqNjZB?oc=5",
-   "summary": "Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! CoinGabbar",
-   "published": 1796379720,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "84b2b3ea52759807",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ec453750baddbae5": {
@@ -152,25 +47,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bdd1f02a4b02e9e2": {
-   "title": "Arkham flags 3,400 Bitcoin moving after more than 16 years of dormancy - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sQlZpYWhmSnVlcHVjYnZVdUtpT2ZuSEZRRDlybmd1SFhFLWxNdkg3N182aDAxRjhGSFBDU2ljUF96a1FpemFoYzd2WjVxT1pWSFNhNERKZmtLX296X0s2dTVZdHJ2TkpKUTQ1Y0ZwTGhUOWk2N3JB?oc=5",
-   "summary": "Arkham flags 3,400 Bitcoin moving after more than 16 years of dormancy Crypto Briefing",
-   "published": 1796379800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796381461,
-   "id": "bdd1f02a4b02e9e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -943,27 +819,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "23ced932dae7cfa0": {
-   "title": "Bitcoin Looks Set to Remain Weak -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPME9HVXp3UDVPTmhBSi1BOTgtRkdOb244SnNnSzMxaHVxbTlyUDY4cS1tYWZobnhxWWhsbUhERXVQUkJlTGtzaVRkbV9SRURUSlA2cmVrdHJCN0NPMzYyYVRhUUhWYnhDTno2UzNhTlhNeEVIZEJvYTJ1N2IxX3V1V3lpRXpQSFEwamg4WjdGeVBDQQ?oc=5",
-   "summary": "Bitcoin Looks Set to Remain Weak -- Market Talk Moomoo",
-   "published": 1796379786,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796385056,
-   "id": "23ced932dae7cfa0",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f2bcae89f62d0606": {
    "title": "Buterin Drafts Ethereum Fee Overhaul to Make Quantum-Safe Privacy Affordable - BigGo Finance",
@@ -3596,27 +3451,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e334e4f4d6aa1bb3": {
-   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-   "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
-   "published": 1796380019,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796392260,
-   "id": "e334e4f4d6aa1bb3",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "030d1316f2feb38b": {
    "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BWlQtanI0T3Fjc3MtaHdHWDJ4Z2YzV1RBRVZYYXZJc2FMRks5OUZ1UEFlXzlGU2VDQU9MdEp5TkhCTUI0cGx5emlmeGl6MVdrbUliQXllbG5ORXBHTi1wT3B6aFBoeWtaSkx4amxMVjNmN0JmVEZYUA?oc=5",
@@ -4142,28 +3976,6 @@
    "words": [],
    "coins": [
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b005b7a46785055": {
-   "title": "Bitcoin falls below US$ 54,000, but Zcash surges 25% to US$ 909 - portalcripto.com.br",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGxNeTVaLTB6VWc1WTRVUzdvaVNxWWJtSG5ldklSSk5rWXhCNWVHNkZjV01ybk80RmlPRjBCdjhrZDZ5clJ6MVFhUWUzV2ViWUZsNEtzOXdTQ1hMX1QzVDNaOHM3clExOUQ3c0N5REl2Ry1oUTdweXhrSTJuVVlwR3ltRENGaUhVM2ZfSmZNVVFGVklE?oc=5",
-   "summary": "Bitcoin falls below US$ 54,000, but Zcash surges 25% to US$ 909 portalcripto.com.br",
-   "published": 1796380043,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796392766,
-   "id": "9b005b7a46785055",
-   "score": 0.537,
-   "words": [
-    "falls",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -30339,7 +30151,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -37001,7 +36813,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "06f0c4c07b205bc2": {
    "title": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels - The Market Periodical",
@@ -37739,7 +37551,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "e967f8bef5465760": {
    "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
@@ -38833,7 +38645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2f45677669705f49": {
    "title": "Convert 0.01 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
@@ -42181,7 +41993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb694797b99af7ce": {
    "title": "Coinbase Files With SEC To List 24/7 Equity Perpetual Futures in US - CoinMarketCap",
@@ -44078,7 +43890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
@@ -46328,7 +46140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d2c51efdbbfb1400": {
    "title": "Solana rose 2.46% in one hour to $57.05 but rem... - Pluang",
@@ -48058,7 +47870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ffc4a4d76d96b493": {
    "title": "New challenges: From AI to cryptocurrencies - Macau Business",
@@ -48633,7 +48445,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "27896d497f3e40fd": {
    "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
@@ -48653,6 +48465,63 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "3d7bbfd06f4a0c55": {
+   "title": "Bitcoin falls below $42,000 for 1st time since 2024 - Qazinform",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2doTmMyNXAtb3BPekNVMUhyamtnUzBFR21mblpJSVBhZnQ4dEE3R2pJd0ZpSjJkbzYxUTVZckdOQlRtdDV3QTFESmtfemNzREV4U2l2Zm1VdERTNXhhMVA5LXdWNTZsQjNxU1YtcmxnYWNZdW9MV0N3QjBSWmYzOWJIbnBpNUM2N0RN0gGLAUFVX3lxTFBUR2RBVFlJdTI4eHJxcGI5bE1qWXY2ZzdOTG5zanozejFMRzNqM2RPX2sxSlQxZEwwVV9vQzdBWVlGbTVIbUFzb09mOGpCZHd1YWtUR0FEZGpldjMxaDU3OTFvUXhxMEZveFJLNkxtbk0yX3JPc0dib2gxaTNlUFB2akdUQ1BHLUVSWlk?oc=5",
+   "summary": "Bitcoin falls below $42,000 for 1st time since 2024 Qazinform",
+   "published": 1796552773,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796553078,
+   "id": "3d7bbfd06f4a0c55",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3af874e5fc9382c7": {
+   "title": "SOL: a +4.39% Day and a -14.58% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DUHVmaFZGRXU4OG9wVDJHX3BQZTNwanliOTgwUlpkLWlQT1FSdEVmaGNjV09yanA3c2Q4QldyeVVSRTRFN3p5N09kRjR3SjU2OU5wa21KNTdqWGRHdGY4SkF0V1o3OFZhazYxQ3V4UHQ?oc=5",
+   "summary": "SOL: a +4.39% Day and a -14.58% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1796551380,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796553078,
+   "id": "3af874e5fc9382c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db50b2d176302c7c": {
+   "title": "Latvian central bank issues first two crypto licences / Article - Latvian Public Media",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2tFRjJaM3BLVDYyLTBiT0dxYnhMU29wSE5nM3pVZXJoTVlGNzVDeXFLaGtUeDBhclhXa1ZkM1B5enY3dHFXc0NJSHEzMWE0V1FmdE5CUjlpT3Q1MWc3clVyMF8xX1BpMkFXellBRE1Gbl95MVF1TXJNRGhxX21ldDl0cEZqLWNWRFNuN1lGT1Q1ZlVETl9TYjVHRnBUMTFaRHJfOGg4MFpFSDI0VGk3eWZGb00?oc=5",
+   "summary": "Latvian central bank issues first two crypto licences / Article Latvian Public Media",
+   "published": 1796545399,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796553078,
+   "id": "db50b2d176302c7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
