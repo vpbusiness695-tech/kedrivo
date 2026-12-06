@@ -1,68 +1,5 @@
 {
  "articles": {
-  "94bef484f8ef9622": {
-   "title": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMG9sc2hsQUp6RWRvaUpjTkh6Z3MyTjZFeWVmc1d0Z3ltcDVnYTE3eWstZ0FFV1F5dUk2aXVKckd1a3ZGNzhWYUc4TTdKYmdIclpDWFJsRThCZjQ5TmsxUFNhdXVnYV9vRkZvTmJZM1JwUlZCVGxMa0RuUm10YlRNeUQzU1pDZTRXOWVudlpJT3dURFlKRGJxQUF2UXMyUzJCdzNPc3hfQ3FBYWh0Zzd2OWhfTXZmbEJ6c3VzenR3ZXBYNE1BekZPRFRBZU53eVlnckE?oc=5",
-   "summary": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads CoinDesk",
-   "published": 1796385307,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796385690,
-   "id": "94bef484f8ef9622",
-   "score": -0.918,
-   "words": [
-    "loss",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b80a5f3364c5376": {
-   "title": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkFKbi04VzYtUTZic3dpMWtyRV93cmFFQURwLVc1bnhHVnJqUks0TUpEeGd2anViZF8tLTlNMGVlNnBJVnRsSkVIZHhveWVEV2ROaHo2WlJYdW42T0Q3cWkyTUpaVWhxbm96R3NoNVhVZVVXajY2amhoOHQ1ay1YQ1BCVVNQcV9CY1djNzhBZWF6ekh6RTFCUmNUTDh5a3dHdEh4Zld3?oc=5",
-   "summary": "Bearish momentum faces support zone as Chainlink eyes recovery opportunities: weekly forecast Traders Union",
-   "published": 1796385387,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796385690,
-   "id": "1b80a5f3364c5376",
-   "score": -0.291,
-   "words": [
-    "bearish",
-    "recovery"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f936e3e8fa244240": {
-   "title": "Nvidia revenue: up for 11 straight quarters - Opening Bell Daily",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTlhWkFkb2JaXzJsRE92R2N4ZGlRS1I2aV8xSzdxbHJmNl9adzJGZHpzXzBHTVI5bjR4OHE5T0M5SmYwSW9WTnN2ZnFYamhtR2Y1eDRNY25wbkE4dFRfWHRIZlZ4YXlna3dmaV9hTFB2M3JTaG9iZ0ZhbVN6dVhTeU1EYnY2c3h5dW55d3FB?oc=5",
-   "summary": "Nvidia revenue: up for 11 straight quarters Opening Bell Daily",
-   "published": 1796385077,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796385690,
-   "id": "f936e3e8fa244240",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1840ab798adc50ac": {
    "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
    "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
@@ -117,42 +54,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "1996d9900661767f": {
-   "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
-   "summary": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next CNBC",
-   "published": 1796385634,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796386257,
-   "id": "1996d9900661767f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0502efb247d4fbe0": {
-   "title": "Takeaways from Jensen Huang’s hearing and November jobs report could seal Fed rate hike: Morning Rundown - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFrdEFjZy1STW9Kb2N1T0t1cFJYSW5qVzJGMGpEWklPRk5PNDRoUzdDbWFrdlRXdll0VHhNUkpjS3FUZ3g3Qjhvc0Y0aXhZNE9sc3RXYUVxS25ENFhFMGEzc0x0clZ1eDFhdE1Lcm5mTmI3cFpwVjZ1eVA5eTcweXY1bkVTOHdubENxZDRKclcyNGNFSGI2YW9qeFFBYW50ek85U2Q0LW03VmkwdjJiNG5Idk9Fdw?oc=5",
-   "summary": "Takeaways from Jensen Huang’s hearing and November jobs report could seal Fed rate hike: Morning Rundown NBC News",
-   "published": 1796385657,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796386257,
-   "id": "0502efb247d4fbe0",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "2af2f4f14bbff877": {
@@ -350,49 +251,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "398e5302fb9d4c02": {
-   "title": "Key facts: ETH supply rises; 7 Siblings loss; Drake sets 2028 target - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRktLR28wMXJZaFFnMUNRSF9UXzA5dDQ5YWxJc3hfNGtQRFpKc3pOU284c1RVMldsMXJNTVFCSlByalNLd1VaVmx4WDlCdHF0NnJnWURhT3VYR0FWd2hnclp0eFFwczZNZTNwd3ZnZzBqRS1pLVFjNW00NnNCQ1JmUWN2TDdHaVVUR1hvQk5ESmtDMjZacEhCSlpjOXgzYTV2d3dDakk0OGxSVF9ucXJZMVJBenRwQmhYcWlSRHoza2I4X09fbHc?oc=5",
-   "summary": "Key facts: ETH supply rises; 7 Siblings loss; Drake sets 2028 target TradingView",
-   "published": 1796385600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796387474,
-   "id": "398e5302fb9d4c02",
-   "score": 0.075,
-   "words": [
-    "loss",
-    "rises"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "452c60aac3bbf607": {
-   "title": "Key facts: XRPUSD weak; quantum trial; XRP Ledger lending delayed - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV2VvYnpZVTZmVjVfSHJfckJuaXRReHhybnFRRTFSNWwyV0YtRUx1MHVmZkZzV3hlMVJtV01STkgxZ2ZxN1lGSlQyS012TEVrVFIxS2xFOWFtQmlLZHpvSHNCOEFoc2thNFlKUGp4ZFp3eUtJMG9TT0QwaGxkM00tM0UwTWFVYVZHUjV5UDFKS2dVMEJGMGpRMDEybHNwYlF6X1U2LWl5VEN5R2UtWmZhd1ZsbjZWakJkQ201SEZwWDQ1dw?oc=5",
-   "summary": "Key facts: XRPUSD weak; quantum trial; XRP Ledger lending delayed TradingView",
-   "published": 1796385600,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796387474,
-   "id": "452c60aac3bbf607",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c7eec35102a0f0c5": {
    "title": "Binance Coin Price Crashes Below $500 to Two Year Low: How Low Can BNB Go? - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnJWbmNrNmxKQXhfRVBUeS1WSXZtOWhlSjBjbjUzUzlLODRFclFRWVhKY25aZDk2Xzh2b1Fza1ZVQkRFOERfUWNkSU0wQmJFQ2cwa2JwUDBSZkVEYTZ1YnV1VUllVEJlZG5KVTg3WmFMazJJZ3hFRUdpRjhCSGw5Z01Yc0pFQ3Bid3l6ZWVrSWdDWGl4SjVpZXA5QTBlc3VkTmtn?oc=5",
@@ -574,25 +432,6 @@
    "score": 0.537,
    "words": [
     "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4aefadf402877cb9": {
-   "title": "Remittix Launch Date: What Is Known After the December 3 AMA Call? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenVfNE9NR2FnQnVhbncwT0RMak5hdVZicUNhTWZqUExrMzl0Nnc1NTdiaVNZeTkyUDZ1OXF6VEN4b2xsTzJ4ZXZfUUItM2VTT2FvbE5LdnowVzJ1UUFWYUd6WFpYMWd2eWxZNEwyV3RsZjZWbGFvZUgzVTByUWVoQmJXU0I?oc=5",
-   "summary": "Remittix Launch Date: What Is Known After the December 3 AMA Call? CoinGabbar",
-   "published": 1796385420,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "4aefadf402877cb9",
-   "score": 0.358,
-   "words": [
-    "launch"
    ],
    "coins": [],
    "macro": false,
@@ -1144,27 +983,6 @@
    "id": "a2afa71d4084719d",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe4d6ebab8591b52": {
-   "title": "Why Bitcoin's Quantum Upgrade Depends on Agreement, Not Technology - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFp5aWUyaVFsUlk2eXBaeFpLN09DeXpSek1IbGtRT3BSUTBwX1lpM05TZlhuRnZseXRzOVBPTDJOMTUtYkxnVEZEQV9EY05ZSzA2MEh4SHF1RWtmR2lXSk9xTThBMFhNMFlRQlJfa21VWEVGV3JNWWlaSXdFb2pjeUZfV3Y5QWZRVGxtbHktYlBndGVDMU0wVE1YSm4wSmZESlN3?oc=5",
-   "summary": "Why Bitcoin's Quantum Upgrade Depends on Agreement, Not Technology StoneX",
-   "published": 1796385103,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "fe4d6ebab8591b52",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
    "coins": [
     "BTC"
    ],
@@ -1828,27 +1646,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "14165ae3a02cfdb7": {
-   "title": "Daily Briefing: Bitcoin Tumbles on AI Threat - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGdhbjRsZGFPdmVFTFBxQUV1UjhpOTVmOXlNSUtmLVZkbXhCZ25KYm10aEFZX09oMG9sb0hYdjVmRjgzRnJnbldxWVJYMHpaMWMza1NxTGh1MzZaT1FaV21XNU0ta21KMnZ4cTcxQkh1VTN0ZFJUMTR4U0VzeDRyOGM3UDJVZjExZzZFQVRnclg?oc=5",
-   "summary": "Daily Briefing: Bitcoin Tumbles on AI Threat WSJ",
-   "published": 1796385300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "14165ae3a02cfdb7",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "50b4d581d85b4c73": {
    "title": "BlackRock says L2 fee sharing may improve Ether value accrual - TradingView",
@@ -2647,27 +2444,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "99fbb3eab180cb8b": {
-   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ0gGcAUFVX3lxTE5fSmhMcFBHYnpKZ1ozVDd0YmRzNzE2bmZBempsWFRQdXJRZUhMc1ExMmJqT3pXSGtqck1MZnA2WnBFck1LVHN3TFBwSHF1M1FkRE5qY3N5RHRNMngzbFEtMlE5elBTZXhuN3haVUJjZ1BGUDhOT2RNY19vNjRZUkNyNDlWXzlwdmRWZERwVVM5WDRYa191Q3Z3ZzVFTA?oc=5",
-   "summary": "Bitcoin sell-off tests Trump Media’s new $200 million loan CNBC",
-   "published": 1796385179,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796393462,
-   "id": "99fbb3eab180cb8b",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7332b3f83a2ef8c3": {
    "title": "Cryptocurrencies tumble as Bitcoin falls below $52,000 - AP News",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
@@ -2729,25 +2505,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3829908fe9073fb3": {
-   "title": "Chainlink Price in 2025 - CoinGlass",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NV0ZJUkl4R09yZzh3c3VtZTNGSzdBbHBLdlV2akRyRDBDY3otN1R5T28yVFY3SXZxd3VkRGp1NzRPWkFQLTlXWHNCZ2lWcy15MXo3b25vYWdQQWZySDd3ZVVvLXVOSmgxWUF3YTRwVQ?oc=5",
-   "summary": "Chainlink Price in 2025 CoinGlass",
-   "published": 1796385622,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796393462,
-   "id": "3829908fe9073fb3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e520de0327d7fc12": {
    "title": "Lido moves wstETH cross-chain lanes to Chainlink CCIP 2.0 on December 8 - Crypto Briefing",
@@ -2917,25 +2674,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a205b718f2ecdff8": {
-   "title": "Litecoin Price Today: LTC to IDR = Rp721,320 - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAta2xYMmtfZjZHRzVINC0xd01QaG80VjdpUlVEVVItdThnellheUFyZkhUbHZNMkJzMTVNeEdTSkJkSXJDUWViVGxWcXlDV2FsRU1KVWJqVQ?oc=5",
-   "summary": "Litecoin Price Today: LTC to IDR = Rp721,320 Pluang",
-   "published": 1796385258,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796394060,
-   "id": "a205b718f2ecdff8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -8050,27 +7788,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "119bc35c0831e898": {
-   "title": "AVAX ETF Buyers Stay Away as Avalanche Sits 96% Below Its $145 Record - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2FQYWd0dlFaNTg2Q2M3c2hjYzhtTWVrNG91cVhhVmcyd0pWQzhfYlFIbUtkdVdYWjBISGtlNDEzNU42YjdQdWhNN2tHN2FQaTNoVjB0NnFON3pycjVhRzM5cEFtX0ZVcWVqZWZObUtaSlJGUVhPdllzS3ZzejJCRi1HUEtVWTFGMy1rVnlBSlExa0NqSUYxY2JxT3cxRHJjcUJz?oc=5",
-   "summary": "AVAX ETF Buyers Stay Away as Avalanche Sits 96% Below Its $145 Record CryptoDaily",
-   "published": 1796385600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796405476,
-   "id": "119bc35c0831e898",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "c28378630a2197e3": {
    "title": "Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
@@ -9231,25 +8948,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9fbccba6203e67aa": {
-   "title": "Top Scrypt and Altcoin Mining Hardware for Institutional Buyers, Judged by Warranty Terms and Round-the-Clock Endurance - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRzR1SjNmdENHamY3YUJfSHllZGVNSDljb1FJcFhZWndlZ2V6VGt1QjlkaENpV29HM3l2VW5ZUFZ1T0o0alM5bUVNZ0ZaRWZWc25KS3JxLUtRazZJa09ILXBtSjduM1c4MnNZQzg0ZUVsX2hQRDVIUm52TURJbVNXN3lYOEFCLU81RnB2RjFpWXRsSGNOd0VXbFRrRkxDd0hLQXNCYU9hS0Q5eXhCRU1yb0E5emxCS3A0MklsWGgxbXA1ekhjNHBNQURETUpyY2FyTUJjQ2FiclNpZkJsSjJDM090YTZiTWJWQ24tUldkZ1pZRzdzUXFOSnR1WGNCaUpaZ055blFhcDdJQmc?oc=5",
-   "summary": "Top Scrypt and Altcoin Mining Hardware for Institutional Buyers, Judged by Warranty Terms and Round-the-Clock Endurance StreetInsider",
-   "published": 1796385587,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796408464,
-   "id": "9fbccba6203e67aa",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7531f2a219d4e163": {
    "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Motley Fool",
@@ -12619,27 +12317,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "ce7e6ae3e4222cd5": {
-   "title": "Bitcoin ETF Rebound Lasted One Day: $716 Million Leaves Funds - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTNRWWZlQThncUJCTXA3MC1JVEkzM3lGcExjb0tJSGc5d0ZPcldhMDhoZHRXVmlzOTM3MHA5d1M2NzF4U3lsbUFPTmo2Nk9MVFpXTXl2SjcwN0ZWSFM1VTUtNW5xSWM5dW5NV3N3VDJQSURWY0gwTVVHQ1lPYWIzOGI0ZEFPcTZaZUV0VUtMbmxqTEhqN29ONEwydjlYZkk?oc=5",
-   "summary": "Bitcoin ETF Rebound Lasted One Day: $716 Million Leaves Funds Koin Bülteni",
-   "published": 1796385310,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796418095,
-   "id": "ce7e6ae3e4222cd5",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "d1070d62469e62e3": {
@@ -16537,23 +16214,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "6e69d0ba811f5436": {
-   "title": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00bU52dUdVaXVXdFZxYzJwX0FGSUlwSlVlS1VJNXNXVGRQZmZuSVBuT1NlSjU5b0RpZ3FucFV4bnd5SnNrb2NTT1FxWXRhZ2h0WmlN?oc=5",
-   "summary": "Musebook Price (musebook/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796385120,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "6e69d0ba811f5436",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "b70bb16542f4db47": {
    "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iRkp3QjBLa3VwNGtsWVZ4UnRBRW5abWg4Q3dKbGw5R3Q4ZGIxd1JGR2hTN2RXMDBEdFhV?oc=5",
@@ -17749,23 +17409,6 @@
    "kind": "regulace",
    "first_seen": 1796432489,
    "id": "f610257041b8bdf1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12a6365d60b42f88": {
-   "title": "Iran blocks withdrawals for three days at eight exchanges - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzQzTm9STEpnQ1BDUEhPYmJwc2EyMGg1ZXg4WUV6MTg1M2t3bHhmWGgwT1doOXBQVjZXSnB2RmZIX0JlbHpyQXRNalVfSHRiQjFIeWRycDVxNXA3Zzd1ZWFMVlB3X3dHS1pldndWbWg2S2MyWk9XUTlIZFdYQWg3UDVQaDhNMzJCNWVkREk4U2gzN1hlSV81Xw?oc=5",
-   "summary": "Iran blocks withdrawals for three days at eight exchanges Observatorio Blockchain",
-   "published": 1796385600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796432489,
-   "id": "12a6365d60b42f88",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -21971,27 +21614,6 @@
    "id": "2da6125713cf92e0",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1f730b779b3c39a6": {
-   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ?oc=5",
-   "summary": "Bitcoin sell-off tests Trump Media’s new $200 million loan CNBC",
-   "published": 1796385179,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "1f730b779b3c39a6",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
    "coins": [
     "BTC"
    ],
@@ -48018,6 +47640,127 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d680f2bb2189a7e4": {
+   "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
+   "link": "https://bitcoinist.com/crypto-liquidations-market-crash/",
+   "summary": "Four exchanges recorded $5.32 billion in forced position closures through early December 6, with long positions accounting for 77% of the total.",
+   "published": 1796557966,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "d680f2bb2189a7e4",
+   "score": -0.604,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7bd57e68cc32ab4d": {
+   "title": "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5",
+   "summary": "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin Forbes",
+   "published": 1796557198,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "7bd57e68cc32ab4d",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fd0b006519d950b": {
+   "title": "Bitcoin's Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGVnTWRXRzRPSTdSYV9kVlFlMGtjemMwTVRDTzBXaXRqU2d5TEdISHZXd1VBU0lud3ZFdmR1SVhRaF9kMGdNcW1PdjQwODVobDBidHJ3NW5mb2t5VDBiZHprMmxsZ19uNHc0WENtcmFmejJnbHJVaXEwVy1kLXU4YWJ4SDNSOVVFU3JqbjU4NU5XcTFzQWxpdTZfeGVFVExKSjBJ?oc=5",
+   "summary": "Bitcoin's Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap Bitcoin News",
+   "published": 1796557178,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "4fd0b006519d950b",
+   "score": -0.716,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "36a1759406949b6d": {
+   "title": "Solana led five crypto assets in funding rate and 24-hour open-interest growth in a Dec. 6 derivatives snapshot. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVFqZXJyOWNheXFkeUNYSi1nYzZCbGFwMmh1YkVIRkl5dmM5STdReUJzdld0TGR0aWI3Z3oxX2hTOXBVOG0zSmRWVHhWZlFlZXh6WFZTVEFBcmZ5R2xFRjFnOUhxX21KZjNfVFVJb05mUnBEeTl6RnRJMkZlNzdEeW1zNEpyN09TS195eWxKWWRNOU9KZTF6Q2Q3LXRIR3c?oc=5",
+   "summary": "Solana led five crypto assets in funding rate and 24-hour open-interest growth in a Dec. 6 derivatives snapshot. Pluang",
+   "published": 1796558424,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "36a1759406949b6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "964716a9ca9d6ac7": {
+   "title": "Solana price on 5 Dec at 11:05 pm ET Prediction & Odds - Solana - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lN2ZueXk3c1NIMjEzQzJBWVRucmRfWnRsNkJHdGpkS3dfdzlWLThyWEtBRy1ONXFSd3k5LUxTU1RuYVQwb1dNcEhhRnctMlA5U1dtU09CQm12MGU1SFJ6RW9iXzd4aHBZa0FVbW9oTHE3bWc?oc=5",
+   "summary": "Solana price on 5 Dec at 11:05 pm ET Prediction & Odds - Solana OG Prediction Markets",
+   "published": 1796529900,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "964716a9ca9d6ac7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "886867e4fffbec3e": {
+   "title": "XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmNTUFBra08xRlZsZFFrUktpRGpZTTlFRFVrQ1hwSVZibTZNTi1LNi0xYk0wTGp2a19zM0F1VGl4aV9zeW9VVXRxSHJtZmNtUjBsTEFKQ2FpeHlkWkFWWFJ5UlhSckFtSlktZ3ZLa1lTcktFc3ljSkJHV3F6MEIxVndfYjNVOXNKVFpFU25TMDRmbkR4TnIxcXBxdm5BZEFyeHRuSmhrUQ?oc=5",
+   "summary": "XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? Coinpaper",
+   "published": 1796558223,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796558483,
+   "id": "886867e4fffbec3e",
+   "score": 0.874,
+   "words": [
+    "adoption",
+    "settlement"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
