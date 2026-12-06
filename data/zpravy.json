@@ -1,42 +1,5 @@
 {
  "articles": {
-  "a260d089940fd37a": {
-   "title": "Nvidia reviews Taiwan AI server shipments for export rule compliance - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NODBMemNWMWxwUmpWQ0FwbEJ5aUoxY3VDeG94bVN3VFFKU3NOTFg2NmU0OXV6dnlXZXVUdVJrVTB1RXJXaXV1YnBlLTd4bjVrSG41M1RhRFE2MnRxY1BlUUQxQ3JabXhlcEJKMkFrd19jaDVXZ3BZSjlsa0w?oc=5",
-   "summary": "Nvidia reviews Taiwan AI server shipments for export rule compliance Crypto Briefing",
-   "published": 1796421322,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796421687,
-   "id": "a260d089940fd37a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4fa8d8c6cc845f2": {
-   "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYnBVcXJMR0tId0EzNGdRbGQta2RpTmdNdzZJZkpuRkNaMDlNZmpZM2xpZWNGWmJWQXFZV3VUWFF3bERsZkNINkYyZEFTaTRxelNrQkk1ZGlhZW9XUXFNNzhVeFpFZGI0QmVxRE1ua2ZhQlN5RERSSDM4b2w2UVpCRWp5NlNHTGF1T0pycHFtc1VYcDNkMk9nbzhldHppSy1wRW9iR0NZSVZTUmpfOWpxbjdEanNOVmFQN2RVR3l1enlKckhmRnpjeFFDd2lJZ0UxZlgwclNpY3g4QkYxal8xWXpoaEx4UFhfb0c5bmlR?oc=5",
-   "summary": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off The Motley Fool",
-   "published": 1796421115,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796421687,
-   "id": "e4fa8d8c6cc845f2",
-   "score": -0.966,
-   "words": [
-    "sell-off",
-    "sinks"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "c4d1c3235ce14e38": {
    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
@@ -98,27 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "372cd1036cdb7124": {
-   "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmE2SFRPU2lXLTRJX3Q3Q3dJSFh3dTZtUkExb1FMOV91RjRPelhzem9TYVJjRzBzaS1yLTg0X3JFZXZWemJYa1ZVQWNMRGhyeWpTc1VwMTktWjJHeTRPdXRid3lGN0ljejAxdnRrLWN5R0loMDE1OXVIdHMwUkM5LV9Ebzg1U1ZmeXctRGNMRUVTaFVZR2hyMkVCSDlXUTBfekRRdW5pLWFjNHBlWklJ?oc=5",
-   "summary": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus Bloomberg.com",
-   "published": 1796421214,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796422259,
-   "id": "372cd1036cdb7124",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "05c72f65e680d3c4": {
    "title": "Watch Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekZxbUx4WGNFVWdMNGd4bVh5eWhHR0RMcXk3MHowMEdSUFpOYl9NSHFHMTRYY3lkTmQyeGxOSlp4T016c213bTZab1Z2clZDMHZXMzVUdWVfSWdHd01GRkVZNEJ0QTBYeXVxRm9lNV9pclQtaUgyOG1zQi1pZjg0NXdqUGdTN0lacGNybEN0MkNtOTJ4R20tY3d1NmdObXBrUWpzY0tXRm1ZSEk?oc=5",
@@ -156,46 +98,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "684f6c2fb86b9694": {
-   "title": "What Would It Take for XRP to Get Back to $2 After the Crypto Crash? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTlmZ1hIMmZzS0QyMjFJWS1YTmNmTVFOU2Zfb1JKQlJOMk5NOS10aXZvR1pkRWx2VllnQ1VmdlRqamphSzhYWjJBQmp4ajBXcUM2LXdJZmJLYTAzb3l5aWVfV0xuUmZGZUdmLTRvMnZ5RGJFMFdKMnhxa1kzcEdyZWNKdkJQU1lFX2FoTkVLTjJlb3NMaExLY0dIUFZJWWlGUm1XSDluMjlGWjZzYWt3ZjBHMjc2OGJPWkV1bFpPajhuSHM?oc=5",
-   "summary": "What Would It Take for XRP to Get Back to $2 After the Crypto Crash? 24/7 Wall St.",
-   "published": 1796421540,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796422259,
-   "id": "684f6c2fb86b9694",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "a1eb3831db4eba08": {
-   "title": "LINK weakens as downward momentum and seller pressure prevail - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkJ5S1Y1ZjE4aFc2MjlTeVpTN09vYnpybUF3VGJqQkVRR1ZIVFc2aUlQcWNaVHZMLXNranJ3WXhMQzdJRG4zMFNYdzNvWWlXLXowcVVwR0FYUlVFN0J2U3VqMGlmN3BzOHJjRUVUdzdXRGpHQ0FQSDNfa3QxS2ZzZU9PVU9yblBvOUNDZzNCNTJ2RXRWb0ZWUHl5WjBUUEpWX2lqRg?oc=5",
-   "summary": "LINK weakens as downward momentum and seller pressure prevail Traders Union",
-   "published": 1796421577,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796422259,
-   "id": "a1eb3831db4eba08",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f68f815fefa6f361": {
    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
@@ -255,27 +157,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fbf3433b3f6f263": {
-   "title": "Charles Hoskinson says Satoshi's Bitcoin will be stolen - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2sxbWQ2d3RIdVRDVWxUV2liY3RJTlpNWG1qQTFzT29IVG1ERkl6bThXSENkMlM1UGphTl9lMlVzOXhtdWY4aFdLVVMtd0Z4b1p6YmpTR0twM3JFMDdUVFJPVmtkWjl5cnAwcEdhbHctNWl1Q3BJb0pFcVhRU1hXRUhMRnVzU1NxV3RaZnpaSFhKWUJUMjZfMERWZEwyeHliREhnN3dRYw?oc=5",
-   "summary": "Charles Hoskinson says Satoshi's Bitcoin will be stolen Yahoo Finance",
-   "published": 1796421600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796422792,
-   "id": "9fbf3433b3f6f263",
-   "score": -0.929,
-   "words": [
-    "stolen"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -495,23 +376,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "bb20be8f2a16a29a": {
-   "title": "Jobs weakness could slow pace of Fed rate hikes, says portfolio manager - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2JrUUcyZkxBU2ZHTXdYS0dQUEV5dmRCR05LU1BlbmpiX1Bva2xER1ltcDVLbGs4NVU0OXFhY3k2UmxuMUgzQmtncWg1UVhWakdjVVJMX0JXOW9jRjN2MDFscE5JNXlFX2M0MGozT2VRNmI3V21aVzlCYkt0YXZGRnhORFg?oc=5",
-   "summary": "Jobs weakness could slow pace of Fed rate hikes, says portfolio manager Yahoo",
-   "published": 1796421603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796423476,
-   "id": "bb20be8f2a16a29a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "006a2bd0c78a666d": {
    "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
@@ -1484,25 +1348,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7bbfec9a19959ef": {
-   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
-   "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
-   "summary": "▶ Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796421606,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796426295,
-   "id": "b7bbfec9a19959ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2875,23 +2720,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f610257041b8bdf1": {
-   "title": "France brings crypto perpetuals under CFD rules - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjI1ZXkyYXNaQ1R0OGRkdE5ucmRhai1FdE54WlZjY0lWUmFoWnpaSThXQW8zam1iRnNOS1N2Q0hzcDd3UVN2TTVLWE9lZDh3Tm9nZFBpTktUclZvWlJ5eEpoLWwxbXZtVXE4WW05WmFISGlMVTBacTdaUDhKd3RLblBWWVU0cDZ5TzBWOVQ3NGw?oc=5",
-   "summary": "France brings crypto perpetuals under CFD rules Observatorio Blockchain",
-   "published": 1796421600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796432489,
-   "id": "f610257041b8bdf1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c5b0ebb3e070f209": {
    "title": "Chainlink Urges CFTC to Regulate Crypto Data Infrastructure - SuaraGarut.ID",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13OFo1QXprX3BkWHItNWVTSy1DazJ3YVFjVC1LNk1LNFVKUW1JUjFJODh5d2pZZmdfTnpTMFZIYVF2VkpPMU9Lc0ZrY3Y2eGFBcFVWUTUyak5Ja01rSjlKSmRiaWxRWXVZNnlvRVZB?oc=5",
@@ -4176,27 +4004,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bbce659fb7ccf86c": {
-   "title": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnBWb2dJYjVGUWtQVTdnT0laOWQwZVJ6b3hLbk9IVzgtcUdzdjd3VFhpdjhmbFBQUFVZUWhka0xGTnVTdG10emo4eGNNMkFodFg3Njc2aFJ4b05ldG4tMWdfYXdzWjdzd3ZHc2t1c0JCN2RJTUMxSlBpcy0xdHJFNDNTS1pPWl9UUTBqNEptbDVvbktnM3RQcGM4TDBYUQ?oc=5",
-   "summary": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target Bitcoin News",
-   "published": 1796421300,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796443856,
-   "id": "bbce659fb7ccf86c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5b85915115f14d0b": {
    "title": "XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHJNcF9sdTlSOUZPWC16ME1jRXFGT3ZzSGJPeXZwbTYzNlROOGx5eHNCZ2NQMWNkZC1hcWl0TEk2ZnJBUTg4NTNZc2JwSWItTi1ITGU5eGZvdEc5ZEFTSTZSZzdJd1RtazFWbVViNXU4cjNMMFJ6U0tvcjRJLVhfMjA1eXc2S1VndzRrT3czVklkWkhLSHM3LWF3aDZQNHBoYnVMa3k3Smt1Mi12aUE?oc=5",
@@ -5031,25 +4838,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1065183cdce44eab": {
-   "title": "Why Bitcoin's ETF dominance is facing new competition - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNFo5Y2lyYjlEemxMendoUWFhVExWaVJ2S2lEN1FBZmNiWHlyWUd3NU12aVJxeDh6WGdXSWNxQmVYNTZ5LWZ4TkZlZFlwX1RZTDFkV29rcUh4cl9uUmtWQ2JRQXVOdnQ0X20ya0hSM2dOR0loQmk4U3p2OU1XN3V5RG9aWXBuS0RUUFhRQXBfVWhlU0ZFdEpNOXh6Qk1idzZYekRzRE9DQVZLQ2NQb3U0V1I4QkpzbDBO?oc=5",
-   "summary": "Why Bitcoin's ETF dominance is facing new competition grafa.com",
-   "published": 1796421600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796451057,
-   "id": "1065183cdce44eab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0544b1fee6adc8c8": {
    "title": "XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzdHU1ZTM095WWtid09fYU1aczhkbThDZkVNcHRxVGd0Njg3c3MwdW95eGkwY0lneXU4REpYeXdaS0x5Z3ZLcFVPNmk3NFE4YVphMG1abmxZenRfMHhPMUFZVy1ZZEM0LThxN3doYnd3RVplN0praVpIcnIyNFFlS1RHaVFKbmM0YUd3UmFlSmRFcVBrNlZFT0M5dUd2Q1JxWHBMSWZidUJjbGFK?oc=5",
@@ -5210,25 +4998,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8f786a25c9773aa1": {
-   "title": "Why Bitcoin's ETF dominance is facing new competition - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnU0SjBCM0tmR1oyNTZNV01lZ291MFZuLVh4c011dnpMNm8tbTAwa3FGQWNsNDFUVjN0WDVqbmFERlhSOUllOGN0Q2ctNDlmcFFQaFRRbkJmaHFkZjc3MFNGc2kxYXNIZzVWS3RrMDBIM29jT1NyYjFRX19id2VYcVJfVXdoc25fQ0ZV?oc=5",
-   "summary": "Why Bitcoin's ETF dominance is facing new competition grafa.com",
-   "published": 1796421600,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796451653,
-   "id": "8f786a25c9773aa1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ce380595a4afd4c5": {
    "title": "Fidelity Expands Crypto Footprint With Filings for NEAR, HYPE ETFs - BigGo Finance",
@@ -6472,25 +6241,6 @@
    "words": [
     "reserve"
    ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed59eab395ab8ca3": {
-   "title": "XRP fell nearly 15% since November 30 as Ripple... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1ZNSnF1NXlxZG84WndMOUo3UDhsM21RMmZkRlJBWmNKeXluU0tIQXQ3YnhJTzBoY0ZUUWZmZk5JS1FJTkhvRGUtRGJxWWs5NlVxdWtQZVdPYkR5Tnhtdm1vZlhQaG1OT0dVOS0xZkMtZHJGTk5aTm5lLXRnUGNlZFl0X0lZSTEwYkJNWlBkQ2cyMWc?oc=5",
-   "summary": "XRP fell nearly 15% since November 30 as Ripple... Pluang",
-   "published": 1796421486,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "ed59eab395ab8ca3",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "XRP"
    ],
@@ -18814,25 +18564,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c67638c965fc0b72": {
-   "title": "Why Bitcoin's ETF dominance is facing new competition - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFI5cXZQUmVDVmdQYVRxRGV4OXJ4OF83M3F4QUFqeTN6bVlOR2xVSmNTcVFxNHdObmRhRWluQmFHVzNIRWsyUG9Kbm5SVHJ5ZGV0ck1sTjlwS04yNF9QWHE1Tml5ZHJLc1p6eXJDenZyWGNIbDJKTV9rYVg4QXlCM2l4cDVzblJHQnc2QnlZYw?oc=5",
-   "summary": "Why Bitcoin's ETF dominance is facing new competition grafa.com",
-   "published": 1796421600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796504479,
-   "id": "c67638c965fc0b72",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ce9c7d41ce4f8bc0": {
    "title": "Sentient to THB (SENT/THB) Today | 1 SENT to THB Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycUR1OURqdFB5NFpEQS0xS2FSU042Vk85Q0l2VVNoaGY3cjZWOVUtb01rMmVmeTM0azRQWUVrWE14UTJ3Sk9DSXJKN2FKcVJXM3BuS3EtRFcySFlS?oc=5",
@@ -26273,16 +26004,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "897cd1e63bc96101": {
-   "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-   "summary": "",
-   "published": 1796421654,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796535663,
-   "id": "897cd1e63bc96101"
-  },
   "27592ca4b9ea1128": {
    "title": "Trump Media Bitcoin Loan Is $450M, Not $2B, at 74% LTV - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFZmbEtMRW10U3laQzRvbU1MbEJHbk1UOWJHQzJmRlM5eEFaeEdrekNVaUZWVEhTTkdwLTNLU1h5WWtyay1fSnFUYlBDWGNTZmNhVEwwTXpESXJXUTBnR2FxZEdQZGZGY29GN0ItN05lU3hUa0VXd2l5QWhYRmhjVmJCQ29STWY1VENmOG92azRkbm54dUd2cXg4aVlQSm1LZ3c?oc=5",
@@ -30050,7 +29771,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8877b33e2e165951": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
@@ -32102,7 +31823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c159e3686093983d": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Globe and Mail",
@@ -34106,7 +33827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ee9776b31d29e6ac": {
    "title": "Convert 1 RSTRL to USD ‒ Real-Time Sterling Infrastructure Tokenized Stock (Reality) Conversion (Rank: #11678) - Holder.io",
@@ -34976,7 +34697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "03f79d1f4a4d76aa": {
    "title": "Convert 1000 GBP (GBP) to SOL (Solana) - Bybit",
@@ -34995,7 +34716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6bac31411c454f1": {
    "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 - Yahoo Finance",
@@ -35422,7 +35143,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da9610b36735b9e3": {
    "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
@@ -38271,7 +37992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "318ee13f98224cdf": {
    "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
@@ -38415,7 +38136,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fca7ab8d7586d3d2": {
    "title": "Pump(dot)fun Redirects Fees to Traders With New Cashback Model - CoinMarketCap",
@@ -42079,7 +41800,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0f924ac7bb887da2": {
    "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - Yahoo Finance",
@@ -44939,6 +44660,114 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "27479bbb88ee5600": {
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+   "published": 1796594001,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "27479bbb88ee5600",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c78233bbccad0a5e": {
+   "title": "The Black Swan Price, SWAN Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkloSjhIVGJnZHFSV2FoWGQyY0JicUFnTjBjV1lULTZJeE9GZDkyNGQteEE5LTMyR1MtTmdpckFaX0hsVVhrN000RXYtNVR5RkxHb1FfTkoydEFJYUVqWmtQNzVTSHBaMzhkQlVYbTctUGp5R2lIMVNCZUNJb3dYQU5tUjVwVExna3FaVTdtM2ZHSkhIb3hPWVB4Zkw1M05rQUdLamlR?oc=5",
+   "summary": "The Black Swan Price, SWAN Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796593019,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "c78233bbccad0a5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1c256cbdb10958e2": {
+   "title": "Convert 50 EUR (EUR) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQVB5UWRWYTlmVUI0VkpreU1pRnRUNWg5UldtZXNEX3htVmR4ZjFRNXZ0NlNxVW9KZXY5S2l2MFNtQUQ4T1dEZmlRYzdLdVZaZkxzV0Q1aGtGUnc?oc=5",
+   "summary": "Convert 50 EUR (EUR) to SOL (Solana) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "1c256cbdb10958e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b7a913e4c0837478": {
+   "title": "Convert 1 SOL (Solana) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5La2Iya2hydXVsZzlRaElkZzJCNHBBX0FyVGRKMjRITk1oNE95V2JzU3dBWVRPRVBnekdrQzRtdlE1a0tsX3JwZjB4WEZ6MF9UcThnRUZlTDA2dw?oc=5",
+   "summary": "Convert 1 SOL (Solana) to USD (United States Dollar) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "b7a913e4c0837478",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9ca9061f5f1a87d3": {
+   "title": "Convert 10000 INR (Indian Rupee) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNDZvR1RWaGlHd21zTmY3NVI1Q2p3MjlFM19jWWJJcmQyeTJxTEtLRnllT3BIVTFDOW5XY0g1VU4tMGZ6RFk1OW9QM0VEa1pwM3k1b1F2VVNGVk9sSGhZ?oc=5",
+   "summary": "Convert 10000 INR (Indian Rupee) to SOL (Solana) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "9ca9061f5f1a87d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "510b85dbbc5889ea": {
+   "title": "CRDD (CRDD) Stock Price, News & Analysis - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiQjVfVFdMMFYyMnc5YkY5Z01LejVaN0NjQTNRMzBXZWJwY0JvVjZTbTBTSmhURFJPazNxMmpzWV9yRFpEMFhDcF92a2VuQQ?oc=5",
+   "summary": "CRDD (CRDD) Stock Price, News & Analysis 24/7 Wall St.",
+   "published": 1796594383,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796594485,
+   "id": "510b85dbbc5889ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
