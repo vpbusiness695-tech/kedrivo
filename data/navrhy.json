@@ -13784,16 +13784,16 @@
   "126": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 62,
+   "quality": 68,
    "components": {
-    "shoda zpráv a trendu": 13.2,
+    "shoda zpráv a trendu": 15.2,
     "síla sentimentu": 27.0,
-    "RSI": 6.0,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 6.1
+    "volatilita": 5.9
    },
-   "why": "síla sentimentu 27, shoda zpráv a trendu 13",
+   "why": "síla sentimentu 27, shoda zpráv a trendu 15",
    "entry": 32.59,
    "sl": 33.38047344749804,
    "tp1": 31.404289828752947,
@@ -13809,12 +13809,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment LTC −0,46 (5 zpráv za 24 h)",
-    "trend: cena 32,77 $ pod 50h průměrem 32,90 $ (−0,38 %)",
-    "RSI 14: 51",
-    "ATR 14 h: 0,5211 $ (1,59 %)",
-    "riziko trhu: 🟡 Střední (41/100)"
+    "trend: cena 32,69 $ pod 50h průměrem 32,89 $ (−0,62 %)",
+    "RSI 14: 49",
+    "ATR 14 h: 0,5268 $ (1,61 %)",
+    "riziko trhu: 🟡 Střední (38/100)"
    ],
-   "reason_short": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,77 $ pod 50h průměrem 32,90 $; RSI 14: 51",
+   "reason_short": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,69 $ pod 50h průměrem 32,89 $; RSI 14: 49",
    "news": [
     {
      "title": "Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com",
@@ -13833,7 +13833,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 33,38 $ nebo se hodinová svíčka uzavře nad 50h průměrem 32,94 $.",
    "ts": 1796530852,
-   "valid_until": 1796548256,
+   "valid_until": 1796548850,
    "paper": true,
    "trend_ok": true,
    "sma50": 32.944574,
@@ -13881,7 +13881,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 381.94
+    "notional_after": 377.15
    },
    "id": "126",
    "status": "novy",
@@ -13889,7 +13889,7 @@
    "messages": [
     1583
    ],
-   "checked_ts": 1796541056,
+   "checked_ts": 1796541650,
    "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 11\n\nVstup: <b>32,95 $</b>\nStop-loss: <b>33,79 $</b> (1,5 × ATR)\nCíl 1: <b>31,69 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>31,27 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 10,89584 LTC ≈ 359,02 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTjFwcFRfdi1XYUx3cVlUWmZ1Q1laS2VwZjZVVW1pZVloUUdKbEZ0Vk1OTzFJMndzTHhPbFZQX0xPc25UcHhzc3huSEhSdEZVMHFQRzF3am9TUQ?oc=5\">Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com</a> (Google News: litecoin, −0,94)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPak9hNlZKNmtpYjBVSFpWZUdsZ01wLXF0T2QxSFhZNmhUSEk3OTFITHlvZGpNMnRJc2g0aENTREdLTDZDZ1hwdlBJaHo0blJGVVpTOFY3XzFPTXo5M0FrTnVieVp3Y2RyZDF5ejlGWnFCcjdSbnFQc2hUNFI4Unkya2llUUZkMjhqUWltdXlfcmJOQQ?oc=5\">Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com Canada</a> (Google News: litecoin, −0,94)\n• sentiment LTC −0,48 (6 zpráv za 24 h)\n• trend: cena 32,95 $ pod 50h průměrem 33,00 $ (−0,14 %)\n• RSI 14: 54\n• ATR 14 h: 0,5593 $ (1,70 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 33,79 $ nebo se hodinová svíčka uzavře nad 50h průměrem 33,00 $.\n⏳ Platí do 07:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 23×, úspěšnost 52 %, průměr +0,32R\n🥈 Druhý nejlepší: LINK long se skóre 62 – skóre kvality 62 &lt; 70 (návrh jen z grafu)\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796536889
   },
@@ -13996,13 +13996,17 @@
     "notional_after": 745.74
    },
    "id": "127",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1608
    ],
    "checked_ts": 1796541056,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 12\n\nVstup: <b>43 500 $</b>\nStop-loss: <b>44 564 $</b> (1,5 × ATR)\nCíl 1: <b>41 904 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 372 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 14/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01714 BTC ≈ 745,74 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmdnb3BXamxkeWwzU3BQeXZFMmJPamxfbURSR2FnUEMyX2Y1QUZTeS1sckhkNzNkMTZ3YkhGRk4xRldpOXNsNHNVQXRzUW1UaVd2RS1abU9WRWxDNF9lcWdEcDNzLVA3ZENaZEpXTFk4d2dvSUFja2RmR1lnVGFYVWFLTGpjQ3RqZng2a1RuQTlZdEJLX2wtVjZLYUpMY0Q0d1E?oc=5\">Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning - Bitcoin News</a> (Google News: crypto regulation, −0,98)\n📰 <a href=\"https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/\">Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion</a> (CryptoSlate, −0,95, 2× zdroje)\n• sentiment BTC −0,42 (112 zpráv za 24 h)\n• trend: cena 43 500 $ pod 50h průměrem 43 589 $ (−0,20 %)\n• RSI 14: 47\n• ATR 14 h: 709,49 $ (1,63 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 564 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43 589 $.\n⏳ Platí do 10:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 8×, úspěšnost 50 %, průměr +0,33R\n🥈 Druhý nejlepší: SOL long se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 12\n\nVstup: <b>43 500 $</b>\nStop-loss: <b>44 564 $</b> (1,5 × ATR)\nCíl 1: <b>41 904 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41 372 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 14/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01714 BTC ≈ 745,74 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmdnb3BXamxkeWwzU3BQeXZFMmJPamxfbURSR2FnUEMyX2Y1QUZTeS1sckhkNzNkMTZ3YkhGRk4xRldpOXNsNHNVQXRzUW1UaVd2RS1abU9WRWxDNF9lcWdEcDNzLVA3ZENaZEpXTFk4d2dvSUFja2RmR1lnVGFYVWFLTGpjQ3RqZng2a1RuQTlZdEJLX2wtVjZLYUpMY0Q0d1E?oc=5\">Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning - Bitcoin News</a> (Google News: crypto regulation, −0,98)\n📰 <a href=\"https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/\">Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion</a> (CryptoSlate, −0,95, 2× zdroje)\n• sentiment BTC −0,42 (112 zpráv za 24 h)\n• trend: cena 43 500 $ pod 50h průměrem 43 589 $ (−0,20 %)\n• RSI 14: 47\n• ATR 14 h: 709,49 $ (1,63 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 564 $ nebo se hodinová svíčka uzavře nad 50h průměrem 43 589 $.\n⏳ Platí do 10:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 8×, úspěšnost 50 %, průměr +0,33R\n🥈 Druhý nejlepší: SOL long se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "cena je nad 50h průměrem",
+   "closed_ts": 1796541650,
+   "tracked": true,
+   "trade_id": 118
   }
  }
 }

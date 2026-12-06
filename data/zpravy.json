@@ -1,26 +1,5 @@
 {
  "articles": {
-  "bfa032565f934ace": {
-   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
-   "published": 1796368675,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "bfa032565f934ace",
-   "score": 0.124,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "5b441a4f312cff75": {
    "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
    "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
@@ -59,68 +38,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "dfe7ffde2da652e0": {
-   "title": "Ethereum’s EIP-8530: What Would Post-Quantum Validator Signatures Change? - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldUNBeVVSX0x6V0tld1dBV1hnNHU2NDh3cUo4M210dHo4Y1ZxYk9DV1lPNExkdm13ZE1sRUI3ak5Ga0JOT3EzRjdhLUo0RnVpWmE0V0R4eGFWQ1Zta2VyVW94ZkJWd2ozN25QaGJqTWo?oc=5",
-   "summary": "Ethereum’s EIP-8530: What Would Post-Quantum Validator Signatures Change? Phemex",
-   "published": 1796368721,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "dfe7ffde2da652e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a575dfe12a68ce3b": {
-   "title": "ETH Rebounds Above $1,600 as Quantum Jitters Lift Flow - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzRUZllNNHMtM09sdE4xWnpYYy1mbGFsdjZWSHNHTjh2XzFpYVp3TzNzMlNqaThLaDFFMElJX1JRMzJ1NE9UVENDbGdVT2RzYkZERG9kMzdLNmdnQlB2dTRqM3Z3YXZ5azh4WmxlZHNjZjBpa3l1UFUxTDlsM25YMnpWLXd6NktBeEIzQmZmMDZ0RHR6Q0R4SA?oc=5",
-   "summary": "ETH Rebounds Above $1,600 as Quantum Jitters Lift Flow TradingPedia",
-   "published": 1796368682,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "a575dfe12a68ce3b",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d3d9def2832040c": {
-   "title": "Chainlink (LINK) Price Prediction: $8.52 tests support as bearish moving averages cap recovery - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1NUMUU5YWE0dzlpSVBweGhuUHdudElQOS1lYmJOTXBKa0RJN1pHamJkTVNhYzZHaVhTNVI4WXZleS1XZGpfbHZZbS1IaW1oNVBRb0RiaDdnZWZ5ekZsbnFGbnZUeTRpclIzc1ZkWTRqQU9FcEVaUFRmQnNENGE2a3RjMUVHZ2Fpc3dOaDNRR2pXVFpzQ3NPa2otNA?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $8.52 tests support as bearish moving averages cap recovery blockchain.news",
-   "published": 1796368620,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "5d3d9def2832040c",
-   "score": -0.291,
-   "words": [
-    "bearish",
-    "recovery"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "39b5456f49fecac4": {
    "title": "Cardano founder Charles Hoskinson outlined a dr... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWi1RWENLLW90ejN6M3hHZzZNWGhEZW1rTWw3aGdyMm1ZWC0tTExzc08yTWc0Q0tRazVnRXR6cE5GSm80SEdjWE5OWnpoS0E1bmw3MElrVHY5RXczZ3dvZGRUY2xRZXk0cXVoaFJLLWxoOEIxbE9QcTdjWmJHTmw2czVSdThjRE0yRkFz?oc=5",
@@ -130,25 +47,6 @@
    "kind": "krypto",
    "first_seen": 1796370062,
    "id": "39b5456f49fecac4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "753a5df5b1f2cfe3": {
-   "title": "Cardano (ADA) Price Prediction: Cardano holds $0.14 as Dijkstra governance steps and low-volume consolidation frame the tape - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0ZKZTZZazdzVXhqMWpWdGx1Uk1OY2tId19NWnhka2VZTGFDdno2MzBXdUNsVUV6YTJSN2p3a1RYTmN4N2hfUDVOVVp3cjFvWmRPNFFxUVJ0WURfTmROalU5WExnUW9ZWGRzTlpydVhZa3dNWVNDSFM5dS1hdFpCSW1SdXYxcjEzTjJPOENYcGZsZWlkZGRQMURPTGVhcU5D?oc=5",
-   "summary": "Cardano (ADA) Price Prediction: Cardano holds $0.14 as Dijkstra governance steps and low-volume consolidation frame the tape Blockchain News",
-   "published": 1796368260,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "753a5df5b1f2cfe3",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -180,23 +78,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "30b934bfca67bd37": {
-   "title": "Trump Signs H.R. 2347, Putting Crypto Mining Sites Under New Power Rules - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DMkx5R21JOVRMWTBhX0czeUxhYU9QOWpqNWJWX21KSFFoUlVVa0NUaGJlTmtBOEhaWHR4VzRhQnIyQXlOSXFUd3VuMnFKd1VldGxYWFhKS1F4Wlk?oc=5",
-   "summary": "Trump Signs H.R. 2347, Putting Crypto Mining Sites Under New Power Rules www.tokenpost.com",
-   "published": 1796368718,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796370062,
-   "id": "30b934bfca67bd37",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "983f86b7e65bd36b": {
    "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Crypto Reporter",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVndYSlhNS3JMZUhRRnBJZFRCc3piNE05Z25vWlpETFp6VGhSYXdCT2hjNzM4ZVMyZ2FzbjQ1R0x4WG94VGo3Ny1rMVZ1dVlKX21fWV84LUpUdm9FaE1qUzVhb1RCNFlfSVFPcC1OeWxyOUpJeG5PTUxEdXB3WmxzZ3g2UktLb2ZHYXVlVHU1Y01aOHlVNm1ZNmhFZS0yRGxlUWRCLWJCNWx2aW5abEJJcnRNcUNPVTNEdHVFR3dPSWd4TXNWZzRISEVRX0JWYnNWWEJFMXNzajAzeHRkUGxnMVZnVk1fbmF2cUlV?oc=5",
@@ -213,26 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "08ed43144cd79b16": {
-   "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNWJUQzhGZXFhREh3Y28xZXA0NlZGYi1Jc0lrXzJ1a0F3eDhNZThiVHNKSkNGNnE3QlZJaTRuSHo5c3REMkVmQU1URTdxTk9OYmJSczJjcU9BVlB5Q1pVUGhsOE5JMFVLLVBZV2F0elBQVUM5SUExTWVxeDBDNFA1M01seUhKNDZOWVBqWmRWNjJ1TkdEVVJiTElMNms5akh2Ymc2RDdUTHdfYmZRV2hINnlVZ0w4bVJvay1UX0JjRzhLc1BCeGszc0pmMkFuLVRPT05EOExkWS0tTF9ZYnpYS3JxWnVxMmdPUGVWSGZTTDBtME0?oc=5",
-   "summary": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs TradingView",
-   "published": 1796368800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796370062,
-   "id": "08ed43144cd79b16",
-   "score": -0.978,
-   "words": [
-    "selloff",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3c579d115b6b132a": {
    "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
@@ -298,25 +159,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "70b07be27c62eeae": {
-   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkRDdFk5R2tDWFdtTXU0YVNNZUwya0hndEdmbDgtNFRQM0d2WHZ4R3NsTEh3NnR0aE1TYThIOWI2LUloaWgxRHVvclJaX3JCOFYyeVdleVB2Q0FHZGgtaGFOMXVuY1RlbmRSeV9zU053NC1VUHUyYzhvd1d5VUhxMlZvNzhaNTV2MzJGeEwxbXhXamxoSHdacmJrRjd0bVEtdnl5bmFjbXIwUWJDZ0ZzLXZ1b3ZLd3BmWEp4VVJqN2dCQi11WHhNMV9NNWRIdw?oc=5",
-   "summary": "Ethereum’s next post-quantum test puts 65,536 validators on the clock TradingView",
-   "published": 1796368620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "70b07be27c62eeae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "7b009b3ff9a96ac1": {
    "title": "Ethereum to Launch Quantum-Resistant Signature Testnet pq-devnet-2 on Dec. 8 With 65,536 Validators - bloomingbit",
@@ -453,23 +295,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c611cf3d298ed96f": {
-   "title": "China was watching Jensen Huang’s hearing too — and people got really locked in on these 4 things - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0J3cENlNzlTcWZVNW1mTUpFRjlVamwxS0s1ekp2emtwN0JMMVd1S0tOc2FXek9BM3BKcnNfd01zT3pfcGQtZVdab2JnVzJlTk1zaFNHM3VieEhrRHl0akpBbl9yYXZRSTg2UzhVRUFqTjJFdkdzeFZoMGlldFNnM3BnYTVhNEVfTUI3bXdtYllsbXRyUzNOMVpfSmNEUUVNU3Nfbg?oc=5",
-   "summary": "China was watching Jensen Huang’s hearing too — and people got really locked in on these 4 things Business Insider",
-   "published": 1796368800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796371290,
-   "id": "c611cf3d298ed96f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4631fd805c4a0b15": {
    "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenktODRiREJOWDV4RGQtLWY1MUI1ajc0TmhEdmxkcS00Ykdqd1pFeFZHaHRnaDVDSG5vMW9vS2x3MDhJZTBBRmhUX29KOFY5d3lObTVBTEdscDNWbldsWHhuYm1HNTB4eTliUEYzeFJXY0FhbzJlV1BqMTVEWlBJdl90ZndjZw?oc=5",
@@ -486,25 +311,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "71dba0152355f2e8": {
-   "title": "XRP price at Dec 4, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOEVWcklpUE5DRG83MHFkamRmYkxYWm1NX3ZIb2xNQmVVT2EzN09za1BIMWRXLU9EdDM1MWwxal9HamFqeW5NeUItb3F4SEVwRFhaa0trbVFVVV85OGFSYjhTdkRtSG85S29hQ0JkOFR6WDA5RWtZeHU0R1prS0Q1ODJTUWxjY1VmWkoycGxraFZJUlhBY0o3TkFzNGxlSEh1MEY4N3FLd29kT1BC?oc=5",
-   "summary": "XRP price at Dec 4, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1796368680,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796371860,
-   "id": "71dba0152355f2e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 33
   },
   "33461a8450109b4e": {
    "title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
@@ -586,26 +392,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4332cc17f232ba80": {
-   "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWpwcmNlaGs4TW4xN1R3OVhXN0VBcU0tQURqbTdvc3Q2SlhnT255ZEotVDFTbjZ5U3dxaFNKSjJkVE1NUlBRZTBORS1YdUlWdUZqWjB1RXNiTW9LX0hRdHF4bGxNdmFSQlQyQVlJLXNRU2NUVmdtc0U1VWE2dG1rdkZrSTh4Y21qUWh3MVRYVEVHZENFMUtlZmktSXMxVGRPV3Rnc3RvRXo?oc=5",
-   "summary": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs Yahoo Finance",
-   "published": 1796368800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796371860,
-   "id": "4332cc17f232ba80",
-   "score": -0.978,
-   "words": [
-    "selloff",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "2a5c3615ae12b27e": {
    "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
    "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
@@ -657,25 +443,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3dd49f6a42d9e201": {
-   "title": "Remittix Price Forecast 2027: Will $RTX Surge After Its $0.46 Presale? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGJMOURUQWM0UUQycmN0S3YwOTZqMXJiUW5pbjlpZVVPUmpOaHBuY3FHZGxkaTdCb042TFdOMUc4SnM2cllRZV9Gek4tZEtrLVZIMzhHTmFKeXhGb2RqQUVadWNVeGFUdnNpV3NUMmd1ckw5MmlfNi1DNF9kczQ4eG5wR0dQRUdpVWZfeVdWSE4?oc=5",
-   "summary": "Remittix Price Forecast 2027: Will $RTX Surge After Its $0.46 Presale? CoinGabbar",
-   "published": 1796368620,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796372465,
-   "id": "3dd49f6a42d9e201",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1074,25 +841,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "aab5d79a6db9eeac": {
-   "title": "Sui Price Prediction: $0.64 tests the $0.63 pivot as derivatives lean long and trend stays weak - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzhJMWlOSGd3MUEtdmpNY3hueEFlM09icUlEOERGWHItRDhDbjVyTkJ1MG5waU9WOHVxMGpmQzRSQk85LURNWDdjampYT29qVXBpU2RrNXpEWm5xU2ZxWjlDa040bkUyYTN5UjdlalhIbnJVQ2hxVFVobU1haFUzZ1NON1ZQSS1QcGlGSFVR?oc=5",
-   "summary": "Sui Price Prediction: $0.64 tests the $0.63 pivot as derivatives lean long and trend stays weak blockchain.news",
-   "published": 1796368680,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796373657,
-   "id": "aab5d79a6db9eeac",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d1b11b2fa4cc4126": {
    "title": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade - Pintu",
@@ -1612,25 +1360,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "bc7cdcb544665f09": {
-   "title": "TRON (TRX) Price Prediction: $0.28 tests lower-band support as futures buying meets bearish trend structure - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmJoYWNqeDNoaldMOFUwdkRaSEhCeERrNmppZ2V5bkliZFVGaDVXVnNKUVItcHQ0enM4VVhvMVBUdDJYYXQ3MzE2Slc1RU5GZVNoRm9vNHFLbkJSb0x5dURVMTZxOHNZQjUzTlpwNi0wR01QbklNY1Rla20wNGxaZGRVWUVESHdfa0lDbFdjMWZSd3hB?oc=5",
-   "summary": "TRON (TRX) Price Prediction: $0.28 tests lower-band support as futures buying meets bearish trend structure Blockchain News",
-   "published": 1796368320,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796376677,
-   "id": "bc7cdcb544665f09",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "32683ad4ed7423ee": {
    "title": "South African Rand Softens To R17.44/$ Ahead Of Fed Rate - MarketForces Africa",
@@ -10307,27 +10036,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "051126a30d44aedf": {
-   "title": "Bitcoin Sell-Off Widens Volatility Gap: Expected Volatility Nears 3x Gold’s - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1dOOHBocXNtZWNGRmd1UENKbDRlS0V2cUVfYlZHN3p4ZDFlRjJoSV93WVFhS2piem11VTRuRkZRaWFMRm5XX1RNQm51UURKdEZhc3lfNVl3QWlqLWFPNGdHczFhRVRuYjJpOW4zbTBWbkpqcm9XUDBhYldqX3pvWXJIRjVvZmx1b205WXp6bjVPREp2SlIxTW5TSDJua3FZZG5RV2FPQUZsYnlDcmoxdUN3?oc=5",
-   "summary": "Bitcoin Sell-Off Widens Volatility Gap: Expected Volatility Nears 3x Gold’s Koin Bülteni",
-   "published": 1796368619,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796398859,
-   "id": "051126a30d44aedf",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a58ac129d0a42ae3": {
    "title": "SEC Fines Nasdaq $8M for Violating Listing Rule in Microcap IPO Reviews - Blockchain News",
@@ -49762,7 +49470,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6dea1076426973d0": {
    "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
@@ -50103,6 +49811,162 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e3c9f9c001f5c3e": {
+   "title": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXhyTzZ2LS04YmtqX285M2xycGczYWN3NENrYUZmdkZkS05RUFVhZzVHcklPdlA2MUJjeTVubXFxN2V3Y3pUemIzd2ZWc2JmN1BObGZMZU5neFFhcjduWlV5SzNtN1JqSlFLYXZGaFR1NzVSUXMxOFRQMm5tZDdWdTNCOXhPVEFPYlZveFNjSEE5QldKTEdEZE1qekgzM2ZLcU1JRQ?oc=5",
+   "summary": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support Blockchain News",
+   "published": 1796540700,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "9e3c9f9c001f5c3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b422e7d4abcd32d": {
+   "title": "BNB Price Prediction: $435.55 tests the $410 support zone as Binance Futures sellers stay active - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjc2SFFWQ3dwT3huRWZMdHVBQjA4SmZQTmxTbzFQeF9lZmxQZ1ZqVVNiWEJjTDV0RjViSUNTZ1I4anpaaWZ0RW1iVTFocTZ0V2g0UFk3Sm1GckxtUlE0dGM2V0xJZ0JvamRyVW9uNTNNSDB4cFJNZ2cwMzdEajJPVDl0al9IQVVDdmNpZ0hlY2IwRXpPVlE?oc=5",
+   "summary": "BNB Price Prediction: $435.55 tests the $410 support zone as Binance Futures sellers stay active blockchain.news",
+   "published": 1796540880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "3b422e7d4abcd32d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f211f1d94d339b62": {
+   "title": "Dogecoin Holds Near $0.05 as Oversold RSI Meets Weak Trend - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Zm44eGFpSHE2ZXkxS2c4cDlDUEZZSVllTVZmSm5Ja0xZcEFuZDEwV1ZWTExXdnRadDJYaWsxR21RcWRlS2wySXRpUHhUWjl6QWd1RkpqMXEwUQ?oc=5",
+   "summary": "Dogecoin Holds Near $0.05 as Oversold RSI Meets Weak Trend www.tokenpost.com",
+   "published": 1796541127,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "f211f1d94d339b62",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f127ee3506a62c9": {
+   "title": "Dogecoin (DOGE) Price Prediction: Price near $0.05 as RSI flashes oversold and Binance positioning leans long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGdSV1FjLVZHUXRMTDNDWjRtVmtZMnp6Z2FaY1pFVG82Y1RoaEwxR0g0VGc4cFlWX3AzUmFwSDBpM05PTG9GUGphZGF4eFpVdVNERzBsQ0ozREdlaThsX0FyeFJoY19mOThqbUhxTTUyLUxUMnFSeHRmN1MwUjdiQUVKdzBWalR6bEJFUlJtQWwyQnlKZXdNc19Ea3BteXc?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Price near $0.05 as RSI flashes oversold and Binance positioning leans long Blockchain News",
+   "published": 1796540820,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "9f127ee3506a62c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68b978d0af9db745": {
+   "title": "Cardano (ADA) Price Prediction: Oversold at $0.12, but Binance derivatives still lean bearish - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXdLOGV2d094YW5NYU05X2FXYnAwd1hXX0J0YndHcHR4QmJvS0FEOS0zX3JHTnBfaFpQRkd3aEtvT0trQm9mOUwtaEhGd2xuSldIeUc3VlJaMms1b2lraEZFc3pjWkxkcjJBX2Y0RlFkN25JaTZQXzUtUmtRX243TUM1WVVFbHlCNXJGbUVLbVRkYUFGcjgwWFFQYVZOOXM?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: Oversold at $0.12, but Binance derivatives still lean bearish blockchain.news",
+   "published": 1796540940,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "68b978d0af9db745",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6766d89009522a77": {
+   "title": "Chainlink (LINK) Price Prediction: Bears still control the trend as LINK trades at $7.35, but oversold momentum is building - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFVnLThQRS04cFR4TlN6YXk4OHR6bnF6WWw4bjRkZ0RlMEhzTkxhUWk3c3lFb0M0a1dkNEJYb3ZDaEdjOVpMVFZHMUdVZXlpcHR3UHNOWUNDSmpzYUdWenlpaS1KTmlkOVJKVEtUTWJobV9vX01lUnJoNFNqNEl3NWYweUxoZXlRMEpOVklnZjBsZ0QtaE5N?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: Bears still control the trend as LINK trades at $7.35, but oversold momentum is building blockchain.news",
+   "published": 1796541148,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796541650,
+   "id": "6766d89009522a77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8290626894697958": {
+   "title": "Nvidia, OpenAI, And The Anatomy Of A Market Panic (SPX) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjU5QkwyWWQtZ3NZR1lGSHd2ODJhOTFLREthU09FT2tjQlM4OURUXzRtRW41QV9kZW5GWl9sY2QzRUhiZXVnRHVaNkhmY3h0MHBpRzFEdkFtbnI0c1JpWmI4RGF6WlVkSzRSWEYwWFItVkhpTmk5ckxYeEctd3ktVURFZXZieWt6c1E2eXlUQi01Zw?oc=5",
+   "summary": "Nvidia, OpenAI, And The Anatomy Of A Market Panic (SPX) Seeking Alpha",
+   "published": 1796533020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796541650,
+   "id": "8290626894697958",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc6812312e2403a5": {
+   "title": "US Federal Reserve expected to raise rates as inflation bites - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeklidXVhX2hxLWZBNkpOMjdGZlU5VjVzdU5xamJmalJIeWVJWTBSWmhXcGowcmhOeEZCSHBnck9GaDM3ajBfYmd1dUhVVVB2Z1doSnpUN0dNTUI1WFpibnJueFNNMW5RWURndWhoRldmajNyNmphMldEUXJTYWYwVnpFQlBydE84cDNHVl9sMW5oNXZBMzhXTkc0Y2hQU2k5TnZWNy14MGZFRnVQZnJsQnJ0RdIBxgFBVV95cUxOWUVROHBuRXhIcVFXMTZYOTV3a1c5dE9fcWdVQjBhUDNQMmVhbEF4ZGhKbGo2TG5ucVg0UWR1b1R0RV90MzJMRVlseXZHeGIxMFJnNjlaelkzdkg0X0ZmNFpsVWpFaFpSOXpuWDktbHpqUGctcTM0ZHFUMktMbVIzaDZPd0d5VkNObFNVUnVZb2pJWXU1c1FidjFad2thSGNheWlHb1dGRjdjSTZ1NGZMbUw4ckttVlFQWHE4OXAwRzZXNTcwSUE?oc=5",
+   "summary": "US Federal Reserve expected to raise rates as inflation bites Gulf News",
+   "published": 1796532203,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796541650,
+   "id": "bc6812312e2403a5",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 2
