@@ -1,24 +1,5 @@
 {
  "articles": {
-  "9cd4664f695465a4": {
-   "title": "DeepSeek Sets Safety Bar for Open-Weight AI Releases",
-   "link": "https://thedefiant.io/frontier/ai/deepseek-sets-safety-bar-for-open-weight-ai-releases",
-   "summary": "DeepSeek says it remains committed to publishing model weights, but developers who run its models in-house may not get every future upgrade.",
-   "published": 1796361684,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796362277,
-   "id": "9cd4664f695465a4",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7a7038ff3aa6e6e9": {
    "title": "Axelar Network Governance Proposal to End 23 Chain Integrations - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c1RreW5xWThaU3pySlF4am5WbkQ4WmtxR0NHQ1cwd2NCVWVIQWd3OVUxbTktVmlzMnJrcU1UVVpBNm1jb2hhR3FvWjhkTm9iTklSb2xwYlFHR0VaWC1mREpTbWc3WFR4bGdzaUl1SG5ERVIzWi1fS2kzREx5OGM?oc=5",
@@ -33,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f3ce7149e4fdb74": {
-   "title": "Solana New Update: How Will Anza Secure Assets by March 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcFVjVWtHajB4TUVhaTdVMmVPZDZyMEMyQmpWWHk5MzZrR2ZkX0pOeVlyNFZPZEN1UFQycURMbFVUTWVOdDNjR1Nndi1SMmpySXY0aTlKcDkzZElubmR6aWw1dmdFcHRVZjVnQXBtYU1KTHhJLUJRNlVmcHg?oc=5",
-   "summary": "Solana New Update: How Will Anza Secure Assets by March 2027? CoinGabbar",
-   "published": 1796362200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796362857,
-   "id": "0f3ce7149e4fdb74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -91,48 +53,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "897cd1e63bc96101": {
-   "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-   "summary": "",
-   "published": 1796362121,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796363458,
-   "id": "897cd1e63bc96101",
-   "score": -0.604,
-   "words": [
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "43df1359c1f2d655": {
-   "title": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0FTQWhDWGJFb2VFWWJhZUpUN0JLQUpoWFNVcVBrNHJrOHFzeERmMHhmMTlGUUs2a2hoaEx3SHFWRUY0T1NBd3I4MFdnckhxeFBLWXZtUDc1d0dMU3VkYm4wQndPT3hQTzlCcXl6Ql81TVFHX01kVXRwTEdMa3h1TlozY1pSc2RPNjdWR2NURDQxb0VXcUVucUFGdVE?oc=5",
-   "summary": "JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts Yahoo Finance",
-   "published": 1796361960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796363458,
-   "id": "43df1359c1f2d655",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "8ce4ae552dd597ac": {
@@ -21061,25 +20981,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "967c1bed41c54db6": {
-   "title": "Ripple Accelerates XRP Ledger Quantum Protection to 2027 After NSA Advisory - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzVVeWVRczJneVlXU21qMVgxbXFoZXdvcS1reURIVEhzUy1zaXNucG00Y2psRFh0MGU1NTRrUms5LWZ6a0l3NFJvZWRxU0w5WXdTMldHc1E2aF9EcGdjQTBadlpfQ1ItVnFkUGdTbFZNYTBVNng2RmtYNXRPSGVYdmRPTDUyZ0VLT0lpTVJsaWpZYTNUdjZBcnFndVNCQl82Y29OQUhweDVaNjRheEJPeENFR1Q?oc=5",
-   "summary": "Ripple Accelerates XRP Ledger Quantum Protection to 2027 After NSA Advisory The Crypto Times",
-   "published": 1796362122,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796420451,
-   "id": "967c1bed41c54db6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4f5e4e08804b8108": {
    "title": "THINK Ahead: An optimist’s guide to US inflation in six charts - ing think",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUNYR0k4VHdmYV9Kb1hJeXk1VV9XdVhhclF3RjFacXBMNC1GWEdEM2VDeVRZRnljNnhfOEo2M0FWVFU4Y0dlbFJ5WnotNEFhdHZUOWlOa1ZLVWdPVEJHbk5pREh2NTl2WFdtejgwdTV5c21VaF93ZExNZXBzbEVKM2hGeVNfcnpIYS03b2I2SDBkVExSdFE?oc=5",
@@ -35444,7 +35345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5c97c396033f053b": {
    "title": "Bitcoin Down 13.8% at $41,399 - US News Money",
@@ -35902,7 +35803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "49de5bb68c23d8bb": {
    "title": "Chainlink Jumps 3.87% In One Hour To $7.24 On Binance - www.tokenpost.com",
@@ -36151,7 +36052,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -36168,7 +36069,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "76cbc9f09049fc5f": {
    "title": "Bitcoin AI/PQ Upgrade Gets Priority as BTC Slides Below $43,000 - CoinGabbar",
@@ -41355,7 +41256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c5ee5a8cac264637": {
    "title": "A 21-year-old netfilter flaw bypasses the Linux firewall - Observatorio Blockchain",
@@ -42813,7 +42714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "06f0c4c07b205bc2": {
    "title": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels - The Market Periodical",
@@ -43551,7 +43452,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "e967f8bef5465760": {
    "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
@@ -44645,7 +44546,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "2f45677669705f49": {
    "title": "Convert 0.01 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
@@ -46704,7 +46605,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "02f65cb25c11378c": {
    "title": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -49047,7 +48948,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8cb4780ce4079348": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - AOL.com",
@@ -49341,7 +49242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7d751a6ca3790d77": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -49535,7 +49436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d9ecf52de06d3346": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -49810,7 +49711,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f7e92beba05165ed": {
    "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
@@ -49831,7 +49732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1fc1df70fc26a68e": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -49890,7 +49791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
@@ -50180,7 +50081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "5b5f89923372e55d": {
    "title": "US Markets Expand to 23-Hour Trading; Nvidia Slides - Briefs Finance",
@@ -50536,6 +50437,260 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82fb8238cf42b38": {
+   "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmZrZkl0SEV6ci00R0RwbF9LRGNTQUZ0dUd2RVZMbXRBSHpnYUhjTlBxbDhQLU1udjdiejhIMG41eE9BdXdyTnAyeWU0dkxGYUZqajg5MGJCZm9rRFU5TFZJakMtZkRrbUg1emRqNDl1bUpRV3NPYUFBX05GbjBTdnpnUFdyRzE2RUp6MTFCdDE5czRfQnN2Y2hrQmg?oc=5",
+   "summary": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. Nasdaq",
+   "published": 1796533980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "b82fb8238cf42b38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "078fc9f539c4640b": {
+   "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
+   "summary": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness Yahoo Finance",
+   "published": 1796532900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "078fc9f539c4640b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29ed8eeda8271deb": {
+   "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0hxREV3aHBzaEZLSXY5RUVOUmlLSUhZVG9sREcwUzFSTm5QR1FVTGVJdXkxQWQwdXY3ekNuNTlLNlo4dFhjdFBkN3NpSG1oekNwQzFTWlg3ajlSc1RPRjNBbXp4SUdwcFNrTDBpbHVzWE5SN0tZQVMycHJLSVEyU2J0Q1NlYmdFQ1owTUJScjVERld3RlJVT3F2ZWExVnNfUHZV?oc=5",
+   "summary": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. Yahoo Finance",
+   "published": 1796533980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "29ed8eeda8271deb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1e2d54a97ba6f338": {
+   "title": "Strategy’s Bitcoin Paper Loss Swells to $26.8 Billion; Shares Close at 34-Month Low - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXMEEzUDNIQ2ZvRFVuOXk1YmxZMkl5blllelJKdUFVMmdSNExVM3dvdl9CYTJObFh1a1R0TFJ0TTIwaXJ2c1BvM3dxOGJYbTFaOE5OZw?oc=5",
+   "summary": "Strategy’s Bitcoin Paper Loss Swells to $26.8 Billion; Shares Close at 34-Month Low bloomingbit",
+   "published": 1796520572,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "1e2d54a97ba6f338",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ba8b8baeed4a492": {
+   "title": "Tether's reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFlNd1Jtd1U3TmF0WUcyc0daZ2s1YTZhZzNhY3Y0Z1NySXFBLXdaQU9oZS1zcE14YTIxZjFTenIzcmM1cnBaSXlIbWlQd3JoRDMxZ044YjU5Y242Qjg0dDNNWTIyU3Q0a2xVcXYzLURHdE4wMVNzS1hYSmxFWHAxNk1uemFqdTdVZHFvckw5LVM0YjlTSTBKZEFtWFU0YTNmT245VHZab1EwV1BEdTJEc3Jra2NzcElXdEFOQ2w5UVZHcXA0SjY5bW00UEpZa3haX3ZOcDAyckhSR2I2dGRsZjdURUYtMkpP?oc=5",
+   "summary": "Tether's reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales TradingView",
+   "published": 1796530980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "9ba8b8baeed4a492",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9d1a7911504948d7": {
+   "title": "Ethereum (ETH) 15-Minute Prediction: Live Up or Down Odds - DeFi Rate",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBza2dLOURVd1dqOHRMVkhYaGxYRC1wNi1qQW1JWlhqdmRnT3YtV2ZOdHJEdm0xTmpodFNlYXpfNXNPYVZIekZmTDJ3ajBrYjFzckpGVFhRYXo?oc=5",
+   "summary": "Ethereum (ETH) 15-Minute Prediction: Live Up or Down Odds DeFi Rate",
+   "published": 1796530482,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "9d1a7911504948d7",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b54d2d7c07ecb463": {
+   "title": "Is Solana the Crypto to Beat in 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVV9WVzhTbXJYU2doX3h2RXZCMmJmaV9RLTFfamRJaVN5VjZsSGlWdC11ZzlOcmJHalVwalJUbVF2cTB5UHB1U2lBaW05Y2Z5WkJLMkd2eTNwcEJjOG1paTBuYm9VajB3UXYwSlVuZ3NDQzMtZ2FHZXIzZ2NkbWRJbmJhSUJKdld4eGxSUU05SEFQUQ?oc=5",
+   "summary": "Is Solana the Crypto to Beat in 2027? Yahoo Finance",
+   "published": 1796527620,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "b54d2d7c07ecb463",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b7d8b2a5f0986fcc": {
+   "title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVU5SenRHd1Z5R05RMUJJN1dYaS1GbmtmSS1LN092eE1vZWR4bWRVWmNhZXBjMnJyNDJnSy1LWkhsMmttdVpiMm13SDZYN1l0QkRHSWVVaFltVXZ1NGdQdnVISEo1LTdzX1ZWQjVLV2tnNHlHMEpKM3RnOWZHRno5VnNrQS0xM3d2U1JJcV9mQlFVZl9qa2pGVnRWMnIwTWw2S0dVdmNuM1R0VlNVbEFJM055azJ5amZfYmJpU0Q1SlBXZW9MVmhsOXFkMmg?oc=5",
+   "summary": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know TradingView",
+   "published": 1796505300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "b7d8b2a5f0986fcc",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23d27ec5b506f803": {
+   "title": "Lottura launches a verifiable on-chain lottery protocol powered by Chainlink VRF - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWJpd1BSQ2FVV0tmT25tSnY5R0dqYzIydUZHMk9HcHR0VjRBWHRManBZckxEZk55Z0tSQnR1TmVja0xyeTFNY3E2M0lJeDhmLTJEdHJGeHkwU0Y3YzZzd2M0em1HamMwTVJDTWVoWVNTdUJYaXFUcGdhT1MwOUxCUjZRU1I2Q0xneVhFMXRzX1dEZko1djJfXzRfSWgwRWZXVmZ0bmxJNGJFdzg3a29TaXlnVVVkMzI4ZG45X3ZkelQtQQ?oc=5",
+   "summary": "Lottura launches a verifiable on-chain lottery protocol powered by Chainlink VRF 深潮TechFlow",
+   "published": 1796474184,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796535067,
+   "id": "23d27ec5b506f803",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3a6d381a9b7e5e0e": {
+   "title": "NCUA sends final GENIUS Act stablecoin rule to the White House - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wWDJYWkViWmJBSm5oZmVHV2R4UzhPbU81czBRa3FnRzBNMi1KTE9GRTN6b2FEOFB4eDZOTUh0WlNQMUxMTTdtWHhkWVcwb2EtYmIzMi1BSzgtMS03aWZELVc3TFFhRFRFWFNzMDdYZ0pJeElCUTl2LUVRSQ?oc=5",
+   "summary": "NCUA sends final GENIUS Act stablecoin rule to the White House Crypto Briefing",
+   "published": 1796522265,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796535067,
+   "id": "3a6d381a9b7e5e0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a023a6733c140a26": {
+   "title": "Fed Rate Hike Odds Above 90%: Here’s What Wall Street Is Watching - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQem01NjNOQW82WGxUZ0JPWWJJY1R4ZkhZUWZLaGcxQVp1NnRsd2l2WHhUYURPNGtRMWI3SVRtYnJScDhKeXlfdGFFM1NQSVJOY29CYU01RlNrYWotMkR5Z3BYVjBIY3g3YXhqN2xUdkZQbjJkRmxFakpjTEJZUG1SdlhiQV9ycU9WUF85a1pHZmtmUThvcVMwQzBVbmFTbzBLOEdEbDU5NXhOdHN1NlRVclU2X29oeEQ4ejlHTkdZbVJxeWRib3c?oc=5",
+   "summary": "Fed Rate Hike Odds Above 90%: Here’s What Wall Street Is Watching Stocktwits",
+   "published": 1796488004,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796535067,
+   "id": "a023a6733c140a26",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f4aa0d6ae5462c69": {
+   "title": "How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNY2lIZGFzQ1Z4di01ZENub2hKSmNsSjg0aE1oTmhnYmJnbTd1SUhPN0R6ekEtNXZ0U3N2TzdXMWptSG5wTXQ1V3hKTVRuYVhXRzdCcXptbUN5emN3UlFVS1AxQVhYdGF2cW5JZFFCeVUtR0Y5VWFjVXE0aFR0Y3l1QmFmQmNmSURCVVFCZDBKSmlyVDVVenR3R2NvNUlGMmxvanFfVnh1WHc2MVFqaDRrSDBWQ0l5eWxNNDZpUVFBd2RrSVp6cFlaSVdrU3k5NmgzY0pjV01RZXU0eXVWSzh3cm52R1M0V1pRZ1E5YWtPQ0VmWTlmY2FHZEVOeFpOZ0VmcXNaemVDbXM0YlpEMThOVFhtRXhMLUxTdzhBOHd0QQ?oc=5",
+   "summary": "How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? Stocktwits",
+   "published": 1796483051,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796535067,
+   "id": "f4aa0d6ae5462c69",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed9d4beeec9b86f0": {
+   "title": "What the Fed’s December interest rate decision could mean for investors in 2027 - Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMnh0X21CdFNuQ1JjVzdPSW5TdG9mbWVYRmczWk8tV195amxuSDNMVmJsSGRnTUJEU1dRbHlTcklSTlFOdXVFQUdVMWVmQjQ3NW5tcDRvMlZKMUEwRnREMVh0RkJHQVYwWmhnMkM4VERUTDNKR3NUTTJYaTZzN0VuNTNrZHowTWd2SWpCYjFEZw?oc=5",
+   "summary": "What the Fed’s December interest rate decision could mean for investors in 2027 Al-Bawaba",
+   "published": 1796531392,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796535067,
+   "id": "ed9d4beeec9b86f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }

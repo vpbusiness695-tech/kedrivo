@@ -16,15 +16,15 @@
    "risk_usd": 10.7,
    "notional": 289.83,
    "entry_ts": 1796505068,
-   "checked": 1796534463,
+   "checked": 1796535067,
    "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.5,
-   "last_price": 44030.9,
+   "unrealized": -5.22,
+   "last_price": 43989.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,59 @@
    },
    "base_risk_usd": 10.7,
    "orig": "papir:29"
+  },
+  {
+   "id": 54,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 437.96,
+   "sl": 428.0795020490342,
+   "sl_initial": 428.0795020490342,
+   "tp1": 452.7807469264486,
+   "tp2": 457.72099590193153,
+   "tp": 457.72099590193153,
+   "qty": 2.236188958222853,
+   "qty_open": 2.236188958222853,
+   "risk_usd": 23.45,
+   "notional": 979.36,
+   "entry_ts": 1796535067,
+   "checked": 1796535067,
+   "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.69,
+   "last_price": 437.96,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView",
+   "fees": 0.489681,
+   "slippage": 0.195872,
+   "funding": 0.0,
+   "funding_ts": 1796535067,
+   "trailing": true,
+   "atr": 6.58699863397718,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    }
+   },
+   "base_risk_usd": 23.45,
+   "orig": "papir_graf:32"
   }
  ],
  "closed": [
@@ -3762,14 +3815,14 @@
   ],
   [
    1796532067,
-   2432.36
+   2431.95
   ]
  ],
- "next_id": 54,
+ "next_id": 55,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796534463,
-  2432.36
+  1796535067,
+  2431.95
  ]
 }
