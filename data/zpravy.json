@@ -1,29 +1,5 @@
 {
  "articles": {
-  "c2a8383f2eeab1fc": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNMjk4ajZQeUtLVmF1b0lGeTBTV3g0R1VYZzdlYUVpeHNjR3g3VF9pQUltR2FzMFpwTTk0dnJUT1d5NGI1Z0w1V2oyWGFKZEVWV3ktaXpERDh4VGlXSzJJZi1oSnByWHFPNmpiOThiRS0weTlHTUlLc05IRWdIcC0yRXdLTS1LYWx3cXZzd1JXa0ZYNFpHZEdxeDNORXNURHZCaklKWnVNWFRXMXVBQ3daY09ESVFfdURMUW4wSVF1Nm9zOVEtRmlCUUJMQU5vcXFHaG16SWRSQlZBNUNpUVIxajExRW85V080QV84bmlfU3NBamJQTzVqZE56WGN0ZEZJSnJ6MDZDSUtJS0U2R29pYnZMQmJlVEpiSEFWRE9xYTczOFpjNFFFb1dVWnNiTWFW?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels www.tmgm.com",
-   "published": 1796361181,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796361653,
-   "id": "c2a8383f2eeab1fc",
-   "score": -0.834,
-   "words": [
-    "falls",
-    "slides"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9cd4664f695465a4": {
    "title": "DeepSeek Sets Safety Bar for Open-Weight AI Releases",
    "link": "https://thedefiant.io/frontier/ai/deepseek-sets-safety-bar-for-open-weight-ai-releases",
@@ -40,25 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f0e226607fdf5d1": {
-   "title": "Trump Law Makes Data Centers, Bitcoin Miners Pay Grid Costs - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FN0ptc2NuREZQZDJ1ZXVKVFBUSmxIYUlaUWs0WXlWbjI1QlNKQ241R1RjZS1Ga05OZ1dYekRob3o2X2VweTJHcW03em5MWVNhSzFZek5mWEU0bERhX3p3?oc=5",
-   "summary": "Trump Law Makes Data Centers, Bitcoin Miners Pay Grid Costs Bitbo",
-   "published": 1796361600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796362277,
-   "id": "1f0e226607fdf5d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -95,25 +52,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec3a43546b7f4dc0": {
-   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR) - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjJyaXV5VXhmMnF4WGE2UEhZbWxYX1JuQldka0J5WGtwbnJTR0NlRHFpUlZTNzFoU0ZRSk1sYkpYZGwyRHRpTUc3UF9Ycm1VZFllTGp6eDlHWjdqNjFodl9SRHhHZU9DOU5PUkc2aDJWQk1FU2M4M0hBQkhMMGZ2UElkVklHdnpCQ1RKcV9sVVJnSjNvNjJnVnNDNzh2bk5ZbHB2Nw?oc=5",
-   "summary": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR) Yahoo Finance",
-   "published": 1796361240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796362857,
-   "id": "ec3a43546b7f4dc0",
-   "score": 0.537,
-   "words": [
-    "partnership"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -788,27 +726,6 @@
    "id": "36427681e55dadb8",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4e0279902b973cd": {
-   "title": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWNpTllmSnJqTzdqeTV0OVJQV2o1Y3AxT3ZBakphcm9TTHYzZkE0NG44OFJLb0JXOWVRb3lyVVVpY2NhSE1lbUxIWXZUVlFQVTU2NUEzN3JZbHpMRll0c0t3OWVBQkVlb2x5NlZZOGNsdWpnVWJSUFhDUEF1UXRrQW9LcWd1ak9WRVFKM0VnT0lNeWx4amlxZlJVN1lBRTA?oc=5",
-   "summary": "Metaplanet Opens Door to $400 Million Bitcoin Sale, Drops 100,000 BTC Target Yahoo Finance",
-   "published": 1796361540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "c4e0279902b973cd",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
    "coins": [
     "BTC"
    ],
@@ -13868,28 +13785,6 @@
    "id": "0e83b77943dfcfc1",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8373d744166bec01": {
-   "title": "Spot Ethereum ETFs Record $155 Million Net Outflow for 14th Consecutive Day - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGN6bVNhT2lZQXRnMEVmNUVfNzJfUDdPbWEzcjBWLXhrNTlxN1l6NXRoanhsQ3c3dWg5N2VIYTd4MU83VUw3N0lNN3BYNkhBQWxWTVhtV0VKS2xZckJMT21mbl9CbFZJYXpZZmttMnkzNUFwbDlBZkthWEc0UVNPUlQ2V0c1dlZhSVhZX1BDdUhGd09iNVZNVnNndTQ3NmhuaFdGbFBYS0lpSUFJVy1mMFlQSFBwbnJPUENIRGpkaEhqZ3dqOVJudWxUX2R4M3VnYm5Z?oc=5",
-   "summary": "Spot Ethereum ETFs Record $155 Million Net Outflow for 14th Consecutive Day TradingView",
-   "published": 1796361480,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796403060,
-   "id": "8373d744166bec01",
-   "score": -0.291,
-   "words": [
-    "outflow",
-    "record"
-   ],
    "coins": [
     "ETH"
    ],
@@ -27662,27 +27557,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "ef60981d52877427": {
-   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RSWVIMS15SzBDRGN4TkhQODh3X1lOaC1hWjRxSTRmNWZ1TDhXQ0plWGJBc0J3MTR4bUNfRDU5dTE5TXZMcWNFc2tER2VNdVpacmNsY0FSWi1DQQ?oc=5",
-   "summary": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning Cryptonews.net",
-   "published": 1796361264,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796446883,
-   "id": "ef60981d52877427",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1191e8a0bf1e194c": {
    "title": "Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com Canada",
@@ -50642,6 +50516,27 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "2f1b005563563197": {
+   "title": "XRP Ledger’s proposed lending protocol is delay... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenEweXUtY0FvVXlDWG9EZ2RGWUNBRVU3Y1JNQUNEbmZPeGNIT1pwb0xidlBwakQyOWdtVHNuaVNkUm1FQ1QxTFh2NUVBWkpXZ3RGRVhBV3NIMTluQzFUdThvVTlxcW4zaXNNZm9hVTNHUk1CQmpXNGxzaU9fZVNxSjdfeWg0LTlMR3VQOUVjNXFFYWlPa0hzaVplc3A?oc=5",
+   "summary": "XRP Ledger’s proposed lending protocol is delay... Pluang",
+   "published": 1796533971,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796534463,
+   "id": "2f1b005563563197",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
