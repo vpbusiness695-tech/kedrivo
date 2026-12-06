@@ -88,28 +88,53 @@
  ],
  "auto": [
   {
-   "nazev": "Pracovní trh USA (NFP, nezaměstnanost, mzdy)",
-   "cas_ts": 1796391000,
-   "druh": "nfp",
+   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
+   "cas_ts": 1796842800,
+   "druh": "fed",
    "detail": [
     {
-     "co": "Average Hourly Earnings m/m",
-     "ocekavani": "0.3%",
+     "co": "Federal Funds Rate",
+     "ocekavani": "4.25%",
+     "predchozi": "4.00%"
+    }
+   ],
+   "zdroj": "ForexFactory"
+  },
+  {
+   "nazev": "Fed – tisková konference",
+   "cas_ts": 1796844600,
+   "druh": "fed",
+   "detail": [],
+   "zdroj": "ForexFactory"
+  },
+  {
+   "nazev": "Inflace USA (CPI)",
+   "cas_ts": 1796909400,
+   "druh": "cpi",
+   "detail": [
+    {
+     "co": "Core CPI m/m",
+     "ocekavani": "0.2%",
+     "predchozi": "0.3%"
+    },
+    {
+     "co": "Core CPI y/y",
+     "ocekavani": "2.9%",
+     "predchozi": "2.6%"
+    },
+    {
+     "co": "CPI m/m",
+     "ocekavani": "-0.1%",
      "predchozi": "0.4%"
     },
     {
-     "co": "Non-Farm Employment Change",
-     "ocekavani": "92K",
-     "predchozi": "165K"
-    },
-    {
-     "co": "Unemployment Rate",
-     "ocekavani": "4.1%",
-     "predchozi": "4.1%"
+     "co": "CPI y/y",
+     "ocekavani": "3.7%",
+     "predchozi": "3.7%"
     }
    ],
    "zdroj": "ForexFactory"
   }
  ],
- "auto_updated": 1796524282
+ "auto_updated": 1796546457
 }

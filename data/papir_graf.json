@@ -16,15 +16,15 @@
    "risk_usd": 23.45,
    "notional": 979.36,
    "entry_ts": 1796535067,
-   "checked": 1796545866,
+   "checked": 1796546457,
    "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.1,
-   "last_price": 438.29,
+   "unrealized": 1.98,
+   "last_price": 439.13,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 11.73,
    "notional": 484.58,
    "entry_ts": 1796540489,
-   "checked": 1796545866,
+   "checked": 1796546457,
    "reason": "„Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Tr“; sentiment SOL −0,09 (22 zpráv za 24 h); trend: cena 58,49 $ nad 50h průměrem 56,94 $; RSI 14: 59",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.16,
-   "last_price": 59.15,
+   "unrealized": 4.74,
+   "last_price": 59.1,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2400,14 +2400,14 @@
   ],
   [
    1796543995,
-   2350.29
+   2351.75
   ]
  ],
  "next_id": 34,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796545866,
-  2350.29
+  1796546457,
+  2351.75
  ]
 }

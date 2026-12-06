@@ -1,65 +1,5 @@
 {
  "articles": {
-  "344fdcaa3431cb18": {
-   "title": "Glassnode Reports Record $4B in Bitcoin Realized Losses",
-   "link": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
-   "summary": "Coins acquired in the past two years accounted for almost all of Thursday’s losses, the analytics provider said.",
-   "published": 1796373097,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796373657,
-   "id": "344fdcaa3431cb18",
-   "score": -0.221,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c18117a99ed4dcfe": {
-   "title": "Elon Musk Bitcoin Outlook Stays Positive After 9% Drop - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkI1X0Ita3NEZGdtcHdtcHQ0d3h1QjY0UUVtQ3k2bnJIYzJ4OUZ2VnFCUjA3RW5jd1RKZDNHNzBkVmtpMGw1VHN3SFNmRlpwZkdhazNiR2hzOS1VMnJ1NTFUbXIzWHFzby0yWk5JUDc5T2J2QUoyZHYyMkJfMHVRbmFPMlU5cjdzT0JEbGlqVmpnbUlkTGxDUXd1clVOLW8?oc=5",
-   "summary": "Elon Musk Bitcoin Outlook Stays Positive After 9% Drop Bitcoin Foundation",
-   "published": 1796373529,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796373657,
-   "id": "c18117a99ed4dcfe",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d1b11b2fa4cc4126": {
-   "title": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade - Pintu",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ta05ac3R1ZVdHcFYtX2xpT1NkMUdaNmFMbkE0MVVwNmtYeWltaGRFZFhobWc5RHNKNzRhUlhqNUFncUJQRllaTld1a09mMFFaa09mZnZBSjFpV0lpQWN5bnNRUmE0anBweTA2aHlqTkxKTXdOT190RV9BeWFXdw?oc=5",
-   "summary": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade Pintu",
-   "published": 1796373243,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796374264,
-   "id": "d1b11b2fa4cc4126",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c0d711610a7c1754": {
    "title": "Hyperliquid Post-Quantum Cryptography Proposal Due Q1 2027 - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGkwQlE3QTJObTZ4aXdxNTcxMERUeU8zcWJodGZYZ1RUd1hJblZ3NTBiWkRqbzdMRE0wc2NEQm9hbl85Q0ZrSjhMN1FwczlsYU1oR0lreXNQdXhWWVFoWEVFNFAwc3ZIWTJMWFVfRS1oYlhKLTZsZU9iSVpIQmhhQg?oc=5",
@@ -35263,7 +35203,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d793f17989f4443": {
    "title": "Ripple’s Revenue Run Rate Triples as XRP Loses Over 57% in 2026 - CryptoRank",
@@ -49459,6 +49399,125 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "dd059a1ba1a4230a": {
+   "title": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
+   "summary": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss Bitcoin Foundation",
+   "published": 1796545815,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796546457,
+   "id": "dd059a1ba1a4230a",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "998fb8e94895527e": {
+   "title": "Binance Retail Bitcoin Inflows Surge to 32,367 BTC Across Two Days as Daily Deposits Hit Their Hi... - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXdyc3RLVTlCQXhGaFNsSWtiSGNWUndDaEVHSWxzcU10MVFoNnNaZlBUaG9DeThXQ2NmbTYweHZOc2tBTmwtbmNhckgxdk9EUmhUZEtQWXF3d2x1aWlYT0ZzYVEyazRqenkyOWpZNGRLeGt4T0xJRFJ1WFdGQTdGdWFWdjE5RW1nRlVCVzVpNjgyTnNnQ3VUTUMyRGZwTnVJTFNVZEtVdjBHN0hZcXA1RGE3eHc1WU5aVGxVV1ZzT3pwS1EtdWhLend3UDlGMnpNcmZTU2xvRUdOV09IbDVQNTRR?oc=5",
+   "summary": "Binance Retail Bitcoin Inflows Surge to 32,367 BTC Across Two Days as Daily Deposits Hit Their Hi... CryptoQuant",
+   "published": 1796542885,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796546457,
+   "id": "998fb8e94895527e",
+   "score": 0.97,
+   "words": [
+    "inflows",
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cd1078dbbe56d21": {
+   "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnh0VVQ5cEdubXFoTWM2MWIwTmxvOFdxSHRhMWF4T0VhTXJrTHN1VFlmSVl2a2d1OWJBOGlUZTZ1aUlUaml2Zlo1eXVEMHphSVB3VHhKVlpzV3VaLVRsTWhXWURyT0JfRXduNVRlTk52alBWQlltVzk0aFdSckZpVlZYckh4VFdMcUE?oc=5",
+   "summary": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027 Cryptonews",
+   "published": 1796544834,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796546457,
+   "id": "6cd1078dbbe56d21",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2746ca04afa4fbd0": {
+   "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjRtejlrQmg5blNmdXdEdWZ0c2FaTFVKN3hMRlBacVJCbFJSZzh6bnVPcmpqa0xheGN3UGtIdnRkUTM5MjNRbnNHbGpDSjM3VUM4d21xMTViUHlNWUVkMmZGUkU1aUx2U0c1R25VZUkta1RGblEtTkZ6amhFRlZ4Y3Q3T3F3dVd2SnpjdmM5ZzVPa1A1?oc=5",
+   "summary": "Ripple Makes Quantum Safety for XRP a 2027 Priority The Defiant",
+   "published": 1796502750,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796546457,
+   "id": "2746ca04afa4fbd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "234e0658427830fd": {
+   "title": "Cardano : Welcome to the Post-Quantum Era - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vRUhpZ1pfQ0FIVkt3UDNERzZYU0hWa3FpazlFWWRDbXR1eU5OLS1wNUNNRlVZT0xOdVc0?oc=5",
+   "summary": "Cardano : Welcome to the Post-Quantum Era Howl.Link",
+   "published": 1796536957,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796546457,
+   "id": "234e0658427830fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ad7c7495a928047": {
+   "title": "Kalshi Market Puts Odds Above 70% of 2027 Trump Crypto Ban - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZHlvWDdUaVpFVWl0cTZSQjhBRlk2SExCazA4UU56aEJ6Q0U2MFdfNWhxSHRkc3NhSVVUUk9waVRlSlBSUGZjbjU1aERvVDRtd3dzaUM3MUNXZzA?oc=5",
+   "summary": "Kalshi Market Puts Odds Above 70% of 2027 Trump Crypto Ban www.tokenpost.com",
+   "published": 1796545471,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796546457,
+   "id": "3ad7c7495a928047",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
