@@ -1,94 +1,5 @@
 {
  "articles": {
-  "394c89de5626a89c": {
-   "title": "Solana Foundation joins Hong Kong’s tokenized securities framework initiative - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXV0WURtNzRrOWFBUnpJd0VOQ3dZTlpjM1Z4YkhoYzgzWm9xSl9ieXRnVHY5UFJNUzJsei1EbWdBV0NlaTVocmhCaUYtRFpxQW8xSjNkTUtmTHVwd2x3ZXF5eVBYTjdfNWRVblhhTWJ2VVlRYW1aNUZrQ3BMVXRIdTZUQXlEM0hrQkNwWEpDNmxaeUpVbm9xTXhNTE0xMGg0THhaN1NJTQ?oc=5",
-   "summary": "Solana Foundation joins Hong Kong’s tokenized securities framework initiative Crypto Briefing",
-   "published": 1796376099,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796376677,
-   "id": "394c89de5626a89c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "32683ad4ed7423ee": {
-   "title": "South African Rand Softens To R17.44/$ Ahead Of Fed Rate - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSDNDVF9GenJxUFN4YkYzbzQ2dmV0UTlGc0p0VkR2WHJLYlc2cHg2U292R09peWFfbWM4ZWd6LV9Fa3VpOUtrek11SFc5RUJjWGpqeFFXWm5meGtjTXFaMy1abTRPYUJTWjB5RFRFcWNxVXJzZkY2VU5sblRyS1g4Z1l0UkJFR2Ns?oc=5",
-   "summary": "South African Rand Softens To R17.44/$ Ahead Of Fed Rate MarketForces Africa",
-   "published": 1796376103,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796376677,
-   "id": "32683ad4ed7423ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc709553e029b697": {
-   "title": "FLOP Network Free Compute: 1,000 Idle H100 GPUs Open to Users - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iejNHMGUxOFZRc0llbElvRy11dnp4cmo0Nklaanh4TGNBT2xzcVJGOFJjQktXSXJoMjVueVZ0ZEZfSVVhLWdtN0dkek92c1dJQk1FSmNfZ0RaS1VLUDNOTnJTR3VGbmYzX0NkN0RZYU1zWW5KanhzVURn?oc=5",
-   "summary": "FLOP Network Free Compute: 1,000 Idle H100 GPUs Open to Users CoinGabbar",
-   "published": 1796376360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796377258,
-   "id": "fc709553e029b697",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c6ef0dd179e5f45": {
-   "title": "Is Nvidia Still a Millionaire-Maker Stock? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXFmOHFSQWtCWEo2djhSM3drVlBQbGZlOVVydnN3QlJSQWxGWE5iYW9GSzNPV3VmMl8wS3Z3ODhBSUh1bVpPeHZCQ2o3N3VNN1kzMHozRWlpNTlNYXRTT0d6UTN5VlR1ZlBhY1ZPZFlJeVF1SXZ5SUJTQ2JIdk1vYVNOMmRNQ3BsdnZEOW81MW8xUk5SWFd5c2VRemFXS3FiNGRZ?oc=5",
-   "summary": "Is Nvidia Still a Millionaire-Maker Stock? Yahoo Finance",
-   "published": 1796376302,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796377258,
-   "id": "1c6ef0dd179e5f45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "4f8103cf7c215e9f": {
-   "title": "Trump urges Fed rate cuts, cites Warsh's call on economy - Inshorts",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekJHMUF2cEdOTnV3YWJTNldVbnFrQVhfNl9GUzdNcG5lMGRDV0lvZmJfSHlpVmpqZ0tVUFRJU2hjTkZQRU16WC1GWjZWM0dQTUpVYXhvQXlxZG5xN2VVeXhkNi00TlNTNndYdXJxSVBOYmlLUUxjY0U2MGFkSTF4TjB2MURPV1BsUFZUVU1QM3ZwcEp0a3B5WlJTdkRQbkV2?oc=5",
-   "summary": "Trump urges Fed rate cuts, cites Warsh's call on economy Inshorts",
-   "published": 1796376506,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796377258,
-   "id": "4f8103cf7c215e9f",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "05085311e6d92889": {
    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
    "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -166,42 +77,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1e508badcb4f55df": {
-   "title": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk1vNDlPRUxxanZTcVhIVDNvbTFBSE0yWE9VWUZySzlCMXdkdlYtbzBMaFlNSW5vZDRBYVNRZVllN2RZY2RFdEFEcTItdVZ5M09ublZxZ0NxUkJteW5RWm5nQlprdWF1U0ZMNmZuLXFISWtNVzhaTlJyUVB0Vzlyemg4cFZXeWNjVnRJR0lLdUhvei1NdEs4VXE3UnJTZy1VeGRnRjJoQkZYTUpaMi14QQ?oc=5",
-   "summary": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro? Trefis",
-   "published": 1796376545,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796377858,
-   "id": "1e508badcb4f55df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f2d0b77ccfe9c52": {
-   "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
-   "summary": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) The Motley Fool",
-   "published": 1796376422,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796377858,
-   "id": "9f2d0b77ccfe9c52",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "7c52e33ff0f63e7a": {
    "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
@@ -352,25 +227,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8adb34917f65d9b2": {
-   "title": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEh0bHFPNnpZcDg3ZmszX1lHNzNqcHJCQWdIYUlWZDh2OFlCOS1md1RYM2QzdzdhbHV2MW95WFdMMTM2RWxGVlFmaHZZY2NsdThTQnRTRWhIRExzWmpYc3JMWHMxSkJpQm5vUGRJSmdGUzg3Z3JuWURCNzhDSWs3bGlVSm9ib1h6QlNfUEQxWGttNkNsbElEMVE3VHFKa1hCeFJ5Z1JWUV8?oc=5",
-   "summary": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal Yahoo Finance",
-   "published": 1796376650,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796379060,
-   "id": "8adb34917f65d9b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "88a312c2fc54d580": {
    "title": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price? - Yahoo Finance",
@@ -1069,25 +925,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "544a3967d8c9a364": {
-   "title": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFZCdW0wNjBEOWFfdXN4RGptNFpQNU1PdEh1b1l5cUtGeHhMdXh6OHAtOHlKTlVLVUFoN1JsbW9iQXJfZjY5QnlKbVR0eFZrc2ZiV3FpVHhhUllBX2FMejZzeThiREVTSU5PYS1SV3ZZckpWS1VfM1B3U0RITE5YOFZXMkc3YlpUOTRISmZIdmV6c0FQbG93bzQ5S2w0Y1h5bzVtTHduRlJzaHVuaHg3TnV2TUtJeUdlaVlNRW8xaw?oc=5",
-   "summary": "Metaplanet Writes Possible Bitcoin Sales Into Its Capital Policy, Withdraws 2026 Holdings Goal unchainedcrypto.com",
-   "published": 1796376600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "544a3967d8c9a364",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6be7ea50e540ae6d": {
    "title": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03OEtKbXdhNVlpTy1KYlI1WVpLNDBNeFFmTDdTaDRxODg4UlZVWHMxcnRYRlBfYWF2bm1MM3VOYTFJT19admVNWDdhdExWVmFNUU9zLWRZRDRFVFBlSm9rS1Fac01OVVE?oc=5",
@@ -1256,23 +1093,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a27ec9902563e8bb": {
-   "title": "Is Nvidia Still a Millionaire-Maker Stock? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdW15LWJaM1lTcjkzeXF2NmwwTUVfcjhzajVTYzhZeGF5VFJZYW1BZWgtUzJYcjJubGhkSmxUSFVnZ3hqRXBUU2JOZ0FPWFpMUUlyTnlSSktrZVZpQmhnRl93eFRXemd5TExWY0NUdmUyWGhNbjI1UVpCV1hRYXc5Mm9ZTnJMVTRrZnRZVGV0c2w5VHJkZU53ank0bk93QWc1Vk1kenh1Y0pDWk5OdjJwT2M1a24wdndxQ0FXNkcxTU1sLURsVXNn?oc=5",
-   "summary": "Is Nvidia Still a Millionaire-Maker Stock? The Globe and Mail",
-   "published": 1796376361,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796381461,
-   "id": "a27ec9902563e8bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "07e8b703b789b309": {
    "title": "Gold rose during four of the last five Fed hiking cycles. Here’s what investors are missing - Fortune",
@@ -1537,23 +1357,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "75325105831cac39": {
-   "title": "What’s Next With Nvidia Stock? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ3pkdnBwNzFqSDJ1M0YwUzZ2U1V5dzE5WjhaODdjMzhuQkM4cDgwaF9zaVR5eFpnamxoN05hX21PX21BZWFvcjcxc3pqOW1lQ2MyTXhBQXczUFVqVHpOTWNvUlJGZmtXczhzRDNSRks2STV0OHgxWV8xLV9FQlBkUXFob3l0cnFzMmtiUDBtOElfOUtO?oc=5",
-   "summary": "What’s Next With Nvidia Stock? Trefis",
-   "published": 1796376481,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796382659,
-   "id": "75325105831cac39",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "175c173f743f8964": {
    "title": "Is Nvidia Still a Millionaire-Maker Stock? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQnhNOUVSTnBfdXJCMV9Qdmo4YVNxX2tMX0NxTXJidml6V3VKaTBmaE5PUVN5Y3I1aXBzbGVLT1Rrd2tDM2FkT2lram1fWU5YZzZ4TGxPakYxY29zUHByM0dGb0w4LWNhbVJzT2dldGVwdl9iX1dOaEZDQnV1dzNLREhZZTFaOFpJa1F3d1FKbS1pQ1ptRHVRRWtOMHBPSGEwNjN3bl9abXVzV09WZy1ZS1RrUFNqWVBCVEZFZVpHRDVXRkhP?oc=5",
@@ -1664,25 +1467,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "49d382141b6a1e1f": {
-   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcllNUDB2ZjNBQnFPNzNobk1NU211M2M3VV84Q3RVcVZjT29IMmEyWVZvY0RXdEh4clJsTTdoMkZMbnhTUklQbElYSUUtOFVHNThlS0ZB?oc=5",
-   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796376417,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796383259,
-   "id": "49d382141b6a1e1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "678f892b82981b11": {
    "title": "XRP News: BlackRock Reveals How XRP Ledger Beats Ethereum & Solana on Fees - Coinpaper",
@@ -5872,23 +5656,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "894df509d5bc46af": {
-   "title": "Mortgage rates hit highest level in 20 months - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGlaUEo5dHhaTmdhc3NhS1Z3UHo2SjRsTWhIQmFlRGdxaG5NRWhWRkxOcG1xWDdXUHRRNlNpS21NN25nbm9RX1FWRjJCeThQRVVSVmpodERyVElldXhpQ1p1SGVIa0xiZnF0WmFLY3paUWZYU2hWZmJ6TUtpVk5ZQXBDUW9EdndiSHdkWXJvUzFWYkZl0gGaAUFVX3lxTE9sbVpPaFF1UkhDRGljeTQzbTRrSHdwMWNUZlo1aDZ1dDV6c0lNVkVVTV9FOGFPbUlreFZXTjVqSHE1V1RGUFFqcTEzUmhXUzQ2UzhLQ29sUERyQTJPa1d1VDM3Z0VwbW9VSjBBbEhUTTF1dlUzN3J1U2ZwTmlYOEFMNWt4SW5vYk5mcV9JdDRYWHl0Y0w3T3NiTVE?oc=5",
-   "summary": "Mortgage rates hit highest level in 20 months ABC News - Breaking News, Latest News and Videos",
-   "published": 1796376437,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796394060,
-   "id": "894df509d5bc46af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -14210,23 +13977,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ad76a0d4ab64ff16": {
-   "title": "What’s Next With Nvidia Stock? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTXJKdjZVN3hEYVRwVzBTOUI2d1U5cnNhUmFkc1lPeVlLV1dlUVpCaDRXUzU1cklHMWw2TGxEWTNYb19SekhUSmNmSl9HemxhbzkycDVMOURwc3FPemNaX0xsUWRRQnh4SWhqaFVjeVN0bHBGLUk0MXo4U25CNG1aemx2Skp6ZVJqOHMyY2ZSVFVUWU11VXZ5Y0pOTDlFZXVOZzJyMWRmYjJReVljRFg3ZTRFeklHZTFEWGhwWlk3U2xONUpxT2RDYmg4YWE1dFBmOElmSA?oc=5",
-   "summary": "What’s Next With Nvidia Stock? Trefis",
-   "published": 1796376481,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796413860,
-   "id": "ad76a0d4ab64ff16",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a3234fa8660f1878": {
    "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports - Boston Herald",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEFtSVkxZXFTSm5OeVRmcF9CZWU3TXJjN2dkOTRKTzZqU2R2RUlZN3M1Ni1MUFA2VS1pTUx4bXBYWDl0cGJyZk1pZTRxQnFxNDlfdkUyWS05Zy1ubDZ1ZlJSZXJwSzNYZjVnWTNONWNiMkdFc3VhMDBfTmRtODIxYkRKRnVRNE9fQ0E?oc=5",
@@ -17690,25 +17440,6 @@
     "BTC",
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "40460a26418c553d": {
-   "title": "Solana Exec Says Memecoin Rotation Paved The Way For Tokenized Rwas - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0RsU0lOc2xHOS1PSURTRkg5N3AzVHNwa3U0ZjRudVVGNU1pQ0ZyWEpJdGpyV2g3dHB5WkdRSWFvd0Ntc2xtRlRSUEZxek9ZXzNGNnZWLWVwSVNzeXJKS1hfekNZalF5Z0FrSjRXc0ZoUE8wT0NmaURWZkZQT2duOXlDODlUbTQ1Uk5vQVBpSEV4U2NpSE43MjNxcWdDZw?oc=5",
-   "summary": "Solana Exec Says Memecoin Rotation Paved The Way For Tokenized Rwas Mena FN",
-   "published": 1796376614,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796422259,
-   "id": "40460a26418c553d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -27331,7 +27062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "389eeef734ced09f": {
    "title": "Ether Hits Lowest Since January 2023 on Coinbase",
@@ -27529,7 +27260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "581a618d1b4a530f": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - The Motley Fool",
@@ -38292,7 +38023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1faf615fe64fd0b2": {
    "title": "U.S. Gives MEXC 30-Day Extension, Delaying Transfer Restrictions - Koin Bülteni",
@@ -39314,7 +39045,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "55ca4235bf384d8a": {
    "title": "Korean stocks face Fed test after sharp KOSPI decline - Chosunbiz",
@@ -39700,7 +39431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "037e4320aebc9530": {
    "title": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq",
@@ -40448,7 +40179,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9fae50010cc098fb": {
    "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com",
@@ -43423,7 +43154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "48b72cf4d6c5e870": {
    "title": "Is XRP Repeating Black Thursday? Analysts Compare Quantum Sell-Off to March 2020 - BeInCrypto",
@@ -44019,7 +43750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "d06b378aef8ddd1e": {
    "title": "XRP price at Dec 5, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -44038,7 +43769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "e213a83a7aa6d9d0": {
    "title": "2026 Cryptocurrency Rankings: What Are the Most Recommended Cryptocurrencies? - TradingKey",
@@ -46158,7 +45889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "95b68cb60ec0389a": {
    "title": "DogeCoin Price Prediction: Can This Coin Bounce After ETF Inflow Freeze? - openPR.com",
@@ -46577,7 +46308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "b92bf8c7fc0fd0f6": {
    "title": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed - Howl.Link",
@@ -46634,7 +46365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "0c8cdf263071870a": {
    "title": "Dogecoin price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -46653,7 +46384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "fd0e30160d5e3fa9": {
    "title": "New Proposal for Dormant Bitcoin: Miner Rewards Could Change - Koin Bülteni",
@@ -47394,7 +47125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "04d1926416e0d77b": {
    "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026 - Nairametrics",
@@ -48255,7 +47986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "01b762d03917027c": {
    "title": "XRP Plunge Sparks Wave of Leveraged Long Liquidations, Potentially Easing Further Liquidation Pressure - bloomingbit",
@@ -48593,7 +48324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "a313c047560efeef": {
    "title": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says - Crypto News",
@@ -48869,7 +48600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8e93b1865e96762e": {
    "title": "META Stonks: Top Meta Platforms Meme Coins by Market Cap - Coingecko",
@@ -49098,7 +48829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "ce93fb47e2da8f5e": {
    "title": "Crypto Market Rout: Bitcoin and Ethereum Lead Broad Sell-Off on Saturday Morning - Business Upturn",
@@ -49367,6 +49098,82 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4583bd26c96e05d8": {
+   "title": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU9qbWtobjBWclplVlQwS1pfZGdlbmVDTzNDdUMxTThmU3B4WkdpYWdLMkdheGF6aFRBdnBKTV9mN0NfLTdORjZ3MlhaRWRCeVRzdUM3OHVId0Q1OFBZelRhQXRhT1haR19yTjFBM0d6dHFkN1p2cW9JNjBnYUVjZHZaOWl6cnd1c1ZwZVUyejlUNldXYzB3c0twX1V2Y1FZejhVT1RIZUtvTUVD?oc=5",
+   "summary": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity Incrypted",
+   "published": 1796549215,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796549463,
+   "id": "4583bd26c96e05d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea1063fbcec90ba5": {
+   "title": "USDT Is Now Worth More Than Ether, With $5 Billion Less Supply Than in November - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yY0MtNE5GcHZieVIwQkk5aWpLQTZ3ZXpTZEZtb2RvUzQ4bUw3YjhGcWh0OFp4SjV5b2JFcG1jZ2c2Y25ZQmZQTWVxQkUyMUVBWVU2X3lVXzhUdw?oc=5",
+   "summary": "USDT Is Now Worth More Than Ether, With $5 Billion Less Supply Than in November Cryptonews.net",
+   "published": 1796535815,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796549463,
+   "id": "ea1063fbcec90ba5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc04aa42e9079c4d": {
+   "title": "XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkFOUEZXWkJfbjVyWGY2bFJrTlczaF91cWxtMW50S3VxVDdENU9HZXVaRkhtUzlFVko3SmZBa2lWcGpEY3poVVZBZUFzWnBnYUpJSnRfUUk4cWYzM1NWR0xreGZUMjN4eElUbkNCSzVTNGVsOXRxd0x4R0M2QTRyRDhqT3N6ZkstaXVjalB3VFZPUXZrZWl1dk5zbkZvUDl4UWtpRjNZVEZVek5n?oc=5",
+   "summary": "XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market Robinhood",
+   "published": 1796547853,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796549463,
+   "id": "fc04aa42e9079c4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 13
+  },
+  "b7e5549a29953e8a": {
+   "title": "Bank of America Includes XRP Ledger Directly in Identity Verification Patent : Global : JKN - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zWTExTHc4UU83RkNXTTQzU3dNeExwcmtDVXVncFN2WlZQY0c4eDlGVlJTMnFyamVyUlY2Zl9uMlM0WG5XdlN2WWtQcGkwQW1MZWtoWVlJSmozZUJ6ZU5pTkVn?oc=5",
+   "summary": "Bank of America Includes XRP Ledger Directly in Identity Verification Patent : Global : JKN 재경일보",
+   "published": 1796549103,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796549463,
+   "id": "b7e5549a29953e8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 2
   }
