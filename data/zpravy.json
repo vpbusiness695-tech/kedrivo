@@ -1,66 +1,5 @@
 {
  "articles": {
-  "c1abb60cf4404215": {
-   "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWRfNkZLeFZNOEk0a2o1SGloSm5pT0V1bGExbWdrY0IzSm1WblRpOU5YOGpvdmUzT3JLWTFHMGZsZFRIMjZ4dUprU093bU5PenhjX3pTNXVJcHIxMDR0eUFtbzZiUVl1UzZxYW9Wb3prV1lzbkhkLUtuTnVLa0d1bWdpemhjOUFtREFRZzR3ZHltcks4OFA2Qmd0alpIS2hqZWZsTlJvMTg?oc=5",
-   "summary": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 Anadolu Ajansı",
-   "published": 1796410613,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796410882,
-   "id": "c1abb60cf4404215",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "431bffc4325978bf": {
-   "title": "Ethereum Foundation pulls PQAI security upgrade forward to 2028 I* fork - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQjV3dmRDVEdsRnJibEYwUmpUelVlRXJZOVFRS2syOGJvaVZyOG02WTBaaDR2d2NQYVE1bXNxWW0wSm5wdG9xbGJ4ZjJSNHJIcFhlZ205b0JvaDdYT3dvNDFuRnFOa2JCVGlvaWNNV2VoQzFqOENDb2N3?oc=5",
-   "summary": "Ethereum Foundation pulls PQAI security upgrade forward to 2028 I* fork Crypto Briefing",
-   "published": 1796410391,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796410882,
-   "id": "431bffc4325978bf",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cf76e6da6717722": {
-   "title": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNkJWS2M2bm5QSXpMVXhWRFhndFh1cXJ1elNMYmNxOURsc09UYlRBZG9OdXl2d3VVejYwanQ4YTJNQ0M1TDI4a3BKUE1oZkNnUmZXWkZsMF9xdw?oc=5",
-   "summary": "ETH’s daily downtrend holds as RSI reaches oversold 26.3 Cryptonews.net",
-   "published": 1796410771,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796410882,
-   "id": "4cf76e6da6717722",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "987d84be9dcade47": {
    "title": "XRP price at Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamhrRnh3M29qaV8zRHZKSy1oc0w2bU5Oc0ZNRUFQLUMtTUhNRXZ4UDNNWHRJY21PNWVxY2sxbkxCY09XRy1LWVA4V25MRkZzYXVvRVJQSU4xVlFCSU1MbGhiTjZ1WWpVUGhDazRmaFlob0pLTXlFNWtzbS1FQS1nbTdFcXVPcmVGOU8wVzhVYTJweDR2dGxRT05xSkFRczZ5YW02c0lZYl9sYUhM?oc=5",
@@ -79,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "018c847811d9ed60": {
-   "title": "XRP’s RSI sits at 24.7, but no reversal is confirmed - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iVXY3Q1IzNnZxZy1kU3Jaa05qRkhhYzN3c3NFbDAtY1phZ2VHVWV5UEdMMy02WlRxS09CVDJnZDNKUVhabF9fRFlWUXZmNlBfSlNGYkdaZC1PQkE?oc=5",
-   "summary": "XRP’s RSI sits at 24.7, but no reversal is confirmed Cryptonews.net",
-   "published": 1796410774,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796411457,
-   "id": "018c847811d9ed60",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ac7713f21ddd0ce6": {
    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
@@ -162,27 +82,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "18810e32d987317b": {
-   "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2JSQVpBNVh0NkxzbXZOTXJjRkdHNjd3ZFlkal96OG9BS3pWVDIxcFU5dUVZcGRxaEJZbmxoeE1iTnIzNzNWWmtES2g4aWJDVUFKaGRwSVFmT3RVOU1YNmpROV9IaGZhMUduWTFfNDR3SzZud1BJLU5iak5EQmw0RXhOQWZVRnJqQjEzclUzQjdjcllRVFZoMEdGUElITFhVNGkw?oc=5",
-   "summary": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 Anadolu Ajansı",
-   "published": 1796410613,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796412063,
-   "id": "18810e32d987317b",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "915c04cb941bb738": {
    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion - The Block",
@@ -1437,23 +1336,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bbae2702494b8da0": {
-   "title": "SlotGPT Featured on Stake’s Homepage With Product Update - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdl9aYmJ4OUl5czNtd3RhdkdwRXVjcFpuTVJleU0xWHB3Sm5pVUg3aWpLVzBmT1RZcmtCWWJkVTMwdTZoSlg2ckFhYTZhdGJFUTBzQXg4QnI1NGRHU1o1UVNUWGFzVG54WkM4M3l2QV9SX3NFZGxJT3VpWjE5cUFxaXc2aG92WkpGX1FrdnhmMWh0NmxBeU81bA?oc=5",
-   "summary": "SlotGPT Featured on Stake’s Homepage With Product Update DailyCoin",
-   "published": 1796410821,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "bbae2702494b8da0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "966128cd21e3b1b7": {
    "title": "CFTC adopts public-interest test for sports contracts as fight heads for the Supreme Court - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81WmRlZHJKcmk1OE8zQXd4TVFTems2dTdRLXpDcXpXbXFxYmprWUVuaHozMkdURFVBbkN1czJyQVJySU1IUExlZDhvNzJwNXZmU1dqcEppYU9WR2pJTEVjWmlieFUzSENYeWNTSDUtYmlha0RTVEIyWmtjUjJJQQ?oc=5",
@@ -2063,23 +1945,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f9d693b6592fd98": {
-   "title": "How Coinstash Uses KYT for Crypto Transfers #Shorts - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ySndYYm1OTE9iY3g5OThJakFoc09Ha3U5UVpSa2xBZHoweWN6dkQyVkpoakpjd1lYWXFr?oc=5",
-   "summary": "How Coinstash Uses KYT for Crypto Transfers #Shorts Howl.Link",
-   "published": 1796410845,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796419256,
-   "id": "5f9d693b6592fd98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -10887,25 +10752,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "304464c75c665df8": {
-   "title": "How XRP and Multiple Stablecoins May Interact in Cross-Border Payments - The Sheboygan Press",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzF2dC11NlMzbkxuV1pMWHI2RGY5WFduM2dvQVdZY1VFbl90YU8weGloMFZhMnA2dXhwV0hhS1RacDM3TG1oQlFqbDZrdS1NRzNyRExTT1ZGOXBTd3g3RzJqZ1IwNmNMQW5IVE9rRFZpOEZBVE9EdkZ2d3RIYnQtWDJmZjl2WWxSYWNzRnktcDJieUVqNVFRUEZMU1dhaThDT05nUkdHTTZjdFpXUVNhSGlnVU91Zy1tU1ZyRVZXYmdZNHZlVU9HQXppMWxSLWVwSjlBYUNnYmxIM0JGcGxjVU9mM3ppNzRaV1F3bFZQODg?oc=5",
-   "summary": "How XRP and Multiple Stablecoins May Interact in Cross-Border Payments The Sheboygan Press",
-   "published": 1796410260,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796463076,
-   "id": "304464c75c665df8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d54b76d59bd6103": {
    "title": "Elon Musk dismisses immediate quantum threats to Bitcoin - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFM2WVFpemhUZ3FIeWxmSGVWVnZIRFU3dUtaek04aThVS2w3UWlZbmgzeWpEOGdjWVpEelJxbzZQSXNEU1RLTHBxT3ItNElTa2w3cGFRZllPZHJBaDFFcGlrTnVQQW9XbmVzRFdvUzczN3NuSFA0cFJxR2JXMnVVUkRoM281ZWJRQ0dCMA?oc=5",
@@ -15629,25 +15475,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b626f0579ce39b28": {
-   "title": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NQ2p4b0ltUmNDOG9vVVdqQURpSW5QY2xjSkd1WjVTT0QtVnJqeXM3VXQ3Z0RMUkZ5QjQzb0xOV1dVT3N3M0U5VEF4V05ILU9kUnk2RDZ5ZGhVQQ?oc=5",
-   "summary": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity Cryptonews.net",
-   "published": 1796410714,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796482252,
-   "id": "b626f0579ce39b28",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc681bc8278909ff": {
    "title": "Litecoin to USD (LTC/USD) Today | 1 LTC to USD Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sd05NWVFmX1FvbWtvVS1mUHEzOS1FT0FvTkI5WmctV1FoMzRXZmRmMm1HWWNUczRUcDlCUlBqVFJDRDhQVmZ3REhzTUJ0bjlSRkE2VFVFekd5T0lS?oc=5",
@@ -16544,25 +16371,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a419ae94a6498581": {
-   "title": "Solana targets March 2027 for post-quantum wall... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0NRb1lvV2xiYkdHTGlSeFdxQWE1YllzWmpJYnNpQjZwYnVQNmJGdzNnZ0gyWllZNE1ldklGcVQxWjVZVWVqZjl1b3JadzBMZ1FJdnNKYzRMVDU1dVhMNl8xcnUwYTZTYW52bHdvUmpVOUEyT3laZEZTV0k3aFZVSzNEQjU1UWRQWm1DNktFMVFoUQ?oc=5",
-   "summary": "Solana targets March 2027 for post-quantum wall... Pluang",
-   "published": 1796410396,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "a419ae94a6498581",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -26556,7 +26364,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d0966980f03b3384": {
    "title": "Litecoin Indicators - CoinGlass",
@@ -30125,7 +29933,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ba5681115ac76715": {
    "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
@@ -33458,7 +33266,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "03536dc3aad6777e": {
    "title": "Crypto Networks Set Staggered Post-Quantum Security Timelines - www.tokenpost.com",
@@ -34863,7 +34671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "cd00e6419219dc41": {
    "title": "The article says XRP could bridge currency pair... - Pluang",
@@ -35028,7 +34836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "1570f6cdd5995086": {
    "title": "Midnight Crypto: Could Ethereum Help it Beat $0.118? - Howl.Link",
@@ -35395,7 +35203,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -36370,7 +36178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb44f2e24269a15e": {
    "title": "Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News",
@@ -36691,7 +36499,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "f4621c9037cf719e": {
    "title": "Solana rebounds about 12% from a recent low nea... - Pluang",
@@ -37326,7 +37134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "46c23bbc2bf5420b": {
    "title": "Litecoin to EUR (LTC/EUR) Today | 1 LTC to EUR Live Rate & Calculator - Binance",
@@ -37345,7 +37153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "481e5d1bf1d7b9eb": {
    "title": "Crypto loan margin call: top up, repay or sell? - CryptoTicker.io",
@@ -37599,7 +37407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "722f66bfcb646121": {
    "title": "Ethereum Whale Buys 14,056 ETH as Price Holds Near $1,322 - www.tokenpost.com",
@@ -37749,7 +37557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "08437bbe3e54b1d9": {
    "title": "Raoul Pal: Crypto sector has overcome hacks, criticism, regulatory hurdles, and major market drops - Traders Union",
@@ -37874,7 +37682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "f034e2d8ff13bcdf": {
    "title": "Ether Staking Exit Queue Tops 666K ETH, Ending a Year of Net Inflows - finance.biggo.com",
@@ -39459,7 +39267,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6f29214a6da160ec": {
    "title": "OKX and Binance Pledge $10M Each to Accelerate Crypto’s Post-Quantum Transition - Cryptonews.net",
@@ -40618,7 +40426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "3d68955ecd20faaa": {
    "title": "Shiba Inu Sheds Nearly 5,000 Wallets as SHIB Drops 16% Below $0.000003 - finance.biggo.com",
@@ -41956,7 +41764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "41b1b013772e78e0": {
    "title": "Solana Rises 3.75% in Four Hours to Reach $62.60 in Spot Trading - www.tokenpost.com",
@@ -43061,7 +42869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "cacd27f9d4bced83": {
    "title": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea (NYSEARCA:ETH) - Seeking Alpha",
@@ -45027,7 +44835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "ac6b3c2ef680888e": {
    "title": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP? - 24/7 Wall St.",
@@ -45324,6 +45132,189 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a02cf4ec79155e63": {
+   "title": "A requiem for Bitcoin - Noahpinion",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSzRFV1pYTDlMT0FDX0ZUaTJNeDlSNlFfNEhsYUFRbHdiNVNnZGVyUk80b2YwV3Q2TE5jUDlhY2F0cW81U2NwSkxQSWlCaHBPTGltZWpWekt4d0NoOXZXUg?oc=5",
+   "summary": "A requiem for Bitcoin Noahpinion",
+   "published": 1796583155,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "a02cf4ec79155e63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "121c651c49e6eaed": {
+   "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXM2R2NfNWFWM0ZFUzVHZ2xZc1dLWEY5akR2dHJyOHY5UUhjTk9UcDFvMGhnV1ItcnVnNTJ2UVFJdm5PY2R0RVlGY01yYUQteFlxcjIwS1gxU3M2MkMtLXh2QV95VnctTENCSnJpQmZfMVVJZnZ6NVhueWpRemtBRlVnWmowZ3R2Tl9jTEdVU2p6b0l0c0szWA?oc=5",
+   "summary": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? Yahoo Finance",
+   "published": 1796582344,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "121c651c49e6eaed",
+   "score": -0.996,
+   "words": [
+    "crash",
+    "fear",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "89022f8001d29727": {
+   "title": "Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTXFpVkl2bHo0eGNXRjhXOGNOUl9UTl8wYjFKTU1MR19mUWdKZnBBbnJySnAtMUY0ZEY4QmFCcXhqaFFxUW94Y0Zwd3RnZEp2emE0b0N3VW81NGlrSF8xS2tyeVpGN1lhRzlRSEFnZE4yT3BvR0dOZjNMcy1iS015eFhpQ3c3d3I4THQyalZIdkdOY09TSGNLbWxkWUxfVVctOGxIN2M3MHJFaGZTYldHcXozdDYzaVk3QkJJalJIcw?oc=5",
+   "summary": "Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks KuCoin",
+   "published": 1796582166,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "89022f8001d29727",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25332aac0bb778e5": {
+   "title": "Ethereum to THB (ETH/THB) Today | 1 ETH to THB Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGZlpqZWdySGZQQzBnbnZDVjZwbkhoaVpaRmFoN2VidllqV1BuMXJVWVFOZkJLUXlTd1A1cWZjVmQ3NUpmaDZUY2o4SlpLY3pXWUdXSENCN3J0aGk3?oc=5",
+   "summary": "Ethereum to THB (ETH/THB) Today | 1 ETH to THB Live Rate & Calculator Binance",
+   "published": 1796557634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "25332aac0bb778e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 14
+  },
+  "0e262828d05af44a": {
+   "title": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEVTaHhwMmxKT3o1MXpYVjYtNWxsOEdTOWpJM1dSVFNUcDJfbVFndWpzT1J6bzZtZ3gxYndxYlAtbk5VLWxpVDR3TnpIVmFkZHRuXzVLNGhwemVQdl9wcUpNRVBUTkR3MjBWSURVSWNxTHI0Mi1zMlZtMHpIb1hEOFlqZDNBTEpnMlE0Y0dVaUdNUGFfYWdnQWVOOGdZX3M?oc=5",
+   "summary": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% CryptoRank",
+   "published": 1796579954,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "0e262828d05af44a",
+   "score": 0.751,
+   "words": [
+    "rebounds",
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f112e6232dbe8d2b": {
+   "title": "Pump.fun price today, PUMP to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETHJINEs4R2RYV3NtdWE2NzU5OU44enRxanBFOEV1TWRNRlh4YzFFMktTU1RVWWo3Sk90NkNzRDI2YU5qejlSNXVmelZsTGg0dllVN2Vab2FHQQ?oc=5",
+   "summary": "Pump.fun price today, PUMP to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796556969,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "f112e6232dbe8d2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6640aabce84b34e4": {
+   "title": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXZqa2JfelFtU3dZbUdNMlhlOGNja3VHbnQ1bG5fTTgtX0swdGUxQkMwU3UzUzJWUnJQNGlmdFZFWko5c3RkOVZwejFVOVlJWWVEQzJJZmxwS09Yanh0V1V4c25IS2wzRlhYWGhQMDFjZlVaUUZHT18tOE9acllkOEs3WkxidDhkQ3hsVHMzSm95X0hITlJoejBreV9HcXAxMm5VOVo0b09KLVNvOEZ5REJYRFZmRnhVSkV4WjkxLXM?oc=5",
+   "summary": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? 24/7 Wall St.",
+   "published": 1796583180,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "6640aabce84b34e4",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "AVAX",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "738435bf7f2d07ec": {
+   "title": "Cardano Gains About 10% in Best One-Day Move Since Sept. 18 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbWJob2RDNHBRN2lKR3J3cXhuQzRucGFqXzctdlNCcHN5dmdjQU1mbEtZRWtPVEFYLXRMd2Fxc2lnVGNmdnhmdGVISmRBZ24tXzlOeGVCbG1SUQ?oc=5",
+   "summary": "Cardano Gains About 10% in Best One-Day Move Since Sept. 18 www.tokenpost.com",
+   "published": 1796580419,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "738435bf7f2d07ec",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "155bfec78d856656": {
+   "title": "Lottura Launches Blockchain Lottery Across Six Networks Using Chainlink VRF - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmlrLWFzVFg5aHIxY1pYUzgzZHJqXzJ3SExGaFZ2SGEtbGNYcTdlRXhwWVdHSWk4N3BpWHFLdDVSV0tGVEUzR1J6RUZhQjRONHBkYTlNQzJFS2xmS3RrOHBoOHcyS1o2YmVoRWJ6b3Fob3dER0NVdkFUWXd5ZC1QTjlMUEduaXlTa09JMHJHeG9sS21KTTh6OGMwOHZHS3ZMREUyTC1XNnMzMnV4blg5ZTNaNNIBwAFBVV95cUxNT1VGX0xOWWpGRlRxaUJLcnlmaXlyaHBVeFg2RDNVNmhDNUVGcXdGUVg0R3I4NDRteDItcHdLQUdsR1dRaE9VUlZ4NFhzZUo1OWtOX3JMNEFpWFNXN1NkcG5pU2VIRkg5dWl4RFNxSm1kVEZydWFYdkNIWGNvQkZudWt5RDUtOTBjSUhrV3lTNk1qclQ1N3NfeWtsZ2laNDE2X2xETzZadUQ4a094d2hKdGxCT1RsOEZfWS0wcjNQMUI?oc=5",
+   "summary": "Lottura Launches Blockchain Lottery Across Six Networks Using Chainlink VRF Analytics Insight",
+   "published": 1796581800,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796583685,
+   "id": "155bfec78d856656",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
