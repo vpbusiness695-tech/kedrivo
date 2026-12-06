@@ -235,23 +235,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c8a40a6646f000a": {
-   "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQanFIQldnNEE1WVZ4TGYzX19OQWJEQVA0cjlPNnZwR2dqa2pBX002NTk2MFJiMkNZNkhHalBBN29QWFVxRERCV2c2NkxQYTh2ajRyRnlseWZCNERDVm1BaDljQkxDeDg4SGFjcFY2MnN6SXJEc3lfdGpkSXBOY0w4cGQzSnh5RDRhOW9sQ0ZMNWFxT2tHXzZuR2R1ZkdGbldjc3VzTjJDeTVrM3hyUTJJLXhucTVvYjVuSzV5aWplWnNzNGVVOVpQU1BGeDdHY0FxaDFwcDZFX0ZMVGFKd3V3Vk9lUnhYTmRqN2xXU3lOUDVBS05qVTR0V3VHOHFtMGhXUlk1MWlKSUFZY2dvcnhnOVN0cko?oc=5",
-   "summary": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling The Motley Fool",
-   "published": 1796412122,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796414490,
-   "id": "3c8a40a6646f000a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b3119c7358c61425": {
    "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmRndmp2NWRXdGVRVi1CN2paTndRMDlBV1BUbnBLSE5TcnBLa3BSX3pjalozSlRsMVFzbGp4dDJTN2hDWDNTalBFbS0yYzBJV1FFb3o1YmNqYmpMQUNfZ0VaYV84Q3ZlbHY5VTh6UkJfWFMtUi1YX0k2ellMTXktYmJWazk3ekEzMFVheVlMXzItd3laUWFfWkE4S1BFelU?oc=5",
@@ -1489,28 +1472,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "485158174d17d495": {
-   "title": "Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5S0RaSFJmT0FMWmV4R1d3ZVhyclNLc1B6QmFMbXQzeWFoYmgyYW9vUmJIbG40MXpUektF?oc=5",
-   "summary": "Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent? Howl.Link",
-   "published": 1796412222,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796418660,
-   "id": "485158174d17d495",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP",
-    "DOGE",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "763849c8613466fc": {
    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil - The Block",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVJnYW1FNXhFaU1ZLS1Qc3pBY2xYYVk5RGdXb2haaDhlbUNfU3RiZjFOekpra3NrZWFTbkZFaEpSZXRSTzU2NldsNXlTclFNZl9RQ3l1LU5LVjlUc2RzRE9QaDBkZkhua1RzVW1ZTWVQRm1HekpxUGJMRVo4OFFTYzQyalROTzdRN0k4TFQ2YWg4WHBjSVdFd3NVQUVLT05FcTB5MU41bHIzRW9aRmFkOW1rWEtCMHRKX3FYM1B0LWJiS2VENUp0QWktT01UX29FWWxhNGpR?oc=5",
@@ -2349,23 +2310,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe327fc7dbf2991e": {
-   "title": "CFTC Sets a 90-Day Clock for Sports Event Contracts and a 100-Day Backstop - Blockchainreporter",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WVUdYbWJoakJBUnFuZ0IyOE5QMy1ZbWpPZzdTWEh3c2FPUXlLT1dOUW91d1Eyd1dWbzZlOWZ1TzBqR0pTYjRVWk9aa2xOeHFtVjBWRzlPNThmc3FQaGh1ZmI2QVBWQzNtcXVwVDBfOVFocWlHNEVJSnF3MA?oc=5",
-   "summary": "CFTC Sets a 90-Day Clock for Sports Event Contracts and a 100-Day Backstop Blockchainreporter",
-   "published": 1796412291,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796421687,
-   "id": "fe327fc7dbf2991e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -22493,7 +22437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8188491fafdd55fc": {
    "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - Yahoo Finance",
@@ -22512,7 +22456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "385fd93d7ed3353b": {
    "title": "MEXC ban delayed: FinCEN sets January 9, 2027 deadline - CryptoTicker.io",
@@ -23089,7 +23033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c34f0b857a361500": {
    "title": "Anthropic backer Jaan Tallinn urges global AI rules and a training pause - Crypto Briefing",
@@ -27631,7 +27575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7bf083fae9a503c1": {
    "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
@@ -27887,7 +27831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "08c7e6e0957c6894": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - AOL.com",
@@ -27906,7 +27850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "173ec87fc2bb7f04": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -28141,7 +28085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ed69be3e2109fc1f": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -28335,7 +28279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d8efeeb8d7b7aaad": {
    "title": "Solana handled 42% of tracked tokenized stock t... - Pluang",
@@ -28766,7 +28710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bbf6585e5eb03fb1": {
    "title": "234 Blog Posts To Learn About Ethereum Blockchain - HackerNoon",
@@ -38771,7 +38715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e57a84a571c120a6": {
    "title": "Vasilenko Warns France’s DeFi Rules Could Push Users Directly Onchain - www.tokenpost.com",
@@ -43221,7 +43165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8eb009b1894e3877": {
    "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo Finance",
@@ -43354,7 +43298,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0c5b172b3a631f73": {
    "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business",
@@ -44850,7 +44794,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "89022f8001d29727": {
    "title": "Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin",
@@ -45425,6 +45369,239 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "ab785920e38f6605": {
+   "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMDByWk1uWmJfU2lPMkU4T0hWb3dZWmdaODhNTWpOeTM4TzNldi15S0U5RVNsamRWTWlGN3I0b1hWeWhOYVpfaWJtUFV1Z3hCY2xhbVcxa1g1TmtkTlRhSTZiNnliTzQ1VGc?oc=5",
+   "summary": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? BeInCrypto",
+   "published": 1796576039,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "ab785920e38f6605",
+   "score": -0.996,
+   "words": [
+    "crash",
+    "fear",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "556f1233b817c244": {
+   "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDBIMFlpVVBaV2Z6ZUZjSVNmX1NSSXN0cHJ4QWNHRE94SVpFTGJhc05fVzZveWl3N1BINzhWT1A5aFJsdmVsaU1RWGdsbURsV2tST3E5VjhZVVAxUDkwN0FkY2otejd4ZVh0Ym9hckVSNHQ3aVFxWUVSRHUzblBza3BjNTlfQ3FwRUlmZUhiS2NjbmlGWlpKNnJIS1FSQ2M0ZE4tbV9RaVU?oc=5",
+   "summary": "Ethereum Foundation sends urgent warning to Tornado Cash users Yahoo Finance",
+   "published": 1796583897,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "556f1233b817c244",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1c731e3ad438ce9": {
+   "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’ - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU0tQ1YxWDZsaXE1RUlCLXZ4MEpHUXhCbFJGYlpURmZSMFF3Uk5FUEs2YXN6RjZMLXFlWnJVNFN2R2Z0TXVYeDZnQjRCM2Rud0N1dEZFd3JvWmhBQWZzRm44QjVObVNjRWZYVG9VSi1DOE5aQXJ2Y1laaVZyN0JnaTV5YzVnMjVQWE5WczNFakw4T1Nqd3hSeVZKVjhyQQ?oc=5",
+   "summary": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’ CryptoRank",
+   "published": 1796584609,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "d1c731e3ad438ce9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad39ff6b1dd07098": {
+   "title": "Why the DNS root key rollover affected ENS — r3al1ty - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlJhbEd5TDN0Z1lQazZhX1F4d2t6SDJOYURhNS1STkhVRnJsY0F4VXlMeUlDSWlEdHYwWXB0UFRVNlp3bnExM29xemVlcjU4aGZDNDEtRHhJRFJ6S2xnNGd4U0tjZ0V1azR5Um9KYlozNDhhbDlULTdTcVJicWJiRWtwUQ?oc=5",
+   "summary": "Why the DNS root key rollover affected ENS — r3al1ty ForkLog",
+   "published": 1796584567,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "ad39ff6b1dd07098",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e908e99a2e36219": {
+   "title": "Superstate launches a tokenized fund for Apollo structured credit — r3al1ty - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG12bDdMbENsN0FLYnFZaVJ3MWtWMENvenVyRmRSVy1YRk9pbWVXSGVjZDRTd0l0RnlxY3ZZd2tuV084d0FwRUw5Y3VmRUlEWkFrTEtBRTg2cHNIM0pBYXVZTVd0LXBzVG54TnViNGk3MWdiV0dCY3FwdXZGZ2dOM016YW1jZWNCdUpGWjdlZmdIcTBqbG12SDk0VF9tM3d4Rmc?oc=5",
+   "summary": "Superstate launches a tokenized fund for Apollo structured credit — r3al1ty ForkLog",
+   "published": 1796585060,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "3e908e99a2e36219",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31ceb1f60ad791ac": {
+   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMTVxQkdKUTRtUUFsRkJsMkVSdXlfRDd0dkUwVkJnRDdXaHBkVjJfS25Gelh2b3lfckZnMkdjUk9adEt0em5Id2tsdE9yNjJpdGdLdGxvMzlMSHNaeC11TzhXaTJTNkN2WlZUWnl5WUhETHRfWEpMeWRDNGZFamhHbWlkMDF1Z0hmNERHa3g0dDNJc0RrMHVIUEUzNFRGcXpaQUV2YTdWdnQ3alVUSzhxZ01tRlFVYWpEdnpjcVZwTE84QjdKek9DTWpxUVNVc21YOFRlQ041NS1fc04wb2NF?oc=5",
+   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Globe and Mail",
+   "published": 1796530576,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "31ceb1f60ad791ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "932fc64fc06e3ec7": {
+   "title": "Can Ripple’s XRP Still End the Year on a High? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXFuQk5XQW5MNVQtSjFKVlFHZU05aU9CS1d0eTRJZGNjMHVKb2FJNElaZVVTNTV0YjJ5RkF0WmdRWGhHVzdTODFKR285Z0tWbWU5N180cG44YkM3dEE4UnJzNmhRNm5pZDBGbUt1c2FIUXYxeGVBZWkwNzFxSnQ0SmhIWmsxWTBGaGphUWZfTUFGcXRTZlU4T29wZlZVdHUzeVY5bUZB?oc=5",
+   "summary": "Can Ripple’s XRP Still End the Year on a High? 24/7 Wall St.",
+   "published": 1796584980,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "932fc64fc06e3ec7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb91bc9a899da027": {
+   "title": "XRP Rebounds to $0.78 After the Crash - YouTube - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BZTZvTUxnU1ZheFM3YXRmZGlPOXlvOVI3VEwwVWVwTkFqRk1Za2N6bUFyU1V6bkdWQWU0?oc=5",
+   "summary": "XRP Rebounds to $0.78 After the Crash - YouTube Howl.Link",
+   "published": 1796579212,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "bb91bc9a899da027",
+   "score": -0.716,
+   "words": [
+    "crash",
+    "rebounds"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "688e9607810a9874": {
+   "title": "XRP fell below $0.85 despite eight days of net inflows to U.S.-listed XRP ETFs totaling $2.83 billion. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzdZM25CeGNEb3RweEpwbUYwRnZ1cWRnWWtCc3gzeHBvNVZGTEtmMEpLcEJFa2x3OGNhd19YcVlrbVJmSWxFTTk0RDE5bURCX01nT1lVdzJuOU82OXRfRUIwS3BSenk1cDM0RWVIRUFsWlFmM1lMWGp0eXhkVUpFc3lPcXJtajBWRG5Ea25GUVRVbzU3N001bUg0VWptZw?oc=5",
+   "summary": "XRP fell below $0.85 despite eight days of net inflows to U.S.-listed XRP ETFs totaling $2.83 billion. Pluang",
+   "published": 1796585057,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "688e9607810a9874",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f4b1ba054d7cc63": {
+   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1796515200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796585273,
+   "id": "8f4b1ba054d7cc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e9737963acaa7b43": {
+   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+   "summary": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony WSJ",
+   "published": 1796582471,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796585273,
+   "id": "e9737963acaa7b43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c33db73a89b01b97": {
+   "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZnF4eFlfc0s0d1VMNmxMMEg5RmpOQWVjMjY4R2ZVQWJrR19VOTJKYkc1d3VxS3pXM1ZHMzl4UmQ5YmVsSlB4MlFVR2tHZU1xcVFIZzhBMGY1MU8tQnJ6Vi1UWTJFRGlwSTVFVzhZaUlXY3VucklfWjdkamZmZlpGT3dOaUI1WHpCUkpfQVVOVXVlT0RqNXJSOUQway1xa0pzSjVyRUx4X3BMOVY5LUNtTlBKeWNMd1FhT25ISlh5TzZuU2lYYS1QSjRtU3hzQXZnUGlnWGdrV0l0YmhNMjZQWW1RMTR3b2tRcE9GNldWSGw4R0JGQVE2clZn?oc=5",
+   "summary": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? The Globe and Mail",
+   "published": 1796580170,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796585273,
+   "id": "c33db73a89b01b97",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
