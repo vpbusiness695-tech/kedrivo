@@ -1,84 +1,5 @@
 {
  "articles": {
-  "928d192134844c98": {
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-   "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-   "published": 1796409899,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796410258,
-   "id": "928d192134844c98",
-   "score": -0.604,
-   "words": [
-    "all-time high",
-    "crashes",
-    "fear",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bdec4d587e3e9cf4": {
-   "title": "Justin Drake urges custodians and bridge operators to review keys within 8 to 12 weeks - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NNktTNml4UG9mV1M4NkdUdEVidnliOUw3N0FvSlhqTUhKcmtVYWdHa1RyaVMyNkEtVER6bFJ6TlBBWGdwc0xESUp2eGY1b0VwZHJaQjhPamx0QQ?oc=5",
-   "summary": "Justin Drake urges custodians and bridge operators to review keys within 8 to 12 weeks Cryptonews.net",
-   "published": 1796410211,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796410258,
-   "id": "bdec4d587e3e9cf4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a7c558692cd17f0": {
-   "title": "Credit Union of Texas Launches First-of-its-Kind Crypto-Backed Loans with BankSocial - FF News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlY0X25yenV3R0JGSFhTYXA4dW1jRnNSeFExMHRCVUozQkdnVjNhNk9NYUNqN2Z3b2FEaXYxem9fcHBwXzE2cGdLMVI1WGt3bExCY2o5Wl8xTGlYek1lQ2xDWEhBd1plSmRKQVNuRkRNVjlVMUEwbkpkMC1wX2t5V3VkYS1JUUpNMGlHWUk4TjB4M2pQR2lkcWRqempxOWQzRHl1UlJ2Q2FEZUVqejZBemkzSQ?oc=5",
-   "summary": "Credit Union of Texas Launches First-of-its-Kind Crypto-Backed Loans with BankSocial FF News",
-   "published": 1796409908,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796410258,
-   "id": "2a7c558692cd17f0",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a460a349f2e7d493": {
-   "title": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUpTQXRJQ281S3lvR21fTEg4TEtlRTl3RG9Eb0JMM1hhd21jSXJyU0F5Yy1aOWhjQTlMUmlhYnNSY3BVZ2RObi1aMHBjT082bmdyTlA4Y2ZDQk9FS0tXa205UHVzVE43VFB3NTdXYXBjVDZJTjRvMElFLVE5YzNtdXFVcWRSeHdKZ1gxN3hJcjg4WDRLczg1UlFMTWtjRWhFbzA2RFl4dmVhMjQ?oc=5",
-   "summary": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears Investing.com",
-   "published": 1796409791,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796410258,
-   "id": "a460a349f2e7d493",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c1abb60cf4404215": {
    "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWRfNkZLeFZNOEk0a2o1SGloSm5pT0V1bGExbWdrY0IzSm1WblRpOU5YOGpvdmUzT3JLWTFHMGZsZFRIMjZ4dUprU093bU5PenhjX3pTNXVJcHIxMDR0eUFtbzZiUVl1UzZxYW9Wb3prV1lzbkhkLUtuTnVLa0d1bWdpemhjOUFtREFRZzR3ZHltcks4OFA2Qmd0alpIS2hqZWZsTlJvMTg?oc=5",
@@ -99,25 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "35eea9885ca189fc": {
-   "title": "Consumer headlines: Bitcoin hits two-year low - news8000.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWlMOHNiak00WTNCbmxRbGgyY2RQNlFhVWFQWDNaYUY2Y08yZmF4elYtS3dfZGJjaU9PMFI1aS02Zm5aVHkxaGVkSWJsWmpPcE9sbGZGdnNRWWwtT0prZ05NaEZIcUY1elRPX2Z0WkJkLU1YOE1FbDFTMWZTb0I4UEF3RDJnaW5LdDhNdVZoYzNYeUtKZlZEV3JWemlQUlMyRDRYNHI0WFExX3FGZ25rQlJjSVhuRW1XSGE5Nm1LZw?oc=5",
-   "summary": "Consumer headlines: Bitcoin hits two-year low news8000.com",
-   "published": 1796410076,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796410882,
-   "id": "35eea9885ca189fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "431bffc4325978bf": {
    "title": "Ethereum Foundation pulls PQAI security upgrade forward to 2028 I* fork - Crypto Briefing",
@@ -159,25 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "108d2c92dd2f71ef": {
-   "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
-   "summary": "The Federal Reserve has a new problem brewing in the bond market Yahoo Finance Singapore",
-   "published": 1796410020,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796410882,
-   "id": "108d2c92dd2f71ef",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "987d84be9dcade47": {
    "title": "XRP price at Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamhrRnh3M29qaV8zRHZKSy1oc0w2bU5Oc0ZNRUFQLUMtTUhNRXZ4UDNNWHRJY21PNWVxY2sxbkxCY09XRy1LWVA4V25MRkZzYXVvRVJQSU4xVlFCSU1MbGhiTjZ1WWpVUGhDazRmaFlob0pLTXlFNWtzbS1FQS1nbTdFcXVPcmVGOU8wVzhVYTJweDR2dGxRT05xSkFRczZ5YW02c0lZYl9sYUhM?oc=5",
@@ -213,25 +96,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "04a0fe0e9c325e50": {
-   "title": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPdnFWWUhaUFhxa0poSzdYV0lZbEt3UUJ2a1JWQ19QQ2pXcEpERVExMzRONXI0ZFZKNjdxcURZZjBOeHVzRmpmWXg2LVJOcGtPSS03NGV3M0hqVTNDZ3YzeDJHTHh3MzFXSWlXZnYybmtyTGIxaVJodFN4QXhmM3N4dWtuYmlGMmVqU0RmUGdyZWpTcEJwakNXVmxOX21fY1ZmbDhxVWJGNFMzLTBzbXNhNmJZTFZlS1lWYmc5c3czQ1FhX1pMak1PTVVvMGpRVG1FblJsaS1pVWpuaDBmWGlISjFfdEV3VnAxbUtnX2dtTWVERF9NZFhsSXFnTGJJVTU1ZE1iRHE1NDMwMHAwQXU4aU1iTDB2SWZGVWg1TlFFOW9Db3dUWkxpaHZSQnAyc3l2cmdMUWV3?oc=5",
-   "summary": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. The Motley Fool",
-   "published": 1796409902,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796411457,
-   "id": "04a0fe0e9c325e50",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -298,29 +162,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "321899b457433497": {
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3JTZXY5WHFLR0xGTXdXeHJQeWg1ZjlpVEs3alg2eFozZkZMaG5pQkdJQ2dLYml3VWNTa0dCUjdyQ3VnYnk2Snd0NG41cHc5b2ZNUlI2eDNTREVVckloTDZ4ZEF1NDl0Q3JuUTlna0tJR09uTmpVRWFKcjEyNjkxX1Q0dzdjTUMxa1BQSWNn?oc=5",
-   "summary": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? Decrypt",
-   "published": 1796409899,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796412063,
-   "id": "321899b457433497",
-   "score": -0.947,
-   "words": [
-    "crashes",
-    "fear",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "18810e32d987317b": {
    "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı",
@@ -716,25 +557,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "a255353681f6c281": {
-   "title": "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclZYQ3Z4RW5Ybno1ZE40TVNRRGgyZDBXNTY4MV9WYXNIM0FwbW9IbmJydU55U2VqejZHSnVLeG1CUDVCZ29RaEhjSWk5NWNidmtxOUVQbXdFT1pCdWhZMm9VMXpxQlY0Y1E4ZFJFeVNyWHFLZHVtSkxVX28wN1h5TzBrTUpHaDdOZjJ4ajdiUk1EMHpESjZKVkxsdmszaktjMXfSAacBQVVfeXFMTmtPdWZqUGVsZUYyWU14cDhnVXNHRG9sTS0zWEdncFBCY2k5aGsxOG9RUmo4ZHpFM0RvZm53Y3NBZHd2dHo1VXRiNkI0V0dod3hVVGJLSmlfWnlsTWtlRGdZaEpoSV9rSmxGWVZBUUgyOFpjNkNVbTlGQlo3cDh6UFBSanBIaF9NcU9TTmJwOG5ueFVKWFQxX2pKTUxLZzRsQkc2YnFVRkU?oc=5",
-   "summary": "Bitcoin faces a race against time to prepare for quantum threat CNBC",
-   "published": 1796409778,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796415067,
-   "id": "a255353681f6c281",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "84a2cbb775acdfcb": {
@@ -2600,25 +2422,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c5695e76b790875c": {
-   "title": "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclZYQ3Z4RW5Ybno1ZE40TVNRRGgyZDBXNTY4MV9WYXNIM0FwbW9IbmJydU55U2VqejZHSnVLeG1CUDVCZ29RaEhjSWk5NWNidmtxOUVQbXdFT1pCdWhZMm9VMXpxQlY0Y1E4ZFJFeVNyWHFLZHVtSkxVX28wN1h5TzBrTUpHaDdOZjJ4ajdiUk1EMHpESjZKVkxsdmszaktjMXc?oc=5",
-   "summary": "Bitcoin faces a race against time to prepare for quantum threat CNBC",
-   "published": 1796409778,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "c5695e76b790875c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "975b2a8fdae25d2b": {
    "title": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031 - The Motley Fool",
@@ -19863,25 +19666,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "632a6bb21d5f282e": {
-   "title": "The Long-Awaited SIMD-0599 Update Is Now Live on Solana - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYbXhqbnBUYVphYkphQjBaX05UR2NDbnVncFA1ZkF5bkJZUG8wMlRNU3dnVm85ZU5ucHZTLTd5MVd2em1FNVZoSGJmX1ZRY1lNakdKOTBjc2NJQQ?oc=5",
-   "summary": "The Long-Awaited SIMD-0599 Update Is Now Live on Solana Cryptonews.net",
-   "published": 1796409814,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796494269,
-   "id": "632a6bb21d5f282e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d5ef84f20ce850b5": {
    "title": "Fed rate hikes expected despite weak U.S. jobs report, EY-Parthenon says - Traders Union",
@@ -45262,7 +45046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e59dcc66f43e7799": {
    "title": "Soil Launches First RWA Yield Protocol for RLUSD on XRP Ledger - CoinMarketCap",
@@ -45441,6 +45225,101 @@
    "score": -0.716,
    "words": [
     "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11b8b8da0072b066": {
+   "title": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDU3U0llQWN1aFlPS0pxVm0xODJPYzJaU0xUbm1qNXpZMXNMMm9xWk82d0JCNUZsTGFYQ3BkVzJCY29DYnhRa3hoZVZTbXBwWVBUYWV5U1VORTVDZEFmak1zZkVwcHdmcGhzVFBPVXd4X1p0U0VTXzBoT2VKamJ0dUYwNjk4SXg3RDVuRVBWNXFQaV9fbEZqQ2d3?oc=5",
+   "summary": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP? Yahoo Finance",
+   "published": 1796581871,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796583053,
+   "id": "11b8b8da0072b066",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e94d656240abdc33": {
+   "title": "An analyst says XRP’s chart suggests a possible Ripple catalyst this month but identifies no specific announcement. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREJnYW5sUnZ2ck9sVGZvV3R6MjRqNWZLOHBWX3E5TVdRYkpEUGtORmJVMk5Wd0g5SjVjM0xUeS1EcjZreGd4TzN0NVlNNTlsaFFKTE51RHl2M3V0a0RKUG5xN19zVW5zbDItbDVWeEktMmJJVlUwYzV0UHdhVUNPWjZndjV0Ym5JTUMw?oc=5",
+   "summary": "An analyst says XRP’s chart suggests a possible Ripple catalyst this month but identifies no specific announcement. Pluang",
+   "published": 1796582885,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796583053,
+   "id": "e94d656240abdc33",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44c41895e1bcdeb5": {
+   "title": "Crypto Michael Says XRP Chart Points to Ripple News This Month - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cFdPWGpCUS1tLXNiaHFrQzNsYlN0R3FEWU5DQnhlMVFjT3VFZzU2aTNvbGVSc0IySGxEcnI4OV9LejE5YzVEcHpOeHJ2SHJJRmhYUzA2VjhFUQ?oc=5",
+   "summary": "Crypto Michael Says XRP Chart Points to Ripple News This Month www.tokenpost.com",
+   "published": 1796580338,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796583053,
+   "id": "44c41895e1bcdeb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9296a5d8e05c98ae": {
+   "title": "NVDA Stock Alert: How to Play NVDA as U.S. Authorities Subpoena Nvidia - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHg0LUdlLWFyVVgyOGRsNnZ3UncyUFlOdFU1Rnh1dGphMnljRFJpTElPYmZHTThKZERtNzNVWlJGVmVNdlpiaFl3djcwNkNRT09TbjM0VzFBNWtYMllka1FuYlUzR1pTNU03TWlOaVRkcklDQVZzT2xlcHljUmMtWW9BY2ZKcTYzZEtXYU51T25WRHBtT3VacUhCRl9fY19qb1VBdHFLOTg4eHRwYTk1VER3?oc=5",
+   "summary": "NVDA Stock Alert: How to Play NVDA as U.S. Authorities Subpoena Nvidia Barchart.com",
+   "published": 1796582209,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796583053,
+   "id": "9296a5d8e05c98ae",
+   "score": -0.716,
+   "words": [
+    "subpoena"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2858e4523a1c8337": {
+   "title": "Trump calls for significant interest rate cuts in US - Trend News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZ0VweTNrY0pLcVlIZ3JCSWdEOWxCbXZINFdtcXVjSUhJTHNtb05Tdndfa1djaGMtTWljTVVWeVN2XzF2bTBTODhiYk5rNVVlbjdGWA?oc=5",
+   "summary": "Trump calls for significant interest rate cuts in US Trend News Agency",
+   "published": 1796582580,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796583053,
+   "id": "2858e4523a1c8337",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
    ],
    "coins": [],
    "macro": true,
