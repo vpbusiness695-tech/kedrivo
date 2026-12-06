@@ -16,15 +16,15 @@
    "risk_usd": 10.7,
    "notional": 289.83,
    "entry_ts": 1796505068,
-   "checked": 1796542854,
+   "checked": 1796543457,
    "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.56,
-   "last_price": 43889.6,
+   "unrealized": -5.27,
+   "last_price": 43995.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.59,
    "notional": 412.64,
    "entry_ts": 1796536889,
-   "checked": 1796542854,
+   "checked": 1796543457,
    "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.93,
-   "last_price": 32.72,
+   "unrealized": -2.31,
+   "last_price": 32.75,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -2286,14 +2286,14 @@
   ],
   [
    1796539860,
-   2112.19
+   2111.1
   ]
  ],
  "next_id": 31,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796542854,
-  2112.19
+  1796543457,
+  2111.1
  ]
 }

@@ -65,27 +65,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7b009b3ff9a96ac1": {
-   "title": "Ethereum to Launch Quantum-Resistant Signature Testnet pq-devnet-2 on Dec. 8 With 65,536 Validators - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZGQzeF93bmZKaWNTQmxtT2JrUXN5aGc5RmRkcDNKQjVtZC1VRDUxRG9EdGhkUmxBTC02clhXNzJ5eUNMR2pBUzVCZThCSGo5Q0NuQw?oc=5",
-   "summary": "Ethereum to Launch Quantum-Resistant Signature Testnet pq-devnet-2 on Dec. 8 With 65,536 Validators bloomingbit",
-   "published": 1796370065,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "7b009b3ff9a96ac1",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e0ed989a7aa1ff1": {
    "title": "Can a quantum-safe blockchain still depend on a vulnerable bridge? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlpsMUE3eXFUaXFscExSenEyNnJZZXRBY0RCYmF1Y0N2cEhkb0VUMmlMbTh6MDVPT1FnUVZQU01Dd3VNX202cXFmQ1dIN0pxRnJ0Wk5WaWFSSExEdWZkQ3h5WTUzdkhOcndkOWtudEJDOHBEZGtUaFJtZzhMNnBNdE0yN29hZ3MyWmZodnIwQQ?oc=5",
@@ -140,63 +119,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "153abafe95c4c96b": {
-   "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd01jemVfR001Y1U5QUcyU0Z2cUxuNTNOTEV6TV8yWGVla2M2Vjdia0NYUEtoRnUtWktZZWNRTTB0aldPVWJ2ZG9teksyVWpxYTZnYm42QjdNajRrc0NHYlV3d1Rwd0NFcjgzekhhOVUwWWQ5ZUFkSnJLZWNmNXlsSzMwam1wTDFsWUpUNFFfVjgwVngxT1VxYjhkN0ZsaldueTlSNG5lcm0?oc=5",
-   "summary": "XRP Lending Was Days From Launch. What Happens to the Token Now? The Motley Fool",
-   "published": 1796370602,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "153abafe95c4c96b",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "03df7b8085e7d0ba": {
-   "title": "Cardano Drafts Post-Quantum Migration Roadmap - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGtLbFBGazJXNjhZUG1yaVc2eW9QUTdBZFA1NGQyQlhhRDJRd0tkMUNiYmZweXFMdGtueE5KWnk1ZVZ4X2RkQ0ZKbzd3WWw1STJxR2lUVThhUHYxT08zOUhkcF9pSG54cWtYMy1PSjFGQy1TOWx4Z01mcV9IMGVjZHdwSngyYmNsNjhR?oc=5",
-   "summary": "Cardano Drafts Post-Quantum Migration Roadmap Wisevoter",
-   "published": 1796370599,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "03df7b8085e7d0ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4631fd805c4a0b15": {
-   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQenktODRiREJOWDV4RGQtLWY1MUI1ajc0TmhEdmxkcS00Ykdqd1pFeFZHaHRnaDVDSG5vMW9vS2x3MDhJZTBBRmhUX29KOFY5d3lObTVBTEdscDNWbldsWHhuYm1HNTB4eTliUEYzeFJXY0FhbzJlV1BqMTVEWlBJdl90ZndjZw?oc=5",
-   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave Benzinga",
-   "published": 1796370084,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796371290,
-   "id": "4631fd805c4a0b15",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "2a5c3615ae12b27e": {
    "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
@@ -677,40 +599,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "33d09fdd4665b066": {
-   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFI0dERkdXE5RGVES3dCNnNKbzAyNThZVGVIMjBfQkxIaDRsY1RBN1lVaGdxaDl3MEdMTTRaaEFWWEhSblp2d3BZN3NuS2NvVFg0VUNhcUVmNWc4X28tVlkwTWtvelotWVI4RXJzYldCUnE2Vko2VlQxWHFZU25pQ0U4SQ?oc=5",
-   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind Yahoo Finance UK",
-   "published": 1796370060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796374886,
-   "id": "33d09fdd4665b066",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ba9a62e333057857": {
-   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZGhfSjc4a2EyeTk4TUhEX01IT25RR3VyQkFQYmJmZkRhS2kxTGIxdVY2VnBhb1VGX2xoVVAzZWktZklYdGlCR0tzd2VCZkJGbHBKWmFVT2tBN3hJaldYb05UUlJiZjljNndyS1NBM0dvYmhaNlVvTDR1blhYOGhhMlBMVWxwa2tzc1JnNG1lX2JXU0lLSG1zZ2M1elQwMkVKVDFINlI1N19fbFRyTWJVYnF6SVZqeXROb09yOHFGRXBXZFB1M3ZQMjNiODZ0OGtEam9DREdhNlBSeGZfMkJ4Tlo0VThhdEFXcEVOcDBycTYtcmlXWjFhaHp3VTFyMnBXREh4TV9KeFI?oc=5",
-   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind TradingView",
-   "published": 1796370060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796374886,
-   "id": "ba9a62e333057857",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "7d2aa4fbb1791335": {
    "title": "Nvidia's Stock Is 'Attractive,' and SK Hynix Isn't Headed for the Collapse Markets Are Pricing In, Says Early AI Investor - 富途牛牛",
@@ -2023,23 +1911,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "1e53f2f04a8bd065": {
-   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDhqQTYtVVVxVHRVZEJyaVl2YlBGVDJoUzYwcXM2alpRRVoySi1YdXp1ckZVMEhQUThWN0MwdnhHMTRUZFlqeU9UMmN0Nk9ydkRWNDlmRTFfTm1neEZvdG5hNzZmVXdTS3hOdFZvOFVRSzJlV01pVWw4a0ctYjIzTENxZDR3OWdxb3BlenM3U0I3MFJqMXBwXw?oc=5",
-   "summary": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind Yahoo Finance",
-   "published": 1796370060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796379662,
-   "id": "1e53f2f04a8bd065",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "d6556f8cf4c68f6f": {
    "title": "Is Nvidia Still a Millionaire-Maker Stock? - The Globe and Mail",
@@ -3795,23 +3666,6 @@
     "BTC",
     "AVAX"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8d1b283158d22928": {
-   "title": "AMF Puts Crypto Perpetual Futures Under Retail CFD Rules - Forextraders.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEx0ZHhiT1JoZTV2SjRaYlFESFZyYzY0SjA5a0g3ZHRGd2t2cGFzWFBPT2otenBzOUFQaDBQM0FWc3NaRGt3SHdMV2M2VlVlS2NjSjNHel9SZl9oQTRSS2ZvM3FGYnplbDU0Zkl0VlNNZjc0dmh1bFpObmI4YU1WVENrWWxZdFU0WEJtd19TLURXdk9kNnhwQUVmTEh1YldhWmpxZ1d3?oc=5",
-   "summary": "AMF Puts Crypto Perpetual Futures Under Retail CFD Rules Forextraders.com",
-   "published": 1796370200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796385056,
-   "id": "8d1b283158d22928",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -7302,25 +7156,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "ea77b1a14ebda205": {
-   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXBtUmFYaXJEY2xBOWh0cHk5b0JIdEZLLUx4eTIwZUhwNXQ1VDV4VWFRYXRRNGpyd0ozbW94U01yS21ZNVp0S0pwY25waU1xMTFxS3RCNlJwRGd1aGZQdDk5U3A2endJQ3YxVlR2THdLdG14cTNFbXdCTWdxQUVxX0UtYUppdUFvZlJUUXI2MG1RX09DM0V6X2xxaXRqWmUzTVpTb3lnWER0Z9IBrwFBVV95cUxQOFBKY0FvMldDTE42enlPS1RKZkhFajhnbXc3ekxYMGpIdWVYNzA1dW5MeVZ0LThGeDV6SndIZ191cWJnVGdlYjZrb2w3Z0ZaRWs5Ukc0SF9XQVIwWC15N1ZDcERuaUEwVGhMRi13RWFvS041NlpLZnMwY1JVd1ZqYl95SHl6V19IcXRDTHNHYjEzT3BhRUhOR0FETXZmcVRmR2l5eXlYTUtWaHoySzM0?oc=5",
-   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth ABC News - Breaking News, Latest News and Videos",
-   "published": 1796370491,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796393462,
-   "id": "ea77b1a14ebda205",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "f7b4b53fb2310e18": {
@@ -28367,7 +28202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "8bcf24ffab0c0c89": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
@@ -31225,7 +31060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "9ec259ca8a78998a": {
    "title": "ETH price range on Dec 5, 2026 at 7am EST Prediction Market - Robinhood",
@@ -31477,7 +31312,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "059a5f6617addaa0": {
    "title": "ETH price range on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -32626,7 +32461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0dc2dbf229127d8d": {
    "title": "Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper",
@@ -32971,7 +32806,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "a2a9146acd2318a8": {
    "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News - Moomoo",
@@ -33048,7 +32883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "485bd9c6b8008be6": {
    "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
@@ -35562,7 +35397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "40bf112ea4560590": {
    "title": "Virtune Staked Ethereum ETP (SE0020541639.SG) Seasonal returns chart - Yahoo Finance UK",
@@ -35705,7 +35540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "a7164a94aa533f48": {
    "title": "Could XRP Fall Below 50 Cents? ChatGPT, Claude AI and Grok Weigh In - 24/7 Wall St.",
@@ -36771,7 +36606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6228152067a0d405": {
    "title": "ETH price range on Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -46734,7 +46569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f44c5c0c7fe91e42": {
    "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - TradingView",
@@ -48906,7 +48741,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "68413ef28149f6e8": {
    "title": "Crypto Market Cap Falls 2.36% as Liquidations Reach $696.8 Million - www.tokenpost.com",
@@ -49962,6 +49797,154 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d520d2dd387aa27a": {
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+   "published": 1796542800,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796543457,
+   "id": "d520d2dd387aa27a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6129de75a8c86122": {
+   "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS2UxNHhBbVVZUjlKVEU0UjZoMVNkb1djc3lXcDZMOUJ3MWw5Wmc0RVJ5UTBZOGJPRFJpWWdqR2xrWjk3aGk1MVdKdG91cUFJeEVkejNrNm5nYVhLMXFCUFMweUs4UFQ0OV94R0JoQXl5QWowMms4MkF0eHFqR1hHU2JzN0Qzc3RmTko3cklBMEhfYWNWYWlZOEhUTkZTelVHTnNVYThBN0RBdkIyVzRSR1EzOTV6bVloM3gtdkoyQ0FJUHhJZVRZbnVTUFhJM2M?oc=5",
+   "summary": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? Investing.com",
+   "published": 1796543300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796543457,
+   "id": "6129de75a8c86122",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15a54c96f7f99c84": {
+   "title": "Llamalisk Proposes Prediction Markets for Aave V3 and Ethereum Core - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakF4eVd3d2pYR2ZIYjhXMXIycTZqV3lncFVjLXhRaTU0Z1B0RHV4MXpJV3N6ZHZoNkNzTm1iMTNVYzVMR202MW1FdGtxQU1wcnJWRzNXVjd6MlBNQklfSkFjdFc0S1VFZEVqSTlFVGJQNXh4MjdDaUtndmpDOG8xMTZlQXYyZDZwZElHWHR3OHFQMHkxYzYwQkd5MXc0Wml5ZG1tUXEyNGJ0dmRxd3kyQTdxbXFFd1VfTDdHY3JINmlkRVBWSENDYjZ3?oc=5",
+   "summary": "Llamalisk Proposes Prediction Markets for Aave V3 and Ethereum Core TradingView",
+   "published": 1796485864,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796543457,
+   "id": "15a54c96f7f99c84",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee43ee14239c9406": {
+   "title": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdVeVk3QUJIUGZaWGFiNkgtTUQ2M1pWcXlZdmJQZzM4Vi02ekE0VWtrTXZSZDViMkVnZFBUSDRtd1Jlc3RvQWpKRElTSzl3amt6d1pldExlTmRKY0JGMjN5aktkcElRWlY2cjh3b2g0RUotUHV6aTBiZ3BaQnRlSElYYVlBa2hJRVh1WE5WVkhXNTBDTWpTMnE2ZVI5dE43Q1FUcWd0ZHNZdHNZU2FlcVZwVGNpYkpmdFFUUlE1OXdxVnJxVE5GWlpB?oc=5",
+   "summary": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations Stocktwits",
+   "published": 1796498644,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796543457,
+   "id": "ee43ee14239c9406",
+   "score": -0.994,
+   "words": [
+    "hack",
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "971030e9aca0c326": {
+   "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0dKNkZXOXVrY2xsN3oyN1B1YVAtZzRDNFQwSVZHVndULTZkaHdEcXhVLVBMaXRxcFpWek42RDE1ZVU4UlVmcV9DeXNxem1DOFpLZGdMWm41ZmlSeUNXZWVCb3BsbkZyZEdVU1pvc0NBN0JwWWRBWHRLWklfaV96bjc2Yw?oc=5",
+   "summary": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House CryptoRank",
+   "published": 1796543254,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796543457,
+   "id": "971030e9aca0c326",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6911d4a61c953b63": {
+   "title": "South Korean Regulator Urges Low-Volume Crypto Exchanges to Keep 100% of User Assets in Cold Wallets - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1waDZPd0RhdU1zWVRSel9jNVNtajdqZHR0NTlJQ0plc1lPOHNGTy1keThGaThzWHloU1R6VjV2amhaSUxzQnpZaHVXN1BzVTNsc1I1UQ?oc=5",
+   "summary": "South Korean Regulator Urges Low-Volume Crypto Exchanges to Keep 100% of User Assets in Cold Wallets bloomingbit",
+   "published": 1796542602,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796543457,
+   "id": "6911d4a61c953b63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27f40e26f8c341cb": {
+   "title": "2026 in crypto: What changed, what held up, and the road ahead for India - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcDdXQVNObGJGdU1xMDIwRDNzRnJydTRmMWtRaTZnSV9ILVppTnVjMnlIODBVWDFhYl9BdGpwWDNpMXNlb2RSRUJZNEJzOWN0SWdEandtXzdLdFpaU2d1dWYwMnZsSnhGWWgtQ3pDUXY3emZ1T0NWSzhiV012UTcyR0VhamdoVHo4RHl1bHl3LXdqeFVSVnZPV0NfOXFnTnBCYmFUeUNWRVI3a001QlFMNmRVMGFNdkVnUXFocHhLOWN4Sm9wZzd5SWxaMVdXelR5Qm5LX1FaZV91ekE3NlEwOEdlQzBFdlMyWjA0MjNNVdIB9AFBVV95cUxNd0RRSnVTMXlLR1hKRGxMS3RZUGhOdk9GZC11RDBfSjh2MXV0SkZuSDVVbXltTk5kRnV3TFdmVHZfRWJjNnNvRk1EZWRmMUE1SE1JelNhMjRwQ1RUZklwZ1RJVkRtZS13SzBLX2ZoUktEN3FJTWoxbGRYamZBU2I1ekRQVjVzbkhNNGY2eVN6b0ZwN3lneDBvSzVrLTF4VHpUVVRhejZNNE9SWUR0UkxFTm1hZ2JELUlHQ1ktUk5rU3N4ZUZDYU5uaW5tcGhFdl9Qby1lX3czMXQ5eW9CQU1KcXZCQllDUEpHSXNHQ2Y4Qk50YUpM?oc=5",
+   "summary": "2026 in crypto: What changed, what held up, and the road ahead for India The Economic Times",
+   "published": 1796542984,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796543457,
+   "id": "27f40e26f8c341cb",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc0248155c15895b": {
+   "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House - NewsBTC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQy1tM3VSZS1nWmd3ZWc5SmdmOEZXVDNEM1laRndvcjMySkpKNEZxZURpSnV6eFBDWmgzQkRuX1JaRjFoSWlLZnplMWxsSkNueWdQcy1VRncyWHVOc1FLejkwLUhLWjlHdDBocTlMTTRWYmRZV1BKOC1wMlVQbEU2M9IBhgFBVV95cUxNVFZKTnVHb1l3M3pmVExZQkFsRUJSSHJ6SDg3cjRaQjh0OUxsSm0ya3lYY3hMMkljMGhEWWtjdVlTQ29TRjRGLUxobTNpQTFqaUhfbnNWVmtOaWU4OFp1Q0J1SnM4THByZzg0Vy02X25zZVFEbDN5Ni1HZVRDdUpvT3pXNlhodw?oc=5",
+   "summary": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House NewsBTC",
+   "published": 1796542320,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796543457,
+   "id": "cc0248155c15895b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
