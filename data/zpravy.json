@@ -1,104 +1,5 @@
 {
  "articles": {
-  "183a455647a3df07": {
-   "title": "Token Terminal to acquire Artemis’s crypto data business",
-   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-   "published": 1796413930,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "183a455647a3df07",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b2ba1475d2b75c0": {
-   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-   "link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-   "summary": "Bitcoin Magazine Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys. This post Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears first appeared on Bitcoin Magazine and is written",
-   "published": 1796414175,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "1b2ba1475d2b75c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "29833fd60e12f27b": {
-   "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
-   "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
-   "summary": "Bitcoin fell below $50,000 on Dec. 4 for the first time since Aug. 5, 2024, extending a bear market that has lasted longer than several of its predecessors and had a shallower drawdown. On Dec. 3, Glassnode recorded the largest capitulation day in Bitcoin's history, with $4 billion in realized losses, compared with the $3.2… Read the full story on CryptoSlate Understand the crypto stories that mat",
-   "published": 1796414448,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "29833fd60e12f27b",
-   "score": 0.124,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0171932d55919cf0": {
-   "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
-   "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
-   "summary": "A Lightning Labs engineer’s one-key-a-day scenario illustrates how a slow quantum computer could threaten individual rewards long before a mass sweep. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796413856,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "0171932d55919cf0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a36d4e5b47c4526": {
-   "title": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1lMRmlTbWx2ak15U3h2bnFiRU1hY3VZRTdNa0ZLX1E1XzcxUjE5bXhiRy1keTFTWkpHVV81Z2NsRGlsUV9fNm5YRjdkYUZOWXdxZDFFX3ROLWtoYk1QRklfcTdWcFJHekdaeDBEMmdBNGJRN1p4M1BNWmxxdFZSZmJJcDBLOE1uaW5zdVg0OG9MWUw0R3ZiZm9qc2VIWWszYUd1d0VJMTdTVmZhVVJ2UE1tUUVHUl9ZT0F1RTkxNE5WT29tNjctY0hfdGVyLTFE?oc=5",
-   "summary": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? 24/7 Wall St.",
-   "published": 1796414220,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "1a36d4e5b47c4526",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a0ce2bf549efeb0b": {
    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
@@ -121,25 +22,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "84a2cbb775acdfcb": {
-   "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1ctbThBWnNDRlFDSU1ua1dTSGNwRUZOU2ZYczlQTmJQQkZlN0lwSGE2bnlYaHJCUjI1REFsNmJPb3Zjb2YyZjJEOERDUGZSVUs5cTFObHFiRFFCTVpzY2RnMTFQcW14NTVQc3V1eTFCakd2YW5jVWszQW5FekhaMUFndEgwU3pCY1NsLUduUndoZ1JWSDN1SGRTcS1XaUdnRmRiamd0dGpoQjNDMmYzelFnaTI?oc=5",
-   "summary": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers Bloomberg.com",
-   "published": 1796414342,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796415067,
-   "id": "84a2cbb775acdfcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9f81d4672ec5662f": {
    "title": "BTC Price Prediction: Standard Chartered Cuts 2030 Target - Bitcoin Foundation",
@@ -212,25 +94,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "67e3a39ab0b58fb5": {
-   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwUV9LYkJYVUF2d2FBUDZvMkJBZ3FPVlo3YmlwNWN2M25DMndGUDFTNkhhTHlTNmJFekRjczBWbkp5TDBnMkpMcFBaUWh3OFZpcXBteTZZVldIam53REQzRmx2VnRmc0kzVUcxa2R0SVBtOUN5aW1nbUF5Q2tKREU?oc=5",
-   "summary": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Bitcoin Magazine",
-   "published": 1796414175,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796415655,
-   "id": "67e3a39ab0b58fb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b6dc4d111012898e": {
    "title": "Solana falls 6.23% to $62.92 as November ETF ou... - Pluang",
@@ -368,28 +231,6 @@
     "falls"
    ],
    "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5f428a24983d1fed": {
-   "title": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
-   "summary": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028? Yahoo Finance",
-   "published": 1796414253,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "5f428a24983d1fed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
     "XRP"
    ],
    "macro": false,
@@ -1415,23 +1256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2e557fa1d0a93633": {
-   "title": "Open Source Committee Intersect November 19, 2026 Recording - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZbVExbU54cFlNV2F4QXluV3lFTzFoeG5DY0E3cHdkRHUyemZIY0dzQ0FhclctYldlSXc4?oc=5",
-   "summary": "Open Source Committee Intersect November 19, 2026 Recording Howl.Link",
-   "published": 1796414109,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796419256,
-   "id": "2e557fa1d0a93633",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6b669036617f0e05": {
    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule - Decrypt",
@@ -4193,25 +4017,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "b70bb16542f4db47": {
-   "title": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iRkp3QjBLa3VwNGtsWVZ4UnRBRW5abWg4Q3dKbGw5R3Q4ZGIxd1JGR2hTN2RXMDBEdFhV?oc=5",
-   "summary": "Open Source Committee Intersect November 12, 2026 Recording | Cardano Feed Howl.Link",
-   "published": 1796414029,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "b70bb16542f4db47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4c7c41c4dd91a6cf": {
    "title": "Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation) - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12dVNGM0gzeE1pdHQ0elNQbUE4MGk0cDNldVNIYmc4cnBDbk85enlENF9uMmdlOFpRTjRN?oc=5",
@@ -5340,25 +5145,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4b22cf59aa981b9b": {
-   "title": "November’s Weak Jobs Report Seen Slowing 2027 Rate Hikes - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakx0anE4d1V4d2prUmhob01CRUtEUk84RTBLQkVla19GTHZkalRUTVhYejRLNFFHS2dOR1pNVzRZRnc0MmV6OXRvNUN5Z2NPOTkzMXYycVI0RkZXVnMyZEV1a1BReTRIb2taeEVqbTZGMGRiTlJEdUdWck53UmVBeGZ6bDRtY2ptNThMMW81Mmx4NU9pZXc?oc=5",
-   "summary": "November’s Weak Jobs Report Seen Slowing 2027 Rate Hikes Morningstar",
-   "published": 1796413989,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796432489,
-   "id": "4b22cf59aa981b9b",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2e46236fb30426d2": {
    "title": "House Releases Nvidia Chip Testimony as Filing Slips",
@@ -10545,25 +10331,6 @@
    "kind": "krypto",
    "first_seen": 1796464884,
    "id": "2c855397b6d9f97f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ba5ce6fc54d22a67": {
-   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
-   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796413953,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796464884,
-   "id": "ba5ce6fc54d22a67",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -18121,25 +17888,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "1256fff3e5dd2a60": {
-   "title": "Developer Experience WG November 26, 2026 Recording | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hY2lHcVl2anVpb0l3bFNXbEFSQkVtemhOcGVBLTdCMnFZcnNxTXhKMVZ2S01hSDFybnlN?oc=5",
-   "summary": "Developer Experience WG November 26, 2026 Recording | Cardano Feed Howl.Link",
-   "published": 1796414070,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796492453,
-   "id": "1256fff3e5dd2a60",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJtVWhzSEZ4SjZMb2JpNEtMbzZ4Y0hLMHRBYXJFNUs3SF9ITlpNZ0Q1Y3hKWU4wZUc5bTlJNFZTUUxUXzEtSTJHel9HOG11NjhkM21DcTBTWnoyQV9KTXhUN2FjbkVoOTMxVWhZZGV4dDZUTW5qdGx3SUVqTVdrTUk2YVVxNUlkZ0xkRXdJOA?oc=5",
@@ -21098,7 +20846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "55327be98e782c03": {
    "title": "Chainlink or a Chainlink ETF: Which Costs More to Own Over Time? - 24/7 Wall St.",
@@ -21287,7 +21035,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9dca4fce508766a9": {
    "title": "Yen risks further slide after U.S.-Japan talks as jobs data looms - The Japan Times",
@@ -21441,7 +21189,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5be15f11a2059030": {
    "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - The Globe and Mail",
@@ -21477,7 +21225,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "efbbb6f74e6a8a65": {
    "title": "Nvidia Stock Price Prediction: Can NVDA Return to $200 in 2027? - Coinpaper",
@@ -22601,7 +22349,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9ee7c6d8063fb6f7": {
    "title": "US payrolls fall by 6,000 as Fed rate decision nears - JournalArta",
@@ -22753,7 +22501,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0560156f67697203": {
    "title": "Gold gains 3.8% in a week as Fed signals next week hold key to sustained rebound - 联合早报",
@@ -24025,7 +23773,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fad44d052bf419fc": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Globe and Mail",
@@ -33793,7 +33541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c76f82cf29ba145d": {
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
@@ -45269,7 +45017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "51b57e1ba3abe69d": {
    "title": "Old Bitcoin Shifts After NSA Quantum Advisory - Briefs Finance",
@@ -45573,6 +45321,125 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "888f69bbad106f44": {
+   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVVyWGJZVXl5WU1EeWVvbXpRSnZ3eHBEUkp5bHZIeXZhSlBVcmxtZWpsQjJiREpaSHFMR0hRcWQ2ZFpUOUVfV2k4Q2l4emRiaURhRE15bUtYN1duQjVKWGtOUmNPUTlCS3ZhcmF1Y0o3MXlkYUxjOEhGTDV3bERXYWhXckdUdUV5ZVQ1WlZZSkV4aURYMHFPLXA1cw?oc=5",
+   "summary": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff Yahoo Finance",
+   "published": 1796585840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796587279,
+   "id": "888f69bbad106f44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba566d7fb2215e3d": {
+   "title": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSC1yeS1TdHFEYW5rZ2NYaWthMmJHZmR0T3FfaGNBckF4MmpTMjFDcFZxRlFGR0ZobmY5NFFTb3dMdEQ2Zy1wbGt5UVNOTG56YU9kX2lZVXNBVFhJei1TOWhzS3NlaFNiMjJJaHRxbmVQSVBwU1E4?oc=5",
+   "summary": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000 Crypto Briefing",
+   "published": 1796586219,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796587279,
+   "id": "ba566d7fb2215e3d",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de24e4daac8f5aa7": {
+   "title": "Bitcoin Eyes $47K After A Sharp Recovery - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HQm1GUnp2ZG1BM0ZTZzFvZ19vT2EyX0lwWjNvVlZGMlRnU05FQ01oSUJRd1RLZlp6d2ZTTlRMNDhjbllFd0xaV1prOHF6TllKd3M3RzExN2pJN2g0djl3eWR3enJjeEktcnA4VVd2UGVjRkIzaldFQXRzOA?oc=5",
+   "summary": "Bitcoin Eyes $47K After A Sharp Recovery Cointribune",
+   "published": 1796585700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796587279,
+   "id": "de24e4daac8f5aa7",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "563afb412e1b95b1": {
+   "title": "Litecoin rebounded about 6% to near $34 after l... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhbFY0OHk1STZqMVE1Y2ZjcWR1SDh2ZGpxeFJlY3RTVFJNczdvT1dxRG1RdEhldWlaVTA3ZWwyQ1N0akMwVjNQN2Z6SU9RZl9VWWppOW92QmswN0M1bm5CQVhLM3VpRy1rb2hpSFZzZGx2cDdhMVV2c0MyNHFHUQ?oc=5",
+   "summary": "Litecoin rebounded about 6% to near $34 after l... Pluang",
+   "published": 1796586854,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796587279,
+   "id": "563afb412e1b95b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b01e627032ec1458": {
+   "title": "Litecoin rises over 6% as crypto market rebounds from recent volatility - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnMyLVhpYkNJSG1CQmlrZUFjNmt5dE02alE4ZGJXeFdybXFRUUVHTzB5djNwTDNCeUQ0THRuQ3dxRlc4VkdmZU0xd1pHUjZDMmowcTVFRUQ3Tm5maGZjUW54dFd5bzM3NnN2NkplU3h1SC12SjBUby1xWkNHeG85aklad0dCM0txOXFmZlJpSUxMRjVhS2lVSUVMZzlUTUs3bWZzRQ?oc=5",
+   "summary": "Litecoin rises over 6% as crypto market rebounds from recent volatility Traders Union",
+   "published": 1796586511,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796587279,
+   "id": "b01e627032ec1458",
+   "score": 0.855,
+   "words": [
+    "rebounds",
+    "rises"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a917e1e63d4d837": {
+   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVN6ZlZCUWZsR2tCU0tDSnJmLW15WHJJNXFuVDR2SnhuVGNWWlhUbHdwUzdfRW44dDNtcncxaFppYUNTZlhiamRaWkdpUVFLcmNzVnBTa2pZY0Z2YmVWZUN6R3RNanh6TXNueWhrZ3dqal9fel92dkNWeVJ1bjFzSmZKT2pVdmMwT2MzRFRfOGpwWllxUl9kbWxjWWx3Njh1WnBzNXZVRmZ2TzVJUjNUc1I4RjBWVUo3Y0steU80YWVvOHJnd2h4OGNR?oc=5",
+   "summary": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. The Motley Fool",
+   "published": 1796586947,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796587279,
+   "id": "5a917e1e63d4d837",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
