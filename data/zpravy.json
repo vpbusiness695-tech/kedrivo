@@ -1,80 +1,5 @@
 {
  "articles": {
-  "797aaa9ac056108d": {
-   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-   "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-   "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
-   "published": 1796420805,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "797aaa9ac056108d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1ea40f5519dcbae4": {
-   "title": "Pump.fun launches Block0 fee to curb sniping and bundling - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PWkVfMlFWQ3VhN0JyOXNTdTlPYkxNU2NxaUtFeXNNN1gwdVhGTjMzS0NKalk1bC1yNWdDTW1ieHFfOUhaVmpTLXlWbXZYYzJoQkpLVzh4aF94cE5QeUZXZHVyX25KMTdjaWoybFJwWEU?oc=5",
-   "summary": "Pump.fun launches Block0 fee to curb sniping and bundling Crypto Briefing",
-   "published": 1796420502,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "1ea40f5519dcbae4",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a657e7c3d09e4cc": {
-   "title": "Dogecoin price forecast: Range-bound trade likely as downside risk stays elevated - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZndfS1hqN09UVEp5d3hPdFNDMFpjN3JyTFdDNHVBZ2FSMFUyMzVBdWhDYkZYdVAzcjVlYWZoa25kVVBTeTNsb2d2ODVGaVFxXzl6eTRkS2Ftc25SZ0tGQzN2OHhDTVc0Rnl2SDQyNlVabVRNSmN1UFBSY0g4R2hYX1cyaVMzY3V6bHphSV9yZC1XQlo0bVREeV9BWDBUTFU0UUczUXp6SQ?oc=5",
-   "summary": "Dogecoin price forecast: Range-bound trade likely as downside risk stays elevated Traders Union",
-   "published": 1796420618,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796421061,
-   "id": "2a657e7c3d09e4cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "155fe0e1d5575e19": {
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-   "published": 1796420913,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796421687,
-   "id": "155fe0e1d5575e19",
-   "score": -0.862,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "a260d089940fd37a": {
    "title": "Nvidia reviews Taiwan AI server shipments for export rule compliance - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NODBMemNWMWxwUmpWQ0FwbEJ5aUoxY3VDeG94bVN3VFFKU3NOTFg2NmU0OXV6dnlXZXVUdVJrVTB1RXJXaXV1YnBlLTd4bjVrSG41M1RhRFE2MnRxY1BlUUQxQ3JabXhlcEJKMkFrd19jaDVXZ3BZSjlsa0w?oc=5",
@@ -271,40 +196,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f4e73431cd3b868f": {
-   "title": "Nvidia says quarterly earnings filing will be delayed - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5",
-   "summary": "Nvidia says quarterly earnings filing will be delayed CNBC",
-   "published": 1796421039,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796422259,
-   "id": "f4e73431cd3b868f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd9f6b58bf84cb82": {
-   "title": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLURZVzFkbXZ5MVNFVFYxazhETVdGQUFiWHRmQ2RjSXoyaTNYVU5YZXRwdFJmQkpweEV5MUVOcEI2ZUZJUEtzbGxodW9jNV8tQThjV1VuUmEyelY3dU5ocjZtVWZmZ3FsZXpUTGs4dGFaQ2tvWmtxTlFZRVJYWnIwY19sXzV4bkJSSk5PVXhHSUlvMFFYWUU1WkNub3VDS0lEWktmdUlWMVp6eUpHVXlZNWszLWM2VVd0S0lJd0dkbXkwZXJuNDNLUkxWMFpjTS0yUUNwWWVSSHF3Z2hqVDAw?oc=5",
-   "summary": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. The Motley Fool",
-   "published": 1796420654,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796422259,
-   "id": "cd9f6b58bf84cb82",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f68f815fefa6f361": {
    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
@@ -4185,27 +4076,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "1cedace0788e6055": {
-   "title": "Solana attracts institutional interest as memecoin era gives way to tokenized funds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FdDZkRXRKQktvZ19pOUNuNThnSGt3Z1B6cjlKUHU0Uk5yTEQxZDdheG84STRSc1czS2gxUUJhdUhaa1lvVWxOMDloR0ZnbVdmSnRnZ2s0azY?oc=5",
-   "summary": "Solana attracts institutional interest as memecoin era gives way to tokenized funds Cryptonews.net",
-   "published": 1796420614,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796443286,
-   "id": "1cedace0788e6055",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56ae83a7223b97da": {
    "title": "Gold gains as traders mull Fed rate path after weak jobs data - The Business Times",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnk2NlJwMG5DYzhHb0JhQk9EY2NqRXgyZENCMDluOFZ0UlBPTnlkVGYzODBzLXVQekpSQWxHRE1fMlZhVVpabWxBc1QwYzFnRWlJVkRqYUdhQmI1TEZKRjViVnJ4a1psREpQcEJuSHM1bE1sQmZRdldoMEJKeWg1WDhHM0lfVjBsaG1DenRrMjlrcVUwZkxFY25jS2xDQXNjR3p4cTFTNXc?oc=5",
@@ -6324,23 +6194,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bbca914a18d49da9": {
-   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs - The Block",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVB0WEljZjM5RkZEY21RdkgxNlZ1dDJTQmlrTTRwelB6MXBFWjZ1NEoyQ0tLY0ZsZzZhNV9BVk1XV0pVV0FMbm5OeURZdlNyNnRpSmttUmFTNXlDd3lVd05qdHRyN2tHUUJSTENIV3RLX2ZEZGVXOGdxZ1duZ3hSeHFCOGJBN2tGdnJpUnoyTlA1c3ZnTVlrT09JRlNGbEFjcFdxYVdmOUhzTVFTMHF4N2ZVZzJrTlFWak9UZQ?oc=5",
-   "summary": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs The Block",
-   "published": 1796420760,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796455873,
-   "id": "bbca914a18d49da9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "23bef8589fea3c3d": {
    "title": "TSMC Says Arizona Investment Remains $265 Billion",
@@ -12554,26 +12407,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7be1199b6e918688": {
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU21LeGw2NGVyRjRBcHVfNVBDZGtHbDdFcWZRb2VSU1Q5b3lYOEtWeTZvcXJ6RHI4Qm4waDZFWG1kRERvTGs4TmNvcm5kaVJJUXhUSXVOVlFwNHhEcXZBRkhXdnJGbVpfbFBKSHV1eVgtSktuTkFZeUpHM1NXQWNTRlRGT1V6YzBvNk5pZi1aSFV3dkIwTmhrX1EzU1pFQnVlNkE3UXdteVphT2FGMnVfYkhEejVsd2pPZ1Y2bS1IN1pXOG5UODVoaGtxN0xQT1ZQ?oc=5",
-   "summary": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution TradingView",
-   "published": 1796420913,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796483458,
-   "id": "7be1199b6e918688",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "25380e38ed2f8561": {
    "title": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
@@ -38656,7 +38489,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -38766,7 +38599,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dbcea11b917f9092": {
    "title": "Ethereum Foundation Puts Quantum and AI Defenses First",
@@ -40568,7 +40401,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -42898,7 +42731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "de24e4daac8f5aa7": {
    "title": "Bitcoin Eyes $47K After A Sharp Recovery - Cointribune",
@@ -42977,7 +42810,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b037970e6267be44": {
    "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
@@ -43087,7 +42920,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6ead338451474891": {
    "title": "Bitcoin and Altcoins: Market Overview (December 6, 2026) - Koin Bülteni",
@@ -43311,7 +43144,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -43420,7 +43253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "d7110d9ba43290b4": {
    "title": "ROUTER to USD Price today: Live rate ArcRouter in US Dollar (Rank: #11710) - Holder.io",
@@ -43678,7 +43511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2ae9fff5812020a9": {
    "title": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - TradingView",
@@ -44788,7 +44621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "2e00b6d8a7e05897": {
    "title": "Four Cardano Treasury Proposals Fall Short of 67% DRep Threshold - www.tokenpost.com",
@@ -44881,7 +44714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "19850d663fc43ea7": {
    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes - Yahoo Finance",
@@ -44916,6 +44749,196 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "8da571c9cdf29152": {
+   "title": "Michael Saylor outlines Bitcoin's quantum security strategy as price slides below $42,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0VJd2tRb2RJMmRBa09rRnBIN1oxRGpIUElNbXowSXVJdkhaOGNoczRteEZZTUhHR0pZUGxrZWpOVnBLazdKdDA3U2hGOVBLdGFNZ2hDb001RS1ZczdBTzJyakZhZVNqa1hJYThSem5KNHNzOWZOUW5HSHlWalFPSVRjYVlaaGw0RnVrQ1REb3RpeEhLSS1aYkh4aDc0TG1jWVBjM1ZwOTVpM3R3YWZTR1M5UTRCYktWM1hFRDVxWnBCOEJid0FtejFzY3hFQlNEclBRdzR2NDBsOHBYZFdjbUxseHI2VnE3?oc=5",
+   "summary": "Michael Saylor outlines Bitcoin's quantum security strategy as price slides below $42,000 TradingView",
+   "published": 1796586219,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "8da571c9cdf29152",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "28f2fbdbd77dec41": {
+   "title": "Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a \"Demand Shortage\" - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2S0oxT2ZNclRjdS1fY2I3cElXWmtRSkRCcFhFYUxsbjlYdllXNzF0dXVXQ0RVamZ0MTFXMnBHWGpsLWVleDUzMVBsWW1FOFZEOThlY1ZZMml6N2FsZ2pwYWl5M2JlbjhfdFFLNzJXSXRncTFjNlE?oc=5",
+   "summary": "Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a \"Demand Shortage\" BigGo Finance",
+   "published": 1796592300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "28f2fbdbd77dec41",
+   "score": -0.918,
+   "words": [
+    "down",
+    "selloff"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3e1c8366ff38d2d": {
+   "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXp1SVBXSGVmcXJyakVIazNBUEVHRFRpaElPb195ZXAxSTRneWI5MDhVdXNoakVEQThGYUx1OW1hbWUwYXJUbVZoMjVyZDA1MzBTWEowbUF0UzBPMzdmLVFVZXdmaWxMYW9MWTVZajhlUTRjaGVobXlXX0R6cF9ydHpET2t3SkF5YlHSAY8BQVVfeXFMTVV4aW5sYnRraEVIZzE0cnBBU01Xb25GcXVoRzZCU1MyUzBXRmw0dFE5WjdQT2pfVGUtTlU1UWlnd1ctNkw0dXVaZG1Mb2ViVlI2b0JxTmhMWVU2TzFhUkZucERzaGV3QzVFMUMxeklOVW10UjhHWVpGdElJTVlIYnpobW1JbXRHdERQUzlicXc?oc=5",
+   "summary": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds U.Today",
+   "published": 1796581580,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "d3e1c8366ff38d2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "038edb3821cb9a6f": {
+   "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rWGdaaUIwUXhrYV9ST01GQ1R4TDlITGYwVFpaaVpYMS1yUkhfQXE2UmtkVHV3OEpoVk1Ndm8wd2RmR2JlaUsyNDE3R05tVjlWcUJzSjJvSTRabWlxT1hwSkZn?oc=5",
+   "summary": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 Bleap",
+   "published": 1796522280,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "038edb3821cb9a6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13eb83854b81e169": {
+   "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdGlReC1rWEtGWm1lYjdGODYzb0xoQ2J2ZE12eW1XZE1PWGxuT21aRkZNZG9ubkk0QWpVcE1WQVdlXzJia3hSTTFPMVN1eUNINlptZURWWmhxRzBu?oc=5",
+   "summary": "Ripple Price Today, Historical Data & Market Cap Bleap",
+   "published": 1796585400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "13eb83854b81e169",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4043fdf9f6f580c7": {
+   "title": "MarsCoin Price Today, Historical Data & Market Cap - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QeDViRXhfN1BwVjBSZUMyMnRvSFVPZFREV1FPVDhJZlZsUExjSkJBSEZZTEZ3UzRiM0ltSXJLcWF2OHV1b3llX1NNTjNxVnd6TlU5RUVmWFRWb0hJeWlWSHNkNA?oc=5",
+   "summary": "MarsCoin Price Today, Historical Data & Market Cap Bleap",
+   "published": 1796545080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "4043fdf9f6f580c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b9d5e10caf74a2f9": {
+   "title": "Can Cardano and Stellar End the Year on a High? How ADA and XLM Have Traded Every December Since 2017 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONl92UEhSb0ZlUlhPemdvb0ZCM0h0bjlSRFZ2ODFPZDFvcE1DOWI5NmZyWm5ydE91djQtUlhrY083X2NQVUFfQ0gwbHQtam5aSzRXVTlhdEVIWjVZMkV6NlZNY00xbjFuTTNrcWJrWkVPUVNodThQYjJjVC1QWWowTFJMN2NNS3VnOTJ6RzFxZU1aelZMVE03LTJjUFhvYXZPMkhnR0dreWpNbjhVRGloQXpRSHp5eHRncEJJOVRsQ0I1YkZRSmdJeERHc1RUYnVpUk84R01uOU5KQmRjRll4ZGF4UHYtWGtwbGdzTmRvV3c?oc=5",
+   "summary": "Can Cardano and Stellar End the Year on a High? How ADA and XLM Have Traded Every December Since 2017 24/7 Wall St.",
+   "published": 1796593260,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796593855,
+   "id": "b9d5e10caf74a2f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be253fb3e3fc9e5e": {
+   "title": "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+   "summary": "Futures Due With Nvidia In Focus. All-Night Trading Begins. Investor's Business Daily",
+   "published": 1796583840,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796593855,
+   "id": "be253fb3e3fc9e5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd4502a20dd2baeb": {
+   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVUQtUjlGaGJKXzJMZ25vMERNdEwtSVA3SW1iY2dseXZrOC1IUFR1dk42SlBIUVhYcUNPbWNiV1dVcDAyaVFtN2FqUnRnSW0zNGlRX2RrOGFId0xSZDZyVm15Z1NLZVlMQXU4NFY3T1duX1pFenpwbEtWYy1wd1FtNXd3VFRtNnpSRzNfenJaZjI1cHBVUHNmbnUzNldTd2JKNHFPdVF0TFBlWWhnUGNydGMydkJGVUt4dGZvR1VCdkNZTnpLeWZBcjhXSVNXZ0JVSS11TVE4bWF1UHNLVFlVeVctcFJIUWVIT0MxUnZ2UHV0ZFExTTJoUW96NEtUaXRjb3BJ?oc=5",
+   "summary": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. The Globe and Mail",
+   "published": 1796589299,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796593855,
+   "id": "cd4502a20dd2baeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "98e8215e68b6336a": {
+   "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb09YZ2t2VEpWaXhyRVVjeHdwbDZfcTZ3b0dJVUpjeTFtWTlxSWxkOEZBR2xQNzFIV1lDVGl4V1ZXSjVoT3g3VlB5czdLRk00ZDNvOHpKdlZvZE9KUEc4YmpCTFJlcXVjTEIyMTR0U3FLaWFSRGpOSXphbjUtNV9lTk0zUmxxb25CaU5mYTVR?oc=5",
+   "summary": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike Forex Factory",
+   "published": 1796587080,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796593855,
+   "id": "98e8215e68b6336a",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
