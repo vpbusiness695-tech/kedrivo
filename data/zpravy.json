@@ -38,46 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "454c4dc1eaad966b": {
-   "title": "Important Ripple News and Critical XRP Price Updates: December 4 - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGxJY1VKdFNvNTA4aTR5V3NjblM3RFlYTWZvNkViS1Q5QVQ5X2VqTlkyenExMVRaWmxsTk9wczFBQ29nbVBXczUzNTMzSW5yUWhBQmhVSjdwV21hUGgtdkdPblZib2xxb0tHNFdBWEE1YXFGM0JDVjdWSDN1b1FvYlRYU09oWUZOc3J5dmQxQUZlZkE?oc=5",
-   "summary": "Important Ripple News and Critical XRP Price Updates: December 4 CryptoPotato",
-   "published": 1796377020,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796377858,
-   "id": "454c4dc1eaad966b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3804121af2dd9229": {
-   "title": "XRP at 84 Cents: A $13 Call, a Failed Upgrade and a Skeptical Army - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NY3JKX0J5XzJQNjVFVEFvMmNGbk5EQy1Za2U4SjZsSkMzQTcyMklhY1hhcEZjR0o2MFRLMC0zOVdPUV9QZFptSHlIc1ZkWjZnejBEb1hiUl9FdE5WOEc1Nm5oY3NQU3I5aTFJYzBqR0gxRzQ3OEE?oc=5",
-   "summary": "XRP at 84 Cents: A $13 Call, a Failed Upgrade and a Skeptical Army BigGo Finance",
-   "published": 1796376900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796377858,
-   "id": "3804121af2dd9229",
-   "score": -0.397,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c52e33ff0f63e7a": {
    "title": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
    "link": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal/",
@@ -227,27 +187,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "88a312c2fc54d580": {
-   "title": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlQyZnBQdENUNFliRlRIMDhTM0lvRTVhT05yQ3o4ZWpiWS1RSUxzRzMtVXJsYzJGbkwyMzhzcWNmR1RueVkydXI0VTZjaXpMLWVNMFVoVmNFOUJMcWpkajhjWDFtWGRfc3d5STF0cGxzTHdMOHFLTHFNWi1IQmdudEFveEN3Q2o1RUlQbmRkX1VrSldGYUZpZ1BKZDZxbzBpZTNwd0FUSQ?oc=5",
-   "summary": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price? Yahoo Finance",
-   "published": 1796377003,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796379060,
-   "id": "88a312c2fc54d580",
-   "score": -0.929,
-   "words": [
-    "stolen"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c4fb3f50000fbef3": {
    "title": "Solana co-founder Anatoly Yakovenko says Bitcoin is stalling on quantum security - Crypto Briefing",
@@ -495,46 +434,6 @@
    "big": false,
    "cluster_size": 24
   },
-  "9dc244e482e085dc": {
-   "title": "Dogecoin longs took $7.8 million of $8.6 millio... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTgtMnVLSE5NaUlGT3VLNTI4eXZoTXJQYVdkbTg1d0Z5X1hUNmFuMWJsYnc3dE9WOUNZWFRlc29ZZTJUbnUxOE1QRHZHbTk4TFhsT2hET3BIMC1YMHNEdkpjT3dzdlFUNVpGWGt6VkxPSDRsZERENExYY0duQmhEUkpUTm43QjM3RGRlLXU2bXFUazAwQXVUWnc1dnpBTGdrSnJfdU9MTQ?oc=5",
-   "summary": "Dogecoin longs took $7.8 million of $8.6 millio... Pluang",
-   "published": 1796377209,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "9dc244e482e085dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7f773e0f4c5ca13c": {
-   "title": "DOGE long liquidations totaled about $7.8 milli... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTVp2ZFhUTjFxLVFhOW9VOEx6S3A0UGZyTkZHcTlmUEpyZFpvcDFETDVZTVJGNUlCRnBoZjhJNUxxNUgxZkJzMUpTWmRhWGJkTGZtbXRRNUFDTUozYVFSTExlWmFQc0djbWdDamVTRlNDd2p5UWExVDNTRVA3el90TFd0ajdpY0JrT29DX0RoYWZlM1B3bU1QZQ?oc=5",
-   "summary": "DOGE long liquidations totaled about $7.8 milli... Pluang",
-   "published": 1796377209,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "7f773e0f4c5ca13c",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e4c6fd86a3f39aab": {
    "title": "Thailand Crypto Scam Crackdown Freezes $6.8 Million - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjBJOUxnZkJuRXQ3NmZNdWpVdEczcGZzZVlkSGxTby1QRGNuSlBFcmNPNmo3VW1fNTRmWUtaQlktcEVsd2g5SUkyNHcwRTVvdUJnMFBjaS1rcTVxVUhTRHNMelJuS2JYcGNqdHViSkxZeGN2X18xaFBtZlBMemlpOXlwU3UtR3gzbWNfdA?oc=5",
@@ -738,23 +637,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a38781a115079cfc": {
-   "title": "Binance Red Packet Codes November 2026: 96 Daily Reward Codes - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42RE81WWdaMXFMcy1XOTVucVdUQVA0R1I5NkZIRjZpcExiMXZPdXJUclVEUzJCNjV0dmFtbGQzeVVLaE42Wk9CYzF3OVpxTVAwUTNkRGFlZmk1aFcxM2xzdXF2aUw2Wm1RX3EwOWZ4am1vWlFwWnNF?oc=5",
-   "summary": "Binance Red Packet Codes November 2026: 96 Daily Reward Codes CoinGabbar",
-   "published": 1796376775,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796380277,
-   "id": "a38781a115079cfc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1356,23 +1238,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "175c173f743f8964": {
-   "title": "Is Nvidia Still a Millionaire-Maker Stock? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQnhNOUVSTnBfdXJCMV9Qdmo4YVNxX2tMX0NxTXJidml6V3VKaTBmaE5PUVN5Y3I1aXBzbGVLT1Rrd2tDM2FkT2lram1fWU5YZzZ4TGxPakYxY29zUHByM0dGb0w4LWNhbVJzT2dldGVwdl9iX1dOaEZDQnV1dzNLREhZZTFaOFpJa1F3d1FKbS1pQ1ptRHVRRWtOMHBPSGEwNjN3bl9abXVzV09WZy1ZS1RrUFNqWVBCVEZFZVpHRDVXRkhP?oc=5",
-   "summary": "Is Nvidia Still a Millionaire-Maker Stock? The Globe and Mail",
-   "published": 1796376762,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796382659,
-   "id": "175c173f743f8964",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "4fb4d48a2eab7bd2": {
    "title": "Top CD rates Friday, Dec. 4, 2026: Lock in up to up to 5.15% - Fortune",
@@ -15823,26 +15688,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "11182cafa2e56997": {
-   "title": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQk4yN1lYSXZNTkx1QmxfNlRpTFA4Y2ZvdHIyZy0xMlZzVDZ2cDJhNHEyYm1QYWd1MFNvTmNsWEd4Q0owSlRQRlZnbWR3aUpkbF8xdW13?oc=5",
-   "summary": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796376911,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796418660,
-   "id": "11182cafa2e56997",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "4deac0e224bd4029": {
    "title": "BNB struggles while oversold conditions and prevailing sellers cap any recovery attempts - Traders Union",
@@ -31592,7 +31437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -32258,7 +32103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0e7301de55bfceae": {
    "title": "Dogecoin rose 4.41% in one hour to $0.04406, wh... - Pluang",
@@ -38254,7 +38099,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "06f0c4c07b205bc2": {
    "title": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels - The Market Periodical",
@@ -38992,7 +38837,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e967f8bef5465760": {
    "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
@@ -40086,7 +39931,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2f45677669705f49": {
    "title": "Convert 0.01 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
@@ -42145,7 +41990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "02f65cb25c11378c": {
    "title": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -42773,7 +42618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "90b248d530ae34a7": {
    "title": "Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing",
@@ -44132,7 +43977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "09deeada6087058b": {
    "title": "ASX eyes record as Wall Street whacked by AI jitters - AFR",
@@ -45331,7 +45176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
@@ -47011,7 +46856,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66bbeab3d5519fa2": {
    "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
@@ -47967,7 +47812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b123c25495fecbfd": {
    "title": "XRP price at Dec 6, 2026 at 4am EST Prediction Market - Robinhood",
@@ -49176,6 +49021,178 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "6189ce1d2eb09513": {
+   "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
+   "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
+   "summary": "Three addresses received 3,500 BTC from BitGo, according to Lookonchain. Their transaction histories offer a closer look at whether the $152.5 million movement represents fresh buying.",
+   "published": 1796549442,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "6189ce1d2eb09513",
+   "score": -0.38,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca7d7d575a06497b": {
+   "title": "Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXY2TjZzMWJwTUxSV2hIbUU4d3FmUElybm5mQWp5Mm5hU2VEVzR0TG5LWmF0bk1maHV2N2tPUzBlOUlYb2FpS1o4M2UwUWVJam91ZGlPNnV4aE9WeEJLWW5WVDZBQ0tISE12RThGdWhHeDEzWW9BNUFoS0h6N1lmUUprU2xZejY0UjlYX2d3Y0t6WnlIWkxnUlBRcld3dU5temVJUUl2OV9Ja1VpdTBYczhB?oc=5",
+   "summary": "Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure Bitcoin Foundation",
+   "published": 1796549416,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "ca7d7d575a06497b",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c04cf5a8d44dd11": {
+   "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
+   "summary": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? BeInCrypto",
+   "published": 1796536889,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "8c04cf5a8d44dd11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b1fc076161651c32": {
+   "title": "Ethereum Staking Inflows Climb as ETH Price Slides 2.9%: Guest Post by ItsBitcoinWorld - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kRkVrQUIyd3ZBbXV4cDllWjE5b181eVNKRERJcHRmeEliY2tTQzlmQVpmd05RMUZkRGtSTHo0bUQyc0otVXFmakUzUXdBZDQxaTNsaEdDTXZ6RnRhMHgxcko4RjhZa2F4MncxTGl0WHIyOTg5aE5lNFBrdjNQQQ?oc=5",
+   "summary": "Ethereum Staking Inflows Climb as ETH Price Slides 2.9%: Guest Post by ItsBitcoinWorld CoinMarketCap",
+   "published": 1796533283,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "b1fc076161651c32",
+   "score": 0.291,
+   "words": [
+    "inflows",
+    "slides"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14a36d202dec9685": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BNXk3d1d6cTFvMnpQekE4Vmh2YS16bTNkX1k5YnVleHpKNDExNmZtR19ROTJrWXFubVFtbFN2b2R1QjN1bXhxaGZnTU5OM0h3R3d2M3FR?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796545326,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "14a36d202dec9685",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "16586bfc76e6c9ac": {
+   "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zeERuMGRxUkY3OHBRMTRRQzBmN1MwLWN3UTd1Tm8zQW5mZWRTUGt5SUJOckdMUTBvdExIWWxOOGdVcDJRUWlYcVZwNXdFOS15SXIyZEJWdTVNUVE?oc=5",
+   "summary": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796511540,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "16586bfc76e6c9ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "63bbef5058e94b80": {
+   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM0tSTFRqcVdMZHk0Qmk5M3o0RUVqbFlZYUhBQkRoakhRNVo2SFNHZnB5TTRKUm9tdGlGclBaVGNqblVWSjh4OGlhYkEwUU1RRWtUc0lGWG4?oc=5",
+   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796480820,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796550014,
+   "id": "63bbef5058e94b80",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "ffc4a4d76d96b493": {
+   "title": "New challenges: From AI to cryptocurrencies - Macau Business",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lNmlwZ0lhVjAzQUVubVo1bWY4ZThoZVY5Q3g5WjRmSGxKNWRKNFBsTkh4Z0FNN2I4NTFKZ3lZT0I5WU1rWTNyaGxpUFZTdnVhR29DWDhWOXNibUxyZnVyTWxCOThzZWQwaGxZNGhCZ2V4Um9TNWlHYQ?oc=5",
+   "summary": "New challenges: From AI to cryptocurrencies Macau Business",
+   "published": 1796527990,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796550014,
+   "id": "ffc4a4d76d96b493",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5ab62077074581c": {
+   "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
+   "summary": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD Bitcoin News",
+   "published": 1796549680,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796550014,
+   "id": "b5ab62077074581c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
