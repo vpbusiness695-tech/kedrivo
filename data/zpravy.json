@@ -1,22 +1,5 @@
 {
  "articles": {
-  "fdf22b1e011184fb": {
-   "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
-   "summary": "For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
-   "published": 1796383560,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796383874,
-   "id": "fdf22b1e011184fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d787c9296bef8603": {
    "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
@@ -111,25 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "74ffc90b7ef9d3e3": {
-   "title": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0xQYmJaQUJlWHBKaFRZa1VUUjN1TEdRRzlNM3JWZUw2S2kwS2FCeHBGUG94c1NxeGQzTjZScjBQb0ZjTnYyS1I1bWc2Nko2bzRyY2R3d3A5MGNGb2lISDBNa0stb3llbXlWYnVfTDEwdGVUc3V2dWZRdzdJNG9HbTR5d1lFdEdtX3ZQNG9uTEZqa3dUZklZcUVJSzBtOGpnNjEzWFZtRGs2THE2Y1dHYWN30gG3AUFVX3lxTE1OempTc01WUUhXTnZtaDg3ZTFtWjVCcm10QlVWMXp5LWRiN0lKdjhLWlFBSWZOS0gwVzZPZDd1LVBKN1B1VGpyUHRBN2s3b3N1QTNwV1FGa1gxMjFqdFN0R3hYZUl5cGNyZURucVBHZEVVZ2d5XzhoNjJfOUVQdjNDYVd5ZVl2MVl1OUcydmNNNEN1dzVwWjlYblNKWlZkRVk2ejZyT3dFSUY3RVJPYUNxbjl1R0o4VQ?oc=5",
-   "summary": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report Coinpedia",
-   "published": 1796383562,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796385056,
-   "id": "74ffc90b7ef9d3e3",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "94bef484f8ef9622": {
    "title": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk",
@@ -287,27 +251,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "9ca45782551d80f3": {
-   "title": "Dogecoin Holds Above Nov. 21 Low After $7.48 Million Liquidations - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81bG1XVk90bVNQQXowYW05VmVnQm5NSUV5WEFZRUxDVTk0TTJnbXJEaHdObzdFUUt3bmlXYUhPUjJwSHRVVkJKcDFVeVk3ZEZNUHd5aFc5bklkQQ?oc=5",
-   "summary": "Dogecoin Holds Above Nov. 21 Low After $7.48 Million Liquidations www.tokenpost.com",
-   "published": 1796383729,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796386257,
-   "id": "9ca45782551d80f3",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "49e8d54cccd8ee4f": {
@@ -844,25 +787,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fd81bcd88113877b": {
-   "title": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0xQYmJaQUJlWHBKaFRZa1VUUjN1TEdRRzlNM3JWZUw2S2kwS2FCeHBGUG94c1NxeGQzTjZScjBQb0ZjTnYyS1I1bWc2Nko2bzRyY2R3d3A5MGNGb2lISDBNa0stb3llbXlWYnVfTDEwdGVUc3V2dWZRdzdJNG9HbTR5d1lFdEdtX3ZQNG9uTEZqa3dUZklZcUVJSzBtOGpnNjEzWFZtRGs2THE2Y1dHYWN3?oc=5",
-   "summary": "Nvidia Stock Premarket Today: NVDA Falls 4% On OpenAI Revenue Stall Report Coinpedia",
-   "published": 1796383562,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796388059,
-   "id": "fd81bcd88113877b",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a0e3d15803ae2358": {
    "title": "Lynx Equity maintains Nvidia stock price target at $135 amid 2028 revenue concerns - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0N0ZHJ3UUNKSXVKQWxfNkNlczRWNlN6UzJBUjdreU1rUkRGUWxGYkEweEgwMW5XX1c3cUVtQlhNZDlCSU9zcVVSY3dTSEl4Q29MVEpxTU5rd2RjQy04dFdhN3FnNHFDQzdJSi1ZOXlXMzRZWXpWbko1SG9ZOTNfbzVXTHlKMXpYUEdhRnpmekpJVGQ5eHNyQlF0N0l0dGNpcW83VUNWSDdzdUMwbDQ0ZFBDaThJREJLSHJrdUdBZ2hLaTJDZHVOS2ZnME55ajRjTm00WlAyc0w?oc=5",
@@ -1043,23 +967,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bebb23846933cd84": {
-   "title": "Virtune AB (Publ) (\"Virtune”) has completed the quarterly rebalancing for December 2026 of its Virtune Crypto Altcoin Index ETP - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQjRUdmpoLUt5UVFRNVQ4dFFBTUR1SDNRMnp0SU1zS05pQnlrcXZWNXNKZl9TdkFQTnBHOGMxT0JYVXZsUFAyZmkwa3A2RXlrREFVWkVaVVlJTEl5N1FESm1HNC1HUHFZNktLUEQ3WFBweE8tM1Y0VkRJUDdOOFdjUGRoYm51QndHYTllMHdsWndiUG8yMkR6aXZONW4weGdCcnAyazBvdjdENTBwX0RpOUdTS0hqeW8zWDhSVGlDV1ZXeGxxeUxLRl9ETHpBQmxiOXhfY1NLck4teHZUcnNJSV9KY2RYLTFFMEEtcGZJRnc3Y2JPaFdzX2RyWktWcl9iQTFpMkIyYzZDQmd0TlVPTE5XODJ2NHlOVWVRVk54RGjSAaYCQVVfeXFMUEV3cXBSTkRaY0QzYjRiWnNDNFJUeWhTOVJGejFGTXh6UkRrR3dwaUk2em54TFBqdnlhR3MtSnM1TnhrZURPZ1kwM1pyZVo5cFRFUVBPbHQ1Y2hpb0dhSWNGaFlydlllNlpuc2M3QnE5THhKVjJtdkNsYjJEcVJmS2Q3UGFET3hEZWhIdk9DZmVTQXIxZ05lUU5ld0NUZndxbHRQbktQenRTMUc1Vl9WX2ZoaDZ4V091N3pKdjVrclZoeUhueDkyQnc4RUJyUVJRZzNCcUFkX3JJSVJudUk1ZWJXeDJqeUE3MlpyalF1YWN2U2FoODRBYmQzamxVN1luWlk1UDFzdDZpbjdfMWpUd282UFdtZTlyQmh0bzRqTU5qQWNBWTJR?oc=5",
-   "summary": "Virtune AB (Publ) (\"Virtune”) has completed the quarterly rebalancing for December 2026 of its Virtune Crypto Altcoin Index ETP The Manila Times",
-   "published": 1796383340,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "bebb23846933cd84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2eec4a7f3a3701f2": {
    "title": "What a Threatened DOJ Probe of Jensen Huang Could Mean for Nvidia Stock - 24/7 Wall St.",
@@ -1619,23 +1526,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c1c30f491cda9140": {
-   "title": "Virtune AB (Publ) (\"Virtune”) has completed the quarterly rebalancing for December 2026 of its Virtune Crypto Altcoin Index ETP - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRXdxcFJORFpjRDNiNGJac0M0UlR5aFM5UkZ6MUZNeHpSRGtHd3BpSTZ6bnhMUGp2eWFHcy1KczVOeGtlRE9nWTAzWnJlWjlwVEVRUE9sdDVjaGlvR2FJY0ZoWXJ2WWU2Wm5zYzdCcTlMeEpWMm12Q2xiMkRxUmZLZDdQYURPeERlaEh2T0NmZVNBcjFnTmVRTmV3Q1Rmd3FsdFBuS1B6dFMxRzVWX1ZfZmhoNnhXT3U3ekp2NWtyVmh5SG54OTJCdzhFQnJRUlFnM0JxQWRfcklJUm51STVlYld4Mmp5QTcyWnJqUXVhY3ZTYWg4NEFiZDNqbFU3WW5aWTVQMXN0NmluN18xalR3bzZQV21lOXJCaHRvNGpNTmpBY0FZMlHSAaYCQVVfeXFMUEV3cXBSTkRaY0QzYjRiWnNDNFJUeWhTOVJGejFGTXh6UkRrR3dwaUk2em54TFBqdnlhR3MtSnM1TnhrZURPZ1kwM1pyZVo5cFRFUVBPbHQ1Y2hpb0dhSWNGaFlydlllNlpuc2M3QnE5THhKVjJtdkNsYjJEcVJmS2Q3UGFET3hEZWhIdk9DZmVTQXIxZ05lUU5ld0NUZndxbHRQbktQenRTMUc1Vl9WX2ZoaDZ4V091N3pKdjVrclZoeUhueDkyQnc4RUJyUVJRZzNCcUFkX3JJSVJudUk1ZWJXeDJqeUE3MlpyalF1YWN2U2FoODRBYmQzamxVN1luWlk1UDFzdDZpbjdfMWpUd282UFdtZTlyQmh0bzRqTU5qQWNBWTJR?oc=5",
-   "summary": "Virtune AB (Publ) (\"Virtune”) has completed the quarterly rebalancing for December 2026 of its Virtune Crypto Altcoin Index ETP The Manila Times",
-   "published": 1796383340,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "c1c30f491cda9140",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d83315bbb6c68916": {
    "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years? - 24/7 Wall St.",
@@ -4868,25 +4758,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e6bdc7d6c8574d8": {
-   "title": "An analyst says Ripple has released about 300 m... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWdWMW1HLXFManFuRzNoWjhlRUNTTHpNOGxrTkpFT0k1eEpsRl9fNEtLTldzLUthU3Q1VzE4TzZoV2ZLc2pnR09RcFN6TGdpVnRvc3hteTVYdVZURFRVMGZtRnVyRlZyRUp3ZjE4ZGgxeVBMZzRFX2FSUjBZMnhqaUVTaWlHaS1Wd3ZLSQ?oc=5",
-   "summary": "An analyst says Ripple has released about 300 m... Pluang",
-   "published": 1796383711,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796397656,
-   "id": "1e6bdc7d6c8574d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9c2e06ea27dbaecc": {
    "title": "Freedom Holding Corp Tokenized bStocks Price Today | Live FRHCB Price, Chart & Market Data - Binance",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZ3F6Y0ZMRXlYV2ExYWxEOV9qSWdWLW5fMG83VnVKZ1kyV2pzRV9SNV8zV0tERWl1UUMtMkRyQ29adHJld29pdU8yNHJnREZXRUQwQTBuSDF4NzA3MTBWTjR3Tk9zbGJrc1JnSE5OZUc5ZmJaOUNHb0JnQWRINEE?oc=5",
@@ -5063,25 +4934,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "73a0b686d4a6290c": {
-   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUdkMnp3UWk0MG01YkVDektKVlNxeklZclFkRWg0dG5fbnc4OTNuMjRzTk5VQ1JINC1WaTRzX19NbWVmRm5oSm14bmJiODE3Y3d0MUVubU9oY1F6NWhFQlBsRllTVkdKVTZqSm9wS3doYWt3X2pmS2h3NUhfcGV1YTBHcTVmMGNQNUx5bllpU2NYaHRjZ2NOc09ZX1NBVTFFS0VnVWdPd1VaNXZieGs1V3g2WXpoWjJ0OEhXNmQ2V2JCYk9xQmF3YmtjSmp0SDV0OS11akZScDNDZ3c2QTRHR3JQUE1uSjZzNk90cEcwNmEtY1lNamJBRHpHRTd6YVM5dkhmZ1ZNRGg?oc=5",
-   "summary": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin. The Globe and Mail",
-   "published": 1796383679,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796397656,
-   "id": "73a0b686d4a6290c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d51821e5e9d44f7d": {
    "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
@@ -7889,25 +7741,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 33
-  },
-  "cf2cddf2ced83a9e": {
-   "title": "Ripple Makes XRP Quantum-Resistance Top Priority for 2027 - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXJyYXlUSUxKNVdfLUpnbE11UVJ3aUhWVG9EeXFEdTNjR0ZfS3UwNGtKY29BWlpLRklzaTFEYWRfZXplZlhXa0ZNV1EzRk5hdjJmMFJnUkxnTEx6VTJXQVpPeFNkdDgxeU1tTTFjdWM5Nmd2TE9lR1BlSXYtTENNcVhKbVM2Mk9KQVhTcmxlOFNsbGFiY3N1S0t3?oc=5",
-   "summary": "Ripple Makes XRP Quantum-Resistance Top Priority for 2027 CoinCodex",
-   "published": 1796383620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796404261,
-   "id": "cf2cddf2ced83a9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fd89b2154b3b22d7": {
    "title": "XRP Slips to $0.82 as Quantum Fears Push Ripple to Move Its Security Upgrade to 2027 - TipRanks",
@@ -11153,25 +10986,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "6ec389298e2dd6d7": {
-   "title": "BlackRock research found XRP Ledger’s average f... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSHhCdGR2Uk95Y2hFbWV2NEZzdTJlTVRUeDJYMU5GWHBuaEJfdVZlVklfcmViaHVYRnVhRG1fcWx0eUp2Q1FtUF9nWkxGWnlXQnc1Wi1yTUo1WV9keW5Td0trSzY0QUV4TWdIeVcwN0tfS1Nlc1lYbzFrNTNXN2VySkhiSUZCZTNJT3c?oc=5",
-   "summary": "BlackRock research found XRP Ledger’s average f... Pluang",
-   "published": 1796383465,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796412625,
-   "id": "6ec389298e2dd6d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "27d5cb337d6152c2": {
    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
@@ -25793,7 +25607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "753956aab464cfbe": {
    "title": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina - Cryptonews.net",
@@ -34812,7 +34626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9ed2ddbf2dd58d75": {
    "title": "What Could $10,000 in Ethereum Be Worth by 2036? - 24/7 Wall St.",
@@ -35194,7 +35008,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "260958ee7eea2e11": {
    "title": "Uncertainty surrounding the Fed's interest rate policy. - Vietnam.vn",
@@ -35341,7 +35155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6323c8ecf8699350": {
    "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - The Motley Fool",
@@ -35377,7 +35191,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e6120a0e7720fa24": {
    "title": "3 Large Cap Growth Stocks for a Fed Pivot Watchlist - Yahoo Finance",
@@ -35626,7 +35440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9dca4fce508766a9": {
    "title": "Yen risks further slide after U.S.-Japan talks as jobs data looms - The Japan Times",
@@ -35799,7 +35613,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7f13c7cf63413894": {
    "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Yahoo Finance",
@@ -35816,7 +35630,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "efbbb6f74e6a8a65": {
    "title": "Nvidia Stock Price Prediction: Can NVDA Return to $200 in 2027? - Coinpaper",
@@ -36950,7 +36764,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9ee7c6d8063fb6f7": {
    "title": "US payrolls fall by 6,000 as Fed rate decision nears - JournalArta",
@@ -37102,7 +36916,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0560156f67697203": {
    "title": "Gold gains 3.8% in a week as Fed signals next week hold key to sustained rebound - 联合早报",
@@ -40228,7 +40042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4a117ff55c54fa05": {
    "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? - Yahoo Finance",
@@ -44213,7 +44027,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ab2f8789db0c1cc8": {
    "title": "DUHP: Interest Rate Resilience Without Sacrificing AI Exposure - Seeking Alpha",
@@ -44441,7 +44255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9e3c9f9c001f5c3e": {
    "title": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support - Blockchain News",
@@ -47957,7 +47771,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2afea5602e6157c6": {
    "title": "Nvidia Co-Founder Curtis Priem Sold Out by 2006. His Stake Would Be Worth About $200 Billion Today - BigGo Finance",
@@ -47975,6 +47789,174 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a7f7947fb0e975dd": {
+   "title": "Musk Voices Support for Bitcoin Five Times in One Week, Likes Analysis Calling It \"Extremely Safe\" - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySjFJemlITE9tSEs0ZEVjcUZfVnZUUERLeW9ZU0tHQzRkbkxqSFVHUUxnYjNUSXpDTTdwN0Fxb1lPREN2dkdQWF80cWstTWhyU2lBSTRPSHdRbW00VnRGQTQyNUtmcjNBZmRIczltSGhsVkVEX3c?oc=5",
+   "summary": "Musk Voices Support for Bitcoin Five Times in One Week, Likes Analysis Calling It \"Extremely Safe\" BigGo Finance",
+   "published": 1796555100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796556623,
+   "id": "a7f7947fb0e975dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1aa7d3a7b8e411d": {
+   "title": "Solana Open Interest Climbs 8.16% With Highest Funding Rate - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04cUdDQ2EwbkI1TW55M3RGc2RYMlZNTkFQdG5hYkthcFNQQWJrSWdFYXV5UnFoa21zTDVUclBYaWFTZ2hTMnNGSTd6ZEhxeFNOVVlKUEl6ZUw0QQ?oc=5",
+   "summary": "Solana Open Interest Climbs 8.16% With Highest Funding Rate www.tokenpost.com",
+   "published": 1796555203,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796556623,
+   "id": "b1aa7d3a7b8e411d",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0185053146a64a46": {
+   "title": "Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5td3hMQTdDWXFkeWN5VlFoZDlxbFlQc2JNeG9NSUJtTzdYSWYyelBwRE5jQUhkcFVsTjd0LWREUXROSmVtYktqMUYyYjU4TENDVXFFVHdzRW1yTDJuX3BUZzdNWHNrSlBJT1UxYkxUaWRXd0RrM2cwQUdKeUo?oc=5",
+   "summary": "Why Would Banks Choose XRP Over USDT or USDC? Coinpaper",
+   "published": 1796556129,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796556623,
+   "id": "0185053146a64a46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78760309ea24fcb8": {
+   "title": "Cardano Holders Have a New Reason to Be Bullish Despite the Crypto Crash - CaptainAltcoin",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVBjSHZkVzZuUWxheFFPWmhKZmExQmR0UWNEcC1ROEd5WjBhYV9GSjNpQ3NkOVAzWWNhUkNydE9zM25QYU9TWmZQN1R2QXNsRnZCTktEQzQ2dDVZMlFNZDhORmFwVGdBQ19NNFlKdV9laU9GS1dfSjIycXphYXdXSFNOcUI1NmNMX2tvdG1BWU96d1R5UC1IUlZScnFrSllmRVE?oc=5",
+   "summary": "Cardano Holders Have a New Reason to Be Bullish Despite the Crypto Crash CaptainAltcoin",
+   "published": 1796556364,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796556623,
+   "id": "78760309ea24fcb8",
+   "score": -0.635,
+   "words": [
+    "bullish",
+    "crash"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "43d6120f7cfc4fb5": {
+   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2R1bWpOaFdHZEhsRHlDS2tIQTM0QmdvN1hmNWxpdFpScVJMUEdDNklXN3V3WmJLaXMtSmxGbkNYT3NnTGlQV0lsbFJDVVhWVzdjelBKRFlNYkRPUE5DWXBZYV83M19HdjRTZnlfMGRBNGduMWpvSWEwYW0wT0s1bmJ6NTNmdHVtY3E2dmJxdUgzemhnMTVqc0gxWFNZaEUxNHlkbzRQUzFvQ1FsQl9Zdw?oc=5",
+   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? Nasdaq",
+   "published": 1796540280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796556623,
+   "id": "43d6120f7cfc4fb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "83cee6ed3084952d": {
+   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnp4SHlaN2RjY09vbzVrV3VXOGJySWlwdkhqeFpEVlFBR3pxVU95ZjBsSkt0bWh0dTF3ajlQc1AtU08yWV9jQVM0djJDdVVZYlBqUmhjT09WcDFOWms0NGFoVTRyVlFPb3dZeUFITEJLWks2ejdjbGNYUVpBaEN5YVlYRm1ybzE5V1JURE90M0V5YWRPVi1YcWp1ZVgyWHFYTzNBQjF2UEY?oc=5",
+   "summary": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? Nasdaq",
+   "published": 1796499480,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796556623,
+   "id": "83cee6ed3084952d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "888cce8a8c9d05a7": {
+   "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3pJR0oyZDFvTVhKb1ZOUm1ZU01nMjB4bTRWTkdJa3F6VU82VDVTamstY0steTJWc3lpbFEtNEhXNEFkSmI4V0tlaGFOOUtKLU5hYV9uZ1VGSVVMTmNBUjR4M3FGaTVrSHZQU1NHcm1fT2tFaE16WXhXS20xakxkVFhsSUxjM2MzVlQwOGl0Z1MtWWpwbFIwT3NWSDVXSmZENHFhZkJvNHQ5Y3R6d1pWa2ZFb0RyUXlUNDJGWUdzNUo1dE9ueDFLQ1BoalVScDFadGpv?oc=5",
+   "summary": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. The Motley Fool",
+   "published": 1796555702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796556623,
+   "id": "888cce8a8c9d05a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73f2cd690880f820": {
+   "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVFZnSEx4c21WLWxRX1RVLVpHekVoWDFEVGI1REMtdExWb0xvR0xURmtnc2U3eHViaUhUZWRLUktuU1Q5eE1OeWxDNjRUOFFGYVNkeTFMNTE5bGsyOW14RnU1dUZrS1ZzbGNGQUM1VVdLZkRzcnBnbnpyby1sUWpscG52SkdQQmozOW0wYmFuWmV4c0RLVW5HWmlYdXpXa05xNzY5a3plNmlRX2c2d0xoYV85ZzRjWVFVMmJlMFRhUnlSOWpyUmhvaGQ3WGYySFRpOXY5UmhHVjVFdEFLbGZj?oc=5",
+   "summary": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week Yahoo Finance",
+   "published": 1796555280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796556623,
+   "id": "73f2cd690880f820",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "41530079f3d31477": {
+   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWlvMWFTN0xwX3REUzJzeEdhWkJFeXdycWhfTkNPOGRnY2J4Tll3SmhaLVN6M1c5MHpHR3dBVElkXzc3YkM3OHVkTkh1VlR0QUFHMW9pWkFaWE9UcEdHUDBUSm8zYUFOcWp3SzJxanpmdW1jbktvNHRlS1Z1eHZrczVCRzFXM2lrcUNRYXZBUlpyRjVKY1Z1RWRsOGxQajNMcktRZmhfZ2JKaWROdUNsT1R3Ry1HMEp4?oc=5",
+   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do Nasdaq",
+   "published": 1796501940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796556623,
+   "id": "41530079f3d31477",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
