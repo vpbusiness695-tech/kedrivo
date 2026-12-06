@@ -1,58 +1,5 @@
 {
  "articles": {
-  "16a3fd395f1e02ab": {
-   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-   "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-   "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
-   "published": 1796380575,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796380859,
-   "id": "16a3fd395f1e02ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec453750baddbae5": {
-   "title": "Why is NVIDIA stock sliding today? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkJYZzh2UXJjTnRHVC1JbzF6c1BTaVVmRjJ1WE9LQUswZFhMTDlFLUQ5cFVqSFMwSHl3V01FSDdJN2IxUkZpbnpEY3F2NEpkNmttNzBhS2tPc3MyRzgtNkRxaFBNYVZKdjRoOXlSX1pfN0FLYnZwaVc3V0ZlSkVYOXBlVnhTS3FWeW1IUWJwRGV6bm84bzFJYmhTZw?oc=5",
-   "summary": "Why is NVIDIA stock sliding today? Investing.com",
-   "published": 1796380488,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796380859,
-   "id": "ec453750baddbae5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e028b67501b88a5": {
-   "title": "Grok AI Predicts Solana Reversal to $181 by 2027 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95MFpuVDlzM1JiX1RQdndCWWo0RDZtbWRucmVnSWNzc29pLUMzV3p2X3oxWUZOQXFKTy1Sbk45eGRHSldRWXFmNTFoeWhPekVvVUdQYmVNUHpoRDY1S09NTmVRRFJSZVpoamRoVmIxT2Vucmw3V0lKMw?oc=5",
-   "summary": "Grok AI Predicts Solana Reversal to $181 by 2027 Cryptonews",
-   "published": 1796380377,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796381461,
-   "id": "3e028b67501b88a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c5d2ea7dc058dff6": {
    "title": "Dunamu Co-Founder Steps Down as Korea Weighs 20% Cap - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU29QMll6M2N5amMtOWpDODJhWUZyMHJMMDZqQ0ZzdjJTQWgzc1JPVHI0Q2YxMTktRFhaQVBBRHZ6Wm8yVl9lZkJ3QUt0dUFkMnh4MzZSY0dsRV9LZjgyVVM2dWhwaDZpekFOcndfNUlCMFMxWEZjLXBqZVRSU0hlZ0VIRlA?oc=5",
@@ -160,25 +107,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "aa73d8ec8dfc5afa": {
-   "title": "Fed interest rate outlook set to test US stock market’s rebound - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUU2STloYXBKODdRMV9PeDNteUVMUGlyM0I0d0U3andkam55VmxkaEZwY3llaHc0a1ZVakUxMC03SFBlV0tWSzFmODY5VlNYc1dOYkhEZ2lSTXpuZ28yV1Q4bDVNbTFBSjdPamR6ODdiRXBQRjlsSE95S2IyX1ItQlRvazluaTN0NnFv?oc=5",
-   "summary": "Fed interest rate outlook set to test US stock market’s rebound SRN News",
-   "published": 1796380589,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382094,
-   "id": "aa73d8ec8dfc5afa",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "e026cc8f0a01385d": {
    "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes - Crypto Briefing",
@@ -1280,25 +1208,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1b0f7f81378c38a2": {
-   "title": "Bitcoin to USD (BTC/USD) Today | 1 BTC to USD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zbDNidXBabUlFTnozN2xVbVJiT2xYcHFfRmk2ZHE5RkZDV21Jb1IyVlhWODVHMFplQzgzSElMaHR0Z3JoQXo5aUtXMTFIV2lmUEdmTlZ0YU1zbTg?oc=5",
-   "summary": "Bitcoin to USD (BTC/USD) Today | 1 BTC to USD Live Rate & Calculator Binance",
-   "published": 1796380287,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796386858,
-   "id": "1b0f7f81378c38a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ee47dfc8ad76a63c": {
    "title": "Cardano Founder Charles Hoskinson Releases Post-Quantum Road Map Draft - www.tokenpost.com",
@@ -8136,26 +8045,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "735e3f3e23841261": {
-   "title": "Cardano's Hoskinson: Satoshi's 1.1M BTC Could Face Quantum Theft - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFMwdEp1aFFGRnlibWFEVTR6djdIQ285ZnlLVVllYkV0Z0V5UTRWd0JvcHFTOVNFeUo0eEN1THdkUVlIX0RwUm5ZemJmZkJybGplQUsySzZGc0lzd2lhUEpfTDVxYUMwOEYxeVVOcGNoVEVwMWhXU2ZTeWdsdW9XMGhFQkVBZ0EwTVVMNlRJOUVuMmF3LTM0Q045QXNKSmVpU0RmNm1iSUJqRlJIalhXSHk1SnNJLWhpcjlIbDhfMzJDNWFF?oc=5",
-   "summary": "Cardano's Hoskinson: Satoshi's 1.1M BTC Could Face Quantum Theft FinanceFeeds",
-   "published": 1796380353,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796402456,
-   "id": "735e3f3e23841261",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -27032,7 +26921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ee309c926f9ddf65": {
    "title": "Campus Team Shrinks Ethereum Validator Certificates To 0.8MB - Quantum Zeitgeist",
@@ -39498,7 +39387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea3f45c6dda06165": {
    "title": "Bitcoin Price Could Rebound Quickly Under One Condition, Says Tyler Winklevoss - Cryptonews.net",
@@ -42691,7 +42580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "09deeada6087058b": {
    "title": "ASX eyes record as Wall Street whacked by AI jitters - AFR",
@@ -47836,7 +47725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "16586bfc76e6c9ac": {
    "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48215,7 +48104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "989d00d9e9e75e67": {
    "title": "Dogecoin price on Dec 6, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -48521,6 +48410,140 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1754dd51590c41c6": {
+   "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUxpbDVtNTRfclpQdXF2QXdNZXZBeFczNHpkYl91cGd0VVd5OHlBeW1MZm5nN0x0MndpZGhUWXE3WkZ4d2NnY3ZmZzJQeEFSYUpLSlluOHg0a1JDYkluYmgwazMtY19tU1NkTGhJWTgtX1JMeG04RUFPUUI2UjhaV0QxcVRGb1lvdUlWaTgtaEE0czdtZkxmOHNvNjBzRmd6Z1BpdmUtNnZWQQ?oc=5",
+   "summary": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees CryptoPotato",
+   "published": 1796551020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796553470,
+   "id": "1754dd51590c41c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5315af334e8ccd50": {
+   "title": "Convert 0.01 SOL (Solana) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lMGJqVHpvcmRvdnBWM3NPQkhNZTgxM3hJVF94ZmNvSTdsUG1hcFRReXBCNGtUTHV4TGNpQlYzSDc4a051X0tJWGw0V283Yy04aDVzUGNZbjFFbllwZ3c?oc=5",
+   "summary": "Convert 0.01 SOL (Solana) to USD (United States Dollar) Bybit",
+   "published": 1796515200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796553470,
+   "id": "5315af334e8ccd50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8877b33e2e165951": {
+   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRUxLU1VGS3RwdHRvdDVuSWQ4R2tRMlJoVVR3WmV1Y21UVVpNOWVlLWttbUE5UVQ3ejFzV0s5dWZkNnEyX2xKUHpuSS1SR09UbmpjUDJmQWlUNlpGekZ5dU01U1hzakRaTXI5VFl2a1diUHQtMWJF?oc=5",
+   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? AOL.com",
+   "published": 1796552402,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796553470,
+   "id": "8877b33e2e165951",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0c04a0cb79ed2f3a": {
+   "title": "Bitcoin Falls Below $75,000, Crypto Stocks Plunge as Clarity Act Vote Fails - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLTlMOFdMQ3U3TVBxVzZkWElVWEpNUHRWaXdYcXloUlEwSF9fVElUbmhGSXRFeWFRTXBMNGxlOXJqSjdBMmRWb1JuTnlsT0h5a1R4bFdHdDgxMDdVUWloM3pnWDRRcmlXdU92eDFlUnltTHpEVllZODVUVlhpQlc4TGJCbGR5OUd0bnJmUHhqTF9VVVpVRGZieGpMUEF4Und4bHI5WnpGNERIU2ZWVElzU3hvcWlmMHBOdHRYcFB3b0RxdU1NSHhMVFFmZlNqeXhIYXNKbnkyMU0?oc=5",
+   "summary": "Bitcoin Falls Below $75,000, Crypto Stocks Plunge as Clarity Act Vote Fails TradingKey",
+   "published": 1796496702,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796553470,
+   "id": "0c04a0cb79ed2f3a",
+   "score": -0.96,
+   "words": [
+    "falls",
+    "plunge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7d390186578c2b0": {
+   "title": "Evernorth: XRPL Average Swap Size Hits 35 XRP in Q3 2026 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1NGxvN3hOSU5rQXltSWJoSVZiU3N2cXZscUh5NEJ0MWN5NFRMOTNzVUdkZEVvQlcyelNn?oc=5",
+   "summary": "Evernorth: XRPL Average Swap Size Hits 35 XRP in Q3 2026 Howl.Link",
+   "published": 1796475304,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796553470,
+   "id": "e7d390186578c2b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4360c90ddce12d05": {
+   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcERXbUE0SVV1cW42Y0RObWk3WnplQmtFYlQ2QWpfWE5wSW1yZkdxS3RlQ05UU2J0ZTlaU0l5Mnd2TXZ1Rk5LZlBuV0o1cmNHUzVxWWxYVnVPMTdFTi02TjI0Nnc1VzRZR0N5dTBmdTBWZUd4NU5DemJqeGxXWnZnejR3ZVhHRXV6Y3VhZ05JeF9mTGpOdi1pcG4yZzl5TlA4dl9MNnVCaUUwMmZjLUE?oc=5",
+   "summary": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies The Motley Fool",
+   "published": 1796552882,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796553470,
+   "id": "4360c90ddce12d05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dfc25d4d88a22ae": {
+   "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUpvUWwzd2RxRmhlYVIzSkk5dmNacGpwdG15NXNEdE5VcThZTHBydGRDVXh5eWtBNEowcENxMG9wcTktQ2V5cEhsVWRwOU5iS3NOTHhRQVhlMjFxc2FIT1dNclBxNHdnTmVRTXo5S3FrT1k5TFRaRFJIY0lpNGFNbXFZQ1VDRmhiakFuVTBaUEJSMjRQdXBiX1hFQzVxUms?oc=5",
+   "summary": "Eyes turn to Fed rate decision after surprise US job losses Anadolu Ajansı",
+   "published": 1796478500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796553470,
+   "id": "0dfc25d4d88a22ae",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
