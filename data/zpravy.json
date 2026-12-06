@@ -1,60 +1,5 @@
 {
  "articles": {
-  "486d6e17dc72cab5": {
-   "title": "TensorLean Study Finds 66 Bugs in AI GPU Kernels",
-   "link": "https://thedefiant.io/frontier/ai/tensorlean-study-finds-66-bugs-in-ai-gpu-kernels",
-   "summary": "Columbia and CertiK researchers say existing tests missed defects in FlashAttention, DeepGEMM and Liger Kernel. Some can silently produce wrong results.",
-   "published": 1796367117,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "486d6e17dc72cab5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1bdbcc303fa448f4": {
-   "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5Z0FmdTRqQWVzY0VZWElIT1gzamVFbnpadTdwd3pFamdsVW1hYi15aWhoU043VlN0ZFNlWndBYzJjR0ZNeENnMlYtZUZLS3NXdTkyX3dMQ0FrWnpRZEp3ZlVDelAyODdSZ0ZWTHZfUzU1cDNBSDFfYWdmM0YtUdIBgwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNcw?oc=5",
-   "summary": "Why Is XRP Dropping So Much Today? Coinpedia",
-   "published": 1796367232,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "1bdbcc303fa448f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "47fdb70c49d33e1b": {
-   "title": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmdzWDd0VXlOdV91TXlxS1Z3VEhlR3NZbjFnODNTVFFleG9oZzUycWZRRWR0NUhGZzdZU05jTWpqUGtPNXBuc0NPZnlQU3k3TmwwbGZCVUhFSV82LVI2dG5HN044T00yRUY4cVVXQXNLNTc5amE5ZHJfNHhRYkZFT0xJUncza3lzNExQV1JIUXRpeFJlM3BVaEJYY0d3QlgxVExSWkJReVhKWHgxTVI2ZXFSaUw?oc=5",
-   "summary": "Cardano Price Prediction as Charles Hoskinson Unveils Post-Quantum Migration Roadmap CoinGape",
-   "published": 1796367151,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796367692,
-   "id": "47fdb70c49d33e1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c94bbf878fb3a375": {
    "title": "BNB slides around 6.5% as momentum indicators confirm bearish pressure and heightened volatility - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkFQdWhiWV9DSFRvWTR2TnpUem81NHpwQVFXVXp4Nm9nSEpNQTVWa21HSG1RYU1WZU1zM0VDOEpHS2ZNTll5YnY4bjZYTUNUSkJKSDFJNUloeHgyTnNKdU9nazBXSXpSQnRXSzMwUk40UndUd0J3NThCcmFYY3ZvYkZZYjFFTVRxQ3AyZ2RUUEFnNkpoOHQ1dkJWZllsVmd3M29N?oc=5",
@@ -72,42 +17,6 @@
    "coins": [
     "BNB"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f25a17d720b62cd": {
-   "title": "Upbit STABLE OUSD FDUSD Listing: Three Assets, Two Start Times - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk1JQ28xYkktVVQtX2wwNUN4TkxwUDN3STV6WE9WRTlBWnhQTk5KUll6c3llTW5GUXJ0MDdXV2JWMzZvRnU5MTdZVzFGNFlVYjJuQmRsVG1aR0ZVNmNxZUlMdmhTOGs0eHFzZTI3Q2w1SnBQREVBbUQzV2JPcnRSdmp5MjVlemRzTjhERDhuaVFIUQ?oc=5",
-   "summary": "Upbit STABLE OUSD FDUSD Listing: Three Assets, Two Start Times CoinGabbar",
-   "published": 1796367600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796368256,
-   "id": "8f25a17d720b62cd",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03c8b67e3424994b": {
-   "title": "Binance Post-Quantum Cryptography: Are Your Crypto Funds Safe Today? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1VPcWJnZ2xkUnhvV0dRVWs1dzRINEpscjljUkUwbHplSXRCWk8xdFBIM3hNTHJ1cjg3aC1uOEZjN2s5TmJoTlZuY3YxZUlyNlFYaHlRWHE2X015RkdPb0pMUGs5dGQyRW9FWUhaTmIzVy1uTnpjZm94WFhIaHhSaGtGUWROY3Q3WnVCelpvdnVFZw?oc=5",
-   "summary": "Binance Post-Quantum Cryptography: Are Your Crypto Funds Safe Today? CoinGabbar",
-   "published": 1796367600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796368256,
-   "id": "03c8b67e3424994b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -831,48 +740,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bd8efc61a3c40adc": {
-   "title": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQU5OWDlMYkdOcmRfZmdHbjFMc2F2QnI2dWhZNWtQODdqd2VVMl9qR0huQU5kQ2QtUUppNlpQbVBiMkVuWEtKckRnTVZKR2d3M2ZYQXJlZXZhUmg5bS03R0UtNWhlTktCb0NLOWhoLWphU005Vm9WNy1FN19uRUx6SFVaWnZQalMtcFBJV1gzZE5BdVZ6V0NxMEpLSGR1Yk5lNFJERDEtYU1nVXpLeE9MTUNzdm5KQS1BQ3IzNFQteEdtemtvUmfSAcYBQVVfeXFMT0FOTlg5TGJHTnJkX2ZnR24xTHNhdkJyNnVoWTVrUDg3andlVTJfakdIbkFOZENkLVFKaTZaUG1QYjJFblhLSnJEZ01WSkdndzNmWEFyZWV2YVJoOW0tN0dFLTVoZU5LQm9DSzloaC1qYVNNOVZvVjctRTdfbkVMekhVWlp2UGpTLXBQSVdYM2ROQXVWeldDcTBKS0hkdWJOZTRSREQxLWFNZ1V6S3hPTE1Dc3ZuSkEtQUNyMzRULXhHbXprb1Jn?oc=5",
-   "summary": "Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? Coinpedia",
-   "published": 1796367083,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796372465,
-   "id": "bd8efc61a3c40adc",
-   "score": -0.96,
-   "words": [
-    "falls",
-    "lower",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8726844c7f6f4dd0": {
-   "title": "Why Is XRP Dropping So Much Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNc9IBgwFBVV95cUxNSjlEbFpxbEpWaFhweVAwMl9uU1pWQUhTczZWSS1RWVhsWVJtNTNXVFlNVDNfVWFNVWNVeWxkendfYUwzOXlOY211dm5EZFVGWUhfc0VNbzlUUHpVeDV4S0lKVXFhNXBCdUhpLWZJMGR4eE93TWw1WTFVQmEyZnRKOVhNcw?oc=5",
-   "summary": "Why Is XRP Dropping So Much Today? Coinpedia",
-   "published": 1796367567,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796372465,
-   "id": "8726844c7f6f4dd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3dd49f6a42d9e201": {
    "title": "Remittix Price Forecast 2027: Will $RTX Surge After Its $0.46 Presale? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGJMOURUQWM0UUQycmN0S3YwOTZqMXJiUW5pbjlpZVVPUmpOaHBuY3FHZGxkaTdCb042TFdOMUc4SnM2cllRZV9Gek4tZEtrLVZIMzhHTmFKeXhGb2RqQUVadWNVeGFUdnNpV3NUMmd1ckw5MmlfNi1DNF9kczQ4eG5wR0dQRUdpVWZfeVdWSE4?oc=5",
@@ -1120,23 +987,6 @@
    "kind": "trhy",
    "first_seen": 1796373071,
    "id": "b7317feeaf3bb3bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "539e815f1f2370eb": {
-   "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0VaR3lncFJnd193b0o1MDNRYUc3ZnhBbmxLTzdYMEdLQWF4SGFnYWM2eTRPMmZuR2JncG1makVrcUw5ZFFJMXc1V0V3WWNYeFlwc0dBZEt6ME9xX1o5U3JoTzZhUjM2Unp1Umt2QWYtdnUxcUpLRmFaQ1JxenJhZDVFNmNkdVNuUzVub25peW93UU1DNXFfZDVkd01qMko1SDl6cVRrNTh0SXFJVVBxdw?oc=5",
-   "summary": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy Yahoo Finance",
-   "published": 1796367240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796373071,
-   "id": "539e815f1f2370eb",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9235,25 +9085,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "237e719b69a3141a": {
-   "title": "Hoskinson outlines post-quantum plans for Cardano - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOTFKQ004b0JrdFBWRThKZlJ1TzJZQnZmRmxZOElQdk15RmVWdlgwQzlyR29BSDV1LUdUbHFNMUNBOTRNYk0zV1FNS2dob2wzZ29MWDdvR3FxVm1uellXZFp6YW11NXItSUFXbHVxVjYtYldhZnZlRUI4X29GSzBXcGdjQzR0QXJ4VXc?oc=5",
-   "summary": "Hoskinson outlines post-quantum plans for Cardano grafa.com",
-   "published": 1796367202,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796396495,
-   "id": "237e719b69a3141a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -25718,25 +25549,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5f1d425ee92fddf7": {
-   "title": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRkYm15R01VUGNQVHc2M0xjeTF0dW9SN3luNlNfMk83WnpmVzBqeHd3T2pPUDQ0cVM3T3NXT1Y4MG1VLUxrZ2pEeTBXdk1nX1NMV3F4MHh0VXhtMlpkY05GWkpvRTJReFQ0emNjc2JDSFVrUU1qckZydGxNSWJhLVZnVGw3VlhNMVVTaVFCckRyZGNDTjNrOXBNMUpnOElyeUpNc0lmVEU3bWRoeG9yYll2MFNZeUFRa2c?oc=5",
-   "summary": "XRP News Today: Ripple CEO Brad Garlinghouse Fast-Tracks Quantum-Safe XRP to 2027 CryptoRank",
-   "published": 1796367372,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796442660,
-   "id": "5f1d425ee92fddf7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "af9a23f3b19beedf": {
    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
@@ -28262,7 +28074,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7894c8ca1ca3a32f": {
    "title": "Ethereum falls below $1,400 as quantum warning and liquidations fuel crypto rout - PrimeXBT",
@@ -44548,7 +44360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c819b916535f5527": {
    "title": "Did Willy Woo sell 80% of his bitcoin? What is behind his AI warning - CryptoTicker.io",
@@ -46477,7 +46289,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d688874d6d198b53": {
    "title": "The Fed’s U-turn: tightening returns as inflation broadens - Qatar Tribune",
@@ -50213,6 +50025,145 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb9400d1d257a682": {
+   "title": "Bitcoin Miners Face Record Pressure With Hashprice Below $20 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjJXWFJyM2ZTVlZBdTdHUmVRMGl6RXljekt2V1E0YlMwUzVfZFQ5ZnhyRzdsUVZpQ3NSaDQxdFZSODhmWWdQVnZ2ZXB0d0NBdzkxZldLMy1YSy05N1FHTUJ2ZEVyZXF5eDNRWlJPRHhKbTVGNmtqXzhsek9ZNThxSW9DSnZnS2xRRkVIWU9rS0YtT1Iyb2RXeWRkRHV1VTFiVUZsVUdHT0plN2lWTDVZYnBaZ0s0dHZo?oc=5",
+   "summary": "Bitcoin Miners Face Record Pressure With Hashprice Below $20 TradingView",
+   "published": 1796538900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796540489,
+   "id": "cb9400d1d257a682",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bab596ef044bf76a": {
+   "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUl5Q2VwYlB0c05oQjVQcXZjbTdUX0MyRnNVWEgzcE9ILURhdE5XYkhNV1dlMng5bW1wSm1vV3otSk5NVzRyc0JOQTZ5WVhmV016azlubjlKcGlZVncza2lZa21CbXFpd1F5T1RhaWF1bzdYX213OUpSd2dpbkprNnNXT1hKay0xNGNRa0FUVjFVV3BVWlpDbkxEVDlSZ1VQYUlCN0x1VTFXblI2MDlxUDJwbUhpQ3M?oc=5",
+   "summary": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse CryptoRank",
+   "published": 1796463639,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796540489,
+   "id": "bab596ef044bf76a",
+   "score": -1.0,
+   "words": [
+    "collapse",
+    "crash",
+    "plunges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "8ca138bcd7d17088": {
+   "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRWhfeVZFb0lpU1VBS3VTSEt5bkE1VkFwZmFpUnZUNGNaUXJHYTBpbC05ZjBBX3JGUS1kVmR1dWU2Y3lRMzlRay14OVVJd3BMYkZJajNVRTQ0SlJvbWpoV1hBWHU?oc=5",
+   "summary": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796506860,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796540489,
+   "id": "8ca138bcd7d17088",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66bbeab3d5519fa2": {
+   "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOWQ1VlRrZ1kyNmwyWUF6aml5Z2hRM2pxcW9LRFktT1dmWWRVTUlqeW1iWlJWcmhPbkw5OFZ2Z29EQWtnbXhoM1FwMXo4OHN0d3pabU1GNERVbWU0bjJ0SnlnUkhsM3JSTk1V?oc=5",
+   "summary": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed Altcoin Buzz",
+   "published": 1796539991,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796540489,
+   "id": "66bbeab3d5519fa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fc8e72978735cd6": {
+   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGo0ajlqSXo4ZWNJaUdOR29ZUlhON0tTRmRTM0FsOEpwQ0lhM3BzUXBNRkZ6TzR2T0I1YjgtZENZbWo4dE1rcVM0ZEs3Y3g3c2h0T25SMTVLT3M3Rl80bjZwVFNqdWt4T1pTLWQwWXhiNHBiMW0wbWI2UUVaUy0tLXZyNlZQYVd5TmVNdVNySXI0UklEYXFON3otb01udWRwMXlPSUxQRzVkaG5KWlItSi0ydTlQb3AxSFNmVVhLQmxTdk9NcktrWl84bnVkTURWdDUyTlBpaw?oc=5",
+   "summary": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? The Globe and Mail",
+   "published": 1796454979,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796540489,
+   "id": "1fc8e72978735cd6",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af7e960e91b11dc7": {
+   "title": "UAE Borrowing Costs Set To Rise Next Week As US Fed Expected To Hike Interest Rates - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lNRGtIcHpPWTV3MDhMc2FlVlhjaFhfUmE4QnBCMVJQRDNLMGJfbS1RQmdTTWpXODJab3c1Tkotel90OWRHOTNwdzJuZlFsVFBYM3dXY2ZmRE9yTXZILVRKaG9tTU9WeUhqTmN1emVfbEJDV1VNYm1zdmFvUzUyalZZSFFBQ1NRTXExdG9HekZUcUZKUnkxanh0Wjg4ZGJnN05KZEt5UDZIZl9GeGxYdHZtOA?oc=5",
+   "summary": "UAE Borrowing Costs Set To Rise Next Week As US Fed Expected To Hike Interest Rates Mena FN",
+   "published": 1796487585,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796540489,
+   "id": "af7e960e91b11dc7",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6ac651faef6277b6": {
+   "title": "【US Pre-Market】US Treasury Yields Top 5% as Stock Futures and Crypto Stocks Drop; ASML Gains Over 3% - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYV9OaXlRdUZTaFpaSVRmYnB3aWw5NUhqWFI3UUp1Qlp3b05NblRRdTNfSG1ZNEhDU0Y3WHRhdVdNVXh3WEthLXFVQ2N5VWluQ1RmUWJkeWx1NXg4N1FyaDlSRks1S0FKR3o5Y3FLZHh0bXJPdkJneTNiSmJmdnk1Zl9ENk5UN3dyQnUwTUNVSkw?oc=5",
+   "summary": "【US Pre-Market】US Treasury Yields Top 5% as Stock Futures and Crypto Stocks Drop; ASML Gains Over 3% TradingKey",
+   "published": 1796478507,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796540489,
+   "id": "6ac651faef6277b6",
+   "score": 0.0,
+   "words": [
+    "drop",
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
