@@ -1,126 +1,5 @@
 {
  "articles": {
-  "bcbcdbe7156488d6": {
-   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-   "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
-   "published": 1796401731,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796401877,
-   "id": "bcbcdbe7156488d6",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a25216cf1c79d0df": {
-   "title": "Bitcoin Realized Losses Hit $4 Billion, Top 2022 Peak by 25% - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVBhbmVDQ3pNNC1rQ0NNcU94NEZjSUpsc0RlT19DN3pXTUhoU01JcVZ6VnZYZV9LejVNSDJlQmdNSGJvMWlQb0VFSy1Wd1AxdEU2NzY0Z09mYU1ybjZTakU2ZWNJYnNvOVlHeDFoRWM0aF9ra1Zjc0xKTFZqT2tkTlFBZm9RaU5RSkpqWGFLSWdjdWhpNDh2N2locmIxcWNWOFFJ?oc=5",
-   "summary": "Bitcoin Realized Losses Hit $4 Billion, Top 2022 Peak by 25% Bitcoin Foundation",
-   "published": 1796401731,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796401877,
-   "id": "a25216cf1c79d0df",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30860110890e49bd": {
-   "title": "Nexo Launches Bitcoin Bunker Mode as Google Flags 6.9M BTC Exposed to Quantum Attacks - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTm54V2NXWGk3U0poQmwxcEVUaHhSZEVkNlo5X1l1NGdLV0JsNVljZTJQaDVRZ2ZQZFN6a1Jrd1Q5ekk4dVpmY3BkelY2a1JranpKX0RyTzBBNnNXbTNiQXJRendzTVRya3g2RkFWYTV5bXpsN3dtdVF6eGZRWTYtcERQUHNNTVVnX2lWYWhrZEFIZUp4UXh5Wmo4NWdDRGstYVhVenV2ajAtT00?oc=5",
-   "summary": "Nexo Launches Bitcoin Bunker Mode as Google Flags 6.9M BTC Exposed to Quantum Attacks HackerNoon",
-   "published": 1796401547,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796401877,
-   "id": "30860110890e49bd",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08fcaf695cfff5de": {
-   "title": "BlackRock Sends $518M in BTC & ETH to Coinbase: More Selling Ahead? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hHRktyYWVyenoySzRuRVdxUzRnaTNVWENIWVhhZ1gwVVpUTm04MDNpVTVCMURXM3pEQ2t6MVFkZjd3dGc3SjdTbGJIcTFORjBvbV96ZXFEZWtIeEdjRm43aVEyMzZ4WHhEVW5adlcxWTBjdmVqeUJjaVBOMjlCdkVLVXJYMUQ5OXBRazFsejZMZFhCSUQxb2Ztcjc?oc=5",
-   "summary": "BlackRock Sends $518M in BTC & ETH to Coinbase: More Selling Ahead? Coinpaper",
-   "published": 1796401519,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796401877,
-   "id": "08fcaf695cfff5de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "31b7babe3591d7de": {
-   "title": "Vitalik Buterin pushes EIP-8288 to cut quantum-safe privacy costs on Ethereum - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vTXduNWVKN3B0NC1ERUVZVE9wVnI3ckd1WE9uRk5UZFBGWFZ4N3RTRmtyWjZzSUhLcXhucTBPczJmWndTbjAtTDFDSVlJNG9obUtrVmhhd0lXRWFOSnR4R0RIanFpNDh5OUhIOTlEUllCMjI5OXo3ZW13MWZEUQ?oc=5",
-   "summary": "Vitalik Buterin pushes EIP-8288 to cut quantum-safe privacy costs on Ethereum Crypto Briefing",
-   "published": 1796401719,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796402456,
-   "id": "31b7babe3591d7de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8ce29f86bdcfa02": {
-   "title": "Solana fell 5.83% to $64.75 on Binance as Novem... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OUDZwNFZuaWNabDB5ckVUYkdJdE9rVjFrUkplbXloQnptQlk4anBqQnJXcThKQTVzQkx2RWlWeENHaGdzaHRGbW5pWmxwM3B6Z1hOdjlERzRmbUROUkxSWFk1SmNOc2MyYWZCWXBMTW1rVFZ2T0YzTnVqcXc?oc=5",
-   "summary": "Solana fell 5.83% to $64.75 on Binance as Novem... Pluang",
-   "published": 1796401433,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796402456,
-   "id": "b8ce29f86bdcfa02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6941d4c187bcf773": {
    "title": "Binance Coin Price Crashes Below $500 to Two Year Low: How Low Can BNB Go? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvVGNQNVp4S3hHaWV0WHV3X1d3NnNvT1VaOXYwX01xUW1aVy13R1RFdHg2MEoyTUV5blpINktPNHBjYUhYbXJ3cmUtUlkwYWl1djAyaUpsaG83R1U?oc=5",
@@ -142,25 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "026bbd361b42e177": {
-   "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzR1M2NPa2gxNFdNMmRuWUNYamI5cG1JR1l0SHNmX3pnVEhuQVRaMHdRVUNzVjFqS3g3U19mUnJPb1NZMENaelFNWTFnZGVxeWxUOXpKMkJ1czhBZmlSckZZbW9RX0p4aU9OMFQxcVhnZWxFek5XQk42VTlJZFpHWXBUUHZxWlVKanRaSXIzXzVQOWVJdENxYg?oc=5",
-   "summary": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target Yahoo Finance",
-   "published": 1796401478,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796402456,
-   "id": "026bbd361b42e177",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8dc2e1e60697f1f7": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Seattle Post-Intelligencer",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXoydWU0MDhqOFJ3WEx5dFM0dTlzaElvLTZHaFZsSDFLTkNWbTFkUVVDRXNoa054bUl5MDY5VDBGUXd3SHUwcWE1QnRQSHloUlYzTE53MW5WY19jQ3Bsdy02UzdfTnJnbV9PRGJLYmZ6V190WWJ4d2d4ZlBlamI1WHpkdU1iR2FEVmhSMXJWVmZOQ1RJ?oc=5",
@@ -179,25 +39,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
-  },
-  "56a816007100c591": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - couriernews.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOb0k4dGUyS3lMVnhEN09NRnZwb0dVZGRpOGJheldFaEZTcmVYaTR3UmQ3M3J6YVVVOFV5UFpYWjN5SlM3blFLUjgtbjBzbTJpMmJVMEE4QlA4VDJ5SXo4LWFEQkNTUzk3WjNJdm9LU2lwNFhNYUdLT0lBeUc4Ukc0QTFGajJ2cVQxT0paQnBKcm50a25EQ1hYNGZrSTNOOGNNN21mZV9qMjNMQ3lzWUFxWTktN2xZSEY2clZKY3lYaXlHbHNkY3BUS21FdV9KdFNWNE1IQlA5eDZ4YmVTUjYwY25SY0xrZXlINGhUTUF6akJQYS1fdG5ORHN1ZUstanIwYm1aZ29oRm92a2NoUGx5by16VGR0Zw?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week couriernews.com",
-   "published": 1796401708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796402456,
-   "id": "56a816007100c591",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "4f3b96e9f256e866": {
    "title": "CFTC moves to cement sports betting oversight with public interest rule",
@@ -257,27 +98,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e639e7f0220cc467": {
-   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWWZ3aURfOWZnN0I5OGNGaGtGSUgtbU5QLXRnQ2Z3N3d0MjNwV0JneDVSM0lmQjRxRUwtcGdoS0lXMlRDOVFNZUZzS1h0V0hqamZlb2FzMWVLSjJLNGxuUENFMzFFcEFuZDlWX1lKT3dXZ3BlVjFaSnlBdGFKN2JwMTFnb3VBR3pQSWdId0UtUmtaR0o2eWk2eHlpeHJwZHltaFRFU0lUR2pENHhZT2dUSFpsUXlsWkJvdExjaGhmaXJhZ0RWNDFzNWc4WUZ5dWZCejFqSmZvMm9wWXlMbXc?oc=5",
-   "summary": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals The Block",
-   "published": 1796401680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796403060,
-   "id": "e639e7f0220cc467",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7ca1442b1b9306a4": {
    "title": "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRW41VWxHdk42VUlBQ2lpM19TbWFDczBaSVUtb2pleU9FODVrOEphLWpUcDZGWEowaHR0ckg2UjdZQjN0c2MtMTZYdWZVOHBlQzZxSFp6ME5remZ4WWhfcEZadmhfaVZDS1I2ZE5TdG1LcWt1QlpuSlUwcWRJR21YemlCMnp4N21IdnYwWVlSRDhLT2U3VUQ0dlFnem9CT200RmNfVmNGaWhTX1lkT2VPNEJR?oc=5",
@@ -297,44 +117,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "19b33139e8ac1632": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - The Killeen Daily Herald",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS2I3Q3JsZ3lwLVNYM0dkWWxLSFdQWDREaS1fX2pnMjdTanNhdHpQQmpHSkhYR3JBTzNXLXBJbHVNV2JBSDJYU2lyOHVja0ZjUHQ3cVpyR1ZZeDl2Z3Y3Z19BTEhxOHlPR25pVVk1QjN0NFZuQzJBZjh1bEd2YzNpZGRRbXhTYVlIOWRuVWpsX1ZwRjQ3SHQ0U3RJUlh3ZnBsdTFwM0pYdEFWQ3JMR2lkWURIR2pmaDdmbnd1OVk5WGg4MEY3ekM4LTlta0FUZ051ZHIzUUZCUTZwRUE2NFIwNjNhU1JrRWRRNWlwcmJ0b3dha1g0SHYwdjI5cFQ0T0UxVGZlTVlsRFY?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week The Killeen Daily Herald",
-   "published": 1796401708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796403060,
-   "id": "19b33139e8ac1632",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
-  "98d6beee72c59af4": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Henry Herald",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week Henry Herald",
-   "published": 1796401708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796403060,
-   "id": "98d6beee72c59af4",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "cd308209977b9106": {
    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -735,25 +517,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5ad6db14b24f9644": {
-   "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjc3UGhQaEYybno3YlVSVExXTnNnWDU1amdmVmpoaDF6Q1BSbm1RTGp0ZTBBb2hkSF9tRnpZS2tBOEpWZUpKejRKdUd4VEpvdXlsQ0k4U2NyMGhRemlXeGk4QmxiXzNZSjd6cFZ1a291LV9QbFRtQUd0cURXNnczaEZBUlNhbXl6TWNISzJLT3pfS00xbzNvQ2VCMWJJRmo5a1FF?oc=5",
-   "summary": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony Yahoo Finance",
-   "published": 1796401314,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796404261,
-   "id": "5ad6db14b24f9644",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "21339fa908db15b3": {
    "title": "Nvidia Stock Is Plunging on Reports of a Delayed 10-Q. Here’s Why Investors Should Be Concerned. - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGpmRUw2Y3RXZEVWYkVsSFNJZUdKUDA2eV9iM0Itc0JoLTJmY2xfUGNpem52VXdBOUEtNnBNemsyTHFHT1B6SjFEQ29IcFV1SjZIUE54VXdpV09nc2FSLTFLWU9CTDF6THFDVFdTUzFVMlU0SDRiLUdzRmFRRWdqamxsYVBOazFmQ21sVmtycGw5ZzdoanVwbXpvUDdXcmU5c3NMZl9McGZxMC1xN3VJek1JNTB0Z3ppLUUtRHllTjAybVZzcUtJQzk0UlhuVE0wTVNR?oc=5",
@@ -859,25 +622,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "727c3139eb22d0cd": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Cherokee Tribune",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU0RqbGRJOVRKZXdsWXhUV1RmY19OakYwS0JQUWRfYXhZTkl1NEhwcE12b0FvckJCY2I5a2J2aVk0UENJRHROekxwdmNnMmhvYzVhOGl1aERpY1F5OGpDb3FEQjh3RFMtcDFiWjhWWUZTcjdZVy1MTkJQdTFWSW9CMkd4M3V2VWxQYldrYjJYNHZIOFFtWWJLWkc3UzJpNHZMcHlVbGM4VDBGMmVINmY2bi1aRDJiZUxWQkhOekRDdjFHVGVsV1JyYXREY2djcWdQMzZKeEFfek5YVDZMMUQ2b0VjMFEzTS0zR2RHbjVGMnRsOWdGOFg3MTlCd1J5RmlNUDBOclpYOHViZGJuWTJteUpsTnRjdjE0cDJj?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week Cherokee Tribune",
-   "published": 1796401708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796404261,
-   "id": "727c3139eb22d0cd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "dcb348cb182a8adf": {
    "title": "Why November's lower unemployment rate is actually bad news - Yahoo Finance",
@@ -2352,25 +2096,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8ee0673c8eb342fc": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV0d3MnlXTVF1WXpvWUE0dTRqZDdMV19xUWxUZmNoeTBxS2VDTkVwMlBKdEJOSVhZOUpHSjRseW9xWXpka3ltNElqalp2VExtYXFLdXZGQ01kMDZkXzNaOGdGQVhhdXNpSzYyaWRleTBLdUNINEd4RU92NW5kODgzRE81akFJOFk?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week AOL.com",
-   "published": 1796401708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796409073,
-   "id": "8ee0673c8eb342fc",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
   "f080e9c75843b1b1": {
    "title": "Why has the stock market’s most famous predictor failed?",
    "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
@@ -3435,25 +3160,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e443feb0de05dbc6": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week AP News",
-   "published": 1796401680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796413254,
-   "id": "e443feb0de05dbc6",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "02727e929ae9ca34": {
    "title": "Bitcoin developers set a January deadline to go quantum-proof - Yahoo Finance",
@@ -7349,25 +7055,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "bb92e8c79398ceb1": {
-   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - The Seattle Times",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUS01VG4tM1o1Nmc5aXZGODNnRjdnWVI2ekN2MTlZeW9nRlRqdTZfVVNSNUVfNjUxdjlOSGJOZ3JON3NVS2hMOTdoTFZlXzVJeXFpMjVJV1Ytc2FnVUZETFZ5RGxYeHEyY0QyeGs5UXF1RzNUYjF5VHRYRzdndU1DTHVuMEF2eDZ6bEU1NlViUlJodk1YcnNzNDgtbGtyZV9MZjU3UlcwUFlrU0pZNndfUS1YN2RvSk9lTmYwN3hPVE1ZSWhLUURVUXdIb2R3c2hHUzVzSjBLVEV2ZGZydVR4cERuUE83aFN1X0dNRHlBamQ5Q3R4dlBvU1JmemtJOU10V1pua0dhSGpacU8yNFFycHJoeDJWMW9TZ29wN0RNLWw?oc=5",
-   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week The Seattle Times",
-   "published": 1796401744,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796424052,
-   "id": "bb92e8c79398ceb1",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "5f6562c9442a130f": {
    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
@@ -22136,7 +21823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c353f20f9d488c1c": {
    "title": "Abdul El-Sayed takes aim at AI billionaires after Big Tech's warning - TheStreet",
@@ -28624,7 +28311,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a56644d05a772679": {
    "title": "Quantum-resistant cryptography call keeps Bitcoin traders on alert for regulatory and tech sector developments - Traders Union",
@@ -31887,7 +31574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2a96e692ad88c1bd": {
    "title": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk - Crypto Briefing",
@@ -36633,7 +36320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2746ca04afa4fbd0": {
    "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority - The Defiant",
@@ -43232,7 +42919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66d979ca1973f58d": {
    "title": "Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency) - Seeking Alpha",
@@ -45881,6 +45568,172 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "c176a5178cf04aaa": {
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "published": 1796486460,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796574668,
+   "id": "c176a5178cf04aaa"
+  },
+  "7a464061de504549": {
+   "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFJmaUFqcHNFazhucHlMamlieVE3bktjU1A2TnFaME5Md1FxUDJ6WmtSUVhuQ2pua3haSXB4cWZGcU5WZjZybGREN1c3SXBpbkRsbjVfN00zeUQ2MmE0MFp6Q0hHeHNTSHV0RHFwb0dfRGZmWXp4N3pYQTlKV0lBRml3YlRCN3VVRTljU1BDQQ?oc=5",
+   "summary": "Bitcoin Steadies After Reassurances Over AI Encryption Threats Yahoo! Finance Canada",
+   "published": 1796567048,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "7a464061de504549",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f9fe23b44b6fef09": {
+   "title": "$Bitcoin (BTC.CC)$ all i know is this is the overall retest when one of these fair value gaps finally acts as support😁 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPaXBjQlI3YmtYandXUk4wblRNNlRLS0FzeFZKdktNNnE1Y1ZFZ0NVWDBITkxueFVTaFcxWjgyekZIYWJrWWRUVkxTTk5uVHdfUXp4TVFlWFhyQUZaUmJMejNtSnZReVp6bmt4Tm4wVzQ2SUNIa2RfbjNJOFg1WlZRbXVWWGtOZzBSbHFodXpOekVzNzlSOVZOU3k3UXZ0NDdtekZhUmJFLTJla0VOQW9FUElLUUtBaWNSbUFLdWpxTThOQWVvMzRDSEUyOTFDdWkyQy04R0RqQk9mN3k4cGR2aFZuZzV1LU4tTWMwM19TYks5SDg1RllaT2h3d0NpUk5hWER0YlcwQXpLbUk0bFlZeWZub0tSVFN3MXBfelJqRHNtSDZabkF0TkwyQjFhV1o1bzlfdExnN1NtbTZRNEpOODN1MUdXVTZmTE5sd21Ea1dpZEdFS3J6bVFWS0s2Y1FyUGZqRlQ0NmkwRHc?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ all i know is this is the overall retest when one of these fair value gaps finally acts as support😁 Moomoo",
+   "published": 1796571378,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "f9fe23b44b6fef09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "386289f21c40056e": {
+   "title": "Quantum-safe Bitcoin transactions introduced and tested on mainnet - Digital Watch Observatory",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81b2dnZGMtdVN0QXZGWlJ2ZXVnRG91VmZSWHdsX1VmWHNpY0lYeGs2eEFCV3QtSktCNUZNVzJ5cFZZd1JkaDMycEJVMmtDX01fSW9YYVdRbnFxYnZ5b0VmRExTLXlvNHpOLTR1QjBPejdWUFFFNlE?oc=5",
+   "summary": "Quantum-safe Bitcoin transactions introduced and tested on mainnet Digital Watch Observatory",
+   "published": 1796574082,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "386289f21c40056e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb1dc13aa5c95141": {
+   "title": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM0RuMmZtWjV5bVFtYUItbFV4aGgxRDRhcXEtekdtcFg5OGx5a3RtRDk0TVVpeUNVM1loc182QmRzOXF1RFYwZFIzdm5yNllrOFAtSGszQUpkV0w4V01VLVpYNFI1ZnJrdXh4SUFrTWNldG5Wc2s5ZUY4TmNPOXhDSVhvODFXa1pJRjZUZmdWVW5SZnJSUmNGR0szaGF2TFcyb1Jra2JIWGlKd01oSzZ2NWJoMnM1UDBtS1MyY3B5QmFfZmZ4MEF4dEdSTkplN1FpQ01UVUlvWGJvNFNXd0tZbE5ndGZpYTFZVGpaOEJRWEY?oc=5",
+   "summary": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next TIKR.com",
+   "published": 1796566513,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "fb1dc13aa5c95141",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a70e40fc6cc18768": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.0608 Breakout Could Trigger Short Squeeze Toward $0.079 as 2020 Cycle Fractal Repeats - Brave New Coin",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZldOVDE1VDY4amVqU2dOUDN4MExFY1N1ZGJtYmNVV0pyejctMWxyam04SzdTSGp5NlotREpGSURBWFlTb0R0NlYyc2NiUzJ6TWxnSHhoZjZ6NVVNSUtoaHBMSHhWeEM2b0VSbDhmTFpKOU5MU2dXWmFOeklzUDRITWVkRGEwVU9CYzBTak9zd0xtcE1tdkNzN2t2RFFfQnE5MkxZOWZJZmd1NV9VQWlWZldGdFQ5YjVOV0Vjcl9PWXB2STltWnlVUEdwYjdWdmRnVmNjVXBqdHBSa2NJaGs5cW9NNmxydw?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.0608 Breakout Could Trigger Short Squeeze Toward $0.079 as 2020 Cycle Fractal Repeats Brave New Coin",
+   "published": 1796573742,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "a70e40fc6cc18768",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd46adb00d76d026": {
+   "title": "The 9 Altcoins and Bitcoin Türkiye Searched for Most Last Week (November 28–December 4) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFJ3VXhPNWFZam5KUmt6dnRUaDlSbV9LeEM5bW5PVEstLUJlRHNxQVR3RXpXUWxzTzgtM2VXLWdOYVN2MjUtWm5rdWc4N2hqeDBJOWdLTnJtSjhDRHgyaGtIUkxXbm50M0doOXhSVWRtZnFPTEVHbHVZeDNuSVgxYk51Z2VMYlY2SEJMYjN2QXZQektUa3psRlN5M0RsblBGTjd1emZiUWpqMTc1ZHBIMU9SUlMyeWx6RGdwRmxZSmtrZw?oc=5",
+   "summary": "The 9 Altcoins and Bitcoin Türkiye Searched for Most Last Week (November 28–December 4) Koin Bülteni",
+   "published": 1796542200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796574668,
+   "id": "bd46adb00d76d026",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35220127a31d05b5": {
+   "title": "Trump demands a 'giant' Fed rate cut days before an expected hike - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGV5VEx3YnM2M1M0ZkFKczlsVk9VSGlpWTVZMzhqeHR5eGJXNldxbVNGc2d4d0ZHSUdzcXFDSlV1bUhkN3A3QURCVmlPSFpQc3gzSXpTZjY4bDJPS2pocE1nT2FzdmdIbGRzZ2xueGtaNXA4MmFrem1yMTJETDY5TGJJTGV1aGpHTzIxUg?oc=5",
+   "summary": "Trump demands a 'giant' Fed rate cut days before an expected hike MLQ.ai",
+   "published": 1796574130,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796574668,
+   "id": "35220127a31d05b5",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c02b39ea64a35fd2": {
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - thecanadianpressnews.ca",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNWWtQSzN6N3pWQXFEZWxycEVQdzBOa0hMcmM3bkhHSlhmM2ptT1BwckJjYTg2cmh0S18taFFSa2UxWXZWT2ZLb1lwd0xyRGxnMGN0aDljZEhJMUZEaHYzbF8xWk5JWVREbjRrdzF1X055WHZ6Q3pGRDZfdnU0dnozaEUyd1J3bmpFMXEzUmZqdTJIMXpWbjhTLVJKM2MzZFM0TTFPWm5xdFpqMUNvY2ZOU1RpZUt5SWRCUnRKQy1Qc1Q4OGZDMEdkbHZ6cThWNlhrWlIta2NXU2kzczkyQVk2U3hrY1h1SDdLc3pwcFhCVHNpUzQyOGhfbXhDY0tCckJOSVVWMklINWprWWN0eHdFbkEwTV9xSnFXaHc?oc=5",
+   "summary": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week thecanadianpressnews.ca",
+   "published": 1796490664,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796574668,
+   "id": "c02b39ea64a35fd2",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
