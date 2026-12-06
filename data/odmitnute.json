@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 516.82,
    "entry_ts": 1796509256,
-   "checked": 1796560271,
+   "checked": 1796560857,
    "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,48 (9 zpráv za 24 h); trend: cena 32,50 $ pod 50h průměrem 33,51 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "109",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.68,
-   "last_price": 33.57,
+   "unrealized": -17.5,
+   "last_price": 33.94,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -64,25 +64,25 @@
    "coin": "XRP",
    "direction": "long",
    "entry": 0.755352,
-   "sl": 0.7420340578724511,
+   "sl": 0.755352,
    "sl_initial": 0.7420340578724511,
    "tp1": 0.7753289131913234,
    "tp2": 0.7819878842550978,
    "tp": 0.7819878842550978,
    "qty": 1343.5437163162749,
-   "qty_open": 1343.5437163162749,
+   "qty_open": 671.7718581581374,
    "risk_usd": 19.3,
    "notional": 1014.85,
    "entry_ts": 1796556056,
-   "checked": 1796556056,
+   "checked": 1796560857,
    "reason": "„XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView“; sentiment XRP +0,16 (23 zpráv za 24 h); trend: cena 0,7554 $ nad 50h průměrem 0,7358 $; RSI 14: 64",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": "129",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.71,
-   "last_price": 0.755352,
+   "tp1_hit": true,
+   "partial_pnl": 13.42,
+   "unrealized": 27.42,
+   "last_price": 0.7778,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: XRP",
    "news_title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
-   "fees": 0.507424,
-   "slippage": 0.20297,
+   "fees": 0.767846,
+   "slippage": 0.307139,
    "funding": 0.0,
    "funding_ts": 1796556056,
    "trailing": false,
@@ -115,7 +115,8 @@
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1796560680
   }
  ],
  "closed": [
@@ -8139,14 +8140,14 @@
   ],
   [
    1796559656,
-   2062.86
+   2084.46
   ]
  ],
  "next_id": 122,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796560271,
-  2062.86
+  1796560857,
+  2084.46
  ]
 }

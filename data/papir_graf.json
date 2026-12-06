@@ -1,113 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 32,
-   "coin": "BNB",
-   "direction": "long",
-   "entry": 437.96,
-   "sl": 437.96,
-   "sl_initial": 428.0795020490342,
-   "tp1": 452.7807469264486,
-   "tp2": 457.72099590193153,
-   "tp": 457.72099590193153,
-   "qty": 2.236188958222853,
-   "qty_open": 1.1180944791114265,
-   "risk_usd": 23.45,
-   "notional": 979.36,
-   "entry_ts": 1796535067,
-   "checked": 1796560271,
-   "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 16.57,
-   "unrealized": 31.97,
-   "last_price": 452.62,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView",
-   "fees": 0.742807,
-   "slippage": 0.297122,
-   "funding": -0.046087,
-   "funding_ts": 1796544000,
-   "trailing": false,
-   "atr": 6.58699863397718,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    }
-   },
-   "base_risk_usd": 23.45,
-   "tp1_ts": 1796560271
-  },
-  {
-   "id": 33,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 58.49,
-   "sl": 58.49,
-   "sl_initial": 57.155691945127515,
-   "tp1": 60.491462082308736,
-   "tp2": 61.15861610974498,
-   "tp": 61.15861610974498,
-   "qty": 8.284802562747073,
-   "qty_open": 4.1424012813735365,
-   "risk_usd": 11.73,
-   "notional": 484.58,
-   "entry_ts": 1796540489,
-   "checked": 1796560271,
-   "reason": "„Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Tr“; sentiment SOL −0,09 (22 zpráv za 24 h); trend: cena 58,49 $ nad 50h průměrem 56,94 $; RSI 14: 59",
-   "quality": 82,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 8.29,
-   "unrealized": 18.29,
-   "last_price": 61.02,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
-   "fees": 0.367579,
-   "slippage": 0.147032,
-   "funding": -0.030236,
-   "funding_ts": 1796544000,
-   "trailing": false,
-   "atr": 0.889538703248326,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.1 ATR"
-    }
-   },
-   "base_risk_usd": 11.73,
-   "tp1_ts": 1796559540
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -1901,6 +1794,124 @@
    "gross_pnl": 38.59,
    "pnl": 37.61,
    "r": 1.63
+  },
+  {
+   "id": 32,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 437.96,
+   "sl": 437.96,
+   "sl_initial": 428.0795020490342,
+   "tp1": 452.7807469264486,
+   "tp2": 457.72099590193153,
+   "tp": 457.72099590193153,
+   "qty": 2.236188958222853,
+   "qty_open": 0.0,
+   "risk_usd": 23.45,
+   "notional": 979.36,
+   "entry_ts": 1796535067,
+   "checked": 1796560271,
+   "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 16.57,
+   "unrealized": 0.0,
+   "last_price": 452.62,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView",
+   "fees": 0.998695,
+   "slippage": 0.399477,
+   "funding": -0.046087,
+   "funding_ts": 1796544000,
+   "trailing": false,
+   "atr": 6.58699863397718,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    }
+   },
+   "base_risk_usd": 23.45,
+   "tp1_ts": 1796560271,
+   "exit": 457.72099590193153,
+   "exit_ts": 1796560620,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 38.66,
+   "pnl": 37.31,
+   "r": 1.59
+  },
+  {
+   "id": 33,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 58.49,
+   "sl": 58.49,
+   "sl_initial": 57.155691945127515,
+   "tp1": 60.491462082308736,
+   "tp2": 61.15861610974498,
+   "tp": 61.15861610974498,
+   "qty": 8.284802562747073,
+   "qty_open": 0.0,
+   "risk_usd": 11.73,
+   "notional": 484.58,
+   "entry_ts": 1796540489,
+   "checked": 1796560271,
+   "reason": "„Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Tr“; sentiment SOL −0,09 (22 zpráv za 24 h); trend: cena 58,49 $ nad 50h průměrem 56,94 $; RSI 14: 59",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 8.29,
+   "unrealized": 0.0,
+   "last_price": 61.02,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
+   "fees": 0.494251,
+   "slippage": 0.197701,
+   "funding": -0.030236,
+   "funding_ts": 1796544000,
+   "trailing": false,
+   "atr": 0.889538703248326,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    }
+   },
+   "base_risk_usd": 11.73,
+   "tp1_ts": 1796559540,
+   "exit": 61.15861610974498,
+   "exit_ts": 1796560380,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 19.34,
+   "pnl": 18.68,
+   "r": 1.59
   }
  ],
  "equity": [
@@ -2418,14 +2429,14 @@
   ],
   [
    1796559656,
-   2395.29
+   2401.02
   ]
  ],
  "next_id": 34,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796560271,
-  2395.29
+  1796560857,
+  2401.02
  ]
 }

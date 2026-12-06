@@ -1,63 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 31,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.749985,
-   "sl": 0.7361577325559941,
-   "sl_initial": 0.7361577325559941,
-   "tp1": 0.7707259011660088,
-   "tp2": 0.7776395348880116,
-   "tp": 0.7776395348880116,
-   "qty": 708.918933882136,
-   "qty_open": 708.918933882136,
-   "risk_usd": 10.54,
-   "notional": 531.68,
-   "entry_ts": 1796556056,
-   "checked": 1796560271,
-   "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 11.97,
-   "last_price": 0.7674,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
-   "fees": 0.265839,
-   "slippage": 0.106336,
-   "funding": 0.0,
-   "funding_ts": 1796556056,
-   "trailing": false,
-   "atr": 0.009218178296003883,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 21.08
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -1833,6 +1776,69 @@
    "gross_pnl": -10.01,
    "pnl": -10.59,
    "r": -1.0
+  },
+  {
+   "id": 31,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.749985,
+   "sl": 0.749985,
+   "sl_initial": 0.7361577325559941,
+   "tp1": 0.7707259011660088,
+   "tp2": 0.7776395348880116,
+   "tp": 0.7776395348880116,
+   "qty": 708.918933882136,
+   "qty_open": 0.0,
+   "risk_usd": 10.54,
+   "notional": 531.68,
+   "entry_ts": 1796556056,
+   "checked": 1796560271,
+   "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.35,
+   "unrealized": 0.0,
+   "last_price": 0.7674,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
+   "fees": 0.540256,
+   "slippage": 0.216102,
+   "funding": 0.0,
+   "funding_ts": 1796556056,
+   "trailing": false,
+   "atr": 0.009218178296003883,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 21.08,
+   "tp1_ts": 1796560380,
+   "exit": 0.7776395348880116,
+   "exit_ts": 1796560857,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 17.15,
+   "pnl": 16.39,
+   "r": 1.56
   }
  ],
  "equity": [
@@ -2374,14 +2380,14 @@
   ],
   [
    1796559656,
-   2109.36
+   2113.78
   ]
  ],
  "next_id": 32,
  "streak_reset": 1796560200,
  "pause_until": 1796646600,
  "equity_last": [
-  1796560271,
-  2109.36
+  1796560857,
+  2113.78
  ]
 }

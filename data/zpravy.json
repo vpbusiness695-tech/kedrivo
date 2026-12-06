@@ -1,221 +1,5 @@
 {
  "articles": {
-  "4a98c164c61c5f15": {
-   "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-   "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-   "published": 1796387997,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "4a98c164c61c5f15",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2f1f2b6658b77f6f": {
-   "title": "Oracle, Chip Stocks Fall After OpenAI Revenue Report",
-   "link": "https://thedefiant.io/frontier/markets/oracle-chip-stocks-fall-after-openai-revenue-report",
-   "summary": "Oracle fell 6.1% before the US open, more than Nvidia, Micron or a semiconductor benchmark. It has a deal to build data center capacity with OpenAI.",
-   "published": 1796387728,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "2f1f2b6658b77f6f",
-   "score": -0.291,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3d5aee56aa899cd": {
-   "title": "World’s 2nd-largest corporate Bitcoin holder may sell about 15% of its holdings - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMlE3VG9ldGo1Ml9fbGl2WVg0UThCdnA1V0ZSakNNbmN5UkpzY3ZaaXNMclNiSE1sZ1RkWldyQTJYei1nRDY1UE5HUDFYaDlKSmhSTWlQS25oNGtvU1Fick1Wd2lpaTUtMGdPYXZTUElnWHl6N1BXMWVyVVlYWkNOV1ZWbzlqc2dsenlRbmN1aDhOSU1vcXpnRkpiblVxZ1ZDalUxVFNXemJXbE5neU0yMGxxNVVuZ2VVWHRj?oc=5",
-   "summary": "World’s 2nd-largest corporate Bitcoin holder may sell about 15% of its holdings Anadolu Ajansı",
-   "published": 1796387648,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "c3d5aee56aa899cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94af763d015ffea3": {
-   "title": "Aave v3 records 760 liquidations in a single day on Ethereum - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWGlvZnVlOVFJWmdyUG1Nby1xTWc4NXprXzNiMzJqUzRCSFR0cW9laU1jWjJnUVU2UjN0YjVkUk1oZ294aGlzMXJDU05oMzYtYVZGVklvYUQyMjNVa2NGSVBieThIWVpyMDhSMm5KUzd6V0tUcVFvRHNYaEo?oc=5",
-   "summary": "Aave v3 records 760 liquidations in a single day on Ethereum Crypto Briefing",
-   "published": 1796387656,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796388059,
-   "id": "94af763d015ffea3",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "725e5ce272798ee8": {
-   "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today’s Market - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
-   "summary": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today’s Market Barron's",
-   "published": 1796387760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796388059,
-   "id": "725e5ce272798ee8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7109c79fb3d4dc9d": {
-   "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzU4SmQzUklZY3U2cTFpazlRNmxOMHVvUEtyWTE4VXhHMG9mcndoMVhsRFZ6R1d6YkhqYmtlOWswODk3MnVrMERfbUphaEJsTGRPSkhRQWtlcTJhUmV0RnI2MmluTTFrTUh3b2hHX1JVUzBPSzFfcjA5T1FNRmtWRkw5NWlsWHRYN1FqSl9RSlM4NjlXZ3E2dFN3TURzWDVrN2dzb0thOTMyc3RDaGVvSTFkSGtGVzBjalRBV3F6dlBGR1ZEZFpnUWVpcXhacF9wMmJXX0NNZ0cxU1E?oc=5",
-   "summary": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. The Motley Fool",
-   "published": 1796387702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796388059,
-   "id": "7109c79fb3d4dc9d",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "355e72a9134b5d32": {
-   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-   "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
-   "published": 1796387920,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "355e72a9134b5d32",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "887b7326a10bb599": {
-   "title": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUU1ERHo2NGxtbjJwQUlEcVJwUUMwTERNbFRzM2ZLVTlDX0txRm01cXByZGE3QXBfcHRPenNOYVM0dW9oNFBxME5BNDI5SjJMbGluVXRJT1B6RDl1b1lrYkRXMWNVWVExNGdsTmNNdUptZGFtYzlyS3VwNTQ2LXNDUGcwMnlrVkY5RmJGRlpzblpOdzFoak9SSFAzekdJRmE4NzJ4WUpFaGN5R3JfenZ1a0lsSEJQSlpwOUZMQ0h0YVJMd0NSN29lMFRWaXZWb0QtdDdJ?oc=5",
-   "summary": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI The Block",
-   "published": 1796387940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "887b7326a10bb599",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5ad6a99924b664a9": {
-   "title": "Solana Unveils Post-Quantum Roadmap, Targets Mainnet Asset Protection by March 2027 - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WQlBuTk5wWUJnQkNFV0dQaUVmTG1yTHh2VVBmX1N3WUlHWGhfUDByZ2VuNGpDS0pyYmNJUGtobV9FNnpXdVN2Q1FiRnBickZGZ3pmU0I0Tlg1WTdjblBKUVR5QU8yeS1OOHlhLUVFeGdydzdhcGtWcG9PUQ?oc=5",
-   "summary": "Solana Unveils Post-Quantum Roadmap, Targets Mainnet Asset Protection by March 2027 CCN.com",
-   "published": 1796387999,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "5ad6a99924b664a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2dee1a76f9616265": {
-   "title": "Tokenized stock holders on Solana surge 25.3x to 2.2 million - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGV6dVk2UFk2QVRIMVp4dk4xZkswSldQUjJfeGcxQjVMclo1aEhTcjdrWTRqemtIdWlEbGJmYWZmTEFPTjBpTFZYZ3NBV0NnTFNKUVhIQUxsWlhPRGxVcUkzVUdJMHY3bW50M0xzSUJWcEI2cks0QWdQOUVSQjdncV93?oc=5",
-   "summary": "Tokenized stock holders on Solana surge 25.3x to 2.2 million Crypto Briefing",
-   "published": 1796387575,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "2dee1a76f9616265",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b3d1785b5082072": {
-   "title": "Maxi Doge Price Prediction: Can Presale End Trigger a Listing Rally? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByRUp2VFJfZkRSUXhON0tBX0hyNzduaG4xSHVscTR3U2ZsbnFnSEhYYnlTZnhtdGJOaERPclZHZG5adTFMLVdfWVVDVS1sTmZjWHNjMjNlU0JYTmF2anRZVGdTdHVVbjQ?oc=5",
-   "summary": "Maxi Doge Price Prediction: Can Presale End Trigger a Listing Rally? CoinGabbar",
-   "published": 1796388000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796388500,
-   "id": "5b3d1785b5082072",
-   "score": 0.929,
-   "words": [
-    "listing",
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4024e9bb3d124a88": {
    "title": "OpenAI, Nvidia, Tech Stocks Slide | December 4 Barron’s Daily - Barron's",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaFp0aG9Lc0hkRnhlSU13VlFlczV2VC1fSk14ZE1uTUhqYzExQ1dOeDNGM0JfQndydTVmNXpwYVVST0x0TTkxM0k0R0RtdG9kTkJnUzlrSkw1eWhIZGFjTE9rMFJXQXowS0RtWGZWNUN0Y3RMczlUbmNTeHhCNXBGRQ?oc=5",
@@ -307,59 +91,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57ec881f26513a10": {
-   "title": "Bitcoin Elliptic-Curve Signatures: Is Google's Chrome Move a Threat? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk53NnRYMDBGa09tNEJlaEJoNTZHdFB4cHhEZjEyMl9PSjJ2a21uWUN3eE5WYU1Lc3lPc19faGtrRXZlZi1JYUhfXzhiOHd3bTFJa0Y3ZnZhaFR6QkVMWjlfSWFTZ1VfeWl0SEg1UG9PM09pM2p5cHMycEZkU1BfNkFRQkVTTHl4TTB1UFVEWQ?oc=5",
-   "summary": "Bitcoin Elliptic-Curve Signatures: Is Google's Chrome Move a Threat? CoinGabbar",
-   "published": 1796387640,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796389292,
-   "id": "57ec881f26513a10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52b6754a4fb19e90": {
-   "title": "Morning Call Sheet: AI growth concerns, Nvidia scrutiny and Fed rate outlook - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMW5ub0hOTTdzRlBBaFlPd095QlpUZU1faXRGVDhPWi1KYVdBd253bVp3cFprRzl3bjR3UkFxM1BTOGNRck14U3RKU2lGeHVrb2lXYzRMSjNkdEw4S3B3dnc4MXZVel9GSEFBOUJMMVRQb0xPRDJrdndULXh5cm1HbEg0eVZvTGpqQmpnV3JQOVBWeDBrcHFvZG5rdjQwRVk5cU5NVGNNZ1ZFVWFoZFI1dWdMTk1RQnJQ?oc=5",
-   "summary": "Morning Call Sheet: AI growth concerns, Nvidia scrutiny and Fed rate outlook CNBC",
-   "published": 1796387842,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796389292,
-   "id": "52b6754a4fb19e90",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6c469f82be95967": {
-   "title": "Moody's Mark Zandi on AI's economic impact, jobs growth and Fed rate hikes - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUFoZkNDN2lOWEl0VHJLMTRsd0tBSTN2SHpqYkVvVWloNTE1dm1rVVFsWENUSWlqeURmLUlxblFab0NUWi1DWkNLWXVtM00xbG5hVTZ2cl9kcktKVjNqeGtXaVE4V3NHZTNLQ3VOSmdKUEg0QUlONFpvLVVXVmtBOEUwbHVEMzBDcmhNeUEtelVsdFpSZlVUSjltakdEUHZ0VEt5Sm0tRGllRThoMERPUnJGX3Y?oc=5",
-   "summary": "Moody's Mark Zandi on AI's economic impact, jobs growth and Fed rate hikes CNBC",
-   "published": 1796387667,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796389292,
-   "id": "c6c469f82be95967",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1340,28 +1071,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f0fee2f2fe3c4780": {
-   "title": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzBpMUR5UV9hZUlLRjRFR3hnZnE1bFBldXlQemxVSTZ4eXBxR1l5aENIT2RRdUtPTjhsRjRzZEVoUXZmNUtyS1hsQjV4eXozX3hGanNVZEh1YmFTOXBHM3ByZm1hTG1sWEJ3d3J2RXowbWFaRUhsX2M5UndFUUlDMDM0a2FMbDlQLTlZbHE1S3QzSTVZQkxBTkY0MnpqaU9SLTZQcHNxQWR6blFLbWdMRFlLdjgzNjhONE0xVnZWc1J1bFI3a1lXeVBCejQ3dU1fN2M0?oc=5",
-   "summary": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto Proactive financial news",
-   "published": 1796387760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796392260,
-   "id": "f0fee2f2fe3c4780",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "53660629d68d8b93": {
    "title": "Anza CEO Bryan Brink lays out Solana’s plan for a post-quantum future - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kMU1nVWRmNmRWa3Bjd2wxWXdtN3EwRlBkVDk5UzZ6RHVnQl9aRlZLRHFXeVFQeldYdThKeXZaUjFDUktDNk45eVRWN1o1Vm5CNXhLTFBZeWc4WVAzbkNVUVdjX2N1ckNXQzVsSDVMMkdNUQ?oc=5",
@@ -1609,28 +1318,6 @@
    "score": -0.482,
    "words": [
     "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "229cda82ab947072": {
-   "title": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVBHOFFBN2FvNnJxWmZtUTFERm11MDRQaGpHNUo4RExIYUhXdHVOODg3b0lGU2x5UnhPYm5EazBvUTM1VjVRUE9SUGh1eFNiZEYwby1YWDFieV9HdTIza29EQXFOY28zLTRPdFZ6cXRodUdGZTVaZkUxZm11VnRLX0plUmxfZXdWM3dBUWNOaEljdkU0SFJFVw?oc=5",
-   "summary": "Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto Yahoo Finance",
-   "published": 1796387760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796392766,
-   "id": "229cda82ab947072",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "selloff"
    ],
    "coins": [
     "BTC"
@@ -2380,25 +2067,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6cfc9e25f328123e": {
-   "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOHdod1JobTItYkw1UXpkY0EyRXQtSWtnQlNHR2FpOGN6ek8wNU9RU2p4MnF5VGRkZUxVRDBhTnk0ckhUYU1PZVRuRTNIWmFVUlkyaEdZZ0d3Y2x6b3lxSEd5QU4tQ2h4RHNvM2NNUmoyUEZLOFVYVjRlSVlQTERxNHB0RDBoTnp3ak4zUGE0eWZsMjlIUDFhR011YUxRWWs1dUs1MV9qcWdFWjl0ZTNabERMcVNFa0dSQlVuWGViLVdLZkNs?oc=5",
-   "summary": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs TradingView",
-   "published": 1796387606,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796395260,
-   "id": "6cfc9e25f328123e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f08c99dc02963347": {
    "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny - Yahoo Finance",
@@ -3435,25 +3103,6 @@
    "id": "e357cb509b185e72",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f890e13432cc1f1b": {
-   "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes - Modesto Bee",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ueFZqdXFQdWpWd1Y2MHU5OEhQUkQzSUlCVXdqNU0wSjh3MUJzMjdvQU80elpHSnRKa3JfdktUYTQ4QnhiVzdYTjIzeDhlY05odXgtSjF4Y0RCWHdqUEgySlF5TDJNYVgyU2c?oc=5",
-   "summary": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes Modesto Bee",
-   "published": 1796387828,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796397656,
-   "id": "f890e13432cc1f1b",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -11187,27 +10836,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "979f060feaa111b8": {
-   "title": "Saylor on Bitcoin Quantum Panic: Rushing Is the Real Risk - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLS1sZ25aWjNES0hYamJGMXRkbENMdDFiQl9QQ0pLaDJ3RkY0eXRyTHo0S2FwVkJlcmxyMjVZWWkzVHh4OGYwalh3aFZCX0xOMHBWNUdobzhYbVNMNjVBSnZMT0ZrWFhFWDRtdnpTQUtRbDM0bGVqRG8xSXpwUUVVMUpQc0tIMU5sYTVOMVpLVzlaUkRPaURvNW80QQ?oc=5",
-   "summary": "Saylor on Bitcoin Quantum Panic: Rushing Is the Real Risk Koin Bülteni",
-   "published": 1796387635,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "979f060feaa111b8",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "966128cd21e3b1b7": {
    "title": "CFTC adopts public-interest test for sports contracts as fight heads for the Supreme Court - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81WmRlZHJKcmk1OE8zQXd4TVFTems2dTdRLXpDcXpXbXFxYmprWUVuaHozMkdURFVBbkN1czJyQVJySU1IUExlZDhvNzJwNXZmU1dqcEppYU9WR2pJTEVjWmlieFUzSENYeWNTSDUtYmlha0RTVEIyWmtjUjJJQQ?oc=5",
@@ -16541,26 +16169,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a352493844f304e": {
-   "title": "Avalanche Price Today, AVAX to ETH Live Chart - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mUTRkM2F4UjJKQXZ5UWFWTHVlM2g4eWpfdUtCbFF3TXZMQ0RCYkt3OXZ6RVNSU3kwM3FKVEFteHJZc0lOVmRueDlQQzByeTJMcHlUdGp1R0tpVkhlbWEwSA?oc=5",
-   "summary": "Avalanche Price Today, AVAX to ETH Live Chart Traders Union",
-   "published": 1796387581,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796433056,
-   "id": "6a352493844f304e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -24796,25 +24404,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7279af88a2aec32d": {
-   "title": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHdKS3ZreGxhbkpDTWJVUS1LOUhwVTRsTVJjTnNiSmhhY3NXLWVTa0U4MDVhbEM4dGdwTUJmNmh4VG5kRk9hVUM2bUxWZzVRZjBJTmxELWMwRi1HLUZ2Sy1oNUNoWFNmeUIyd3RUaWpUS0pORndCRGtvbVFQc3Q2WFV2VzJPWHFsajFERjloaTBwSkVEeVZ4dU5jbFhqLXPSAZ8BQVVfeXFMTlR3Skt2a3hsYW5KQ01iVVEtSzlIcFU0bE1SY05zYkpoYWNzVy1lU2tFODA1YWxDOHRncE1CZjZoeFRuZEZPYVVDNm1MVmc1UWYwSU5sRC1jMEYtRy1GdkstaDVDaFhTZnlCMnd0VGlqVEtKTkZ3QkRrb21RUHN0NlhVdlcyT1hxbGoxREY5aGkwcEpFRHlWeHVOY2xYai1z?oc=5",
-   "summary": "Trump Signs Law Forcing Bitcoin Miners to Pay Their Own Grid Costs Coinpedia",
-   "published": 1796388033,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796474274,
-   "id": "7279af88a2aec32d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7b787b36a560f418": {
    "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance",
@@ -43649,7 +43238,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b736583a20cabe49": {
    "title": "Dogecoin price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -47454,7 +47043,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6c2e20413386a8b": {
    "title": "Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then - TIKR.com",
@@ -47467,6 +47056,203 @@
    "id": "f6c2e20413386a8b",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7be6582105919646": {
+   "title": "Bitcoin (BTC/USDT) Price Jumps 1.11% in One Minute on Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jMmNYa093TU5hOENxQlplM1hZUUFadkJLT3BjMkYzRUs3WURMZ0pHSUI3R25zcnZ1d01xdXRWejRlNmxKV3RsdVlBSTVWUXBQdExCbA?oc=5",
+   "summary": "Bitcoin (BTC/USDT) Price Jumps 1.11% in One Minute on Binance bloomingbit",
+   "published": 1796560358,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796560857,
+   "id": "7be6582105919646",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a0db5570dd2f2ab": {
+   "title": "BITO: What To Make Of This Bitcoin-Related Distribution Payer (NYSEARCA:BITO) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm90UE0tZ0paTTB3QW1xTkRkWERRanQzV2pWdG9wUUNmQ0JyTUFXN3pnbGI3UGhKQXVINXU0dmt3S0YtVXB3bGlTWnBEMWVJVVRkQ0ZXbF9TMEhyQVlSdW9vVThQTHEtcHVvTXRWajN6ZEI5cmZjdUhSUlpKUFhTcnBBVnRlRXpBMkZHWEtrVG9qMTRxYTZUOUJIZUpncWowMDZnUjZfVnBIcVdlZzBlZ3RzbDFsdm5Zd1dBUGhIWFp0MnpRdW5iSXln?oc=5",
+   "summary": "BITO: What To Make Of This Bitcoin-Related Distribution Payer (NYSEARCA:BITO) Seeking Alpha",
+   "published": 1796560478,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796560857,
+   "id": "5a0db5570dd2f2ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e8fa94b4ec2428a": {
+   "title": "Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEpqZTB0S3ZrelFGWnBkUE1PeVJvcDF3bmV0cV8yVExZcDdjMnQ4aHdsUjM2bER6ZmYybWNyYnAwZXRhWTBIQmtDMW9mWjllcXFSTzlJTm85cFJhMWJHRnRnTVREeU05RkFEamp2RTRkcjlINjIxMUVidFVXSWdsSnBNa1FzY0NrV3U0T0FSMUU?oc=5",
+   "summary": "Ethereum Climbs 11.35% In Rally By Investing.com Investing.com UK",
+   "published": 1796560380,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796560857,
+   "id": "2e8fa94b4ec2428a",
+   "score": 0.947,
+   "words": [
+    "climbs",
+    "rally"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81d564b3b51451f9": {
+   "title": "Binance Coin rises nearly 6% as buyers return and key support holds - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXRFbDFyTWVvNUhRYUttdWFiYlJDNzJ1VGV1YS1JRnd4TG81VmtWSlUwR1VCQ2p2UmFPWlhUaE5MdTZKTU9xYmlWdTMyalFmcjVTSHg1djZVX3pyTGc2UDBFZmx5NEFTSDV2ZXd3ZklYbDg3NnNHdlFTQTlpOUJJdjVnaDFtb2lndnlQS0hZS1FaQUdOQ25zZmNpT2pQTWQ5TWc?oc=5",
+   "summary": "Binance Coin rises nearly 6% as buyers return and key support holds Traders Union",
+   "published": 1796560289,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796560857,
+   "id": "81d564b3b51451f9",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2feed27807ffe8e": {
+   "title": "Futures traders' XRP long positions fall across both margin markets; Dogecoin accounts decline - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LVVBILXVpakdrX01rTE5aazZja2d1clE0VEdqSEdOTkVNWEdiRVpYM0tJb2pwRUtzZlJScktOVEEzUTNyTnNBT3hIWjdTRHBoRHJYUm02R3FQdw?oc=5",
+   "summary": "Futures traders' XRP long positions fall across both margin markets; Dogecoin accounts decline www.tokenpost.com",
+   "published": 1796558689,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796560857,
+   "id": "a2feed27807ffe8e",
+   "score": -0.751,
+   "words": [
+    "decline",
+    "fall"
+   ],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f062758277ca2d14": {
+   "title": "BitGo CEO Finds No Evidence of Cryptographic Briefing - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DcG9jQV9EdG9PSTJlMUdwaVVvQnBIcE1BQzBEa2ZHeHF0a2JMcDRoendTUjJwT2M3OWdSenNUbEVFcGVZNmVzaU9vbEU5eFd6TjU1ZllnbXZwR2ZCT25Vcm9RRUJQTDhGRlptQTN0SGQtQnVIWDlWYXhjUmU?oc=5",
+   "summary": "BitGo CEO Finds No Evidence of Cryptographic Briefing The Cryptonomist",
+   "published": 1796545726,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796560857,
+   "id": "f062758277ca2d14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e329d61b1b095067": {
+   "title": "Goldman Sachs sends a strong signal to Nvidia stock investors - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWlLeEx1cjJLS0o1YkxNbXlqQ2dtT1FVWno3eUZxLXZHeGZ3RXhNSGVjVDN6M1hHZ193VEFzRGpDQnlxRkRiaThEZzUwRmIzVnBTYUNHQzhkSEhQVWN0Zk94dWlBSTEwd2s3Q0hFcHdvS00xYm9Hc3hNQWlEUlBTcXp4eG5GdEVyWTFXT25KTGtPZWpTZjFoWmNSZjRBUG04Smc3Vk1iVQ?oc=5",
+   "summary": "Goldman Sachs sends a strong signal to Nvidia stock investors TheStreet",
+   "published": 1796560620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796560857,
+   "id": "e329d61b1b095067",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55178a65adde32e0": {
+   "title": "Nvidia stock erases most Jensen Huang return gains as Polymarket exit odds climb to 51% | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYWlMMjdQTVNEVFVzNXNDRlNxX3pUaFNrOVYxdmRmNXVMY0d1UnNyUWhScjBzZzM1MTFQZG1QMVNyUThSLVJjU1lfLWhLdVBjamJEcW9Halo5MzlqLWVQTmhnTDY2Mmp4RU5URHQ0ci1tS0dSaHFwNGNIdXV4TUVSRWJsemVsQlFETmZ2X2NGOWxCb2M4U1ZGbjFfbnZIU2NWTmF3ZDZfWEFtVGlPY052UVdzSW9tMU1wYmt0RG9xZjZaWHktM09ndE5wamEyRlJvc3oxU0t4TTV3QUVzdHNpejRzQ0tRamI1ZUNKOWRB0gHzAUFVX3lxTE9CWUViXzNvN3kyMEJXdkFDVE44bEZvMjFtZ3hXQmV6UVd3Mk9lMF9CVVZyelE2NzBYOXhtWFN0STVuT25UZ0JNSDFQVDlDTDlIcWVRX01sNDdTX3E1S2FEb1p2Vzc1RjBiYml0c3hXdmFHOUQ3dk56WnRsWXpCWF9BQjVUVXJ1Y2RnX0R2dENKZ1E3QXgtNXQ3UEl3bl9Cb0hjVWpPN25iTnZlZXc3N1dDYWhQaGpMcFZMcFpKdE5rM1lXUWo3NEtxR2cyNEdHYWF5OG5maDI3UGhsb2xCZmY4YVo2N0JUdzZQZUJEU2VMV0hsOA?oc=5",
+   "summary": "Nvidia stock erases most Jensen Huang return gains as Polymarket exit odds climb to 51% | Hindustan Times Hindustan Times",
+   "published": 1796557753,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796560857,
+   "id": "55178a65adde32e0",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aae9dec07c0aecf7": {
+   "title": "4 AI Stocks I'd Be Buying Headed Into 2027 - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWlV5Qm02MmF3M09LTU1uWEJJZlB3VS0xMC1GRDZ4ZmJCemV5eHJvRE1tSm1GRjRDS1FvQnFlUUxFVnBySk95OWg4bUVBYkY5ck1R?oc=5",
+   "summary": "4 AI Stocks I'd Be Buying Headed Into 2027 شبكة تواصل الإخبارية",
+   "published": 1796557910,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796560857,
+   "id": "aae9dec07c0aecf7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "709390d5cd54d37c": {
+   "title": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXBYSDNIM3FoSTlhYkk3VGtaWnJCVlVqcVlWTllLMWk4SU9CR0lLNG9YaXlVSEJ0c1pKeEtucFVzX0Z6Nzc4aTJZRnE1cGg0cS1YZDlLSjVwT3RweDBhdFlYZ25rQ1R5ZTBwOGI5LV9qbEJlYnBYMHh3dm4tYVAxZW16RGFHYnRDbmpma1VDdzRLTERsWmVNRGtqQlBuOFNpcVBTMlN0ZmthVUVDUFE?oc=5",
+   "summary": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff TIKR.com",
+   "published": 1796560733,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796560857,
+   "id": "709390d5cd54d37c",
+   "score": 0.305,
+   "words": [
+    "delays"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
