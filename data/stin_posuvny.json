@@ -16,15 +16,15 @@
    "risk_usd": 23.45,
    "notional": 979.36,
    "entry_ts": 1796535067,
-   "checked": 1796562094,
+   "checked": 1796562658,
    "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 16.57,
-   "unrealized": 36.42,
-   "last_price": 456.6,
+   "unrealized": 35.97,
+   "last_price": 456.2,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -71,15 +71,15 @@
    "risk_usd": 11.73,
    "notional": 484.58,
    "entry_ts": 1796540489,
-   "checked": 1796562094,
+   "checked": 1796562658,
    "reason": "„Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Tr“; sentiment SOL −0,09 (22 zpráv za 24 h); trend: cena 58,49 $ nad 50h průměrem 56,94 $; RSI 14: 59",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 8.29,
-   "unrealized": 20.32,
-   "last_price": 61.51,
+   "unrealized": 20.19,
+   "last_price": 61.48,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -116,7 +116,7 @@
    "coin": "XRP",
    "direction": "long",
    "entry": 0.749985,
-   "sl": 0.7694727325559941,
+   "sl": 0.7699727325559942,
    "sl_initial": 0.7361577325559941,
    "tp1": 0.7707259011660088,
    "tp2": 0.7776395348880116,
@@ -126,15 +126,15 @@
    "risk_usd": 10.54,
    "notional": 531.68,
    "entry_ts": 1796556056,
-   "checked": 1796562094,
+   "checked": 1796562658,
    "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.35,
-   "unrealized": 16.08,
-   "last_price": 0.7762,
+   "unrealized": 17.53,
+   "last_price": 0.7803,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -168,7 +168,7 @@
    "base_risk_usd": 21.08,
    "orig": "papir:31",
    "tp1_ts": 1796560380,
-   "trail_best": 0.7833
+   "trail_best": 0.7838
   }
  ],
  "closed": [
@@ -4028,14 +4028,14 @@
   ],
   [
    1796559656,
-   2489.39
+   2490.26
   ]
  ],
  "next_id": 58,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796562094,
-  2489.39
+  1796562658,
+  2490.26
  ]
 }
