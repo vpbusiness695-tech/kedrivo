@@ -16,15 +16,15 @@
    "risk_usd": 24.01,
    "notional": 1041.97,
    "entry_ts": 1796565056,
-   "checked": 1796565686,
+   "checked": 1796566256,
    "reason": "„Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com“; sentiment ADA −0,09 (9 zpráv za 24 h); trend: cena 0,1261 $ nad 50h průměrem 0,1216 $; RSI 14: 63",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.97,
-   "last_price": 0.1261,
+   "unrealized": 3.99,
+   "last_price": 0.1267,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 24.01
+  },
+  {
+   "id": 35,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.769183,
+   "sl": 0.7542118625322873,
+   "sl_initial": 0.7542118625322873,
+   "tp1": 0.7916397062015689,
+   "tp2": 0.7991252749354252,
+   "tp": 0.7991252749354252,
+   "qty": 748.5636549530992,
+   "qty_open": 748.5636549530992,
+   "risk_usd": 12.01,
+   "notional": 575.78,
+   "entry_ts": 1796566256,
+   "checked": 1796566256,
+   "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.4,
+   "last_price": 0.769183,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper",
+   "fees": 0.287891,
+   "slippage": 0.115156,
+   "funding": 0.0,
+   "funding_ts": 1796566256,
+   "trailing": false,
+   "atr": 0.009980758311808401,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.0 ATR"
+    }
+   },
+   "base_risk_usd": 12.01
   }
  ],
  "closed": [
@@ -2486,14 +2538,14 @@
   ],
   [
    1796563265,
-   2400.05
+   2404.61
   ]
  ],
- "next_id": 35,
+ "next_id": 36,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796565686,
-  2400.05
+  1796566256,
+  2404.61
  ]
 }
