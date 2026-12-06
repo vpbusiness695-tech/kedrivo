@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 29,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 43240,
-   "sl": 44774.789976647866,
-   "sl_initial": 44774.789976647866,
-   "tp1": 40937.81503502821,
-   "tp2": 40170.420046704276,
-   "tp": 40170.420046704276,
-   "qty": 0.0067028613070193215,
-   "qty_open": 0.0067028613070193215,
-   "risk_usd": 10.7,
-   "notional": 289.83,
-   "entry_ts": 1796505068,
-   "checked": 1796550657,
-   "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
-   "quality": 82,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.64,
-   "last_price": 44350.0,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX",
-   "fees": 0.144916,
-   "slippage": 0.057966,
-   "funding": -0.006309,
-   "funding_ts": 1796544000,
-   "trailing": false,
-   "atr": 1023.1933177652421,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.7
-  },
-  {
    "id": 30,
    "coin": "LTC",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 10.59,
    "notional": 412.64,
    "entry_ts": 1796536889,
-   "checked": 1796550657,
+   "checked": 1796551280,
    "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.59,
-   "last_price": 32.93,
+   "unrealized": -6.11,
+   "last_price": 33.05,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1765,6 +1709,68 @@
    "gross_pnl": -20.6,
    "pnl": -21.41,
    "r": -1.0
+  },
+  {
+   "id": 29,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 43240,
+   "sl": 44774.789976647866,
+   "sl_initial": 44774.789976647866,
+   "tp1": 40937.81503502821,
+   "tp2": 40170.420046704276,
+   "tp": 40170.420046704276,
+   "qty": 0.0067028613070193215,
+   "qty_open": 0.0,
+   "risk_usd": 10.7,
+   "notional": 289.83,
+   "entry_ts": 1796505068,
+   "checked": 1796550657,
+   "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 44350.0,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX",
+   "fees": 0.294976,
+   "slippage": 0.11799,
+   "funding": -0.006309,
+   "funding_ts": 1796544000,
+   "trailing": false,
+   "atr": 1023.1933177652421,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.7,
+   "exit": 44774.789976647866,
+   "exit_ts": 1796550900,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.29,
+   "pnl": -10.7,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2294,14 +2300,14 @@
   ],
   [
    1796547688,
-   2106.45
+   2101.87
   ]
  ],
  "next_id": 31,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796550657,
-  2106.45
+  1796551280,
+  2101.87
  ]
 }
