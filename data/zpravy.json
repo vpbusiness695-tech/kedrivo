@@ -1,62 +1,5 @@
 {
  "articles": {
-  "ce1a450fadc358d5": {
-   "title": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa085SkZQdHJNU2xpc2ZqQ19nSEdVZi0ybHEtcW9jWC1idmFhT3dhdEwxd1NaSFl3RmtEVWY4Qnc5ejB2cjZkNmVpOGltRE1UOFF3MmVyRTFFeldpM2RoOHhmS0NKem1CSlpXMnhQd1VNbVJuODJ3QlhPVm9PcHR4cHpGWG1oUUNha1Zuell5aF9VYV9nMnREWDhFN29QQzRuRXctRUZOeFc4aTNLNnlPb242NGptMG9QOHF0U242cmpSTGJCenB4RnNMNnpKclFsRUNpLUFLRUtFakZKaTY2TnZwZHFNeHE1MTZKbXBqSlk4UQ?oc=5",
-   "summary": "XRP Price Forecast: Ripple CEO Garlinghouse addresses quantum threats as XRP hits yearly low www.tmgm.com",
-   "published": 1796365165,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796365262,
-   "id": "ce1a450fadc358d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "524cd6a6e2b573eb": {
-   "title": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcExuUUFZckV4Wm1fQzFSQVVqdU1xUGszS0xyNVI3Y3dmeUZkaEV2VnJmWTk1LTNwdEVnbnhhbWhLQ3FELUdiVVRDU0NsTTB6eEVzSGo2eWNKOGVWSGR4Z01aOVNyeDZQVEkzWTVDR1hrUjhCMWlkMUdqN1hmQlZDOUM0eVRZR0d0MWhja0wtdG12TjVGQnJ3WExvSWczSVY2ZHBEUWFJNlpiM25q?oc=5",
-   "summary": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more Crypto News",
-   "published": 1796365200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796365875,
-   "id": "524cd6a6e2b573eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c413bb93679b579": {
-   "title": "DefiTuna Winding Down: Users Must Withdraw Funds by Dec 31 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBncTd4WUJud3ZYeHYyNnducGRCN0M4akxERkxkZ05GaFRNTTd1d0ZIQ1dRdTlfYWVSMWd6a1ZtZU04aHNaUlcxUjM0WGlOd3pPSXJqV3pha21xaWJUQk9YbWNuUkx0dlFwd280LUZWQmxnSmQ4R1I5Z3c4UzY3QQ?oc=5",
-   "summary": "DefiTuna Winding Down: Users Must Withdraw Funds by Dec 31 CoinGabbar",
-   "published": 1796364960,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796365875,
-   "id": "0c413bb93679b579",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c1e2c214bab44fd4": {
    "title": "Ethereum targets December 8 for post-quantum devnet with 65,536 validators - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NWdHXzA5NVFydy0wQThTT09rS2xaZ1JYeGFOYWdoYTdSN1FMQlcxekYwVExnei1WZFlpR0laY1haUnFzOHV5bDRSUEZZN0VpQlc0bVQzNlo2OEpyd19ueWJoM0RKU3pmNVRNNg?oc=5",
@@ -75,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2b2c6cb80a1deb88": {
-   "title": "Stable Price Prediction: Upbit Trading Support Sparks Breakout - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MUVLRTg4NFgyWTY4QXVhclZBUG9naERfMzJGUngyanlJLTRsMDRwRVcwSjdZRVdrMGZFdE8tZHRlcmlxeGp3UkVHdkJDSWlHZjZXTUhXZjZ2XzB1dllZUHpJdw?oc=5",
-   "summary": "Stable Price Prediction: Upbit Trading Support Sparks Breakout CoinGabbar",
-   "published": 1796364960,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796366460,
-   "id": "2b2c6cb80a1deb88",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "844881bc275f2513": {
    "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
@@ -1083,25 +1007,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 33
-  },
-  "6e128cc2e29df9e2": {
-   "title": "Bitcoin and Altcoins: Market Overview (December 4, 2026) - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdCclM1ZGVyWEc4Um50cjhfTzN2WmtCcl83RWpCbHRYbDJQckQ5YTJRaDVsRFVYUjE5Q294MzRwYWtJdW9GOUdZbzhsQk4zZkNmdTFxVy1xRVdlNFJmVUNmSlhJeXNhZS1Cazh5ZzdyMTAySXVvbUgtZjR0bVQ4Uzk2QW9SVDB1OWc0ak1RbTJtNmlBZFE?oc=5",
-   "summary": "Bitcoin and Altcoins: Market Overview (December 4, 2026) Koin Bülteni",
-   "published": 1796364900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796371860,
-   "id": "6e128cc2e29df9e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "33461a8450109b4e": {
    "title": "Litecoin Slips to $39.59 as Bearish Trend Meets Mixed Derivatives - www.tokenpost.com",
@@ -2544,25 +2449,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b1fc8e062bf7c97": {
-   "title": "BNB price: Hashdex adds BNB to NCIQ crypto ETF - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjhfeGFSRUE0anJ2empVb2MxU3VKWmVpdGxEZ0hVVmhUSlFaSXBFZHJhS3pmWGMwUFBXRmNuYWpZODBkcENTNnZhXzR0Vk5PYUNuNmt1RUxSemZjZE8xODNVbVpYRDlpLUVHMjJjV2FreTVqRm51ODdfNkp6bHhVNDRvN19UU0NaTDVDTnFWd3JseXBiYUJvVW5WVEtPejdCbGFQUE9nUnJJTkE?oc=5",
-   "summary": "BNB price: Hashdex adds BNB to NCIQ crypto ETF AD HOC NEWS",
-   "published": 1796364708,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796377858,
-   "id": "8b1fc8e062bf7c97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -31069,7 +30955,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5d2e7aa50adb215d": {
    "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity - Yahoo Finance",
@@ -31729,7 +31615,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9599c0905e1edfe8": {
    "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
@@ -39283,7 +39169,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4ddbe84c61b4de5d": {
    "title": "US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet",
@@ -42820,7 +42706,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6111af3ef3fe3079": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Motley Fool",
@@ -43026,7 +42912,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -45197,7 +45083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82f677f27e3223fc": {
    "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
@@ -49720,7 +49606,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7efd11ef057c22de": {
    "title": "US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus - Dosya Haber",
@@ -50223,6 +50109,174 @@
    "kind": "makro",
    "first_seen": 1796537457,
    "id": "db3924dde671357d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34586d9a9c920d18": {
+   "title": "Ethereum price forecast: Sideways movement expected as mixed momentum signals persist - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYy1QS3hXWnFxVUZIQ3VRcC1YS2lJMXdiN2NlOGctWjY1aDVRMlpfbWpQT0dMUkRuRTFnTDh5WEdycWhGaEw0dk5ZR3hxQmlJWUg4QW9YLWFrWVpTS1R5V0hGSHNva214eEJhWndkNkVSMmhHSWtnQ1FHR3BvWTVCbUJGd01zX0RHeVZvQVdGZHRxa2FrdnJCWmY4S1E2MzBLNlZz?oc=5",
+   "summary": "Ethereum price forecast: Sideways movement expected as mixed momentum signals persist Traders Union",
+   "published": 1796537554,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796538058,
+   "id": "34586d9a9c920d18",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73810f80bb9b3741": {
+   "title": "Dogecoin Trades Near $0.045 as Billy Markus Flags Cryptography Concerns - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DbHk1aWdoV21zOERBb1hvLUM0RnVlRUVDWXNjTHpJLUVhX2JienpkVEZpc1U2eWQxakhTOFpFUDM1WWdwUXVKMmdhWE1ldWx1dGtyOTk1SzMzZw?oc=5",
+   "summary": "Dogecoin Trades Near $0.045 as Billy Markus Flags Cryptography Concerns www.tokenpost.com",
+   "published": 1796537169,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796538058,
+   "id": "73810f80bb9b3741",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b0acd34b1516dad": {
+   "title": "DOGE Co-Founder Billy Markus Says This Crash Is Different as Dogecoin Trades Near $0.045 - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFpZUHBteVphdXdMcnRxNnUydkZtSFBMRzVZclRFQnQwajB0SldGY0kwOWxQcFdENXA2aS1LbVV5YXNlV1dyUGJCY2psMENUX3BzM3VtZDQ0OE8tYWYwVHR2aVFKQU9ob256QzZXVzc5RWtQWVFVb0d5U0gydk92a1ZaX0l2U0V5WVQ0SUg0c2lfNG9WSzV0Uk0teXl2dzhOTDJsT2NCR1QzYXl4NnpTc0V2dW00dDNIV2JVQ3ZB?oc=5",
+   "summary": "DOGE Co-Founder Billy Markus Says This Crash Is Different as Dogecoin Trades Near $0.045 CryptoDaily",
+   "published": 1796536800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796538058,
+   "id": "3b0acd34b1516dad",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "65df7624cc2b971b": {
+   "title": "Litecoin fell 3.01% in one hour to $31.87, exte... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45amVzU1p1bF8yMzFyajMwRkVocGY5ZUVoeVFhYjdDQzhDVXlJSUswTk9iNkdBc2NiSzExNWNyUGVIT05mSnhmS3JLRERadmtCdlYwUDVCcmFvWUgtQjV1TXZlRXlSN284dU54MHc5TmlpcFpPNlRYMmFB?oc=5",
+   "summary": "Litecoin fell 3.01% in one hour to $31.87, exte... Pluang",
+   "published": 1796518798,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796538058,
+   "id": "65df7624cc2b971b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26922fc0807cc1d9": {
+   "title": "Shiba Inu price prediction: SHIB after the crash day - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjBubFRkSF9DZjRGaXdXVXlDbTZWTFg3TmcxdmU0d1RobUFhNHVSbEJ4T0JiYjB5bFUyRlJ5cGJNdGZNY2VMYWFEUEktSEZrTmtZdnZHTXhlbW10QUk5SWVCLVZmREh1YUlod21tdXRmcGZ6SEo2emlfRnRlQ3VGQ3BlZzd3dw?oc=5",
+   "summary": "Shiba Inu price prediction: SHIB after the crash day CryptoTicker.io",
+   "published": 1796483776,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796538058,
+   "id": "26922fc0807cc1d9",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "def3970ed19b319d": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0NmdlhEbVhFWEZfeEZBaVJBM0RTOS1CZHlTUTY3ckNqU1lOZVpiTUpZRlcwVXY0ejg0ejlGRmlpT0p4SGNLT0Y2QTA4VlN0TE1rZHlpRFlEbUZNTkFGbllwdTVidkZtMDV0c3ZrbFFLaV9qc3ZYdFhOZC1aSGVuaWRxbk9GVVpfWTVaSVZqV081QmIwUHhsUHdHZlp5MWFMSEcwaVVVSjZMU2xKOElTVG9nbFB5bW14VzJwRWxWaXBzRU9FN3ZnZ2h0NTJsRlZBX1FEWXYzWUJWQnUtTUZ6WGdvZlptZw?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 The Globe and Mail",
+   "published": 1796466353,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796538058,
+   "id": "def3970ed19b319d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f2a62f3de5876a2c": {
+   "title": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports - Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5",
+   "summary": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports Digg",
+   "published": 1796534580,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796538058,
+   "id": "f2a62f3de5876a2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6bfbc308b57f2a32": {
+   "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
+   "summary": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters DD News",
+   "published": 1796530073,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796538058,
+   "id": "6bfbc308b57f2a32",
+   "score": -0.929,
+   "words": [
+    "fall",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4e528f78a1277849": {
+   "title": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWVNLaTg3M1dleUprbDdNVU9QRDFHSW5MVnJnR2ZPYmF6cUFWMlBZcXlaOHZXdnZJMW5OX2k4ZFluTjNJME5zU2hzUHNRVElRR2VnZ2tpQXIxakFYMFUydVNUaWhzSzdTbm50ZmdxWk0zYVdOZFZCSUNiWFRSZUR2LUI5TkQ3cHF3NndmYWlxV2Jjd3JwSjhaWWN6YlllZ3FsaWJLMXhEajNwN0NUSmtyQUxnNkNiQzNjbmYydXJCekJGZGhUQkxINVhCdi1rMERkaEZNN1B4V0FsNGRWMy1Ld1BOUmtqLUk?oc=5",
+   "summary": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus TradingKey",
+   "published": 1796537576,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796538058,
+   "id": "4e528f78a1277849",
    "score": 0.0,
    "words": [],
    "coins": [],
