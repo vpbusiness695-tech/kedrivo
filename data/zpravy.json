@@ -1,80 +1,5 @@
 {
  "articles": {
-  "5e06be305fe48ed9": {
-   "title": "AI isn’t coming for your job. It’s creating new ones instead.",
-   "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-   "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
-   "published": 1796415720,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796416280,
-   "id": "5e06be305fe48ed9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5da79fbfde63dbe5": {
-   "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpPOFZ2TUM3clQ2WDlUR2Z0TTlvVk1pNVNqRGE3X2k1Tmc2UFdESlY4dTVrb0xPOFNqaEQ3dFY1MW95YlhiOE9DTjUzU0tJdlVzVldSYVBxbzh6ai1WYnU1WWVoRGdWR01vZktrVk0xZUlIT2xqcTRKTFNzYnc5SW1UdE5rSTBQeGY1NlFuVUVDT0hZRkw0eGVHVklLM3NNZlJBVkR3dTZXR01LQ1E?oc=5",
-   "summary": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May Bitcoin News",
-   "published": 1796415970,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "5da79fbfde63dbe5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "92c4bb3188fd0055": {
-   "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
-   "summary": "Weak Jobs Report Unlikely to Derail Fed Rate Hike Global Finance Magazine",
-   "published": 1796415938,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796416280,
-   "id": "92c4bb3188fd0055",
-   "score": -0.929,
-   "words": [
-    "rate hike",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "38c8d8068946bbf6": {
-   "title": "Fed rate hike still in play despite disappointing jobs data - RealEstateNews.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElhenM5OVVBM1hrRkp5cEd2bi16QjlIUWdwaHVjQkMtbF9zRGdVaTM5dk5MajNTcF9Ub0FqNU9uTWtiRWF4eTgxSEppSk1tNHpRRDJ4enFIWmpHekVzVmdjMkxhSUItT2RBTHJqLUQzQVZYQ2hIdVQzc2luTlZzaWowMF9QMklMaThxcEhpeVdnQ1Z3TVdRbFFGWXY3LW0tdWZV?oc=5",
-   "summary": "Fed rate hike still in play despite disappointing jobs data RealEstateNews.com",
-   "published": 1796415824,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796416280,
-   "id": "38c8d8068946bbf6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "868ab2808db81ddd": {
    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
    "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
@@ -91,69 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0af177fa4fcb26d4": {
-   "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
-   "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
-   "summary": "His Dec. 4 post also puts owners’ spending access at the center of a quantum transition and leaves open what Bitcoin would accept as proof. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796416240,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "0af177fa4fcb26d4",
-   "score": -0.197,
-   "words": [
-    "freeze",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6da8d0112be537ec": {
-   "title": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
-   "summary": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan CoinDesk",
-   "published": 1796415760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "6da8d0112be537ec",
-   "score": -0.978,
-   "words": [
-    "liquidation",
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "cb90fd35b0e6645b": {
-   "title": "Buterin Says Ethereum's Quantum-Safe Shift Now Hinges on Wallets, Not Protocol - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tM3JmUEpCOEk3WnhPaXI2ZWZLRTROdWZqQW1DQkJLM1huekJ4WEpON0NJeG9XWHpxMkJwMmR5VWI0bWtDSGNKdFJHQ3NtVnNSN09VWHlJQ256QWhidDRKaDlpdFpGeWFNdU5McDBzeS10WkJDVGc?oc=5",
-   "summary": "Buterin Says Ethereum's Quantum-Safe Shift Now Hinges on Wallets, Not Protocol BigGo Finance",
-   "published": 1796415900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "cb90fd35b0e6645b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d2a5c5e4231ff025": {
    "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple - CryptoRank",
@@ -175,27 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3dbb7f9724f8d64e": {
-   "title": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnpPd0x0Nm5zM2lYQldYWW5BbGpNVWFvY3NrVGRLaXFpWnVmNFg2dXQ1ZkZLbzFDTDVmTEJKY2FrOHhXRWRaYlhtNDJhLUQ5WG11TWh6ajBuekRlNFZYODB4c3BxRkhuNFo3dzVfbjdmRy1wQzRPS2hjWGJfVGZZd09iUHFWaG9yZ09CQ083SC1jWUF1YUJtcTF30gGfAUFVX3lxTE9ldEVQRUptNmI0aVlwXzlVREFmWWozckhJUnVDUGNsVUZKM2FZUmgwNk9FLXFQSEQxQzl1eUZQV244S1FGanRYVElMbDl4U1F1VmpQZ0VsNGhRWDdqVHU4S3RaSUNFek5BRFlfM0ZHeEprR2E5NzVURS1CUVdjV1RnV2JXNTIzRkZ0NDdoTmc1ZkItMlF0UlNfeGxvNXNqMA?oc=5",
-   "summary": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? Coinpedia",
-   "published": 1796416105,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "3dbb7f9724f8d64e",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "572ee3d404e8307f": {
    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
@@ -659,28 +500,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "34c5240c116ee10d": {
-   "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
-   "link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-   "summary": "▶ Bitcoin Magazine Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation. This post Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway first appeared on Bitcoin Magazine and is written b",
-   "published": 1796416042,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796419256,
-   "id": "34c5240c116ee10d",
-   "score": -0.422,
-   "words": [
-    "liquidation",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f40ce8500e9f4136": {
@@ -1254,27 +1073,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "e80a42a474b74476": {
-   "title": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMTA5dFJTVnpYc2lTeUlQVmM1dkgwYm80dHZlWWsxR1NpSkYtZVZhbmNvXzhSTDBkU0NlbDY4cG03Zmk0Tks3ZzN5dWJnUHNvWFNBWDcwV1g4cndRQWRSdkt4WmF6NXQ1MVhqZEFkSFAtckY2ZXgwR2xDZjkzZVBmTE1FeWZSTUVqUERzQURHS2gyMHd5ZnkxN2tDak5UUVdwelgw?oc=5",
-   "summary": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify Yahoo Finance",
-   "published": 1796416080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796421687,
-   "id": "e80a42a474b74476",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "00358625ea158c65": {
    "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - WNEP",
@@ -3526,27 +3324,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "4c7c41c4dd91a6cf": {
-   "title": "Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation) - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12dVNGM0gzeE1pdHQ0elNQbUE4MGk0cDNldVNIYmc4cnBDbk85enlENF9uMmdlOFpRTjRN?oc=5",
-   "summary": "Worst Bitcoin Crash EVER (Welcome To Crypto Capitulation) Howl.Link",
-   "published": 1796416180,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796427654,
-   "id": "4c7c41c4dd91a6cf",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "498cc453d0f167b3": {
    "title": "Chainlink urges the CFTC to include oracle infr... - Pluang",
@@ -16526,25 +16303,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "59877632173c2d5a": {
-   "title": "Solana’s quantum bet – Is the market seriously underpricing SOL? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRnlXYlFHTVdBN1RkVzZoV1lkRXRMRlVkM0YwQ2tOaF9fa2M4YVExdHFSZWN5T09aVGhPUHNncFk3dThKdl9seUg4aW1kYzMzQzlOMHQwa2F0Zw?oc=5",
-   "summary": "Solana’s quantum bet – Is the market seriously underpricing SOL? Cryptonews.net",
-   "published": 1796416130,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796490087,
-   "id": "59877632173c2d5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "308ce0104d0d51bb": {
    "title": "JPMorgan expands its dollar deposit token to Et... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkt6OGg2eWszRUtYbHZWRE1rTExYU3ZlZ01kVkE3NUkwajQzdXRmbzQ2aE5kQTFDaVMzX3owNm1McUNRbXNUa2lJWFRyUDFRSWtSYmNLbUU4dWhHdGhjRGFieWVmbFRaZFVrRmxFczhPaVJ5XzN3XzFFX1JyRG1kS3pWdWF0QQ?oc=5",
@@ -18994,23 +18752,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8fb66b06b2679c76": {
-   "title": "CFTC Finalizes Prediction Market Rule for Kalshi, Polymarket - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2o1cFZDeThBTkI3U29YWkJiUlI1WUVJeElDR1BFWXNsWl9NdGpFNVgxNzlETVk1VWt0SVBtcllqcFFaVHBFUElwaGRlbDVvU3dmdXZob1NUTVFGNFhOVWgzTDlKRjFsUmhwMEFaLUxmNHF4NkdRM01DdmdIVGdPamp5eGticWU4S0hCNEhncUI2UG9MZ2Vj?oc=5",
-   "summary": "CFTC Finalizes Prediction Market Rule for Kalshi, Polymarket CoinMarketCap",
-   "published": 1796415856,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796497284,
-   "id": "8fb66b06b2679c76",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25364,7 +25105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7dcdf4f3e5c65a3c": {
    "title": "UAE borrowing costs set to rise next week as US Fed expected to hike interest rates - Khaleej Times",
@@ -25606,7 +25347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bb694797b99af7ce": {
    "title": "Coinbase Files With SEC To List 24/7 Equity Perpetual Futures in US - CoinMarketCap",
@@ -29183,7 +28924,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "66bbeab3d5519fa2": {
    "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
@@ -32118,7 +31859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "db50b2d176302c7c": {
    "title": "Latvian central bank issues first two crypto licences / Article - Latvian Public Media",
@@ -35440,7 +35181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3a89fb91f3749549": {
    "title": "Will Avalanche extend gains amid intraday momentum and overbought signals? - Traders Union",
@@ -40612,7 +40353,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -41892,7 +41633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3d40489f18fe1e0": {
    "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort",
@@ -42169,7 +41910,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "74f644aebdcccfce": {
    "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Motley Fool",
@@ -42524,7 +42265,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -45322,6 +45063,152 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "3fe3939c42cfad17": {
+   "title": "Crypto prices: Bitcoin, Ethereum, Solana and 32 more - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tMm5pWTBoTjJxYkNVRWU0NXMtS1FkbTBaNE5HQzVDVmZ2MHFPNlNFb0s3Q0xKSzJmZ21VUkRudTY1bU94VVV3UQ?oc=5",
+   "summary": "Crypto prices: Bitcoin, Ethereum, Solana and 32 more Quantisnow",
+   "published": 1796586128,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "3fe3939c42cfad17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1d74561d8b82d05": {
+   "title": "Binance Moves Cold Wallets to Unspent Addresses, Backed by $10 Million - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81b251MktsLW4yd3FPSUZucEhvUU1pekFaMDNBUVN4ZmJtcHhkMmcxVUNycGJ6VVNQSEppU2x5ZjNEMW9ZVGk1bnFYRzAtNFpiemZRWUhXaC0?oc=5",
+   "summary": "Binance Moves Cold Wallets to Unspent Addresses, Backed by $10 Million Cryptonews.net",
+   "published": 1796513160,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "c1d74561d8b82d05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3661323e5844cb6": {
+   "title": "b-money Price (B-MONEY/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GR25jMkVYZmFBbUlJWkdvR1Z3UjBLS0Y3RGcxdFdweWEyYS10SDV6X2ZFeUl3YXZiRkt2cVFlRG1sc2MtM3Y1ZThLNFZkb1k0SXlWUg?oc=5",
+   "summary": "b-money Price (B-MONEY/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796526060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "b3661323e5844cb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d7110d9ba43290b4": {
+   "title": "ROUTER to USD Price today: Live rate ArcRouter in US Dollar (Rank: #11710) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUc2h4Y25MWV9fSjZvM0kxZjJhS19SNV9TQVloOVcwWDkyeHFlZVVXdVZDNl9hLWlMeFdWNElPQXdWUzZlWUQ3dm9rZnRINUE?oc=5",
+   "summary": "ROUTER to USD Price today: Live rate ArcRouter in US Dollar (Rank: #11710) Holder.io",
+   "published": 1796536005,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "d7110d9ba43290b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ea710f935bdbf7a5": {
+   "title": "HORN to USD Price today: Live rate the horn stays on in US Dollar (Rank: #11616) - Holder.io",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fN2FzakNCaU9JY0JocWlNQnMxX3Z0Njljek56QUJrM2VjbVl1bk91TTJRVUtjWlAxTU5faTRhVFhseno2bkpuRzVn?oc=5",
+   "summary": "HORN to USD Price today: Live rate the horn stays on in US Dollar (Rank: #11616) Holder.io",
+   "published": 1796514300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "ea710f935bdbf7a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be239592a724e6d5": {
+   "title": "Animoca Brands Backs Ava Labs To Grow Avalanche in Asia and Middle East - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnpYcWJYY3UwNFhCLWtWNV9hVl9ZS3FEYmNNXzE5UEpibHNtRDVHQnYzZVltVXMzVnlwSXVSSHRRQWo3emdXUlJKNHFKRmtuUWRidkc4NHJ4SWtwcnQ5aWJqbDd6cjJwQWVzNlFabXFKa0tERmwwOE1NQ2J4WkVGSXdXa1RyRXV6czlpakgyUnUyODc5bUFIU08zeXVYdThrdXd1SkNCZlRpcXo5ZG5QcVFaZw?oc=5",
+   "summary": "Animoca Brands Backs Ava Labs To Grow Avalanche in Asia and Middle East CoinMarketCap",
+   "published": 1796532828,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "be239592a724e6d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "184fbe5b996a5243": {
+   "title": "LINK: a +6.84% Day and a -19.30% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4taHBXNlBxcU9KN1ZFWUtXOEVnLUtKUDNPeTVaY2xzOU9aZVlTU0RhQlBkbEhoVVF2WEFmaWd4aXJLOHVxZVVFNEU1T01HUG9zd185eGticlNEdkZvOV9hMVpQdThSUmNPZDBJcklPeko?oc=5",
+   "summary": "LINK: a +6.84% Day and a -19.30% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1796563980,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796589072,
+   "id": "184fbe5b996a5243",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ca2c043145d49bdd": {
+   "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1KVlBxYU40YmJnRW83Q2xPemVuLTRITkpaN0NLOWpIV2dQS3lWZlc1ZUh1MTBLUDJKMFp5RlJ4SnRQYXY2T1RiZkxtZ2NuRDRpVGZ1aDRmdlJKUUVRNEtXeFk3UWtKQkRienZNQnJWaUgwVnU5Y0E5WHcxYXdDeUo5WjFRVHM3bjBkMXFIZW9fM0hvOFZsM3JGbDdMSWs4RVhmYV9PSkVYb1B6LTBLbVNsV1U4VWt5cUJ5REtuNXdXQ3Fm?oc=5",
+   "summary": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales TIKR.com",
+   "published": 1796578650,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796589072,
+   "id": "ca2c043145d49bdd",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
