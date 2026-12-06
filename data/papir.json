@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 30,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 32.59,
-   "sl": 33.38047344749804,
-   "sl_initial": 33.38047344749804,
-   "tp1": 31.404289828752947,
-   "tp2": 31.00905310500393,
-   "tp": 31.00905310500393,
-   "qty": 12.661644432454896,
-   "qty_open": 12.661644432454896,
-   "risk_usd": 10.59,
-   "notional": 412.64,
-   "entry_ts": 1796536889,
-   "checked": 1796559656,
-   "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.64,
-   "last_price": 33.25,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com",
-   "fees": 0.206321,
-   "slippage": 0.082529,
-   "funding": -0.007345,
-   "funding_ts": 1796544000,
-   "trailing": false,
-   "atr": 0.526982298332025,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.59
-  },
-  {
    "id": 31,
    "coin": "XRP",
    "direction": "long",
@@ -72,15 +16,15 @@
    "risk_usd": 10.54,
    "notional": 531.68,
    "entry_ts": 1796556056,
-   "checked": 1796559656,
+   "checked": 1796560271,
    "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.76,
-   "last_price": 0.7544,
+   "unrealized": 11.97,
+   "last_price": 0.7674,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -1827,6 +1771,68 @@
    "gross_pnl": -10.29,
    "pnl": -10.7,
    "r": -1.0
+  },
+  {
+   "id": 30,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 32.59,
+   "sl": 33.38047344749804,
+   "sl_initial": 33.38047344749804,
+   "tp1": 31.404289828752947,
+   "tp2": 31.00905310500393,
+   "tp": 31.00905310500393,
+   "qty": 12.661644432454896,
+   "qty_open": 0.0,
+   "risk_usd": 10.59,
+   "notional": 412.64,
+   "entry_ts": 1796536889,
+   "checked": 1796559656,
+   "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 33.25,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com",
+   "fees": 0.417647,
+   "slippage": 0.167059,
+   "funding": -0.007345,
+   "funding_ts": 1796544000,
+   "trailing": false,
+   "atr": 0.526982298332025,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.59,
+   "exit": 33.38047344749804,
+   "exit_ts": 1796560200,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.01,
+   "pnl": -10.59,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2368,14 +2374,14 @@
   ],
   [
    1796559656,
-   2102.1
+   2109.36
   ]
  ],
  "next_id": 32,
- "streak_reset": 1796198484,
- "pause_until": 1796284884,
+ "streak_reset": 1796560200,
+ "pause_until": 1796646600,
  "equity_last": [
-  1796559055,
-  2101.59
+  1796560271,
+  2109.36
  ]
 }
