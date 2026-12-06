@@ -1,105 +1,5 @@
 {
  "articles": {
-  "0e690a2c1375c35e": {
-   "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-   "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-   "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
-   "published": 1796415360,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796415655,
-   "id": "0e690a2c1375c35e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff91f31ff71634ed": {
-   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "published": 1796415300,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796415655,
-   "id": "ff91f31ff71634ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6dc4d111012898e": {
-   "title": "Solana falls 6.23% to $62.92 as November ETF ou... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFodTJPMjFYcGI1T2p3VTlWSmJwZkNYdDJlV2E5c2pWRnIwemdPUUJDeEF4cS1iOFBmdFpJcE0xajE2bjB2d0o3SFN1UmFkekQ1UUlnSFp6dzE2SFhZcHFIa1dGeV9yNEhtcVRwcW85UnpOV2kyU1JVVkM3bS1LckpUVVJTTFRPajVQbmlBVQ?oc=5",
-   "summary": "Solana falls 6.23% to $62.92 as November ETF ou... Pluang",
-   "published": 1796415094,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796415655,
-   "id": "b6dc4d111012898e",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "34edb7907617c818": {
-   "title": "Solana fell 6.23% in 24 hours to $62.92 Friday, amid November ETF outflows and bearish technical readings. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGNEZDg1T3lUV3JLa3J1R0k4NUQ5bmVMRFJ2aGlBRkhpVjhxOTBmYmtUc2twSUtyeGZLN0FnYnpwOWJiWER0N1VMcFhkZUkxVEtVNjg2Y3BYRkkzdnYweEpDQUk4RmhoeEpPX0tQOXdPQWJGM2l4bzRhV1Q0T3BSeA?oc=5",
-   "summary": "Solana fell 6.23% in 24 hours to $62.92 Friday, amid November ETF outflows and bearish technical readings. Pluang",
-   "published": 1796415094,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796415655,
-   "id": "34edb7907617c818",
-   "score": -0.947,
-   "words": [
-    "bearish",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ded754ccdcfc14ca": {
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-   "published": 1796415303,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "ded754ccdcfc14ca",
-   "score": -0.358,
-   "words": [
-    "collapse",
-    "inflows",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "5e06be305fe48ed9": {
    "title": "AI isn’t coming for your job. It’s creating new ones instead.",
    "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
@@ -117,29 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "899a1af696bc1b14": {
-   "title": "Crypto Adoption Is Growing but Prices Are Falling: What BlackRock's Report Says About XRP, Ethereum and Solana - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTHhvMWJOYlkydWhjUF91T0xCMTlmcnJTaFRHOFA4UF9QaHZXemg4V3R4eWZqS0VLN015N0RZVFFhVGRqeFB1MFlpNWpkYUZzLUQ3NVYxRi1iQkZwcGlvMjhPSDVvZDdncVpyYWhwRWxBeExTVzRJTEs2WU8xUlpxdUdXV1MzSEE1cXFPb1JDM3VSUkFrek5ISjlwc1lUNVVxeWxUaDdkZWg4WHlHU1diMnJyb0p4d2ZrN20zbzN5dVdFbWZsbHN6a2puLThFWGRaMm83cXVtSk5WSF83Wldwb1lJZXRtUHFFQjRCUlhaXzRvcE9rVlZyVXVB?oc=5",
-   "summary": "Crypto Adoption Is Growing but Prices Are Falling: What BlackRock's Report Says About XRP, Ethereum and Solana 24/7 Wall St.",
-   "published": 1796415420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "899a1af696bc1b14",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5da79fbfde63dbe5": {
    "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpPOFZ2TUM3clQ2WDlUR2Z0TTlvVk1pNVNqRGE3X2k1Tmc2UFdESlY4dTVrb0xPOFNqaEQ3dFY1MW95YlhiOE9DTjUzU0tJdlVzVldSYVBxbzh6ai1WYnU1WWVoRGdWR01vZktrVk0xZUlIT2xqcTRKTFNzYnc5SW1UdE5rSTBQeGY1NlFuVUVDT0hZRkw0eGVHVklLM3NNZlJBVkR3dTZXR01LQ1E?oc=5",
@@ -153,25 +30,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8672f80ecf5e002": {
-   "title": "Cardano 14 Days Price Prediciton Guide: Hoskinson Teaser vs Treasury Vote - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWm53RXFPR0x0eDdPTHFOLWt0UXRmMkFvWmgzdHpzel9jMU94aF9zUDQ3elZRclFHcGdncjYzdmxrSG5la1NvWFg1bU5iOWFwbjRhWlE3T0ppc2ZvNDcydGdfQ3FjbjBfNHJvNmw0TFRMbjBLWWFLVTlqRW5WYUY5Y0dFSThSc0xqOEtZX19ZMkVqSDNqc3p6all3?oc=5",
-   "summary": "Cardano 14 Days Price Prediciton Guide: Hoskinson Teaser vs Treasury Vote openPR.com",
-   "published": 1796415340,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796416280,
-   "id": "c8672f80ecf5e002",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -207,25 +65,6 @@
    "kind": "makro",
    "first_seen": 1796416280,
    "id": "38c8d8068946bbf6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5cb1c0076608544f": {
-   "title": "November jobs miss deepens Fed dilemma on December rate hike - Scotsman Guide",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVRCQ3g0ZFFId3R6Z2dfdEp2UUNZdHNtdjA3U2J4ZHBhbTMxWFprQjdrcEFJVjZ0eXpXRmI3Z0R5U0FmdVNqeDR0elhYN21YTmlQQm9vTjNHNGhkTWszUDMweXFyTjM5b1BZdlB2TGJwR1MxbVB6OXFySkFpUnhZRERjdjFfVG9oMXl3YktJaWlVVWlYMU9PWjZIa3o?oc=5",
-   "summary": "November jobs miss deepens Fed dilemma on December rate hike Scotsman Guide",
-   "published": 1796415300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796416280,
-   "id": "5cb1c0076608544f",
    "score": -0.834,
    "words": [
     "rate hike"
@@ -337,25 +176,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6b491206d2430b3e": {
-   "title": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnJ0QkNoOE5ySjdQR3ZSbWNSZG9iWE9YSGUtM1VtUEdrMkdUMjRRX1RGejk5dEZOaUVVSG9YU3l3MDlvTTJJRDVuOXUwTlM0ZVQ1ckhVa1JrYlJBZHd1QU5LOEtTVVJBalpaaks5U2lzVGpBVjY3cWdqclU3NFJscDdmZ0hxeEJlaXJLRW83dHh6eEV1R214VlhvVUNnWEwtQ1HSAacBQVVfeXFMTkRlYUJzMVBuaDIxSHRzWVZBTmhvXzhWd09DdmZ4YTBYYWZrTXRJeU1Kemlpb01mVWY5WFRiejVqdzZzUUFrQmdrT3BqenVmalZvSTBjdWt4RUNpTUtOV3lzejlFXzg1LXFpRjJPS1d0Y3dTYTJsWnZJOXF6X3ZBUVU5NXNvcWNYaTRpLVJFcTFZM1dMOEpFVl8tZElwNzVBcndtcldXWGc?oc=5",
-   "summary": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar Coinpedia",
-   "published": 1796415602,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "6b491206d2430b3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "3dbb7f9724f8d64e": {
    "title": "XRP News Today: Is A Liquidation Wick Below $0.70 Coming? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnpPd0x0Nm5zM2lYQldYWW5BbGpNVWFvY3NrVGRLaXFpWnVmNFg2dXQ1ZkZLbzFDTDVmTEJKY2FrOHhXRWRaYlhtNDJhLUQ5WG11TWh6ajBuekRlNFZYODB4c3BxRkhuNFo3dzVfbjdmRy1wQzRPS2hjWGJfVGZZd09iUHFWaG9yZ09CQ083SC1jWUF1YUJtcTF30gGfAUFVX3lxTE9ldEVQRUptNmI0aVlwXzlVREFmWWozckhJUnVDUGNsVUZKM2FZUmgwNk9FLXFQSEQxQzl1eUZQV244S1FGanRYVElMbDl4U1F1VmpQZ0VsNGhRWDdqVHU4S3RaSUNFek5BRFlfM0ZHeEprR2E5NzVURS1CUVdjV1RnV2JXNTIzRkZ0NDdoTmc1ZkItMlF0UlNfeGxvNXNqMA?oc=5",
@@ -395,25 +215,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d96598a8efa5bd55": {
-   "title": "Why Is Bitcoin Price Crashing So Much Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94Y0JfSGJpM0RUZzFNMmtnVEtjeWRMU1BzaVUxcG5vY0dvbmgzS0NIOVNMdlZMMU9qTmctaklKdS1MSE45VWhPbHdJaGU0Vko4ekhHMVNpbFNEVmVVT2lQTTFMTm9NN2IzZXlHT1IxdkFJNXJiVHhIUVZ5a9IBgAFBVV95cUxPYU5BRl9NY2RtNkhtTkNZdGhQamNvaDJWMW5nLV9nQ1JwOVhGLVBESlBTaGNRcF91WWp0MmpqQUQ2MlFrZVQ0dTRROW9iQjFRMGF2YUFPS1NRWFNya1BOMkhQX2FGOW84dXNvVW55NVVmTGdGOGo2Vk5WUVdhdnBWbQ?oc=5",
-   "summary": "Why Is Bitcoin Price Crashing So Much Today? Coinpedia",
-   "published": 1796415533,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "d96598a8efa5bd55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1149c69cb2df1e98": {
    "title": "Bitcoin Just Hit $50,000. Don't Let Fear Determine Your Next Investing Move. - The Motley Fool",
@@ -557,25 +358,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "29be4cd12a59aabe": {
-   "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjJhUHNiT1FPUDBsQmhIdU1CaDFrMU1NQ3oyRFlYbDZFRW5MTFJkSUF6c1V4dVdrSFQ3QmxxRlFjWGs5cnhJcmx1R2NCRENOUDg0a251c0VrRGxpQWMzaDdWSmZvMmZkR1paSUxESmFON0s2RmEwOTl3Y0loZFJyUTdGQVk2OFRheFNnelNzZEhxeFlIZVhMRVY2dE1ZWk0?oc=5",
-   "summary": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street Yahoo Finance",
-   "published": 1796415339,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796417460,
-   "id": "29be4cd12a59aabe",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9ad0131c108b5d2e": {
    "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Motley Fool",
@@ -1414,25 +1196,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "33cc402d92f233a9": {
-   "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDY2c1hIYkY0VWxRRFNGT05NSG12UW5SUXRmeWZWQ2tFN3VfenU1OXQ5d1J0aTV3MEVBYk96OWZWM2pqNl92dlpiSFFuZVNvQTJmUHEwQy1hbjlYYVJTd21yUkZqN1VSSXJEeUdVN0NRZmdPOGlaWkF0VUpRb284aExLbzNzZFp4ODdNTGdrd1QxVFZwaGl1dkJaSEJXX09HTDR2OEVsVmI5WmFvNE8wZl9XRjR4WkhXR3JYRzl5THlfWHVf?oc=5",
-   "summary": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street TradingView",
-   "published": 1796415339,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796421061,
-   "id": "33cc402d92f233a9",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "be253fb3e3fc9e5e": {
    "title": "Dow Jones Futures: S&P 500 Breaks Support On OpenAI, Nvidia; Fed Rate Hike, 23-Hour Trading Ahead - Investor's Business Daily",
@@ -11516,25 +11279,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "753956aab464cfbe": {
-   "title": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfTnQzUl9sTmh3TkpUX19oWl9VVTBBeS03TF9xUk1wNzF4RnJaakZaMGdJakRSRU5LQzJaRDBGYzd2RWFNMTU3U21YVDROcDdhV0hNOEduRm0?oc=5",
-   "summary": "RWA firm JusToken raises $10 million Series A with Ripple joining: Forbes Argentina Cryptonews.net",
-   "published": 1796415260,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796470787,
-   "id": "753956aab464cfbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ca71be8dff71b12": {
    "title": "Dogecoin price Today at 8:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3V0NfRFMySmJZbFB1dUFOeHJEOE5qS3laNnFwY0FoemRiOGFXRW5FLVlYZDJWZUFOdXNNUm5TSFdjbGVKQ2pEQmoya0RGVkxtczBickU0ejAxMk1wbzVjQ0NYMUlncFlkdU5mX2ZHZ1I5NGsw?oc=5",
@@ -21483,7 +21227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "55ca4235bf384d8a": {
    "title": "Korean stocks face Fed test after sharp KOSPI decline - Chosunbiz",
@@ -22096,7 +21840,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "9ee7c6d8063fb6f7": {
    "title": "US payrolls fall by 6,000 as Fed rate decision nears - JournalArta",
@@ -22248,7 +21992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "0560156f67697203": {
    "title": "Gold gains 3.8% in a week as Fed signals next week hold key to sustained rebound - 联合早报",
@@ -22607,7 +22351,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9fae50010cc098fb": {
    "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com",
@@ -31722,7 +31466,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38156,7 +37900,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9edb86bcab422b78": {
    "title": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial - TIKR.com",
@@ -40393,7 +40137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "893e1d14abf9c0aa": {
    "title": "Trump calls for a 'giant' Fed rate cut this week (DXY:) - Seeking Alpha",
@@ -41291,7 +41035,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2321f000a2ae9274": {
    "title": "Jacksonville vs Chicago: Spread - Coinbase",
@@ -41344,7 +41088,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d82232630b8c3013": {
    "title": "‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates - The Times of India",
@@ -41879,7 +41623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3d264092f73526ea": {
    "title": "Silver Price Swings Around $45 as Payrolls Fall 6,000: The Fed Week Ahead - FinanceFeeds",
@@ -42653,7 +42397,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "10f1314b95fd43f7": {
    "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. - The Globe and Mail",
@@ -43693,7 +43437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "acd6f9fa15efe07e": {
    "title": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank",
@@ -44213,7 +43957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f423a1304bab4111": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Howl.Link",
@@ -45299,7 +45043,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ead338451474891": {
    "title": "Bitcoin and Altcoins: Market Overview (December 6, 2026) - Koin Bülteni",
@@ -45433,6 +45177,151 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "ee2d2bc764cbe86b": {
+   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+   "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+   "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+   "published": 1796588020,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "ee2d2bc764cbe86b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0d2b528c676abc8f": {
+   "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+   "link": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+   "summary": "Mike Belshe said the offices BitGo contacted were unaware of a briefing, while OpenAI and Anthropic said they reported findings to US officials. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796587856,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "0d2b528c676abc8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d43487185d9ad3e5": {
+   "title": "What a 5% Bitcoin Allocation Would Have Done to a Retirement Portfolio in 2026 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0M4UEk1UGYwRm9vQndGd08wYk5qYnpDN0tKV09CT2J5NmdfUWVINGlTSWNYMkplTGtYaW1xNm1zM2stQ1pqN2F6SnRWU3BHeVd5SmJzWWtqU0VuVU9oME93OXdCS0hXVnJSd2lOakF3cXdkYjg1alRtNllwbXF6dUtsRl9kbkhqeHp3NXhMVkIwZFN1eWFKZUtzYjZTNG5fQ2EwQzFLY2MwQ0ZzTHpHWHNqRERaTnV0dDRxWDZScDZtcGxOWTFnbm1tRXhxRUx2SlE?oc=5",
+   "summary": "What a 5% Bitcoin Allocation Would Have Done to a Retirement Portfolio in 2026 24/7 Wall St.",
+   "published": 1796588220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "d43487185d9ad3e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a3175822f2935be": {
+   "title": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
+   "summary": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' The Block",
+   "published": 1796587980,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "1a3175822f2935be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e74f22c0f6a11d2": {
+   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMm9PV1djaTBiTlg2bDQ5dXdZOFJZUG0tLWE5dXJxbmdyaEt5bFA0U193ZlRCRS0tMUJma2x1NVJZd3V6dWhpU0JFcHVKY1dzb0hTRw?oc=5",
+   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796544120,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "1e74f22c0f6a11d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6c5fe93b38f2e6c2": {
+   "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlVGM3l1dXlOdEh0aU5ZbFVaRm10Q1dhU1c0RGpzY05RTF9VZUxqUmpic0RPQ2piclVkOTIzSlZZWnBhX2ltdGFndlllalJnNHB6VHoyWXB4NVZDTjlNOGJBR3dQUk5HSFJNWWFKOXhsVmhmWkhaNUJHMmp1WURTRUU5R0R0cUZ5Zk9lTmUwUl9vMlJGWmZPRTFNMVU5MHNGbHJmX1htWm1EWkxHcHpJYmJMejdoMjhZdUhaU1VBRlJBbG5BUHRWNVBKWHFKTktmM2U5TG5sMDdwUEg2UE5zVHRtMGdDSEk?oc=5",
+   "summary": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion TradingKey",
+   "published": 1796549815,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796588447,
+   "id": "6c5fe93b38f2e6c2",
+   "score": 0.947,
+   "words": [
+    "gains",
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7e84ceb38354bc7": {
+   "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGhLMVhaaGxuU3VYRmJrc2xCYllESjlsTU5fOC1rU3ptQ1VEZTQxVERQMUVGMjljYzVVS0lkbGMxV01OS1VFM3ZGZS0tWXRMN192T0stMmtsSkE1VFFzN2g4MnhIN2RZTzVJZ2wtNUlPVV9rWGhiMjNOcXA2dkRfZm9jRkJqcVRF?oc=5",
+   "summary": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. Nasdaq",
+   "published": 1796570700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796588447,
+   "id": "e7e84ceb38354bc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f0f27a213f46d896": {
+   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LUlAydVpYS1o4Nk1rRmVsMHZwTi1YdGRDNTJuYUVkdEU1cVJJUjloeWE3WGhjVWllX0FVRkluQUlOQTBKakZSSjFYQi1qN2M1ekE?oc=5",
+   "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? Longbridge",
+   "published": 1796580253,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796588447,
+   "id": "f0f27a213f46d896",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
