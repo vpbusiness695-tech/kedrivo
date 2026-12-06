@@ -1,25 +1,5 @@
 {
  "articles": {
-  "5c685d9e5389a86e": {
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-   "published": 1796419800,
-   "source": "Federal Reserve",
-   "kind": "makro",
-   "first_seen": 1796419868,
-   "id": "5c685d9e5389a86e",
-   "score": 0.834,
-   "words": [
-    "approval",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "12a6b958a43ea22a": {
    "title": "Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGVqZWJUNjlIaklFbUt4RWdTQTBnZVpFbjJGblFZYVJkNU9NSTQ1aWxKUDA0Y1FQckVWaXdlQVgzVVYtT2R4dkFVcldBb3dlbUNEOXRmdWdlaHZGWVd0czFfeTgxTTl4dlVtdnVzd0NGTnZaTmdXVFllVEh5NHFJVlpXSzVIZklFYXVlNk4wMTNUTzF6QjBnTzJCT2E?oc=5",
@@ -132,23 +112,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2f0ca77942d9a38b": {
-   "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdjVjbUVvaDc4MHMzVTY3S0lWdEdkaWVIcTZGd0VIUGpzaWNjSDhLZk9veHJIaGFxMTVjNi1FR2hVRG5weXRTNTJCWllSOHVNNGwtbi1COEVMY29KWHdzdjliVXhoRmxPeE9kYzhVbGhnc0hUM3c2OUFPLV9NWXBpZ2R1V1hqOU1hLVItTzBuN0pxb2VCVEM4REI4dEVpOTBHdVotQVBFcFpmUUxOdGRFbFEyaW4tN0RvN2UycEZ3aVF3SUhpWXhteDZZNWFBTGNZUV9vTHU1SGo?oc=5",
-   "summary": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock The Globe and Mail",
-   "published": 1796419299,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796421061,
-   "id": "2f0ca77942d9a38b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "be253fb3e3fc9e5e": {
    "title": "Dow Jones Futures: S&P 500 Breaks Support On OpenAI, Nvidia; Fed Rate Hike, 23-Hour Trading Ahead - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
@@ -243,23 +206,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "1d8223bdf3b4218f": {
-   "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
-   "summary": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh WSJ",
-   "published": 1796419620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796421687,
-   "id": "1d8223bdf3b4218f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c4d1c3235ce14e38": {
    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -1094,25 +1040,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "111b694b18391675": {
-   "title": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTElBUm15dUlGZngtbUpNZ09Kem1xd285MmM0bWRfSVFQYWlSVGg3SnJvVTBaMDlCeXhNZmR5d01nWWI4eVhLMlBsMzNVY0NZVVduV0hYemdqMTdNZ0FlU0Q0UTJXUmpleWNqU3BJeTRiMVk1dXh5UE9xV1NZeWtpaHdLTjcxVzkxSGdj?oc=5",
-   "summary": "Solana adds tokenized funds as Project Harmonia connects 29 funds to a distribution network overseeing €1.9 trillion. Pluang",
-   "published": 1796419673,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796424660,
-   "id": "111b694b18391675",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bf20b19c4b656dcd": {
    "title": "What's Behind XRP's Underperformance? Here's Why Dogecoin, Cardano and Shiba Inu Have Held Up Better Than XRP - 24/7 Wall St.",
@@ -19681,7 +19608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "de0bb6d0c2f99651": {
    "title": "Bitcoin sell-off sets record losses, liquidations - Briefs Finance",
@@ -20150,7 +20077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "88932c4161d672c7": {
    "title": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? - 24/7 Wall St.",
@@ -25066,7 +24993,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "360da288bbf201d9": {
    "title": "Gold seen volatile Dec; Fed outlook to dictate direction - Informist",
@@ -38013,7 +37940,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "67e0bf7f98d41a2a": {
    "title": "Trump Pressures Federal Reserve Again: Blasts Interest Rates as 'Too High,' Demands Sharp Cuts - BigGo Finance",
@@ -40645,7 +40572,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "10f1314b95fd43f7": {
    "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. - The Globe and Mail",
@@ -40662,7 +40589,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1073a1d42b346e85": {
    "title": "What will drive stock markets this week: US Fed rate, FII flows and crude oil - Rediff.com",
@@ -41685,7 +41612,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "acd6f9fa15efe07e": {
    "title": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank",
@@ -42205,7 +42132,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f423a1304bab4111": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Howl.Link",
@@ -43569,7 +43496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3fe3939c42cfad17": {
    "title": "Crypto prices: Bitcoin, Ethereum, Solana and 32 more - Quantisnow",
@@ -43920,7 +43847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "94d415151c3f727c": {
    "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance",
@@ -44718,6 +44645,183 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "e6a618bffd6758ad": {
+   "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+   "link": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
+   "summary": "The trading platform said the attack affected two market makers but did not expose user wallets or token approvals.",
+   "published": 1796592549,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796592671,
+   "id": "e6a618bffd6758ad",
+   "score": -0.96,
+   "words": [
+    "exploit",
+    "frozen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "172328f9c71dad9b": {
+   "title": "Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DMi1zLVVBTFhKcDY2ZW1ONUdnSnFRNXdkOXozSmFNOHpsMWJKclpDdWEwNU1FbUdRcFZLSTcwSFB1b1Bva1gyME1kRjlGN1B2aE1PUkRBV2RhR0o1TkMxUW82NFc5Q2YzYUtKejlzMTJUMHdLWVZHSWx0ek1WMEU?oc=5",
+   "summary": "Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low BeInCrypto",
+   "published": 1796587560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796592671,
+   "id": "172328f9c71dad9b",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bef0122f7f5d311": {
+   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYy13WHlrS1dkaDA3N1JnSXU0YXB3T1FzWlFyeXo2Q3plN1EwUDhHdnNTVmdUZEtfaDBubDhXRFlOZXFuaWkyTzRuRVQxaWVMZ2IzdlZsU3RPanZTVnc3VmZUZVgtQ2k5R054YXljNjZLTFpmMG5pVXhGQUNQdnlCbV9CYTV3dlQ2T2Jsc1EtSjk5ZEVVRzd5b181TnlPT2wwSXUxdnFDTGtNMUJl?oc=5",
+   "summary": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade CryptoSlate",
+   "published": 1796589607,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796592671,
+   "id": "5bef0122f7f5d311",
+   "score": -0.397,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2d34efb5bbdb2271": {
+   "title": "This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmcwbnBQaVZrLUV2NGdqZ3VBSnF4VGVqR3Mzc25FZ0FfV2tHbDRlak9mOEhYaTlGTnU2NHJkOVhvQThkSzZNZnRkWXRoR1hmQ1czSENpeFBSRDhMZGJIUDhfS29sMUdGQ0JhZVUtcC10ZlF1RF82Njk5dTQ2Qm1Nc0VRXzRDR0JsWFZGT05DY1k0LWV0amdVb1lEb1RWbEtLRGJublRwSFp3TTNjX3VXUTBfcGVreDAzbkFXbDhiWlJmajlxREtUYXl6cUNMTURpM0dRaQ?oc=5",
+   "summary": "This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts CryptoRank",
+   "published": 1796592232,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796592671,
+   "id": "2d34efb5bbdb2271",
+   "score": 0.96,
+   "words": [
+    "bullish",
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb1028837ad60e67": {
+   "title": "Binance-Peg Avalanche (AVAX) - $5.45 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tMnpkRlhzc1FoS3Qxakhhdl92ZEM1QmJJclRGZVY0M056RXVOb0pVQjdyM3BmTElsT0hYNzM4b3U3VGpubGM4QTRZd0RfNm1Gb01QR1RKZktuUVREa2c?oc=5",
+   "summary": "Binance-Peg Avalanche (AVAX) - $5.45 Bleap",
+   "published": 1796535300,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796592671,
+   "id": "fb1028837ad60e67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18acc78092d03bcf": {
+   "title": "OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLWZfNmNTTVJ6YThGb3JhRTVNMlVVeFlTYTJhdHQzOWZZa3ZJZS1iMlk3aDFoV3RpM1luOU10UDFWY21ScXY1TTJEV2Zjb0hwTVVRR0ZxdktfTXNOb0FTSUxicU9fUlNHRGN3THhubU9DVzFieWduck9ZbTliR2pmUXBNY1o4Q1h5aS1SRzZkSEJvSTBNdkxQWjF3?oc=5",
+   "summary": "OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math Bitcoin News",
+   "published": 1796509833,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796592671,
+   "id": "18acc78092d03bcf",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3c76d429fb288f4": {
+   "title": "Bitcoin’s $50K Slide Doesn’t Shake Armstrong’s $400K+ 2030 Prediction as Four-Year Cycle Looms - ZyCrypto",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZkF5SHdOdEV5RUJZbk1MQ3RfSW92RGVXOVp1TTN3SnV3WkRuVk1tdGRPWHlMdHplVGc5eTR5djVkdWIwUFV1RVY0ZTFEX2VSa1Z6TTE3eW9JdmR0Q2ZoUk5qQnNOdnFKMUpkMklubjZuN3hYMnQ2R2xCQ0FubnJyQ3RKRWhoTmVRdW92eGpqaXRnQUNSRDI0dFIyU0FfRUVTcWdHQ05mUUU3TWJadTQw0gG0AUFVX3lxTE0wSmFKQjVwcm9IR3ZsdXlKQ2ZTMnRrUWZMUTZSYVpWdEFtLTNsOVczNUZCdm9nRjFrRFdvcDhpMHFHeHNJWlJyYmM0YnBqeWkwTFhnelNsNzVwZ3IyTDdRTDJfYlNmc2VPaC1NaUZQSXdaZWc1YXFsMEJqN2paTncySGMwQkFrc19VTmI5SUhoNVpZSmhKVzJQN0lmWUowdnJ4MHh0UEVEbDV5ZU5XTlBLXzdlVQ?oc=5",
+   "summary": "Bitcoin’s $50K Slide Doesn’t Shake Armstrong’s $400K+ 2030 Prediction as Four-Year Cycle Looms ZyCrypto",
+   "published": 1796590500,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796592671,
+   "id": "e3c76d429fb288f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8397594fa2a6c8af": {
+   "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSUd3NndGQ3UtREUzdVZ0TEhqWUdLNGJLUjMtM2ZQeF9aMmtOZ3NVZm5CWjZORldFeFk1bkpERjVuM3VmblVReHNYTXFmUVhfSFZtVFlwR0xpVW9XME05VDJjcHNZQzh0QXVZQkgtMTdfaDhMamNfUFBNXzRWVUg1b3BNcjFQcG92Rk80ZFNIcFZOSmV6dTU2ejFRNkRSaU9Id1ZEYldYa043aU4xSWxmNXl1ckxwZXBYUVNVMm1UR2VNREdWVXhRMTJTeTMxdDBmb3BncU1VRkcybkVuUXlqNWF5QXBXY0J5MTBfdDdObzdmVEkxSGRFeUI0Mnl4OGlmdmpJbUZEd0QtYkY4T0RBS3hlV0g?oc=5",
+   "summary": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. The Globe and Mail",
+   "published": 1796575145,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796592671,
+   "id": "8397594fa2a6c8af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "99a9383ea8bbe578": {
+   "title": "Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts - SBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQV3B6NHZuQ2w4eldITDhmWW90QzYxeFJONlVPbWZfTnZPYi1vSU82Zi1LU0pqUFdNYkxqMkhPNzhORWprNVBZakRxRnhEQWdMM2ZpaTRfcHlveFBaamtGSUJxNnJaNXc5YS05dl9n0gFmQVVfeXFMUE1DdGdlT1BsdUFKRzhzX0h0UERzeXFkZ1pCZ2ZXNlUzcFVvOC1LUTRobTYxVE1LbTZsTmRpZHYxYTJZVnNQd194cVZNeWpUMFJEdVNSM3pFYU8yeGxROC1jWldtVU1B?oc=5",
+   "summary": "Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts SBS 뉴스",
+   "published": 1796591820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796592671,
+   "id": "99a9383ea8bbe578",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

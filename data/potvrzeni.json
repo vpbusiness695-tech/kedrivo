@@ -123,12 +123,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1796572882,
-   "until": 1796580082,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796592671,
+   "until": 1796599871,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
