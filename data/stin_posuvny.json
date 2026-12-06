@@ -16,15 +16,15 @@
    "risk_usd": 10.7,
    "notional": 289.83,
    "entry_ts": 1796505068,
-   "checked": 1796535067,
+   "checked": 1796535663,
    "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.22,
-   "last_price": 43989.1,
+   "unrealized": -5.12,
+   "last_price": 43974.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 23.45,
    "notional": 979.36,
    "entry_ts": 1796535067,
-   "checked": 1796535067,
+   "checked": 1796535663,
    "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.69,
-   "last_price": 437.96,
+   "unrealized": -1.2,
+   "last_price": 437.73,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -3815,14 +3815,14 @@
   ],
   [
    1796532067,
-   2431.95
+   2431.54
   ]
  ],
  "next_id": 55,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796535067,
-  2431.95
+  1796535663,
+  2431.54
  ]
 }

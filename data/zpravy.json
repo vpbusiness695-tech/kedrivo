@@ -1,60 +1,5 @@
 {
  "articles": {
-  "7a7038ff3aa6e6e9": {
-   "title": "Axelar Network Governance Proposal to End 23 Chain Integrations - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c1RreW5xWThaU3pySlF4am5WbkQ4WmtxR0NHQ1cwd2NCVWVIQWd3OVUxbTktVmlzMnJrcU1UVVpBNm1jb2hhR3FvWjhkTm9iTklSb2xwYlFHR0VaWC1mREpTbWc3WFR4bGdzaUl1SG5ERVIzWi1fS2kzREx5OGM?oc=5",
-   "summary": "Axelar Network Governance Proposal to End 23 Chain Integrations CoinGabbar",
-   "published": 1796362500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796362857,
-   "id": "7a7038ff3aa6e6e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3772353f694f3a35": {
-   "title": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
-   "summary": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist CNBC",
-   "published": 1796362628,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796362857,
-   "id": "3772353f694f3a35",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "3294b3fcb34fce09": {
-   "title": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMjFsT3RuMjAyXzFOeVJrVzEtUGVPM1paSm1wVGJjMkFNSW55c3NUNTI1Zm5yRF9meEFiSHdaNUFtUGozeUp2dWJEZDVVMFctbGtvcjJnaUdWdmZMNm91czB0S09vR2xZWDNZODJMZ3RYRDVYZmc?oc=5",
-   "summary": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 finance.biggo.com",
-   "published": 1796362500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796362857,
-   "id": "3294b3fcb34fce09",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "8ce4ae552dd597ac": {
    "title": "Ripple is accelerating plans to make XRP quantu... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU5FVVZHdWhZSVlCLWVDRThSbU9NN3Vxcjh3Q244eVkzUEhoV250R296QWdYcGY4TGl5dFc0cDRTWTFZQ3lmV3JqOHdXelJGOFNEOVFlR040ZjFJZ25KU3g1VTFoUTJMbDhLbzRRaWUySWJCeEN6MmZsNVM0UzJSTXNB?oc=5",
@@ -171,28 +116,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3dd9bd111919cc90": {
-   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0x2S2tlM1BEX1VkRWJvS1lFcVRpQ0I1d1JCd2RyaHBVNERtaFZvY0J6UlNEZ1ZQYUoyV0J1VVV4NkhQeE9JMHN3czlBdWYxeWxZdnRVOGs3N0hxNDNsb0taZXRYZXNwWFkyNURXWnZwbko5SHoyY01xZ0k1RnoxamszOFNidmlxTjl4ZmRR?oc=5",
-   "summary": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low Yahoo Finance",
-   "published": 1796362560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796364654,
-   "id": "3dd9bd111919cc90",
-   "score": -0.918,
-   "words": [
-    "fall",
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "23055d3229b1c4d8": {
    "title": "Ripple moves to accelerate XRP Ledger’s quantum security plans - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGlrT3JvakZneUtqS0s2SmpNV3JkMk5wcmcwN2NaTWs3dVVnTnZJUTZtaENFZF9admFQQi1ZdXNuaE03QzlZaFJzQnRLT1RkZlNPOUlQT1FGblZzNmJ1MVdFcy1sSUFlRnZJUHZnSmZQTW1HVUVWSTVtSk5DX1ZmTGpwLS1LcHhsaUE?oc=5",
@@ -270,25 +193,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "dc7c628afd38ef0f": {
-   "title": "Adclear-Linked Firms See Creator Content Rise Eightfold as Risk Warnings Fail - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjaE1RQ2tfd1E1VTMxTld6ZFJtUG5SY04yZVlGaTludGtQZmVHTW1Zc1NFWDlfX3UtNEVhbmlmc1dHU3JFNW9GTmVxdXRmX0FINWgwem1uRFNSZDQ?oc=5",
-   "summary": "Adclear-Linked Firms See Creator Content Rise Eightfold as Risk Warnings Fail www.tokenpost.com",
-   "published": 1796362580,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796364654,
-   "id": "dc7c628afd38ef0f",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "22e7d651d7223d08": {
    "title": "Elizabeth Warren Says Nvidia CEO Jensen Huang Not 'Off the Hook' - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -2291,28 +2195,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c4ae9b9feac1bd4e": {
-   "title": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles to a 2-Year Low - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5",
-   "summary": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles to a 2-Year Low U.S. News & World Report",
-   "published": 1796362560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796374264,
-   "id": "c4ae9b9feac1bd4e",
-   "score": -0.918,
-   "words": [
-    "fall",
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "7b7948c7a409bcd9": {
    "title": "ABEL Price Prediction December 2026: Can the Breakout Hold Up? - CoinGabbar",
@@ -12445,27 +12327,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "7f2368133b47b482": {
-   "title": "Ethereum’s Second Post-Quantum Devnet Expected to Launch December 8 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTZUeDREUjNfNlg1aElaQ1F1OC0wWFRkLTNydHQ3eEdEZDdKTHMwdGdlMGcwRHdwdVlpNUZEbHRpTEo5T180c05OM2dHWlZ3cWQ5eXlmUzVsazhEWjRrTW9oMW9vNzJ6ZURZZC1BS3hrbFZLUjJ1S1RoS1N2Nlp4b21rcmN4dHhIZExpSWV3alp1c2p3YzhTc0ZoNkJPX1I1eVQySk9sbjJqSmw5RjRIQU9QTnBCNnFEM0ZCTXlOZnVXeWdUWGNqZXJR?oc=5",
-   "summary": "Ethereum’s Second Post-Quantum Devnet Expected to Launch December 8 TradingView",
-   "published": 1796362860,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796400528,
-   "id": "7f2368133b47b482",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6bacdb85a4a1e09": {
    "title": "Calls led Ethereum, Solana and XRP options open... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVdDhBWmw1Z2N6WHFvSlVWOG9rU3RMSUNyYUJVRXlMWEF5aDZNVG9DSHNWUjhRQjN0c0hZRHVjZjFtakY1VG92YjEzQkVZWmVEOURNcUtGd0ZtS3RRcGZzWGd6TU9MdkwxMDBmMEVTaldlTF92TUNmdkRR?oc=5",
@@ -12544,23 +12405,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "972fc8a123e5e765": {
-   "title": "CUBE to USD Price today: Live rate Cube in US Dollar - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NejBUM2VxbWkzemVxeHpVYno5X1lZRFNGcDlDcGh6V1ZKT0dsQ1FnSDN2amFXZ1RNR25vQjd6dzFac1QzN0hnc3NxWGs?oc=5",
-   "summary": "CUBE to USD Price today: Live rate Cube in US Dollar Holder.io",
-   "published": 1796362677,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796400528,
-   "id": "972fc8a123e5e765",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -47159,7 +47003,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d0966980f03b3384": {
    "title": "Litecoin Indicators - CoinGlass",
@@ -50693,6 +50537,52 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "897cd1e63bc96101": {
+   "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+   "summary": "",
+   "published": 1796421654,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796535663,
+   "id": "897cd1e63bc96101"
+  },
+  "27592ca4b9ea1128": {
+   "title": "Trump Media Bitcoin Loan Is $450M, Not $2B, at 74% LTV - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFZmbEtMRW10U3laQzRvbU1MbEJHbk1UOWJHQzJmRlM5eEFaeEdrekNVaUZWVEhTTkdwLTNLU1h5WWtyay1fSnFUYlBDWGNTZmNhVEwwTXpESXJXUTBnR2FxZEdQZGZGY29GN0ItN05lU3hUa0VXd2l5QWhYRmhjVmJCQ29STWY1VENmOG92azRkbm54dUd2cXg4aVlQSm1LZ3c?oc=5",
+   "summary": "Trump Media Bitcoin Loan Is $450M, Not $2B, at 74% LTV shattered.io",
+   "published": 1796535392,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796535663,
+   "id": "27592ca4b9ea1128",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "655e23aed57a806b": {
+   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
+   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796532035,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796535663,
+   "id": "655e23aed57a806b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
