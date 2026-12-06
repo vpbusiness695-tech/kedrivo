@@ -1,68 +1,5 @@
 {
  "articles": {
-  "926dda6a23d2ba5c": {
-   "title": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tM1BQZ0h6WDlyWXpwUVRwMG1DeUhHT1F0MW5mYWlzSUVrU0tLZlRFaHQ4UkRxc1RpbDdpM1llbUJxN2FlaDdtaHVrdV9ROTA3YjFDU0ExMWJ5Zw?oc=5",
-   "summary": "Ethereum’s post-quantum transition will focus on wallets, Vitalik Buterin says Cryptonews.net",
-   "published": 1796358245,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "926dda6a23d2ba5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "527b1db3069db03b": {
-   "title": "BlackRock Says Hyperliquid Revenue Topped Combined Ethereum, Solana and BNB Smart Chain Total by 1.4 Times - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2M05TYUMtRVlZU1dWd25DQ0dmMFVQNjZ0QWFRZ0lGcWxHNlVNMzVrRldVb1hSQjN3blQwdllrWWMzYVlTQTZvTlZnR3J0dnRjSXNjRA?oc=5",
-   "summary": "BlackRock Says Hyperliquid Revenue Topped Combined Ethereum, Solana and BNB Smart Chain Total by 1.4 Times bloomingbit",
-   "published": 1796358240,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796358677,
-   "id": "527b1db3069db03b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a8dc4ebcaab1ba94": {
-   "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
-   "link": "https://cryptoslate.com/bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed/",
-   "summary": "The bill would charge eligible customers for existing and assessed added transmission costs, with lower charges when mine operators choose interruptible service. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796358636,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796359261,
-   "id": "a8dc4ebcaab1ba94",
-   "score": -0.482,
-   "words": [
-    "charges",
-    "down",
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b2329e742ecf727b": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVR3MERpMzBDaU1XdnhfRjlvdV9rb0UtcXIzYnBjWllhYUpBRVZGcFhWTEtGNkdKZ3dzZW5iWk9CNHliSENnMkNhYkZsaWZNZUVPTVVCUVpMVUdmanBBb2h0dklGT3FBZ2d6QkhsbzNFVG81Y0pILTZNSFk0RTJxbm1wX1dKRHVJZ3lRYmZnNlJwLUlNZFJ6TWZfakU?oc=5",
@@ -2636,27 +2573,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "57b47450386f8ff0": {
-   "title": "Bitcoin tumbles to a two-year low as Wall Street swings with Nvidia - CommBank",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzduYXNoTC05eFI1YlBHaVZBUjlmbDY0RTN6V2c4c2xxdmQtRWl0dVZMX2JMRFFoVDBoUTRSSFdCZEE3d25MN2JQQ1lrQkp1eHRtbDBOZVIyc2E1U3pBRmxkTXdlR2dpQWJKYU84dFpzRTIyaV9mNzlDRzJ3aHB0azFNM1FCU3VpS3pXUWVPbU1uU1hGNHl0bngyM1BDbjlGU1kxX0pqTmY?oc=5",
-   "summary": "Bitcoin tumbles to a two-year low as Wall Street swings with Nvidia CommBank",
-   "published": 1796358370,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796373071,
-   "id": "57b47450386f8ff0",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6071091fc2020d03": {
    "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The Herald Journal",
@@ -25905,27 +25821,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "cdb5c83adc957d04": {
-   "title": "Hyperliquid's $748M Revenue Tops Ethereum, Solana, BNB Chain Combined - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TN2phQ0hYc01laUk0Z2wxelVWZ3dHUTJQanpsc2N3QmE3cDZTeWh2dXh0QUVnUjVCdUEtSXZUVG1aem82NzdpaVVUdURQN0VmRTNleQ?oc=5",
-   "summary": "Hyperliquid's $748M Revenue Tops Ethereum, Solana, BNB Chain Combined Cryptonews.net",
-   "published": 1796358260,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796431259,
-   "id": "cdb5c83adc957d04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "32d7507f9b590f52": {
    "title": "Chainlink Labs urges CFTC to build oracles into its crypto market framework - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GWVBsLUVtbDFoSzA0cnhIaS0wTl96SjFhRVdXSzBzaDRGU21rTnVFb05Ic0xjS2dBd1QzUmpkN1dIVnR1UEtQTjhJVEFYdjFwZy1ZT0tn?oc=5",
@@ -28139,27 +28034,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "17053c702b4e1fe4": {
-   "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDFqSERudE5FSUppOE1UTkk1WVRmZWRuRFdJb281VFBPQVl6MXE5b1oxaWNETEVyRGlDdVo0TEtJNS0weXkwSHRwNDhCWE5PR0VDQzVXdGY3cmFmbFdUNjM2MUppZXY3dGtocXladU9FSUxBZWFNeGJuVEhkWWNhMHcyYVNDMU1yMnJ4YTE3MWN3Z0pDbDc5WFVZa3o4YWNiNW5udnVIOXc0S0p0SGNzdk1kX0s0UllUcFVVUEV1NA?oc=5",
-   "summary": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed CryptoSlate",
-   "published": 1796358600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796444457,
-   "id": "17053c702b4e1fe4",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d956f0314ce096e3": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5",
@@ -28485,7 +28359,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "ef60981d52877427": {
    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning - Cryptonews.net",
@@ -29541,7 +29415,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "aef4e66139f7b080": {
    "title": "Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - CryptoSlate",
@@ -33692,7 +33566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ae7853204226bdfb": {
    "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37101,7 +36975,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -37118,7 +36992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "76cbc9f09049fc5f": {
    "title": "Bitcoin AI/PQ Upgrade Gets Priority as BTC Slides Below $43,000 - CoinGabbar",
@@ -43763,7 +43637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "06f0c4c07b205bc2": {
    "title": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels - The Market Periodical",
@@ -44501,7 +44375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e967f8bef5465760": {
    "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
@@ -45595,7 +45469,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2f45677669705f49": {
    "title": "Convert 0.01 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
@@ -47654,7 +47528,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "02f65cb25c11378c": {
    "title": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -49389,7 +49263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "10f7e9b05b183151": {
    "title": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing",
@@ -49431,7 +49305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "659e4ce17142892e": {
    "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster - New York Post",
@@ -50018,7 +49892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2f1d8000c4fd5d72": {
    "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
@@ -50096,7 +49970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "606556594d633ce8": {
    "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump - Cryptonews.net",
@@ -50272,7 +50146,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a5d685f67e221289": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
@@ -50331,7 +50205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "40f7aa42921f7754": {
    "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 - Coinpedia",
@@ -50618,6 +50492,282 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f77555209f555542": {
+   "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+   "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+   "summary": "The plan calls for a separate change to USDC and USDT0 collateral settings after a borrowing safeguard goes live. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796531435,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "f77555209f555542",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "165a79ab27da57ec": {
+   "title": "Bitcoin Drops Below $50K as Crypto Fear Surges - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0lzbU1MOVlYako5SVowbU9GVHNSdXVHemV0elR5ckVlOXZ6eWJrMGY2VllJMjNzdjlhVnA3UE80SGZFaVhsUGd6X1pqUE1WaEw4eHd2Rjh5eDNqcmM2dThMSWt3Ri1hdGNXWEhzWGxGNUE1VHlGRTRxZDIwUC02ekhFN1NmVnpOMmZBU2dR?oc=5",
+   "summary": "Bitcoin Drops Below $50K as Crypto Fear Surges Briefs Finance",
+   "published": 1796531040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "165a79ab27da57ec",
+   "score": 0.0,
+   "words": [
+    "drops",
+    "fear",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11ea4e324b0814a0": {
+   "title": "Trump Media Bitcoin Loan Near Liquidation - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWGg1aHlxcmMySHp5MDl2cVV5eVBUbjhEb0ZveEN6RVpXT1puZWZqWV9mdmlfRFpoUFc3NGowb3liNld3T2ZIM2tQQnl1UW1TdkpxVWpkT0tXd1hObXRkaF9sajdoY3c2eFhaYW15bEQ5M0xETzlkcTJqZUNqQTdIcVJScmpEeUdIR0IwdjZjY0FfQQ?oc=5",
+   "summary": "Trump Media Bitcoin Loan Near Liquidation Briefs Finance",
+   "published": 1796531160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "11ea4e324b0814a0",
+   "score": -0.716,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "d5ac567a4557dbbc": {
+   "title": "Zilliqa plans to move ZIL to Ethereum as an ERC-20 token, with a one-to-one migration starting around January 2027. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2ZMMVFxSHRrdnU0eFZvUVdudG85YmxheWd1MG5tRUFUSHVqMzFwQXdfN1h3TnAyRGJQM01haGhua0ZNV3FIZk5Pc1NSSDExZ0dtOE1lVnNGYmpaUkg5ei1BZzFjR2lBM0JaWkNiRGVha1Z4RVExVldqSlZqeTZ4ZnFmQ0xkUQ?oc=5",
+   "summary": "Zilliqa plans to move ZIL to Ethereum as an ERC-20 token, with a one-to-one migration starting around January 2027. Pluang",
+   "published": 1796531079,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "d5ac567a4557dbbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3754c468b772c35b": {
+   "title": "Security concerns keep Ethereum under pressure as reduced institutional flows drive volatility - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkZDd1hmVnpCNE5OSGFPXzByeEtCSXhVSm93Wm90dk0wSFhnaUVraEhWOXpfd3lXVnlHX2duSHVvYzFwRExuVTVQZ0h6SU1lYnV0eElRYjhMU2RlLXZ4Ri1ya3gtM1RScXFPTGJ4Z3hJUHFMRW1TZEZSZXl4aUt2OTRQcHYxa2xtSl9FWUx3WGw1WlhyN21JRXdvRm0?oc=5",
+   "summary": "Security concerns keep Ethereum under pressure as reduced institutional flows drive volatility Traders Union",
+   "published": 1796509178,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "3754c468b772c35b",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46691eb933d24558": {
+   "title": "Is Solana the Crypto to Beat in 2027? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50VlBjNTNpUHRfMlkzRHRaY28tT1FFcmVRa3RjUllDYnFHMTdaZDc5cHZHZ0NrbGRBektzUXY5OXNjZkQ4OUZoeklIWWwyRGlrdFhuMThoRS0wMFBoRURRWW9qS2RzZw?oc=5",
+   "summary": "Is Solana the Crypto to Beat in 2027? Nasdaq",
+   "published": 1796527620,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "46691eb933d24558",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "10013211ed4f9cda": {
+   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmZSbWE3aEcwenFMc1Y5Mk8zblZOc09PSVdaTi0zY1VubU9WbExrZzJKYkRONy1VMHBzcy1CQTBTb0k3UF9aV3FCMllVXzEteVRTNU1OQWFfVWQxVHVzNVJwNURuUmE3M0VnS05XdEJfZFdhYThDSWhjUmtEcEpSUzl3bElmaEVBcG1NNWZldEFORTdpbUhXZlpzZlBYYy0xZkxvZ0U2ZjVSN2hRSEgtLXAxbTJmZw?oc=5",
+   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
+   "published": 1796528716,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "10013211ed4f9cda",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f7e92beba05165ed": {
+   "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JRTlOWEtuNm5RMERCNk5IZ2FIeU41NTVZMDBRd1RuaW5oTHNzNnhOQzV1MnRMMFA4eVZmZ3hJa2VSUWxLQ1BOLU12VjRobU4zVFQ3c2FyNVBpOExwcWtIaUJtQXlOZDhsaE5HYXh2VzVRcHpRUC1OdGVYSjJKQQ?oc=5",
+   "summary": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales Crypto Briefing",
+   "published": 1796531017,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "f7e92beba05165ed",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fc1df70fc26a68e": {
+   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0dpMUlmcmtWTlFfSlZCUW9xUnRqbXdtbkVHU1ZvS1RKaEVFTjBacWJ6LTk2bWZHOG9CZlEwZG5HZHhUWWlCUFpIXzBjdXFkYmZiTGp3NjdfSEJhUUF0ZkQwZjlVcWZSRUhvNGt5V3N0dV8yMVphRkNoYlFkbjU0UGFDbU5hR0hXeFhHT3FWV05HYXh1dFljU1RBbWtQU2xFUVd0eGI0NGMyYlV3dHZVVWVKeWZDdE1DRGI3bjlXX2I2bFBCSWd1Y1Y4Ujg?oc=5",
+   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? The Globe and Mail",
+   "published": 1796528596,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "1fc1df70fc26a68e",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "8dc7bd55fbcfe18d": {
+   "title": "Ripple moves its XRP Ledger quantum-security ta... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXE0SEFmazdEcXZUS0tsVkw2NFBSa3c3UFJ0TUk2MnZjd09XMEpBWVZLRG5QTC1ueXlfUzZrV05rNXhvS3JKckRCMUwwYlJ2ckZHQ1hPUlZrTHNyZm0zTEpsbGlXTG5Nc1RPT2hhckNhZC05SEZwWlNUS1U1QnZualBJZ1lYVWhQc0xERDM0NnBMUQ?oc=5",
+   "summary": "Ripple moves its XRP Ledger quantum-security ta... Pluang",
+   "published": 1796531079,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "8dc7bd55fbcfe18d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "297a2e1d223808fc": {
+   "title": "XRP Price Today | Live XRP Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmTTdLUEs2WjdPWkx3M25MUW1tWnd4cmlkNVp3ZW1iczlUQTlvTkE1cjVQWmdhSFNQaVBSQ0ROSTd4YjVtQlhBV0tTamt2V1gw?oc=5",
+   "summary": "XRP Price Today | Live XRP Price, Chart & Market Data Binance",
+   "published": 1796502598,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "297a2e1d223808fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "03588dd59fb218fc": {
+   "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNcXl3RHAwZ2VJY3RuRGQ4dVZ0eHh1QjUyODFFcktyV0FUdWw4d1N1UXNHejZ1MGFHY1RTNGhYZFgtdEh3RmtITHMyZlF0ZGZON01VQWRScXA0angtRFBsVmExdzhGTTV1SzRQeDRvWDZpNENLTHFLTQ?oc=5",
+   "summary": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. Pluang",
+   "published": 1796531078,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796531480,
+   "id": "03588dd59fb218fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee5a79c370d0189d": {
+   "title": "Nvidia's Delayed Quarterly Report and Imminent Fed Rate Hike Put Taiwan Stock Market's 40,000-Point Defense to the Test - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMFYzN0xucDljWS14U1dUOXdybWIxNW1fd19mUjljdE5xQzEycTRYeXJfQTc2SWhrbmJYTkxVTVlEdzNEaXJnR01pTFkyNGI1VFlTYmZ3bm82MGtSSEwwRFNNRG1GZDJxTTRqTHliNzlQSUtvWFE?oc=5",
+   "summary": "Nvidia's Delayed Quarterly Report and Imminent Fed Rate Hike Put Taiwan Stock Market's 40,000-Point Defense to the Test finance.biggo.com",
+   "published": 1796531100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796531480,
+   "id": "ee5a79c370d0189d",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3d47e0b408154a9b": {
+   "title": "Nvidia CEO Jensen Huang Faces Capitol Hearings - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnlaQnFPa3d0NEdUSDdkWDk4Ylg3MzNSSU1MSXY1aVJGa0ZPSnd2Z3cxUERpSmVPNGt0NWtIV253UWpNNGc4dzkwZlhkUkszaVcxRHRPcXJ3ZlVob2FlU3JsM1JsZllBUy0xVC0xcTR6S3ZEWVAyUVpHTHhZZzhoTy1FVWhJSU0zeHpXZ0hVWEw?oc=5",
+   "summary": "Nvidia CEO Jensen Huang Faces Capitol Hearings Briefs Finance",
+   "published": 1796530560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796531480,
+   "id": "3d47e0b408154a9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
