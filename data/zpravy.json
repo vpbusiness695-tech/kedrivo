@@ -1,69 +1,5 @@
 {
  "articles": {
-  "24b14885fb6993ca": {
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-   "published": 1796405763,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "24b14885fb6993ca",
-   "score": -0.537,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a62aa64cffc83cf0": {
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNktteXBMLWVSNFVFY1lJMDZhRnJWWS1tZ2xZMVFmVW80WnRZZzBDQjhQcFI3ckYzUGl4SUhjOHd1UE8xcXQxb0JtczRYbDE4a3BmVlVVWFB1ZDdSa3lzNWctaWZ2VlZSQzhfY0h2dTdMVkhHZFh5cnMzd19RRVIyblN1RmowLTQ?oc=5",
-   "summary": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case' Decrypt",
-   "published": 1796405763,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "a62aa64cffc83cf0",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "abf6a4798c2bdd7f": {
-   "title": "Ethereum Drops 2027 Anti-Censorship Feature to Fast-Track Quantum-Safe Signatures as ETH Falls 3.8% - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZT29nMy12NzZoWTNScFdiV1R6QW9MZGQwRnVIQzJBaExGcWpGQ05xU3JROUNsUk9aa0xQaTVoUlNvZm5XSWI3ZGhYNWlSdm84QVFnOVZ0WmlDZURRSkhwOFlfNXlqY2NQWjFicXhvb014QnEtRGc?oc=5",
-   "summary": "Ethereum Drops 2027 Anti-Censorship Feature to Fast-Track Quantum-Safe Signatures as ETH Falls 3.8% finance.biggo.com",
-   "published": 1796405700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "abf6a4798c2bdd7f",
-   "score": -0.834,
-   "words": [
-    "drops",
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "628d1da8e6d44d55": {
    "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3?oc=5",
@@ -75,27 +11,6 @@
    "id": "628d1da8e6d44d55",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52a1000c2fe46888": {
-   "title": "Quantum upgrade plans keep Solana facing risk context, with key security infrastructure under review - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmhIOWVaUmxMNXBpWWpNZ296NnlDUnduc0trdkJWWnJabHJhR1BMbUlpWFJHSFVFVWFQZldkcXJpM1NLWlF0T1pPSUJmdzR1bVhFZFZQN3JMOUFQTFNQRnFMaWZ0WnVZOHpUY3NGS2psdm5VX25YYTVDZWI1Yk1wMDNDSUZFM21RT0tvU2hSeC12ZGs2RVlmdVZkVmVWQQ?oc=5",
-   "summary": "Quantum upgrade plans keep Solana facing risk context, with key security infrastructure under review Traders Union",
-   "published": 1796405693,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796406666,
-   "id": "52a1000c2fe46888",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
    "coins": [
     "SOL"
    ],
@@ -149,25 +64,6 @@
    "kind": "krypto",
    "first_seen": 1796407287,
    "id": "80398b42373f7145",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a16b3b372fa1a08": {
-   "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0JodnFuZlVhRkdHQjZwQTRsdHprYmtoUzZuLXRhYXIwWW1IRHh2TkVPNVJuX1g1a2UzRm9ndmFuUUVDWVMwTVl3SWp2dURTS2UycXVnbkdUeFBzMU0zNFFkLXpVOWdXSTlWWWc1djJOWHZGSzIzSkxZSzc0aDc5VzJwQWlvVlhJUFpQQjlEWnJyMjdXbEdETFMweFNrUThMek5IdUlxRTc?oc=5",
-   "summary": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales The Defiant",
-   "published": 1796405679,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796407287,
-   "id": "9a16b3b372fa1a08",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -287,25 +183,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3b1096e14807ada0": {
-   "title": "BlackRock Says Sharing Ethereum Layer-2 Fees With Mainnet Could Boost Ether Value Accrual: 5 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTVMtR2poZm04Uk0wSWlhdHhzOFNkY2VBOEJwZkNIT3pxVTctbThDc21NaE1RNHI5Ql81ZU45cElSSF9FTDYtZENhVXdmWjNQUzAxc2lhUVNHX1Q0WVFJVkpkRDlKY3JPVkNpc3JjYUhGRG9hQjI0b2RxQ09YSW5PRUlHaEp0NER0b1ZLS0RDWm55WXphNUFNclJzdW5zWG5uOWZ2MV9iUUFGWGFDTzN6NTNjdFl3SERVeXVwMXVHVVhVbFRtN2ZTLTlYamcxdzVJTVhiNUo5bDhDclVZOUExWVNVNE00cUE1MVE?oc=5",
-   "summary": "BlackRock Says Sharing Ethereum Layer-2 Fees With Mainnet Could Boost Ether Value Accrual: 5 outlets compared NewsCord",
-   "published": 1796405779,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796407863,
-   "id": "3b1096e14807ada0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "994863b27f6c0ff1": {
    "title": "Ripple's 2028 Quantum Security Plan: Will Existing XRP Wallets Be Protected From Quantum Computers? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMWxpbHRSNVJOeVQ0bVpWb1RsaGpYLWJmR3FENzVRZ3BOYzlfeEEtZ0M1TURTVlpnNDcycGw4Q0tDSnM4cWtvRnY5T2RrVnBVUzdSYnh3aXNaa0sxQ1E4MkVOTElLU2U5TmJqWkRFRlVCWmNGRVBkRmtvbDI5My11b1RhbmVaMXV5UndIaUdhR3V6X3c2RVVKcVpOZVQ1ZGJoQ0pfMllwS1B2bUJRMDh5S001MlB0UlVKWk10YzVZdHFCdWl3THc5Qms2WEx1Q2RTRUsweWNkVHRfQVhwcGR1RTJncHVFQlRUT3Aw?oc=5",
@@ -362,23 +239,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1663e74a63861d0d": {
-   "title": "Nvidia's Singapore Revenue Jumped from $2B to $23B in 2 Years - Inc.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalJEX1JYdEZaNGgtQWd3ek9WRXZQLVVLM2VUVXBrcjRpT0Z0czFnNjZqc19nZ3IzdTNBVnBBQk1WMi1vUDVpX1pUbFVCbmQ3RWN4Mkk3WWsyU09nSC1xSVpXMU41ZEdmeDhZMXMwY0dlWVRzSXB0YTJiVnYyYkNqTWpOWmJJUVVnbkVyXzFHMnNoZjhsYnpOclg2RTJ2Y2ZYZV84Ylp0bS04MlZ1QkR1RnRjY2Jsdw?oc=5",
-   "summary": "Nvidia's Singapore Revenue Jumped from $2B to $23B in 2 Years Inc.com",
-   "published": 1796405842,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796407863,
-   "id": "1663e74a63861d0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3fda3656e5ed6ec1": {
    "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off - Yahoo Finance",
@@ -1445,25 +1305,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0d2a72778097fb1b": {
-   "title": "LINK at $8.31 Crosses an Arithmetic Price Level in the Latest Snapshot - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1eGlsZ1o4anhlcWlKQ1NTQUJlWjNvTHlzVTU3QkVWTGpQUU1DcnA0X3pMNHBmYjhGQm1obm05eExEVE1wa2JGUmRKQ0pjME5LQlVCS2k5cFpIQ3l1MURwdWt4b29UWi1laHMzenhBRW0?oc=5",
-   "summary": "LINK at $8.31 Crosses an Arithmetic Price Level in the Latest Snapshot CoinMarketCap",
-   "published": 1796405580,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796411457,
-   "id": "0d2a72778097fb1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cd43af4d131644f3": {
    "title": "Why I Wouldn't Buy Zcash Even After a 50% Drop in Price - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEhYd252MW03eDMzNVJDX3V0LTdSLVU5MWROSkwzTC0zSkp1MmtHT3V4U194R0FoQmJVeGY2eWJRb2ZfUzNaQ1FpUjhKcF9RYzNIUGpZb0hSdGU2eEZ0R0NCSE1rYWRrOFQtVm5Pcm1TWFJKd0gxNXN0MG00RXZEbmczX19kak0?oc=5",
@@ -1894,25 +1735,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02727e929ae9ca34": {
-   "title": "Bitcoin developers set a January deadline to go quantum-proof - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGtIZkRoZ0x1MHVGQzJ4ejRuQllCR2paWC1lSmxXelQ2S2FoeUkta0xhZTc3b0FIM3JlLWd4clhTcm1wLWRId2RNUUJhSmdqUHBVVGx1OHM3YnRreElxb1M5OGI2b3RCSld1MU5lQWhKbk1FVTNGUFdTMGM5dF9wc1NWR2k1bmQ0bS1rSFhHemlxRm5xdjlCQWRycEFoQUxSbGVzRG1MRko2cGIy?oc=5",
-   "summary": "Bitcoin developers set a January deadline to go quantum-proof Yahoo Finance",
-   "published": 1796405561,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796413860,
-   "id": "02727e929ae9ca34",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2760,23 +2582,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b65457562be37ad7": {
-   "title": "Hyperliquid Policy Center Backs CFTC in CME Perpetual Futures Challenge - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLeGtHWF9DZkMtNEtMZGtnRkZPU0ZxVWJ4QVRkNXB3MmNxQnJXX1dJalNxcjdOY3FiQjRQMDhNSlo0VWhNSEZxWHVLWl9VNUU4R0JRalJ5dTFSbEU?oc=5",
-   "summary": "Hyperliquid Policy Center Backs CFTC in CME Perpetual Futures Challenge www.tokenpost.com",
-   "published": 1796405750,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796416280,
-   "id": "b65457562be37ad7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4311,27 +4116,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "69fb1b686a4f47fb": {
-   "title": "XRP Drops 4.8% In Four Hours To $0.7933 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XQWlvbzZsWUIxQW5jTFhOZ2hPOTBWSi1abkVEYkxNUE9MeWdKM1JXdGI5OWhvYktpU0xEeTNTQzhxMXdlamJ2VjZySUpuWF9oaWVHUUVVTE1JQQ?oc=5",
-   "summary": "XRP Drops 4.8% In Four Hours To $0.7933 www.tokenpost.com",
-   "published": 1796405527,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796420451,
-   "id": "69fb1b686a4f47fb",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4f5e4e08804b8108": {
    "title": "THINK Ahead: An optimist’s guide to US inflation in six charts - ing think",
@@ -38245,7 +38029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "d757661bf60b9f27": {
    "title": "XRP long-position shares fell in both futures m... - Pluang",
@@ -41604,7 +41388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e57a84a571c120a6": {
    "title": "Vasilenko Warns France’s DeFi Rules Could Push Users Directly Onchain - www.tokenpost.com",
@@ -43385,7 +43169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ea6f8fbbe01990de": {
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop - Decrypt",
@@ -43618,7 +43402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0aa18260146be0e5": {
    "title": "Bitcoin at a Turning Point?Fed Decision, CPI & Major Crypto Even for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
@@ -45894,6 +45678,167 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b3d40489f18fe1e0": {
+   "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort",
+   "link": "https://thedefiant.io/news/markets/glassnode-s-bitcoin-holder-breakdown-assigns-about-30-of-dec-5-realized-losses-to-long-term-coho",
+   "summary": "Glassnode’s address-based breakdown assigned $2.12 billion in Dec. 5 losses to the long-term group. The $7.08 billion total is separate from the series that set the prior two days’ records.",
+   "published": 1796578310,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "b3d40489f18fe1e0",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f7e48be6d002cb5": {
+   "title": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbUVtRWxzcVJVQzF6NkNleGFRVFlWVXFpd0x5aHp1MURRbV9qY2tEV1BtX3lwbWI5RGlPbTNfWDF2Q1ZzUUw5bi1fNmZxMUIxTmllTjNRaEpJSEtQV3NJLUxMcE5KMC0wTHlFenctTTR5bm9tOXcyM25jb2JwbllaNDdCMHpSMWRjV0NtR3NqWE4zUDU1bllxRzBkWHFEN1hUaUdBb0pDS3FYOTl1NjBhcWZxNWJleGR0M3RnWTNmUEVyRzhUaUpXdlFKaFExMHpMTEh4OTcyUDRZWDk4ZFRuZks3SjM?oc=5",
+   "summary": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion TradingView",
+   "published": 1796577874,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "8f7e48be6d002cb5",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48cad410ab49995b": {
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yTUpITndNSGF2SkRiMzFRS0FQQXRqYzYwejlGbTFTYVpiQ1VuSHdfQ24xdUdCVUtnYmlwSnNjZ1ItWExQc190dEdtdm9BcFNaU2p0QkdWNUN4NEZyQURWMG5CSEpEMXlmZWRkMEpCYzRuWVNr?oc=5",
+   "summary": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 CryptoRank",
+   "published": 1796574123,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "48cad410ab49995b",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "06314387c5fe3847": {
+   "title": "Shiba Inu price prediction: SHIB jumps 12 percent as most OKX accounts bet on gains - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3dBc3VYby1DMlB5aW8xZUY1TDFwSkZ6LVZGWXhUZDFCc0tuRlg5VGw1dWk0QUN6OE1Zc2hmbVNJUzE4U0lseDZ1RGJyMnRHZ3RqejJZRGFscFJtYmZHTTRJU1REODZ5U0JHSExRQ3k2Wnh2eWNLVXBBdFNFMEs1Y1FBRURHMGM?oc=5",
+   "summary": "Shiba Inu price prediction: SHIB jumps 12 percent as most OKX accounts bet on gains CryptoTicker.io",
+   "published": 1796570156,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "06314387c5fe3847",
+   "score": 0.874,
+   "words": [
+    "gains",
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc87385181cc67c1": {
+   "title": "Crypto Traders Suffer $73.37 Million in Liquidations in One Hour - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81MGpIMUJXZW5GQlRCRGNKRmFPdV9ZeHVKWFNUVXBkMVpRUUxsSUdEbUxwRWowVVZfZHNXLUVsMktNdEJyY3JUbW93LURMZldNLU1rUE9hRjNGdw?oc=5",
+   "summary": "Crypto Traders Suffer $73.37 Million in Liquidations in One Hour www.tokenpost.com",
+   "published": 1796562178,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "bc87385181cc67c1",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a8fa2c964f580e0a": {
+   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3RKV1BGYTlRTU5CZUJOaE5NTWRWTk9GZDBaR0RmV1MyUHZPTFBqdEZEQVBsaHlHMWhiZUFXZldMbjFrRk5HaUpiYmNjbDJNWU9GUEVSR3dxNi02NkROQ1ozMHBOQms2WUUtTzR5MEw1ZjRCR1Nua21kVHEtd3NXeGJQMF9KZ0x0Z2lacXdFX1BYeUU?oc=5",
+   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? Yahoo Finance",
+   "published": 1796552402,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "a8fa2c964f580e0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "df906453cee8e0a3": {
+   "title": "How Low Could XRP Go Before Institutional Loans Face a Margin Call? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGdCTVQ4NDdzWGFOUjRERzZuMXgwdzIxd2hVV2V4ZVRJUFc4bFJXNkV4cnNEMi1qU2l3eFN6ODIwWVlNQlVBQWRPZDh4bGk1SUxabThKN0xfbjUzbUJfWEhaWmExTGVvYk1DWFE1X3lUa3dCb1FuMFhGSEJlbTRtQ1hsS0hsaVU2UlpZUzBLM3ZDdXJ2dUdrQktUYTlFREVvVFZ2OVJPcFZWVHVnb2Q0R0tEb2RRRFduR0FMZUNyZVlVUGM?oc=5",
+   "summary": "How Low Could XRP Go Before Institutional Loans Face a Margin Call? 24/7 Wall St.",
+   "published": 1796578260,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "df906453cee8e0a3",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc07acb3dc9bbc5a": {
+   "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMXRaOE82bmJtWHJ5bUd6Njk2ZHRaNGQ3WlZkMjd5bFJyRklVT08yYkR6NEt0VTdBd1U3OW5ac0Z1UU9EaTlIWW83ZFNBRkwwcGVfbnhSX1NaSFJjNng4?oc=5",
+   "summary": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) Bybit",
+   "published": 1796515200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796578680,
+   "id": "dc07acb3dc9bbc5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
