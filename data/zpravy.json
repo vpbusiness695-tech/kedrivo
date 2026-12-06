@@ -1,43 +1,5 @@
 {
  "articles": {
-  "5b441a4f312cff75": {
-   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-   "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
-   "published": 1796369125,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "5b441a4f312cff75",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ed2c08631ecde5c8": {
-   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target - The Block",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXJ0OS00M2JkVGVNeGxlbGQtNEFoRWRCZ0hpLVI5VVZ0WU5QUEpGUDBWalFJZkJ1UkZ2dWdRQkdldnhKYjhOWVhUUFlFS0h3NWUtM01zWGdrUDlxVDZZNHFJbGtuTDZwZEhndDBGZG1ZMGZTLVpmSEF1eHl5RkJ2cGI3WUNvUmQwSTZnOFBoVlk?oc=5",
-   "summary": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target The Block",
-   "published": 1796369100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796369476,
-   "id": "ed2c08631ecde5c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "39b5456f49fecac4": {
    "title": "Cardano founder Charles Hoskinson outlined a dr... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWi1RWENLLW90ejN6M3hHZzZNWGhEZW1rTWw3aGdyMm1ZWC0tTExzc08yTWc0Q0tRazVnRXR6cE5GSm80SEdjWE5OWnpoS0E1bmw3MElrVHY5RXczZ3dvZGRUY2xRZXk0cXVoaFJLLWxoOEIxbE9QcTdjWmJHTmw2czVSdThjRE0yRkFz?oc=5",
@@ -52,44 +14,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7627a30a0ff7663": {
-   "title": "Avalanche (AVAX) Price Prediction: $6.11 tests support as momentum stays weak but flows are not one-sided - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaF9mV1dyWVc5LWZER09BWTRtaEdIcndmbTJ4bmdLTXRnOGJnWTBrZnhkbVFlN0tLR2t2OTNqTncyMG5TS0tERWs3N2lDSTJzakJDWTZ0Vml3SXhiMmc1MnROOEVZMmpwVDNTVTF4bFJraVJiZWNtbGNKaHNQVDEzNjdhc3VYV3JjcEJ0U2xYV0R2QnM4U0c1R2NGRQ?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $6.11 tests support as momentum stays weak but flows are not one-sided blockchain.news",
-   "published": 1796369100,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "b7627a30a0ff7663",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "983f86b7e65bd36b": {
-   "title": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License - Crypto Reporter",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVndYSlhNS3JMZUhRRnBJZFRCc3piNE05Z25vWlpETFp6VGhSYXdCT2hjNzM4ZVMyZ2FzbjQ1R0x4WG94VGo3Ny1rMVZ1dVlKX21fWV84LUpUdm9FaE1qUzVhb1RCNFlfSVFPcC1OeWxyOUpJeG5PTUxEdXB3WmxzZ3g2UktLb2ZHYXVlVHU1Y01aOHlVNm1ZNmhFZS0yRGxlUWRCLWJCNWx2aW5abEJJcnRNcUNPVTNEdHVFR3dPSWd4TXNWZzRISEVRX0JWYnNWWEJFMXNzajAzeHRkUGxnMVZnVk1fbmF2cUlV?oc=5",
-   "summary": "Solidus Labs Powers Real-Time Surveillance and Transaction Monitoring Behind BingX EU’s MiCAR License Crypto Reporter",
-   "published": 1796369312,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796370062,
-   "id": "983f86b7e65bd36b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -333,27 +257,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aa6a5e8116fe7df8": {
-   "title": "Litecoin (LTC) Price Prediction: Price slips to $39.59 as bearish moving averages and deep discounting meet neutral derivatives - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3NXclAzVDd6YmRsZzBhSEZuc0VaMDl2eDU1N3IycXphc3JnVDBCWGZSb29pZGJFVTFBVjlEX084Q3dyb1ZsbXR0cUpic1RBVUFlV0N4UWxXVGdGM2Z5YmFlTklFTkFSei1EMGM2U2ZZejB2MmhBUUR2LVhtNTJORU1tNDFDek01ekthUUdnS3g3elJ4NVVna09DSXI?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: Price slips to $39.59 as bearish moving averages and deep discounting meet neutral derivatives Blockchain News",
-   "published": 1796369400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796371860,
-   "id": "aa6a5e8116fe7df8",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6040880fc5461d99": {
    "title": "Eric Balchunas Analyzes ETF Impact on Bitcoin, Key - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xeWU5YV9wbmRXTTkyOVlDUkROMkFlLWppRUdQeWJGTlQwVEtaTHRpWU8zTHBjaEJFWDFpOU5MWVBUQXc4bElZMktuRHhjRldjQkZkVU4teHFDYXVCTmxvd3Q3MnUxcnEtZXpqYmhTeENHMjY2bUN2Y1RXQ3d0MUU?oc=5",
@@ -363,25 +266,6 @@
    "kind": "regulace",
    "first_seen": 1796371860,
    "id": "6040880fc5461d99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca4c7e420d9525aa": {
-   "title": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Here’s Why - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkpRWjVqV3pnNkMyamxFWC1yUzJCY0tkZ1ZwbXd5cGRYaktGT3JFV2lyT3Q0RkNjaWloUEp6MzNqVDdGMmRjSWlQNDdSMFcyZld0dTlOMkxtSk5TQXgzeG1ma2VoZFAta3RRNWsxVXVWTUJ3QmNlbVc4a01USGIyaS01T0dJSm9DSEcxbjZiZDhvS3NWZ2NyajVlNWFiRkJ2WEE?oc=5",
-   "summary": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Here’s Why The Market Periodical",
-   "published": 1796368904,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796371860,
-   "id": "ca4c7e420d9525aa",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -505,28 +389,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "6071091fc2020d03": {
-   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The Herald Journal",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOS3llMkZxWU1kTjlPNmdRWGJMcUVpM05VcEdzTm9BUXNjNFpHaFM1NHVjcTVkM2FwZWJZOUVYcERCOXpfckpwNkNTUWlnNWJmRjJaS1Y3a2ozUXV6WE52ZUVWSTN5TVlGc3gwSGhYZTN6QldLSjYzOUpOejZLY29kVW8wNWcyajZyT3lKUEduMzVna2hLTUd5S0RIeHJfZUJMWERtUTBLYjNTUnNtekRrX1Z5bmRBQ2NFMTFVbkRMLTJxQkJuai1QdmJqWENaNFF6N1BteTU4M1p5bkwyQTdKMlVOTDVDSEdHbGlnUEFvcHRTeW5SS0lsZw?oc=5",
-   "summary": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low The Herald Journal",
-   "published": 1796369023,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796373071,
-   "id": "6071091fc2020d03",
-   "score": -0.918,
-   "words": [
-    "fall",
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "16f4912f7e12e9f2": {
    "title": "XRP Lending Was Days From Launch. What Happens to the Token Now? - Nasdaq",
@@ -823,25 +685,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a5eb123628ee2a2c": {
-   "title": "Dogecoin price on Dec 4, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS0VvdDlsb2lYRkNQMVhiMHNkOEVQMXpxMmRWTTF3eHNzY1Z0U19ia2ZGcVZaMGZJbUZVOF9ueWNxRkpNMWJXZEJnaXBCeGVjUGxmb2NtNzlrSmJpMkhzTlUtTWMteVNBX2d6c0FfNFlwUW44Z0JPdkVDNkNqdEdfVUxDOVNwQzdCWUtMRlJ3TnE1YmdDQ0pCWC1vSV8weWh5UjE4ckdwU3U0ZllIQ3VURDdqWQ?oc=5",
-   "summary": "Dogecoin price on Dec 4, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1796369163,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796373657,
-   "id": "a5eb123628ee2a2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 32
-  },
   "d1b11b2fa4cc4126": {
    "title": "Corporate Crypto Investment in Indonesia: Six Areas to Prepare Before the First Trade - Pintu",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ta05ac3R1ZVdHcFYtX2xpT1NkMUdaNmFMbkE0MVVwNmtYeWltaGRFZFhobWc5RHNKNzRhUlhqNUFncUJQRllaTld1a09mMFFaa09mZnZBSjFpV0lpQWN5bnNRUmE0anBweTA2aHlqTkxKTXdOT190RV9BeWFXdw?oc=5",
@@ -1038,28 +881,6 @@
    "score": -0.874,
    "words": [
     "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a9d0ae11fe7414c1": {
-   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
-   "summary": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low AP News",
-   "published": 1796368980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796375465,
-   "id": "a9d0ae11fe7414c1",
-   "score": -0.918,
-   "words": [
-    "fall",
-    "tumbles"
    ],
    "coins": [
     "BTC"
@@ -1398,25 +1219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4a6fb8877bc10cd": {
-   "title": "ETH price range on Dec 4, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnduRmJ4MEV5dTRsbmRWQUx0M1poZU13RnpJanA3R0JjVWhwS0h0WHVWUjNubmFtU3RJQm5POFJmTk5SdUltSHVnTjU5MWIyY3BkS3U0Y1hNYW1MQnNwN3FSOU1rQm83U0h3MGtoTEQzRDF0SUQ3Si1iRHRFcWxVbGowUHJPcTdhMTNWU0lTRWlPX05jNnZ6UnZvRUxGS1dSaGZYSmpFaW8ydll3d21ReUtScmk?oc=5",
-   "summary": "ETH price range on Dec 4, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1796369165,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796377258,
-   "id": "c4a6fb8877bc10cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 32
   },
   "442f3532fa462faf": {
    "title": "What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. - Nasdaq",
@@ -7307,23 +7109,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cecbb40de9688140": {
-   "title": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaThIVzNiTHZxWVVqekF4RE9xdGZ1dFlCZUhGTG02dlZtdWNjb2VVaVprbW0tZGIyVldpUHdTMTBkVkFWVndaVkdsWXJuRXFiUmpFcHd6M09SQXE3UEQ1bGZlMXhzOTJqZUFTa0dkRm9GUUdQd09ReS16a2RrM0hoUUFJSmJHaXRvbkE?oc=5",
-   "summary": "Big Time Price Forecast: Can BIGTIME Hold $0.00557 This Week? CoinGabbar",
-   "published": 1796369220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796392766,
-   "id": "cecbb40de9688140",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -17886,26 +17671,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7c6ff5123d3884f4": {
-   "title": "Apertum Blockchain Gains Momentum As $APTM Surges Over 10% While Global Crypto Markets Face Selling Pressure - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGFDYldZWTAwSkFYeG1Kb1kwNlRMOU1IU2RCbU1mMUpXUEthLW4wdnE3X2Zlc0RlNHFIZVdtX3NzTENVQW1pZnd0VEFRNVVZQkpUQkNXYjg3RWZ4aEZoWERhM184N0NvTm9mWlVUc0g0XzZ6cU9paWhLenBqT1JDVWpLZGNsWUVHQlBEMEgyWVlHSGFSb1lSQjB5MkU5YkNwQUpJZ3E5b3o4YnRteC1ucDFOazM2NzJ1Nm5nRl9QQVd6WUlJX0ZOa1dLOFRGTzdKb1E?oc=5",
-   "summary": "Apertum Blockchain Gains Momentum As $APTM Surges Over 10% While Global Crypto Markets Face Selling Pressure Mena FN",
-   "published": 1796369415,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796417460,
-   "id": "7c6ff5123d3884f4",
-   "score": 0.947,
-   "words": [
-    "gains",
-    "surges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b2686ad0c23419cc": {
    "title": "Litecoin drops almost 7% after extended technical weakness and heavy selling - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYl9rUGxUWUVwaFdNd3kwVVVhckUyOXBNYXhwN3l2cm5TenNpVUhoekRkN3hfS1JDbkZ5TFhBTXFvdFZEMzNLTUdyZG1FWkJPZnpzQnREREl3ZUh0RE0zSmtLaEZpZFdWbDVnakpFYVZwTnhiV3pWWEs5SjExWTNZQkNXeWRuTVEtY1EzeTZ0OEdabW01ZEVCbThjcXpVLVc4NjFkTkJ3?oc=5",
@@ -24212,23 +23977,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "e577093afc3d6935": {
-   "title": "Polkadot (DOT) Price Prediction: $0.61 tests support as momentum stays oversold and futures positioning turns long - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclhabjJCN3JDamJuNDJxYkxQREVLTXpPU1dSSEVtTmN2dGdxZnJtWVlfMDZUTFB3U3pkTzNuaFR4Z1FoajZLeDE2RU9iZG1MczRjYmUyZUFVVW5Ma295dS11d2lLdW5KdWZFVG5Pc1A4YWFoNWFvcW5ZUGRLc2wyTzJ4RU9nY0Q2VTh4M1c5ak1RUzlBNEp4VXZB?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: $0.61 tests support as momentum stays oversold and futures positioning turns long Blockchain News",
-   "published": 1796369220,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796436087,
-   "id": "e577093afc3d6935",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2001bc1f9f356677": {
    "title": "Ethereum Upgrade Plans Shift as Transaction Signatures Take Center Stage - Koin Bülteni",
@@ -31411,7 +31159,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea1dd88babcbf57d": {
    "title": "Goal Chain KYC Rewards: New GCM Withdrawal Rules Announced - CoinGabbar",
@@ -37431,7 +37179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "eae42ea0c2e65669": {
    "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
@@ -41682,7 +41430,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6111af3ef3fe3079": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Motley Fool",
@@ -41888,7 +41636,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "19a73cd60c57c4e2": {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -49222,7 +48970,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6bfbc308b57f2a32": {
    "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters - DD News",
@@ -49796,7 +49544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "af52cbf9d473e3c8": {
    "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - Yahoo Finance",
@@ -49970,6 +49718,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "9c55a003d9254084": {
+   "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+   "link": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+   "summary": "Galaxy’s Alex Thorn found no evidence of Bitcoin sales during the selloff. The main wallet tagged as Tether’s reserve still holds about 96,932 BTC.",
+   "published": 1796541965,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796542274,
+   "id": "9c55a003d9254084",
+   "score": -0.358,
+   "words": [
+    "down",
+    "reserve",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "188ca1c8cf14129d": {
+   "title": "Bitcoin Worth approximately $1.2 Billion Wakes After 7-Year Slumber: Quantum Computer Fears Trigger Mass Migration of Early Wallets - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWN2k1QmtuNGc3VHpuc3A5elB2d0JUdmdEb0F2Q0VnWkZQNVNHMEx2RDhFWGNjNXdTWllERFBUQVNZQ0w4VnA0RFFueTFjNTkwU2N2TkdTTmp2Um5iMVRkWWJjNEwtcjZHbDR1ZEwwVXVlU3FseUE?oc=5",
+   "summary": "Bitcoin Worth approximately $1.2 Billion Wakes After 7-Year Slumber: Quantum Computer Fears Trigger Mass Migration of Early Wallets BigGo Finance",
+   "published": 1796540700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796542274,
+   "id": "188ca1c8cf14129d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eaff2550ce2ad3bb": {
+   "title": "BNB Trades at $435.55 as Futures Selling Outpaces Buying - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNkRzQ2Z1MHZjSlBBQktEbTJsM0I1bERzTldMQTVqbHl5amRBRWdBVEFyWk1RbjNyUHRnOTNMZC1UeDdjQWJ6WkxYX1puS3o2TjFTcjB5OEZDUQ?oc=5",
+   "summary": "BNB Trades at $435.55 as Futures Selling Outpaces Buying www.tokenpost.com",
+   "published": 1796541272,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796542274,
+   "id": "eaff2550ce2ad3bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9165d01c26cbaf1a": {
+   "title": "Avalanche (AVAX) Price Prediction: $5.41 price sits below key moving averages as Binance positioning firms up - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckQwUXNadUxISWtaa0xWNGYzUHprbnFTVTh2VTVTY3A5cnhBV1F1Y1dJTk1qS0Y5R2pzZUk0UzRqZi1HRXRiMnZZMkNzdlM2bmp5bjltZzZPVzVLM0xfZ0dSUzIxdVRuR19qbXR3VUMxMnUxNDNIQkFXTS1nbmZFVkphbC13OEhlSU1VeW51QVZSU3YxR2FJZWpxVjZzOXBZN0E?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: $5.41 price sits below key moving averages as Binance positioning firms up blockchain.news",
+   "published": 1796541120,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796542274,
+   "id": "9165d01c26cbaf1a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d5a6c2956853017": {
+   "title": "Chainlink Labs Urges CFTC to Include Reference Price Reliability in Market Manipulation Risk Assessments - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRnJ6c0M0VGpSSEFpV3FELVpsWU56T0V0YmtYTDR5QjJJV3V3cU1hZWhCT1JQSVBhV2ZBR0dVb19IcEpkNGxDRDZYX2F1Q2xYc09LN0xwLWFWd2RrbHVwNFFDZzFTQWhfbUxOLWNwWll6ZEx4MmJSY2NiVF92SWFYNkh3VGh4TDBRczdhUDlDN0tXTDFkZHJydWtIUVlNS2hmdXBjb3Bkb0taMWp2MVd5bEdvTUVYWGtCRUxoN3hyQnl6cXh0bUVWQkNfWGdIbEtUNWljU3Nkc2owLWRBX3BPcTFCOVdPQ3lVMzNXdktkNkx6NDJSa012eGxrTQ?oc=5",
+   "summary": "Chainlink Labs Urges CFTC to Include Reference Price Reliability in Market Manipulation Risk Assessments TradingView",
+   "published": 1796477678,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796542274,
+   "id": "3d5a6c2956853017",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4828b969e51773dd": {
+   "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026 - Nairametrics",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTVkNQbkpkcjRtNlZJZDNmQUZIVnJVckFmcVd4NTZ5RWJpaFF1VEVXelNHaV9ILXVSbi1jZC1oUnJXUkhpdldMZmtB?oc=5",
+   "summary": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026 Nairametrics",
+   "published": 1796540677,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796542274,
+   "id": "4828b969e51773dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0362fc5efbd89a93": {
+   "title": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOENTRWlCeGJ5QWlvaGVTWXZ4MWVjTkVNbExfNE8taWhmWGVtd0JNeVlhaERtZ1JLTjJJdjgwd3VCakFvT0pDRGRTdXpuNVR3TkV1M05TWkZPVWdnblRDa0ZuZmtEcFpfLXduZUlSMUpiVmRXY3BETEdENXNNNHFybUx5VU9GZnNjWC1kWA?oc=5",
+   "summary": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions shattered.io",
+   "published": 1796471333,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796542274,
+   "id": "0362fc5efbd89a93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cf7cca1696851a4": {
+   "title": "Gold price forecast: XAU/USD outlook hinges on Fed rate decision - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVR0dkFsc3FvNGhGLTlncFdhUFFEeFRVeGxtanRVaTI4ZmdoRzZ5b2FGVVZmdW9nd25wS1Z5MWJpR3BjX0lKN0JidkNXdmw3amZnem1xLUdsSkRiTFZVbUEtb0tNa01sLXhmVFBYMHBIVXpNZENVM3d2LUc0ckh2djc2UVVIby1HWTFPWkhMakwzR1NjUURZckNFZjd3WE55SS0wVmx5T1FobUdQMGc?oc=5",
+   "summary": "Gold price forecast: XAU/USD outlook hinges on Fed rate decision FOREX.com",
+   "published": 1796520431,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796542274,
+   "id": "9cf7cca1696851a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eec25b03747b2dd0": {
+   "title": "Fed, Bank of Canada to kick off year-end round of rate hikes - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQkdIeWdXQjdMTEk4RWNlYlJhaFRUVDV6bGJvdm52dmlJTHIzZnN4cFlCTkxBdUYtaWpSM1FaWG5EdXVfYnpzT0NfVTFCYmJ5SzNHeWRHZ3NJa1drTS1pY0JnZVgyNHQtVUh6UTdxbEFjNGxFR3NMVlJpY183STRfSml1dWVGQUtwa2p3RGtiU2dsbDZKOHdsSS1zbzloTWozbEtqMjdB0gGrAUFVX3lxTE1adXNveU9WbnF6MHNzbE5pY1lNQmxVdlZpMlg4cVBBTzFqQTlwWnFUYTR5NGpoS25teTVmc0Vkc1F4TUUwSU9raTZQVGo5b1pBeGxaNDhnRURWNHZRaFZ5cThubEZIMmV1ZXR1bGhJanQ1LURYaklTbTZOdnJNb0tqSFFOdXZjdzlFdlpPdkRkMU1JazV0OEhsV3hJTFZLSFVOZ1VUNWxwT2hUbw?oc=5",
+   "summary": "Fed, Bank of Canada to kick off year-end round of rate hikes CNBC TV18",
+   "published": 1796541533,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796542274,
+   "id": "eec25b03747b2dd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
