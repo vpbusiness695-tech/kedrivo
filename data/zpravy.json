@@ -1,42 +1,5 @@
 {
  "articles": {
-  "c0d711610a7c1754": {
-   "title": "Hyperliquid Post-Quantum Cryptography Proposal Due Q1 2027 - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGkwQlE3QTJObTZ4aXdxNTcxMERUeU8zcWJodGZYZ1RUd1hJblZ3NTBiWkRqbzdMRE0wc2NEQm9hbl85Q0ZrSjhMN1FwczlsYU1oR0lreXNQdXhWWVFoWEVFNFAwc3ZIWTJMWFVfRS1oYlhKLTZsZU9iSVpIQmhhQg?oc=5",
-   "summary": "Hyperliquid Post-Quantum Cryptography Proposal Due Q1 2027 The Cryptonomist",
-   "published": 1796373696,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796374264,
-   "id": "c0d711610a7c1754",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7b7948c7a409bcd9": {
-   "title": "ABEL Price Prediction December 2026: Can the Breakout Hold Up? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRHVTdWwzY0JOWlByOWwtYTd4RFFJOFdWNTJBUlhjQ2luQjVackdnMTU3Z0ZzZWVhVWs0ckdGY2FNRVpKS0xzQmlMSHI1MzRVb3pwck4tMnpVbmJQMjNGemJsdmFmTDRzQW5F?oc=5",
-   "summary": "ABEL Price Prediction December 2026: Can the Breakout Hold Up? CoinGabbar",
-   "published": 1796374140,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796374886,
-   "id": "7b7948c7a409bcd9",
-   "score": 0.809,
-   "words": [
-    "breakout",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "20b1a0eadb7f14cc": {
    "title": "EVAA Protocol Liquidity Update: Ston.fi Pair and Symbiosis Bridge - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0FVZC13bkczNDRPblRhZVNQYVhtSTR0Z29oVEZKSFdLNTRScVBoOWlJSWxzMTh1eUw0bFF4VDdZNHpSalIzclphbEVMTF9PODZrZnZXeVZfNkc1eGVzaGc0Qng0S0Znd0xOVTZHSWVIZFllUnlNWFBBWm1RTFBvd1dfM29QMFJlN0xKcUxn?oc=5",
@@ -52,28 +15,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "69353f094901b733": {
-   "title": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3dsbkFWNmkyU1kzNEw2MWktRi1vMG1zTWQwSXRHeXQ4Q0FVMnZZZTE4Vkc1aUhUMEhBYWU5aDNheXZzQV9qNVNYRlFTRjBxNzFoQmZtOEhVOEtKT3ZndUF1Ujc1cTllVFV1MXEzajBxem9Yd2pGQzNWUkItZy11Q0VxcWs5SVNZNkl0WE04aGlERmItRHFpeWNudDB6QTduLTViMlljbGh0N2VnWnBzbkpSanJacHQ2TUYwSGFNVHVaVVVLZGhEWV9VSU9pOUpTUXJvMnJVREJuSzY5UE9EVDhOZlNNREYzNUVGRXdfNVg2eFBn?oc=5",
-   "summary": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic Forbes",
-   "published": 1796373719,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796375465,
-   "id": "69353f094901b733",
-   "score": -0.992,
-   "words": [
-    "crash",
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "2c21623a64467155": {
@@ -251,28 +192,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3b768fe6178f0b5a": {
-   "title": "Bitcoin slides toward $50,000 threshold as quantum encryption fears deepen sell-off - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGl1ekdMTmNlWVB2YTZYWU1GQ2FybXhIV1lVNnJzRDVkellpSkQyUG5za2xQc3h1ZEhpQV9nWmhlSHRUcVhNR2k3U1BHa1otMWtuLXU2R3J2TjRMQ0YtMzNwWGFQTU9nazRTVXVmQmU3MU9MYzRqTVcwbEhPMFAxdFFCVHk0bjJXMzhwek1DM0VhdUV0VDNRVTZJUmZWUGJQeXVUOWVQZ1ItZVY2TnloMTFLUzZ2Yzd6NmxJQnd1NkQ?oc=5",
-   "summary": "Bitcoin slides toward $50,000 threshold as quantum encryption fears deepen sell-off Anadolu Ajansı",
-   "published": 1796373906,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796376677,
-   "id": "3b768fe6178f0b5a",
-   "score": -0.938,
-   "words": [
-    "sell-off",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "394c89de5626a89c": {
    "title": "Solana Foundation joins Hong Kong’s tokenized securities framework initiative - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXV0WURtNzRrOWFBUnpJd0VOQ3dZTlpjM1Z4YkhoYzgzWm9xSl9ieXRnVHY5UFJNUzJsei1EbWdBV0NlaTVocmhCaUYtRFpxQW8xSjNkTUtmTHVwd2x3ZXF5eVBYTjdfNWRVblhhTWJ2VVlRYW1aNUZrQ3BMVXRIdTZUQXlEM0hrQkNwWEpDNmxaeUpVbm9xTXhNTE0xMGg0THhaN1NJTQ?oc=5",
@@ -437,25 +356,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "7266ea8ca1b8d54c": {
-   "title": "USD/CHF price forecast: fed rate hikes and weak Swiss growth support the dollar - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVGVjdk1uNkV6dnhCSUctOE9kaExqZll2UmdRcEJnQUttMVpoajg2ZlV2VXptMHRsTWZXNXhqQ0JzVlZDS2FVaTNRRDZEbkpkc2VfTjJpUVo1eUNRRjhweFVLeFNMWE9WdG9rUXBLMUFncVJ4UmJrd2dMbGN2aGtuR1Ixb3plZnp2T001Q0RrNXpWYmRxcWo5dW5SeDA?oc=5",
-   "summary": "USD/CHF price forecast: fed rate hikes and weak Swiss growth support the dollar Equiti Global",
-   "published": 1796373702,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796377258,
-   "id": "7266ea8ca1b8d54c",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4f8103cf7c215e9f": {
    "title": "Trump urges Fed rate cuts, cites Warsh's call on economy - Inshorts",
@@ -1019,27 +919,6 @@
    "score": -0.809,
    "words": [
     "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bda325b0ee6e97dc": {
-   "title": "Bitcoin plunges to two-year-low as investors rattled by AI warnings - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0xYUhhakt2SnJEU0NVTkFEZlFlM3ZuSGgyZlZXZlVRUGR3X2FWUDR0ODREcjVyZ2Q3VkJudHR6cDNOV0hvb0tzNkxKdW1TYWtQNDJ1Wm1nNEN3Q29oeUJXTXdZeDBoQmtiM0YwcGVnNlZublNTUlZfQTRFc2lIX1NJXzVwSzhjQnBkZUtCX291LU5xNWlobzlWMFo0RFU?oc=5",
-   "summary": "Bitcoin plunges to two-year-low as investors rattled by AI warnings Yahoo Finance",
-   "published": 1796374120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796379662,
-   "id": "bda325b0ee6e97dc",
-   "score": -0.874,
-   "words": [
-    "plunges"
    ],
    "coins": [
     "BTC"
@@ -1922,25 +1801,6 @@
    "coins": [],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7ae8810409ce974": {
-   "title": "Low Inventory Supports Copper Price Recovery; Watch US Fed Rate Decision and Import Arrivals [SMM Macro Weekly Review] - Shanghai Metals Market",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVWhSd2l4aU5qeHdkbXpPT3dBUVo0TTdyWVRkeUVfVWlqWG9YSDFnOFJQQm1ZVWZnS0RpWVJHWkZSeTExZVY4WlZodFFDZFFRV1ZRZzlhWm5PYnEyT0haUzJxeUxMdFFqRGJOZnZtSHNoQXFnUVhDMnNUV1FWWS1YZV9aYUloa2tCMl9JeXdmSzRCamJ5SmgtOV90NkxQbW5TajVTN205VDRKZVBvM0phUVRuekpvR2MzWTFxNFBsWlcxTnFtbHViVzBzR3BtbHV6dXdNdGFnam5hNU5KZ0VvNmxRVjBtZkNiQndNUmZncTNZSDNkSmR6a0xwQ0p3NEhta1htM0tySTM5ZzVEZVNsRmF0ZHlScUdmekE?oc=5",
-   "summary": "Low Inventory Supports Copper Price Recovery; Watch US Fed Rate Decision and Import Arrivals [SMM Macro Weekly Review] Shanghai Metals Market",
-   "published": 1796373660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796382094,
-   "id": "e7ae8810409ce974",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -6082,23 +5942,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "3b9747b620524a5b": {
-   "title": "Silver price forecast: fed rate hikes and weaker solar demand pressure prices - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWng2WjVDM2h1M0V3MTh3LWp1VV9iVzN5dkh6dkl6ZXFHemh1UTE1WlBmaHhoUmJQc0stcHNaZmFSWTcwSXhxVzlmMlIyZ2RZQnZzSlA5ZlZtd0pBMFExclliTER4YnBnZEI0aHhhWnFKUW5XQjNlbEdVWW1RazhqSHE2WnlpUFZvTjBYUllLQUtjV0ZPX293Ng?oc=5",
-   "summary": "Silver price forecast: fed rate hikes and weaker solar demand pressure prices Equiti Global",
-   "published": 1796373702,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796392766,
-   "id": "3b9747b620524a5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "dcff31ce6f6a42ba": {
    "title": "NIST Backs Post-Quantum Standards, Urges Faster Shift",
@@ -13682,25 +13525,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "70a59a33eb9bf321": {
-   "title": "Crypto exchange Binance freezes assets after $6.3 billion security breach - DD News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEMwQkJBWWtONVVDaWN6cndJVEg3NW5BNU02d1BsV29FLWkzZC1mNUdFSVJ3cmZRSS1sMzh1anFaUnVaYU9lQVhxRE84VjRlUjJ1Rk1tSUxuUm9WNmliVURNWk1CR1FmVjNSaHhSSDZ0VDYyWlpwWUxRZzg5dTJCZkZWQ2VSVTUtWm81RUpBLXYxTjBBczYxVDRwcGRNU3c?oc=5",
-   "summary": "Crypto exchange Binance freezes assets after $6.3 billion security breach DD News",
-   "published": 1796373984,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796410258,
-   "id": "70a59a33eb9bf321",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a7c558692cd17f0": {
    "title": "Credit Union of Texas Launches First-of-its-Kind Crypto-Backed Loans with BankSocial - FF News",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlY0X25yenV3R0JGSFhTYXA4dW1jRnNSeFExMHRCVUozQkdnVjNhNk9NYUNqN2Z3b2FEaXYxem9fcHBwXzE2cGdLMVI1WGt3bExCY2o5Wl8xTGlYek1lQ2xDWEhBd1plSmRKQVNuRkRNVjlVMUEwbkpkMC1wX2t5V3VkYS1JUUpNMGlHWUk4TjB4M2pQR2lkcWRqempxOWQzRHl1UlJ2Q2FEZUVqejZBemkzSQ?oc=5",
@@ -14702,26 +14526,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b68d9398d9fb793a": {
-   "title": "21Shares Bitcoin Ethereum Core ETP (21XA.DE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1cWY5LUljTE5HYmhGUV9UYnRRaFhUWE1aa1Y4SExJb0EwRUh2UWJkdDdWaDlXSGNEbi1ZZHpQNFhNQVlrVFpIRF9rLS00VjhkakVMQjVEYkZXWGI4Z2VKVEFwMUpiUQ?oc=5",
-   "summary": "21Shares Bitcoin Ethereum Core ETP (21XA.DE) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1796374128,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796413254,
-   "id": "b68d9398d9fb793a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "fd646ea8e74f04ef": {
    "title": "XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire",
@@ -38027,7 +37831,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "354669123c6e35fe": {
    "title": "Dogecoin Drops 3.2% in One Hour to $0.04366 - www.tokenpost.com",
@@ -44193,7 +43997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "48b72cf4d6c5e870": {
    "title": "Is XRP Repeating Black Thursday? Analysts Compare Quantum Sell-Off to March 2020 - BeInCrypto",
@@ -44789,7 +44593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "d06b378aef8ddd1e": {
    "title": "XRP price at Dec 5, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -44808,7 +44612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e213a83a7aa6d9d0": {
    "title": "2026 Cryptocurrency Rankings: What Are the Most Recommended Cryptocurrencies? - TradingKey",
@@ -46928,7 +46732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "95b68cb60ec0389a": {
    "title": "DogeCoin Price Prediction: Can This Coin Bounce After ETF Inflow Freeze? - openPR.com",
@@ -47347,7 +47151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b92bf8c7fc0fd0f6": {
    "title": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed - Howl.Link",
@@ -47404,7 +47208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0c8cdf263071870a": {
    "title": "Dogecoin price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -47423,7 +47227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "fd0e30160d5e3fa9": {
    "title": "New Proposal for Dormant Bitcoin: Miner Rewards Could Change - Koin Bülteni",
@@ -48164,7 +47968,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "04d1926416e0d77b": {
    "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026 - Nairametrics",
@@ -49025,7 +48829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "01b762d03917027c": {
    "title": "XRP Plunge Sparks Wave of Leveraged Long Liquidations, Potentially Easing Further Liquidation Pressure - bloomingbit",
@@ -49110,7 +48914,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "442fd0146926d7d3": {
    "title": "StarkNet to leave Ethereum for its own layer1 to prepare for quantum threats - 디지털투데이",
@@ -49150,7 +48954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1ab18bf324f75e73": {
    "title": "Dogecoin traded near $0.05, down 1.34% in 24 ho... - Pluang",
@@ -49363,7 +49167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a313c047560efeef": {
    "title": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says - Crypto News",
@@ -49518,6 +49322,202 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "65d80499a3981014": {
+   "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+   "summary": "Both Bitcoin and gold experienced selloffs throughout November, leaving investors in two of Wall Street's flagship commodity funds nursing pretty painful paper losses. By the final trading session of the month, each share of BlackRock's iShares Bitcoin Trust ETF (IBIT) traded for 24% less than four weeks earlier, while shares of its iShares Gold Trust,… Read the full story on CryptoSlate Understan",
+   "published": 1796546452,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "65d80499a3981014",
+   "score": -0.728,
+   "words": [
+    "losses",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "11f6042c0746b89f": {
+   "title": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
+   "summary": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs Bitcoin Foundation",
+   "published": 1796546716,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "11f6042c0746b89f",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3eb9c4459aa4b256": {
+   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjRaZm1pa2t4VjZNa2E3NUdFVmk0dFd5Z1p5dWh3NFdfSS1STVJFWkd4SURFdEh6Z2Rab2NqZ3lEM01LVEFISVctc3VCSkZYSE5LWGhlejhiZXJQUEhWM01IcFA5VEttY1Z2ZE9ScFNBX2tTejdySGo1dDQzWWlTYUJuTlNrV2lLcTRsUHZnSW12WDB2UEl1eEstWHFfd0NLTWU5al8wZWtoOXYyV1pJ?oc=5",
+   "summary": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? CryptoRank",
+   "published": 1796546751,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "3eb9c4459aa4b256",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "ef3bc55f425e0b6a": {
+   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjN2RHY2MjNvdE5jekFYek91Q05teG1paDl3akRfMzJEdU9PSGpJZWh0R2NVY2d2bmM4TnZJQy1nMW1sOWlFZVRCNzF5VFl3N25pOGhxYWo2Q3UzUE5wc244TnQ0MEZRcS1sdXFYY3g3ZzV0d2x1UFJWTUYtakdQeWpacEd0V3pYbFdNOG5Ebm41NGo4R3NyOC1YcTZjbGRHcFk3QjdLSQ?oc=5",
+   "summary": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? CryptoRank",
+   "published": 1796546750,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "ef3bc55f425e0b6a",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65c80beb69f8837d": {
+   "title": "Binance CMO Eowyn Chen: payments, not trading, is Binance's biggest use case - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa29rTWVpZVJKVTktNHZmVGo5ZVd0QjhzbHBXU25sbkhCaXNmVlNpbDBMUUVjNTNpOXl2VGxzZ01NZ2VOLWlON2VHS1hveGlTUnhtV3dCUXZabzZXbXhjVmgyQnRxd01JQ044eEFid0dpc0JKRXRPeXFITUwxTlQ3aTVDZEZJUGczTkd0dHNucGxaU2R5RnhZbU1BckRIREFfa2NUSHA4aw?oc=5",
+   "summary": "Binance CMO Eowyn Chen: payments, not trading, is Binance's biggest use case CoinDesk",
+   "published": 1796527277,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "65c80beb69f8837d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e0a45cb1a5752ba": {
+   "title": "ETH price range on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeThVcDZrREV4TWlhZTBfNEQ5aGlwZ0tJajgwV3FYOU1sMTFGSElkS2h1U3dRaThFRVJPZUQ4ZFd5azVZZmg4c3RaWl9SZDlZbklaN3pUdTZXbE5QbzRNdmZFSWpGOVFWNDFrNnM1WWRJVlJQczFQNkxkcHh1TmRWb3Z3YjJEQ1ZjaHVSSFZzd0FxWHVab3IxN3JrcjJaTXVMaU52cGNrNHd3TFJIcTRSejlYWVc?oc=5",
+   "summary": "ETH price range on Dec 6, 2026 at 2am EST Crypto Prediction Market Robinhood",
+   "published": 1796536950,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "2e0a45cb1a5752ba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "8e93b1865e96762e": {
+   "title": "META Stonks: Top Meta Platforms Meme Coins by Market Cap - Coingecko",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5neFRUUGV0aFluTkIyN05VM0hBQmU1bmlCUXdHcFpGQlotZ1czSFNnY2JEdE9ES1Jsd2Iwai1FZUVORG1KN2ZhQkpwTU5KUHpfOENpNzY0YmR6aVB2bG9R?oc=5",
+   "summary": "META Stonks: Top Meta Platforms Meme Coins by Market Cap Coingecko",
+   "published": 1796533027,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "8e93b1865e96762e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af5d35bdbfa8b2c4": {
+   "title": "Dogecoin Co-Founder Explains What Makes Bitcoin’s Latest Crash Different From Previous Selloffs - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUN3a0xJR0puUE1jTVRYT21JTXRhaXUzczc3bTdZamFIQjZIcy1vRHZNR2toOWtsR3pOUFFsM2pOS2VaMGpuYkxLbTd6Vm5QZjc3UGx6MlhUbWNrZ05GOHljYXF3YXNwekxHemlZcVVIb1ZyWVpZSEhEUmZ1NHVBWGE1TQ?oc=5",
+   "summary": "Dogecoin Co-Founder Explains What Makes Bitcoin’s Latest Crash Different From Previous Selloffs Hokanews",
+   "published": 1796481660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796547013,
+   "id": "af5d35bdbfa8b2c4",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "24ca6c0ed1c6efec": {
+   "title": "Quantum-Resistant Bitcoin Transaction Demonstrated on Mainnet - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHNlM21hVGdFY1gwME0xcFFSN3lHLTV3d2tjT2JNVXJOZ2ZMOU9FSGJEY01tMWJsUGRzOC1PRjlBT0ROYlVZSGN4TUp1U1lBa0JVN0p2MTRZSzZMNmF3ZXZYb2FUTXZXUi04U3dmQUs5d0V3QmltaVpuQjZVZE9Ga2laZTg?oc=5",
+   "summary": "Quantum-Resistant Bitcoin Transaction Demonstrated on Mainnet The Cryptonomist",
+   "published": 1796545596,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796547013,
+   "id": "24ca6c0ed1c6efec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c103bf6dfa209e5": {
+   "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTF9BRHJtQy0tWG1yQ1cybXVqNnR5ZmgtNS0yMFNZNkppM3VldVlVWW9XWEZpM2ZlRGNqSmUyRm1xUkpCTlE1Nlc0dVFjNHk4VXNDbm1qQTRwdjdmZnVhX0c5Y0NZMTY3Z05jRGJxOXRrdEN0QllKTjdxRWxlUWE5Qg?oc=5",
+   "summary": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports AOL.com",
+   "published": 1796544214,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796547013,
+   "id": "0c103bf6dfa209e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
