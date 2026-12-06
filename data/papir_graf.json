@@ -16,15 +16,15 @@
    "risk_usd": 24.01,
    "notional": 1041.97,
    "entry_ts": 1796565056,
-   "checked": 1796586055,
+   "checked": 1796586651,
    "reason": "„Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com“; sentiment ADA −0,09 (9 zpráv za 24 h); trend: cena 0,1261 $ nad 50h průměrem 0,1216 $; RSI 14: 63",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 16.93,
-   "unrealized": 26.97,
-   "last_price": 0.1288,
+   "unrealized": 29.45,
+   "last_price": 0.1294,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 12.01,
    "notional": 575.78,
    "entry_ts": 1796566256,
-   "checked": 1796586055,
+   "checked": 1796586651,
    "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.58,
-   "last_price": 0.7689,
+   "unrealized": 3.24,
+   "last_price": 0.774,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -102,6 +102,58 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h +2.0 ATR"
+    }
+   },
+   "base_risk_usd": 12.01
+  },
+  {
+   "id": 36,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.55,
+   "sl": 7.41967442246109,
+   "sl_initial": 7.41967442246109,
+   "tp1": 7.745488366308365,
+   "tp2": 7.810651155077819,
+   "tp": 7.810651155077819,
+   "qty": 85.26086041483462,
+   "qty_open": 85.26086041483462,
+   "risk_usd": 12.01,
+   "notional": 643.72,
+   "entry_ts": 1796586651,
+   "checked": 1796586651,
+   "reason": "„Chainlink gains ground as oversold conditions limit further selling - Traders Union“; sentiment LINK −0,09 (4 zpráv za 24 h); trend: cena 7,550 $ nad 50h průměrem 7,401 $; RSI 14: 56",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.45,
+   "last_price": 7.55,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink gains ground as oversold conditions limit further selling - Traders Union",
+   "fees": 0.32186,
+   "slippage": 0.128744,
+   "funding": 0.0,
+   "funding_ts": 1796586651,
+   "trailing": false,
+   "atr": 0.08688371835927322,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.3 ATR"
     }
    },
    "base_risk_usd": 12.01
@@ -2559,14 +2611,14 @@
   ],
   [
    1796583685,
-   2427.41
+   2433.26
   ]
  ],
- "next_id": 36,
+ "next_id": 37,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796586055,
-  2427.41
+  1796586651,
+  2433.26
  ]
 }

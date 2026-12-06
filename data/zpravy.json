@@ -1,26 +1,5 @@
 {
  "articles": {
-  "dfc4ec51f803cc74": {
-   "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHRDdDhLR1ZRWFNucTkzQUVkYmdMTThaSDN2dUdiVHRPZnpzR0dnTjJkR0pXMlZhcU93WDVmLWkwTTNsN3l1eHd3VjlSYlNSVjlFLXFfeVlfWUp6SURsN0xGdGY4b2JQeGw0VTRpLUJLYWpjbDRiQWhRR093amI2dUJtR09BcUJSX3lMYnp2YzMyaUtCOVJ1NWU0RFhTbUc0LWRVMQ?oc=5",
-   "summary": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple CryptoPotato",
-   "published": 1796413440,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796413860,
-   "id": "dfc4ec51f803cc74",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "183a455647a3df07": {
    "title": "Token Terminal to acquire Artemis’s crypto data business",
    "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,42 +99,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ec44aabfc96d43e4": {
-   "title": "Do Dogecoin and Shiba Inu Have a Future? Elon Musk’s Grok Answers Mike McGlone - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmtGaTZsSzU2NkJZZ1hqcW8welFOelk1bUw2X0s2MnpUaHJhR0xQUWt0d00tMXdlYmJINzRxVmROVmNfeTJWbDVvamRxbVkyeDRIWFhBM1hjQ1plY0dxdHJwZm8wZDgtQlN6b3ZnZHkzQ21WYUp3MmlFb2lRbHdPaERpZmlkNVJyc2pQUGM3WXFsakV1RWNLZDBrOUdVWHVzR1o5UERCLWdzbnVzYkFlb0l5bkxDUVdfWDE2VHEtUFZ4U3dDVE1wcERRNTRZOWta?oc=5",
-   "summary": "Do Dogecoin and Shiba Inu Have a Future? Elon Musk’s Grok Answers Mike McGlone 24/7 Wall St.",
-   "published": 1796413740,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796414490,
-   "id": "ec44aabfc96d43e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3119c7358c61425": {
-   "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmRndmp2NWRXdGVRVi1CN2paTndRMDlBV1BUbnBLSE5TcnBLa3BSX3pjalozSlRsMVFzbGp4dDJTN2hDWDNTalBFbS0yYzBJV1FFb3o1YmNqYmpMQUNfZ0VaYV84Q3ZlbHY5VTh6UkJfWFMtUi1YX0k2ellMTXktYmJWazk3ekEzMFVheVlMXzItd3laUWFfWkE4S1BFelU?oc=5",
-   "summary": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling Yahoo Finance",
-   "published": 1796413322,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796414490,
-   "id": "b3119c7358c61425",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a0ce2bf549efeb0b": {
    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
@@ -217,27 +160,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fcb527d50d505913": {
-   "title": "SOL slides over 6% as momentum weakens and key support faces test - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDBLTXB2R3ZqN05PVEZEYWxZdTBwMkwyR21GVTRVZUpNV2VtWjhDdlF5Vndrc0FFS3JzRUJ2MnVBbFZDQ3hkU3VhVEJVOHp2bWNDdHhWaGFQRUZRak9JeTZyZ0tlNHFqYWJWVW9ONE83Vy0yNENLNmo5ODVqOV9HSTVlRlhZUldqRXM4M0hJSVZIOEkyWHJNYjY5cnNfRVE?oc=5",
-   "summary": "SOL slides over 6% as momentum weakens and key support faces test Traders Union",
-   "published": 1796413714,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796415067,
-   "id": "fcb527d50d505913",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1962cc75d011432e": {
    "title": "XRP price at Dec 4, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1FMTk1DdE04clhTQWd5dldhQl9MLUdDVzd5bWktb0swb25ZWjFncnd0eHAzTGdHN0tmNjdPSWtRdHJUMnI0ZFFNd1R6dlZKVmIzS0lYUFhRRGRHTWUxZWFIazBLMTRmM1JJSVg0dnAtUEVCWE55TmxJdE5XY3JhSDZ4TGdCMVdLalpHZE80TmtHQjJZcmRGQk9acmVsbWplQ2RtMmlWT05XTjZU?oc=5",
@@ -256,23 +178,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "9c84d481831e4efa": {
-   "title": "Nvidia Shares Lead Renewed Slide in Tech Shares - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-   "summary": "Nvidia Shares Lead Renewed Slide in Tech Shares WSJ",
-   "published": 1796413260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796415067,
-   "id": "9c84d481831e4efa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0e690a2c1375c35e": {
    "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
@@ -405,23 +310,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7af8a952b595ed09": {
-   "title": "The Jensen Huang Affair Detail I Can't Get Over - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlppdWJzdHVGMUFIRkQ0YmxnaFJNdG1PdFdIWnJucFlKel84WVJTYnBhOGVGR3BldHNta0VDSzU3aGZaLTI3RHdsLTMxSm1GOFQydFZmYWpxdnQxc0RtZnhpYjlOYXRnbjM0WlpGVzVnNHVaX2ZSRUF3RXQ4TkxQRVR3bmo5M0lrcU5VTE5R?oc=5",
-   "summary": "The Jensen Huang Affair Detail I Can't Get Over Business Insider",
-   "published": 1796413380,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796415655,
-   "id": "7af8a952b595ed09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -708,28 +596,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "9dab25f8793a9402": {
-   "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDdHTERWZmlFbFgwMUV5bE5YR2ltdDE0MHFQYXVGZTlYaUFCSTNpbnB5SWc1MmtvTFBxTFZGRVM0NTZQd3cteU53OE5DWFN2czZ4TlpWRlRvVnAtbFpvallKVlptWEVlbm16S0VhNkJaZnlheDB5Z2xGUnBWNWVuSHptRmpLV2hqNkRLVXJObmRpTFJCa1JJTWd1eUZPdnNZVGFybjAwNDMzejJ3U3FrX0RCZlXSAboBQVVfeXFMUGZZX3N2Q2pPZDYxaUNwckxNdEdOQ2JEOVAtQUJYTmQtZ0pXRzRUUkpQNmdld0lEZGNmaFA0SzNETzRScFUzeHcwT19lYTlWNjVaVjd2QkwxQnVZbjRPWDAwZFZEWlZSMUJ0cWtSMzRoZUxXLXpWNEJ3QW9CRkVfWGxLN2U1OHZRMXk5S0RENndRM1lKR1FPRURITE1RVkh6NEJMTjdLQWFTZEhtd3h4RjYzUmFjRXNNeVZB?oc=5",
-   "summary": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets Fox Business",
-   "published": 1796413680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796416856,
-   "id": "9dab25f8793a9402",
-   "score": -0.782,
-   "words": [
-    "falls",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "cb90fd35b0e6645b": {
@@ -2096,27 +1962,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "9af2d85f9da2007d": {
-   "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies - The Journal Gazette",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNTlSeDZiU0xNSnNsTVpRRVg4Y0QyM2JRS3RQbEZLTkMtaFJyV0dhOTNqbzVZeHJlQ2RmSnFJV3I1ZVFKOUZlZWQ4aUhveEJtTy1nV0RqRXl3QzJaZ3ByN0dFQldKVGxBN194TmdkcUhzRFBFSzVDYXd5RTlhbVZPQXpmMHNGUFRMcEpEZ1ZhZW4yaThLc1hXYTBqclZwaE5WcWxudWE4NklWd1Y5emswR0JtZFI0N3BqSXc5QjVwdlZvT2Nua1VzeTB1STl5YjJMdkFZNDhZUUdZOG4tVHZsX2s2S0NiQV9pcUZLSGRQLTJHb09vbEZIUU5CREZGNDlhMGx5Ug?oc=5",
-   "summary": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about cryptocurrencies The Journal Gazette",
-   "published": 1796413740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796421687,
-   "id": "9af2d85f9da2007d",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "db1cbebb0b6a3a4e": {
    "title": "Cardano Founder Charles Hoskinson Warns Satoshi’s Bitcoin Could Be Stolen Amid Quantum Fears - Kriptofoni",
@@ -15353,23 +15198,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "6904f56331e17d4a": {
-   "title": "FinCEN extends fund transfer prohibition on MEXC Global by 30 days - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2a1o1ZWh0NjFCZ2drU3FzWjVtckhGS08yTmVHZ0pySXBQMW9ZV1pOd2lubXVaZzZRN0dMX2RuWGE1ZTM2WVkxa2Q0aHNTZmZGZ2ZvcVdrYlNMU1VESGQ1OUkyaEljUWlfcDdFNno1S0lGdGc0eGVIYUJGZlc?oc=5",
-   "summary": "FinCEN extends fund transfer prohibition on MEXC Global by 30 days Crypto Briefing",
-   "published": 1796413444,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796483458,
-   "id": "6904f56331e17d4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "25380e38ed2f8561": {
    "title": "Amundi USD Fed Funds Rate UCITS (FEDGL.XC) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xZ1hZWHZqcmg2VjAtTjBONjBRZXQ2WnNaRmF6U2Jnb3E2Wm9nUk00cE54SUZzT3RwMGtRMDhXb1ByVThNVlJ5ckZqUWpUek03QmpyY1ZFM3YzMklhXzVpQURR?oc=5",
@@ -21174,7 +21002,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6323c8ecf8699350": {
    "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - The Motley Fool",
@@ -21632,7 +21460,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7f13c7cf63413894": {
    "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Yahoo Finance",
@@ -26089,7 +25917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "9457e59d187c7332": {
    "title": "Ethereum’s validator exit queue topped its entr... - Pluang",
@@ -45326,7 +45154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb91bc9a899da027": {
    "title": "XRP Rebounds to $0.78 After the Crash - YouTube - Howl.Link",
@@ -45686,6 +45514,63 @@
    "id": "d4a69d0f46226488",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09100269eafa9f38": {
+   "title": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXFGXzRlQUc2U1J5SENydkxOa1JSV0ROVEs4X0d1TEU4MzNwNXVmN28wXzg5b1JNNC1zdHZuaFhZQTk5S0hPdG1RdTVRLVBYYmhOZFVHcGI5YkhBWU8xcDN2cjBINThQeWhUV01SamhDdnFsM0t3NTRqakJrNnJBRDdkVFo4NzB6SDU3ZmZGRGZtaWNrQzh4OHBTaWg0ZkZpOEZleTdXbDltNXNTUjhkNmZPdG5ZVEdHWFBCUUY0TjIyWmhaczZRbTl1blpOZw?oc=5",
+   "summary": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. The Motley Fool",
+   "published": 1796585833,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796586651,
+   "id": "09100269eafa9f38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb8729f13c6b065a": {
+   "title": "Can Ripple’s XRP Still End the Year on a High? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnowdXJRQ2NYcVBQRGNBa21VWS1RMEtoc25jbzBXOG1LRHczUUtWM0kwa084QVZQTDVxaHBvMnQ0a2RWdjNNVkxId3V1XzVaZVhNRVFhcUZ0Ry1jeGMwOFlwWkVhWjN4N24xc3VNVzYzQ3Q1THpxbVJWbXBjRnlqRUdYdFkxVDJpa0gtRmplMU1MYzJY?oc=5",
+   "summary": "Can Ripple’s XRP Still End the Year on a High? Yahoo Finance",
+   "published": 1796585002,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796586651,
+   "id": "cb8729f13c6b065a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f05f73b85378e388": {
+   "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3VVR0ZidF9BaWZ5VzJJZWRmaUxHOUVreHE0cE9IWndhRE11MVRqeXA4LXZGUzRQY3dUWlVSODFUQVZhNHNVVnFKMDJ1cWVBRmRBT3NMdGxZa29Bbmh2M1g5TVBSMWlOUnJpWE85S0d4SjE1OWNMZ1NLQ0p6RVBOVHh3VDJad3huNDA0UV90ay1HcEtuM0gtdkpuSDk1ZzB5WG1IZVhQeFdHSko2RXJlbEd4RVV3Y1E2WUsxLTJ3?oc=5",
+   "summary": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound FXEmpire",
+   "published": 1796586052,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796586651,
+   "id": "f05f73b85378e388",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
