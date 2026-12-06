@@ -1,43 +1,5 @@
 {
  "articles": {
-  "5cfa4723237abd71": {
-   "title": "Bitcoin at two-year low over AI encryption fears - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZMlpmR1NPSlZGcll2YlpFWHp1YTlOZ0g5SHU1TlA2T1owREhzTGhOMWd1T1VhRUNxS3hKaXZkVVFRY2JpV2doTFVMdUpUSlFpc2U0VWxtYk13OFF6Qm5VRTRFSVJTbWRjODlfd0VYck15VUp2dDZDRkVVNi0?oc=5",
-   "summary": "Bitcoin at two-year low over AI encryption fears Yahoo! Finance Canada",
-   "published": 1796359473,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796359861,
-   "id": "5cfa4723237abd71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1378d28890b09aa8": {
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "published": 1796359576,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796359861,
-   "id": "1378d28890b09aa8",
-   "score": -0.664,
-   "words": [
-    "hikes rates"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "da0b9b6a05d5dc00": {
    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
@@ -119,25 +81,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "0cd77d4f9d3451ab": {
-   "title": "Bitcoin hits two-year low over AI encryption fears - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZdXdEUy02blJCaHJGNEMwbElERHRDZ19EV3BwcHdUUGgzTUlZSXYwTk9UYWRVbEE3OXgzTDY4THZia2w4TTZxMG1sMFJIaC1aY1JoUzJGLXF3Tko3dXVrenlQdXRTZ3M1LUFySGk2SnVHNGxMNlN5dzFEaUU?oc=5",
-   "summary": "Bitcoin hits two-year low over AI encryption fears Yahoo Finance Australia",
-   "published": 1796359560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796361058,
-   "id": "0cd77d4f9d3451ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d97f8838a85a3b24": {
    "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason - The Globe and Mail",
@@ -911,30 +854,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "9668b07b185791a4": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWVJZWUFKMWdmVko4VTcxVDNwZTZMSU44TTV2VzVNSW5oVGlqcUxyT2RtU1hGTng0NjlxY0NYNFJvcnVGakdZM3VSR01MempSdWRENlR1Z2VtYmluNGNwRW43ZEIyR3ZHYnFxeTBGRjljZjdLTVlzNmk5OUlOVlNCUUQ3alU5aXJUcXJONVYwRnBFa2FreEpTX2diM3FsT3N2TWZWNVVqYTgtZXpWM0ZGSHFRLUdWMXJpMm9pb0ZNTlJEbU5iRGdQLU5xUVRzNU92Wk9Ya05oaFByTkd1NzdZREJFZ0ZUbGZIMTlBTnFSdEdwYW5NOVVDQVRtbkk5SG4wM1A5ZkdEak5CUl9RMU43SnBtNU1aS2xtemdCWlAtU1liWG5fNzVpbnRXeTc?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 www.tmgm.com",
-   "published": 1796359373,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796365262,
-   "id": "9668b07b185791a4",
-   "score": -0.905,
-   "words": [
-    "drops",
-    "sinks"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "524cd6a6e2b573eb": {
    "title": "Which blockchains are preparing for the post-quantum era? Circle, Polygon, Solana and more - Crypto News",
@@ -50770,6 +50689,104 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "ccff9642b2e959bd": {
+   "title": "Ethereum Staking Balance Shifts as Exit Queue Surpasses 764,000 ETH - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVEFyV3lSMVc1STRFT3lCMDdEUUVUdG81SG1qLVFZd3JHM2xhbXh4RUZZTUFudERKOWNhd1FqcU9nQ3lBNTdYYkoxd1NfRjlBVEhaelZ3cnhqTl9jNXMtNGFyQ3RVUTdVVGttaXBrQjFoMmdFMmttQWh0ZFk0UDRMY2pQTGwwbWc?oc=5",
+   "summary": "Ethereum Staking Balance Shifts as Exit Queue Surpasses 764,000 ETH Kriptofoni",
+   "published": 1796530932,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796532567,
+   "id": "ccff9642b2e959bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26fb5674d19ab6a7": {
+   "title": "Ethereum sinks to $1,242, its lowest since January 2023 - Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnJrRG04OTJSNExFbTgyYnBYMmxiUkF3WHl5ZUk5RVB2V3FRY2NLVkpWYm5hNmQ0a0JUeTU0eXJGRmVSdzJGcU94RGhZUURVdWVHSUhxcHFQRmRYUVJGdFl2X1RQd0tnNWlXT1pSTU9WbGhneTcxZXM0eG1OTzVGcENqbVlPRG5scUFQbw?oc=5",
+   "summary": "Ethereum sinks to $1,242, its lowest since January 2023 Pasquale Pillitteri",
+   "published": 1796479932,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796532567,
+   "id": "26fb5674d19ab6a7",
+   "score": -0.716,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de470128bcba41a9": {
+   "title": "Bonfida Price Prediction to 2030: FIDA Forecast - CoinDCX",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01NjlUb1NCREJuYlFnd0JaZ2hSMkJscW1ZOUx2NlVIdTlPZEZhc1RodHpmTVY0MnVKaTBzM3A3cHpGRlhTbi1wVWJBT1ZaOWdtY1Y5YkdXOVFCSnRhdElLaGpCcjRta3BnMmpCOUMyak91OHhoYlE?oc=5",
+   "summary": "Bonfida Price Prediction to 2030: FIDA Forecast CoinDCX",
+   "published": 1796463821,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796532567,
+   "id": "de470128bcba41a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d3a04964117d723": {
+   "title": "425 Days Since Bitcoin’s Peak: Previous Bear Market Durations Surpassed - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU0pNcEoxVlYzWWExSzlpeVNyTjhMMjZ0R1Q5bHFFekRPaW9YRkN6WHZ4a3dMRkZzYkRobURRUk14aVU4T051VEZ2MGpPTHBXNy1WSUJjOE5sd2xnaUdaZDZVT19QY3pSMXFMUUFiS2NTdS1yb2lacVAyM2pjYW1tSC1aN3VWaXgxcHdJZTB2a1o2b3ZSVmQ5Szg5WlZ1clh0VEJWLTVJR1dWdnRC?oc=5",
+   "summary": "425 Days Since Bitcoin’s Peak: Previous Bear Market Durations Surpassed Koin Bülteni",
+   "published": 1796506443,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796532567,
+   "id": "5d3a04964117d723",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0891ad1738d15ad4": {
+   "title": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmdnb3BXamxkeWwzU3BQeXZFMmJPamxfbURSR2FnUEMyX2Y1QUZTeS1sckhkNzNkMTZ3YkhGRk4xRldpOXNsNHNVQXRzUW1UaVd2RS1abU9WRWxDNF9lcWdEcDNzLVA3ZENaZEpXTFk4d2dvSUFja2RmR1lnVGFYVWFLTGpjQ3RqZng2a1RuQTlZdEJLX2wtVjZLYUpMY0Q0d1E?oc=5",
+   "summary": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning Bitcoin News",
+   "published": 1796520600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796532567,
+   "id": "0891ad1738d15ad4",
+   "score": -0.981,
+   "words": [
+    "hack",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
