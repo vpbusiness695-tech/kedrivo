@@ -125,13 +125,15 @@
    "direction": "long",
    "since": 1796556056,
    "until": 1796563256,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      31
     ]
-   ]
+   ],
+   "confirm_ts": 1796562000,
+   "confirm_price": 0.7764
   }
  }
 }

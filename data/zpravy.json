@@ -1,43 +1,5 @@
 {
  "articles": {
-  "107afbc3ab7a37f1": {
-   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "summary": "",
-   "published": 1796389200,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796389292,
-   "id": "107afbc3ab7a37f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54254109630aa6d4": {
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
-   "published": 1796389260,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "54254109630aa6d4",
-   "score": -0.052,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "faa3bfe3725b46ea": {
    "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
    "link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
@@ -51,42 +13,6 @@
    "words": [
     "drops"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fae52dd00a265d8e": {
-   "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-   "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
-   "summary": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
-   "published": 1796389200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796389851,
-   "id": "fae52dd00a265d8e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2afa71d4084719d": {
-   "title": "Why Is Bitcoin Saved and Not Spent? - Mises Institute",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6WXZuQUxwWjNSakE4MzJCSnhCbjBEeWtpeHdpRGZoZ3VDS3djVkRlM0Rxbnk4VWtxN0ZJalpHODN4LTlqWG16ZHpKbjN5alU3eW0wZWl5NE1xWGVkU2lheksyS1JRdjM0YnozaGZuaw?oc=5",
-   "summary": "Why Is Bitcoin Saved and Not Spent? Mises Institute",
-   "published": 1796389200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "a2afa71d4084719d",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -116,27 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1589b8f21d1f3b6c": {
-   "title": "Ethereum Joins XRP in Race to Become Quantum-Safe Before Bitcoin - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3AzQVNOcE9OeEgzX1RjbEdTSW5oeHpoZVFlWEpSX0w4YkJ0ZnVBbllVRjd4a2p1bTVGRTZfVkFNbHVfQlZxNFlXMWg5MlZ0UU1QVUJzcXAydGRyT250RUMwWXB1VmlFZDZPRmNKaU10cC1pbWR2QjVwbGptdGNMVF9ValppVlhqdjJUZVE0d3ZLNnB0REM0?oc=5",
-   "summary": "Ethereum Joins XRP in Race to Become Quantum-Safe Before Bitcoin Coinpaper",
-   "published": 1796389215,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "1589b8f21d1f3b6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a6e3a3ca28405b65": {
    "title": "XRP price at Dec 4, 2026 at 9am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXJ0SEFHYmt4MzN4MU8tZHc4ZUliWnZQdHVmM3g1b2sxcWhqa2hrWWUzSld0TWpMSklEVzlVb09KYTRwSDBNdGNjc3NRdjlzaXhSY2FOaFhHLTEyenRoNWU4WVdvRC1YQmJyY2w0cE1ZeWtHczF0VXVFanpSYUNwXzZydzVNbDJaSDg1S21rUWhFYVpoS2NKaGJ3Vm9ac0cyTzJoUG5VMGNjeVFr?oc=5",
@@ -155,27 +60,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 21
-  },
-  "ad860a14678f3198": {
-   "title": "XRP Price Forecast Today: Rebound or Retest Near the $0.7743 Level? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOXzhpYnl3SnJpSWJ0dy0zbm81dUR1ZjM1VmhfQi1YbkdiSjFDVVpCMHhocmVLUzRQYWg0S1V3eS1nVHhFUVBoa2FBNXBnbWxwV0J3TUpZbHJMNi1yZUZiRWhpOEYwVEVNa1lvOTB6bDBGV2hjS0xWRzRxYUJEd19HbWI0bVA?oc=5",
-   "summary": "XRP Price Forecast Today: Rebound or Retest Near the $0.7743 Level? CoinGabbar",
-   "published": 1796388720,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796389851,
-   "id": "ad860a14678f3198",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4cb756f6acd4aa78": {
    "title": "Crypto Market Sheds $200B as Bitcoin Falls to Two-Year Low - Altcoin Buzz",
@@ -293,25 +177,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c84004985e206bd": {
-   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMnlib0FWVmNySE8ycVB1LVBDaXZUTDZlWUF2STIxZ2ZuYVFqX0NQQ2xPT3lyVGx1ekJrc3kwdTU0Ym9mTHA5OEsyelZxNjEwZGVrMHVCODhWdw?oc=5",
-   "summary": "Ethereum’s next post-quantum test puts 65,536 validators on the clock Cryptonews.net",
-   "published": 1796388899,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796390460,
-   "id": "9c84004985e206bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5334d048a0b8618e": {
    "title": "Ethereum Price Prediction as Second Post-Quantum Devnet Targets December 8 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NTUtZbG53MnNMV21VajYzOUlpaFNYdVNnZkpXLXZ3aUFna0tQczNLRWV6YjZlbDMtYzFTRENWbHBUa2EzRTBBTXI0YkM3YzZnUzNSd2pYV2JXUQ?oc=5",
@@ -329,28 +194,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "1134d592990f8cd2": {
-   "title": "Crypto ETF News Today: $716M Bitcoin Outflows, ETH Streak Hits 14 Days - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXozbWRtdGxoUDd5ZFMyejVDZVBpYVAtR1N5UEpLWkxIaGQtRUlGcGNGM0R2QVByV0U2M19vYjB6c1RINEdaZm5VNG5uX3ktQk8zN0tidGJMYU9wZ0xrUmRlZjFsX0d0YmYyc1BTMWN4NGtQR0FQS25RQW4yUzFRWmgtaXdVOVU0UzRJMjVKUU8ySmdCSHc?oc=5",
-   "summary": "Crypto ETF News Today: $716M Bitcoin Outflows, ETH Streak Hits 14 Days CoinGabbar",
-   "published": 1796389200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796390460,
-   "id": "1134d592990f8cd2",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ea3980f9ca0b835d": {
@@ -644,25 +487,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "50b4d581d85b4c73": {
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1o3LU4xanNWZkdkUHJLNW4zdEVackhKMTlVWHBZVWEzN3ZDSXZtVmppQThSdHJFTGtJMWQzZkpMYnFBLTJlMkJoNVdIUk9XWWNUb2UwM1NZZnpaZ3I0ZVJqNnlPM2UtV2VIaXJRUkZvWF8zelJWV3lMUFZQSVBLdGY4SnBMczNxbVlYMmN5Wm9GU25iTk9icVJ3VnVjYmFYczJZcng4TU9BWS1uVnBsNmJUVzBuSThqdWk4Q29KVVZEYWc?oc=5",
-   "summary": "BlackRock says L2 fee sharing may improve Ether value accrual TradingView",
-   "published": 1796389260,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796391660,
-   "id": "50b4d581d85b4c73",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ea82a95f500ec1ef": {
    "title": "Solana weekly forecast: Decline reaches oversold territory with rebound risk - Traders Union",
@@ -1323,25 +1147,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "3322fdd220c50764": {
-   "title": "Bitcoin Tests $50K as Devs Pledge Quantum Proposals by January - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwZnFmb21yMnVibENaN1BCY1NJeVJ4NHJIb3NLcEhOajNaRnRHT3Q5R3d4MThNck5zNmZ3T01YRTJsaXQ0T1dyV1k2bFUyWmVjVGp3QXgzOGt3MHJleVRQdUFmOGxyU2p5N3c?oc=5",
-   "summary": "Bitcoin Tests $50K as Devs Pledge Quantum Proposals by January Bitbo",
-   "published": 1796389200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796393462,
-   "id": "3322fdd220c50764",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "125541446f80d428": {
    "title": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security - The Block",
@@ -3429,23 +3234,6 @@
    "kind": "trhy",
    "first_seen": 1796398859,
    "id": "6b4a5414873fe697",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78d353596c289cbe": {
-   "title": "NVIDIA Corporation (NVDA) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclVuU01LY1k5Q19KM2tBNWp3bnVvRVRmeVhVcHp5R2V4VWJYWW9RdkpURmEwellsb05IWnV2Q3VUTEx3NnByS0hiWUZyMktkRHVDUUhveG0yZVJadlhHaDg3Q09BN19tWWtJWHlKWFctbUducHI4OG44ZUZFRzZqRWh0dDZKbERfM2pkT0xWb2N5Nzc4ZXdN?oc=5",
-   "summary": "NVIDIA Corporation (NVDA) is Attracting Investor Attention: Here is What You Should Know Yahoo Finance Australia",
-   "published": 1796389204,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796398859,
-   "id": "78d353596c289cbe",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -6490,23 +6278,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f4ac530cf37c2bc8": {
-   "title": "Trump said Fed Chair Warsh called him days before rate decision as he pushes for cuts - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PTktPMTRsb1BCNlpYbTQ5NEc5dGZ0YW03ajM5b0Nib21TSGhwckViTmVKUWRyV29aU0tiTGhqcFc0c1VXSU9SSGg5eTY0V3hZV1hkU2xkUWU4aUVuQjduQ0VlRVBjRWxVeThWVHhR?oc=5",
-   "summary": "Trump said Fed Chair Warsh called him days before rate decision as he pushes for cuts Quartz",
-   "published": 1796389040,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796405476,
-   "id": "f4ac530cf37c2bc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "24b14885fb6993ca": {
    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
    "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
@@ -6671,27 +6442,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "0c02a69f375fa641": {
-   "title": "Charles Hoskinson Warns Quantum Computers Could Steal 1.1 Million BTC - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGRMdGEwZGRraVF5RUZaN2VLSzNPZGtjUURIZnVnMjZLNGZ6ZGd1MUZDX0Mwc1RORVVsRTVNa3o0UlVSOVJfcUdsT2QyM1BtalVBbUlWRWdkczd3dW1CUU5qck9sLWVaOW44clhtWmZ2X2VqRUZHQzhxSnZIeDByRkQ1RnlDVlc1Snl2aE9uTmNtX2g5bm5JV05VRU5fUENPcmtXcXBB?oc=5",
-   "summary": "Charles Hoskinson Warns Quantum Computers Could Steal 1.1 Million BTC KuCoin",
-   "published": 1796389161,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "0c02a69f375fa641",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a6d461df6c368b5f": {
    "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
@@ -23602,25 +23352,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a6dd406e18145e0e": {
-   "title": "WLFI Price Crashes 74% in a Week Amidst Unusual Token Movement - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWTdkQWxrNzY3ZEcxQmo3a2oyS0tXRFQzOXVZbXBRcjRxNlJuTW12OHN3c0EyMm1BUWd5YWE2LS1mdTNISUJfLV83cmVVXzdSNV9QdG43Y1FwV3FrQzF1UWVZd00xWTFzYWZSRW9jWkZTblVoSXZrbDJISDl4RnI0Z2pzWDQ4NmN1aWE2RkxlYjQzX3dTQVJCLUJHRExSeWlsR2FWT2RyUi1SbkpyZjZDMEIzXzl3WlRM?oc=5",
-   "summary": "WLFI Price Crashes 74% in a Week Amidst Unusual Token Movement The Market Periodical",
-   "published": 1796389203,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796472086,
-   "id": "a6dd406e18145e0e",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5f19b626faf4b9c0": {
    "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
    "link": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
@@ -26327,7 +26058,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "08963b2d2ad9b806": {
    "title": "Sun [New] Price Today | Live SUN Price, Chart & Market Data - Binance",
@@ -34185,7 +33916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "779c7c865b16e5d9": {
    "title": "Trump's baffling Fed threat could be gift to Warsh - Awani International",
@@ -40066,7 +39797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
@@ -41746,7 +41477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "66bbeab3d5519fa2": {
    "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
@@ -44029,7 +43760,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44046,7 +43777,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ffc4a4d76d96b493": {
    "title": "New challenges: From AI to cryptocurrencies - Macau Business",
@@ -47101,7 +46832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "602450e57e6c9f0e": {
    "title": "Bitcoin Climbs 10% In a Green Day",
@@ -47122,7 +46853,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a10c6f269c1b8fb6": {
    "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi - Bitcoin Magazine",
@@ -47165,7 +46896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "42c9ab80c6f7d578": {
    "title": "Ethereum Climbs 11% In a Green Day - Investing.com",
@@ -47186,7 +46917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c691b39e4054d6c7": {
    "title": "Ethereum Price Prediction: Could ETH Repeat Its 94% Crash From 2018? - Coinpaper",
@@ -47342,6 +47073,171 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "045b96ce7e438c1e": {
+   "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
+   "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+   "summary": "Bitcoin rose 15.7% from Saturday’s $40,810.66 low on Coinbase but remained below the $47,410 level it hit Friday afternoon.",
+   "published": 1796561574,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "045b96ce7e438c1e",
+   "score": 0.691,
+   "words": [
+    "rebounds",
+    "rises"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ea54ee48e492c676": {
+   "title": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONE13OWE1T1pGbjF3eEVVdGplQjdvNk1Ha05vc0xiVE4tSGFOZjVmYWZJbnNldG1rNDJZWEJSLV9YUGdEZTVkVjhTbWFEZ21pOFc4TVNNQ1E4X1BQbmp5RHhTUHFIcElGbHUydG5OQUdjNE16bU1Kc25VSXBNVkVpYTBncUZKd1RabzJDc3JlY3FhcHVhMWFUTUxObmVGaVYy?oc=5",
+   "summary": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk Yahoo Finance",
+   "published": 1796558114,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "ea54ee48e492c676",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9273d9000d77c97": {
+   "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17% - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3ZDVWR2Y1M5aUdDMkgxXzRlc1lSTGg0NmlhQXFwUHNteEJNUmxTQXRwZHN2eWNvLXM3LS1aNU9DX0s5Y1FLNFc2T2lnbmw1WGdWOFliZHpmNWZtTjJYaUdGS3RWS2JhbDlyZF9kV2pISk5MVUsyVEdvWkFtRTNNSndoSm8tR25FOFhrVGlVRQ?oc=5",
+   "summary": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17% The Defiant",
+   "published": 1796561876,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "f9273d9000d77c97",
+   "score": 0.855,
+   "words": [
+    "rebounds",
+    "rises"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "08d1dcca042151fb": {
+   "title": "Bitcoin Climbs 10% In a Green Day - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOektOczBETVZVRWE2X1pSYjJQYTBvam1rbkw0X3Y0Z0hORVNTWloyQkt3UFp4a2MwS2o5SENjYkRIWUxGUzVuVWZSMEtOTTJVSTNyZXdOSjk5WmFpbkY1WXRCR1UyajdlWjFyS29uRFpMQlkzTzM2Vm02NUMtYm90STJYQW9QNF9PeXZxYTF0aGhHc0E0dmc?oc=5",
+   "summary": "Bitcoin Climbs 10% In a Green Day Investing.com",
+   "published": 1796560776,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "08d1dcca042151fb",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "022676487c7e9c08": {
+   "title": "Bitcoin attempts recovery toward $45,000 after quantum scare selloff - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDFNQXhYbzg1TEN2NlBlNEZTVkhmOFlHRHJreFBIWGd0YjZLV0l6QTVHc3g2OFFwbXk5YmNBYnZsSW1uQ2NvREN3ZkVGeWF1XzhMNE4yeXNKZXdySW5OOC15S3BFQmFwcmpKUThjdEtiOU1YRGhzUjdpMjZ1YzhQbnBwQlJzUXQzTGRpbjRMeHotSHoweWszZWtMNnJjSHpoWXJXSGhaMHV0WE1ZNGV1YkptaGIwOVdfY3ludTVKZWtldEdQcW83YU81T0k?oc=5",
+   "summary": "Bitcoin attempts recovery toward $45,000 after quantum scare selloff TradingView",
+   "published": 1796560769,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "022676487c7e9c08",
+   "score": -0.482,
+   "words": [
+    "recovery",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0f38e84e4aff1522": {
+   "title": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lWnFuejF4UW12dEYxemlpSXoxZDQ0SGhuZUQ3S09oWFF1SW1Makd0SFhIeGx3VEZRVXhIWXVyNmlGMHVxLWJYb0Y3el85ZmpDQnM1MGpzcWRhSEk5cnRvYTZrWlF5UmlsWEVzZ19Ya1M3S0FnQlRJTG4zSQ?oc=5",
+   "summary": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out Crypto Briefing",
+   "published": 1796561450,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "0f38e84e4aff1522",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "521a8f2374b32b90": {
+   "title": "Crypto Markets Surge Across the Board on Sunday Morning - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFBzZVJJeVVfUE1POV9KS3N4Tkw1bE9UUjR4cENVd2pTY1FMUTZaaXNPQmNjVzFmVGlyZHEzZzNSd0RJSjB1ZVpjaTY3X3o1SjNXbjA3YVlOc0llRmdmQUc4ejBwR3BQdXdlblBfeGc0cWdQaWt0M1V1NURFbzRwWVNwTFdTVE16X0ZhOFFmakppUEEyYjRuRW1vQ0RXY2JCNS1NZEdkSG1qMFpNcXJ5blhR?oc=5",
+   "summary": "Crypto Markets Surge Across the Board on Sunday Morning Business Upturn",
+   "published": 1796561700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796562094,
+   "id": "521a8f2374b32b90",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4d1331bd7e66725": {
+   "title": "Jensen Huang Admits Nvidia Chips Are Being Smuggled as Warren Mocks His 'Imitation of Bambi' - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2tYTnB0bTFmSk52VGZtSDRzSEVGU2E2X1JGQklOVm83VkwzS0RBUTF4dWFMX2JEOU1FY0NVWHNpQjZ3Z2tQUWlsOWRYSWMwOXVUZVR5ZmFoN29qOFNVRUZYVlV0dU55Si1QWmVMMjh6Q0RCb2VOT3JITk9oaGtGUTg4bUtnQ2JjMk5iajUtbm92OHM4MnBzMQ?oc=5",
+   "summary": "Jensen Huang Admits Nvidia Chips Are Being Smuggled as Warren Mocks His 'Imitation of Bambi' Yahoo Finance",
+   "published": 1796557506,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796562094,
+   "id": "f4d1331bd7e66725",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
