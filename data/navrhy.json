@@ -14130,37 +14130,37 @@
   "129": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 74,
+   "quality": 76,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 15.1,
-    "RSI": 10.0,
+    "síla sentimentu": 19.5,
+    "RSI": 7.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 9.2
+    "volatilita": 8.8
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 15",
-   "entry": 0.749985,
-   "sl": 0.7361577325559941,
-   "tp1": 0.7707259011660088,
-   "tp2": 0.7776395348880116,
-   "tp": 0.7776395348880116,
-   "sl_dist": 0.013827267444005826,
-   "qty": 1298.2285223129297,
-   "notional": 973.6519183068626,
+   "why": "shoda zpráv a trendu 30, síla sentimentu 20",
+   "entry": 0.755352,
+   "sl": 0.7420340578724511,
+   "tp1": 0.7753289131913234,
+   "tp2": 0.7819878842550978,
+   "tp": 0.7819878842550978,
+   "sl_dist": 0.013317942127548903,
+   "qty": 1343.5437163162749,
+   "notional": 1014.8484332069308,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment XRP +0,09 (22 zpráv za 24 h)",
-    "trend: cena 0,7490 $ nad 50h průměrem 0,7357 $ (+1,81 %)",
-    "RSI 14: 57",
-    "ATR 14 h: 0,0084 $ (1,13 %)",
-    "riziko trhu: 🟡 Střední (37/100)"
+    "sentiment XRP +0,16 (23 zpráv za 24 h)",
+    "trend: cena 0,7554 $ nad 50h průměrem 0,7358 $ (+2,66 %)",
+    "RSI 14: 64",
+    "ATR 14 h: 0,0089 $ (1,18 %)",
+    "riziko trhu: 🟡 Střední (38/100)"
    ],
-   "reason_short": "„XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,7490 $ nad 50h průměrem 0,7357 $; RSI 14: 57",
+   "reason_short": "„XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView“; sentiment XRP +0,16 (23 zpráv za 24 h); trend: cena 0,7554 $ nad 50h průměrem 0,7358 $; RSI 14: 64",
    "news": [
     {
      "title": "XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView",
@@ -14177,15 +14177,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7362 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7420 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.",
    "ts": 1796556056,
-   "valid_until": 1796566255,
+   "valid_until": 1796566856,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.7358153199999999,
-   "rsi": 59.56375157957701,
+   "sma50": 0.73578316,
+   "rsi": 64.1225013180485,
    "signal_type": "zpravy",
-   "atr": 0.009218178296003883,
+   "atr": 0.008878628085032602,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -14227,7 +14227,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1056.63
+    "notional_after": 1014.85
    },
    "id": "129",
    "status": "novy",
@@ -14235,8 +14235,9 @@
    "messages": [
     1647
    ],
-   "checked_ts": 1796559055,
-   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>0,7500 $</b>\nStop-loss: <b>0,7362 $</b> (1,5 × ATR)\nCíl 1: <b>0,7707 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7776 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 649,11426 XRP ≈ 486,83 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5\">Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato</a> (Google News: XRP, +0,54, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5\">XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView</a> (Google News: XRP, +0,72)\n• sentiment XRP −0,05 (21 zpráv za 24 h)\n• trend: cena 0,7500 $ nad 50h průměrem 0,7358 $ (+1,93 %)\n• RSI 14: 60\n• ATR 14 h: 0,0092 $ (1,23 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7362 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.\n⏳ Platí do 14:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: AVAX long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796559656,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>0,7500 $</b>\nStop-loss: <b>0,7362 $</b> (1,5 × ATR)\nCíl 1: <b>0,7707 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7776 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 649,11426 XRP ≈ 486,83 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5\">Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato</a> (Google News: XRP, +0,54, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5\">XRP price is crashing despite ETF inflows and steady RLUSD growth - TradingView</a> (Google News: XRP, +0,72)\n• sentiment XRP −0,05 (21 zpráv za 24 h)\n• trend: cena 0,7500 $ nad 50h průměrem 0,7358 $ (+1,93 %)\n• RSI 14: 60\n• ATR 14 h: 0,0092 $ (1,23 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7362 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7358 $.\n⏳ Platí do 14:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: AVAX long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796559656
   }
  }
 }
