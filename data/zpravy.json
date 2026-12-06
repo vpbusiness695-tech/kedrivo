@@ -1,48 +1,5 @@
 {
  "articles": {
-  "0ab0b8b59d8114da": {
-   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
-   "link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-   "summary": "Bitcoin Magazine Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi Gridless, Btrust, the 256 Foundation and Block's Proto team are launching an open-source bitcoin mining lab in Nairobi, with benches, grants for engineers and test sites at rural Gridless mines. This post Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi first appeared on Bitcoin ",
-   "published": 1796405400,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796405476,
-   "id": "0ab0b8b59d8114da",
-   "score": 0.462,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7b774125a071a6a8": {
-   "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel Médard & Izzy Passadis",
-   "link": "https://thedefiant.io/podcasts-and-videos/podcast/quantum-breaking-crypto-lido-launches-lending-w-muriel-medard-and-izzy-passadis",
-   "summary": "Muriel Médard — Co-founder & CEO, Optimum; NEC Professor of Software Science and Engineering, MIT. @get_optimum Quantum risk to crypto. Bitcoin fell below $53K today, ~$1.8B liquidated, after the NSA, CISA and ONCD urged immediate post-quantum migration. The trigger research targets lattice",
-   "published": 1796405364,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796405476,
-   "id": "7b774125a071a6a8",
-   "score": -0.1,
-   "words": [
-    "launches",
-    "liquidated"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "24b14885fb6993ca": {
    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
    "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
@@ -55,48 +12,6 @@
    "score": -0.537,
    "words": [
     "bearish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8dcd6732707609d7": {
-   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Virginia Business",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGhUdzhXWE1CUmtQcXJtSWlWMHd4VEplYVRsOHZnQXAyNWJlMHltVGhGOHROcXhXMW9POEhNdmxWOHR0MnFSc3ZVdlREYmVNb2tvMmFnZm9qZC0yZ1k4YXVLaFpIT0ZoM18waVBoX2ZjZERNZzZoT1Vod3pzeHlBODdiVWVrRDNpNmQyR01B?oc=5",
-   "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Virginia Business",
-   "published": 1796405443,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "8dcd6732707609d7",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cbf8daa937d22c09": {
-   "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0tVR1FVcUlBVzlDbjA2OWlyQlBIWUdzUWRRTVd3akV4NUNic0RQbGd2Nm5BNmp2Rm5tRkNFSDVQMDNkNkZicTJiTmZWcnYzdWFUUEUzN3NDbzR2eXZmS0VRYUQtOFkzLUxMQU9OTWdHbWlHZWhxX2FaSF9IeGRaaXlNQ1RzQ2dQV0hBbw?oc=5",
-   "summary": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? Nasdaq",
-   "published": 1796405100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796406061,
-   "id": "cbf8daa937d22c09",
-   "score": -0.221,
-   "words": [
-    "down"
    ],
    "coins": [
     "BTC"
@@ -149,44 +64,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a6d461df6c368b5f": {
-   "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-   "summary": "Nvidia is 2026's worst chip stock as Micron races ahead Yahoo Finance",
-   "published": 1796405336,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796406061,
-   "id": "a6d461df6c368b5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fea99d9ec37910f4": {
-   "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0FMdmtST1NvLXNEWnJ0aXVRc05HdVN5dFVCQnlUWU96MGllT2dQeVJDeERTRmxyejlWUEdNbzV1SVZpTFN2THRKeWcxZTlBWklfd1VxRHNrVXpxZmY3T28tMTV6ZDJHVU9taktsUV83SGhuVURMcmdteGRuQm03TXFfRlJIaFJWVExSWXhwS3BzVEVoNlBZWTZsODM?oc=5",
-   "summary": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? Yahoo Finance",
-   "published": 1796405119,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796406666,
-   "id": "fea99d9ec37910f4",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "628d1da8e6d44d55": {
    "title": "Solana Mobile adds $16,442 in prizes to Long Tail hackathon - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40cGl0bW03MnpJWTBmcVJ1aTA0d243MnZuRS1vam1JcjI0ZWNiVTMzeFJKTlB5enN1b2ZxZi1ndFdlRkNHZEl3VVVWYm1tYWpUSmZkcWx3R0hBclN5cjVEV2VNaVZOTE5vYmx2QlI0YTFlUGxORnl3?oc=5",
@@ -226,23 +103,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "97e60566b70103d1": {
-   "title": "Why Nvidia Stock Just Dropped Again - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ERC1keUhacXVfdWhMa05ZZnE4dDJEMVJ0SzRJTjZKenFndUQwUXFvM3p3amVwemdNNUlVRGh4UURmX1JnVTNNSmQ3M3lLZndzZGZzYjhZbm82OWJlczltZkRnWTFTWGZEZ1JYS2cyamduMHZqRjBhUXhyX3Q?oc=5",
-   "summary": "Why Nvidia Stock Just Dropped Again The Motley Fool",
-   "published": 1796405102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796406666,
-   "id": "97e60566b70103d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "88005961a5a96178": {
    "title": "CFTC sets out public-interest test for prediction markets",
@@ -27273,7 +27133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "39e5f73348addda0": {
    "title": "Solana Insider Sale: Kyle Samani Appears to Move $9.73M of SOL Through FalconX - PrimeXBT",
@@ -29989,7 +29849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2a96e692ad88c1bd": {
    "title": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk - Crypto Briefing",
@@ -33244,7 +33104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ab2f8789db0c1cc8": {
    "title": "DUHP: Interest Rate Resilience Without Sacrificing AI Exposure - Seeking Alpha",
@@ -33472,7 +33332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9e3c9f9c001f5c3e": {
    "title": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support - Blockchain News",
@@ -35590,7 +35450,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "16586bfc76e6c9ac": {
    "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37103,7 +36963,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "83cee6ed3084952d": {
    "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - Nasdaq",
@@ -37573,7 +37433,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "15e072ea3760a888": {
    "title": "Will capital flow to safe havens ahead of the Fed meeting? - Vietnam.vn",
@@ -38502,7 +38362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81d564b3b51451f9": {
    "title": "Binance Coin rises nearly 6% as buyers return and key support holds - Traders Union",
@@ -43623,7 +43483,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5c67368aa3e4e0fc": {
    "title": "XRP fell 13.5% on Dec. 4 to its lowest price si... - Pluang",
@@ -43661,7 +43521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d3c4ede350163403": {
    "title": "Dogecoin rose 16.34% in 24 hours to $0.0497, wh... - Pluang",
@@ -45140,7 +45000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d6a3b8ea8f2ce550": {
    "title": "Binance Announces Post-Quantum Security Upgrade, Commits At Least US$10 Million: 9 outlets compared - NewsCord",
@@ -45308,7 +45168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "639a246015500b47": {
    "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
@@ -45538,7 +45398,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "825e2bc0e659abd3": {
    "title": "Bitcoin News: BTC Reclaims $47,000 as Altcoins Stage Double-Digit Recovery - Coinpaper",
@@ -45675,7 +45535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a69b279cdd8e0dc8": {
    "title": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low - Bitcoin News",
@@ -45747,7 +45607,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8bce7cd48c67decd": {
    "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Globe and Mail",
@@ -45800,6 +45660,237 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d99659c218df1f9c": {
+   "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds",
+   "summary": "The proposed Nasdaq funds would hold HYPE and NEAR directly and seek staking rewards. Neither registration is effective, and neither fund has launched.",
+   "published": 1796577675,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "d99659c218df1f9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "356f701b0ad6348d": {
+   "title": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5",
+   "summary": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k Bitcoin Magazine",
+   "published": 1796556019,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "356f701b0ad6348d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78b1174a8dfabdbd": {
+   "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlFKNHZkek9XdE8wX2xCbE8wYkUwS2lMZU9xLXI5bFNFUWtpZ2ZacWJJcHR0ajBmR2xEOHBXY011MUpCbVduanhJbHJ4ajJlc0JQbXRvQV9UaFNuaXlGVVlZRkJVdFhzd2FUUmtUQWswSUJUcmlUUGxWdFpFdWxJR21rdTZHOEQ0VTdFbklfQnZkbW9CX0l3MVZYbWQ5bmhZZ2pIeHYzanI4SlNQ?oc=5",
+   "summary": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses CryptoSlate",
+   "published": 1796577014,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "78b1174a8dfabdbd",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a4d8bb51a5e6a7fc": {
+   "title": "Bitcoin: 61% of Supply in Loss, Mostly Coins Bought Near the Last Top - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHNZZ2tQbkFtSlo3aldhZWUtUy1qOEZQWUthNHJzQ1F4ZjZZcWgyNUVRYTdhbUFnWTlmSU53LUxETUttdjFXRnY0bnByUERWbUc2RXhjbS1GWndHaXBObzVEZXZaQkF0RU4tR0NsV3VTQV82XzJjTkhycHA2a1NDb1IxQ0FKV00yWWROWkxleFo4bWYwYkdQbHFGNEdGRThKMnhMcG5nV3RRbGtldzhfUEZDWlFHNjBwYnFrS3ZaOHkxTnh6bWRWaHUwRGh0RlU?oc=5",
+   "summary": "Bitcoin: 61% of Supply in Loss, Mostly Coins Bought Near the Last Top CryptoQuant",
+   "published": 1796572900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "a4d8bb51a5e6a7fc",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97354cb513b53689": {
+   "title": "Bitcoin’s Mayer-Puell Valuation Composite Falls to 9.5%, Breaking February’s Low - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjdST0F2V19jelpaNXlRdWgwMU1MVVFYOC16T2N3UlVUcFNRSVlzT3hiOTBFc0NXOUpYUGVtc0lhYTN0ZmNLQjY3d3ZfY25RTmNqYVZwRHVOZ2hIbTYxNVVtbUtkYWkyM2xaX2owWlZncVJ4Y0hmVkpYVXI0UWVXUWJvejZyV1dUNGJ0Y0dkRlp1Y2o5Q0YyY3B6Y1BWaUFwYlVYRWJJOGJLTzdLcE1kUzUyV1lmNlVVbjB2WHFvS21SSkVWNnFqSFIwcFB5S0JwcmdENmhOb040MEE?oc=5",
+   "summary": "Bitcoin’s Mayer-Puell Valuation Composite Falls to 9.5%, Breaking February’s Low CryptoQuant",
+   "published": 1796572899,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "97354cb513b53689",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "984090851e96f28a": {
+   "title": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea (NYSEARCA:ETH) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGhWQU9JZXJwc2pDd2g3M3dpTkV5NGFtZjczd2J6cGNEN1lnZmotVGlMQnhxdENqZ2VWYUJmSmxTOWpVenNRT0ZTaGg4eWZZMDI0QmlYZldEUEtrdjJyVXc3Rk0zQXpVQW9WQnVqTG9USTRRcTRacDhRQ2xWd3J4RVlOODU1V0xNdGhIdHdkOXR4UVRDUTVTZnp1Z2xMQUNRRjl0WENCYXFkNkE3WEtVYlFUWUJDTGRyVnc2RTJNMA?oc=5",
+   "summary": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea (NYSEARCA:ETH) Seeking Alpha",
+   "published": 1796576774,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "984090851e96f28a",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "70e85fd91d590429": {
+   "title": "ETH price range on Dec 6, 2026 at 12pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXpGdkRHc29fZGx2TDhTZUFTNVBOTmo4Zy1jZjU4SUtOZ2xaN2tSUTk4YnFNZS1wOUhiX2h3bF9LVnpMUWgzMWNPdDFJTGxVNWRDR3BQUFNhYUpaLXhIWWhSYmJqd19pWnJwRG5Wa0hYX1Q3WDhPOGFkdk1tLURkSlFfUnZuTFdpcWs5SFNxS3Yxb3VGZ0pOeG9sUm5FSkNQS0xTWC1fTGpvWVkzSEUzblg0WlNrZw?oc=5",
+   "summary": "ETH price range on Dec 6, 2026 at 12pm EST Prediction Market Robinhood",
+   "published": 1796573044,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "70e85fd91d590429",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "862cad87df228513": {
+   "title": "Ethereum Climbs 11.35% In Rally - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFVNV2V1VkRUVDNObTFtYWxNS2s5dDdWQmJOSWpmSGlwSzBYUDFGU1dhY0d0TkFhSHhnUlg2OXZKaS1SWDVZWEpWZ2R0RjA2aUNRa2J3Ymw4emd2MENVMEYzUWJ0bEM4TWVGdVJ0dHZBX29RYm9VMUlkbHY1ZmJxM3h1MVUyTDVlN05UMU1KcTY?oc=5",
+   "summary": "Ethereum Climbs 11.35% In Rally Investing.com India",
+   "published": 1796564553,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "862cad87df228513",
+   "score": 0.947,
+   "words": [
+    "climbs",
+    "rally"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e342e1b0a30ec58c": {
+   "title": "Blip launched a zero-platform-fee API for brand... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91UjcxUWZ1TU11UzJNTGF2MlhJaFpJS3RWZEJ2cGdBWmdKV2gzRUhJeXZmV0FnMGMzc3M3NmlnSTN2SVA1czQwcDhoYVdrcGg4alIzSXNRZnRTUlotWmVuWXdEY1RGbGhEZEhSR0dZb3kteE11bXZwLWp4ckM?oc=5",
+   "summary": "Blip launched a zero-platform-fee API for brand... Pluang",
+   "published": 1796573618,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796578268,
+   "id": "e342e1b0a30ec58c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b90e632626c2760b": {
+   "title": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcll0RGJ3c0RMaUFDd3ktbjJ1NnpWelJiLUpaZWxmWS1tOUtyWXlDMGhUWjkwWTJ2Ukl5dWt4QXNLUXRpRUJwSVBQMmdLcm96RWNJREVvWVRRNWZjcVFuS0Iyd0czZ1AzaUIzYTQ0eXN1SkZ5T2o1RFdDcXZ6THFtU0c5REtsMmJnLXRsS3F3Nmk1bm1zRFBXM3F0MEdUMVV4VzZOWEt2Tmpha2VkMFRTamx4Y3hEMm5JaFdUZHJPTGlDM3lqb3JjdE5ISEhVVVhzNjVJbkwza1pjSTRMTWk1VC04NDJiRTE1eVBOVGpTU2tmcVZvZkdFb0pBVk9meFU?oc=5",
+   "summary": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year TIKR.com",
+   "published": 1796577841,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796578268,
+   "id": "b90e632626c2760b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08c3ab809f6fc912": {
+   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNb1NjTnRRTXdPay12Q0ZMMVhNM1Y0dnYycTFvYk5td2hYc21mT3RObHE1dXBWNTFsT29SVWhCN1ZLRUZFTHlMQlJIbFJTMzJoWXhBNVdqNkc0YnFGNkU2bG90eWtrcFloZnVwcXVVN0syaWhrR3dkaEJqY3hOd2d0ZnRlcEV5ajhkWW9MZVhPaUhURzlnRDYwTlFkaVJtZGhnZTRSeHB6ZVlPVHVoOWhPUUE3bVBBeVlCcll4VUVJdkJhYTJEZl9acmJyM3hYeUlsX0N1a1ZySjZJUEQ5VEI1cmFNTGNFTFgwQU1vNjZxcGhKMlZMc3lnbkJBOTVoZEg2SkxiOVNFd215Zy1hR0VnS21pX2VtVndDSlljZEF6b2c?oc=5",
+   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? The Globe and Mail",
+   "published": 1796540364,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796578268,
+   "id": "08c3ab809f6fc912",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "6460cfb57a0f814d": {
+   "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGdhdXdXZnZ4SnZTcWxGN3JJYXlUR2tMT2xKcWQyNVFla3J2MzQ0aDZUd3JrUDZWTmNCQ0xjN2c5LVZfeGdaV2p4R1A2b3Q0X2Ftc3RlWkhsN3ZzREJldk53SWVCYXlDYUZrdFo2QXNJblJNLVNGODZtdjl5M1JFSjAwUlFBM250bDB5cHh0S0JWaDJBWm9lQUxkd1I2TlQ3VUJkNXJXM2Z2Yk1YeHVnS09pU1pTMlZpOW9ST1Q5WkpLOURDTWc?oc=5",
+   "summary": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales TIKR.com",
+   "published": 1796578196,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796578268,
+   "id": "6460cfb57a0f814d",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

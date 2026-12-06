@@ -2,61 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 58,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.126129,
-   "sl": 0.1286682687894237,
-   "sl_initial": 0.1233972687894237,
-   "tp1": 0.13022659681586443,
-   "tp2": 0.13159246242115258,
-   "tp": 0.13159246242115258,
-   "qty": 8261.148952298516,
-   "qty_open": 4130.574476149258,
-   "risk_usd": 24.01,
-   "notional": 1041.97,
-   "entry_ts": 1796565056,
-   "checked": 1796577657,
-   "reason": "„Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com“; sentiment ADA −0,09 (9 zpráv za 24 h); trend: cena 0,1261 $ nad 50h průměrem 0,1216 $; RSI 14: 63",
-   "quality": 85,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 16.93,
-   "unrealized": 26.56,
-   "last_price": 0.1287,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com",
-   "fees": 0.78994,
-   "slippage": 0.315976,
-   "funding": -0.111717,
-   "funding_ts": 1796572800,
-   "trailing": true,
-   "atr": 0.0018211541403841942,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.5 ATR"
-    }
-   },
-   "base_risk_usd": 24.01,
-   "orig": "papir_graf:34",
-   "tp1_ts": 1796570820,
-   "trail_best": 0.1314
-  },
-  {
    "id": 59,
    "coin": "XRP",
    "direction": "long",
@@ -71,15 +16,15 @@
    "risk_usd": 12.01,
    "notional": 575.78,
    "entry_ts": 1796566256,
-   "checked": 1796577657,
+   "checked": 1796578268,
    "reason": "„XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpape“; sentiment XRP +0,05 (22 zpráv za 24 h); trend: cena 0,7692 $ nad 50h průměrem 0,7388 $; RSI 14: 63",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.11,
-   "last_price": 0.7765,
+   "unrealized": 5.86,
+   "last_price": 0.7775,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -3645,6 +3590,67 @@
    "gross_pnl": 14.43,
    "pnl": 13.68,
    "r": 1.3
+  },
+  {
+   "id": 58,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.126129,
+   "sl": 0.1286682687894237,
+   "sl_initial": 0.1233972687894237,
+   "tp1": 0.13022659681586443,
+   "tp2": 0.13159246242115258,
+   "tp": 0.13159246242115258,
+   "qty": 8261.148952298516,
+   "qty_open": 0.0,
+   "risk_usd": 24.01,
+   "notional": 1041.97,
+   "entry_ts": 1796565056,
+   "checked": 1796577657,
+   "reason": "„Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com“; sentiment ADA −0,09 (9 zpráv za 24 h); trend: cena 0,1261 $ nad 50h průměrem 0,1216 $; RSI 14: 63",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 16.93,
+   "unrealized": 0.0,
+   "last_price": 0.1287,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano’s ADA Jumps 4.3% in One Hour to Reach $0.1189 - www.tokenpost.com",
+   "fees": 1.055677,
+   "slippage": 0.422271,
+   "funding": -0.111717,
+   "funding_ts": 1796572800,
+   "trailing": true,
+   "atr": 0.0018211541403841942,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.5 ATR"
+    }
+   },
+   "base_risk_usd": 24.01,
+   "orig": "papir_graf:34",
+   "tp1_ts": 1796570820,
+   "trail_best": 0.1314,
+   "exit": 0.1286682687894237,
+   "exit_ts": 1796577840,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 27.42,
+   "pnl": 26.05,
+   "r": 1.08
   }
  ],
  "equity": [
@@ -4170,14 +4176,14 @@
   ],
   [
    1796575251,
-   2510.74
+   2510.98
   ]
  ],
  "next_id": 60,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796577657,
-  2510.74
+  1796578268,
+  2510.98
  ]
 }
