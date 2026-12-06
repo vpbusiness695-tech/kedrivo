@@ -1,26 +1,5 @@
 {
  "articles": {
-  "a36786a582dd7faa": {
-   "title": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jbC1jdFJ5MjcxaEhxNjJhNG5idjR1X055czhqOWc3NXV4NDdfOU5lR0txU2ZDVXdCN3FVdUk1WGtSTFdmNkptcXhnVmZTdC15VklhM2xwRThNZUVLazlkaXlsYkZQalFxc09tMUdTdmZPNDQzLUc4akVISQ?oc=5",
-   "summary": "Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? Crypto News",
-   "published": 1796363820,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796364082,
-   "id": "a36786a582dd7faa",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "52ece0dc2cf77ada": {
    "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
    "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
@@ -41,65 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1796364000,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796364654,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "23055d3229b1c4d8": {
-   "title": "Ripple moves to accelerate XRP Ledger’s quantum security plans - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGlrT3JvakZneUtqS0s2SmpNV3JkMk5wcmcwN2NaTWs3dVVnTnZJUTZtaENFZF9admFQQi1ZdXNuaE03QzlZaFJzQnRLT1RkZlNPOUlQT1FGblZzNmJ1MVdFcy1sSUFlRnZJUHZnSmZQTW1HVUVWSTVtSk5DX1ZmTGpwLS1LcHhsaUE?oc=5",
-   "summary": "Ripple moves to accelerate XRP Ledger’s quantum security plans Crypto News",
-   "published": 1796363940,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796364654,
-   "id": "23055d3229b1c4d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99f172482a30b323": {
-   "title": "XRP Slumps 8% to $0.85 Even as BlackRock Praises XRPL and Ripple Accelerates Quantum Defense - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LUW1SLTA5dDdQT1lOd1d5TFR0bEtlc25YS3UzMG1vSjl2M2d6Vlo2Rml6ZDlPLVpHRjFJdGZ6ZTBxaklfY2ZOejd4LWlhT1RadjhxbEJfRFJ0YWFwc3ZPZkZNMGZNMEZQOVU0b2ltWVZoZFNjSWc?oc=5",
-   "summary": "XRP Slumps 8% to $0.85 Even as BlackRock Praises XRPL and Ripple Accelerates Quantum Defense finance.biggo.com",
-   "published": 1796363700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796364654,
-   "id": "99f172482a30b323",
-   "score": -0.782,
-   "words": [
-    "slumps"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cb906a58697c52b4": {
    "title": "XRP price at Dec 4, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -138,44 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "22e7d651d7223d08": {
-   "title": "Elizabeth Warren Says Nvidia CEO Jensen Huang Not 'Off the Hook' - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMm10S3FxSHlXcnhmOGJzRjJhT3JRR0JQZHE1RVFfTmtVcnB0WlRSbFFHazF5bEN5dzRJcEJ2M2ZvanFEZHlrd3hoYTJDYWw4bTdZUGJTbWtNc2Y5NGlKZmRLcTRnLVExQ3hXQkprZVRibWdUMV9pbVBCTmJOQ1dlelhxdUlqeGJIYno0cC1DUTFSOUMySVhZWS1LbUxuX0N6ZnRsTWYwcG1ObHB2dVRzYnl0ZkVUWkFfeUE?oc=5",
-   "summary": "Elizabeth Warren Says Nvidia CEO Jensen Huang Not 'Off the Hook' - NVIDIA (NASDAQ:NVDA) Benzinga",
-   "published": 1796363918,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796364654,
-   "id": "22e7d651d7223d08",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea76324fee0a4323": {
-   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-   "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
-   "published": 1796364000,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796365262,
-   "id": "ea76324fee0a4323",
-   "score": -0.291,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e7ac7380f0d8a2b1": {
    "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
@@ -290,25 +172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5224b99cc1322196": {
-   "title": "Ripple CEO says 2028 is too late for XRP quantum resistance, sets 2027 as top priority - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjdFM0NOZ3RmRXRqS01DcDlENGR4d3NYcXFFYXdpQ2lWX1FTbDNOcDJod3FjcFpucDhtSjVsWDAzY0NmNUtQZ1VKWkNIdTVCcFB0a0xMQUJkc1VkV1NlRV9ERmljb09hNERoYW9VcnZpRnk3b2FoU2ZTbHR3MDRpeVYzdXJmZDZ3X19fRVdLX2xlaF8zMmxSNkNsQlhJLUk2Q1RwZF9EZ2VYeThfcXhwYQ?oc=5",
-   "summary": "Ripple CEO says 2028 is too late for XRP quantum resistance, sets 2027 as top priority 디지털투데이",
-   "published": 1796363692,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796366460,
-   "id": "5224b99cc1322196",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2b2c6cb80a1deb88": {
    "title": "Stable Price Prediction: Upbit Trading Support Sparks Breakout - CoinGabbar",
@@ -918,25 +781,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "d1cbfbaf7f3922b9": {
-   "title": "Coinbase Code Red: Why Is It Rushing to Upgrade Crypto Security? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXBsbnhDTERhajlrSmRDTnAtb2JVU21YTWgxbUhaMHRlQTIxUmpqZ3Y3d2VPeXVnZ29RX3Z1NXVxbGVqczZBTEF3OU1rSHVlQU51c0MxdmhsN3BOX0c5WHdKd3JZcWRoYm9rdEdsT0xGeVZqQVpndTBUM2RlaWZ1VGRmeGlSbGhyNHBQYw?oc=5",
-   "summary": "Coinbase Code Red: Why Is It Rushing to Upgrade Crypto Security? CoinGabbar",
-   "published": 1796364000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796370062,
-   "id": "d1cbfbaf7f3922b9",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "310c49b23594ba59": {
    "title": "MEXC RUJI Delisting Likely on December 14, 110K Tokens Announced - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9id3B6NnpYS19YZkN6S3E0YXZySF8zeVhGY0xuejBnVldOZEtyVUxIRG9kX2I0MHhvUy1aS3hwWDVxYTl1b08ySHctbHVRZ1VCbmp0czYyalhjNldfS04xaEgxV0F3TVJmTmJOTjJ3?oc=5",
@@ -1121,27 +965,6 @@
    "score": -0.537,
    "words": [
     "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5eb23df05977adde": {
-   "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXVCSk1jY1VoRGdNSGhDdWZRa3FDYkJIb2RFX1gtOHBOZUhYTVl5OVJvUkZROEllU1JwQXNUNjVmWlFKbVNXUGJuRWJmQlJjZWM1ZTFmeHJaNjZBZXBCNjNzZUQ4dmlWN1hOUkZ2YlVyckFYdUQ4VU16bnhNdzE1MUp2amk2MlFTSHRpVEZsV0JPV045?oc=5",
-   "summary": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh Yahoo Finance",
-   "published": 1796363880,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796371290,
-   "id": "5eb23df05977adde",
-   "score": -0.782,
-   "words": [
-    "slumps"
    ],
    "coins": [
     "BTC"
@@ -3129,29 +2952,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "01d5e28522d5e925": {
-   "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5",
-   "summary": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear Yahoo Finance",
-   "published": 1796364000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796379060,
-   "id": "01d5e28522d5e925",
-   "score": -0.929,
-   "words": [
-    "drop",
-    "fall",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9096f417c6bcdcf5": {
    "title": "Ethereum Launches Next Post-Quantum Test With 65,536 Validators - menafn",
@@ -9384,25 +9184,6 @@
    "big": false,
    "cluster_size": 18
   },
-  "3f9cc632fc3edbec": {
-   "title": "Binance: Spot Trading Tournament Returns With 400 BNB Prizes - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc084c2VSSkZiS2JFZkRTZEZCemoxSmo2Zk1mSllaU0JWQmFZMmJheHpYZU5hTDBndlpqcW5KbC1vcjV4UktEWGhOZXJGS1c1NHBqNUNIdE9iNHRHS1NqVXFEc09JcHk1UTlMTlNELUstRVM2YXpiaG1vQkQ4UERJdFZ6dzdnX2pzVWJrZGhNZVhVdw?oc=5",
-   "summary": "Binance: Spot Trading Tournament Returns With 400 BNB Prizes Blockchain News",
-   "published": 1796364000,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796394680,
-   "id": "3f9cc632fc3edbec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "66f2711882019579": {
    "title": "Dogecoin price on Dec 4, 2026 at 10am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnlrWkJvdEt5R01LbGU5cGJJNEFsWl9GR1ljVHUxVXAxSllUMl9yQk0zRktyeU9OSm9fMk1fRlFaNnJBSUhZdy1maHJSY1FpVjZESkVRR1prVUljc2RUZXlLQjgyZU9qTGM0bTNaZ3Npc0M4c0xjcUJ5WjJ3X1h2ZVI5VTBkZVQtbF9pbDZfenU1bjdBd2FlNUZ6b3J4T2dDSy1meXJncks4WWZwNGs5dVhrc0g?oc=5",
@@ -12289,25 +12070,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "859016f3b82b3077": {
-   "title": "Lookonchain: 8143.5 BTC Awakens From Decade Dormancy - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTRMU2xzMHlBTUMwRkhxam9DcVRrNHNhVE9TaHJVZEk5WFhtSWFxWGpDengyazZ3cUI2MGdRODJPZTNscGQ5TThobDFrVE5QYWFJaHI2ekR2aGN4V3ZIczNKWmxqeGhnRlBDMFI3dnJ3WDJxMERhSVdnVFpuX21oa2tOd0ZvaGM?oc=5",
-   "summary": "Lookonchain: 8143.5 BTC Awakens From Decade Dormancy Blockchain News",
-   "published": 1796364060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796400528,
-   "id": "859016f3b82b3077",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -18324,23 +18086,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "a497394b43a36395": {
-   "title": "BREW Price (BREW/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EMEppSGJaVGFOYzZFdzlLNVJhRDZCaGF4eXhkZ2l4VURlcl9FRDhvU0ZGN21JWkozSmdKRTZVWlhNdHhvRmtSejBSMk83UQ?oc=5",
-   "summary": "BREW Price (BREW/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796363700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796415067,
-   "id": "a497394b43a36395",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "81ec5c7177426058": {
    "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - Nasdaq",
@@ -36683,7 +36428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1c4a7c03cd2d6a0c": {
    "title": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash - 24/7 Wall St.",
@@ -46852,7 +46597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1dcb5e314cbc4276": {
    "title": "XRP Ledger testing compares post-quantum signat... - Pluang",
@@ -47364,7 +47109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "48b72cf4d6c5e870": {
    "title": "Is XRP Repeating Black Thursday? Analysts Compare Quantum Sell-Off to March 2020 - BeInCrypto",
@@ -47960,7 +47705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d06b378aef8ddd1e": {
    "title": "XRP price at Dec 5, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -47979,7 +47724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e213a83a7aa6d9d0": {
    "title": "2026 Cryptocurrency Rankings: What Are the Most Recommended Cryptocurrencies? - TradingKey",
@@ -50109,7 +49854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "95b68cb60ec0389a": {
    "title": "DogeCoin Price Prediction: Can This Coin Bounce After ETF Inflow Freeze? - openPR.com",
@@ -50489,6 +50234,65 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ba5681115ac76715": {
+   "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+   "summary": "",
+   "published": 1796535247,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796536889,
+   "id": "ba5681115ac76715",
+   "score": -0.336,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e6d346226ba26ce": {
+   "title": "ETH price range on Dec 6, 2026 at 1am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFBFdnNCWTVXN3lhMEM3TW02RTIxUDFwMFBBdGxlcGcxN3hLYjBuSnRCNUlLNEZCT29yeERvc1R5eFhpNkZIRi1kNHJwNmdpa1Zhd0s5OWRZeTRqV0dTTUJ2UFZiRW1ycUx6cTdrcEt1MURWRGJYclpVaC1Sazd4WkhIZUhwbERsRWU4UzNQMXZOdEdwdkFJdnl4VDFYWW5qZDQ5WDl0NEFicTdNSUVKaHdpUDg?oc=5",
+   "summary": "ETH price range on Dec 6, 2026 at 1am EST Prediction Market Robinhood",
+   "published": 1796533467,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796536889,
+   "id": "1e6d346226ba26ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b92bf8c7fc0fd0f6": {
+   "title": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80NHZYNzFDenRkN0kweVNNTVExMkx6ZnhLdl9pQXJ3cEpjMjM3TDE2MmZ6MkJ3RGFDeGZN?oc=5",
+   "summary": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed Howl.Link",
+   "published": 1796525136,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796536889,
+   "id": "b92bf8c7fc0fd0f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

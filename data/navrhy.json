@@ -13784,37 +13784,37 @@
   "126": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 68,
+   "quality": 72,
    "components": {
-    "shoda zpráv a trendu": 15.9,
+    "shoda zpráv a trendu": 19.0,
     "síla sentimentu": 27.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 5.3
+    "volatilita": 5.9
    },
-   "why": "síla sentimentu 27, shoda zpráv a trendu 16",
-   "entry": 32.95,
-   "sl": 33.78901025851019,
-   "tp1": 31.691484612234728,
-   "tp2": 31.271979482979635,
-   "tp": 31.271979482979635,
-   "sl_dist": 0.839010258510184,
-   "qty": 10.895844697426138,
-   "notional": 359.0180827801913,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
+   "why": "síla sentimentu 27, shoda zpráv a trendu 19",
+   "entry": 32.59,
+   "sl": 33.38047344749804,
+   "tp1": 31.404289828752947,
+   "tp2": 31.00905310500393,
+   "tp": 31.00905310500393,
+   "sl_dist": 0.7904734474980375,
+   "qty": 23.069904847643645,
+   "notional": 751.8481989847065,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
     "sentiment LTC −0,46 (5 zpráv za 24 h)",
-    "trend: cena 32,70 $ pod 50h průměrem 32,95 $ (−0,75 %)",
-    "RSI 14: 49",
-    "ATR 14 h: 0,5591 $ (1,71 %)",
+    "trend: cena 32,59 $ pod 50h průměrem 32,94 $ (−1,08 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 0,5270 $ (1,62 %)",
     "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,70 $ pod 50h průměrem 32,95 $; RSI 14: 49",
+   "reason_short": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
    "news": [
     {
      "title": "Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com",
@@ -13831,28 +13831,28 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 33,79 $ nebo se hodinová svíčka uzavře nad 50h průměrem 33,00 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 33,38 $ nebo se hodinová svíčka uzavře nad 50h průměrem 32,94 $.",
    "ts": 1796530852,
-   "valid_until": 1796543453,
+   "valid_until": 1796544089,
    "paper": true,
    "trend_ok": true,
-   "sma50": 32.995882,
-   "rsi": 54.225931518427814,
+   "sma50": 32.944574,
+   "rsi": 47.31690041922057,
    "signal_type": "zpravy",
-   "atr": 0.5593401723401227,
+   "atr": 0.526982298332025,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 6,
+    "bucket": "70–79",
+    "n": 14,
     "winrate": 50.0,
-    "winrate_low": 22.1,
+    "winrate_low": 29.9,
     "kelly": null,
-    "why": "zatím neověřeno – 6/50 obchodů",
+    "why": "zatím neověřeno – 14/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -13877,11 +13877,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.25,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 0.5,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 356.61
+    "notional_after": 751.85
    },
    "id": "126",
    "status": "novy",
@@ -13889,8 +13889,9 @@
    "messages": [
     1583
    ],
-   "checked_ts": 1796536253,
-   "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 11\n\nVstup: <b>32,95 $</b>\nStop-loss: <b>33,79 $</b> (1,5 × ATR)\nCíl 1: <b>31,69 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>31,27 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 10,89584 LTC ≈ 359,02 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTjFwcFRfdi1XYUx3cVlUWmZ1Q1laS2VwZjZVVW1pZVloUUdKbEZ0Vk1OTzFJMndzTHhPbFZQX0xPc25UcHhzc3huSEhSdEZVMHFQRzF3am9TUQ?oc=5\">Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com</a> (Google News: litecoin, −0,94)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPak9hNlZKNmtpYjBVSFpWZUdsZ01wLXF0T2QxSFhZNmhUSEk3OTFITHlvZGpNMnRJc2g0aENTREdLTDZDZ1hwdlBJaHo0blJGVVpTOFY3XzFPTXo5M0FrTnVieVp3Y2RyZDF5ejlGWnFCcjdSbnFQc2hUNFI4Unkya2llUUZkMjhqUWltdXlfcmJOQQ?oc=5\">Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com Canada</a> (Google News: litecoin, −0,94)\n• sentiment LTC −0,48 (6 zpráv za 24 h)\n• trend: cena 32,95 $ pod 50h průměrem 33,00 $ (−0,14 %)\n• RSI 14: 54\n• ATR 14 h: 0,5593 $ (1,70 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 33,79 $ nebo se hodinová svíčka uzavře nad 50h průměrem 33,00 $.\n⏳ Platí do 07:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 23×, úspěšnost 52 %, průměr +0,32R\n🥈 Druhý nejlepší: LINK long se skóre 62 – skóre kvality 62 &lt; 70 (návrh jen z grafu)\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796536889,
+   "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 11\n\nVstup: <b>32,95 $</b>\nStop-loss: <b>33,79 $</b> (1,5 × ATR)\nCíl 1: <b>31,69 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>31,27 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 10,89584 LTC ≈ 359,02 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTjFwcFRfdi1XYUx3cVlUWmZ1Q1laS2VwZjZVVW1pZVloUUdKbEZ0Vk1OTzFJMndzTHhPbFZQX0xPc25UcHhzc3huSEhSdEZVMHFQRzF3am9TUQ?oc=5\">Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com</a> (Google News: litecoin, −0,94)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPak9hNlZKNmtpYjBVSFpWZUdsZ01wLXF0T2QxSFhZNmhUSEk3OTFITHlvZGpNMnRJc2g0aENTREdLTDZDZ1hwdlBJaHo0blJGVVpTOFY3XzFPTXo5M0FrTnVieVp3Y2RyZDF5ejlGWnFCcjdSbnFQc2hUNFI4Unkya2llUUZkMjhqUWltdXlfcmJOQQ?oc=5\">Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com Canada</a> (Google News: litecoin, −0,94)\n• sentiment LTC −0,48 (6 zpráv za 24 h)\n• trend: cena 32,95 $ pod 50h průměrem 33,00 $ (−0,14 %)\n• RSI 14: 54\n• ATR 14 h: 0,5593 $ (1,70 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 33,79 $ nebo se hodinová svíčka uzavře nad 50h průměrem 33,00 $.\n⏳ Platí do 07:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 23×, úspěšnost 52 %, průměr +0,32R\n🥈 Druhý nejlepší: LINK long se skóre 62 – skóre kvality 62 &lt; 70 (návrh jen z grafu)\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796536889
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 10.7,
    "notional": 289.83,
    "entry_ts": 1796505068,
-   "checked": 1796536253,
+   "checked": 1796536889,
    "reason": "„Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX“; sentiment BTC −0,56 (139 zpráv za 24 h); trend: cena 43 240 $ pod 50h průměrem 44 435 $; RSI 14: 46",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.89,
-   "last_price": 43939.3,
+   "unrealized": -5.17,
+   "last_price": 43980.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 10.7
+  },
+  {
+   "id": 30,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 32.59,
+   "sl": 33.38047344749804,
+   "sl_initial": 33.38047344749804,
+   "tp1": 31.404289828752947,
+   "tp2": 31.00905310500393,
+   "tp": 31.00905310500393,
+   "qty": 12.661644432454896,
+   "qty_open": 12.661644432454896,
+   "risk_usd": 10.59,
+   "notional": 412.64,
+   "entry_ts": 1796536889,
+   "checked": 1796536889,
+   "reason": "„Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com“; sentiment LTC −0,46 (5 zpráv za 24 h); trend: cena 32,59 $ pod 50h průměrem 32,94 $; RSI 14: 47",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.29,
+   "last_price": 32.59,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Drops About 25% in a Week as Bitcoin Selloff Deepens - www.tokenpost.com",
+   "fees": 0.206321,
+   "slippage": 0.082529,
+   "funding": 0.0,
+   "funding_ts": 1796536889,
+   "trailing": false,
+   "atr": 0.526982298332025,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.59
   }
  ],
  "closed": [
@@ -2226,14 +2282,14 @@
   ],
   [
    1796536253,
-   2113.79
+   2113.22
   ]
  ],
- "next_id": 30,
+ "next_id": 31,
  "streak_reset": 1796198484,
  "pause_until": 1796284884,
  "equity_last": [
-  1796535663,
-  2113.56
+  1796536889,
+  2113.22
  ]
 }
