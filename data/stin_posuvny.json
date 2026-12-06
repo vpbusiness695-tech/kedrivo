@@ -6,7 +6,7 @@
    "coin": "BNB",
    "direction": "long",
    "entry": 437.96,
-   "sl": 451.6495020490342,
+   "sl": 452.6495020490342,
    "sl_initial": 428.0795020490342,
    "tp1": 452.7807469264486,
    "tp2": 457.72099590193153,
@@ -16,15 +16,15 @@
    "risk_usd": 23.45,
    "notional": 979.36,
    "entry_ts": 1796535067,
-   "checked": 1796560857,
+   "checked": 1796561466,
    "reason": "„BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView“; sentiment BNB −0,02 (7 zpráv za 24 h); trend: cena 437,96 $ nad 50h průměrem 430,23 $; RSI 14: 60",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 16.57,
-   "unrealized": 40.08,
-   "last_price": 459.88,
+   "unrealized": 39.95,
+   "last_price": 459.76,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,14 +54,14 @@
    "base_risk_usd": 23.45,
    "orig": "papir_graf:32",
    "tp1_ts": 1796560271,
-   "trail_best": 461.53
+   "trail_best": 462.53
   },
   {
    "id": 56,
    "coin": "SOL",
    "direction": "long",
    "entry": 58.49,
-   "sl": 60.56569194512751,
+   "sl": 60.795691945127516,
    "sl_initial": 57.155691945127515,
    "tp1": 60.491462082308736,
    "tp2": 61.15861610974498,
@@ -71,15 +71,15 @@
    "risk_usd": 11.73,
    "notional": 484.58,
    "entry_ts": 1796540489,
-   "checked": 1796560857,
+   "checked": 1796561466,
    "reason": "„Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Tr“; sentiment SOL −0,09 (22 zpráv za 24 h); trend: cena 58,49 $ nad 50h průměrem 56,94 $; RSI 14: 59",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 8.29,
-   "unrealized": 21.27,
-   "last_price": 61.74,
+   "unrealized": 20.03,
+   "last_price": 61.44,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -109,14 +109,14 @@
    "base_risk_usd": 11.73,
    "orig": "papir_graf:33",
    "tp1_ts": 1796559540,
-   "trail_best": 61.9
+   "trail_best": 62.13
   },
   {
    "id": 57,
    "coin": "XRP",
    "direction": "long",
    "entry": 0.749985,
-   "sl": 0.7658727325559941,
+   "sl": 0.7687727325559941,
    "sl_initial": 0.7361577325559941,
    "tp1": 0.7707259011660088,
    "tp2": 0.7776395348880116,
@@ -126,15 +126,15 @@
    "risk_usd": 10.54,
    "notional": 531.68,
    "entry_ts": 1796556056,
-   "checked": 1796560857,
+   "checked": 1796561466,
    "reason": "„Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato“; sentiment XRP −0,05 (21 zpráv za 24 h); trend: cena 0,7500 $ nad 50h průměrem 0,7358 $; RSI 14: 60",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.35,
-   "unrealized": 16.65,
-   "last_price": 0.7778,
+   "unrealized": 16.36,
+   "last_price": 0.777,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -168,7 +168,7 @@
    "base_risk_usd": 21.08,
    "orig": "papir:31",
    "tp1_ts": 1796560380,
-   "trail_best": 0.7797
+   "trail_best": 0.7826
   }
  ],
  "closed": [
@@ -4028,14 +4028,14 @@
   ],
   [
    1796559656,
-   2494.57
+   2492.91
   ]
  ],
  "next_id": 58,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796560857,
-  2494.57
+  1796561466,
+  2492.91
  ]
 }
