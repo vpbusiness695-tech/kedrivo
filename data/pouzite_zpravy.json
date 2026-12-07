@@ -241,14 +241,5 @@
    "trade_id": 36
   }
  ],
- "moje": [
-  {
-   "key": "trader who nailed 2018 bitcoin crash admits his model is broken",
-   "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796073071,
-   "trade_id": 5
-  }
- ]
+ "moje": []
 }
