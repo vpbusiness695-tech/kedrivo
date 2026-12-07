@@ -1,46 +1,5 @@
 {
  "articles": {
-  "f7414cd69bf634e5": {
-   "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dZUHVWaXJEbDNWcVltTzVBMFRRX2ZBVHpIR2pCS3NqRmlVdHY0SkpvMW9OaDZSR3p6c0cyY01WODl6cWNCVmFqU3BfNEYtcThkU1BMeUxVTlpfeDlZeXZRekxxd29VMFBHQVZ1UTlncVN6WFlHcDNjeThNV3laRTJJOEh3QVJqZG5r?oc=5",
-   "summary": "Solana crash: Solana price falls below $60 CryptoTicker.io",
-   "published": 1796439651,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796440252,
-   "id": "f7414cd69bf634e5",
-   "score": -0.978,
-   "words": [
-    "crash",
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "517b6587d84e394e": {
-   "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision - The South Shore Press",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc3pMMWMtcERyYUt0enFRQTNVUW1xcnNkeVo1bGRJUUE5YzVVOVIybG9wdDdMSWJ3WHlta3BjTDRXWEpEbHpHMFU2Z0tkN2dmX1VUc29jbzFod1RRSE9jd3JwX1JGNFNfVWJMRUZPbVphU0ZfbVVSVTlGS25iTFJxOGgyLWhPcGhyY0FCcmNsaVhLNHVNMm4yOHNKTktfb0F2blp6RFhn?oc=5",
-   "summary": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision The South Shore Press",
-   "published": 1796439475,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796440252,
-   "id": "517b6587d84e394e",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fad7e07534a70116": {
    "title": "OKX Offers $10 Million or More for Proposed Quantum Fund",
    "link": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
@@ -178,27 +137,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "e49c2887f3ec20a5": {
-   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - NBC 5 Dallas-Fort Worth",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEJGV3dmZkhDSUtWV3k3X2JDUUttWkFLbzYxS1c2NzNfRUdaQjR2d0NCMGI2QmI5Yjl4Z2hpbkhOejNJYXJKWlUzUmkwWlJhNlRjaGk1SlN6TExLaUhiVFFwaldYckgxUTRsNXZzU0N2NUxmUld2WGM3ODRGZWc3VmU2UzhxOXhRQURGZXY1Zk9QbEM5Tks2ZDRuUzBnWU9JUGVmalhvU2NINzU5U1HSAbYBQVVfeXFMT1o3YzU2Yi1uaFh6cTN4WnJOTG5ueTRfVldJdVVDR3RGUk5yOVNjTWZrSnZiX0VfTUJLTndFLWtUNzNvb1NDVGRTWmw3ZDBfTDk2QWZTVjF2bEF1T3JIcGVzcGhEZDVqbXdkY1pMRDRjS3F6YnlwQmNzTk5XLVNGUTlERlUtbG1BbjNOU0tYYTUyTHNFX1pTVURNM0E3Wmg2eWlXOWM0YkF6N0hFWnlTTWJCNGJjbnc?oc=5",
-   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply NBC 5 Dallas-Fort Worth",
-   "published": 1796439071,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796443286,
-   "id": "e49c2887f3ec20a5",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "56ae83a7223b97da": {
    "title": "Gold gains as traders mull Fed rate path after weak jobs data - The Business Times",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnk2NlJwMG5DYzhHb0JhQk9EY2NqRXgyZENCMDluOFZ0UlBPTnlkVGYzODBzLXVQekpSQWxHRE1fMlZhVVpabWxBc1QwYzFnRWlJVkRqYUdhQmI1TEZKRjViVnJ4a1psREpQcEJuSHM1bE1sQmZRdldoMEJKeWg1WDhHM0lfVjBsaG1DenRrMjlrcVUwZkxFY25jS2xDQXNjR3p4cTFTNXc?oc=5",
@@ -255,26 +193,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1972dfb5a6b9bd27": {
-   "title": "Apertum Blockchain Gains Momentum as $APTM Surges Over 10% Amid Market Volatility - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjJtbmF1alY1NnljTDNFaG4tX2R5QU8tWmx0M1VSTkVfYW5Gc2NKdnRpNEpCRTBYbGszUTFuWWRkVXJJdUltNTlUcmlBUEs4SGFXR3V1Qk5FUWowbnRoNWNac1MxbGtjc1poSEg0OFRjNDhxM2lXUTY4MHVBWk1jWFVOVXJwUVNtZExfOUJ5OURWai01THlsTzFkdjc0MlZETVQ4Z2FSdkJrWEhnQU4tVnZYTkVyZ9IBtgFBVV95cUxOSjJtbmF1alY1NnljTDNFaG4tX2R5QU8tWmx0M1VSTkVfYW5Gc2NKdnRpNEpCRTBYbGszUTFuWWRkVXJJdUltNTlUcmlBUEs4SGFXR3V1Qk5FUWowbnRoNWNac1MxbGtjc1poSEg0OFRjNDhxM2lXUTY4MHVBWk1jWFVOVXJwUVNtZExfOUJ5OURWai01THlsTzFkdjc0MlZETVQ4Z2FSdkJrWEhnQU4tVnZYTkVyZw?oc=5",
-   "summary": "Apertum Blockchain Gains Momentum as $APTM Surges Over 10% Amid Market Volatility Coinpedia",
-   "published": 1796439248,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796443856,
-   "id": "1972dfb5a6b9bd27",
-   "score": 0.947,
-   "words": [
-    "gains",
-    "surges"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3125,25 +3043,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "c41261f7f40fdd06": {
-   "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision - The South Shore Press",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU1uTnR5UE4yc2VEQ3ozRVNVclVtaUNOcmdkRFlXMDAwUkJDZEQ2elFmUzNDTmJDY0tuZlppaGt3T1hlcVFUcDlRODgzOGYybGRwVGVoMjNtaFlRdUFUNGRkOFdrSEtuMmZwQmxFckhzTmw5NEFnZnlFZ2J2SWxIZENlV0xQNkJZUnpXYWZudU9HcTB3S0NhY0ZWWGVwYTZ4NUJmNm5mMGs1LXc?oc=5",
-   "summary": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision The South Shore Press",
-   "published": 1796439475,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796463657,
-   "id": "c41261f7f40fdd06",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "38e9e8c73f68a188": {
    "title": "Binance co-CEO Teng: Quantum computers not a threat to Bitcoin, Ethereum - Crypto Briefing",
@@ -13180,27 +13079,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ffa33e84cd835b49": {
-   "title": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmtLd1RTQzg3b3FVWmx2a2FhQUlnNXZKa2dQRy02M0VsaFNzaWJlbG54WThQWHItSzdyVFRxZkdyTHloOER2VFdGYXRmNnZZUXdtblRLRDN2Wnl1VVlPS09qYjBRZldkc2NwZ3c5WWZiMUV3WWU3bzVJU3RXUlc0LVU0U19NRUxSRFNMdGFTU1dabHBncTBEdGp3?oc=5",
-   "summary": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears Bitcoin News",
-   "published": 1796439319,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796503858,
-   "id": "ffa33e84cd835b49",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e6e9a516361b1fb": {
    "title": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUms1dUkxUEVEU3l3ZDdLTmVPZWZzRkZJd3VrRkRwaEsydk53aTljODFyb1ZwQmRjY0FvYVpkek8zWENQTXF6NXMteEtPX0ExQ1V3VjBudmd2MGJoRmRIdVc0bDdpSG1CZXJybmNqNVE3LXR6c2p4WmNWY3c5Tnc5dGNDdlNNa29DdTlweGZkZnRMLUlwdmJlbVJLVVNCU1c0dEEwcWpyNnRUczMxM19sLTYwdzU?oc=5",
@@ -16179,25 +16057,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0af5b5dbffadf80f": {
-   "title": "US loses jobs in November, missing expectations ahead of Fed meeting - myRepublica",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2YyZDlLYXBleHZaUmI5WlpHemFaRWg4UXhDZ2Q4UHdfUHJZSnNmMzRTVXBCc1VZYTd5cGc5ck9CMFRZdkg2SGtCU012T2x2Yk84TFF4eDIzQk1mZnhSXzZDSUhKVHRSZ2JoUDZWMkphM3JQVmdMd2xDdUdvN05ZeGhEOEJZdnhBZ1ZPdUh5QkN3UTdLbEJ4NTNmZkxMSFpTZm5hckFrd1Zyd3BBQ0FvZHdMN1lQdDRLSEt4emx0MA?oc=5",
-   "summary": "US loses jobs in November, missing expectations ahead of Fed meeting myRepublica",
-   "published": 1796439620,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796516451,
-   "id": "0af5b5dbffadf80f",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "baec65b397c332f1": {
    "title": "OKX News: OKX Pledges $10M to Protect Crypto Against Quantum Threats - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTZ4RDdKNmRzV3pUek5kYlZGQWcxY2kxWFdOMndMc1YyRWFzY0tCWGZlSkZGUTY1YnRoSTRfZ3RpSHNfcllacC1aakhYaEM4NEczTldHbVg1YW5QaFQyc2xTYmpxTDlRSEJKTk1xSW50UUhrNHFKU2pzVFRxbXNHNDZZeVRPNloyTXEzUE1DRV9JXzY3ZHFLVEtEUHpWS3hMVDI1eXFvQQ?oc=5",
@@ -18137,7 +17996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "a5bb18c852387444": {
    "title": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All - Cryptonews.net",
@@ -19059,7 +18918,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d7b10039f84523e8": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
@@ -20908,7 +20767,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6dea1076426973d0": {
    "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
@@ -21407,7 +21266,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9c55a003d9254084": {
    "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
@@ -21995,7 +21854,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "734433ad4839fc0a": {
    "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
@@ -23267,7 +23126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6189ce1d2eb09513": {
    "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
@@ -26985,7 +26844,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "acfe53a1bfb4a88d": {
    "title": "Dogecoin price on Dec 6, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -27117,7 +26976,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "5f5d1efc032d5ac2": {
    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
@@ -28676,7 +28535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "363ac0eb0e8665f9": {
    "title": "US Fed interest rate decision oil trading activity of foreign investors to drive markets Analysts - The Week",
@@ -32532,7 +32391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -34317,7 +34176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "10f1314b95fd43f7": {
    "title": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF. - The Globe and Mail",
@@ -34444,7 +34303,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -35357,7 +35216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "acd6f9fa15efe07e": {
    "title": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank",
@@ -35877,7 +35736,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f423a1304bab4111": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Howl.Link",
@@ -36963,7 +36822,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "6ead338451474891": {
    "title": "Bitcoin and Altcoins: Market Overview (December 6, 2026) - Koin Bülteni",
@@ -37187,7 +37046,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -37241,7 +37100,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3fe3939c42cfad17": {
    "title": "Crypto prices: Bitcoin, Ethereum, Solana and 32 more - Quantisnow",
@@ -37520,7 +37379,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "7621cdc51b6524f1": {
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
@@ -40443,7 +40302,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "467e40ca7a38b447": {
    "title": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin - CryptoTicker.io",
@@ -41511,7 +41370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "52e9f6e10d6b487b": {
    "title": "Dogecoin led five tracked perpetual-futures mar... - Pluang",
@@ -43110,7 +42969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9cf2d504dd0f18d4": {
    "title": "Gold falls to near $3,750 as traders reassess Fed rate outlook - FXStreet",
@@ -43414,7 +43273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c153d06c0b6b8bc7": {
    "title": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed - Howl.Link",
@@ -43818,7 +43677,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 6
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -43838,6 +43697,246 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "2ed846feccd04e56": {
+   "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkZBUk1sT3RnU2s5UTlQS01BNDZoYTRYaWR2TUFhOUFPM0VuaW9hTHVrU0daVUQ1OEM2T0FHdnBCMEFQYWRTcHA0LW5UYVc0MzhnTWpCRjREWmlpVDhaZWlZSTE2M2w1TDF4YjN2bjFPZmNrN2lqNGlyZDByS1FEY25tOHZYN2RNYzQwaF9FY0hnWnlRdzNPVjVyc3ltMWlO?oc=5",
+   "summary": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip Yahoo Finance",
+   "published": 1796610960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "2ed846feccd04e56",
+   "score": 0.482,
+   "words": [
+    "rally",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43ea444a7a7a3f52": {
+   "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1pPdzdXbHhlaWhiYzgzanA2Z1NkdEd4ek05eXVYb3RDcDVCMnJqNHRzM19BaExFZmFLS3ZBQkxKQXhETmVwOFF2N3NKb3hRV2RKOWFiZnJCSUI5UmlTZDFiMDdqQ2w4QVNNX2tieEFVTHU5QmlDaUN5RkgzczZOQ2l6ZWJaNmM3VXRsMkdERGI1dkVLNHQ4SndyeWJCaTQ5RmRic0dRVQ?oc=5",
+   "summary": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers Moomoo",
+   "published": 1796612436,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "43ea444a7a7a3f52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ca9b62b0395f5dd": {
+   "title": "Bitcoin security fears spur push for cryptographic overhaul (BTC-USD:Cryptocurrency) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEh4ZmlQcUlXMVREekRXU1lPX0tzUm1UdWxDRVlISHdZYTI0NjhsQWdIZUhKSTZyNC1DRnAxUHFyV0xGSjZXV1F6RzF2Y2FCcVhFTGZ4S0QteXc3b0M3aFB0NGlDdHcwbnNPN0F5Z2F3S0xVWkE5YnRBLTRkd21vcDF6cFBwSHU5NndsLTJKTm5NMlpONmRwbXRBU3M4QQ?oc=5",
+   "summary": "Bitcoin security fears spur push for cryptographic overhaul (BTC-USD:Cryptocurrency) Seeking Alpha",
+   "published": 1796610694,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "3ca9b62b0395f5dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a685b81afc1a9e57": {
+   "title": "Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaWjNpVWcxZXk3ci1uY2V3aVBLaGVEeGg4QzVyc2NRLWtQMW9nZVJuenNTOTR2Wm5wckdRUUkxWUFialk3dVM4ZC1GSm5kWGd5Q1YyVWhhUWlzdw?oc=5",
+   "summary": "Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue Cryptonews.net",
+   "published": 1796612068,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "a685b81afc1a9e57",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "acddd9f2808c6ae1": {
+   "title": "Forward Industries Chairman Kyle Samani Estimated to Have Sold $53.1 Million of Solana in 10 Days - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIQXNMNDFiVWxnXzRQLWt4S0swSEpyLXl5UnJPZE1jQUVYN0hCS0dqcGExbEV5cnN4S1lzU2liTDZyVzdOVlNaQ3VSb095bUlob0ZXLQ?oc=5",
+   "summary": "Forward Industries Chairman Kyle Samani Estimated to Have Sold $53.1 Million of Solana in 10 Days bloomingbit",
+   "published": 1796611730,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "acddd9f2808c6ae1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6143fcecc0715d8": {
+   "title": "Bank of America patent mentions XRP Ledger, uses NFT for identity verification - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVN0QnpzTDk1NlkzN3FrcFR0dlBzZmFBcUxDcDdRMC1nNDA2LTloZjBPcTNqWHJDWnRma2xSOHVHd1NsSGtpcU0tMGp0WVJIUFNvcFN2M1k1Q0xwVDM0MmhDZzFENmdMZXdOb0FDRUVaejE1T0w3Vnc1OUhQNVU0bWp2X2swTmR6Tm1pRS0yVWdDU3Ezd1VHcEdXc1VPYXMzemYzZ1NTNV9YTE9iU01ObHlZeHZUNzRQYTNmTlA2Xzk?oc=5",
+   "summary": "Bank of America patent mentions XRP Ledger, uses NFT for identity verification 디지털투데이",
+   "published": 1796610710,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "c6143fcecc0715d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a5dfd008eaf80257": {
+   "title": "Exxon Mobil Tokenized Stock (Robinhood) Price (XOM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PTEM4c3Uzc1dfXzlqbFl2ZXBFMkd2YXI3aG8zOExBaXVPd1RhenkxaGtfNFA5SFpabUVmbW1GRzhCVGE4a1B3clFYRWZHMk1WdldfMUpyQjNQSXdOcTk2RDhsUFp0TURHV2E0NXpVRUF2eXktbndWNFJR?oc=5",
+   "summary": "Exxon Mobil Tokenized Stock (Robinhood) Price (XOM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796539200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "a5dfd008eaf80257",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b1a7855f03eef5c7": {
+   "title": "Concrete Price (CT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XaGNhNERzU2Q2bmlZTkRJRDJwYTJKeUFpaURSYzBma1BMTVFOVW5vR0x1ejF0NFZGbVVhZWF6ZVVtVlRnd3Vnb0hzUTJ3V2FjTklF?oc=5",
+   "summary": "Concrete Price (CT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796544600,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "b1a7855f03eef5c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "b52b743da823a1db": {
+   "title": "A -19.79% Weekly Return Contrasts With LTC's +7.56% Day in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIR0R2bUwzaHB0UmwwOEJ1NkZJNkFIbDZHRFJBeEZxNGtJVEcxTGpvQlo4Qk0wVTgxNXFrTFVrcUtXY0t4emhTNEVySmhqajlValp2VEJ5aUh2OXJlSzNzX0E0UmwzY0dMVU5NYVQzbkY?oc=5",
+   "summary": "A -19.79% Weekly Return Contrasts With LTC's +7.56% Day in CMC Data CoinMarketCap",
+   "published": 1796608980,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796612487,
+   "id": "b52b743da823a1db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "72be3b4e245e4450": {
+   "title": "Does AI dream of dismantling the crypto industry? - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaV9SNmU3bUd2UUFGaXZtcHVKa2hCejMwY0ZZR3k1QUhDSlYyVl9xZ2tWaTd5eXBwbGlrdWRHblp5b25xQ00wblhJTjhNV2ZURHVDelBUMVdUc3hfNk9FRWVnRUFfSFoxV1RldVJ5eHZDaFNxZmtjbVVwZl9Pa3Y1NFVGQURCNUZWTU1GZzhtUnRMRUdVOVhDdDdOZmx6cHVadnVMTzJTWmVEVXYw?oc=5",
+   "summary": "Does AI dream of dismantling the crypto industry? Observatorio Blockchain",
+   "published": 1796552975,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796612487,
+   "id": "72be3b4e245e4450",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e271eb42000edb6a": {
+   "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTFXa3JWbWY0cG53cjMzRThucm9PUnl0ZEpnMndncktqMnd1czVsWFpabDlXZTJXVVRsSUwwZ3ZVU2kwcGd2NEZBdnM0a1o4N3UxVS1vZTVGMHF2a1RaOUtaZlMtaWxXN0VvaGZMVlFjOWdHdnJESjRNaEpCREliYm94bWJKaGJVUVlHN0Rvazd6eUdmem00YWpVcHlOdVRBX3BsZGd0bEtsYUNHcjlxQnBCTHZmSlNfSzhzaXhlNHg3U05CTHZhbF9lbw?oc=5",
+   "summary": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing Fortune",
+   "published": 1796611980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796612487,
+   "id": "e271eb42000edb6a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9decf85d06c76b38": {
+   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFVWno1dUVHUnk5aTdiUDR4eHRwWDZ2dUhfZTFRTVVDZEg5czd0RzEzVVJnZ0Uxa0NKUkVaUFNZYkZCUUJ5Y1Y3VmwtZ091cFdDNXQyYV9PXzZqM1FUSFpPYXZUQXh3cXkxaWFmT0I4UTBOM1AydjZGUURWQUN1cHRHNnY?oc=5",
+   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Benzinga",
+   "published": 1796612032,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796612487,
+   "id": "9decf85d06c76b38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e98553e30b9c2842": {
+   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORTVjT19tTF94aWNCU3hkUWQ2WjdmSGZaUHVmclhuNDZnMTRrRlk2VWRDUlBQVmdWUXdRSlZ0RHdqaWI4dUlpVWt3LTdCY1d4aWtHSWhBcnF0MS1RRWN2bnllR29BbUtraVRfWXpQMjRLUnVBZWlsTnNwcDFyUTIzQzd3LXRJblhFYjRpd3BONHNNa0hLN3lCMG85WGJ5eVBzeTc2WnVlaWxVaHhUVmdPa21OdmFiMGlvSVViYU5tZDZXVUd1YllVajM5cEpaeHlILS1HMQ?oc=5",
+   "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? The Motley Fool",
+   "published": 1796579462,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796612487,
+   "id": "e98553e30b9c2842",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
