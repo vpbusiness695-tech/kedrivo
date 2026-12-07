@@ -1,39 +1,5 @@
 {
  "articles": {
-  "1c4221bedead5144": {
-   "title": "OpenAI Research Chief Says It Has Not Proved P=BQP",
-   "link": "https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp",
-   "summary": "Mark Chen said the rumor should not distract from US guidance to move critical systems to quantum-resistant cryptography first.",
-   "published": 1796445811,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796446251,
-   "id": "1c4221bedead5144",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a31b6728bb09524": {
-   "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
-   "link": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
-   "summary": "An Ohio trial traced one stage 1 diagnosis from an AI flag through a specialist’s review and follow-up imaging. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796446214,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796446883,
-   "id": "9a31b6728bb09524",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PRjljaEVaOGw5V0JGcXBfUFFSWXVySjBsbnIxeDdnbnRCQ3dLRGJhX3YtUDNvLWhZa3pJaU56ZzVyMTRlTWJockJFMjJwSXBBSjVUajA5MEFkbkU?oc=5",
@@ -20891,7 +20857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "734433ad4839fc0a": {
    "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
@@ -26013,7 +25979,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5f5d1efc032d5ac2": {
    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
@@ -27800,7 +27766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -28323,7 +28289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5477fcdba546ee59": {
    "title": "Kevin Warsh Confirmed as Fed Chair With Crypto Holdings on Record - CoinMarketCap",
@@ -28902,7 +28868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "21f5868cb90590e2": {
    "title": "ETH price range on Dec 6, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -36011,7 +35977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0d2b528c676abc8f": {
    "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
@@ -36066,7 +36032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1e74f22c0f6a11d2": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36340,7 +36306,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "26d382e3f18fae41": {
    "title": "Ethereum Foundation Urges Tornado Cash Withdrawals as Cryptographic Flaw Threatens $444 Million - FinanceFeeds",
@@ -37750,7 +37716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "038edb3821cb9a6f": {
    "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 - Bleap",
@@ -37911,7 +37877,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1c256cbdb10958e2": {
    "title": "Convert 50 EUR (EUR) to SOL (Solana) - Bybit",
@@ -38289,7 +38255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ad5eeed544e1090e": {
    "title": "Dawg Coin Price Today | Live DAWG Price, Chart & Market Data - Binance",
@@ -40142,7 +40108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c6ab34758a235415": {
    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says - TradingView",
@@ -41662,7 +41628,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3d4f9c6c8887c640": {
    "title": "Solana fell 11.60% in 24 hours to $55.69, with $590,000 in long positions liquidated in one hour. - Pluang",
@@ -41853,7 +41819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2d0e1ab4197f7db0": {
    "title": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place - Benzinga",
@@ -42044,7 +42010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "035aa80f8ae67ccf": {
    "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
@@ -42956,7 +42922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e98553e30b9c2842": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
@@ -42997,7 +42963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3352c2031c927052": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - The Lufkin Daily News",
@@ -43016,7 +42982,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b6ccd57c69da56f5": {
    "title": "Bitcoin Jumps 6% to Reclaim $46,000 as Quantum Fears Fade and Dip Buyers Return - BigGo Finance",
@@ -43185,7 +43151,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "de0da2f27760d2db": {
    "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
@@ -43226,7 +43192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aa00dd1c3e509e33": {
    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing",
@@ -44350,7 +44316,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "86dc66972649a70b": {
    "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
@@ -44639,7 +44605,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7da2af7bd1757731": {
    "title": "Stader Price, SD Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
@@ -44656,7 +44622,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "af643fb59dd0b629": {
    "title": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44808,6 +44774,324 @@
    "crypto": false,
    "big": true,
    "cluster_size": 7
+  },
+  "ef7c9ca740b4fdd3": {
+   "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUZIVGxEbkEzem9rMUpMX3NmSEtwTWZFQTA4YWF1SjZtT0V3TUtTU2lnYVNqRDgwMW9xVEpwc1k2YUJ6ZU9sLWlCcDRQbkNWX0k3TmozSkhkeWUzbmRsbHpmc2w2VVg0aTJrVTNUMW4xX21LYndPd1VVX2FOSUprTVpjMDZzY0JkcTJyUTVpQjhYbFpNc25GeXZnOU42VmFMZTc3emVFWlpNTnlfWTlrZHpPSkFFbWlnOTRQZzFrNm9IeHM5?oc=5",
+   "summary": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings CoinDesk",
+   "published": 1796618340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "ef7c9ca740b4fdd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ded8df1178674062": {
+   "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSnUzdXJmQjNvTkV0VjBSRFIzbm1jX3lZMGp1R0ZpQ3dQZ2RmMmFpQ0cxcGVSZXVsWFExbGdVZzJPN1g1RG8tSEgyT0lFb0xsaXY1bUllQkZMelRodW9NVG5IRVlpSHc3NU45ZllGMGZGaEZmaUoyUzlZMkpvekg2U3otRnVvZGFtLTQ1eHBxUXlwekw3dFpZdnVCZkgtYW1aWnRMTWx3WWhEMXlkNTFQZXQyZGFNSHhIbi00ZVdEOWdWMV94VGJ6Ukx6NllmakVHM1JSZ0wwTkVKYU53Z2padHZNQTVSblhNZDYwdExuNEgtdzQyRVdvLWVYNzVJYXA3cF9PQWhJZw?oc=5",
+   "summary": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption The Lufkin Daily News",
+   "published": 1796617491,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "ded8df1178674062",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "97ea0ed6853f6d51": {
+   "title": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjRSblQwUzZEeGVPQkswUGpnTG9QbThfbUZEYmpzQjZKdHNQNEs0dXZwZFN6dTd5S0Z1dm82b0R3Ymt1MVM4UEJ4Rm9MRWRCTHdfT01Tb3pxaHJNTUROWHBpb29OLVNRRzJqRWtfbGlCczNnLTdtWWluV1F2azZZa0RmYzZrTnBTczJ6SFJYZkZueGFSMmgtRDI3YVliZGZTZHpB?oc=5",
+   "summary": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides Startup Fortune",
+   "published": 1796618362,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "97ea0ed6853f6d51",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d4ca8c4cfa6ea66": {
+   "title": "Espresso Runs Quantum-Safe Bitcoin Spend - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1dOQ1k1N2hCc041SG53RjlMb3NRU181Z0xkRHNnbXAxSGR2RmhvVGVGaXJvNDNPZGQ0bTdXOTFQakUyeDh1cHkwZ0J0UWdWeG1ybEQ1elRWWW9vaHRRNzBTTnBEaWFMbUNVWjJHTTlWbmZGLVdYYTRJUXV6OEROTlBxSVhqU0Y1OGw0OXZYY0otQQ?oc=5",
+   "summary": "Espresso Runs Quantum-Safe Bitcoin Spend Briefs Finance",
+   "published": 1796618700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "4d4ca8c4cfa6ea66",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ea35629af7b9e2a": {
+   "title": "Bitcoin's Quantum-Resistant Shift Has \"Cleared the Hard Part,\" Blockstream CEO Says; Draft Eyed for January - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5idmRLOWZyVjY2YWFHdC00cDFKc3lGNlQ1a0x1bGJueGVFWFdnNkgyUVY0WWpaR0NuVWxDWnE2dm5CaUFMalZ3T0RKenZrT3Y5aWJIMHlUYTFGVjRMMFk0WndKWEczd05hbUxRaE9ZZkRSWkJBNVE?oc=5",
+   "summary": "Bitcoin's Quantum-Resistant Shift Has \"Cleared the Hard Part,\" Blockstream CEO Says; Draft Eyed for January BigGo Finance",
+   "published": 1796615700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "2ea35629af7b9e2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6682a8d9db8c2566": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Recover As Investors Grapple ‘Extreme Fear’: Analyst Says a BTC Retest o - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMTctSExzTi1pQmNEXzlndldLZEkweWZKc0JaWFRVeENYdk9EN1RkRDlIZ1QzX0JVeWY4d2doamxybWFFM0JSRFlnUGhRSXFOdHd3aTNnSGkwNUN2M2ZXaXA5UlRnUE9oSURTZTQ5LVc0Y19IOUJSdHhFTjhPTkZxVkF6bGdNQW8wY3ZHUUowZmktRzBFOWhBUGVHS0xETGlnNGV3RzE3YUtKcXZkc1ZhX3hNN04wbDE4MjM2cElJb2ktYlI4LWM0czZxT29NRy1DSkwtWi1JYUhRcW5ZdjRJLU5xbUJYcGxjSnJERGt2T1dfZw?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Recover As Investors Grapple ‘Extreme Fear’: Analyst Says a BTC Retest o Benzinga",
+   "published": 1796612340,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "6682a8d9db8c2566",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4262db3bb7c41ba2": {
+   "title": "Ethereum price rebounds to $1,440 after the sell-off, ether holds up better than Bitcoin - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHgydWxXV2s2b2swT05HMXBtTHBTTVktaDFqZ3FfUmg3NHdKX3JiNFpsN2hMVU9lQnB1MmxuY2pwUzZIdlkzWUtFRDhVTnREZXlKcjVjNVdXVTlNNmFheW81a1BDMktOLWFENWR6Q1l1MnJsbmpUX0hWZC12NUxPSVhR?oc=5",
+   "summary": "Ethereum price rebounds to $1,440 after the sell-off, ether holds up better than Bitcoin CryptoTicker.io",
+   "published": 1796584437,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "4262db3bb7c41ba2",
+   "score": -0.149,
+   "words": [
+    "rebounds",
+    "sell-off",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab08bb516b83e383": {
+   "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
+   "summary": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe Cryptonews.net",
+   "published": 1796618653,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "ab08bb516b83e383",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f2066c81c49cfaa6": {
+   "title": "Tornado Cash at Risk: Ethereum Foundation Calls BN254 Insecure, Urges User Withdrawals - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQlJNdEVpMFYyNHViNWVDMDdmSlNQdFhkVGExRl9GRjUweXIxX0RWVy1hcmpWeno5WWwzektYRUxOZ01JQlJKY0NsRzJCTG12NkRFTzZRbEVpdlNTak8zNXA4UDJZMy1SY09wandzOHpRbkZFRkhYUHFHYmpVcXI0amRyV1JoajZ3aXJpM0tiblZWd1hqc3F3U21YWkJabTNwY2h3eTdtOFVtbHpnRU5saFI3blk5aWMzRC1FNU5LQ18?oc=5",
+   "summary": "Tornado Cash at Risk: Ethereum Foundation Calls BN254 Insecure, Urges User Withdrawals The Crypto Times",
+   "published": 1796573057,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "f2066c81c49cfaa6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ba4b9a5d0039fd41": {
+   "title": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSElrT05RLTJMOVhxWF9Lc1FZajZnV2xDZlhXM213Y0ZLaXNCR0JyV3BndzhTcUxudldqM0M5T1pDajV2VFh4a2FJcm9oNlhWUXRlaVBFemh2NHQ1d0dheXpKLUpNVG9SUzZCT1JtZ1V2YkxrVXZiQ1dLY0Jwa1hyem95V3RPbnlwOGsxUHJqbzJzVDJWQ1hzajZEQm16WTNJVk5jNHJB?oc=5",
+   "summary": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail Yahoo Finance",
+   "published": 1796617140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "ba4b9a5d0039fd41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6685f2707ac4f2a8": {
+   "title": "Binance Announces Major Developments: Multimillion-Dollar Investment, Wallet Migration, and New Trading Decisions - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yUkFSMVl3RnU3dGtmczFYeTBHbDhtUVFhX0plQWJsZ0FGcTZucHVTRzVoQUNoeThkak5aLWVrZlZKSXZIRFhpV1EzTEFtMHFaYXN6bmN2UmpiS0VnY1lBY1lNZnBSQmlsbHFRZUJjbGZnQ3N3TFA2WVFfWllnYlU?oc=5",
+   "summary": "Binance Announces Major Developments: Multimillion-Dollar Investment, Wallet Migration, and New Trading Decisions Kriptofoni",
+   "published": 1796618100,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "6685f2707ac4f2a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed1f597101918bbf": {
+   "title": "Bitcoin Rebounds 8% After Slump Below $42,000 — NSA Quantum-Security Warning Triggers a Crisis of 'Technical Trust' - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzVUtlci1WYk93WlIzbmlwMFpZYVNxOE5YOV80ZXRCMGlndWxFWDl0UVJYLXpLTmtVSzRqeWJ2c0luUDI1VDBncDBvVWZoLVJSS3dKa2dPNlNqUDQxRnBQbTU4aW9hUGZhZHI5UU9xQTEtTU1YMUE?oc=5",
+   "summary": "Bitcoin Rebounds 8% After Slump Below $42,000 — NSA Quantum-Security Warning Triggers a Crisis of 'Technical Trust' BigGo Finance",
+   "published": 1796603100,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "ed1f597101918bbf",
+   "score": -0.635,
+   "words": [
+    "rebounds",
+    "slump",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f523a8a23ada47c": {
+   "title": "Ethereum Foundation Warns Tornado Cash Users to Withdraw Funds - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGlwRVNXdTZwRGtZUEF6bEgtSFliaTdWbW1uQjBBb1V3VFVJbkFRTUMwaDMyNjVycG1TcFZCY1hPRldxcDFFcnhMNXY1dndLVkVkT2RGXzhXaGJCUmFaZHZSSDU1eHpLbFVRWnFlLWJpbEs1UHc3UVhyRTBNX1NSQXFrX1pRR09RS21wX1RsRUkySGptMWEwaXoxcHVVdWY4a21V?oc=5",
+   "summary": "Ethereum Foundation Warns Tornado Cash Users to Withdraw Funds Koin Bülteni",
+   "published": 1796578348,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796619069,
+   "id": "1f523a8a23ada47c",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "08c8a41739996e42": {
+   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5",
+   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips Yahoo Finance",
+   "published": 1796611980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796619069,
+   "id": "08c8a41739996e42",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2966b27184681572": {
+   "title": "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3hIdWI1WGxFT2VzZ2x5dDYyRlJsZUZ2UjIwM3M5dEk2TF8xdnBFRGREeXpxNmtyYm81VUd2SDBHZEdvbEpoRmlEakU2RWdzMVJzRDFfcldJa25McTBSQlQ0NjRBcUJLdTJKMkl3NW5lbkJMcXFlazEtWHhoT3RiWkltNE15NHlNZ1NmZ0g2cnFiRDZkXzVTZWZuY0xmWm1acUdSVlBXZS03RmVWUUpLTVNuWQ?oc=5",
+   "summary": "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments marketscreener.com",
+   "published": 1796618183,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796619069,
+   "id": "2966b27184681572",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76b7f354b85460b2": {
+   "title": "Fed, Bank of Canada to kick off year-end round of rate hikes - Canadian Mortgage Trends",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdE1nY2tLbTdrTEpSYl9SU3pmb1U3RUlXbUxIOUpMeVk5SHNMN3c1bXFvSDFEU0xaWllRaEJjR3BzX0RRazhPMTdhc3diT2EyY2hMbmxtTTJTYTBnTHFWUmFwVXp6bGlreU5aNnNLeGVTdms4ZHN4d0hyYks0V1Z0XzJFMjZhN3VZdVdTSHBXX01wbjVSRnA0NWlQZE5Od1kxQjRiOHpUT3M5Qkk?oc=5",
+   "summary": "Fed, Bank of Canada to kick off year-end round of rate hikes Canadian Mortgage Trends",
+   "published": 1796613669,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796619069,
+   "id": "76b7f354b85460b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
