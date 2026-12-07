@@ -1,121 +1,5 @@
 {
  "articles": {
-  "67d58af290fd8a65": {
-   "title": "Ether Hits Lowest Coinbase Price Since January 2023",
-   "link": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023",
-   "summary": "Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also fell below its Friday low on the exchange.",
-   "published": 1796477276,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796477475,
-   "id": "67d58af290fd8a65",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc3b3c4cd4653255": {
-   "title": "Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024",
-   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024",
-   "summary": "Saturday’s drop undercut Friday’s $41,679 low on Coinbase. Bitstamp also recorded a trade below $41,000 in the same minute.",
-   "published": 1796477006,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796477475,
-   "id": "cc3b3c4cd4653255",
-   "score": -0.537,
-   "words": [
-    "drop",
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1041d20fda1c31e2": {
-   "title": "Bitcoin down 13.8% at $41,399 - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZG5HWjdacGVqNWVPVG81VGsxVnpFWWtJNWIzVno5WFBscGczb0V5anFXeTY4NloyM1NpX0JtY0ViU3pveFhCX2hMZzJ2Zjd5Mk9FSkZ1Wi1fMXM2VkdKUkgta1h0QQ?oc=5",
-   "summary": "Bitcoin down 13.8% at $41,399 The Mighty 790 KFGO",
-   "published": 1796477378,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796477475,
-   "id": "1041d20fda1c31e2",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d365d5dcd555739": {
-   "title": "BlackRock's First Blockchain Report Ranks 7 Networks, and the Leader Isn't the Cheapest - Memeburn",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZlYxR2dHd1RPcUtaem5nTmFTaEpfWF9MRXppbE1jWm1KVGlPN2l6c05WX05udURmYUlWMFR5YjZvTk5lWVQzc3Z1aWdCQjFQMzBmRHFQbnNYbmVqMXVkM2pFNTVUR0Q5Y1hGTHlrQTA3RGo1T2tXMzVCMFhSZw?oc=5",
-   "summary": "BlackRock's First Blockchain Report Ranks 7 Networks, and the Leader Isn't the Cheapest Memeburn",
-   "published": 1796476940,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796477475,
-   "id": "7d365d5dcd555739",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26d1f1b1cef8d402": {
-   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-   "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-   "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-   "published": 1796477460,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796478059,
-   "id": "26d1f1b1cef8d402",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71e595fa50e01336": {
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-   "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-   "published": 1796477400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796478059,
-   "id": "71e595fa50e01336",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3dcc0fdeecab1eab": {
    "title": "Watch Bitcoin’s Security Faces a Test From New Technology - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFlLb0cwc0hGU1dZWVlqOGZjSkpvUXZTWnB0UnpUTk1GLUJ5VWstUThJNWRiSGJ3MEFYcU05QWhibGRwcnhMaEtIYUZlc1cxS0pBbXktSzJLMnlQR2c1dUdOUWJPMWh5SUpoNnFZSVd5WHMtTllCcTZDMERBSHZoREhJZGg3U0ZhM0R0WVJNWi16UV9yVm93Q2QxQUxEY2ZMYjhBcUFsVi1FdHdZRjRZQmlHazBIbjVlQXJoNi1hQQ?oc=5",
@@ -135,28 +19,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "0dc2dbf229127d8d": {
-   "title": "Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1lxR1ZZa3ZLNlFRMXVkZGJUMWstaXA1NVhmRV9hMDRKVnlVaEpZSXpqaEN0MkpnVUF5anFLS0Vqd1JPbVp6a1N5VkhUdjR0SktrMmM2VkktbXl6a041cFNLYmpGMzUtWU05RThWdzByS3VfdHlyMGF0SGpyQmkxUm1DdE1keXRETk9BRlpVTHBEbUZmcG9hc25R?oc=5",
-   "summary": "Ethereum Crashes Below $1,300 as Investors Brace for Further Losses Coinpaper",
-   "published": 1796477448,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796478059,
-   "id": "0dc2dbf229127d8d",
-   "score": -0.975,
-   "words": [
-    "crashes",
-    "losses"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b74abddc53580489": {
    "title": "3 Reasons Why $42K May Not Be Bitcoin’s (BTC) Ultimate Bottom - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHFycEJ6bUg2bENkVEh1NVBLVTRibzJRcDBkbE40OEVXT0F6Z3ZTY2JQYlAxMWptZnRBaTlMQTR4U3VrLXpiR2RCeEpXUGc4UWs2VERENGZKbEZGN2lST2F0Z2w4RHZhamI0WDc2dHM5WFI1dktza2RMVkY0UnJmRk5fSFRCR1lMTWlHM3RSbjlaMF9na0Y3WUEyMA?oc=5",
@@ -168,27 +30,6 @@
    "id": "b74abddc53580489",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc25640126cbe8aa": {
-   "title": "Bitcoin Tumbles Below $50,000 as AI Encryption Fears Grip Crypto Markets - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5od2J0WDBGZURIWEoxaFFOOWNCMXFWNHFUN3ZGeDBMTm9tV2k5WHJvemp3cWI3eEk2eFZtVVNJZXpxdlRxZlVyQ21nTUFGUFVrT2ZlRDExN2VLM2QyajJoOVJXVi10dFhsd2NZM3JIc3lHZjdNTmc?oc=5",
-   "summary": "Bitcoin Tumbles Below $50,000 as AI Encryption Fears Grip Crypto Markets BigGo Finance",
-   "published": 1796477100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796478059,
-   "id": "cc25640126cbe8aa",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
    "coins": [
     "BTC"
    ],
@@ -237,47 +78,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "3b81af47c8fe5e49": {
-   "title": "Strategy Bitmine Paper Losses Hit Billions, Yet Saylor and Lee Hold On - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbm83Q0pxRnBIX1dHdVU4aGVCNmJqMk1NUThMNUlpWF9BbGdKUDVHbnBQZnh4aUhrZHhMNjRpQzFodUJhYjdJSG9qM1ZaZUotNnh0MUotZlEwajRvRXBwckFMWldvYUFhODVsTUhyVThQcUNzbXlBNkl6TEswWk1nMktmSVByTUtHcG9rRTdFbjZXOEk?oc=5",
-   "summary": "Strategy Bitmine Paper Losses Hit Billions, Yet Saylor and Lee Hold On CoinGabbar",
-   "published": 1796477400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796478059,
-   "id": "3b81af47c8fe5e49",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0018a0c149cb687": {
-   "title": "Chainlink Plunges 4.4% in One Hour to $6.97 as 24-Hour Loss Hits 18.23% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GQ0NnT3ZzdWo1MGw2M0ZqeGpidTRLMjRnTm5YNTRCWk1IN0FiWTRpTnVEd3lQaXFaN3JIaEtLU0lvZnpWYmJvaER6T0lvNy1Bc0FLZkl6LUowdw?oc=5",
-   "summary": "Chainlink Plunges 4.4% in One Hour to $6.97 as 24-Hour Loss Hits 18.23% www.tokenpost.com",
-   "published": 1796477417,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796478059,
-   "id": "b0018a0c149cb687",
-   "score": -0.947,
-   "words": [
-    "loss",
-    "plunges"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "a3be6ce36900abda": {
@@ -385,25 +185,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "308f37e875906c59": {
-   "title": "Don't sell your Bitcoin now, analyst says - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWE5JU0ZZQ0xmeHhaUmxqVWFkNHBFLWVPY3dndlk3QV94eXhWVVEtdVN4Y2EyNmpURWpwMHdFbE5YM2RsUUY2NkFJc251bGFjdFI4LVoydE1XV0NCSlg1QTV2U0haMTE1WUREb2ZXVXNZT2NPTTg0NHZYRFpxSWdNdEdTUzM0Ylp3R2IwSDREWmw0N1dGbnZZbjN3?oc=5",
-   "summary": "Don't sell your Bitcoin now, analyst says Yahoo Finance",
-   "published": 1796477400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796479857,
-   "id": "308f37e875906c59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93ac72ab04b9357a": {
    "title": "Strategy’s Bitcoin Paper Loss Nears $28.8 Billion - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03WHdldkpCcWZ4MUxOMFdFV3cyamNPQ3JnVldYYzV1WUZ5ZzYzTDNXbTdqOE81V2xJZVVBODRlb3ZqNkhfMGhTRWhNa3pwUzc4SUtLTg?oc=5",
@@ -424,48 +205,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "86efd2e0a7231552": {
-   "title": "Bitcoin down 13.8% at $41,399 - WTVB",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4aVoxX2hjblMwWHc5bDVYaGg1U1djVktSNWdVMXpBblY5ZTczOEE4YzZ2VlFJdWxaTXpUOEFFWkpiaDZoUDJtRFZUV0pmZjNQOEdTU0ttM3MtWHQwSF9xclUzeWg3X2xH?oc=5",
-   "summary": "Bitcoin down 13.8% at $41,399 WTVB",
-   "published": 1796477428,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796479857,
-   "id": "86efd2e0a7231552",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b0376e568d4fe0be": {
-   "title": "Bitcoin Plunges 13.8% to $41,399 – Latest Cryptocurrency Market News - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LUl1V0haUEc3Ujg0ZmdsUGozRkd5RG9wal9ZOFZFbmZDWUl1Tk1aQWs3TXdjbmdLY3QxYmM2d1dqWDJveklZQ2QxcUpOSVItbXRRNWd5OEhOdmFNYlVKanRhYlRpUmtZdzYzZjR5a3lDMEU?oc=5",
-   "summary": "Bitcoin Plunges 13.8% to $41,399 – Latest Cryptocurrency Market News Global Banking & Finance Review",
-   "published": 1796476933,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796479857,
-   "id": "b0376e568d4fe0be",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bd301fb72e8f8e15": {
    "title": "XRP price at Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -819,23 +558,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 11
-  },
-  "d57ed38854b033e6": {
-   "title": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS0pRdVQyYndjRkEyb1lIYlNiVTJZVVhjZ0YyQ0FyVDZKZWEwYV9NUENWaEF3bU9OWi1KQ21Idmt2eXVwLU4ybWlLVVpTOVdWeDJEN00tQzlGci16bGZITk9iN2pqRFNILS1XNGp1d3V6NFBHdURpR3ZDbU44ZlRNWTFxRzByZVM0Y1lMNWQtWXVGMllyeG9DRGd5WE9aLTFBUzdlLWVjTHZuY1lDVDZZNVlUaHBMSmR6MjZYdkdSSGRRRy1MbjllaXlNZzdjY09aNmZjUW8zanBMcjBuVHhPR1F6cw?oc=5",
-   "summary": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week Benzinga",
-   "published": 1796477407,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796482252,
-   "id": "d57ed38854b033e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "93694b734dc473ca": {
    "title": "Bitcoin Price Eyes $40K as Top Analyst Points to Michael Saylor’s Strategy as Key Risk - Benzinga",
@@ -1488,23 +1210,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3fda0d72b792cf6e": {
-   "title": "I’m morally opposed to Jensen Huang and Elon Musk — but I invest in their stocks because I like money. Am I a hypocrite? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQldwMFQ5RnA5ajVSWktSS2ItWmVBX3VBeEh0VEFFdkNGRTlpOVg4Qk91MjEzSzBNMzZZOWx2YklUZG9aYmJUanN3RmZTZlpnSUFtUmFNNG5uWFl2cFV5TzZ6eTJrX2ZsbXFIemhrc1piUEIxUkdGMlJoZXduekhuM2dGQ2VIWmZBQXFsdE9UX3FqNGw5aFJrTUhhUQ?oc=5",
-   "summary": "I’m morally opposed to Jensen Huang and Elon Musk — but I invest in their stocks because I like money. Am I a hypocrite? Yahoo Finance",
-   "published": 1796477400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796485855,
-   "id": "3fda0d72b792cf6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4663,25 +4368,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1913c53df71eef23": {
-   "title": "JPMorgan’s Tokenized Deposits Challenge XRP’s Role as a Bridge Currency - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGQtUHM4d0RLZkE1aHZnMU5hYjNnTVk5eUdwM0xuQnN3VWx6dDlVOURWdWxscmVzcjFqQkNlYUNHYjBfT1hMNG5DS2dJaWJlbXByX1JjaUxTaWtVYzNDWDFfcmhHQ2dGcm02NDVMdXVpd2ViVVlTZlVnajNXT0pLbkF6bHAwb2VLaXdBSFN4WEdRWW81X0t5WEcyQXRtZ3IwLUVNYWV1WHdHTjZxTi00?oc=5",
-   "summary": "JPMorgan’s Tokenized Deposits Challenge XRP’s Role as a Bridge Currency CryptoRank",
-   "published": 1796477098,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796499073,
-   "id": "1913c53df71eef23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "04ca35c6651719e5": {
    "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
@@ -7970,25 +7656,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "cf158156be59750c": {
-   "title": "Trump Media sends $25M to cover Blockchain.com Bitcoin margin call - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GRDgzTGtLd3pjcTNGWnYwVEJiNmVwQ29fWE45RTJfWWVKSXdXNGRaRHhOaHh1RTdGLXN5NzAwdkNld2hSM2dlaXdIY2lKWFh0cGxoeVZXbnVqTHhUYUZoaXdWbjFRRnJHQTZHOU1kSQ?oc=5",
-   "summary": "Trump Media sends $25M to cover Blockchain.com Bitcoin margin call Cryptopolitan",
-   "published": 1796477227,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796515850,
-   "id": "cf158156be59750c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "caed42ae2cc58210": {
    "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkxROE1XV1dZckE4T3BPV1g0TklaTElVYUduQmFqZHJ4SXlpeTJJWUVuT3MzZU1Ja0xRUllUX2FKQzBkeTVzSTJzb2V5aVhyaEUtNTJJOHh5WC1WUVV0cEwwRzAyOE04R0VCcWthUU0wT0prV0Nta1ZCZXdpU0lXZHk5RHRET0N3aHlYMEFsYzJmVzg3ampkMjVoaXlfTzd0MGxGaVc2RXphX2s?oc=5",
@@ -9713,25 +9380,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "662b2e8ce2b3e0ff": {
-   "title": "How Will US Stocks Perform If the Fed Hikes? Three Major Indexes Fell Then Rose After Last Rate Hike - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRFJaRmFqbTNkYTdlMXdDb05hVS1nQ2lwdGZyZkxzSm9raVZGTnBJQzh6UHdBd3Q3VFZlM1ZHWlJxMndvTl9DX1hLQ1BzVEc4SHBsYmRaRDhISUJFR2FZNmJxeExiaVZOb0dhRkNtR0dEaG5xRVB1eDJjU1RYWG9NamZSYzdwM2VzODlFN2pUYUlITEw2Mi1LTm03WGdFQkphdUtNeU1MS09scWNSWHVHVldUN2RxN0lGV0RON3dadzVXWTN2Qk1sV0dWeDdGRUZLdzd5amNPWQ?oc=5",
-   "summary": "How Will US Stocks Perform If the Fed Hikes? Three Major Indexes Fell Then Rose After Last Rate Hike TradingKey",
-   "published": 1796477218,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796527265,
-   "id": "662b2e8ce2b3e0ff",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "32f6712663854844": {
@@ -20945,7 +20593,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1a66516914e6e42a": {
    "title": "Payward wins conditional OCC approval for US national trust bank - TradingView",
@@ -37484,7 +37132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fdba22f40e29ebad": {
    "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
@@ -37660,7 +37308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f23eda1d88041272": {
    "title": "Fidelity files for NEAR staking fund - grafa.com",
@@ -40039,7 +39687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1299b277f2446521": {
    "title": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play - TradingView",
@@ -49938,7 +49586,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c936c7a6b91cf63": {
    "title": "US payroll slowdown complicates Fed rate decision ahead of meeting - Crypto Briefing",
@@ -51691,6 +51339,164 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "db4ae9c069c93144": {
+   "title": "Bitcoin rebounds 19% from its weekend low, then slips back below $48,000",
+   "link": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
+   "summary": "Bitcoin touched $48,736.65 on Coinbase on Monday and fell to $47,581.22 by 11:00 UTC, still 2.6% above Sunday’s close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796650242,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "db4ae9c069c93144",
+   "score": 0.462,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b5e7ed3f78cdb43": {
+   "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+   "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+   "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+   "published": 1796649960,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796650277,
+   "id": "4b5e7ed3f78cdb43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45bc55e3d19b119d": {
+   "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
+   "summary": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 Yahoo Finance",
+   "published": 1796648753,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "45bc55e3d19b119d",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04add60a6bca4979": {
+   "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3gzeHNIbFZGbDE4MUJFejdHUExfNVJCcHhVb2R0WmxIWlJCWWZHclhGQUw2TlJxU3dZa0tJZF9XaS1WWjVlemt1Tkxld1pPZ0k5VF94ZFpBVWVSc3NkUjVUNmdwWE9Lck9sTFZCczM4WTROTkFtOHAwTXotUzNaOGxsWlVOQkVVejFCRUJhUVhLNHBhalVORER1MG9NX1dQ?oc=5",
+   "summary": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? CryptoPotato",
+   "published": 1796649540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "04add60a6bca4979",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3eb1abd8c51fc23f": {
+   "title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdC1rdy1vOWhtX2ktTFFPUEtrUTNjTnl4azZPd2xjSkFQalVkODBIQzlpajhmVjZjR2RJS0VVMWFhM2k3eXFQRDJtY1BjZk83Y21jVXpCQUNkQVpURjB4c0Y0U0JBQXdLYmw4ZDZ0WjhPWUZMOHNUb19SMVdMUFdia0VZRHhncHBmUVNoMnhNOUo3Q3dVbU4wUjJ6RmF4WFpkSVE?oc=5",
+   "summary": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B Bitcoin Foundation",
+   "published": 1796650229,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "3eb1abd8c51fc23f",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c125a351b2aa7694": {
+   "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2VRSkV2SU9ST0dVeHRPalhDX05zVFFHWFVJUVk5bENzekZ0VmhwaVE5bjVNOXJGRHpEQ3ZlYkpDMTlrclI3WGdZWFNVLS1Ga00zaDBZWks2ZVFXZmVNeHREQUkzREw3OEhlTVBjbjI5WjdENjFtSjVZcUY1R1ZzbElDRTIxNXE5S3ZGdDB3VDdEMWFBY3JQY205amlGTFR1bTRmQnU0aWFZU0HSAbABQVVfeXFMT25qbHFjUUxNbEZoRDZtanlweVByVnBQN1l1dVMzaHJHN3M2cmpIVzlBcFZvSHE1X3FxTkR0RklOa28zenM1UHNaUGFRNnduN3I0d1BxUEJwRDFfZlpyc0RBQTl4d0FPbHNLXzR1UjFDR0NTUmVLaVdrRkdqM1lmTGNZV1AxVTlWZXJvblpfUHJQdHNuRU9KeDZORElyNmZJa0FFSzZiM1dqU1Z2b1BsOEM?oc=5",
+   "summary": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal Coinpedia",
+   "published": 1796633089,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "c125a351b2aa7694",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c02c19d14f178cd9": {
+   "title": "Sui Price Prediction: $0.60 holds near the lower Bollinger Band as Binance derivatives lean long but spot trend stays weak - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkswcWN2d2drRWhnYm1zMWQwajcwWlpOUVNJNkFkQXVZamx0dkc5d0YxSVJLUTBmTlUtdEZIbXl4RXk1NDVjTDY3dWFtdERyNzZ4b0w2YnFaVUxTR3hxZU5VTnF1WGVUdlVoX3BvNnRCQXduNDE0UU9PTi1mV2ppTWozUkpwaGxVVHkzNnZxbUtkNW1mN18tYw?oc=5",
+   "summary": "Sui Price Prediction: $0.60 holds near the lower Bollinger Band as Binance derivatives lean long but spot trend stays weak Blockchain News",
+   "published": 1796627820,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796650277,
+   "id": "c02c19d14f178cd9",
+   "score": -0.588,
+   "words": [
+    "lower",
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe2fb882b25840d3": {
+   "title": "The Fed is expected to raise interest rates. Here's what it could mean for your credit card debt - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTRlT3RsZjV1T2ZnNGw0ak1SUWtvOVVwSE91bW5HR2xfeFVKZ3NPeUhseWJ2Slpwb2t4dGZiMV92N24xZ2RNbG51bFJFbTBqbTlnMnY2MTkxOVFHMm9BSmU3TGttemt1UUZ3V1ZTNmxUb2NqZFhWVzRrY3pSRDAtVm1oN05tMzJlX1MwY203SFfSAZABQVVfeXFMUGU0ZU90bGY1dU9mZzRsNGpNUlFrbzlVcEhPdW1uR0dsX3hVSmdzT3lIbHlidkpacG9reHRmYjFfdjduMWdkTWxudWxSRW0wam05ZzJ2NjE5MTlRRzJvQUplN0xrbXprdVFGd1dWUzZsVG9jamRYVlc0a2N6UkQwLVZtaDdObTMyZV9TMGNtN0hX?oc=5",
+   "summary": "The Fed is expected to raise interest rates. Here's what it could mean for your credit card debt CNBC",
+   "published": 1796644801,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796650277,
+   "id": "fe2fb882b25840d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
