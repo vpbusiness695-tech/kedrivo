@@ -1,22 +1,5 @@
 {
  "articles": {
-  "543f3bcc207702c5": {
-   "title": "A Bank of America patent names XRPL for mixed-r... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBINkNTUHl1aXFoN2htdXJ5ck5FLVlvczFibVVpN1ZKWUZveWFMY1Jwams1VFdjcUpXdkEta3lvQWdwTGZZYkxXTGtrU2w1TXZtaTF5U2Y4VnoxRkV6d2ZOX3VIVHVoRndIdmpsTkZtZlE0SlQxSjlCSUFR?oc=5",
-   "summary": "A Bank of America patent names XRPL for mixed-r... Pluang",
-   "published": 1796496433,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796496656,
-   "id": "543f3bcc207702c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e433944bb59f4783": {
    "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
    "link": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
@@ -32,25 +15,6 @@
     "warns"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "447352f674469396": {
-   "title": "Can Solana sustain support with quantum security in focus and calls for cryptographic upgrades? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0NIU0V5UEE2cTVjMGtHQ3hFY05EX2htUWF5OTdNamJaRmljNVdVSlo3UHFLVmRfNzZEbHM4SHBaZE9FSVFsQ2tvLXVHTUNLVUtJTWJLMjh2TDB4enVhOHBvMjNmb0hkbFBYUXNRalhnNDhnbnkwbXZvZHhDSG9FMFRsR21Ma0hEZl81bzAzSUU5UjR4V2x3?oc=5",
-   "summary": "Can Solana sustain support with quantum security in focus and calls for cryptographic upgrades? Traders Union",
-   "published": 1796496510,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796497284,
-   "id": "447352f674469396",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -74,23 +38,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a55068102354d0e7": {
-   "title": "Nvidia Stock At Risk as Polymarket Traders Bet on Jensen Huang Leaving Again - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXBsZGprRUJIWkNyMDJhdmJKWFJ5bWdUYXlSSmhKRmc5eDJrdW4wamlEOEFaTldEcWEzUF9vM3ZZR2YxVFhkZ2tSZG9WbW9tZ1EtcERiYld2cW5ncVJKZExzdWVreTdOUzRXelhNcTRpVmZvWFdXc1hYR0Jza29NQng1VHhiWUFUZ2RjYXFJZDJCR1pXSGRMQnpwWG5tNzBtTVdMT2hPRzBxMHI1dkVSRk1NLUhVSmFTUmE0SzhxUmxNbnBTV3k0aW5NNFRDdw?oc=5",
-   "summary": "Nvidia Stock At Risk as Polymarket Traders Bet on Jensen Huang Leaving Again Benzinga",
-   "published": 1796496305,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796497284,
-   "id": "a55068102354d0e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -131,27 +78,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "354669123c6e35fe": {
-   "title": "Dogecoin Drops 3.2% in One Hour to $0.04366 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5halNOVHlsMmRDTkJ0UDFTY3JMU3JQVjR3MUl0cEpqOVlQOVFEdmV2ZUJVNU9QTzlUWkdsdU9JclZNZDFVc0FiM21xNXQtbmtIVWNGN0EzZDlFUQ?oc=5",
-   "summary": "Dogecoin Drops 3.2% in One Hour to $0.04366 www.tokenpost.com",
-   "published": 1796496184,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796497855,
-   "id": "354669123c6e35fe",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "07f796529b4de04e": {
    "title": "Shiba Inu Dev: “SEC Is Low-Key Shilling SHIB” - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZERMRDZDZnlMVWJ4c2VfM3hnN0VBYjhTNksteUVYenZ3ZVlxZDNUN1VyYVB3Z3JXT2RYNkd1aC1CN0xIdlhzek9qZk1paHZQalhIZ0VoWkVfTzV6Y05icUxacXVaQ3FNelNncDAyd1dsZlE?oc=5",
@@ -167,25 +93,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "d875fe1dc5fc68ba": {
-   "title": "Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will Rates Rise Again? - Aktualita.co",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZlJfUi16c1hlc19yOW13dVpvMkNCbmJsekRxMUx5ZmRFaThqeThWSmd2VHFzb1ltR1VsaGpnUnlRZk00eG0xVVp4YkhwWndlei13Wk9mQ3VCTDJZUnY2akgwS1psaUVUekNDVXZiNU94SkpTb2drbXVaTVpfSUU?oc=5",
-   "summary": "Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will Rates Rise Again? Aktualita.co",
-   "published": 1796496571,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796497855,
-   "id": "d875fe1dc5fc68ba",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "ad1acba1d104a05b": {
@@ -51186,7 +51093,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dde7701a087f4d58": {
    "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer - Yahoo Finance",
@@ -52593,7 +52500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9df6cc93d6a70bd8": {
    "title": "Is Ethereum Quantum Resistant? Ethereum’s Foundation Warns of a Security Risk - 24/7 Wall St.",
@@ -54100,7 +54007,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -54140,7 +54047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1085a57f95d9b5a1": {
    "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
@@ -54423,6 +54330,215 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "01cdf1319d06a4b7": {
+   "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group",
+   "summary": "Notion is also part of the effort, which aims to let agents from different providers reuse the same instructions, plugins and documents.",
+   "published": 1796669276,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "01cdf1319d06a4b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e822e3b4bbc7d4b2": {
+   "title": "Veltri Introduces Global Crypto Cards With Monthly Yield, Cashback and $1M Spending Limits",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/veltri-crypto-cards-monthly-yield-cashback-1m-spending-limits",
+   "summary": "Veltri combines crypto-enabled payment cards, monthly yield on eligible balances, cashback rewards and spending limits of up to $1 million in one global financial platform.",
+   "published": 1796669177,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "e822e3b4bbc7d4b2",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d540517e6cc2620b": {
+   "title": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5",
+   "summary": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense Bloomberg",
+   "published": 1796668185,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "d540517e6cc2620b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09bf4597997d0b87": {
+   "title": "Every Bitcoin bottom signal is flashing at once: Here’s the data - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVZkUTRPYjZPS3hjZXVlenFxelV4cl9obkY4R1YwQmoxcW9UTVFuOGVaZGczV0NLNFBrakRYSlp5cnJERUNKaGxDVFdwTTBWLU5UU0lNczBJRXZKMldDdWxjYkg5bWw0V2NZVVFNVVJWQ2xtcV9HRmt3YUdqWGJvNHJKRVRYNjgxbTBOWjBQbkJ0aWxmbmh1RnhkejJ0Y2QzTXkyQjdGZE1yY2pXdmdfUmNR?oc=5",
+   "summary": "Every Bitcoin bottom signal is flashing at once: Here’s the data Yahoo! Finance Canada",
+   "published": 1796664084,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "09bf4597997d0b87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7b6f220a84db9af8": {
+   "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall - The Block",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkJ6ckVlZmdNa1hLcjhWdVhFdVoyb0hnOEtOY0JvSG0yalNDY04wTlQwc3BkVDFHaVBLUUE1WmZZTmxIV2FEWnBpYWlYS0c5dUxxMUtWMDE3VjhxWFpqd19WX1NpU1BYX0pVQUdkTGR3RmVHNXlNOW9SRXhyWF9GZ1NndnFtZHdqRmdDNjQ2bDBhSkIxWllFZE5aVzdtMFBsZ0U0Vzd4RUVPVWdneFhQRTNGSWp1SlBfbVRMNmlPclpPeF9qTlE?oc=5",
+   "summary": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall The Block",
+   "published": 1796668800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "7b6f220a84db9af8",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c208f9ba739216df": {
+   "title": "XRP could bridge national digital currencies, b... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakUzRkQ0WmY5U1ZZZ2xtelBQaWp6SkhoM1pNOXozc1pzcTlxeEIzems5S3hlZVZNYnZrM1ljMGtCa3pJWjRfUUVtaERJXzRqb2hJazk2elRXZ0N3Tl9FZmhTWnFnQk9LdzBUNWFJSWhuMU1teVRXMVZlM0pVV3VPTDM1dXhNdUVaQVUtUjI0eFhfNFhRN3Fpck1JM2tVSmk4T2labHZCV1c?oc=5",
+   "summary": "XRP could bridge national digital currencies, b... Pluang",
+   "published": 1796669172,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "c208f9ba739216df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c396020ddb61d49a": {
+   "title": "ADA crashed 96%, but this pot is still UP 65% | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42S2xpNzBHR1NUZ3NQTDk3YVpZNURhVnhZcEE4MGxpU2ZFM0l3d0RZdWszTk1jdENCVlJz?oc=5",
+   "summary": "ADA crashed 96%, but this pot is still UP 65% | Cardano Feed Howl.Link",
+   "published": 1796665539,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796669457,
+   "id": "c396020ddb61d49a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9ace54fa10a3862": {
+   "title": "Should investors expect Nvidia stock to suffer further? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWElkV3d6S0RVRm1PMDZYRmRzUEs3RE5BMkhzcnBINl9kTEFHb09hdE1JcEQ3V3VYOFYyTXNfd2xQSzI0MXZJM3JTeFcweHFyU0VFRVB6U2RCNTB0dmdGUmhWckdNdkpQUG1jbFRNMkxQRUliUUd0RThqNjZQVjJQZXhqRU1CT3Mtc1d4eWNnSHNtU2lwOFFMVXRWUXZCV3BSRGZR?oc=5",
+   "summary": "Should investors expect Nvidia stock to suffer further? Yahoo Finance",
+   "published": 1796668548,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796669457,
+   "id": "e9ace54fa10a3862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5fecc8ca6a222d28": {
+   "title": "Trump demands ‘giant’ Fed rate cut days before expected hike, claiming no inflation and ‘dead’ housing market - Florida’s Voice",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXZ6X29IZVBpbGtHUWVBa3FRb09UMTJrZGd2MndNUTNFamh0MUZ4T05Xay1KMmlZdkZIaGhVOGkwSzFwODd3aEV6aE05WTBvYmJZbjBQcGwwLThIS3ZheHBJUHJnVmpDSl9SRWJDNHBxSzJrSWxjeXB3Y2JIb2dDMHpnMlJRWEd2RURtY2tCdjc5aEozMkJzQXdQWFlDRXpydFR3b3lRZ3l5LW1tMFJjU21zdDE5RlI1NVBuTjhKbG92MmZJeU5JMw?oc=5",
+   "summary": "Trump demands ‘giant’ Fed rate cut days before expected hike, claiming no inflation and ‘dead’ housing market Florida’s Voice",
+   "published": 1796668860,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796669457,
+   "id": "5fecc8ca6a222d28",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "d407daaa776a3eb2": {
+   "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDODlDcFhNSWItYVYya3JTNmh1MnV5NnRmbm9LOURtM1lYMkRxU0RRNzk3eUVhZkw3QUJGeFBpNFViTTdqQ2ZyWGRlendIeE1vbVNibHdLVDBiWDBVOFNNQTh6ZWprZkwtekxKZHFzYU95VFNQY3c?oc=5",
+   "summary": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions BigGo Finance",
+   "published": 1796668500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796669457,
+   "id": "d407daaa776a3eb2",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2edda1408d1d7859": {
+   "title": "Trump calls for ‘giant’ rate cut before Fed decision—data has economists worried - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXlkMGFoUnZucnNwNFZXdkZEbmlzV0xoWnFldUdMUzZUbm5sRUZUQzdWdUY4b2FoQklwTU02clh6M0ZfR2ZDNXFfTGdudWpScFpIRnhINTVQdzJRcnhTQnhyV2xRZnZ3UnFMSGh0SkhSMTc0X1JtWlpQSTZUMXNVQTVJZXl5azJieWJnVjhnd0EtSnBCaWowWmJWemw1SjVURUJFSE5GMy11UFJx?oc=5",
+   "summary": "Trump calls for ‘giant’ rate cut before Fed decision—data has economists worried Newsweek",
+   "published": 1796669220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796669457,
+   "id": "2edda1408d1d7859",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
