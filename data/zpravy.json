@@ -1,44 +1,5 @@
 {
  "articles": {
-  "06f0c4c07b205bc2": {
-   "title": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmczSE9Tc0FpV0JKdlNWQW9oMEM3aW5RbV9BZEhzNTZNQ1hzRmprQjJ6VGN2LXRZNDlzX0JOMEt3VGpDZ2NrQ2M0a2hrNUszRjQzbkFOMTM0YjQ1MndxNWk5bGR2bmlFcEtvTDBETklqOTFwNDZKLXI1VnpNaS12b0RQd3JJbkNsbTBIWE16V29QUXJ6WUwyLVB5c0stdV9naGtTalBRU2hkN3hFVWlBaXZkWjBnbUZ2VGxXZE53?oc=5",
-   "summary": "Dogecoin Price Falls 95% From Record High as Analyst Identifies Support Levels The Market Periodical",
-   "published": 1796501827,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796502057,
-   "id": "06f0c4c07b205bc2",
-   "score": 0.635,
-   "words": [
-    "falls",
-    "record high"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4d092ff020c931c4": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBESFF2aFJ6emdJYkhEcUJDNDlSMzBFZndXZllWeG1TeHlOOVo4LW5ySXhVdXg5WHVaU29VMG9mWWl5OG9TRGxZWjlQUFpEV05qcU8yTERpWExrbkxLMzU1em0yU1dZQUNzU3laTHd3cVUyZkFmNlotWC1ObUdwZw?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do AOL.com",
-   "published": 1796501987,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796502677,
-   "id": "4d092ff020c931c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "812af5441033b397": {
    "title": "XRP Is Having a Rough December: What Happened After Its Previous Early-December Crashes? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2xCOWRwSnNWZS1PaUZOQ29YMVRHa3c0Qmcyb2Y0V0dQbDRVLXYtTHMxT3RJX3dMMDREYUE0UUFSUURLZjF1RjZkYnZmTUduT3VJUV9kRkJ3SWlFRHBvYXEzZ1FrbENBT2F4R2k5SG5jbEhVWGh3aUVPbHBvMFRMT081ZEc0d3p5X0E0cHVTUThWSjVldnZDZzJLZzBxYXRNdmo5RThTeF9Md2RQNUFidTQ2YXBNR0xobl9ScXIwY2p6am1qblc0SU9oZjlIejBhVV9GS19WajdScGREcFE?oc=5",
@@ -81,42 +42,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d561543735e9f86f": {
-   "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVUdkd1ZQX0hJZUNuR1RLaWFwY1NMbnpWWXNiR1drcEhycmNPOGRDU0FXOTQwek9hdEhMTnh2TXVfQVpFSGtFX3F3QW10Z1BFT2JzT0VydDJJeEx4dUdUbFBkcmI2c3k3X1hDamUydExyWGJJSl9CY3hRS0ZiWmRUVHlTQU5SaTF4alhnVEZpSHN2TkZ6OWFF?oc=5",
-   "summary": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? Nasdaq",
-   "published": 1796501880,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796503263,
-   "id": "d561543735e9f86f",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "7f13c7cf63413894": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVcxTFZncE5VYkIweDBCRmQzYWZQSnhIZ0kwSWdWaFVZTzBmOFp2WnpqUk0yc0RrbW01SzdNSnJkLXVxTXNkWFZBSGc2R3hfMGpHeVU0THJlalctM3RaSEY5MHJGT0VxREVneDhIeXZsWWNYd3BxRzdUMkRrX01qRTlPZDhFeVhrZmRPY081S3pIb3lNTmxiTWZR?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do Yahoo Finance",
-   "published": 1796501987,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796503263,
-   "id": "7f13c7cf63413894",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "efbbb6f74e6a8a65": {
    "title": "Nvidia Stock Price Prediction: Can NVDA Return to $200 in 2027? - Coinpaper",
@@ -170,28 +95,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58a394cc169303a4": {
-   "title": "Avalanche falls over 10% as bearish technical signals weigh on sentiment - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnB0RDdzWmhBNlFEb2pna0pWc1RTWkhXMl95dzRtYnUtemFMWnVoU3Y3QlR4R1RsU25neUZxZlhPQjFTaE84NEh5TVJTeTZhSXFTU2N5T1paQzJRLVBjOFZfWU5NSEZRYXRwbGZ3N2dvOEpfQ2VwQjhsZHRzTDc3TmhoY3doYkM2VnExaXVfcjkzMFNrdkdCeFhERGN0OXVCd3VMU0szWQ?oc=5",
-   "summary": "Avalanche falls over 10% as bearish technical signals weigh on sentiment Traders Union",
-   "published": 1796501849,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796503858,
-   "id": "58a394cc169303a4",
-   "score": -0.905,
-   "words": [
-    "bearish",
-    "falls"
-   ],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -1232,25 +1135,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "ac23e3bc8828637d": {
-   "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWV1Uy10bU9YRGM0SW81Z2phb25TRkVUdjV4TFFPbXBGTUdMZ2pIdzd0U0o4N3Q1ZlJQejcyUl9BTzVzQUZ2eURaSTZMUXJXV1RsVHV2c1dfVTBkbEQxSUw3eWhNT1hZem5TWlJqOGV6T0xWS0t2SEZ0Y0lDQUZmNkdBNHozLVZpb1ZQaEZ2b3NqZw?oc=5",
-   "summary": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? Yahoo Finance",
-   "published": 1796501882,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796512260,
-   "id": "ac23e3bc8828637d",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 2
   },
   "fad44d052bf419fc": {
@@ -3032,28 +2916,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "3ec2870ee4ff0646": {
-   "title": "Bullish Picks Solana, Aptos and Ethereum for Issuer Tokenized Shares - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkhCanRvblhEU2lRcGVaazMyMGl3MVpmdF9qcGtMdm9MYlktT3IxTnl4cVRrdmdXY01EUncwenVmSzhPZGpUcF9DZTZFUWFhOFVIeEpjdFVOWWloX1JiUUduRmZyRHRDbzRPelhJWDRLNGZldDVidG5OY0kweFExYlk1M05zUWc4SDF0cHU3SXVWZw?oc=5",
-   "summary": "Bullish Picks Solana, Aptos and Ethereum for Issuer Tokenized Shares CoinMarketCap",
-   "published": 1796501965,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796527265,
-   "id": "3ec2870ee4ff0646",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2ee851f66f7519af": {
    "title": "ETH price range on Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -8531,25 +8393,6 @@
    "big": false,
    "cluster_size": 46
   },
-  "cdadd7eb9066de95": {
-   "title": "BNB 15 min · $423.68 target | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15N2VfYzdFd0xkNm1vcE5ybDY1eU95aGJBdExKdTB2Mm1tMG93NkFTOHotOVczeUZyYnctQnhwU0NJbVVrbFhoVVdodzZzdkxlMFYzYTIzY0NIS2tSWEZ2UndUY1BRb3poTlA2ZmJNZHU?oc=5",
-   "summary": "BNB 15 min · $423.68 target | Prediction Markets Coinbase",
-   "published": 1796501700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796555449,
-   "id": "cdadd7eb9066de95",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c80bd28ed438b6ba": {
    "title": "Dogecoin price on Dec 6, 2026 at 7am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUkpkaE9HVHhfYWJTVE9UM0Jud0RUOV9JVlNjeUZFS0k2aDVTNnlMb3FxSUw3V0VSQ2tzNDhaWTE0WUZpOVg4cXhtM3J1eTVvb1RvZ1A3bFdaSE8zUGtiV3Y0a3NuS2N6TXJGLVZYcGIwMksxSHJvbDZfNjdiNGpoa0JxQlhGU09GVEFKZ1BrSTRNckdDMkwwZjBCbWNWV3lBYW5TYlFBM0N3eV9TUGdXNURFRQ?oc=5",
@@ -8914,23 +8757,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "41530079f3d31477": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWlvMWFTN0xwX3REUzJzeEdhWkJFeXdycWhfTkNPOGRnY2J4Tll3SmhaLVN6M1c5MHpHR3dBVElkXzc3YkM3OHVkTkh1VlR0QUFHMW9pWkFaWE9UcEdHUDBUSm8zYUFOcWp3SzJxanpmdW1jbktvNHRlS1Z1eHZrczVCRzFXM2lrcUNRYXZBUlpyRjVKY1Z1RWRsOGxQajNMcktRZmhfZ2JKaWROdUNsT1R3Ry1HMEp4?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do Nasdaq",
-   "published": 1796501940,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796556623,
-   "id": "41530079f3d31477",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "c76f82cf29ba145d": {
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
@@ -17128,27 +16954,6 @@
    "big": false,
    "cluster_size": 43
   },
-  "a69b279cdd8e0dc8": {
-   "title": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSEhrLU1xTC1vbG44RDVGUnNuVjV6MWVvNHI3R29TYXBYb3lGTlVzZ2lFNGNpbnRNMGRVa3Z0VFBNclI1SDM4WDhrQlVpcVVESGlFcGg4U1NINm4yZ250Mkdkc0ctdWJweUlBYXhfMkYyTHhNQVFGN3prck4xMFZJYWxtbGltM1BEa1BldVhKZ0VYLWxx?oc=5",
-   "summary": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low Bitcoin News",
-   "published": 1796501737,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796577657,
-   "id": "a69b279cdd8e0dc8",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "b896d09b21f5e6a8": {
    "title": "Dear Nvidia Stock Fans, Mark Your Calendars for December 17 - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVZiWEMzeEhmNUdVcEcxSk5ncG1jUGRlMFhJS2hxa2hfbU8yd0JJd2ljU1g0SHl1S251UGFNQVBPUHZEQlpUVU01Zi1iMnVYRE9maFlJS1c1NnFTenNSaWRfZlVmT0pOWldSc1czdE0xTTE2NEN1VlRKWjJlVDg3Um5YUURQQVJFYkVoUUhKa3BYVzhPUGxOdzh4a3Y5V3JkblU5UA?oc=5",
@@ -21058,7 +20863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "26d382e3f18fae41": {
    "title": "Ethereum Foundation Urges Tornado Cash Withdrawals as Cryptographic Flaw Threatens $444 Million - FinanceFeeds",
@@ -22371,7 +22176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19850d663fc43ea7": {
    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes - Yahoo Finance",
@@ -22576,7 +22381,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "98e8215e68b6336a": {
    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike - Forex Factory",
@@ -29689,7 +29494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "f2066c81c49cfaa6": {
    "title": "Tornado Cash at Risk: Ethereum Foundation Calls BN254 Insecure, Urges User Withdrawals - The Crypto Times",
@@ -35048,7 +34853,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "181ff850fcf48556": {
    "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
@@ -38308,7 +38113,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "53c64430c3b9318d": {
    "title": "Hermez Network Price Today | Live HEZ Price, Chart & Market Data - Binance",
@@ -42648,7 +42453,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "b42b4f23b57900b9": {
    "title": "1 STEAKETH to BNB - Steakhouse Prime Instant to Binance Coin Live Exchange Rate - Bleap",
@@ -42988,7 +42793,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -43928,7 +43733,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b508bdb8f50e3333": {
    "title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
@@ -50821,7 +50626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -52704,7 +52509,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9214efdc9f376495": {
    "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
@@ -55013,6 +54818,101 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d6c76c43af8daf4": {
+   "title": "Ethereum Foundation Warns Against Relying on BN254",
+   "link": "https://thedefiant.io/news/security/ethereum-foundation-warns-against-relying-on-bn254",
+   "summary": "The Foundation said ordinary Ethereum wallets are unaffected but asked rollups and bridges that use BN254 proofs to review their safeguards.",
+   "published": 1796674669,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796674862,
+   "id": "4d6c76c43af8daf4",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3fb616a586800323": {
+   "title": "Ethereum Foundation Warns Against Relying on BN254 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWU2WERmRDZkQ3ctT1VPYWUzNzVPcnBrbndXYlVEUXkzcUlEYjB5Q1BvRGxsa0RhWG90RzM5bE9BVHYwZENjWU5YS2RxdFNkRHZibVpoSGN5d1RiVkU5NkJ6XzdFNm9QUE13U2k3T01SczFod2JIaEVoQ1I0MnhVQVBhUWdyZFlEMndlOUFtMA?oc=5",
+   "summary": "Ethereum Foundation Warns Against Relying on BN254 The Defiant",
+   "published": 1796674728,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796674862,
+   "id": "3fb616a586800323",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ed377f4c5054bd2e": {
+   "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNWVEV29oSXloVzBHMk9UZ1JYNTRLQ0cteG5xZlo1ZF9yYjl0elp3U2lVNnRnMkVEdnpYall4SUdoc2QxUjQwalR0SG5sek5DQk9TLXh5b3ZLdw?oc=5",
+   "summary": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796634840,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796674862,
+   "id": "ed377f4c5054bd2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d3dbed94112f5e2a": {
+   "title": "Binance’s Abu Dhabi regulator “quite glad” with exchange’s response after $6.3B hack - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wdXFGaVVRbV9xbXpLYnZqYWJUZWRTSlBwX3pXYUhKdlE3UnFwN0RRdmt5cUtfX18xbThWVENqWmFYNDNTVUt4UWFtUDRzcGtsWFNfdlJiNzBHbnNIX1JLUmRpVmR3elBoa3YyZzIyQ0ZWUHBRYjR5aVZyek8?oc=5",
+   "summary": "Binance’s Abu Dhabi regulator “quite glad” with exchange’s response after $6.3B hack Cryptopolitan",
+   "published": 1796674228,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796674862,
+   "id": "d3dbed94112f5e2a",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f14ebf63f0db4f7d": {
+   "title": "UK Sets Mid-2028 Target for Tokenized Securities Rules - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mMHhoZ1lBQndNTWFPZ3A0ZnFkbDB6ZzFtWE5TOTdTbXpDSmNPbmNvNU5VcGxnWmRyaDNwMkxNZ01ybDBtZ0dVa0Z4S2xtc2ozMlNoUGt4QVZxWHJDbjdZaUdBUTF4YXpDdkdPRzFDUldLMWc?oc=5",
+   "summary": "UK Sets Mid-2028 Target for Tokenized Securities Rules Altcoin Buzz",
+   "published": 1796652132,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796674862,
+   "id": "f14ebf63f0db4f7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
