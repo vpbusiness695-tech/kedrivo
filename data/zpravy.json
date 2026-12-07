@@ -1,64 +1,5 @@
 {
  "articles": {
-  "7212b8f298dbf3eb": {
-   "title": "White House Shares AI Labs' Update on Cryptography Risks",
-   "link": "https://thedefiant.io/frontier/ai/white-house-shares-ai-labs-update-on-cryptography-risks",
-   "summary": "OpenAI and Anthropic say the findings don’t affect US post-quantum standards. The labs moved up their own upgrades to the first half of 2027.",
-   "published": 1796492624,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796493056,
-   "id": "7212b8f298dbf3eb",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0bb7037c43982a8": {
-   "title": "Dogecoin rose 3.16% in one hour to $0.04341, bu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUpFaXlONkY0SzBuVEctSFpXMnVsaDhJamFtazdNN00yTHA0V2xzSXhfNTRwTmdoQ3FjZkRJb1NkWWZ4YkdzUDJLb0xSbHg1MFVzWDcwaWs1UjlOTUNuN3BoUVp1RUVoRUotRGlYQlhveU9laGxjeDhZRmlvc0JRTGdVLTVjX0JC?oc=5",
-   "summary": "Dogecoin rose 3.16% in one hour to $0.04341, bu... Pluang",
-   "published": 1796492944,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796493056,
-   "id": "b0bb7037c43982a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "fe732cc096087227": {
-   "title": "Chainlink rose 3.48% in one hour to $7.20, but remained down 13.66% over 24 hours. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT3BVUXRBTVQwbXZXUFRhR2NiSzd5MnRaTTVVWEtCeEJMLU1MX1g3ZzJiM3A3SVViV0N3WENrYTVib19vU2drYzNMb2RpcDZycU5zejNHUlJxN21UeW93OGROTjM4WmV2a25zV2ZpWldTdWpaOG95dTEwTER4Mm81Vk5DZHg4NmIxTUk4dkZtSQ?oc=5",
-   "summary": "Chainlink rose 3.48% in one hour to $7.20, but remained down 13.66% over 24 hours. Pluang",
-   "published": 1796492830,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796493056,
-   "id": "fe732cc096087227",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "02c4fb1300211918": {
    "title": "PlayDapp Price, PDA Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUZudVg5V1Y1RGQ4Qm5YVnNna2JERnVDdjlWRzJMbjNQdFVjNVNFQkpySE5GNUtieUJqSndreEtvMkxSVjdSRHNOLVpUb3gwOUtXZUZXem5Ccm01ZmpXbUZPZU5CQmkzbTZrWmpUcFhRTk9qQW5NZ2tjdjlpcUtUTTdWVzNQR3Z4Q21XaWsyV0w4T0dBUHg0eDFyYndkZw?oc=5",
@@ -216,46 +157,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7ea766258f0afa4f": {
-   "title": "Dogecoin Price Prediction: How Low Can DOGE Go After a 22% Crash? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkZfWUlVU00yNkNsa0ExMGRBNmEwckc3OWpxbHNZMkhUXzR6MWk5SnpRckxOWVotM2VTNjBHand5Rlg0NkdBd2RfWWZacUtWZk9jQmw2QnFpU1FoUnRlMUN6Mzdqc0hEMmFsWlU2Y0RybnU2U1B0RmhJZFZMYk9qQ2dQSFZ4NV91c2gwNDVWamxnUU1tQjNkMGV6emc4ZHoyenc?oc=5",
-   "summary": "Dogecoin Price Prediction: How Low Can DOGE Go After a 22% Crash? CryptoRank",
-   "published": 1796492644,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796495469,
-   "id": "7ea766258f0afa4f",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "2ac7b79236a22e17": {
-   "title": "ADA broke 20 cents in 2021 and soared 464% - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xNHJOM1ZoOTlBd29sYVZkV3BvYjFuNFVjT051dHFNYjJzLWpHcXFhSlp5bm5xVGV5UFJR?oc=5",
-   "summary": "ADA broke 20 cents in 2021 and soared 464% Howl.Link",
-   "published": 1796492716,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796495469,
-   "id": "2ac7b79236a22e17",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "28498683983c3fc5": {
    "title": "Cardano falls nearly 10% as persistent selling pressure hits crypto markets - Traders Union",
@@ -945,25 +846,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e8f12f7b2882ea20": {
-   "title": "Trump Media sends $25M to cover Blockchain.com Bitcoin margin call - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZN29qRzlzOXNzTGNndVFzRFFNVnFYYVdWaGlkOHk1bDVGOWV0N1VRS2w2Z1hydWl0M25Yd0hoUUhrcGhaV1hTbW1ySTJfb3pUeTRIQzhSODc4UkxPOS1vUmdLazV5QmVKNnpad2pqR2E2YU1kR0RBXw?oc=5",
-   "summary": "Trump Media sends $25M to cover Blockchain.com Bitcoin margin call CryptoRank",
-   "published": 1796492644,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796499073,
-   "id": "e8f12f7b2882ea20",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9a51b7985dd27e90": {
    "title": "XRP Is Trading Far Below Its 200-Day Average: Could History Offer Clues to a Recovery? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0ludVBlbWRFVDNjc1B2SEdFSzVSZjRVNGduYmFlTFBKWUk4blJJTGhYYzI2Ukh4cEQ5OURpT1B4dmI2ME5HWDNXQ05TUDZNX2N5NEd5QjBIeHFvRnR2MlJ2TGFod2o1NUFSUV8yekFJZU1SZmF2Z0dKd3QyYi1aYXVKWjhMQVBkRFdOQl9TMGpETW1U?oc=5",
@@ -1245,26 +1127,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "eb0fa0a592f05a6a": {
-   "title": "Aave liquidated a record $511M as Kulechov again cites ‘largest stress test’ - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzdHWG5QazRVNENKdnFfUk1jTmxIYTdNbzhsRkI0bjVnMlhJalk2VjAwQjJEYnRkU3dtQ2NBZUZBVlFxT29wVm80d0tKYVEtbUh2dVZjRldaTVAxY3pwdnJHYzJkc1J6ZVFla3pBLUdDVEwtRXJxZG1CdWpDT1lzR0hhQ29iWGNv?oc=5",
-   "summary": "Aave liquidated a record $511M as Kulechov again cites ‘largest stress test’ CryptoRank",
-   "published": 1796492643,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796500880,
-   "id": "eb0fa0a592f05a6a",
-   "score": -0.537,
-   "words": [
-    "liquidated",
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "58ea38b68fbc5a80": {
    "title": "XRP vs. Solana: Could 13 Solana Be Worth More Than 1,000 XRP by 2028? - 24/7 Wall St.",
@@ -19180,23 +19042,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dbd93491d01a7213": {
-   "title": "Trump Blinks as Big, Bad Bond Market Bares its Teeth: McGeever - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVJkUmZZZ3R3RmtzNkIwYnpHdmd2dVVNSVBlS3RpWGNhcjFTYXZXbk42QmJPdHBDOTRYNnJRVkt6WEp5ZlBEd0w4ZGwybHo4QTVtVXk3YUpIdmVvaThNdnNZTXNJNlpIYTk3ODQ1LWVvMGxNaDZaLUNBZGJjMURXTURrZW1hRjJRcm9kMFNDbldkVlpLY2c?oc=5",
-   "summary": "Trump Blinks as Big, Bad Bond Market Bares its Teeth: McGeever EnergyNow.com",
-   "published": 1796492931,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796577062,
-   "id": "dbd93491d01a7213",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b41344e9a81596d6": {
    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
@@ -21016,7 +20861,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2d63e6c12f71a92d": {
    "title": "BofA Warns: For the Fed to Resume Rate Cuts, Markets May First Endure a Round of Pain - Longbridge",
@@ -21596,7 +21441,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7434b6296ed4a8a0": {
    "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com",
@@ -47830,7 +47675,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -53247,7 +53092,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3aaaeae13ba3a8f0": {
    "title": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe - unchainedcrypto.com",
@@ -53559,7 +53404,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1f82bd66684d4977": {
    "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna - CNBC",
@@ -54050,6 +53895,163 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "da6a1415ee08a95b": {
+   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+   "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
+   "published": 1796665564,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "da6a1415ee08a95b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f179296eae7a0e5": {
+   "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
+   "link": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
+   "summary": "Bitcoin Magazine The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde From The Quantum Issue: Hourglass, a response to proposals to freeze Satoshi-era bitcoin to prevent quantum-theft. This post The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde first appeared on Bitcoin Magazine and is written by Mike Casey .",
+   "published": 1796665819,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "5f179296eae7a0e5",
+   "score": -0.291,
+   "words": [
+    "freeze"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d82a80c27e0c003": {
+   "title": "Sky’s stUSDS Onchain Rate Falls to 12.26% as Exit Funds Shrink",
+   "link": "https://thedefiant.io/news/defi/sky-s-stusds-onchain-rate-falls-to-12-26-as-exit-funds-shrink",
+   "summary": "Sky’s lending pool had $49.9 million available for withdrawals Monday, down from about $122 million on Dec. 1. New borrowing remains blocked.",
+   "published": 1796665311,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "2d82a80c27e0c003",
+   "score": -0.442,
+   "words": [
+    "down",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5faf189975d82fee": {
+   "title": "CoinShares Predicts Bitcoin Will Struggle to Break Through $100K in 2027. Here's Why They're Right. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGNsUy1JQVd3TExqeVh5Q1hKZG5uUXBvaGszaktfbW42MkU3R1NyaFRVTHdEUjBlUVJaeEkwa3NWMG5mVmt2WngyTjN4cUo2WUxwbU9mNU9CaTlQc0ZDcUd3YnpBeDRVMDcyUERZZHBONHRMajhaY1J2b0dTVURQcUdsdjgyN09GRTJlU0diNldRYWV3SERzZTVEQXVtMXNsZ1FIYkZod1VnN21nQkNpV3ZMYV9DZGVycXFsRw?oc=5",
+   "summary": "CoinShares Predicts Bitcoin Will Struggle to Break Through $100K in 2027. Here's Why They're Right. Nasdaq",
+   "published": 1796664120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "5faf189975d82fee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f72d4fd641cd5306": {
+   "title": "OpenZeppelin and Bitmine plan open-source Ethereum tools for tokenized deposits and funds - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUQ0VkxFa2thOUpNYUJPZVVEWnJuSEFSZDE5enBxaDF4TDVkWlRnbFY1RTdGakpONWYyTnFXazFuSFg0cFVIZklfbzVQdExWdTB6cDRlc3hieDY1b3BxX1JjN21Uand5b3Nma09FZ1R3aWlIUTNwc0RnN3pLQThBZEVB?oc=5",
+   "summary": "OpenZeppelin and Bitmine plan open-source Ethereum tools for tokenized deposits and funds Crypto Briefing",
+   "published": 1796665634,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "f72d4fd641cd5306",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d382c18b995d28cd": {
+   "title": "Cardano rebounds above $0.13 as whale wallets shed 190 million ADA - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXpfN0V0LW5xNkNYcWF2QnMyaDl2UW1VanVJWVgwR2RRSDk1VjB6bmRUNmwzanRVeHhMSkdwQUpWdFRWbzZKR3Y1RTlzOU1xV294bXRGbzlYZnpnUHJieWN3T1cwTXdKcWFwMEZFMExlelgxYWZvNmlNakJzSFd1UDdRelhYQW9UVVZialVWdzY5RXJUQlQ4?oc=5",
+   "summary": "Cardano rebounds above $0.13 as whale wallets shed 190 million ADA PrimeXBT",
+   "published": 1796637733,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "d382c18b995d28cd",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fe46f4c0cbcc5df": {
+   "title": "Cardano surrounded with positive pressures - Analysis - 07-12-2026 - Economies.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzktWGwyR0dRamxmQzF1TFd4MTN5V2xYb0RQMXlkSVhiaE4tenE2Y2NJamlfcmgtMm0yNElEQXJWRjg3RkdxT2o4NnFTYmZ0d3ZXSEVPeC1WNmtGTWNocENpNGdINWVFUVNYWnYwNWh3QVMtN3R3ZUlpLUZhaTZHREQ3TnMxbHNTTExmSnNqZmJaUzhQaEZ5NzJBSXFvMk5lZEFQT2pDQ2tRbG8tS0ZabVBfbDdSdw?oc=5",
+   "summary": "Cardano surrounded with positive pressures - Analysis - 07-12-2026 Economies.com",
+   "published": 1796651504,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "2fe46f4c0cbcc5df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82d9397a18b5130e": {
+   "title": "Cardano price: GITEX Dubai 2026 listed in Cardano community calendar - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1JMaDRJZms5RXlfZm4zVkR2YTcxLVhhTE5GSVhLR3BlWnNyc1Z2MFp6enE1RkdmbzQ3MU5ic2pTSUdIVjh2ZC1DZEc2VEgzOVJlQTMyc085NVNrdDJQc1NVekdlTEN2b1QtMC1nTmJUWFBpd1BiTHN1ZXN5NFZlb0M2Rm9LTU9QUXl4MEJ4ZXVUV3M1dnd1NHBHT1RQMXpQYVBLcDlWR0VQSFlwVmRMM2dacFoyYTljUHpFMWd2UGMtSGZVNTdjOQ?oc=5",
+   "summary": "Cardano price: GITEX Dubai 2026 listed in Cardano community calendar AD HOC NEWS",
+   "published": 1796664899,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796665861,
+   "id": "82d9397a18b5130e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
