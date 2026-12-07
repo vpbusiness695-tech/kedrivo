@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796667057,
+   "checked": 1796667657,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.67,
-   "last_price": 35.01,
+   "unrealized": 9.96,
+   "last_price": 35.33,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,59 +57,6 @@
    },
    "base_risk_usd": 21.14,
    "orig": "papir:32"
-  },
-  {
-   "id": 69,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 449.78,
-   "sl": 456.6269593165596,
-   "sl_initial": 456.6269593165596,
-   "tp1": 439.5095610251606,
-   "tp2": 436.0860813668808,
-   "tp": 436.0860813668808,
-   "qty": 3.262538540203983,
-   "qty_open": 3.262538540203983,
-   "risk_usd": 24.41,
-   "notional": 1467.42,
-   "entry_ts": 1796661071,
-   "checked": 1796667057,
-   "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
-   "quality": 91,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -11.63,
-   "last_price": 453.03,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
-   "fees": 0.733712,
-   "slippage": 0.293485,
-   "funding": 0.0,
-   "funding_ts": 1796661071,
-   "trailing": true,
-   "atr": 4.564639544373054,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.0 ATR"
-    }
-   },
-   "base_risk_usd": 24.41,
-   "orig": "papir_graf:40"
   }
  ],
  "closed": [
@@ -4261,6 +4208,65 @@
    "gross_pnl": -22.25,
    "pnl": -24.41,
    "r": -1.0
+  },
+  {
+   "id": 69,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 449.78,
+   "sl": 456.6269593165596,
+   "sl_initial": 456.6269593165596,
+   "tp1": 439.5095610251606,
+   "tp2": 436.0860813668808,
+   "tp": 436.0860813668808,
+   "qty": 3.262538540203983,
+   "qty_open": 0.0,
+   "risk_usd": 24.41,
+   "notional": 1467.42,
+   "entry_ts": 1796661071,
+   "checked": 1796667057,
+   "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 453.03,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
+   "fees": 1.478594,
+   "slippage": 0.591438,
+   "funding": 0.0,
+   "funding_ts": 1796661071,
+   "trailing": true,
+   "atr": 4.564639544373054,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.0 ATR"
+    }
+   },
+   "base_risk_usd": 24.41,
+   "orig": "papir_graf:40",
+   "exit": 456.6269593165596,
+   "exit_ts": 1796667600,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -22.34,
+   "pnl": -24.41,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -4878,14 +4884,14 @@
   ],
   [
    1796667057,
-   2454.01
+   2450.52
   ]
  ],
  "next_id": 70,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796666251,
-  2459.28
+  1796667657,
+  2450.52
  ]
 }

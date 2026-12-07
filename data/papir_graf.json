@@ -1,59 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 40,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 449.78,
-   "sl": 456.6269593165596,
-   "sl_initial": 456.6269593165596,
-   "tp1": 439.5095610251606,
-   "tp2": 436.0860813668808,
-   "tp": 436.0860813668808,
-   "qty": 3.262538540203983,
-   "qty_open": 3.262538540203983,
-   "risk_usd": 24.41,
-   "notional": 1467.42,
-   "entry_ts": 1796661071,
-   "checked": 1796667057,
-   "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
-   "quality": 91,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -11.63,
-   "last_price": 453.03,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
-   "fees": 0.733712,
-   "slippage": 0.293485,
-   "funding": 0.0,
-   "funding_ts": 1796661071,
-   "trailing": false,
-   "atr": 4.564639544373054,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.0 ATR"
-    }
-   },
-   "base_risk_usd": 24.41
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -2316,6 +2263,64 @@
    "gross_pnl": -22.25,
    "pnl": -24.41,
    "r": -1.0
+  },
+  {
+   "id": 40,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 449.78,
+   "sl": 456.6269593165596,
+   "sl_initial": 456.6269593165596,
+   "tp1": 439.5095610251606,
+   "tp2": 436.0860813668808,
+   "tp": 436.0860813668808,
+   "qty": 3.262538540203983,
+   "qty_open": 0.0,
+   "risk_usd": 24.41,
+   "notional": 1467.42,
+   "entry_ts": 1796661071,
+   "checked": 1796667057,
+   "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 453.03,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
+   "fees": 1.478594,
+   "slippage": 0.591438,
+   "funding": 0.0,
+   "funding_ts": 1796661071,
+   "trailing": false,
+   "atr": 4.564639544373054,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.0 ATR"
+    }
+   },
+   "base_risk_usd": 24.41,
+   "exit": 456.6269593165596,
+   "exit_ts": 1796667600,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -22.34,
+   "pnl": -24.41,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2941,14 +2946,14 @@
   ],
   [
    1796667057,
-   2404.81
+   2392.03
   ]
  ],
  "next_id": 41,
  "streak_reset": 1796662140,
  "pause_until": 1796748540,
  "equity_last": [
-  1796666251,
-  2412.12
+  1796667657,
+  2392.03
  ]
 }
