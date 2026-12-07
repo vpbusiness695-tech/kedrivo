@@ -1,88 +1,5 @@
 {
  "articles": {
-  "5f0b07371bdf7782": {
-   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-   "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-   "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
-   "published": 1796489196,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796489457,
-   "id": "5f0b07371bdf7782",
-   "score": 0.762,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e97da4b0216ee38a": {
-   "title": "Threshold Plan Would Fund tBTC Security, Change Signing",
-   "link": "https://thedefiant.io/news/defi/threshold-plan-would-fund-tbtc-security-change-signing",
-   "summary": "Alongside the operating budget, the proposal calls for grants of up to 10 million T a month. New wallets would keep the same Bitcoin address types.",
-   "published": 1796489353,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796489457,
-   "id": "e97da4b0216ee38a",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94b5c3fe9b72892d": {
-   "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVNKMlVQYlBMeU1zdHU1N3R2eU9TR1k1UzdfVUlndlM2cFhZbG93a3RfTG5idVZQRlprQ3VNWWtNbmx0X21lZUxFMWNRLTdMTUNnT3QzTDZ0QXZ5eFF6eFk2d2d0VEFoaUt4ZHZjd042VzhNT25QNUdDTFhieFBqS3AxckFZblVlcmFadNIBkgFBVV95cUxPUHU5N2xtb2FYNDBKTUg0bWFJcGI5bngwQWktc3VnbUJ3N29nVTY2MllRcmtlRUdnVThPOXlSOFo4aW5hSVlLYjVCWXJLeWx1UnJYS2VCcnVTLWlXLWFYTThWbzlYc1Y4WVcyWXpYV0kzVFN6SC1FWWhSV3VrLS1LczR5LUpuVjY3Ni0tYUh3MVpyUQ?oc=5",
-   "summary": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding U.Today",
-   "published": 1796488864,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796489457,
-   "id": "94b5c3fe9b72892d",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f53d9ace753645aa": {
-   "title": "Cardano Hits Six-Year Low as Long Liquidations Reach $10.26 Million - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldENnTFVUaGFPMndpUG1GSzVqaV9xLXctbmpsNmRrbXFLWTRuX2NiMWtsVFBLaEY5XzIzWGlYNU10dER3NVFBckFwSUZLQXkwcWZYeHptcE9kQQ?oc=5",
-   "summary": "Cardano Hits Six-Year Low as Long Liquidations Reach $10.26 Million www.tokenpost.com",
-   "published": 1796489081,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796490087,
-   "id": "f53d9ace753645aa",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "8c6c897f6bbf1e61": {
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
@@ -427,23 +344,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0d0151d7188ccb6b": {
-   "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXFqaXc1ZTk5aVVnaHBaUWFyV3NnUVV5SlVCbnR0Y0ZzOEJ6WGJ0bGJJMWxqTVBqRmd6UFRYeF9wcUdvQUhyeHRENE95TW9BNi10YzZzNjdpWUtMc05jTmM3MUVIVF9RdVIxTGJKaXljeVRHa3hxSXc5MWl3Z3BPN0FoU3hFci1mUGlpal9KUHliNjdPUHhiMk5yN2o?oc=5",
-   "summary": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares Yahoo Finance",
-   "published": 1796489387,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796491867,
-   "id": "0d0151d7188ccb6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "be209b80d551febe": {
    "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS0RIXzRiTTBMNlhNUG1Jd1ZNMkkxQUZfZWVRLWpRTWZ0T0RoakNGZUx2eGc4SlRZVi04cVNpSVRJYkNTVzA3MVl1TUdvbldCa1RQVVZ6b2ZWQnFhWlFZa0lqclFkMW5RNFVEMmxHeVAyV1pjVG9HNTBBZGtNUktJSUpQWW42VnRRdVhSdExuMGZYT0dFTUExbEJlem5KdkUzUTkyRGlMelRJZ0t0SXdVUHVxQVlhNXR2dm5LbVJlUndKc3NZOUZQVVlCR1M1VUk?oc=5",
@@ -482,28 +382,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c127c071b468ce86": {
-   "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65 - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVElndEx1TzZFeEpmbVVqWWt2ZVAteHd3ODJycWI0V0IxWXc2NFJtTWRXSlBUXzZRTk1FblhRUkhkVWFvOWcwdVJHV0lTTWxfT0lhb2JyMUFrMGxPMTdpa0VMVTBUcnhBRXFrLVJsc0QxSnpLYXBTUlRHQngwUjc1WlRTYXc2aVNjV2dz?oc=5",
-   "summary": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65 Bitcoin News",
-   "published": 1796489452,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796492453,
-   "id": "c127c071b468ce86",
-   "score": -0.874,
-   "words": [
-    "loss",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7bd949598ef671e0": {
    "title": "Markets ignore Joseph Lubin optimism as Ethereum slides to $1343.12 on sell-off - Traders Union",
@@ -909,28 +787,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a91ddeb27e4a465f": {
-   "title": "Ethereum Price Crashes 19% Below $1,300 as ETH Liquidations Reach $780M - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVhSczhSRGJLZHpFc2tjZ0VoQkM5V3h6YzR4NVVCajNQU2NJYzI1V2IzcEhxSmpzOGVsX0EzcExNNFNuZVU0T0x4dHg4Y05XYlFBSFlfRHR4YjFpZnpWUU9aWlo4c1hQMWF1S3FNSVdoTXFTR1pDVWRrZE5TRFVBT3lzMDNuVTRFMlpJRTBha24zQWJXNTRtV1pRMFBvSGZRdnd1andOZlluQQ?oc=5",
-   "summary": "Ethereum Price Crashes 19% Below $1,300 as ETH Liquidations Reach $780M The Crypto Times",
-   "published": 1796489160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796494854,
-   "id": "a91ddeb27e4a465f",
-   "score": -0.991,
-   "words": [
-    "crashes",
-    "liquidations"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "398561ffff0a3905": {
    "title": "数据：交易者 0x15a4 的 ETH 空单浮盈超 2600 万美元 - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03ZjM0WWR0TTNxQ2JxeHh6bTdFRDE3a1RmeXBCR0JhaWIxY2tocXF6bnBTYjlqOUh5aDhXWWdzZ2g4QkMzN2NLbjFMMDRUbkxoWTRyM3oxNzc?oc=5",
@@ -1070,27 +926,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "531e0b70fcf792f0": {
-   "title": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVlxakpPZXhGeHYxWFZkSmpVLTRmbnVSekJnUlpEWG1qaGk4MDAxd1NVSG5WQ3VaSG5kR3A3emx6Y3o2T193ZldQVGlseXpIRjd4a1B2WDVsOV9mTkJod1o3T2d1OE5RNnpzSmJXbGl3ME5CbEZKeVJqeW1xSWRRRFV4ZFlUSjVzRVQ3TGE3UjcwYzhTS3RLS2JvZWNYQlhFeHJFYWFhUGIzemkxT0dQWHNKSnNzeElubnQ5QWlQQ0tBaTdm?oc=5",
-   "summary": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash? 24/7 Wall St.",
-   "published": 1796489460,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796496061,
-   "id": "531e0b70fcf792f0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ee3774343618709b": {
@@ -46265,7 +46100,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "2b12ed32a18f29b1": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -48688,7 +48523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ce5e80b01af44987": {
    "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
@@ -52997,7 +52832,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e8b19600348d26ce": {
    "title": "Paxos Opens Its Own Bridge for USDG and Tokenized Gold",
@@ -53119,7 +52954,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cdf5d3526100f88b": {
    "title": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Coinpedia",
@@ -53462,6 +53297,237 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36f91f6753e0532e": {
+   "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+   "link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+   "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
+   "published": 1796662002,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "36f91f6753e0532e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bd6a4debf4afb046": {
+   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+   "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
+   "published": 1796661962,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "bd6a4debf4afb046",
+   "score": 0.501,
+   "words": [
+    "all-time high",
+    "fear",
+    "rate hike",
+    "rebound",
+    "record",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ebc62f83706f44ed": {
+   "title": "Sandisk Drops Nearly 12% as Nvidia Extends Friday’s Losses",
+   "link": "https://thedefiant.io/frontier/markets/sandisk-drops-nearly-12-as-nvidia-extends-friday-s-losses",
+   "summary": "Micron, Seagate and Western Digital also fell more than chip and Nasdaq-100 ETFs on Monday morning. Nvidia’s quarterly Form 10-Q remained outstanding.",
+   "published": 1796661803,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "ebc62f83706f44ed",
+   "score": -0.635,
+   "words": [
+    "drops",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db38c5a0514118e9": {
+   "title": "Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxBZWJUSm5VclRVdW13cUlVSXlwWTNtOS1wc2o4UmlJS0VXZ2MzRmNQVDhrWDRGa1Z1ZnpSd2tUQW5lZGR6UU5Mbk1aTzRJTzFzdjNWS0RIWUlyZktyZ1hyX0hxTVZBQ0VxREhyRnRPaERjcUFpMXRrOUJ0am40MUFZUXBiR3pZRTRRY2I2UklTSms2RkNtaDRzVG9ZTGNfRlBEZA?oc=5",
+   "summary": "Encryption and AI fears send Bitcoin plunging to 3-year low CNBC",
+   "published": 1796660892,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "db38c5a0514118e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fd50107cc2fe7b8": {
+   "title": "Bitcoin Below $40,000 in 2026? Manifold Market Sits at 53% After BTC Missed the Trigger by Under $1,000 - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qNVFZTmRKd1I1RVFSSmhoYThXNGhvU0praFlMMzB4X1NxeElHQ2IwU0F5LW1EcFZsLWpySTJnTzY2aFRQdG9KTi1PV1N1N1NuQ25FVWFHYnp1M0JYV2NxMGdkY09lMTlpYVkwbUdxLWp3elVMN1d1TWF5RkU?oc=5",
+   "summary": "Bitcoin Below $40,000 in 2026? Manifold Market Sits at 53% After BTC Missed the Trigger by Under $1,000 shattered.io",
+   "published": 1796657240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "1fd50107cc2fe7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e58b7e6a4c7f0193": {
+   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHBYd3BqMXM2R3NkRW9sWnRMMTNiX2JpS3BGYXFTUnVPdFlXYXZOSWMwV3plMDNyMVdGbFN3MGpkajl0TWhRbVdlN3ZObE1KMVJoNmlvaENhNFBzUWMtS3EtcktMakotUHh6ZktuNDA2Vkp3bXlfWm9pQmhuM29STjA3ZUMzQmhOZ081aEhJbXE?oc=5",
+   "summary": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash Yahoo Finance",
+   "published": 1796660706,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "e58b7e6a4c7f0193",
+   "score": -0.809,
+   "words": [
+    "buys",
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "7df8d112c0743666": {
+   "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanVFbFp3U3hHY1pZb05FdXdmZk4xcm8zay0yVFQ0b3M0T3JtbGJYRVM4bFlxZ2RGZnFuQnlrWldaUlNOVGN3aG9aMWdRMHI2YktCU291VjdELUlXUWxvV09TWlRybGx1NXlEQWRVa2Vkb19IYV9kTWR2bTNqN1QtWkF0bW53WXlISHdBNE5mNVEtYXpVYk5HMVoyZkxiS0JqcWdCbEZqLTNCd0Q2dVZ6bmFBYm5TWVBsRHZUZlFfQnJnV0loMmxtT2tn?oc=5",
+   "summary": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal CoinDesk",
+   "published": 1796661171,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "7df8d112c0743666",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34e8fb245b4d28c7": {
+   "title": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQW0yYVJCN05ha0xOYTVsOEhBb25JNk8yeEV2akh4eXhSR1dyVGljTElxdDVCZEZjOVNYSTA3dmd3a0hMZlplZ1A5T3E4cWY2cnV2WGFZLTBZNS1Ccng1VjR5WlVBdlZEemlJb09lV3BrQUZ6a21aY3RUVUFJUXRPb19reTlzeURCRVlaX3V3Vm83R3hKbVQ3bjdYaUxheWZiTDVOUXVTVy1ZNHl6T3NyQzd5TE9rZ2hQS0poTGNnVmo4OEtCRFdlTG1CNWIxUl84aTFrVG9vcFF2WlA2dmhxaXdUbS1ldkVVZzFCMGlQQ0hzamJseEE?oc=5",
+   "summary": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears The Globe and Mail",
+   "published": 1796660913,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "34e8fb245b4d28c7",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9038b2797a25a2f7": {
+   "title": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BN3g2aXpEekM1SFF1ZXJhYS15T1I3S00ydENHakQzZ2JXWmk1VWg1LXRTN21laVVsZjZVZUVjbkxNV0oxRm5EUnJvMEV6Z2Y5?oc=5",
+   "summary": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796621160,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796662269,
+   "id": "9038b2797a25a2f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "10c0a6c594e7486e": {
+   "title": "Nvidia shares plunge 6% after disclosing 'material weaknesses' in wake of Jensen Huang affairs - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWMzSDBrVzF4SkpncU1OVlBVdW1DSExoSjk2MUgxYnhhS2JqVXgzaTBhWkxYSXFuNDJPVjZVWXVjb2pKRkJvNHNQX3BJTFhBOFBlSzNjZU1UVXJlajJFdk1IcTBWT3VLZ18xVUNNNmVaR0xsS3ljNUxOZGJzZ0d6SVNmVmpOMUdhaDh4NUFmLUlJUmtBOHgtbTFfQkdibjNwVjNfTllGNWhQZTJkX2xBZ3FEOFczWlhHWHNWR1pBSGt5cWtTVkEtVW95MA?oc=5",
+   "summary": "Nvidia shares plunge 6% after disclosing 'material weaknesses' in wake of Jensen Huang affairs New York Post",
+   "published": 1796660940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796662269,
+   "id": "10c0a6c594e7486e",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8cf2e847026c99e": {
+   "title": "Pension Funds Have Billions Riding on Nvidia Stock. Federal Meddling Could Be Costly. - Reason Magazine",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjdiWmtYWGlfRE5fQU5DRWxkempEelBIWV83RVgtNXJxNzFXcGhISnluTDVQeDA2SFZrYWh3RF9PTUxYY3B2R0NjTmRFN0NpSXVQNzFucDFta29najZ5ZHJzNFNOYTBwNEs3QWRtTlFYUmw2OWE2bFM2enFKeEQ3WUpBTHdJbTNxREJsd2s1UThXT0F3SG1oejMtLWJzOVowRFM4UkhRMC00QmFsclAzcEFZU04?oc=5",
+   "summary": "Pension Funds Have Billions Riding on Nvidia Stock. Federal Meddling Could Be Costly. Reason Magazine",
+   "published": 1796661324,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796662269,
+   "id": "b8cf2e847026c99e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b681927ccb4e5807": {
+   "title": "NVIDIA stock rating reiterated by Bernstein SocGen amid scandals and share decline - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2pvMDRtbWxoZUZubW5QbHJwTzV4dXhJeUR6ZC1PZEJxT2NjNXpfaDNKZVhlSHBNSDl2ZDZHaGxHTnFtQlVJajFibFVRYk0yeXRMb3UySFZseVVKWnpTUDZrSUJldmY0TzU3S0VuTE9SaW9MdmI4c1pHeDl1aV9FdWtfd0FmczlpNXRaWWs1a3h2MEdVSnl3YjF2aXlPRF9CdmhuRktkVlVmNmkyclBmYzlRbTYxaDV1Y0tpcTZvVWppRjI1Qm5mQXplck5HQnlCZ1Z0NHR4ek03Zw?oc=5",
+   "summary": "NVIDIA stock rating reiterated by Bernstein SocGen amid scandals and share decline Investing.com",
+   "published": 1796654986,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796662269,
+   "id": "b681927ccb4e5807",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

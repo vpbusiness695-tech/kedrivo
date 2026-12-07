@@ -2,58 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 39,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1472.79,
-   "sl": 1451.6857380101708,
-   "sl_initial": 1451.6857380101708,
-   "tp1": 1504.4463929847439,
-   "tp2": 1514.9985239796586,
-   "tp": 1514.9985239796586,
-   "qty": 1.0542993194671082,
-   "qty_open": 1.0542993194671082,
-   "risk_usd": 24.41,
-   "notional": 1552.76,
-   "entry_ts": 1796659285,
-   "checked": 1796661661,
-   "reason": "„Ethereum price surges 19%, but one critical level could kill the rally - TradingView“; sentiment ETH −0,06 (55 zpráv za 24 h); trend: cena 1 473 $ nad 50h průměrem 1 460 $; RSI 14: 53",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -20.39,
-   "last_price": 1454.48,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum price surges 19%, but one critical level could kill the rally - TradingView",
-   "fees": 0.776381,
-   "slippage": 0.310552,
-   "funding": 0.0,
-   "funding_ts": 1796659285,
-   "trailing": false,
-   "atr": 14.069507993219514,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.1 ATR"
-    }
-   },
-   "base_risk_usd": 24.41
-  },
-  {
    "id": 40,
    "coin": "BNB",
    "direction": "short",
@@ -68,15 +16,15 @@
    "risk_usd": 24.41,
    "notional": 1467.42,
    "entry_ts": 1796661071,
-   "checked": 1796661661,
+   "checked": 1796662269,
    "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.24,
-   "last_price": 449.54,
+   "unrealized": 2.1,
+   "last_price": 448.82,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2310,6 +2258,64 @@
    "gross_pnl": -11.37,
    "pnl": -12.29,
    "r": -1.0
+  },
+  {
+   "id": 39,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1472.79,
+   "sl": 1451.6857380101708,
+   "sl_initial": 1451.6857380101708,
+   "tp1": 1504.4463929847439,
+   "tp2": 1514.9985239796586,
+   "tp": 1514.9985239796586,
+   "qty": 1.0542993194671082,
+   "qty_open": 0.0,
+   "risk_usd": 24.41,
+   "notional": 1552.76,
+   "entry_ts": 1796659285,
+   "checked": 1796661661,
+   "reason": "„Ethereum price surges 19%, but one critical level could kill the rally - TradingView“; sentiment ETH −0,06 (55 zpráv za 24 h); trend: cena 1 473 $ nad 50h průměrem 1 460 $; RSI 14: 53",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1454.48,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum price surges 19%, but one critical level could kill the rally - TradingView",
+   "fees": 1.541637,
+   "slippage": 0.616654,
+   "funding": 0.0,
+   "funding_ts": 1796659285,
+   "trailing": false,
+   "atr": 14.069507993219514,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    }
+   },
+   "base_risk_usd": 24.41,
+   "exit": 1451.6857380101708,
+   "exit_ts": 1796662140,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -22.25,
+   "pnl": -24.41,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2927,14 +2933,14 @@
   ],
   [
    1796659285,
-   2420.22
+   2418.54
   ]
  ],
  "next_id": 41,
- "streak_reset": 1796134260,
- "pause_until": 1796220660,
+ "streak_reset": 1796662140,
+ "pause_until": 1796748540,
  "equity_last": [
-  1796661661,
-  2420.22
+  1796662269,
+  2418.54
  ]
 }
