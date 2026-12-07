@@ -3896,25 +3896,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d7d4a91b132820b1": {
-   "title": "Second-Largest Bitcoin Company Backs Off: Nearly $1 Billion in Transfers Draws Attention - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGFNREFTbjJEWURGSmU4aDJzVTY0ak1xOXlQbVZVNk45Zmhoam1MWVBUS3ZiZ29HbWRSWFlSTmpqOFhGYXpiVTJuY3YxWVZhTHZKNEpaeVROWDRzQ29oVndQVDBWYkFPUnkydmpxeFlfVDR1eUVQZVZTVnRuckN2a1NUNUREVWlScm11aFdIWnlUWng1YTZBUFhURTY1R0hhT0htUmdZV2IzczdzMGpoTm43WE9NVW9RRE01NUd5eGRLZ0E?oc=5",
-   "summary": "Second-Largest Bitcoin Company Backs Off: Nearly $1 Billion in Transfers Draws Attention Koin Bülteni",
-   "published": 1796433300,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796464135,
-   "id": "d7d4a91b132820b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9a65b90cc6b426b0": {
    "title": "Why bitcoin and crypto are falling due to cybersecurity scare - ABC News & Headlines – Australian Broadcasting Corporation",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDBTUmZ6Qi1oY0EwcnR3UEpUVEtNekJ6dHJwRFRmblVwdHZRYk1OR0JSSFN5N2xYZHZkdHd4LWE0VkM0emhfS19lV2FSVWRYdEUySldzX1FiajN2U3dYcjljSWNXZlVPYkZ4OVlLaUFndmZ2SlB3WDA5bGZNenBrcGxuTGZWQVdZT3VJWVRZd0hiRVpYQTZ6bFlubW50OWk3SzJDOEZSVQ?oc=5",
@@ -29441,7 +29422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "775a4a30b7de2287": {
    "title": "Dogecoin price on Dec 6, 2026 at 10am EST Prediction Market - Robinhood",
@@ -34598,7 +34579,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08c3ab809f6fc912": {
    "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Globe and Mail",
@@ -38550,7 +38531,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fc56437a07731ae7": {
    "title": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. - Nasdaq",
@@ -38934,7 +38915,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "76705ae692132fab": {
    "title": "Trump Demands A ‘Giant’ Rate Cut Just As The Fed Prepares To Raise Rates - www.thewealthadvisor.com",
@@ -41357,7 +41338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "852c99ac4d4c4ee2": {
    "title": "Cardano (ADA): Made for this Threat | Cardano Rumor Rundown #834 - Howl.Link",
@@ -41990,7 +41971,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d295baf7ce241f51": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
@@ -42161,7 +42142,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4c92a6b5360068bb": {
    "title": "Global investors await key Federal Reserve decision - Ticker News",
@@ -42236,7 +42217,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d9ca764177c4d08b": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
@@ -42393,7 +42374,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "94f98107ef4740d9": {
    "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - TIKR.com",
@@ -42427,7 +42408,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c5812375f8e84abc": {
    "title": "Trump calls for ‘giant’ rate cut ahead of Fed meeting - Semafor",
@@ -43139,6 +43120,269 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a78643cd2cec8bc": {
+   "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVI4S0dCTFJoQms4emYyZ3B4S1FaVUl0d2ExSnpkaHVvZ0ZJNC14VXRCNU5OQUl2YXdrSXZiakpKRjc5NENydzhRdVlXLUFJaGw3TTFOV3VsNEVwU2JWYnV2cEVPS3NSRVp5dHpmbU1SOURBRC11b3NGSG80RGgzN2dsX2QxdzZtMGFoRW84YkVCVzFF?oc=5",
+   "summary": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off? Yahoo Finance",
+   "published": 1796605320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "6a78643cd2cec8bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12b28e419c704f03": {
+   "title": "Bitcoin Down 66%, Ethereum Down 74%: Four Charts Reveal the Core of the Market Downturn - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcTlnanVMNGFoaDd4LUgzbUF2QzlWTXJFN0tDa0xrS1RuV2R5V29GaU9STXVpTlBRZWNwMF92cjlrQjFCNUdfZFpZZk96VUVtUHNIRWd5STh1d2RNLWxIS2J4ODBPWDVfeGtVU1VQVkpWdmd5ZTJzalJOM2dTWGU5V2wyRWJOWjZZR2Q5dTQzbHhKeFU5M3lRZEdSSkRUSGNrZXUxbzNHSnlZb1hvLTNCM20zbHNlaHJzUTVHZFBkR21SUUoxVl8zZTNvNGRraXBHUURkWHdyM29LSlRQSmJMNUFR?oc=5",
+   "summary": "Bitcoin Down 66%, Ethereum Down 74%: Four Charts Reveal the Core of the Market Downturn CryptoQuant",
+   "published": 1796587250,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "12b28e419c704f03",
+   "score": -0.422,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5739fd9b9162de1": {
+   "title": "Solana rose 2.35% in an hour to $57.38 on Binan... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWtydW9WNjNNdjFJY3Y3ckJtWHBzUmpueGNOdHlpenEwY21JYXdGSm5HMEVZUjJwYXZNUE1KeXBJN0ktbWp2dlctVlB0dUdOcHFvM3p3eHlkbERkRHBXLTAySjlBU0IyLXNHY0h0eE1lRnRXOE1qMm5wekIycThiSkVkWHRXLWM?oc=5",
+   "summary": "Solana rose 2.35% in an hour to $57.38 on Binan... Pluang",
+   "published": 1796583324,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "f5739fd9b9162de1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85dfd49c02c92096": {
+   "title": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFJZa1dNV0hwVlRQZVl0aEFQdmhiUjQ2N094cVUyZWRkLVowRDczV2x5ZmlkUzJiZzFDVENaNnRTNEMtZjhRSGctS0tUYjVtUVNJbmN4Q0dhSFdXRG5QcHBGc1JzVkxlN1lMcTBES2VSNmJUZVRZc1VRVFVrem5hWGVLQmFLdGxMRHZaMHB5OHVyTk45N3lhaGplUQ?oc=5",
+   "summary": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? Traders Union",
+   "published": 1796605707,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "85dfd49c02c92096",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47001ed1d936eb7f": {
+   "title": "Binance Coin Jumps 2.33% in One Hour, Reaching $455 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wVDJuMHhUOGNscTJVTDhRVXJ4MlVXU09memZ3QUZtWU50OTAtVFkzMmRJZVBFLXo5bXdCQXpaeWhwNFl5S211NzVRZlE2NjZFUnhKeGhFV0Fydw?oc=5",
+   "summary": "Binance Coin Jumps 2.33% in One Hour, Reaching $455 www.tokenpost.com",
+   "published": 1796560730,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "47001ed1d936eb7f",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "35a717a4fb51117b": {
+   "title": "Memecoins rebound after the crash: is this the turn? - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREltT1liRzN0b0kxUlNtV205V0xZc3UtVmRzSXZKeGtjUWFjcm5FU2JKNVBoSEZ3YTFERkZDQVlKX3YzaWdQb3pJZ2o5Wk03UFduVDZsZlZUbXd2cnRyTnJINVVSa1gzWjVjbnZYTWEyb05POE1xc0ZWVU1VV1ZraExxTW93QUlSWUxOaA?oc=5",
+   "summary": "Memecoins rebound after the crash: is this the turn? CryptoTicker.io",
+   "published": 1796605977,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "35a717a4fb51117b",
+   "score": -0.716,
+   "words": [
+    "crash",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "43292e4a28da9263": {
+   "title": "Los Angeles C vs Minnesota: Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JT2RzaGlSM1R2blFzN2RwQ01ERnhpblhDMDloZW9Mc0N0REVqM0poLURLaVF6NS03SEN4azUydzF1MnNIYVduZmVYU2VBUWwtMkF1MU9NU1BnS0VxLXNRZHdRYWZJcEIxZ2s1TUhnWmxhWVpHVkxJ?oc=5",
+   "summary": "Los Angeles C vs Minnesota: Spread Coinbase",
+   "published": 1796605132,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796606456,
+   "id": "43292e4a28da9263",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ea78f5dfd598f31": {
+   "title": "Asia shares edge down, with wary eye on Nvidia - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+   "summary": "Asia shares edge down, with wary eye on Nvidia Reuters",
+   "published": 1796606162,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796606456,
+   "id": "0ea78f5dfd598f31",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27b46f2bd32922e7": {
+   "title": "‘He Was Like a Prophet’: Jensen Huang’s Biographer Says Disagreeing With Nvidia CEO Was Like ‘Lighting a - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXc0Yk5GOHVtNFRHSEhtNnAxcWZZeGFyV1dJVi1kWTBLeDlKZ285bEIyaEw5cTZMZ2drY3hCU0FIcFpDNk5PbEQtSG9vMUZlX3JLN1R3Zi1CTjFhcXo4LW9FWWtyeThkMXVyRXI1RjllQ1E1YmFVeFJRbmNtbVVKa19Maw?oc=5",
+   "summary": "‘He Was Like a Prophet’: Jensen Huang’s Biographer Says Disagreeing With Nvidia CEO Was Like ‘Lighting a Benzinga",
+   "published": 1796605953,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796606456,
+   "id": "27b46f2bd32922e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c653cb74e6305734": {
+   "title": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPanlxcVNqSlh6Q1VMbUFRS0o0aEozTHhyTlZGbTRwcms4VTVtU3RYb3VpQXozNXpiTEh4UEFRaGkySi1XdVVWYi1FRm9GendLODZCeDJGVHpQMjZtZ3ZPQ0lZanhzNGp6VFk2S2JhcTZFYnF2ZFpuV3RRMXM1QWxpdVJtdEN2a2o5OGFtRXFFYXYwUkhrTDV4ejV1cnhXTlBObkc4MFpDejM4cXpBdmFiNVVLVFdGU1ZyZ1d5NGFZTURhdUZKeW1jTlItSVBVZmFmTkx3TFh4eW1EZw?oc=5",
+   "summary": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year TIKR.com",
+   "published": 1796591475,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796606456,
+   "id": "c653cb74e6305734",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e9a0804a76bf4de4": {
+   "title": "(IQ93V.NX) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44MGNZWUFvX2NrTWlIZUhEVVRrU3QtRDZnWFdNZjBJZEhoS0Z1dGtySnY3d0Q5Vms2SElGY2dyVlRhX1FmZXB5eFp3VUNNYk96WXhIQnk1dm5ES1ozakNN?oc=5",
+   "summary": "(IQ93V.NX) Interactive Stock Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796571561,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796606456,
+   "id": "e9a0804a76bf4de4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "09fc6e01c88e037c": {
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR0V0V0REt4aFRIMlI4V0huYTRDOFFXXzBfcURpS2pBTjlQX1RRRnAxS005T3Y2Mk95MGpWeFZOUTNzX3NvZ0pOMmpId1pmUWtKOE12UlA4cnBFWUNqbURNTC1YanlaY016U1BOOERvOVhmMnlZa1NOWExuVGhDM0dfWEE?oc=5",
+   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Yahoo Finance",
+   "published": 1796603400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796606456,
+   "id": "09fc6e01c88e037c",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "4fc272f0e81155ca": {
+   "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkc4NldqclQzZm5DMFdzUmZyMzhZSU5WcDJMUmx4TWR4cmVIaXlqUzdEaWhBbGtYY01qVlBlLTA1NkF3WnEyY3pRNWljdnhjVURIZmk2VGpaQXRIUUx5NW5nNDlwcU1URVl2VVhVZktOUDdXdng4U0daRFNxVlBRY1BNTF84T3dGY3h5cEU1QmhnbDBla1c1a2hmZXc?oc=5",
+   "summary": "US Dollar Outlook: The Fed may need to shake the tree FOREX.com",
+   "published": 1796603796,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796606456,
+   "id": "4fc272f0e81155ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e6468f138e99f76": {
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "published": 1796604774,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796606456,
+   "id": "1e6468f138e99f76",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
