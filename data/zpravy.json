@@ -117,25 +117,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c617dff36802c6aa": {
-   "title": "Bitcoin Well Announces Cyber Security Incident - Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcS1tUTVyMFZKSkNfckZOZXk0VktjU2RKcjVFX0lSRC1Xejl5UDZ0MmR2M0dHMkRycWZQVGNiU2hLTXRrQmdSRHFTNUEzS0doQ09jWlowd0RjTUtzRGxYRmU3YXpOODVNQi1QbWJVeGVLWFFvTmxucnItaEx0UQ?oc=5",
-   "summary": "Bitcoin Well Announces Cyber Security Incident Investing News Network",
-   "published": 1796445476,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796447449,
-   "id": "c617dff36802c6aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8db10b35252524cb": {
    "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
    "link": "https://thedefiant.io/frontier/ai/aws-brings-anthropic-s-claude-into-customer-data-centers",
@@ -14754,23 +14735,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "14a73c35806dc73c": {
-   "title": "US Payrolls Fell 6,000 in November as Fed Hike Bets Hold - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fbXVWS3NPelFkdzF5Rlk4YVBYOGV6d2NhYk9DQ0VRNlFvNW01TkFIRHZfRk00dXgzMzVKOEsxLThqb1dDYWpXWGNfNDlnMURkVTlpZWNxU0lMa2dMZTV3dGpCVkdnU1R6OFE?oc=5",
-   "summary": "US Payrolls Fell 6,000 in November as Fed Hike Bets Hold Altcoin Buzz",
-   "published": 1796445309,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796514489,
-   "id": "14a73c35806dc73c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f650e6c399a967dc": {
    "title": "OKX Plans Custody Changes After AI Cryptography Warning",
    "link": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
@@ -27551,7 +27515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "775a4a30b7de2287": {
    "title": "Dogecoin price on Dec 6, 2026 at 10am EST Prediction Market - Robinhood",
@@ -29547,7 +29511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d0ee4b5e3ba1541b": {
    "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
@@ -31464,7 +31428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -33376,7 +33340,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -36119,7 +36083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -36452,7 +36416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7621cdc51b6524f1": {
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
@@ -37947,7 +37911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1c256cbdb10958e2": {
    "title": "Convert 50 EUR (EUR) to SOL (Solana) - Bybit",
@@ -38325,7 +38289,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ad5eeed544e1090e": {
    "title": "Dawg Coin Price Today | Live DAWG Price, Chart & Market Data - Binance",
@@ -40100,7 +40064,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d295baf7ce241f51": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
@@ -40271,7 +40235,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4c92a6b5360068bb": {
    "title": "Global investors await key Federal Reserve decision - Ticker News",
@@ -40346,7 +40310,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d9ca764177c4d08b": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
@@ -40443,7 +40407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "52e9f6e10d6b487b": {
    "title": "Dogecoin led five tracked perpetual-futures mar... - Pluang",
@@ -40503,7 +40467,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "94f98107ef4740d9": {
    "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - TIKR.com",
@@ -41480,7 +41444,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4fc272f0e81155ca": {
    "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
@@ -41698,7 +41662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3d4f9c6c8887c640": {
    "title": "Solana fell 11.60% in 24 hours to $55.69, with $590,000 in long positions liquidated in one hour. - Pluang",
@@ -42750,7 +42714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -42903,7 +42867,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b1a7855f03eef5c7": {
    "title": "Concrete Price (CT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42920,7 +42884,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b52b743da823a1db": {
    "title": "A -19.79% Weekly Return Contrasts With LTC's +7.56% Day in CMC Data - CoinMarketCap",
@@ -43302,7 +43266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "9a0731d3dedcb3c1": {
    "title": "Goldman Sachs sees limited impact from US remote-access chip curbs on China - Crypto Briefing",
@@ -43643,7 +43607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 7
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -43681,7 +43645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -43735,7 +43699,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8dac2bdafa8068f5": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Macon Telegraph",
@@ -44600,6 +44564,250 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "76e9e8740051f777": {
+   "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXVicmVfN2dmM3pra2EzRFhQN1R1cEk3aHZCaUphMzZ2UVRXVnlwalJONzlVOEhEOWZOT3hZQjRiR0VGQ3dzS1VYRThfT2VNSlF2VXpHeGpud2tDdmNzNGk2a01zeFhhdmRyd1Q1TkJHekd1a3N5aUN6R1dyc01QOS1YVVNHWE84Um50LXVEQ3JhcHRGaWtzYVlMMXNMUQ?oc=5",
+   "summary": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price Yahoo Finance",
+   "published": 1796614140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "76e9e8740051f777",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2404512946058000": {
+   "title": "Bitcoin Options Still Favor Downside Protection Near $47,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbm1aNzMwdEtVNzRoWjVGQVlpdkJDZUNvcTVmSmV4empWSDF2dGpHS0dzeE90X1o0NE5wLWNPUFNOTmY2V3VVZmlXQWNOTWlMSWdnWFVJUG5kSjBCdFAwRElRWUY5QkVuNE8xM2hsaVBrMkpoY1c1cnlzX2RjeGZwLW9HNWVLQmdzRGpnVlo3ZDdDM1UwZ0V1Qzh2LVBlZi1NbkM5eWgtZnlMQ05wYjdMOHRyOGgyTkx0?oc=5",
+   "summary": "Bitcoin Options Still Favor Downside Protection Near $47,000 TradingView",
+   "published": 1796617020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "2404512946058000",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ad4e3bb294e3ee5": {
+   "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MVWk5OWtfQUpLa2tFa216YnVPN3M2TzFhR2NadlFNeTd1c1F0TUY5Q0E1ZndtM204aG8wT2hiMWFZNWlUMXlUd3lBUmRpMzRva2tGT2NNRldPWDB0T2RJYmNDVnQ0RjNjcHBBaEoxWEJiVHdUeWFrZy1n?oc=5",
+   "summary": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price BeInCrypto",
+   "published": 1796594400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "1ad4e3bb294e3ee5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a95f6442dde7fc12": {
+   "title": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04R1hIdjJGSy1aUm0xUURzSnZJNWJZSVh5TkgyYXIybFNsOERMRC1uYldjZmU2WURZbXdFSVJ1LTlrYXNZSmV1NFlzcTV2UDNCS3BEMWhtalhSZldQR1NBY19vNk1xQ0Npc0loUjhRTTNNOHYzYU8zUQ?oc=5",
+   "summary": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail BeInCrypto",
+   "published": 1796614031,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "a95f6442dde7fc12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7da2af7bd1757731": {
+   "title": "Stader Price, SD Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zakFoUVcwZGlNeWJST2RXZW1KV0tYRm13MFQ4azl3eUlldWl6ak5UaERObHhSRHhmY2phb19PUmhUV1lsTTZ3MW5WNW1TclI0YTVNWFlrSUtQUlBWcE5lckdFemxFdw?oc=5",
+   "summary": "Stader Price, SD Price, Live Charts, and Marketcap - Coinbase Brazil Coinbase",
+   "published": 1796617522,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "7da2af7bd1757731",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "af643fb59dd0b629": {
+   "title": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTjFwUEhFVy0tN1BRd051YnNxY2xRS1BtYXVjZkt0Wm51REtMaTZqRGZydlh1WWsyMUdWR1JPZU9mNGt5WldDY1c3ZEx2Q3hNYjNWRg?oc=5",
+   "summary": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796544480,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "af643fb59dd0b629",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "6c53a015f29ff213": {
+   "title": "Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfelM1ZS0tMzU1ZENIZDJlSHhMTzRkNW1CenJuMmQ5WS1DTGRpTDd0TjJncnFrZXJsRTd4SndHRG10bnF3cmludXZTWXN2czVzNXREWDRWdXVRUQ?oc=5",
+   "summary": "Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 www.tokenpost.com",
+   "published": 1796560714,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796618461,
+   "id": "6c53a015f29ff213",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1d8223bdf3b4218f": {
+   "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
+   "summary": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh WSJ",
+   "published": 1796613591,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796618461,
+   "id": "1d8223bdf3b4218f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "542eb54a0e3b8f46": {
+   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1OcThlNmwyNEU1Z0dobUFnUUs1TGNYV1hKa0wtTFEyRUkwSkVVSnZkS2Z3RnVNWUlpREk2ZXUyUEVVSlF6SkFoWV9DZVlYWnNEaGRNRXozWERsdWI2UlNLM1BUNG1KUTkxMHFwSGFMd3d2RFRyTVhyMFJlMmF4TGxnNHQwNklrTl9QLUtYbExlZG8?oc=5",
+   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus Yahoo Finance",
+   "published": 1796615520,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796618461,
+   "id": "542eb54a0e3b8f46",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42d6d9a4adbfb027": {
+   "title": "Gold falls as firm dollar shifts focus to Fed meeting - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVVLaFBHbWRjWkhMUnJRbHo0QkZhNllNU1JpZm5jdGplaGdTaFFjWVBjVTJUTGJ5X3REdG9LQ2szbXp1OUlHN1ZQMktfTURDSXFpMUNsUHQ0eDBRVmJQb0prR3kzS0hTTTM0a0d5b0hFTUEzdm80R3g3UHpxb2lTS05lNW5jX3BLd1NTX0l1cTVzcjht0gGaAUFVX3lxTE5fcTNhVGUxbDZCbzZkVUFCRktEQkpmbl9IVC11Rm9RSkN2a0V0WTVvTm9mQ0VTb2xCaGFIbEVGV2lrTldfbHBmU2loMDJWRVVhZ2JBeG5FZ1lEY3RRd0FLRVdTUldfc2hiUkZqVERoR2N0UzJxX2U4R3A2QXQ4alVPR19MQWE3ZURvbzlQUTFNR28zLXlXOXBnX0E?oc=5",
+   "summary": "Gold falls as firm dollar shifts focus to Fed meeting CNBC",
+   "published": 1796617980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796618461,
+   "id": "42d6d9a4adbfb027",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69e5bdcdec31b688": {
+   "title": "Is the US Federal Reserve behind the curve? - The National",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZC1oUFNXTWNnMThuZm1oNXZFTEppdV93TlRfVVVSSkVqX0pHbEJsWjNiVnV4R2RNNW5DenpoQ3JTT1c0RDFuUkNERGZTZVJWRjlQQ2VRMmhSRjlzM3pNYnZhaHh6cEZFelJ1Zy1uREVXSmZOcW0wZFVwdDUxX3NXUldteUgxRHcyNW9XOEMzdVJ0blNRa1ZhM2p6clNjek9JcGpmSWdn?oc=5",
+   "summary": "Is the US Federal Reserve behind the curve? The National",
+   "published": 1796617909,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796618461,
+   "id": "69e5bdcdec31b688",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1c07dd553352535": {
+   "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YOWFLeXl0Q2RsWFBabnQ2OWF3Y1owaGw5bEZrOXFMQUd6Vm9FZE9uS3JrQTVjNU5iRXlhQWJNUFItVlg3VjlsVVp1MGt4M3hrV1dfRDNkRG8?oc=5",
+   "summary": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds Cryptonews.net",
+   "published": 1796618171,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796618461,
+   "id": "a1c07dd553352535",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d9a767ed4a2d091c": {
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Australia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUS1GVVV4SlY1Y0hSYlF0a3hLdjN4eVBVZGowSWd6c1hQOWVZZGFfOXltR0paMmdRUzdWS2NzNDhwd053bnIxblk0dTRGVVlXVjNfeDRabXlXR0huRkw2dm52VjZEUjBTeEhJSVc0V2FGNld3azVRbUtzQUk3WVlGbGwwcVdBY3hlSXFaaWZJUnpNQzU3ZXNoU01KUTl5Q3c3bEhaZDRZYXRPeXFkVjNSQ2J3dnd2b3FQNzlWbHNYcGg?oc=5",
+   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com Australia",
+   "published": 1796601943,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796618461,
+   "id": "d9a767ed4a2d091c",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
   }
  }
 }
