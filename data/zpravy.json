@@ -1,41 +1,5 @@
 {
  "articles": {
-  "88932c4161d672c7": {
-   "title": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGlRNmVqT21oc25Db0x3Yk05VXhOdzZTejZ2dW9IbzJ1RWlpYzhHM0Frc2otVHZ5WVR6RElxRXMwYWhXREtzTnpDeVZiRC1wazhURFlwcGFDYVBJbnJNNkdib3FyaEFmd1ZRVVBuZFVkc0d1V3FCeEVaSk0wRDNmVDJmemdxck5hWm05cDUyV3BwZklsalUxZldGZHVfamVyN21xVGxIMW1uX1BwQ3hmYzdzQlB2UQ?oc=5",
-   "summary": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? 24/7 Wall St.",
-   "published": 1796507820,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796508079,
-   "id": "88932c4161d672c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0965bacacafc62d5": {
-   "title": "Could Nvidia’s drama help the housing market? - HousingWire",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iODlGTGQxU3E3TldJa3B6U3RYV3hGX3NvbHRETzRiY055RzdUYUFyUTVQaGc1MVEwZXYxQm94S3Vra3o0TWFXTTVaZGhnaXpuQ01jNF9FWkVtcjVSSjV5bU9IOG5HQ1hZWm4xcUxkTl9iLU0?oc=5",
-   "summary": "Could Nvidia’s drama help the housing market? HousingWire",
-   "published": 1796507831,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796508079,
-   "id": "0965bacacafc62d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f66f7dff36fb0385": {
    "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
    "link": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
@@ -109,25 +73,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6078d409439adc5d": {
-   "title": "Chainlink Engages CFTC On Crypto Market Framework As LINK Price Faces Key Test - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUJvZ0dyeVNLcDYyeTA3b2YwQXRDbDdibTBmY3kwNEZXR1JmNnJaenRwcGMtcjEzYUNKU3JmSFB2UHVlTTg4dElzMWp6Z1N5N1NYX01tUnJhYmVPWk1fUzFVS0tFWFVfZXVMdkJZQ1UtNUpFQnZGNUtmSXVjTzlvdVZDTTBPZ1hzTHRnZGI2Q2hORWM2bFltaW43cWVnU1E4aDZPaXhSR1RiUQ?oc=5",
-   "summary": "Chainlink Engages CFTC On Crypto Market Framework As LINK Price Faces Key Test TronWeekly",
-   "published": 1796508000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796509256,
-   "id": "6078d409439adc5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -1674,23 +1619,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ff664d919cc0b8c0": {
-   "title": "Nvidia faces major governance and financial transparency risk - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmdsZU1JOVQxdFo1RFpLT2pRNm5nbUNMaE53VjM0c3ZPQ3VkS0V4dE5YeTlJSjQxaEd5ZllLS2syVktEWmlQWFJreE8zTjFHeWgzMmlDNGFhNlZnQmsxWWhJUFdhdUp3S0dDc3Q2RHpqbVdJUEtKUzRTUnpaUUlDWlpEOVFXNDZLQUNCQ0lyVjdrY0wwbWd4YjQ5aF9EVWg2VHdpUC1Scw?oc=5",
-   "summary": "Nvidia faces major governance and financial transparency risk Yahoo Finance",
-   "published": 1796507493,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796525223,
-   "id": "ff664d919cc0b8c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2aea81164c0c9d61": {
    "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
    "link": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
@@ -2915,23 +2843,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "126c51a7d18a84bb": {
-   "title": "Binance to Move Cold Wallets, Pledge $10 Million Against Quantum Risks - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGhRNU0yQ2tndVpPREI5OWx2NFkweHhjaWRmdzBKaUZQbUJDaWFEOGJjUU9nNzRqaHVQd1JwZjBWMFRWUmp6OGgwb2xQVzlUVHBfYnZ5VHltcEFwWWUyaUgzZndEa2tnQUhia1dkMXpua0N0RnE3dXRoWmVxeFkxMmVUeFZQQzFraEkzZHJyTU5fZW5hWk1MTkRUVGtLWktzSjFGYlg0Z251WW8?oc=5",
-   "summary": "Binance to Move Cold Wallets, Pledge $10 Million Against Quantum Risks Koin Bülteni",
-   "published": 1796507688,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796530852,
-   "id": "126c51a7d18a84bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -24978,7 +24889,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3d4f9c6c8887c640": {
    "title": "Solana fell 11.60% in 24 hours to $55.69, with $590,000 in long positions liquidated in one hour. - Pluang",
@@ -26030,7 +25941,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -26923,7 +26834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -26961,7 +26872,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -27898,7 +27809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2404512946058000": {
    "title": "Bitcoin Options Still Favor Downside Protection Near $47,000 - TradingView",
@@ -28876,7 +28787,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "17b9ac26c7f6a256": {
    "title": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship - Crypto Briefing",
@@ -29353,7 +29264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "91631c06ddcf450e": {
    "title": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges - BeInCrypto",
@@ -31247,7 +31158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c8f79ef2a7b91df7": {
    "title": "Vitalik Buterin Says Rumors Point to Weakened Elliptic Curves - CoinMarketCap",
@@ -33646,7 +33557,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "181ff850fcf48556": {
    "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
@@ -36906,7 +36817,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "53c64430c3b9318d": {
    "title": "Hermez Network Price Today | Live HEZ Price, Chart & Market Data - Binance",
@@ -42526,7 +42437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "b508bdb8f50e3333": {
    "title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
@@ -48191,7 +48102,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f94df264e2db8faa": {
    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory “Normalization” - TIKR.com",
@@ -51302,7 +51213,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "9214efdc9f376495": {
    "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
@@ -53069,7 +52980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4118adb560760b6e": {
    "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - 24/7 Wall St.",
@@ -55685,6 +55596,67 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "86f2dee48d32f460": {
+   "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+   "published": 1796680260,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796680889,
+   "id": "86f2dee48d32f460",
+   "score": -0.422,
+   "words": [
+    "crackdown"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e09f624753e7603e": {
+   "title": "XRP vs Zcash: How Much of Their 2026 Rallies Have They Given Back? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT21GTnJJVjhYbTNSV3F3Rm85YUc4UXZBUjc2TWNlTS1uVDlpbzViekNKdk1nODU2cmlHS2h2OGJ4R2poeG45TzFTaUxJa25weXloWXdMOHZYSnVfMHRGY2FrS3NBZjBMYlFKWkkyS2VOaHRwSTNfaWJyTllUdkdxNUFVVEtzbG41S2hHa3lpTm5URFBoRWp0ZE8tTmdMcDR2VVktNkljVWFYT0FaWFBSMUpFcFA5NFA0S3FWX1F4eUU?oc=5",
+   "summary": "XRP vs Zcash: How Much of Their 2026 Rallies Have They Given Back? 24/7 Wall St.",
+   "published": 1796680140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796680889,
+   "id": "e09f624753e7603e",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e338c6572ef77150": {
+   "title": "Ripple says financial institutions are explorin... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFRHQ0pRTnFUbTlEVG16X09YQldDYWhEUGxGMmxXeTNGM19NRXV2U21rUDNheGFoa0lnRmdjN0JIVUtuLWRmQ3JnYWZLZFdhb2hIajJjdV9nQzBiQkYtYmdib2NaTm9lMXNyR0FyQzRDaURJN2NkcmgtbVAzR1FENVhySUlxQ2pfNXpacg?oc=5",
+   "summary": "Ripple says financial institutions are explorin... Pluang",
+   "published": 1796680508,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796680889,
+   "id": "e338c6572ef77150",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
