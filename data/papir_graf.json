@@ -16,15 +16,15 @@
    "risk_usd": 24.41,
    "notional": 1552.76,
    "entry_ts": 1796659285,
-   "checked": 1796659863,
+   "checked": 1796660466,
    "reason": "„Ethereum price surges 19%, but one critical level could kill the rally - TradingView“; sentiment ETH −0,06 (55 zpráv za 24 h); trend: cena 1 473 $ nad 50h průměrem 1 460 $; RSI 14: 53",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.32,
-   "last_price": 1476.02,
+   "unrealized": -6.03,
+   "last_price": 1468.1,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2875,14 +2875,14 @@
   ],
   [
    1796659285,
-   2443.17
+   2434.82
   ]
  ],
  "next_id": 40,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796659863,
-  2443.17
+  1796660466,
+  2434.82
  ]
 }
