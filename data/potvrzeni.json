@@ -83,12 +83,15 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1796512260,
-   "until": 1796519460,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796652090,
+   "until": 1796659290,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     34
+    ]
+   ]
   },
   "LINK-short": {
    "coin": "LINK",
@@ -123,12 +126,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1796640665,
-   "until": 1796647865,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796652090,
+   "until": 1796659290,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
@@ -163,8 +164,10 @@
    "direction": "long",
    "since": 1796644257,
    "until": 1796651457,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",

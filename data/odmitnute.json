@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 534.67,
    "entry_ts": 1796646679,
-   "checked": 1796651457,
+   "checked": 1796652090,
    "reason": "„🙆‍♂️ Solana (SOL): How High Could It Go in 2027? Can SOL Reach a New All-Time High? - Bina“; sentiment SOL +0,34 (16 zpráv za 24 h); trend: cena 61,86 $ nad 50h průměrem 61,48 $; RSI 14: 52",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "133",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.53,
-   "last_price": 60.99,
+   "unrealized": -5.75,
+   "last_price": 61.08,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "cena je pod 50h průměrem, skóre kvality 45 < 60"
+  },
+  {
+   "id": 123,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 34.74,
+   "sl": 34.0872297267419,
+   "sl_initial": 34.0872297267419,
+   "tp1": 35.71915540988715,
+   "tp2": 36.0455405465162,
+   "tp": 36.0455405465162,
+   "qty": 27.5362270308685,
+   "qty_open": 27.5362270308685,
+   "risk_usd": 19.3,
+   "notional": 956.61,
+   "entry_ts": 1796646679,
+   "checked": 1796646679,
+   "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,70 (9 zpráv za 24 h); trend: cena 34,62 $ nad 50h průměrem 34,44 $; RSI 14: 44",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "130",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.67,
+   "last_price": 34.74,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
+   "fees": 0.478304,
+   "slippage": 0.191322,
+   "funding": 0.0,
+   "funding_ts": 1796646679,
+   "trailing": false,
+   "atr": 0.4351801821720661,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.8 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 56 < 60"
   }
  ],
  "closed": [
@@ -8302,14 +8360,14 @@
   ],
   [
    1796650858,
-   2078.59
+   2079.37
   ]
  ],
- "next_id": 123,
+ "next_id": 124,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796651457,
-  2078.59
+  1796652090,
+  2079.37
  ]
 }
