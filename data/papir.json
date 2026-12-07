@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796662269,
+   "checked": 1796662895,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.18,
-   "last_price": 34.74,
+   "unrealized": -10.09,
+   "last_price": 34.64,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.52,
    "notional": 593.7,
    "entry_ts": 1796655696,
-   "checked": 1796662269,
+   "checked": 1796662895,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.27,
-   "unrealized": 9.31,
-   "last_price": 0.7886,
+   "unrealized": 7.37,
+   "last_price": 0.7835,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -2066,8 +2066,8 @@
      "why": "BTC za 4 h -3.0 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 21.14,
@@ -2781,6 +2781,10 @@
   [
    1796659285,
    2084.21
+  ],
+  [
+   1796662895,
+   2079.36
   ]
  ],
  "next_id": 37,

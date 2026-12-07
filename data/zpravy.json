@@ -1,26 +1,5 @@
 {
  "articles": {
-  "8c6c897f6bbf1e61": {
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-   "published": 1796490062,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796490571,
-   "id": "8c6c897f6bbf1e61",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "68f32d9f54b54b04": {
    "title": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit",
    "link": "https://thedefiant.io/news/markets/bitcoin-and-ether-rebound-as-crypto-longs-take-a-hit",
@@ -64,25 +43,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "37e9fbc63048a02f": {
-   "title": "How Low Can Bitcoin Go? Historical Trends Point to $40,000s - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVl9MNnE3NDJIencyNjVPbXlZUWNhQzJrQ2JPa3V6MTFUcy1HUl9JSWd6RGxwRUx6SmJuM2ZrcEdRSkswVUpHa0d6UHVqMkRVWW9oLVctbE9Wd1FBaFdqZlpNRjVKNlJ6RzFpcFhfQ2pLNVNlMjFkay1Ndk5YN0pxbmVIeFg1Rk1tTWlwVTl0aGRkeHZ1QnlnZlZRbklvdHFIQ1pRemJQdkxjTzIzX0tjYlJFOUJFZURYb2c?oc=5",
-   "summary": "How Low Can Bitcoin Go? Historical Trends Point to $40,000s Benzinga",
-   "published": 1796490007,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796491257,
-   "id": "37e9fbc63048a02f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "272f3e41feaa5f5a": {
    "title": "Ethereum Name Service falls over 13% as steep selling persists and support is tested - Traders Union",
@@ -143,25 +103,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "04a97f621af099d6": {
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUZxNkVSN203d0Z3UU9pRXVCYzBXS2VPOG1fRl9FbVBLa3ZwdTVZREJ4SjA1UV92bzRiVTZmUGI2OENyUWdSb1VqOVkxYUJ2RGQ1STBveF9pTk1yMHplU1F1Nzd0cGkwZGtLekpQUnVZaVZSSlRTbkhHckNWVXZ0bTJic1lmRTA?oc=5",
-   "summary": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP Decrypt",
-   "published": 1796490062,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796491257,
-   "id": "04a97f621af099d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "54b9b8c15315b0c8": {
    "title": "XRP price at Dec 5, 2026 at 1pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVpMdFdIU3JCQmxzSlg1QUJXWTNWX1IxWmRrMV9sQWgwOHhHX0VuUDhtOW5yckZyYnJhMERvZ1ZKb2prTTVSUnNtRlZUN29zeXk2WjIyMVZONjZETlhuMmhKUlhXNmo5ODhWQWFGRjVOTGlMREtCWW96eU1XU2pKREJ2bUt5bUlsUTd5blZnWmw2UDJUdGlZdXJBT0JtTGZZbWVweGs0VmNpNFNq?oc=5",
@@ -180,25 +121,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 52
-  },
-  "119dd17fe1b8638e": {
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZktaRUpPUk9PeWtUTzRrdjVPWTVIZ01PaHFTWS1MVURTbWptYU9qd0JyU0RwQVJtZ1g1LXlSal9KaHdJMHdIc09QSEpmdnNBVlFQYnpuYVVkOHdONG80bnp3VFIzSTRkWlNQTFVPZnNCTmowbGRnSS0xVF9acUJKRDlpWUNUc3JrM3kzaHlYeHdsUQ?oc=5",
-   "summary": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP Yahoo Finance",
-   "published": 1796490062,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796491257,
-   "id": "119dd17fe1b8638e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8e08e3234a8a0436": {
    "title": "XRP Could Face Another Major Crash Because of Institutional Debt - CryptoRank",
@@ -240,26 +162,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3adbfb2c0319184f": {
-   "title": "Anthropic Stock Price Rises 36% to Overtake Tesla, Can ANT Rally Sustain? - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSW5ZWmt0V3pCQjhwbzBQWlI3ZWpCWGxVZUdGX3RHWTNtNzc5OExpXzNyTFJXZGlidW9RT0hXQnVaUkVFVHZpcUlyLWI5VzZDMW5vM3BZRWQ0Mlg4NkhxLVdPZS1CSjRpMzR5cjVRYnJJaU1NVEFEVnlzRHgxMk1Tclc4Q1VDTFJDMjJTZ1JHZEQ0SlBua2lyQklCUENJNjR6Z214TjQxM2NERVhfTDAxQ1ZCOHI?oc=5",
-   "summary": "Anthropic Stock Price Rises 36% to Overtake Tesla, Can ANT Rally Sustain? The Market Periodical",
-   "published": 1796490001,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796491257,
-   "id": "3adbfb2c0319184f",
-   "score": 0.918,
-   "words": [
-    "rally",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -697,25 +599,6 @@
    "words": [
     "rebounds"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d80e684148a6f6a9": {
-   "title": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1NjRUlQSHFsbHozZWgyZUZhS2dkQ1dIb3BvRUxkYzQ1NVVmTzZ1LUVvSlNGSXQ2OXRZRUtnVTZkR0tGcW9ia1JmVk9TNVZrVGljd1BaV1FmMHQwMUpjMWUtTXpfelFIdGdrZjZ6RS1OWV9POW9uTGxCUjB5VTdSV3dVWTZycmhqblEwM29RSm5WYnV6Ymp3?oc=5",
-   "summary": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip Bitcoin News",
-   "published": 1796490052,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796494269,
-   "id": "d80e684148a6f6a9",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -4466,25 +4349,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84d308edb5a53f01": {
-   "title": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today. - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWE9kZFh5ci1yQ0EtZmJ0Y1ZMSkJFX19NUlV6WGRVZ0FWaTN2T2Y0a0tQd0NWamdXMVdpbDhDRFZJN0E5amJISmxhT3NGZmVTVGszeV9tcjhDTEtqLUZocl9KOUlYeVdHSTRWRV9LYw?oc=5",
-   "summary": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today. Mashable",
-   "published": 1796489550,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796515850,
-   "id": "84d308edb5a53f01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22632,7 +22496,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "89022f8001d29727": {
    "title": "Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin",
@@ -25142,7 +25006,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "76705ae692132fab": {
    "title": "Trump Demands A ‘Giant’ Rate Cut Just As The Fed Prepares To Raise Rates - www.thewealthadvisor.com",
@@ -28635,7 +28499,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c5812375f8e84abc": {
    "title": "Trump calls for ‘giant’ rate cut ahead of Fed meeting - Semafor",
@@ -31474,7 +31338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "63b56f33cb1dd87a": {
    "title": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis - BeInCrypto",
@@ -33579,7 +33443,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ac496a05d65424f4": {
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Toronto Star",
@@ -34466,7 +34330,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "92365bb0e8c6fd97": {
    "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - Cryptonews.net",
@@ -35685,7 +35549,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bddde40da5a3ae80": {
    "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows - bfsi.economictimes.indiatimes.com",
@@ -36361,7 +36225,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "73fede03e33a3703": {
    "title": "Fed Rates, U.S. Inflation, and Broadcom's Earnings Report: What Investors Can Expect This Week - Oninvest",
@@ -37196,7 +37060,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "aa33f60374d3b483": {
    "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears - WSJ",
@@ -40890,7 +40754,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "36735d049a16a57d": {
    "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
@@ -48248,7 +48112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3d7e2a94bfbb0028": {
    "title": "Ripple Puts XRP Quantum Security On Priority Track - DailyCoin",
@@ -48354,7 +48218,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "62911a3410f9748d": {
    "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
@@ -53342,7 +53206,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ebc62f83706f44ed": {
    "title": "Sandisk Drops Nearly 12% as Nvidia Extends Friday’s Losses",
@@ -53531,6 +53395,270 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "43d9c74c38eeea55": {
+   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+   "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
+   "published": 1796662349,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "43d9c74c38eeea55",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41acb1447e5ca0e5": {
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "published": 1796662800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796662895,
+   "id": "41acb1447e5ca0e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23b75e788580ca53": {
+   "title": "Bitcoin reached $40,800 as realized losses reach a record $8.1 billion - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEZ0VDNkRkJNeWlvaC04aFBnN2lSZkFkcU1rYzRrT0lQR2ZwWnRSUHVfQlc3YWFtaWpLekxZUUlUOGJDVEl1dHhKdXB5MHluVUVURGFid09Ob3ZYOTB3RlJtVGFEUjJrVDhfUEQ0XzFGcW5mSFNlY2xCWlRLZzNnVU9RQzFXeXk5NFhRT3dsVDVRYlk5RnQ3eWJkc2FEMjVrYk5IazdFc0VIb3hCVVhQdkY4alJ6NERmSnRVS0FsUQ?oc=5",
+   "summary": "Bitcoin reached $40,800 as realized losses reach a record $8.1 billion CoinDesk",
+   "published": 1796662047,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "23b75e788580ca53",
+   "score": -0.075,
+   "words": [
+    "losses",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64462fb0310af7f9": {
+   "title": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkt1WkM0NGFDc2g5dHNiajNvZXhPWVFFRlpSeVJjWWtMcEVlVkJ4NHY0OTk1WkxkWTR1d1BsQUhFSFA4SmFVM2dsSXNnUjNGejdFRTFoVVVhNEhBd1A3dWZwT0tVcWVkNDc4ZzVXamM4ZVljdWl0Z2VFTW1ZcmRSWFdzY1paSEZYOS11anJFYy1YMU9pb29WU2tDYXpVMmR5MXMw?oc=5",
+   "summary": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks Yahoo Finance",
+   "published": 1796661600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "64462fb0310af7f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ee9f778bf44a9ab": {
+   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWRYXzUwc2J4ZlczRmp0TWpaaWVhRjlwUUI3RnBsc2lWcTJ1VmlHbEZZdVJ3NWJEVWpMN2pmd3ZHU0pKLVNwVUN3aXI0NUdVMVNCWUhJaDNzcnVJSi15anNScng4cFRPbGlwSlR6NGsyS044aUgzQkZNRFNwc3R6dmVITVFVam8?oc=5",
+   "summary": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? Decrypt",
+   "published": 1796661962,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "9ee9f778bf44a9ab",
+   "score": 0.716,
+   "words": [
+    "all-time high",
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "14491af1a0c79de4": {
+   "title": "Bitcoin Option Traders Bet on Dip Below $40K -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFlCVjVJVlcyMXpIb0c4VlBxdUYzbEZHc1E5bkNpZmZPVmRVWmdWUzFtaG82eTVTeDB1TEFzeV9sT3ZrZjdFMmtvSGdlYTAyYUdQWm44T3ZvRjhYa0xsc1dhcWo0RmJSSkZXME12WnhxTWg3TS14SC1TT0ptUEE3dURLLTBwT3FXdVVMVkdCS3E3UjhlaTN1M3RvWWxiY3Yt?oc=5",
+   "summary": "Bitcoin Option Traders Bet on Dip Below $40K -- Market Talk Moomoo",
+   "published": 1796662101,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "14491af1a0c79de4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1fcec934e4a0a145": {
+   "title": "Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRjlKSkNFcGdiWGVEc0gtZnc5Q2tOekFpdHVIZlQtLTNlWnFOTXViZXdWS1lHS0RTd084aGlyUkF4MmRPUDNIUmtHRm9xbWViN3RlSDR6Zl9CdEI3ZHJzRURpMEJYWDFFTTBjWDhmSXdpdFcwV290VzlLTVNMaWZuTEFyZTE?oc=5",
+   "summary": "Bitmine Increases Ethereum Holdings to 6.1 Million ETH ForkLog",
+   "published": 1796658600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "1fcec934e4a0a145",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b310e37ed5547f8d": {
+   "title": "Ethereum has 2 problems now: Weak cryptography and departing validators - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTEhRSTlQYTRkcldSY1ZjMk5NY0Z2YUxFTmhXRVEwWnNmMk92NHZ3dHJ4QVdSczJTTEV5SWpwb01vU2lIbDlOTWplSjlMTUZ6VUwzbFc4VWw3QnZhMVBGTHlSZHViYVN4U3o4UWtseU9LSTc2U0h5c2FEbXg5TC0zSmRaTF9NUDJnZFBMQ1Z3WWIzRGhGZXBmSg?oc=5",
+   "summary": "Ethereum has 2 problems now: Weak cryptography and departing validators AMBCrypto",
+   "published": 1796637649,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "b310e37ed5547f8d",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcc6be86ab8d9a34": {
+   "title": "Deutsche Bank Warns Bitcoin Faces Pressure Beyond Quantum Risk - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1MyUk9kaGl0Z2FxYzNldUdfNW1PcGFJbWxFMGRhd2FEbkhfczlUTkZ1a0F0QTJBdnQ3aUlGcEJ0RDBJM0Ezb3RGNnNTSEZqWVpOV1pacHVXNTRtX3IyTlBZWnNISDI3Vm9wM1RUSXl5N1NMdi1VQUt2eThJOTkwWjhUd1JIa2ZHVmc?oc=5",
+   "summary": "Deutsche Bank Warns Bitcoin Faces Pressure Beyond Quantum Risk CoinGabbar",
+   "published": 1796660340,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796662895,
+   "id": "bcc6be86ab8d9a34",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eeb0e360b3834572": {
+   "title": "UK to extend digital securities sandbox to 2032 under Project Athena - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzBOVVJqSXh0RzNuaXhrcUR0ZTBCX0lTbUlrVmFQRzl4ZDE1YjQzQzN2TElWb1FuQjV6cDVOcC1BakdVMEZSUFZ0cXRtV3VKQmpadkRPSUFDT3J5akVyYmpuU2xIN1RmeUxLLVVFbWlVMVVBb3FEcERGSDhUTnBZT2JodUhMVDNsTGh5T2Q0MWkybzJwNjFtZTRWcmZlc2tJX0Q2Z1hkNVI2U3JJRUJEZWJXNUQ0THpVMnQ3QmFHN1RsUUNKZWF3eHJIaDM?oc=5",
+   "summary": "UK to extend digital securities sandbox to 2032 under Project Athena TradingView",
+   "published": 1796651467,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796662895,
+   "id": "eeb0e360b3834572",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4f550e5bac7e5c2a": {
+   "title": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSm9UOEg0TmMxbEtVbUJxS0FDdjdJTFpZNERsTU9yZU1VcUN4NExCX21OWjRvQlhqTnpqOXhVMlUxTllWLWJqVVVjZXN1Vkw0UW5kTDh0N0RlaEdRdEVLNUE4Q3NKcHU0MUhKRkRIMlFZdVRGbGpjbEh0NU9zMURJN013dlp6OTg?oc=5",
+   "summary": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) Seeking Alpha",
+   "published": 1796654793,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796662895,
+   "id": "4f550e5bac7e5c2a",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "04a4478cdc2fd128": {
+   "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUV8wOVBnRjF6UWs3ZWg0c2NqZVJ2OU5jSkpFMFVyeWpDV3pkM0NISGFTdEZsYl9peHFwQTBMUHR5NlFwYW1pNnZtSGhsbWZXLVZvdXJfWnFNVkVFSkRjRXJqbjFMdGtWM2R6MjJfMnd6LTc2WFpsR1drSnNDWnNyYkxBVEl6N052THVONW1WUjctNkJ6SGxmQU0wbV9ERzNqUHZWMXlWaw?oc=5",
+   "summary": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. Investor's Business Daily",
+   "published": 1796662380,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796662895,
+   "id": "04a4478cdc2fd128",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6becb4628163cf1b": {
+   "title": "Bond investors brace for Fed hike, but some wonder if it’s warranted - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDhPcGtVcGwweXh6bGJOTmlSRDNHMW1venFxTURhRS0zakZJYzRIQm1FejBYSWFBV05NNVUzNXBqLWJadVJEazdHSmd2cktRV2NWMmVveW5JTkowLVFXTUZpWllKZ3dhWGdNMjRQd2x5MThtckEtZ05hc3ptaFlZb3o1QlZHWDhQZDVnRXpkeGJjanRWLWJ6MUdrQQ?oc=5",
+   "summary": "Bond investors brace for Fed hike, but some wonder if it’s warranted The Mighty 790 KFGO",
+   "published": 1796662731,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796662895,
+   "id": "6becb4628163cf1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c692c95fa981688f": {
+   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - East Bay Times",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUt1T2NUY3lCV2s2ZVpaTWRQYkk0SjFOZnpraWx2VmwtSHVsZXRuNlp3NjZvTkZYQkVhY1lZc1BKUXY0czVSdHRBZmc0bkp6c0JyRTBDaFhsY3NfdldnVngwNmJrSTEzT09YcFhnTFlOZzN5QkZMLWE3VmNaRnY4ZEd5b3NKX3FDM2pseVRlNjdoQl81cWcyaFlwQXhWY080YjJfV1JjNk5VT2pQUk9pYmhONA?oc=5",
+   "summary": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates East Bay Times",
+   "published": 1796658321,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796662895,
+   "id": "c692c95fa981688f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
