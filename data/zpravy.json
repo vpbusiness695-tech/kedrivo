@@ -22,23 +22,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "f4e92c9a6c0816be": {
-   "title": "5 New Details About Jensen Huang's Affair With Alice Huang - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWk9RUFBaMm9KMGVCZ0NhbTBiSEljcDZuNjhuY2IyajNDS0J4a1QyS2lzM3lsZG0ySEVmZzltOVJmTEphVHNJcE83d0hBaWR0N0lwc0o3X09majBINWt3SUlUNVQwXzVwOEVTUG44VEJ1STJMdjJCSHVHVF9WMUNoQ0NJLU50Q21pbkZJZnVyMDdYa0x0N3h5RA?oc=5",
-   "summary": "5 New Details About Jensen Huang's Affair With Alice Huang Business Insider",
-   "published": 1796438760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796440252,
-   "id": "f4e92c9a6c0816be",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "517b6587d84e394e": {
    "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision - The South Shore Press",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc3pMMWMtcERyYUt0enFRQTNVUW1xcnNkeVo1bGRJUUE5YzVVOVIybG9wdDdMSWJ3WHlta3BjTDRXWEpEbHpHMFU2Z0tkN2dmX1VUc29jbzFod1RRSE9jd3JwX1JGNFNfVWJMRUZPbVphU0ZfbVVSVTlGS25iTFJxOGgyLWhPcGhyY0FCcmNsaVhLNHVNMm4yOHNKTktfb0F2blp6RFhn?oc=5",
@@ -9296,25 +9279,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f1e30c87939e038f": {
-   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43RkRzZW0zTWM1ZDJDcGZmNU5ibEQ3ZkQ4cVVNdXpuNTBzeTJadW5uS3MtTXlpOXUzc1E5al9IajB6VlcxRVR0YWgzZU8yTXdyd3p5S3dR?oc=5",
-   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796438623,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796489457,
-   "id": "f1e30c87939e038f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "94b5c3fe9b72892d": {
    "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - U.Today",
@@ -40571,7 +40535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "852c99ac4d4c4ee2": {
    "title": "Cardano (ADA): Made for this Threat | Cardano Rumor Rundown #834 - Howl.Link",
@@ -42415,7 +42379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "85dfd49c02c92096": {
    "title": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? - Traders Union",
@@ -43773,6 +43737,102 @@
    "id": "9832bbd4075759ce",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e018d8c6b407647a": {
+   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkE?oc=5",
+   "summary": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead CNBC",
+   "published": 1796610600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796611852,
+   "id": "e018d8c6b407647a",
+   "score": -0.358,
+   "words": [
+    "panic",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f72bde89e1ac61ea": {
+   "title": "Venture investor says Bitcoin quantum response too late, slams Blockstream CEO - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2xid1JWdEM0TGR4TGU4a2tibThqaHVxWTNrWFRVSnhMUzNoZEFaTTU4U3F0T09JMUhuQnBzVW9NQTZjd3lsMGFBeWJtLXpQN01hLVdoa2lGYlhYWnJJMms3eUl0WGRxQktEbV9hYmZlQ1hmQnB4ODR0TEc0Z2tXZWo4OEtNZXVkZU40RzFQNTlON211Q2s4MERITWJwRm5acl9HcTQzOEdPUXVQbGs0SWs5SVQ5RDJqangzS2pHSVY?oc=5",
+   "summary": "Venture investor says Bitcoin quantum response too late, slams Blockstream CEO 디지털투데이",
+   "published": 1796608948,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796611852,
+   "id": "f72bde89e1ac61ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52c13a976f2b0232": {
+   "title": "Solana rose 2.05% in an hour to $61.85, extendi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXNqY0JrYUtVeUVDUGl6blJIZEhLajZFOE5jU1hpZzJqTEdDdzRURFJJUWRuLUdIbW9hNENCeHhlYW1jWVpOdmVEb1dXYUMwVG9VOFhKVG5kR0Z2UWZhZnpfMXUxWFhPSWVwUnFJLUNiWm1oc1ZtMjhuNGxmZ2JKNTJMR3c5YXhKX2MtN2l0R2pzVXkwLXBz?oc=5",
+   "summary": "Solana rose 2.05% in an hour to $61.85, extendi... Pluang",
+   "published": 1796611414,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796611852,
+   "id": "52c13a976f2b0232",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c487727c73dd184b": {
+   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5",
+   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796596179,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796611852,
+   "id": "c487727c73dd184b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c1e05dde1786e75": {
+   "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMS3pXOEVIQ212ay1BNHYzem9BSnhZZ1JxS201T2xMSW5fUHFtTUFieE5RZkZjT2h3WlRLaXMxeVM0bVF6MEdQTmE5TmVzaGxhQkxnc1Q1bXZQcGdZT0RaMFlPUFA3b0lFeGNpWnUyYi1ibUxLQ0V3?oc=5",
+   "summary": "SkyCity agrees A$21m fine in Adelaide casino settlement insidebitcoins.com",
+   "published": 1796608200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796611852,
+   "id": "4c1e05dde1786e75",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
