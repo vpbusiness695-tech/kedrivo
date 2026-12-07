@@ -1,73 +1,5 @@
 {
  "articles": {
-  "008dd5bacab15027": {
-   "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
-   "link": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
-   "summary": "Execution-client representatives backed removing FOCIL from Hegotá, leaving the timing of the inclusion rule up for consensus-layer review. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796452207,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796452274,
-   "id": "008dd5bacab15027",
-   "score": 0.075,
-   "words": [
-    "loses",
-    "up",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "da67db05d2c3cb6c": {
-   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2NKOUF4Qy10Q2FrMmZ5bEZLVm5zU0tGUkRjdEFNNjR3bGpSMzJKTHRwVUl2NnpucnZaY2JuUTIzX0lrSlM0cWpDemRKVldyeU5IRmdLbXpCY3N5S28yMW1TbzFvbi1MTjlzeHBlVWtiM1RxYWIyWFZlRnh5bHJrTE5kVlM2aXlJTGYtZTRDN0tHbERnNTY2UVJUakNRdlVqeEMtdmo4S2xISWpo?oc=5",
-   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? CryptoRank",
-   "published": 1796452251,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796452859,
-   "id": "da67db05d2c3cb6c",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "aef4e66139f7b080": {
-   "title": "Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbktpZWtXRVVTTXJROEdjcE1ZNVpoWTBrc2hBZUxzMzdqQXA5NVpINExTUERtRlpSWUdiUkU3ZHhtbmVWR2RRTlEtNXVPZTV0QjJZdnRIUTBiTkZaY2U0VjRaT1hMdG0wRUo3R29Hbi1TR1hkU054WnhqSG93Uzl6VHliMTh0cFBqT0hDaWUtcGRHZWdLN3Q5Y1p5UDZhTk9IaFBlelFOQjR5YVVpUVdWdFFMNHBxZFQyYVhodEppS25MSXBv?oc=5",
-   "summary": "Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount CryptoSlate",
-   "published": 1796452200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796452859,
-   "id": "aef4e66139f7b080",
-   "score": 0.0,
-   "words": [
-    "loses",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "005eca926d4cb7cc": {
    "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbkZleFZ5emtCZm5NZlZaX2I5cjdlU1plSXlvTnBuamQzbDFWYnZ3QjVHR1IxaUNtZlg2Wm41cjdaV01fd21TTVl4WG1mUGtsZjQzVU56MXNlTXRlal82T0E5VWh0M1FtbWk4ajFheWxqbDVwNllLdGZmNFBsSnU3aTNnUmxXUHBtalhrNy1tNTRuakRWbzUwQkpIT3hYaFhNY0o2TmVmNTlBU3Zla2IxVDRVcUo4amFmZ3dNdGlKb2I1ZVNMLWc1aWwtaVk0Y0JOOFVDMnNhYw?oc=5",
@@ -88,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "bd96754275060576": {
-   "title": "Pump.fun Block0 Fee Goes Live at 1% for New Coins - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84UmY4N1dDazI4WWNzbTNPMXFLSFdCVWlETDRFeWtNcU1ma2tXVEVKa1dUMnJobTRTOTY2bVlNaU80WnBwNkxfZ3Z3MklIMEJMb3FlZ1RMVVctSVA5WEE?oc=5",
-   "summary": "Pump.fun Block0 Fee Goes Live at 1% for New Coins CoinGabbar",
-   "published": 1796451900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796452859,
-   "id": "bd96754275060576",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4da9bea0d161301b": {
    "title": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com - Investing.com India",
@@ -144,27 +59,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "5dd82d9ff1d63cd3": {
-   "title": "Elon Musk agrees Bitcoin can recover from crash - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5",
-   "summary": "Elon Musk agrees Bitcoin can recover from crash Yahoo Finance",
-   "published": 1796452080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796453464,
-   "id": "5dd82d9ff1d63cd3",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "7e2ac1c48d1502e7": {
    "title": "Solana technical analysis: Seller pressure threatens $52.92 support - Traders Union",
@@ -262,25 +156,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "4bfaaba970c83cad": {
-   "title": "Bitcoin Plunged to Its Lowest Level since the Start of 2024 - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmxUREZvT2VnbEpGSGNvSEptSGVmTllOdnFEcVNkODd3SXJtRG5GMVVXUlBjeWdhNWJneWxOaUdxb2ltWjZ4UlV5c0NWeFlWUlg0dlRQOGpuSThSVW43UGxNMG90T0c4MlBUS2QyUHVuMndELVZLUmpNMkZ5TmlkWURfOU5LWC1yZFh2RlFn?oc=5",
-   "summary": "Bitcoin Plunged to Its Lowest Level since the Start of 2024 Incrypted",
-   "published": 1796452049,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796454093,
-   "id": "4bfaaba970c83cad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "ed6e0e8eca019f62": {
@@ -2849,28 +2724,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "06f6e033b92d47ba": {
-   "title": "Crypto Liquidation Today Hits $3.91 Billion as Bitcoin Crashes to $42K - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQkVJLVVHWm9zbVVqZHQ1Q19CcGtXaTJFYmwxSkZPOFIxZFhlSEpJWExEUUJUZDdmcDhLb2FJN3otYnUxekFuQlc0R1NHVXVJNjFkdmx6c2RYYjk0WnFmSjNkYlJVVjktNEo4RUFPbG5nTTR6ejhxbkE5Sk8xdno4bUJtYlBJSjJ6MW1wdXIzM3ZSVTM5VGlRUFY3cFI3c3dST2t6aWpjY3d2V2xESzY1a09NT2w4TWQ1aV81Qk5uS2lGakx0V3JV?oc=5",
-   "summary": "Crypto Liquidation Today Hits $3.91 Billion as Bitcoin Crashes to $42K TradingView",
-   "published": 1796451780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796469061,
-   "id": "06f6e033b92d47ba",
-   "score": -0.988,
-   "words": [
-    "crashes",
-    "liquidation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "96b91a7ef5180335": {
@@ -45157,7 +45010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e799071cb3bba28d": {
    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts - Cryptonews.net",
@@ -45378,7 +45231,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e9ba90246169ac5f": {
    "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now - Yahoo Finance",
@@ -46135,6 +45988,142 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "cb9ca59a5adc079b": {
+   "title": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRPQzJkNmVXQlhvWGJWOVJpb09LR3VtM1NLTzQ0M2FkTWlEZE16U25SdW5aNng2MkhUMkpCaUNUcVlQTk01eGNxblRmSVNwVXZJQV8wT2JnUVBzX000bDdZT3AtWFYtaEEtRFc0TlZsd2czTGtSYVZIYzM1bTVkS1g5VW5kdnk1aUZHNUFlbjB5ejQ3ZFJvRWtB?oc=5",
+   "summary": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges Yahoo Finance",
+   "published": 1796621820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796625073,
+   "id": "cb9ca59a5adc079b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2f7c7652bfd99c6c": {
+   "title": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWdVdTRYcE92VXBMOGxuMzNjMHlXQjJxdF8wT2Z3c1VvR2h6d0hBSHFDdzlkdmpHSzREeExWd0pVam9Uc1huVzYycVVOb3ZKb05WNW5GUHh0aUdqRkhsUTRiNGMwUE9MNlJsVmRxWS1PMlJTdjBBRnBuUXdoTGl2TDZwb2V6bzM1ZERUdnhGby1JcXZLM1h4RlgwUTBjMk1O?oc=5",
+   "summary": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win Yahoo Finance",
+   "published": 1796622540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796625073,
+   "id": "2f7c7652bfd99c6c",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76f6d102db176fa4": {
+   "title": "Bitcoin near three-year low as Standard Chartered halves end-2027 target to US$100,000 - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV3dPczlOTUxzRDlPRk9rWWdXN2N4NzZLUzVtTEJPUDlaNHhkdTNGdHFkUXJZZHdCeTMzWC1ZNkQ0Q3NXOXFZY2FkYWlTMkxmOTZpckVPX3plYnlHMWZjZ1EwZmZBOGkyMWQ0dVpFZklsUDA3ZHc?oc=5",
+   "summary": "Bitcoin near three-year low as Standard Chartered halves end-2027 target to US$100,000 Nation Thailand",
+   "published": 1796623440,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796625073,
+   "id": "76f6d102db176fa4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b9edfafc062420e": {
+   "title": "Colombia Drops 19% Deposit VAT Plan for a Tax on GGR - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xQ01FN2w1aFhtYzNmM253bnNoNW5WWmljREpfMUFFa0FEUi1OSnlVRGFzdDJGQlNNSEhZ?oc=5",
+   "summary": "Colombia Drops 19% Deposit VAT Plan for a Tax on GGR Howl.Link",
+   "published": 1796625018,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796625073,
+   "id": "2b9edfafc062420e",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f8bf15e24eb2ab7": {
+   "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQandBamx3QjlURUVKZ1gtaDNZaHBUc3RfX0NfWnE3eWtVelVoZERaRGdhc0RFYVc4MGdrSnI3T044eU5CMzNoLTRSQTBvQy0wZ1RzTXRpR0RlcmNXd214cW10MnY1Z1VBWWp4Um4wWllhZWlfM1BFT0hpNUI1QjR5d3J2WDRjekJwMS1rZm0yM1NHclZiVHpF?oc=5",
+   "summary": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day Yahoo Finance",
+   "published": 1796621880,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796625073,
+   "id": "5f8bf15e24eb2ab7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a25265e4dd271eeb": {
+   "title": "Trump demands a 'giant' interest rate cut — just as the Fed is expected to hike rates - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVnFwT3prcEk1TUplTTJuQzh2UFJsQV9zUnhHb1E4TUVlelJvT1NiRDdUZV90VVRRd1lSVFduTmdzajFRSmF3bjJkaTVrVlZYM1VjX3U1ZXhjWEJIZG41Vl9wU2lPSndpQVJZeQ?oc=5",
+   "summary": "Trump demands a 'giant' interest rate cut — just as the Fed is expected to hike rates Quartz",
+   "published": 1796624083,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796625073,
+   "id": "a25265e4dd271eeb",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9999a3ea03025733": {
+   "title": "Indian rupee gains as Fed rate hike expectations cool - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcW8zQ21HNFdqakNPNnROOVh0dXQxZkZUVjZ0TF9aaVZVOThpQmxKYl9zSTdqcFJsV1BnbF9xaTVUdVpBdW1DbjlGMDZpSnVfT1BKQklIVkxWbXRRMkg2TXVqdmQ4QjRJVkVlazhLYkdVWDZhOXY2NE5SZXFOU3FKN2hDNE0tMzdE?oc=5",
+   "summary": "Indian rupee gains as Fed rate hike expectations cool Crypto Briefing",
+   "published": 1796624592,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796625073,
+   "id": "9999a3ea03025733",
+   "score": -0.537,
+   "words": [
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
