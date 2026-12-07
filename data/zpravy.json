@@ -1,29 +1,5 @@
 {
  "articles": {
-  "63c181cbdf5de92c": {
-   "title": "Solana Outperforms Bitcoin Even as SOL Slides to $66 and Liquidations Pile Up - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNmpVZ29QWEdRQ3JLOWFuaktCc2RDZ1NxZzVWZWVPOGhGcXlzQ3U4czFHU2dqU3IzZWx1amliLUNNNFdSMjBHSWktUkRsWDh1bk03aGpQeEkxWGFUY0xJZnhzZmowSlJpZ09WNDBySkdINElMSUE?oc=5",
-   "summary": "Solana Outperforms Bitcoin Even as SOL Slides to $66 and Liquidations Pile Up BigGo Finance",
-   "published": 1796499300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796499654,
-   "id": "63c181cbdf5de92c",
-   "score": -0.891,
-   "words": [
-    "liquidations",
-    "slides",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f12bb3436f2634e0": {
    "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
    "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
@@ -63,25 +39,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "4516513f70021d19": {
-   "title": "What's behind Litecoin's latest 16.7% price pullback? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0J1MG9MYWhVMENyM3NIdkQwT3lKeUFvM3RFWG9ybU9FREQ1TzVibDh6N2l0Wk9ZV2I3ZVFhN00zVERLczRxRW9rODlIcWZGeFJxdUFEd1hBLWI0YjRITFdMT2h6VGhEcXA1UE9sdkZoTzNYZzB5TnBHYkMwaUhGdlZUbGhkdnB5OGJ1SVJ6cm5mUkEwb0FqaUx6bjF2ZXM?oc=5",
-   "summary": "What's behind Litecoin's latest 16.7% price pullback? Traders Union",
-   "published": 1796499448,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796500255,
-   "id": "4516513f70021d19",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "44d49a566f087beb": {
@@ -2863,25 +2820,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1c8f9d05f895be88": {
-   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGRiV2R1RTJRbThtT2NYWVdnWi1wOWJIQWRhaTJMc3EyMTFLZDBEV29LOXNCMll2NjVJVGduMElHU2xTSHJvX0NvcEpnRE11OGxsVWZHc2pNazlzU2JBMEJqYjlpeGJobDU4aDJEdVZLQkhITFZFZGZ1cUJNOXJfX21jbmE5TEZoanhyMF90enBPZjNv?oc=5",
-   "summary": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? Yahoo Finance",
-   "published": 1796499482,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796522488,
-   "id": "1c8f9d05f895be88",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "4a117ff55c54fa05": {
    "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? - Yahoo Finance",
@@ -9456,25 +9394,6 @@
    "id": "43d6120f7cfc4fb5",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "83cee6ed3084952d": {
-   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnp4SHlaN2RjY09vbzVrV3VXOGJySWlwdkhqeFpEVlFBR3pxVU95ZjBsSkt0bWh0dTF3ajlQc1AtU08yWV9jQVM0djJDdVVZYlBqUmhjT09WcDFOWms0NGFoVTRyVlFPb3dZeUFITEJLWks2ejdjbGNYUVpBaEN5YVlYRm1ybzE5V1JURE90M0V5YWRPVi1YcWp1ZVgyWHFYTzNBQjF2UEY?oc=5",
-   "summary": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? Nasdaq",
-   "published": 1796499480,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796556623,
-   "id": "83cee6ed3084952d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -21658,7 +21577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c0cf7f5545eba4f7": {
    "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - TradingView",
@@ -21999,7 +21918,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "694bded69a9b17b8": {
    "title": "Satoshi's Bitcoin (BTC) Back Near $50 Billion After 2009 Wallet Panic - TradingView",
@@ -49727,7 +49646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a9b4946e01cb69e": {
    "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
@@ -49844,7 +49763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1974e37bf5478cc3": {
    "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals - The Register",
@@ -51268,7 +51187,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "69449a0944693b34": {
    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -54142,7 +54061,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eb4f85b4f94384fd": {
    "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com",
@@ -54879,6 +54798,121 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "fd212825df10812a": {
+   "title": "Aave Launches Gated GHO Stability Module on Avalanche",
+   "link": "https://thedefiant.io/news/defi/aave-launches-gated-gho-stability-module-on-avalanche",
+   "summary": "Approved wallets can swap GHO for Aave V4 deposit receipts without withdrawing USAT. The module launched with a 25 million GHO draw limit.",
+   "published": 1796672307,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796672461,
+   "id": "fd212825df10812a",
+   "score": 0.501,
+   "words": [
+    "approved",
+    "launches"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ba7e381f8cc2d01": {
+   "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
+   "link": "https://bitcoinist.com/bitcoin-treasury-smarter-web-coinbase-debt/",
+   "summary": "Smarter Web sold 805 BTC to fund full repayment of its Coinbase loan. The decision reverses its recent debt-funded Bitcoin buying strategy and shifts the focus to preferred shares.",
+   "published": 1796671917,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796672461,
+   "id": "5ba7e381f8cc2d01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "905172acefcfddbc": {
+   "title": "Bitcoin’s biggest strength is now its biggest risk - Curzio Research",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkx4ME9pVmNtajlnUUs4MF8yckhkSUh6OTl6SERpdlhiVkZEU1F3OWFQMVVzRzJaV3JlbE5uVldfdDJMdkMwaUhfRkJUTUJxRlJnakNOU2trVG5JdHhEbUJJV01ZRzREVE94NlV3MUFGYWkxUmNsUGlxclRBNUNLdkhHVG1iQTFROGc?oc=5",
+   "summary": "Bitcoin’s biggest strength is now its biggest risk Curzio Research",
+   "published": 1796672094,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796672461,
+   "id": "905172acefcfddbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8778ff25a6121ecb": {
+   "title": "BlackRock, Coinbase, Strategy Back Bitcoin Quantum Push - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRU51dmRhdTFRMGxhVXl6ckhDdTdJTHI1bUZvRUxub0FmTXhOZWFxTXdDUzZENWF5bEpwODlMdXZQRk1vbnBDRVJrS2VQTkhPSlhYVFdKX25BaWxqelRYd25EX2JTbHpwMVVXQjFZdzAtb3NNM09XN3NEWG1JTHY1X3lDOHNZblpRLWpvcnctNUNwX2RmWmRLTFV5TXdQRzBVVzFRdWZwOUxTeTR4THJDNWhoYUdfQQ?oc=5",
+   "summary": "BlackRock, Coinbase, Strategy Back Bitcoin Quantum Push Benzinga",
+   "published": 1796670906,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796672461,
+   "id": "8778ff25a6121ecb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9d178ccb3136d232": {
+   "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EbEVmNll3RUVMcEcwdFFYSzdNanZvWFVERV9uLUpoQ1otSkhQQVZxX0Z6ampjbll2TktFVENjb1MxRndhOHdULUVpWjlIdEVGSHE3WHVKbzkza09NdFYxay1lT0FBTm05RHc?oc=5",
+   "summary": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back BeInCrypto",
+   "published": 1796662767,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796672461,
+   "id": "9d178ccb3136d232",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0550fb67044f702": {
+   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Fort Worth Star-Telegram",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmcyaFZsbE5NOWpGNXhzQzNyLUhEa1JkemVxVVhyWEpGX1cwXzhFVlEzRnRBQjFPeS1hVFJJWDdaLWJXaHFJclAtYzNZaTdFaFRsYjRzUXYwc0FxeENPRnk3QXFLZzNmMmNETGJRWHprOHRabF9NU2VDaWVsQWZvb05sb0E?oc=5",
+   "summary": "Bond investors brace for Fed hike, but some wonder if it's warranted Fort Worth Star-Telegram",
+   "published": 1796663049,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796672461,
+   "id": "c0550fb67044f702",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
