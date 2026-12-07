@@ -1,46 +1,5 @@
 {
  "articles": {
-  "e9a4e0b963982261": {
-   "title": "USDC Treasury minted 250 million USDC on Solana on Dec. 5, increasing tokens available on the network. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGNOTUxFMGxqOTU0cXlKZGItVFVnaWxoa2c0bHBBanJfYmxESlc1bE9HbHA4czNzenJWV0tRWHJ4Z0NSbkNPNTRWZFRDSGZjVVFEQ0VZcGZVc0E1dlR1aGJRMk4zSUhFbGdldEZKZnpHaTNtM080R1FubUI5WnZhNnNEY2o?oc=5",
-   "summary": "USDC Treasury minted 250 million USDC on Solana on Dec. 5, increasing tokens available on the network. Pluang",
-   "published": 1796513403,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796513476,
-   "id": "e9a4e0b963982261",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "66104e3d18004ec5": {
-   "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
-   "link": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
-   "summary": "Firelight logged $44.7 million in renewal requests before its December rollover as higher leverage cushioned the price decline’s effect on modeled capacity. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796513400,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796514063,
-   "id": "66104e3d18004ec5",
-   "score": -0.1,
-   "words": [
-    "decline",
-    "higher"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "49ca8e27665ed348": {
    "title": "Litecoin fell 3% in one hour to $31.98 on Binan... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFpJWmRLNXFKdktGRUxJTWlQMHBjVDYtaFZyc180eVZ4YkJ0cG9iWkU5Wjg0eXVVM0JBODJueTY0NVJrZ2R5Mktya3pacUk2UGRqV0dmLVRoTHN5QS1KNC1QdjRqOTd6SFR3S3N1Y3gyZDg4SjBuTklDQ25PSnY0UlNxLTk2UQ?oc=5",
@@ -80,27 +39,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "9c00c44baf9b5cf0": {
-   "title": "Litecoin Drops 3.0% In One Hour To $31.98 On Binance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtUUdGMFlBM0Q1Z0NMSFE3UktUdzNhUExqRFhLaUdMSnZLcVVfTTY2UjBQUHN5aHdoSF9Ib1F6V0o0TjFrRE1hd3J2TkY1RFJxLXVjdTU2N2J3dw?oc=5",
-   "summary": "Litecoin Drops 3.0% In One Hour To $31.98 On Binance www.tokenpost.com",
-   "published": 1796512959,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796514489,
-   "id": "9c00c44baf9b5cf0",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f650e6c399a967dc": {
    "title": "OKX Plans Custody Changes After AI Cryptography Warning",
@@ -454,25 +392,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "ce86f87790750c44": {
-   "title": "Bitcoin Miners Face Their Bleakest Revenue Era in History - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc2t2YzdBY29ocHFWTTZRdjlrMzM5ckFRMnRrMVc5LXNaaGhFWXZtSTBDUEdxem9UZFdVRVFZczBuMWpKS25UVDVUSF82UjhwNVZmMmszbE1oaGk1cTJDbG1TSEt3d2QzY29hMjBCVk9ndFFvZXRzODMxWTNhVWszY0l0Z2NybmEyb3hCSF9YbEU2X3l5?oc=5",
-   "summary": "Bitcoin Miners Face Their Bleakest Revenue Era in History Bitcoin News",
-   "published": 1796513073,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796520060,
-   "id": "ce86f87790750c44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "952e8af3d99c7cf1": {
    "title": "XDC advances post-quantum security as XOne goes live on Ethereum devnet - CryptoRank",
@@ -18730,23 +18649,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c1d74561d8b82d05": {
-   "title": "Binance Moves Cold Wallets to Unspent Addresses, Backed by $10 Million - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81b251MktsLW4yd3FPSUZucEhvUU1pekFaMDNBUVN4ZmJtcHhkMmcxVUNycGJ6VVNQSEppU2x5ZjNEMW9ZVGk1bnFYRzAtNFpiemZRWUhXaC0?oc=5",
-   "summary": "Binance Moves Cold Wallets to Unspent Addresses, Backed by $10 Million Cryptonews.net",
-   "published": 1796513160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796589072,
-   "id": "c1d74561d8b82d05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b3661323e5844cb6": {
    "title": "b-money Price (B-MONEY/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GR25jMkVYZmFBbUlJWkdvR1Z3UjBLS0Y3RGcxdFdweWEyYS10SDV6X2ZFeUl3YXZiRkt2cVFlRG1sc2MtM3Y1ZThLNFZkb1k0SXlWUg?oc=5",
@@ -22074,7 +21976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4d785e6a1598ec4e": {
    "title": "Bithumb Holds 'Take-Profit Double-Up' Event, Awarding Points Equal to Trading Profits - 아시아경제",
@@ -22400,7 +22302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b2d0e4f76762cf7": {
    "title": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -56260,6 +56162,174 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "437ea31ee53d9442": {
+   "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
+   "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
+   "summary": "The design pairs a hash-based fallback with an optional elliptic-curve spending path. The January target is for drafts, not activation.",
+   "published": 1796685679,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "437ea31ee53d9442",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efe76673258668d1": {
+   "title": "Bitcoin leaves Wall Street's $2 trillion party early - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLVAyOHlTV1V6dVlzQi1uX2hfeUxPTTg2WnV2RWFyZWxETVhMTmdESlU1RlBSdVZLWlAySks4WGZ6WjhhM3pReGZ4TnFYbnBWcm9xenBCQmVJVk1OX3BVSWFVR3k2OHkxc19vM0hJNzBtanhEOURvN28tbVZKdTBsRXBGZl9DQVROWENsMW1mZHJaQ0gtN19Bb2Fn?oc=5",
+   "summary": "Bitcoin leaves Wall Street's $2 trillion party early Yahoo Finance",
+   "published": 1796680800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "efe76673258668d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb6f79c88005f4f1": {
+   "title": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNDlFWkhwNmZKcVZJNFk5Q3F0T0ZEdm5TWm9JVFlMTF9tTkVIRll3Ym9UVDNkUS1PeERJN09KUXBMNV9zZC1JN01pZTNUNDhIblFrOW1IRnk1c01GMHRxVWVyRFczbDJpWEMzTWVyV3JoUDA2S2lDRDdGTXF4RWh5MzVXVzhabGY3ZXMzRjJEdVA1SlAtTVAxY3g3bmZ1ekE?oc=5",
+   "summary": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push Yahoo Finance",
+   "published": 1796679360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "bb6f79c88005f4f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44caade96c01580f": {
+   "title": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5",
+   "summary": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? 24/7 Wall St.",
+   "published": 1796686020,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "44caade96c01580f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ab6dfeeb73c2d3f2": {
+   "title": "Kalshi's perps roundup: Tesla, Anthropic, Micron fall - Kalshi News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dGlTSGstMnVjSDJCYm1ia1U4cWFhZzNOMXVWV0ttNWkxZzdkRkhadmRnTGtZQkdPT0tiX1VpOE11WWNFcEZvNzAzNG9kUzdXNVlrV2JKXy1wbGIwa3ZzLWJEWXE1dWQtdXdSNmRGTmEzMi1HLXc?oc=5",
+   "summary": "Kalshi's perps roundup: Tesla, Anthropic, Micron fall Kalshi News",
+   "published": 1796685588,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "ab6dfeeb73c2d3f2",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "441387477cc2c15a": {
+   "title": "Convert 0.001 LTC (Litecoin) to CZK (Czech Koruna) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pdl9VNGI4cE5qdEZpOVJRamEwSG1RWnFNdVdnSVVNZVlpMkV6YkpJUmRNNDJleE9RM3N2LUVxVnh4LTBrVVhUR2pteFpLMjlHbzh3UE5DbGFPek1rSFNF?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to CZK (Czech Koruna) Bybit",
+   "published": 1796601600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796686275,
+   "id": "441387477cc2c15a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c785bd201e240532": {
+   "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWV3eDJwSUR4V3l1LWVLaUNMOHZfb0ZQN2JLVi1GblBWaVAzamttNnJaT2RZYjZjbV9EYWJ1TVYwMHR3dF9UenVyaERCRS13VnBqcDRmZVV6dnd1ejRGZzhlU2x0YzBpQmZhUC1VZTFQeks5ejBCVk1rSThmeURRT0pkMWZ5ZG1hcG13OEM4eDJqRGZpQWpyc0dTSWFzQzNJcG5ZczhSRWdzX2ZkWGxRTzhpbmpKbE5G?oc=5",
+   "summary": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each CoinDesk",
+   "published": 1796685952,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796686275,
+   "id": "c785bd201e240532",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "521a7f1b3e0516e9": {
+   "title": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate - Futurism",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWFnMUg5LTlVUDN3SFBsMHd4VFZQVXRuUjRQUEhvdzkwdzlVdC1TQXpZWERZNkhteFBHRmw3cUFucHFOcWU2cDRJTTNLMFphdGJzdUVRVlNwTnVCc3ZlU29lUzg5enkzVXQzV3hxSWI2Vm0tZzIydFNsR1VjUHNkNzh4OU9QZjhMVHplWUQzaXl6SS1uUzhN?oc=5",
+   "summary": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate Futurism",
+   "published": 1796681740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796686275,
+   "id": "521a7f1b3e0516e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0093b20844ccb620": {
+   "title": "Gold retreats below $3,800 as traders await Fed rate decision - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3owRVNkZXJZTjZkMFF1R25qd0l4aHc5Y0Q5UFNSZWJuM0RsNTlNUzZKQUNLUnFBTWxWcnZxVHNZcG1aVXlzRjZOQUxVUGZVSF9PLVRlVXRRZXZnM3ZmVGxjaXFRVDhPcV8yQV81UVN3VVVwSWJ6TDFNQnhLVUJMbTJVM2RXdjlaSHFyelRMX1lmMG1vVG9FdTdEeFlhME9nbDY4OGpR?oc=5",
+   "summary": "Gold retreats below $3,800 as traders await Fed rate decision FXStreet",
+   "published": 1796685575,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796686275,
+   "id": "0093b20844ccb620",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
