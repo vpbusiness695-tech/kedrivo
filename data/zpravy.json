@@ -1,96 +1,5 @@
 {
  "articles": {
-  "82ada0b8b3c84aa7": {
-   "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
-   "summary": "Arkham labeled the recipient of 150 BTC as a Binance deposit address. Most of the bitcoin went to a different address that Arkham does not identify.",
-   "published": 1796429727,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796430052,
-   "id": "82ada0b8b3c84aa7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "eb1be659554271b7": {
-   "title": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZUl9SN2paOU81VUZTVHFyQmpzVzdxTUxGQW9Fcm5XM3NOajNFYjVXc1lGT3FMYnJvNWhKRFdadHdhczM4TlVhSExKcTVsc1FLZENoRkgwMnRyNUxtdW52U2NyNV8yby1zREJBNmYyMA?oc=5",
-   "summary": "Nvidia’s Jensen Huang says Chinese AI labs may be using Blackwell chips Crypto Briefing",
-   "published": 1796429721,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796430052,
-   "id": "eb1be659554271b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b13bc972112ae86d": {
-   "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjFpUDdOc2lWeUxKVUZQWkEtdWpUTVJtSmhHUlhsTXJ6UzFZVFJ0WThhTVR6TXdTcm84bVVVRE5TRzA2T0hyVUU0ZElDRUVHT1BLMEJucEFkQ25DZk1BSHZRVWN0S09TbWNDaWttcS1pWHV6LWN6T0R1SmdMVThiT2drX3RtWXNIWVZ0Mzl1OU9nN2x5dXVyWHFR?oc=5",
-   "summary": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy Investor's Business Daily",
-   "published": 1796429760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796430674,
-   "id": "b13bc972112ae86d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5f6cbe9919d0e2c": {
-   "title": "FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year - Dust2.us",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTFPR0ttc1cyeGZ4YUFwMTl6WXZIaHdKOHYwQU9MdXdybVpjRDJ4QTlNcmxfYmpwaVd4Sm5Nek02bXJpTEl4RXBlV2lkSlBkOXEyb3dZcXRHNkNjWmFSUEp4VUdwSFRnQ3pUa3ZfaUlLcXVZSk8xOThxOVBrVGhOV3BIUk91TzNGVk9nWjh3T0U4UjRJQ2JpWVRJUFJQVTJXVU5TTEZPRGYwOHg4cS1mZzYyTjllQmNzRHZfeGdSSnFzM25iRmJzekN2eElpNlZBV3pF?oc=5",
-   "summary": "FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year Dust2.us",
-   "published": 1796430022,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796430674,
-   "id": "a5f6cbe9919d0e2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d41ede058befe1b2": {
-   "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzNmZmF3V2U0ZDZsbDBWdVpSLVZiWjl4LVNZd0VCRlRGc0JVbzkxUXlMWDJ6MzFIbnp2b2pmVThkT0RYX0lmWC0xbDhOZHFmRVJvaGdncjE2Y21VUG5CWF9COFdYODBsN2EyTzdsamxxVmRQekQxM0JFTVZUV2RaZFpEWEhkX2h4SjZjMkFreG9LS282cVE?oc=5",
-   "summary": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting Yahoo Finance",
-   "published": 1796430000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796431259,
-   "id": "d41ede058befe1b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a420ff0101d9b31": {
    "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
    "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
@@ -315,28 +224,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "35f6e00f0ee9f61e": {
-   "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi1yRFNlaUNkdlZScFAxM3JmVm5GUTNpQmVIaGpQRzhBYS1pbmFkNWYtZUI0VXNpVzBVMERpYWxObjFmTVRmOEJpampMWWhxY0c5TWoxLWJyOGc1dkZ0OE5udmx2OGxDTk83MkRDSUlaVlFYeHpwWC1RRWljSW9hUlZIVVpIaWQ2eG05S3QwblBreEU3TUl1bmpYWlJWYjEtU093c1RIeFZBZm9I?oc=5",
-   "summary": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets Bitcoin News",
-   "published": 1796429694,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796434863,
-   "id": "35f6e00f0ee9f61e",
-   "score": -0.96,
-   "words": [
-    "liquidations",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "84afa3db66e61f28": {
    "title": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR",
@@ -5675,27 +5562,6 @@
     "SOL",
     "BNB",
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70e433c75140dc56": {
-   "title": "Bitcoin’s Drop Hits Trump: $200 Million Loan Faces Collateral Call - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaVVGV1JJV2VfYk9GT0hlNHl6eHBUaUxFSUFhbksyVlZ3OEZtSk5KclpBVmdhYzU4azhWWEN3RjM3OGtsZkVNY040R19yYkNNRW90dlRVQ0F5VG9PYXJZTk5sdmxONUh4Skt6TXo3WFZEVkFYa1BWTUZ0MHR2ZGtUcnlIWGR3WkN4bXN5Qzk2azBZc0FsMDRGQ1E1OHdjdUlya3BCSA?oc=5",
-   "summary": "Bitcoin’s Drop Hits Trump: $200 Million Loan Faces Collateral Call Koin Bülteni",
-   "published": 1796429615,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796469654,
-   "id": "70e433c75140dc56",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -22294,7 +22160,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "488e7a0f0406717a": {
    "title": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 - Traders Union",
@@ -28203,7 +28069,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "952760284189c79c": {
    "title": "Dogecoin technical analysis: Overbought signals emerge as price approaches $0.0529 resistance - Traders Union",
@@ -34202,7 +34068,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dbcea11b917f9092": {
    "title": "Ethereum Foundation Puts Quantum and AI Defenses First",
@@ -35393,7 +35259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f7e48be6d002cb5": {
    "title": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion - TradingView",
@@ -40414,7 +40280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "038edb3821cb9a6f": {
    "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 - Bleap",
@@ -40541,7 +40407,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "27479bbb88ee5600": {
    "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
@@ -42431,7 +42297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "27e4a5832674427a": {
    "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack - WSJ",
@@ -42670,7 +42536,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b6e34bb682402366": {
    "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk - Bloomberg",
@@ -42728,7 +42594,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d295baf7ce241f51": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
@@ -42748,6 +42614,254 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "f9673f2562b90241": {
+   "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWk9vTG9JcmRLZmZuekJDRHVKczctZ3hSQlVxcFo0X3doa25QZkdybmJlOTgxaHJHb3N2SE03U2NIMFEyWjdsYzkzem5aWHdKN2VwNWtuQ1F5V2ZhbTc2ZFgzUEo5SXZhcUlIX3hBeXpCSTlKRVJnQzk3Z2plandsalhIcGI0eUMwXzNWSzNOTkZNTG9zZEJHNXhHRHFEQWY2eEc4a3ZUMTZQTW5jdnhyZUUtdXdiUy1ySnpVbmhxOGY0bDdHTnExLWw3dw?oc=5",
+   "summary": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort The Defiant",
+   "published": 1796585624,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "f9673f2562b90241",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "afcd9be260719d9d": {
+   "title": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify (NYSEARCA:BITO) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkdtTjJGUzF2VTBqT1FzSEgtaFJ4Q0lWVkMtcDVVVkppanlZS0JlTzlDaEdMakhFeVZYb19nQ3ZHUVlSSzFZd2RMaE1MWl9vaTJEb0dQSk5DbzVqR0NLX0lvNFlFMjdqMEtzVldqd1BMREF4MHR0c3M1M0MzRHRiQmhIbmU3VjYwM2xLYmM1dlFhZ2dhc0tKNy1yTFlPM2l2MlhnUnNxdl9jcVk?oc=5",
+   "summary": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify (NYSEARCA:BITO) Seeking Alpha",
+   "published": 1796590865,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "afcd9be260719d9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48bd22c23ba97693": {
+   "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFVmWHZnTnBQN0c5b1VFN3dlTlhfN2JfX0dsSzEteHh4Z29ZWTVBbzVKWmFhdjFobVU1eUNHMUl6VzI2RFNFTXYtR0NleG80a2VqMFk1SXpBSW9Xa2JLQ0NzMW5Ub1FVbzBvQVNnQ3p2RjBUN2laVFJvZS1zLWhibk5oRjJQUmRoeWxPZVE4ZDVkc1pGamljTGVIVWZZS0pNcjZtblI0RGJyNVVhdFhidVQ3ZjF5cHJ5aU1YTlFGR19udw?oc=5",
+   "summary": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds TradingView",
+   "published": 1796581076,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "48bd22c23ba97693",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c6ab34758a235415": {
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFNPTkl1aW5xdXhCZEFrTjUzLW1FVWRBYk1xQlNuZS1WTGx4NTBXaEx0Q2lySW5DUzhIbVdlZ2ZGZV9ldVMtbWdITXEzbzVTMUlITTQ1Tnh5M3JCdDRsLTNwM05kcmRrcGVJcjBocDI0ZWVaRjFUeWNJOGxENnE4eFB6X2t0akpiZUxaaUJNREthcmhzam5oeDRSR3c4THdzQTQ0QzE4VW5Cb181YmRrc1ktYUhEVjFydGJyLU9KM2g3bUFva3pSZQ?oc=5",
+   "summary": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says TradingView",
+   "published": 1796600971,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "c6ab34758a235415",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aff4bcfbf6ec413c": {
+   "title": "9 Coins Under Upbit Investment Warning, 13 on Caution Alert - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13SS0tV0hDU2E0alpUY0thUDZldExpNzZPRWlENU1SZllfVFdoTC1nRnFxOGNYODdyY3ZISWFJVGlyLXBacjBUeG1qX1ZDWWh5SkJmQ0NUaGZqQQ?oc=5",
+   "summary": "9 Coins Under Upbit Investment Warning, 13 on Caution Alert www.tokenpost.com",
+   "published": 1796601600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "aff4bcfbf6ec413c",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3939274ceabd9423": {
+   "title": "Crypto Liquidations Reach $278 Million as Shorts Take 66% of Losses - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NdVd3eHBiYzZWSmJOQVJVTnNMOV9FWVA0U25pZy1oQ1ctR2hDSWFOWHAya3UwT2VfQ2kyUzNFSmZrSVNTcmItZHNjQ0ZVMTg2dGNuRWNRMFhNZw?oc=5",
+   "summary": "Crypto Liquidations Reach $278 Million as Shorts Take 66% of Losses www.tokenpost.com",
+   "published": 1796601900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796602857,
+   "id": "3939274ceabd9423",
+   "score": -0.918,
+   "words": [
+    "liquidations",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "711e57b7eca618b4": {
+   "title": "UK watchdogs to set out rules for tokenised markets by 2028 - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHVrSW84akJtbUxQZmJ1Y1hjdWszQXRwQXhOeVBMZlFqNlhnX3ZJWDNOTE1nZXdOYVYwbUlhRmhsY2NNY0ROTzNLUzV0STZsOEMzZFpqcEhVZlVkcmI1M2JxLTZBYWdwYm4xSWJoaWd4WmhhcUNiTkx1S25JdnFLc0oyeWdsdzZKYlJVUzRWR1puNlVTUGJVam91N2ZlOFBGM3MxYVFYZG0tWGw2U001NtIBtgFBVV95cUxNcllVdW1fQWpQRFRwZEtIYkF6N0FuNFBDSFlkTFQzVW9SOWlTYzl0T1N4T2hlaGRjRHFQUFB6amFhckJlN216ODVFYkZGVGdVUlIzZHNCR2t3QXhjT3hQRnk5ZmRKblZTdVJDOXdDSWRvSkEtRmpmQ2tuc1dFLUVDcHRFZ3NXM3JzbFhNbjBsVWFVV3NINU8zQ1RQak15S3YtRnlQZjN0d2ZQM1FVeFdBWjNDdFdjdw?oc=5",
+   "summary": "UK watchdogs to set out rules for tokenised markets by 2028 Livemint",
+   "published": 1796601764,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796602857,
+   "id": "711e57b7eca618b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e104ea6beded7a33": {
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmN1Z0QtNlhkdEVQMlNxV2RzMFVuRUdpaGZrQkhQY2o0SmhtUUlmbDVvVGg2Ri0wOHFYMENEaGJpLWpjX09PdjVncENVNm9lTEhQX3gtYmtmQzJQYjBhWUNiVU5jVTZDTVlkNWp0SzlzZ1RKSFpDNzlhbUVOY0MtY0hIdHNHVWFEY1J4OXh2Q21STnBkTXo3c2l0dHpvT2VVYUVpYTFTeDExaW5wdzZQc3Y2QkZJd09Ud0VuczF6UW0?oc=5",
+   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com Nigeria",
+   "published": 1796601880,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796602857,
+   "id": "e104ea6beded7a33",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "4c92a6b5360068bb": {
+   "title": "Global investors await key Federal Reserve decision - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZME9yRGNtTVNfbU1oUFI5dG4xT2lzaHNyNUxIS2w1M2s1b2oyekVmXzVfRm9yUEVtOG85R1poZF9fcDM0dXl3SkRWbXBtcGY0Ml9HU2dyNTdBRWh0clBGU29PVzJmYjlDMTFheGJ3NzNKUVAwdHl3?oc=5",
+   "summary": "Global investors await key Federal Reserve decision Ticker News",
+   "published": 1796602394,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796602857,
+   "id": "4c92a6b5360068bb",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16779059b8d4e44e": {
+   "title": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTBINnhlQ1VqZlVEQ25nNHBOcEJ1UUc2clBsU3lhT0ZKVFR3dTRfajlGZmJPRjBGZmVaTnh4OE1sNjhvLUZZVXFXZ2IxQzhfcFBoRHhKdk1qU3Z1elpMT0RndEYxRU90WHRWNk9WSVBnaVRXUDN5dTlkemNUa1ZBVWNnYTZKN1lIVXlGV1hTUkZtbWxxc1pqNDRfSjdvUzRmdF95LWg4RWVKcGZrY3VLRg?oc=5",
+   "summary": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount Bloomberg",
+   "published": 1796598000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796602857,
+   "id": "16779059b8d4e44e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0aec3bd81948dada": {
+   "title": "US President Donald Trump demands Fed make ‘giant’ rate cut ahead of expected hike - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkxIQzdfa2JST3JTeWN5YUhNNnM4OXJTM0x5czg0SDhjNUxtZnJwVU1sbWMyOVF4cmFkVjhtcnprQmhxODg2LVZjenVWekY4VFJrZHY3cUtOY2lFT1cwbGdnMDZlNTBBNFpzR3BCcUFfbHJsa1EtdGZHam1ONE5BZWpaV0xReU9DbENVUUItazNHYXBLbXgxZ19LZjhYOFoxbWd6Z0lucFE2VWN3ck9MeDN4TTBZekhYZ3hWS0NvbG0?oc=5",
+   "summary": "US President Donald Trump demands Fed make ‘giant’ rate cut ahead of expected hike FXStreet",
+   "published": 1796602445,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796602857,
+   "id": "0aec3bd81948dada",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "0dc120dc7cfc731b": {
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1lRMll0YklQS0ZBd3R4MUF0MzI4TVNoRXR0a3ZReHNacm1QRmFXUG9SSUlvNHFjTUNwQ0VFcUc1RllQQUR1VktLZUFfZ0t2Q2NxTDRXZkZnQlNTbXJZM2U1Tkx0enEzY01NWVh6X0l1V01XVEVMaXotQXBhbUx4emVVVmZwMk1ja1NFN0RoTS1Lam5NdllvVnl5N01TNGRpWEk2bWE2RFc5TXYtLVQxVHlXTzZhZUJHMXlwN0hpVlo?oc=5",
+   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com UK",
+   "published": 1796601720,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796602857,
+   "id": "0dc120dc7cfc731b",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "d9ca764177c4d08b": {
+   "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXBrV3ZsbFNacWFnWXZ0MWdLcGhMRDQwRjNTX0xyVkxfbWF1c0l2RzF2MzNiSXlTRF9sVzFMay1mZEhPbll0ajhyUjBKTW1nRXRpX1JDOEdXYVowbGx6YjRLTUNEME5Rd0puNEx5SHhuWFZEOVlDZS1VWTRTam1rVW5pZmVSdlF1SmI2ZTNjSzl1YmNFWDZJZw?oc=5",
+   "summary": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. 富途牛牛",
+   "published": 1796602384,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796602857,
+   "id": "d9ca764177c4d08b",
+   "score": 0.422,
+   "words": [
+    "rate cuts",
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
