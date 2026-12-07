@@ -3,12 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1796514063,
-   "until": 1796521263,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796652673,
+   "until": 1796659873,
+   "status": null,
+   "trades": []
   },
   "LTC-short": {
    "coin": "LTC",
@@ -23,12 +21,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796541056,
-   "until": 1796548256,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796652673,
+   "until": 1796659873,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",

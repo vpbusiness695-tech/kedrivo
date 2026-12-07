@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 534.67,
    "entry_ts": 1796646679,
-   "checked": 1796652090,
+   "checked": 1796652673,
    "reason": "„🙆‍♂️ Solana (SOL): How High Could It Go in 2027? Can SOL Reach a New All-Time High? - Bina“; sentiment SOL +0,34 (16 zpráv za 24 h); trend: cena 61,86 $ nad 50h průměrem 61,48 $; RSI 14: 52",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "133",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.75,
-   "last_price": 61.08,
+   "unrealized": -6.18,
+   "last_price": 61.03,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 956.61,
    "entry_ts": 1796646679,
-   "checked": 1796646679,
+   "checked": 1796652673,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,70 (9 zpráv za 24 h); trend: cena 34,62 $ nad 50h průměrem 34,44 $; RSI 14: 44",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "130",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.67,
-   "last_price": 34.74,
+   "unrealized": -1.77,
+   "last_price": 34.7,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,6 +116,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "cena je pod 50h průměrem, skóre kvality 56 < 60"
+  },
+  {
+   "id": 124,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.78296,
+   "sl": 0.7702264792045036,
+   "sl_initial": 0.7702264792045036,
+   "tp1": 0.8020602811932446,
+   "tp2": 0.8084270415909928,
+   "tp": 0.8084270415909928,
+   "qty": 698.2796932606367,
+   "qty_open": 698.2796932606367,
+   "risk_usd": 9.65,
+   "notional": 546.73,
+   "entry_ts": 1796646679,
+   "checked": 1796646679,
+   "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,22 (33 zpráv za 24 h); trend: cena 0,7830 $ nad 50h průměrem 0,7812 $; RSI 14: 44",
+   "quality": 61,
+   "trend_ok": true,
+   "suggestion_id": "132",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.38,
+   "last_price": 0.78296,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank",
+   "fees": 0.273363,
+   "slippage": 0.109345,
+   "funding": 0.0,
+   "funding_ts": 1796646679,
+   "trailing": false,
+   "atr": 0.008489013863664243,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.8 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 48 < 60"
   }
  ],
  "closed": [
@@ -8360,14 +8418,14 @@
   ],
   [
    1796650858,
-   2079.37
+   2077.17
   ]
  ],
- "next_id": 124,
+ "next_id": 125,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796652090,
-  2079.37
+  1796652673,
+  2077.17
  ]
 }
