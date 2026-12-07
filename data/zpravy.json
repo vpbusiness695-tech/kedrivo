@@ -1,22 +1,5 @@
 {
  "articles": {
-  "ca47f1e58267918c": {
-   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-   "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
-   "published": 1796506288,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796506854,
-   "id": "ca47f1e58267918c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5295b2ebba68b9b2": {
    "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDZpcVUyUmNxbEdDMWJ0WFJSS29iTHZZUmtld0cyMWRjSkJrQTA0bFRNRmZtV19ZV3JMYmRqMl9sRlRKRmRHRkZRWFBQbXdiOUlDdEJjX2tSTXRQTmF6UG1jWWtwb1NNMUpSX3FlV2RzNXFkcjMzNGRId0hFZkhRenlyVE1MeWdkcjVWUU5SQWtzd1dLLXR4NDZtRm1TanZlVkVBZDdTSkt0a0hzT3JzNzNEblgzMjdOY2p3cHVWM2hEWF9CSEE0?oc=5",
@@ -155,27 +138,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "182a79acbd2fad76": {
-   "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWEtMazJIWGVfcnJGRmRMdWVLRmxqUnlqZy0tcjAxU3Z3dW5XanQ0clY5ZTF6dHprNGktRnJORUhXWUhZYXBXUUNUNmM4OFQzS3psZTFaT0FhZnVhcDl3OEZHSkRIRi05Mm1DQTE5OFhybGJKOTd5QTBJN1k1OEJIUzdQdHZ3UTlOUGJudmtGV2FDa19QaHg0?oc=5",
-   "summary": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024 Yahoo Finance",
-   "published": 1796506530,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796509256,
-   "id": "182a79acbd2fad76",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "61ec23828e6a8aed": {
    "title": "87 Blog Posts To Learn About Eth | HackerNoon - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iWlZGRDBUUjcwamdzVUJOcThVYndPTlJJZW5tX0RhSWd6aFl4cVZGeFdUYVZRWlFkZlMw?oc=5",
@@ -252,66 +214,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ad256e1f28c61f06": {
-   "title": "Better AI Stock: Anthropic vs. Nvidia - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFJxbkFKS0E5d3QtXzc1bnJONWE0UWM0Q1pvM19CNUoxQ2J2My15aU1EcHhaM0NBNkdwc3RfR09yRDFUYU02TlR5LTAxdmp4QURheEZNdDNhRmRmX3dzakVTY0VpUEo5ekdiVFVxRjFqbUMwYjNHMjhhOGtRY182M2NuaEM4OFVUQzJKdWJNbk9sZHZxbTBOb3otMzVpQ29YTEstZ3Q5SC1tRXZKMHdIbGlCMFdJU2JRLWc4?oc=5",
-   "summary": "Better AI Stock: Anthropic vs. Nvidia The Globe and Mail",
-   "published": 1796506346,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796509873,
-   "id": "ad256e1f28c61f06",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "05befbf6c55de6ed": {
-   "title": "Bitcoin bear market hits 425 days, the longest on record - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkt5WXBWUmp6c24zTVp5TGtyNVNCUEN3VkJqRFRfSHdPSEdXZzU0bzNDYW4tcHhzQjRySWRUeXA5RGp0N3RsQWFBdjRtZ0tOa1RIOHVVdWI3VHhvcTNOV0FBN2k1MDZfc3Z4X0ZETEdCdktObnJTUlREakNkS19mNDE3UUR2ZkJsbWpCXzZnd0tUX21ZaGZCUE1NQlRXUGszaHc5VGR2Yy1JR19WRkh0Z0hSY2p4MHR4WkVCTQ?oc=5",
-   "summary": "Bitcoin bear market hits 425 days, the longest on record TradingView",
-   "published": 1796506291,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796510456,
-   "id": "05befbf6c55de6ed",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bf7cdad3ac91dd38": {
-   "title": "Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GajZyZEZNN29EUnZLNi1iWDlWTFdvazZEeVdjS3VOd195NVlkU3VUMU13aEJZeWt0VnpPRUJVS05NUGNhdXlScnAxeGQ2blBac0lvaFJaODRXMTRIckUtS2RFQmvSAWRBVV95cUxPRmo2cmRGTTdvRFJ2SzYtYlg5VkxXb2s2RHlXY0t1TndfeTVZZFN1VDFNd2hCWXlrdFZ6T0VCVUtOTVBjYXV5UnJwMXhkNm5QWnNJb2hSWjg0VzE0SHJFLUtkRUJr?oc=5",
-   "summary": "Bitcoin falls to multi-year lows as crypto markets tumble Good Morning America",
-   "published": 1796506388,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796511051,
-   "id": "bf7cdad3ac91dd38",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "tumble"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8daa141e43b8dbf7": {
    "title": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5",
@@ -380,27 +282,6 @@
    "id": "38b0eb7ccb864206",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "02a3a1cbfdafef54": {
-   "title": "Bitcoin bear market hits 425 days, the longest on record - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qSldQYWxOM2ZLYjhqb0dmVWN3dktrd1lyTEs3X1ZMTDl1dFdVdDYySFZfbUNMdmdpU1FoNzY1bTBkN2YwbVY1MHJOSWxFX09IbWNucmRLaWluZkJScl9SUl9QNVZpSlc3TGRsb2c0eEFTdUE?oc=5",
-   "summary": "Bitcoin bear market hits 425 days, the longest on record Crypto Briefing",
-   "published": 1796506291,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796511634,
-   "id": "02a3a1cbfdafef54",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
    "coins": [
     "BTC"
    ],
@@ -485,23 +366,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "fad44d052bf419fc": {
-   "title": "Better AI Stock: Anthropic vs. Nvidia - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWphOVNnVXJ5bnc2dHRMSG1GSWhuY1ZWT2UyVFFKU3NRaGpMMFY3MkM4Nzh5cDRLalhJZzFaWXB5c2xza2tfdzA4VGxzZXpoeEFuRjR4eEl4cmx4S2NJTUpfWjk0R2hrdzZYWFpMYzNXV29NbUtWMFRtNmtzNjhlc2pCelNQejlLR3BnUGhORUU4dU5jTmZVUG9ISHlHNkRsQ0RyV09lVmEzRnFIbVVERG0xbTNHRUVOcmV5OUVB?oc=5",
-   "summary": "Better AI Stock: Anthropic vs. Nvidia The Globe and Mail",
-   "published": 1796506346,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796512260,
-   "id": "fad44d052bf419fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "968f40091131e94e": {
    "title": "AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments - BigGo Finance",
@@ -599,27 +463,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a54a60af42dbde39": {
-   "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFF5VHh6SWxlQThpMkh3eWROV21QQTk0Y3pNWG9GZUtULUFOT3FGNUlUdjNRbm1zRmFweDZSdlNKR0ZaUkwyRjNWamplR2xXbF8tMEc3ZXB1WU84cHRRSWhpRTNDZTcxM0k3Qmh4d1JzVmttT0ltUTRMcVN3anp3RjBSa1Y2OWc?oc=5",
-   "summary": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024 Cryptonews",
-   "published": 1796506603,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796513476,
-   "id": "a54a60af42dbde39",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "66104e3d18004ec5": {
    "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
@@ -3621,25 +3464,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d3a04964117d723": {
-   "title": "425 Days Since Bitcoin’s Peak: Previous Bear Market Durations Surpassed - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU0pNcEoxVlYzWWExSzlpeVNyTjhMMjZ0R1Q5bHFFekRPaW9YRkN6WHZ4a3dMRkZzYkRobURRUk14aVU4T051VEZ2MGpPTHBXNy1WSUJjOE5sd2xnaUdaZDZVT19QY3pSMXFMUUFiS2NTdS1yb2lacVAyM2pjYW1tSC1aN3VWaXgxcHdJZTB2a1o2b3ZSVmQ5Szg5WlZ1clh0VEJWLTVJR1dWdnRC?oc=5",
-   "summary": "425 Days Since Bitcoin’s Peak: Previous Bear Market Durations Surpassed Koin Bülteni",
-   "published": 1796506443,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796532567,
-   "id": "5d3a04964117d723",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0891ad1738d15ad4": {
    "title": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmdnb3BXamxkeWwzU3BQeXZFMmJPamxfbURSR2FnUEMyX2Y1QUZTeS1sckhkNzNkMTZ3YkhGRk4xRldpOXNsNHNVQXRzUW1UaVd2RS1abU9WRWxDNF9lcWdEcDNzLVA3ZENaZEpXTFk4d2dvSUFja2RmR1lnVGFYVWFLTGpjQ3RqZng2a1RuQTlZdEJLX2wtVjZLYUpMY0Q0d1E?oc=5",
@@ -5293,25 +5117,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "73b2a86ec8519d75": {
-   "title": "Onchain data suggests Kyle Samani sold 157,542 SOL through FalconX, while SOL trades below key technical levels. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW9ZUWx6TUc3ai11RG5xcC1lODN3d09ocmNuaXlENkFzUngyWkdaSzZWUFZnNXlENEpPQXdQZmthaGpjTnB0Q1F6cFFtQ1ZwV0xud09pWXl2QlRSSEVmWG4xYk94dXhNLTFyUXZiMF9jeXVMNko1ODhSUnpYX2twUmtsSEtWaHpPQUI3Z1ZWNjBzS0Jkc3Jn?oc=5",
-   "summary": "Onchain data suggests Kyle Samani sold 157,542 SOL through FalconX, while SOL trades below key technical levels. Pluang",
-   "published": 1796506561,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796543995,
-   "id": "73b2a86ec8519d75",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7dcbca680860f199": {
    "title": "NAKA Rises 11.01% in One Hour as Bitcoin, Ether Decline - www.tokenpost.com",
@@ -29221,7 +29026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "17b9ac26c7f6a256": {
    "title": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship - Crypto Briefing",
@@ -44237,7 +44042,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -48536,7 +48341,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f94df264e2db8faa": {
    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory “Normalization” - TIKR.com",
@@ -51704,7 +51509,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -53414,7 +53219,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4118adb560760b6e": {
    "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - 24/7 Wall St.",
@@ -54301,7 +54106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "630f0b7f2b3e9144": {
    "title": "XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire",
@@ -55187,7 +54992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f907603abe4f9bb": {
    "title": "Gold Is Now Available on the XRP Ledger. Could It Create Demand for XRP? - 24/7 Wall St.",
@@ -55274,7 +55079,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f9836409a1161761": {
    "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
@@ -55353,7 +55158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "806c24651fa839d9": {
    "title": "Coinbase Gives $1 Million To Localhost Research For Quantum-Resistant Bitcoin Signatures - Bitcoin Magazine",
@@ -55631,6 +55436,194 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "a8f88e5d259aede4": {
+   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+   "published": 1796678508,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "a8f88e5d259aede4",
+   "score": -0.245,
+   "words": [
+    "outflows",
+    "recovery",
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c81f1c688c979c0a": {
+   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+   "summary": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.",
+   "published": 1796679364,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "c81f1c688c979c0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3eb34a0b39613bb": {
+   "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcEZqaW9FanNWVVpXVFVoUmlMaTRqZ1R6YzZMQmpVLUtsNjV2RXBJY1hLeU5IbUtXQjAyeWNyeVljTVRQM1JhY09sV2ZBRl82S3VuVC1CVGJyVXp6TjRKSHl0Q1oybWkxSEFNYmE3cVowZkdkTlVOV0ZTMmJWc2NBRW5IbGdGeGVvZFE?oc=5",
+   "summary": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy Yahoo Finance UK",
+   "published": 1796674732,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "d3eb34a0b39613bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14b854003f4777c5": {
+   "title": "Solana Price Forecast — SOL-USD ($61.35) $69 Upside Target on March 2027 Quantum Plan - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3daNXNHcHk3V1NtUjlIMU0tQ2ZYaWpXbTd1RWJYakl5T2xJOTEtdEFMMnpiT1N2MUdtT2o4blpNWU1naklLXzJOM0w0Umw5Wk1fWnhzU0tuaTBIakl2Y1JLamFQWllIQVVLTHNyVXhiMzBTQmJmSVZxTHVHY003OHJFTzFNenZ0UlQ0TDFUVDlqSThYM3JTcm5WeWJDSGpZbG5vUW45emlOdUJZd09haFhMTDdZeGRD?oc=5",
+   "summary": "Solana Price Forecast — SOL-USD ($61.35) $69 Upside Target on March 2027 Quantum Plan TradingNEWS",
+   "published": 1796678633,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "14b854003f4777c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c683231a1181205": {
+   "title": "Ripple Price (XRP - USD) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPRkhCd0pBS0xIU3NiUzVnSTBmUjNhQ1I1dnpzWWhSSFVfazVWdlAxLTc5cC1FN1VidGlHTTFuYU81X0prbllpS01XTjBlX0UzbFI1NnZsZ2w3Wm1uVmtYM0VSeDR4RkVQVmg2TUFBZDFsa3BQMlU2RHFBTU5QbHFpT2JGZk9XUlRzNUhBTllnZlpFWVdnS2JhYzBmRXY3bkxaSXhpeTBzTHFMRUo3RUY5WE56aklWWHNfTVJHWkdETjYwRkgzNnVSelp4T3VxYjdnNkxqdkplNERMQ0RmdEFZQmFIUTM5UHA4eGF6ZWFwMHRWWXlqZjVzUzJLZHh6MTZWQURpVmUxVHB1SnBIYzN3TE0wQ0hSZHZxSFlGUGgzb2dyYlBfWjl5V2NVclM0X3RNcEVOWEE1YlJBYWNtZ0pubndjZG1UblpWRnVEbTd0TXJtdGFfUFNXUWQtcWhDMTNXQmV5dThxbld0Q2dhN0F4UllzbVBRVzZFR0Y4MGxreEpWVGpQMGVuYnJuN0R4YkFuU3Z5X0JIYktPWXBSNmt4WjdISHp4WThnXzZUbnR5YVdQWlp6d2ZyRXhaVnFmWHVLWDJHU0lqVQ?oc=5",
+   "summary": "Ripple Price (XRP - USD) price chart Business Insider",
+   "published": 1796674689,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "4c683231a1181205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f3cc7f56898f68a": {
+   "title": "Ripple Is in 'Pole Position' on $900M Revenue Run Rate, President Long Says - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2swT2lfTXdrbXJ4cDFEMkFvbDV4YUpfVG53ZmlYc0ZSZlRCb2FRakNPZ0tHZ2RQSEIyUHQzd0FwV2h6b1hneE1hLTJKQnBtNDlpLVJZMVYzdm8wS01SWVR4OUo3UWM0emxIZlR3a2RfUzNCU1BiUFl1RExmTjE5WktoeDBlZThBRmhpa1Z6N3pkWjBpV1pTNTNmRjJWSWdpdHE4OHp2WS1QRGlNNVhYdVVsLTY2X1psaVh2dTg5V21nS1pYQjE2R1pxVEdPdw?oc=5",
+   "summary": "Ripple Is in 'Pole Position' on $900M Revenue Run Rate, President Long Says Benzinga",
+   "published": 1796679008,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "9f3cc7f56898f68a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c47a2b789e8d388c": {
+   "title": "XRP ETF Price Forecast — XRP ($8.74) $10.21 Upside Target on $0.915 Reclaim - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNk4xdi1sTHhWTmM1YzQ5dU9DcmF4M3NvRF9KM1IzOUdQaDBMeWFXUG1nTjhaSTNsUVZNRHRlV1VmNXpXdjJHV0dxVEMzTTRMUHhTaUY4ZktXcG5lNmxNV09CRXpnWjJYMlktSk4yUk9NdW9PWWgwdWJoRnBmeWVSSExsVXp6b01hcHhnX3FocVo4anhqSUdmZTVwX2tTeVM2WTdtdG5weTVlMHlMQW5RUlJSSktpR25ONkJXZXhvMGtxODQ?oc=5",
+   "summary": "XRP ETF Price Forecast — XRP ($8.74) $10.21 Upside Target on $0.915 Reclaim TradingNEWS",
+   "published": 1796679244,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796679439,
+   "id": "c47a2b789e8d388c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8d824a7f639c869f": {
+   "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC10 Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXdGb3JQM0lRdkJERXE2Rmh6dEVESWlCZHhNZHRNZ0loSUdkVTV3V2NVb3NzQVYxazZnZmVERnBjVXIxMWFhcExCdUJ4bmtvR1lneUctUEhsbkp6RUV0WENHZ09iaWlBekcyT1NhLXVnRTdhdUpiWFB3VDhKNmlONUM5M0lwR2RhRUJmN1ZoUWlKb2FEQUVJWHdrNklYUVdYQVJjd3lidldLZnlFY1dWSWllcHBEVUHSAb8BQVVfeXFMTVJ0SUk5MlgzWEtIQzJtTHNCSnBDeHREcGZBOEtDVThvS0lOMG40WWdILWJtU0dPeUFmSFo1Q1poREh4bk92RnRzaks2RURVbmJGMGgtR2xibjRudDVPS3lZTUJKd0FoVXJsM3RaSjBudFhINXA1b29GN0xKQ0hNdEp5eGhDVWRKY1h1dFZzSlU2Qkw4bGNHSzNWZVE1VWZ5cmFWRk94T1FXQldwU3BmQU8zeUxMXzZSU1dpSDVxbk0?oc=5",
+   "summary": "Trump demands ‘giant' Fed rate cut, days before an expected hike NBC10 Philadelphia",
+   "published": 1796648187,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679439,
+   "id": "8d824a7f639c869f",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "9f7d9dddf4983fa2": {
+   "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike - HousingWire",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MXZMRkJBMDBCY2Q3dmlIWXlQWk1lX1hlckVNXzBpMnA2cEdodzhMcWNTUDZxSnVrV1Q0M0RtanJwMUprY19nTlRUWjhjRXMtMG1YcGJKV1I0a01XRW9HZ0V6VE13bHFLNENKdnFGWQ?oc=5",
+   "summary": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike HousingWire",
+   "published": 1796679120,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679439,
+   "id": "9f7d9dddf4983fa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d870b056e5fcb4b0": {
+   "title": "Trump renews pressure on Fed to cut interest rates - KRCG",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSUdrNTZmbW94UXd4N0x1bXlRLTlMQVY1WkdTNW9zcnVQTDJ0cE1nbnJvVVh3X2JBLWhHZHZrRzE4b2NxNmNqOHRNYzRrNkN6M1A4dnN6SnA3Sk1lSHlmcFhkMkpVYl9aeWgyeDJHZFdYaW1MU2M3SHF6dVRRN2ZyTXNEQUNSWUxFZW1hLTFoamxfanlYSnhQa2otSi1YdnhxNzZSR1JmZlNqX3o1QzlodGxVazM2V0E1Unh2dFNyb3FvUmdubHotWDJ5VDhwN1hZbDJMMmF3?oc=5",
+   "summary": "Trump renews pressure on Fed to cut interest rates KRCG",
+   "published": 1796677910,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679439,
+   "id": "d870b056e5fcb4b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
