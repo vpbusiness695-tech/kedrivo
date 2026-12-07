@@ -1,45 +1,5 @@
 {
  "articles": {
-  "6a420ff0101d9b31": {
-   "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
-   "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-   "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-   "published": 1796431260,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796431857,
-   "id": "6a420ff0101d9b31",
-   "score": -0.149,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc053125b61566a5": {
-   "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
-   "link": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
-   "summary": "On the original first due date, Maple’s marks put the tighter loan about a 2.2% XRP decline from its reported trigger if balances stayed fixed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796431811,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796432489,
-   "id": "bc053125b61566a5",
-   "score": -0.173,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e46236fb30426d2": {
    "title": "House Releases Nvidia Chip Testimony as Filing Slips",
    "link": "https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips",
@@ -72,28 +32,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd44f0114d353823": {
-   "title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdWZGMW1CczEzb1lobEJXWGc0Qzh0aUhzdjR6dmw3SU1GaHgtU0hfdkxIRnM5cWtYWWctbkdIcHd0bVpfVGdVZEsyX2ttTmg4TG53QU9DeVhCQQ?oc=5",
-   "summary": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% www.tokenpost.com",
-   "published": 1796431380,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796433056,
-   "id": "bd44f0114d353823",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "loss"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -16236,23 +16174,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "793da7442fca9cb1": {
-   "title": "New jobs figures rock America to its core - News.com.au",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWmhHUC10a0l0UHA1REV0eVAzcjU2Qm1lLU5ncGx2VWhEZ0F2VHljYzI0YS1OeUdhVnI1TjZaSU1DY2MwMUs3SGZFVldheGlKeUxCQW0zRHEyU3p5bThFZEM2NG04NjVmWHd0NU8zMkx2ajAtd1BZcmpZSVB3OFJmRHFDQ1hFYU1QcWZEbHVZczlIMEZRbzF2UXRYb1NwMEEySXJ6YUdFX3J0QUFZbExvYl9DRUsyaEhjVEphYXNDV3NCb3NUc05Id3JXWW01c1V5TXN1SHhGaUdaTUFNUjE2amFCM0NDUFBsb2lZeGx1SEl4XzNXQjJ6bnlEONIBgAJBVV95cUxNZzAyQ0VRbDlWb1ZUTGNRV2xzNVlvUElGZDF6ZFNKdUZ0SXVHU0RLSTFvVUZWUTlYOGZGYm5mQnFlN2RyTVIyaFN1NGlDM0lrM3QzMnBvVFVqajNRa1dkMm1IQnVGTk5KbW1ZbVBZVXU2Zl9aV195Zk9XWGRKdHRVS255VTlNRHFBX0FkM1JJTVpTbGc0eXlzQ0IxSXZqcFc5SmFpMzRkbUlYYVdwaGlVazJlZ3dMZm4zSzdELUVBTjNKV0Q2Z3VhQkgyR3BhYUpaMS1NdkJvLVBZY1R4cU1zTmRXZnhlM2kwTnZvTWRrSTg1R1dGWXhhNXdONzM5Rzll?oc=5",
-   "summary": "New jobs figures rock America to its core News.com.au",
-   "published": 1796431478,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796511634,
-   "id": "793da7442fca9cb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "442a636bf0bea9e9": {
    "title": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1JNSUlXZEpDQmFmM1FDcm5jblJfVzREUjh1XzBLWUREYlRMSzNCZFdwRnh1SEhWckgzaXhJSEJEczJnaVBSQ0FIMXQ0cXZVRGR4NFVHeThZRUZNNVJTVE94cVJUQkswdGV3WTNyZ3I2WktqRWIzYmNiX3pEM2VnLXBZQUp1dVZST0ZIMUlVX1k?oc=5",
@@ -20720,7 +20641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5a83a8a4f1a59ddc": {
    "title": "XRP price at Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -21533,7 +21454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ba5681115ac76715": {
    "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
@@ -21780,7 +21701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "26922fc0807cc1d9": {
    "title": "Shiba Inu price prediction: SHIB after the crash day - CryptoTicker.io",
@@ -24866,7 +24787,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "03536dc3aad6777e": {
    "title": "Crypto Networks Set Staggered Post-Quantum Security Timelines - www.tokenpost.com",
@@ -30867,7 +30788,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6f29214a6da160ec": {
    "title": "OKX and Binance Pledge $10M Each to Accelerate Crypto’s Post-Quantum Transition - Cryptonews.net",
@@ -31160,7 +31081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "88ec313663ed8199": {
    "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits - MLQ.ai",
@@ -31496,7 +31417,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e55f2f8ef6f5d9d4": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com",
@@ -31807,7 +31728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ce936bca8f840d50": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com Canada",
@@ -33287,7 +33208,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "97f356462ba798e4": {
    "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - AOL.com",
@@ -35780,7 +35701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f89a971d7d94a0bd": {
    "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
@@ -36852,7 +36773,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6640aabce84b34e4": {
    "title": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? - 24/7 Wall St.",
@@ -42874,6 +42795,260 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e0f7a2fbc599ef39": {
+   "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+   "link": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
+   "summary": "A Sunday rebound above $47,000 wasn't enough to reverse a 22.6% weekly drop on Coinbase.",
+   "published": 1796604199,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796604658,
+   "id": "e0f7a2fbc599ef39",
+   "score": -0.245,
+   "words": [
+    "drop",
+    "loss",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b0e29ea8e3eeb037": {
+   "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+   "summary": "",
+   "published": 1796603195,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796604658,
+   "id": "b0e29ea8e3eeb037",
+   "score": -0.635,
+   "words": [
+    "crash",
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "29740e97a8e9e600": {
+   "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFQ5YmlObkRnQWh3WmxlLVE4SzdYbGI4WnpmZ21zWWIyLTZIdG5rbkhuVnhTQkdVM2p5UWhrYV9vX0J2SUlYZXpiWHRjT0s2eUVVLUhBU1FvSHE4VFJQZksyNE9HdFZsQzFLYjlpR2xNN2hrOWd1OUxiTGk3cUY5NlhuNkM1Z3NxUVZYTlAzU2MxUjd5?oc=5",
+   "summary": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run The Defiant",
+   "published": 1796604227,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796604658,
+   "id": "29740e97a8e9e600",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a6f67bc776489f94": {
+   "title": "After AI alert, Ethereum asks users to withdraw funds from Tornado Cash - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWmtsckZ2dzlmbWJSNGJ2c0Rsb1JCWnJBYmoza21oNG1tYnNTdVZlZ3dlZGRXZVI4dGJlazNGdXNlTElWOXpzbUt3WjdxWFpBYmNRck9ZQ2hUVWp5VFJDZTlOeDQ5SGdjcTFiMVpkUFowVjEyQUNOSHE0Q1Z0eUJvcURxbDZLZlpveURGdnlVOGhObTVmd0NWMXBYY2JrZ2dtemFwWkJWN2U2SnY2Rk1vQm53cw?oc=5",
+   "summary": "After AI alert, Ethereum asks users to withdraw funds from Tornado Cash Observatorio Blockchain",
+   "published": 1796570542,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796604658,
+   "id": "a6f67bc776489f94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccf872cda7ecad34": {
+   "title": "This Week in Crypto Law (December 6, 2026) - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXZzd0dYQmY0ME5FZFVpU3VYSS1BNnpSREhtODE3a3htODFwdml4aHhPZ1V0S2dvZ1BhQmhBN0RCMV9uMWlGcWdobXNGa0duTzd2dGVycGQycngxMF9ndm5HN2dOcHJEeklBSVZDMGJ3MkwweDA0QjlIaW0wZDNocDg2THNvZ0t5ZkxzYWlrYw?oc=5",
+   "summary": "This Week in Crypto Law (December 6, 2026) Bitcoin News",
+   "published": 1796592600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796604658,
+   "id": "ccf872cda7ecad34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07fa6f0ee9501049": {
+   "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUJnWV9NNGx2em1IYzc0UjVBaUFwd2NYM2hOaDJsUXAyRklqX0phYmNHbWw5Zm5lR1BwdFVlVUFVOVBXdVAzV0tWSl9EMEd2cHlIM010QWR3STZDbU9PYUtjdlZWRndxaXNhcVExYXUzOWRScU5OT2dvQUMtRUx3N0p2TTgwRVZFREhmZnZYWk54NlBydmxIM3BjUE1EaGwxUFNnMEpjNzJ0RDJR?oc=5",
+   "summary": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike Bloomberg",
+   "published": 1796601600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "07fa6f0ee9501049",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0dde2d96f4753c79": {
+   "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+   "summary": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes Bloomberg",
+   "published": 1796603220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "0dde2d96f4753c79",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee86b2fbb63941b3": {
+   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWtBVTJaNVVndEhlVnNYOGFLZnZYdE1fTjduQmhLa2NXZUlZMk5DblVsRWxBVnROMjR6U0hPVUNLdTlsSVhLTEotWG5NMDFBY2J1a3I3VzNCdGFLRnpvMHhBdUZtZThST3R1VllHRWdCUk1uRGFkUjJvNms5SmZuSXhaaW5LNVNNUnJoY2psY0ZPSDB2Tkt4OVFpMDZhc00tSXZ5bTZteVlvQQ?oc=5",
+   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? Nasdaq",
+   "published": 1796570100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "ee86b2fbb63941b3",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "5350dc5a0b71dd54": {
+   "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+   "summary": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? Coinpaper",
+   "published": 1796601701,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "5350dc5a0b71dd54",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3eba240737ee5c8a": {
+   "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWE1UaUpGR1pHM0ZuRVM0MlBGNGN6dWFDeEhlaGY2TmFLUmdsSGZRQ3A1RjFaX2VYMERJWlZfeUFSRGJWcWR3QnJMSjFpV0pxUXN3TnRjbWdxbklDRkZnWDBjVUJDdms1RVdBenJZRXlnUE42TkN4ODY0TDVXbWVyeXVPRE15bWRUdzREbHZ2UWNxXzlSd2hrcGhBR1FwcDM4aWFiVjl4TEszWkl5aThMVE1LdF9USldOcGRveE8yWUYxX2NNeTFUUkF0ZGVaVm8?oc=5",
+   "summary": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting Investing.com Canada",
+   "published": 1796604571,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "3eba240737ee5c8a",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "657c1abeaca420e1": {
+   "title": "Nasdaq Futures Rise as Investors Await Fed Rate Decision - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9taUhNZEtqSUJOd3dyWjJySV9ndk51Z0FRaFppNnVGX2NCd283SHFfWk1wNXctTEplUTR0cFh0Vzd5bzJYVXJIUHM5YVpiS2FBclFnampyQzdkUDVKblBSQzhCaGpfZw?oc=5",
+   "summary": "Nasdaq Futures Rise as Investors Await Fed Rate Decision cwibc.co.id",
+   "published": 1796603940,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "657c1abeaca420e1",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca979674971bdbfb": {
+   "title": "ASX Preview: Australian Shares to Rise as RBA Rate Decision Looms; Metcash Fiscal H1 Underlying Earnings Down, Revenue Up - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczhfQUxTRG1YY0dBcmZQV094Tm8wdzdJNElPYXBTWTZlWmRhekozRXNYOGVXZFItWGh5U3kyeEVDMUJaODRTNjNZd0pnWENNekhfMlBNVXBWcmRFUTdYX3ZydDRhT0ItdWFVdEtXVm1OanEybWdPUmMtWm45V1VRMEdRUjBuOVRlbUhZ?oc=5",
+   "summary": "ASX Preview: Australian Shares to Rise as RBA Rate Decision Looms; Metcash Fiscal H1 Underlying Earnings Down, Revenue Up Yahoo Finance Australia",
+   "published": 1796598202,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "ca979674971bdbfb",
+   "score": 0.422,
+   "words": [
+    "down",
+    "rise",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcfc354a28aef119": {
+   "title": "Gold steadies as traders assess Fed’s appetite for rate hikes - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZGekxHYXVpZXZDMkNrdUs4OWhDZGRFXzlRWTMxalNiUXFCbWt2MXhHaDlJUDJsU3VXVGhCbWpFY2NycEhpZXZhTW0zUzhVTTNYWXNlWnJZYUxuV3RTb0Y2OVVBa09QZjYxS1l5TG1wTF9XZWZvR05ka09xU2V4dGRnT19yUjhKU3RqVjkzU2FSdVU5ZHZVQTdoYW0tbFlEeWJMeW5vM3F3WUtGLS1uZWxIQW5XMTZURE1NdXVFSzk?oc=5",
+   "summary": "Gold steadies as traders assess Fed’s appetite for rate hikes The Business Times",
+   "published": 1796603760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796604658,
+   "id": "dcfc354a28aef119",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
