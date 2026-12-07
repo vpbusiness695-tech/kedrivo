@@ -1,5 +1,5 @@
 {
- "next_id": 143,
+ "next_id": 144,
  "items": {
   "1": {
    "coin": "SOL",
@@ -15030,14 +15030,18 @@
     "notional_after": 1131.06
    },
    "id": "136",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     1941
    ],
    "checked_ts": 1796655696,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, síla sentimentu 10\n\nVstup: <b>46 561 $</b>\nStop-loss: <b>47 304 $</b> (1,5 × ATR)\nCíl 1: <b>45 446 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 075 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 7/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,01193 BTC ≈ 555,52 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1lLeEF5V21fSjZkTGJPaVJtbDFNZXNQTEZ2aDhxdzBkRTBCYVBwVmJJOC1meTV0cEJ2T0YzTkc0cGNXeDMwdDZ4RmhqM2tFdU9MOUlaVWRZdVBMTUtKcWxFcEFrekRUN20xRURWZ05qRUd0LURwbXFTSGk4OTJvVGRGY2FtV0tNMGRPV1NFT05HZENJZEJxRDBiTWc2Rk5xV180U2FjQnA0cFBEbTBJMFBpVVJjSkFfd2ZrTS1GOG02c3hUY1E?oc=5\">Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends - Yahoo! Finance Canada</a> (Google News: bitcoin, −0,99, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE43U0l1N1U2NFFpWVo5ZWtISXJHdmx0LV9wQjdHSW94SlQzMzJKZW9MSko2N0dfNW8wbWJOYV9VRGV1TEFQUThGZDh0aVhLenlYY0cyeGlzQk16ZFE4WkJyTU9RMl95ZFNEZkE3UzM1c1JKMzlwRGc?oc=5\">Bitcoin ETF assets plunge 21% to $56B amid quantum fears - Crypto Briefing</a> (Google News: bitcoin, −0,85, 2× zdroje)\n• sentiment BTC +0,05 (164 zpráv za 24 h)\n• trend: cena 46 561 $ pod 50h průměrem 46 935 $ (−0,80 %)\n• RSI 14: 38\n• ATR 14 h: 495,45 $ (1,06 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 304 $ nebo se hodinová svíčka uzavře nad 50h průměrem 46 935 $.\n⏳ Platí do 17:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 9×, úspěšnost 44 %, průměr +0,18R\n🥈 Druhý nejlepší: LTC long se skóre 73\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796654454
+   "updated_ts": 1796654454,
+   "invalid_reason": "skóre kleslo na 51",
+   "closed_ts": 1796656269,
+   "tracked": true,
+   "trade_id": 130
   },
   "137": {
    "coin": "ETH",
@@ -15496,16 +15500,16 @@
   "141": {
    "coin": "ADA",
    "direction": "long",
-   "quality": 68,
+   "quality": 70,
    "components": {
-    "shoda zpráv a trendu": 11.6,
+    "shoda zpráv a trendu": 15.3,
     "síla sentimentu": 24.9,
-    "RSI": 6.0,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
+    "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 25, shoda zpráv a trendu 12",
+   "why": "síla sentimentu 25, shoda zpráv a trendu 15",
    "entry": 0.129574,
    "sl": 0.12775582591035312,
    "tp1": 0.13230126113447033,
@@ -15518,15 +15522,15 @@
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
-   "size_factor": 1.0,
+   "size_factor": 0.5,
    "reasons": [
     "sentiment ADA +0,43 (13 zpráv za 24 h)",
-    "trend: cena 0,1296 $ nad 50h průměrem 0,1294 $ (+0,12 %)",
-    "RSI 14: 47",
-    "ATR 14 h: 0,0012 $ (0,94 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "trend: cena 0,1299 $ nad 50h průměrem 0,1294 $ (+0,38 %)",
+    "RSI 14: 50",
+    "ATR 14 h: 0,0012 $ (0,95 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
    ],
-   "reason_short": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1296 $ nad 50h průměrem 0,1294 $; RSI 14: 47",
+   "reason_short": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1299 $ nad 50h průměrem 0,1294 $; RSI 14: 50",
    "news": [
     {
      "title": "Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter",
@@ -15545,26 +15549,26 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1278 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1294 $.",
    "ts": 1796655696,
-   "valid_until": 1796662896,
+   "valid_until": 1796663469,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12942441999999998,
    "rsi": 46.95461336430961,
    "signal_type": "zpravy",
    "atr": 0.0012121160597645866,
-   "base_risk_usd": 38.603,
+   "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
-   "quality_factor": 0.5,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 7,
-    "winrate": 57.1,
-    "winrate_low": 28.9,
+    "bucket": "70–79",
+    "n": 16,
+    "winrate": 43.8,
+    "winrate_low": 25.8,
     "kelly": null,
-    "why": "zatím neověřeno – 7/50 obchodů",
+    "why": "zatím neověřeno – 16/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -15593,7 +15597,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1251.55
+    "notional_after": 1231.53
    },
    "id": "141",
    "status": "novy",
@@ -15601,43 +15605,43 @@
    "messages": [
     1957
    ],
-   "checked_ts": 1796655696,
+   "checked_ts": 1796656269,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 25, shoda zpráv a trendu 12\n\nVstup: <b>0,1296 $</b>\nStop-loss: <b>0,1278 $</b> (1,5 × ATR)\nCíl 1: <b>0,1323 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1332 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 7/50 obchodů)</b>\nPozice: 9 658,93610 ADA ≈ 1 251,55 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNlQ1UC1IaVJqZjM5akZwUnFrQ1Y4c3MybWc3X0t3SXFLZVQ1UGRoQlViN1ZMUXk2RHJPd3loZ3N4U0VXOWRmb2FHRVU0eDlWMTNfd0FrWWRnSVNkLW5KaVdubmdGb0FYX0JvUWdzbjlEMU1wSEpEajUwZFp6dw?oc=5\">Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter</a> (Google News: cardano, +0,87)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUd2N0dtYTB2NzhfVE56OFBMeHRvMDlHanpZM1luUG9BQ0dCajFCeUozZ2dIUm9pZmwwdVdXNVBnSWFIeWRoMlN6VnRMQXhFV1A0Tks1elh0OTZWM3cwSUlMeFJmUlJBRGtaVmJYOFk2STc5WlZvclZIeEZWRkcwSWxRbXYyTTE0ZWdzTzRaN2JlaWZpTWRhTUJQTEhqbE5UQUJMdHlvSUtmVURvdnNYQmlUWTRISkgzckxCNUJuN0lXN2N3U01QemJ3aUFCU01YX1lCSA?oc=5\">Cardano Price Forecast: Stages relief rally after hitting six-year low - www.tmgm.com</a> (Google News: cardano, +0,78, 2× zdroje)\n• sentiment ADA +0,43 (13 zpráv za 24 h)\n• trend: cena 0,1296 $ nad 50h průměrem 0,1294 $ (+0,12 %)\n• RSI 14: 47\n• ATR 14 h: 0,0012 $ (0,94 %)\n• riziko trhu: 🟢 Nízké (34/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1278 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1294 $.\n⏳ Platí do 18:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 7×, úspěšnost 57 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 70\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "142": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 66,
+   "quality": 63,
    "components": {
-    "shoda zpráv a trendu": 10.3,
-    "síla sentimentu": 25.3,
+    "shoda zpráv a trendu": 12.8,
+    "síla sentimentu": 25.2,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 9.4
+    "riziko trhu": 5.0,
+    "volatilita": 9.1
    },
-   "why": "síla sentimentu 25, shoda zpráv a trendu 10",
+   "why": "síla sentimentu 25, shoda zpráv a trendu 13",
    "entry": 0.781625,
    "sl": 0.7688656061745792,
    "tp1": 0.8007640907381313,
    "tp2": 0.8071437876508417,
    "tp": 0.8071437876508417,
    "sl_dist": 0.01275939382542083,
-   "qty": 1394.139856309537,
-   "notional": 1089.6945651879419,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 697.0699281547685,
+   "notional": 544.8472825939709,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
    "rr": 2.0,
-   "size_factor": 1.0,
+   "size_factor": 0.5,
    "reasons": [
-    "sentiment XRP +0,26 (33 zpráv za 24 h)",
-    "trend: cena 0,7816 $ nad 50h průměrem 0,7814 $ (+0,02 %)",
-    "RSI 14: 44",
-    "ATR 14 h: 0,0085 $ (1,09 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "sentiment XRP +0,26 (32 zpráv za 24 h)",
+    "trend: cena 0,7836 $ nad 50h průměrem 0,7817 $ (+0,24 %)",
+    "RSI 14: 46",
+    "ATR 14 h: 0,0090 $ (1,14 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
    ],
-   "reason_short": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
+   "reason_short": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (32 zpráv za 24 h); trend: cena 0,7836 $ nad 50h průměrem 0,7817 $; RSI 14: 46",
    "news": [
     {
      "title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
@@ -15656,16 +15660,16 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7689 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7814 $.",
    "ts": 1796655696,
-   "valid_until": 1796662896,
+   "valid_until": 1796663469,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.78144092,
    "rsi": 43.65753499098986,
    "signal_type": "zpravy",
    "atr": 0.008506262550280553,
-   "base_risk_usd": 38.603,
+   "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
+   "market_factor": 0.5,
    "quality_factor": 0.5,
    "sizing": {
     "factor": 0.5,
@@ -15700,17 +15704,128 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 0.25,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1089.69
+    "notional_after": 521.08
    },
    "id": "142",
    "status": "novy",
    "auto": false,
+   "messages": [
+    1961
+   ],
+   "checked_ts": 1796656269,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 25, shoda zpráv a trendu 13\n\nVstup: <b>0,7836 $</b>\nStop-loss: <b>0,7702 $</b> (1,5 × ATR)\nCíl 1: <b>0,8038 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8105 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 7/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 664,96446 XRP ≈ 521,08 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOdC1rdy1vOWhtX2ktTFFPUEtrUTNjTnl4azZPd2xjSkFQalVkODBIQzlpajhmVjZjR2RJS0VVMWFhM2k3eXFQRDJtY1BjZk83Y21jVXpCQUNkQVpURjB4c0Y0U0JBQXdLYmw4ZDZ0WjhPWUZMOHNUb19SMVdMUFdia0VZRHhncHBmUVNoMnhNOUo3Q3dVbU4wUjJ6RmF4WFpkSVE?oc=5\">XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation</a> (Google News: ethereum, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmcwbnBQaVZrLUV2NGdqZ3VBSnF4VGVqR3Mzc25FZ0FfV2tHbDRlak9mOEhYaTlGTnU2NHJkOVhvQThkSzZNZnRkWXRoR1hmQ1czSENpeFBSRDhMZGJIUDhfS29sMUdGQ0JhZVUtcC10ZlF1RF82Njk5dTQ2Qm1Nc0VRXzRDR0JsWFZGT05DY1k0LWV0amdVb1lEb1RWbEtLRGJublRwSFp3TTNjX3VXUTBfcGVreDAzbkFXbDhiWlJmajlxREtUYXl6cUNMTURpM0dRaQ?oc=5\">This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank</a> (Google News: XRP, +0,96)\n• sentiment XRP +0,26 (32 zpráv za 24 h)\n• trend: cena 0,7836 $ nad 50h průměrem 0,7817 $ (+0,24 %)\n• RSI 14: 46\n• ATR 14 h: 0,0090 $ (1,14 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7702 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7817 $.\n⏳ Platí do 18:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 7×, úspěšnost 57 %, průměr +0,27R\n🥈 Druhý nejlepší: LTC long se skóre 76\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "143": {
+   "coin": "LTC",
+   "direction": "long",
+   "quality": 76,
+   "components": {
+    "shoda zpráv a trendu": 15.7,
+    "síla sentimentu": 35.0,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 9.0
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 16",
+   "entry": 34.75,
+   "sl": 34.14689453538947,
+   "tp1": 35.65465819691579,
+   "tp2": 35.95621092922106,
+   "tp": 35.95621092922106,
+   "sl_dist": 0.6031054646105275,
+   "qty": 29.633829980851292,
+   "notional": 1029.7755918345824,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment LTC +0,70 (9 zpráv za 24 h)",
+    "trend: cena 34,75 $ nad 50h průměrem 34,58 $ (+0,50 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 0,4021 $ (1,16 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
+   ],
+   "reason_short": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,70 (9 zpráv za 24 h); trend: cena 34,75 $ nad 50h průměrem 34,58 $; RSI 14: 48",
+   "news": [
+    {
+     "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDA1dlBWZjB3NUJrS0gtM2c5bk1TaXJ0OUNxMVk5RVk0X0s2TXB4Zy02dVowRE55MUxrcVQ1RGJSNG54UElLVHN4V0VzeXNYSU84WlVtV0hHaFM0RXJ1ajZCWUlIUkticDNLTEp6a21ESzBUWDgxRFRtYmN6aHgyZnRrVUt3d1ppSUMzamxQaFM?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.924,
+     "count": 5
+    },
+    {
+     "title": "Litecoin Climbs 10.05% In Bullish Trade By Investing.com - Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc21VaDBXbEZLYUlGRWhpd3UxWDZpUTJQcnQ1MjZxSkNQbE1vSnZCYlliRG13QkFBX3hteUQ4cEl0bXFMT3ZTenpKbm54d0JydEZiWm82alVwR2N4bHplY3lmOXVWUzEzSVdhdE0tMXl1TWZzTU9JcmExNk5Hd2xXM1VJQ3hmT045ME9zVVVEQk5CSTdmZWVybDJwNA?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.929,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 34,15 $ nebo se hodinová svíčka uzavře pod 50h průměrem 34,58 $.",
+   "ts": 1796656269,
+   "valid_until": 1796663469,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 34.577087999999996,
+   "rsi": 47.8040796001881,
+   "signal_type": "zpravy",
+   "atr": 0.4020703097403517,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 16,
+    "winrate": 43.8,
+    "winrate_low": 25.8,
+    "kelly": null,
+    "why": "zatím neověřeno – 16/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.3 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1029.78
+   },
+   "id": "143",
+   "status": "novy",
+   "auto": false,
    "messages": [],
-   "checked_ts": 1796655696
+   "checked_ts": 1796656269
   }
  }
 }
