@@ -1,26 +1,5 @@
 {
  "articles": {
-  "ab31356438b0468e": {
-   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-   "published": 1796435310,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796435354,
-   "id": "ab31356438b0468e",
-   "score": -0.38,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "f87602b5a4695673": {
    "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
    "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
@@ -34,25 +13,6 @@
    "words": [
     "selloff"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5ec0349aea6f12f3": {
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-   "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-   "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "published": 1796435400,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796436087,
-   "id": "5ec0349aea6f12f3",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -77,44 +37,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f6d981ad58cf30f": {
-   "title": "96 Blog Posts To Learn About Digital Assets - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFdjaVNjQ0ZlWVJXY0JXbDZKVi0xdjEwVGRJUjRlQVoxUVhoR1NuTXpmRlBzSnJXbEhoTUVEQjFXNFZrVm5uTDV1Z19FMmRKNmN5cWpsNW5vbnZxN25lSGdaMnNMa0x5NDFaN1l6b0hZTmY2TjctbjJOQ19tTUR4TUF1bw?oc=5",
-   "summary": "96 Blog Posts To Learn About Digital Assets HackerNoon",
-   "published": 1796434985,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796436087,
-   "id": "9f6d981ad58cf30f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "c58c6b7b97814b69": {
-   "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
-   "summary": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor Yahoo Finance",
-   "published": 1796435160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796436659,
-   "id": "c58c6b7b97814b69",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -198,46 +120,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "09e21757026cf51d": {
-   "title": "Chainlink fell 8.03% in four hours to $7.46, ex... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1oOXpxMmRETnljUmhQWDlRbGZvbm5hTTJQUGJuZGs3cVJ3US1kVFpFcjlNdGhXZkdJalppUDZSVzhaRlI2c2pVNHFUNEZRTjZGS0M4bGszVk5aanZ6STk0Vm0zX2tYbmFabnltNFZJNVhfNW5tblBhZmp5UjBUQzhESzVWMkNyUHgtd0F3Tkd5RFBXclhnZTNVLXh5aG1uT2hXZ29B?oc=5",
-   "summary": "Chainlink fell 8.03% in four hours to $7.46, ex... Pluang",
-   "published": 1796435377,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796437872,
-   "id": "09e21757026cf51d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5f3991ebef2c517b": {
-   "title": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXowTzVSOTAyQXpsYzdLNFh3clFpc1NJWmF1YkRmSHloVmhMc201WW1UX1ZOdFBSTXg3alBGRHVzNTkyVmI0MmZMdkxUSTBrZHMtQVRCbGd5YmhsTzFvS3BYdHE5T2gzRUhxQU1sSl9xd29ZeW50TVlsQ0FwbVdEYTd1X3oteEVGNUh0UjVlLUdvREhZSjZoQWhaYTNQSEFHYlI4b2g5QW5BWVV4bVZQR2ZLYWs4dUN0N1E?oc=5",
-   "summary": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters The Block",
-   "published": 1796435280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796438460,
-   "id": "5f3991ebef2c517b",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "d220ceb420a4f1e1": {
    "title": "Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.",
@@ -777,25 +659,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f0dd9d87a8563dcb": {
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90U0w0UUwta1VacldQVlNYQWpwLXdYZmxzOFMzWmFPX2dXQTZrempTZ3E2SlNYNDZwTTlVU3VZMWZwY2F2TGNIWXViOGdQc2p0dU9JQ2FrMGhPb1Q2NDhsUHA5MjRJSGFpQlZNcWxsN09Cc1MwWTh3VA?oc=5",
-   "summary": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Bitcoin Magazine",
-   "published": 1796435400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796446251,
-   "id": "f0dd9d87a8563dcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3e68ba493fb0c2dd": {
    "title": "Solana fell 4.09% in four hours to $62.14, exte... - Pluang",
@@ -16620,28 +16483,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "44237d337eb69612": {
-   "title": "Bitcoin Price $52,274: Rebounds After Quantum Sell-Off - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0dDXzA5TWhVUkZKaVNJOVBfMDIySUpCSU5GQS1MbnNGUnpJcjY4VnN2WDdQQW5OMUlNMzFNbDA4aFFDSXM3X21ZR0QxUEtvMHJXeXFRRXR2aU5vd3BrdnZiVGo0TTVYTk8zUVJnTDhyRjE4Q2hBT0ZsX1hCamtmbUFXZ0M4djNLN0twaU9uejIxYnNLTkcxeDQ3TUYxRUNOWW4yeDZoS0thMG1saUNCVWIxNEpUbER1Mll6YQ?oc=5",
-   "summary": "Bitcoin Price $52,274: Rebounds After Quantum Sell-Off FinanceFeeds",
-   "published": 1796434971,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796515850,
-   "id": "44237d337eb69612",
-   "score": -0.358,
-   "words": [
-    "rebounds",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "caed42ae2cc58210": {
    "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkxROE1XV1dZckE4T3BPV1g0TklaTElVYUduQmFqZHJ4SXlpeTJJWUVuT3MzZU1Ja0xRUllUX2FKQzBkeTVzSTJzb2V5aVhyaEUtNTJJOHh5WC1WUVV0cEwwRzAyOE04R0VCcWthUU0wT0prV0Nta1ZCZXdpU0lXZHk5RHRET0N3aHlYMEFsYzJmVzg3ampkMjVoaXlfTzd0MGxGaVc2RXphX2s?oc=5",
@@ -30144,7 +29985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dd4223cac38043cc": {
    "title": "Ethereum researchers warn BN254-based SNARK sys... - Pluang",
@@ -42366,7 +42207,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ee86b2fbb63941b3": {
    "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - Nasdaq",
@@ -42480,7 +42321,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "513ecd4ac7df2e2d": {
    "title": "Kairos Traces 9.7% of Reactivated BTC to Exchanges",
@@ -43465,6 +43306,140 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "17612cb8946a88bb": {
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "summary": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption Reuters",
+   "published": 1796607737,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796608259,
+   "id": "17612cb8946a88bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d0e1ab4197f7db0": {
+   "title": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEpWOTJsdG1pSnVPYUhBMWJaNTN6U3RjTk1OOHJRVmphOXFDTXItb0RTSGxmU3NVRGFSck4xU0VkRVc4MnJERTVaRFRNR3NtUXVXT21rVFoyMnJpdUNaUWdvQ1NNeDBkU01JeXFabFFRMkN6S3luS0tqRHYtVVUzeUZBZjJQZnlEQTZnRG1wVWh5MjJ2VWJkTEh5SHUzZ1lZUVMzRklkTE5ocDdZc1hXVzFuR0V6bEowQWswSW5WRi1PdkVndk8zMA?oc=5",
+   "summary": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place Benzinga",
+   "published": 1796607881,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796608259,
+   "id": "2d0e1ab4197f7db0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e02019a63425d154": {
+   "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ta3RHbkRYYlc1OVNBSlRUM3M4cXVyekhhWXRHUkZTSmFJaFFDS0t3QXhVS3BDZUIzU19DS01feVNTdDg5QVR1Qk43MThqb1ZnSjJFNEdnQzY1Wkg3blJhWEJuaW9SbndfbEgwWEs3MA?oc=5",
+   "summary": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? BeInCrypto",
+   "published": 1796604997,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796608259,
+   "id": "e02019a63425d154",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f33274cc9859b55": {
+   "title": "Bitcoin holders realized about $4 billion in lo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemFXazdrWnR0aDFCUVRMdDFRR2l5ZWxBX25reVdqdXp6ZzBLdWgybXdjcnppMXpFUWcwdXpJa2ZEd1NXS0t5M3lWQ1BFdzNKV3R5X0lVV1RQdlBFeWtiSDBZNTRXSUc3Vk5ZNmZreWswNlJaaHBVQWRyMkRROEllTmFoV21ZMld1dk5hZnVQOFU5dw?oc=5",
+   "summary": "Bitcoin holders realized about $4 billion in lo... Pluang",
+   "published": 1796608036,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796608259,
+   "id": "3f33274cc9859b55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65bdc11cefd8f36a": {
+   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+   "summary": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Bloomberg",
+   "published": 1796607060,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796608259,
+   "id": "65bdc11cefd8f36a",
+   "score": -0.809,
+   "words": [
+    "tumble"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f6b1ff7d39059b5": {
+   "title": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate - LiveNOW from FOX",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGcyZ3hrWENHNTRZQktQUUtaZG40Nzc0V0l3YjN5dzN5RmphamNLdUR3SzFIeDNCZ01QVnAtN2kzZzhReFhnV3lZMTNQVnBvZzA3UDVnT0dsUHRVWW02dG5yYmFUUGRKcU9QTXFpdnZPMExzQ0tfZWg2TkpIVEw0ME5MaWs0YjU0cjFJV29vUWJFaWNNblp3NXFOV3ZEVHphVHpTb1lZQXFKTWZB?oc=5",
+   "summary": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate LiveNOW from FOX",
+   "published": 1796602139,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796608259,
+   "id": "1f6b1ff7d39059b5",
+   "score": -0.422,
+   "words": [
+    "down",
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "408455396f1b6bc0": {
+   "title": "Gold climbs as traders assess Fed’s appetite for rate hikes - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ySDFBS1VzQk1BbVp1WXo0ZDl3Y0JHLVFRbDhfVlBDZkdUMFhHQ0JIVWRFR3FRSDU3bmxpZm9fOXZIUmNRUUJ6SHR0eHpCLWFH?oc=5",
+   "summary": "Gold climbs as traders assess Fed’s appetite for rate hikes The Edge Malaysia",
+   "published": 1796607913,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796608259,
+   "id": "408455396f1b6bc0",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
