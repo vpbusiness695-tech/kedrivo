@@ -1,46 +1,5 @@
 {
  "articles": {
-  "d2374744a0693614": {
-   "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
-   "link": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
-   "summary": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value.",
-   "published": 1796505859,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796506270,
-   "id": "d2374744a0693614",
-   "score": 0.1,
-   "words": [
-    "rally",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c70120f35d9a5913": {
-   "title": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFVjVEJkTi1ibVd0N0pscHJwQU9oaExxWUpQNGxWWkc1YW9SZ1hjMEZLTUZLdzBiU1pqb3Z2WjJiR09vMHJwWlllb1JvTFIwT1BYcjNJV1ZqNWFWVEFfV29NVWJFV0owOVBaNGc3SUhORnhhZnRRWWRJU3lnUGc2bjJvS0ZLc2pNbGtqOUVZTGdvYTRXRlNhQXRONko?oc=5",
-   "summary": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math Bitcoin News",
-   "published": 1796505847,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796506270,
-   "id": "c70120f35d9a5913",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca47f1e58267918c": {
    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
@@ -57,59 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f47535bade42ade6": {
-   "title": "Bitcoin wobbles near $50K on quantum security jitters - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR1k3ckFvaEhoWVBLMks2LXBHNTZhc3NtM0k1YkxDSnNBbk5FMXVPNUdiUFY5S09tR0s5Vi1mU3BaYWNKMU56cHk1dnNqR215MGNlV2ZyOVJKc2I0Z0VKZTR1dmE1WWZrZHU0MV9DMWpWY1U4YksxNTJVMUpZeVVTcDNoR2lTc1dFSl9faDBmT2I?oc=5",
-   "summary": "Bitcoin wobbles near $50K on quantum security jitters Briefs Finance",
-   "published": 1796506200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796506854,
-   "id": "f47535bade42ade6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7082d984d567c2bb": {
-   "title": "UAE Issues First Digital Treasury Bonds in Dirhams – AED 180 Million on Euroclear, Listed on Nasdaq Dubai - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15M21pM3h3QU5UaF83TUt5S2ctN3RMbG9iY0swalZ4c29Sckc0MkY3LXpZYUhLYnNaRklv?oc=5",
-   "summary": "UAE Issues First Digital Treasury Bonds in Dirhams – AED 180 Million on Euroclear, Listed on Nasdaq Dubai Howl.Link",
-   "published": 1796506064,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796506854,
-   "id": "7082d984d567c2bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "975c85ec6280dfeb": {
-   "title": "Better AI Stock: Anthropic vs. Nvidia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzB1MTJKa1BPSnhQV0Y5ZDczTjdidW85aHE1RlpuLUY0T3Z6bWZwX181bTRLcUtNMHZHZU4yQW1SOG92RXZSNnlxcXd5dWRrRDlJS0JVNnR1d0NzajBXTUt0WjQwYktNdUhpdmpVLXp2MEh0M0JuY0tlM3dZY0xSbmtnVWNkUkZoUHhoWGUwRTN0aGhmd2o2Vw?oc=5",
-   "summary": "Better AI Stock: Anthropic vs. Nvidia Yahoo Finance",
-   "published": 1796506202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796506854,
-   "id": "975c85ec6280dfeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5295b2ebba68b9b2": {
    "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash? - 24/7 Wall St.",
@@ -147,47 +53,6 @@
     "liquidated"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ceb16c1c8f6cb97": {
-   "title": "FinCEN Delays MEXC Transfer Ban Effective Date to Jan. 9 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0S2VaMW1Yd3ZsM0dScGNlVk54dm1Gdm1BQUl3M3NxMVlKZDNHWmMtN25YVW5kT0lULXZuSFF0QWRrYnp6MXp1VmFhdDJidURkVU1vcm04bzZPUVE?oc=5",
-   "summary": "FinCEN Delays MEXC Transfer Ban Effective Date to Jan. 9 www.tokenpost.com",
-   "published": 1796505746,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796507454,
-   "id": "2ceb16c1c8f6cb97",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "6254bbcc91426d41": {
-   "title": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHNyYlVjMEtfYmxRYURzYlpFc19fMDB2MllidHQ1UFFUdVJ6OXdnUmhhRm5rZ2s3Vlpfbm9tY1M5c1Z4MkJoSzRKaUV0cVRsTDVpVVBsM2xaNEE4aEVnZl84UlA1TEU3Ni1NS2h1QlBSaTN5ZDhqRTRwTHM1MnI4UHlFVkNScXJRYmd4OENTVWYtbGpoTmsyLXgtSWpJcFFNbW9YVkl4OXk?oc=5",
-   "summary": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value Coinpaper",
-   "published": 1796505955,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796508079,
-   "id": "6254bbcc91426d41",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -386,23 +251,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f395acc2b24a2ba6": {
-   "title": "Better AI Stock: Anthropic vs. Nvidia - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5",
-   "summary": "Better AI Stock: Anthropic vs. Nvidia Nasdaq",
-   "published": 1796506200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796509256,
-   "id": "f395acc2b24a2ba6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "ad256e1f28c61f06": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Globe and Mail",
@@ -637,23 +485,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "89cf1d6414d4f013": {
-   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMGtfWmN4OG5ncmRNZlpWeHRWWWdyY2JRVjRIdkhidFRnMDQ5Z3hrSkltTE9wMHd4OG5SLWZnTG9GckYtc1NaNFJMVU5rV2djRGU1X0FoSVNnVHVFeGg3bFRuaExvcE44cGN4QzVqUkZ1dFZXUjV5WTJnTkQ4Z19tZGxEV1I5b2ZZdFZTNUEyRWUyMk8tLWNvSjVyY081eHZHalRVM3RVMUFmcXQ5aWI3bzVpRU1mT2F0TXpRdFR4SWE4QkhDQzVqclEtSWZ2dGI4elJGM0VaSUxZZHA5RGVvNE9NakZsU3lJRUVDLW1sNmdlOUszbE53?oc=5",
-   "summary": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins The Block",
-   "published": 1796506260,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796512260,
-   "id": "89cf1d6414d4f013",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fad44d052bf419fc": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Globe and Mail",
@@ -979,25 +810,6 @@
     "warning"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d002c270dea1f87": {
-   "title": "Dormant 17-Year-Old Bitcoin Wallet Moves 50 BTC as Old Mining Rewards Stir - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXWDFSN20yYnRJdXZiaWRKWWd0RDVfZU1ubXRuOW4yUGtYZjRRaWwyWl9VTzQ2WllyMEczVHRHNmMtSER2ODh6clJPZ09pT0FteUlTYU83aHMxeEYza1QyV1dqcFNxdVAwSFFzZnBMdUFEeS1TX2c?oc=5",
-   "summary": "Dormant 17-Year-Old Bitcoin Wallet Moves 50 BTC as Old Mining Rewards Stir BigGo Finance",
-   "published": 1796505900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796515283,
-   "id": "3d002c270dea1f87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -4042,25 +3854,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "7efd11ef057c22de": {
-   "title": "US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus - Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXZ3ZFRNcWVHMk51MW5FTUVNQldSc1hoSDlVdEFjc1Y3a05MTkM0dTl6WUJ1QWh6UWtWU0dGYmRSWHhnVFhqYlFBUy1zcDF5RmpvS2xoSzNVekhFZ1UyM1FQWUlJVUtpQ2IzOU9UcmtzLWVSNWdOcHRyRmhaRHo3ckNpTjk5UWh4SXNKd3A4Z2JqUzNFckVmQTdlMzBWdWFOc01qR3pB?oc=5",
-   "summary": "US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus Dosya Haber",
-   "published": 1796506141,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796533849,
-   "id": "7efd11ef057c22de",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "2f1b005563563197": {
@@ -21470,7 +21263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "19e0063a4ffed103": {
    "title": "US NSA Pushes Curbs on AI-Powered Codebreaking Research - bloomingbit",
@@ -26582,7 +26375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -27475,7 +27268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -27513,7 +27306,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -30761,7 +30554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "3cc0867eba6d64e2": {
    "title": "Dogecoin climbs while upward price movement attracts bullish traders - Traders Union",
@@ -34198,7 +33991,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "181ff850fcf48556": {
    "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
@@ -37458,7 +37251,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "53c64430c3b9318d": {
    "title": "Hermez Network Price Today | Live HEZ Price, Chart & Market Data - Binance",
@@ -39563,7 +39356,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "082ef281e9d139f0": {
    "title": "Ethereum News Today: BN254 Now Insecure, Is ETH Safe Below $1,500? - CoinGabbar",
@@ -41834,7 +41627,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2b12ed32a18f29b1": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43078,7 +42871,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "b508bdb8f50e3333": {
    "title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
@@ -43633,7 +43426,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "18a04716c095b5f3": {
    "title": "The United Kingdom Launches a Crypto Offensive on Tokenization - Cointribune",
@@ -45801,7 +45594,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b3e4fea4ca116a6b": {
    "title": "DOGECOIN ($DOGE): Is a Big Comeback Around the Corner? - Binance",
@@ -46060,7 +45853,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ecbec65a7c744bf0": {
    "title": "Binance's chief regulator says it is reviewing exchange's governance and outsourcing after hack - marketscreener.com",
@@ -47226,7 +47019,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2e244daa6ca8669e": {
    "title": "Altcoin Projects Backed by Binance Labs: Updated YZi Labs Portfolio List - Kriptofoni",
@@ -47335,7 +47128,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eda1162e071abce4": {
    "title": "Bitcoin’s Key Stakeholders Continue Dumping Below $50K! - Santiment",
@@ -47721,7 +47514,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dbbf4227be2b791d": {
    "title": "5% CDs Are Back. Could 6% Be Next in 2027? - Investopedia",
@@ -49971,7 +49764,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -51854,7 +51647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "9214efdc9f376495": {
    "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
@@ -55690,7 +55483,154 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "9b2e8c4d03fc3cc8": {
+   "title": "BitMine's Ethereum Treasury Hits 6.1 Million ETH, Nearly 5% of Supply - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KdzR3MzFkb3hVZUowNnZ2MV84cGhhZ1U1Q1VxZDVEQ2VqTHNzUWIyckdiMWVPQWhvd0ZCcWYtSDNDeGZPdUFNdEZjOHlKcFI4ZnNaRW5aSzgwcGdZTWZwLUhFTkZURTNmU05QeVE1am81RnJVM3c?oc=5",
+   "summary": "BitMine's Ethereum Treasury Hits 6.1 Million ETH, Nearly 5% of Supply BigGo Finance",
+   "published": 1796676900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796679071,
+   "id": "9b2e8c4d03fc3cc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "9e2576a35043e4d7": {
+   "title": "XRP Ledger Completes Quantum-Safe Migration Test on AlphaNet, Sends First Payment - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mY0d3TG5YTTlIM0tHWGVpUW1tMnBITmRMRkJJNTV4aUoyOTFiWjBxb1BRUTlZdnFROFhfVHhQVHlnMXlPZkNSUC1kUWw4MUwxcjdlOF9rbTcwWEVHX3dWbzVyQ0FQUUxEZDlWS21ZLVRmRDBnY3c?oc=5",
+   "summary": "XRP Ledger Completes Quantum-Safe Migration Test on AlphaNet, Sends First Payment BigGo Finance",
+   "published": 1796678700,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796679071,
+   "id": "9e2576a35043e4d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc9f97bd646ab3be": {
+   "title": "Dogecoin Pays Miners Nearly 6 Times More Than Litecoin: How Much Would LTC Miners Lose Without DOGE's Block Rewards? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDV0YWlnOV9DLVBNVWFaWUZtQjhqOFNjV0l0aDNmQjdjNGZ4djdSV2FHanZyT2xfM25hSHQ1TEFWX3dzc0ppa0kyT3VGMy1Sc3UwcHB5UmhIMXVYbXJKQklNNjRUZTZnSkNUWnVlcVNtSHNIcmJzUGZJMlZSNmFnU240UzBrYUl1VGxEVUhOUC1Lbml4b0pFaTdzUkRUU0JueU1jNjdnb1h6eTN0bjRVN3NEd0RRTjV2Q1l1VVNmYVRWRUxrTF91RHY0b2JRNHVUWmxsODN3am80TnAycmEtVENPU292YTVSTVhmVG5kbnkzNlRhU1dleWhXdGloelAxWUE?oc=5",
+   "summary": "Dogecoin Pays Miners Nearly 6 Times More Than Litecoin: How Much Would LTC Miners Lose Without DOGE's Block Rewards? 24/7 Wall St.",
+   "published": 1796678820,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796679071,
+   "id": "fc9f97bd646ab3be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47f91d886cb56141": {
+   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXJ0SC1RVG53SDdoT2FWNFNFV3k5U2g0MlU2VWxrZUFWUVUwaDRhRkJYYTJ3QUdva3FCMVZhQ0pqWmEtNU5Hc0djWDc2WlBDbXNTcXpWQkQzcGRzcXEtdGQ4OUNOMEdqemMwcVNkZGtoTHlLQkMxYmF2bEptV1dBbklwbkxCMzdRSXdENXNZVTU5aWdSZXBvZmxOeVFyQnZuckNNVGFNYTVNbUNhSC1tZlJZcWdBWnpDT0luZmhhMWM2YUZPN0VZbjVR?oc=5",
+   "summary": "Prediction: This Is How Nvidia Stock Will Do in 2027 The Globe and Mail",
+   "published": 1796678580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796679071,
+   "id": "47f91d886cb56141",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "28b2c588e4619003": {
+   "title": "Wedbush Remains Bullish on Nvidia Stock as Vera Rubin Heads to Orbit With SpaceX - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbl9zbDBXQUtlUGF4SWJyWjlsNTlPV3U5OVNSU2VTMmZrNWhxekc0RFR6WmpYc1NkckE2TmFMeXlETzdtSi1KZVpkZ3hYYmkycEMtaE8tRi0zN2FLV09JNk91aXBxQ1pIUW5NMHZEOVNRLVFqQkE5Z3B6TzVXQS1ZSEg0c2dKTEdXOVJWUGpObUI0QmUzamUtQkFNQ3NMTzNYTTFVRmZGbi16azRDQ09GU3p0VXdGd1M2VjFJSnZpeFAxdw?oc=5",
+   "summary": "Wedbush Remains Bullish on Nvidia Stock as Vera Rubin Heads to Orbit With SpaceX Barchart.com",
+   "published": 1796677379,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796679071,
+   "id": "28b2c588e4619003",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47a67ac35bda00a1": {
+   "title": "What to Expect from the Fed’s Last Meeting of 2026 - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdXdCckNxYWlFRDdwQnBxUjBzcExkcWpUa3ZSaEtlVEFINzlzdFZzcmExOUhkS1dZTmtCclhHYlRmTjl3NHQxWnFmeUR6M1F5c3pLc1FUaHVlVlpNdS1jUkRUSkZlc2R4cVc3LU1QdkJ6WnJhNTM4bk9n?oc=5",
+   "summary": "What to Expect from the Fed’s Last Meeting of 2026 Morningstar",
+   "published": 1796677917,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679071,
+   "id": "47a67ac35bda00a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00687f8ea3b90fa2": {
+   "title": "AI concerns rattle investors ahead of Fed rate decision - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeldnNk50V0I0ZzRVOUhUY3Iya1NKU09mV1RXYk1zWG5odURtR1NSWS00Vk1LdlJFTE9PZER2ZTlqZDNHQndNSnV4MzhCMnZXQXlQMUhqR0ZHRVU?oc=5",
+   "summary": "AI concerns rattle investors ahead of Fed rate decision Fox Business",
+   "published": 1796677887,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679071,
+   "id": "00687f8ea3b90fa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29bc2037e3ae517b": {
+   "title": "Dollar eases before likely Fed rate hike this week - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTGtzNVVqSHlTMk9oaEhoOUtzay1KVXNHdHZmRjhNSXNNMkFxU2tLdmNwUWFnTGk4UEdZQjlIcTVxRzdpZlFlWWp2RTZtdUJ2bmlEZmlrSlRQcE52ZURxejFhVUJISnA0ODlHMHFvSEhVek0yMWhCUU56RUltSGh0U000VS1xNVFEX0ZLTnlEM1R0QTRsaERSQlBLeEpFeV9yV184TFJvWXRFNHp1VEE1VGdfM0dITC1yV25XNg?oc=5",
+   "summary": "Dollar eases before likely Fed rate hike this week TradingView",
+   "published": 1796673461,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796679071,
+   "id": "29bc2037e3ae517b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
