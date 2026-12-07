@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796652673,
+   "checked": 1796653262,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.27,
-   "last_price": 34.7,
+   "unrealized": -9.43,
+   "last_price": 34.66,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.57,
    "notional": 649.68,
    "entry_ts": 1796646679,
-   "checked": 1796652673,
+   "checked": 1796653262,
    "reason": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,42 (15 zpráv za 24 h); trend: cena 0,1303 $ nad 50h průměrem 0,1291 $; RSI 14: 52",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.29,
-   "last_price": 0.1297,
+   "unrealized": -4.79,
+   "last_price": 0.1294,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.57,
    "notional": 598.44,
    "entry_ts": 1796652090,
-   "checked": 1796652673,
+   "checked": 1796653262,
    "reason": "„Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga“; sentiment DOGE −0,06 (13 zpráv za 24 h); trend: cena 0,0490 $ pod 50h průměrem 0,0492 $; RSI 14: 41",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.14,
-   "last_price": 0.04904,
+   "unrealized": -0.77,
+   "last_price": 0.04901,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -161,6 +161,62 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h -3.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 21.14
+  },
+  {
+   "id": 35,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 60.97,
+   "sl": 61.94722342877144,
+   "sl_initial": 61.94722342877144,
+   "tp1": 59.504164856842834,
+   "tp2": 59.015553142457115,
+   "tp": 59.015553142457115,
+   "qty": 9.940038633243612,
+   "qty_open": 9.940038633243612,
+   "risk_usd": 10.57,
+   "notional": 606.04,
+   "entry_ts": 1796653262,
+   "checked": 1796653262,
+   "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - TradingView“; sentiment SOL +0,24 (17 zpráv za 24 h); trend: cena 60,97 $ pod 50h průměrem 61,58 $; RSI 14: 40",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.42,
+   "last_price": 60.97,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - TradingView",
+   "fees": 0.303022,
+   "slippage": 0.121209,
+   "funding": 0.0,
+   "funding_ts": 1796653262,
+   "trailing": false,
+   "atr": 0.6514822858476274,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.7 ATR"
     },
     "A4": {
      "ok": null,
@@ -2641,14 +2697,14 @@
   ],
   [
    1796650858,
-   2101.08
+   2098.37
   ]
  ],
- "next_id": 35,
+ "next_id": 36,
  "streak_reset": 1796560200,
  "pause_until": 1796646600,
  "equity_last": [
-  1796652673,
-  2101.08
+  1796653262,
+  2098.37
  ]
 }
