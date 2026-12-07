@@ -1,47 +1,5 @@
 {
  "articles": {
-  "d956f0314ce096e3": {
-   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5",
-   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? Coinpedia",
-   "published": 1796444727,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796445071,
-   "id": "d956f0314ce096e3",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 5
-  },
-  "473948531d4c2b01": {
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
-   "published": 1796445060,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796446251,
-   "id": "473948531d4c2b01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1c4221bedead5144": {
    "title": "OpenAI Research Chief Says It Has Not Proved P=BQP",
    "link": "https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp",
@@ -120,29 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d9e70135b2275724": {
-   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHVja0lXWWRqaWtBOFE1QzR6ZnhmYm42Q2o2dUdKOXpOandjSEQ5dHAxcE91TXZSX2twOUdBd3ZZNF9qNUpYQ2IxYWdtd3NXcXBjZ0tmalZVLVc2SkZXaGNnajFtV1hhUjhQcnRkYWlQWU1KNkd1UkVsUmllQzU3UlZtdGowRGVfNEhCNi15dURld3lNWnl6aGVCSndmX3FNS044bNIBpAFBVV95cUxNUHVja0lXWWRqaWtBOFE1QzR6ZnhmYm42Q2o2dUdKOXpOandjSEQ5dHAxcE91TXZSX2twOUdBd3ZZNF9qNUpYQ2IxYWdtd3NXcXBjZ0tmalZVLVc2SkZXaGNnajFtV1hhUjhQcnRkYWlQWU1KNkd1UkVsUmllQzU3UlZtdGowRGVfNEhCNi15dURld3lNWnl6aGVCSndmX3FNS044bA?oc=5",
-   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? Coinpedia",
-   "published": 1796444907,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796447449,
-   "id": "d9e70135b2275724",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 5
   },
   "33df537922f2970d": {
    "title": "XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -2293,25 +2228,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d54b76d59bd6103": {
-   "title": "Elon Musk dismisses immediate quantum threats to Bitcoin - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFM2WVFpemhUZ3FIeWxmSGVWVnZIRFU3dUtaek04aThVS2w3UWlZbmgzeWpEOGdjWVpEelJxbzZQSXNEU1RLTHBxT3ItNElTa2w3cGFRZllPZHJBaDFFcGlrTnVQQW9XbmVzRFdvUzczN3NuSFA0cFJxR2JXMnVVUkRoM281ZWJRQ0dCMA?oc=5",
-   "summary": "Elon Musk dismisses immediate quantum threats to Bitcoin Crypto Briefing",
-   "published": 1796445059,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796463076,
-   "id": "9d54b76d59bd6103",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -6924,23 +6840,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "13d440d6c44a94ef": {
-   "title": "Debt Is Testing the Economy’s Limits ft. Adam Posen | Global Macro [Ep.110]｜Top Traders Unplugged - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vc3hualVmUzh4RTkzVHo2dEJDcU55dGk4bFhEU1laUlYyZ0FvendkcWE5NzNlMTI2Y1pqTFN0ZlZkX3hFVWtiTmpkaUZPWm94Q054RU02cWtjQXB1QWZj?oc=5",
-   "summary": "Debt Is Testing the Economy’s Limits ft. Adam Posen | Global Macro [Ep.110]｜Top Traders Unplugged finance.biggo.com",
-   "published": 1796445077,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796484054,
-   "id": "13d440d6c44a94ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -17508,29 +17407,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "035e260701b24f18": {
-   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHhHckRCRS16R2x6bGlXU19ZcWp0cHVMdkNBTVA4WmV4cXV4SDNVbjRNRnBYa1lQaHZFclFzUk51d2JSVVVnWHlTS3NqU3FheFBnTDJOTmhjeko3R2NnUUFMUnFQZThiakJ0M3d2MmhHMXlPelFZWEpWYnQzcEszWUJ2Mm9RTDRkNnBVR21aaTZWUzhOWE9YTUtaTTg1QnJqdXVsQjlTVmtydjBEMnlDcE4yRnZEbF9HVFVrbFhCZEdTZXFvcFRlMm9iMA?oc=5",
-   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? TradingView",
-   "published": 1796444760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "035e260701b24f18",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 5
-  },
   "1f804a63cdbeebe1": {
    "title": "Binance Coin Rises 4.15% in Four Hours to Reach $441 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1RmJGSlhQR0M0aFNIVzFyQV9scGZZdDBDSW5zMXZpXzRzaVJCWDd2c1hGYnpqc0JMWjhrT3RKTGtPR0pULVhaVGx2dWh5bmM5Y0IteDBnZlF1UQ?oc=5",
@@ -17784,27 +17660,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "606556594d633ce8": {
-   "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdEpQNW5TVzFxQU1na0lZbzk2clZEeFdLbjVhM2tkYzdHaGlZUFp2bUNOLUdKN3B4RnVSUmVqRS05b1dkYmVHNG9zVXNGX2NiUHFyM0JTVTBqdw?oc=5",
-   "summary": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump Cryptonews.net",
-   "published": 1796444914,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796529683,
-   "id": "606556594d633ce8",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "85b1b9116efd780f": {
    "title": "BNB (Binance Coin) Price Analysis – Entry, Support & Resistance Levels - Binance",
@@ -29064,7 +28919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "88ec313663ed8199": {
    "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits - MLQ.ai",
@@ -38713,7 +38568,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f3cebf9bb4d1386e": {
    "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -38867,7 +38722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b14052003ca12235": {
    "title": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000 - TIKR.com",
@@ -43275,7 +43130,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a3d49ced1cc3f0e3": {
    "title": "Ripple Moves Its XRP Quantum Deadline to 2027, and the Push Came From AI Rather Than Quantum Computers - Memeburn",
@@ -44414,7 +44269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a3bed19f4964ba79": {
    "title": "Ethereum Warns BN254 Insecure; Tornado Cash Alert - Briefs Finance",
@@ -44459,7 +44314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a59b8e21950f87a2": {
    "title": "ARK Invest joins LayerZero’s Zero chain as a genesis validator - Crypto Briefing",
@@ -44570,6 +44425,181 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "37a813f2034ceedc": {
+   "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
+   "link": "https://bitcoinist.com/crypto-volatility-index-143-etf-options/",
+   "summary": "Crypto volatility has eased from its peak, but options still price large moves. Monday’s US session offers a separate test through BlackRock’s Bitcoin ETF options.",
+   "published": 1796616839,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "37a813f2034ceedc",
+   "score": -0.38,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "31a99672bbe053f1": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkxKVko3Y0wwS0wxRHZzVF9aRGV5NmtXeUJEZjJNQ0ZGZzREM1NWb2JQSDN4ZVpENkVRMWwyTXVkZl9LbGdIUS1Odjc5cW16VkpJU0l2aTFVYVlqOGFvVFVKMVRNT1RVY1BsbEN4eHFxTGlxVDlMUjFYNzc5TW15R2s3MWswaU5XLWpiOGotMElrOC12N0JCa3cxSTJUQzRSRVo0bUQ1ZV9QMlVyQzJHSE92RVdLczhlT3dSbDAxd00tUExoV3MwQXlPdGt1d3BIaVhZeUpYWlpxZkNaSHNDOTdKTTR2OVNUQmtRU0lVU0dLTTY2aGc?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off FXStreet",
+   "published": 1796616817,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "31a99672bbe053f1",
+   "score": -0.075,
+   "words": [
+    "rally",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "925bc11e49a90ae3": {
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9COEJNNVllRzFERGw0a01DS3p2TVRWSThrWlRmcDljbXJ6bmkxZ2VjZjBsUWViNk5SdWRDMWxHRkhnZkxTalY3OTZsdk5kMzFGVUg5UTc2TjA?oc=5",
+   "summary": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase Cryptonews.net",
+   "published": 1796616515,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "925bc11e49a90ae3",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d2321ae4445c8815": {
+   "title": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3OHhoeVBCbFZsMkgwbHdTTUJsOXE1d0tRbmZnR1NzNWJYaGhTZTBuV00zcUFjbVozaDE3N1A0djFlVmNqMk9RYVNPWWZnb2ZnUTlSdlhYSnJlSi16QkxVY1RPYXNLWUNhTTF6TEF2VHNpT3lySEg4RDd2Y2Qwdw?oc=5",
+   "summary": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds BitKE",
+   "published": 1796616043,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "d2321ae4445c8815",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61f7a784ca77c9e2": {
+   "title": "Ripple News: XRP Goes Post-Quantum On Test Network While Bitcoin Debates - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMk44ZTBCYnRnUE9zR3VwTEZFSm44V0htWndFRVdYc1gyeUk5SDZFVmV5X3hLajEyLWFXNmwwaUlicGNJOXhvaXNWcG1HaThud09fQnpsZV9hNjZ2d0tINktxc1Z3MTA3TXlsM1I2c1ZxSkowbWhZT0FKUHZDdzZ6RmtVeGZ1R18teTZOREhnWGtaZ3ZhcW8xOUFFN2pmajZyQ3pDbnRzRVowc2lsUi1YWNIBtgFBVV95cUxQd0VvRmdfemtBNmJPRWtBZUhSY1ZMbnd3V3N3N1pVM0N3TUNnSVQwWDV1MGpUZm5vSGduS0xyZ2RrbTNZZzFtQW1DR0FvSG5MRGF3RmFsc0U5b2d1b3VyRkp0WDZWcjZnaHNzb0YyZEVBMy1EYXlFT05XbHBaTTlZdlQ1aWFuNnRPMzExWDF5dlpZam5ic2VMcWVYaE5WWGx1QnVkTlB6WHUtZHB6Vm5HN3ptektUUQ?oc=5",
+   "summary": "Ripple News: XRP Goes Post-Quantum On Test Network While Bitcoin Debates Coinpedia",
+   "published": 1796617105,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "61f7a784ca77c9e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "033273402d4bfa21": {
+   "title": "#XRP #Ripple #XRPArmy #CryptoNews #Cryptocurrency - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUtOWXNOVkRmRWNTMG1meTRrM0poQjk2bzB1b2x6UENhY3dHNXVZY1ZzLUhBcU1HZzRGTHhaRFhpcmdUU0hEa1BxWk4yeW13ckR3RXMzdTlaZ0ZQWUVCRDdmZ09FMlBXZnJqVldSd2xtTG43RG4wQVBFTFkxLTBOcG9XaUQyb0dheVNJVXJXMWl4N2NRemFVRzlQa2l0UUFOdzdVbXYxSHlVUm1vQ1h5VzNUak81cEI1R0E?oc=5",
+   "summary": "#XRP #Ripple #XRPArmy #CryptoNews #Cryptocurrency NewsBreak: Local News & Alerts",
+   "published": 1796587297,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796617878,
+   "id": "033273402d4bfa21",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4ad8e7542d79ef8": {
+   "title": "US stocks move to 23-hour trading as Wall Street tests round-the-clock markets - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qNHpxM0N4blg0TDJ2YTF1SUE1bzM3bGh6ajRqeTFFaVpfUEdndndJQlp6Y0RlRUY3MkctTnN0SXZtYVQtMVBwM2x5T3BPNTVPTXptcW5BbThGRWRtXzhZMDh0c2oyWE1yRkJJ?oc=5",
+   "summary": "US stocks move to 23-hour trading as Wall Street tests round-the-clock markets Crypto Briefing",
+   "published": 1796602476,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796617878,
+   "id": "e4ad8e7542d79ef8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b4b92c1845c9c5a": {
+   "title": "Nvidia Misses Form 10-Q on Deadline, Raising Fresh Investor Questions After Huang's Washington Week - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEhpV3NEQTlsZlhJS1g3V1Z6UDk4eHQ5dFZTV1h6VmtKbFA4TG83VWh3RXF4RjdYdWgxdXNfTHVIcEM3dE5FcEttRWpnOUZucFNnaXZKLTdheDdxUVFFMmRJLXM3dkNoUmhiVklWOF9zdDg1VURjcUgxU3p0Si1fbE5rRHVjQU56SEJKeE9qZXNuUQ?oc=5",
+   "summary": "Nvidia Misses Form 10-Q on Deadline, Raising Fresh Investor Questions After Huang's Washington Week Briefs Finance",
+   "published": 1796614200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796617878,
+   "id": "4b4b92c1845c9c5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0533c0b7d7aaa5c5": {
+   "title": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdEFwY3FuTEczSnU0eDUtOHlBTHBRRTBrTGJrMzJDcDAzblBqNm44cnBUVWZYcXhoMzN3TTNtaERHdTF4TG9xN3FsN0hUMkFBc3M3RnNRS0tyZ0c1ekU1TkY0aThyUUJkTk9OZUZKaEZ1N1MybE9YU2tHQkJVT0ZLZ2hqcTA2WVNmV2NTTXlqNFpTWkZsYmZnMVFFS3hKbU9oOVN3SDJDSlFZTkVPNGJ2N3hYWmVnckRGT1BDX3NMYl9Ibk1DbnpkeXU0dVJrQjJMMS1qWWwtNk9vWTNocXJkMldRUElxU3lJbmMxVlNDeUFzbDNFczdxalFvQ1NESkNMVWdPM3lvMF9oNEszTk9DVtIBlgJBVV95cUxNSEpzNF9OWEhlREdNOE9nejI5Sm1GcFg4VkVpX0RBNU85Tk5CN1pLV2VmTFBvcjhuQ0ZaOW9MVU9hRS1hZ3hwMTVRdnJHSEdEanhQVTBTZWxEbm5QTUFsUXhUWElEaHJqWTdKZlhjOGZPYkdFVHNvaGcwWE5TTkFkUmJjSEdPUnJad2ZyUHpDXzBhcVFKbTV3S3NCWGpYWm1JTl9JTE9vQTcyaXNaWTF3dmdVUXhMTnRhalV5MVQ0LWxqU2tPcV9ReDZHY0xYMngyeFV2elhKaXowUXdKY21tZ2ZaVkRPZlkxVElBYkpHb1RKYUxtc1N1bVlkaDNjRDM4dFVON1F3YVlsM2JYcl90SE1uQ00tZw?oc=5",
+   "summary": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus The Times of India",
+   "published": 1796617560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796617878,
+   "id": "0533c0b7d7aaa5c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
