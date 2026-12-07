@@ -22,63 +22,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3c437c311f48185a": {
-   "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEZMLXJFSms0aVc2OU45U2hNcmM5NEoybHFxeXhsZTluZTY4RVo4eTcwclBXSFZaUUNXOTdxOTRuTXFaV2xpT0lIZ3lvVmdPaVZYWmYteXR0RVJvR285a1JKU3N4SjUzMWRWOGhGZjE0TzlFVl9uMVZuWHBsZHBJdnUwVWRMS0VXWUpmUGt2WFNEallEVTN5V28yZ1JXYkRMSmRvaUJkMzA1WW9iNmpXdjlWSFJpU0FTOWNiME1aOGRlV3hsX0VpNDlUZlQ2ODNZeTlBaHlsWQ?oc=5",
-   "summary": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 24/7 Wall St.",
-   "published": 1796505420,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796506270,
-   "id": "3c437c311f48185a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8188491fafdd55fc": {
-   "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzhTTl9WMHZ2ZnRzaUNiYUp6UmxDa1RPckRiMGZrbWo2cTJ3SGxZMVNQYVFuaV9CUUxTN2U2bEV6SzBIUVRtV2Nwdm41aGtjTFpITE5tdGt1VkVLbWtoNU1rQmVrQUlRYmU2UEtjSE5KLVBsV3lsQ19pVjJTRkdhUTNPN1lCVXNrcC1FbE0wSDZEYmdid3Q5Ti1Ed0JTOWM?oc=5",
-   "summary": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 Yahoo Finance",
-   "published": 1796505468,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796506270,
-   "id": "8188491fafdd55fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "385fd93d7ed3353b": {
-   "title": "MEXC ban delayed: FinCEN sets January 9, 2027 deadline - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rbXJRaXF2RGZGd0x2V2hBTG9tRGtxTWRGbmJxWXc0eWRNZU1pQjJWb1pjM09lWUVkYTVCLVJPeWg2ejdmcmpaZGU2SzJqZXNLTGp5cmNDRG00UDIxbXRSVFh4Tk4xd3RIODNOa0tJRWx0clV3?oc=5",
-   "summary": "MEXC ban delayed: FinCEN sets January 9, 2027 deadline CryptoTicker.io",
-   "published": 1796505528,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796506270,
-   "id": "385fd93d7ed3353b",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "c70120f35d9a5913": {
    "title": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFVjVEJkTi1ibVd0N0pscHJwQU9oaExxWUpQNGxWWkc1YW9SZ1hjMEZLTUZLdzBiU1pqb3Z2WjJiR09vMHJwWlllb1JvTFIwT1BYcjNJV1ZqNWFWVEFfV29NVWJFV0owOVBaNGc3SUhORnhhZnRRWWRJU3lnUGc2bjJvS0ZLc2pNbGtqOUVZTGdvYTRXRlNhQXRONko?oc=5",
@@ -498,25 +441,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "707c6aeaf8dcc16d": {
-   "title": "Nvidia stock drop from peak - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DdjJqUzhnd0llXzBpakd5bkRXa1dSdDlnaEFwaG4zWTE4bXJJT0RzRm5LOVFSblRWN1JzZW9oY19wV2ZJZnRzUHB6T013cmpfZXpodVNzaEMyenUtdW9KTG85NXVodFpaX1dB?oc=5",
-   "summary": "Nvidia stock drop from peak Startup Fortune",
-   "published": 1796505479,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796510456,
-   "id": "707c6aeaf8dcc16d",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bf7cdad3ac91dd38": {
    "title": "Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America",
@@ -1434,25 +1358,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87b1c148b673937b": {
-   "title": "Solana fell about 6.16% in 24 hours as crypto l... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjlmTi1VM3lPdE4zcFo0azV5OWlySlRfZFhvVWxva1BUZlFEcjEtUGJhdGF3ZjdjektVTjkwdGpKVGg0cVZPQ1lhcWFuX2xUY3otSkptRGRMVU9kOTZWcmFQSWNLaWFQdnY1YzhrUHFBR3phLUwwZ0VBb19COU5ITUJHZm5peFhNVHNSRy1uT2NnUHYt?oc=5",
-   "summary": "Solana fell about 6.16% in 24 hours as crypto l... Pluang",
-   "published": 1796505300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796518883,
-   "id": "87b1c148b673937b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -4318,27 +4223,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b7d8b2a5f0986fcc": {
-   "title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVU5SenRHd1Z5R05RMUJJN1dYaS1GbmtmSS1LN092eE1vZWR4bWRVWmNhZXBjMnJyNDJnSy1LWkhsMmttdVpiMm13SDZYN1l0QkRHSWVVaFltVXZ1NGdQdnVISEo1LTdzX1ZWQjVLV2tnNHlHMEpKM3RnOWZHRno5VnNrQS0xM3d2U1JJcV9mQlFVZl9qa2pGVnRWMnIwTWw2S0dVdmNuM1R0VlNVbEFJM055azJ5amZfYmJpU0Q1SlBXZW9MVmhsOXFkMmg?oc=5",
-   "summary": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know TradingView",
-   "published": 1796505300,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796535067,
-   "id": "b7d8b2a5f0986fcc",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3a6d381a9b7e5e0e": {
    "title": "NCUA sends final GENIUS Act stablecoin rule to the White House - Crypto Briefing",
@@ -21565,7 +21449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f6dee4ec1713f5c8": {
    "title": "Cardano Treasury Proposals Fall Short of DRep Threshold - Wisevoter",
@@ -21586,7 +21470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19e0063a4ffed103": {
    "title": "US NSA Pushes Curbs on AI-Powered Codebreaking Research - bloomingbit",
@@ -34989,7 +34873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7e2453b2baeca5a7": {
    "title": "Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains - BigGo Finance",
@@ -35561,7 +35445,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "70612971fb703dff": {
    "title": "Nvidia Stock Tumbles as Delayed Results Filing Adds to Pressure on AI and Chip Stocks - Kotak Neo",
@@ -35819,7 +35703,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7025de684deded1d": {
    "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
@@ -36466,7 +36350,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bb655dd3a6c7e5e3": {
    "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions - CNBC",
@@ -47690,7 +47574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0b21312c8cf7da5c": {
    "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - Yahoo Finance",
@@ -48491,7 +48375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "617c04224b90b872": {
    "title": "Dogecoin price on Dec 7, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -55129,7 +55013,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f1c2f0c8921adef1": {
    "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? - Yahoo Finance",
@@ -55595,6 +55479,215 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9836409a1161761": {
+   "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
+   "link": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
+   "summary": "Bitcoin Magazine Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures Coinbase (COIN) announced Monday that it will provide $1 million in funding and engineering support to Localhost Research, a nonprofit focused on developing quantum-resistant digital signatures for Bitcoin. This post Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin",
+   "published": 1796677816,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "f9836409a1161761",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a1da2276191b9027": {
+   "title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
+   "link": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
+   "summary": "▶ Bitcoin Magazine Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake AnchorWatch CEO Rob Hamilton joins BMTV to game out how Bitcoin's post-quantum upgrade could unfold, from the \"fog of war\" around recent NSA and frontier AI lab warnings to the mining-economics game theory of attackers forming a cartel to bribe miners once more than one party can crack exposed keys. This post Rob Hami",
+   "published": 1796674501,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "a1da2276191b9027",
+   "score": -0.1,
+   "words": [
+    "upgrade",
+    "war"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af18f2e2d2cba31f": {
+   "title": "AMD Buys Robotec.ai to Expand Robot Simulation Tools",
+   "link": "https://thedefiant.io/frontier/ai/amd-buys-robotec-ai-to-expand-robot-simulation-tools",
+   "summary": "The deal brings an existing partner in-house to help developers compare how their robots would run on different AMD chips before committing to a design.",
+   "published": 1796678173,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "af18f2e2d2cba31f",
+   "score": 0.336,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f33a17926e18b20": {
+   "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ZTV0RjSGpaRzh1SlRNYkdNM1VOMnNfNEhwXzROZVBJMlBvMVlyU2h4cE9RcGMyUEpBa1BXQ3R6ajZmeE05dXFYSHhlRmpBWUNZZUtvMDhGVndNbXp4ZnMydGx3bURETmFkS1BVX29zOG5kQ0lYTy1JZ2lCa2hQal9TZWpPaWZ3cXVDeXNnN0RnX3FZUzI0RGloc2tRc0lvVXktUWc1NTFNQXc1UUozNW5DWQ?oc=5",
+   "summary": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy Bloomberg.com",
+   "published": 1796674732,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "7f33a17926e18b20",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "806c24651fa839d9": {
+   "title": "Coinbase Gives $1 Million To Localhost Research For Quantum-Resistant Bitcoin Signatures - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tQkNWVllIbGVOSXhCbEtVZTQ3RUl5X1pyT0toZ1lCUGp2UmZreWcyR29yM1dNX0lxUzA3cXp3a3NvTVowNWNQampoZFhnMm5tUWkzQTZUVjdDQzItQmRkOWphLUZPNnE2QUU0WV9vWGFFTGxvWTU2VUY5M1F0UQ?oc=5",
+   "summary": "Coinbase Gives $1 Million To Localhost Research For Quantum-Resistant Bitcoin Signatures Bitcoin Magazine",
+   "published": 1796678090,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "806c24651fa839d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a5a1af0e3cd36a6f": {
+   "title": "Ethereum Foundation says BN254 should be treated as insecure, urges Tornado Cash withdrawals - Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEMzOHRlLVBMU0hsQ0o5Y1I1QlFjR0dUX0tkSmU1Skh1cjFMcU5jYW8wUVpISDBaVVZodFhoYlliYXZybWJmNUtWZG1ldzhranY4aVU3dlNQeVNhYmdsN1NUUzdXdjhmSERINE1sSU1lMjlJOFo1TXhVd3hYcWs3blQ0Z05Hd0xPNVd3?oc=5",
+   "summary": "Ethereum Foundation says BN254 should be treated as insecure, urges Tornado Cash withdrawals Mezha.net",
+   "published": 1796674966,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796678455,
+   "id": "a5a1af0e3cd36a6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "61362dc0d9e2c3d4": {
+   "title": "Seiberg Says Crypto Slump Is Unlikely to Move Clarity Act Forward - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NjhyeXQtTnQzWDZFdVBzd2ZRTGpZZmxZMkJMSWxyQ3pRa202RzdtVkQ3Q202QklhdENpSXUwNFdNWnNMdjVEZ25qVnU4OEZ1aV9JN3FIYzdPNHc?oc=5",
+   "summary": "Seiberg Says Crypto Slump Is Unlikely to Move Clarity Act Forward www.tokenpost.com",
+   "published": 1796677094,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796678455,
+   "id": "61362dc0d9e2c3d4",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9f93425c15b3e42": {
+   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGliMFUxUVJXcFh3QzBXZXE5MGNOZzB1ZWd6S1c2dUJrbjJEenZSVnlSZ2J0VkVJVTlhZmQyWHdTdEZYRWktbEpnX2VJTzU1cVNnQmV0YkNRTGFITXZVQTZGVEpRSDRfT3ZwRjN5M2FTaU9fY1dvaEpHVTl1bU1JMWR6eTdCSGw2TnhVeGlHS3BrLTBVOFFKZQ?oc=5",
+   "summary": "Prediction: This Is How Nvidia Stock Will Do in 2027 Yahoo Finance",
+   "published": 1796677261,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796678455,
+   "id": "c9f93425c15b3e42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "dfec1aa840ad0ceb": {
+   "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDd4SnJ0aTNMam5NVzlWMGlBM19vZFV5Ql80TnBnLUV6QW1vMUw5VkpzLUZxUnRuUUtFTnExNVVPTnpYbFVIUF9hTmlUeFlBRTg0ZDc1OEFPRGdlVXBUM2xGUERFLURWSkpFb1o3ZW5YNV8wSlVOUUZnaGthaXZIUHg0M1dkMHlIX1p1UzZDanE4WUtHRkxQa0g4WDlXRWtXT1pNcnhNNnZ5UGxmM1puT0xhTHM2OFZfR2dwbm1R?oc=5",
+   "summary": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower Yahoo Finance",
+   "published": 1796678002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796678455,
+   "id": "dfec1aa840ad0ceb",
+   "score": -0.874,
+   "words": [
+    "lawsuit",
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5c4bdf40df6058a2": {
+   "title": "Dan Ives Urges Nvidia to File 10-Q Soon as Reporting Delay Weighs on Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdlRMTmRKd3RiNjB5aHpQdWJJS2xlSVdwY1hWQWZRcGNMcEs0aGVZNnRZaVRnVV95ek5xWkZHR0xKVUd3NWRGQ2R6NFJkYmdvd0xoOS10M2RVbkFyZElnRWtPdjJnNlZOaVk0T0hqSzdzbkNIbW5xdXR4cE5MSDFzNWc4QVRoODNITzF2N0pldmVPb0dnaWc?oc=5",
+   "summary": "Dan Ives Urges Nvidia to File 10-Q Soon as Reporting Delay Weighs on Stock Yahoo Finance",
+   "published": 1796677140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796678455,
+   "id": "5c4bdf40df6058a2",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb87783b748dcc80": {
+   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVJZS1RiWTdaZGZKRVdwX3Q3Y1k1WWlROTFNZmVzQnluS2xKN2ZMZm5xSGV1ZFhGWUdMMm1DRS1OUEljV0xVdEdDVFpZLTg1Z1piMTZESG9Kck0tTmVjZGlPSy1TM2FGZVE5MUhET0NKNWtoNjZScTFYMmRNNGN2RWVuSzh3TGw1aU1mSmdnNWdUbmd3Ylp0SGY0dkxIaGEyeU11eURvbUtJV3hma3JJbkZ5NUlYbThqOFpGTXBBX29UUmhCQ3A0c2FZYU5wSEhZdGc?oc=5",
+   "summary": "Prediction: This Is How Nvidia Stock Will Do in 2027 The Globe and Mail",
+   "published": 1796677524,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796678455,
+   "id": "fb87783b748dcc80",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
