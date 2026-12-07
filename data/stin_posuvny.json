@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796683185,
+   "checked": 1796683856,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.02,
-   "last_price": 35.16,
+   "unrealized": 4.73,
+   "last_price": 35.15,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -4900,14 +4900,14 @@
   ],
   [
    1796682675,
-   2445.58
+   2445.29
   ]
  ],
  "next_id": 70,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796683185,
-  2445.58
+  1796683856,
+  2445.29
  ]
 }
