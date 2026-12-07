@@ -23,28 +23,6 @@
    "big": true,
    "cluster_size": 5
   },
-  "865c720ad39ff1fc": {
-   "title": "Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSnY4TDBXRGFoQkhjWmcwTU1iVnppa0VRNTFTMi0tRUkwU3VSNkJzeUduWnJJRlhRQUZMTTFNd1hmSmxIeVNBN0Y5a2RZb3REY1JNUEZRaEtfNGxlb1FhU0hTckNzRkIwdFpEV0t6aGRuU2k3aFZVd2NQSW5aQQ?oc=5",
-   "summary": "Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. Pluang",
-   "published": 1796444260,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796445071,
-   "id": "865c720ad39ff1fc",
-   "score": -0.975,
-   "words": [
-    "liquidated",
-    "selloff"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "473948531d4c2b01": {
    "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
@@ -411,27 +389,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "b40bc86fc56630f6": {
-   "title": "Cardano’s ADA rose 3.98% in an hour to $0.1437, while remaining down 1.84% over 24 hours. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODZTSU9pZmpBRnIzUXZwLWg4YTlyNjFVTkxHSE1xVmtzLWdNanBkSlpvUzFPaEROQlQ3S05OQjlia1RqQzJ5R2RZVTlBbG1fQjBtMTFxZVpaUGk5T0NDdjZidXlKVFI3bzcxVUZLLWVtVGNxY0JhNExXZ3p4eWRhRHgzNDc1VnJKanI4?oc=5",
-   "summary": "Cardano’s ADA rose 3.98% in an hour to $0.1437, while remaining down 1.84% over 24 hours. Pluang",
-   "published": 1796444260,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796451057,
-   "id": "b40bc86fc56630f6",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c9a9b0138a6002b7": {
    "title": "Cardano’s ADA Jumps 3.02% in One Hour to Reach $0.1229 - www.tokenpost.com",
@@ -3008,25 +2965,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "678fabda53e79cdb": {
-   "title": "Vitalik Buterin Announces 'Lean Ethereum' Rebuild Spanning 3-4 Years - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORktjTW5ET2dLZVVEZVdrcXdDZmRYejByWHNOdlQ2NXhxcFJWcDlyNXpzNHVyWTg1N1R2WkJnY1dVWEtaRVpPWFhSdkFxNGlvcF9YZ3RqMFBkRVpLZ0dUMmdhTnlwVlNaVXc3SUhjdlFQYUJadVJ3TUUwTC1FWjdINDFqSVNSU0VZNGpfby1KRURuTWVyc1hfV1VYdw?oc=5",
-   "summary": "Vitalik Buterin Announces 'Lean Ethereum' Rebuild Spanning 3-4 Years CoinMarketCap",
-   "published": 1796443905,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796466055,
-   "id": "678fabda53e79cdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -5692,27 +5630,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "80682ce1f9d51563": {
-   "title": "10% Drop: Litecoin Cryptocurrency Under Pressure - CoinSpot.io",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNek1DY2Uwam1ETlBiU3NyODdRVWFiam5Wbk1XbXVXSGEyWlZBZzVWVDJJNmIzOTVjbzl3LXExa3V3VWJoQUtkOFZCa1A3cFJHcXlkeldGZ0pYdTVkdy1RWGUzdXg2emc1TkJ3UzIxdjU3OUFTRXhwUFJWTUxHeVVCM2w2MGJ3bW84cjFNajFLRXlLUmJ1bEpWUF9qVURubEE0VFBER0VtbGJNT29XOHc?oc=5",
-   "summary": "10% Drop: Litecoin Cryptocurrency Under Pressure CoinSpot.io",
-   "published": 1796444123,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796478059,
-   "id": "80682ce1f9d51563",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b68959eab73e3cb2": {
    "title": "Even Scott Galloway Says Nvidia’s “Underlying Business Is as Strong as It’s Ever Been.” It Trades Near 10x Earnings - Yahoo Finance",
@@ -10258,23 +10175,6 @@
    "kind": "trhy",
    "first_seen": 1796494854,
    "id": "12d59929930ed5ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9598ac5f0b39098a": {
-   "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDA5Q01fa2o5M3BUdmZJc2dZVVRzdzU1RXA4YzRleDNvNmxwRjZzMWI3ZjRVbHJyczVsMHNFUF9QMkhkMzVwd25oLTE4OER0QUttRHF4OVFvamxPUG0yRk1Hb3ozX1ItOUpVT2F3dnpGNkNtQ1Fhb3A1WUFpMmh3VUhOUmUyNEg0YlhHaWFCV19jdGFu?oc=5",
-   "summary": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure Yahoo Finance",
-   "published": 1796443980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796494854,
-   "id": "9598ac5f0b39098a",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -17940,23 +17840,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "360da288bbf201d9": {
-   "title": "Gold seen volatile Dec; Fed outlook to dictate direction - Informist",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnFqX2ltQW5FbTcyZnV1X3FJTC1mQkRPdDAweWhVdF9oYllyQzN0QUMwRmZkWDZiZXVERTZHd2p2LWltcnNzcFZsbURObzNVZEs5dzZnYXNrTU1SbkZJb3kxcnl2TzBjcFBhVXF3UjZXbWx6QmpVRThGSy14anNtYW5PZDlRLWUzV3BscS1ZTWtJS1ZzdFhqVkNHaHMzUUlDMjdmUVBncUd6MG1lSzNpMURSNFROVTRL?oc=5",
-   "summary": "Gold seen volatile Dec; Fed outlook to dictate direction Informist",
-   "published": 1796444181,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796529683,
-   "id": "360da288bbf201d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -43254,7 +43137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e98553e30b9c2842": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
@@ -43845,7 +43728,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1ed8eb32a47e88c2": {
    "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip - TradingView",
@@ -44489,6 +44372,204 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "e9da5ad03cf786e1": {
+   "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
+   "link": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins",
+   "summary": "The Anthropic CEO opposed a unilateral halt and said slowing AI development worldwide was more realistic than securing a lasting pause.",
+   "published": 1796617048,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "e9da5ad03cf786e1",
+   "score": -0.336,
+   "words": [
+    "halt"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "384b14ec057adcf2": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdnBXWmNPdU9nN1ZpaVNDVDFQdzlXSlFJQVN6WXQzYURfR1k1WGgteDMyRzdFM2pxeGVfTUpZYXlSVDVCRGE3aW9MTzNPVU5zTkYtLXVSbTNlWHBEWW9LQWZ0eXU2LWoyTUhuc243Nlo0MDMxdlRKZ2JRNXBTRGRmZ1NjTW1lU3AyY0xDVy1xQXcxSUx2UmFzWFlSTG5pa2VMaU5IT1NNcGVkREFFVXhDejFSSWd2VExXS1kyR2RydU5qQm0zOWVkRDFmNXZxNjNWWkZIVGNtMnZDVVIwSkhpcWRTWmtVRTM3emFzM2xNWExrTzlHZEVKTWZfN29td3V6UkE?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off www.tmgm.com",
+   "published": 1796617175,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "384b14ec057adcf2",
+   "score": -0.075,
+   "words": [
+    "rally",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3bed19f4964ba79": {
+   "title": "Ethereum Warns BN254 Insecure; Tornado Cash Alert - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmp4M202bjZ0ald2UnFCTGhyZEFRNWhyM0F5dXpLVTlTczZCdTdzRUxPR1lFZzQ0Z0ZVZWVNMXVrc3ZsRzloQlVBdFVLbmE0QlJCM0pUZ1AtR19abnNyaWZ4N3lScFJDR0Zoei0yVThNSDA1TkUwTUV5OTZBbjd6TDBlMXMzM2pTRHZUVHB2T043QQ?oc=5",
+   "summary": "Ethereum Warns BN254 Insecure; Tornado Cash Alert Briefs Finance",
+   "published": 1796616900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "a3bed19f4964ba79",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84c2cc200a7fe766": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYXM3OWJGT0FCY3pkRUQyQm9wdnBLYlFHb1d3S0YtNVQyNzFOWTFZSjhVeU1ZMUZYd3hSbVJXczQ3VzFvb19aNEZSSjZWbGhFREVOdlpCbWd3dnV3emNqZEhYMDlyckhRQkp2ZElFRG9xWkFhRVVUb29zLUx6aHpsOGpjejBqVF80OFhueW1DTDdqd1NtSTVqRlBoXzFBNDRhYW9mRzl4Wi1uRHFsYzdXa0V0Xy11N0VKMDlPbEdNeThmMzFQX1AyMGdxYUZJcl82SXB2NDBITmdGT2x2aVM3czd1bDhJay03UWQ3NmJMZExZUS1OOFhZNWVaOXdRZw?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off www.tmgm.com",
+   "published": 1796617176,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "84c2cc200a7fe766",
+   "score": -0.075,
+   "words": [
+    "rally",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a59b8e21950f87a2": {
+   "title": "ARK Invest joins LayerZero’s Zero chain as a genesis validator - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DTk5RU1BfZkxDS2FXOThHdUp3bGFGZGFhMzA1NWdyTnVaMDZjY1JUcy1welpmT3JXY3IxZTVfd3VJaVh1MWlkb0tnSFR6UDZuYXJsVG5GTWFZZTZFUHBqY09sMTJNN2Y5ajAtLTROYy16cnBhSDBKblQ5bw?oc=5",
+   "summary": "ARK Invest joins LayerZero’s Zero chain as a genesis validator Crypto Briefing",
+   "published": 1796616827,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "a59b8e21950f87a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57ac8c8aa3da2f78": {
+   "title": "BSXSTOCK CVD - CoinGlass",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rNHBCT1M1QWNCbVN1WVFWN1MtM1d5SWlXd1pzZ2s2UVVwNGtXWFFBVUdXNEozR3NuM0NuVlI1dXVJTWY0V2dPTTRrenk3M3c?oc=5",
+   "summary": "BSXSTOCK CVD CoinGlass",
+   "published": 1796615153,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "57ac8c8aa3da2f78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92a1833431cd3660": {
+   "title": "AVAX at $5.75: Overlapping Return Windows Give Opposite Signs - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tbklIVDFQOGJPVDdhM2ZidTdKS0xOYWd6ODhrWnE4TlpOdWNhWFhsRVdyV245TU1BZVJYU25JU1hIV0xQbmExTFJGQW1rU0V6ZTZHYUdUZjJuaTdDVWctemd5bEZyclFlSmR6MlA0bDA?oc=5",
+   "summary": "AVAX at $5.75: Overlapping Return Windows Give Opposite Signs CoinMarketCap",
+   "published": 1796612580,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796617260,
+   "id": "92a1833431cd3660",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "291b2ecdfb8c22b3": {
+   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV0s3NXFNeTcxUElpbE53dFBieHBRRlRZSFdPWDlCSHBQd1lNMWNMNHJadDU0aXlHaVpORWNYeDdPS1dSVUpwZXhhdHZfR3NVc0QxRHBWSHNuUUo4cmltVGp6bzRzaXZybnBpMjgzWDhQam11T3FYZUJRbWFRT0ZWSUZLX1RGX0VEWTZRdkp0ekUwd3hVTTYwdXhqSTREVTBBOU01bzVTVTdPUTNudklKWjhlWVpoUDhXTXZnSVhlWF9oWG0zYl82dmtyR1lTVEdTYjJDZlhYb1J4VV9TTmJRaG5yMThJRWtZQlkzTkxMTDlob2VrX3lpQzE0eFl5UElDNHVTMG9USjJkVFhnYjhTNFln?oc=5",
+   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips TradingView",
+   "published": 1796611980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796617260,
+   "id": "291b2ecdfb8c22b3",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "86dc66972649a70b": {
+   "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUJhWGxLWW9xSkNCZmY2WDlaMktYQ0ZnUER4dXplb3ROeE1lcHBtV1NMSEk2cXBxem5iX2s5aU83OWdIdVRIcWcySTRvM0pTNXpidXMtWWMwVkRNNFhjcW5sc2xnRVIzX2F6Y3djc2d5NzVpWG5uS1ljMXFIemVrb2NsTlFqZTNTZFNRQVhpUmc1Z0N4T2pR?oc=5",
+   "summary": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week Yahoo Finance",
+   "published": 1796607180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796617260,
+   "id": "86dc66972649a70b",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f02d09a35156f4ca": {
+   "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3pYNUllNUlFMVVMbDN4U2JUcW1jWmNOWGpoYXNBUUVoNWJvS0N2Z0Q1SUhIQXE4blQyQVhSalNON3Bhd3lfVVVJaEFkaFljMTVPWUxfRnllTTEyM21hUTFmN2dyV3k3a2RyamNtd2c3NFhOVkg0XzhYUmRHUGRkOW5UZ0hMcDc3MlpNQUtmcmRGenJfZGN2bUd1cFNScnl5bkc1NWxsTS1yMDFWS3RtWmxteGp2WkdsLVBmQlFNMXg5bWw4UmdveFdQYzBkNW8tVUZ0OVM0bk9FNkR4WFE?oc=5",
+   "summary": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week www.tmgm.com",
+   "published": 1796614285,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796617260,
+   "id": "f02d09a35156f4ca",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
