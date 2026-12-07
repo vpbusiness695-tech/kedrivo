@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "anthropic s ai bombshell has already hit bitcoin as traders brace for 2 trillion crypto price crash",
-   "title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796076666,
-   "trade_id": 8
-  },
-  {
-   "key": "xrp news today 2 87b rlusd supply surges as xrp price rebounds",
-   "title": "XRP News Today: $2.87B RLUSD Supply Surges as XRP Price Rebounds - CoinGabbar",
-   "coin": "XRP",
-   "direction": "long",
-   "ts": 1796077259,
-   "trade_id": 9
-  },
-  {
    "key": "litecoin foundation warns of electrum ltc wallet flaw",
    "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
    "coin": "LTC",
