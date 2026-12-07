@@ -1,26 +1,5 @@
 {
  "articles": {
-  "081cf7d6576b2410": {
-   "title": "Why is Solana price down 14.9% today? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXVnYkEwTmRmOTZvaGx5RXlySzhDN01rV0VDM3UtX1d2b2VROEYxMjZ6OWYzTlhoYU85SnBzdWxlMWZodDJaUTdFME0zdFBKenZFRTZWN1A3ajV0LXhGM0Vud2FaRVJ3VjNDaHQ2MU8xbUNKRXZGUGRJd3drU2Q5VDliTFpkaWNsWU5HZjV1YzJhMTZCSkNJajlvVmk?oc=5",
-   "summary": "Why is Solana price down 14.9% today? Traders Union",
-   "published": 1796462432,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796463076,
-   "id": "081cf7d6576b2410",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f0c77fa9385a406f": {
    "title": "Aave Founder Reports $511 Million in Collateral Seized",
    "link": "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
@@ -94,27 +73,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c47ace2e5d59974f": {
-   "title": "Chainlink ETF turns one: LINK trades 43 percent below GLNK's launch day - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbl9QVFduUTNKRmttRFpCcC1FUFJ6eTZiQ0RQYS1pZHRxM3B3TFB4d2ZBZVZUWTE3R2phU19lVC1zYkpuNThIZ1NQS0NnYnhwSFZrbmdNRGl2UFEzOVlCcUxPWjZteHlWZUFJbk1YTEozRmgxVkR5VVBJcXFFR0V5ZQ?oc=5",
-   "summary": "Chainlink ETF turns one: LINK trades 43 percent below GLNK's launch day CryptoTicker.io",
-   "published": 1796462150,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "c47ace2e5d59974f",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "a22f1ea76636a5ad": {
@@ -326,27 +284,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a1eb6dea066cd6a": {
-   "title": "Bitcoin ETFs lose $1.8B as BlackRock’s rebound lasts one day - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zX0x5Wk5TV29JaHBnR0FZM29oQkpCcHJiMXV4c04tTktSZGxnTk5WSEVWWlNxd2VGVFR6SFY4SDVLUXotdEtsOWQ5TE5JcHFITmxCQjdYX05QOEJPOG9XeFEweWVsM0tL?oc=5",
-   "summary": "Bitcoin ETFs lose $1.8B as BlackRock’s rebound lasts one day Crypto News",
-   "published": 1796462168,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796465456,
-   "id": "2a1eb6dea066cd6a",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -5273,25 +5210,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e83daf2db44454e7": {
-   "title": "AI-driven inflation pressures Federal Reserve on rate decisions - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
-   "summary": "AI-driven inflation pressures Federal Reserve on rate decisions Crypto Briefing",
-   "published": 1796461911,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796488858,
-   "id": "e83daf2db44454e7",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "650551b265c1452d": {
    "title": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkpQSUtBbmk0em1qUHRoUVBDREZHZTRDNERsbkVwc1VEVXNRR2gyc1JnZjJwSTJVbFZDdnVpTmMtLWV4YlpxQzFKc1B0ci1EMVczaHhwYjVPcnMwby1CeTV3ZGtocFl3Q1Z2dXRpdVpOcWw3RHRXUGI5UkRHRy0tYS1iQjZORThBUjVTalhseUZCQV81WEhwV1NSclRVQkNWZ0tTY2JBZjBoRUk?oc=5",
@@ -6410,23 +6328,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bcffd097d3dddf98": {
-   "title": "QNB Expects US Fed to Keep Tightening as Inflation Broadens - Fana News -",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUt6ZUd0eFpkUXE5UkJFWnJvbzJfX1JYQm85RGxmclRpQktLR1ZHSFFmcHRoOVM3cHNzd2FzWExTTnYzelhTelNsaHJGeGtCelhZZjVpZElzelIzbmV4bkZvM0dDZEdsTDdvUGJRR05QaDhrX0RtMm05U3NhSWxwOGlHSVlsMm9tbEFRMGUtVldid3I2UGhqY3ZmdG5adw?oc=5",
-   "summary": "QNB Expects US Fed to Keep Tightening as Inflation Broadens Fana News -",
-   "published": 1796462354,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796492453,
-   "id": "bcffd097d3dddf98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7212b8f298dbf3eb": {
    "title": "White House Shares AI Labs' Update on Cryptography Risks",
@@ -10688,23 +10589,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e044187e526a01ab": {
-   "title": "AI Investment Raises Inflation Questions Ahead of Fed Rate Decision - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDcU95M1ZUZjdlTDJ0Y3VMQ202UGFzTnBBakJoMXpPQmx4RFJLQnlqUWlwbjdacTZ6QjJ6ZkJFWk5FZ0U3VEF2dXJRWEEyRm1Tc3BQT2NDN3duVUU?oc=5",
-   "summary": "AI Investment Raises Inflation Questions Ahead of Fed Rate Decision www.tokenpost.com",
-   "published": 1796462293,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796510456,
-   "id": "e044187e526a01ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -25156,7 +25040,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6f29214a6da160ec": {
    "title": "OKX and Binance Pledge $10M Each to Accelerate Crypto’s Post-Quantum Transition - Cryptonews.net",
@@ -31141,7 +31025,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6640aabce84b34e4": {
    "title": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? - 24/7 Wall St.",
@@ -39832,7 +39716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a0731d3dedcb3c1": {
    "title": "Goldman Sachs sees limited impact from US remote-access chip curbs on China - Crypto Briefing",
@@ -44047,7 +43931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c00b04de5cdf8304": {
    "title": "XRP Ledger achieves quantum security milestone without halting its test network - Crypto News",
@@ -47409,6 +47293,182 @@
    "words": [
     "reserve",
     "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38b7fcbcafd84417": {
+   "title": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnNIemJhYWM5dGQtRW44cUN3Mm5TaWRlclB2Umk2YzZqXzNYbEpfbFJid0JmTUNTeVhNcFZNUlpJMkhPWEFxNDYtOGtFQVk2YzBGS2dGOEx0ZnN6R0FsRFd6T0NtTnNaLUdQWGNFMF9nZ0o2bWZGYnA1Mkc1a0d3ZnNSWWN0ME5S?oc=5",
+   "summary": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt Yahoo Finance UK",
+   "published": 1796634000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "38b7fcbcafd84417",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59324034247fa334": {
+   "title": "DDC Enterprise posts $69.6 million Q3 profit on Bitcoin gains - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTQtdGFlTGVPMjQ4SkpCY2tnVHhTNDJzRmJwWEUxZm9MTDhkYmd3OGo2NXpHQkkteTZ3QWRROVFjOW1QZ3VyNmpvR3FPRXBjZUtVS0Z4aDZjNFlWTzlqX3BIRjFLamZLc3gyRE9Kb2dBZEVXQlZSVnlhUTR2RXRnVDNNdEZ0WElfOGFvcjVsaEduTW44VUMzUGZzbmw2amtnSXhCR1NmLVRRQXVoMEwzV0lCZm1rMmFWR0FVR19RQ3NFN2s?oc=5",
+   "summary": "DDC Enterprise posts $69.6 million Q3 profit on Bitcoin gains TradingView",
+   "published": 1796634390,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "59324034247fa334",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "467592fc0413accf": {
+   "title": "Bitcoin’s 66% Drop Marks Its Deepest Bear Market on Record After Adjusting for Volatility - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHVrRU85V1QzRVhVb2VGVS1renJIWTBpdnhjYnZUNFo1Nl9IMVFkVndOaFQtMnN5bURPdnZ0Y0UxUTI1QzdlWnl5QXRkMU1vVndpalhFTWZDUkdFbHAyaE1vVlhFTW9pVEJwRHA2R3IxYnM0NllGcHo3Y3VDX2tlR2tScHlCT3c?oc=5",
+   "summary": "Bitcoin’s 66% Drop Marks Its Deepest Bear Market on Record After Adjusting for Volatility CCN.com",
+   "published": 1796635191,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "467592fc0413accf",
+   "score": -0.149,
+   "words": [
+    "drop",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0fa38e1d3da95298": {
+   "title": "XRP Moves +4.58% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vUzh4clZuaXc4UHV4VVRjcFVFSWxhUlBvWE5PcGJicjM1NXBvaWNXWGZyT1BaRWJ6WHRFVUw1amZOQzZQeWRaOHVsLUpvbmlSdGhFNGF6dE5NcHpTb05qQjF6Ylo5UnJNSlJFMXZjdDM?oc=5",
+   "summary": "XRP Moves +4.58% Against Its Weekly Direction in the Latest Snapshot CoinMarketCap",
+   "published": 1796616180,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "0fa38e1d3da95298",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4f834cc5e5077db6": {
+   "title": "Bebop Settlement Contract Exploit: $5.3M Hit, $5.24M Frozen in Attack - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEZUUkdUME5Sci1qenAwdzFjN2FYanFKSkRrSkVxandWbEh4SzhHdHNaZzNQMlFzVG5pS2lNYldpaFF2WEN5cHlWd3NKb0NYOWstNUt4bmZNV093YlY3Qmt3bEpRLVNMTGZvdkdOMF9Db1FoM1FmaS1TYUNPVkdxbE9IYTFQZm84Z1FQeGJXSQ?oc=5",
+   "summary": "Bebop Settlement Contract Exploit: $5.3M Hit, $5.24M Frozen in Attack CoinGabbar",
+   "published": 1796631300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "4f834cc5e5077db6",
+   "score": -0.981,
+   "words": [
+    "exploit",
+    "frozen",
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8ed4bd20ed0fa1e8": {
+   "title": "INK Network Phase 2: 33.33% Payout Ahead, but Is 10X Realistic? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3UxNFE2aXVvU0JxaHg1VDM4X3hQSXItdjJvcFZrTzlJaG5RVVo0UWQ0Y0t4UWJqSl9tYlVJdWZEeHpxMFd0QVU5M1JXT1Bkc1NDbmlzZ2VYLU1Qd1IzeG9tcjlsTmUxZEExY2JGTExzZjh2QWtMRlMwWVRLSldaTDhkR1JPYmYyNExnaQ?oc=5",
+   "summary": "INK Network Phase 2: 33.33% Payout Ahead, but Is 10X Realistic? CoinGabbar",
+   "published": 1796634000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "8ed4bd20ed0fa1e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93751ed31a322ada": {
+   "title": "Cardano RUB (ADA-RUB) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82LTZyTjRiMWlxejVCTFNmbHB0WWNFV1RIdjMyZUpGTnA4d0o1eFdJT21VamZFdXZ2bGtESXNpcFA3cjdKdXlmRUhqUEpoeGtJYWVnQUtUQXIxT1o2cDladUJJVmhLUQ?oc=5",
+   "summary": "Cardano RUB (ADA-RUB) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1796628379,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796635258,
+   "id": "93751ed31a322ada",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f38071b367b191d3": {
+   "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOW9aTGJwdVFicERsVjFxemZLUEFlTGNIa3pqZklBeU4tZWdNQ296ZFBuLWdzUndCNWl1Um1FRlRTbWx2TjdkaEU5RjNqY1Z3RFU3bUlha0hSQzlWZFRBaUNlM3FPWDRzR3FnWEt4R3psM1FjSXZ6dXdIVjczTnNxWENlejZlWDVpRE9Bd3ZJZllyVkEwX25id2lvczJqSU05bmdaYQ?oc=5",
+   "summary": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock The Motley Fool",
+   "published": 1796634602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796635258,
+   "id": "f38071b367b191d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e2453b2baeca5a7": {
+   "title": "Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwVjF5bW9OeWt4LU1tN05rVG55RGZWVkN0dWJoTVNUZWtGaktBOWtZZFdOeTN3bWN1MHNwR1Y1XzFQaGhDaFpPbmVwRE1Ja3hPOC1pTk5tRGF6bGhWUnZWbVNsZktUYWpXNWNyREVrams5QXdmVmc?oc=5",
+   "summary": "Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains BigGo Finance",
+   "published": 1796634300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796635258,
+   "id": "7e2453b2baeca5a7",
+   "score": -0.874,
+   "words": [
+    "plunge"
    ],
    "coins": [],
    "macro": false,
