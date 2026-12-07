@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7e1800f33f375e21": {
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-   "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by ",
-   "published": 1796437800,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796437872,
-   "id": "7e1800f33f375e21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d220ceb420a4f1e1": {
    "title": "Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2hqY3YzX2xSS25aYjlaOTJ1MFQza1RJSXN3T0JBS05Bekd1amRqaU5rQndXWnZJbjVDd2MxdHJvSmRnUnZqcXpUVHczUjRxZHFlQ0xpN1ktNVk2eVJKMllvdVJWOGhRRFZuYzhzVGRXWWFwbE05WFd5SUxGdGowMzdhQmtSczcwNDBoTXhTNTJpSzNRUFlaZ0RVNXk1a0t3SVp6UlN4SUNYTzROWC1JUHRGZnY2RFAxX2cxU3NDRFFsajYwT0NvUg?oc=5",
@@ -38,25 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "0a63df589cbc2699": {
-   "title": "A Fed rate hike could send Chile's dollar exchange rate toward 1,100 pesos if the central bank stays out of the market - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xc09YTXR5ZzZ1a2lXRG5LNzVLemgzTHRIa0JNMHZ0c05WRzVyaV9ubEprRlRRekxQb0I0YWRrRWVQZXZralVDMjJCMGplbWx1UzhVRF9xN2RUbFZjR1ZjVkI3ZEhtekl3Qk5HdFV0eHlCTllEZ2RSeUZBclNKUQ?oc=5",
-   "summary": "A Fed rate hike could send Chile's dollar exchange rate toward 1,100 pesos if the central bank stays out of the market Latin Times",
-   "published": 1796437804,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796438460,
-   "id": "0a63df589cbc2699",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "f7414cd69bf634e5": {
@@ -887,27 +849,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e6e847530d525d18": {
-   "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2JXNE16S3NSc29LamFIay0ycXlOVDlZR1ZxUEp3T2R4ZHRic3BoZmdDRnFtWDNNSnUteXBQRVlZLXY2MmQybWdoLWs5OFNmX3E5Yl9BQXEzOW9Qa3R2OFhlZWV6aEFkQjhvS1M1cnhRN29rZ1UxZTFQMFYyWEkzbzBsVVdtUV9uN3lmZkdXUGxZTGh1Q0FnRkJoaEVDNzF6d3N1aW5xSEQ5R1k?oc=5",
-   "summary": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud Bitcoin News",
-   "published": 1796437800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796449259,
-   "id": "e6e847530d525d18",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "a6e07b9b15710c42": {
@@ -11084,26 +11025,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "9a545592274ebac3": {
-   "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost, Money News - AsiaOne.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzNjTEVMdjhPYnZZejd4cUwzT09jckhONUdwR2hDV1FFWk43TW5tc3pNOUZkMll0TnVsV2lvZHJpRlhtbmVLdjRuMTJZQm9waGpHd1RfcFlDUklRLTFxaWxuaEFsWGtBREYxOUJPMV8yTEg1OHNjU1RVZ0hLMmxCSUptMEgzRWNsZmNYNGtxSm8?oc=5",
-   "summary": "Dollar climbs on Fed rate hike expectations, safe-haven boost, Money News AsiaOne.com",
-   "published": 1796437495,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796494854,
-   "id": "9a545592274ebac3",
-   "score": -0.422,
-   "words": [
-    "climbs",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "f1caadf005185fbb": {
    "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
@@ -43203,7 +43124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f33274cc9859b55": {
    "title": "Bitcoin holders realized about $4 billion in lo... - Pluang",
@@ -43756,6 +43677,125 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "e6c6d2a12393c817": {
+   "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVNocmM3N1lONk9odUp1Nl9FZ09XVXFyMnh6VG94UDhoUUxVVTNJNTZnZnRLSEQtQlV6TGprbHdPQnhGNEU0bWdIcll3VmpZR1hXT0ZHQkZObTFIX1VJaGxkN3R5T0FiSEFoRnQ1VFdEaTRZbXJkLWRXWE00aS1ZeGhubkxBWDluSGNzVU4xMTRFSTMxdkQwdi1pa3BRWXM?oc=5",
+   "summary": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? Yahoo Finance",
+   "published": 1796607000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796610663,
+   "id": "e6c6d2a12393c817",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c476ed0d69cea13": {
+   "title": "On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm9aaGJFeXgxamhMaTF6c2JJdUVzaGYyNWNZMi1TN0hRMW5EVUNkNzdxenR6ODlocnYzTk45NE1aTEkwOXRvY3ctTVF6LURaOXRYMGZrTmthbjBVZDI1Tnk3N1JCa1ZaM0h2c0JWU2xZQ1RYZUQ3MEgzX0lqZEtUbWlPcS1BVFE?oc=5",
+   "summary": "On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off Yahoo Finance Australia",
+   "published": 1796607240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796610663,
+   "id": "7c476ed0d69cea13",
+   "score": -0.358,
+   "words": [
+    "rebounds",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "140a50eefae43b85": {
+   "title": "Vitalik Buterin pushes faster Ethereum shift to post-quantum validator signatures, timeline still unclear - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0ZSX0tSakJEWXRidGxFRjM4SU5peXU1ampmQ2syeG82MGZhMVExcjhXQ3hlLXo2MndtQXVvVk9PNFpVWmJSMWlQV2s4MFl3X0JqMkI5VjVMTzVwUWVPRm13WVhNRUk1ZHJ2eGR4dlM0Q3dYd21hY3FrelNEZTNrOW54cGNSVEQzNl9WczcxYWlhcm9rZDN5LXJZeTB4czJDZUJMUnF2QjZUU1NuSkVNeUZVLUVDX0NfcU1lNEJhLXR0WmNua2dMaWFtNlRGXzljZjRGS2ZpX0pHZVlKUGJLSExuUnI?oc=5",
+   "summary": "Vitalik Buterin pushes faster Ethereum shift to post-quantum validator signatures, timeline still unclear 디지털투데이",
+   "published": 1796603629,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796610663,
+   "id": "140a50eefae43b85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef47272c63c37f82": {
+   "title": "Solana Jumps 2.05% in One Hour to $61.85 as 24-Hour Gain Reaches 4.53% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44X3ctbGNDRzBDSzVtdkV5NzBJZFFsdnhBenVpR2NUU3NvMWpyX01EdUpWbE45cm9wa1BQd04xWmxNMmNCTkZSaVZGNmZrYTdiOW94OTEyMkJxUQ?oc=5",
+   "summary": "Solana Jumps 2.05% in One Hour to $61.85 as 24-Hour Gain Reaches 4.53% www.tokenpost.com",
+   "published": 1796608980,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796610663,
+   "id": "ef47272c63c37f82",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0899bac8111afe6c": {
+   "title": "Solana Avatars Price: Live AVATARS/USD Rate, Market Cap & AVATARS Price Chart - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OX3VJUzVTWkZTT1o4a1VsTXY5UUJpeHVTV1lIaW4xWjNtSkp1WlhtbkpVcU5sdmlvZWhZR2hTRk1DS0VQM2dWYjhGUnRoU2tVaFh2Q3dEZw?oc=5",
+   "summary": "Solana Avatars Price: Live AVATARS/USD Rate, Market Cap & AVATARS Price Chart CoinCodex",
+   "published": 1796608719,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796610663,
+   "id": "0899bac8111afe6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3e843514c6d1812": {
+   "title": "Asia shares edge down, with wary eye on Nvidia - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYWJkdVdWUWIxbF85T1dvb2VpTUpKRnhGa0pDRG9zeHhHaXRhQndTRDhsM3Jsc0E2RS15MjFNcDJDTmZwNkRRNWlOMGJCbmMzMlI3NUltcUJGalNTaUVBVmZqejl0Q29WMkhlYzdreVJ2dEFORTRRSWFOT1Z6NWJ5RTN6NHY2RlJm?oc=5",
+   "summary": "Asia shares edge down, with wary eye on Nvidia Euronext Markets: Real-time Stock Market Data | live",
+   "published": 1796605940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796610663,
+   "id": "e3e843514c6d1812",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
