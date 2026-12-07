@@ -19,29 +19,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "69ecc47d1bf88f43": {
-   "title": "Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV08teExQN3VMMUhMak5ZaVkxT3BrRW9SeS15dGRkX3RBYURKNTc3d0trVXZ3N1g1clRkbXp2OEw1SEw2TFl2TDRNeVRNTlkzel9xeUc3cnk4S2h0OWEwdFpDZmVacC11T1hyRndUa3JZUnA4eS1KU3BGXzVDYjRrNFlTUExMSHdIUzc0dFRDODAtVVNkTy1KbThSSklYdWNkdzNtdnAwYldnczFHeXQ0c0FhZkltUzBhc0ZadU4taFpxNnB6dGJ1VEpLbXdMczQ?oc=5",
-   "summary": "Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump Benzinga",
-   "published": 1796503505,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796504479,
-   "id": "69ecc47d1bf88f43",
-   "score": -0.635,
-   "words": [
-    "drop",
-    "jump",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "0d60a3b6c1196443": {
    "title": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeklMdkpHUmk2UnpCemtVUFJ2Q192bHJPMERzV2tnTVNlaUxIVldQQlBzWlJhbm0tX0p4a0NaVE9iMXdrRDloa2lkMHktcGp0NHRjLTAtUXlhd2xXOU82d0pYR2NVMGozbjh2MGFoTWM2bV9TUkI2REJaSQ?oc=5",
@@ -60,46 +37,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0d35d81ac975a652": {
-   "title": "Chainlink Falls 12% as Oracle Debate Builds - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRks4UkxsYjBTNko5c3hJRDFSMjZ5ck5NSXVEdUxLUEhTc01zWGZkdV9RSHVJMG1YWmNrMlBrVy1YMXljdVl4WEotZnl0RzhOUGJ3SkpFMFRzY3hOME1hdTBsRm1UV1pnUE1LM1FhVjhpZ0s2WVBsNS0tQS1uWm9mMVROaUl0OEk?oc=5",
-   "summary": "Chainlink Falls 12% as Oracle Debate Builds Wisevoter",
-   "published": 1796503560,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796504479,
-   "id": "0d35d81ac975a652",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ad0cf9dd7fe6cf1": {
-   "title": "U.S. Interest Rate Futures Market Fully Prices in December Rate Hike : Finance : JKN - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1bUs0MGRBTlJMY29uRHZKUnZJeUxMQ3ZrM1VKWFdTdW9CQnNSNmZzam1MMjhWVGNfM3VGZll1bkU3bWNOWGJkVmNYb1dEc1U0QkJNNzFhVTRiRW9HUXBjSWVB?oc=5",
-   "summary": "U.S. Interest Rate Futures Market Fully Prices in December Rate Hike : Finance : JKN 재경일보",
-   "published": 1796503800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796504479,
-   "id": "5ad0cf9dd7fe6cf1",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": true,
    "cluster_size": 1
   },
@@ -35296,7 +35233,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7e2453b2baeca5a7": {
    "title": "Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains - BigGo Finance",
@@ -35868,7 +35805,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "70612971fb703dff": {
    "title": "Nvidia Stock Tumbles as Delayed Results Filing Adds to Pressure on AI and Chip Stocks - Kotak Neo",
@@ -36126,7 +36063,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7025de684deded1d": {
    "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
@@ -47997,7 +47934,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0b21312c8cf7da5c": {
    "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - Yahoo Finance",
@@ -54063,7 +54000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9aad191cfc215f87": {
    "title": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - ZyCrypto",
@@ -54817,7 +54754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7127ed91388e3f23": {
    "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
@@ -55139,6 +55076,322 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "3b0dd53541f37a8c": {
+   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+   "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+   "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
+   "published": 1796676062,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "3b0dd53541f37a8c",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c7a35e13737ab8d": {
+   "title": "Strategy’s bitcoin holdings fall $32B in value since September - Virginia Business",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2I2cXRRMV9nWHRQWFpsUDRRRERQa2hOUHFtYWUwREFfTTNVZWswX0kzM29Mb2pNSm1RcHJZWmp2RDI4SlhtRkFJZkFmeXd4TF95eXA0bVd4YjlJSFpUcXpGWm12SC16cU5HTGc3SGpUQ2dGZTNOZTRxS0VnaURjbk9tSU5YbG12VEY1NmppMUZsSG1B?oc=5",
+   "summary": "Strategy’s bitcoin holdings fall $32B in value since September Virginia Business",
+   "published": 1796676014,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "7c7a35e13737ab8d",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a27206840a3e3720": {
+   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUE5eDRoZlQ1Z0pGak94bVlNR1pSNTJURE5ITmhNUUNnaWJ2clRac2UxYXZ4T2w3QWc1a0RUTjN0MmkxRUlVcTdCeElDMXZxNlVjZGg3Z1R5MjgtLWJ1SjJxT2VkYnVoMTJMTmNucFhOSF9vajg4eVZ3ODBFUHpDakFFVmRIV1ZCbmN6dEVjTTZ3OEtXU2hB?oc=5",
+   "summary": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears Decrypt",
+   "published": 1796675621,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "a27206840a3e3720",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "40efab9f52b6e67a": {
+   "title": "Solana Price Faces $62.29 Test amid Bearish Daily Trend - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2Q5UlZFLVRXeWpwZTJkVE1YVmZRQkF4QUM1cnRsVWxxcUNlNGNxNkc5VVBMc1hWMGxPZWtRUXBJQy1nR1F6RndlSkRYb1AtdmpzOVZLdWxXVW43Rmt1SzlLYk5MMUlMT2Q5cW41aTU2N2tLM21RWTBSb185RWE1cjEzekZjZkZ5RWlPYmg5blV5d2VycTE1NlZYVQ?oc=5",
+   "summary": "Solana Price Faces $62.29 Test amid Bearish Daily Trend The Cryptonomist",
+   "published": 1796642357,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "40efab9f52b6e67a",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f4d6da905641a49": {
+   "title": "Solana Falls 2.1% in One Hour to $59.60 on Binance Spot - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BSjYtX3ZKdjkwcHpaaEwtYUw4eHhXSE1zSXRzaDl0ZXVzdkliQ1p4elI2ZjBoMmNCOVVBOXl4R0RDczIzQ3ZDRnFCTlVucmthRGVvNzZqeDdCUQ?oc=5",
+   "summary": "Solana Falls 2.1% in One Hour to $59.60 on Binance Spot www.tokenpost.com",
+   "published": 1796671449,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "6f4d6da905641a49",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d65744bd56de8a0": {
+   "title": "Was Bitcoin's Crash Driven More by Leverage Than Direct Selling? What BTC's Futures and Spot Trading Data Reveal - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY3p6S2JIVTRjaXZWbzFhUGs4WFB6emZBWUdIbGZSX25XakRoWlRDQnlRY1ltTW8wWWExeUJhUmFpWjU0ZEdKZUtCZGc2d0hUa0tkMmxTUjloMXNYbnlzcUNuaW55UHNOR3FFb0Z3LTBqS0JGZzlPeXJLWjBwWHd3cV9vTmxFd0VzbmxhSHJQbVRBR1MxbS12LXZ4UDMtWVE0eFhZRDcxSDN1ZURxWWVRbWViRDJka1BDODlqZVRFaGlBUHFKem5XWUdodF82eUFXaWVEd2tUdGJvYVE3aV9Wa0x3VHhTZnJJS0NkRVMwQWdSWTNNMlNXeVA0VDk?oc=5",
+   "summary": "Was Bitcoin's Crash Driven More by Leverage Than Direct Selling? What BTC's Futures and Spot Trading Data Reveal 24/7 Wall St.",
+   "published": 1796676420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "0d65744bd56de8a0",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4bb4fc4d3c0fa59d": {
+   "title": "Crypto market December 7, 2026: Bitcoin at $48,300 after AI all-clear, Fed week ahead - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMl9MTUFLVVhESTNaMFJ4dWlNek9uLUlEdVhFRjhlYy1CQ190eUdXaUp3bDQtOHBMNVdxQnA5a2U3NVBsVjRDb2NvSVFrUDN4LWpEWVJuZ0s3ZXlQdzhwZHY2V0kzVnpZ?oc=5",
+   "summary": "Crypto market December 7, 2026: Bitcoin at $48,300 after AI all-clear, Fed week ahead CryptoTicker.io",
+   "published": 1796642120,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "4bb4fc4d3c0fa59d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcffe515c900e694": {
+   "title": "Crypto Liquidations Hit $33.65 Million in One Hour, 85% Long - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaGlBRDlzWDIxNk9Wb1dvRmZ1ZE80VGk2OWRqSThNLWw2UTRhYnlIRDdpR1JGWGhMaGRjLWItR0FFYWduZ0RMbjk4RFNPek9JMzhFbXdBc0R1Zw?oc=5",
+   "summary": "Crypto Liquidations Hit $33.65 Million in One Hour, 85% Long www.tokenpost.com",
+   "published": 1796654778,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "fcffe515c900e694",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ec38d5d1735b3367": {
+   "title": "STRAX Rises 22.08% in One Hour to $0.0068 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Y2EwYzU1Mm5DeGw4aHQwYjVzcXdlTndONE9qbnVHRFE3Y0M2ZFAyZTZhelpKYjF3cUV1dHgwZnpYQWlkeHFpWS1tbU92MVUwRmdkeW4xVTJvQQ?oc=5",
+   "summary": "STRAX Rises 22.08% in One Hour to $0.0068 www.tokenpost.com",
+   "published": 1796670641,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "ec38d5d1735b3367",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "316cfe2a85b4aeb1": {
+   "title": "Crypto Market Cap Reaches $1.72 Trillion as Bitcoin Rises 0.77% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94cnoxRFRjZmRWTG4wYXNSZEpsQnNyY3hRS3FBaUVXUWdHYnVIbnhqNDR3QnZicFlER2gwd0RkSlFJVGhoUlBaX0lRSEZSOHhLUzg2bkxNbmNsQQ?oc=5",
+   "summary": "Crypto Market Cap Reaches $1.72 Trillion as Bitcoin Rises 0.77% www.tokenpost.com",
+   "published": 1796648747,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "316cfe2a85b4aeb1",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf02764462ebe4ef": {
+   "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2N2LVJlRmNHaUUwS1F5UEJ2R0p1YlR5Z0hsbHRiQVQwQzNxNXFXWW1zMkZsME1WSzJTSHRKbk1XbFFZLUdISkp0OVdVRUhJalJ0dmQ2bkJobktRa29yRlNXSjdTaEFZR210cGs3SUdob2FGNTh4Y0hYU2RtMHNmbUlBMmw0UXhjQ3FKQ0lfNnZkWHlNVkpDM25YdEYtdG5OcFVr?oc=5",
+   "summary": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? Yahoo Finance",
+   "published": 1796672358,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "cf02764462ebe4ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4b0e1e125a889431": {
+   "title": "XRP Hits 60% in Order Cancellation Metric: Explaining Why It Is Bullish - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGwydGQyOE80dlBZZDllZDByaXFKcjVMMFJ4SHZyT3FCZzZVWXNudlJPeGJwdlZlZnFFQVhWU2lDX2g4Qk9YNV9aT0ZrU0RBeUF4WV9uME5lbElGY1hHT25OampTTThIUm9iQVVSUThnVjZvN1JPcTVlTEpMYnlUSnJ3ZlVnOE82ZGZFeXcydTNYYk5ieWZ1LUtVVzRJblVIeWJwTGR4Vkw4Y2RHNTdvSWZnbDM3anYzd1FjV2lJX3BtTFFtZFE?oc=5",
+   "summary": "XRP Hits 60% in Order Cancellation Metric: Explaining Why It Is Bullish TradingView",
+   "published": 1796638200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796676650,
+   "id": "4b0e1e125a889431",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f23035619de4b6c2": {
+   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeEJ5OHdERGJCeEVuYkRvM3hvUlB4dXlBQTNhZGlXY3c0NmxpTU8yNHRpWmlnUWkxMzZnVXJZdWdxNnU0cnFOUUhoM0tZOXM2aUNBMFB5VW1oN1otR3BrRm94Tk45MTJKdzFBMlJYUENCNUZxLWJMb3I3QnBaMldaa3dVOW8wU2lLbkxsd0UweVp4dmR2WmdsX2JLeGw5QXRnNHFhQ0xRVGtxR1B2Z2NKdTlLMA?oc=5",
+   "summary": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act The Block",
+   "published": 1796676060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796676650,
+   "id": "f23035619de4b6c2",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "684ef7c9002f7b6d": {
+   "title": "Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWdGT0hZTFZIVWZmOFl2RG5sS0l1c04zTnFVc0MtTF9OSTNrdzhnVkFraW9LanVMWkVzWHFhU214WnJOZE45eHo1dE4zbkMwY2VuQWxqTHNIZGVZN1JwS0hDcDhNZ2l0N0IxSDlIVE0tcXdKekJCZ00yX1RJMWw5V0lNNjlET0Vqd3VsTE9waERrV3lwNnQ2b1ZoMTB3TlZteHNaSGxyaVJiU2tsd3VLTURndDQxN21qbDVsVjVvUU9hMnhaVjNia3I2M2hSQ1J6c2c?oc=5",
+   "summary": "Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach Benzinga",
+   "published": 1796674369,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796676650,
+   "id": "684ef7c9002f7b6d",
+   "score": -0.996,
+   "words": [
+    "breach",
+    "delay",
+    "plummets"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7c13df5fc528f91": {
+   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHRINldVcjRpN2pyZDZtSEkzTDgyVkdnVVRCWGRvZm1Ub0xLSm9sRE40b1N1NWRWVGNsVXZnTm9WenliLXpoQ3hnQ2prRk5oWEFzWmJzVXNvQ1hPcXVJV0VvcExVQ01rNzlXMlNUWEpjR00tbFNDQTlpajJQYTVCOWtlV2wtZ0xKQU5qT1Mwc1g1WkJscWlRZ3V3?oc=5",
+   "summary": "Prediction: This Is How Nvidia Stock Will Do in 2027 The Motley Fool",
+   "published": 1796676061,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796676650,
+   "id": "d7c13df5fc528f91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f1c2f0c8921adef1": {
+   "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczlzSGNBQmZSZ1FzSDBXU05tN3FiNjZERTU0cVV4dTdjU3J2VGx4TnduT19kSTRsLU5DbjhFcGxrVExYbjZ2TW9GUW9vRnV1akVWT0dCcXFjX3BfM3ZYTDc2RzZfR2dsMnVaVXp1ZkJTVWJqQkU3VjI1a056dl9zMkdUcHREN05CcUN5UmdBWG5ILWpfVmhV?oc=5",
+   "summary": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? Yahoo Finance",
+   "published": 1796671809,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796676650,
+   "id": "f1c2f0c8921adef1",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
