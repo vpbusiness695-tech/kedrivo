@@ -1,89 +1,5 @@
 {
  "articles": {
-  "998998735030c4fe": {
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-   "published": 1796466180,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796466675,
-   "id": "998998735030c4fe",
-   "score": -0.935,
-   "words": [
-    "charged",
-    "fraud"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aefd7d5e569016e4": {
-   "title": "XRP fell 24% to $0.6461 on Friday, its lowest s... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmhaOHl6ak1kNUFkNVRYV2p1ZDdENEhIY0RaeHA2MTZ3UF9VTmtBbnl3X3Vzay1pZmxvSXg2X3dZZnVDbGZ4emhHby1UTndPY1MwMHp5d1FSeXc1dmhJbHo5dnRGcTUzeUFBX3ZWQjc3amhSN1ZZeG92TURLbWdsNQ?oc=5",
-   "summary": "XRP fell 24% to $0.6461 on Friday, its lowest s... Pluang",
-   "published": 1796466323,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796466675,
-   "id": "aefd7d5e569016e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4ad5cb149fe1323": {
-   "title": "Mike McGlone says Dogecoin and Shiba Inu should fall to zero before Bitcoin may find a bottom. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1ZVQVNyYk8tel9ycG1WMGpuZzhaYUpnYjdBX3V3SGFlOGNUekJmWlhObVo3dlUyS1MySFdqNmVKNWV3V1dHTTllQnZBbnp0akxaU3FBUk9DcVVPalY0bHpyNFRXZ3EwWWZYQVBqR1luT3Y5emVxREgtRzdKY2VWOV9mWWphenYwLUFjMUswWVBzb1ZfRVRZeFpxYXhKaVR5S3lPSmoyRUowSVdIcDRyYg?oc=5",
-   "summary": "Mike McGlone says Dogecoin and Shiba Inu should fall to zero before Bitcoin may find a bottom. Pluang",
-   "published": 1796466563,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796466675,
-   "id": "c4ad5cb149fe1323",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7a4058a331d73fd": {
-   "title": "Ethereum Price Crashes to 2023 Lows as Crypto Market Fear Hits a Record Low - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1dyMXJ2VE4yQkZyaTRkOTk2WWxYdWh2eU8xOG1uZnJQeG9QbmZ6T25jd3ZzM09ac3BOYWNVWlFOV1RnMTIzdk85RV9fcVRYd2FMUmcwcEFWNTQ5dTRLeDJMaGRvQlhpWDh4OGhUX2QwOC1CMk84RVNfbHYxUG45ODRCTEszUGVMZXAtZ0pTNnVyX3BoYklLeDFFS0lVdF9MdXROcFhCMHRNdGNBdDN3dG92cFhQdXlDaHVR?oc=5",
-   "summary": "Ethereum Price Crashes to 2023 Lows as Crypto Market Fear Hits a Record Low The Market Periodical",
-   "published": 1796466434,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796466675,
-   "id": "e7a4058a331d73fd",
-   "score": -0.947,
-   "words": [
-    "crashes",
-    "fear",
-    "record"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a8681dda51734b94": {
    "title": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcV82bnVwTmR4ZldpODkzV3o1TU5PcWRxTHhUZk9uZmZTcHk3VGJQRHQ3RTRxQ2RpM2dUdzl1ZGIxZlpraDZGVEhVN1BSMXZpaTlSUVJNZkI1eWZTMkFnd1IxZWdnWkUzbVFOT096dDJJTnhFMHNwYQ?oc=5",
@@ -100,23 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22ce85a7cda151e7": {
-   "title": "Programmable Shutdown: V4 Hook Platform Closes After Five Months - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2c2gzUjNyY1ZCMnRtWnVRbWNsay10X1cyZXdDSW5EdkJQV2tCNTh3eUQxYUg4Ny1GeTI1d3RHM0hVOU1ZVUU5WG5weTRwM3FhbGdfRmxGUnBNeTY5YlhrUlZsVUMxV21EVGRaYw?oc=5",
-   "summary": "Programmable Shutdown: V4 Hook Platform Closes After Five Months CoinGabbar",
-   "published": 1796466600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796467257,
-   "id": "22ce85a7cda151e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -566,27 +465,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2fc252caa40efc97": {
-   "title": "Cardano and Cosmos rose more than 11% on Dec. 5, recovering from lower levels during the session. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXU4UWlwTm9vTkVOenlxaWhrTm5jUDdyd0pkUWtjU191a3NMZU9PNTYxVmxhSlkwdXVscUdBdW9vSFdFb0JrbWFzMjZTdVBLNnBkcjU5T08zTUtJSTFOZmdZV1hwaXJSYXl4X2VGSUl2bFBCMlY2VEFjb056S0k0TWtNd1hIcC10eWxlekxXODV0ZU84WGIxeHY4OTk5NlE?oc=5",
-   "summary": "Cardano and Cosmos rose more than 11% on Dec. 5, recovering from lower levels during the session. Pluang",
-   "published": 1796466563,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796470787,
-   "id": "2fc252caa40efc97",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "43cbe91dbf277563": {
    "title": "800 BTC in Bitcoin Mining Rewards Move After Nearly 17 Years - Bitcoin Foundation",
@@ -2392,25 +2270,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cd7eb5eaae56bbe8": {
-   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
-   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
-   "published": 1796466258,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796480461,
-   "id": "cd7eb5eaae56bbe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c2f7160dcdddef28": {
    "title": "Cardano’s ADA Approaches 10-Cent Support After Broad Crypto Sell-Off - www.tokenpost.com",
@@ -10959,23 +10818,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2051bb8f73f2bc0a": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796466360,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796517073,
-   "id": "2051bb8f73f2bc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "02f65cb25c11378c": {
    "title": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0FfbHhhdDFFSTk2TzctOTVqRnBLekhxcF9SLThVOUJTalJhTFdCcG5GeWVQWWdXc2ItWlM3dW1YSGJ4NV9hRGwtdWZJRkR4cUVydHliczdXcTBfczZmd3FzUWpKeFN2X0MtS2JaSWQwcGhRSTVKSXU2X2ViVzVtS0luZkpRMlVlYXBuWllSQzc3SG80bHI3dVNpZGRVVUVfTUtHLTlXbHUxYzRrR0NBV1RtYw?oc=5",
@@ -14459,23 +14301,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d2edf498d5b4c374": {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXVXR3l2aEVCRjFRLVRnTE51WE9VR042UGE5RVN3dk8zTzFWYWhwNmJVdEFRUS1KN2tMcXhwejRLbHJ1cFNBc3BOVDUyYnFDS25iZjRNemtKczcyQnR0eGJsbmVCbXZqQkVWZnhTbk5QVG9pRmFXaW9oeEd3ZThqNTFxM0hQb1lBc2RYeHBQWEhlNk1LR2RaanYwRklFanV0dWMwRzJjRzNKcF9mT1pSMDZPaHdWbk03Z3MybHB3VzdtcWg0OXlkQ00tWmwyYmxnaW91YkFFVlN4QTBqQTdlQnpqVFVrbUJC?oc=5",
-   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 The Globe and Mail",
-   "published": 1796466353,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796533849,
-   "id": "d2edf498d5b4c374",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "7efd11ef057c22de": {
    "title": "US Payrolls Slip by 6,000, Yet Fed Rate Hike Remains in Focus - Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXZ3ZFRNcWVHMk51MW5FTUVNQldSc1hoSDlVdEFjc1Y3a05MTkM0dTl6WUJ1QWh6UWtWU0dGYmRSWHhnVFhqYlFBUy1zcDF5RmpvS2xoSzNVekhFZ1UyM1FQWUlJVUtpQ2IzOU9UcmtzLWVSNWdOcHRyRmhaRHo3ckNpTjk5UWh4SXNKd3A4Z2JqUzNFckVmQTdlMzBWdWFOc01qR3pB?oc=5",
@@ -15052,23 +14877,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "def3970ed19b319d": {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0NmdlhEbVhFWEZfeEZBaVJBM0RTOS1CZHlTUTY3ckNqU1lOZVpiTUpZRlcwVXY0ejg0ejlGRmlpT0p4SGNLT0Y2QTA4VlN0TE1rZHlpRFlEbUZNTkFGbllwdTVidkZtMDV0c3ZrbFFLaV9qc3ZYdFhOZC1aSGVuaWRxbk9GVVpfWTVaSVZqV081QmIwUHhsUHdHZlp5MWFMSEcwaVVVSjZMU2xKOElTVG9nbFB5bW14VzJwRWxWaXBzRU9FN3ZnZ2h0NTJsRlZBX1FEWXYzWUJWQnUtTUZ6WGdvZlptZw?oc=5",
-   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026 The Globe and Mail",
-   "published": 1796466353,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796538058,
-   "id": "def3970ed19b319d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f2a62f3de5876a2c": {
    "title": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports - Digg",
@@ -18950,7 +18758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "41a25f39e8061dd3": {
    "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump - The Washington Post",
@@ -19553,7 +19361,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ddeea679a3597b97": {
    "title": "Fed Week: 3 Stocks to Watch - Broadcom, Adobe, Nvidia - shattered.io",
@@ -29270,7 +29078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "781eef86142c09e3": {
    "title": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next - TIKR.com",
@@ -30274,7 +30082,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c9396e0ed939da75": {
    "title": "What did Todd Blanche and Margaret Brennan clash over? Nvidia's SEC filing on Face the Nation - Nacionale",
@@ -40929,7 +40737,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6201e0afc3c04dab": {
    "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
@@ -41061,7 +40869,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "96dc81f974cf6f79": {
    "title": "U.S. Spot-Bitcoin ETFs Post $1.799 Billion in Weekly Net Outflows, Second-Largest on Record - bloomingbit",
@@ -41180,7 +40988,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bdb1710314bfe62e": {
    "title": "Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing - Benzinga",
@@ -41418,7 +41226,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b020e550d495d0bc": {
    "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
@@ -42031,7 +41839,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0fe9468425f91f91": {
    "title": "Cardano price: Intersect details CAP-12 v7 and 2027 review process - AD HOC NEWS",
@@ -44478,7 +44286,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "19469e4c5e132be4": {
    "title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - www.tmgm.com",
@@ -45913,7 +45721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ff5476b75daad835": {
    "title": "Why is Bitcoin price up today as BTC eyes $50K after a crash? - Crypto News",
@@ -48059,6 +47867,171 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "9ca26172f88a64cf": {
+   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+   "link": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+   "summary": "Lloyds has launched a blockchain wallet for corporate clients to use tokenized deposits and trade tokenized money market funds.",
+   "published": 1796638919,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796639478,
+   "id": "9ca26172f88a64cf",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0c1e85afba0f7ff": {
+   "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRnaw?oc=5",
+   "summary": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds CNBC",
+   "published": 1796633676,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796639478,
+   "id": "a0c1e85afba0f7ff",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad93acbfea6ac739": {
+   "title": "Bitcoin: The mysterious message from Saylor reignites speculation about Strategy - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0xKazlGQjJMYlpvWDRibmQ1VzdKTkV1eVNaY3VHNGdtOUNzdXhQUktld1pySWFBRjN6clF2S1BzWTV0RW9uRFRiVkppeEVPbVNDOG9sWU9nQzdSRTRYQVBYR21meV9XYW1HTmludC1KU2lZOFFWWUhzWGFlUXEyNXFEVVMtUQ?oc=5",
+   "summary": "Bitcoin: The mysterious message from Saylor reignites speculation about Strategy Cointribune",
+   "published": 1796637900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796639478,
+   "id": "ad93acbfea6ac739",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8d86fef719d230a": {
+   "title": "XRP Ledger tested quantum-resistant signatures ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3YxaXk4bG9VcTJPSkctd1BYTnk3NDNnVU5IQkdzVnkzaHJaTl9vNEpmVmFST3NLT0NqQ0RHdGhCVmZVMDZ5UG5vVjlGVE9xaC1oVXUxTlpFbWVRVUN1ZUU4SFBiOGtTc2JYZ2tKSGhHS3hLYTFFTm1yUWM4QzVIX1Q1alNLX3VxM2ZGMEx3?oc=5",
+   "summary": "XRP Ledger tested quantum-resistant signatures ... Pluang",
+   "published": 1796637334,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796639478,
+   "id": "d8d86fef719d230a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62fac9fe5fe8a7a5": {
+   "title": "David Schwartz Argues Moving Satoshi’s Bitcoin Would Not Be Theft - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NmtFSDBfQXl4c2MzQWgtZzVoSG5iOHlENDBqOHdZbFZydE8yUXhSSzl2M2NMVFg2T0g2NUV0VnF6d09hVkRSQTF0dE4wUm96aUt1QVBiU1FwM3c?oc=5",
+   "summary": "David Schwartz Argues Moving Satoshi’s Bitcoin Would Not Be Theft www.tokenpost.com",
+   "published": 1796635865,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796639478,
+   "id": "62fac9fe5fe8a7a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a211d3089c908529": {
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "summary": "META_TITLE_QUOTE Yahoo Finance",
+   "published": 1796635468,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796639478,
+   "id": "a211d3089c908529",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d751d7b0a72b3d9b": {
+   "title": "Jim Cramer Pushes Back on Calling Nvidia “the Fannie Mae of this period,” a Label He Credits to WSJ - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVmeXZxTkR0c0tBek1jLVVXOFNVelZ5MHVodldpcnNxa2FOeXVXS1BTM3VfNC0xOUZpdjVrbG1ya2J2WXAzTnBqVzBibktjQ1Y1VGNnbno4eEdqOTBVUTRMeV92SlZJY3ozMlFZT3ZtUHFSMXRuX0RBVWQxeGlLQ0wxOTA4MExTUmhaVk5JaTJKOEVrbVJGV0NYbDNmVWxFemJQLWlRZklYdWd3ek82WDAwMXZ5Xzc3d2JXeTNnNA?oc=5",
+   "summary": "Jim Cramer Pushes Back on Calling Nvidia “the Fannie Mae of this period,” a Label He Credits to WSJ TIKR.com",
+   "published": 1796639226,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796639478,
+   "id": "d751d7b0a72b3d9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f33f03efe6b3bfa": {
+   "title": "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmttTV9tZEFXNzFFYTJZbXlYbVcwQXdmOXhuT3BJdXlsQnIxZWNDZ2RDdkkwb1hIU3B1OU9lYXR2YVBsVzlLV3FBaWdYYTJ3RHBJWGxtMTV5Wk5oSEFjeTBuckNKV0pVZ2UzNkJ1ZGs2ZEVsMkFYZlRwUVdkd19hM3RZRjBmSnNvb3Q3b3M3UlVjdWxUYy1xVEdOZnVjcGt1T1Z0UnRyeWo2OTA1ZHk4X1JPSG5MR3MyQ1pTN1VzeHd1Q2lZcWlBdw?oc=5",
+   "summary": "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter www.marketscreener.com",
+   "published": 1796637314,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796639478,
+   "id": "0f33f03efe6b3bfa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4b4d3843ddf377e": {
+   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Times Argus",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWTFLYkY2eG40SUg4NGx3c08waGhLS01ldlNwZUZsYkZXZnZQcm95c1JEbkJleEVJSlh2ZjRqcjQ0NkFOb0otZ2U3QktaQjlPa0s3bGg3bWkzajhKY1JocVViejF4X3hsNGh6N3BDUzhkSEFYUUlfUWFhZlZiN1QzMUo1bV9ISlRxMUxuTUh0dnBoamFmNENQTGQwYm94enItTElNekRtZ1VhRHBvTUVEdjBUaG9lbzUzdjFia0M0ZDlUcmZKVWJJS2ptTFA5d3RFd09RYkFHSnBvdHptX2VjUllzR3p6aFpCakFmZWJ5ZlRmMW5FTHc?oc=5",
+   "summary": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates Times Argus",
+   "published": 1796619668,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796639478,
+   "id": "b4b4d3843ddf377e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
