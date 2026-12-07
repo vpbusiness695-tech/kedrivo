@@ -1,22 +1,5 @@
 {
  "articles": {
-  "5956bf8f872f1e56": {
-   "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakVUMEJFeXRnWlVsNFNXWmlQZDJhbDQ3WE5ZNzR2Z19HazBYRS0xTV9sZ19Ec0NfYkNuYVVYbWlEc0pWVEJIN29nTjdESVRVeUlEUFdjQmIyOWFqYUhBdzRsQ2lFTzFyRnIzRW9XTTdBMi1EVWtKaFd3b0VNeGhWS0t3WENtbDBmd1RGc3NDcUFaS0JDak1zeUlzYXh2QWs1SVFHbzhlMVFXV1hwNlFnYkhjVXBRRlpoUTRTQ2owZmFxamVGNGk3TVAxVQ?oc=5",
-   "summary": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today The Motley Fool",
-   "published": 1796511302,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796511634,
-   "id": "5956bf8f872f1e56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ce5e3c086b784c09": {
    "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQm5YVHdGV3M5bk8zM1l3aEJPYzRtNWxoZHkyWjlRTFh4SzRlV1VKcVVCelVRaWtXWXpFY3d4MDVmVFpvLTZzdktNRzIxQWtWOWtTSVFDTjVveGdxcUdsYzlSQ01TSjlkcS1QVkw4TS1QUQ?oc=5",
@@ -72,25 +55,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3012d9b9549edad8": {
-   "title": "Binance pledges $10M to post-quantum defense as crypto rivals rally - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jU0l2MjY1NWZLeHhwckVnUDV2emZwa1BKOThCb21XVnI3Z1owckFydkE5WGZvT29CV294bjlEQjlfXzRtQm5vQmlqQWp6Y1U5Y3JTWE1RUQ?oc=5",
-   "summary": "Binance pledges $10M to post-quantum defense as crypto rivals rally Cryptonews.net",
-   "published": 1796511602,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796513476,
-   "id": "3012d9b9549edad8",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1077,25 +1041,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4c39f778a978d2d7": {
-   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) analyst ratings, estimates and forecasts - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05UXlUemtTZHNjOXdjQjEybENYa0hqY3JVUk1kR2NRTmF1bkJRZWFtV0pLVHZYR1VZSnpVVHNBTU1wdGxvdmxYUDdtdmhhQ2hjcThJaVRtRFRjS0RfLUZxSEM2NEJaNkU?oc=5",
-   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) analyst ratings, estimates and forecasts Yahoo Finance Australia",
-   "published": 1796511631,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796523656,
-   "id": "4c39f778a978d2d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b9baf1617019b71c": {
    "title": "Starknet Leads Crypto Search Rankings After 104.08% Daily Gain - www.tokenpost.com",
@@ -5813,23 +5758,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "16586bfc76e6c9ac": {
-   "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zeERuMGRxUkY3OHBRMTRRQzBmN1MwLWN3UTd1Tm8zQW5mZWRTUGt5SUJOckdMUTBvdExIWWxOOGdVcDJRUWlYcVZwNXdFOS15SXIyZEJWdTVNUVE?oc=5",
-   "summary": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796511540,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796550014,
-   "id": "16586bfc76e6c9ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "ffc4a4d76d96b493": {
    "title": "New challenges: From AI to cryptocurrencies - Macau Business",
@@ -26510,7 +26438,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a509a99102969647": {
    "title": "ETH price range on Dec 6, 2026 at 10pm EST Prediction Market - Robinhood",
@@ -28184,7 +28112,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5344d6d89b784b8c": {
    "title": "Three things to watch in the week ahead: RBA & Fed rate decisions, AI stocks - Proactive financial news",
@@ -56057,6 +55985,89 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "8740ba66b5762d5a": {
+   "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+   "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
+   "summary": "The Dec. 3–5 on-chain tally measures the shortfall on coins that moved during the sell-off following a US cryptography warning. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796684427,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796684490,
+   "id": "8740ba66b5762d5a",
+   "score": -0.925,
+   "words": [
+    "crash",
+    "sell-off",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "25358d7f3ba59ca8": {
+   "title": "DeFi Development Extends SOL Accumulation - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjNDN1BwdlRtTUdXMWR0N3lzOUVGdXNKVmJ6bHZfb3B2OVg1TFJESEhhRVpCTlUwQlMzYnBfbHZQR0doZWcyQWdzcmhVS3Z3XzhDRzhIMWEwWHlFeGFabVNOa1BFVzdJSmZhbkZQQWtvazVnenY1QlNIbWFUNzREZmg4cEVEUFNmTGtmLWZzYmg1QQ?oc=5",
+   "summary": "DeFi Development Extends SOL Accumulation Briefs Finance",
+   "published": 1796684040,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796684490,
+   "id": "25358d7f3ba59ca8",
+   "score": 0.537,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a169fbd2b52e0cb9": {
+   "title": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM3ZtOVh6MUxDb2xKN3VTZk5EdGFwN3hRZUxMNk10NExyMlF5VnFsanlRc19XVlkyWmlmZVB2YlRHd3lkZnhDcS03N3hJV2xhZ2sycURVUjlYblZwbDBxX3BjSkkwZjNySGI2dnFHcmVpQmJGbndaYlF3WVdnMGpxWlNhYzh1R1R3YmZJejdSWU5Vd3NUWGt5V1dTbEV5TEtpLVMzMW9IdmdPRUptYkxkejdEdktQX1hCWEhEMndpTGpRdDh3ZmJuYTB5cTN2OFlIazJlZUw1WXJBLU43SzhlQmpPMVU3eDJjQkE1d185WEt6VEZMWGZ1UXZmQzlRZw?oc=5",
+   "summary": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? 24/7 Wall St.",
+   "published": 1796683860,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796684490,
+   "id": "a169fbd2b52e0cb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f4902ee57233a3f": {
+   "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5",
+   "summary": "US jobs report fuels speculation on January 2027 Fed rate cut Crypto Briefing",
+   "published": 1796684023,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796684490,
+   "id": "3f4902ee57233a3f",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
