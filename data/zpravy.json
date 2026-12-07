@@ -1,43 +1,5 @@
 {
  "articles": {
-  "3dde092a443596df": {
-   "title": "Litecoin fell about 25% in a week as crypto liq... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTjdmTlQtbEc0NlVQaGRhQ1RJaWJJWGZXOGxqS1BwOTlTWFMwMFVfUVVoeThaYlNvcWJCRFdoR1dONmNYNTF5dkJkTk4zUk80WkMwZkZIX3UtMTg1Qy1HaTQ0S2s3aVd1ajZKLXJKbFpFTXlueEpDXzByeUZnazA3YW0xeEtzOHQyVFBBSC1B?oc=5",
-   "summary": "Litecoin fell about 25% in a week as crypto liq... Pluang",
-   "published": 1796495712,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796496061,
-   "id": "3dde092a443596df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b3685da6f48dec6e": {
-   "title": "Litecoin fell about 25% in seven days as Bitcoi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXVpOUdLWUJKT1dtd2ZzWDFoVXdzN3F1WFJnZ05VS1BkZEF6LWVVUV9SQnhZeDE4TWRIWXdhRkNnM3I3Yk00VFFCdk5RWVRLTWlUaVVWWjhDbnhtVlBnVF8wN0VReno4Y0N4TjJPVENnTXdqeUdGNGdWM19DR3h3QTJDMjlOeEJheFY4?oc=5",
-   "summary": "Litecoin fell about 25% in seven days as Bitcoi... Pluang",
-   "published": 1796495712,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796496061,
-   "id": "b3685da6f48dec6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "543f3bcc207702c5": {
    "title": "A Bank of America patent names XRPL for mixed-r... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBINkNTUHl1aXFoN2htdXJ5ck5FLVlvczFibVVpN1ZKWUZveWFMY1Jwams1VFdjcUpXdkEta3lvQWdwTGZZYkxXTGtrU2w1TXZtaTF5U2Y4VnoxRkV6d2ZOX3VIVHVoRndIdmpsTkZtZlE0SlQxSjlCSUFR?oc=5",
@@ -169,51 +131,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "afd6b0dac7d59a6e": {
-   "title": "Dogecoin Falls Harder Than Bitcoin as Futures Open Interest Drops 17% - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLURZSjlRTGZwUlJHOTk2Y2otSGpndDlHWFE5dXNldFRNdjc3cFY5MjNQUUNVUnRKM1NzOEREVEJiaTRrWTRmWVZHRnhqanFYaF9heXNaRGNOcXZRVC1pSTlnTVhOVE8xcXB4N01abm10VDhrRXRSc2RGSFE3a3hjLTdlTQ?oc=5",
-   "summary": "Dogecoin Falls Harder Than Bitcoin as Futures Open Interest Drops 17% Kriptofoni",
-   "published": 1796495940,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796497855,
-   "id": "afd6b0dac7d59a6e",
-   "score": -0.834,
-   "words": [
-    "drops",
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "49f8896166ef64d0": {
-   "title": "Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdThhMnFyUmMyTXhqa0RqMU13aUo4S1NoQUN0NU51MERTNmdFM3RIYmxReGYxeTJzR25CdU5KTVQ2WWoyVnhRX3A2aHJZaFV5dlFhSS1vdVRla1ZmRGJnM0piNExFNENUUWZkeU85TzJ2OWNJNFZPZTRONTdWd2w3VlNmNDhPS1ZXR2xFOHBFdF9XbnRoR01CMS1rVWhUXzB5RVQ5Y01aeUktWV83TS1SQ2Q5WEJ3WjJJRHJhTkxDemFMQkdkZ3N5a291VDcyd1BwcWxjOU50M2I?oc=5",
-   "summary": "Dogecoin Co-Founder Explains Why This Bitcoin Crash Is Different from Previous Ones WEEX",
-   "published": 1796495551,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796497855,
-   "id": "49f8896166ef64d0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "354669123c6e35fe": {
    "title": "Dogecoin Drops 3.2% in One Hour to $0.04366 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5halNOVHlsMmRDTkJ0UDFTY3JMU3JQVjR3MUl0cEpqOVlQOVFEdmV2ZUJVNU9QTzlUWkdsdU9JclZNZDFVc0FiM21xNXQtbmtIVWNGN0EzZDlFUQ?oc=5",
@@ -234,28 +151,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "34ff2fa8de58d915": {
-   "title": "Litecoin Drops 3.01% in One Hour to $31.87 Amid 16.83% 24-Hour Loss - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JUmlJdzVyUzRxRkVaQWNxYUFRaHNpMk5oMFVLSjZxWlZLNXdKTlJOa01MZncwbzFzNkJNSGQwYXVXQmt5Sl92Y0lkeWR1WlVvQ0tKc2prOHhaZw?oc=5",
-   "summary": "Litecoin Drops 3.01% in One Hour to $31.87 Amid 16.83% 24-Hour Loss www.tokenpost.com",
-   "published": 1796495857,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796497855,
-   "id": "34ff2fa8de58d915",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "loss"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "07f796529b4de04e": {
    "title": "Shiba Inu Dev: “SEC Is Low-Key Shilling SHIB” - DailyCoin",
@@ -2038,23 +1933,6 @@
    "words": [
     "drop"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7b7764308d5633c": {
-   "title": "Who is Chris Malachowsky, Nvidia's third cofounder? Still at the company 33 years later - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUljV1JNdm1pVmEyWEEtNTFvRkktVmxibkozdUIzSkVFRS1femM5TjNyYkFpbmV3SkFXV3JxRksyejBYWFRlZGtkRXc5cVJpeE4zS0JMNFFib3ZPaVd6M1FTdFVVS0RCem5NX25oZjFOQzBiM0RtUE1OWVRXd1A5Qk5oQk1lTkZ5a0h4bTdSalY0bkVjSUpHdDFCRnJfWUFDamxkY2NiMS1VWjloSWtPRVBnNENKM2Y4V0E?oc=5",
-   "summary": "Who is Chris Malachowsky, Nvidia's third cofounder? Still at the company 33 years later Nacionale",
-   "published": 1796495531,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796510456,
-   "id": "c7b7764308d5633c",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -19351,25 +19229,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52a9c58c727692bb": {
-   "title": "Stellar Has Billions of XLM Yet to Enter Circulation: Could Stellar's Remaining Token Supply Make an XLM Recovery Harder? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZGNYelQ4azZkd3AtQm56RVNHRjlVU1NJU2ViRHdoN180ZDB0UkxUa0ZiZG9rTUR5a3dkMjJkdm05T1NZZmYta2ZDbEQtUGp5RzIxUzNPQ01vSG5WaE5uOWFaekt0X0FEYXdWMGV6d25JeWlMMzlqSzYxQnkybEpSZTNFUmU1TGZpaU5hYWhlWTZVTk1MUXNRbE5zXy00WkRGbzJEem5hZmk5UFVVM3owQmo0VW1lbDRnVVhQeGZRWF8zdmtaaW0xdVdOc2Q0TGZWaW9abjNWVFM5YmM3ZW4tVmNFX0hzbXpBSTAyU1RoRmlNVW5ZaTYza3dXNUY5Y19GTGRGbnhFa3pFSFdncmdtSm16Z3hPVTVtNTBGWDgtZ21QbG0xd21MRkNORkVIN0haR1dpSndkOA?oc=5",
-   "summary": "Stellar Has Billions of XLM Yet to Enter Circulation: Could Stellar's Remaining Token Supply Make an XLM Recovery Harder? 24/7 Wall St.",
-   "published": 1796496060,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796580078,
-   "id": "52a9c58c727692bb",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -47014,7 +46873,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "212c5498cffc9402": {
    "title": "OpenZeppelin and Bitmine partner on Ethereum tokenization tools By Investing.com - Investing.com Canada",
@@ -49960,7 +49819,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ea506ab91dee8f8d": {
    "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - The Globe and Mail",
@@ -50311,7 +50170,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d0d09e2bc571b58a": {
    "title": "Bitcoin's security is becoming a market risk, Deutsche Bank warns - Yahoo! Finance Canada",
@@ -51877,7 +51736,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82653e4099a14145": {
    "title": "Strive Climbs to No. 2 Among Public Bitcoin Treasury Companies After $30 Million Buy - unchainedcrypto.com",
@@ -54242,6 +54101,329 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "44e37b497e0057a3": {
+   "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+   "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
+   "published": 1796668177,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "44e37b497e0057a3",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "180be8237369b7ac": {
+   "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+   "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+   "summary": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
+   "published": 1796668803,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "180be8237369b7ac",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1085a57f95d9b5a1": {
+   "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
+   "link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
+   "summary": "Bitcoin Magazine Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins, while founder Changpeng Zhao said he bought bitcoin near-daily through the crash with",
+   "published": 1796668652,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "1085a57f95d9b5a1",
+   "score": -0.501,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ca2589ed7a2dc6d": {
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "published": 1796668200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796668865,
+   "id": "3ca2589ed7a2dc6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71be37daa475edf7": {
+   "title": "Bitcoin Store of Value Case Tested as Macro Concerns Weigh on Price - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9LdXFvVk9YU0YwUnNBRzhHdm5NWDRlcUliYnEwWUVoSk9jWG9POWcteU9oQnhmSGVCZ0toMmRTUWM3Y3o2aHJXazVnU3Q1MF80dUJqLUp2TjFXOVd2UHFEQXNIWWZ1U1BYRF9UQXhWYjZlc1JmbU9YbXQwMUFLZXVSOGhDXzhad25tYmtBak9BY3FWdm1oeXVXdmFyMGVqM0NfLWNR?oc=5",
+   "summary": "Bitcoin Store of Value Case Tested as Macro Concerns Weigh on Price StoneX",
+   "published": 1796662357,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "71be37daa475edf7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0b19736ee86b798": {
+   "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEV2MkQ4MW9uUy1kbjBsMjJFLWlQZHBRbXlqU0lkX1cwM1ZkZlB2ZzB5emJGUUxDWDdmRDNVb29ONWdFZW85MExwMjNZcWg0Y01iUE54NEtjOWt6d1VvVjlnNV96RFlNWmg3Wjg2UVZKSGRkODBNcUQ3d1FnWEhZQmdCa2gwdjNPSUthSlpnck9tNEJXaFdDMHA2a0FTVXY4?oc=5",
+   "summary": "The plummeting price of bitcoin has put Trump Media in a difficult spot Yahoo Finance",
+   "published": 1796662803,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "a0b19736ee86b798",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf5d4e6152113e86": {
+   "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
+   "summary": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears AdvisorHub",
+   "published": 1796668322,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "cf5d4e6152113e86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9b8204820bc2940": {
+   "title": "Bitcoin Could Eventually Go To Zero (Cryptocurrency:BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXIzd0tlSjFNeld0WjNBZEQ3UDVvaW42blo5WU01VjFpYm1kNFNDMEhOWk4ydHhnR0ZkMDZPWUZIRm1HOGFzMXdsMDlUTDM0SVFxRHNvUFFfNGU5eUlHRm5mTU1wMFRCNDJZMnZoZUh5b2tOV0VtN0Nsd1M3MFVhaG5n?oc=5",
+   "summary": "Bitcoin Could Eventually Go To Zero (Cryptocurrency:BTC-USD) Seeking Alpha",
+   "published": 1796660911,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "e9b8204820bc2940",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f9f855072648ad03": {
+   "title": "Ethereum Price Prediction: Could the Fed Send ETH Below $1,000? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHJ6ZVY0eW1fREY1Nld1SU9YcjhPdjhxQjNSVnRDaWZ2aUVIWDdFelFMMUNVcC13cjM5bUVnMnRmWnJrU3llUGdibTVUN1VzOU5WSmRpOFRXejdKUTBuOGU5NnVGSDJZWmJqNUpLVmphZVB4bllLS1AzM19lb0R5R3N1U1lFdEI2VHBfelJ6NGJWQQ?oc=5",
+   "summary": "Ethereum Price Prediction: Could the Fed Send ETH Below $1,000? Coinpaper",
+   "published": 1796668635,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "f9f855072648ad03",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af9ada6f1a45fa62": {
+   "title": "How Low Could XRP and Solana Go if Bitcoin Falls Below $40,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTI3SHN5QkZ4VTZGTVhuMjBVNmJTNnp3WmtVcVhtZXo4LVpqQUhNMXF1ak5oS0RnQnJfU21ZMVltYkw5SVJDSU4wa184aldCVWFxU1ZwNjNMZ3FkWG16NkhpSDczeEZLNUlBUGVzbS1JY1JyellSSW5qQldCcDNYV01vajVKai1NcnZfMjJyN243NjNzZzJuWnJlVUU1dUEwNlN4cmFtUlhlU3pzM05JT3RpUnUxOUt6ZnBN?oc=5",
+   "summary": "How Low Could XRP and Solana Go if Bitcoin Falls Below $40,000? 24/7 Wall St.",
+   "published": 1796668620,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "af9ada6f1a45fa62",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3590be655763aeb": {
+   "title": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5",
+   "summary": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure Crypto Briefing",
+   "published": 1796668488,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "b3590be655763aeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "555591fa0f8f0ee6": {
+   "title": "XRP vs CBDCs: Can Ripple's XRP Coexist With Central Bank Money? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW11bWJJWklTOXpNYlhLQTBCMFFJLWxBdzZ0dEZiakhwVEFaMFZia25EZnNkWVc0TFp5aWt2ZUlxVHZwRHVjazVZeVBuaDA2c3NMdXgwSHRBU242OWpDaG9zVTRZVFlKSG5Fdk5yMktsS2pYVUg1TnVxRkhkbmg3Qi1OblA4UmYyNGh5eFc0UXQ4aE1Y?oc=5",
+   "summary": "XRP vs CBDCs: Can Ripple's XRP Coexist With Central Bank Money? Coinpaper",
+   "published": 1796668299,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "555591fa0f8f0ee6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dda9fb4ced7f9da8": {
+   "title": "XRP Ledger Swaps In Quantum-Resistant Keys on Testnet Without a Restart - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxeUFTQk5ZRDcxWF9KS2lBQUFCV29rTWROYU5lYjBJaTlva3RyVVA4Y1N6ZEpYNHlDc2x1ZWZpUHotellmV2hrRGxLSTlzMFBLQ3RabnFtNkdvdG5EbThmRzkxeE5KUTdENXZ6T1NvYmdOb2RLaUE?oc=5",
+   "summary": "XRP Ledger Swaps In Quantum-Resistant Keys on Testnet Without a Restart BigGo Finance",
+   "published": 1796667360,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "dda9fb4ced7f9da8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58051bd45192fc47": {
+   "title": "Ava Labs engineers published a working proof-of-concept for native post-quantum signature verification on Avalanche. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVN1RUFzV21JRE1GVkFaY3huNnZnWFlUd2lhOFlHSzBnaWFOTnU2eDJYemg3U1VmVVAxU2NSc1pjNmhjLUxEakFwX2szal84aUpYYUo3SUtHX3piTExpa1VxWW5HT25od3BSRU9Yc1o4OVdOYXd2OUZoaVVqYm1pOEhqSXdyU19zdDVMSEhsY2U5a29mOUw0ZXBYMHJ4My1zVy1SWA?oc=5",
+   "summary": "Ava Labs engineers published a working proof-of-concept for native post-quantum signature verification on Avalanche. Pluang",
+   "published": 1796668567,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796668865,
+   "id": "58051bd45192fc47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c0346839c9b2c92": {
+   "title": "Why Nvidia Stock Dropped on Monday - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5",
+   "summary": "Why Nvidia Stock Dropped on Monday Yahoo Finance",
+   "published": 1796658471,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796668865,
+   "id": "7c0346839c9b2c92",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d62bdc5082b279e7": {
+   "title": "Why Nvidia Stock Dropped on Monday - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU052Yi1KZVBpbGJEUURJV2o5a283TkJudndYb1JpLW5BbEJUWkI0Q1dmMzRHdUVhU3k5Z2dUdFcydFZvcmJ5UlVWenB2U3dzMG5uUHk2SVFOaEpSTHQwczBteUlndnNLYU9Ua3VZQy1ZVUNmTGpRRFZEOGVFUmdXaHVGbGs4bEZqQkhkU1NkdFNzQnZGNlZRdmF1dFFzSHdvTjVKdzZocTBYZWJkYTl5NGtNVQ?oc=5",
+   "summary": "Why Nvidia Stock Dropped on Monday The Globe and Mail",
+   "published": 1796658993,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796668865,
+   "id": "d62bdc5082b279e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ff22761e3542b8d": {
+   "title": "Citi Just Sent a Brutal Warning to Nvidia Stock Investors - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWc2S3Z0QTdKdHlWUjdtcEM4UlJxTkQxMU5raDlzUHlXUzJnVHZoc1J1bWgzc3pFZFd1NmwzdlBsbnlRYTF1VDhpZm41UFA3ZFM2dEE3Y2dqVWlZckJBOGlHb0JDNGoxMWd2NXhmRzZ1QjJ6WjFfUUM1RHRHTzZXcTJjUW9Bd0pmajRVN0NYQmd5T014aVVZa2VlMUUxcm9ZWkZGRXhnSThwNnpIdFdZYnF1dmd5SWQ0?oc=5",
+   "summary": "Citi Just Sent a Brutal Warning to Nvidia Stock Investors TradingView",
+   "published": 1796664791,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796668865,
+   "id": "7ff22761e3542b8d",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
