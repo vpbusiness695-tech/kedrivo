@@ -1,22 +1,5 @@
 {
  "articles": {
-  "02c4fb1300211918": {
-   "title": "PlayDapp Price, PDA Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUZudVg5V1Y1RGQ4Qm5YVnNna2JERnVDdjlWRzJMbjNQdFVjNVNFQkpySE5GNUtieUJqSndreEtvMkxSVjdSRHNOLVpUb3gwOUtXZUZXem5Ccm01ZmpXbUZPZU5CQmkzbTZrWmpUcFhRTk9qQW5NZ2tjdjlpcUtUTTdWVzNQR3Z4Q21XaWsyV0w4T0dBUHg0eDFyYndkZw?oc=5",
-   "summary": "PlayDapp Price, PDA Price, Live Charts, and Marketcap - Coinbase Mexico Coinbase",
-   "published": 1796493366,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796493680,
-   "id": "02c4fb1300211918",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f131b82556d813af": {
    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
@@ -53,49 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87a2632a3674d117": {
-   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5",
-   "summary": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat CoinDesk",
-   "published": 1796493431,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796494269,
-   "id": "87a2632a3674d117",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8d34508385b4320": {
-   "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekMtOU1iNFV2bk5nTlBLa0hLLXAzRExwa1BxV0ktbXdvZ05mNDlqa0RrR3laR19MeEFNcUZyNzJGOGk4Zzl3T1A5cWF4aXc5aW5tcWc2cUtjN09qallpUXFBbFVmVXF6WU82OVFjZG1iZEtqaEtwN2FaWXNKcUtTbUhDLUZza0RSN0hnMHY5VFoxQnRpX2d6aXdKTThMTWY4QnhycXdDVmdtTjlyQWhlQkNKXzQ5OWhnQ0c4cEhBS1BGal8zcGlTY1QyMF85LTRGMWd6SHJHclNlcGJzS3p1d0h6Wk4xOEZ5M0E?oc=5",
-   "summary": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? 24/7 Wall St.",
-   "published": 1796493420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796494269,
-   "id": "b8d34508385b4320",
-   "score": -0.995,
-   "words": [
-    "crashes",
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "937083d565511f0d": {
    "title": "Matt Huang Urges Bitcoin to Plan Post-Quantum Shift",
    "link": "https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift",
@@ -107,28 +47,6 @@
    "id": "937083d565511f0d",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "402782366f7f2482": {
-   "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
-   "summary": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? Yahoo Finance",
-   "published": 1796493440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796494854,
-   "id": "402782366f7f2482",
-   "score": -0.995,
-   "words": [
-    "crashes",
-    "plunges"
-   ],
    "coins": [
     "BTC"
    ],
@@ -21352,7 +21270,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "acd6f9fa15efe07e": {
    "title": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank",
@@ -21872,7 +21790,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f423a1304bab4111": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Howl.Link",
@@ -22404,7 +22322,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6305f13e5a3fa0a1": {
    "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
@@ -23072,7 +22990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19d622113be82812": {
    "title": "Trump Calls for \"Substantial Rate Cut\" Ahead of December FOMC - 아시아경제",
@@ -23236,7 +23154,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3fe3939c42cfad17": {
    "title": "Crypto prices: Bitcoin, Ethereum, Solana and 32 more - Quantisnow",
@@ -24090,7 +24008,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "121c0a2070c08765": {
    "title": "(56N6S.NX) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -26066,7 +25984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "70d0ee32e80d0540": {
    "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk? - BeInCrypto",
@@ -49569,7 +49487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b276624a6e9c3d2": {
    "title": "Bitcoin Well Provides Cyber Incident Update and Announces Reduction of Bitcoin-Backed Loans - Investing News Network",
@@ -52742,7 +52660,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c692c95fa981688f": {
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - East Bay Times",
@@ -53011,7 +52929,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69449a0944693b34": {
    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -53185,7 +53103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5b22029b616d0d5a": {
    "title": "Boner Coin Price Today | Live BONER Price, Chart & Market Data - Binance",
@@ -53675,7 +53593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "78bdd45ef46e3761": {
    "title": "XRP Still Uses Keys Quantum Computers Could Break: Should Holders Worry? - BeInCrypto",
@@ -54052,6 +53970,178 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "d0d045ecb596cca0": {
+   "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
+   "link": "https://bitcoinist.com/coinbase-wrapped-xrp-165-million/",
+   "summary": "Coinbase holds over 165 million XRP to back cbXRP on Base. The reserve figures tell us how large the product is, but not how much XRP investors are buying.",
+   "published": 1796665610,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "d0d045ecb596cca0",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5aab3fd9e99a39a4": {
+   "title": "Bitcoin sees its 9th consecutive red week. Is the bottom in? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2N5dW5VMWNVaGR2SFRTOWhTOFJqa0JVRmRnbzR5WmFZZk11Q0J4cElDM3VQc1l2ZGhGejdMcXNhSm5nc1pyTjhycmJueHQ5aUs2c1Fxb1llT2dEV1VEcXRWYjlaeUp0b2J3WEFMWGhyaDRLTkJzd25hNXozbVRreEhZX0ctZw?oc=5",
+   "summary": "Bitcoin sees its 9th consecutive red week. Is the bottom in? Yahoo Finance",
+   "published": 1796665500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "5aab3fd9e99a39a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4a1f93521398cab": {
+   "title": "Bitcoin slips below $47,000 as computing risk lingers - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU5LbWJ5OUdlOFZwOHJBZzJ0a183UnE5NEdKVl9mUHlmZUFhckFGbkJuREVjQ3lNc1JOSTFPb0R5aWljRV9WUXN5eEZnRkthQlRPaTU2aEVEbEdJdmpEbWVrNzBBUXQydURmbWlyYV80TGRROUNaVWsxcG03SU5SU2FiYmFtQUtiZzI4c01HbUNwZW4xV0ZBZjhhdlN2RGs0c3c?oc=5",
+   "summary": "Bitcoin slips below $47,000 as computing risk lingers Yahoo Finance UK",
+   "published": 1796655403,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "a4a1f93521398cab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "694e4c7c31479fc3": {
+   "title": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmFhMFNyVUlmNlFFUndqTXhobHFoSVNSa0kyU1ZKNDN2R3ZnLV92R0RMbjcxRkZIVGtFdEZocHYzSlZGNGdVTFdQVzRNWkNTSHMxbFlLeUlwMXVEXzY5VWVud2dhWU56VUNLellfZDdWTS1MRC1BZmFGTXZxQWF2OWN0ZUVONFVFVHU3ZURwQkZtRjRkM0E?oc=5",
+   "summary": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP Yahoo Finance",
+   "published": 1796663536,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "694e4c7c31479fc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "95ea2ce63160ef04": {
+   "title": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObjZJRkZLa3kxS3hDMmVsVWdURENYQVJiemd1MFQwWThXdlIybUZTQUROQU1LMGVjWTNkLWc3VjdVbE1Ba0lMa3plWEY4YkdIU2xpNDFodGpabHhDSUM3dkctVW82R0R4VHR3VE1YYnNGOHdUSlJCeFFUVDd0czdCRHpLVlJUYVR2Y0tWVkhleDNFOE0?oc=5",
+   "summary": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 Yahoo Finance",
+   "published": 1796663831,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "95ea2ce63160ef04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7d8f12ac6242534a": {
+   "title": "BNB price: Binance publishes December reserve proof - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2VFMmR0UWZoanJEVFdrTXdVLXNNaUViOERWSF81SGc5bHNLaW9YMFA4TEdvenhPcUh4eEE0Wmo3TGZRMVh5eVZRWm5jY3NCTF9vV2VBZFJrdXRvVVUydE85ZUcxek1GdWRROHVhSHU1dElaWW5LUFZ2ZDFVZU1aeFZTcy04NDB4Q3lOTTZCbU13YWZUTGdSSWNSSHloTkh3WGhHSDdnT2ljWHA0bGYxT0FB?oc=5",
+   "summary": "BNB price: Binance publishes December reserve proof AD HOC NEWS",
+   "published": 1796665127,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "7d8f12ac6242534a",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26110d26314d1eb8": {
+   "title": "Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxRkhxd1NtaW1ibEIxcGNNV042T2FFXzliSW9STktMYUpZNU1ieGlrRUFScnlMWFpQOHdPTHlJaHdGQ0ZmbmJMb2lnQzRSaklCWXJRUnRrTVVXVlJPUlhkX251bi1zM2U2U3JOajh3cWxUVlk5TXJWSHZaaw?oc=5",
+   "summary": "Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms Crypto Briefing",
+   "published": 1796665544,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796666251,
+   "id": "26110d26314d1eb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ecb988e404c5062": {
+   "title": "Fox Business correspondent mocks Trump when Nvidia nose-dives at opening stock bell - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVdxRTZ4MjRZbm9YX3lzSXotMWZiYldBbmJ6R1hKd1I3TktDVlZxMWNzNEdMQWV6a0p1c3ljb2dVT3hLWk5ySFdYd3E4WVFZNGdfZnRvd01pemZEUXBfWHBLejc1NERZRnNRLWwtM2dyRmwyODYzMjZqa2hxTjlkb254UjVNVnU3VG1vU0Q0aktXWnZzNzdCcG5aYlF2VmdBekJXQzMtcTNHakM1b1EyUTBEQ0ZPdnRUYk4yRg?oc=5",
+   "summary": "Fox Business correspondent mocks Trump when Nvidia nose-dives at opening stock bell The Independent",
+   "published": 1796665080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796666251,
+   "id": "5ecb988e404c5062",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a636942711df07c9": {
+   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
+   "summary": "Bond investors brace for Fed hike, but some wonder if it's warranted Reuters",
+   "published": 1796662281,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796666251,
+   "id": "a636942711df07c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }

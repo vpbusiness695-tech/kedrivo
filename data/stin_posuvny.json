@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796665861,
+   "checked": 1796666251,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.53,
-   "last_price": 34.9,
+   "unrealized": -1.37,
+   "last_price": 34.94,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 24.41,
    "notional": 1467.42,
    "entry_ts": 1796661071,
-   "checked": 1796665861,
+   "checked": 1796666251,
    "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.64,
-   "last_price": 451.5,
+   "unrealized": -4.32,
+   "last_price": 450.79,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -4874,14 +4874,14 @@
   ],
   [
    1796662895,
-   2455.8
+   2459.28
   ]
  ],
  "next_id": 70,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796665861,
-  2455.8
+  1796666251,
+  2459.28
  ]
 }

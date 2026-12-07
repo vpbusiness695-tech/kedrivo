@@ -16,15 +16,15 @@
    "risk_usd": 24.41,
    "notional": 1467.42,
    "entry_ts": 1796661071,
-   "checked": 1796665861,
+   "checked": 1796666251,
    "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.64,
-   "last_price": 451.5,
+   "unrealized": -4.32,
+   "last_price": 450.79,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2937,14 +2937,14 @@
   ],
   [
    1796662895,
-   2409.8
+   2412.12
   ]
  ],
  "next_id": 41,
  "streak_reset": 1796662140,
  "pause_until": 1796748540,
  "equity_last": [
-  1796665861,
-  2409.8
+  1796666251,
+  2412.12
  ]
 }
