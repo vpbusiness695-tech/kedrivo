@@ -131,12 +131,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1796625073,
-   "until": 1796632273,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796635878,
+   "until": 1796643078,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",

@@ -39,23 +39,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "37d2bf4af480ef05": {
-   "title": "Pi Network Price Prediction: Can Pi Ventures News Lift PI Above $0.05? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGVGaE96SHU2SEI3cUhOS0JFVFM5SEprTC1rRkctMHZ5UUJUcWRmM3hiSExmRWlsTGNyVnZBdENYdFVrYUxFTWVEbDZZUVZqSHhJUS00dFl2cjQ3QlpkZXZfQll5ZTc3dmE1VG5UWktCczRVWEZWZWdTQ1N2OGNrU2xoMUhCd3BBVkc0d05n?oc=5",
-   "summary": "Pi Network Price Prediction: Can Pi Ventures News Lift PI Above $0.05? CoinGabbar",
-   "published": 1796462700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "37d2bf4af480ef05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "24ff0747ba4d8e5d": {
    "title": "After one year, Grayscale’s Chainlink ETF has L... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDVsQnJXVU1VMFludjl3Wl91cTdLalE5LXdkd3dNNDM3dVByNjJodUJSS2pGVnlZbGF4Ni0tSVJONGMxUWpYNDRVX2Rxb3A4UnJDbzVpOGRYQklfQmVnU183MnNlc3lxUGFUcW9hNjRYUXlIZlZUZ1hBbnJVWTktZGl6Yl9ObE0?oc=5",
@@ -74,44 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a22f1ea76636a5ad": {
-   "title": "Chainlink Trades 43% Below Price on Grayscale GLNK’s Launch Day - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yV2xoNFlYSUhvRnBKUkZGMHBxbmFLbnd1aDNVWXhOSDRuT3N6Y1o2UGc1VC1PRGVCQzQxeWlaZThxcURTaTlKYkRsdTRackhid3p4NThvTzR1dw?oc=5",
-   "summary": "Chainlink Trades 43% Below Price on Grayscale GLNK’s Launch Day www.tokenpost.com",
-   "published": 1796462562,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "a22f1ea76636a5ad",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "49ed3ff721e50794": {
-   "title": "Is Nvidia Stock a Buy Below $140? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRGpiRWRkVVlGeC1TbDhOVGtuSlUtTFZ4anZrNXJaUTNKXzVSRERwOG9DaFphenRkZXhUUS1HWHF6N1FBZDhfa3F2aGdUbXFGdlBYM3pPb0ZUN1ZSOHdCTFB3SEU5b1dWVHFwSWhEYXluMnoxcFJ4WHZzYkpjbUZzXzNQYw?oc=5",
-   "summary": "Is Nvidia Stock a Buy Below $140? The Motley Fool",
-   "published": 1796462762,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796463657,
-   "id": "49ed3ff721e50794",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "38e9e8c73f68a188": {
    "title": "Binance co-CEO Teng: Quantum computers not a threat to Bitcoin, Ethereum - Crypto Briefing",
@@ -146,27 +91,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a35373dfce24aa90": {
-   "title": "XRP News Today: Sharp Price Drop Meets a Major Ledger Security Update - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONEhDZW1ReFlwb1RJOTlidElkQ1FqMXNyb2RoR3QyV0txQWpwQXRQZ05qQ0lJQWtWWVVyLTBsQ3FDNmd5akxxS0d3OGFSaXc1bjdHclRSS25xTXlQbkFzNEduMnB1VHF1UzNLVUdNelFuTGtqTF9iQkdMekJ3S1EzUWFPTFFoY1JUOXc?oc=5",
-   "summary": "XRP News Today: Sharp Price Drop Meets a Major Ledger Security Update CoinGabbar",
-   "published": 1796463000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796464135,
-   "id": "a35373dfce24aa90",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -438,23 +362,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "258b2896c0289964": {
-   "title": "Inflation worries driving BoC and Fed interest rate hikes - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGxCSUNqbVoxYlJlTUk2YXZJZTNqRjR2V1Zrb2wzb29NQ0pTeUQyelFia054bjhteE9oNnFGVXF5aVZ0YmJDZzZzVlFPRmdrWEhiMFdHUWtXZ1l6bld4cEdWOHJWNWJ3blkzczBmYTB2RDRWZVZNaGNfQS1FdkthV3NSVVBScWJ0emh0V3B2bUdZNHFSd2lndmpJdG9uQdIBngFBVV95cUxPcGxCSUNqbVoxYlJlTUk2YXZJZTNqRjR2V1Zrb2wzb29NQ0pTeUQyelFia054bjhteE9oNnFGVXF5aVZ0YmJDZzZzVlFPRmdrWEhiMFdHUWtXZ1l6bld4cEdWOHJWNWJ3blkzczBmYTB2RDRWZVZNaGNfQS1FdkthV3NSVVBScWJ0emh0V3B2bUdZNHFSd2lndmpJdG9uQQ?oc=5",
-   "summary": "Inflation worries driving BoC and Fed interest rate hikes Forex Factory",
-   "published": 1796463028,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796465456,
-   "id": "258b2896c0289964",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9654fd2df2bfef7c": {
    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
@@ -10800,26 +10707,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "b9f6841acecd1dcf": {
-   "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise - Anchorage Daily News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
-   "summary": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise Anchorage Daily News",
-   "published": 1796462467,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796511634,
-   "id": "b9f6841acecd1dcf",
-   "score": 0.221,
-   "words": [
-    "down",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7f49dbf13fde5aab": {
    "title": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap - Crypto Briefing",
@@ -39070,7 +38957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9832bbd4075759ce": {
    "title": "Wallets linked to Forward Industries chairman K... - Pluang",
@@ -39300,7 +39187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a5dfd008eaf80257": {
    "title": "Exxon Mobil Tokenized Stock (Robinhood) Price (XOM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40282,7 +40169,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb09b73fca76f10b": {
    "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike - Bloomberg",
@@ -47469,6 +47356,179 @@
    "score": -0.874,
    "words": [
     "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a3c9d4269c24b9d": {
+   "title": "Binance Leads $3.65B Bitcoin Derivatives Unwind as Open Interest Hits Two-Year Low - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSUd4bWxUNnE4ckxjVDJzUldNOFpJcmRXOVJfLTZGWEpmRG5mWC1KQ3gtSTU0RmR3Z1IzcGx0QmI4czlUa3NjbHlrVzQwZTFDTF9BWEhTbTBDeXowcHdJbldqT1RfcnRqeGp1V2pyM21BYTVJTjFvRHl5eFk4X0xDX09HcFNNLUJIN0pMaENJWm5FeWZzYzYzdUVLWThlTGVYQmtCWmoyNmdHcW9QZUpRSzJqODZ3OTBBdm9IZE1VeEI2RUtrWkdia1pkSHJCLWt5WVhZMUEzNDRSRGdOOGRPYl9B?oc=5",
+   "summary": "Binance Leads $3.65B Bitcoin Derivatives Unwind as Open Interest Hits Two-Year Low CryptoQuant",
+   "published": 1796630400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796635878,
+   "id": "4a3c9d4269c24b9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a4a3b947483b97c": {
+   "title": "Bitcoin jumps nearly 8% in its best day in 10 months - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVc0V4YlpjbVhBR0ViMzdaSVlTOWVkR2UwRWQ2bFlnR2tjc0ZJeDdDdkNrY2NhdG0xTWs3cEk2cnJBMFVNamRPZWhFTWhLbEdLVHlRcjdsak1WdXBJTnJZUlpUd2ZlbzFL?oc=5",
+   "summary": "Bitcoin jumps nearly 8% in its best day in 10 months Crypto Briefing",
+   "published": 1796635329,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796635878,
+   "id": "6a4a3b947483b97c",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb83e7a6b69d7775": {
+   "title": "Ethereum Foundation Warns Crypto Curve BN254 Is Insecure - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwbHpoeGNCa1NlcGtBV0x0VG1aY2g4NlZwZXUzX3dxWmIwWEVjU201MWRWVDlsT29mcXJKbnZtVmlkdGQwcXF2UXRyRlVFYkc4UlRXM3JKc0VPNzJ6a0R4YVExSGRSOXNfd2k4MnB1TDkyVjg?oc=5",
+   "summary": "Ethereum Foundation Warns Crypto Curve BN254 Is Insecure www.trendingtopics.eu",
+   "published": 1796635623,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796635878,
+   "id": "eb83e7a6b69d7775",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77f7dc6a0d6df934": {
+   "title": "ADA climbs as immediate support holds and overbought conditions build - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXRYalFzVUhtNDM4MHdaekVoSjRZa1VJRmFMT21wWE45aThxMElMNERSUzE5TzctUUZHOGJIbVZ1V2F1MkpzUVV3NXQ3ZTY1ekFmblJfSkJ3Ylp6Qm9ELTVmLWl4R2dKc0FOLVRTb1VhLUY4MU5pNHg3Y2F0N0RVc09fNUIyTjVPemNCaHVZVy1Yc2NwVmcyQTZsVzdPTDdYaWc?oc=5",
+   "summary": "ADA climbs as immediate support holds and overbought conditions build Traders Union",
+   "published": 1796635367,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796635878,
+   "id": "77f7dc6a0d6df934",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6a47baea5e1a0cb": {
+   "title": "Lottura launches lottery across six blockchains - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkoxUTRRUkRvYTl6ZDV1alZWX2JRd243T2lnUE96aGlkODU4WURIRUVvRFRDX2Q2SzRLOHR0NVJ4UVB5WnlSNHg2NGlySUNSZFYyajRDdU41TzQ4N1JRcGhlbjljOXNJaU9BajFLT1N2Q3FRM0gyTlpuT0NoYTd6QkV3ckpTWWc?oc=5",
+   "summary": "Lottura launches lottery across six blockchains grafa.com",
+   "published": 1796614876,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796635878,
+   "id": "e6a47baea5e1a0cb",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c25e5857b7cdbb86": {
+   "title": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth - ChartMill",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX281N1Y3WGYzaXkxLTRESXRLSHNWeGkzbGk1VUsxLUZRazNHRzNTd0k0MjZFWXdHeVZvaF9iSnRLaUlLd21pM05HMjFIREE1T3RfdXE3YzR4OEJOclh6TkpQRlVyUkRIa0wtSnk1WE1mSC1oWU90MnJ3amFHeHA0bWt5WXc0a3ZMbWx5cVhiaElmeDdzMFdubGJ5RDVJZVJabEo1ZXl6SlRFVkhNVzdMNTJoQk9LQUlNTDlZRXRXZWVXendBMngzZ3pxNk9SaDhF?oc=5",
+   "summary": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth ChartMill",
+   "published": 1796634065,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796635878,
+   "id": "c25e5857b7cdbb86",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99728a2ac1d7050a": {
+   "title": "Housing Week Ahead: Top Markets of 2027, Home Sales, and Fed Rate Decision - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRlBUSWIyU25PZzBxc2VnZml6UmRoQ3FJeEg1bV9TUzB1dWhQWTJQN1Z5ZzhaQ0txM3VYdFhzeG5pbGdlMkJvOTQxVU5xWDd0UTFteDdvaklGUXNZek10ai1QWE9jbnBiOHlWM3U5RXRtdlNjaXkyYUdvUTJHRDF0aFhiUQ?oc=5",
+   "summary": "Housing Week Ahead: Top Markets of 2027, Home Sales, and Fed Rate Decision Realtor.com",
+   "published": 1796634840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796635878,
+   "id": "99728a2ac1d7050a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84fed98ca3b4f02f": {
+   "title": "Gold slips on strong dollar ahead of Fed rate decision - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0NUt1bEY0dEZ5eENmRTFjQy1HLWpzeFA5aVlWcTVLNnUtNTRTNGl4NVg5WnJtaUdvY2ZIcmt6NjFfSzB2LU1mUm1nbGU?oc=5",
+   "summary": "Gold slips on strong dollar ahead of Fed rate decision سانا",
+   "published": 1796635429,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796635878,
+   "id": "84fed98ca3b4f02f",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4256a9c564932219": {
+   "title": "Why Trump’s push for lower rates clashes with rising prices and $40 trillion debt - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlZCR21rSktJZ3ViLWI0MmdGYzBaMVg3Qm5hXzc5QjFKRmlNd0xheHJzZ1ZuYUVjb1VwSnhXUm1XQXQwVzBRd0tlemJhVU5oTlpoMHpUbmx1S1lVclZURXJYR2dRQnoxUTNnMmNOVWl3aF9ZQm5sS2E2Nm1xZmhna2txMkl2QUQ4d194UGJibHplWE9nbzNieEV5UzlMMURqa2ZRa0QwVXhDZnhKN2FRYWJ3?oc=5",
+   "summary": "Why Trump’s push for lower rates clashes with rising prices and $40 trillion debt The Independent",
+   "published": 1796635140,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796635878,
+   "id": "4256a9c564932219",
+   "score": -0.221,
+   "words": [
+    "lower"
    ],
    "coins": [],
    "macro": false,
