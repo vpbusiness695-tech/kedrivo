@@ -1,46 +1,5 @@
 {
  "articles": {
-  "f59775076bdf4a22": {
-   "title": "Bitcoin ETFs Wipe Out All Their Gains Since Launch - ETF.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEg5enpIbFVmZy1tZS1kRy1wOTRlV3M0Tlk1N3F5Y000SFFicTI0QXZqdDBZZ0ZaMzU3czQ2RzBUWGtwZ213eklUM0tJWUZyVl9qamp0OVRrWUpVTjdkV0RKbXJwc3FoQ0ZrQmZTS1N2OF9JVm84VzNqOGRPTHJUVkpZQ1VzdkJXV3c?oc=5",
-   "summary": "Bitcoin ETFs Wipe Out All Their Gains Since Launch ETF.com",
-   "published": 1796453500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796454093,
-   "id": "f59775076bdf4a22",
-   "score": 0.751,
-   "words": [
-    "gains",
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "bdaf977a5ca27870": {
-   "title": "Near Protocol investor Trades in 437 $NEAR for Ethereum Presale, Now PeptideSwap ICO's Top Buyer - Brave New Coin",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUQ3SFg0T012c21yY0l6ck5JTTYzcUZyc091eHBld3NCQzdTWDJIREpIMS1kU1RNVGlJaWxjbU9NNjlyOHIwNGotU2lseWdWSkRWS3NDVERMYU1BejNaTjQtSEctQkVoQ1VQM2prWmhKVzJ1U2lNMHVIU05PaFJSWGhtMVdWV0czWHpQTm9BVjBZTUdKeU85TndtTzd4TVVVRTBDbndtcmZ6enE5S1UtZ3ExUXllTW5UbW9EaVE3MkVPOUhjMGlkMkZIX0ZIdVZ5U3c?oc=5",
-   "summary": "Near Protocol investor Trades in 437 $NEAR for Ethereum Presale, Now PeptideSwap ICO's Top Buyer Brave New Coin",
-   "published": 1796454071,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796454661,
-   "id": "bdaf977a5ca27870",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0814f27190b7e43e": {
    "title": "XRP price at Dec 5, 2026 at 3am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYndmSE51UWc5T3VHdnhLVTRNSDNVVE11R19Ea1VMM2FpWm5XUk5RSFR6OFdSd3AwUm5ZckotOHphdlVOTDZNZFRaWF9kMnEyRWFlUlF2aDhfcnNSdV92TUNkbTYyX0RjTmJ6Y0IwSEN0ZE94c2ptWVlacmtlQWJycF9wcnUzalNIZ3NXU2g5M2hmeFM5bDN6cmJlc1JmZXRvUV9IeXpEc3NXSGla?oc=5",
@@ -98,26 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "667febaf0a8b4a80": {
-   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUERYaHRNa1hfVVdCQ0VKSUpaMFhTbUdpbklmWUlSd0t3NTJsSFB0YWlTMHJxNnY4N0JBSEt3SFdxQ1l6Z0dCTzYwLXdpcUpucW52Y2NKMmduSEVWazF0ckQ0dGg5aXpCWHAtLWNZQ0Q0S2wwN2l4U1dGZ1BtcnB5MnRZUlZOdjZDUkFjZ2tib2s0Vk14?oc=5",
-   "summary": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? Yahoo Finance",
-   "published": 1796453700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796454661,
-   "id": "667febaf0a8b4a80",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "c688f1c57f392a10": {
    "title": "Monero Drops 24% as Bitcoin, Ether and Zcash Slide",
    "link": "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide",
@@ -154,25 +93,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2839763943de68d4": {
-   "title": "Ripple News Today: Why Is XRP Crashing So Hard This Week? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlpvaHF2ckNGenJZT2RjYnNZSjVxY1J3MzhIZ1FDbFNQdnlZZnVUS3diMUYyMVBYdFhJVHRfcHUwNjhHRUNnZjBWc2ZQYTdJVkNJaUJoSWdnYjFwOWxIZTcxaVI2ZmdSSHFLN2I1NDVOUTNSdm9QN0RwUm5wWDc1QXBfenpVdkFHRlVzQ2xQLWVyNFlhNEg0U0p0Y9IBoAFBVV95cUxOV09lMXNHOV8zbC03UGFkRjAxSnhzbkVCdU1sLWVaMzZ1cng0MFA1bDhFNWlXNGV3bmxnME5CSXloZlZzSUxjY3NfRkZUMmZUN0VBM2xqUjZTYm1TR0dyRTVMWk1pRjhwZzBEZzJRTUhiZGMtMWFaZjlyV0t5aXlfS183YWxRVFNZWTZTa3Z3aTU0RWk0WHY4MjRUelZjdWQ0?oc=5",
-   "summary": "Ripple News Today: Why Is XRP Crashing So Hard This Week? Coinpedia",
-   "published": 1796453657,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796455257,
-   "id": "2839763943de68d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -242,25 +162,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c7c11848e5ed5fca": {
-   "title": "BNB Chain Post-Quantum Plan Proposes Lattice and Hash Signatures Days After Anthropic Lattice Paper - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjdRWl9EOXZObURVNUYyMmlObTM3bzhPWGFPUWJNM3NGVE9WYVYxanhyaktZOFpKM3BpdlFzOXZ0MmIxN3gwamhLNmVic0hlbkR5Y1dISEt1VDdlTXUyeFNUdVBUcmRITS15NzgtRXloSFhqQTBaWkRUTmlXSHNVS2ZBMEhnTVRGeUVPOHpQVjNvVGwtVnBOcW52eVdTaHNWVENYV1JBRExXOGlrcVN0X2RtSUp3NHo4UTBPc2NIWWgzRlpDYjRkYzNYZ2NTM09nRFZ0elZ5eFN3eUZYQkJRNlZBUUg?oc=5",
-   "summary": "BNB Chain Post-Quantum Plan Proposes Lattice and Hash Signatures Days After Anthropic Lattice Paper Tech Times",
-   "published": 1796454052,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796455873,
-   "id": "c7c11848e5ed5fca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c8c368dfe1db04c2": {
    "title": "Will Chainlink extend its slide as downward momentum continues? - Traders Union",
@@ -465,26 +366,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "772fa1200c489c39": {
-   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHBMNmoxdkdmZWlLYWU4eTdSaEFJVjNkR041YWNVOFZvdmZiekVfd2RQTm8tZnpLNDZBV1hHdkdsdEQwbDJDQU1FeHpXTFpxUW5EdTlZNWZqWDlLVVZsRnF0SGdGOS1DdEZLNFpXMnpMRmRjdEVrUnN3?oc=5",
-   "summary": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? Nasdaq",
-   "published": 1796453700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796457690,
-   "id": "772fa1200c489c39",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "a60b8410d0e99229": {
    "title": "Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzVZcVk2ZWRINWRLUTBBYjZEN3lNbmNpenNUZ1d3NEZkc25MVVJ2S1F1aVZ3WXUwaU80em5hSGtIWk1BUzhiV1pHZXNxd0l3dEJ6Mmt6MFVSS0NVTzdDRXBlQmoxSUFYWE81a2MxSjF1N0RLRVhLdU9JSTM0Uy0xOWJxNzHSAYoBQVVfeXFMT3RqY1JlRXM4UmdsOHpySjd0enZoQmZsSFVvaVlOSXFMS1Ayb0dTa0JMd3VaOEFWaFNiOUpsNHlzdTlLb2ZjRWJTNWZvVDRoMlRHTkN3aS1kdWNjSzhhOXVmRlhDMXlGRUNzX0wyNFBkZ2E3TXRLVFFtel9CY1J3dlJWSmY3TDQzR213?oc=5",
@@ -524,31 +405,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4051769513b71fb5": {
-   "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkNaYmtadzU5VmFiTWdjYl94U0RjdjBiNVVLY2JXTXVZQ3FncUNGdk5ROFYtUFFHeDVuNDRNSmF6RWZZeDNrOEYtU1pLaVV2Q1hjTWJQd1B6dFBDTnRqVDIyc0k1WlkwTnFxN0d6S1hxRlhNUTV5c2FScEQ3aVFfR3lubm9ETkRmaWtCZzlkcDJVSTZReW1md1VZQ25oNDVpaVZMTTBmWVVUZEpBMzZpenNPRFpscXPSAbwBQVVfeXFMUG4zWHhuelpwREg5clFQVDRKdFM0Z05hWUtWdDhYWG13ZUlnTDEzNVlDbjR0cEdlSlUxbFFLY0FUWk9CbmJicWc0a2tMUFhLdzNhbWpCZ0VUTWtEdkNQZFN1UnZIUmhyQjBmVUZocUpMbGRORnhBNU1QS1hkNjYtSDQtbVcxdUZSV1N2NlE3d1RVWWhUbTFkM2JZWkU1QThya2FoTW4zcmdobDhja2wyZVFISlI5LTlHLUpvWFE?oc=5",
-   "summary": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse Coinpedia",
-   "published": 1796453936,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796458254,
-   "id": "4051769513b71fb5",
-   "score": -1.0,
-   "words": [
-    "collapse",
-    "crash",
-    "plunges"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
   },
   "e0b3726251288a48": {
    "title": "Remittix Presale: Does Bitcoin Crash Help or Hurt the RTX Launch? - CoinGabbar",
@@ -2417,23 +2273,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "1a7746e3a8c3cf32": {
-   "title": "The US Senate is moving forward with nominations for the SEC and CFTC - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Z0VCdTBKQ202cVpSSDlldFo1S0ZyTk5DamFVOUlKb3F3eDdKUUJHWGFZa2ZJbmc5a2NTeVNfQUJjbjFYTTI1UFJrVG01RFJqU0JtWnBHb1JOU2t2VW0wR2xMRU1FUG92NHcyU3FrSQ?oc=5",
-   "summary": "The US Senate is moving forward with nominations for the SEC and CFTC Bit2Me News",
-   "published": 1796454000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796469061,
-   "id": "1a7746e3a8c3cf32",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bb32e1cdcb456064": {
    "title": "When a Crypto License Is Required – Activity-Based Legal Analysis - OfficeChai",
@@ -5011,26 +4850,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7b54bdac4d0fb1eb": {
-   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ2t1N21ZMGU3MGw3aWN6QUR5QnZITFZROEpSN1BFb05lWV9Ic1JqUWJ2Q1ZSdGZDdnpfbzF0dUptUFJGLU55ck5SR3BydjRRNXNtaGRZNU9MU1Y1dnltMDZtbG94MExiNUQtTUkwOHpXdWJtRmVSM2FNUnpzeXZfaF9PQ3VMbEVMNWxvYkRiMENGbEtFaEZqcGQ1S0RscmxIR0E2T0FobXhPc1lXd0VNeHhsMFdWS01pbW9DRm5oLXZqM3dSWm5PbVJZeXVnRTNOamFsakxqSklRQQ?oc=5",
-   "summary": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? The Globe and Mail",
-   "published": 1796453864,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796481658,
-   "id": "7b54bdac4d0fb1eb",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "211b79545f716c86": {
    "title": "Platinum surplus forecast meets Fed rate hike - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlpUcHNEWmdadGltWEpSYW9JRWhsTTJxT2dxSGgwWEw0Nk5lelFhc0s4STM4anVrOEJGX285SlBTbXBvMEZHU0VDNkJaNzRyRTZkYUF3VksyZ3lIam1vYXZEQUFDeDZOYmo0N0NMX3dFUWlOTlRpSEVOMFVTcUV0SmZGWQ?oc=5",
@@ -5415,27 +5234,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "db06c3d3aa252dcb": {
-   "title": "Analysis: XRP Could Fall to $0.50-$0.66 if It Fails to Establish Itself Above $1 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tLWI4bi1YNWtXZi1BdGZMaEFPUUZGQlZleVI4OEw2S1NnVXc4SVV2V0RQQlNsOTNaVGdqVkhBVDZ3UXhPcHF6djJVcThZN0IyMzJRTA?oc=5",
-   "summary": "Analysis: XRP Could Fall to $0.50-$0.66 if It Fails to Establish Itself Above $1 bloomingbit",
-   "published": 1796453604,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796483458,
-   "id": "db06c3d3aa252dcb",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d200d776b83f0b53": {
    "title": "Ripple expects its annualized product revenue t... - Pluang",
@@ -6501,31 +6299,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1643d9b8d013b1c1": {
-   "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdkxMM1U3aTJoeC1GZFFPaG9keF85Ymc2WTY4MlVVcG1Qd0JJa3lyVVFPak1kR1k1ZGlyWGJpbS1GVDlQRFZuNVM0bGhpMXJrNFZRQTVOdV9USmctYXVPTUc1cmp4bXZaWEJYTklHZFAxT0NabTQxV2otcjEzWDBjeGI4VFFKbXM2VFVTX3BMYTRERHpfendTRHkwdVBzOFY2RVlCVUlWa0tackoyRGgycEhhVk1OQmdOdEZEYVVlUk9sOVhPclJZaEx1YUpLVEo1cUp3?oc=5",
-   "summary": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse TradingView",
-   "published": 1796453824,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796487663,
-   "id": "1643d9b8d013b1c1",
-   "score": -1.0,
-   "words": [
-    "collapse",
-    "crash",
-    "plunges"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
   },
   "2532e047bfb71e23": {
    "title": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash - Crypto Briefing",
@@ -13707,30 +13480,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "e30af2cf3c6fde85": {
-   "title": "Bitcoin, Ether, XRP and Solana Log $3.1 Billion in Liquidations - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xcDVqbC1nMVZtOVkyR0Rrb2lQSVlsUFBvZFlSR2dSSWN1WXlOM2ZVTlJ5WUdQVDVXQnRIaV8zWllaV0tZcU1PakxrRWpVbXN4d2JGYW1YSnVIUQ?oc=5",
-   "summary": "Bitcoin, Ether, XRP and Solana Log $3.1 Billion in Liquidations www.tokenpost.com",
-   "published": 1796453561,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796515850,
-   "id": "e30af2cf3c6fde85",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "ff7477ea2b069759": {
    "title": "XRP price at Dec 5, 2026 at 8pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWUpBVG5LVGZLLWx4WmRDM09NTnZTeFNOSzlsSXZzdWNrQ1ZZRExsYVV1TnhLcjhmUVpwdHFLdFlvWUFYSjVPWXdnRDktY0w1WWxpT1RZLTNaTFZDeEl2Y1Y3RFFYcE41bGViMDhYTGRMM2NLczVxVmxGZjdvMUNfbFJrNGZkbURWTXhzTlcxVEZ2OFRVa0lfSzRXMGpQOUZVekZQNjlHQ0NielVZ?oc=5",
@@ -17362,27 +17111,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "848bb86634aafdfd": {
-   "title": "Crypto crash: Bitcoin at its lowest since January 2024 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2hmeTR4ZG9oVnRqaU5JMkNsc1dvT256VHN6RkhOQndIaks2REh6SVRIQXk1OUh0anZaMzBZZFRGRThzckNZbFZrd05xb2czWV9wdmFRNGZEQWRzYzFrT2lQN0dVd01kV25uRjA4MHFWaUlDcjItTVlvV3lycFZVQXBKNnhVd2FLeUdqZU1Kc19EcTZD?oc=5",
-   "summary": "Crypto crash: Bitcoin at its lowest since January 2024 CryptoTicker.io",
-   "published": 1796453740,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796533849,
-   "id": "848bb86634aafdfd",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "cbed8ebc6c1fa21a": {
    "title": "Why Nearly Every Major Crypto Project Is Now Talking About Post-Quantum Security - The Crypto Times",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUpreXRtVnk5bDR4R0hMeDNEV2VhRWRDc2I5UlhtcUtRTF8tQUt4ekNiOVR0dDVjU3FIcGpHUHNUUWxPQXhVdC1hUWhCSkhTQU9uRHZkU0xqWHV3OUZCRDFVem1XQmk0aDBlM0owYlZoajVYX2U0Q1ZTeUpNNnQ4Y0RwMzdodkhVNTA3TzBJdy1MZXNtQ3dWcWMyV3hLdjBLdmgxR2s5UzB4RHRDQ015alVGUmg4dkNHdjZF?oc=5",
@@ -17920,25 +17648,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 59
-  },
-  "fd0e30160d5e3fa9": {
-   "title": "New Proposal for Dormant Bitcoin: Miner Rewards Could Change - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUU1tejZLUGVyM1k1Ni03dzlXNW44aTgyOWdlVGk3MjlqRlc4eEZ2TEtoTDg4QjFVcW83Q2FTOXVFMG9LVjNLNU9fdUtDRVRKUkZjVGxxVXRGYS1iWHRENjIwS0h2TTJHcVpuX1F0VGt5bFZ2QzBERUx5OVpVcGktVTlXLUFzbWpnZHFOTDQxeXdoMi1mR0x1aW41Wk8zejA?oc=5",
-   "summary": "New Proposal for Dormant Bitcoin: Miner Rewards Could Change Koin Bülteni",
-   "published": 1796453618,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796537457,
-   "id": "fd0e30160d5e3fa9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "62e0efa02ad80074": {
    "title": "Nvidia Stock Is Once Again Dependent on Washington as Legal Woes Mount - Israel Defense",
@@ -30969,7 +30678,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "8bce7cd48c67decd": {
    "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Globe and Mail",
@@ -43748,7 +43457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fdba22f40e29ebad": {
    "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
@@ -43924,7 +43633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f23eda1d88041272": {
    "title": "Fidelity files for NEAR staking fund - grafa.com",
@@ -45421,7 +45130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -45942,7 +45651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "73ffc9863e6b62e7": {
    "title": "BTCUSD: Bitcoin Rebounds 7% After Brutal Weekend Crash Sends Prices Below $41,000 - TradingView",
@@ -46116,6 +45825,310 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "5ab3d47496c9deb4": {
+   "title": "Microsoft Open-Sources Freehand, a One-Tool AI Agent",
+   "link": "https://thedefiant.io/frontier/ai/microsoft-open-sources-freehand-a-one-tool-ai-agent",
+   "summary": "In Microsoft’s tests, Freehand outscored Claude Code at a lower estimated API cost using Claude Opus 5.5. Claude Code scored higher with Sonnet 5.5.",
+   "published": 1796626648,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "5ab3d47496c9deb4",
+   "score": 0.0,
+   "words": [
+    "higher",
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27e8cdde58991377": {
+   "title": "UK Regulators Set Out 18-Point Tokenization Roadmap",
+   "link": "https://thedefiant.io/converge/regulation/uk-regulators-set-out-18-point-tokenization-roadmap",
+   "summary": "The FCA and Bank of England aim to move digital securities beyond a capped sandbox. The Bank is targeting 2028 for a service that would settle those trades in central bank money.",
+   "published": 1796626355,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "27e8cdde58991377",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96388508d81f084b": {
+   "title": "Bitcoin Long Term Holder Losses Rise 47%, Exchange Deposit Losses Fall 60%",
+   "link": "https://bitcoinist.com/bitcoin-long-term-holder-losses-exchange-deposits/",
+   "summary": "Bitcoin’s long-term holders recorded $2.12 billion in estimated losses, but separate exchange data offers a different picture of the selling pressure.",
+   "published": 1796625843,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "96388508d81f084b",
+   "score": -0.704,
+   "words": [
+    "fall",
+    "losses",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d779a6e15df14aa0": {
+   "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+   "summary": "",
+   "published": 1796510458,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796626890,
+   "id": "d779a6e15df14aa0"
+  },
+  "9645f896475cba85": {
+   "title": "Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1ZyYTY4M21DV0F3Zm13MENFcC1GZ2RMVUVDR0Q1QTNpdnQtc1AxX28yeWJOT3RyQU0tZHk4MkFjbDVXemI4VnJIVEYtd0NBclZlSVh5dG4zMWN5TkN3cTU2TlpjWG5ySUlFeFpJdmp2T0IzdTB4dmwwQ3J1Z09NWHU5a1U1b1FWTGQ5cTIyTUJtU0wwTXdDNEo0RkcxQQ?oc=5",
+   "summary": "Bitcoin rebounds 9% to $47,900 as quantum computing fears ease Anadolu Ajansı",
+   "published": 1796625786,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "9645f896475cba85",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "17f53c645fad7388": {
+   "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uWUNYUndEeS1lWE1Rd19CZnEtU2l6ZG5tMlZkZm1IZmRTRFdOVDFHalVZSktaTFNfQzV3NmxHaDZMY3BkcHphMUdtT0xHcHQxV0kyU3RQVUpSWk1UU3FJcWtQMk11ZzJDR0V6NzBqX1R6eUotNUE?oc=5",
+   "summary": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows BeInCrypto",
+   "published": 1796623200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "17f53c645fad7388",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb174a08644545d0": {
+   "title": "Bitcoin's AI Threat Is Not Imminent, Elon Musk Claims - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLUdaY2VsTXhxYnY3cWZvbkZzTEtpSk96YTdid01nSHRQenJYajdsaGdOVmFEa0RORlROb3Q0UnBpNzd2emZVdDIwQU9QajZ2a3J5czlmNlVHX3hwMm9KME9rMHF1U3FVYzdhMG9GbHI2ZW5ibkRZdlJiRzQtWDdEVDFWeDkxR2VGTE4yLVVrTmdINnRFVTlXNG5CLTVzckhWV293Qlh5RzU2elFwU19J?oc=5",
+   "summary": "Bitcoin's AI Threat Is Not Imminent, Elon Musk Claims TradingView",
+   "published": 1796621640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "cb174a08644545d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "839a5add13579c2e": {
+   "title": "U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTEd6SS0zWVRKODBEVmVmMzhFZGJIY2xQS1p5bzRZd3dOT0tkWFNjUXd4VHE3UnpTVjdId1VtM2lETDBRWWRlVGJqakxOMThLZzVRRUl3ZUdtc3A0ZlhadGI0ck83WWN6eHBwLXpFcWlPaS1OaUFHbno1dU81YjZvQ2JPSVhBZ0w2ZkJtemJBZ0xlVzV1OUZGalN1bGEtUzd2SkhqREsxdEgtSmdXZkFzLXJKdkFSVGc?oc=5",
+   "summary": "U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register CoinDesk",
+   "published": 1796620543,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "839a5add13579c2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5846dfac0a034495": {
+   "title": "Solana technical analysis: Upward momentum dominates despite neutral oscillators - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlFPeENFbXF5Z2d6cW1yWEtyMWdkMkdsSjVHTDJxcWV5WkgyT2xGYmpHN1lnOWs3RlBsVmJKNktya0pfS2JDUXlZandRMDlxSnk4NmZoaVV3RXpmZGNFazhmdC1ZXzV4ZGJCQmg0UlJYRU5wNThJVzRnZ1dTMVk1VHZ0ejh0dzYyMmk0YnVKVzc5YTRsLTFVdlFNRXlMZw?oc=5",
+   "summary": "Solana technical analysis: Upward momentum dominates despite neutral oscillators Traders Union",
+   "published": 1796625988,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "5846dfac0a034495",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e1cefe1d380574c": {
+   "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVJPdDBjNjZ2TWNxZjRLWjFQbkxkeE1GdXdVRW1jTUFXQXBuT0tybDZPMlI4dFRxTk1RT2M1UUFKNlJPUlk0N3ZBQks1SmwySlBzX2k0eHNQcUtDb0Uxbm1mNEZOcHhjZ3RBSXF1RkJYYmZMWFhqN2FhbEszRU8tWnVvNzRpUGMzYTZMNVBEVllyTVphN09iLXpGOVFTYms4c284eFFnNXd0S0FGLXNrVkRDM1hBSnRfSXlFcGpFSXc2RTJFcldVN2ZhaWJjS1c3V0dud2pR?oc=5",
+   "summary": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal TradingView",
+   "published": 1796616600,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "0e1cefe1d380574c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1299b277f2446521": {
+   "title": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV1VPU1Nib2JkY05UdXNMMjhMNnRTS0UzNk5QZkZBdllqR3A3MTRTUXQ4LW9tSXFHUndNOGNHQ0JjRlJoQ19laGszbG5DOWV5RUgzMVIxT2RabDdNcGpMNXI1cV9fV2lGd0Q0LThuQXRkSE9zemlhR0FpSm1sUWZfU0dRZUk4V2hod0hQWEVIbGkyM1R6U0ZGaHVCdDRuX0p2SUVleFJpR2s1QnJWbl9hSHBFTU1iNWRqUDFNd0h3ZzFZb2Q1bllYU2pyMkhqWGI5YkdKS2lqdWZHQk9ncXRyZnpfbU55SFRvS05DRmFGaEhacHJ4UVNLOEJuMy0?oc=5",
+   "summary": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI — Citrini Eyes A Y2K Hardware Play TradingView",
+   "published": 1796626020,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "1299b277f2446521",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60279c678c4fab7d": {
+   "title": "Bank of America Patent References XRP Ledger in Three Claims - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHNVTFNNMnQxR0x3b19EckktMjZKUWxCVmlKczVPUExneDA3b285LUU2SkozSWZXQ2xSb1JVR20yVDRTWW56Vnd2SG1GSzBNUU5RZE9tVnNjR05ES080SEhsTUpHTXFpWlRIZTZ3TFpVWnpBbVFyRFV1bVAwQ0trd3pKWWdRYkN4SjAzXzk0bzR3ckV1NUM2NU13?oc=5",
+   "summary": "Bank of America Patent References XRP Ledger in Three Claims KuCoin",
+   "published": 1796626713,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "60279c678c4fab7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de0c5274fa5630df": {
+   "title": "Droplinked launched Avalanche trade finance inf... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXFmdWtrMktYVmhiUWFuYU9mRURMVkFZUGRRREd0SHAzeTM1RWNjVTlMc2dubTNVUElIek9nX2JlREUzZ0RfemQ4M3VoNDVjSnhTbFRFaVphTmpETFo5QnJ0M3NmOHU5LTA2S2dNUExueUFjZ0lIUGd0Nl9ZWUNvQkxSbW9oTkJGYmlqRFgtVjV5Y215Xy12RmM5dGswUm1QbjIwVw?oc=5",
+   "summary": "Droplinked launched Avalanche trade finance inf... Pluang",
+   "published": 1796626566,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796626890,
+   "id": "de0c5274fa5630df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a007287f0cd306e": {
+   "title": "Robert Kiyosaki Says “I am 100% out of Crypto” Over AI Fears - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekt6YjFaZldlbXIwQ28zWHB3Yzl3eHJsdEhYVHpOYnRjRmtwd3hUcDRNemdPTjVCWkNFZnc4XzJrZGlUMnU1XzFjc1VpajhCQk9Vd215aV9SSUt1Y0YzVVNTMGpPOFdlR2puX1JPc2Rjc00tbDJER3U0ZlBoRmQ0MFZYak9pcWctMTZobERCVUpXZTDSAZMBQVVfeXFMUHpLemIxWmZXZW1yMENvM1hwd2M5d3hybHRIWFR6TmJ0Y0ZrcHd4VHA0TXpnT041QlpDRWZ3OF8ya2RpVDJ1NV8xY3NVaWo4QkJPVXdteWlfUklLdWNGM1VTUzBqTzhXZUdqbl9ST3NkY3NNLWwyREd1NGZQaEZkNDBWWGpPaXFnLTE2aGxEQlVKV2Uw?oc=5",
+   "summary": "Robert Kiyosaki Says “I am 100% out of Crypto” Over AI Fears Coinpedia",
+   "published": 1796624314,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796626890,
+   "id": "9a007287f0cd306e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "baa19385aae55d1d": {
+   "title": "NVDA: Nvidia Stock Extends Selloff After 8% Plunge on Delayed SEC Filing - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNREVJY1h1TGE1cHBjUS0tTUxDamVpWFJfUFREenU4R0xmSUg4RWJWUTNFVlZNYU5teTh1SWZpTThGNHdTQlctSjlrQng4NjhDc0hOdXZKSmlnUmZMN0kzUlZvbXRUZXl3UVE4VFVyTGhMMlV3R3lETmRORmphRGUzTVRfekdvbThwT1NfS1l6d3ZCZlRBeGtsYkxPWGJpTnBUTVFYSzhEalE5MXFPajNwbk5KZC0wcDd5OUdFTWV0WThHUHdNTTlmSkcwaEs?oc=5",
+   "summary": "NVDA: Nvidia Stock Extends Selloff After 8% Plunge on Delayed SEC Filing TradingView",
+   "published": 1796624520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796626890,
+   "id": "baa19385aae55d1d",
+   "score": -0.986,
+   "words": [
+    "plunge",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2fd2e8eef68ccddc": {
+   "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
+   "summary": "Wall Street’s New Trading Day Begins Monday Morning in Asia Bloomberg",
+   "published": 1796620260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796626890,
+   "id": "2fd2e8eef68ccddc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
