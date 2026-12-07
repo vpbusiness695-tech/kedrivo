@@ -129,13 +129,15 @@
    "direction": "long",
    "since": 1796652090,
    "until": 1796659290,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      36
     ]
-   ]
+   ],
+   "confirm_ts": 1796659200,
+   "confirm_price": 0.798
   },
   "SOL-long": {
    "coin": "SOL",
@@ -172,16 +174,20 @@
    "direction": "long",
    "since": 1796658061,
    "until": 1796665261,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796659200,
+   "confirm_price": 47616.3
   },
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
    "since": 1796655696,
    "until": 1796662896,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796659200,
+   "confirm_price": 0.1303
   },
   "LTC-long": {
    "coin": "LTC",

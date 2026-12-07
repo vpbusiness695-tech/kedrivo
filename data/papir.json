@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796658633,
+   "checked": 1796659285,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.26,
-   "last_price": 35.2,
+   "unrealized": 3.28,
+   "last_price": 35.1,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
    "fees": 0.507968,
    "slippage": 0.203187,
-   "funding": 0.0,
-   "funding_ts": 1796646679,
+   "funding": 0.076514,
+   "funding_ts": 1796659200,
    "trailing": false,
    "atr": 0.4526116247567306,
    "shadow_rules": {
@@ -72,15 +72,15 @@
    "risk_usd": 10.52,
    "notional": 593.7,
    "entry_ts": 1796655696,
-   "checked": 1796658633,
+   "checked": 1796659285,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.27,
-   "unrealized": 13.05,
-   "last_price": 0.7985,
+   "unrealized": 12.96,
+   "last_price": 0.7982,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
    "fees": 0.448909,
    "slippage": 0.179564,
-   "funding": 0.0,
-   "funding_ts": 1796655696,
+   "funding": -0.019415,
+   "funding_ts": 1796659200,
    "trailing": false,
    "atr": 0.008506262550280553,
    "shadow_rules": {
@@ -107,8 +107,8 @@
      "why": "BTC za 4 h -2.2 ATR – nelongovat altcoin"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 21.04,
@@ -2777,6 +2777,10 @@
   [
    1796655061,
    2101.39
+  ],
+  [
+   1796659285,
+   2098.32
   ]
  ],
  "next_id": 37,
