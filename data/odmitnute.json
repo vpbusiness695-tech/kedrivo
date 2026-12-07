@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 534.67,
    "entry_ts": 1796646679,
-   "checked": 1796650858,
+   "checked": 1796651457,
    "reason": "„🙆‍♂️ Solana (SOL): How High Could It Go in 2027? Can SOL Reach a New All-Time High? - Bina“; sentiment SOL +0,34 (16 zpráv za 24 h); trend: cena 61,86 $ nad 50h průměrem 61,48 $; RSI 14: 52",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "133",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.18,
-   "last_price": 61.03,
+   "unrealized": -6.53,
+   "last_price": 60.99,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -8302,14 +8302,14 @@
   ],
   [
    1796650858,
-   2078.94
+   2078.59
   ]
  ],
  "next_id": 123,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796650277,
-  2080.93
+  1796651457,
+  2078.59
  ]
 }
