@@ -1,50 +1,5 @@
 {
  "articles": {
-  "1c70d3cdc9e6bcae": {
-   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PRjljaEVaOGw5V0JGcXBfUFFSWXVySjBsbnIxeDdnbnRCQ3dLRGJhX3YtUDNvLWhZa3pJaU56ZzVyMTRlTWJockJFMjJwSXBBSjVUajA5MEFkbkU?oc=5",
-   "summary": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? Cryptonews.net",
-   "published": 1796446414,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796446883,
-   "id": "1c70d3cdc9e6bcae",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "1191e8a0bf1e194c": {
-   "title": "Litecoin Falls 10.18% In Selloff By Investing.com - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak9hNlZKNmtpYjBVSFpWZUdsZ01wLXF0T2QxSFhZNmhUSEk3OTFITHlvZGpNMnRJc2g0aENTREdLTDZDZ1hwdlBJaHo0blJGVVpTOFY3XzFPTXo5M0FrTnVieVp3Y2RyZDF5ejlGWnFCcjdSbnFQc2hUNFI4Unkya2llUUZkMjhqUWltdXlfcmJOQQ?oc=5",
-   "summary": "Litecoin Falls 10.18% In Selloff By Investing.com Investing.com Canada",
-   "published": 1796446350,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796446883,
-   "id": "1191e8a0bf1e194c",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "selloff"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "33df537922f2970d": {
    "title": "XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG9Hbkg2aWRPc2lJTlFURDROZFBod2toVzMwUWczV29ZdkhOV3JMYklRLUN2OXpJWVl0UzZKYjhQVFZmaTAxeFg3aE55bEI0SHgwVWxmcWI0MWtLZUY2d2k1a1MxdU1RaXZNSS1DbHdqZVpHd2ZsaklONVFRU1VCZk5VcnJVOVVQc0lVMmpXc3p2TEFhTll1TEk5ejFUN2NHclFXbDZlOGlac3hL?oc=5",
@@ -63,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 41
-  },
-  "2b3beb7e7c7bbd7a": {
-   "title": "BNB fell 5.63% to $483.77 in 24 hours, below ke... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWJsUkNMWHNuWTBqd3Q4eElXSjdySzBzSnJYZTEzZUpDbHVTOFRXUUdkXzFETWlFc3BFV0JObzNRLXQtVWlTc0FFUEVmb21keGg3YUtDWmN0NnpFZ3BFVFpFbW04cDV1RV83U1VOaW1zVnVuSFBBV3NYN1YxdUtrc0xhX0Y5Z0VSdllXSU9fMVRyLWdxRXVHcGt3LV94dG5L?oc=5",
-   "summary": "BNB fell 5.63% to $483.77 in 24 hours, below ke... Pluang",
-   "published": 1796446676,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796447449,
-   "id": "2b3beb7e7c7bbd7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8db10b35252524cb": {
    "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
@@ -120,26 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4039893e629efbf7": {
-   "title": "OCC National Trust: Kraken Parent Wins Conditional Charter Approval - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDh5V24zcVZlMzhXQl83WVpiSlNpVFpmUkZxZkxBNFliaWpWaW03blg0NGV2eEJMTktZVkNoMzhoMjg2SUFRSVdIU28zbFoyWjZtZS04Q3JWQmUzX0ZVWlRxUUFadnlsUWJMcGtQMVk4OGt4VUppNmxqbnIwSTl1XzJUY2ZCYkJwY1h2XzBFS0x4UGhmWW80?oc=5",
-   "summary": "OCC National Trust: Kraken Parent Wins Conditional Charter Approval CoinGabbar",
-   "published": 1796446800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796448054,
-   "id": "4039893e629efbf7",
-   "score": 0.905,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8e05b9608855659c": {
    "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
@@ -1751,25 +1667,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "b1e3bdfb45daea6d": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQc2ZfWGpwMlh4MWRIRkRxQWU1cm1EdnZiRWVSMnVMRGxUSFdieU0zdTduNmNEZUV1aERxZjJHMDJNRVlubGx2Z01DSllaN1RwQ1RHdHBZQkoyMG5KTG9LcV9HcENkczU3MmotNTBMWjd6ZVNsUnhyQ2Z3dWVwWVFJQTcyQ0hlQXdJQjItLVZRU3JmRVBrUmV0cGpqYjBfYkJqSVVNSlRyQ0JhclNITVZQMTV3aXpHRzlPbGRFVF9faWR1Vm1LclFKYnpKS2xhT3Y0OTJGMi1hWnpWa1l1OURqSlBvVzl3aTZDbjFGd2Q0S3hvVXJpTWl3NTh2eUtYLTBOUmk1TmVFNEpvVDl6R29iSy1pQ2gyaVV1RHNsbUVvSUF0ZDBtYUtSVDN2bHhPMUxlOGx3bGVfN3l2SGY3MmN6cHFrTzU1TXdiNy1lSm5RaWJYNE5MaHlPSW9oYk9mMlRZM2pKVDJRby1Xemp5amc?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796446780,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796459471,
-   "id": "b1e3bdfb45daea6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "ff068284fae6156d": {
    "title": "Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar",
@@ -8233,23 +8130,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fccdc296cac0412f": {
-   "title": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUW1KOWJjVmtCZ0lXUlh6SWdVeFp5T0RDNk9tNWZscmtDd3MzY3NCSWZSMmlnUEJsdTVkVE02SnZOWGl5bk85RUthWGg5aVZ4eVFoMjVTYTJKcXc5NlJzUFdHSVR2LXVVRGtsNG1YdnkzSFZ0Ykxqc1dPeXJiMHdza3M5OGxfM05MUkR0Y3BYNjhCc2dFXzMyYXpLcXo2MndHZ2FlX3VSVHV4R1h3Q3RNZGRpNUphZ2vSAbcBQVVfeXFMT1FtSjliY1ZrQmdJV1JYeklnVXhaeU9EQzZPbTVmbHJrQ3dzM2NzQklmUjJpZ1BCbHU1ZFRNNkp2TlhpeW5POUVLYVhoOWlWeHlRaDI1U2EySnF3OTZSc1BXR0lUdi11VURrbDRtWHZ5M0hWdGJManNXT3lyYjB3c2tzOThsXzNOTFJEdGNwWDY4QnNnRV8zMmF6S3F6NjJ3R2dhZV91UlR1eEdYd0N0TWRkaTVKYWdr?oc=5",
-   "summary": "USD/JPY Weekly Outlook: What will it take to break the dollar? FOREX.com",
-   "published": 1796446591,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796488858,
-   "id": "fccdc296cac0412f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "650551b265c1452d": {
    "title": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
@@ -18951,7 +18831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "078fc9f539c4640b": {
    "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance",
@@ -18989,7 +18869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1e2d54a97ba6f338": {
    "title": "Strategy’s Bitcoin Paper Loss Swells to $26.8 Billion; Shares Close at 34-Month Low - bloomingbit",
@@ -19832,7 +19712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "aa2a147f3f082bf6": {
    "title": "数据：BTC 突破 44000 美元 - CryptoRank",
@@ -21764,7 +21644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "56fcf18a258495f7": {
    "title": "Dogecoin price on Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -27802,7 +27682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "50ee079b9f31e637": {
    "title": "Aave USDC Borrow Rate Rises After 350 Million Exit - The Defiant",
@@ -42202,7 +42082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a0bfdd955ee22a44": {
    "title": "Binance moves $15B in Bitcoin to new SegWit addresses - Crypto Briefing",
@@ -44753,7 +44633,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9a767ed4a2d091c": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Australia",
@@ -45091,6 +44971,141 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "128350bc7c18433a": {
+   "title": "Espresso Completes First Normal Relay of Quantum-Resistant Bitcoin Transaction Without a Fork - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVGZRd2U0UF9DQmdLQkZhY3cwZTRUbUZPS3dRc3VZdVQxUi1FTXRlVGJUYWZ4bkNLNVN0QWtyVG9IU2M0dS1KRkl2QTZlVnVKNW1wZllvZ3haelJ1anVteWxFUXEzM3VIcEFXUmFWbjRDYnJjaGc?oc=5",
+   "summary": "Espresso Completes First Normal Relay of Quantum-Resistant Bitcoin Transaction Without a Fork BigGo Finance",
+   "published": 1796617500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619689,
+   "id": "128350bc7c18433a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "238a4a04d01a1ac1": {
+   "title": "Hut 8 Shifts 3,268 Bitcoin to FalconX in 24 Hours, On-Chain Data Shows - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jcVc0XzAyRG9rbTdfVjk1M3RXUzVya0w2VE9FZjVtWm5rUDVONVJjbWREczFsMHN2OEtjeGJwaUZLU2ZGMEFHNVVhM3Zkdmd1YzFEZ1VCeUJWNFFLTnVwNjJ1VzhlRG5ScnRXNUh2NDRveDhST3c?oc=5",
+   "summary": "Hut 8 Shifts 3,268 Bitcoin to FalconX in 24 Hours, On-Chain Data Shows BigGo Finance",
+   "published": 1796618100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796619689,
+   "id": "238a4a04d01a1ac1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10fa1eee15887f29": {
+   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalY1ZWl4eEgwdDNWV3U2UTk3TFVUaTcwU0FETW00SEthV21yREFxWTNBcmY3MnJIeWhrbTFCcFZNNk9aTUpGZkUwN3plUGxENG5fVHo4ZVhQSEFVcjlvS2IxY01BTW1Vb3FrckUyZTlHZjNmUVQ1eW5DbWZzdHRVNWl6Mmo3RG9WRkZMZUNtVHJIUQ?oc=5",
+   "summary": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security LCX Exchange",
+   "published": 1796614959,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796619689,
+   "id": "10fa1eee15887f29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6697c3540bd7c3be": {
+   "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmpscWNRTE1sRmhENm1qeXB5UHJWcFA3WXV1UzNockc3czZyakhXOUFwVm9IcTVfcXFORHRGSU5rbzN6czVQc1pQYVE2d243cjR3UHFQQnBEMV9mWnJzREFBOXh3QU9sc0tfNHVSMUNHQ1NSZUtpV2tGR2ozWWZMY1lXUDFVOVZlcm9uWl9QclB0c25FT0p4Nk5ESXI2ZklrQUVLNmIzV2pTVnZvUGw4Q9IBsAFBVV95cUxPbmpscWNRTE1sRmhENm1qeXB5UHJWcFA3WXV1UzNockc3czZyakhXOUFwVm9IcTVfcXFORHRGSU5rbzN6czVQc1pQYVE2d243cjR3UHFQQnBEMV9mWnJzREFBOXh3QU9sc0tfNHVSMUNHQ1NSZUtpV2tGR2ozWWZMY1lXUDFVOVZlcm9uWl9QclB0c25FT0p4Nk5ESXI2ZklrQUVLNmIzV2pTVnZvUGw4Qw?oc=5",
+   "summary": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal Coinpedia",
+   "published": 1796616973,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796619689,
+   "id": "6697c3540bd7c3be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdba22f40e29ebad": {
+   "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXZwd0VYSGwzQUNWOUNBLWZhTURVN2h1RmdQb241WExlMm12X3RKQTNsbjJsbmJicl9KNzZEZkVEOGpyZlpVY0NnVi0tRjRrODd0bF90X0YtOS1zb21TRGxjcnIwOTZ5V2ZnRUJxNkNXQ3RZUjZhQ2hRMVd3bVJiRWcyb0owbXlLQkt3cmhfTldHVkt4VUZRalIzY0VmUWhpUlE?oc=5",
+   "summary": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds Bitcoin News",
+   "published": 1796603400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796619689,
+   "id": "fdba22f40e29ebad",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "22b9ade48ee116aa": {
+   "title": "Preserving Working Capital as Interest Rates Rise - Insurance Journal",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS05Dc2VuTnMwZURZMmRqaWxfb0ZaUGVQejhXQkt2NjFIRURwQzJGVVZFdmtIN2NIem9wdmI2Rjc4cGlxZW9zemxlUl93Q2hjMGpGT0NGT1FBZE1EQWRsTUlHQk9teFFvS3M4OFFlUHloTTBmR3padnlXVjl3OTN0Sk91Yw?oc=5",
+   "summary": "Preserving Working Capital as Interest Rates Rise Insurance Journal",
+   "published": 1796613075,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796619689,
+   "id": "22b9ade48ee116aa",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b653f2c2706e3b2": {
+   "title": "Trump demands a ‘giant’ rate cut. Investors expect the Fed to go the other way. - Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qLWQtRE5lWFI0Um4xT2lvQk11NHFHbmlEN3JaeFhKUjgzTThqOGY2aHM4UW9GTUZNOHE4SEEtQzFBNDdYTkFHVVJRODlTVHVXSGc?oc=5",
+   "summary": "Trump demands a ‘giant’ rate cut. Investors expect the Fed to go the other way. Digg",
+   "published": 1796616542,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796619689,
+   "id": "0b653f2c2706e3b2",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
