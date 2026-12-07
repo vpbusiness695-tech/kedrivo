@@ -1,27 +1,5 @@
 {
  "articles": {
-  "c452853b2e2e80e9": {
-   "title": "Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff",
-   "link": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
-   "summary": "The BVIV index hit 146.56, above its FTX-era high of 111.89, before retreating to about 105 late Friday.",
-   "published": 1796441626,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796442058,
-   "id": "c452853b2e2e80e9",
-   "score": -0.422,
-   "words": [
-    "record",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7e1c42668aa71755": {
    "title": "Bitcoin Falls Below $42,000 Before Rebounding to $45,000",
    "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000",
@@ -42,26 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "56ae83a7223b97da": {
-   "title": "Gold gains as traders mull Fed rate path after weak jobs data - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnk2NlJwMG5DYzhHb0JhQk9EY2NqRXgyZENCMDluOFZ0UlBPTnlkVGYzODBzLXVQekpSQWxHRE1fMlZhVVpabWxBc1QwYzFnRWlJVkRqYUdhQmI1TEZKRjViVnJ4a1psREpQcEJuSHM1bE1sQmZRdldoMEJKeWg1WDhHM0lfVjBsaG1DenRrMjlrcVUwZkxFY25jS2xDQXNjR3p4cTFTNXc?oc=5",
-   "summary": "Gold gains as traders mull Fed rate path after weak jobs data The Business Times",
-   "published": 1796441820,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796443286,
-   "id": "56ae83a7223b97da",
-   "score": 0.149,
-   "words": [
-    "gains",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "35aa4b2eae240406": {
    "title": "Bitcoin Cash Tumbles 17% as AI-Quantum Fears Trigger Crypto-Wide Selloff - finance.biggo.com",
@@ -14394,25 +14352,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1402eef8e4c3dd6a": {
-   "title": "Fed rate decision December 9: bitcoin ahead of CPI - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWFYNHVXXzlUYVM1Sm9kUF9ObENsU1VHeHRfZ2sxdW9IYnJvdWNYNWZvblZxX0lJVE9Dckk1czZWbnJMaDBxQ3hLbTJVSEdaSkxCQXhfNG9PVldGUFhsc2xKT0lQY1kwNzZVcE9yd3JKVEhhRVFLVGNNdUtXdFhleUlR?oc=5",
-   "summary": "Fed rate decision December 9: bitcoin ahead of CPI CryptoTicker.io",
-   "published": 1796441959,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796510456,
-   "id": "1402eef8e4c3dd6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e044187e526a01ab": {
    "title": "AI Investment Raises Inflation Questions Ahead of Fed Rate Decision - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDcU95M1ZUZjdlTDJ0Y3VMQ202UGFzTnBBakJoMXpPQmx4RFJLQnlqUWlwbjdacTZ6QjJ6ZkJFWk5FZ0U3VEF2dXJRWEEyRm1Tc3BQT2NDN3duVUU?oc=5",
@@ -17259,25 +17198,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3fb4db520507233a": {
-   "title": "Crypto Market Gripped by Extreme Fear - CoinIdol",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdHZLN25EVmxoRXJ0TzlyVWZyeExocXhDQmVSZElMSEU2T2ZMbGtFVlJnTWtKTFpmZzNSdTJKMkp1WlpCZG03R2Zwb1ZXa0x6aHk1ekliNTh6M0HSAVtBVV95cUxQanR2SzduRFZsaEVydE85clVmcnhMaHF4Q0JlUmRJTEhFNk9mTGxrRVZSZ01rSkxaZmczUnUySjJKdVpaQmRtN0dmcG9WV2tMemh5NXpJYjU4ejNB?oc=5",
-   "summary": "Crypto Market Gripped by Extreme Fear CoinIdol",
-   "published": 1796441538,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796525223,
-   "id": "3fb4db520507233a",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "194e25fc978ed210": {
    "title": "10 Cryptocurrencies to Consider for Long-Term Holding in 2027 - Big News Network.com",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzlaM0R5emlzQWZrUTJoZjFhYVNkdzhrdVJHUU1yTVhKRXkwNkFmSmxNSnZNcnpqOGVkMzI2d3VDNzd2aXJvSkFCc0U5c1RwMjV4Vi1hd2VTT3ZhdEVUU2NpWnBPc05TR0gxMV9tSWdHcnZrWDJWdXVOS21jdkZVVUVNUG5PZnZ0MkFkUmRzcDFCX043d1BIc0dLa2RsWW1Hdi15V1Q0c0NyV1E?oc=5",
@@ -18477,7 +18397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7d751a6ca3790d77": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -18517,7 +18437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "40f7aa42921f7754": {
    "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 - Coinpedia",
@@ -18847,7 +18767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "11ea4e324b0814a0": {
    "title": "Trump Media Bitcoin Loan Near Liquidation - Briefs Finance",
@@ -18946,7 +18866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f7e92beba05165ed": {
    "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
@@ -18988,7 +18908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "8dc7bd55fbcfe18d": {
    "title": "Ripple moves its XRP Ledger quantum-security ta... - Pluang",
@@ -19180,7 +19100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cb788519e5a35a07": {
    "title": "NVIDIA Delays Quarterly Report for First Time in 20 Years - 조선일보",
@@ -40761,7 +40681,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d295baf7ce241f51": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
@@ -40932,7 +40852,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4c92a6b5360068bb": {
    "title": "Global investors await key Federal Reserve decision - Ticker News",
@@ -41007,7 +40927,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d9ca764177c4d08b": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
@@ -41164,7 +41084,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "94f98107ef4740d9": {
    "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - TIKR.com",
@@ -42141,7 +42061,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4fc272f0e81155ca": {
    "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
@@ -43411,7 +43331,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -43452,7 +43372,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "43ea444a7a7a3f52": {
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Moomoo",
@@ -44225,7 +44145,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9acae09dc370a6f5": {
    "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
@@ -44245,6 +44165,158 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1ed8eb32a47e88c2": {
+   "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYVJlamVGTWUwLTlzYnlJTXdfdE1nUFo5VzRKb2pMcHcxb2lqU3IzMFN2eFBqdzl6U2NqSHhrU25qSWtYQmxtamRmdmZ6TnQtOUpwOGdldEZaQUIycGlGb1VQVlZyN2tieGxDTjc1RjJtRUZmWUoyX3RwN0huTGlEc2FOTDduVk5Pd09IR0M2NXJZMUFqRWl6X0ttY0ctMTNHWmQ1YjZyNW11Q3FCVElzM29NRHRQQ3p4M2htdHloRER1UGhfWDdNWnlvemh3c0RERHBLbEtTS1doYkpIYl9IdlBmWXk1bzdFVjFxREtsYkEwWDh6OXc?oc=5",
+   "summary": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip TradingView",
+   "published": 1796610960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796614859,
+   "id": "1ed8eb32a47e88c2",
+   "score": 0.482,
+   "words": [
+    "rally",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26a00998231edc31": {
+   "title": "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWUtlXzdyUF9qRmNMbjVjc0Fjdl8tQVlRQVNwR0pyV3hHZVFqSncyMVFZLVF1bDNRSFVNUGZ2UE5WOTVPQ05aSkEzU3NxOC1BNWhhX2lsd3ZOY08tMnkwRV93Qy04SzNubWFTVUhGLVd5R2RrVzNhag?oc=5",
+   "summary": "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week BeInCrypto",
+   "published": 1796613300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796614859,
+   "id": "26a00998231edc31",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e72be0dcb4d68ed5": {
+   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bF9ZMzA2UXR1VjdXbnk3SlpSYXZhZnVuTVd1djJMbHVHVEFkcGRsNnh6Z0xiSDJTNW5SenVHczk4NlNvOGZTaEs4V2plYS1pS1lxXw?oc=5",
+   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
+   "published": 1796599173,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796614859,
+   "id": "e72be0dcb4d68ed5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "36747a6593237bdd": {
+   "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2hPeW96elctblBmNnpvR2tIV09ZSzJ4YjFzQzJZUUM1dExIN05Dcmd6eG9PdUJ1OF9Rb1lveDF4eXAtVzdBM3hwZElRMEZBSTNNQUhTWlo2NzZJTFRTVUlZMTNLM09FNmNNQ3Q5eEpadU9memlZYVhOU2FTN1JHS2RPWk8tZ3dJTy1oNWVuWnpQZU5GcF84YjZ0enQ2OTBiSW15cw?oc=5",
+   "summary": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury CoinMarketCap",
+   "published": 1796576872,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796614859,
+   "id": "36747a6593237bdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8de03eb422ca979b": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xVzZBNlBjUHJndUFsNW5qZmlVSkp4amZzMnpGM2F3cWF6ZDV3ZE1IaEFtcm5UZDBTT3lQdTJBSzVSNVUzSUc1MllKRDE0QnpjcmkzUnRGYVRCVlpwTDBfWjczUQ?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796598585,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796614859,
+   "id": "8de03eb422ca979b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f4966a4b48095137": {
+   "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zOTViTGlEMmV4cWVKLUFnbnVvU29KMWtzRzZwVUloSFU2SnVKcXBkNmVOWTViMTA4RDY0VXhlNGR0T1F3UUtMamhqQW5Qazg1TzcwMlRaSUk5WGs3c1ZuekxxQkticU4zaXpKMFVIbnIyVGhzWTIwcFVwX3NSbk0?oc=5",
+   "summary": "US government wants oversight of AI cryptography work, Altman says Crypto Briefing",
+   "published": 1796612357,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796614859,
+   "id": "f4966a4b48095137",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a844133f84b1dc40": {
+   "title": "Asia stocks subdued as AI concerns, Fed rate outlook weigh - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUlPNGxzUElGZ01yM0RmNzhwajk5Ri0tS0FFbE9KeVdTS3RqNzZVU0E2djZlQWlrd054M24zaTFOalFMWG9FNDRZY1c4MVpqM3l6X1BhVmxkSlZIMHc4TGhpRUtEdmNpbkwzbEpMMGdfQ0ktazJPeHRUV180d2JEcl9pV092OHQyS2dtcERiRkJYSXN0Q3IxSmVoRGRhU1NuUXAzTXBYNWNVVU9IbmtaTGhhNUY?oc=5",
+   "summary": "Asia stocks subdued as AI concerns, Fed rate outlook weigh Investing.com",
+   "published": 1796613974,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614859,
+   "id": "a844133f84b1dc40",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "991878ec953da55b": {
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus By Investing.com - Investing.com South Africa",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzVVWlNXUk0wZjVodWhza0Q1ZWc4SGlXMWp2dm82V2M5U19qNWR5Yml3WkVDX0VCWHFXMXdYaHM2UXBEb19WZG5aY1B1QVlvcFdfN09vUTZpS2RFc1JDSUQyMDZtbndoRnMxQWdvY05rLVhvNmFZUmR2Y25CZlNBc0xxRzFxM3NyOGs2VFJ0ZVRldEVGVXFFQmVuckRoTGs5MTNZN251bDY2MjU3TjVzMEZLaDc1Y1dXVEEtZ0l2RDY?oc=5",
+   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus By Investing.com Investing.com South Africa",
+   "published": 1796602537,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614859,
+   "id": "991878ec953da55b",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
   }
  }
 }
