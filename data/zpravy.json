@@ -1,26 +1,5 @@
 {
  "articles": {
-  "8daa141e43b8dbf7": {
-   "title": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5",
-   "summary": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness 조선일보",
-   "published": 1796510325,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796511051,
-   "id": "8daa141e43b8dbf7",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38b0eb7ccb864206": {
    "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
    "link": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
@@ -116,25 +95,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "968f40091131e94e": {
-   "title": "AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4OTE0MXAweU9wOU1UR0JFcXg1c3JZVnJKRXVrNWE4cTMzazVMTWhDelI0UHZuVUFBLUYzM2pTWlNha0tQcHM4dEVfSVloWEdIdHd4RHhXYWdpVU1LbUpkWTljMjNpWWdiWDcyZlVjSVAwaE5Uamc?oc=5",
-   "summary": "AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments BigGo Finance",
-   "published": 1796510100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796512260,
-   "id": "968f40091131e94e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c1c507cb85eb7b27": {
    "title": "Dogecoin price falls to February 2021 levels - CryptoTicker.io",
@@ -14297,27 +14257,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "97f084375fb0a1ba": {
-   "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XSk5mMUNvR0hwSWRXNWhobGk1SFN2bV9maHlKQW1Lck1qMk9XUENwcEFNMkpxa1ZiNjd2b3JPN3JTSlV1V3RrSXdCX05LZlpGczBSNHFxRE9Wdw?oc=5",
-   "summary": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding Cryptonews.net",
-   "published": 1796510015,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796575859,
-   "id": "97f084375fb0a1ba",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "61e3041c88d83702": {
    "title": "An Altcoin Rose 113% as Bitcoin Fell: This Week’s Winners and Losers - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT090c3hYOEpNbmxNOHQ5OFFPZzFLd3k0cEcyOXpTMkVEYUNHTDFjOVZPR1dkSjFlT0NjYzZkYVd3QS1PV2VlcXNpWHhURlplOTZYOWktZ2RVdWFuY3BSXzV4NVhZUFZMaUdsSUhiWHJmNDI2eEc2TjdwU1VXY0J5dDJ1aGFsZkJfeWJKWnBiczhJVnN4YjdhYUdjR21XYW4tUkNYZnJYQQ?oc=5",
@@ -22443,7 +22382,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d3265b4498d0bb0c": {
    "title": "Trump calls for 'giant' rate cut ahead of Fed meeting - Yahoo Finance",
@@ -27407,7 +27346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d2321ae4445c8815": {
    "title": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds - BitKE",
@@ -55862,6 +55801,44 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "05c6dadd2a682a4c": {
+   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+   "published": 1796682663,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796683185,
+   "id": "05c6dadd2a682a4c",
+   "score": -0.762,
+   "words": [
+    "fraud"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32f67a27e78a08c7": {
+   "title": "Cosmos Labs Urges Chains to Restrict Contract Uploads",
+   "link": "https://thedefiant.io/news/security/cosmos-labs-urges-chains-to-restrict-contract-uploads",
+   "summary": "A Cosmos Hub draft would restore an allowlist for new CosmWasm code while keeping existing contracts running.",
+   "published": 1796682846,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796683185,
+   "id": "32f67a27e78a08c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
