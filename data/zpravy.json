@@ -1,22 +1,5 @@
 {
  "articles": {
-  "23bef8589fea3c3d": {
-   "title": "TSMC Says Arizona Investment Remains $265 Billion",
-   "link": "https://thedefiant.io/frontier/technology/tsmc-says-arizona-investment-remains-265-billion",
-   "summary": "The chipmaker broke ground on its fifth Phoenix factory and said the $100 billion cited at the ceremony was already part of its July plan.",
-   "published": 1796456410,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796456460,
-   "id": "23bef8589fea3c3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2da6125713cf92e0": {
    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -54,30 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "239538e6b1f89644": {
-   "title": "Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly from leveraged longs. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFhWZ0t1bDA2WkZBZ0doano2VEcwNkpWYUR5d1pfNnRHTWRtU3E3cXlGdzg5MmRkX2dfMUtDYXU1X1BQOExrT0NfSWRJZ2xYY2R1bTBRWW1vT3kxLWU2MkF3cDJDV0hDTG1tU1RKcHFCTDJUZFJyUUZLM0JYVmhCNUNRVFNDVTlEYTk4?oc=5",
-   "summary": "Bitcoin, Ether, XRP and Solana saw nearly $3.1 billion in liquidations in 24 hours, mostly from leveraged longs. Pluang",
-   "published": 1796456437,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "239538e6b1f89644",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "046c986d9b4d057c": {
    "title": "Solana fell 15.06% to $57.54 as Standard Charte... - Pluang",
@@ -13588,25 +13547,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1dcb5e314cbc4276": {
-   "title": "XRP Ledger testing compares post-quantum signat... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUdxZE5hVDVLUG8zVUxMc2s4REdzcTRTR1d0aWhUZmpuYkZMLWRPT21vWmdNQTFkQjBfczlkVW1GUWo4MGJ1eHRZRFFwak54TjNwZFhlT2t5dHg4VVlsTkMybWRFUGhHcm5KZktTTGNXSDFpUDdFWlhTQ05hUXRFY2RpbWFvczFnb2J6ZWhjalJzRG1lZHhudERJaXdjNENBVjJn?oc=5",
-   "summary": "XRP Ledger testing compares post-quantum signat... Pluang",
-   "published": 1796456437,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796520675,
-   "id": "1dcb5e314cbc4276",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ec2136793b0f26be": {
    "title": "Ripple (XRP) Rises 2.38% In One Hour To $0.7406 On Dec. 5 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEVjBodUIzRzJ4dnpPRlRpMzdybVJWcHcyRmlzWkZIclhqc3dHOVhyMmctLVZJMExhRmcxdWNBN3h3R3NMMjNUdVR0QkZqWDlmc2JmRi1fWnh0dw?oc=5",
@@ -18496,7 +18436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "6911d4a61c953b63": {
    "title": "South Korean Regulator Urges Low-Volume Crypto Exchanges to Keep 100% of User Assets in Cold Wallets - bloomingbit",
@@ -21606,7 +21546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d2bc7ad3bd8b37c1": {
    "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Times Leader",
@@ -24136,7 +24076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "607114431abbcc3d": {
    "title": "Ethereum’s validator exit queue has surpassed i... - Pluang",
@@ -43075,7 +43015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "806876e940017e4f": {
    "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - Yahoo Finance",
@@ -43330,7 +43270,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "96dc81f974cf6f79": {
    "title": "U.S. Spot-Bitcoin ETFs Post $1.799 Billion in Weekly Net Outflows, Second-Largest on Record - bloomingbit",
@@ -43449,7 +43389,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "bdb1710314bfe62e": {
    "title": "Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing - Benzinga",
@@ -43687,7 +43627,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "b020e550d495d0bc": {
    "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
@@ -45093,7 +45033,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "234706663be411ca": {
    "title": "Wall Street Faces Downward Pressure Ahead Of Fed Rate Decision, Says Kenanga - BusinessToday Malaysia",
@@ -46500,7 +46440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "908d47c6448dcbd9": {
    "title": "What Market Cycles Can Tell You About Crypto Prices - Technology Org",
@@ -46574,6 +46514,231 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "2734828ab762d497": {
+   "title": "After the Cryptography Crash, Bitcoin Jumps Nearly 10 Percent to $48,000 - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fempmUi1tOUpKWDMwUWp0NGJVMFBIZkotdHlGbUV1R0M2SGNDbW9sYV9VN0UwMTZJekQxbHNtVXBZNW5pd0lPTk4xQktwTmFzbGV5bFduZmpZLTJHQVh4RVA3Um1GV3F6andGT2JDZ0lYTG5s?oc=5",
+   "summary": "After the Cryptography Crash, Bitcoin Jumps Nearly 10 Percent to $48,000 www.trendingtopics.eu",
+   "published": 1796627100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "2734828ab762d497",
+   "score": -0.716,
+   "words": [
+    "crash",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "15f6f758429109fb": {
+   "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbE9QUXpIRGVSbkhxZXJOVkJVYlUwTGZOZDZTN3ppQm5CUFppaGJuZlhxeUJnODhhRkdPVDlyNHdmMzR4bk5QdzYxWVU1ekNmWGZPWjJMRGY2VEJ3bDRSMmlGNXJkMU4zYWc3T21qVEJKX25odUF4ZFNXMGJWNVRnUGVDbnY3U2RaSERLMVZGSzk0TWljdzMyOFVRbDVjaTdUOWRKb1ZER2pOX0plYXhrdml1OG14dmw5VVZhX1VlajBGbk9UM1RBQVVhRHBTRTlhRU1mVTNlME13SlpyRnN0T0F2LUFQRThIeVlIczJnVlRiLXlwYnhPUFl0MmVWYmpqZVE?oc=5",
+   "summary": "Bitcoin steadies above near-3-year low, but worries over AI risks persist The Lufkin Daily News",
+   "published": 1796628857,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "15f6f758429109fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1089efebab9ed93": {
+   "title": "‘Definitely Not FUD’: Austrian Cryptographers Work on Rescuing Bitcoin From AI Attacks - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GZ2xEelAwR2xWYzZmZUZaZGNVOFZ4M0NmV21HMFp5OEYtRzR6bXZIOUc4dmJPei1EM3huQzFLeGRmQWpZQkQwSWdFZWFPaDZIMWR0OWw2NnBUYXJGcVM2QVZSYTJ2N09EYS1MVGJ5c2swSlk?oc=5",
+   "summary": "‘Definitely Not FUD’: Austrian Cryptographers Work on Rescuing Bitcoin From AI Attacks www.trendingtopics.eu",
+   "published": 1796626800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "a1089efebab9ed93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9118719d377ecee0": {
+   "title": "Cathie Wood Says Bitcoin Has Bottomed Versus Gold as Price Tests On-Chain Cost Basis - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52cE9ILXdfb1lCT0NpS3ZKTzVtNXdaV1NybUtFbm1RcnBVVTF6Yzd0VGNmS1ZYZDYzd2cxUFlxVXktU3k0RjNGOTR4aXZ4YmhfYnFHeFVlTkJGRFhJNGpfU3VKeldqVF95QTBaUUt6OEZpV3U3Z0E?oc=5",
+   "summary": "Cathie Wood Says Bitcoin Has Bottomed Versus Gold as Price Tests On-Chain Cost Basis BigGo Finance",
+   "published": 1796628300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "9118719d377ecee0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7eee22e8502b2d83": {
+   "title": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdG0zTXV5WDdyMWRoSHZyYnIxMWFwaWRJcXgxSlp1enBGZWl2WkpJR1lyN3lGbHIzcUxuaThiSFd4Ymg5UEpMT3ZUdnQwdnM5M1E1eTMzMjJ2M1IxQmJhZU5sSkRtb0JVNkp0Z1ctZHYwMnRmR0VvWXhVZmdVSGlBX2VxRTN5NG5TY3RrTXR1X3BUb1FNbWx0MTFMcVNEc1dWTG95NHFRZ0dMcWhkRWhCeUZBOC0xX24xbXQ2dEhUX3g4cjFNMzBXZ1k2VHFEQUZzZDVLRXQ3WjlYNVZXdGtzSDlWZ0RSN0NzMmVEb29WRzNkS2hUWnhtYnRnRXBsWG5ZT3ZYMk5LX2RRVzYxRHJvS3RjaDhpRHhWQUsyN0VR?oc=5",
+   "summary": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform Benzinga",
+   "published": 1796628906,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "7eee22e8502b2d83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb0d96020de1df47": {
+   "title": "XRP Ledger Tests Quantum-safe Security Without Restarting Its Network - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44N1pqRUd3Vk5HRVNma19Fa0xnTFF3RkszeGVieXBqYzNvYzAwWFVOa1A5TXVKZUFBbldrWFdsTjktZUVFby03MkR1X0pVdl9taUlWcXRnbXBvVGRpRTRIc2dONlNZVm8?oc=5",
+   "summary": "XRP Ledger Tests Quantum-safe Security Without Restarting Its Network Moomoo",
+   "published": 1796619728,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "bb0d96020de1df47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65b8b6d94edad317": {
+   "title": "Avalanche (AVAX) Price Prediction: $5.78 tests support as AVAX trades below key moving averages - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGxvbDdnalJLNGxVSnY2WEtZTG5wS1Y4NmxsZHRoOGZNWG83Tm51MmFkeDBJUUwzRllvVFg0eVVLdHZ1dmJ5cU56MEVGREpUeEFtNFZ6THB2NzJlZF90bTNwODB3VDdSWFFTd1FpeTNOZTkyNnRNc1JtalRCd053aGFiLWRfSm51ME1QZ1l5blVlWlBCT3hN?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: $5.78 tests support as AVAX trades below key moving averages Blockchain News",
+   "published": 1796628180,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "65b8b6d94edad317",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ff04ab16ebb48ea": {
+   "title": "Litecoin (LTC) Price Prediction: $35.15 spot price tests $33.21 support as sellers lean on rebounds - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcE9Qbm1fbnFxTDY0TmVDNVU1RklqQjNNeExoVXJ6V21rYkljdUk1RnFac2NWX21FRUZBbUFjQXh4QThyWExKWVFrRjgtdlZvX2V0M2RtZDZmR2R3WTBXS0FDYjhoN2ZmNElzTUx4WkhkZ2FQeFg4R2lFS200LV92MGpfRVhaTDlCTjFNbGZULTBoaFB6Y2lEcnFMaTU?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $35.15 spot price tests $33.21 support as sellers lean on rebounds blockchain.news",
+   "published": 1796628480,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796629258,
+   "id": "9ff04ab16ebb48ea",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77ca6ff1651baf7b": {
+   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - KVUE",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcm5HTUNsOEktcGtoUEpwb015cFZFOEF4MFJEUTRwRlQ1eGVBX2JSMzFNZng3ZW9Kb0k2dTFLOERiSXVfTHFab2tPTXZTSngtYWk4NGJwT1JYSlpXNVl1dlRKR282OUJSVjZTcHpac0dpTjdodEZtRFdiRmVlVEhodGUxblNQUWNzQnpLZnQ3LXRsZkpuN0NKN3otY3pZXzg5Zm1Ga0JtYzNadmZTeHd5NDlCSjZ2Z3BOR1QyN1R5dzkyMnE3REpJSUxnTmhiMjNpX0V6bGt4Qkh2V1VUTTVtd1UxLWNFMkZfcVNXZklvRFJEZGhIUHQ1LVc2anhVSkk?oc=5",
+   "summary": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates KVUE",
+   "published": 1796623330,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796629258,
+   "id": "77ca6ff1651baf7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "19469e4c5e132be4": {
+   "title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYWVpaDVYNVNteEw4ZHNIRzRqa0xYMGk0d2Z1S2R0S0NzdzQ5aUJyWDZvLUFUV3o5ZGd5UUtxelVlR1ZuMW96ZER1OHVDNkpfUGZiQ3dVbXZTeEVsbVh0aDd3T0pfS0YxanEyT1NtQk9ZbVNIb0YyMW9vcGVsX0FiaWM0bFl6XzdFdkhwRV9WZmo0enRtbERBcEZCd3hsRWVYdkNDZV9wRHVwWXQ5dW9qQVJOSU5ISFFJUnF2aFcwR2JmNlhkd195UWF0ZlZxQ1piX2xNQk5Db1NLeXNj?oc=5",
+   "summary": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus www.tmgm.com",
+   "published": 1796626108,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796629258,
+   "id": "19469e4c5e132be4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf89fda8550787d9": {
+   "title": "ES: S&P 500 Futures Waver After AI Rout. Wall Street Braces for Fed Rate Decision - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORXNSQ2h6STc3U1ltSE9iSjluVkFmYjhPM2RhV0k4UGVZeUxna1BybDI1V1BOdUwweEYtbmFXRUdMTjlGbXVTTV8yRkRtdW14SEEwb05wQVpRWDRLRmpDOWNMQmhBbjZ3amdHc0xvNHQ4OUZhemN6ZnpWNFh5b3ZQdk5tUTJLUU4zTFdWQzNhOHU4VVpPZmZpUTRFSUNsYURXY0FFT0F5ZlNucVJtRnAzaEVfYjZoY3cybk54R2YyZVZIU0tXLTFYUzFOQXFzeXdldEVXR2g5VXM?oc=5",
+   "summary": "ES: S&P 500 Futures Waver After AI Rout. Wall Street Braces for Fed Rate Decision TradingView",
+   "published": 1796624220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796629258,
+   "id": "cf89fda8550787d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b1096438b40896a": {
+   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Oskaloosa Herald",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaV9ZUmozSkRQaHh3dF9uaHpST2x4eklCX0NBOGFJeUVla3ZSbDJfTTFRUGF4eW5TUFY4SzAwU2hwbWlhMUtPYnFtTEx3Q3Y1blkzdGZXMy1FV0RFeGJINk5pdzQ4Y3k0bGFZb0gzOEZfLTI2X29DVW40cGhZR3VaMjdZRy1lSl9US0tSOXFDaTZOY3Y5ZVRZbTlVYlZFanNmMUpOZ2U2dTJCNzhTTUJxWld0MUdwcE0yQjJGS3cwRDVUdV9VT1dKcHpHYmI0MFk2dWVySkZmN3BfWDJUTTBQNU4xMzdDWkJjS2h3ME9tQ2djQ0dlOHJnc1lacw?oc=5",
+   "summary": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates Oskaloosa Herald",
+   "published": 1796619668,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796629258,
+   "id": "3b1096438b40896a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
