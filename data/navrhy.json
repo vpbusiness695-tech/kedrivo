@@ -14246,24 +14246,24 @@
   "130": {
    "coin": "LTC",
    "direction": "long",
-   "quality": 79,
+   "quality": 78,
    "components": {
-    "shoda zpráv a trendu": 20.2,
+    "shoda zpráv a trendu": 19.1,
     "síla sentimentu": 35.0,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 7.8
+    "volatilita": 8.3
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 20",
-   "entry": 34.96,
-   "sl": 34.2810825628649,
-   "tp1": 35.97837615570265,
-   "tp2": 36.31783487427019,
-   "tp": 36.31783487427019,
-   "sl_dist": 0.6789174371350959,
-   "qty": 26.53542249572288,
-   "notional": 927.6783704504719,
+   "why": "síla sentimentu 35, shoda zpráv a trendu 19",
+   "entry": 34.74,
+   "sl": 34.0872297267419,
+   "tp1": 35.71915540988715,
+   "tp2": 36.0455405465162,
+   "tp": 36.0455405465162,
+   "sl_dist": 0.6527702732580991,
+   "qty": 27.5362270308685,
+   "notional": 956.6085270523718,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -14271,12 +14271,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment LTC +0,67 (9 zpráv za 24 h)",
-    "trend: cena 34,80 $ nad 50h průměrem 34,44 $ (+1,03 %)",
-    "RSI 14: 48",
-    "ATR 14 h: 0,4640 $ (1,33 %)",
-    "riziko trhu: 🟡 Střední (38/100)"
+    "trend: cena 34,74 $ nad 50h průměrem 34,44 $ (+0,86 %)",
+    "RSI 14: 46",
+    "ATR 14 h: 0,4352 $ (1,25 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„Ethereum Climbs 11.35% In Rally - Investing.com India“; sentiment LTC +0,67 (9 zpráv za 24 h); trend: cena 34,80 $ nad 50h průměrem 34,44 $; RSI 14: 48",
+   "reason_short": "„Ethereum Climbs 11.35% In Rally - Investing.com India“; sentiment LTC +0,67 (9 zpráv za 24 h); trend: cena 34,74 $ nad 50h průměrem 34,44 $; RSI 14: 46",
    "news": [
     {
      "title": "Ethereum Climbs 11.35% In Rally - Investing.com India",
@@ -14293,15 +14293,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 34,28 $ nebo se hodinová svíčka uzavře pod 50h průměrem 34,40 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 34,09 $ nebo se hodinová svíčka uzavře pod 50h průměrem 34,44 $.",
    "ts": 1796646679,
-   "valid_until": 1796655061,
+   "valid_until": 1796655693,
    "paper": true,
    "trend_ok": true,
-   "sma50": 34.402018,
-   "rsi": 52.49759844862994,
+   "sma50": 34.442797999999996,
+   "rsi": 46.13528653288849,
    "signal_type": "zpravy",
-   "atr": 0.4526116247567306,
+   "atr": 0.4351801821720661,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -14343,7 +14343,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 902.46
+    "notional_after": 956.61
    },
    "id": "130",
    "status": "novy",
@@ -14351,22 +14351,23 @@
    "messages": [
     1914
    ],
-   "checked_ts": 1796647861,
-   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>89</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 26\n\nVstup: <b>34,96 $</b>\nStop-loss: <b>34,28 $</b> (1,5 × ATR)\nCíl 1: <b>35,98 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>36,32 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,53542 LTC ≈ 927,68 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDA1dlBWZjB3NUJrS0gtM2c5bk1TaXJ0OUNxMVk5RVk0X0s2TXB4Zy02dVowRE55MUxrcVQ1RGJSNG54UElLVHN4V0VzeXNYSU84WlVtV0hHaFM0RXJ1ajZCWUlIUkticDNLTEp6a21ESzBUWDgxRFRtYmN6aHgyZnRrVUt3d1ppSUMzamxQaFM?oc=5\">Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK</a> (Google News: litecoin, +0,92, 5× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNc21VaDBXbEZLYUlGRWhpd3UxWDZpUTJQcnQ1MjZxSkNQbE1vSnZCYlliRG13QkFBX3hteUQ4cEl0bXFMT3ZTenpKbm54d0JydEZiWm82alVwR2N4bHplY3lmOXVWUzEzSVdhdE0tMXl1TWZzTU9JcmExNk5Hd2xXM1VJQ3hmT045ME9zVVVEQk5CSTdmZWVybDJwNA?oc=5\">Litecoin Climbs 10.05% In Bullish Trade By Investing.com - Investing.com Canada</a> (Google News: litecoin, +0,93)\n• sentiment LTC +0,65 (8 zpráv za 24 h)\n• trend: cena 34,96 $ nad 50h průměrem 34,40 $ (+1,62 %)\n• RSI 14: 52\n• ATR 14 h: 0,4526 $ (1,29 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 34,28 $ nebo se hodinová svíčka uzavře pod 50h průměrem 34,40 $.\n⏳ Platí do 15:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 6×, úspěšnost 67 %, průměr +0,49R\n🥈 Druhý nejlepší: ADA long se skóre 77\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796648493,
+   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>89</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 26\n\nVstup: <b>34,96 $</b>\nStop-loss: <b>34,28 $</b> (1,5 × ATR)\nCíl 1: <b>35,98 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>36,32 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,53542 LTC ≈ 927,68 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDA1dlBWZjB3NUJrS0gtM2c5bk1TaXJ0OUNxMVk5RVk0X0s2TXB4Zy02dVowRE55MUxrcVQ1RGJSNG54UElLVHN4V0VzeXNYSU84WlVtV0hHaFM0RXJ1ajZCWUlIUkticDNLTEp6a21ESzBUWDgxRFRtYmN6aHgyZnRrVUt3d1ppSUMzamxQaFM?oc=5\">Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK</a> (Google News: litecoin, +0,92, 5× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNc21VaDBXbEZLYUlGRWhpd3UxWDZpUTJQcnQ1MjZxSkNQbE1vSnZCYlliRG13QkFBX3hteUQ4cEl0bXFMT3ZTenpKbm54d0JydEZiWm82alVwR2N4bHplY3lmOXVWUzEzSVdhdE0tMXl1TWZzTU9JcmExNk5Hd2xXM1VJQ3hmT045ME9zVVVEQk5CSTdmZWVybDJwNA?oc=5\">Litecoin Climbs 10.05% In Bullish Trade By Investing.com - Investing.com Canada</a> (Google News: litecoin, +0,93)\n• sentiment LTC +0,65 (8 zpráv za 24 h)\n• trend: cena 34,96 $ nad 50h průměrem 34,40 $ (+1,62 %)\n• RSI 14: 52\n• ATR 14 h: 0,4526 $ (1,29 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 34,28 $ nebo se hodinová svíčka uzavře pod 50h průměrem 34,40 $.\n⏳ Platí do 15:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 6×, úspěšnost 67 %, průměr +0,49R\n🥈 Druhý nejlepší: ADA long se skóre 77\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796648493
   },
   "131": {
    "coin": "ADA",
    "direction": "long",
-   "quality": 66,
+   "quality": 67,
    "components": {
-    "shoda zpráv a trendu": 15.3,
+    "shoda zpráv a trendu": 16.5,
     "síla sentimentu": 24.9,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 9.8
+    "volatilita": 10.0
    },
-   "why": "síla sentimentu 25, shoda zpráv a trendu 15",
+   "why": "síla sentimentu 25, shoda zpráv a trendu 16",
    "entry": 0.130269,
    "sl": 0.12833083325168315,
    "tp1": 0.13317625012247528,
@@ -14382,12 +14383,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ADA +0,43 (13 zpráv za 24 h)",
-    "trend: cena 0,1297 $ nad 50h průměrem 0,1292 $ (+0,41 %)",
-    "RSI 14: 47",
-    "ATR 14 h: 0,0013 $ (1,03 %)",
-    "riziko trhu: 🟡 Střední (38/100)"
+    "trend: cena 0,1298 $ nad 50h průměrem 0,1292 $ (+0,47 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 0,0012 $ (0,96 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1297 $ nad 50h průměrem 0,1292 $; RSI 14: 47",
+   "reason_short": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1298 $ nad 50h průměrem 0,1292 $; RSI 14: 48",
    "news": [
     {
      "title": "Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter",
@@ -14406,7 +14407,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1283 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1291 $.",
    "ts": 1796646679,
-   "valid_until": 1796655061,
+   "valid_until": 1796655693,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12906418,
@@ -14454,7 +14455,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 574.55
+    "notional_after": 612.88
    },
    "id": "131",
    "status": "novy",
@@ -14462,22 +14463,22 @@
    "messages": [
     1917
    ],
-   "checked_ts": 1796647861,
+   "checked_ts": 1796648493,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 26, síla sentimentu 25\n\nVstup: <b>0,1306 $</b>\nStop-loss: <b>0,1287 $</b> (1,5 × ATR)\nCíl 1: <b>0,1335 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1345 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 9 105,85804 ADA ≈ 1 189,42 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNlQ1UC1IaVJqZjM5akZwUnFrQ1Y4c3MybWc3X0t3SXFLZVQ1UGRoQlViN1ZMUXk2RHJPd3loZ3N4U0VXOWRmb2FHRVU0eDlWMTNfd0FrWWRnSVNkLW5KaVdubmdGb0FYX0JvUWdzbjlEMU1wSEpEajUwZFp6dw?oc=5\">Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter</a> (Google News: cardano, +0,87)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUd2N0dtYTB2NzhfVE56OFBMeHRvMDlHanpZM1luUG9BQ0dCajFCeUozZ2dIUm9pZmwwdVdXNVBnSWFIeWRoMlN6VnRMQXhFV1A0Tks1elh0OTZWM3cwSUlMeFJmUlJBRGtaVmJYOFk2STc5WlZvclZIeEZWRkcwSWxRbXYyTTE0ZWdzTzRaN2JlaWZpTWRhTUJQTEhqbE5UQUJMdHlvSUtmVURvdnNYQmlUWTRISkgzckxCNUJuN0lXN2N3U01QemJ3aUFCU01YX1lCSA?oc=5\">Cardano Price Forecast: Stages relief rally after hitting six-year low - www.tmgm.com</a> (Google News: cardano, +0,78, 2× zdroje)\n• sentiment ADA +0,42 (14 zpráv za 24 h)\n• trend: cena 0,1306 $ nad 50h průměrem 0,1291 $ (+1,20 %)\n• RSI 14: 55\n• ATR 14 h: 0,0013 $ (0,99 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1287 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1291 $.\n⏳ Platí do 15:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 6×, úspěšnost 67 %, průměr +0,49R\n🥈 Druhý nejlepší: LTC long se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "132": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 62,
+   "quality": 65,
    "components": {
-    "shoda zpráv a trendu": 21.0,
+    "shoda zpráv a trendu": 22.7,
     "síla sentimentu": 16.9,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 8.5
+    "volatilita": 9.1
    },
-   "why": "shoda zpráv a trendu 21, síla sentimentu 17",
+   "why": "shoda zpráv a trendu 23, síla sentimentu 17",
    "entry": 0.787438,
    "sl": 0.7729715741931256,
    "tp1": 0.8091376387103115,
@@ -14493,12 +14494,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment XRP +0,29 (31 zpráv za 24 h)",
-    "trend: cena 0,7874 $ nad 50h průměrem 0,7795 $ (+1,02 %)",
+    "trend: cena 0,7881 $ nad 50h průměrem 0,7795 $ (+1,10 %)",
     "RSI 14: 49",
-    "ATR 14 h: 0,0096 $ (1,22 %)",
-    "riziko trhu: 🟡 Střední (38/100)"
+    "ATR 14 h: 0,0090 $ (1,14 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, A“; sentiment XRP +0,29 (31 zpráv za 24 h); trend: cena 0,7874 $ nad 50h průměrem 0,7795 $; RSI 14: 49",
+   "reason_short": "„This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, A“; sentiment XRP +0,29 (31 zpráv za 24 h); trend: cena 0,7881 $ nad 50h průměrem 0,7795 $; RSI 14: 49",
    "news": [
     {
      "title": "This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank",
@@ -14517,7 +14518,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7730 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7795 $.",
    "ts": 1796646679,
-   "valid_until": 1796655061,
+   "valid_until": 1796655693,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.77946984,
@@ -14565,7 +14566,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 488.43
+    "notional_after": 521.13
    },
    "id": "132",
    "status": "novy",
@@ -14573,7 +14574,7 @@
    "messages": [
     1921
    ],
-   "checked_ts": 1796647861,
+   "checked_ts": 1796648493,
    "updated_ts": 1796647861,
    "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 21, síla sentimentu 17\n\nVstup: <b>0,7874 $</b>\nStop-loss: <b>0,7730 $</b> (1,5 × ATR)\nCíl 1: <b>0,8091 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8164 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 7/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 620,27947 XRP ≈ 488,43 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmcwbnBQaVZrLUV2NGdqZ3VBSnF4VGVqR3Mzc25FZ0FfV2tHbDRlak9mOEhYaTlGTnU2NHJkOVhvQThkSzZNZnRkWXRoR1hmQ1czSENpeFBSRDhMZGJIUDhfS29sMUdGQ0JhZVUtcC10ZlF1RF82Njk5dTQ2Qm1Nc0VRXzRDR0JsWFZGT05DY1k0LWV0amdVb1lEb1RWbEtLRGJublRwSFp3TTNjX3VXUTBfcGVreDAzbkFXbDhiWlJmajlxREtUYXl6cUNMTURpM0dRaQ?oc=5\">This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank</a> (Google News: XRP, +0,96)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpsd0V3TGNfVkFvY0FudURfT1Z1ZTNOLTVBUW5vMzI4aWFZcGU5YzdBOHVEWURBZGVxQ2w2TkRneWRfd3NMX3JMWTZ3cWIwUy1JZXNsTnZHNVEzZVRRclBaTk9BYk9LUEYzVHQ4NS1CdS1FT3FIM181Wndfd0VxZHlOOA?oc=5\">XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa</a> (Google News: XRP, +0,94)\n• sentiment XRP +0,29 (31 zpráv za 24 h)\n• trend: cena 0,7874 $ nad 50h průměrem 0,7795 $ (+1,02 %)\n• RSI 14: 49\n• ATR 14 h: 0,0096 $ (1,22 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7730 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7795 $.\n⏳ Platí do 15:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 6×, úspěšnost 67 %, průměr +0,49R\n🥈 Druhý nejlepší: LTC long se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
