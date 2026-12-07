@@ -1,84 +1,5 @@
 {
  "articles": {
-  "f66f7dff36fb0385": {
-   "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
-   "link": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
-   "summary": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X.",
-   "published": 1796508232,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796508660,
-   "id": "f66f7dff36fb0385",
-   "score": 0.462,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "61ec23828e6a8aed": {
-   "title": "87 Blog Posts To Learn About Eth | HackerNoon - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iWlZGRDBUUjcwamdzVUJOcThVYndPTlJJZW5tX0RhSWd6aFl4cVZGeFdUYVZRWlFkZlMw?oc=5",
-   "summary": "87 Blog Posts To Learn About Eth | HackerNoon Howl.Link",
-   "published": 1796508626,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796509256,
-   "id": "61ec23828e6a8aed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ac1b3f5e28cc526c": {
-   "title": "XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWlTM21uVlVheS1MVmpJWldsSTY1VVV5eWE0T09KQ29SeUFsODloZF9xXzFDZzllM1FZVmNyWjdlY0lGYVR6YXlGZDJjc1ZtU1VYbkZ3Z3IwTW1GamNYX1V4c1lTcHRpMFFDNm91blBMYldfaUQ3OUw0bDRXbV9RZmpMOFYzSHE3UWpZaDhfSjF0N2Y0TkpoQzNaOGs2VlRnMjUwM3k2QlNubmY0?oc=5",
-   "summary": "XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market Robinhood",
-   "published": 1796508527,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796509256,
-   "id": "ac1b3f5e28cc526c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
-  "a9f5faccc4c59fc1": {
-   "title": "Project Agorá tests blockchain payments as XRP remains a potential bridge for less-liquid currencies. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU091Tnk0N1h2Z3h4eE5ubURSdFBrdk5SWEdDVWt3dlpsbl9XTDlWak9NbTFTaUtfaXllcTdiWGJyUmctemk5UldzbThHRnB0akpuZ19NYlZrVG1jSnRYc3ZUdG9zSVRQUXJkTEpncVdBVmZMbXlWMTd0RUZ2RHJBaFhmdDZVblE?oc=5",
-   "summary": "Project Agorá tests blockchain payments as XRP remains a potential bridge for less-liquid currencies. Pluang",
-   "published": 1796508467,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796509256,
-   "id": "a9f5faccc4c59fc1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8daa141e43b8dbf7": {
    "title": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5",
@@ -214,25 +135,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7ded8a4840628c21": {
-   "title": "ETH price range on Dec 5, 2026 at 6pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUdfdjhaaWNyVGVCb0w3NjdmekE0T1ZGOTNlZFRKVWNnMUhXcy1GLWFjUnJ1dVlZQ3ZkOWlDOE4xbGxSbGpFZUNHeDRyNjZud1h1Tmh3eXpxeW1VVTAxZm5oZUxfOWYwUGUxVlhCM0Vhc3FJc2tZZUFUQjMzRllzbTk2d0p1TWZWb1lKeC0yb09CRW5QTDlzZjUxbzdJTEg0RTVSSEJZeWxIMG5EUm9YaHNlRHQ?oc=5",
-   "summary": "ETH price range on Dec 5, 2026 at 6pm EST Prediction Market Robinhood",
-   "published": 1796508408,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796512864,
-   "id": "7ded8a4840628c21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 41
   },
   "c1c507cb85eb7b27": {
    "title": "Dogecoin price falls to February 2021 levels - CryptoTicker.io",
@@ -665,28 +567,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 38
-  },
-  "caed42ae2cc58210": {
-   "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkxROE1XV1dZckE4T3BPV1g0TklaTElVYUduQmFqZHJ4SXlpeTJJWUVuT3MzZU1Ja0xRUllUX2FKQzBkeTVzSTJzb2V5aVhyaEUtNTJJOHh5WC1WUVV0cEwwRzAyOE04R0VCcWthUU0wT0prV0Nta1ZCZXdpU0lXZHk5RHRET0N3aHlYMEFsYzJmVzg3ampkMjVoaXlfTzd0MGxGaVc2RXphX2s?oc=5",
-   "summary": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off PrimeXBT",
-   "published": 1796508117,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796516451,
-   "id": "caed42ae2cc58210",
-   "score": -0.975,
-   "words": [
-    "liquidations",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "b269f5ba4a35c2f4": {
    "title": "Dogecoin fell to $0.0430 and was down about 16% in 24 hours as broad crypto liquidations swept the market. - Pluang",
@@ -22327,7 +22207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "9452c9f1176d225d": {
    "title": "🔥 XRP vs HBAR — Which Coin Could Make the Next Big Move? 🚀 - Binance",
@@ -22365,7 +22245,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "56c7a4619941b030": {
    "title": "Trump Says U.S. Rates Need Major Cut, Blames Fed for High Rates - 파이낸셜뉴스",
@@ -23135,7 +23015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "cb9d0a0ddf39baf1": {
    "title": "Dogecoin Falls Less Than Bitcoin as DOGE Reaches 106.4 Satoshi - www.tokenpost.com",
@@ -24178,7 +24058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "c31aeb2cb1241d78": {
    "title": "Over 43,000 dormant Bitcoin reactivated since December 3, but few reach exchanges - Crypto Briefing",
@@ -24351,7 +24231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "dbbf83ec8b87b53f": {
    "title": "Cui vs Baker | Prediction Markets - Coinbase",
@@ -24724,7 +24604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "45339a1ff66f6d5e": {
    "title": "Dogecoin fell 15% from Dec. 2 to Sunday evening, less than Bitcoin’s 21.7%, and rebounded 18% from its Dec. 5 low. - Pluang",
@@ -25331,7 +25211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "db7198df2bc4c55e": {
    "title": "John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining To Do' - Benzinga",
@@ -26376,7 +26256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "05d5f0bc3d0e11de": {
    "title": "How will Fed rate hikes impact markets? - UBS",
@@ -26983,7 +26863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "5f56c22ce8616816": {
    "title": "ETH price range on Dec 6, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -27002,7 +26882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "1cc9730957367c0d": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -27040,7 +26920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "86a759dd66c2a06a": {
    "title": "Lottura launches lottery across six blockchains - grafa.com",
@@ -29060,7 +28940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "bbb51c75d8e1097e": {
    "title": "XRP Ledger tests quantum-safe signatures on experimental network - Traders Union",
@@ -30063,7 +29943,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "d1a5ead058569c8f": {
    "title": "ETCHY Market Capitalization on Solana Tops $1.12 Million - TradingView",
@@ -32807,7 +32687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "06c24e380cb4dfd4": {
    "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com Australia",
@@ -33154,7 +33034,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "767521a5b05fb606": {
    "title": "Six-Year Low: Cardano Price Forecast as Relief Rally Takes Hold - www.tmgm.com",
@@ -35009,7 +34889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "a07638f9c2b51053": {
    "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs - Yahoo! Finance Canada",
@@ -35203,7 +35083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "734d81297e529b2b": {
    "title": "EVAA Protocol Upgrade Complete as TON and BNB Chain Bridging Returns - CoinGabbar",
@@ -35569,7 +35449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "46ea4948dc30257f": {
    "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears - CoinDesk",
@@ -36394,7 +36274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "200eb39aabab06f4": {
    "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens - CryptoPotato",
@@ -37028,7 +36908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "19b326272c9ab361": {
    "title": "Solana price forecast as network prepares for quantum security upgrade - Cryptonews.net",
@@ -37087,7 +36967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "aa41e821d8c0bb8e": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP extend relief rally - www.tmgm.com",
@@ -37148,7 +37028,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "f87a096436616890": {
    "title": "Dogecoin price on Dec 7, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -37167,7 +37047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "9bcb028ffa712f20": {
    "title": "Peter Schiff Bitcoin Warning: Fed Stealth Bailout Next? - CoinGabbar",
@@ -38829,7 +38709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "aee2581666690de1": {
    "title": "1 GLMR to XRP - Moonbeam to Ripple Live Exchange Rate - Bleap",
@@ -39851,7 +39731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "ab8ba1f9c9c8ba54": {
    "title": "XRP News Today: 7.83% Rally Grabs Attention as Quantum Tests Advance - CoinGabbar",
@@ -42100,7 +41980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "33ff7e30835f0550": {
    "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders - TradingView",
@@ -43692,7 +43572,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "a75e9454425d9e75": {
    "title": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says - U.Today",
@@ -47753,7 +47633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "0ecd01f0943426ea": {
    "title": "Own Nvidia Stock? History Is On Your Side - Trefis",
@@ -50857,7 +50737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "e8e9a6069ab44ddd": {
    "title": "Strategy Bitcoin Purchase Pushes Total Holdings to 853,000 BTC - CoinGabbar",
@@ -52171,7 +52051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "58dc5895b0067556": {
    "title": "Pepe Is Beating Dogecoin by a Wide Margin This Year. Can That Hold? - 24/7 Wall St.",
@@ -53362,7 +53242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 31
   },
   "6c77657cdd724270": {
    "title": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? - 24/7 Wall St.",
