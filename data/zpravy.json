@@ -1,63 +1,5 @@
 {
  "articles": {
-  "f0c77fa9385a406f": {
-   "title": "Aave Founder Reports $511 Million in Collateral Seized",
-   "link": "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
-   "summary": "Stani Kulechov said liquidators repaid $488 million in debt across 14 networks. His tally did not say whether the liquidations left Aave with bad debt.",
-   "published": 1796463367,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "f0c77fa9385a406f",
-   "score": -0.336,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7018162347ccc88": {
-   "title": "BlackRock Study Finds XRP Ledger Fees Run 2,054 Times Cheaper Than Ethereum - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TVlZpQVB6YjdSOHZVQS1GbDBLV2RLQ2lPUG1SQmlRWTctNkRMYlN1Q20yNEJ5ejNoemFIem5KSnowOXdGNmhud1hjOWdpN0VVN1RLcTNrNjVsSXZqNHlDZ1JTalJYTkpwTmJ4ckhvNzQ5d3Bxcnc?oc=5",
-   "summary": "BlackRock Study Finds XRP Ledger Fees Run 2,054 Times Cheaper Than Ethereum finance.biggo.com",
-   "published": 1796463300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "b7018162347ccc88",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "24ff0747ba4d8e5d": {
-   "title": "After one year, Grayscale’s Chainlink ETF has L... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDVsQnJXVU1VMFludjl3Wl91cTdLalE5LXdkd3dNNDM3dVByNjJodUJSS2pGVnlZbGF4Ni0tSVJONGMxUWpYNDRVX2Rxb3A4UnJDbzVpOGRYQklfQmVnU183MnNlc3lxUGFUcW9hNjRYUXlIZlZUZ1hBbnJVWTktZGl6Yl9ObE0?oc=5",
-   "summary": "After one year, Grayscale’s Chainlink ETF has L... Pluang",
-   "published": 1796463303,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "24ff0747ba4d8e5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38e9e8c73f68a188": {
    "title": "Binance co-CEO Teng: Quantum computers not a threat to Bitcoin, Ethereum - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1c3d1pHU3pVb0ZSSDRlR0pOU2VVU1ViWWE2TUluMURneHpGSDJJZjAxSGRoVXh2OXlyYW1TQ2VhOTNEUnloOEt2amNvMTUwNW9OTVhCa1g0U3JxZ0s1YXBfbi1xQWhZd2NuM0Y3ZFYzZ3FMZll3bGFjRWlYcXE4bFBpZ2NWX3VueXQ4bGpITUZZQndYZ2I0bHdPLW40a3M?oc=5",
@@ -91,26 +33,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b17a6a721cc1f2fd": {
-   "title": "Binance Co-CEO Richard Teng Says Your Assets Are Safe No Evidence That Quantum Computers Can Break The Cryptography Behind Bitcoin, Ethereum Or Other Major Networks - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZjFQX2ducFVVRFV6b0lyOXFkNUkzRUNtNVNScTZYVHFKd3hBeHJTbVN5cmd6aWhSdG1wT2swVUFwSXdJVE1hTmU3SkpOM2pDU21pQmRvZDZEZC01Ql9PUlRpU1VWV3NzaWZhb0hwb2hEOTR5azljTkJ6Mnl6NU5jdmJTSExiei1xRWlRbWUzTlZwazFEZll3Y3M4S3dETWZRLXNuOEVpVjNCeWkxeEpwb2hSc1Bmb2dkWjluWGdLTnVxSFlJOUpBNGI3a0FHV1c3NGFUenVNNU9DYUYzSHVGWXhsNjc5R1FvNFVub0lQNWs4dGZYQkUyTmFPTXp6UEp3bjctX0taVWtBSDJEZU5qYmZsTmR4cDZjWGNMbjcyUXNqTXJrOUVWZkdOU1MyRkdKY2FjQWFHcjZjQWRUMVl3Vi1WSno1ZDUwajJ3OXlzTXp2a2M?oc=5",
-   "summary": "Binance Co-CEO Richard Teng Says Your Assets Are Safe No Evidence That Quantum Computers Can Break The Cryptography Behind Bitcoin, Ethereum Or Other Major Networks TradingView",
-   "published": 1796463218,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796464884,
-   "id": "b17a6a721cc1f2fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -326,23 +248,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "5d2e7aa50adb215d": {
-   "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVAwRFRYaXpNeHR4NWtoNHllUEhNOEtJS0FvV01UZWFQZ1lRRXltOHBkdWJfMXpPTUNwMDdVamtwbU9BcnktZGFzM3VMNlduYWQ3cUEyVkhEMHpGSEp0S2hYTGwwb1lYbWNHTEhuWjU5bWc3VWRFSWpPWl9TQmZqdFlaLUtrQzVCU2QtTGtFQUU1QUU4Z0o2TWRCb29lZHM?oc=5",
-   "summary": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity Yahoo Finance",
-   "published": 1796463399,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796465456,
-   "id": "5d2e7aa50adb215d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "eb95dd04b0edb7e5": {
    "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
@@ -16314,31 +16219,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "bab596ef044bf76a": {
-   "title": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUl5Q2VwYlB0c05oQjVQcXZjbTdUX0MyRnNVWEgzcE9ILURhdE5XYkhNV1dlMng5bW1wSm1vV3otSk5NVzRyc0JOQTZ5WVhmV016azlubjlKcGlZVncza2lZa21CbXFpd1F5T1RhaWF1bzdYX213OUpSd2dpbkprNnNXT1hKay0xNGNRa0FUVjFVV3BVWlpDbkxEVDlSZ1VQYUlCN0x1VTFXblI2MDlxUDJwbUhpQ3M?oc=5",
-   "summary": "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse CryptoRank",
-   "published": 1796463639,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796540489,
-   "id": "bab596ef044bf76a",
-   "score": -1.0,
-   "words": [
-    "collapse",
-    "crash",
-    "plunges"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "8ca138bcd7d17088": {
@@ -47533,6 +47413,199 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cba27f2d45edc74": {
+   "title": "Can AI Break Bitcoin? Inside Crypto's Newest Existential Risk - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2RJeVljLVRDNVdEN1gwcjBaU1JrdGpHOUpBRDFOQjF0eWxqSU9HQ0RxTm0xSjVqQzN3ZWhaX3VwVzVPUTljTjg1NFdzNmpNMlVpeHBoV1RNeXllTnd0R1F2dHhxQzVuUThmVHVfX1BpX0xlUzJudGxTVWZaM2pnZk9jN1RFOHIzOVd4QXhiTV8tYnFpSy0wTGlEaG1SdDVmMmY0YUpOYzdwejVsa2NheA?oc=5",
+   "summary": "Can AI Break Bitcoin? Inside Crypto's Newest Existential Risk TradingView",
+   "published": 1796634507,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "3cba27f2d45edc74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b46c92e22d47dd1b": {
+   "title": "Solana: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeU5RVmdDRHVWR0pCSGdkR0FuSXlQWUJMbUN0djJld1pHRmdaZ0VwUGQ0LTJ4YmNQZGJaMWxUY0M5VGpwbVc1d1o2NWNGRFRoSUhOTTdjV0JTTGVPcTkxRlJVdTR0UzBEVlVMQkNURVVTLXFOdzZFSC12QWtKWU9rSklNNG5HVzI4cmpLSTVyMTB6LU9fN3RJ?oc=5",
+   "summary": "Solana: 3 Key Takeaways for Long-Term Investors Yahoo Finance",
+   "published": 1796635203,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "b46c92e22d47dd1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85fd85685680cff6": {
+   "title": "Lloyds launches public blockchain wallet for corporate clients - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkdOMWtiOHhzS2NRNEltaFZabWxsb195RXFldTJPRmFKQ1NDeXBGSkdHdU5XaWtmNnpLZUtCWWIyLTFUTWRjcFJDc05KclBvb2NYdjRhTlpTUk1Qbng0Z21UUVpSWlFUZzN0ajdCRTZpczNsXzV5cVhVMERlYzFDZ2t2aw?oc=5",
+   "summary": "Lloyds launches public blockchain wallet for corporate clients Crypto Briefing",
+   "published": 1796635460,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "85fd85685680cff6",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efeea10ad0a7bb23": {
+   "title": "SBI Holdings invests in Seturion, a tokenized settlement platform - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWl9OUkFyZ2JtcUc3VDBNS3lNempIYU5POVc2SnlUR3dkQnVtdkd3eWQyd0EzVlhIVHFwWWNPYk5sX0RmcmZ1S21DT3lzZ2xDZF90TlUzdFdkTG1KNm1fSGhRR0RkeXNmUlEtLVlsbU1keXNhalZjUVBVbl81d09LcmVGejI?oc=5",
+   "summary": "SBI Holdings invests in Seturion, a tokenized settlement platform Crypto Briefing",
+   "published": 1796635921,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "efeea10ad0a7bb23",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed099c5db68d0dd7": {
+   "title": "KoinBX highlights Bitcoin and Solana futures amid market volatility - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHV0SmFtZWVZc1BlNDc1WWxfa3RINVJFVFd4V1p0V1I5aUx2RG1wQVNvUXRlUXp0NVpYcTVrNmxYbl90SUFkS3dvV1BneEI1UlVLeFU4OXJpSXFlNVZIRGwtejNzSmozMVRVdTYwTTJON0FES1RSbHNHOVdscVFOYXVXZ0ZvU0wxOWRUR2Fta1E1RTRKM2FQY19QZw?oc=5",
+   "summary": "KoinBX highlights Bitcoin and Solana futures amid market volatility Traders Union",
+   "published": 1796635948,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "ed099c5db68d0dd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "368441a1a8c5f31e": {
+   "title": "XRP Ledger Foundation Successfully Tests Quantum-Resistant Signatures; Mainnet Unchanged - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zYTdXWlRmVE85QXdIYlAyM2s1N3hZdU53RlM4d1dNS1Zub0xrY1gtRlVUVUtLUlhjSEZ6VkVrVUFDNXFJeXpkb1JsSlBBOHRoM3VyWg?oc=5",
+   "summary": "XRP Ledger Foundation Successfully Tests Quantum-Resistant Signatures; Mainnet Unchanged bloomingbit",
+   "published": 1796636318,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "368441a1a8c5f31e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17cc7cddc2dc9752": {
+   "title": "Binance’s $15B Bitcoin quantum migration cuts exposure, not full quantum resistance - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16THFzQ1A1WGpIZFpQTVBaOUxWSFFTY3FVUVMxTmJFRUdLZXVPaUphRkRrRm9FeHlZRWxkSkp6YzJScXQ1NF9mMjd1X1NlSVNCVnhhZm0xUEpxbUU2V3cwclZqRU00SWlTTmt4YW1jYUd1aURPZV8tM2ZGd0k?oc=5",
+   "summary": "Binance’s $15B Bitcoin quantum migration cuts exposure, not full quantum resistance The Cryptonomist",
+   "published": 1796636136,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "17cc7cddc2dc9752",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ace1804bd47c6f4d": {
+   "title": "Cardano Post-Quantum Plan: What Happens to Late ADA Holders - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkVObnc4UFJ4YW15akNheTFKX2NKM0VqdVotYWFvS05kdndkMjdPNjdBOTRPZ1FwUzJIME92V1NocFZtS0hmeTRxQy1yMHEwNC0zTG9Uc3BVVlVGQi1rRVhPaGtpRHV2OTJubDVsckc2WVItQkhxTEQtQy1ITEx4cm12R0Y3QkZYWUlvWmlCOWJlMmM2dmFtOWkxLWNCU3M1?oc=5",
+   "summary": "Cardano Post-Quantum Plan: What Happens to Late ADA Holders FinanceFeeds",
+   "published": 1796636162,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "ace1804bd47c6f4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caad4a854e9a6d24": {
+   "title": "Cardano rebounds above $0.13 as whales dump 190 million ADA - CoinJournal",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObkZ0dUw5TzVOVDBzcHFmYkJPM3BTS3Z2Q0hjeWFZVFlqUW1rYklFV0VVdG9hdmZ6c1Z2QXlES3k1bmJOWUg3cUJBSE1aUmZSZjVxRklMQi1ZejVfRDg4ZHhKWm1naWlsRjJWSzUwTzBCVVdreklBajZvVkE1aTFNcTg3NjFhV01LZ2lJM1hBNXNJQQ?oc=5",
+   "summary": "Cardano rebounds above $0.13 as whales dump 190 million ADA CoinJournal",
+   "published": 1796636011,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "caad4a854e9a6d24",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c92208db8103f82": {
+   "title": "Chainlink Price Today, LINK to GBP Live Chart - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XSENORlYyNGNScHgyaUpnNEcydFgwUTFBV0tJRkY4b2lweWV6VXJ4QjJNT1c2RndTR1VHM2VwTVAyNlFfdE52YmkxX3l6T0pxcWlwNnZLaE50VElST2Zhag?oc=5",
+   "summary": "Chainlink Price Today, LINK to GBP Live Chart Traders Union",
+   "published": 1796562876,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796636461,
+   "id": "2c92208db8103f82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
