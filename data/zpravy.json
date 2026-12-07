@@ -1,66 +1,5 @@
 {
  "articles": {
-  "53ffbd34b3c00f26": {
-   "title": "Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low",
-   "link": "https://thedefiant.io/news/markets/bitcoin-jumps-back-above-44-000-after-binance-multiyear-low",
-   "summary": "Bitcoin fell below $42,000 on Coinbase shortly after 6 p.m. ET Friday, then recovered to about $44,500 by midnight in New York.",
-   "published": 1796458617,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "53ffbd34b3c00f26",
-   "score": 0.462,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3591587f4198d52d": {
-   "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3MySjVwUEpDUkY1NUQxQUFtVjZqN0pWa19JY2h2MzBtdFNLalZtR1J6VE10Z2k4Y1EwYkpveEFGMXA1UGd0UUMwYmdrdlQwd19raFlDMFNtdHZxUlRtekN5aFBKVUc1MVl6MzcyS2UtczgyZDdFbVRpOE81OUtYYjVyVGF5MklaNnJBQzhLeW5DMkFhUzNreUdEMms1R291Qm5qcEZnV1dfUFhIQ2pmVFg4aXljbHUzWkw4?oc=5",
-   "summary": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens CoinGape",
-   "published": 1796458301,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "3591587f4198d52d",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d769f04edf0b8b57": {
-   "title": "XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFJMdG12Z180YjVMcnI5czgxaDZ5bE1OU2IzXzBVUUp1djJod3N0YlhuZjhFV3RlZHNoTWI1cFBxQi1aSHpVYkdOTWlBc0xkZkJsMzZHN2xHOGFkOHNvTmxfeS1ESi1QajE3TDFPUXVrV2VTdFlIdVJYVU5FUjZXcDlFcjE3b2dUcVJfOC1KdHk2LWVwcF9XblVfV0dqRmx0ODlZTWtReGNzSmNJ?oc=5",
-   "summary": "XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market Robinhood",
-   "published": 1796458423,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "d769f04edf0b8b57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 37
-  },
   "fbd27079a8cfdd0b": {
    "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
    "link": "https://thedefiant.io/news/hacks/nftstrategy-exploit-drains-three-vaults-344-chimpers-frozen",
@@ -83,23 +22,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "434d39e0167f2f8f": {
-   "title": "SEC Chairman Signals Broader Tokenized Securities Rulemaking - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GclJIZmZ1ajZIOXdsX0tubC1Nb1JIR0l2Umk2TGcyTGY4XzhhVFc4Ym5QeVh6VGJKSUJyMW5Uem1HRGxxV1h6dnd1RVNnV1lHamROUmRIZnRuQUk?oc=5",
-   "summary": "SEC Chairman Signals Broader Tokenized Securities Rulemaking www.tokenpost.com",
-   "published": 1796458714,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796459471,
-   "id": "434d39e0167f2f8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "b3212893aa8e5d36": {
@@ -215,23 +137,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9df6401359560940": {
-   "title": "Starknet Price Prediction December 2026: What Could Move STRK - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlpvTzlyejBuMGNiLVZkNzRMN1FwaDlrbkNZWnkzaXRlYUZTRThIWE1OZEVDeWhXNkJNcGpLMlFHYWFhOUxSaTF5Sm5COWwtOXo4dXhLZlZNZV9pcElCc0JkZk9qZERXdHl0aExlcUpPQThZbjAyQ0JsXzIwc3YyZzZ2V1RrVmFT?oc=5",
-   "summary": "Starknet Price Prediction December 2026: What Could Move STRK CoinGabbar",
-   "published": 1796458740,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "9df6401359560940",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -632,25 +537,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a65b90cc6b426b0": {
-   "title": "Why bitcoin and crypto are falling due to cybersecurity scare - ABC News & Headlines – Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDBTUmZ6Qi1oY0EwcnR3UEpUVEtNekJ6dHJwRFRmblVwdHZRYk1OR0JSSFN5N2xYZHZkdHd4LWE0VkM0emhfS19lV2FSVWRYdEUySldzX1FiajN2U3dYcjljSWNXZlVPYkZ4OVlLaUFndmZ2SlB3WDA5bGZNenBrcGxuTGZWQVdZT3VJWVRZd0hiRVpYQTZ6bFlubW50OWk3SzJDOEZSVQ?oc=5",
-   "summary": "Why bitcoin and crypto are falling due to cybersecurity scare ABC News & Headlines – Australian Broadcasting Corporation",
-   "published": 1796458282,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796464884,
-   "id": "9a65b90cc6b426b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1278,27 +1164,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a84af7db7905aafe": {
-   "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGRWNGVmQmUyZ0hsQU05VFhPZGNUQzhseFhJc3dkNVc2QTNiRWtPVmlTUlZzRTB5OHptQlBlTDdnMUQyYUtmVWN0c24tWmlnUkRrWllRRHNpSWpFclp6RUY2bEYweTFMSTdzQWhNMnJhMmlDakRaSmpNWG9ENk1pUzRBcjZIRlk2Y0VTeElzMDlqcGR5UEo5TU5oTDdnb1A3RmJZ?oc=5",
-   "summary": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens Yahoo Finance",
-   "published": 1796458301,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796467257,
-   "id": "a84af7db7905aafe",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a8681dda51734b94": {
    "title": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 - Cryptonews",
@@ -1929,23 +1794,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "116a561ba9d8d54c": {
-   "title": "Perpetuals Are Futures, Not Swaps, Hyperliquid Group Tells Court - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96cUUtZDUtcElQNlAwY09SQm0yS1FzNWdVbXJ1OWVzanhtOF9wVzRQdlRDZVI3N2Y3R3JrN1V0YlNKdGdPRTJ4Z01xdW5yZXBfLXhwalJsR0RVMFNYWThlZjFsUW5PUW8xN1J3X0ZuYzVPQjhFeWc?oc=5",
-   "summary": "Perpetuals Are Futures, Not Swaps, Hyperliquid Group Tells Court Altcoin Buzz",
-   "published": 1796458848,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796470787,
-   "id": "116a561ba9d8d54c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -18886,7 +18734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "65c80beb69f8837d": {
    "title": "Binance CMO Eowyn Chen: payments, not trading, is Binance's biggest use case - CoinDesk",
@@ -34894,7 +34742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2e00b6d8a7e05897": {
    "title": "Four Cardano Treasury Proposals Fall Short of 67% DRep Threshold - www.tokenpost.com",
@@ -35122,7 +34970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4043fdf9f6f580c7": {
    "title": "MarsCoin Price Today, Historical Data & Market Cap - Bleap",
@@ -40941,7 +40789,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -40979,7 +40827,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -43108,7 +42956,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0678e6c92fb67565": {
    "title": "Ethereum accelerates shift to quantum-resistant security, Vitalik Buterin says - Crypto Briefing",
@@ -46987,6 +46835,102 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "4ae0474465e3aeee": {
+   "title": "Aztec Labs Publishes Code for Its Oxide Privacy Bridge",
+   "link": "https://thedefiant.io/news/security/aztec-labs-publishes-code-for-its-oxide-privacy-bridge",
+   "summary": "Already live on zk.money, Oxide requires a second check before funds can leave the bridge. It does not replace Aztec’s reliance on BN254 proofs.",
+   "published": 1796631137,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796631664,
+   "id": "4ae0474465e3aeee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "031f44fc5e64676c": {
+   "title": "Smarter Web Company to Repay Coinbase Credit Facility Following £27.5 Million Bitcoin Sale - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVJmOElWU2hidlJtekhlYnkwTDltOHp2ZTFnbkRHVTFiMWxiWV9EMzlYNFE3RHJmQjhFQ2tDeEMyNXpVVTJtMzlNekZaWFFJYUNDWVBrUjFlYnQwMDNCUUpUMV9xamxsWXQybWpVVzE2bXIyeGxHTW4xRUJIMlctem1hdWkxY2tvMmNTRi1iRQ?oc=5",
+   "summary": "Smarter Web Company to Repay Coinbase Credit Facility Following £27.5 Million Bitcoin Sale Yahoo Finance UK",
+   "published": 1796629717,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796631664,
+   "id": "031f44fc5e64676c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d19bbf072035b25": {
+   "title": "Bitcoin Jumps 2% After Steepest Weekly Slide Since Three Arrows' Collapse - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXJjc2lNTGZhSXlUVGNYaGJtTjhyS3cyaFFUaUE2WEExVEQ4aFQ0ZDM4T09ibDRQNzNPa2dZYldLcG1PaWhJVGRCZ3VuZzYzUFRuOF9GY01RWFVreWl3SllFVDRGTlkzbm9FSWExUGI5X193Qko1bTlBWUNBMVRGcDdwSUVTYmlMeHRIR2lLNmwxbnFFTmx4bzZvM0hKczN3eGVGRHFUOFg?oc=5",
+   "summary": "Bitcoin Jumps 2% After Steepest Weekly Slide Since Three Arrows' Collapse 富途牛牛",
+   "published": 1796622002,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796631664,
+   "id": "4d19bbf072035b25",
+   "score": -0.716,
+   "words": [
+    "collapse",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a0f6bc2d7e096d17": {
+   "title": "Markets pricing in FED rate hike this week - NHKニュース",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aUDMtb250RWJZSjQtUXJhWGRTLXpZWHdvMTFFMEQzNWUtWURrSTFKUlZYUjdzcU9UTjlHUmpPSFI3VmpNSUhtV2ZpTjhCNVNVRlZadnBDYkVneDZfNDRPX1NsVQ?oc=5",
+   "summary": "Markets pricing in FED rate hike this week NHKニュース",
+   "published": 1796630894,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796631664,
+   "id": "a0f6bc2d7e096d17",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "93c588b3908beb51": {
+   "title": "Trump demands massive interest rate cut from FED - AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dVNJY0tCTDNhNDFPQTkxbElCeWlaOHJ1UW5naWdoRUZVaFFnV2FRdU45WnhKUlZrUzlHSWdDeV85NDB5RkFvRG8wbkF3bTFmSDctLQ?oc=5",
+   "summary": "Trump demands massive interest rate cut from FED AzerNews",
+   "published": 1796631000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796631664,
+   "id": "93c588b3908beb51",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
