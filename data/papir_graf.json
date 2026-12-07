@@ -16,15 +16,15 @@
    "risk_usd": 12.29,
    "notional": 590.1,
    "entry_ts": 1796628054,
-   "checked": 1796646679,
+   "checked": 1796647257,
    "reason": "„Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com“; sentiment DOGE +0,10 (13 zpráv za 24 h); trend: cena 0,0501 $ nad 50h průměrem 0,0483 $; RSI 14: 66",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.45,
-   "last_price": 0.04954,
+   "unrealized": -7.92,
+   "last_price": 0.0495,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 12.29,
    "notional": 664.31,
    "entry_ts": 1796630482,
-   "checked": 1796646679,
+   "checked": 1796647257,
    "reason": "„Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News“; sentiment BTC −0,04 (133 zpráv za 24 h); trend: cena 47 854 $ nad 50h průměrem 46 138 $; RSI 14: 68",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.85,
-   "last_price": 47178.0,
+   "unrealized": -11.46,
+   "last_price": 47062.0,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2799,14 +2799,14 @@
   ],
   [
    1796646679,
-   2448.08
+   2446.0
   ]
  ],
  "next_id": 39,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796646061,
-  2452.41
+  1796647257,
+  2446.0
  ]
 }
