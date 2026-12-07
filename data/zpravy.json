@@ -1,26 +1,5 @@
 {
  "articles": {
-  "c1c507cb85eb7b27": {
-   "title": "Dogecoin price falls to February 2021 levels - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXY3bzhOVkNKWTBWNEI3QS1tWGtFSXlQZG01Wk44NGI4NXdwMUEyZkc0N0pyek1ldjhUeXY2bi15RkRGTldNR1YyVkd6ek1qV05hMVRVUmJoY2pFN21nTV92bktGRXNFS3EzQkF1RmZTc21xZjJZSlhkanJvc3kzYk9HYkFHaERLcS1QcXJfQQ?oc=5",
-   "summary": "Dogecoin price falls to February 2021 levels CryptoTicker.io",
-   "published": 1796512559,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796512864,
-   "id": "c1c507cb85eb7b27",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e9a4e0b963982261": {
    "title": "USDC Treasury minted 250 million USDC on Solana on Dec. 5, increasing tokens available on the network. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGNOTUxFMGxqOTU0cXlKZGItVFVnaWxoa2c0bHBBanJfYmxESlc1bE9HbHA4czNzenJWV0tRWHJ4Z0NSbkNPNTRWZFRDSGZjVVFEQ0VZcGZVc0E1dlR1aGJRMk4zSUhFbGdldEZKZnpHaTNtM080R1FubUI5WnZhNnNEY2o?oc=5",
@@ -62,28 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1d52f933eb94286e": {
-   "title": "Dogecoin Falls to $0.0430 as Open Interest Drops 21.4% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5icXZqbF9QdXFqQW8ta1A1OFRkamd0ajZSMGZaVHUwLXFqTlJudWZMNGdZWk83MnBuRnlONWt4eEFFXzdyamdzeW9vbzlhZkd3ajlzSzNCMHhGdw?oc=5",
-   "summary": "Dogecoin Falls to $0.0430 as Open Interest Drops 21.4% www.tokenpost.com",
-   "published": 1796512778,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796514063,
-   "id": "1d52f933eb94286e",
-   "score": -0.834,
-   "words": [
-    "drops",
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "49ca8e27665ed348": {
    "title": "Litecoin fell 3% in one hour to $31.98 on Binan... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFpJWmRLNXFKdktGRUxJTWlQMHBjVDYtaFZyc180eVZ4YkJ0cG9iWkU5Wjg0eXVVM0JBODJueTY0NVJrZ2R5Mktya3pacUk2UGRqV0dmLVRoTHN5QS1KNC1QdjRqOTd6SFR3S3N1Y3gyZDg4SjBuTklDQ25PSnY0UlNxLTk2UQ?oc=5",
@@ -100,57 +57,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "82f677f27e3223fc": {
-   "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
-   "summary": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน Yahoo Finance",
-   "published": 1796512297,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796514063,
-   "id": "82f677f27e3223fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "146a94bd929099c5": {
-   "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFVWZGl3OXZtZnc3UGM2c0FwbHFLRWRCWEhVeHhoOEZTNkEzSjd0aFhhT3VuaGhCX0ZXTlZDbTFxTmg4cEJwd29fMlhfZHR2a2FYREs4Mi0wZVJ1TnQteFNJMjZ1OEJ0aTh0T05uME5ETWZQRWlKN0dTR2ZWcVM0TkZESV9RTWFva2xJUmJMQjg?oc=5",
-   "summary": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today Yahoo Finance",
-   "published": 1796512502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796514063,
-   "id": "146a94bd929099c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "284827583ba53155": {
-   "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
-   "summary": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. The Motley Fool",
-   "published": 1796512801,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796514063,
-   "id": "284827583ba53155",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -231,23 +137,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84c5b40fb4f9be4f": {
-   "title": "Sondland says Nvidia probes center on national security, not scandal - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOUExU1ZlaE8zTEF4VFl3bmRmaWNROVV6SlNjVGR6V090ekJIbEhsZ256WGlPYWpRWUNTb1pfY3hEWWg5T0VHcThrMFA2Tk1oYmE3Mzc4Si12LTVEX2xhdlFndHR5SUJNblJCQXhRUFdPZXV6dzdHeDJySk90b2JSUTZR?oc=5",
-   "summary": "Sondland says Nvidia probes center on national security, not scandal Crypto Briefing",
-   "published": 1796512819,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796515283,
-   "id": "84c5b40fb4f9be4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -40578,7 +40467,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2b12ed32a18f29b1": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43447,7 +43336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a9608541dfeac85": {
    "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.10 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion - TradingView",
@@ -44545,7 +44434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b3e4fea4ca116a6b": {
    "title": "DOGECOIN ($DOGE): Is a Big Comeback Around the Corner? - Binance",
@@ -45970,7 +45859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2e244daa6ca8669e": {
    "title": "Altcoin Projects Backed by Binance Labs: Updated YZi Labs Portfolio List - Kriptofoni",
@@ -48662,7 +48551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c6db5078a5322506": {
    "title": "Look-Ahead 2027 - CoinDesk",
@@ -48715,7 +48604,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -55467,7 +55356,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4a1588bfc7796c09": {
    "title": "Ripple President Long Says Firm Eyes $900M Revenue Run Rate as Banks Embrace Blockchain - BigGo Finance",
@@ -56067,7 +55956,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "391ac2946a9faa38": {
    "title": "1 NUB to XRP - Nu Holdings (bStocks Tokenized Stock) to Ripple Live Exchange Rate - Bleap",
@@ -56196,6 +56085,184 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c7389528d4bee1cd": {
+   "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
+   "link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
+   "summary": "▶ Bitcoin Magazine Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate About 1. This post Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796682635,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "c7389528d4bee1cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d880bf12470b676c": {
+   "title": "The Race to Save Bitcoin From AI: Evening Briefing Americas - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW83c3ltODZ0SHBSVDc5YzREYWo3YmRoU1ctWFUyVWt5WmRjQXA5TXpxVnhJbjJ2MENaVnFSbk9kdGFBVFU5ZzZiOFJVMEhSLWh0MkU1Q0dsanRHcDRVeVkwM2J6UFYxdTJJTVhTWEp0bWxFUHlqd21wNGFKNWJGdDc3ZVg0SlVEU2tIRVJubDJmUWF0djlHV1FNQ05uRkZ6a1ZLc2o2bXY1NHY5dUZ0Z2xn?oc=5",
+   "summary": "The Race to Save Bitcoin From AI: Evening Briefing Americas Bloomberg.com",
+   "published": 1796685036,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "d880bf12470b676c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "926305d45e00c331": {
+   "title": "Ethereum’s rebound faces $1,488.79 resistance as downtrend holds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42bmNZQzV2TjNRZXRPUTI0WXo0VElNY05IRFlvZDlNYUpYN1RQYURaZ29uaHA1dTA2NjBhcWRyRktlQXYxTzFCa3l1LVc5RVQ4ZUJxVkVhalJNdw?oc=5",
+   "summary": "Ethereum’s rebound faces $1,488.79 resistance as downtrend holds Cryptonews.net",
+   "published": 1796685222,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "926305d45e00c331",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b96fa60adff950ef": {
+   "title": "OpenZeppelin and Bitmine partner on Ethereum tokenization tools By Investing.com - Investing.com Australia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX3VsTjg1TzY0NVJwRk53LWJxekpUYTFGbm5VZXRaU283RWpzdjFGNkNjZGVLQXlqdzRkd2lYWHd5TkVtYko3T19fU0hkRkNiNnhaQkh6dXZYbjdVTjZzbXM3MXh4SWxuUzM3bXpoZUoxanBlZkw4czBmWERnVjVTYURoVW1lTnhndDRDaTVOUG9Nd0hjQUpnYVdSbnBiUDM1Z3IxRTB4cHhqQ0FGd3kzZm41T29VMXlsQ0RHSUVJSGVLUQ?oc=5",
+   "summary": "OpenZeppelin and Bitmine partner on Ethereum tokenization tools By Investing.com Investing.com Australia",
+   "published": 1796678066,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "b96fa60adff950ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c79fa72188121df4": {
+   "title": "Solana perp markets see $306M in weekly liquidations as lending outflows climb - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWHhYZ0kzenV6QkRfTWE4Q2kxMC0yX0swdkR3UzJYdUhiTjVXRXpnNk5WTmJZQUJIejJYTXJGZnhSa2dUdExpV0hzdERoMzVGaXVnY1RTOXYzRmJzQmhBVE5SUzE1UldGbkZieWNNR1RpZDBrU0xJTlktY3JteWp1ZUQ1X1pEZ3dIRGtuZXZ4YU5maDQwY3FUb3JfUU9oMjA3Rmh6bWJhSFktYTlXOGFfcUI2bjhqZk84TlZNa3M0MjBpb1VsdlVSQktnUllOYWY4N1RscDdONzZBZw?oc=5",
+   "summary": "Solana perp markets see $306M in weekly liquidations as lending outflows climb TradingView",
+   "published": 1796682029,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "c79fa72188121df4",
+   "score": -0.96,
+   "words": [
+    "liquidations",
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "20026726ccc747cd": {
+   "title": "Squads launches Altitude framework for quantum-resistant signing on Solana - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDUtTVhmMFpKTndNTnhoSUszUk1mdVhBRDlzM0pGSFRoMFhRN295eGt6ZkhJRDhXQUVfbENaejRnU01xRlBjQ1lWelRkR0JjWFFqWVNfOGpQS2ZfX0g0dm5HSm5zZ2o1MHA4RWJTZW5mZ19qeFdlTl9LUm9NOUJLNTVB?oc=5",
+   "summary": "Squads launches Altitude framework for quantum-resistant signing on Solana Crypto Briefing",
+   "published": 1796685184,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "20026726ccc747cd",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7856019359822d4": {
+   "title": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmxBZWhpUHZfc0FNY0VHenRUQ09MWjlkclFlNndBUDJPdDJoSG1jbVpNZ3B5MVZQc0Q0Rzdaa2R3aVhqbHJ1VDZKMW9tODZ3c3FNZUx0WUNmWFBONmpBN3ZPMGVGal9adHp0d0Q1WFVFTERlN2xrSjRUemhNVVJhazRXWUlMUnczRHZrc3BWZ0JIOVRabGdtaC1tbXlUSEFfUFAzYW81YjFaVWxVa2NMcEZfSjY?oc=5",
+   "summary": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us 24/7 Wall St.",
+   "published": 1796684820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "e7856019359822d4",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "d9fd8384e039a98b": {
+   "title": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUTdYMXZKeDREY2dxVzQ4aXRUc01wb2U1VzhVT3BzYXVOdUV3d3ZMQTc0bktYUlBjTUlBaEs1RTdGVjc5V1piT3B1c3lybjN1WHlzUW5WRVptMGVyNndF?oc=5",
+   "summary": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) Bybit",
+   "published": 1796601600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "d9fd8384e039a98b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87ab99e7200aac79": {
+   "title": "Ava Labs Engineers Publish Post-Quantum Signature Verification Proof of Concept - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeG9jZkowRjRlb081ZllibTVzakpZdjZ2SHpZTTZPS0VNMTNMVmd2Vmx0SGpzZnp5WjBpU293cDdYVW40cFlDTnc0eWNvQW43bUI4Mm94S0hfUkk?oc=5",
+   "summary": "Ava Labs Engineers Publish Post-Quantum Signature Verification Proof of Concept www.tokenpost.com",
+   "published": 1796662646,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796685658,
+   "id": "87ab99e7200aac79",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

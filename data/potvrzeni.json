@@ -43,17 +43,10 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796653262,
-   "until": 1796660462,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     35
-    ]
-   ],
-   "confirm_ts": 1796655600,
-   "confirm_price": 60.9
+   "since": 1796685658,
+   "until": 1796692858,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
@@ -88,12 +81,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1796674260,
-   "until": 1796681460,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796685658,
+   "until": 1796692858,
+   "status": null,
+   "trades": []
   },
   "LINK-short": {
    "coin": "LINK",
