@@ -41,13 +41,15 @@
    "direction": "short",
    "since": 1796653262,
    "until": 1796660462,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      35
     ]
-   ]
+   ],
+   "confirm_ts": 1796655600,
+   "confirm_price": 60.9
   },
   "XRP-short": {
    "coin": "XRP",
@@ -128,15 +130,22 @@
    "since": 1796652090,
    "until": 1796659290,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     36
+    ]
+   ]
   },
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
    "since": 1796646679,
    "until": 1796653879,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -171,28 +180,25 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1796644892,
-   "until": 1796652092,
+   "since": 1796655696,
+   "until": 1796662896,
    "status": null,
-   "trades": [
-    [
-     "papir",
-     33
-    ]
-   ]
+   "trades": []
   },
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
    "since": 1796644892,
    "until": 1796652092,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      32
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }

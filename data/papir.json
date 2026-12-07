@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796655061,
+   "checked": 1796655696,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.46,
-   "last_price": 34.59,
+   "unrealized": -8.56,
+   "last_price": 34.69,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -51,8 +51,8 @@
      "why": "BTC za 4 h -1.8 ATR – nelongovat altcoin"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 21.14
@@ -72,15 +72,15 @@
    "risk_usd": 10.57,
    "notional": 598.44,
    "entry_ts": 1796652090,
-   "checked": 1796655061,
+   "checked": 1796655696,
    "reason": "„Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga“; sentiment DOGE −0,06 (13 zpráv za 24 h); trend: cena 0,0490 $ pod 50h průměrem 0,0492 $; RSI 14: 41",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.57,
-   "last_price": 0.0489,
+   "unrealized": -2.12,
+   "last_price": 0.04912,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.57,
    "notional": 606.04,
    "entry_ts": 1796653262,
-   "checked": 1796655061,
+   "checked": 1796655696,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - TradingView“; sentiment SOL +0,24 (17 zpráv za 24 h); trend: cena 60,97 $ pod 50h průměrem 61,58 $; RSI 14: 40",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.87,
-   "last_price": 60.84,
+   "unrealized": -3.01,
+   "last_price": 61.23,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,11 +163,67 @@
      "why": "BTC za 4 h -2.7 ATR"
     },
     "A4": {
+     "ok": true,
+     "why": "potvrzeno"
+    }
+   },
+   "base_risk_usd": 21.14
+  },
+  {
+   "id": 36,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.781625,
+   "sl": 0.7688656061745792,
+   "sl_initial": 0.7688656061745792,
+   "tp1": 0.8007640907381313,
+   "tp2": 0.8071437876508417,
+   "tp": 0.8071437876508417,
+   "qty": 759.5702114314382,
+   "qty_open": 759.5702114314382,
+   "risk_usd": 10.52,
+   "notional": 593.7,
+   "entry_ts": 1796655696,
+   "checked": 1796655696,
+   "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.42,
+   "last_price": 0.781625,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
+   "fees": 0.29685,
+   "slippage": 0.11874,
+   "funding": 0.0,
+   "funding_ts": 1796655696,
+   "trailing": false,
+   "atr": 0.008506262550280553,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.2 ATR – nelongovat altcoin"
+    },
+    "A4": {
      "ok": null,
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 21.14
+   "base_risk_usd": 21.04
   }
  ],
  "closed": [
@@ -2059,8 +2115,8 @@
      "why": "BTC za 4 h -1.8 ATR – nelongovat altcoin"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.57,
@@ -2707,14 +2763,14 @@
   ],
   [
    1796655061,
-   2093.19
+   2089.1
   ]
  ],
- "next_id": 36,
+ "next_id": 37,
  "streak_reset": 1796560200,
  "pause_until": 1796646600,
  "equity_last": [
-  1796654454,
-  2096.77
+  1796655696,
+  2089.1
  ]
 }
