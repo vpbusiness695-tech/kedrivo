@@ -1,24 +1,5 @@
 {
  "articles": {
-  "b59c6da9eeb68599": {
-   "title": "Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXlWZ21DUmkwMHNqZTJ2Q0xkWlBrOVZubzNsTGVueC16LVpzdWdmZVQ5VFFrNENkY2tDTnE2MTQ1bGVHVnBzMjNGU0N6M2pqSGpkdzhfR2dnR3BuN3E2RzNBVVlsMkFDWGlmWldlVVMyYmVFbXFCd2ExUWs2Qjk2OUxGOXdmRzdsTG82UDhRMUJlXzBBWms2UjVpOUNaOERxd3ZORGFB?oc=5",
-   "summary": "Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges The Defiant",
-   "published": 1796488708,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796488858,
-   "id": "b59c6da9eeb68599",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5f0b07371bdf7782": {
    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
@@ -540,25 +521,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6f8dc911aaa9376": {
-   "title": "A Historical Range Edge Frames XRP's $0.71 Market Reading in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZcXBvU01KVGlMLUxUVTdyenNNZk5BUnRjT2NqT1ZWRjdWQnRvb2FRUVB3eTZfUEpIN1FjNGFCTzlGR09HU2F2MEVqWFhHWlNhX29vbUQ2dDh0ZnZDUnFWZFdFWHlxVm1RUlVKZkk5TXM?oc=5",
-   "summary": "A Historical Range Edge Frames XRP's $0.71 Market Reading in CMC Data CoinMarketCap",
-   "published": 1796488380,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796492453,
-   "id": "a6f8dc911aaa9376",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -3746,44 +3708,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f111615f27020182": {
-   "title": "Iran central bank orders 8 crypto exchanges to halt rial withdrawals - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUdJZmU2OHRuRmV1TExqaGlfSjFlSmE0cGRTbFhmZFdBTGFzeHRLSWRIQ3hMZklvY1BGRGNZdFRoMFUwS1BlMC1FVXltdHNFMU45NFg1TFk1YkpLT2lUU0w1U3JyeTVJa3hhNUNwSXhqSDFIWUl4WW5pRjlfZnkyNUpLSWt4UQ?oc=5",
-   "summary": "Iran central bank orders 8 crypto exchanges to halt rial withdrawals Crypto Briefing",
-   "published": 1796488636,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796510456,
-   "id": "f111615f27020182",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a56644d05a772679": {
-   "title": "Quantum-resistant cryptography call keeps Bitcoin traders on alert for regulatory and tech sector developments - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDRTSlJDd3VTZnVyOXZORGhkVDdwSUJIdEd1TVVCejdzZnByMTNoc3hWOWM3Z1hXZ3hCUHhsbElLZ3dvYjc2aVBXUGJ4UHMtNWtoaVFPWnpDR1JxWGNxSDcweGhHSWdheUZiOE1pLURqaVlaVUVUY05hcVV1NllLbWthaUxqYnBqeTZPQUtlYUVFT1NnX0YzN092S08wdU53?oc=5",
-   "summary": "Quantum-resistant cryptography call keeps Bitcoin traders on alert for regulatory and tech sector developments Traders Union",
-   "published": 1796488355,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796510456,
-   "id": "a56644d05a772679",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "707c6aeaf8dcc16d": {
    "title": "Nvidia stock drop from peak - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DdjJqUzhnd0llXzBpakd5bkRXa1dSdDlnaEFwaG4zWTE4bXJJT0RzRm5LOVFSblRWN1JzZW9oY19wV2ZJZnRzUHB6T013cmpfZXpodVNzaEMyenUtdW9KTG85NXVodFpaX1dB?oc=5",
@@ -4297,27 +4221,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c819b916535f5527": {
-   "title": "Did Willy Woo sell 80% of his bitcoin? What is behind his AI warning - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ITy1JRXJTTUFudXhDR012MldLUjZfZzZLNkFPSkpxeFdFQVJKT1MtMHBROGdQVzlyMnRLbjFqdjRIZHB1bXRaQjJMeHlXQW5MMnlBal93MGl3TEd0S3hySWlYczJQbDJURV9mQklR?oc=5",
-   "summary": "Did Willy Woo sell 80% of his bitcoin? What is behind his AI warning CryptoTicker.io",
-   "published": 1796488568,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796513476,
-   "id": "c819b916535f5527",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "66104e3d18004ec5": {
    "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
@@ -4945,25 +4848,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "6fa44aa17ce1aabf": {
-   "title": "Avalanche to Power Clearing for NYSE-Affiliated Tokenized Stock Venue - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYU41RG1POTB5am8yMnUxYmlTejZERTdIeERfSmpYREJVZjVxbkNMRzhHVlJKS1VYSjdRZmJ4MDdwbnp5eU1MUmJyNHdCOGRGVFctNjUxcFU5Vi1OWXRLRzJneENUX2dUSkhHNVgybDNhSDZtVzFsUGcxTzhHblVwTmh5TGpZM25Ya0pOZEsxbw?oc=5",
-   "summary": "Avalanche to Power Clearing for NYSE-Affiliated Tokenized Stock Venue CoinMarketCap",
-   "published": 1796488286,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796517073,
-   "id": "6fa44aa17ce1aabf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "0f2218c35bb8b124": {
@@ -20820,7 +20704,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3797221d5544d64a": {
    "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Globe and Mail",
@@ -29556,7 +29440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3596256b19dc1ca5": {
    "title": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it - investingLive",
@@ -51222,7 +51106,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "92e6410624160909": {
    "title": "BTQ Technologies Completes External Security Audit of Bitcoin Quantum and Targets Q1 2027 Mainnet Launch - Yahoo Finance",
@@ -51446,7 +51330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "991e4a10ead892da": {
    "title": "Bitcoin Security Consortium Backs Post-Quantum Signatures - Bitcoin Magazine",
@@ -53327,6 +53211,257 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a457a9ae44f6726b": {
+   "title": "Alibaba Launches HappyWan With 45-Second AI Video",
+   "link": "https://thedefiant.io/frontier/ai/alibaba-launches-happywan-with-45-second-ai-video",
+   "summary": "Alibaba says its new model takes up to 70 references. Developers can apply for API access, while Runway and Higgsfield say the model is live on their platforms.",
+   "published": 1796661634,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "a457a9ae44f6726b",
+   "score": 0.314,
+   "words": [
+    "launches",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee117ac97590a0b0": {
+   "title": "Hyperliquid Posts Record Revenue as Bitcoin Slides",
+   "link": "https://thedefiant.io/news/defi/hyperliquid-posts-record-revenue-as-bitcoin-slides",
+   "summary": "DefiLlama counted $32.8 million in Hyperliquid revenue for the week ended Dec. 6, up 84%. The Assistance Fund uses its share of eligible trading fees to buy HYPE automatically.",
+   "published": 1796661571,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "ee117ac97590a0b0",
+   "score": -0.025,
+   "words": [
+    "record",
+    "slides",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "336df79b1338ac4f": {
+   "title": "Bitcoin and banks face AI encryption threat: Which assets are most at risk? - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVkxaHNCR2p2THBMNGR6cjllS2pGNklrQk00Q1FoMkdXMDllUHgzWVp6N2tWeWd6V3lUWXJWa0FKSnlHVTBQMXZ5c3JZM3VTXzVHN2k4NEFRemhyWmRXbnBJbmNCa0tqWUdneTVieGk0cEdMSlBXRWNsX3VKVTNCZ3paa0lpRHJI?oc=5",
+   "summary": "Bitcoin and banks face AI encryption threat: Which assets are most at risk? Yahoo! Finance Canada",
+   "published": 1796656031,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "336df79b1338ac4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9a50b70f780fcf19": {
+   "title": "Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlpZTlM5RHRvTkhYd1dFcDFRZk95V3VHUlUyUXN5cGRQQlEwOHo1NkJ3YnQxU1J3WHBHWll6ZEtZWWlvWk5WSWZCOXp5ZDJEcFdXX2FJYlVidVBQUGFvM0dLeDJWQUM2a2dScTFrWk5jTVpZbDEwRlhaV1pXdVRBSWJrUjM1UVRGcnJrVFZuLUdlXzVlclNIRUctOXhEeGxxbHVmbDJB?oc=5",
+   "summary": "Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH Bitcoin Foundation",
+   "published": 1796661631,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "9a50b70f780fcf19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce6721c266f70c23": {
+   "title": "Bitmine Adds 8,623 ETH as Tom Lee Ties Crypto’s Drop to Big Tech’s Joint Post-Quantum Statement - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNendhU2ZVUGRGeGMtcHU1TVJYQmNCaS1nWWVYeUNoZWNnMjBKeDBjREdoUnJaS2Q2LW05UFpmMGIxeDhEa2tYRWRTcE5hSDI4V0xUM18yYlNlbHhLR3Y4VnJlSVBPN3RjbER6SGtVS1dnTEZyLVZyQjA0XzlaREwyY2RfV1JVV2JVQXM4UENnbjU?oc=5",
+   "summary": "Bitmine Adds 8,623 ETH as Tom Lee Ties Crypto’s Drop to Big Tech’s Joint Post-Quantum Statement Yahoo Finance",
+   "published": 1796660121,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "ce6721c266f70c23",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15a8f0e3f0c740b3": {
+   "title": "Important Ripple News and XRP Price Update: December 7 - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3h5LXpqZ0s0TW9vQ2ZZRlRLaC11YUpCUjVVckFENlZ6bGhUdjBRaW15X0xtZlp0SDBocmUtOGpETDdHOEdCRklYbkhCUzVZVDBfOTQ1SEIxdkRmLTZGazdxVjA4SzJhMWdiWDF1TXRrTHdhSXN4Qy0tdVlGZEZ6bXpCay1ydw?oc=5",
+   "summary": "Important Ripple News and XRP Price Update: December 7 CryptoPotato",
+   "published": 1796661120,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "15a8f0e3f0c740b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f56c1a0d285fb9a1": {
+   "title": "Cardano Price Prediction: ADA Is Finally Showing Signs of Life After a Brutal Correction - CaptainAltcoin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGNyaGxURzBuNldNR3NOdXluWDlkMklPbVpKWEJFbVNaa3p0WFRWS1djbG5DVktHdVh5TVRnSUNwbGkwck5DaDVzU2dPX3FfY05QdkNTUnFBRDV1N1JNdUlSSjloa25uMlBJMkpFYnJDV0xPVmFJdzdIbHpaN0NURzJlREQ0QThjNDM2bXpkYmRLOHFrRTJTY0VqU1ZtMEFVWFlGREJmWTgwU3ExaG05cG4wVTJtZw?oc=5",
+   "summary": "Cardano Price Prediction: ADA Is Finally Showing Signs of Life After a Brutal Correction CaptainAltcoin",
+   "published": 1796661116,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796661661,
+   "id": "f56c1a0d285fb9a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31911b17687f65ac": {
+   "title": "Abu Dhabi Regulator Reviews Binance Controls After $6.34B Hack - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QSmJTUDhzRHlTNDJQMWsxS1hWbjc0MXYxQ0VwTC1DYXFEZTRGWm8zb0V2OWllazBQbkMzdVZ1M19GdmtvcjR6Vmw1Sl91dGRBbTJTSW1zeG82Wnc?oc=5",
+   "summary": "Abu Dhabi Regulator Reviews Binance Controls After $6.34B Hack www.tokenpost.com",
+   "published": 1796660891,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796661661,
+   "id": "31911b17687f65ac",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4f69f1f74d43228a": {
+   "title": "Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVzB1dVF0YmcxZ0pYSE5nbmpSS1Fvd2ROMlFEb21XSGlCNVdrUUczeVpUdTNEWmFteEtSX1VMVHM5TE5pRlk3YllJTGIyaWZhOUw5WTZ2NEFhUW5MR3AtU1NMSTRtS3hONWpnV2JrY1RZOURIZ0hNQk1oTnhQaEdBV3RTSjZxdFJLMG1sN01tU2pYdzdxN0ZsVjluZS1wNENGV3IzcG5XU3U4NlEyejhVSFNMSE9LV3NRbVlqOC1pZWUtaEMtdE5NUDlOZWhWSjBMbldwZU5ma00?oc=5",
+   "summary": "Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off? Benzinga",
+   "published": 1796661205,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796661661,
+   "id": "4f69f1f74d43228a",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6a6c7a2ab5cac01": {
+   "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZW9aazM5Mmc2ZjIzd1p5eHc4N0w3ZGNKd3R2LU5VLTczTmJ6bmpvSlJBRTdIRUgwOUEwNFA2M1hvcmNlTDdwWEU1X3ZCaTFzdGRSZXRPbERjVm1kc012V1RkZ0RkMnIxM21PM3dQUXVicFdNWDE2VlB5bWFrYXhkaHJOQTfSAYoBQVVfeXFMUFdkMkJya3h6X3hNYkJjdmtuSmJDd29IQzh3SF9JN0pnVXZGXzdhOWlWS0NOcUxJQ2V4U2xUNk93d0xMdUx6dDdCZmxNT0szQWZ6SkdNQUtBTUl4emg1anljd0lXNXZBSEduYm5WVmhRbzI2dVd1ZTJJZ1lJS1ZnVWp6Q09EQzZpcktn?oc=5",
+   "summary": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers CNBC",
+   "published": 1796660548,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796661661,
+   "id": "f6a6c7a2ab5cac01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa87efe02795cc86": {
+   "title": "Trump Demands ‘Giant’ Fed Rate Cut; Hike Expected - RVBusiness",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NUnVvMjVLOUNsS1hJLWdzWWhRdENsUUVia1gwWWxjUFBIcUFoT0lHT1NvLTRtY3pUVll1bmxJUmFfaDhPdUNlNTgzVkxQZlN0SXM4aTZIMFpONDdXNkpLQjNLYU9wMDVlaGhsUVpZYmpqVnhpc18wZ29n?oc=5",
+   "summary": "Trump Demands ‘Giant’ Fed Rate Cut; Hike Expected RVBusiness",
+   "published": 1796661557,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796661661,
+   "id": "aa87efe02795cc86",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "dde7701a087f4d58": {
+   "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlJvWFhBQjNNOEpzQlZKWXFmclRjQWlMM2RSR3h1ZEtBUVhFaFl5LXJjRExvSTlVRm1OempaWEpiRVBDNkZ2TXdjMmZRTjFLajBUM1h4dXgxZUFsUmZLV0FkeTFPcS13U0t2d0N3WnU2aFU3azFYSWVGRGt5aDlOQWJoWERrVUFuT2ZMMDlBUkNxZw?oc=5",
+   "summary": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer Yahoo Finance",
+   "published": 1796656255,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796661661,
+   "id": "dde7701a087f4d58",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "769506feb3e4b48c": {
+   "title": "The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVA0RlljZ2VqZThTSUhFbmpoLTE1TnlPajZJdFQzdGtsTkQwbEtHVklDSW5BQ2JUN3B1dFNrUnhzVF9SYUFiZ3k0UUhPOFJhVEtRRUlTWXpfcGNrM3Z5Q29va1JtV2ZZSGFEVmRwSXE3NjJFeHFfZEVGdjdaS3FuTWNlZUNfRUZQRTRFTVRfckFkZmVoWVpaMw?oc=5",
+   "summary": "The Hike Is Priced, Clarity Isn't: Why Warsh's Silence Is the Real Year-End Risk Yahoo Finance",
+   "published": 1796656889,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796661661,
+   "id": "769506feb3e4b48c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

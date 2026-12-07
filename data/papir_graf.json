@@ -16,15 +16,15 @@
    "risk_usd": 24.41,
    "notional": 1552.76,
    "entry_ts": 1796659285,
-   "checked": 1796661071,
+   "checked": 1796661661,
    "reason": "„Ethereum price surges 19%, but one critical level could kill the rally - TradingView“; sentiment ETH −0,06 (55 zpráv za 24 h); trend: cena 1 473 $ nad 50h průměrem 1 460 $; RSI 14: 53",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -17.15,
-   "last_price": 1457.55,
+   "unrealized": -20.39,
+   "last_price": 1454.48,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 24.41,
    "notional": 1467.42,
    "entry_ts": 1796661071,
-   "checked": 1796661071,
+   "checked": 1796661661,
    "reason": "„Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com“; sentiment BNB −0,07 (3 zpráv za 24 h); trend: cena 449,78 $ pod 50h průměrem 458,60 $; RSI 14: 41",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.03,
-   "last_price": 449.78,
+   "unrealized": -0.24,
+   "last_price": 449.54,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2927,14 +2927,14 @@
   ],
   [
    1796659285,
-   2422.67
+   2420.22
   ]
  ],
  "next_id": 41,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796661071,
-  2422.67
+  1796661661,
+  2420.22
  ]
 }
