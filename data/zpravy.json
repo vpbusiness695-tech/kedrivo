@@ -1,24 +1,5 @@
 {
  "articles": {
-  "0e7301de55bfceae": {
-   "title": "Dogecoin rose 4.41% in one hour to $0.04406, wh... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHUtZVlxRk5YSDYwbGJNTTJ6UE0yZWM3MlRUZFRFbWI5em1XZ0Nkd1hmSkRCZXExcTZLd2VFTE9sU0ZBcnBKRWp4WWI4dGNZaG8xalpYVDU1UFFfbmtLZlhzV0dLMVlXakFfS01UdG1LVTNuZ0ZrWmtQaWVaTno1cHRoTW1KNnBCWHQ4?oc=5",
-   "summary": "Dogecoin rose 4.41% in one hour to $0.04406, wh... Pluang",
-   "published": 1796484153,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796484671,
-   "id": "0e7301de55bfceae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "88e17cf8f81f9bd4": {
    "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core",
    "link": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
@@ -40,63 +21,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b7756552bffe2f6a": {
-   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
-   "summary": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears CNBC",
-   "published": 1796484215,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "b7756552bffe2f6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0ac23d04bba7467": {
-   "title": "Bitcoin 4-year return of 165% is the smallest in 4 cycles - Opening Bell Daily",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTE4xbVpuWjcyZlQyLTIzV1hibDA1M3RIazNyWXBTb01TcVdtN1RKNGhRSmJ0WE8yT3M5VGJTXzR0VjJfVTJaZFd1aVpCcHNjNzJfRnp3dGxKWmJlME5CYm5YZEVUa2dFVG1IS1NVd0VpeVdNdGgyem9zRHAtVjhibWdjaWZ3QmloMzNQeGMxRkJ0aC10RWtR?oc=5",
-   "summary": "Bitcoin 4-year return of 165% is the smallest in 4 cycles Opening Bell Daily",
-   "published": 1796484152,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "e0ac23d04bba7467",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36baf820177b232c": {
-   "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHA0OVF4d0hjaHJEQzIzZG1vMk85OW5hclFJZ05LNi1oWEE2UkNBOXh2WlhIT1A3MDBKLUVNTXRybGN5aWNsT0JhYnFuRlE3NmhnOVFNUU9wVDhfTy1ZUWMyN3dXRU1NVDhsY3BkcVpoajBoc0wtWEtqaDhGeEFXbHEwLW1uV1dqRE9naVNzazNSRThpeEJrN1hIX0s3SVpzd0d5X21uTQ?oc=5",
-   "summary": "If Quantum Computers Break Encryption, What Happens to Bitcoin? The Motley Fool",
-   "published": 1796484512,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "36baf820177b232c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0ec4eb52c78ca02a": {
    "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmg2Qzc1N3pRNmRkNG9nbGFRbTg1QWZoMlg4aS1UZ2dYQVFOa2tHVmVZM0dNOERVMzBVUzhkcW9RclJFRnhzblA1bXBoQXlrQzdwcENvWW5kSzc0TlhVNEk2cGZGdWJUVnM1Tk1xSzVMd0lEc0lsWUU1Ty1lQWE4dmwxbjhQY0xaNWJOcC0zOU9JbU95eTlGeFRTRUstUQ?oc=5",
@@ -117,65 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "95a53bf3b92de520": {
-   "title": "XDC advances post-quantum security as XOne goes live on Ethereum devnet - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42V3o3VW1ybGxMYnp5NXMxUTFReEx3ZXFjU2F4Q0dQamNnTzRpTEstTnFaWk1nb2huMmRpRGNuc0FpQjNOSElIUVpwNlJmcWFqaVhnN05QenhRSU1m?oc=5",
-   "summary": "XDC advances post-quantum security as XOne goes live on Ethereum devnet Cryptonews.net",
-   "published": 1796484536,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "95a53bf3b92de520",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ad01d4f1b58d4452": {
-   "title": "BTC, ETH, or XRP: We Asked AI Which Crypto Is Ready for the Quantum Threat - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlFWlFHM0pGQ1YwbUJ4VGtLTFZEVGJQd2VxWTU1OU9ZdDJsRkNpRGdaaXpseHVDc184Vm9MM1NIb2hxMm9uMWdVQ0lTcUppWW1EMEI2UWtaZzRQZFQ0aUNOdnI3U0NVOXRWUEhuYWlSN3h4dkFjNlJLOTFGY3FZTmZEa2QtWmtkZm96X1RpOTZWNVBDVmJyX2stOTlSQQ?oc=5",
-   "summary": "BTC, ETH, or XRP: We Asked AI Which Crypto Is Ready for the Quantum Threat CryptoPotato",
-   "published": 1796484300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "ad01d4f1b58d4452",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e91de00851d560ab": {
-   "title": "Does Elon Musk still own Dogecoin? What he has said, and why his posts no longer lift DOGE - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlBqdzJzY2NvUm1iRG1JWnFFNjQzTXVYWmRrOUdDYzhfMzBIMlRzWEt1MkdZek1obGRTT2dHbUNLZnRSM0V5QWJQd0JaV0JrZ3RQYnBRMG5mNFo1MW1IU2tGXzN1NnNPbkFkMU1VeVJKOGN1bXA5MjA1aFFqd0x4M25rUzh6WG5MYjJ4bVJZMnY4M0JiRXROVHlrdVBiSnZ0R1ZJQUhLcmROX3M?oc=5",
-   "summary": "Does Elon Musk still own Dogecoin? What he has said, and why his posts no longer lift DOGE Nacionale",
-   "published": 1796484384,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796485261,
-   "id": "e91de00851d560ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "55cfa3efe899b9c5": {
    "title": "Sam Altman’s ChatGPT Predicts a Wild Reversal for Chainlink (LINK): Can It Hit $25? - Cryptonews",
@@ -1850,25 +1715,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d5ef84f20ce850b5": {
-   "title": "Fed rate hikes expected despite weak U.S. jobs report, EY-Parthenon says - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenR4SjlEZ0JnNlZaWmFTN1JrRU9UWXBMWnR5ejI2M2RkZkVFWVlRVjVYcnZjcWE4UFF2X2FGSmlNSE5ZZ2JwMVN6b0ZFNVVTM2hnR3BTdUVFN2JFVFhPcTZsdjEtemdydl91V25RWEZabEoycVVCVjJKemw3dzFhLUlvZGJYUG8?oc=5",
-   "summary": "Fed rate hikes expected despite weak U.S. jobs report, EY-Parthenon says Traders Union",
-   "published": 1796484314,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796494269,
-   "id": "d5ef84f20ce850b5",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "937083d565511f0d": {
    "title": "Matt Huang Urges Bitcoin to Plan Post-Quantum Shift",
    "link": "https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift",
@@ -2539,25 +2385,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "eb8e38be66f65ed9": {
-   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdmdNTGVnZU9qWE5aZzRmRzhyUHlCYWlWSm9jLXlKQjRKcHpFamgyYUtfVTlSZVRWdEhjWmRnM1gyN3Zub0hDMW9ISWdUamRTU3hkcmk5a05ISUdzM2FpSGpYNzVxSzI2WldtMDJzM01EY1d4UTRTd21XMjRnak9hVFl1blBqOTNoOXFwRDBad2pkMFhxdEVGRE9kVk9DdEJobGkwTkJsMGxvYXhXR0RiVkJPR3d4cjZyZ2RWd182ZDdYZ3lJeEpJYXhPVUJJTllMV0RHZlNkRXUtTjlYSmhSMlF1THNsR3BGUXfSAe8BQVVfeXFMTWIyTGVBc08xS3I5ay1jRk9yYTM4d2dZSldZT1RLZWNlMUtVcU9GZ2VuYVlBRlM2aF83RklEempVUVU4cXNNeTZPTF81NnE4X1E1RkFua2RWS2JjYnZqM05iMmtOM2RYdGhfc2RqdnB1N1hmSno3NHBDNVdoaWx2aG01cFQtSDJ0VDkyLUZuenNYLTl2eTdIMDJNdWRoRlFVZm9sVFU3YzUyRll1MmVrV0Jfc0tFcy0xQ3lUNGw5amFPc1Y5SHRQejVfWWQxR3lVNnRVVGJ3REd1TjlDaGlwVERtbXNEYXdLLUtmRkhiV0k?oc=5",
-   "summary": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial Livemint",
-   "published": 1796484515,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796497284,
-   "id": "eb8e38be66f65ed9",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ba435ed71a19432a": {
    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -12142,25 +11969,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fe23b574dbe2d9c4": {
-   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYjJMZUFzTzFLcjlrLWNGT3JhMzh3Z1lKV1lPVEtlY2UxS1VxT0ZnZW5hWUFGUzZoXzdGSUR6alVRVThxc015Nk9MXzU2cThfUTVGQW5rZFZLYmNidmozTmIya04zZFh0aF9zZGp2cHU3WGZKejc0cEM1V2hpbHZobTVwVC1IMnRUOTItRm56c1gtOXZ5N0gwMk11ZGhGUVVmb2xUVTdjNTJGWXUyZWtXQl9zS0VzLTFDeVQ0bDlqYU9zVjlIdFB6NV9ZZDFHeVU2dFVUYndER3VOOUNoaXBURG1tc0Rhd0stS2ZGSGJXSdIB7wFBVV95cUxNYjJMZUFzTzFLcjlrLWNGT3JhMzh3Z1lKV1lPVEtlY2UxS1VxT0ZnZW5hWUFGUzZoXzdGSUR6alVRVThxc015Nk9MXzU2cThfUTVGQW5rZFZLYmNidmozTmIya04zZFh0aF9zZGp2cHU3WGZKejc0cEM1V2hpbHZobTVwVC1IMnRUOTItRm56c1gtOXZ5N0gwMk11ZGhGUVVmb2xUVTdjNTJGWXUyZWtXQl9zS0VzLTFDeVQ0bDlqYU9zVjlIdFB6NV9ZZDFHeVU2dFVUYndER3VOOUNoaXBURG1tc0Rhd0stS2ZGSGJXSQ?oc=5",
-   "summary": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial Livemint",
-   "published": 1796484515,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796548856,
-   "id": "fe23b574dbe2d9c4",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4583bd26c96e05d8": {
    "title": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity - Incrypted",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU9qbWtobjBWclplVlQwS1pfZGdlbmVDTzNDdUMxTThmU3B4WkdpYWdLMkdheGF6aFRBdnBKTV9mN0NfLTdORjZ3MlhaRWRCeVRzdUM3OHVId0Q1OFBZelRhQXRhT1haR19yTjFBM0d6dHFkN1p2cW9JNjBnYUVjZHZaOWl6cnd1c1ZwZVUyejlUNldXYzB3c0twX1V2Y1FZejhVT1RIZUtvTUVD?oc=5",
@@ -18507,27 +18315,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4db04defd07bf6d4": {
-   "title": "Bitcoin plunges below $42,000 as Binance commits $10m to crypto security research - TheCable",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXlpVmVBMnJ4ZXVsRnlBblZBZndoWkxSeTN1b1FEb0YyMEhMRTR4RHlyRjI1THpYM0FJRVN0c3ZoRWFDbU9PM3A4aDdnSHoxU0lDdXh4QzhlYXVJOGRtemhlRWpKczBhN0dfOFdFTHdlS2lUb2g0elM1SWZkUm9XeWFjTzVGVXNkTzU3YzdfdldFM0htUzNxX2FSTEp1YW9aZXV5R1ZB?oc=5",
-   "summary": "Bitcoin plunges below $42,000 as Binance commits $10m to crypto security research TheCable",
-   "published": 1796484300,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "4db04defd07bf6d4",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00041c2fe3e5fda2": {
    "title": "Binance Word of the Day 7 December 2026: Rules and Tips - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGVzMXBJWmZFVG1XUzdTOTlfYVJ4TmZ3Q3Z4UWN0X0RYM0xNcmhTU25mWXhVR0l6Y0RSa3RXZW8tdGxfNGh5M3JEM2lzcHBFaDRubHdmdXFxQXBDVlBYTkt4ci1LZ1dJS05lQjd3WVRBbnVxcWxod0pBMjltUXlHWHpaMElMeXNENmc?oc=5",
@@ -19879,7 +19666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c1566b85651f4c5b": {
    "title": "Tokenized Nvidia Shares Rise More Than 6% as Crypto Markets Rebound - www.tokenpost.com",
@@ -31075,7 +30862,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "7c91167f7a2481bd": {
    "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com",
@@ -32992,7 +32779,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a3d49ced1cc3f0e3": {
    "title": "Ripple Moves Its XRP Quantum Deadline to 2027, and the Push Came From AI Rather Than Quantum Computers - Memeburn",
@@ -48614,7 +48401,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "486ff6b4adfdbaf5": {
    "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
@@ -48829,7 +48616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7c99c53847d2c313": {
    "title": "How to Choose the Best Stablecoin for Your Crypto Portfolio in 2026 - OneBullEx",
@@ -50455,7 +50242,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bf6af4196c4e58bf": {
    "title": "Trump demands 'giant' Fed rate cut three days before central bank's expected hike - CEO Economy",
@@ -52705,7 +52492,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "92e6410624160909": {
    "title": "BTQ Technologies Completes External Security Audit of Bitcoin Quantum and Targets Q1 2027 Mainnet Launch - Yahoo Finance",
@@ -52852,6 +52639,209 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32af1558a508c8d7": {
+   "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
+   "link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+   "summary": "Bitcoin Magazine BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures The Bitcoin Security Consortium, whose nine members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said Monday it will fund, review and test the post-quantum signature proposals Bitcoin developers pledged to deliver by the end of January, and will ready its members' own system",
+   "published": 1796657016,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "32af1558a508c8d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "62762f3f476b763b": {
+   "title": "BlackRock, Coinbase Back Push for Quantum-Resistant Bitcoin Signatures",
+   "link": "https://thedefiant.io/news/security/blackrock-coinbase-back-push-for-quantum-resistant-bitcoin-signatures",
+   "summary": "Nine firms pledged to fund, review and test the developers’ proposals and prepare their own systems for changes that win consensus.",
+   "published": 1796657432,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "62762f3f476b763b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "46269bfb3f02793c": {
+   "title": "Mononaut Tallies 17,100 BTC in First Spends of Early Mining Rewards",
+   "link": "https://thedefiant.io/news/blockchains/mononaut-tallies-17-100-btc-in-first-spends-of-early-mining-rewards",
+   "summary": "The Bitcoin developer links 342 spent rewards to one early miner and estimates that another 38, totaling 1,900 BTC, remain unspent.",
+   "published": 1796656886,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "46269bfb3f02793c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1729144595428773": {
+   "title": "Bitcoin and banks face AI encryption threat: Which assets are most at risk? - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2JFZUduT1c5WE8tMmZLT1FLeW9DNXhjMHU3NGthaVljNTNMNU4xZ01kS3hjbTFwMThxaVQ4NkppWEVFRG1rREpKNWUyWFh3RnFlaE5lNVNORWpUUnR0ZUFSOFdYVzJGSi1tRElwM0NUMk9kb3JJWGNIRUcybWY0WVpTbjRZNGgw?oc=5",
+   "summary": "Bitcoin and banks face AI encryption threat: Which assets are most at risk? Yahoo Finance UK",
+   "published": 1796656031,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "1729144595428773",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "991e4a10ead892da": {
+   "title": "Bitcoin Security Consortium Backs Post-Quantum Signatures - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldGpKek9FRWRaY0FQM3FzN1hNNVI3WHFZUzJFakRPcW5NcjE0R0x0S1JYd2p0bnB0NEstcktFQWZfNDlocXFzTlRVaGdaRjNuN19qUEkwbWE3eWI3ZmIyLTlZT2RfRDFlT0pSZXE3c1lfbTZfSnhtN2pBUVRoQQ?oc=5",
+   "summary": "Bitcoin Security Consortium Backs Post-Quantum Signatures Bitcoin Magazine",
+   "published": 1796657234,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "991e4a10ead892da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f089c66ac287534d": {
+   "title": "Weekly Token Unlocks: $82.28M Supply Wave Puts ADI Under the Spotlight - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZDBZbjhKUk1yOVhrYTJhYkY2MWVZMlFqbWJ6akJocnBoOW9Lb2tLa2JtY2tvQjhoRUhZdnRtQUxpazI1bVFwa3BTdDVKMUZobXVHc1BsQi14RjVrMDV3LVRnMnRDS05NTlZsV2VzRjNjd081dUE?oc=5",
+   "summary": "Weekly Token Unlocks: $82.28M Supply Wave Puts ADI Under the Spotlight CoinGabbar",
+   "published": 1796655600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "f089c66ac287534d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43cde4f646869411": {
+   "title": "BetFury Partners With Engine to Add Seven New Game Studios - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObUFnM0F1MGRxMnF1VFEtS0R4YjVTMW5pSGJIVjJDTFdqUGIxMGtsXzRHU0FlYTk2WHExcXJYckE4X3NfOVRUZHI4dEJZQzlKOVhqMTlvb3VwNnVpT1dVbTZxZnVxbGNaME1paWtMclRuVG4zVElYZUVrQ1cxOTJIWTVFMDh5alVfRzlvamVXanVoMk9MQ0M2eGd4bjc?oc=5",
+   "summary": "BetFury Partners With Engine to Add Seven New Game Studios DailyCoin",
+   "published": 1796653862,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796657480,
+   "id": "43cde4f646869411",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c63ef71f22f9e578": {
+   "title": "111 Blog Posts To Learn About Ftx | HackerNoon - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMY0Ziamk5Z0xyNmw4ZWx5OV92Z3JZeW1IZHNVUk1ILWdHVmxfWUpESTJxMC1WSVlueUtV?oc=5",
+   "summary": "111 Blog Posts To Learn About Ftx | HackerNoon Howl.Link",
+   "published": 1796657375,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796657480,
+   "id": "c63ef71f22f9e578",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e8e9925bb00f530e": {
+   "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXeC1pREFCbmRJWlJfVnFGSU5tMnh5YmxoZU84d1l3Skpkd0pkOEgxanhTWDgzSGdUZFc2bDRMX1U5WDd3Z0g3YTFiQThpUDN4c2w2ckVBdw?oc=5",
+   "summary": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms Cryptonews.net",
+   "published": 1796652251,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796657480,
+   "id": "e8e9925bb00f530e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fb8818b06fc6c8de": {
+   "title": "UK Tokenization Roadmap Sets Mid-2028 Target for Permanent Framework - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUZNTTVOU2ZzVDc3Y1piZE1jSERna2JtaTM4WHQ3QVJuclgwZm5yUmhIdEtfNjFBdUV2OXZmSDcySmZrSHN3dXFmUkhIV1ozQUNfb0NuNko1MWVFdDdMWHRUdVd4cmdZbDg2eVRWNjNIRzJwTGRCeEdZR0pRc25iY1pUZmNHTGF4Q0RzM1ZBWlg0UDJJbWZpMWZFRGMwSkVucE1tc0FJdnIzeDA?oc=5",
+   "summary": "UK Tokenization Roadmap Sets Mid-2028 Target for Permanent Framework The Crypto Times",
+   "published": 1796656794,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796657480,
+   "id": "fb8818b06fc6c8de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6333afc324d3e77": {
+   "title": "Strategy buys 500 BTC, funds $292.7M STRC buyback with MSTR share sales - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcmJIZzZERTlrMmFpaUxfT254dlpRQkZMMmNKdXdHQU9YVVZUbjF1T0xOZUswZk81My1mVllES01oX3ZOTlBWUFZJMHZrWURhcFo0S3Z4RERCWjBJRXNzWWNGTlJ1aUVDY1ROUnNOam5UNVZnYVE?oc=5",
+   "summary": "Strategy buys 500 BTC, funds $292.7M STRC buyback with MSTR share sales Cryptopolitan",
+   "published": 1796656998,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796657480,
+   "id": "b6333afc324d3e77",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
