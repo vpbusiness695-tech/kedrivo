@@ -32284,7 +32284,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "11c7f4631841b75c": {
    "title": "Trump pressures Fed for rate cuts as market expects hike - Crypto Briefing",
@@ -32740,7 +32740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -32831,7 +32831,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c985767865276f41": {
    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike - Bloomberg.com",
@@ -37171,7 +37171,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6ead338451474891": {
    "title": "Bitcoin and Altcoins: Market Overview (December 6, 2026) - Koin Bülteni",
@@ -37395,7 +37395,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -37504,7 +37504,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d7110d9ba43290b4": {
    "title": "ROUTER to USD Price today: Live rate ArcRouter in US Dollar (Rank: #11710) - Holder.io",
@@ -37728,7 +37728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7621cdc51b6524f1": {
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
@@ -40651,7 +40651,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "467e40ca7a38b447": {
    "title": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin - CryptoTicker.io",
@@ -43528,6 +43528,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b5227264762d10d8": {
+   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
+   "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
+   "summary": "The Ethereum Foundation already backs a 2027 quantum-resistance goal, but neither that goal nor Buterin’s remarks set a date for a network upgrade.",
+   "published": 1796609879,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "b5227264762d10d8",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0bfdd955ee22a44": {
+   "title": "Binance moves $15B in Bitcoin to new SegWit addresses - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oVnNMNGxwSWhKdFMySGEtZ2hxaGpPZ2lidEs0YWo1WExrdzdiTk1TZzdWNWMxYlJQMEhHT1cyS1RibkwtY08wYl91VzdQTHVvakpwRi1UY3k0bmc0UkVTTV92VTdfZmxXSVBQM0dSUkl3am84MXllOGl3?oc=5",
+   "summary": "Binance moves $15B in Bitcoin to new SegWit addresses Crypto Briefing",
+   "published": 1796609793,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "a0bfdd955ee22a44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8eba622f9bacaee5": {
+   "title": "XRP Ledger Completes Two Post-Quantum Key Rotations on Testnet - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xLXdIN1pDaXF3T2Y4Si02REZJTTVXUDM4N2JIYkp3VmNnRE9ET2Z3WnJJeXN2ZHRYQnd3OG5RVFY1ZGc3dkl6eUcyekh0LWlPeTZLN0RhTG9MMG8?oc=5",
+   "summary": "XRP Ledger Completes Two Post-Quantum Key Rotations on Testnet www.tokenpost.com",
+   "published": 1796608320,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "8eba622f9bacaee5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dc59d325ba28a7b": {
+   "title": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHFhMk55UElCMmd2UGZEV0drMF9RcEltNk8zYV9YczJJMUFJY0V1RktjTVBVTXQwam9XU3hHNE9QX1ZVUUFkcG80SHFyN2FXLTR6b29TekU3Vnpid2tFMzhDWTNhOGlTR2tGN1FjZGVTY1Nvank3emp4LWR3eENNMTFLM3FfS3c?oc=5",
+   "summary": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! Binance",
+   "published": 1796609649,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "5dc59d325ba28a7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "731c293a04412011": {
+   "title": "Axe Compute Tokenized bStocks Price Today | Live AGPUB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zZ1FQQ1owRy1SSm42cDBRTDZibkYxZGhjLS1Yd05JUGxqeUhUdWRDcE5GclY0RlY5aEl2OW93U1IxektxdEFuemJkT0M0TGZqRDF1MDNIN012SjA4ajViN1NaQW1sM2NnZzZ6dG1zZmhFaDA?oc=5",
+   "summary": "Axe Compute Tokenized bStocks Price Today | Live AGPUB Price, Chart & Market Data Binance",
+   "published": 1796539301,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "731c293a04412011",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c153d06c0b6b8bc7": {
+   "title": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5T015SC1LeEI3UkRnUXVHeGhSaE1WLUdZWm5HWmljemFTUnB2Qkt1UXoyR0tyZWsxRlpF?oc=5",
+   "summary": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed Howl.Link",
+   "published": 1796600735,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "c153d06c0b6b8bc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e287c4be6ffea76c": {
+   "title": "XRP Price Rebounds to $0.76, but Momentum Gauge Signals Extreme Weakness - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEFYR1Qtc1ExTFFBY3p6OVZ5cE1aUFNaTWF6ZWVBeHgwRlZZSGNfMWZOazdsT09seV8zS1VFQzZvMmt3YXdXRTN4SW5sTFdfMXp0ZHEyRDRFOE1xNkszTmJQQUhkZGg2QW43UXdZTEw4YXFUMm9uLUFFTlU4Y1pFdGl1RUM1OTN1NXdnTFB3VjQzbmZOclJJYnBR?oc=5",
+   "summary": "XRP Price Rebounds to $0.76, but Momentum Gauge Signals Extreme Weakness Blockonomi",
+   "published": 1796567666,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796610054,
+   "id": "e287c4be6ffea76c",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5fe7578759e93cd9": {
+   "title": "The CLARITY Act’s quantum plan leaves crypto firms to set their own pace - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVlrMHhqa2poc0taOEE4YWduSkJLMGxmb0E2NkRISEhKRDdBckVPMjAtVngySWZMNEhkb2xpWWx6NWpNNm0xNXlqUVREMjRZWGZqR0RBdGVCa0JZbjVWSHFTbnJlYlJuaW9KcEhIS0ljVHRaR2M4emdDOHMyRW9kSUxKWmJ6OUgzYjdfdkhnSnVEMmpZVlJR?oc=5",
+   "summary": "The CLARITY Act’s quantum plan leaves crypto firms to set their own pace Crypto News",
+   "published": 1796572220,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796610054,
+   "id": "5fe7578759e93cd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "263f23857c6ecadf": {
+   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanfSAYICQVVfeXFMTW5jQ0tQU3ByY29FLWNvenFSNFNqZUc4ZWNHZkN0TVI5Q3BYaTBpMzdtZkZYTWVJSEtjNmljMzZGU1UtSUpKeDFtVU1GZXl5bzQ0Uy1qT1NlYm5md0lkM3ZCd0Ytam43a3BqLXZYOTBENW5XenBteW1wc2k5UmVhZ0pZc21kdzdNWlpSb0ZMMFp3c3BNU3Rva3B0RzVfRnFWanNGdHg1ajBsdlRjLVNIRkxIVXl6VmJsUkhSeTBSOWdRSmdEeVdIQjlNcXJYVFhEOTZzSnBMX3U4elNaQkR3NVkxNENOZ1I2cjdSRXVKUXlrMUtTalFGVDVtX3NGU3BKQ2p3?oc=5",
+   "summary": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats The Indian Express",
+   "published": 1796527526,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796610054,
+   "id": "263f23857c6ecadf",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b28dada2b468535": {
+   "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHFiVmI1aEd0TDNPXzZDTW1MWnBEWTdzN05rZk1QOTloUEpwWEwyWXJ4UDFiV0wySDZVaTl0VUNLeDJqZEFybmowVnZnMFYxUTJ1NDczUS1iSy04cjJFazlRelFWOTUxUWJJeHp6MU5ma2dacTJlaF9wLTdxNjdSRk9NT3NET0ZncXZqdTFaaE85YzF0ekswcFU1OGhUM2lWY1RZazJyU1NxSnhQckR1ejVVUGVKVkFVaW05Z0Q2OGU5UWRhMmhUMkJXTk14UkNXSks5YUF2NEc2QmdCMlFyNjl2MTFaaFp5aWc?oc=5",
+   "summary": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week TradingView",
+   "published": 1796608860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796610054,
+   "id": "3b28dada2b468535",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8defe2ce995e8a54": {
+   "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWNZRURRVWo4QVJuV2lPMVhyelJSVG1zVUQxRkRXX1FNUUFSZEFLUXk5OHZSeGZYLTJScFVHaEZBTUk4cGx5MGdrZXp1WExQdG05OExMODdrMkllYjY0WVU5WUcxWXdjZU1Qd3g4T0dzVG1WZDZwUDFLUE5tRUFsUDBUSHFwVXBSclBTdFUyems4OHd1QS0zcmx6VXlmS2hpTTBvbHdKQ1Y2Z9IBrwFBVV95cUxPZndUM0dUNTV5dFpoNW83N1RhOVBQWTlJdzdWVXN3a3FOT1I1eHgzYXJLS2RaMElIRzUzYk1YS0c5U1RYbjRsRmlEaDlraUE5dktQMkV6RGZ4LVp0ODdRWnlzczRlcFQ5RmhRekFpVTlQbHJwamNfYy1aVVBydTh0V1hzT1VucTZ5djFCc0wxaWhuWk1LcXJhUEVjRm1lZWE2akItSGlZa0gwUHRPdmZJ?oc=5",
+   "summary": "Trump urges Federal Reserve to approve 'giant' interest-rate cut upi",
+   "published": 1796609726,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796610054,
+   "id": "8defe2ce995e8a54",
+   "score": 0.834,
+   "words": [
+    "approve",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7b67ba13f6f9c3ab": {
+   "title": "Trump calls for a 'giant' Fed rate cut this week - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWl2cXEzZWY1V3RCTFVianNFZUNOVVRBb0FHZ0owOEJObkFTX2UyMWZxWjFadGphYjRmcHZpR2FfeWpqdmxuWDFtb2tLbGNLRE41WXJlY1EwSnFyYlN1RkY5VnNiVUl6aE5rQm5xTFVqbTY5Q2t4SzZyMnRzLVc3VDlHUGgtMW9ydGhaRHVnM0txYks1NkFJa1ZSbUxRVGFfcEVUYU12Q1JNUG1wdDJIeHZUWVh2WFRucnlDS3pycW1xcjQwWEtr?oc=5",
+   "summary": "Trump calls for a 'giant' Fed rate cut this week TradingView",
+   "published": 1796574554,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796610054,
+   "id": "7b67ba13f6f9c3ab",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
