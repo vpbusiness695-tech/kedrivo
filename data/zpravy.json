@@ -1,44 +1,5 @@
 {
  "articles": {
-  "b3212893aa8e5d36": {
-   "title": "Binance Plans Cold-Wallet Move to Cut Quantum Risk",
-   "link": "https://thedefiant.io/news/security/binance-plans-cold-wallet-move-to-cut-quantum-risk",
-   "summary": "The exchange says customers don’t need to move funds. It also pledged at least $10 million for research, tools and trials to help blockchains upgrade.",
-   "published": 1796459898,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796460055,
-   "id": "b3212893aa8e5d36",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20e5f2cc7169e017": {
-   "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
-   "link": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
-   "summary": "During December 1999, the Federal Reserve Bank of New York pushed roughly $20 billion in physical currency into circulation, setting a single-month record as commercial banks packed their vaults ahead of New Year's weekend. Financial executives feared anxious depositors might rush to withdraw cash because nobody knew for certain whether older banking software, originally coded… Read the full story",
-   "published": 1796460041,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "20e5f2cc7169e017",
-   "score": 0.537,
-   "words": [
-    "record",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ad99a844d640afc": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures",
    "link": "https://thedefiant.io/news/blockchains/base-targets-q1-2027-for-quantum-resistant-signatures",
@@ -76,25 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "1ae5bf9f8bf4d1d7": {
-   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWJQWWJPVkhqMHZSVEtyZFpLTFk3LUNVMjdmYThGMlFWMERhZ1NUMG5abjBNQ3NGaTdmbXJGQnFFMXYwblc2LXBIdjVZNWtfdlBxYkpzRVVJQVpOVm5CQ0J6bTZfZ3h0c2JCZl9nLXh3ZzVwbzMxbVFYN2xBQUpkcGFqM3FmSXlGUjNsMGJ6djhNa01zc3JndWVPVHB1dHJLT05naXA5eXZkUXN0VkRiTXRTX0g5TkRjX2tZM1ozaU9TVVZQQVp6aUJTT2ZDVHQwcEZHVXBxdkpId2Zx?oc=5",
-   "summary": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats marketscreener.com",
-   "published": 1796460037,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "1ae5bf9f8bf4d1d7",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "46156da64ae2a280": {
    "title": "Solana developers target post-quantum asset pro... - Pluang",
@@ -5633,25 +5575,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89ffaf23887f118d": {
-   "title": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnJ0QkNoOE5ySjdQR3ZSbWNSZG9iWE9YSGUtM1VtUEdrMkdUMjRRX1RGejk5dEZOaUVVSG9YU3l3MDlvTTJJRDVuOXUwTlM0ZVQ1ckhVa1JrYlJBZHd1QU5LOEtTVVJBalpaaks5U2lzVGpBVjY3cWdqclU3NFJscDdmZ0hxeEJlaXJLRW83dHh6eEV1R214VlhvVUNnWEwtQ1HSAd4BQVVfeXFMTVMzNl96NzRzVlRDRm5ycUd4N1RFSEhvcjk3ZFAwNF9vXzE1bmtZa1lsZThhT1NQZHFtMEgwdXhVYk9FT2hMTjIxMUxReTc4ZEhJRHEteDQ4amQ4cDk3R20wU0lHSjZORGdQc2ljN2RaSFliTkhFWkotYjZDVWQwZDNvM0YxREZvOXY3LUhPTXBUZFJmY2JzZng0MmNDSThOS09UVlRZMkxwcWdXdFBHVm5EbGdfYjFpdXJTN0F3RWwtMzRsSEV1NE1LekNZR05RR2Utem81QkwtNURKOHJ3?oc=5",
-   "summary": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar Coinpedia",
-   "published": 1796459882,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796488858,
-   "id": "89ffaf23887f118d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -22411,7 +22334,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9976303ade46a741": {
    "title": "Cardano Climbs 10% In a Green Day",
@@ -28565,7 +28488,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "307e9821f8808dda": {
    "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
@@ -44422,7 +44345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "731e47140bb342b2": {
    "title": "UK regulators unveil 18-point tokenization roadmap for financial markets - Crypto News",
@@ -47212,6 +47135,160 @@
     "BTC"
    ],
    "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "503efed342f56bb5": {
+   "title": "Why Is Bitcoin Cash Down? BCH Against Its Record Close - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1I1dWdic1ROTzJTMzgwdnk5emhfUWZyZmhvOFBLaG84bGdjY1FyeERKUllmRFlSSHBuX19sOFV1TXNYTm5aYUlBeEN1TFRrY19zNldIak5xN25tN0VfYlRfdGZDajB2YmlHekEzbE9Vb3pPOF8tLUFPX3BsSWxXS2J4ZF8?oc=5",
+   "summary": "Why Is Bitcoin Cash Down? BCH Against Its Record Close Phemex",
+   "published": 1796625896,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "503efed342f56bb5",
+   "score": 0.221,
+   "words": [
+    "down",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9247d7c5388578d4": {
+   "title": "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbjN5VWlYQXpoTHhpOENCTGlNN3htYTVFVXNudTRWZzJXZWxENTQ2TlEyaU1PQXh3VDlrTzdNbkVGbWFvbXVsY0dBYVMzZUIySzE1OXVWcmZBNEExU21ydEhKYWxnR1hXWjVaSmJUXzNId1pqTXMyR05fYzg0dGh3a0NTLW1iXzlvOWR4Rm9ObTI1dw?oc=5",
+   "summary": "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering MarketForces Africa",
+   "published": 1796627532,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "9247d7c5388578d4",
+   "score": 0.947,
+   "words": [
+    "jumps",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54d00cc102b5281e": {
+   "title": "Why Are Bitcoin’s Oldest Whales Moving Their Coins? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFRNRnNJV2o4ZThLNTllYzVLV0Rsb1BZUE9XMEpZSlMxVVl6NGwybE50MkdqZXcxem1pdXdCUE9vY1BRNEhMQ21lbXJONVAwNkxhM0ZfLUc2TDJWQXIzOFNKcm5YSUpNTjcxSGtBTDBUbE1ESzYzYUZocW13QzFvRQ?oc=5",
+   "summary": "Why Are Bitcoin’s Oldest Whales Moving Their Coins? CryptoPotato",
+   "published": 1796631180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "54d00cc102b5281e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d0194d72e16a49b": {
+   "title": "Over 273,500 Bitcoin Arrives in Binance’s New Cold Wallets - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamM3SFkwdjlEM3FodzREekQ2YVpseFl5ZFZZRE96SEFHY21sVTlTWWVrWXY3Y0hGWVoyYU9PRFlWTU0yc3AwYnNpQ1JrQ2FCVk1veXMzMndvLVdIbF80VWRmcFQ4S2JUQ2d0SFExdTRtWTQyRmJzVWJYMHAwTjdlQjE4Z3VsMEQwUmFyRzh3bTVOWmM?oc=5",
+   "summary": "Over 273,500 Bitcoin Arrives in Binance’s New Cold Wallets Bitcoin Sistemi",
+   "published": 1796632147,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "9d0194d72e16a49b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "054df5c2594377b8": {
+   "title": "Robert Kiyosaki Crypto Exit: AI Warning Explained - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZWxmckxVZWtEbEZiOVhBenhFY1JKNDVoTEJ5RlRlYWNyWUdoQlhfVmRFUThyRXUtQXFLeFM2UDJOV2lmdW5yM1IxQjZkd2RNWGFuU3liR2R1VTlMU2swWnU5TWt1SEtZUUZzMEFESnBkeWwyUnk0?oc=5",
+   "summary": "Robert Kiyosaki Crypto Exit: AI Warning Explained CoinGabbar",
+   "published": 1796631720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "054df5c2594377b8",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e0dad347f94f4cb": {
+   "title": "Hoskinson Raises Unresolved Question Over Protecting Satoshi-Era Coins - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6MTE1Q1JuRkNIRk1aYVVoUWpYNDhJQXlPQmdHdFhRQVFoT0RlckVsSklDenB2YVFHVnhPamF3SS1aTUxjUE1JRjQ5SUQ3UUxheTJfalRJRThBajA?oc=5",
+   "summary": "Hoskinson Raises Unresolved Question Over Protecting Satoshi-Era Coins www.tokenpost.com",
+   "published": 1796632128,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "1e0dad347f94f4cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13f1fecaa143b003": {
+   "title": "Buy Ethereum in United States | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02U1BYemEwTXlHazdwd3Nmb0gya0RlWWZSNlBGNnNfa19YV2dNOVZKNGRDNHBGOXV6YzBNZlZkRGxfWGlqNTc0?oc=5",
+   "summary": "Buy Ethereum in United States | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1796624758,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796632853,
+   "id": "13f1fecaa143b003",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "51d7c9920daca482": {
+   "title": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xazFBR0k1ckJiTEFjSnVNQ0YyQ2xoZC02bWdXWjhvaTZXZzlwOVBPUVVndXlZMURMQ0pwNXdwOW1NWHVlbXRzMDl6RnU2MTVBZHlkLThVSEt5MDJlRDZWTDJnTDVBR0QwSjQ4UUptTTc?oc=5",
+   "summary": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23 Crypto Briefing",
+   "published": 1796630211,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796632853,
+   "id": "51d7c9920daca482",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
