@@ -66,12 +66,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796500880,
-   "until": 1796508080,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796665257,
+   "until": 1796672457,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
