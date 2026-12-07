@@ -81,25 +81,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bc07980c03f4b983": {
-   "title": "XDC advances post-quantum security as XOne goes live on Ethereum devnet - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0M5OU9EX3pqRmViWlhydHlIUTB4a0I1a2M2R0R4OXVmMnMyRDJ2Tm9Od3VlMzJmMFFQSE1zZjBmaHBacnZZelV3M04tcmkwOXI3WGd3bVFWQ2VDSUNLSzBfeFdQa2hYNzhuWU13RHA4RklnN0RTSUg2WlJ4SmNEN0g2WDRza0dxdE5OUmdBLTVwa2UwNDFNQzdOX21sLXAyZmQzYg?oc=5",
-   "summary": "XDC advances post-quantum security as XOne goes live on Ethereum devnet Cryptopolitan",
-   "published": 1796450306,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796451653,
-   "id": "bc07980c03f4b983",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "9b75abf746f20b5c": {
    "title": "BNB price forecast: High downside risk as sellers dominate - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlZzaGJkaFIyZ2ZCRjVCYlVZczRReWJxb2M1eURlTU1ZRDNxcDVYSTJ4UmRfSVo4d2luU3RlU1JxdEk0clctVHE0LTZmVG56NF9sZGhPeUphWjB4bVdjaUkwQU1TWlpubnlCMFlaN3hUNFpCdUtuMldMMWFIYWl2bHJ0ck1ZTEVoTDd5UTVmcFJHdlFzZzJTMVc4eXdBYndR?oc=5",
@@ -1947,27 +1928,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c5b73eb483bee41c": {
-   "title": "XRP fell to $0.65 on Coinbase, its lowest since November 2024, amid a broad crypto liquidation wave. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGJhbVFkam1vTjdST2ZINzljTm1UYXFJT2tIZkhheDlyZDlad2dMOVotMUZ2R0JxMlptWHpWN3d4WFNRNFdLY1lERlF2cExmSl9DS2pfVTdoaXQxSlRFNmx5MnRJckw0WlBUY0liU1RmMHlLYm9IdFpvdFhwNzZzSlhraGZFdWQ4SmswN2IyZlo?oc=5",
-   "summary": "XRP fell to $0.65 on Coinbase, its lowest since November 2024, amid a broad crypto liquidation wave. Pluang",
-   "published": 1796450182,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796463657,
-   "id": "c5b73eb483bee41c",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "bdda994e2ba8953f": {
@@ -14141,26 +14101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "b4fed6312010c002": {
-   "title": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWRtbVFpWnhwN2RuRmF6WmlZbVBhUkZHQWVNRHRHWkpZQ1ZDbDBDalZ3OVNQOXRQWTFxUWpxQ01TcWd4RXFtR0RPMkgySkVfQ1lZa1ZGaVd1d1kxWGZoeHVGRndaenhqekdFclFrd0JCczhlLURoR2xwY1RhR1F5eS1nQ0VKai1NSVhndjB6ZVhFbXVwczVjbVdLTWFOVXNCMzl1VG9kc2JNS2c1S1BsQ05CbUxJbHJyaVJPX1VaZ1RUbm5jaWFRTnh0OFB3d9IBzgFBVV95cUxQRWRtbVFpWnhwN2RuRmF6WmlZbVBhUkZHQWVNRHRHWkpZQ1ZDbDBDalZ3OVNQOXRQWTFxUWpxQ01TcWd4RXFtR0RPMkgySkVfQ1lZa1ZGaVd1d1kxWGZoeHVGRndaenhqekdFclFrd0JCczhlLURoR2xwY1RhR1F5eS1nQ0VKai1NSVhndjB6ZVhFbXVwczVjbVdLTWFOVXNCMzl1VG9kc2JNS2c1S1BsQ05CbUxJbHJyaVJPX1VaZ1RUbm5jaWFRTnh0OFB3dw?oc=5",
-   "summary": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning South China Morning Post",
-   "published": 1796450413,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796514063,
-   "id": "b4fed6312010c002",
-   "score": -0.918,
-   "words": [
-    "panic",
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1d52f933eb94286e": {
    "title": "Dogecoin Falls to $0.0430 as Open Interest Drops 21.4% - www.tokenpost.com",
@@ -41760,7 +41700,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a0bfdd955ee22a44": {
    "title": "Binance moves $15B in Bitcoin to new SegWit addresses - Crypto Briefing",
@@ -44706,7 +44646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6697c3540bd7c3be": {
    "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
@@ -45857,6 +45797,141 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "92365bb0e8c6fd97": {
+   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MVm1mWFBxYzc3X3ZaNEhRR3JNTWV6VTM1eV9kN09EdVpvX3RseUViSWZEYmJRbU1OUkhJR213WWVyTTFpbDh2aGtYQy1YMWdzV2xyNXUzWWxrdw?oc=5",
+   "summary": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security Cryptonews.net",
+   "published": 1796622874,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796623283,
+   "id": "92365bb0e8c6fd97",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7e0d4f3be746918b": {
+   "title": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTTEdST0prY0ItMm5meG9lOUh2amh3NUI4MDB5UTlGX2NEMm9STDV6djQ1dVRVQ2JDTUpfOVZ2UUpoaGwtNko5SjFHZUFKZkYzd2FPNW5Xa1ZpTkk4OG9WN3dMNENqdVJNMXZ6b3psbnZyVzRPcTg5WE9B?oc=5",
+   "summary": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum Kriptofoni",
+   "published": 1796622540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796623283,
+   "id": "7e0d4f3be746918b",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aae313cfc13b73af": {
+   "title": "Wallets Linked to Kyle Samani Send 811,719 Solana (SOL) to FalconX and Wintermute, Lookonchain Says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zeXlPWVdkVjc0czNsNjVQUUlzRkF0M09xSmlBS2dxZWlsMUQ3RGRkRmRvZHlmMmxFdFRSOTJRZUJVY3o2Q1N4ZUpBU3VsUVlBYldwa2w0TEg?oc=5",
+   "summary": "Wallets Linked to Kyle Samani Send 811,719 Solana (SOL) to FalconX and Wintermute, Lookonchain Says Cryptonews.net",
+   "published": 1796622873,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796623283,
+   "id": "aae313cfc13b73af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a69e9b5566dbca91": {
+   "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bXItbnBQandmQXlwczVKSC13WHVrdlNXWUJBdGROQ3YycWpDZjlWZXl1SGpkY1VJQ1hsdXNtWlFSVnZzUy01ZGNjSWIwMDVuOExqaE9HRC1Edw?oc=5",
+   "summary": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens Cryptonews.net",
+   "published": 1796622815,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796623283,
+   "id": "a69e9b5566dbca91",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c87d139905c0226": {
+   "title": "XRP Chartist Maps $18 Path for 2029, but Only After a $3.50 Breakout - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUGs4Y2NMZWZVUERjeTdiQnd2WWNFcVZ6N09yeHppRGpKTjRaUjlMdWl6SFFUY3BZUHg5TzgyNnllcEtiVkhXdDYzRm1Ud0xsNWVIdC1XRHBERUhMTC1wdEoyb2d4Tk5IYVVXZDF0aVh3bWdKVUE?oc=5",
+   "summary": "XRP Chartist Maps $18 Path for 2029, but Only After a $3.50 Breakout BigGo Finance",
+   "published": 1796621700,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796623283,
+   "id": "1c87d139905c0226",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2defeb0588a4664": {
+   "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
+   "summary": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade Yahoo Finance",
+   "published": 1796583699,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796623283,
+   "id": "a2defeb0588a4664",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7b58134307626ee": {
+   "title": "Moody's Mark Zandi Warns of a “Serious Mistake” Ahead of an Expected Fed Hike - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3Zya3VaZ0JKblZkMF9PZnlsbGVTTjh2MUE0RDJLX1JtZEZuLV83Zkc2UDVKTk1xSEpZV2hGV1drTkpGVkVXcUVITGZxNVZVdTFFR0lONjZUTldpc3EzSmJCblNKTU9VbkhTSlRnS2w1dEVac3luR3VQNktZT1dWZ2tOUlBvM1pQN0pYTkJwWG9ESDlXeGtqeWlLNU0?oc=5",
+   "summary": "Moody's Mark Zandi Warns of a “Serious Mistake” Ahead of an Expected Fed Hike Yahoo Finance",
+   "published": 1796621820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796623283,
+   "id": "a7b58134307626ee",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
