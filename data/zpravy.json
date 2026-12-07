@@ -1,43 +1,5 @@
 {
  "articles": {
-  "6ce932bb9a69bf33": {
-   "title": "American Crypto Reserve Price, ACR Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE13N2NLRjBpUENoVjNob09VdHRHMHFpY1BadGVfX2RNTzB0LVdheDBCcHpRNUtJRldteF9iVlRGV1VhNGl1R2M5ajFLZWE0LUJtTFM3RGY5VWdNSDhaYlVFZmxhU001YThaNTRXbW1JZXppZE9YekdiSm53dlBqS01vb1FtNWFCbXpVS3EyQVdlc2Z1ZWJOd3F6LTY2WTE1cE9TVlZrRGJGOHVtbE04dVFn?oc=5",
-   "summary": "American Crypto Reserve Price, ACR Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796457252,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "6ce932bb9a69bf33",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "046c986d9b4d057c": {
-   "title": "Solana fell 15.06% to $57.54 as Standard Charte... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS10WU1QV1lkSEVETEZSd2dpRWMtSmpEMjE2UEdLRFlnZ3lrMExHOFlkalZ6X092TzhHZjBSUExQaWM5RlBOSjhMSmFTVjhIYXRiRWVUcDNhR0UtMUZOU3E3R0VxeXZvM1NmbTlQRW44MFBOZ0IzU3Q5U1k4QVFEUWd3bmR5c0lkRXFoeTlpZE1Kb05aUUpR?oc=5",
-   "summary": "Solana fell 15.06% to $57.54 as Standard Charte... Pluang",
-   "published": 1796457158,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "046c986d9b4d057c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3b291205a4d8a422": {
    "title": "One $9.91M Bitcoin trade reshaped weekly NFT sales - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rZUxTOVJNX1lYUzI0MktjX0JObU5SdW9VNUIzTEpZWmVjUE5qLVZucVU1QkpzSGtYVWU1NjRJdnJIdXhZSHlNcmNZR0lGTjM2UHpzamM2YmY4YlY3QTQtUTMxS0FIYWVkdEV2a2FpdnpoSFE?oc=5",
@@ -56,45 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e0b3726251288a48": {
-   "title": "Remittix Presale: Does Bitcoin Crash Help or Hurt the RTX Launch? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEFfeUZWUGZEZDlfTXVuV1A4ZVZUQlJmbmI3djlpc3UzeE40V1VnNUVnNkJiZnVDVlRfRW5kLXRvYWRUaG9ZMlZqS01aR2puUnE1RjNYa0RrYlJpNVk2VDRtZVNoOVplWEs5Q28zSGthTVNpaEdxM3d0ZzA3QjB5cDdZcDlWNS1VWUlJRkVQaThEYWc?oc=5",
-   "summary": "Remittix Presale: Does Bitcoin Crash Help or Hurt the RTX Launch? CoinGabbar",
-   "published": 1796457600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796458254,
-   "id": "e0b3726251288a48",
-   "score": -0.855,
-   "words": [
-    "crash",
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "a211d3089c908529": {
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-   "summary": "META_TITLE_QUOTE Yahoo Finance",
-   "published": 1796457616,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796458254,
-   "id": "a211d3089c908529",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "53ffbd34b3c00f26": {
    "title": "Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low",
@@ -116,26 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4741bc621d1b3ab2": {
-   "title": "StarkWare to Launch Quantum-Resistant L1 in Q1 2027; STRK Jumps as Much as 70% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUUG5zUjZmSkNfYm9iV0RULXFpalp4dVBUSTVpRTY5TElwWmJBQ1pnZi1ESmE2OTJ0c3l6S09wTDV5Z29kLTVZdElrQXVjM2VhMkRfUXBOZmo3aWRGdmlJSktaVkpGWVBUazg3eWR3dWVhYTM5bnc?oc=5",
-   "summary": "StarkWare to Launch Quantum-Resistant L1 in Q1 2027; STRK Jumps as Much as 70% BigGo Finance",
-   "published": 1796457300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "4741bc621d1b3ab2",
-   "score": 0.809,
-   "words": [
-    "jumps",
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3591587f4198d52d": {
    "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - CoinGape",
@@ -316,25 +219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "def04bc10ef997a8": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRmZaalFaUU84Y2ZxMUxJM29xbFIyQWRKMGo1TlJIX2FRTmJRNFNlYmxaWTdnaThndmNWdE82bWhkOWZVZkJwRnh4NF9LV1g1QjNJZ21xay1RZS0xb2tfU0s1dXpZNGxCdjdVbWM1NlZ1ZnNYMjllb0xmU25XSjVaYlAwMWVUb0Z1UkY2Y2EzOTZOTTVSaEZQb2JYQ0NYb2NSS3Y0ejdwMVRjNHhvREVQMWFOc0wtMjlraTdpYld4QTF1UndDUXVxb1B6SW5ZT0t6OVdsa01vcGVtVm01a3hhSEhaaHpVeHpIVkRCOHZrM0hQaFgxWk45SWducHU1OUlvNmVrY2hXRTQySk1ycEk0cm01NUN6R0VVN3QwUDZDelBSVHFNQllBUVRhUWs?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796457634,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "def04bc10ef997a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8bcf24ffab0c0c89": {
    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
@@ -1526,27 +1410,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3616ff5e8d81812e": {
-   "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report) - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlVzTk02WndjcDdjSUhHZmZQUHMydm9hM3ludnA3MWJzRkpyUzJWY2xab0xfQ01OUmhQZE1VbU9zY2lGMnVDNERodV8taVVOSk5tOC1lUlZrOG1rcFBQT05JeUN1NDlFNUZieXE4QmN2Wk9fWnB1MlozUkVWdE9JTUZacFM0U2s4NDQ2YWZ4M180Vk1MSEtSbjdUTkZCYUtsVEE3TQ?oc=5",
-   "summary": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report) CryptoPotato",
-   "published": 1796457180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796467861,
-   "id": "3616ff5e8d81812e",
-   "score": -0.929,
-   "words": [
-    "collapses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "07d1a26f7f93b347": {
    "title": "OKX Commits $10 Million to Quantum-Proof Crypto, Urges Rivals to Match - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84RjZHajA3VWlWWi1ka2FzaFJsWXduM21YVWJ0ZGNETkFqSGo4SjVkVEpFMGNGejAyajZ3NkwwQ1VJUEdLUHJkeGRlWGRRbFplQldjRXc1SGZmSzRGcnVXR0dpTkR0Wkh5TnpXdUVkVThmdWFzbVE?oc=5",
@@ -2181,25 +2044,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f654b3539b8f663b": {
-   "title": "Binance Users’ Altcoin Balances Shift: WLFI Leads Gains - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaVhON2NQcmdSczVQTWZsb2FYeEZUdk5ybHloMDRqR2NjRHJ6MTBGU2JyNThPNnN2aDNpcjA3S1RUWTFqR2xXMW9OeXhXaUtjU3Z4RFhXeUhiTmw2cnNEOTNiNExWcjZjUU9QR3hVaFBLQkE3YmdDQkhUdXhEMmp5bF9uaUM4Qjd0ajFoUUZHMEZ5VlIxZmg0?oc=5",
-   "summary": "Binance Users’ Altcoin Balances Shift: WLFI Leads Gains Koin Bülteni",
-   "published": 1796457600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796471452,
-   "id": "f654b3539b8f663b",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1a62619710b43302": {
    "title": "Polymarket Bitcoin Price 2026: Will BTC Crash Below $40K in December - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmJ1TWpCTzlkN25IQXRLRHVDT3hjYzNqNGtjRWlhUEpoOFkyT2F1X3l4WUxmUUZrWEFhUXFBcURLN2VrZ0huZ0lsME96NllXR2ZRdnRWNmZzcTd1NElTb0xDWXdvREs4SlFTbUlxdm9UVEpiSFdVMXpBZTBqNFJZekE0YjFGMmFpQzR2LXlnYmY?oc=5",
@@ -2367,25 +2211,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "991287c9c1080ae1": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQM09ibHo2dXRfNWZtLTVWdl9uTXFveDdfWTlYWlhRa2YzTFdyWXh0WDNlX3cxYkF5c2dfWnV4dWlBdVRMQXg3MnpaQTRqRlRmaXpBUVd4RGJOYzd6VnFrQjlrNWw1QWlnS182M09XSHkwVDR1cEZQSlVoY2VEQ1BIVS1yYWNGTmxid0NzQ1V2dER3cGd5OXFBMU1LVzQzM3h0a3hTZkhxeHhFNEFXZ29wMmhMSHNKQld0SW9QblA0REM5bnBhQWxpTWw0bTNsaVRRcDZzamtXWEJSVFFBbzRPNkxMSFZaUFMwMF8xQXRMYnVTbWFfSDFVMnZxQ0djS2VfSDE2ekVHVTd3dVFfa2ZtRnpDcmlObm9oX0JQek9vdDhZU01lN19MaFJhdGcwNFgxaGxURl9KckE?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796457416,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796472655,
-   "id": "991287c9c1080ae1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "9ec259ca8a78998a": {
    "title": "ETH price range on Dec 5, 2026 at 7am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDc1MmtMWHpTcjVMTTQ1X0lXeHBaMG9SMEZrbmREUDctLU5VM0RqVFFMQW5tOHNINURZelpCMDJjREMzWmloUko0U2dJRFBDTVVVajlWbHRra3EtaWdiUVJsR3pBbUVGRnBiMzhYTHpPMnpzNFFzTHFydlJlVWUwY1BzRFhSQnlEVTlWTmxVc25GSFBkMGZnNU5vRWd6WWNFWGpqdzdyU0xkb0NwZGlaS3E2Nlo?oc=5",
@@ -2519,25 +2344,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2262148059347dde": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOeTZReVNNMlMzcU14aUlNZUhRTURJUGw0ZmxGSUJ2bFRzbTlfQUlWT2RLV0xibUowRlNObE1xT09ZSFc1N1ZxUEpzc1JfeW5UQ1VjOWhDVXBvcU5PZmsyR1hiVWcwUVFTQnUxcXRYMVBMb3FFeUxNTVljWnp6cmpsb0ZEbUdhTGVaaXRxeVNyQWlSNURKTTVleFBUcVpPbHJqd0pRcDltbkR4Zml5cmpPYkw4a0Z0bWl4ZjdVSW0tYzZxYmEtSUZUZHhfNFJOTEwtOS1qTkt1aE5FZUVyNk03cmpaZVZmc0Z4ZHV6eHJwR0hJOHcyTW5kTDliX2c3OXJSdmtOczFKUnpoZkdCZ05RcUJHWkNrR0M4c1NITFFzZF9VWlgtYmtWN3lDY0NCeHc0UzN0MkZ3bVN3aE1WV3dJek05c0NtcDN1a2hkZXJkSlJ2Y2ZVcFFES2xjNGZ2eUdLVURaeXEzMVNQb3Fpb2RJekh3?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796457264,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796473256,
-   "id": "2262148059347dde",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "059a5f6617addaa0": {
    "title": "ETH price range on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -8603,23 +8409,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c5ee5a8cac264637": {
-   "title": "A 21-year-old netfilter flaw bypasses the Linux firewall - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWx5YnFjX0RVOGZJYTcxVjFMMVVpc0xTdEljVWItWjNIUDhZanBpd1dWSkcxSHFkS0RDbEpGWXkxMHpaY1d4N3AweDJqQkhPWkFfQmV0TUx5dnc2Y3NFT2pDTDBRRGlpRktrYmVzUWQxWmRCMV9oaGlYanBBQWVRTEtNdjVTdlRZODBseFpVeHZnbjh6QUE?oc=5",
-   "summary": "A 21-year-old netfilter flaw bypasses the Linux firewall Observatorio Blockchain",
-   "published": 1796457600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796497284,
-   "id": "c5ee5a8cac264637",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a55068102354d0e7": {
    "title": "Nvidia Stock At Risk as Polymarket Traders Bet on Jensen Huang Leaving Again - Benzinga",
@@ -16470,27 +16259,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "612818a30b91eca6": {
-   "title": "Solana Bull Kyle Samani Sells $9.7 Million in SOL Amid Price Slides - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFZ2aG92djJxZHdGNzkwSVRGcFJuRUhzbXpOWWxxU3Bxcmw5TS1URHVSMmlaM2NYTXAzRmpobkJHZUxvQWtDYldKY0xIT0NWUjJPTTl0LXZCdGx3ODlzaFVLNHFQUUxQSzItSXZjc2EwVDktc3p3TnlwMnBSZGFFUG1xR0VSRTVwQnhnOGlVR1I3YVFJcVJlM3F5bi1Mc3pidTByNTBSMXA?oc=5",
-   "summary": "Solana Bull Kyle Samani Sells $9.7 Million in SOL Amid Price Slides The Crypto Times",
-   "published": 1796457619,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796533849,
-   "id": "612818a30b91eca6",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -46834,6 +46602,138 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3f8fec69af15306": {
+   "title": "Bitcoin ETFs Saw Second-Worst Week in History - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vemFkZXNtNDk3dnRnZTRZemJJZ3FOT29RcXAzRHZ4clJnTmhWdzVaZjV6RGdDOWNMakRfUFJBVzV4ZzFjNUhOSWphMUE1SXc5NWF1cjl3d0hmSnRnZVF6cG9MbGdpLVRtNTVKMEl0RWZsMHVOcHhOc3k1OA?oc=5",
+   "summary": "Bitcoin ETFs Saw Second-Worst Week in History CryptoPotato",
+   "published": 1796628900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796630482,
+   "id": "c3f8fec69af15306",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e39c28cca7a74697": {
+   "title": "XRP Plunges to Two-Year Low Amid $2.3 Billion Market Liquidation Wave - FXLeaders",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzVLRHRXWW1rSnhhV0JQZnN6OUFiaUFTRTEtbVgxU3FvZWhmSU5FYVVsOGJsbldtSUVlQlpXZmVWNHJ5YlQxcU5fQlcwUUtSNnlValVFUEdnM2tGS2twVzRLOVRmMDgwZzVydE0tZEd4RVBGcDRVTlpLZjRwS09qWFJNQmtyZk9JTnROME1FM2hlWVY5eXdzck9VbGRsZ2tTMnJzNk1JcTFFRWdESnZtcg?oc=5",
+   "summary": "XRP Plunges to Two-Year Low Amid $2.3 Billion Market Liquidation Wave FXLeaders",
+   "published": 1796630396,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796630482,
+   "id": "e39c28cca7a74697",
+   "score": -0.978,
+   "words": [
+    "liquidation",
+    "plunges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "dbafe512e1a2ca57": {
+   "title": "Crypto's Quantum Clock Just STARTED: Cardano & Midnight Have A Plan (\"We Know How To Do It\") - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pQmNIS2VoSk16SzdpLUkzNXgxbFI0Ykx0a3hrWV9HS1gyNC1ZWDZiNmJ5UGJ4OVoxN29F?oc=5",
+   "summary": "Crypto's Quantum Clock Just STARTED: Cardano & Midnight Have A Plan (\"We Know How To Do It\") Howl.Link",
+   "published": 1796625739,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796630482,
+   "id": "dbafe512e1a2ca57",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cdd29b7430ef65f": {
+   "title": "Avalanche rose 6.78% to $5.78 but stayed below four key moving averages, while spot volume remained limited. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0ZNamxVWmtSelhldmhaVDRVNmhFai10SXZuRFIyX0lzZFRURGE4ZEVpc2kzRmt4aWJKSXVUb2tOb1hGV3ZLeFVRSXI4SUpMY3JFU1hydF9BZi12c2ExZ1NXNkxyMTloaWR3TEp0WTBMY2lFMEdYSDUzcm1Zc3paNjdmQTNyYkFSTFA1b2c3czVOWDFxM3VZQQ?oc=5",
+   "summary": "Avalanche rose 6.78% to $5.78 but stayed below four key moving averages, while spot volume remained limited. Pluang",
+   "published": 1796630063,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796630482,
+   "id": "6cdd29b7430ef65f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9bf8d73dcfd93ce": {
+   "title": "Litecoin rose 7.49% to $35.15, but remained bel... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0NuN3Nkc0VQSlR2bmhSMHF4UnJVNHh2R0doY3hRNDFzMmktam8wVUp5eE0yWUVPal80dVZwa3N1MWd5TENyMS1NQjBaYnkzQzZDY3drTWdWVUwxckhielZXV3FEVUI5VEN4Q3NGYmluNnhIUDNEOTZSZGwzQk5fSkRGUEdsSFBrWUx0NWpGRVJ3Zw?oc=5",
+   "summary": "Litecoin rose 7.49% to $35.15, but remained bel... Pluang",
+   "published": 1796630173,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796630482,
+   "id": "e9bf8d73dcfd93ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dae3230a9c78a6b": {
+   "title": "DeFi : France wants to make platforms pay in case of hacking - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGFucEczc2hYQVJTWFhyaTFQRUNqYlRxdTNyRW9rLTFRalVCQ0xOTFhGaFpSdmZYXzlhbk1icjFPTkVnOU9NUGVscWstNEZSYWFhNkptdkRaN3djd0ZNMWRsUGpvMW9pa29jQTBFYU1vQVhKNEU4eGF6TEJjUE9BdnJfRjQwT2JoaUlkUUZiSF8?oc=5",
+   "summary": "DeFi : France wants to make platforms pay in case of hacking Cointribune",
+   "published": 1796629418,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796630482,
+   "id": "5dae3230a9c78a6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c052f1d48b9aa545": {
+   "title": "WuBlockchain Weekly Outlook | Fed Decision, Dot Plot and CPI Arrive as Broadcom Reports on AI Demand - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41NDkwMnl1Z01sVndZcDBvSEh0eFg1R0V1d3ZWTFlBVERaZ2U3bGtyUXQzM01BeHZrZGxv?oc=5",
+   "summary": "WuBlockchain Weekly Outlook | Fed Decision, Dot Plot and CPI Arrive as Broadcom Reports on AI Demand Howl.Link",
+   "published": 1796630137,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796630482,
+   "id": "c052f1d48b9aa545",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
