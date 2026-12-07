@@ -1,62 +1,5 @@
 {
  "articles": {
-  "9ad99a844d640afc": {
-   "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures",
-   "link": "https://thedefiant.io/news/blockchains/base-targets-q1-2027-for-quantum-resistant-signatures",
-   "summary": "The Ethereum Layer 2 aims to upgrade its core network by midyear and says users don’t need to move funds or change wallets now.",
-   "published": 1796460085,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "9ad99a844d640afc",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8bcf24ffab0c0c89": {
-   "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzVacUUxSkZyaEV0Q3NkTi1SSFFWZUI4aUo5LWtOSC1wZmpPak9VcW1fNmducVBrQ0ZodzNialJpdHRqVTZveWo0Rm5EdWY2M2psemE3a0lIMFlVMnFHTkhsSzVPcGFoYlZjekFETjR3eVBjYlBnRVdIeXpOa3dUU1dJay0tX01mSnZFUE9PT2QzcDM3S1U0?oc=5",
-   "summary": "Base Targets Q1 2027 for Quantum-Resistant Signatures The Defiant",
-   "published": 1796460404,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796460659,
-   "id": "8bcf24ffab0c0c89",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "46156da64ae2a280": {
-   "title": "Solana developers target post-quantum asset pro... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSk5PekUxSVVIY0JEOHBHWjRLdkc4WTJNUklod0lWblgtTFRZUHdtWkFBQjdXb0EwRDFqUTg5WmdLd1VPXzlfOUNjVThDbm0tYkhFMk9lOUx6Mk5qc2dJb19FYzVESFN6dzIxblYwbno1RTZGOWVsejBhZF95UmJEMW1BclNDX2ZvWjRBQjdn?oc=5",
-   "summary": "Solana developers target post-quantum asset pro... Pluang",
-   "published": 1796460647,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796461023,
-   "id": "46156da64ae2a280",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ca59470474f88eb": {
    "title": "XRP Crashes Below 90 Cents to Two-Year Low as Elliott Wave Analyst Maps a Possible Floor Near 49 Cents - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UbEZCM0ZQN05RaWVyRnBUWHVjWjRYcWhMNUZSaG9rOUw2OFNSX2x4bzZpeEFORnd6VjBJOGpRSTI0SWlZOVVTR0l2cVVkN2lpZWZJUWtrVWFjQ0Z4R1h1bHZ1NGhLVDVCeU1RM1lsOVpYdWpaMnc?oc=5",
@@ -96,25 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 35
-  },
-  "f0e8c7e3fe900d3d": {
-   "title": "Solana News Today: What Does the Kyle Samani SOL Transfer Show? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0dEhmU19qMkdzLVA2VjJORWpmSnZBZjdlX2p6STh4TkJvYVpUZWotRFJrMWZHNk1kTkFDM1JSb3lxM1c1bDFuNzRubHoyaVlNUzNKQnZWZEVVYUNkeU5fS0RtYmJZdU5hWkR3U29JLXpZOUFrTXJj?oc=5",
-   "summary": "Solana News Today: What Does the Kyle Samani SOL Transfer Show? CoinGabbar",
-   "published": 1796460300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796461859,
-   "id": "f0e8c7e3fe900d3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8a818529fce64379": {
    "title": "Chainlink CFTC Crypto Framework Letter Backs Oracle Data Use - CoinGabbar",
@@ -1362,25 +1286,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a233a85e69893121": {
-   "title": "Mark Chen Denies OpenAI P=BQP Claim as Shkreli Changes Story - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXBpdkpRWWNCOERUMHd0NWRtb0YyVk9ZbmVoaTlwaVVsMGZzODF3c3N1a0xsMXZGUVdPWVdmMTZYZEdSRF94amt1U1AwSHBRSjJseWxvUGxVT1EzTUs4SlpnWnJ6WlFuVzc2ZHRlNXoxUTdkTkJTa3dhNlFZTHc4bEFMM3QxeUph?oc=5",
-   "summary": "Mark Chen Denies OpenAI P=BQP Claim as Shkreli Changes Story CoinGabbar",
-   "published": 1796460635,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796469654,
-   "id": "a233a85e69893121",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b8aece9ff37f4267": {
    "title": "Weekly Project Updates: Solana Sets Quantum-Resistant Upgrade Timeline, Chainlink CCIP Ends Support for 11 Blockchains, BNB Chain Unveils Post-Quantum Security Roadmap, etc - Substack",
@@ -39736,7 +39641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -40629,7 +40534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -40667,7 +40572,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -43915,7 +43820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3cc0867eba6d64e2": {
    "title": "Dogecoin climbs while upward price movement attracts bullish traders - Traders Union",
@@ -47290,6 +47195,141 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5336c891cd2c978": {
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "published": 1796632822,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796633462,
+   "id": "d5336c891cd2c978",
+   "score": -0.834,
+   "words": [
+    "outflows",
+    "plunge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "37816407325149ed": {
+   "title": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONE1keUJBbXJLckpVTEtZeGpnS0hJa1VQM2RTVVFVUmRjMVFWTFZ3NHk5XzRqeFdXX0I1aDdnSEVWcDNvbF92YTR6UDhQR3hzR0hsUl8wSG1lTzF1WnE4c3FobzBuQUV4Zk1hdzRzeDZWYk1ZV2JZVkV6U0FGcUVZQ21aVE5zd2VxbzloS0lKbTI0aTI0ZkFENThINGFJYVBtdncxLVl1OEdKYXpRNUppVFZVYWNXQkdOaE03dVl0S1JObGhfdHFpeA?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off FXStreet",
+   "published": 1796632513,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796633462,
+   "id": "37816407325149ed",
+   "score": -0.075,
+   "words": [
+    "rally",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc0b198524c45e2e": {
+   "title": "Genius Terminal Price (GENIUS/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxVlFGaFV1R1A1MHo2aVpLd043VldUNUJxeHhqMHU5UmNPVlk5TDdhT3ZiZkRIVk1HQmRvTi1FbWdSbEp4VzFOYUlPODR1UU43NlV4bnN0ajh4dENN?oc=5",
+   "summary": "Genius Terminal Price (GENIUS/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796613401,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796633462,
+   "id": "bc0b198524c45e2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "181ff850fcf48556": {
+   "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEbloyeC15RTczRVlTYzZsUDl5MmtKeWRYeXFXY0c1ZVpmb3BaOXk2amJnRmFMYzNEX3c2bWFBZ2RpNVZqcFBENlNSdmw5MlU1VktRUHBDUzQ3R2pqZVY3TUUyRzM0ZndJWUpRUUg1dnhCQQ?oc=5",
+   "summary": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders CoinGabbar",
+   "published": 1796632440,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796633462,
+   "id": "181ff850fcf48556",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba1ee0ba4ed61cf1": {
+   "title": "Weak Payrolls May Not Prevent Fed Rate Increase, First Abu Dhabi Bank Chief Economist Says - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTVl3eWdjTUxOYlBMT0RYelVVQ09uVHRHUzNsX3YwSTZvS3FtMnJ6RnhwS0lETG8yREhYU2xOTk9uN01WdmFPV09vRzlxZy0zOEpfU2YweWhBUQ?oc=5",
+   "summary": "Weak Payrolls May Not Prevent Fed Rate Increase, First Abu Dhabi Bank Chief Economist Says www.tokenpost.com",
+   "published": 1796630866,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796633462,
+   "id": "ba1ee0ba4ed61cf1",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "088654c654e0ecfc": {
+   "title": "Kalshi Prices Fed Rate Cut Before 2028 at More Than 70% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNU81MTFKU21DeTZWVEcyQlFIazJ3Zm53eV9CMjRGTlB4elBkUktwenlNNkFOdU9aZURyVUhXUVNoOEJxZGxqbEltNmxJTHFNWW1JdzRfRkR0Zw?oc=5",
+   "summary": "Kalshi Prices Fed Rate Cut Before 2028 at More Than 70% www.tokenpost.com",
+   "published": 1796625399,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796633462,
+   "id": "088654c654e0ecfc",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c25515362fecdc82": {
+   "title": "Chinese yuan slips against US dollar as investors await Fed rate decision, key policy meeting - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ2l3YjRRM25mZW5CU190OTh3YXd2XzUwbWJKbVZoTHZLOWhuck9uWFNWR3Q5SFJpVFdUSkFULUd6WGp0VWpqanFsSzc4QnE5RWJyV1BMaHk1RnBtem9nUmFqNnlvS0IycXhmNmZBMXFhdjBNdC14YlhnT1ctbE5MM3Q3d0ttRV9pSVFiUzVuNGRFSWM4QnVsd0wyNGV1WmhMbUdBT05qVE1RRVlCVG5qekZSYXZRQzczT1VPenZYN291ejZZbUdqSDJSZ25BUUxOUTh1MzlyNEhROFdfbmdpRWdfNjJVdnJheEZDVkl5WC15blk2dWJ1bUp5WExhd9IBgwJBVV95cUxORm1DdFNOMWVnSHktc0R0cmJIMHVNU2F3OWRhSzQxeFlxU25uS1RCbzFnN01nSy1zdldmZVZ6U0wxZlpld0loeUUwc3dMUTZ4dGhSazVuRGxHOVcxeXpjQlQ5djNkR2lvVFJocmVvTXpDbV9wNVh3NTJqUmZ5Nl9hOVdaaE1sR3h3S2VOc0FsUThrZ3FnTUhqN01aUWV2RGdZaU5HTnhfbzBfR1ROaE81RlNqRDY1V05FQTZaLVhBZDBoX1ZyMlZvQlBITlp0N2Zhd2h5ZmNvWHVVbDJlOXVodHVqMkF5LXNaVG83N0xhRmVPTllzaGxQYTh0VlBtWW41dnVB?oc=5",
+   "summary": "Chinese yuan slips against US dollar as investors await Fed rate decision, key policy meeting The Economic Times",
+   "published": 1796626228,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796633462,
+   "id": "c25515362fecdc82",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
