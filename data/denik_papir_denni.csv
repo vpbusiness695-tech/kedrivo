@@ -1,1 +1,4 @@
 ﻿Č.;Datum;Čas vstupu;Mince;Směr;Vstup;Stop-loss;Cíl 1;Cíl 2;Velikost (ks);Hodnota pozice ($);Riziko ($);Cíl 1 dosažen;Datum výstupu;Čas výstupu;Výstup;Důvod výstupu;Zisk/Ztráta ($);R;Skóre návrhu;Důvod vstupu
+1;07.12.2026;01:01;DOGE;Short;0,05;0,06;0,04;0,04;5879,450774;288,16;40,00;ne;;;;otevřený;;;81;"sentiment; sentiment DOGE +0,00 (0 zpráv za 24 h); trend: cena 0,0491 $ pod 50h průměrem 0,0662 $; RSI 14: 33"
+2;07.12.2026;01:01;ADA;Short;0,13;0,15;0,10;0,10;1174,189895;151,41;20,00;ne;;;;otevřený;;;77;"sentiment; sentiment ADA +0,00 (0 zpráv za 24 h); trend: cena 0,1290 $ pod 50h průměrem 0,1722 $; RSI 14: 31"
+3;07.12.2026;01:01;SOL;Short;61,12;69,40;48,70;44,56;1,194376;73,00;10,00;ne;;;;otevřený;;;76;"sentiment; sentiment SOL +0,00 (0 zpráv za 24 h); trend: cena 61,19 $ pod 50h průměrem 83,44 $; RSI 14: 31"
