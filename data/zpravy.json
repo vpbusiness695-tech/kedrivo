@@ -1,27 +1,5 @@
 {
  "articles": {
-  "ffe6c89c947b213d": {
-   "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
-   "link": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
-   "summary": "The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.",
-   "published": 1796500492,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796500880,
-   "id": "ffe6c89c947b213d",
-   "score": -0.221,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1924845ac29da896": {
    "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
    "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
@@ -62,61 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6dd7f43350223421": {
-   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ21ZVTg5OTdDSXZ2d01BZnJhcU01Tk03dHNQN2hDb19CdzBCUjBNbHlERXV2QVF2c2tsNmo2SmpNSGpiZThFRGdZYzdtbU5mU3R5ZEZ1SnlkTkJVSW9RQnRaLVpTSTl2NjlPbnNfWDZfMl96c3ZwQkZUdmhIQXNsSjJtQW10c0hmMUsxZ3NTaXA5OGNSQUlaZjIyNi1wTFF1Y3FWUlpOTjNzNXFUdzhNVFJXRWJpWDAtdXhyNWQ3MDNkcE9IZ2dzcWxEZ016TWc0Y1BHU2Fvd2JzMThkM3gyblZva2puUVZiSjE3TTQ5TDFlS1c2Ri1CMmRWUTJCWWc?oc=5",
-   "summary": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? The Globe and Mail",
-   "published": 1796500734,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796501456,
-   "id": "6dd7f43350223421",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6323c8ecf8699350": {
-   "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1RwSmtCSFpFOWlEa1ZHMUN5RllQQnpkRE5iWEFValJJLXRtSjE4M0hFcmIzRXF2NUptU0pJZEFkOGE1RVhoODhrSE9ZX25kV2g2TUlqa0lwM0VZZDJsU0xtUFd0WVVaLVZQeXJlQXdNNTdxZU9hbmhkck1zcEh2TmcwNk1IYlJZV3o0cS1KTkRMcjNjRmFmYTZPM3Z3TWtMLWZWanhyWlVOWE1GSzM3TG9YMmJrQQ?oc=5",
-   "summary": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying? The Motley Fool",
-   "published": 1796500682,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796501456,
-   "id": "6323c8ecf8699350",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
-  "5a21367e2a4b8731": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGZWa2RGVmlVYVFpNWxCYTRjM2V1QVFHMjVZQWgwbGNBSU1EakJ5TzN2VGlVNVhqTHRERDNGT3VzNTZsMk5IcXZad1VfV1d2UkM1dngxVC1uTXhkOEZDZ0NnTHF6RXBRVzdtQ19JbG03bXVSVXloVUZGM3lXUVBIU3lzWWNkN19UZ2ZBN1lZYnUtRGFQYTV3eUVHbWx6SUhycmpMUW5JWUN2UUpZZVRqVFJ5SUNwQXBfN1BvRGVaX2dRRjVVeHNRelNTSndneDhHaXZGamhUQnl3dw?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do The Motley Fool",
-   "published": 1796500787,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796501456,
-   "id": "5a21367e2a4b8731",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "1115abf948d180f9": {
    "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says - The Defiant",
@@ -300,25 +223,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "5be15f11a2059030": {
-   "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVl9iamNHZW1xOTFMZFZjQzJaWGNtYXhzSHBmUHlwcGZUci13Vi1NRi1kWjJsOHVkcnppR2dJaFFmOWw0NkxLbFVIQjhaaG1GSnVrMkplS1VQdnJiVmtmVlcyc2FXbTdsTURKY1Bsc3lkdTNaWkxlWktycHhBREJ1VVZYSWJTdFJtYmxIal9pMGk3WTlicFVXdDgzWlY5bDlPTGVJaWpST01tM1BxNEVYYmZGNDZXZXdod0oxWXhNWHprMGFzNWpxY2dzWXo3TGxoTGhybFNXai1STEs1SFFKR3Z0elBBWFg1UlhibWF0TDZzVGxKZzdv?oc=5",
-   "summary": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? The Globe and Mail",
-   "published": 1796500631,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796503263,
-   "id": "5be15f11a2059030",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "7f13c7cf63413894": {
@@ -578,25 +482,6 @@
    "big": false,
    "cluster_size": 43
   },
-  "4529913378cbed6c": {
-   "title": "XRPUSD|XRP|Price:0.734|Chg%:-0.042 - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDU1FxcjBBSWVLN0QwRVJ5OXhsY25vT0M1WXVTa2NXMmJNa0JQYkpBT1R6WkxZSVhkMXdvLWZOb0pEdjFncVhTclVVd3hlUU1acVgxY1pUV2g0dlFlSWd3TVo3QTYzZw?oc=5",
-   "summary": "XRPUSD|XRP|Price:0.734|Chg%:-0.042 TradingKey",
-   "published": 1796500538,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796505068,
-   "id": "4529913378cbed6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b37c5a6882199b57": {
    "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
@@ -780,30 +665,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "de0bb6d0c2f99651": {
-   "title": "Bitcoin sell-off sets record losses, liquidations - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVhLSWhQMUdMSVQ1OWRfTmNZR2Q1OUI0a1VvS2hWcHJoS25tRlZGRm5MTWlFS0hWRVMtNWRFQThraE5jSEg3YU1XRkxhdzh2U3pVOEZrdzk3aGdYc3hhaXI1VTNaeEZvYTZKVFI5SjRFa2pIUGdzSzItenIzdzFlNU1VVS1uUkFOamotM05VRDk?oc=5",
-   "summary": "Bitcoin sell-off sets record losses, liquidations Briefs Finance",
-   "published": 1796500800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796506854,
-   "id": "de0bb6d0c2f99651",
-   "score": -0.978,
-   "words": [
-    "liquidations",
-    "losses",
-    "record",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "f47535bade42ade6": {
@@ -4448,28 +4309,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c71584f506bc3a63": {
-   "title": "Bitcoin’s Loss Record Lasted One Day: $9 Billion in Two Days - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVRTdjQ4MWVYMGZXRTl4T3pReWFGNnMxbFBVN3BzY0FPZ1luVEFsOFpkbVhLX3ZaOEp0SGVxMEIwZXB4aEthbWxvWEU2bUtXcGw1TEJvNktuZVVtd0x1dEdoeHJpT2wtbFNvTk5JOHVQTW5qcUFWM3IxUUJKYlhvSFkwMk5MRHJUMHBTWlpscEw1SkhVeHRYTlc3OHM?oc=5",
-   "summary": "Bitcoin’s Loss Record Lasted One Day: $9 Billion in Two Days Koin Bülteni",
-   "published": 1796500527,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796530852,
-   "id": "c71584f506bc3a63",
-   "score": -0.0,
-   "words": [
-    "loss",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -14296,23 +14135,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8a7e9ccbbf3ad016": {
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-   "published": 1796500800,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796571075,
-   "id": "8a7e9ccbbf3ad016",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8bc9e0ad1af29ab": {
    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw - Decrypt",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5",
@@ -21585,7 +21407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2ae9fff5812020a9": {
    "title": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - TradingView",
@@ -22788,7 +22610,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "19850d663fc43ea7": {
    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes - Yahoo Finance",
@@ -22993,7 +22815,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "98e8215e68b6336a": {
    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike - Forex Factory",
@@ -25425,7 +25247,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0dc120dc7cfc731b": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com UK",
@@ -45711,7 +45533,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -46622,7 +46444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7de4c5ddf72d930e": {
    "title": "Smarter Web Sells 805 Bitcoin At $44,400 To Clear Coinbase Loan - Bitcoin Magazine",
@@ -46781,7 +46603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "54b2a60b72d038d3": {
    "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% - Yahoo Finance",
@@ -50264,7 +50086,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dde7701a087f4d58": {
    "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer - Yahoo Finance",
@@ -50945,7 +50767,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dd7be92ea6547d05": {
    "title": "Tom Sosnoff's Best Nvidia Stock Trade In Years Came From Jensen Huang's Return - Benzinga",
@@ -52422,7 +52244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2059443658a07a7": {
    "title": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Coinpedia",
@@ -52871,7 +52693,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da36b31630547719": {
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - The Mercury News",
@@ -53178,7 +53000,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -53672,7 +53494,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d407daaa776a3eb2": {
    "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
@@ -54982,6 +54804,154 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e792cdef2b3cf35d": {
+   "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+   "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+   "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
+   "published": 1796673300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796673680,
+   "id": "e792cdef2b3cf35d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12d11492191b8c5a": {
+   "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlBZT1M0ajl4OFlNSmw2b1V2Vmo4c3hYVl8yRVN3SVJnSUlJQlJOZ0REMlpsYTZ1QlR4MUxTTWM2Y2ZSSERBN2JyT1dEVUVUSjExSkFSaDdxVEg1STlmdzBhY182WWE0d3JLMWlybi03VDZfd2wxQm5aLThVbWFMQmM2UXljWS1zQVpoV0V0TGZBWkF1NUZz0gGcAUFVX3lxTFA2MkhualdBcWo1dVdjSG5HNFU5Z2lvdldaQVppVmpBZ0hIVk5OeVBmcnd1RUladFI3cUpHYzNhRlotb2xkUWtkN0VQZmEtS1ZsdnNxZGdZZUlMM09ubDAxSmdXcTBzSkU3N0F4M1Z0dWw2WXRLdl9iM2lhQzZwVTV1RHB2bGlLWktWcHY3N2RTZGFVcXdpTUlhWVhScw?oc=5",
+   "summary": "Bitcoin is bottoming. Here's how Mike Khouw is playing it CNBC",
+   "published": 1796672695,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796673680,
+   "id": "12d11492191b8c5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3abc210bb1c0c49b": {
+   "title": "Bitcoin volatility surpasses FTX collapse turmoil - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlsTjJVRVhHVnlPcEtzNmROT2NFbmNrQUE0NFMxbTc5ejgxeDVoZG50MXZ1ak5faS01Qlh4dEJ0ZklTZU1JOGFLYVIySzNsaVZENVoxTmpIVDRFTDd3LXFxQWFzRWo2eHVqdW9uSlVYXzI4X0FLcDVLbDlVNXBPdlRNdnFpRnc1VWtfTnJENNIBlAFBVV95cUxQMWFFT09hTEVVRDJ3YUtEbnZXc2hxMF9kSWhELTlad2dUSndnTXNOQWFkZ29QTDhad3hlb3BLYlhVbEJ2YkhRU05JZVRfN3I3WTYwVm1jdlg2TWZOZ09yU3cwNGV6NEtGdGFxQ0szQ1FIeVBkRlBLY1hEbkNfOVFyZlh1c0dhZVprVkpKd20xaldDeFVV?oc=5",
+   "summary": "Bitcoin volatility surpasses FTX collapse turmoil CNBC",
+   "published": 1796673206,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796673680,
+   "id": "3abc210bb1c0c49b",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0f400db6aac5cac6": {
+   "title": "United States dollar - Bitcoin (USD - BTC) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wemVEdmFFVVB3dll5VS1qZmxiX0piT013LXkzdWRFNWpCSHZHV1pwaDUycG9uYjhzWURDemtYX1gwNUZLNWx3eWdJdzZOc3ZRZUplN3g0QlVpdUVvSWxwcklSZEk?oc=5",
+   "summary": "United States dollar - Bitcoin (USD - BTC) price chart Business Insider",
+   "published": 1796667002,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796673680,
+   "id": "0f400db6aac5cac6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8b02ddf548689604": {
+   "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2FmN2gzMWRMZVIxVkxPdlQzbjZCZndrN2NIU2thZmRDdVdhd25Gb0JzNGxqWTNxRmZrTlBwNVFNWXNtdk10TnhrVGZrdkl5X0xuZk5pLXdRbEVWMloybVZDZTF4aEdWVWYtd1lRQTc5Yl9JWHRUaEQzWG96cXdsWFFwbkVPT19YOFVMVTdqTlRWZGJlYllvOGVn?oc=5",
+   "summary": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock Nasdaq",
+   "published": 1796663760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796673680,
+   "id": "8b02ddf548689604",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7df9a4eb785cc894": {
+   "title": "A Delayed 10-Q Filing Is Pushing NVDA Stock to a Death Cross on the Chart. How to Play Nvidia Here - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkJTdzFzWnFhSTdzRHZLOTlrN1ZqM25OZGJPem9BeFdMeG9jbmdPUlNwb2l0dklSQ1F3RFVmTFVCSUJlQ3c2MXRkN3doOEItdGZURHBQS1RteWZXdXp6NG1uQ2lIcVNLTTdjMklTd3F1dFo1RzBkRllQZ1BsR2xOSHAzYnc1S3F5OU52TzctcUZyUzJPdDFyS2swU0RRd21GanBWeVdRV0d4VUR1TUlGRThTYWhtZ2RoYzZxM0UyOFFiSWZqcDZQMzkyZ2duM0JfaGV6a0hRNFo?oc=5",
+   "summary": "A Delayed 10-Q Filing Is Pushing NVDA Stock to a Death Cross on the Chart. How to Play Nvidia Here Barchart.com",
+   "published": 1796671025,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796673680,
+   "id": "7df9a4eb785cc894",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b62a2a328e626c7f": {
+   "title": "Nvidia board sued by investor for rehiring Huang after affairs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
+   "summary": "Nvidia board sued by investor for rehiring Huang after affairs Yahoo Finance",
+   "published": 1796662402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796673680,
+   "id": "b62a2a328e626c7f",
+   "score": -0.809,
+   "words": [
+    "sued"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a8c5a6e585fba4e": {
+   "title": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom - FF News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHgySXB6TlVoRnp1MFFMVm5uZHRtRU43LWpoMlpMODlkd3FQMEJfU2RFYzgyOUQ0TDdTTU9FWmw5M1FobzB2aG5hOXVoS0x4aXNZX1BoYnZ0NkpRVG1DN0V3S0FuZ1hLemd2LV9yRkVXcURZSmFYWFREMWM4U3VpU3ZHRVUyU2dnNldGcVF6anRfeWxkWEk1YnlQbnY2eFctN2JqS0hJVQ?oc=5",
+   "summary": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom FF News",
+   "published": 1796673288,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796673680,
+   "id": "5a8c5a6e585fba4e",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
