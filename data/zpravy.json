@@ -1,45 +1,5 @@
 {
  "articles": {
-  "c555e8f9153528b9": {
-   "title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXFPZHpra2dWWlhPWU5CdXhaeU42ajhGTVdDeUh2R2ROTHg3YWd3T0ZWTFBWNlV6LXJqUnNaMGVydmdXT1pZSDBnSWVzMXJTNkpIalB3R2ladEg3bkVxS0hGRU5jSDZJejIzZ0ozbFl1VjgwTDY0RHdfME95ektTT281dDl1cm9ON1NNN2NFdjI5dw?oc=5",
-   "summary": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%. Pluang",
-   "published": 1796514127,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796514489,
-   "id": "c555e8f9153528b9",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f650e6c399a967dc": {
-   "title": "OKX Plans Custody Changes After AI Cryptography Warning",
-   "link": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
-   "summary": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible.",
-   "published": 1796514553,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796515283,
-   "id": "f650e6c399a967dc",
-   "score": -0.291,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f4d2aa940eab8a55": {
    "title": "Dogecoin Slides to Lowest Level Since 2021 - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXMwamRFOVZXdDkxTG5pZVpGZDhLdEJOdE1oNHkzZ2VLbjB5NHRNMF9VU01UTXNuczJqajV2UHdURDNNUi1NNHlEMmNLSWJhMUgzdS1qQ3RhdGNWamJrRXJLa01SY0ZQdkhWcDNOdzY2ejNrb0ZmMDYxOFYwakNOMWlfUQ?oc=5",
@@ -374,25 +334,6 @@
    "big": false,
    "cluster_size": 36
   },
-  "952e8af3d99c7cf1": {
-   "title": "XDC advances post-quantum security as XOne goes live on Ethereum devnet - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEZaNDNLYWI4VWd3Ny15RWdsbnJEZF9HNXRPaWJXeHBpVHBqWFNvX2kyV1pKRU4ydTVqdmFnU3NucnB2OWM5Y3h4LW85RzlwbVFZbXJqcjU3cjBYbV9yUTV4aVNNM3ZacHh5cGEzaEFNNzJCaGZaM242VXV1Q0tNbHNLbGFwWE5YY1g0c0Z1clFvN2g3Y05PQWdkUEJjRWkwZXdjY3FVT2pYQ1ZBRFE?oc=5",
-   "summary": "XDC advances post-quantum security as XOne goes live on Ethereum devnet CryptoRank",
-   "published": 1796513914,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796520675,
-   "id": "952e8af3d99c7cf1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "674d1977a7844b1a": {
    "title": "apM Fashion price today, APM to USD live price, marketcap and chart - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mZUtSMlhJMlJHdURVYkNBNlRGdmYyLWp0RjdLOTV0RE9ZUElZb0x3WWQxRWZmTXJyaVBtc0VabXpkTUM1dGdFaWlrR2xFOXZXOVlRbUViVWVtNXlnOWc?oc=5",
@@ -426,23 +367,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f9e0ba6b0c4b45e": {
-   "title": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckZnVFhLUGxBcFZ6T0tMbTJkV09WNFB1T0xmMWlMMnZTbjAzOG84XzhpZGJrUkRhcFh5UzBpZFRGNi0xaW1DcWpHaWhtR0w0dWc2OXlVbTFWbjhWOVBJamJvNVk1ejlRUkNVbkM5SVdDQ0JncE1YeWFHWWxyMlh3VVlNMk92YXdQYzk0bVlHbjhSTFltaFBtdQ?oc=5",
-   "summary": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny Yahoo Finance",
-   "published": 1796514029,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796520675,
-   "id": "0f9e0ba6b0c4b45e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4565,23 +4489,6 @@
    "kind": "regulace",
    "first_seen": 1796545257,
    "id": "6f8073b78de4bd05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f30c8abb8ea96ee": {
-   "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
-   "summary": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. Yahoo Finance",
-   "published": 1796514001,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796545257,
-   "id": "3f30c8abb8ea96ee",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9847,23 +9754,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "ee9776b31d29e6ac": {
-   "title": "Convert 1 RSTRL to USD ‒ Real-Time Sterling Infrastructure Tokenized Stock (Reality) Conversion (Rank: #11678) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oTGhpVHR1SGxXNE1EQi13aUx5eVhKOF9KcjZ3NEZqMGdnbGdNamNNdWFrQ3oyQW5EaU4yYkJybFQzSjBtLUVjSDM1alYtV1dUUjd3?oc=5",
-   "summary": "Convert 1 RSTRL to USD ‒ Real-Time Sterling Infrastructure Tokenized Stock (Reality) Conversion (Rank: #11678) Holder.io",
-   "published": 1796514312,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "ee9776b31d29e6ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e9500d78824ff4d4": {
    "title": "Convert 1 ADA (Cardano) to HUF (Hungarian Forint) - Bybit",
@@ -18663,23 +18553,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ea710f935bdbf7a5": {
-   "title": "HORN to USD Price today: Live rate the horn stays on in US Dollar (Rank: #11616) - Holder.io",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fN2FzakNCaU9JY0JocWlNQnMxX3Z0Njljek56QUJrM2VjbVl1bk91TTJRVUtjWlAxTU5faTRhVFhseno2bkpuRzVn?oc=5",
-   "summary": "HORN to USD Price today: Live rate the horn stays on in US Dollar (Rank: #11616) Holder.io",
-   "published": 1796514300,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796589072,
-   "id": "ea710f935bdbf7a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "be239592a724e6d5": {
    "title": "Animoca Brands Backs Ava Labs To Grow Avalanche in Asia and Middle East - CoinMarketCap",
@@ -35293,7 +35166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "749280b141566281": {
    "title": "Convert 0.01 SOL (Solana) to IDR (Indonesian Rupiah) - Bybit",
@@ -35589,7 +35462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "17192b11eba72127": {
    "title": "Atoshi Security Incident: New Token Plan Has ATOS Holders Watching - CoinGabbar",
@@ -39785,7 +39658,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "69420227759b5105": {
    "title": "Solana Company reported $3.4 million in third-q... - Pluang",
@@ -40259,7 +40132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e72663e4515b0ec7": {
    "title": "1 LUCKYSLP to XRP - LuckysLeprecoin to Ripple Live Exchange Rate - Bleap",
@@ -40731,7 +40604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "99dc2583502ea51f": {
    "title": "Coinbase secures Luxembourg EMI license extension to consolidate European crypto, payment services - Crypto News",
@@ -45908,7 +45781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "14aad07b1bd406d6": {
    "title": "USOV: The Community Token Bringing an American Oil Story to Solana - TechBullion",
@@ -55986,7 +55859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d880bf12470b676c": {
    "title": "The Race to Save Bitcoin From AI: Evening Briefing Americas - Bloomberg.com",
@@ -56166,7 +56039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "efe76673258668d1": {
    "title": "Bitcoin leaves Wall Street's $2 trillion party early - Yahoo Finance",
@@ -56224,7 +56097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ab6dfeeb73c2d3f2": {
    "title": "Kalshi's perps roundup: Tesla, Anthropic, Micron fall - Kalshi News",
@@ -56262,7 +56135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c785bd201e240532": {
    "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each - CoinDesk",
@@ -56398,6 +56271,122 @@
    "words": [
     "lower",
     "selloff"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "233f77946112f9e6": {
+   "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTdaUXBaTXRWMEpudUxkdW4tVWxtZ2dubnRTbEUwbkg4b2tOdU1ZVVFDRzN6c2ItZ28tTUxtYlktdnJtd3pFS1dkUEd5WDVzcnBIZzRaZ0ZZcmFrWmgtX3JMazRERmNWcGJQN0ZENUhTMENvZ2FQdzJaT2Y5NTZrT2p5Z1VJTjFYSndvX3UzTDRhT1E?oc=5",
+   "summary": "Bitcoin Developers Unveil Post-Quantum Upgrade Design The Defiant",
+   "published": 1796685886,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796687456,
+   "id": "233f77946112f9e6",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7f0e3694da1332f2": {
+   "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdWF2bjVxZE1GbEZZUl9EMjZLVHpwWWpMS3hYdFFhMzR2NDNqcVZCUVg3VXJkUVZFQm1fX2EyS0VDQ3o2SW1oN2RhNWMtR3gxczBqUEs3Z2p2M2NIdHdTc0tRcVh3LWhPT3JrUWVlS0ZNeVI1UzBkUU1oeHRJYi1kY1czSVQwbms?oc=5",
+   "summary": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate Bitcoin Magazine",
+   "published": 1796682635,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796687456,
+   "id": "7f0e3694da1332f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b2acda163e910101": {
+   "title": "1 RARI to SOL - RARI to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FUHBXcjR6cWFiRUNzcW5nU0pWa0xfS0JCTlFYNEFNVzRleGZpb2NsMnBnLWdSUGVqSUFhM0JpbWFENnJMaDJsNVM2Z1hsSTdLdWRxaW1SZ1NMUlE?oc=5",
+   "summary": "1 RARI to SOL - RARI to Solana Live Exchange Rate Bleap",
+   "published": 1796641770,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796687456,
+   "id": "b2acda163e910101",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "89d0c47977f9769a": {
+   "title": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MN1F5MnRpMWRlZHFoMDJfTW4wZnl0ZVcyRnNackc1cWtSanJCYWkwNlU1OTNOTVdUcUNta3lGSzlrSC1EWDVCZGQ4MG9ZZDNTVnZwT0E1U0ZNMDVBcEE?oc=5",
+   "summary": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) Bybit",
+   "published": 1796601600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796687456,
+   "id": "89d0c47977f9769a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "abaa760d18b74fa3": {
+   "title": "Convert 10 AVAX (Avalanche) to CZK (Czech Koruna) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfcEo3bUNNbG10aXdZdDZFTG11TW5ZU2FOZnhVZkhHbS1odjJmLU0ya0wtX3pZVDQ2QVZnaUlESFljWlJ6bGczbjc5bi1EYWRWOXpfS1pxS01SeTZI?oc=5",
+   "summary": "Convert 10 AVAX (Avalanche) to CZK (Czech Koruna) Bybit",
+   "published": 1796601600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796687456,
+   "id": "abaa760d18b74fa3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f53af32e93f6ff92": {
+   "title": "Fed rate debate shifts as weak job growth meets low unemployment - Finance & Commerce",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzBia0RSaEpfOG9qVFkybnJLcl8wY2FLMlBGWjdNVXFLRWdaVDRLelgweElXSGhWcEFKY2Q5Vm5hZ3RBQU02Y185X1AxbW42X0ZEY1dlMW1tOVBzZUdoWE1TVHM3T3lLUS05cG8xZFdVVmNHU0traUR2RGZkVUlrQkl2Y0l1SGg2ME9iOG9RSQ?oc=5",
+   "summary": "Fed rate debate shifts as weak job growth meets low unemployment Finance & Commerce",
+   "published": 1796682957,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796687456,
+   "id": "f53af32e93f6ff92",
+   "score": -0.422,
+   "words": [
+    "weak"
    ],
    "coins": [],
    "macro": true,
