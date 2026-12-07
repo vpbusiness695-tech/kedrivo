@@ -1,64 +1,5 @@
 {
  "articles": {
-  "f57509c3f373acf0": {
-   "title": "Binance announces post-quantum upgrade for blockchain security",
-   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-   "published": 1796480580,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796481074,
-   "id": "f57509c3f373acf0",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8a6804703b85b1d1": {
-   "title": "Dogecoin perpetual futures fell 22.27% in 24 ho... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdS10WXM2djZwVHp2NlYyVlg4ZWVTUE9QR1Z1R3NlYXZhZGlvRTlqSFJ6b09Ib0c3cmw5SThQSlYzdXBub042U0ZXZXRwaEtKNldyNWhvdDZGdXVnWlJUdk1Zd1V6Uy1kdUtjRV8wamZzX1AyMkNDRFFxZ3dFVjFoTlVVVkNNaURkbnRLb2JoOVhHSEZQNXBsWndFQ0xOeG1x?oc=5",
-   "summary": "Dogecoin perpetual futures fell 22.27% in 24 ho... Pluang",
-   "published": 1796480658,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796481074,
-   "id": "8a6804703b85b1d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "49de5bb68c23d8bb": {
-   "title": "Chainlink Jumps 3.87% In One Hour To $7.24 On Binance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83YlphZFE4Vkl2RFc2NGJPaTFjXzdEM3oyUTVBU2R6RmRKS3ZQNHYya1prekZ2TFZBVng3eGlKWGZNVXM1bWkta24wTTBEWHlQcUZjT1IxcGU2Zw?oc=5",
-   "summary": "Chainlink Jumps 3.87% In One Hour To $7.24 On Binance www.tokenpost.com",
-   "published": 1796480561,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796481658,
-   "id": "49de5bb68c23d8bb",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "211b79545f716c86": {
    "title": "Platinum surplus forecast meets Fed rate hike - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlpUcHNEWmdadGltWEpSYW9JRWhsTTJxT2dxSGgwWEw0Nk5lelFhc0s4STM4anVrOEJGX285SlBTbXBvMEZHU0VDNkJaNzRyRTZkYUF3VksyZ3lIam1vYXZEQUFDeDZOYmo0N0NMX3dFUWlOTlRpSEVOMFVTcUV0SmZGWQ?oc=5",
@@ -75,26 +16,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "fa0e88a25dced910": {
-   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTNvdmFhOE5RTDdhTTBnRllkMFRuU0xFcmxkYl9tT1dFb0NKZmJUZFI3dXQ2ZDlYNFdvdVVQYkd2aUZHRjIyVXE3MXlXbDB4Q3FqZTB0RHNNaE82VDJvNXBZWFNpdXNIX2V6cWZRTXAxM0lOanBxaVRqQkdEc21WWU9Cam9XWGZBallCdmo4YjNCUlFWS1ZORHBBTm8xYThFZUJUN1pDWkxsejIzc2hJbjhTNS1qSWlsWEJ3c0FSbTZkSzN3LUhwZm5n?oc=5",
-   "summary": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns CoinDesk",
-   "published": 1796480931,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796482252,
-   "id": "fa0e88a25dced910",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": true,
    "cluster_size": 1
   },
@@ -153,23 +74,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99e0c13ab57cebbd": {
-   "title": "Canton Network Tokenomics: How Its Reward Distribution Model Works - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1d5ZDdZQ3Bja1B3SjZla1dUWklmcGpGREp4b1RYNjBBWUEzcDBpTWlKRmx5SXVndUZvQWIzamNMRnJFQmhiMm9fTXhkS2tnaE5RVHI3RHJOU3hxR0dnT1I0MGgzdXBsa1VqMjNuRHgtOTR1NUpQR0U4MXh6QnRPc3ZXWjgwczhxa1lzdnBIU2h6UQ?oc=5",
-   "summary": "Canton Network Tokenomics: How Its Reward Distribution Model Works CoinGabbar",
-   "published": 1796481000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796482886,
-   "id": "99e0c13ab57cebbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -10533,25 +10437,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1796481060,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796537457,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1621caa6000c864a": {
    "title": "XRP price at Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVU5OTm5GZW9JQzN6SzgyTTVucGxjY1JzUGRGRnBBak16OWRGLTN2cS0tcHpYYXJEaUpXTWZSRDN1UWI0dFJvNG9UYW13TW9VU1JUalZweUhacmM2RWJtQ3AzMFRVNHYxNmwxM2NYTHZFemltVklBTnJpQktNbkZUVlZmWC1RbzFkZjl0VFR4WDh6bDRQdXF2b29WRkhCX0gtMEpKSGpDam1KUkxu?oc=5",
@@ -13257,23 +13142,6 @@
    "kind": "krypto",
    "first_seen": 1796550014,
    "id": "16586bfc76e6c9ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "63bbef5058e94b80": {
-   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM0tSTFRqcVdMZHk0Qmk5M3o0RUVqbFlZYUhBQkRoakhRNVo2SFNHZnB5TTRKUm9tdGlGclBaVGNqblVWSjh4OGlhYkEwUU1RRWtUc0lGWG4?oc=5",
-   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796480820,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796550014,
-   "id": "63bbef5058e94b80",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -19215,7 +19083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5477fcdba546ee59": {
    "title": "Kevin Warsh Confirmed as Fed Chair With Crypto Holdings on Record - CoinMarketCap",
@@ -19794,7 +19662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "21f5868cb90590e2": {
    "title": "ETH price range on Dec 6, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -22229,7 +22097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f8c4dd4c93d3de3a": {
    "title": "Funny Money Price, FUNNY Price, Live Charts, and Marketcap - Coinbase",
@@ -24196,7 +24064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "123f9e53a2a290e5": {
    "title": "BlackRock ETH Staking Fund Reaches $254M in One Week - CoinMarketCap",
@@ -35718,7 +35586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ded8df1178674062": {
    "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - The Lufkin Daily News",
@@ -35882,7 +35750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ba4b9a5d0039fd41": {
    "title": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail - Yahoo Finance",
@@ -40660,7 +40528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bc0ab5171ffa8bfd": {
    "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - Yahoo Finance",
@@ -40702,7 +40570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "331390fb4333fbfa": {
    "title": "Bitcoin Rebounds As Crypto Market Losses Mount - Cointribune",
@@ -44633,7 +44501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "196aa1da42f7d857": {
    "title": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
@@ -44674,7 +44542,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4cdd7679713f0191": {
    "title": "ETH price range on Dec 7, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -45453,7 +45321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "98e113761b324fc3": {
    "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends - Yahoo Finance",
@@ -45756,7 +45624,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a384a9b19b19915e": {
    "title": "Nvidia Stock Falls In Premarket As FBI Reportedly Opens Criminal Probe Into Alice Huang - Forbes",
@@ -45888,7 +45756,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "14a65282de57489e": {
    "title": "Bitcoin rebounds nearly 17% from local low after record capitulation - ForkLog",
@@ -47643,7 +47511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c7daade27a0939fd": {
    "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters",
@@ -49273,7 +49141,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b9e4aa71da822bf0": {
    "title": "Nvidia stock extends slide as internal control weaknesses cloud Jensen Huang's future - Quartz",
@@ -51006,7 +50874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3d7e2a94bfbb0028": {
    "title": "Ripple Puts XRP Quantum Security On Priority Track - DailyCoin",
@@ -51134,7 +51002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8b99346b71cab716": {
    "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
@@ -51591,7 +51459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13cfe4659e47c863": {
    "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist -- 2nd Update - Moomoo",
@@ -52019,6 +51887,295 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3ee008bc4bfcbbf0": {
+   "title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
+   "link": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
+   "summary": "Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC) sold 805 BTC for £27.5 million to repay its Coinbase loan in full, cutting its holdings 28% to 2,100 BTC. This post Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1796653800,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "3ee008bc4bfcbbf0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0bbc1a261bbfff4d": {
+   "title": "Ethena Pay Brings Its USDe Payments App to 31 US States",
+   "link": "https://thedefiant.io/news/defi/ethena-pay-brings-its-usde-payments-app-to-31-us-states",
+   "summary": "The app advertises up to 6% in annual balance rewards and 5% cashback, depending on the account tier. Its discretionary balance boost requires a qualifying card transaction each month.",
+   "published": 1796653390,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "0bbc1a261bbfff4d",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11d22d668d374170": {
+   "title": "Trydex Launches Multi-Market Trading Platform Bringing Crypto, Perpetuals, and TradFi in One Terminal",
+   "link": "https://www.investing.com/news/cryptocurrency-news/trydex-launches-multimarket-trading-platform-bringing-crypto-perpetuals-and-tradfi-in-one-terminal-5071202",
+   "summary": "",
+   "published": 1796652962,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796653876,
+   "id": "11d22d668d374170",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8804f06099f40b03": {
+   "title": "Is the crypto crash a rare buying opportunity for Bitcoin right now?",
+   "link": "https://www.investing.com/news/stock-market-news/is-the-crypto-crash-a-rare-buying-opportunity-for-bitcoin-right-now-93CH-5071155",
+   "summary": "",
+   "published": 1796652158,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796653876,
+   "id": "8804f06099f40b03",
+   "score": -0.8,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9c217719fee1d8a3": {
+   "title": "As bitcoin prices steady, could AI threaten the crypto asset's cryptography? - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMVNsVlg0cDIwemR4Y1A5N0FSZWkwT24wT3FGWENfZGwwZG5Ua1c4c3ZtT3Z0UGItUXptM2RnLVgzcGpyekJIdzdSaGpLeWtUS29HSTJuYU1qMTVoWER5WFI1cU16TWFCVlY0eVJKYkZNWmptV09sWlZUN3lLUVBudHF5a2MwelA0cVBjZ1o0dkRSUTcyUm92NXdpWnQyeG4zT3FhOFkyUVRBY0VpbFVOdmlHREtvT3gtVEJTV0gyN2w?oc=5",
+   "summary": "As bitcoin prices steady, could AI threaten the crypto asset's cryptography? Yahoo! Finance Canada",
+   "published": 1796652054,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "9c217719fee1d8a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bb808f5386df471": {
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat' - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjV2RTVYWkFLNzYtTGYzMWhrSkxqWEwwOTMtSU9QN3g5MEMtUGh5YUlWRUhaeUI2bjNvOVdZSmIzeWp3MUtNbTZUYUpZWkZQYndlaHg5c1ZzN1IyMmtUTG1MZXk0Znd4MDFxLUxGbDNmSE1HWlBQQnExdlVLUzhEODRCNDc3S1hMankxY1JYeVlZM1hSWjBUX25Xdw?oc=5",
+   "summary": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat' Yahoo Finance",
+   "published": 1796651501,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "1bb808f5386df471",
+   "score": -0.075,
+   "words": [
+    "buys",
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "23a0e5fe6e9f1c5a": {
+   "title": "Binance Moves $11 Billion Of Bitcoin To New Wallets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1dCZkdZaVoydUlxZG9MNnBxU1p6ZU9mUTAyMDhwdkF2UmFLU2NrSUI3Zm84QjVEUHcyamFlc01BQ3dZSC1ZZU9nWkVMdTl5d3dxM3RpOEdLMkdQUG03QlljbWNqdTRhT29IVThRU2Q2eDF5VFdYRTlOUE14ZzBxTmJTUlpVZXI3VVJPTzVsVDM2ek1TMXVYZWpOdFZhQQ?oc=5",
+   "summary": "Binance Moves $11 Billion Of Bitcoin To New Wallets Yahoo Finance",
+   "published": 1796652120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "23a0e5fe6e9f1c5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0122d0d18fc5168": {
+   "title": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2VJLVJtTGpyVFhyMGZRRk90bzR1RnBESFVaTndaTzFNdDkxQ2U1NDY1UExxRzZHLUpxLTk1cnU2bTVNcVBkcXRia1o4OWdNajZBcTVwS3pJVWVRRk81ekp4TWRhSTJDdVRoQ0VZdjJyRkRxd1BHaWVpbU1OblRvU2NZWnZqV2x1bDJuRXEwRnp3YVVnX3hjUmNnakZib3RVa1lISlZZbw?oc=5",
+   "summary": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion Yahoo Finance",
+   "published": 1796652720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "c0122d0d18fc5168",
+   "score": 0.0,
+   "words": [
+    "buys",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a073662584ed23a": {
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDh1ZkhhMXFmWXgyTnZaSTRtUzRXM0ptemtqR1Q2Y3U0MTlXaUl2Tmg0NlVBblB3dE40UGFsTzdHMUN1ZWhXaC1rWlhYR0NtT2JiWG1TUmhzVFVOeVhmdkFuT2ZWLTdUa2dUeVMtd1NxczY5eklQWmpMdVV4QnlLSkluckhmMXU5WmhtTVoxWGh6Q09mTGtGMVYwNA?oc=5",
+   "summary": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan Yahoo Finance",
+   "published": 1796642915,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "1a073662584ed23a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2e7034916004795b": {
+   "title": "Bitmine Purchases More Ethereum Despite Volatility - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWM2VWNlV0c0ei1Ub0tlZUNKRGxybElUSGljbFQxS0VPLUgyUUs4Tk1qX1BlT0k2YjRUNS05Zm9QUXdUWEhuOEo1eXZOaXNCVmJlTk80NnQyMHhQQkhOS2lQbzZDWVpZak1xUlZXdzNUVlktU2VEUzd1dGVhekRfMkl0RTlkalNsUFBEeEQ5anVlelk1M2RSRUg2OWkwaHJFWEpoOHJaTQ?oc=5",
+   "summary": "Bitmine Purchases More Ethereum Despite Volatility Yahoo Finance",
+   "published": 1796653200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "2e7034916004795b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef9ad073ab356ebc": {
+   "title": "Bitmine adds 8,623 ETH as Ethereum holdings close in on 5% of supply - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNamVxN2hRTTRJNzhmZkk2QWg2X3hkUmk1d0hEbWtuWl9Maklmc25LeWpobkxWbUNGZzB3X0hBR1ZUN1J4WkJoeDQ3U1YtY1FSMExTMkZwV0xod1g5X3BMeFVWb1MtU2VwVXA2OHgtdkM2RkFrdTdaemgyeWVVanZHT0JQLUF0R1p5bTFyTS0xNi0?oc=5",
+   "summary": "Bitmine adds 8,623 ETH as Ethereum holdings close in on 5% of supply Crypto News",
+   "published": 1796653165,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "ef9ad073ab356ebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1a79791f9096c50": {
+   "title": "Stellar Pushes Post-Quantum Bid While XLM Targets $0.13 - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemhTUVNXX1dWMFEzRjBjY3hfeFhtcDFZeUJOaHozSHR3eDdYdFd5UlZwcUQzazhFTE1YVEtSX2VQZDBNSjJvOXJRc1hWZ04yTWl1ZGRoZnB2Zm92b2t2WE9VMy1fMkhNZDNsTHkxYkFVbDJYTU82V2o0NWI2Z1h2a2xmQQ?oc=5",
+   "summary": "Stellar Pushes Post-Quantum Bid While XLM Targets $0.13 DailyCoin",
+   "published": 1796653200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796653876,
+   "id": "a1a79791f9096c50",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae66f2e7a25386d5": {
+   "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0o4YjJwOGxyLWNrcjlMa1BBMmJtWFBEdndqMDBqbGFhY2ZNMjI4VkxqXzZSQ1RkRWRvN3Z2NFFOSTRjTDJqR1FEd2s3VE8yb2NkQlA3YUpnaGRPV3FxakNKUERVM2daVkN6aTFDb2tuaXFGVjg0LVQtT3YxeW9IbVpDaEdXQjlqMzFvUk9CWVluSE5lVTNTdlROX3FmbTFTSHY3TVh2UQ?oc=5",
+   "summary": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix Yahoo Finance",
+   "published": 1796646362,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796653876,
+   "id": "ae66f2e7a25386d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a495834e53102f1a": {
+   "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - Financial News London",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzNzVENBMzk4R1J4T3llcU9sdXIycW1vYnJRNjJDNUhDTUlWVVJ4RHppR25SeDcyd0pWOTc0dnl5LWw3MmNCYXF5YUlCZHVXLURDQmRSZFl0dGp5Q3VyQ2lkQzZHWjhWeEpkZ1RxVUl4THpsMFp5ajJKR01SMjhYNVZ0Z0gwZC1MMXAxRzA3MVFNZnFaOEk2NV83NEMzTWxFQmhzYVFHYw?oc=5",
+   "summary": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus Financial News London",
+   "published": 1796642640,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796653876,
+   "id": "a495834e53102f1a",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1fd934ad4b687c42": {
+   "title": "Warning for Nvidia: Sen. John Kennedy Says Congress “May Have to Take Away” Lutnick’s Export-Control Authority - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUW1Ja09fWi1xaGJ0R010VnowaVFKUGdMVHB2TFVsOU1QRzVLdlZnOVQtNGkzLVQ3aDcwTExPUnY3OGZEZ0hqNEVlQkZlSnBpU2Z5RzVROGFCMUdZVnFGRU1EbDJPVXE5NWVRY3VwemNMNGMzc093ZGVLaG5lbHVoZnM0S1FlVW5XZFhPN0dQMXE5UHdoVS0taGlRY3I?oc=5",
+   "summary": "Warning for Nvidia: Sen. John Kennedy Says Congress “May Have to Take Away” Lutnick’s Export-Control Authority Yahoo Finance",
+   "published": 1796650967,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796653876,
+   "id": "1fd934ad4b687c42",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
