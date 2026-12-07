@@ -1,83 +1,5 @@
 {
  "articles": {
-  "6e6e9a516361b1fb": {
-   "title": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUms1dUkxUEVEU3l3ZDdLTmVPZWZzRkZJd3VrRkRwaEsydk53aTljODFyb1ZwQmRjY0FvYVpkek8zWENQTXF6NXMteEtPX0ExQ1V3VjBudmd2MGJoRmRIdVc0bDdpSG1CZXJybmNqNVE3LXR6c2p4WmNWY3c5Tnc5dGNDdlNNa29DdTlweGZkZnRMLUlwdmJlbVJLVVNCU1c0dEEwcWpyNnRUczMxM19sLTYwdzU?oc=5",
-   "summary": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? 24/7 Wall St.",
-   "published": 1796503980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796504479,
-   "id": "6e6e9a516361b1fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0d60a3b6c1196443": {
-   "title": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeklMdkpHUmk2UnpCemtVUFJ2Q192bHJPMERzV2tnTVNlaUxIVldQQlBzWlJhbm0tX0p4a0NaVE9iMXdrRDloa2lkMHktcGp0NHRjLTAtUXlhd2xXOU82d0pYR2NVMGozbjh2MGFoTWM2bV9TUkI2REJaSQ?oc=5",
-   "summary": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations Crypto Briefing",
-   "published": 1796504219,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796504479,
-   "id": "0d60a3b6c1196443",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "db593e0e040fecda": {
-   "title": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODlPRC03YVViOGVGaFNtSGg2RW9yMGFQQkFLc2N5Ylk4S1pMSFdVZVh5cHVBT0NNb0VFeTZZdHhvR1dMd05YUVpiQUExRm56WEpQLTZScDM1NF91TVQ2UFBoZVhfS0FkcFRVcGVJQUJ6aEhWWjZfeWFCT25tX2VURnBqSzZvUWRKSHA1ZEZ3Y0FJTjY0cXUzbWhFWlA?oc=5",
-   "summary": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? Yahoo Finance",
-   "published": 1796504015,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796505068,
-   "id": "db593e0e040fecda",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "398fe8fdbfd77441": {
-   "title": "Tether Overtakes Ethereum to Become the World's Second-Largest Cryptocurrency - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkNRWk10Q1hGV1YxNWh1VmFmemVWUHRNM2pDNjJyMTFWN2N6cURqSEh0bzZuTTktZG5wRUJqY0dVSnppNzF3dTBUZEVFQXRBNW82MGR5cDc1SzlkMm9UZDd4TkVtSFFRN0RHRVBhQkE5UnZINHVxRWhLejdKaEh0aDVWTGhJM1VVUUZ5bjQyVjE2dDNTMzZycGsyWU1iRjJJVVppSWxDMXY?oc=5",
-   "summary": "Tether Overtakes Ethereum to Become the World's Second-Largest Cryptocurrency Coinpaper",
-   "published": 1796504454,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796505068,
-   "id": "398fe8fdbfd77441",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "08a34d4d0a2ff6ac": {
    "title": "XRP price at Dec 6, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDhubGxlcjNRZmtSZjdhYldqcndTeXNYeU5sSG5WMkZFX2NpdUxNTjdXd1NvS0M4b0F6SzRObm5BNnVKYlVIMHJtaWM2VHlUTnlIXzRJeXozY2x0V3JvR3V0a1ZacjRmNjk4c05pZUZSdHhsNTFUZVZxTkpYS0NVSGdsbjdJaWMwNVROZnRBWm91MEJaTDVIaTdmUU92b1pEUUFUU0JYZmRQelFK?oc=5",
@@ -97,23 +19,6 @@
    "big": false,
    "cluster_size": 43
   },
-  "b37c5a6882199b57": {
-   "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2V5ZHdiV1YyUmNjdzllZ1l0LXExMEc5djlWQ0EzRmVtTTlVQno3NzBTdkpMX05Nd0NGWGU3TUVRVTF5MTlmNWdidkxvTk5HYnQ0b1RJeWVienRPYWVnOThRSkItZzJURS1EcjRST0ZURVhBMERVdi1mbWZ0UVVTQzFuNXp2WkN6aXpwTl80TVRBRjNzSVZlQmUyMVQ4UW02OWNUUVBYVlktSEM5SW5QYkFfQldWRTBLTUVPd3dENmRDSDAwWHdTcGxTalZNZw?oc=5",
-   "summary": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes Bloomberg.com",
-   "published": 1796504400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796505068,
-   "id": "b37c5a6882199b57",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "6111af3ef3fe3079": {
    "title": "Better AI Stock: Anthropic vs. Nvidia - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkxvZTI3MExocmFaaHZta2ppUVJ2WlFyd25Lc2tRRGhTSGtyanVCXzg2a09XTU1CRjVNakRtQ1FQN0poQ2xfaE12TWxTX3FDUVptcnk0b0hJa3lzbTNXbHc1LTNqeE5wSzJwcWRJanpncWdqM0hNU3cwQmlreEpsWG1heFE?oc=5",
@@ -130,25 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "55ca4235bf384d8a": {
-   "title": "Korean stocks face Fed test after sharp KOSPI decline - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0drTWtwbVVwN0FaX2FMVndiMDVMSlRyZ25oY1VQSFc0U3pnUGpXRWN4RDM3dEJVekhaX0NBNjlDR0J1dTAzZVFNN0hzblk5N3JNNFNIc2Q1ZW9lV0lCQnBFUW0xTlJPeUQzYmVmLVB1N0ZJTDJIZ1V5VUxLc2daatIBlAFBVV95cUxPbGpfRTZBeFRVYVNZZ1RWem1fenYxSUVBT2NMbHJhdVNmekw5M2ZqRHJQbVhBemJlTnhvU1h2QVk5TWxJTWdoa0NYX21udEpSWUhpSDZaT1Nkc0dTRkxkSDhtdU4zQVhIdXp3aGhoOTI3ZWJlSDdQU0pDdnVpTW9FMWp2YThjQTZ1UTNyU3hzRDNQdDFP?oc=5",
-   "summary": "Korean stocks face Fed test after sharp KOSPI decline Chosunbiz",
-   "published": 1796504400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796505664,
-   "id": "55ca4235bf384d8a",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d2374744a0693614": {
    "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
@@ -247,23 +133,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bb2e3a1a6638880b": {
-   "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
-   "summary": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes Bloomberg.com",
-   "published": 1796504400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796506270,
-   "id": "bb2e3a1a6638880b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "ca47f1e58267918c": {
    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
@@ -1487,25 +1356,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "1b00c8008fa4a6c7": {
-   "title": "Korean stocks face Fed test after sharp KOSPI decline - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpfRTZBeFRVYVNZZ1RWem1fenYxSUVBT2NMbHJhdVNmekw5M2ZqRHJQbVhBemJlTnhvU1h2QVk5TWxJTWdoa0NYX21udEpSWUhpSDZaT1Nkc0dTRkxkSDhtdU4zQVhIdXp3aGhoOTI3ZWJlSDdQU0pDdnVpTW9FMWp2YThjQTZ1UTNyU3hzRDNQdDFP0gGUAUFVX3lxTE9sal9FNkF4VFVhU1lnVFZ6bV96djFJRUFPY0xscmF1U2Z6TDkzZmpEclBtWEF6YmVOeG9TWHZBWTlNbElNZ2hrQ1hfbW50SlJZSGlINlpPU2RzR1NGTGRIOG11TjNBWEh1endoaGg5MjdlYmVIN1BTSkN2dWlNb0UxanZhOGNBNnVRM3JTeHNEM1B0MU8?oc=5",
-   "summary": "Korean stocks face Fed test after sharp KOSPI decline Chosunbiz",
-   "published": 1796504400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796516451,
-   "id": "1b00c8008fa4a6c7",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "b269f5ba4a35c2f4": {
    "title": "Dogecoin fell to $0.0430 and was down about 16% in 24 hours as broad crypto liquidations swept the market. - Pluang",
@@ -34102,7 +33952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3d6554b39264dc71": {
    "title": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46860,7 +46710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0b147dca4190caef": {
    "title": "$100M Anything shuts down AI app builder amid vibe coding shakeout - Cryptopolitan",
@@ -51947,7 +51797,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aac539811533c8b9": {
    "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - Yahoo Finance",
@@ -53848,7 +53698,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0550fb67044f702": {
    "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Fort Worth Star-Telegram",
@@ -53905,7 +53755,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "582719f4428606b5": {
    "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits - Yahoo Finance",
@@ -54754,7 +54604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7127ed91388e3f23": {
    "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
@@ -55135,7 +54985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "40efab9f52b6e67a": {
    "title": "Solana Price Faces $62.29 Test amid Bearish Daily Trend - The Cryptonomist",
@@ -55391,6 +55241,244 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bf3690aaa301105a": {
+   "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+   "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+   "summary": "In the filing on Monday, Kalshi said the Supreme Court could intervene if the lower courts remain divided following the CFTC's rulemaking.",
+   "published": 1796677263,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "bf3690aaa301105a",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e9e9416a5a66d86": {
+   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmV1LUMzWE1uaTJDaFNleEZIYjZJZ3FRYnJrTUdXYUdFYnFGZnJMYk9kUUhOWnNlWkx6VUNjdGd2S3gxQVkxVWJTQWlvNUxXNmxVbkw4M1ljb2FIanZ4ZE0xQUNERDhVcWk4SjREUERlR29CZ3R6SjZiWkhqR0xMeFVRRXBuY1RKekk3Q2lRYXctbnRHc2hHYXpKRWh1Zw?oc=5",
+   "summary": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears Yahoo Finance",
+   "published": 1796675621,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "5e9e9416a5a66d86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b0e79796fc0d6678": {
+   "title": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakNKMmVvaHRhNEhKQ2RSaC1VbzRMZ213bnIzdWtmZUdWN01KVHJRejdCLXYzZEVjUG1mYmM3WFVDUHkwWFFqRUdQSGJ1ZnRsTngzMmtIeU40c0VnSG5yWFNXNWZjWWFlRF9Uc2lHd0VGQnl6cWU5dFAwajA4WWl0a29UYnJaMFduZWE4TWhlMVh0b1Z2aThscmJSeGE5MjVFdWtWazVTamdwYVpCZUdPVDEwOWNhd3dRRmI0enRaSQ?oc=5",
+   "summary": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap? 24/7 Wall St.",
+   "published": 1796671020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "b0e79796fc0d6678",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "71815d1bb0a7b3bd": {
+   "title": "eCash to GBP (XEC/GBP) Today | 1 XEC to GBP Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50QzVGRmpDMm5BdXZ0MmY1MEZ0UnFBdVhqN3pQT1ZTRENrVUtxdXpjVlVVWF91RDRyN0ltLWh3UHoyZ1hBa3VrYWhKZlFPM19ENjA0TW90TGI?oc=5",
+   "summary": "eCash to GBP (XEC/GBP) Today | 1 XEC to GBP Live Rate & Calculator Binance",
+   "published": 1796676575,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "71815d1bb0a7b3bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "20f5ef70c021a70d": {
+   "title": "SoftBank Group Corp (Derivatives) Price (9984/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wN2g0alZhTHRoT181U3ZQREdXRWN4VUhIYnlvMnRSdEM2bWpGM1gyVXg3OXlOTzFNU3dDXzU3Rk5aVkY5TlFtbGJCVE9udENXOWhDMkdsdDAwbHJlWm5fWEtidXNzOV96NFZveHV1bGw0eDA2OU5qOGU0NA?oc=5",
+   "summary": "SoftBank Group Corp (Derivatives) Price (9984/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796642880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "20f5ef70c021a70d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3898afc94879511e": {
+   "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVYwVFFQMlZfMzhjdHJ0RlgzSDhaQ3NPbXVreXVra0RpTkZJT1pXNi0wU2FRUDhQYnF6eDNyZlJVeXNGZ3pnejQ0ci1oanl4aEY2M1RVWFhtMXUycmQzT3JUOWpMcmlEeElFSWhvNzdyTWRIblVsRWRSSnRrSzRqTG81TzQwQmVyQWRZTmljVkhDZ2NlWWRTQ1VrNG5Za0U?oc=5",
+   "summary": "Coinbase Plans to Move European Cash Accounts to Luxembourg Koin Bülteni",
+   "published": 1796648371,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796677276,
+   "id": "3898afc94879511e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "424e7ca9cb88ea94": {
+   "title": "Crypto Licence Poland: Budget, Team and Timeline - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnFSakhtYm4zaTV3Y1dCeGxLVTlLdjlvRFBfNHlDQm9MTWwzaDRzYmxvcXJxQWpFZVRIbnN6THRwbUxxcEVrMWQ0MkZQWlhRNHBjMlp4TlB5b0VSNE05OEJWNl9OSXg5a2xPUmM2Wk5tcEZkWHRacUZoWXpnbmZzVWdfYmJ5aHZsRS1CT2pR?oc=5",
+   "summary": "Crypto Licence Poland: Budget, Team and Timeline Global Advisory Experts",
+   "published": 1796676336,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796677276,
+   "id": "424e7ca9cb88ea94",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25eea6eb47afe726": {
+   "title": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Wl8wUGlNNnpPTnhxMkhqYTZqclJyRWt4UnRxRlVhOXJUVkZHVVI3bGVqR0VWS2FRei1leXFYVUdCZmFld0ZkcFNCTTh3VEx4bW1NcXZONTRRT0hkYTcwRnp4MFdkbHpPMmVGR1R3?oc=5",
+   "summary": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act Crypto Briefing",
+   "published": 1796676721,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796677276,
+   "id": "25eea6eb47afe726",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9770909e4421dc9": {
+   "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTZIdHgtZTFWN1ZhcUUxX1JNaGdranFPa0pudXZHZV9tV2hvN0pwSmFRcjZNbjJ4UzJyN2dKSW9VOVZvdE1GZXhvZVR0czROdGlzRk5YdWtDcjVHa2EzUWlySHhQend1Rzk0WDJ1Tkd0VWtnTVIyLUo4R3lUTDZ0al90UVlFelJyeVdpcHI2cXBhRnM?oc=5",
+   "summary": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back Yahoo Finance",
+   "published": 1796671707,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796677276,
+   "id": "a9770909e4421dc9",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85e1e5e58633f9f6": {
+   "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
+   "summary": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears WSJ",
+   "published": 1796673552,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796677276,
+   "id": "85e1e5e58633f9f6",
+   "score": -0.954,
+   "words": [
+    "crash",
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3c3d3fb9a0f06bde": {
+   "title": "What Is Going on With Nvidia Stock? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjM1WWlzdmVZbkZSMnc5TDluLVdXeGpCLWpUMlRvbTF3V2VLVEFkTDZaRTlLZkVMeGZHTEFJU09OV3h5cnhxcFJQdVNZQkxYcFhzTWpxTHY5YnlmeVdESlIzMHEtU3p6VngtYWNVbW41UkhBUWE5RmN3UEtuVkxWYTIyRzA3Nk90enktdGF5TnR3WWlyNVd1ZHhkOGp0OElfVWUxVHgya251MWpqRVp4ckNBVDBROW9zOHlF?oc=5",
+   "summary": "What Is Going on With Nvidia Stock? The Globe and Mail",
+   "published": 1796669584,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796677276,
+   "id": "3c3d3fb9a0f06bde",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "908249437f86878f": {
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
+   "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder CNBC",
+   "published": 1796676139,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796677276,
+   "id": "908249437f86878f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52613c14ec39d910": {
+   "title": "Kalshi Traders See Near-Certain December 9 Fed Rate Hike - DeFi Rate",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51Qm5YdVJ1WU5Wb3RRbF9hTkk0N05vS2UzUUxpOGhKYUdmdXFmamhxR1JoTnBOY2tCSTNXZXZHSkV6bDRTdUhTOWZad2V0Z2lDN1VGeTJxSC02b213ZEtETTVwSkd5cTBUcDFsZ3pKWkdpQQ?oc=5",
+   "summary": "Kalshi Traders See Near-Certain December 9 Fed Rate Hike DeFi Rate",
+   "published": 1796676233,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796677276,
+   "id": "52613c14ec39d910",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
    "big": true,
    "cluster_size": 1
   }
