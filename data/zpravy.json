@@ -1,44 +1,5 @@
 {
  "articles": {
-  "fad7e07534a70116": {
-   "title": "OKX Offers $10 Million or More for Proposed Quantum Fund",
-   "link": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
-   "summary": "Founder and CEO Star Xu asked Coinbase, Kraken and Binance to help create a fund for Bitcoin, Ethereum and other developers to build quantum-resistant upgrades.",
-   "published": 1796440327,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796440860,
-   "id": "fad7e07534a70116",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "512c6d61decbdafc": {
-   "title": "Chainlink rose 3.36% in one hour to $8.77 on De... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzdpNDQzMHVOWnh4VU5mZFJSejFHZHh0eTY3SFNyMkdxY1F0WUt2bXV4Q0NRVktPTWlZdll5ZG85d0ppQXJseVFicGtlYnVya2hGQldka0QycHhoTEk4QlZHb2M3Nk1aRFBNSEprSFRkTzdubVRDdzduWFBvakxnNGxJZU5mWFpDZnlYMG9fVndJSGpR?oc=5",
-   "summary": "Chainlink rose 3.36% in one hour to $8.77 on De... Pluang",
-   "published": 1796440647,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796440860,
-   "id": "512c6d61decbdafc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "94c92a6121102dc9": {
    "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
    "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
@@ -52,25 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87a854f634862a1e": {
-   "title": "Cardano published a post-quantum migration road... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYZHVRTzNQSDFhZTgzVEozVlUxNl9nV0FMcmFKQlVIaG90ZUJWOGZpYjNZano1aTNtTnl6SG5wNHo1a0g4WGVZZFdBR3FUb2JuWGJNeGpuZHl2V1VjdV9wQ3h0WEhaWjhxOTdzTU9ncHZNOFd5MVJ3cQ?oc=5",
-   "summary": "Cardano published a post-quantum migration road... Pluang",
-   "published": 1796440652,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796441467,
-   "id": "87a854f634862a1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -119,23 +61,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "af9a23f3b19beedf": {
-   "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
-   "summary": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock Yahoo Finance",
-   "published": 1796440440,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796442660,
-   "id": "af9a23f3b19beedf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "56ae83a7223b97da": {
    "title": "Gold gains as traders mull Fed rate path after weak jobs data - The Business Times",
@@ -341,25 +266,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3e68ba493fb0c2dd": {
-   "title": "Solana fell 4.09% in four hours to $62.14, exte... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0ZmFKSzJUQ0VVSVVHZUF4bFNfTFFCSDNPcmdGTWNaeTVmTzFjdFJlYk5BLTR2Si1RQlVmdllpWkdnSGVOUEdfaE9YVmFjQzg4SXJsX1NrUHViTUk3S0NqMUhtbXVra0NWSWh4VGgxUU9fcXdpMGdxUHRB?oc=5",
-   "summary": "Solana fell 4.09% in four hours to $62.14, exte... Pluang",
-   "published": 1796440768,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796446251,
-   "id": "3e68ba493fb0c2dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9a31b6728bb09524": {
    "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
    "link": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
@@ -376,25 +282,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8c7e1ed29275e1d8": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNR29RZXkteTZDQWQ0SEliTGxuYnJETGo0RjZXZ3RaMmJ1bDAyWDg5bnhDcmJ4SVptaUNrT0E2bi1meG9XRi1CN2NGeTBnVTV3M1lFSmd2M3BRcnlTV2FFV2dqR3pIeXl2VjZObUNzYzM1bUxTMC1lT0tSdHk1amZVaXN0ZEFfWjhhbVFYbm9oNTVmZHZpcld1NE4wUVpQUm5xRGNUNWhWbW5McnVZTmZtcElIXzl4YWk2WWxVT0pZdnhRYnlxekc3b2RwcDNxdFFrSmZWMG1sX2EzSTVQbTlpQzh0Rmp4bEtxTUZqa1l6eURBWkpVbzRiT0VJM3BKVG9wYl93NnJnU1gxdVZrcDVxWGVMd0xycWhTOVUwbmgyT3JUUlFyNTRnNk85TkVOVnduS005UU9TYXhnMnZ5cHFidmpmaTdvcXlCczJ2Rm5HRS1kTDNhSUxfS0FpaXRmeEJRV1E?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796440604,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796446883,
-   "id": "8c7e1ed29275e1d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
   },
   "1c70d3cdc9e6bcae": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Cryptonews.net",
@@ -1723,25 +1610,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "499ca10eea655340": {
-   "title": "Bitrue highlights Ripple’s accelerated quantum-resistance roadmap for XRP Ledger - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlNUQVh6NlhPSk5mZEE2RzRRWGlEUnUxeG5ZM0dWNHJNWlp6WHhkOUFlNlZ3N09zYjdNbEdzemdEOGdfNjdqSjFtdGhQa1pCNUs3ZGJXa0JwQ1V0aXV2OTRnR2h2dmZsZmxVajRWTVdKc1Y4RHE3UnNraWV6N1dHLWVaMEN4OGllS2JvSGFhZ2llN2lyejRtR3Y1VDM?oc=5",
-   "summary": "Bitrue highlights Ripple’s accelerated quantum-resistance roadmap for XRP Ledger Traders Union",
-   "published": 1796440405,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796455873,
-   "id": "499ca10eea655340",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c7c11848e5ed5fca": {
    "title": "BNB Chain Post-Quantum Plan Proposes Lattice and Hash Signatures Days After Anthropic Lattice Paper - Tech Times",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjdRWl9EOXZObURVNUYyMmlObTM3bzhPWGFPUWJNM3NGVE9WYVYxanhyaktZOFpKM3BpdlFzOXZ0MmIxN3gwamhLNmVic0hlbkR5Y1dISEt1VDdlTXUyeFNUdVBUcmRITS15NzgtRXloSFhqQTBaWkRUTmlXSHNVS2ZBMEhnTVRGeUVPOHpQVjNvVGwtVnBOcW52eVdTaHNWVENYV1JBRExXOGlrcVN0X2RtSUp3NHo4UTBPc2NIWWgzRlpDYjRkYzNYZ2NTM09nRFZ0elZ5eFN3eUZYQkJRNlZBUUg?oc=5",
@@ -2187,25 +2055,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "292031fd1040c167": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMHBQN0loZ24yanR2YTdnWTN4YUZONFUwSzdBbWxBUjBreFFMOVRFR2VZRXpXUS1aZ0tZQzRoMmxaMGNveVpoTjFKNnRHWkdwSm45cVpsSkFzdXl2SnNfbEZ5VmJ4TVJqR3YzUkpvdm8ySDZKYTh1cXQ0WU1KUWhLTk5tdlNENDRoa2NjZThwNG5LcHUtUTZtY3hpRmJBLW0wQlNSMEJtWDBQekprMDh2T3JXUE1KQmt3ZUo3MUw5OXJka29fOUcwMXA2UnRoZkpRUUpEU2kzRFV1SWhPVmpMOFZrS2tLeUhyc3E5Z0NBMVNPWEJHcUdkeVg0VzNYaDhkOWxkc09ZZ3pRWVR0MVpvbGlDdnNkcnE4U3dDSk13eGRfMW9FbDZIM0FB?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796440502,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "292031fd1040c167",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
   },
   "4741bc621d1b3ab2": {
    "title": "StarkWare to Launch Quantum-Resistant L1 in Q1 2027; STRK Jumps as Much as 70% - BigGo Finance",
@@ -11989,26 +11838,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0286e630cb39b4bb": {
-   "title": "XDC gains during crypto sell-off as its trade finance network points to early post-quantum work - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVZURWMwYlpRb2drOGZVR01NdTNPMTdLMEgwOUNMNGNWdWFmVjBhQmpfckFQbU5KV1hfNHZSa3NoQlFsbTItZ1Q3U2pFUG5DdWJqdlg4WUNGZzZ6aENaWjVOZ2VuUGhnbW1GcF9zdEFKNlQzMC1SUGQ0Sm9TTGwybDdxb1Z3SWxwNElKU3dnbzBhR0V1NDcxUzhPTWZJZEF6c2tDOEtYaVRZQTRzeG9wWkFBd041N1FSVUFKanQ2R2NiWHdF?oc=5",
-   "summary": "XDC gains during crypto sell-off as its trade finance network points to early post-quantum work Cryptopolitan",
-   "published": 1796440352,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796499073,
-   "id": "0286e630cb39b4bb",
-   "score": -0.482,
-   "words": [
-    "gains",
-    "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "576d9452f2ad5abc": {
    "title": "Trump Media's Bitcoin Custodian Says It Never Held the Coins - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WOEZkYWNmc08ySUk1ZmFwZVRZZzBJdjhTSGVPZHdSS3Q4MnhLdEpfUFBxdk5UU2lLaThlM3dvU2FMTTRub1dQcEM4NmZWWjhEN205UkZ6ZllKc2d4UkQyNXRYbU1OOV9wTm90aGNadmVIeFV4?oc=5",
@@ -18413,7 +18242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2f1d8000c4fd5d72": {
    "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
@@ -18491,7 +18320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "606556594d633ce8": {
    "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump - Cryptonews.net",
@@ -18726,7 +18555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "40f7aa42921f7754": {
    "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 - Coinpedia",
@@ -19197,7 +19026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8dc7bd55fbcfe18d": {
    "title": "Ripple moves its XRP Ledger quantum-security ta... - Pluang",
@@ -27598,7 +27427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "05c270d4fd84eebd": {
    "title": "Researcher Proposes Ethereum Accounts Migrate to Quantum-Resistant Signatures Without New Addresses - www.tokenpost.com",
@@ -32014,7 +31843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "61c7016abd8eda2e": {
    "title": "XRP Recovery Meets Resistance Near $0.77 as Lower Support Emerges - www.tokenpost.com",
@@ -32057,7 +31886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "97f084375fb0a1ba": {
    "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - Cryptonews.net",
@@ -34102,7 +33931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "658268eca78dfb56": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
@@ -42759,7 +42588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2d0e1ab4197f7db0": {
    "title": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place - Benzinga",
@@ -42835,7 +42664,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1f6b1ff7d39059b5": {
    "title": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate - LiveNOW from FOX",
@@ -42950,7 +42779,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "035aa80f8ae67ccf": {
    "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
@@ -43565,7 +43394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f72bde89e1ac61ea": {
    "title": "Venture investor says Bitcoin quantum response too late, slams Blockstream CEO - 디지털투데이",
@@ -43922,7 +43751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b6ccd57c69da56f5": {
    "title": "Bitcoin Jumps 6% to Reclaim $46,000 as Quantum Fears Fade and Dip Buyers Return - BigGo Finance",
@@ -44092,6 +43921,140 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "de0da2f27760d2db": {
+   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
+   "summary": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead CNBC",
+   "published": 1796610600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796613658,
+   "id": "de0da2f27760d2db",
+   "score": -0.358,
+   "words": [
+    "panic",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f6a2eb50dc34a1f1": {
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Lexington Herald Leader",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uWEQtMFUyc0lHODBwVDlmNDhLdHUwWE1vZTdSemVEQWgxQ3Jnc1d4UjY5TjJXYXpiRGN0ckxPb2wyanpMdG5mUkhzSTBQc2lqVmhDVmI1U3otU0xURmxwRVUwN001NmhBTTFQeg?oc=5",
+   "summary": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption Lexington Herald Leader",
+   "published": 1796609046,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796613658,
+   "id": "f6a2eb50dc34a1f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "aa00dd1c3e509e33": {
+   "title": "BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1T292ZDM5SjBMMUZPV0ppOXdpR1VsUDBCQUNTRTU1cDNmNXFlSk9ucVJBX3hQSlhJTThhT1BHS3dfY2I0V1o0V05jeWhRTXBBREtqTG9qQ19aRUI2b3VmRGVkZ1VJSkc5MFF5VHBvdjlFaE1Tdk9sV1dfbXdwcDA?oc=5",
+   "summary": "BB84 launches QAddress, a quantum-resistant address system for Solana Crypto Briefing",
+   "published": 1796613340,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796613658,
+   "id": "aa00dd1c3e509e33",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73fecb66be27ab24": {
+   "title": "Ripple USD price today, RLUSD to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pNXhHR1M2YkNiMGNDc2d1WWNWY3VHVGw1aFBaTUxrNHhSb3BjRlVSdURjR0czZVpMb25QVkxMcml0NWZTZ0hJcS1vVXBmWnVqRlBLXzFZSmRvM3dT?oc=5",
+   "summary": "Ripple USD price today, RLUSD to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796589601,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796613658,
+   "id": "73fecb66be27ab24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a0731d3dedcb3c1": {
+   "title": "Goldman Sachs sees limited impact from US remote-access chip curbs on China - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Od3hoaXlLNnNyVmJSaGNUYTRSRUt3ZDUxM2xVYTl4d1d6YlFkUFc0T3N5Snl2MnJrY0xkX29RX1c4enBfNGdZUjRtc1Y2eEZZUnpsblc1WUFhMjNvSEZLc3VMNlpneWhaWHVHdUZPb1ltQQ?oc=5",
+   "summary": "Goldman Sachs sees limited impact from US remote-access chip curbs on China Crypto Briefing",
+   "published": 1796613209,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796613658,
+   "id": "9a0731d3dedcb3c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8615362f7d0d7d7": {
+   "title": "Nvidia Says Financial Controls Failed as Board Probes CEO - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3RpcTl6a2VUWW5PaU8tSEhMQlRMc2YxQXZvTjJwRW4zbzhaOXhxTDFZUWFGM28yZDdMX1pyQ1hqSjdLV2llSHFZT0lubVN3MWNBRDVacFlXY2prU2xBQ0p4SVJLUEwxVk5rSU9lR3BrWVh4TDNCLWQwbGpOZlAzaUo0cG1fX1lZMTZINw?oc=5",
+   "summary": "Nvidia Says Financial Controls Failed as Board Probes CEO Altcoin Buzz",
+   "published": 1796613069,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796613658,
+   "id": "d8615362f7d0d7d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a702d0bc5a285fd": {
+   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
+   "summary": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Yahoo Finance",
+   "published": 1796607060,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796613658,
+   "id": "3a702d0bc5a285fd",
+   "score": -0.809,
+   "words": [
+    "tumble"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
