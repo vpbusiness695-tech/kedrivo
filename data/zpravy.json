@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2da6125713cf92e0": {
-   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-   "published": 1796456760,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "2da6125713cf92e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6ce932bb9a69bf33": {
    "title": "American Crypto Reserve Price, ACR Price, Live Charts, and Marketcap - Coinbase",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE13N2NLRjBpUENoVjNob09VdHRHMHFpY1BadGVfX2RNTzB0LVdheDBCcHpRNUtJRldteF9iVlRGV1VhNGl1R2M5ajFLZWE0LUJtTFM3RGY5VWdNSDhaYlVFZmxhU001YThaNTRXbW1JZXppZE9YekdiSm53dlBqS01vb1FtNWFCbXpVS3EyQVdlc2Z1ZWJOd3F6LTY2WTE1cE9TVlZrRGJGOHVtbE04dVFn?oc=5",
@@ -407,25 +388,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a952e62303ac3dd9": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM1hwRGxETk1wbnFKcUphRG4tbmNHQTMyTVpPUDdNb0NRbTJZZDB5U0lTbEFJeDl3RGdGTE8wMHhfRVpKeUVtVk92cFBBMVgxWUw1UVVMRTJYWFFiX1NEemZUTlMzMS1oQXRvUFU4VDhBVzNnYk1hajdFN0syWXZqQzhQeXpLUmwwQUVsMmF0azc2NmdrN0F0NkdKQW1GTzNNaDBTX0tkRGtGaF9fdG1MN3ZhYVBMVUhfVWJlSHJ4d2hZUld5U3cyQVZJZG1aaWZuR0Nwd003a3p0NU5KRUlya2NvOW5hZWpLSWQ3X3NISjFNU1g3aUhRdmtDNWFKRHo1QXl3MnIwREppcXBzQ2VNR2lWNlk4WUkwVjZPc0drcmMyYTFUSGlHZHpZYkNzZw?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1796456983,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796461023,
-   "id": "a952e62303ac3dd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "46156da64ae2a280": {
    "title": "Solana developers target post-quantum asset pro... - Pluang",
@@ -8447,23 +8409,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "32eedba9d25a2c7b": {
-   "title": "DoShiPepe Price, DSP Price, Live Charts, and Marketcap - Coinbase Germany - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92dUduWkJVVHkzM29pQVRGR0lMQ2FCRGxlR25weXZPT2RsZlBFVEpRcFY2ell5QTRyTlZjWlpTMTJUNlY4YTF6N1d2S2NPY21kaFYxOHI0a3hmdG1HaVhKcEcxRUZXMWhpb2MtME5BZw?oc=5",
-   "summary": "DoShiPepe Price, DSP Price, Live Charts, and Marketcap - Coinbase Germany Coinbase",
-   "published": 1796456635,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796496656,
-   "id": "32eedba9d25a2c7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "4081cd93f7f942cc": {
    "title": "SOL at $55.21 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
@@ -30753,7 +30698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "bf768d6d25270598": {
    "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash - BeInCrypto",
@@ -41796,7 +41741,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b24555fa96fe49d": {
    "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia - Yahoo Finance",
@@ -42332,7 +42277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "af643fb59dd0b629": {
    "title": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45975,7 +45920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d3fdfacb69818ea1": {
    "title": "Bitcoin Rebounds 9% From Two-Year Low as AI Cryptography Fears Ease; Standard Chartered Cuts 2027 Target to $100K - BigGo Finance",
@@ -46739,6 +46684,159 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "aa33f60374d3b483": {
+   "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5",
+   "summary": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears WSJ",
+   "published": 1796628060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629852,
+   "id": "aa33f60374d3b483",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "92ce80b7533f9dba": {
+   "title": "Bitcoin Recovers After 3-Year Low as AI Encryption Risks Loom - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXVSdTE2OU9TTHJjRTE4Wk1pQ0FmMjRObHg3b1lDY0tNVHJyMzIzUFQwUFBuMDN6WkUwb0lZakxKRE1ic2JHVFZyclRWejJDb1hLRVU3SEt3clB5bUVpQ1p6OTZVWEVQV2tMenMzbnlKQS1MZkNWdVhfelo1RFhsU2Q0MlBPYmtybE5Wdi1aZDhCWUs1anBB?oc=5",
+   "summary": "Bitcoin Recovers After 3-Year Low as AI Encryption Risks Loom Global Banking & Finance Review",
+   "published": 1796628712,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629852,
+   "id": "92ce80b7533f9dba",
+   "score": 0.635,
+   "words": [
+    "recovers"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73dbad9e0cb0a04a": {
+   "title": "4 major events that could shake Bitcoin price and crypto markets this week - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NUTlRYkYwQ0xiaWFPQl9RM3NWZUJnV2h1MjlhczNFMm93MWZETTJ3OVh2amhNTGpSM3hfT1F3ZkFXNzNETk5HMU9pX0VpT1NwTFJDVkt4UlVsUXBEaVQ3eWhQQkVfM3dScFZKdmpfZTlNbmZ5TzBWYnhQZVhGdnc?oc=5",
+   "summary": "4 major events that could shake Bitcoin price and crypto markets this week Crypto News",
+   "published": 1796629140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796629852,
+   "id": "73dbad9e0cb0a04a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7aaa0dab4b1f1451": {
+   "title": "Solana Faucet Price, FAUCET Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZU5wYk1DTktJU2hDTktFaUwzZEFvZ3dXNnJiME1RQXg3ZDNwLXJtb3FkZUM1d21rN0c1MjFXUHpwcERBM0ZhelV6Y1l6TEp1Y2wySTNlNVRYLUd0RlE3QW1UZUZWMF9KeWRsSHR2dkcyLVJDTzVFaUQ2LVlxazJjLUFwM2FHUzg3MkJtS2M2R0ozZGNaSXlYcTNmOVhyX0M4ZDBmRA?oc=5",
+   "summary": "Solana Faucet Price, FAUCET Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796628572,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796629852,
+   "id": "7aaa0dab4b1f1451",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6ab67774d1d93e3d": {
+   "title": "REGULATION | One of the Leading Banks in the U.K Joins Crypto Register, Eyes Tokenised Funds and Yield Products - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ydDRFRWRWZmJlX1FQMy00dUo4UDlRVGpYZ0QxV05QNnFCRGs4aGNrZ3ZDVmdvUTdlaTNyTzN0YTV1ZmI5R0k5VXoxODlxb1dsYjdhbzVVYXNSTE41Rk5wbElBYWVBQ0Ruc0VzdXdmM0RVQ1ZK?oc=5",
+   "summary": "REGULATION | One of the Leading Banks in the U.K Joins Crypto Register, Eyes Tokenised Funds and Yield Products BitKE",
+   "published": 1796629014,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796629852,
+   "id": "6ab67774d1d93e3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "daadf8441320028d": {
+   "title": "US Treasury Delays Fund Transfer Ban on Crypto Exchange MEXC - BitPinas",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaWEdNLUJfXzF2c0QzWjFNNnRoRi1PRDdkTmZlanhTV3NONDBCaXl1Nk9GeXZ3SVJUQk8wVm1lYW5QMlFzbDd2Yzl3cGdkM1VVLXFla0hSZ0VqdkJGYUNGZ2gyZEFBZzZYbWFEeA?oc=5",
+   "summary": "US Treasury Delays Fund Transfer Ban on Crypto Exchange MEXC BitPinas",
+   "published": 1796615715,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796629852,
+   "id": "daadf8441320028d",
+   "score": -0.96,
+   "words": [
+    "ban",
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "073a08382a7efd79": {
+   "title": "Anthropic stock falls as CEO Amodei pushes for laws that could slow its own growth - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZENaZ3pJa3MwYWxqN2M4U3ctRndNeUpieU5pVmhwanpCb01mWExjdXR0LVhKWnVlSGdZaEV5dWp1Y0pRYXd6dDJtTUxZNlFtb196MG9tNHQ5UzN0bkJ3ZGh0X1o0U2x1ZVk0T2cwcUFuRXY4ZENQZFI1UlhETU9WNHVqNktKZlJGR19MMkVPUUpRbFp6Vmc0UFFVR0tScmlmQkVZZ09OOWQ1S0tMVWU4Ym93UC1hc09YVTZ6a1Z3?oc=5",
+   "summary": "Anthropic stock falls as CEO Amodei pushes for laws that could slow its own growth Invezz",
+   "published": 1796626705,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796629852,
+   "id": "073a08382a7efd79",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f98f56e4eb440194": {
+   "title": "Global Stocks Slide as Nvidia Crisis Deepens AI Concerns - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzFraldzNkk4b2tCdnpIcTEwX3FaSjd0Y0RvcTQ4NUJaTWxUblBkVG83LVpiWUhiYlhTdl9Db2dwZDZTOFd5MnBOdEw3bzV2bmlKNENOYWx4b0NHLTRSVFFJYmRQZ25sc1BXekQ0cTN1Wll6RENSRG1YU3YxWjcwQ1l0cjliWU1VR1hMTncyV3NHUXVRX0NzU1Njdm9hSDJTQm5ReV8tY21aM0E5N0h3?oc=5",
+   "summary": "Global Stocks Slide as Nvidia Crisis Deepens AI Concerns Bloomberg.com",
+   "published": 1796628600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796629852,
+   "id": "f98f56e4eb440194",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
