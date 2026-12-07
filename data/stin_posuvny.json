@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796649066,
+   "checked": 1796649654,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.1,
-   "last_price": 34.74,
+   "unrealized": -11.17,
+   "last_price": 34.6,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.57,
    "notional": 649.68,
    "entry_ts": 1796646679,
-   "checked": 1796649066,
+   "checked": 1796649654,
    "reason": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,42 (15 zpráv za 24 h); trend: cena 0,1303 $ nad 50h průměrem 0,1291 $; RSI 14: 52",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.3,
-   "last_price": 0.1301,
+   "unrealized": -2.3,
+   "last_price": 0.1299,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -4549,14 +4549,14 @@
   ],
   [
    1796646679,
-   2502.81
+   2497.74
   ]
  ],
  "next_id": 65,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796649066,
-  2502.81
+  1796649654,
+  2497.74
  ]
 }
