@@ -1,111 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 37,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.050142,
-   "sl": 0.04916722418705785,
-   "sl_initial": 0.04916722418705785,
-   "tp1": 0.051604163719413225,
-   "tp2": 0.0520915516258843,
-   "tp": 0.0520915516258843,
-   "qty": 11768.496573754734,
-   "qty_open": 11768.496573754734,
-   "risk_usd": 12.29,
-   "notional": 590.1,
-   "entry_ts": 1796628054,
-   "checked": 1796647257,
-   "reason": "„Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com“; sentiment DOGE +0,10 (13 zpráv za 24 h); trend: cena 0,0501 $ nad 50h průměrem 0,0483 $; RSI 14: 66",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.92,
-   "last_price": 0.0495,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com",
-   "fees": 0.295048,
-   "slippage": 0.118019,
-   "funding": -0.048223,
-   "funding_ts": 1796630400,
-   "trailing": false,
-   "atr": 0.0006498505419614342,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.7 ATR"
-    }
-   },
-   "base_risk_usd": 12.29
-  },
-  {
-   "id": 38,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 47854,
-   "sl": 47035.119597408266,
-   "sl_initial": 47035.119597408266,
-   "tp1": 49082.3206038876,
-   "tp2": 49491.76080518347,
-   "tp": 49491.76080518347,
-   "qty": 0.013881973704415403,
-   "qty_open": 0.013881973704415403,
-   "risk_usd": 12.29,
-   "notional": 664.31,
-   "entry_ts": 1796630482,
-   "checked": 1796647257,
-   "reason": "„Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News“; sentiment BTC −0,04 (133 zpráv za 24 h); trend: cena 47 854 $ nad 50h průměrem 46 138 $; RSI 14: 68",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -11.46,
-   "last_price": 47062.0,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: crypto regulation",
-   "news_title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
-   "fees": 0.332154,
-   "slippage": 0.132862,
-   "funding": 0.0,
-   "funding_ts": 1796630482,
-   "trailing": false,
-   "atr": 545.9202683944893,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    }
-   },
-   "base_risk_usd": 12.29
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -2194,6 +2089,122 @@
    "gross_pnl": 8.33,
    "pnl": 7.43,
    "r": 0.62
+  },
+  {
+   "id": 37,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.050142,
+   "sl": 0.04916722418705785,
+   "sl_initial": 0.04916722418705785,
+   "tp1": 0.051604163719413225,
+   "tp2": 0.0520915516258843,
+   "tp": 0.0520915516258843,
+   "qty": 11768.496573754734,
+   "qty_open": 0.0,
+   "risk_usd": 12.29,
+   "notional": 590.1,
+   "entry_ts": 1796628054,
+   "checked": 1796647257,
+   "reason": "„Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com“; sentiment DOGE +0,10 (13 zpráv za 24 h); trend: cena 0,0501 $ nad 50h průměrem 0,0483 $; RSI 14: 66",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.0495,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com",
+   "fees": 0.58436,
+   "slippage": 0.233744,
+   "funding": -0.048223,
+   "funding_ts": 1796630400,
+   "trailing": false,
+   "atr": 0.0006498505419614342,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    }
+   },
+   "base_risk_usd": 12.29,
+   "exit": 0.04916722418705785,
+   "exit_ts": 1796647800,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -11.47,
+   "pnl": -12.24,
+   "r": -1.0
+  },
+  {
+   "id": 38,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 47854,
+   "sl": 47035.119597408266,
+   "sl_initial": 47035.119597408266,
+   "tp1": 49082.3206038876,
+   "tp2": 49491.76080518347,
+   "tp": 49491.76080518347,
+   "qty": 0.013881973704415403,
+   "qty_open": 0.0,
+   "risk_usd": 12.29,
+   "notional": 664.31,
+   "entry_ts": 1796630482,
+   "checked": 1796647257,
+   "reason": "„Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News“; sentiment BTC −0,04 (133 zpráv za 24 h); trend: cena 47 854 $ nad 50h průměrem 46 138 $; RSI 14: 68",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 47062.0,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: crypto regulation",
+   "news_title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
+   "fees": 0.658624,
+   "slippage": 0.26345,
+   "funding": 0.0,
+   "funding_ts": 1796630482,
+   "trailing": false,
+   "atr": 545.9202683944893,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    }
+   },
+   "base_risk_usd": 12.29,
+   "exit": 47035.119597408266,
+   "exit_ts": 1796647320,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -11.37,
+   "pnl": -12.29,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -2799,14 +2810,14 @@
   ],
   [
    1796646679,
-   2446.0
+   2440.85
   ]
  ],
  "next_id": 39,
  "streak_reset": 1796134260,
  "pause_until": 1796220660,
  "equity_last": [
-  1796647257,
-  2446.0
+  1796647861,
+  2440.85
  ]
 }
