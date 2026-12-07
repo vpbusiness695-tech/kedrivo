@@ -1,26 +1,5 @@
 {
  "articles": {
-  "d220ceb420a4f1e1": {
-   "title": "Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2hqY3YzX2xSS25aYjlaOTJ1MFQza1RJSXN3T0JBS05Bekd1amRqaU5rQndXWnZJbjVDd2MxdHJvSmRnUnZqcXpUVHczUjRxZHFlQ0xpN1ktNVk2eVJKMllvdVJWOGhRRFZuYzhzVGRXWWFwbE05WFd5SUxGdGowMzdhQmtSczcwNDBoTXhTNTJpSzNRUFlaZ0RVNXk1a0t3SVp6UlN4SUNYTzROWC1JUHRGZnY2RFAxX2cxU3NDRFFsajYwT0NvUg?oc=5",
-   "summary": "Ethereum drops to $1,413.95, a fresh 52-week low 24/7 Wall St.",
-   "published": 1796438212,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796438460,
-   "id": "d220ceb420a4f1e1",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f7414cd69bf634e5": {
    "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dZUHVWaXJEbDNWcVltTzVBMFRRX2ZBVHpIR2pCS3NqRmlVdHY0SkpvMW9OaDZSR3p6c0cyY01WODl6cWNCVmFqU3BfNEYtcThkU1BMeUxVTlpfeDlZeXZRekxxd29VMFBHQVZ1UTlncVN6WFlHcDNjeThNV3laRTJJOEh3QVJqZG5r?oc=5",
@@ -137,25 +116,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "51750b17e90c26b7": {
-   "title": "At $0.12, ADA Is Close to the Prior High-Low Boundary in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRzgtekVDeXJkelJ0ZkpQRVAwZTExSVlMbkRydDM4b0JGaXJ3QlpqTzYwRHcwSTNXaERGRlB2SnFoUXdRc1ZSczVmZ1FvRGU2S1oyVEVLY0gtQlQ5U2Q0OUlYRXlsQW96Z0RUb1VlNXA?oc=5",
-   "summary": "At $0.12, ADA Is Close to the Prior High-Low Boundary in CMC Data CoinMarketCap",
-   "published": 1796437980,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796441467,
-   "id": "51750b17e90c26b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "87a854f634862a1e": {
    "title": "Cardano published a post-quantum migration road... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYZHVRTzNQSDFhZTgzVEozVlUxNl9nV0FMcmFKQlVIaG90ZUJWOGZpYjNZano1aTNtTnl6SG5wNHo1a0g4WGVZZFdBR3FUb2JuWGJNeGpuZHl2V1VjdV9wQ3h0WEhaWjhxOTdzTU9ncHZNOFd5MVJ3cQ?oc=5",
@@ -217,25 +177,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4291b9860298c9e5": {
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5RmpETVZMS2pXWFp4aTlDYWwtUE9EbTdoZXpHVGR1aGRZUVpKemZWbUZuNTkxUDFyRHZPMHd6VV9QbGR1SVU3Nzh5dFJxT3NyVzN2clVCTUhFZ1BWVldia0QxSEJjaVprVnBNNWl5cVQxVzJQTk1RY1NB?oc=5",
-   "summary": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Bitcoin Magazine",
-   "published": 1796438037,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796442660,
-   "id": "4291b9860298c9e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "af9a23f3b19beedf": {
    "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
@@ -2290,23 +2231,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "dfa428a06247c5df": {
-   "title": "96 Blog Posts To Learn About Digital Assets - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LblM5RTE3N2pFVGplVGZ5NWx3Y0NDOTc4UEJFY2RnTVRoOTNhamRreEdpNUszdWluSTZxTUdITl9kQm41U0x1RDhJWm1vX1AwcFpIVGNGSG8wamtuTFZLblNza0FLNERLNDVob3V4TlE5MFhF?oc=5",
-   "summary": "96 Blog Posts To Learn About Digital Assets HackerNoon",
-   "published": 1796438456,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796458254,
-   "id": "dfa428a06247c5df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "a211d3089c908529": {
    "title": "META_TITLE_QUOTE - Yahoo Finance",
@@ -12677,23 +12601,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d251fc3fb97798a3": {
-   "title": "The Link Between the Fed and AI Capex｜Goldman Sachs: The Markets - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RMW5ybzNXNmxoaUNhcDM0VzYxRWU4QWtxRG9FbGgyNjViZ0NPVjN1ZWZmaWpwa2VvR0JHMFphLThXT2hseVo3dkt6eXktWjBiUXpwQldHcUh2Rm1CYmtz?oc=5",
-   "summary": "The Link Between the Fed and AI Capex｜Goldman Sachs: The Markets finance.biggo.com",
-   "published": 1796437878,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796500880,
-   "id": "d251fc3fb97798a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1924845ac29da896": {
    "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
    "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
@@ -18266,7 +18173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a5bb18c852387444": {
    "title": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All - Cryptonews.net",
@@ -18420,7 +18327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c7c930eff40723e5": {
    "title": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily",
@@ -19188,7 +19095,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d7b10039f84523e8": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
@@ -19950,7 +19857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "739b12b6f2905a5b": {
    "title": "Zilliqa migration: ZIL moves to Ethereum, hard fork Dec 18 - CryptoTicker.io",
@@ -40664,7 +40571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "852c99ac4d4c4ee2": {
    "title": "Cardano (ADA): Made for this Threat | Cardano Rumor Rundown #834 - Howl.Link",
@@ -43488,7 +43395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8eba622f9bacaee5": {
    "title": "XRP Ledger Completes Two Post-Quantum Key Rotations on Testnet - www.tokenpost.com",
@@ -43791,6 +43698,81 @@
    "words": [
     "down"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed768adac0f3c44c": {
+   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+   "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+   "published": 1796611020,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796611262,
+   "id": "ed768adac0f3c44c",
+   "score": -0.572,
+   "words": [
+    "fall",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ce66bb2912ab683": {
+   "title": "Binance moves $15B in Bitcoin to new SegWit addresses - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0MxVFBPa1Zwb3NIV29ENWp2b0FBNUtjRmZqaWpGTUNyQXlmaWhMdWF0cEE2ejhKZkFieEppQ3NtU2lYQ1BEUXduQzUta1ZXb1dLZ0dtSkVCTFJiLXdCc3g5OVBYaGNQdTBnckQzN29CZjljRnppY001Z1MxV3o3ZFVURUlwMVZhQ2xaMlY5UFNkQmJneXdEbTJwTUt1MzQ0NVppVnVQY0xlYzc4SmZFSlJFV2FJSnJr?oc=5",
+   "summary": "Binance moves $15B in Bitcoin to new SegWit addresses TradingView",
+   "published": 1796609700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796611262,
+   "id": "0ce66bb2912ab683",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d88f816ba17f0d6e": {
+   "title": "Ethereum Foundation Calls BN254 Curve Insecure - Blockhead",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT003U2hjaTRTbWJWcmNRQjVUemtCUUJZOF9tX2lGa1BIaC1KRG41VzJmQV9Yc1gwUmdYdkMybkhiZW5qOFh0ZVZ6bnJVOWpIcjBMYXB4TW9MckJma0FqenJUNFVwZDR0c05EclZtTUtqUTA4cUh1WV9FMGhiN0hyOFEwMlRRSTFhM0ZJ?oc=5",
+   "summary": "Ethereum Foundation Calls BN254 Curve Insecure Blockhead",
+   "published": 1796610698,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796611262,
+   "id": "d88f816ba17f0d6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9832bbd4075759ce": {
+   "title": "Wallets linked to Forward Industries chairman K... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0x5MDlyQzZ4OWI2YzVyQmVWMnZxNHIteVNoc2lWYldvUW9ZUF82Rm1hdXpjS21FamEzUXJsY2hlc3RtNVBidTBEZXdjSUtEZ3JrMXRYem1IWVlPQzNSM2doR2d6Vjd1YWNiNWpTTnd0ajlBcnRjTk9CQ2I4eGRpZllYczE0OWJBTV9YSGlNLWlSN3dRTmlMWg?oc=5",
+   "summary": "Wallets linked to Forward Industries chairman K... Pluang",
+   "published": 1796610929,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796611262,
+   "id": "9832bbd4075759ce",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
