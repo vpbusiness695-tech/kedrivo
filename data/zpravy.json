@@ -1,24 +1,5 @@
 {
  "articles": {
-  "94c92a6121102dc9": {
-   "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
-   "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
-   "summary": "The signers are acting as individuals. Their planned proposals cover a signature scheme, Bitcoin Script rules and at least one new output type. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796441442,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796441467,
-   "id": "94c92a6121102dc9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c452853b2e2e80e9": {
    "title": "Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff",
    "link": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
@@ -103,25 +84,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "033f17900d921be7": {
-   "title": "Solana fell nearly 19% in 24 hours, briefly rea... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYTlJODVPeGE2U0syZTBhSWtMd3NTTnROTmducDZ3ajRhZ2xXNmFSaWdtRVZLelNzYW56dUpiRXY1Z0puMC1tR2pLT0oxdzBQaHVVSUUtN0tKTFVQYVo2WmVnNVFtRURBdF9kOEpQMmhndTl2Y3VOc2V3Q2RaUnlWR2lQS1J1SHgwQnlCUkNiU2M?oc=5",
-   "summary": "Solana fell nearly 19% in 24 hours, briefly rea... Pluang",
-   "published": 1796441130,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796443856,
-   "id": "033f17900d921be7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5b85915115f14d0b": {
    "title": "XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -18043,7 +18005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "035e260701b24f18": {
    "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - TradingView",
@@ -18221,7 +18183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8cb4780ce4079348": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - AOL.com",
@@ -18280,7 +18242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "08c7e6e0957c6894": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - AOL.com",
@@ -18299,7 +18261,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "173ec87fc2bb7f04": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -18496,7 +18458,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a5d685f67e221289": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
@@ -18515,7 +18477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7d751a6ca3790d77": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
@@ -18534,7 +18496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ed69be3e2109fc1f": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
@@ -18671,7 +18633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "436ac36df0c7feba": {
    "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Globe and Mail",
@@ -18728,7 +18690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d8efeeb8d7b7aaad": {
    "title": "Solana handled 42% of tracked tokenized stock t... - Pluang",
@@ -18747,7 +18709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e32e10cf819cb0ea": {
    "title": "Ripple Accelerates Quantum Defense Plans - Briefs Finance",
@@ -18885,7 +18847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "11ea4e324b0814a0": {
    "title": "Trump Media Bitcoin Loan Near Liquidation - Briefs Finance",
@@ -18906,7 +18868,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d5ac567a4557dbbc": {
    "title": "Zilliqa plans to move ZIL to Ethereum as an ERC-20 token, with a one-to-one migration starting around January 2027. - Pluang",
@@ -18984,7 +18946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f7e92beba05165ed": {
    "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
@@ -19159,7 +19121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "bbf6585e5eb03fb1": {
    "title": "234 Blog Posts To Learn About Ethereum Blockchain - HackerNoon",
@@ -35925,7 +35887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "932fc64fc06e3ec7": {
    "title": "Can Ripple’s XRP Still End the Year on a High? - 24/7 Wall St.",
@@ -44055,6 +44017,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c6d237d836da9db8": {
+   "title": "Bitcoin Rises But Remains Below $50,000 -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeXpUcS11dlNaSmlGd2ZFTk9VRlpod1VYdTRxcXpPT0Q4Szl6cWYzZ2pVcktLSDJmTXlYc05WQ25ueUtyUUw0NDR0Z2I5MGlJTGNGNWRvcEtpSjBRX1FWa2hZaFMwb3E0OFh1c3BYR1dHTlFpN01qbzhXNUlaYnk3QlJHZnZVOWFBYWdCRllmUXllbTgwWlRKYw?oc=5",
+   "summary": "Bitcoin Rises But Remains Below $50,000 -- Market Talk Moomoo",
+   "published": 1796613575,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "c6d237d836da9db8",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63b56f33cb1dd87a": {
+   "title": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hbHktUUdROFZ6SndSOTlzZWltMzdQWlRvLWJWNmNGZ1JzRXFHYUtwaXlwNTBVYXI1blNjZFdEMldaLXoydnZSenVGN1R2TzgwRTJtZnB6RE8wdjZXcGp2RUJYNFZ4anpK?oc=5",
+   "summary": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis BeInCrypto",
+   "published": 1796613300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "63b56f33cb1dd87a",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "285b3e28d8e7568d": {
+   "title": "Binance commits $10 million to post-quantum security - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT3R5N0RBVHd6RnVMVjNfSGxBekZObEJ2VjlRclI2M3BBTkFvMVZOMExLS19HamN3WHpSTlpKcndaTkE2ZU1TZ0t0MHgzTzRxbkFxdXVTRjl4eEd2RUNRVmpvVTdscG5iY2xZNnhUd1hLcWFMNXRJcGZkNm15Y0t0ZnZWLUhnNEVpMUZBRk91Q19DNFNPaG1XZzZEMTF5U1ViN2toSlZtVTRoNkZCdGllVy1Ic21TT0lPb09rQ2JTVXV2UGRZa0JlNk00ejE0Vndw?oc=5",
+   "summary": "Binance commits $10 million to post-quantum security grafa.com",
+   "published": 1796612422,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "285b3e28d8e7568d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea6b291f4700674b": {
+   "title": "Convert 10 USDT to LUMIO — Tether to Solana Mascot Converter - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03SzFGdzJrWkoxM3hMQlMyN1Q2cjk2ZXZaNDN0T25fZHFwM1R5VHFjTFFJMTlOcmczNXBJR3BQSFcxdVFnckVGNkdjbTlvOXk1c25YN2ZYYmtIQjZIRTh5Q2d4Njk5SGVBS2hQVTln?oc=5",
+   "summary": "Convert 10 USDT to LUMIO — Tether to Solana Mascot Converter CoinCodex",
+   "published": 1796554433,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "ea6b291f4700674b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52f114031c1d24f5": {
+   "title": "Ansem Keeps Bearish Outlook as Bitcoin Rebounds Above $46,000 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81aVYtTGN3NDRPZm0xc2F5UTdvSzZBNkZpcFRIY0JNYlAyTUc5bmhtRkl3amltbFo1VlA1ZmJuOWYyblBEMDZIOTh1ZFhHSGdRaGxEQldXUElMZw?oc=5",
+   "summary": "Ansem Keeps Bearish Outlook as Bitcoin Rebounds Above $46,000 www.tokenpost.com",
+   "published": 1796613360,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "52f114031c1d24f5",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d5914c99ad8798f": {
+   "title": "CARDANO ADA - This Just Flipped 180! Convenient Timing! Tricky Week Ahead! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1EaDdqRmp4X1hmYUlLX2JKLS1hbTUyTk9OUzEyWHdySjJKcEIwUnN6dGZuMnVBZUNzaXM0?oc=5",
+   "summary": "CARDANO ADA - This Just Flipped 180! Convenient Timing! Tricky Week Ahead! | Cardano Feed Howl.Link",
+   "published": 1796563813,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796614271,
+   "id": "7d5914c99ad8798f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d37919fa9eecd2dc": {
+   "title": "Comments close today on SEC crypto custody rule that could let advisers hold coins - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGxYMEljWWlFN2wtTTlHQWlsQXZoNldaVFNjbVczY2N0TzZKQkZyTjA2WXVteFE0LWlTNEJzZVRKam9aUkFNOWo3bWlTVHhfd1lkQzdOV2plQ1ZkU2l3T3JrckloRTNjcnN6YVpoWjA4U3M5bXRXd09oVF9uak14TnotVzVrVEw3Y3Z5RklSeVBINVJaV3RfbXRFcE5aT2lnMHVnLVJhc05hX3FFTXhN?oc=5",
+   "summary": "Comments close today on SEC crypto custody rule that could let advisers hold coins Startup Fortune",
+   "published": 1796613482,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796614271,
+   "id": "d37919fa9eecd2dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8058923380626955": {
+   "title": "Nvidia Stock (NVDA) Falls 7.8% on Reports of a 10-Q Delay (Dec 4) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUjZndkZWeWRlT0dkZjBNcmc1UUEybFhOTk1obG1QUzMxRTE5WTJLcDExSFdoM2hveTdfTXJFSU1hMlA2OWZ5Ym5QMWxKMm0yWVpTMjBFekVLaU1sZHA3ZnVzN1R0VnFMNjV6eXQ4U2xFV0NXU0EzZHI2dFg2ekk?oc=5",
+   "summary": "Nvidia Stock (NVDA) Falls 7.8% on Reports of a 10-Q Delay (Dec 4) Gotrade",
+   "published": 1796612400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796614271,
+   "id": "8058923380626955",
+   "score": -0.782,
+   "words": [
+    "delay",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13f8adb1cc2c9a9c": {
+   "title": "Dollar holds near highs ahead of Fed rate decision - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3FOT1RiX3hJNU03NFZQQWFPTjFNQW8ya2tVWFZSR3VCMzFJMXluU1JXampZN3pZdEtUbnY0WEVzN0NfTWlvbmI4M09ZZFBHTC1NeGt5OGFjaHNJYVJLVkRwUmx2LWRpR3dXMElxU213ZFM3YUE5ZnB2SEVKSElPaW9Xd3U5MElveUVscEM3dFJZLV9GMVpv?oc=5",
+   "summary": "Dollar holds near highs ahead of Fed rate decision Ticker News",
+   "published": 1796613812,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614271,
+   "id": "13f8adb1cc2c9a9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "302ef398f89cd16b": {
+   "title": "Yen Slides Toward 164 Per Dollar as Fed-BOJ Rate Divergence Widens - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpaGRfdHdhbDU1LV9scFp3ajZ2ZkxtQmliOFFiZEpfTFFLY25RT2dPTWFNWFF2ZUN4b2dXZ2dvTWxjcTFldWtLdTg5Z0tYS2p1WHJCVmdfeUpxanhnUnlVUDFjZEVpSzVkcTZHRjB6am1tWU1B?oc=5",
+   "summary": "Yen Slides Toward 164 Per Dollar as Fed-BOJ Rate Divergence Widens Businesskorea",
+   "published": 1796610353,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614271,
+   "id": "302ef398f89cd16b",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3bc3b090a5f47e0": {
+   "title": "Asia stocks subdued as AI concerns, Fed rate outlook weigh By Investing.com - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0N4dzBJRm5VUUZhUGRUaXBDSjVNM3NNU1RNYlh4RU1Wb0h3dS1EcjBYVmN3bGdQTlRqTWkwR19hQzhSa0VVYnhvanZsMmRyTWVqcDVBOTUtVkRWSjBTTXFoZXlTQnFpMHY5b3B1a0FwNUwtcExldWFjNFV3enRkRi1BeElsQjk4bjZrNEp6LTBwNWRwaUZVcTJlWkw1akNfTk9PVExvZ05vWVNjU2tUZWgwUQ?oc=5",
+   "summary": "Asia stocks subdued as AI concerns, Fed rate outlook weigh By Investing.com Investing.com UK",
+   "published": 1796613960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614271,
+   "id": "a3bc3b090a5f47e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9acae09dc370a6f5": {
+   "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb1UzLXlDc2NmZzRFUUJPaXlrcW5QTTBaaE5SeDJXdERlVF9tbGliSF9mQjFyWEZiVHdRU09qNWl1UC03NlVVNzlhVmJRbG1ydlBQU0RMNjhUREVVdnBGRU5VLTFWOEN0RjZrQk5jRjAtZ09nYy1ZY0t4aTd4VzUyUnB1WHhaOVI3d19DZXF2WFpxVm9HaFhQMjdwazdsRERpZk5EV0RDN1ZYTy1BVVdSVVFmODZWcjZxX3VYMjAySnFxNk5iZy1lSHRXTURINGhzSXhwZm9aTFBUQQ?oc=5",
+   "summary": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week www.tmgm.com",
+   "published": 1796613682,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796614271,
+   "id": "9acae09dc370a6f5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
