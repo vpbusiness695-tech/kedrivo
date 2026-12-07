@@ -1,24 +1,5 @@
 {
  "articles": {
-  "a8681dda51734b94": {
-   "title": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcV82bnVwTmR4ZldpODkzV3o1TU5PcWRxTHhUZk9uZmZTcHk3VGJQRHQ3RTRxQ2RpM2dUdzl1ZGIxZlpraDZGVEhVN1BSMXZpaTlSUVJNZkI1eWZTMkFnd1IxZWdnWkUzbVFOT096dDJJTnhFMHNwYQ?oc=5",
-   "summary": "Gemini AI Predicts $8,800 Ethereum Peak in November 2029 Cryptonews",
-   "published": 1796466784,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796467257,
-   "id": "a8681dda51734b94",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e2a9a3c041177157": {
    "title": "Bitcoin’s Original Block 1 Mining Reward Is Still Unspent",
    "link": "https://thedefiant.io/news/blockchains/bitcoin-s-original-block-1-mining-reward-is-still-unspent",
@@ -38,23 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "07d1a26f7f93b347": {
-   "title": "OKX Commits $10 Million to Quantum-Proof Crypto, Urges Rivals to Match - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84RjZHajA3VWlWWi1ka2FzaFJsWXduM21YVWJ0ZGNETkFqSGo4SjVkVEpFMGNGejAyajZ3NkwwQ1VJUEdLUHJkeGRlWGRRbFplQldjRXc1SGZmSzRGcnVXR0dpTkR0Wkh5TnpXdUVkVThmdWFzbVE?oc=5",
-   "summary": "OKX Commits $10 Million to Quantum-Proof Crypto, Urges Rivals to Match BigGo Finance",
-   "published": 1796466900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796467861,
-   "id": "07d1a26f7f93b347",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9e684abe19ba555a": {
    "title": "Naira Depreciates to N1,385/$1 at Official Market, N1,440/$1 at Black - Business Post Nigeria",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0N2TE95YnVCeHlxVkthei1lQ1prN2hiN0lIX0Rpd3NRclZaLXdqYXVocDEyNnE1QXZfUUJ0OFRoTDdFbGlIc0oxam9Na2t3R3FxVUtGbk9vS0ZZRGV1Ymt4UENEQWNfRXZDcTR6TVVKN3ltYnJrcWQ4VHlYYVJueDRpWmxZcmV1Sk4yQXI0OFdVeFR4NzRscHZNN0JjV3g4X2V1X0l1UQ?oc=5",
@@ -64,23 +28,6 @@
    "kind": "krypto",
    "first_seen": 1796467861,
    "id": "9e684abe19ba555a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "407c5597ba6df67e": {
-   "title": "Binance Quantum Plan Pairs Cold-Wallet Moves with $10M Pledge - Blockonomi",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREdEQlQ4bkZtNTB3RVFwYXRxQjlyM2dwNTl1UEVWbF9PWGFuclVzbndWVlg1NDdTMTVlSkw0d2czNW83RjBJdXY3dFJER0VTYlh1dmRFSGduQm1GdTRrTjBxd1QxZUlLSlhLVld4LW13akFfdEJrb1hzTkxjaHZSSzFOVVljc284bDhZQw?oc=5",
-   "summary": "Binance Quantum Plan Pairs Cold-Wallet Moves with $10M Pledge Blockonomi",
-   "published": 1796466707,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796467861,
-   "id": "407c5597ba6df67e",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -785,27 +732,6 @@
     "BTC",
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8e0037bd427248e5": {
-   "title": "Ethereum Jumps 2.09% in One Minute on Binance - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOVjFfc01jUFdNRFg0X3Yyalp5WlNGc1EzTzMtRVV1ODYwYzRHRi14OFJ4NUhqaWhXbUNKYkpmbml2bXpoRG90clB2WHZ3OV90Ukl4bg?oc=5",
-   "summary": "Ethereum Jumps 2.09% in One Minute on Binance bloomingbit",
-   "published": 1796467050,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796473874,
-   "id": "8e0037bd427248e5",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1884,23 +1810,6 @@
    "words": [
     "strong"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b6b83570f5ee9ef": {
-   "title": "Trending mortgage rates - firsttuesday Journal",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02aTU2SUhEbk8xaDREWUk4cGZIRHAzLXZ4Q3Vuak5PZFpoNkF5V0lMR1F1UlJrNUZZMVhWcGxxMjVJLWpUczE3VVBUNm90YTdqbWg3cDdOdVA3bjZSUkhFZkFEZmEyWWZsbEE?oc=5",
-   "summary": "Trending mortgage rates firsttuesday Journal",
-   "published": 1796466863,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796478059,
-   "id": "4b6b83570f5ee9ef",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -2987,25 +2896,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f1d7f0f91e45f4a2": {
-   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZHo5SkE0c2o3TFpTSHY5YVJ4QlhBcEdfaFVhRFZwZThjUjYxNVMwR2Q5Ujh4Q0xJamlkbTdOYk5mR28tZURrSUJQb2lZVVZYR2ZyY0VB?oc=5",
-   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796467064,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796484671,
-   "id": "f1d7f0f91e45f4a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0e7301de55bfceae": {
    "title": "Dogecoin rose 4.41% in one hour to $0.04406, wh... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHUtZVlxRk5YSDYwbGJNTTJ6UE0yZWM3MlRUZFRFbWI5em1XZ0Nkd1hmSkRCZXExcTZLd2VFTE9sU0ZBcnBKRWp4WWI4dGNZaG8xalpYVDU1UFFfbmtLZlhzV0dLMVlXakFfS01UdG1LVTNuZ0ZrWmtQaWVaTno1cHRoTW1KNnBCWHQ4?oc=5",
@@ -4080,26 +3970,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "88d1f41a80304810": {
-   "title": "U.S. November Nonfarm Payrolls Unexpectedly Fall by 6,000; Rate Hike Expectations for December Still Above 90% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KVmVpOHZsSlU0RWVPWjZUZ0ZSV3pzTnQ4NEttdVJURjJXeDVEMGFSazd1Z0pLbFZqMEFpZl90TUFuVGtkd3pXNHJiazlmQ3RKaGI3QWNHVFAwbkw0dGRoZUY4bUQwd2Z1bFlic3lTVTU2amNLZ0E?oc=5",
-   "summary": "U.S. November Nonfarm Payrolls Unexpectedly Fall by 6,000; Rate Hike Expectations for December Still Above 90% BigGo Finance",
-   "published": 1796466900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796488270,
-   "id": "88d1f41a80304810",
-   "score": -0.929,
-   "words": [
-    "fall",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "11bf44522d73fd52": {
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Eagle-Tribune",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOGdIQ2VraklqYkxPSUpLOUNDbVZ4bzVpU2xCN0IwSFhPcVc5OVFrZ19mUnkzZ1NzVjM3VG1IZmNMa1k0cWpXZ2hkRDF6OTVnUzQ3eGZxSXJNZWpjS2cxbUN2RjMzajNHYXRTaXdnZVYyTEt4YlhtTVdHcHY0RWQ5YVBKVmVBWEh4dDFQY1RxN1h0eWxPMk1md25OS3FwdnFJWm9mZ0htMzhaTDlIMzZWUUlNWk93WkJneXlGbldIY0JqN1V3LUQ3Q0Ffd3NNVG56Mks4Tnp2R1Jueld5VkJyZ0JmcnVoekw2Unh3amtJRTEtTnVacWhTYWFwX3dOcjhHRE13M0dVVTdCcG9idzFYaUtMZGYwaVE?oc=5",
@@ -4272,23 +4142,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "650551b265c1452d": {
-   "title": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkpQSUtBbmk0em1qUHRoUVBDREZHZTRDNERsbkVwc1VEVXNRR2gyc1JnZjJwSTJVbFZDdnVpTmMtLWV4YlpxQzFKc1B0ci1EMVczaHhwYjVPcnMwby1CeTV3ZGtocFl3Q1Z2dXRpdVpOcWw3RHRXUGI5UkRHRy0tYS1iQjZORThBUjVTalhseUZCQV81WEhwV1NSclRVQkNWZ0tTY2JBZjBoRUk?oc=5",
-   "summary": "USD/JPY Weekly Outlook: What will it take to break the dollar? FOREX.com",
-   "published": 1796466970,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796488858,
-   "id": "650551b265c1452d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5f0b07371bdf7782": {
    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
@@ -5328,28 +5181,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "0901890dfc51506d": {
-   "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJtVWhzSEZ4SjZMb2JpNEtMbzZ4Y0hLMHRBYXJFNUs3SF9ITlpNZ0Q1Y3hKWU4wZUc5bTlJNFZTUUxUXzEtSTJHel9HOG11NjhkM21DcTBTWnoyQV9KTXhUN2FjbkVoOTMxVWhZZGV4dDZUTW5qdGx3SUVqTVdrTUk2YVVxNUlkZ0xkRXdJOA?oc=5",
-   "summary": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner CoinMarketCap",
-   "published": 1796466764,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796492453,
-   "id": "0901890dfc51506d",
-   "score": 0.635,
-   "words": [
-    "launch",
-    "launches"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "5960d7b7b559724c": {
@@ -7370,27 +7201,6 @@
    "words": [
     "losses",
     "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b3665ad9b25766bd": {
-   "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies - Tech Xplore",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak4tS3cwLXIwcS0wQ1E1c2YyeldueEhXYjIxMnBDMW4ta0Z2LWZRY0RaRFV4R2h3MnFta1NudzYzT3J1YzZPaTRJX0xDT1Zsb0U2YjI3N0stVEkyNlE3ZXo3RFdQLWhfZTNLczlZUG82OVF3N1RuVU8wci0tTk8xX2NCLWVubUtRQWVJaFBR?oc=5",
-   "summary": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies Tech Xplore",
-   "published": 1796466855,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796500880,
-   "id": "b3665ad9b25766bd",
-   "score": -0.809,
-   "words": [
-    "tumbles"
    ],
    "coins": [
     "BTC"
@@ -48032,6 +47842,358 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "36735d049a16a57d": {
+   "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+   "link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+   "summary": "Seturion aims to build a pan-European blockchain-based platform designed to support settlement against onchain money and central bank money.",
+   "published": 1796639536,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "36735d049a16a57d",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "68711dd19b4162c8": {
+   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+   "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+   "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
+   "published": 1796640003,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "68711dd19b4162c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0dc9c632e5a2100": {
+   "title": "Chainflip Lays Out Restart Plan After $12.6M Vault Hack",
+   "link": "https://thedefiant.io/news/hacks/chainflip-lays-out-restart-plan-after-12-6m-vault-hack",
+   "summary": "The cross-chain exchange has patched its validator software but plans to bring back swaps without Boost, Stablecoin Strategies or Lending.",
+   "published": 1796639916,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "c0dc9c632e5a2100",
+   "score": -0.848,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d950a1db65c521c0": {
+   "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+   "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+   "summary": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
+   "published": 1796639880,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796640054,
+   "id": "d950a1db65c521c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16d8b4569ed99627": {
+   "title": "Bitcoin to $20K or $30K? CoinEx and BlockTower Founders See Further Fall as AI Fears Ease - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkhmQ2t3MUxidFU5OXo0a2xGQTRoN2djX051WElMVE5uNVE3amY0VTJZSUtOcEs3djB5VFkxSl9YYWVsTGx0YkVzOXUwdHpIdVdNd0ZaRDhfSWVzcjFnTmdyRXVZUEpiRUdremhKNklYcUJHY3hHdElUaWVodm5jSHBLc1RiUlZiY1B4ZnhjVFVac0k5RVFlWXJYdnhlX2FVWG9WeVp3?oc=5",
+   "summary": "Bitcoin to $20K or $30K? CoinEx and BlockTower Founders See Further Fall as AI Fears Ease CCN.com",
+   "published": 1796639665,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "16d8b4569ed99627",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eed2bca76e655711": {
+   "title": "AI poses an existential threat to Bitcoin, shaking confidence in the cryptocurrency - EL PAÍS English",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd2FPZmppSGhhbEw5bDRaS3FzaU1XbWU0c3o1S01RdnJMT0NDakN4QVlDTFUzVk1ydTVtUmg4NDVyeklHbGVtMkJfRjVybmNSeUxoT0FwRkpCZEZvNUF3OE9UUDRIeVlMUGlRUjg4RTdIZXpuYi0wWjAxSFg4LW5Sa2F0NUYwbUZGeVY3eG0ycTZkWm03ZFY1cUNtSEp5SUhRUFYwa2hLRjQtQ1BsRmtVY3poQTV2TWtoeWdUT0dYT3NsQUpPNjNRUThQUjhFQXM5TXMwR1F2cExrLXF5Y0RB0gHzAUFVX3lxTE1fSUx6MV9rY0sydV9haGhYZ2lkanl3T2wtRmF0cGx3ZXRpZG1SVjB5bWpSczRhWnVxckZjdHg0cjFvRkM3Vk00SDJpVHVWaGtrYUhYU1dCa2Fwd1R6LXRvMGk1YTIzZDNRcGJuOWJEeGNSU0d5YWZwRWRMck0yVERUVlBMX2JhWGtHT0pvZWM4bTBDejJPNG9ZOVo0MnRpRHFFTlpwajREeXB4R2lxQVpoUjRXUTZvTG9BdGhQaFpZSU9JVzBHX3lVREt4dm9fR2pyb3BTM2V2R0VyMTRXU19FUFF3NjR5WGtINm10RmRIWWFOZw?oc=5",
+   "summary": "AI poses an existential threat to Bitcoin, shaking confidence in the cryptocurrency EL PAÍS English",
+   "published": 1796638400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "eed2bca76e655711",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7718f9b0874229fb": {
+   "title": "Ethereum rebounds 20% to near $1,500 after ETF outflows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWVpfRFFoTFlBOGZvOGEtOVFOYW5tR1JBRmpuaFpBalpxNi1idW9hT1huVEhoRUtUdUJQdmlPUXUzLUtDNDdUVXFFLXFOZW9YOWpqdzk0b0VwYkZqcHMtSlpySm8xc0ZIR0pDdE0wUlJ6R2ZJ?oc=5",
+   "summary": "Ethereum rebounds 20% to near $1,500 after ETF outflows Crypto Briefing",
+   "published": 1796639437,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "7718f9b0874229fb",
+   "score": -0.149,
+   "words": [
+    "outflows",
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abf09398ce2f5254": {
+   "title": "Convert 10 USD (United States Dollar) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xVHE5YjFkOHdUa3U4NTVvaTR4Y01UcER5aTJyMTJkbmgzTmZweE1LUlJwcEFCRUFpcC1ZcVFDemVGNXNYTXVaZlljSGR2UGwtSHpXS2VJc3pDSEE?oc=5",
+   "summary": "Convert 10 USD (United States Dollar) to SOL (Solana) Bybit",
+   "published": 1796601600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "abf09398ce2f5254",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "749280b141566281": {
+   "title": "Convert 0.01 SOL (Solana) to IDR (Indonesian Rupiah) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRm5WWmhwZFRHaVZ5clFBc3kwZHE3TzdFdHduNEJHTTdVSmI0MFIycXNuV2F0V3FwcGlYX3VtM1BmTk04WWFkOE15Q3NaN0c2QU16YUlCTmlnV2FWZEE?oc=5",
+   "summary": "Convert 0.01 SOL (Solana) to IDR (Indonesian Rupiah) Bybit",
+   "published": 1796601600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "749280b141566281",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a8ac3592d376f0e": {
+   "title": "Aztec Price Prediction After a 70.29% Daily Gain and BN254 News - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYmpadkhlbDRLRnJUbko1RkF2b0tMMWN3Mm91MXplcU1ESEsyRDBIZnNmNjBWNGNXM0w2Mno2Wmd6ZkFQbV9DeFVYRWRYNnNQQ0VQWUFYeE9TdHpEdUVnT2hvYnJPelQzcEpTOVJfdnVIdUJsdTRtZ2RIaWhEVElaQ19ybHJacTFzblE?oc=5",
+   "summary": "Aztec Price Prediction After a 70.29% Daily Gain and BN254 News CoinGabbar",
+   "published": 1796638800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796640054,
+   "id": "9a8ac3592d376f0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5989f7ad0f6c945": {
+   "title": "Japan's SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion - The Block",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmdCejZsSkpHbmhxRmR5eU5Wc1pYd2xSWml4T25OTnNjQlpEUVNGV2RMMVVxaHE2WTJKdTJ2S1FGaGx3Uy1DaW1yZ0RhRzAxVm9KTDJyMlFIRVctd2o2ZTh5OVpVb0h4TGdwRG9RZ1FuUE5TNFhKREp3aHdsdVdoRg?oc=5",
+   "summary": "Japan's SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion The Block",
+   "published": 1796639520,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "c5989f7ad0f6c945",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ffd8bd7de0479923": {
+   "title": "MEXC expands Proof of Trust transparency page, bringing compliance and security measures into view - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0RRVXFVaUc0cE85QnlXSTJnRTIxclVGWk1WV0R3OEh1eGtkS18tN2JSUXNscmhRVWtwemVTYnZqS0dnYWNoZVdqeDR0QVdLTW43N09jc2dIRDVKaktYMXc1Ti0zVXpqNjJmbnRvUUxjS2NfcW9XRGItb3RiU2FtVXBTc2thM01janN2aGRSckxYcDdhT2FaUVF5X0cxMzdLR3o1Um1pdGFvcTI5cEdHeVJiUTNNQVptb0hGU2NwU3ZQXzh4ZlE?oc=5",
+   "summary": "MEXC expands Proof of Trust transparency page, bringing compliance and security measures into view Crypto Briefing",
+   "published": 1796637657,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "ffd8bd7de0479923",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a42bff4bbf9e7db": {
+   "title": "ADGM Regulator Says Crypto Must Show Integrity Before Institutions Enter - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TdGJaQnhCS2NIb3BYOFctT2xrMnJ6Q3NZTFBUSjYzN2ZOSVlwU2FxZHdlVWtSdk9pd1BkNm9VMGhDaWdNMWoyZ3I1eEF4R1EtbXRjSTNZdWNoYVk?oc=5",
+   "summary": "ADGM Regulator Says Crypto Must Show Integrity Before Institutions Enter www.tokenpost.com",
+   "published": 1796638534,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "2a42bff4bbf9e7db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fff9d281390eb977": {
+   "title": "Payward OCC Trust Bank Gets Conditional Approval for Digital Asset Custody - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CaUdMTks4M0ZVd3E2Qk9ON01QNThzS1Bwb0ZHYTg5aDNaaGl0MjZQV0Faa0NEczRDWUhJRTNnY1lTY2VXWjFRVm11LWc2X1o1ZndYNWVpOXhwMG1uaGs1TUhZUTk1LWRnREkyQ3Zn?oc=5",
+   "summary": "Payward OCC Trust Bank Gets Conditional Approval for Digital Asset Custody The Cryptonomist",
+   "published": 1796639678,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "fff9d281390eb977",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cd3bdd702789bfa": {
+   "title": "UK Tokenization Roadmap Sets Digital Securities Settlement Milestones - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aajJYTUZLUzBBTmVwdUVXYlp3Tmctd1U4aUJ5RURLREhfZ0c3bW1OSExXdG1NZ01tS2NlMHNoVmZWVDZ3UmpaWVNzZFBGRnI3SXhsMEkxUkhGck8wRXZaaHZjR09kWXB4cnZhaEJJQQ?oc=5",
+   "summary": "UK Tokenization Roadmap Sets Digital Securities Settlement Milestones The Cryptonomist",
+   "published": 1796639601,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "2cd3bdd702789bfa",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cec459b85c5b3d68": {
+   "title": "Margin Call Bitcoin Loan Impact on Trump Media Finance - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S2ZIX3pYZTBVMVAxYm1ReGU3b1B5UzgwQjExN0J5U2ZxcVZPSEc2al9IaEpGaVVMQlVFbFNaV0FvU2VEVWRrWHg0UnNvTGs0dVBGRzhQenVUa2lVeXVvVW8xcm8zMGtpLTMzbjg0a0I?oc=5",
+   "summary": "Margin Call Bitcoin Loan Impact on Trump Media Finance The Cryptonomist",
+   "published": 1796639408,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796640054,
+   "id": "cec459b85c5b3d68",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "415b4ccc192ca4cf": {
+   "title": "Nvidia (NVDA) Stock Still Looks Discounted On Its 396% Five Year Run - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOTNNZTlNLThTbm5HUm5jQjlFaWNFek9FNWp3NzJrQ0tOMEwxbVVTS21QNkNfekVyVHdhMXNzU2ZINnRTMVo5UnByU3I4aGxKRTZNTG1hUUNBYmNCYTdhU1hrNmo1WFFNd0JQeGxqTTZ6c25FbkdFdzRQaE1haFNtcFM4TUxmQlVWREFoUGxjLTVfQm5pVFV5M2lR?oc=5",
+   "summary": "Nvidia (NVDA) Stock Still Looks Discounted On Its 396% Five Year Run Yahoo Finance",
+   "published": 1796638421,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796640054,
+   "id": "415b4ccc192ca4cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd69301429381f78": {
+   "title": "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjY1VVMyRWFLR1ZDdHg2NFE2QmlqZVM0ZERWekhONHdHRmRRTU5xOEtGTzI4RU5MamhLbkZaVXNreXRsVURYMW9ESUlJQmQwMWNkMndJdWd5aFh6cUNWOUFYaGQzUHcwbDVHbFVVNWZuYWlDZHJnNERRdVRFakVuVTA0LVRBYmdwZ1FUMVp4ZlZ2RG1QWm1WZHk3am9YN1lOTzN0Ng?oc=5",
+   "summary": "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted. The Motley Fool",
+   "published": 1796639702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796640054,
+   "id": "dd69301429381f78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d468e6e027fbbeb3": {
+   "title": "Today's High-Yield Savings Rates for December 7, 2026: Up to 5.00% - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmpBWld4RmxmRDg2MlZpU1hCY21MeGwzcGlJS0ljSXFRNnhRdXlDcU9IUEVvNkFyYUh1bUs4NVRJZGhDZnlYZ0ZURVY2X1lUa2J1bHRkUmF1dURTV2RNMmk0dTlFZEZGRnh1akh3a08yU0RueGQ5RV8tR0padVFHWGFRVk1NUkRvSnhoR3ZxN2o5Zk56NlZaNw?oc=5",
+   "summary": "Today's High-Yield Savings Rates for December 7, 2026: Up to 5.00% WSJ",
+   "published": 1796637600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796640054,
+   "id": "d468e6e027fbbeb3",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
