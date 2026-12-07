@@ -1,48 +1,5 @@
 {
  "articles": {
-  "f87602b5a4695673": {
-   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
-   "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-   "summary": "Bitcoin Magazine Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff first appeared on Bitcoin Magazine and is written by Micah Z",
-   "published": 1796436000,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796436087,
-   "id": "f87602b5a4695673",
-   "score": -0.954,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4669b9ae825539e0": {
-   "title": "Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
-   "link": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
-   "summary": "The two assets traded places repeatedly on Friday as ether’s price fell nearly 15% in about a day and USDT’s estimated supply edged lower.",
-   "published": 1796435607,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796436087,
-   "id": "4669b9ae825539e0",
-   "score": -0.678,
-   "words": [
-    "lower",
-    "selloff"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "386a71f051e95247": {
    "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
    "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
@@ -233,27 +190,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0b8c64a77b96442e": {
-   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uOTNoMWdfWWhfU1FCYVp6ZmREdFZOOHU0TEp1T3lHWnNtcFUzNERrQm1jLXlBTkVuV0FpQ05BakJ2VG1NVG1Dd1pmdjJfLUd3b3FzclRCOHI1Mm04Sjh1ZWhydkhvV25XX1B4TGU1VkRPNy1pVzVEekJQcmI?oc=5",
-   "summary": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff Bitcoin Magazine",
-   "published": 1796436000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796440860,
-   "id": "0b8c64a77b96442e",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -17472,7 +17408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "18f1de79f27cf4ad": {
    "title": "Ethereum’s validator exit queue surpassed its e... - Pluang",
@@ -22699,7 +22635,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "48523f79e778ba26": {
    "title": "Bitcoin Crashes Below $44,000; Fears of Cascade Liquidations, Margin Calls for Corporate Holders - BigGo Finance",
@@ -27352,7 +27288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "acfe53a1bfb4a88d": {
    "title": "Dogecoin price on Dec 6, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -27484,7 +27420,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5f5d1efc032d5ac2": {
    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
@@ -27890,7 +27826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "877f63957ee0dad9": {
    "title": "XRP Trades Below Daily and Weekly Bollinger Bands - TOKENPOST",
@@ -29043,7 +28979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "363ac0eb0e8665f9": {
    "title": "US Fed interest rate decision oil trading activity of foreign investors to drive markets Analysts - The Week",
@@ -34866,7 +34802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9012aa6bf65d2217": {
    "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. - Yahoo Finance",
@@ -43440,6 +43376,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "2cee834b427323f1": {
+   "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
+   "link": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
+   "summary": "TSMC and Foxconn fell more than 4% in early trading. The US export compliance review was one of several matters Nvidia cited in its late-filing notice.",
+   "published": 1796608318,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796608896,
+   "id": "2cee834b427323f1",
+   "score": -0.291,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e57fec2707658c7d": {
+   "title": "A -14.25% Weekly Return Contrasts With DOGE's +9.45% Day in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ubEZkVy1yb3duU1lmaExOZkllcGdzR2JEa0dHSUxOVlB6U3JPM18yOHVpejZfREFSWG54dnkyOG1qV0RfSXBjbHcyX0tpZF9VX1BwTFQtRWxoVWdDckxFU2ZKRkE2VER5VnB6cWotV0M?oc=5",
+   "summary": "A -14.25% Weekly Return Contrasts With DOGE's +9.45% Day in CMC Data CoinMarketCap",
+   "published": 1796603580,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796608896,
+   "id": "e57fec2707658c7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9cf2d504dd0f18d4": {
+   "title": "Gold falls to near $3,750 as traders reassess Fed rate outlook - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzlWdmZSc1NfT0N0dDcxTnpOSnpyM0Ztb2lHRTQ0TTdPT2lRY0JxR3dEbWVxRERNcktkWk15NjU1LVZidG1lV0VKaHozM1o0U0dVSXVvYWdLdXZ6VHJmM3ZSZktJbVZZNVRJNGduUi1nZ29vU0xENDM4NXBBN0RLYUg1aWZ0Rl9nUElzdjRJdm1JdFJlMUZiWnFUcnBMRUlFZllZLU1SZw?oc=5",
+   "summary": "Gold falls to near $3,750 as traders reassess Fed rate outlook FXStreet",
+   "published": 1796608656,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796608896,
+   "id": "9cf2d504dd0f18d4",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
