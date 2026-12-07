@@ -1,26 +1,5 @@
 {
  "articles": {
-  "84afa3db66e61f28": {
-   "title": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFg5a0JCSTAyV3VkWUZuLVItdGJEUGpnVU9SMEh2cTYxUk1RTGxmOWxyQ0lYdm9mT1Mxc2JoWHZaSTVxZm55NVgyZ2Y0SDJWWDQ0cmY4NGgxb01UVk85Zi05RkRUbTJrUWlZbVdTdnBNRGxMZlQxd2lBc24ycHphZVZINFNycFVyLUZVZ2oycVBodWd6SFFqT2U4U0dmX1pkMWpPb1h6Ym01bkhZUG5lZHdYczFFajUyRkMzdw?oc=5",
-   "summary": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market AFR",
-   "published": 1796434620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796434863,
-   "id": "84afa3db66e61f28",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab31356438b0468e": {
    "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
    "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
@@ -134,25 +113,6 @@
    "words": [
     "crashes"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "722d97b3a374b2a4": {
-   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
-   "summary": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says CoinDesk",
-   "published": 1796434380,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796436659,
-   "id": "722d97b3a374b2a4",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -978,27 +938,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 5
-  },
-  "ca396f796281d5c9": {
-   "title": "Solana Price Plunges 19.33% to $55.50 - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVJ6em04Z2lWbF96UTVEdTM3SHgzeXJwQWRMcGw2dWNiNGNKUkVOWkNua29hY3VQc3JxNFdodkl2RUVta1pNU3cwR0xrQzhQemVYQmhFMmdyWGdyakxUbzZBMV9qUWY4OXgzNE93RjBjdXlkV3llMThOZEZjQ2lNNkdMeDZpWlU2ZDQxXzJwUTl4N1N5WTRRZVBUY3pudE5I?oc=5",
-   "summary": "Solana Price Plunges 19.33% to $55.50 JournalArta",
-   "published": 1796434500,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796447449,
-   "id": "ca396f796281d5c9",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "33df537922f2970d": {
    "title": "XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -2741,23 +2680,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3e9a09a6dac3187f": {
-   "title": "Inflation Worries Driving BoC and Fed Interest Rate Hikes - ActionForex",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHQ0WnZIeTNYbFFUT0F6YzB0d05ZX3ducUJnZGR0MGVkY0lEYlNKci1zOVdQajFSUWIxaUhUY2d4M0owV2RPNHNHclZvVXdKVVdJWnhlTWl0UFhjMjhBaGNiUHI1YWtiOGo3MzdLemtLUDVrbGxZMjV5MkJwRFhMUHRwaXhycjE4dmREZE83ZjBac3pwY0UzUHlzZUxMSzUyZlZHRkRoNnpTVjhVLVdPNnlZWmVndU8xbDNXbjNqVUlwR2sxMmc?oc=5",
-   "summary": "Inflation Worries Driving BoC and Fed Interest Rate Hikes ActionForex",
-   "published": 1796434453,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796458254,
-   "id": "3e9a09a6dac3187f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "53ffbd34b3c00f26": {
    "title": "Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low",
    "link": "https://thedefiant.io/news/markets/bitcoin-jumps-back-above-44-000-after-binance-multiyear-low",
@@ -2797,25 +2719,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 12
-  },
-  "aba44f7f62ed2b1b": {
-   "title": "Ethereum software teams back dropping a transaction safeguard from Hegotá - FinancialContent",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSk9udExlaXJ3NHRreXdtdGJMaUlzcUJHU3dHVDlPOE5qOHRGMFpyaWNiNVNrTlV1S0NBY3VoYWF5OEM4Wjd5LW1NZTYxY1pjNncwOXp3THJLVDFkbHUyYVkwanoyYmFGUjczNzFvQm1BUUtYaWxrQ25GX2hZSTRDMlFHUkM3U1J1WllTbHVWajJjdGlvX0ZySU9pbVFfN09vUVlwdEhWRWFiamd6Uk9kRnVaM2YtcGthU2JEUDVLbU94WGY0a084Qi10LWVvbUk?oc=5",
-   "summary": "Ethereum software teams back dropping a transaction safeguard from Hegotá FinancialContent",
-   "published": 1796434620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796458859,
-   "id": "aba44f7f62ed2b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7abec5db46c81570": {
    "title": "ETH price range on Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -37111,7 +37014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c8ec079846fa1d7c": {
    "title": "Glassnode reports $2.1B in Bitcoin losses for long-term holders - TradingView",
@@ -38811,7 +38714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3538b12178f3cc8d": {
    "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - The Motley Fool",
@@ -39638,7 +39541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1c256cbdb10958e2": {
    "title": "Convert 50 EUR (EUR) to SOL (Solana) - Bybit",
@@ -39942,7 +39845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2ec1b74250ec08e2": {
    "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
@@ -40016,7 +39919,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ad5eeed544e1090e": {
    "title": "Dawg Coin Price Today | Live DAWG Price, Chart & Market Data - Binance",
@@ -42368,7 +42271,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "29740e97a8e9e600": {
    "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run - The Defiant",
@@ -42638,7 +42541,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c19c2152fa933a88": {
    "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - AOL.com",
@@ -43327,6 +43230,236 @@
    "id": "4cff55cea626a547",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1b21460527b701f": {
+   "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2RFNC04bTVqdUtPMEpkcmh5dFF5dVJlR3IzZWI2dk1lV0o2XzV6T1kyWUNhY0xwZG1EQW12UjR2TlhSNkNYODFKeEt1anU3VGZsSjhHRTNFeHRySkdoSjE3clJ2OTBEREFHckdmQUg0amZtMlg3cUVMRlpQZEtlVTNiQUpQbUROYWg0OXBVUTdnVHRJU3l1MDh2RQ?oc=5",
+   "summary": "Bitcoin rises to $46.5k after encryption fears spark crypto crash Yahoo Finance",
+   "published": 1796604960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "f1b21460527b701f",
+   "score": -0.809,
+   "words": [
+    "crash",
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "292e2ea1f254ca24": {
+   "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUG9MSnF6M2xzWm8xLWt4emZQYWlycWIxNElQVlpZU3ZMMzVubzZPV29yZEx6eFh0THphXzJTVG9feGkyMEEzS2l0MWh5WmdHeW9neFNnSkhqUEE4amZIeFJhX3cta1NOeVd2X1ZxeHI4QzBGMnY5dzFQUDZaUEFOdTQwWTJaODFsVmZ3UndoZHRKQ1RMckxuOWdZb041dmJQSExfcnRfcEVkdVdKQTNHeUFqbnEwb2pvd0d2Tw?oc=5",
+   "summary": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate TIKR.com",
+   "published": 1796587528,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "292e2ea1f254ca24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3084c961ce9cd01b": {
+   "title": "WASTED Price, WASTED Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBsMlIzdjVXUTJQT0c4WVRtdjZ0cXFuZ2lRd1BpQnJfVDhGSXN6VGdQYmJnU19kLW9tNjRuMnplalY2QlFRV1BZZnk1TGFUSGFORUNEWnh5aWhGNi1IZlZSVHVFR2xEQU5IbHJjenBXUVpKUTlETlhCcXFNU0YzNWNBWUZBWHNJREZ6cWI5V043R1NpZk5OYy12WQ?oc=5",
+   "summary": "WASTED Price, WASTED Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796602371,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "3084c961ce9cd01b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3d4f9c6c8887c640": {
+   "title": "Solana fell 11.60% in 24 hours to $55.69, with $590,000 in long positions liquidated in one hour. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MenpuSm5zMG0yMkphdUdMUF9lZlFlVjhPUTNmekFQNmNYanV3UkN2WWpmZnhxeU5XcEk2TGNqQUNTVVE0cUtBR3RZWTRBaGk1UlJsTUpUbV9OZExfWVFBOWdCcnVmWEFqdllCU3M5aWpxMURXQkE?oc=5",
+   "summary": "Solana fell 11.60% in 24 hours to $55.69, with $590,000 in long positions liquidated in one hour. Pluang",
+   "published": 1796588778,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "3d4f9c6c8887c640",
+   "score": -0.782,
+   "words": [
+    "liquidated"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef15e6f95f50d26a": {
+   "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2VWTExhRHNURjZQdUpSRDBkNWFQd0N5Uks3azdLSDhLSjdjcGdwbG1pZG5MNnUyN3hKS1U4amVmTi11b1phZmJYaXBqLTJvVWdWNkw2TmRUZW56dmp2dHhpTEdHdFBhSFJlVWpidFJMcnhWRkU1NVZ4OWh0WW9ZZUpoVWlHc1FjeWpYaXJSSlEybzk1ekc3Uk9uMlhLVERQNUxLUGozeHNjdkl5R2E2ddIBtgFBVV95cUxNMUFueDVCdml6c2ZGYkh3VHp5STMtcUIwU083WEhvUGFJY05UaUZLX19IU1R1ZGo3ZVNKUnc2WVJjWHJZT1VSaldEdHF6TC1VcFN0dTNtUEUxOUVONzJ3ZWQzd2FRMXpkekZXM3RibVN4cE10enBrdU1qaVRYUDUxVzZ0VGg2ZGlPWDl0c3JINWJNQlJhU0FMaFlacnhGXzFBQm9wMjNTLWhlM0dPWmduVF80NS1Idw?oc=5",
+   "summary": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed U.Today",
+   "published": 1796607055,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "ef15e6f95f50d26a",
+   "score": 0.782,
+   "words": [
+    "record",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1be1c1ef6fbe1fcc": {
+   "title": "Memecoins surged on Sunday after a sell-off, bu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHZqc0JmVkRSNUFiY0FaRzViU3FIZXdtSlFCMzNyTXZWVktOM2ZHbmw4c2tldnNnakstZXFocGNIRExmWVgwYTFlYWNpTmxxNnpvSlhkbzIwSjhZN1lucjQzR0Q0QktfTGpuRXBTejBGclVYNWlnVThxZWh4MUg0cVhyUjlPQTlRZlpVSHln?oc=5",
+   "summary": "Memecoins surged on Sunday after a sell-off, bu... Pluang",
+   "published": 1796607317,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796607655,
+   "id": "1be1c1ef6fbe1fcc",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2d78519223fb13b": {
+   "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5",
+   "summary": "Nvidia Stock Falls 10% On Prospects of New Market Shock BeInCrypto",
+   "published": 1796600220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796607655,
+   "id": "e2d78519223fb13b",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a8457cfb0998e9d": {
+   "title": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMktZZkNQaGFlQTJRNXFfWEJEVFJGWGNCR3BMMkdLcU5JYW0xOElwY29EMlRvZzdiY3JielRIQ1NON1FGSU5UUkViVWliMXYxc2s3YnppSnRWZ3ZHU2Q5dExmTWVSdlBfMUhTNE05cDdLLWM1anJZN1h3b1pScHQ3bUw0c0xhbVpMTThEVE40Y0tfNUhoVTFnbW1ITlNSUVl0aUhEOG55RlAwNlRBbmxaQQ?oc=5",
+   "summary": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning Nacionale",
+   "published": 1796606760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796607655,
+   "id": "0a8457cfb0998e9d",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4debf5b67e7a5fb": {
+   "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlFUamh0RWFkcjU2RU8xSTlsaXF6Nl9MSF9UQmhNLTFIVkM4Z21oUnoyRGh3a3VXc0RlYkZ4NDlITC1EVUpWeW1GR1NyRU9YWDBVbFpLZE0wblNfUUZxYWtIdTFvM1FEQk0zS2ZZRndsZVRuSV9hdU9kRWJvYnlfYnE1Z2RVY2FuaG5XYmZXVWRZakNzbi1ETDMxbWVPQk9Z?oc=5",
+   "summary": "Rupee, bonds to take cues from Fed rate call, portfolio flows Reuters",
+   "published": 1796607463,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796607655,
+   "id": "b4debf5b67e7a5fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d3bd790c57a5b7e2": {
+   "title": "Dollar stands tall as traders turn to the Fed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1BKQk55T3NJaDFzcnV4eHVLQk4tUXlBelRhREt1SkJkenp5SlVMMUppWWlJTWFUaHNvR1VESHZXQlQ4WjBOaWsyRVRhVTNwR1FCT1VaaUZnV202LTRiTWlnNkt2WFN0T2RWV29FNzZ0cEdDUnoyMGlERWhPVUljNTdFZjRoQWR1bGI0UnN5dGpoQXZwU09ORjhPdU5HZHBQWXc?oc=5",
+   "summary": "Dollar stands tall as traders turn to the Fed Yahoo Finance",
+   "published": 1796605500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796607655,
+   "id": "d3bd790c57a5b7e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8804eb051683b055": {
+   "title": "WEEKAHEAD-Rupee, bonds to take cues from Fed rate call, portfolio flows - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnhCQjh3UnRDdjdRcXJ2YWNIUEtCeWQxQXFla2JnSEd6RElqTTZLSmowT1pCRmJ5NmJUckJYRkFBSEVmUmdtRnE1ZElfcG5aMWZ6eWdwam5haWVwVFVQYVhrMjJLQWxkNkJEdjY0WGlDSDlGRDdLMlladDk3c1RzUW4xUkR0NXVHT2tjd08yd1dzMlh5LW1pUFJtblc4WWZCOWFjS21LaV9PV2VzXzEwUGdjTHRCTXk1dlE0OURmMA?oc=5",
+   "summary": "WEEKAHEAD-Rupee, bonds to take cues from Fed rate call, portfolio flows marketscreener.com",
+   "published": 1796607148,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796607655,
+   "id": "8804eb051683b055",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c38db64df0405bee": {
+   "title": "Will mortgage rates go down in 2027? Most forecasts say they stay near 7%, keeping the housing market frozen - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemFZazF1amNHVzhSeTRLc3hRSkgwbU1qTmRhM2FwSVdJdnNDRXRYY1JCOTFlMm16SXg0TXhONVlxdmVua2gtS3dfUFNkcFFXSldRNGxNR2gtXzhDeXdmaF9qZDVkVHlTVU1UeWxGa2lFbXhYWXV6enZremRMckpLUUVNUXRaalEtMTR1ejRiUlc0VlpWcjYzOTRiMktUOWN2WDRjMGtZUVBKc0U5MWxIUHJWc2dudw?oc=5",
+   "summary": "Will mortgage rates go down in 2027? Most forecasts say they stay near 7%, keeping the housing market frozen Nacionale",
+   "published": 1796606868,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796607655,
+   "id": "c38db64df0405bee",
+   "score": -0.855,
+   "words": [
+    "down",
+    "frozen"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
