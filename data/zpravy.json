@@ -1,22 +1,5 @@
 {
  "articles": {
-  "8e05b9608855659c": {
-   "title": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZW9JeU9fekVValRybjY0Zng5M2xkVE4zS1NpS1lOYkp1a3RjMnBXRGpzZ2FXb0c3NE1yUTVPWmJLbk04TnMtWE5XRDJzckVHRzV2cXFNdmUzT0FGWmFmeFJkeXB3NkVqMnRzWk1GTVVMdU5TSDhPTFJ0QnZ6bzhvMzhubW9xQ0tkMHVn?oc=5",
-   "summary": "MEXC FinCEN Extension Granted: What Happens to MX Price Next? CoinGabbar",
-   "published": 1796447700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796448671,
-   "id": "8e05b9608855659c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "44ed5e01edd03d8d": {
    "title": "Zcash Post Quantum Security Plan Speeds Up After NSA Guidance - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYms2VVlhVnpYNWxuOVZRcFZvcnMyc2lsZXZaZHdaclM0S2Z1MTdtTURNV0p0SHZKaTUwT1ZORFlzTURCOUxEbzN0dGVjODhzM21SMlJUaV9QZEt0WWp6enhLVVdyTkJvT3hCWWZPMVJvSzVEY1B0dzdhY2VrRk5EMURYejIwd0RGYUE?oc=5",
@@ -4897,26 +4880,6 @@
    "big": false,
    "cluster_size": 29
   },
-  "8c40734c0a694873": {
-   "title": "House Democrats Urge Regulators to Halt or Deny WLF Bank Approval, Citing Trump Family Conflicts - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqMENoZE5GUHNBRm4xY3Q0ODlka3F6dWtxNmdKdzlUVTRsLTZkRlZEeE16VzRheHoxc2JRbzlNWGM2OXhMRVkwRFA0ejFzNDViSl80LQ?oc=5",
-   "summary": "House Democrats Urge Regulators to Halt or Deny WLF Bank Approval, Citing Trump Family Conflicts bloomingbit",
-   "published": 1796447601,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796476857,
-   "id": "8c40734c0a694873",
-   "score": -0.291,
-   "words": [
-    "approval",
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5683151c8f767e6c": {
    "title": "AI is changing the labor market — even if it’s not killing jobs",
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
@@ -7166,25 +7129,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a91d6eea9f07b175": {
-   "title": "Top Six Reasons Why Bitcoin Price Is Crashing Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOUJ3X3pBRzhubHZrS0dkQnAzamhKaTJQTDJxTlplRS10TTBKbHR4bWhqUVVreWF3QWRKelE5RFFXcEcxU2x5Zm5fYW1pZU1QbUs2ZXZnenZrb2dwVWhDcjlYSHprQWNOb2FFbnhXZFdrRnVWZFE0ejlGMWRFRFM3QdIBhgFBVV95cUxNNmo0RGE0MUNTNm40VFdhMVlqLWk1ZGVYb2RGQm40cjJSMkVjYXE3MHN6dnFPSTdJb0JwNDNSQXlEVEhFbWI2UTBEcmFmSGljbW5rX3JlSDA4N2tqLTR1dXlNaF9Ga3hfREk3b2RCQ3VTMF9YYm4zT2kxVzNHNFJMQ1o2WG5Ydw?oc=5",
-   "summary": "Top Six Reasons Why Bitcoin Price Is Crashing Today? Coinpedia",
-   "published": 1796447500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796486485,
-   "id": "a91d6eea9f07b175",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "22c639326dfd927d": {
    "title": "Solana sets March 31 target to secure wallets with post-quantum keys - MLQ.ai",
@@ -19655,7 +19599,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "aa2a147f3f082bf6": {
    "title": "数据：BTC 突破 44000 美元 - CryptoRank",
@@ -34905,7 +34849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d1c731e3ad438ce9": {
    "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’ - CryptoRank",
@@ -40721,7 +40665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bf266d8c7ae838c2": {
    "title": "ETH price range on Dec 6, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -45234,7 +45178,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ac496a05d65424f4": {
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Toronto Star",
@@ -45251,7 +45195,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6201e0afc3c04dab": {
    "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
@@ -45291,6 +45235,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b4ada7aeb4ba8fdb": {
+   "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYngwV1BQREdZNGZHU3QwQ1ZIWGhEQWJkdllEd0l2Vk5kWVhxaG9DQ1JNdy1PbGlaemZ3M3pPZWRjQ0lMakFjVUxlcF9hN2NpOTVSQXFrclc4dEFVekNVczN0Z0RKTll0bl82eF9pN3lWcXF1ZWdibnV2MkRlOUVRQU9hZzNuZE52SkUySWpJOU9xZFBxOGFOa3lUTFFHMEFFcml2SVh3?oc=5",
+   "summary": "Ethereum Foundation sends urgent warning to Tornado Cash users TheStreet",
+   "published": 1796573097,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796620644,
+   "id": "b4ada7aeb4ba8fdb",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9bcbfab1492117f1": {
+   "title": "Ethereum (ETHUSD) Maintains Its Consecutive Gains – Analysis –07-12-2026 - Economies.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZUljUXhTRFZzNjNkNTctTm5pdzg0SGV2X2YtOV9zd0d5a3RyOHQzWnNKQ0tMVFlTeEExYWVmNFpyZTRnVVd4VzVJV093TlZOenAyZllMWWVOMTVDbHdsLTJnLVRrUXhFc29fTC1Gc2Z4VkxPQTRwd1RFNDhtTGgzSnhnd0pnVFlQLVJwLV9KUG05ODhOY1BRNTdDUXJ2NGV3NDhld3gxWDE2cWVCMllzOUZxZVktaUFTMHI0SUUwUTQ3Q1pMYS1PQm42Vmg5cmhqVHA4?oc=5",
+   "summary": "Ethereum (ETHUSD) Maintains Its Consecutive Gains – Analysis –07-12-2026 Economies.com",
+   "published": 1796616540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796620644,
+   "id": "9bcbfab1492117f1",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eda5ec68d8fde8ea": {
+   "title": "Exxon Energy Network Price, EXEN Price, Live Charts, and Marketcap: exen crypto, exen energy network, exxon energy network - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcngyUTVmaW5vRzhZa25lc3JTNmlMRHBpeEtabUxOTGt0dlJ6d0FzTTY2bUhQaXhnOWdGYWM3czAxY0p1RHg5UXF5dllFa1Y4NnZDSkgySm9zQ0xWeUJYdUVleVhDYXM2S2IwQ1R3bE5SYm5rZVVZRlluLUNxMjdWa2w1U29mNllCcEJlQzlnOVFQTFhFZFNRRmxsYldfcGt0bzFtNVZycDByd0Jf?oc=5",
+   "summary": "Exxon Energy Network Price, EXEN Price, Live Charts, and Marketcap: exen crypto, exen energy network, exxon energy network Coinbase",
+   "published": 1796616322,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796620644,
+   "id": "eda5ec68d8fde8ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17b9ac26c7f6a256": {
+   "title": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zc2kycnJnRnFoYl95X1Y0dVIyekJ1ZVFWXzdIdnhTZWhzUEwtUXNfOFhNU2NGWmNNckVQaDg5S0wzaS1OUVduU1ByY1NHYWx5X2RCOHNyNklFVWZPS1g4dmNCeHVodU1DalRxSWY0aXRwbk1qVGhaRA?oc=5",
+   "summary": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship Crypto Briefing",
+   "published": 1796603024,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796620644,
+   "id": "17b9ac26c7f6a256",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5aca657c63878988": {
+   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - San Francisco Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUlUR2ZkSWZzWExWRXU2VnA3QTMzaU5GRXpxT2ZWMVdUYTBBQ2ppNkdOUGJIdV9ISDZZY0JHdWk5bVZLZS1RbWZnTzFPM3BxSW12LTNSR0hWb1hWV0ZReThxbndIS3JMM0lvZUc0WDh4TG4yS1hickt3QkdDYVdvVzNHOGR0dG9zWng0dnVlZDQzSWxTSXJlT1VjNDNjMDQ?oc=5",
+   "summary": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates San Francisco Chronicle",
+   "published": 1796620273,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796620644,
+   "id": "5aca657c63878988",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
