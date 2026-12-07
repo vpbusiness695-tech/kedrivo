@@ -1,84 +1,5 @@
 {
  "articles": {
-  "005eca926d4cb7cc": {
-   "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbkZleFZ5emtCZm5NZlZaX2I5cjdlU1plSXlvTnBuamQzbDFWYnZ3QjVHR1IxaUNtZlg2Wm41cjdaV01fd21TTVl4WG1mUGtsZjQzVU56MXNlTXRlal82T0E5VWh0M1FtbWk4ajFheWxqbDVwNllLdGZmNFBsSnU3aTNnUmxXUHBtalhrNy1tNTRuakRWbzUwQkpIT3hYaFhNY0o2TmVmNTlBU3Zla2IxVDRVcUo4amFmZ3dNdGlKb2I1ZVNMLWc1aWwtaVk0Y0JOOFVDMnNhYw?oc=5",
-   "summary": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) Seeking Alpha",
-   "published": 1796452378,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796452859,
-   "id": "005eca926d4cb7cc",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "4da9bea0d161301b": {
-   "title": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmtLd3ZDRzFmaG4zLXllNzVsbEY5OVVlYVZqM0dMZ3BZd1hfMVB3aUc2d3k1VzJoQzFBaHRYWUJ3ajdmb0ZaUVVsQU9MVktETWwzM2NkM0Z1QnB4bzczSzk3SngxM2JYUlBoTnExdjJfdGMwQng5eHk4cWNjcVFjM0U2QW81emVpbW45MWFlcURMUWpCNXJ3RGxUdDlYTTdWXzBOUA?oc=5",
-   "summary": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com Investing.com India",
-   "published": 1796452476,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796452859,
-   "id": "4da9bea0d161301b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "32ae754ae42b5c78": {
-   "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVV6bng0UDBUNGdYWWctYzh4VWNQaEc3VloxZVpoWmFiWjNtc3BtRTZwRGhnM3hubmxoNlFDcWRZYlViblZQalp2VlhJVnFRMEZjVl9vaUp5MmhNT0cwNERfNGc2QlNtWUdla3p6eExZNGRvQXQxYU1uaGw5bGQ1ajAwdjRKWVZxU2hPYXZ5VHhwWDJEVl94MVNfTk1CZ2M?oc=5",
-   "summary": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? The Motley Fool",
-   "published": 1796452502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796452859,
-   "id": "32ae754ae42b5c78",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "7e2ac1c48d1502e7": {
-   "title": "Solana technical analysis: Seller pressure threatens $52.92 support - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDFjLXVmZ01CM0djaTRjaHF2UWJjOHlQU0o3ZndGdmdrWkxyNkE2RGV0UXkxYXEzUm1PSE0tamFDRFBFcXQxWGxQcVBtVzF4R2FRM21oSHJORDlWcWtQdm13cGVFeHB0V3ZRcXFYdmxBUzhvVVRZcnVaeks4RGNFS3VLcnF0cHBqV0pUMXg2WS02VXN4b3ZDczBrVzR4SDY1RUE?oc=5",
-   "summary": "Solana technical analysis: Seller pressure threatens $52.92 support Traders Union",
-   "published": 1796452650,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796453464,
-   "id": "7e2ac1c48d1502e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4b3f3e6785de74b1": {
    "title": "Bitwise Solana ETF Stakes 99.99% of Assets, Outlines Redemption Strategy - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEU1Q1YxU0h0Y1ktMEpUQWdTVmFrWmFILW9IZHZWS2RLb3RxekIybWtFalVocTBON1dOUWI4NFBOb2VISGpFYWtSZVRuWkdCUWs1TXFlWHE3dWpnMHVqc3VzSlhRMTJMSjltSUNPYkI0TUxxY1BnSUhzcDE1eHd4SmstYnNmbmhBT3A5WW9YZGtzY282YXptcmpiZERuOHc5Um1obUx1RQ?oc=5",
@@ -117,25 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6c52928d66d774bb": {
-   "title": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2JMWjRaU2F2S19iVEE2d1lHenB5SmtseEdtenJjSGR1elB3UXZYQ2xOeTRad3BnT1VFUHJrV0hXQlBJQ0JIVEdsZXRrUEthcXMwRmZvUXhSejAwZWUtRU10d0laYU15cTN2T1RudUlyakZfb29JOVg5NF9wbUVNQTZjSEY3UUk5RmNzUllMMFJpTndlMlJaQ0NpR3ZoOExfbnpLaA?oc=5",
-   "summary": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com Investing.com Australia",
-   "published": 1796452768,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796453464,
-   "id": "6c52928d66d774bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "f59775076bdf4a22": {
    "title": "Bitcoin ETFs Wipe Out All Their Gains Since Launch - ETF.com",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEg5enpIbFVmZy1tZS1kRy1wOTRlV3M0Tlk1N3F5Y000SFFicTI0QXZqdDBZZ0ZaMzU3czQ2RzBUWGtwZ213eklUM0tJWUZyVl9qamp0OVRrWUpVTjdkV0RKbXJwc3FoQ0ZrQmZTS1N2OF9JVm84VzNqOGRPTHJUVkpZQ1VzdkJXV3c?oc=5",
@@ -156,23 +58,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "ed6e0e8eca019f62": {
-   "title": "CFTC Event Contracts Rule Finalized: What Changes Now - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGV2VhWUtGNFBQRFN5cE5Qc3BrdG4wT3NGQmRhczVseW5qRkJ2a0NfUTE1bzRBR0R4eHhqQ1l0azNZdmdpNG12U2lCYml0OXNJYk5oRlFZSHJwLXRrSzZTb1FjMWtzR21OQTlzZ1Y0cGVDVm8?oc=5",
-   "summary": "CFTC Event Contracts Rule Finalized: What Changes Now CoinGabbar",
-   "published": 1796452560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796454093,
-   "id": "ed6e0e8eca019f62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "d04af45e614eee6e": {
@@ -253,27 +138,6 @@
    "big": false,
    "cluster_size": 39
   },
-  "9807e0827443bf19": {
-   "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUFCX0xMLVFzRXpKOXRNUW5obldVdkpSUmdDZ3lRb2NTZVl4SXhkUWZkS29RNHI4T25Za1BEdXlPMTViMzNnZDQ2cjZ0Uml4bUtRLWVDcFBoazlIXy14MTZkNHJselFtOERlRHBBUDZZZkt5c3lIaUo3SkE1RGhKMk0wcVlKV2pZUHRxM1dLM3ZXYmNTMHFrTDh3ajNGclRCdW5fdHpLSmJkRXp2Z2lNRw?oc=5",
-   "summary": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) Seeking Alpha",
-   "published": 1796452378,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796454661,
-   "id": "9807e0827443bf19",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "1bea2c4f50d55426": {
    "title": "Dogecoin price on Dec 5, 2026 at 3am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEZBd28xelV2UnRPSjEydmRpdWNLZjhhUGZVMFRNdFlsUTJkTVFsM3psOFdMQ2QzaGx0ZlN1S3gwZ2hfYmpqRnhaUXdiWGUtaDFiTDZ4X0FMR0toeTZPQ3VWb0lZYm5mSWs4NDR2ZlFkZEpuZ3dCSXlVRm9JcF9NeTVrVHVYRFFwdkFaR2NsSF9XU2EzR3lienEzOFJWM0ZESjRvTTRPZ21tcG5rakIwWl93RQ?oc=5",
@@ -311,25 +175,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8be2290fa852214e": {
-   "title": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMERKLTFYZ3RuUnJzN2RzMFlDRTFwQTRvdlNCWk5OQzNuVkxxanBYNTd0YzYzSTJiQ1hJT0xtTU1nWGtCRm5qTGVUQThCSHh1azRHZ1hMZTJpaF9PVGZkdkdDWlI4SmhmRUZWSjlCemdQQWNFcW1WXzBXOTNsSFRzYkpwXzV4U1AxbmFKMFMyNnp6eGtNbEhCSGlLOHZST2lZUUhWbA?oc=5",
-   "summary": "Form 4 Canary Litecoin ETF For: 5 December By Investing.com Investing.com Canada",
-   "published": 1796452464,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796454661,
-   "id": "8be2290fa852214e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "667febaf0a8b4a80": {
    "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Yahoo Finance",
@@ -739,27 +584,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1bfe3d62e41f3300": {
-   "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOFA1RVhILUs2ank1cnJCeUdYdEhUdVZNcE5LVERiRjlyRmhCRmUyX3FsSWUtTThWRGthaWRhTXZ5YmlqeWdWYklmM1N4VGdXRmRDSVdBaE9Qempkdk84cDNLNi11ZzFNcVVIcDRqNkp6VGJOdGtCTnpYZGxYT2ZqR2tKb3BiWWc1STFmLWI3X1hXNVBnTDVSbmd4bDctdG1NVGIxN09QRWRFUkx5ZUwyeHB5Y0dtY2pBUGFiSVZtcUxfSV95cHFhNi1zVnpuLUI2TGs0MnhSUlk4Zkx1WWEySzdhbVo?oc=5",
-   "summary": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) Seeking Alpha",
-   "published": 1796452378,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796457690,
-   "id": "1bfe3d62e41f3300",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "772fa1200c489c39": {
    "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHBMNmoxdkdmZWlLYWU4eTdSaEFJVjNkR041YWNVOFZvdmZiekVfd2RQTm8tZnpLNDZBV1hHdkdsdEQwbDJDQU1FeHpXTFpxUW5EdTlZNWZqWDlLVVZsRnF0SGdGOS1DdEZLNFpXMnpMRmRjdEVrUnN3?oc=5",
@@ -1037,23 +861,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6edd1dde8435d2f": {
-   "title": "EUR/USD forecast: fed and ECB policy divergence pressures the euro - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5",
-   "summary": "EUR/USD forecast: fed and ECB policy divergence pressures the euro Equiti Global",
-   "published": 1796452733,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796458859,
-   "id": "e6edd1dde8435d2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2399,23 +2206,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "61cc470d5c452377": {
-   "title": "Inflation worries driving BoC and Fed interest rate hikes - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1hLYloyNFNNa3M0NVk3OWpmQUdsTVJSeHQtS1pMNzltbjRQVkoxMVg3UjhVbUJXN1RFVGpsRXdyWmdHTTBnbDFjMEZsR0lsUjFwalY5VTktdWtLeFZnYUJQdzQxd0d0ZnRpNi1ZdVlIYk54MFpkaHJ2b3Nfd2pmeTFnSXVBS00xR19neVFxcHlwbFd3SHR3VNIBngFBVV95cUxPcGxCSUNqbVoxYlJlTUk2YXZJZTNqRjR2V1Zrb2wzb29NQ0pTeUQyelFia054bjhteE9oNnFGVXF5aVZ0YmJDZzZzVlFPRmdrWEhiMFdHUWtXZ1l6bld4cEdWOHJWNWJ3blkzczBmYTB2RDRWZVZNaGNfQS1FdkthV3NSVVBScWJ0emh0V3B2bUdZNHFSd2lndmpJdG9uQQ?oc=5",
-   "summary": "Inflation worries driving BoC and Fed interest rate hikes Forex Factory",
-   "published": 1796452587,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796466675,
-   "id": "61cc470d5c452377",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a84af7db7905aafe": {
    "title": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance",
@@ -4840,27 +4630,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "485bd9c6b8008be6": {
-   "title": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWlaZEZEZnZydTd3QWZTWGc1LTBYZ0VpemtjRGxHY1pDQjJfczd5YXBEdFRnVElfX3h6eUNVVnRwcnI0Ni1XMW5vdDNTU1VHdFJhTkZFUTgxc00zYWEtOVlJVG1lbjJQamptczdoQ0VmY3FrQ2xET05JNFhOUlA5OWE3RDhOVU0xSjJiMGFBX05IMV9DTmVqb3NOQm9GeXd1MjRNcjY1SERTdTNleW5QRW41R2xWS2lZcUJXSTJmeGQyZEc3VmV6anExcGFhQ2ZpeHc?oc=5",
-   "summary": "Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) Seeking Alpha",
-   "published": 1796452378,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796479278,
-   "id": "485bd9c6b8008be6",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "36095f867e504c67": {
    "title": "Crypto Market Cap Falls 18.38% to $1.59 Trillion as Bitcoin Drops - www.tokenpost.com",
@@ -19099,7 +18868,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9e3c9f9c001f5c3e": {
    "title": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support - Blockchain News",
@@ -22730,7 +22499,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "83cee6ed3084952d": {
    "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report? - Nasdaq",
@@ -23200,7 +22969,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "15e072ea3760a888": {
    "title": "Will capital flow to safe havens ahead of the Fed meeting? - Vietnam.vn",
@@ -30380,7 +30149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2a6510a6b37bb794": {
    "title": "Bitcoin Quantum Threat: Could Hackers Crack BTC Before Devs Are Ready? - Coinpedia",
@@ -31374,7 +31143,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8bce7cd48c67decd": {
    "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Globe and Mail",
@@ -31641,7 +31410,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6460cfb57a0f814d": {
    "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
@@ -32292,7 +32061,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -35035,7 +34804,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6c5fe93b38f2e6c2": {
    "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
@@ -35368,7 +35137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7621cdc51b6524f1": {
    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
@@ -39359,7 +39128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "52e9f6e10d6b487b": {
    "title": "Dogecoin led five tracked perpetual-futures mar... - Pluang",
@@ -41262,7 +41031,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c153d06c0b6b8bc7": {
    "title": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed - Howl.Link",
@@ -41666,7 +41435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 8
   },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
@@ -41836,7 +41605,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b52b743da823a1db": {
    "title": "A -19.79% Weekly Return Contrasts With LTC's +7.56% Day in CMC Data - CoinMarketCap",
@@ -42559,7 +42328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 8
   },
   "36747a6593237bdd": {
    "title": "Singapore's Ryde Adds Bitcoin, Ethereum, and Solana to Treasury - CoinMarketCap",
@@ -42597,7 +42366,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 8
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -43625,7 +43394,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6c53a015f29ff213": {
    "title": "Dogecoin Jumps 4.23% in One Hour, Reaching $0.04882 - www.tokenpost.com",
@@ -45478,7 +45247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "afd868c79f4af26b": {
    "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
@@ -45845,7 +45614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3cc0867eba6d64e2": {
    "title": "Dogecoin climbs while upward price movement attracts bullish traders - Traders Union",
@@ -46124,6 +45893,208 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "76b2ef3a8cd1d98b": {
+   "title": "BNB Chain Surpasses Ethereum in Tokenized Treasuries with $4.39 Billion - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlhkd3FGdFpMNmtSaUZVMUJIYy1IZnE5cDM1TDdqT0JMaUxNN0hIX2l1bEhDcmd5dHFCSTBhakQ0VXV4cllwbS1nd2JnRkpBLVB1UmZaS2FtM2gydXlNWjdJcl9vVkZIdW1rZ0hCNHh6ckFwamxpeFFzOFFpVmJ0d2RRYUM2bFE0M1NpR242V2RSSXdPblBKQ3FQU29RQzJfV1hhSDlobw?oc=5",
+   "summary": "BNB Chain Surpasses Ethereum in Tokenized Treasuries with $4.39 Billion KuCoin",
+   "published": 1796625507,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "76b2ef3a8cd1d98b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce227b9e45f13551": {
+   "title": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTl9QNXEzc0VWLXRfRU9JM0huOEJ1d21TVmU0eXBYZ2pZSTlDdklEd2JzUVdXdXVmTW8zaUViY0VwV3NuRDlPNW9Rei1xZmpiUTRFT1Npb2JCRXhnUzdOUDFXYy03ZHdGTHlzN3Z4WENPczE2YUFwNGY3RlQ0dGtrbVJaUXpONlVJMUpMOHNydXVwYkdaUFRTLUx4TnYtazNPUVZld19fSXN4WjN1OVBrT2tUN3JYTmFoV0xDNlZsYU05T00yMG5LSnYtTms?oc=5",
+   "summary": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies FXStreet",
+   "published": 1796623175,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "ce227b9e45f13551",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "603ca4ab4688fa7c": {
+   "title": "XRP Testnet Confirms Post-Quantum Payment After All Six Validators Switch Keys - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VLXBORDRGb3Y3a1FaMWE2RTh6d3lZRUJPNkhQZ2RvVHZtYWNyWUYySGtScmtWQTloZjVF?oc=5",
+   "summary": "XRP Testnet Confirms Post-Quantum Payment After All Six Validators Switch Keys Howl.Link",
+   "published": 1796621249,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "603ca4ab4688fa7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8332113d1038f42a": {
+   "title": "BlockDAG News: Global Launch Timer Raises New BDAG Questions - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1NGS3dsTGY1TjZtNVl5NEhYN0ZzNVNtbUxQSFV2eHRHdTJEbXBoNjhrZ3BicEhLejlOcGdxY0JtdHZrazdibXh6RFRGMVJxTlpTZ3hlRGhodDR1M0lrOUxCTXRrV3BjaVdEdUVRT2tVSDcxSWJRaW9IazFTVGlReDVzOW0tQQ?oc=5",
+   "summary": "BlockDAG News: Global Launch Timer Raises New BDAG Questions CoinGabbar",
+   "published": 1796623980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "8332113d1038f42a",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a2e7774412fa2a3": {
+   "title": "Post-Quantum Cryptography: Can Crypto Outpace Banks by 2035? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFU3cnRBMlFDVENCTHJvYXVoVE5weF9kQVRFR3RiQldBV21MZlB4dDNMblVkMXE5TFAyQ2FRazdwdTQwcTJRSFhFU1pSMEV3X3F5M2JKNmNDWkJTSGdlekFnVXp4ZU9qS0tJOGJZalFOajk2cS1iT2ZjWGVxSzZqZlc0eUxoTHgy?oc=5",
+   "summary": "Post-Quantum Cryptography: Can Crypto Outpace Banks by 2035? CoinGabbar",
+   "published": 1796624700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "8a2e7774412fa2a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "346cdb9eced1d55c": {
+   "title": "AI Cryptography Risks: OpenAI and Anthropic Reveal Security Flaws - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yVk5HbklQYWx2SXRpeFZncHlxdWo4U1ZXUEpsSm5GZ3BaRjhrdjlpQkgzM0JzWUV1d3c4cHJFSXZtRHRHVElOcVFZNmhXV1ZzNVFWR3g0VzFkU0hzMHRUbkd0RGYybE5tdGxuV2loekYyQUs5NzJj?oc=5",
+   "summary": "AI Cryptography Risks: OpenAI and Anthropic Reveal Security Flaws CoinGabbar",
+   "published": 1796625060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "346cdb9eced1d55c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "979a1fbf30d8ea76": {
+   "title": "Litecoin advances amid strong intraday momentum and overbought conditions - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDFvcXRCZGQyRTA2azhENFAxa0FCQ0lSS0htTGRWMjY0ZW0ydklZcThqVjh3SHRySVBVOXdCcmtwTV9hWFhIcEp3RGJJa29VUU5SVjFnem5NdUp5NHJ1aFVtZGFiTF9FWndfdmtHaGNLMUZVbkwxdjNRVHFyd2ozbmY0bVdaZ1FjcXJDbnZ6cW85UnNoUmk2ZG5TQVZGOXczdmEtTw?oc=5",
+   "summary": "Litecoin advances amid strong intraday momentum and overbought conditions Traders Union",
+   "published": 1796624982,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "979a1fbf30d8ea76",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2800f9d1fb9a0e77": {
+   "title": "Buy Ethereum in Trinidad and Tobago | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95SGluUW13VVVQVkw1RUdzNlhWRlZLdDdxT3FqZ08xV2VmUjBHYzdoX0wyNDhYNFkwX09fVUlyUk1CeWhLeG5N?oc=5",
+   "summary": "Buy Ethereum in Trinidad and Tobago | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1796606363,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796625663,
+   "id": "2800f9d1fb9a0e77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "731e47140bb342b2": {
+   "title": "UK regulators unveil 18-point tokenization roadmap for financial markets - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGVUZUkwdlI2NXcyUkxCeHVxd1ZsZWQ3cjVLSV9obkY0TDdHREEzdmd2VUFhZHhYdkcyS29ZdnlCMXd4U2tIdmdHOFZBdUFxTHB2akJvVllBb1hRM1Bnd09jdnY2Z1FJVU5HRV8xcF9vVWl5MUNpQl9WZ01DUGw3cDdiMG1LSVpwN0FSQTN4ejd5Y3RjM2c4TA?oc=5",
+   "summary": "UK regulators unveil 18-point tokenization roadmap for financial markets Crypto News",
+   "published": 1796625240,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796625663,
+   "id": "731e47140bb342b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c5bfb85e80ea752": {
+   "title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPem1YYzc5STUxbGs0c2JoR2RWMmVHMnRwdHVlUTFnUWdBR1QxODVpeXZWNXMyb2luMUlBMTVOc2ZrQWhkNjJib1RaVnBWa2Z6a2sycVJvZUlRWS1jT2lBV2dRMmxiYUpYWThheW1lbkVpSzVKTmJKRDVWNHpPNmhfN0VXZWFySlp0UkFJNWVzWWwxNnN1RE5DTzdrNldVSm9FSUFIVFZ4QkVmMXdlb3hGUFNNeHFlejk2Tnc?oc=5",
+   "summary": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus FXStreet",
+   "published": 1796625414,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796625663,
+   "id": "4c5bfb85e80ea752",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "234706663be411ca": {
+   "title": "Wall Street Faces Downward Pressure Ahead Of Fed Rate Decision, Says Kenanga - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVE0WnlOcDNTNE9pS0hRWFZQUzF2Q3E5d0ZTY0JVZkdZYWlEclJmZzFfQ2NRamVsTTNTVktja1hmeU5NcGUta3VncVpOX0tTMkdWcDM0Z1Z6cXk2SUd3bE9aUWZkSFJ2RXRIQkpnVVFrMmVrTjZNM1ZDZmRhVmtjT2JsdWtPa1h4Wm5IbG8zdTdLVWs1Qk4wczFDTUJuUVgwUTBnUUZPZnAxek5tWElwN1g0alJCTjZKbXVuYQ?oc=5",
+   "summary": "Wall Street Faces Downward Pressure Ahead Of Fed Rate Decision, Says Kenanga BusinessToday Malaysia",
+   "published": 1796624691,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796625663,
+   "id": "234706663be411ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
