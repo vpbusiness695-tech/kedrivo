@@ -1,84 +1,5 @@
 {
  "articles": {
-  "812af5441033b397": {
-   "title": "XRP Is Having a Rough December: What Happened After Its Previous Early-December Crashes? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2xCOWRwSnNWZS1PaUZOQ29YMVRHa3c0Qmcyb2Y0V0dQbDRVLXYtTHMxT3RJX3dMMDREYUE0UUFSUURLZjF1RjZkYnZmTUduT3VJUV9kRkJ3SWlFRHBvYXEzZ1FrbENBT2F4R2k5SG5jbEhVWGh3aUVPbHBvMFRMT081ZEc0d3p5X0E0cHVTUThWSjVldnZDZzJLZzBxYXRNdmo5RThTeF9Md2RQNUFidTQ2YXBNR0xobl9ScXIwY2p6am1qblc0SU9oZjlIejBhVV9GS19WajdScGREcFE?oc=5",
-   "summary": "XRP Is Having a Rough December: What Happened After Its Previous Early-December Crashes? 24/7 Wall St.",
-   "published": 1796502660,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796503263,
-   "id": "812af5441033b397",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44d67eca0dd9e4d9": {
-   "title": "Michaël Van de Poppe Calls Chainlink His Top Accumulation Pick as LINK Falls 12% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VN3doejNKV19CRXJacWlQYUV3dUhNcFJjUnpqdU1fQ0hPQ3A5UmVUcFpKUW8xYTkxbjMzT3R0MFdFeENvUUkydWkwZmltWjRqajUxamwydnhxZw?oc=5",
-   "summary": "Michaël Van de Poppe Calls Chainlink His Top Accumulation Pick as LINK Falls 12% www.tokenpost.com",
-   "published": 1796502264,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796503263,
-   "id": "44d67eca0dd9e4d9",
-   "score": 0.0,
-   "words": [
-    "accumulation",
-    "falls"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "efbbb6f74e6a8a65": {
-   "title": "Nvidia Stock Price Prediction: Can NVDA Return to $200 in 2027? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFFPTHZ0cFhJc3BCd2pmQ1phS1VQSUdicktaVTJVd05jTzdLTnZrdlByTXcwWnF1R0Jodko1TkRiTWlFa3puZi1hTFFLN2kzUDJqal9ndmY5OEpfOG5oZUJ0NmdmSE1jY3dERlVYZlhGVjdzM1AyTm1kU0p2R3pyVmhxb2E2UFBjaTAyZU45dFVYQQ?oc=5",
-   "summary": "Nvidia Stock Price Prediction: Can NVDA Return to $200 in 2027? Coinpaper",
-   "published": 1796502653,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796503263,
-   "id": "efbbb6f74e6a8a65",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e38e0281c2bfd426": {
-   "title": "Trump Media Faces Bitcoin Loan Margin Call, and More Risks Remain - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjBxd1RBaTRaODE1QngtV1J4TUhZVzlHbTdfbDFzcXpvWkVHQXVyWkIxVDl3dXlub0JNT1J6UW5qbnpXSWRRVTZPVWJUWWMxRjlDRHhYMjdIbTNDWjliTzZPZGU0MWtrU3lLN0p2OGxCMHAydTMwY1ZvNmFDZkltQ0ZiS0VMNUpLWUtxU0hLR0xhNjV3cnVORW9YNFRKV3dfeW5keEZwbDE2NTJtUTNfWlBpUE40djhUQWhIb3Bn?oc=5",
-   "summary": "Trump Media Faces Bitcoin Loan Margin Call, and More Risks Remain Benzinga",
-   "published": 1796502605,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796503858,
-   "id": "e38e0281c2bfd426",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "08a873603ec0d895": {
    "title": "Dogecoin drops almost 18% after extended bearish momentum and technical sell signals - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUtmVndrNm93LUdKd2FKQ25ZTDNjYmg5MVBzeGJZOTJ4cjVRa240WWpyaVNXLVB3Z2p3M3pzVDZYVEl1MU1ZWFZGSG9QZDZiY3hoMGpiMkNIUjI2dFk3UlVKSGFxVElhX0FqRG0zb1o1LVEyTHJCaW5sODNhZFRZTlo0N0FubEVBZW5LT3h3djNkRXlJbXFBR1hxZ19qWUk?oc=5",
@@ -582,23 +503,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "5f4a6c15f612d5e8": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGJXYzVTbF90SGRxWnAyMVlNcVQ4VXRWd2pYaFNVUENyU2tOaHZ2Xzk5WWVPdDVlb2tsdU9iSVYxVUtUU2hNcDA0TVJMSUV2RXBGc3NpdUpYTWJaOS1XNDFaUWp0ejBYeDhVZ2t3QzlXdXRRck9ZcFNnSXc3MWtjSjVPMDl2WEFkcDd0WTcxQWhjazNodVVFTjB2SWtqWmVJUGd0cG8yMTY2eUZQWDMyUmFodzRpbWtzbjZjbUw0eEQ4d25QQVBmTy14bXpUU3JTTkVOcTdPZmZBZHFQc24ybkNfaENYMW5NbXpCNHhxVmNlMzdDR2p4eURTS29mYzkwLVNqdGl5SEo0dkR1QlZRMQ?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do The Globe and Mail",
-   "published": 1796502132,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796507454,
-   "id": "5f4a6c15f612d5e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "6254bbcc91426d41": {
    "title": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHNyYlVjMEtfYmxRYURzYlpFc19fMDB2MllidHQ1UFFUdVJ6OXdnUmhhRm5rZ2s3Vlpfbm9tY1M5c1Z4MkJoSzRKaUV0cVRsTDVpVVBsM2xaNEE4aEVnZl84UlA1TEU3Ni1NS2h1QlBSaTN5ZDhqRTRwTHM1MnI4UHlFVkNScXJRYmd4OENTVWYtbGpoTmsyLXgtSWpJcFFNbW9YVkl4OXk?oc=5",
@@ -694,23 +598,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0f7480904910095f": {
-   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
-   "summary": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do The Globe and Mail",
-   "published": 1796502506,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796508079,
-   "id": "0f7480904910095f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f66f7dff36fb0385": {
    "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
@@ -885,25 +772,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e860e7bd67e68cf4": {
-   "title": "数据：Forward Industries 董事长向 FalconX 存入 157,542 枚 SOL 后收到 965 万枚 USDC - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43b3loV0VNVzdRd2FyVkx4Skk4dmx0UWxxYUtFZ29fUUhHY3BlVmttdmZLbFp6NzJxV3g5SjI5RWh6YUtUUVRfYVVHdHYzWDhIVk9nZndRcjk?oc=5",
-   "summary": "数据：Forward Industries 董事长向 FalconX 存入 157,542 枚 SOL 后收到 965 万枚 USDC CryptoRank",
-   "published": 1796502525,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796510456,
-   "id": "e860e7bd67e68cf4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "707c6aeaf8dcc16d": {
    "title": "Nvidia stock drop from peak - Startup Fortune",
@@ -4194,25 +4062,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "297a2e1d223808fc": {
-   "title": "XRP Price Today | Live XRP Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmTTdLUEs2WjdPWkx3M25MUW1tWnd4cmlkNVp3ZW1iczlUQTlvTkE1cjVQWmdhSFNQaVBSQ0ROSTd4YjVtQlhBV0tTamt2V1gw?oc=5",
-   "summary": "XRP Price Today | Live XRP Price, Chart & Market Data Binance",
-   "published": 1796502598,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "297a2e1d223808fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "03588dd59fb218fc": {
    "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNcXl3RHAwZ2VJY3RuRGQ4dVZ0eHh1QjUyODFFcktyV0FUdWw4d1N1UXNHejZ1MGFHY1RTNGhYZFgtdEh3RmtITHMyZlF0ZGZON01VQWRScXA0angtRFBsVmExdzhGTTV1SzRQeDRvWDZpNENLTHFLTQ?oc=5",
@@ -5420,25 +5269,6 @@
    "kind": "krypto",
    "first_seen": 1796539860,
    "id": "eb9af342816dffa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa2a147f3f082bf6": {
-   "title": "数据：BTC 突破 44000 美元 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hLUx2UlZfaXVLRTZGVklwME16Mk1pYm5fOHBfdVdHQTZ2NzY5VlBLWExTaGlpeGRVdUkzUjJYUlpsZXNudnpDVjRXZHhLLWRWLW9CbzFVbW8?oc=5",
-   "summary": "数据：BTC 突破 44000 美元 CryptoRank",
-   "published": 1796502529,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796539860,
-   "id": "aa2a147f3f082bf6",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -21054,7 +20884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "371de9df6ca14712": {
    "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - Crypto Briefing",
@@ -22381,7 +22211,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "98e8215e68b6336a": {
    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike - Forex Factory",
@@ -29494,7 +29324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f2066c81c49cfaa6": {
    "title": "Tornado Cash at Risk: Ethereum Foundation Calls BN254 Insecure, Urges User Withdrawals - The Crypto Times",
@@ -45099,7 +44929,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -52348,7 +52178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f9cc0ffedc36546b": {
    "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? - Yahoo Finance",
@@ -52566,7 +52396,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -53060,7 +52890,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d407daaa776a3eb2": {
    "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
@@ -53734,7 +53564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ccd03933878fbf5": {
    "title": "Strategy purchases 500 bitcoin, bringing total to 853K - Yahoo Finance",
@@ -54802,7 +54632,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "21431172d6839992": {
    "title": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News - U.S. News & World Report",
@@ -54913,6 +54743,122 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc28f5804e1baa2d": {
+   "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+   "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.",
+   "published": 1796674885,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796675478,
+   "id": "cc28f5804e1baa2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ae1271de9a37b73": {
+   "title": "Bitcoin Drop Below $50K Draws BlackRock Quantum Backing - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGk1WFcyOXVkT0JySUhCZzFoN0VzZ0JrNnJoaUdFdlRkYXQwbG50XzcwMTdZbkZ1LW1HVGJIMzV2RmFIalRmbVRyT1Via0FVQVNUZ3ljRnJTUVBKUDg1V2k3SE9NdHJteVI5V2l1cEcteGdrWHRITl9aQ3haeEVibEg0QkhXcHdiU3ZXR0pXWkE3am0xc0k4b1ZxcHNaM0gyT0pZNm16b2ktVmI1R2tZOHRhWUlpZ0k?oc=5",
+   "summary": "Bitcoin Drop Below $50K Draws BlackRock Quantum Backing Bitcoin Foundation",
+   "published": 1796675434,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796675478,
+   "id": "4ae1271de9a37b73",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab183a44753697d9": {
+   "title": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkMxVFBXbm1YSEliZHdUbmNaeWZIaUk1Y0lSQjRweExSblAzZUVoQmVPYXoyc1hxNEU2NUNmN1ZlRHBucUo5TTZndVNYVlhnZ3NDckxHUFdicGJCYjQzNmZWcThnWHhMSXFtaFRHWmphNWYtN2lTVUZxU25YT0R3dWVzRGZ0QlhGUmxWZ3dDV2M0UlZsODZjS0hCX1Q1MEhBbzd3OHhPNnpmUXMzYVpnNE5ZUlBiRVhLdExDODlPSi1KWVV1YUlVSlowRFlqaDk2LXE2aTFBSQ?oc=5",
+   "summary": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says TradingView",
+   "published": 1796670692,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796675478,
+   "id": "ab183a44753697d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de6dca89a4b7286e": {
+   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
+   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
+   "published": 1796663224,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796675478,
+   "id": "de6dca89a4b7286e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6d941f843202366": {
+   "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC New York",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDdVOGpWTHlGWExWbGJTZjd6ZTFId29jWTlhUWp3TUVNN0dTNTkxNnhkT2pmYngyXzFObllQTjN5QkdRMWZmT1dwbUY1NG5TcTMybGtjV3h3d2NiWXRrMURLYjZJR3BLNVBIUmJjd2FhbkxrcmI2UzZiRUJsRU5MQlp6dzc5d0g2bGd5c0NROERDTDdJRHEwMlV6bWhwMW41YUNMZzR6RmZuRF9EMkFjetIBuAFBVV95cUxNVHd3YjB1TXJUMHFqdGdfOGFfNWJ6NkdGWHEzV3FsRHNMcHdxaXhLNHBYYXVCWDlWMWpxVnp1SWY2TElhOVdCd2p6ZXVPVFNmcF84YjdpRzBxd0l6Sm9UbUpKUW5QbzVWSmdkUkFpUnhwbHJaSnVNSkkyWjJudGdtUW8zaXpYZnZROHoyTkhQcjNhSzU5Vk83QzMzWUc0c2RiOWtJeXVvWE5wTVNWZlBDejBnT3o0OGdQ?oc=5",
+   "summary": "Trump demands ‘giant' Fed rate cut, days before an expected hike NBC New York",
+   "published": 1796648187,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796675478,
+   "id": "c6d941f843202366",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "566c38f620a0ed7e": {
+   "title": "3 US Cyclical Stocks That Could Benefit If Fed Rate Cuts Slip Further - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1FkaTY2NzNHSDFwa3N6eUpMVmhBMXR4UVlYQVJjQ3lZUG02SUkyMlRmNEVFMnBGWDMxMGZLOHAxOGtGTm9HY1RQams4MGhCTTY0Z09GUGJqWmZzWDhLQnJyMVJZU1lVMmVCckR0d0tpUWh0X1g1X0w3Z3BSMm5rbHEwWDNEek1nYjV6SDVpRWctb1dkMFE?oc=5",
+   "summary": "3 US Cyclical Stocks That Could Benefit If Fed Rate Cuts Slip Further Yahoo Finance",
+   "published": 1796670633,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796675478,
+   "id": "566c38f620a0ed7e",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
