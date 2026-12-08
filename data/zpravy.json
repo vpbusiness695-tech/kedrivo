@@ -1,43 +1,5 @@
 {
  "articles": {
-  "3d7bbfd06f4a0c55": {
-   "title": "Bitcoin falls below $42,000 for 1st time since 2024 - Qazinform",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2doTmMyNXAtb3BPekNVMUhyamtnUzBFR21mblpJSVBhZnQ4dEE3R2pJd0ZpSjJkbzYxUTVZckdOQlRtdDV3QTFESmtfemNzREV4U2l2Zm1VdERTNXhhMVA5LXdWNTZsQjNxU1YtcmxnYWNZdW9MV0N3QjBSWmYzOWJIbnBpNUM2N0RN0gGLAUFVX3lxTFBUR2RBVFlJdTI4eHJxcGI5bE1qWXY2ZzdOTG5zanozejFMRzNqM2RPX2sxSlQxZEwwVV9vQzdBWVlGbTVIbUFzb09mOGpCZHd1YWtUR0FEZGpldjMxaDU3OTFvUXhxMEZveFJLNkxtbk0yX3JPc0dib2gxaTNlUFB2akdUQ1BHLUVSWlk?oc=5",
-   "summary": "Bitcoin falls below $42,000 for 1st time since 2024 Qazinform",
-   "published": 1796552773,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796553078,
-   "id": "3d7bbfd06f4a0c55",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4360c90ddce12d05": {
-   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcERXbUE0SVV1cW42Y0RObWk3WnplQmtFYlQ2QWpfWE5wSW1yZkdxS3RlQ05UU2J0ZTlaU0l5Mnd2TXZ1Rk5LZlBuV0o1cmNHUzVxWWxYVnVPMTdFTi02TjI0Nnc1VzRZR0N5dTBmdTBWZUd4NU5DemJqeGxXWnZnejR3ZVhHRXV6Y3VhZ05JeF9mTGpOdi1pcG4yZzl5TlA4dl9MNnVCaUUwMmZjLUE?oc=5",
-   "summary": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies The Motley Fool",
-   "published": 1796552882,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796553470,
-   "id": "4360c90ddce12d05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "953d3a1fe8e9bf3c": {
    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
    "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -534,27 +496,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fc0c75711a6798cb": {
-   "title": "Bitcoin falls below $42,000 for 1st time since 2024 - Qazinform",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEdkQVRZSXUyOHhycXBiOWxNall2Nmc3Tkxuc2p6M3oxTEczajNkT19rMUpUMWRMMFVfb0M3QVlZRm01SG1Bc29PZjhqQmR3dWFrVEdBRGRqZXYzMWg1Nzkxb1F4cTBGb3hSSzZMbW5NMl9yT3NHYm9oMWkzZVBQdmpHVENQRy1FUlpZ0gGLAUFVX3lxTFBUR2RBVFlJdTI4eHJxcGI5bE1qWXY2ZzdOTG5zanozejFMRzNqM2RPX2sxSlQxZEwwVV9vQzdBWVlGbTVIbUFzb09mOGpCZHd1YWtUR0FEZGpldjMxaDU3OTFvUXhxMEZveFJLNkxtbk0yX3JPc0dib2gxaTNlUFB2akdUQ1BHLUVSWlk?oc=5",
-   "summary": "Bitcoin falls below $42,000 for 1st time since 2024 Qazinform",
-   "published": 1796552787,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796557258,
-   "id": "fc0c75711a6798cb",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "43ac26e7f9d39a24": {
    "title": "Ethereum to PKR (ETH/PKR) Today | 1 ETH to PKR Live Rate & Calculator - Binance",
@@ -2671,27 +2612,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "592a2401fd6a6d76": {
-   "title": "Ethereum’s Ether Jumps 1.53% in One Hour to Reach $1,417 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQktyT0hreW5scmVocmI0cW5TeTJWOWJaWk5SRnJsNTRwcnNSaG9nQTdCNmplWlJNa2NpMVlOTkZiaDRFVWNCS2hhYTZHWDhCb3BBNHJFcHprUQ?oc=5",
-   "summary": "Ethereum’s Ether Jumps 1.53% in One Hour to Reach $1,417 www.tokenpost.com",
-   "published": 1796552569,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "592a2401fd6a6d76",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a50d4709373b9520": {
    "title": "Ethereum to INR (ETH/INR) Today | 1 ETH to INR Live Rate & Calculator - Binance",
@@ -16809,23 +16729,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "72be3b4e245e4450": {
-   "title": "Does AI dream of dismantling the crypto industry? - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaV9SNmU3bUd2UUFGaXZtcHVKa2hCejMwY0ZZR3k1QUhDSlYyVl9xZ2tWaTd5eXBwbGlrdWRHblp5b25xQ00wblhJTjhNV2ZURHVDelBUMVdUc3hfNk9FRWVnRUFfSFoxV1RldVJ5eHZDaFNxZmtjbVVwZl9Pa3Y1NFVGQURCNUZWTU1GZzhtUnRMRUdVOVhDdDdOZmx6cHVadnVMTzJTWmVEVXYw?oc=5",
-   "summary": "Does AI dream of dismantling the crypto industry? Observatorio Blockchain",
-   "published": 1796552975,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796612487,
-   "id": "72be3b4e245e4450",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e271eb42000edb6a": {
    "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing - Fortune",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTFXa3JWbWY0cG53cjMzRThucm9PUnl0ZEpnMndncktqMnd1czVsWFpabDlXZTJXVVRsSUwwZ3ZVU2kwcGd2NEZBdnM0a1o4N3UxVS1vZTVGMHF2a1RaOUtaZlMtaWxXN0VvaGZMVlFjOWdHdnJESjRNaEpCREliYm94bWJKaGJVUVlHN0Rvazd6eUdmem00YWpVcHlOdVRBX3BsZGd0bEtsYUNHcjlxQnBCTHZmSlNfSzhzaXhlNHg3U05CTHZhbF9lbw?oc=5",
@@ -26075,25 +25978,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c888672b28bb85c8": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRlZid3Q3ak1abTJMSFZaMmdIUUFHTTdYMDRWeUgyV1Q2TXNyLUo2R0lOQVc2dWsxbG1nSnJNNmlVWkNlTE9rcFBobXlKdjBlZDBjdGdKOTZqbUd1LXVqNm5IRjFxOFU0RnNOa25fWnFLLTlpNEpEYmxWTFBNLUx5U1JsbkZua1VYMnlpVkFQWHhIOVRjTWhLZkFKZ1RCRHV0Ty1IUlV2c2dPVDFndDJYcmtWaTNpZFpndjlKaWh2dUM0dFVlUW9hc0xKbElQcUE?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? The Globe and Mail",
-   "published": 1796552789,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796638858,
-   "id": "c888672b28bb85c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "acf81dde4fe94b37": {
    "title": "Binance co-CEO Richard Teng dismisses quantum risk fears as Bitcoin rebounds - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4alhfSEhUcl9TdHl4WTdfX1pBb3NzSXZQQUo2NlNFVXB4NDU4N1FjMXNSYko5TWRVb2xYV0N3SlpvUFhmelZrYVl1a05lcjdiSDVpV1BaRlloek0yelNZUk1xYS1EaHFhSWpWYzhfMzJ4bkhyeGlPcmtTVC0?oc=5",
@@ -27082,7 +26966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "98662338d1bbfa39": {
    "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Fort Worth Star-Telegram",
@@ -30070,7 +29954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3c03f0bedceb52b8": {
    "title": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe - Yahoo Tech",
@@ -31331,7 +31215,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ad3393e19bc3f3b9": {
    "title": "Avalanche Powers Strong 250,000 Merchant Trade Finance - TronWeekly",
@@ -39893,7 +39777,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -46044,7 +45928,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -51732,7 +51616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -52556,7 +52440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -54154,7 +54038,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "23f5de9503064cbe": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets - The Defiant",
@@ -55428,7 +55312,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a34d9a504c19fad6": {
    "title": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
@@ -56184,7 +56068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -56407,7 +56291,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6ec189593e9023c9": {
    "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit - Yahoo Finance",
@@ -56635,7 +56519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "a8018811bd56170c": {
    "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap - Binance",
@@ -57464,6 +57348,208 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53c1a0637f113ac2": {
+   "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
+   "link": "https://cryptoslate.com/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal/",
+   "summary": "The cap matches the June issue’s base early redemption value, and retiring all 3.5 million shares could save $33.25 million a year. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796725846,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "53c1a0637f113ac2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e7bce2d74c82928": {
+   "title": "Encryption fears: Is bitcoin facing an existential threat? - RFI",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUVfeFpwOVhlbkdHTEpHNkNQLVItZkJVTk9yN0hGOVhSUnduOHhXb3FxNDBxazFjX2FrcnhiVHVub3lQeUhrV1NTLTFaMW9pc2dNRVBqN3BxRDgyRWloVFd6ZWJ4UFVUUGE5Y1JnN2NRQ09FUHoydGtNS3hnWFJmS0dGY0FzZG1JM181ZUtpNW4wanBjam9mb0lfWXVzd2FXLUxzNzBpSmdNQQ?oc=5",
+   "summary": "Encryption fears: Is bitcoin facing an existential threat? RFI",
+   "published": 1796724583,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "0e7bce2d74c82928",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06dfe7376e994f07": {
+   "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalUwQzExYXNzMTh6dzBWbk1FNDBGWTJ0enU1SW1ScDk3TWJoRVpFZkVudWI1NFF0U3I1WTkyVmJjMWVENXBfZk13OUZxOVdPOWJ3Z2l6NFZKMGppb1ZQbWRIZzMxRDlWdGk2dVhieExrQ2Y5MXVvbVE3MURQZDBvME9hWTFoY3VqVGNMVEpkUV9DWm5qZ0xxSkVZbGZnVk9QTEd2MFhKQXZJbGxYZnJGOTNQX2NMMFFSMlByV3VaSFFTYUVDWDJ5VWZwUm9YS3dtajR0aA?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying FXStreet",
+   "published": 1796724954,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "06dfe7376e994f07",
+   "score": 0.905,
+   "words": [
+    "inflows",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "43619f5d0801d46b": {
+   "title": "Can post-quantum preparedness boost crypto market recovery? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbll1Z2JLYms5SVhWSWJzQjQ2dlpKNlBCRWpxMDNsWm5fUmdsQnJnQlNDbGFKQlR0TW4xX3VxNTRCQjJjWlVCUHEycjBmZnVpVkh6azNabUEzWEx3clNEMTVsSGVBNS1jRzJxVzIwWFR2bXVONGlCQUZTcjdBcnJDeG8yRmM1U21HSDk3emQzcGw4cXRfZmlfYjZfSEgxYk9FWGdYTmJwS3l5aGx4azdoQ0s5SnZLV0RCTEVJQmlEYjBSMXk5VXdEanBlQUJVRlFsTnpRbU54Ums3OXptZkR4cFE3YXZGd2s?oc=5",
+   "summary": "Can post-quantum preparedness boost crypto market recovery? FXStreet",
+   "published": 1796724439,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "43619f5d0801d46b",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23de4bc6b04c61e8": {
+   "title": "Binance Breach Spurs Post-Quantum Push - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWtwMV9EYlpwZXZ4dFlmV2VINFJRV2JlTjF5WUJEV3BBQjhhTm53U01HcHFQbzlsSl9YMUg1RGhiX2d4R2NFbVdwYk5YQ25UTzRJR1VBeVFDMVowT1RZclFTRTI3WGw3SUdvUVk0cFoyVzc2NmwwZklMLS0wbS1Ob1V3SGRSVFBFOGp6N3Q0Z1h6Zw?oc=5",
+   "summary": "Binance Breach Spurs Post-Quantum Push Briefs Finance",
+   "published": 1796704080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "23de4bc6b04c61e8",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3df9be230bc861f": {
+   "title": "Kioxia Holdings Corp (Derivatives) Price (KIOXIA/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1RjMyLXhIT25uSEYxckV2S3NHbkswcFdiRlp5WUF5bk1RVm5GU1ZLVWdQQzNPVENvV0ZZR203R2JzeDd5WEZMSFdRVi1nQ1VfVU8wSXhCX2xxTmFIOFVHck45SGgyeDVheGthbTgxNWJ0X2M?oc=5",
+   "summary": "Kioxia Holdings Corp (Derivatives) Price (KIOXIA/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796645580,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "f3df9be230bc861f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fb34d3bec1ee48f7": {
+   "title": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50RUlFQ2I3VGl3VlMwanRmV0FMelBCRjc4S2RPQmJPdE9DUUR2UnFXSEZuaDFRSGZESjd6eHI4R2ttc3lvaHFF?oc=5",
+   "summary": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1796716874,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796725868,
+   "id": "fb34d3bec1ee48f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "871d5919832fdfd3": {
+   "title": "Overchain Receives FCA Registration as a Cryptoasset Business - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVhpemVXcjdBdGFURS1VN1d3dDh1QllOaEFEcTZBWUJhNW1DbFFnb2MwSmhtdWFBQ1ZVeDFKMXhRSnJZdzJMdkhFXzhpb0doMmpKRUpkd3ZDUE1ERHplZFY5NE5YU21oTk5TdVpYSlN2VVFwZ2EzcWpmeFhtMk5lRll1SXFpdjNPM1I0M1BKX1FaUHFuRUZ0S3BNX0pITmUxNHRyVGVIQnRzdmpKZ3kxVzZ5T3ozUXNkLVRiNmxTRUw?oc=5",
+   "summary": "Overchain Receives FCA Registration as a Cryptoasset Business TradingView",
+   "published": 1796718630,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796725868,
+   "id": "871d5919832fdfd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d9b69d680a2f7c3": {
+   "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmVBNUxOMTE1RU1aX25nSFR5ZGtZUlAtYlFFM3hPdXNjMU5lTlJBVmVSUTlFVHdJdDY2SlRiaUFyLXZndURNUHQxOWljNW9pS1p3dXhrMkROQzRCSkdvR1RZczk5ZnZrOVJsWkNGeEJoQXV5b2xtb1hpQVJVM3M5N0E4OWdBdGlqU1E?oc=5",
+   "summary": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? Cryptonews",
+   "published": 1796682111,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796725868,
+   "id": "4d9b69d680a2f7c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a22664c4c01b14f": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVc4Ti1kMXA2dWVocHNsbEVIcUlqMXZoeW5objRRYmE1dnpNVkdxaFBlSzRfbWJFOVEtOEFZdWtTOGVWREF5U0lXTWZuck9QYWFrVzh5N1pEV0tJdlMzNk4zeEJoSFVWejR1ZVFUMUQxQzVxVkswc1RwaGxJYmhJUGY4dE9wdjdrdW5ObGZCNzhmLUVZZ256czEtc1hPamljR2xwS1FIZmg0Tm1BNVE?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) Nasdaq",
+   "published": 1796723160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796725868,
+   "id": "9a22664c4c01b14f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "73cc669f3391be32": {
+   "title": "£10k invested in Nvidia stock a month ago is currently worth… - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUE9ncWhLUDg5SmY4UVZRdFdnaHVWLURJRTN4ODJfVzV5dlpjblE4T1dRZ2JJUWw0N2pzUmNLN3NTTTdmN0I0QlZlYnJxVFgxSmMxVC16cUY1RWZSaVJHUkk2bVhKMy1GODVZcDEtR3piMFpfRW1vMHM2WG11VU5qM2F3NzB5S2c?oc=5",
+   "summary": "£10k invested in Nvidia stock a month ago is currently worth… Yahoo Finance UK",
+   "published": 1796724024,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796725868,
+   "id": "73cc669f3391be32",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
