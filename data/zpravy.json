@@ -1,64 +1,5 @@
 {
  "articles": {
-  "150b18a882659c9e": {
-   "title": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2ZlLWlfbDdIRE9ZckZ4azA2RWV1LVJjTU1BVkQzWWFfQ3MzWFhaQlRRSHVlcC1uQ3BpWFVWRWdzZ0dwQmduN01hYThNNTRqY253SWRraTQ1NExsY3Z2c25NM0hEVjgzSWRDYU5rY2pZbjZxb1JtcVVIZzlZSGE1YktWZkhRR0dvZFp2bHNkX2FqbUhqY3dwNWpaTXlwYlZRQ2xoRWlSMnlLNmljUGp3Y0ZJZGpBSVZQWkFwZkxFUno?oc=5",
-   "summary": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? 24/7 Wall St.",
-   "published": 1796596980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796597455,
-   "id": "150b18a882659c9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "52e01c9b9d659be8": {
-   "title": "Four Cardano treasury proposals totaling 31.03 million ADA have yet to reach the required 67% DRep approval. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTZyeDNac2N2V1ZSdEpXb04xYi1Tbm5iWW1wWEJsSnNlb2FtcWRGN05ZMW9OcVFZQ0hkTHRtMnk5VzMzU3FJSEc3SXBzOEZNXzluYjA2MDF3dXRkZ0diTGtoNGNZMk9wbllyU0R6WHRrVks1M0lBVGZtZWo1LW1PNGxneHF6TUxPeVE?oc=5",
-   "summary": "Four Cardano treasury proposals totaling 31.03 million ADA have yet to reach the required 67% DRep approval. Pluang",
-   "published": 1796597446,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796598088,
-   "id": "52e01c9b9d659be8",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "53a3e3580dcbdc70": {
-   "title": "Global Market Outlook: Fed Rate Decision Set for Dec. 10 KST; U.S. Stock Futures Fall Across the Board - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5peGpJQjl4aWpDSC1wT3o4YlUtWVFkY01kMHpNRFpLb0VRNG5FSXhEbWpCNWVzR0ZzNjI5cWtQRjdqNF9EYk1HY3ZYVzEzWk9UblZuQXJZQ1Yyek45QTY1NlM1aFlmMVlmZXZGaVRR0gFmQVVfeXFMTXoyYWxhQTQtck1nVzRodmt3di0wT2xhS3l0NUhLbmhIT3U1WWhyYzdMUXl4UUo0c3FrYWY5dFdJS1ZIYXhQekl2V2V6ZkVSd3lGaG0zclhMa1lrSm5rTEg0dWFXTmZn?oc=5",
-   "summary": "Global Market Outlook: Fed Rate Decision Set for Dec. 10 KST; U.S. Stock Futures Fall Across the Board SBS 뉴스",
-   "published": 1796597263,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796598088,
-   "id": "53a3e3580dcbdc70",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b87df70999757f08": {
    "title": "What Could $100 a Month in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkwzUzRNM1RETjdUY2hFRUhfczFjNThTQzVJRVl6SVFWdmxRQkZWSHdGMFJ0VGxUaWxvelpzaWVFUHNUeG1ZWHctcFJDemJzR2kwcEExdC11RUo5SnFkU1hBQ0oxbm1NMUhfSDBkN3prV1lWeXM1YWRiZ3pHQkM1WDlRSFZpTWw5eXpIU1NHOUZvbjR2czFiZGptTHgtaS1PNEp0TkFHaUlDQmNtVmc?oc=5",
@@ -96,23 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "122f4d88bf6f3ad0": {
-   "title": "Hyperliquid reported $748 million in revenue th... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWUxHdXRHbi1Zdm9BTWR4dzJDUjJPQVhfLUdxbS1LalZUV3l3MmItejFYRkhJUEZ3TWs1V0xNX3Qzc21ua3M0SE9DWXNoX0Yzc3hCUXpKV29yOEZKendtaHFKZGpRb0VzVWQwTi1rRFp2dnRaSEt0MF9aRmJrbjZOLTV4V1BaeXc1NkFKVw?oc=5",
-   "summary": "Hyperliquid reported $748 million in revenue th... Pluang",
-   "published": 1796597445,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796598659,
-   "id": "122f4d88bf6f3ad0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7283583c071518d0": {
    "title": "Bitcoin and major cryptocurrencies rebounded Su... - Pluang",
@@ -978,27 +902,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "269f7a3c17bf6b15": {
-   "title": "Four Cardano treasury proposals totaling 31.03 million ADA remain below the 67% approval threshold. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnhJd20teGdwUW1XTVNWb1NEZi05aXZGRlpjWndrbUxBcGw5NFQ1OEMtYmNWeFU3NnJyOTFFb0UydmRGQVJZblVGZU8zbktDclN1UkJrR1o5d2toN3dMblBoN1FSb0VYa3kxQXBSYVdsdmljWXdkcU9POGZBYTFpNlBjUTdfR09VSkJXYlVRS0FSdzJfMElUYQ?oc=5",
-   "summary": "Four Cardano treasury proposals totaling 31.03 million ADA remain below the 67% approval threshold. Pluang",
-   "published": 1796597446,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796603477,
-   "id": "269f7a3c17bf6b15",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f6837c6f21a49a44": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNiT21lbjNhdnRtQ0dleXNCaWhrUG5LbHJSc1dyaXRvOHFDdFBSRkQ3NVl1V2JWZjRtdU5NaFhGV3hBa25FdXN6WUFsSTBoTjRXa0JaWkJwN05YNHdTTUkxd1hPSGxveUxhcFc4dWRGYjUtOUR2ZHFDbDZ6UTlZUzBlc1Vwdi1DUGRWM0VoZ1VqblptN0NVSGRQVGhMQjBiSUtSektfQ2wwQ3B6ZFFweGlBeGlvVkR3WkVNcjc2eTdmUQ?oc=5",
@@ -1019,23 +922,6 @@
    "big": true,
    "cluster_size": 7
   },
-  "94f98107ef4740d9": {
-   "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDgyWVJhQ1QybGdHc2RyY1pIMS1hMkRHcWRvakxERTZhRmo3ejYyUEdKTDB4Wm1BbHJkMTc4SlpVZGV6MUp3MThDa0tEUG03V19XU2lQN1doSFJ0R2NVUmtrc2pubzl0QXowVmM2bUpIUHg3clBFajFaMElnVGsxSTNCSEMycFJnemdiNXlKWllZTFJoNjNBNU1ybVItZkZadlE0VkRfMkZnNXA0czFhalVvNno2MTZ6bTBXbTA0bm1xMGd6QUY0eE15dUdWTS04RnJR?oc=5",
-   "summary": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost TIKR.com",
-   "published": 1796596875,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796603477,
-   "id": "94f98107ef4740d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79628b124f9bf54b": {
    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
    "link": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
@@ -1051,25 +937,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7790058afbca8bdc": {
-   "title": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVmUySW9McXZPYzktRGJ3bmxmMHNBMUpXY1J5S2ZRNjd5NG1YaDVUdExOOXVubWM4MUF4bDh5MU1wcklDNGtQUC1SVEdzYVA0TExRZ1lMYkQ4YncxclJDRlR6Zmg1aFlYQk1RNU1JZGtoaTNqeEwyRXNqSGM4a3JJTW5qUDhraUkwQ2xKV2w2enVTZng1UUlUbEg0dEU1Si1vcUJlQ1JVVmNtOFZheXlQTktBNDVodTlPaC03OWtqdHNsaDRDZGRLU3dVd21SMTZXMGsxTWtDcDR0V1J1RnNUOU5pRXY3OWhBT2JEbkxpbw?oc=5",
-   "summary": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? 24/7 Wall St.",
-   "published": 1796596980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796604060,
-   "id": "7790058afbca8bdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -41181,7 +41048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a3c2e09aaf20cbb5": {
    "title": "Can XRP price recover as bullish momentum starts to build? - Crypto News",
@@ -41428,7 +41295,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "548fe88c4131fb25": {
    "title": "Solana price prediction: Latitude.sh incident raises risk of a slide toward $52 - Traders Union",
@@ -51388,7 +51255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "574363ff33164938": {
    "title": "Top Cardano Predictions as ADA Plunges 27% in a Month - CryptoPotato",
@@ -58886,7 +58753,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2b3256dcd99a679": {
    "title": "What to know before buying Dogecoin in 2026 - Dataconomy",
@@ -60228,7 +60095,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -63035,7 +62902,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5bcc23e63ee8fe56": {
    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
@@ -63125,6 +62992,120 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dafdabaa862ee11a": {
+   "title": "Bitcoin Traders Monitor Several Factors To Determine Short-Term Direction - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZTJjR2V6THpLRS1LMVhBT1BxZnJ0djJGeFVGZVBKcjNrMFo4dV9CamhjMm4zUmhsV09mWDA5OUFiQnpqdVktSG1kM0h6QVN4MkZiUUo0YndZVmltZVdTQ3VOWHhDaWxVQ1IyOG1wNXluamZ2WHNPREhmZzFRN3RrWmVfdHN0WHJIb2ZKS01XdW1MUThXc2xxVDEzbDlvY1ZQUlp3Rm5pNVRDeTBPZUY0aFZOWHhvTkVZY0ZHRXdBbS1FRDEzc0xhdA?oc=5",
+   "summary": "Bitcoin Traders Monitor Several Factors To Determine Short-Term Direction Forbes",
+   "published": 1796768639,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796770253,
+   "id": "dafdabaa862ee11a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcee874697d92012": {
+   "title": "BitMine is about to own 5% of Ethereum: what happens when it stops buying? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmemJ3V280WGRRSkc4NGRMQmFsTHRpZDlwcUlNeHNMSGttX24ycDBRblZlZjA5SnUybzdIQ29UZkhhdktjcXFWN09VYS1jRGJiRmFmQjMxQnhXQQ?oc=5",
+   "summary": "BitMine is about to own 5% of Ethereum: what happens when it stops buying? Cryptonews.net",
+   "published": 1796769885,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796770253,
+   "id": "fcee874697d92012",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "960a515bb30c52ef": {
+   "title": "Ethereum vs Solana: Which Has Historically Performed Better in December? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzRCNmRBVkoxYU9xcDFKcGVtelBaM2hwXzMwc2hGUmp0M0hrVFc5RVk3VUdzdUJhYzlTUmhSRzJ1bTFJYXhvYU9hUHl3RndKU0tjU3p5N05BdVJ1Nm9rMVFsRVh5b1V6LW52YTdFUV9BWWtONmRPY2RfbUVXRUI4TFRUNTVfbVZJdzk2bS1URzl2RjZsSGc2U3lna1ctVnVwNUpQNVFUNEcxYWsyQnBDai01MjRWSklkLUEyYnN1VGRreU1UaGNTRQ?oc=5",
+   "summary": "Ethereum vs Solana: Which Has Historically Performed Better in December? 24/7 Wall St.",
+   "published": 1796770020,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796770253,
+   "id": "960a515bb30c52ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd0ded4b840703e6": {
+   "title": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xS2RodTdRdmlKdUFLb2J6bmM1djhnejA4dVBkMTJSdTdBSUxnajd4Vmg0MkxPRFI0czJMQUl4ektDLXU2Y2EtVjMzaVBTMFR3bVhOLUtVc0RmU1k?oc=5",
+   "summary": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table Cryptonews.net",
+   "published": 1796769755,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796770253,
+   "id": "cd0ded4b840703e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dd05efdc67642ab2": {
+   "title": "Crypto exchanges squeezed by regulation and crypto winter - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRi1Ub2p5eDBuUWtzaG5jWWdlN0ticWtKVGRJaEZraXZDN3l6ajdBb3p3SDN4aWFINlJwVGJDQm02SnJRUmZoRGszYTB3dTNIUTFGV0pTZFJEVDZWS21mMmdJSEljM3NKZ2hwTXc1cmJQcFUyZ3V6N2QwYVVtZXJTWFdHdHp6NDQ0VVNyTXFxQUVPdndxZ044UWhILV9zX1lSMDBOTmpB?oc=5",
+   "summary": "Crypto exchanges squeezed by regulation and crypto winter 디지털투데이",
+   "published": 1796769000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796770253,
+   "id": "dd05efdc67642ab2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e36a6d2902591fd7": {
+   "title": "US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLUFiSHpvV2J5a3RxRVZZblZQMWtIQ2ZUTzMxX1FkbENmTE1hUnFfT0tabGNXLTF5V0NmTnVZT3lVSGFIaFhqV1h0NkdpRDNTZVBlQ09iT204b3gwZDNXempCZ3JtSzZrUUV4eVhQWmRPdldmeTBxYXVaOHZZUmxmVjkxbXBQTF84bFdBSTFmb0JuTDhfV2l1Q0o3VUx2c181bV9jXzZRLV9GYWdPVHdwN0d0cTdRTTM2dmI2QXpKMWdnREdXcjNLcVVZY3F0NlFMcmF4N2VR?oc=5",
+   "summary": "US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline marketscreener.com",
+   "published": 1796767639,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796770253,
+   "id": "e36a6d2902591fd7",
+   "score": 0.834,
+   "words": [
+    "jump",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
