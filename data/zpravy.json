@@ -1,82 +1,5 @@
 {
  "articles": {
-  "488e7a0f0406717a": {
-   "title": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzIwYlJmV1hleGh0WUhWam1kdHVHRUo1ZXQ3U2pmYzF2ZGFrNzlfN010QWFFY1JhbVhvbWxwamhKUVhxQ1FTVzZ1cmt4WjQ3R0dVcFphUVhJeU1ZX01KenMtb1I3dDlOSTJkUDRHRmFGX21zd2c3MjZfSTVzQV9EMFl1T05IcXF5akhiVHRseG5pWkdlUGEzVQ?oc=5",
-   "summary": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 Traders Union",
-   "published": 1796538212,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796538668,
-   "id": "488e7a0f0406717a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3358c5f040113ba4": {
-   "title": "Dogecoin hit its lowest price since March 2021 as its co-founder cited concerns over cryptographic algorithms. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzdjUlN4ZWtLOHFEUzJDcV9VNldleXotejAycFNRUU9fakxFeGh3S2ZzRGVieThxTllZWXdKTWtNcHJNWm1EYllqd0laakRLdS1INDEyVGpCUGJZbl82QkZoME9QMUVjY3BjUFVpTnJudmI5YXF4YXo0TWV6M0UtN1psRUU5dzZpQWNqeGh4MmVMeXI4OXViVlhxblZQN2Vr?oc=5",
-   "summary": "Dogecoin hit its lowest price since March 2021 as its co-founder cited concerns over cryptographic algorithms. Pluang",
-   "published": 1796538303,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796538668,
-   "id": "3358c5f040113ba4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a6ad4964875ddc7": {
-   "title": "Dow Jones: Nvidia Sell-Off and Weak Jobs Data Put 49,900 in Focus - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONVltcGdkWDBRS2VoaGtFNHFKWWQ1eVFMWG10V1l1U0F5LVBtSENxY0lYd3JTb002UHZ3TmtQQXZCamlpdHJJV2hENVJOaDFMVGxEQmdVOWN5WGp4aVFaNUxNX00yRlFQV09HdXNmODVIVml1a084djYxUWVVM3JUYms2cHgydDZEZVdVVjc5aTJJOTJtcjg5UkZJdjZDb3Z2YjQ3ai02WEVmZG94Vm9BZ2FCNTI?oc=5",
-   "summary": "Dow Jones: Nvidia Sell-Off and Weak Jobs Data Put 49,900 in Focus FXEmpire",
-   "published": 1796538296,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796538668,
-   "id": "4a6ad4964875ddc7",
-   "score": -0.918,
-   "words": [
-    "sell-off",
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bcbf9c5c945cb365": {
-   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently",
-   "link": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
-   "summary": "Kalshi’s NFL filings show why an official game statistic could qualify for federal review while a coaching announcement may fall outside the gaming test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796538618,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796539260,
-   "id": "bcbf9c5c945cb365",
-   "score": -0.149,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "004dccc4ed2d7053": {
    "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGtUY2pJNElIcjBqc19zaXJKU2diVzRuSFZ6U1J1OE9RNUNlOGdwZlB2cUxib1pUR2EtUDFON2doQ3BkZkxHWHNIaGUwTHkxenlVX1UyWnFiWlZDOEFzbHp1dVcyTmt1QnlJX1U1WmxMOFdCZl9UNmFjY2JrLTVEdjNraXNidVRmR1lHa3RJS2pWNUZMVEVVSlNIcHZaZC1Jemc?oc=5",
@@ -98,23 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2b12c1a9c58d85e0": {
-   "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtiOHB4ckpQWjN0MWRUenVidTRRMU1mODcxdnROZ0RxQnVuYzhiMC1FUDd6c2lNU2oyS0tMMHVsZGNtaDByRTVnbDJtNndhaW1oOTh3empRQU5CX2JVSDkyUFRuSnEtbTJUTURKMjZfUmFSWW1wNGxkRXRHb3FiWk50ZFYzRTRaZWlldjZLTHRwTVRqeENVem9R?oc=5",
-   "summary": "Why the CFTC treats NFL touchdowns and stadium attendance differently CryptoSlate",
-   "published": 1796538600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796539260,
-   "id": "2b12c1a9c58d85e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6dea1076426973d0": {
    "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
    "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
@@ -132,23 +38,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d5fb4d49c3f2b52": {
-   "title": "Foreign players question Korea's crypto rules - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQaFNCY1drempTQ3BHbTdUeUVfMnUtM0tIQ2U0emFwYUJ1T1k4MnZvODBXenpXZ0syWVhrczRNUU1QUmNtVDR6emM0d1MtOTVTakRSNlBIdw?oc=5",
-   "summary": "Foreign players question Korea's crypto rules The Korea Herald",
-   "published": 1796538289,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796539860,
-   "id": "1d5fb4d49c3f2b52",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -27744,7 +27633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4c9fef73d0bef854": {
    "title": "DOJ probes Alice Huang under foreign-agent laws as Nvidia pressure mounts - Cryptopolitan",
@@ -41772,7 +41661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ae4164882e328cf3": {
    "title": "Nansen opens Stock Drop to all traders with weekly tokenized stock airdrops - Crypto Briefing",
@@ -43278,7 +43167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8e673434487125fd": {
    "title": "Nvidia stock is ‘undervalued’ even if China loophole revenue is zeroed out - Invezz",
@@ -44239,7 +44128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f5adb839eaf8e375": {
    "title": "CZ says he has bought Bitcoin almost daily for a month, spot only - Crypto Briefing",
@@ -54966,7 +54855,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cc8f065d534919db": {
    "title": "Institutions Back Bitcoin Quantum-Protection Plan - Briefs Finance",
@@ -55539,7 +55428,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -55775,7 +55664,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -55834,7 +55723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "814537719757c3f4": {
    "title": "Bitcoin Developers Propose Two-Path Security Design: If One Is Disabled, the Other Can Be Used - Koin Bülteni",
@@ -55910,7 +55799,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eb064c44289064fb": {
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -56049,7 +55938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "522f609f235a6566": {
    "title": "Dogecoin price: Proposed quantum-resistant checks pass fresh regtest tests - ad-hoc-news.de",
@@ -56251,7 +56140,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "82da24a294ca7981": {
    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -56455,6 +56344,234 @@
    "kind": "makro",
    "first_seen": 1796710863,
    "id": "5d684d7152fabfcd",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "4b1661c17db5acbe": {
+   "title": "Bitcoin rebounds after selloff over encryption fears - Hürriyet Daily News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHlmWnhJYy12U2lwbmZmeEJ1ajhDX0JrdHgwdlZ6VENNYUg5QktwTUJkajFJNERnMGhYRGZlWHZrc1FaZjdma2VjSzliNmNKRVdqUXo0SHBZWXZqZUM5ektQakZwdnBDOWJMejJZMFpKanVDRjhrOTJ2Z3daXzBGVmhNT3ZUclB1T1dLZXZETVBXUWFBbjByaw?oc=5",
+   "summary": "Bitcoin rebounds after selloff over encryption fears Hürriyet Daily News",
+   "published": 1796699221,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "4b1661c17db5acbe",
+   "score": -0.358,
+   "words": [
+    "rebounds",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c04cf5a8d44dd11": {
+   "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
+   "summary": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? BeInCrypto",
+   "published": 1796668000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "8c04cf5a8d44dd11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d027778d18b7f39": {
+   "title": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’ - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdENIeTRUR0RrMy1MU24zUjJ1bGttUUxxOXFra2J5cGlUMXJBdnN6NENDajJvWkNTbVMtRE9ma0p1dERhU0gwX3hIX2gzV3BodUdYS1dTbUItSV9KNVNKenI3V0htc19oejEtV3MwTGFUVEpMZ1pfOGdPRkFFNW00SV9PSmd6THVKVncwX2oxeW9kanBzMWR6em5XNEQ5LW40d3JaVHNrZHFpclE3TU1wMFFUaWhhYkI3blNXVDZkVlFLWmdGR3d5RkNxNnhTQ1FmdU0wT3JtdnpNYkpqSGM4?oc=5",
+   "summary": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’ Benzinga",
+   "published": 1796710905,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "8d027778d18b7f39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b90605a5478a714e": {
+   "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEFKMU5vZk45aTVRZjBHdkY2XzZDMGNSdDMzN1U4c0FObm9EdHFYOXVJWnNoN1NqLVVtUC1hcVZJWFZkWTVpb0R0WVVKSGNDWUJTSGFhY1JSNnBBZDlSTlM4SGotZDlOWXpaZGhfdWxYQUsxempGMUJBeEdGYTBZVkxBU1VCaFRvVUloTV9sZWNOZmNwVDlkenhRNW53SURkRTdyM3Vya2R4bk45REUxck5obTJzNnZTUHhQY2NoSElCbm1qdGFkZU9FTEtPYkFnUnBXVmg3VnBaVGtrNS1hWDd5a3lHelBmcXdZTUZSX25vdw?oc=5",
+   "summary": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul Proactive financial news",
+   "published": 1796698560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "b90605a5478a714e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1dc1f449e5dcb847": {
+   "title": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelV3d1ZROGlaeDZQa0h2a1ROcENnY3loZ1h3TE40WjU4clFqaEtjTkI3dVN5RnBqZGtQd2JJWm5GNkVKaF9la3ZZVTI2OG9MSzEzemFseldMMDlEc3luamR5NDI1ZUt4VndqWWVMa0tkaEVEX0ljUC1ERklzZjdkRzJDSkx2NzRHeGZHRHdnZUd6X0RxZHZOdXZVSXZFSUR1QktyOHZZR0RHRG0t?oc=5",
+   "summary": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 CryptoRank",
+   "published": 1796662241,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "1dc1f449e5dcb847",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8b6e1109f0efc0b0": {
+   "title": "Five-Year Low: Dogecoin Price Forecast Highlights Whale Distribution Threat to DOGE’s Rebound - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOUVaakQxbWtWU0FqWE9yX1d4M01pOWNVVEFacXI1Y2VFYkszS015YkFuOTFqc21pZVZVX0ZOYm9oRlU4VFIybkJRVVdJeDFZTVhoSTRwMTJiMVh3Q2xUaUQ0VGZQUm9tOWtYNjJpNWhJbVp6UndoZ281bGZTeG02NlZxS1kwNnA2ejRKREpxcmluMXptUFpmRWtBWV9iV21hS1FLVTlldFZLemVEc2phMkI3ZWg4cjVKbGZxM2I4M2ZXZklScHlONnJLVjhLS2FJTXBfcEdscFZwbnZsRDRTa0U3ek0zMVU?oc=5",
+   "summary": "Five-Year Low: Dogecoin Price Forecast Highlights Whale Distribution Threat to DOGE’s Rebound www.tmgm.com",
+   "published": 1796711135,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "8b6e1109f0efc0b0",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ccb4696cdf6a879b": {
+   "title": "Ozak AI Listing 2026: Will $OZ Launch Before December 31? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03dnk1a1V3N0FsMDRvb0ZWM2N6cEY3enczVUNJZWNGUmNCelZDVVJNczZXM2N2OWNiVHdUN29SRUZGMk16dU5UZHZJMEZOMWtEV3ppTnZnWm1JTkdLQi1R?oc=5",
+   "summary": "Ozak AI Listing 2026: Will $OZ Launch Before December 31? CoinGabbar",
+   "published": 1796710500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "ccb4696cdf6a879b",
+   "score": 0.751,
+   "words": [
+    "launch",
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b546c6abdb098661": {
+   "title": "Chainlink has begun post-quantum security upgra... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeV9ubENlUEtVRjNZSklSQVhFRDFhQlF4bG9ubjZxSXR1VmFNZU51Vm5xdEpObFF1RUZqeUxqLWFEbkpqcG96VUNjaTAzSk9veWtFMXdhTFR0OTBqYV9DRl9WZzZxVDVjNE5kNGxTYlZzdTdjc1Rhal9OSjlXYldKa1pFZHBkUHNzV0g2azRR?oc=5",
+   "summary": "Chainlink has begun post-quantum security upgra... Pluang",
+   "published": 1796711002,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796711469,
+   "id": "b546c6abdb098661",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b4e1456b46a016d": {
+   "title": "The Payments Newsletter including Digital Assets & Blockchain, November 2026 - Lexology",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0p5cjVEMEVvd2tVel9IaEhLdHlKeEFjT0ZmaDZyRUtkVGQwck9ySFVhLWlMTXN2Z0t5WUItX3k1M3N3cldqZnJOUEhFZEJ6OVA1dFI0ZlNJSEx5V0c2ZjZYbDhJSmE0NDYzMXZaMFU3azc1U2Y2bURhMG9kdVhIX3JNb29HMExqTGxN?oc=5",
+   "summary": "The Payments Newsletter including Digital Assets & Blockchain, November 2026 Lexology",
+   "published": 1796711113,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796711469,
+   "id": "0b4e1456b46a016d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41fbd7b9205aaa04": {
+   "title": "Carabobo vs Tachira: Regulation Time Moneyline - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXdhMVEwb1h0Sm9qaDV1bVhiOXJGRUhxaHphS1lEYWtPX2wtRVJ4djBwbzFHNDVPVjc0MldENExEXzZGY3o1VkQ4dXZjaGpkTDhHYW0xZGFLeGNxb3Z3b3BVTGFaeUVEWUc2SDBvVmx3RnM1Uy14Um5RZTdpczBfNjRGU1ZrcTZHaVU1MElUYmh2M0lnSVI5MnhYSDRrMEh3NHBrT2tiYzJWeFFBNVh4dkZIUHVJRDZFYzl6cEhFem5MUQ?oc=5",
+   "summary": "Carabobo vs Tachira: Regulation Time Moneyline Coinbase",
+   "published": 1796702522,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796711469,
+   "id": "41fbd7b9205aaa04",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6ba1d46b0c42b38": {
+   "title": "Jensen Huang Moves $26 Billion of Nvidia Stock Into Six LLCs; New York Times Estimates $8 Billion in Estate Tax Savings - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsdE9fTUdtd1UxRnFLbS1xNW9DTzlkVjg0cmptU2N5ajFpNkxBdGpjcm5NWEFUWjlqNDdvODRDVmctZWg2Sm03Z2JLZDVBV2dKY3pRMUxQYUc2a1F0VFRob2QxMEQ5VEFSNHpJZ3dycXp2MkhNdkE?oc=5",
+   "summary": "Jensen Huang Moves $26 Billion of Nvidia Stock Into Six LLCs; New York Times Estimates $8 Billion in Estate Tax Savings BigGo Finance",
+   "published": 1796709360,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796711469,
+   "id": "d6ba1d46b0c42b38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85737ec6f3c48532": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Beloit Daily News",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWJlLXUyMmlOazA5RFlwN183b2xrWU9rUmkwRE5ScHJZWTNPX0F4bzdsMVlRTnMzUGpQQWVzTTNYbG1oa0Q1VS1Rb0FqVkJsWnBZd2pyRk5IQjhBZEtNMjZJQTZxN3htYmpaU21iN01OMGdEYlhNZVZDckxHMXRkcFFmRzJWWkgzX0NQNVJoOHJ4bHU5ek5LVUxhWUJ0c1l5aWNiSEgwcXdIaGp3eUp2d0J2WXg2NkhoV3FvN2o2dWhpTkl5VmZjMFgtZWkyNjNqak5WUGVfWVlTM2ZzcVdpOEM3Si1uMktGaEZwLVdCcXFqN0cweW1fSTFhR3hMRTBOWU0tNDgtb01sUmRfdmc?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Beloit Daily News",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796711469,
+   "id": "85737ec6f3c48532",
    "score": -0.834,
    "words": [
     "rate hike"
