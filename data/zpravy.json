@@ -1,101 +1,5 @@
 {
  "articles": {
-  "785280e1e7cc9c07": {
-   "title": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZzhwNUo3bjJDWjFxN29KZEI2dGRHSHlvZjVlWU8zNDRoazgzSE9ONW5jdmhqcERUaFY2MDRPNjY5TjgyVUdHZEE5WFFHS3BaSDdaaVpzZXpBRVJZaDVkeVpaell6dmJVaFhEUTVud3Bmc0RQQzRXY2xhZnNldHlSWDdrVzg1dUl2S2Z0TU5OUldfSG1Xbng4WmtlbnJ5b3VtMDY3WGpaNjhWQjdzeTJmS1hHajdLU2w3aW5FdXJlTTRiTkotTWRyOUJXeWFRaFM3Y0RtQmhOQXdVWFR4Z3RMZU9odW1LdUE5OVE?oc=5",
-   "summary": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? 24/7 Wall St.",
-   "published": 1796600820,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796601057,
-   "id": "785280e1e7cc9c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8a1fe2d2df8104a3": {
-   "title": "KOSPI Rebound Tested as Fed Rate Decision Looms - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXY0UFN1ZFhlUEozQTNYdjZjTVVSdUZvRXNnbEJLem1GQld2dU51dC1iVWxlclJDLUhUakNRcXZqTUFXYk5jS2xmcy15ZTdPSVpUV1ZXcVJ6a2kzUktscDY5dFhBbjlEYkFNM3FTN2R6WVFJd0tfMFFwem9DczBLSHE2aG5GNXRScmY2bW9R?oc=5",
-   "summary": "KOSPI Rebound Tested as Fed Rate Decision Looms 조선일보",
-   "published": 1796600952,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796601057,
-   "id": "8a1fe2d2df8104a3",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8fa2ded2c7290bfd": {
-   "title": "U.S. Interest Rate Predictions for Next Year Split Widest Since 2023: 'Surpassing 5%' vs. 'Falling Below 4%' - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pdm9xb3BZRTN5N2RjNi1DTnR5ek1sVTduam95Yy0wblhITlZiejRlYmJVY3M5SFQ0NlVidk5nR1hhZWpERXctN2o4a19zOWwtTFl3MndaT2xmRy1nenZSQ2RZVVctODZwRnhzcDFB?oc=5",
-   "summary": "U.S. Interest Rate Predictions for Next Year Split Widest Since 2023: 'Surpassing 5%' vs. 'Falling Below 4%' news.sbs.co.kr",
-   "published": 1796600617,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796601057,
-   "id": "8fa2ded2c7290bfd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "739fcfa1bb10ec72": {
-   "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound - Business Recorder",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnNvQTVhNml6WW5hTmNBaTlPNnFsUC1YXy13czRMc0Z3bTZsX3VjdGozbDBDYnJlX2NxY0g4WktDdk54Z3AtX2dSN1hjYVRBVDV3NHZ5TmM3THdYN1VvWVBhZXZ2UldPN1p2YnlHZmc4eG54cjBOMmJkaTR2Qm92TWotdHBqcm1JSWxnQmI5NnZFMHBYNU80UndCX3RSZWNBSzZSWk5YcHZtWHlmOUZOSE9oenI3bUxQM2t5bENmdGotcm_SAVZBVV95cUxQT2gtQWFpT1JlZzl3b0xqbHBjWGVVdE1WMjdoN2ZTek5BOXM4YnpWQjdQdFhqeVJmajNhdzVMNms1WFBxNkQ5dlpUcmd1Q25iMjhVcWpGZw?oc=5",
-   "summary": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound Business Recorder",
-   "published": 1796600608,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796601057,
-   "id": "739fcfa1bb10ec72",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3cca1ca1a89578f2": {
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-   "published": 1796600971,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796601699,
-   "id": "3cca1ca1a89578f2",
-   "score": -0.149,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "27e4a5832674427a": {
    "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack - WSJ",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
@@ -159,26 +63,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "21ec81c70632de39": {
-   "title": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnE5NTFVa0s1cEhpckdPSE5mSVV5Q3JXVnJKdVRid2ZQeVRqTGo0b1p4MEU3UXRmTzNxRFdaQ01LNTJwaGkzbm9qbTNUam0tZFhsM0R1TEpKUWw5RUxLeTd6bXJQbk5kN1RnR1VZZE8weXR2WFRjM0hyd1FSQW1oREgza3g4VXliSEVNVjNBbm1RdGFaRlYtU0VvRXhJVl9jRWlGbk8xM1ppcXI5dFk3LXBqeTdzRnpIOEpz?oc=5",
-   "summary": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? 24/7 Wall St.",
-   "published": 1796600820,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "21ec81c70632de39",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7b2d0e4f76762cf7": {
    "title": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -277,23 +161,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c6ab34758a235415": {
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFNPTkl1aW5xdXhCZEFrTjUzLW1FVWRBYk1xQlNuZS1WTGx4NTBXaEx0Q2lySW5DUzhIbVdlZ2ZGZV9ldVMtbWdITXEzbzVTMUlITTQ1Tnh5M3JCdDRsLTNwM05kcmRrcGVJcjBocDI0ZWVaRjFUeWNJOGxENnE4eFB6X2t0akpiZUxaaUJNREthcmhzam5oeDRSR3c4THdzQTQ0QzE4VW5Cb181YmRrc1ktYUhEVjFydGJyLU9KM2g3bUFva3pSZQ?oc=5",
-   "summary": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says TradingView",
-   "published": 1796600971,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796602857,
-   "id": "c6ab34758a235415",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "aff4bcfbf6ec413c": {
    "title": "9 Coins Under Upbit Investment Warning, 13 on Caution Alert - www.tokenpost.com",
@@ -784,29 +651,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b7759ab29dd5ebeb": {
-   "title": "Dogecoin fell 15% during the week's crypto sell-off, less than Bitcoin's 21.7% decline. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3FuR0I2NWxFZ2tNX1lVOTQ5SXg1NTh5QnFtVWd3cmxVSzFuTElyc1I5RTV2X1BuTU5UWTYzT01IdHBMMEJPVEhObk41ejBzNnhKX3ViRU1hakQ2cDN0aWswZ3dOWEcyLW5GR3RqUWtVVEh5NmJ1WmJEMnk5cmJIV0lCYmJocDktbURKbkRuZw?oc=5",
-   "summary": "Dogecoin fell 15% during the week's crypto sell-off, less than Bitcoin's 21.7% decline. Pluang",
-   "published": 1796601054,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796605281,
-   "id": "b7759ab29dd5ebeb",
-   "score": -0.929,
-   "words": [
-    "decline",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4f319ff81246f48d": {
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -1865,26 +1709,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c153d06c0b6b8bc7": {
-   "title": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5T015SC1LeEI3UkRnUXVHeGhSaE1WLUdZWm5HWmljemFTUnB2Qkt1UXoyR0tyZWsxRlpF?oc=5",
-   "summary": "Quantum Scare! Did an AI Just Break Bitcoin?! Or Nothing Burger! | Cardano Feed Howl.Link",
-   "published": 1796600735,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796610054,
-   "id": "c153d06c0b6b8bc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3b28dada2b468535": {
    "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
@@ -51534,7 +51358,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f1956a8c6b59f737": {
    "title": "NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? - Yahoo Finance Singapore",
@@ -52344,7 +52168,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d23eb14a27f11c7d": {
    "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade - Yahoo Finance",
@@ -57537,7 +57361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b6bb647891ff4eae": {
    "title": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee - TradingView",
@@ -63001,7 +62825,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2772cb8ee88b47c6": {
    "title": "Gold loses momentum to near $3,750 ahead of Fed rate decision - FXStreet",
@@ -63095,7 +62919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ae629040c2ec9507": {
    "title": "Niche no longer: How Bitcoin became mainstream - Resident™ Magazine",
@@ -63134,7 +62958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -63190,6 +63014,281 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "bf47b2f0fbf2a12f": {
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+   "published": 1796772903,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "bf47b2f0fbf2a12f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cce8c62a672ae1c": {
+   "title": "Nvidia’s Teter and Huang Differ on Export Control Roles",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-s-teter-and-huang-differ-on-export-control-roles",
+   "summary": "Tim Teter told House investigators he was unaware of Nvidia conducting post-shipment checks on H200 chips sent to China. He also described what prompted the Megaspeed sales block.",
+   "published": 1796773772,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "1cce8c62a672ae1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b490bf92f341a7f9": {
+   "title": "Bitcoin Devs Propose Quantum-Resistant Upgrade - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazJwQ180cjN2MDB5Q29kSVRsUU1FSkdILTZrbmpDZDZJS2NONEMzV3UyV1FrS3JPaVNTdE5lRmZFM0NWMVFNQjBnc2JMcEhLYTBrUHV4QXE2dV9vWlZFMTNnUHBmU3V1UUJOcVozZDFXMFFFV2RoTzFSS0dPRXMwRjZ5UE9YSnJGcWxoNnpwbE5Rdw?oc=5",
+   "summary": "Bitcoin Devs Propose Quantum-Resistant Upgrade Briefs Finance",
+   "published": 1796771700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "b490bf92f341a7f9",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a9de6305597988d2": {
+   "title": "Broadridge (BR) to put its own stock onchain, claiming to be first S&P 500 firm to do so - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV3hlc2x3RGxIUE16d0VNMWhCYXhBYXFCRFF1d0ZUaHptc2VKaEpLcndjbEtwX1lPNnpZVkI4RWJRckxiOGJYUFVVMFVRQ1Y3MUdvU3FCVHY0MEp5R1o5U1VlMTdrQ2hJN0xoNmphMlduQkY2QlJQZDBHU05JWUQ5RllrM2xMdWxVeEtTWnBEamdqTmhPY0VlZVh3RlFpOG5Ea0JibUlVS005dm1PQlpXMGZ1TjBoX21WMkRjcWdQb0VUMFRVcDVwY1U0UFQ4TVZOS3k0OFJIQQ?oc=5",
+   "summary": "Broadridge (BR) to put its own stock onchain, claiming to be first S&P 500 firm to do so CoinDesk",
+   "published": 1796773216,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "a9de6305597988d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7020d7d45db0f8bb": {
+   "title": "Anza CEO Says Solana’s Quantum-Resistant Upgrade Could Be Completed Before End-2027 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BNkF1cXotbEtWQzRyZ0tmYnd6LXZPdWk4OVVBejBRS0tQaHVwakliT1FtT3NmTFNtZVBOS1BRcVNheWlMRXlQdVVTS2YzZUUtTmpZRw?oc=5",
+   "summary": "Anza CEO Says Solana’s Quantum-Resistant Upgrade Could Be Completed Before End-2027 bloomingbit",
+   "published": 1796773364,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "7020d7d45db0f8bb",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2eff1d48cf6d9a8": {
+   "title": "Crypto Market Turns Cautious Ahead of US Fed Meeting; Bitcoin Holds Above $47,300 - Hindusthan Samachar English",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYkZYcV9Vb1AxUHpSWnRwbkgtbWJpOGpQTm1yRm00WDJQdDRmNkh3U1FFMDBrOENtWGFUOElOcDlUWU04dndseUY2dVYwM0V3enFMbDdWcWxEOFVCd0NfQ1VmQkhyWGV4ZHExeHlhTXdaX1JqVDlpdE5Xc0pHYm55NmY4bVg4Qm9KSWptdVFR?oc=5",
+   "summary": "Crypto Market Turns Cautious Ahead of US Fed Meeting; Bitcoin Holds Above $47,300 Hindusthan Samachar English",
+   "published": 1796735874,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "a2eff1d48cf6d9a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98573d7c3c15046f": {
+   "title": "McGlone says Dogecoin and Shiba Inu may fall fu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3BuaEN3VDRqYXR3UG9lb3pHQ2dBR3RoZHZVMW5QTktrLWRsZW14bDdEb21XV2ktQWhYUG4zSXZneWc0d3J3QzM0d3AwYjZNc3hsWV9RVDZ4eC1LRjg1ZXNDcDJsQkZIWGRYc3RGLVp0WVNsQWNCZ3F5YkhmazFOZW1pSEJQaklPSThUQVQ5azFxZ1lQYWl1ZkFR?oc=5",
+   "summary": "McGlone says Dogecoin and Shiba Inu may fall fu... Pluang",
+   "published": 1796773542,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "98573d7c3c15046f",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "883ac2240f8115fc": {
+   "title": "SEC Document Reveals Closed Preliminary Inquiry Into Trump-Linked Crypto Firm - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckJrR19McXR6STgxYTc1eDVPLWp2QkhyUDJBWG1HNkNtSkFWaFNnZVlsREU4emJ5MTU5VlZSQmN4NENxQWtmMnBYNUJIaThJNXpkTEJMWFZ2M2VBUi1CVDU4MzJvUlNvRjlkYldwTldHSUVBd2w3aDF0WUVnTDFNTUJYX3NPaVRQbWlxV3hueVhwVVR0WFYwNjJlU2FWTklPb1c0bWZKVjdQSUFoUDFLaFdVSjNZdlk?oc=5",
+   "summary": "SEC Document Reveals Closed Preliminary Inquiry Into Trump-Linked Crypto Firm Koin Bülteni",
+   "published": 1796752212,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796773862,
+   "id": "883ac2240f8115fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0560842a8274dbe7": {
+   "title": "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations - Crypto.news",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wazZ2WWh5MEZ1cWVpcmFIV204MlZUSjMwX2E5UGRXbFdKUFBKeFFFTk1HWHllaWxPOVBtaldjMUsxV0Q2d3huaXQzcEVXWXlFRlRhcWMzRlotV0Vuc2Q1TDQ5anNWYjQxOEpDdTFEdkxaZ3hpaXFV?oc=5",
+   "summary": "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations Crypto.news",
+   "published": 1796730000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796773862,
+   "id": "0560842a8274dbe7",
+   "score": -0.996,
+   "words": [
+    "ban",
+    "halts",
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2df31416132d49b2": {
+   "title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5",
+   "summary": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares Yahoo Finance",
+   "published": 1796766760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796773862,
+   "id": "2df31416132d49b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7d1d35f29fb552f": {
+   "title": "Huang Moves $26 Billion Nvidia Stock Into Trusts Putting Estate Taxes at Risk - The Wealth Advisor",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUldlV3lyblZjYkxOUkE5VktaT19Xc1ExejJSc2EyZ1U3UkdXaURUQjJQaW00SDVjVXhYUHNuRC10M3dJeW5wcm5wOC1obDFuNjRlNmhzakYwODQ4WHp3RUZrUHF1amE1MERHN19uREJXNFBEeHF2THlmY1MzMnVCQmxGcTZqbmdjVGRDYXhSeU9MeDVqRGxzZmhQX0Z0UUIyb0JwWjc3ck9OTHhiZ2c?oc=5",
+   "summary": "Huang Moves $26 Billion Nvidia Stock Into Trusts Putting Estate Taxes at Risk The Wealth Advisor",
+   "published": 1796767235,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796773862,
+   "id": "b7d1d35f29fb552f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82dec550fea43152": {
+   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5",
+   "summary": "1 Metric That Makes Nvidia a Screaming Buy for 2027 Yahoo Finance",
+   "published": 1796772002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796773862,
+   "id": "82dec550fea43152",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ac454d570d922b6d": {
+   "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEozakswMGt0dWFoUFFYQXM1QmN2LXVySXZjUHA4OEdGX2hGRGlWU1Y5SjBTVzNjVnZIbkQyaE92QUptVjYydHVLMXdENXJkZG1fV2FHQ3QwQm9CZFVWS3A2WkR2d1lPZ0U1MHJGcC00VDJobjRwdktwTWNXb0N1VnplWlZhejY3Qzdnb204RG45ZmVTZDk5Q3Btc21HSlZhbGdLUFUyMG50dlhPMUtDQ093Q2xPb3BJQlR4cA?oc=5",
+   "summary": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Nasdaq",
+   "published": 1796745300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796773862,
+   "id": "ac454d570d922b6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f04d59d426327455": {
+   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0lIVks2ZFpycXl2SVFsMXlPdGxwVFp0ZTFFZ2lqMm0yeVhuandWVG43eDl6dHVkbWFTOVRKOEFfaFI4aU40VXp3Y0lYWDNHMEg0Vkl2RUpKZFg1T3M0OFJMWE8yMTFKakp5NGNtY3NyTVFsZE0wR05YWm1yd0g5QXF5ZW1DNEpSUVQ2dEQyTDFjWFhiLVhFRW9mZFJFc0NCWmtVZURrY1FtVW1tOHRORldUWWhfX3gzQjVHSVNiRE9Xa0c2SHFmYmdVS2NkVjVFRldR?oc=5",
+   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
+   "published": 1796772405,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796773862,
+   "id": "f04d59d426327455",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0483e83e4e5a00a": {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "published": 1796773267,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796773862,
+   "id": "f0483e83e4e5a00a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
