@@ -1,22 +1,5 @@
 {
  "articles": {
-  "2da3f86e0a2bb569": {
-   "title": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week - Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW9jOXJmNVhMWUNaRzhtZFhxTDNOdV8tMzlrekZNSWpQekx4Mm9oZ1Vkck0xVFM4U3Y5a1llWkM4dmpPdFJ1Y1J2NTlkSWQ4SjZoNmxMWXFjeGctV3RYd05uRUx3dlBsdUhkZzZZMmhwQnRONFBPS2VEdEl2X3dzbWtwcUZGUjE0NGdUeF9WTGVPNWxIbUVpOEgyejBPbEkyVWdFUDV2SUV1bG9UN0tR0gG0AUFVX3lxTE44T2Nkd0licU5WLXBjRzNWc1N4MU1lUmtHVjk0MEZpdE4wSmdJd0k3RTB2VVVaSGZZSmgxemtCeTI1bWR4bE9XUkZtbGcyd01rYUh3VW5tWWJicHA4cXlRdzZFVVRxb1huS3Fxaml3eFRHZHF3NWFRVFV5MnFUQmYxLWZRSjZBNWFwWE1XZHNZLVhzTkxRZFpYb0NlUWVDN3lzb3lnYmxuX2JsVUc4bzJYbzdzMA?oc=5",
-   "summary": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week Rediff MoneyWiz",
-   "published": 1796547155,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796547688,
-   "id": "2da3f86e0a2bb569",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "56fcf18a258495f7": {
    "title": "Dogecoin price on Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU0wMC1PR2o4NzAxMXFQSzREaXJIRkJONURsRTZnc1JsSlREMmVDeWF3enNwZXRIcnM3M1dBNUs5aG5mSDh3Wm1EOFJrdXR5dThZV2lDcEVyd2psVUo2V1NRTVkxVkxQUGZLSmJaMUppYkY2WTZENlY1a1c3Q29VajkwZmI3Zmh6QUJGYUpnS25RcHJ1Y1MtQmV1TTZxR3dCODFaNzJydmVqbEJQYlpHUGswcw?oc=5",
@@ -642,25 +625,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "ba16464efac6dce3": {
-   "title": "ETH price range on Dec 6, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzQtN296eDJWZ3hIT2ZXTWVCLXFZeHh2Vm1yTkNJRVI0OWJkVXk0MzlOQmxvRWx3N1luUy1OR2RxWkhURWFkMVhuaTByU1NmbjJzSGtpUHNQbUdjSVhoYXFUYlVQeVlTRkdRMUFlV1ZubC10TkhwQTFxeVZodjZUOWxRd3g5c0lmZ0M5VElzTTMxYUxJYnoyQm5lMjVxZ0N1Vmx6MDNmQTMyNWVxajY3NHV0dTM?oc=5",
-   "summary": "ETH price range on Dec 6, 2026 at 4am EST Crypto Prediction Market Robinhood",
-   "published": 1796547078,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796554252,
-   "id": "ba16464efac6dce3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 53
   },
   "98350c5048154a1e": {
    "title": "DeepSeek AI Bitcoin Price Prediction: $72,000 by 2027? - Cryptonews",
@@ -2980,25 +2944,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d94ec0adc32099fe": {
-   "title": "US Federal Reserve expected to raise rates as inflation bites - Investify",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDZ5Qnl0UU01aHl1UWp5RWhmQU8zek43b3NObGVVdGhTXzViVGMwNUQxWXNvX0FkZ2Z3Y2NkZmkyNWw5cEtVQ0l1dFJ5aXZvNWNaVXJGbHNraVU0elJUZUh3cmJ4Zm1tZVR6SVd2eEJFaWRXNE9aTm02cWZQMkRObmItaE5xdTRuaEJxMXMyYWwtWVdLbmN2ZlBFTGQ5YVJPcVdQd2FKSQ?oc=5",
-   "summary": "US Federal Reserve expected to raise rates as inflation bites Investify",
-   "published": 1796547066,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796562658,
-   "id": "d94ec0adc32099fe",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5f5d1efc032d5ac2": {
    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
    "link": "https://cryptoslate.com/ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs/",
@@ -3539,27 +3484,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0bc88663fd94e7c": {
-   "title": "[Satoshi Index] Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Ease From 82% to 69% Short as Ethereum Long Share Rises - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94X0dxSS1nN3JMOTJ2ZnZTcVV3RmViWGVqTU5iOGxkYzVWWVVLVnJ6bWdyZFhqTjUtX0Q2b3hCZ2FpclJBRGVxSXFqczV5emxGcXVLaE5SblNwQQ?oc=5",
-   "summary": "[Satoshi Index] Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Ease From 82% to 69% Short as Ethereum Long Share Rises www.tokenpost.com",
-   "published": 1796547622,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "d0bc88663fd94e7c",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -4180,23 +4104,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "363ac0eb0e8665f9": {
-   "title": "US Fed interest rate decision oil trading activity of foreign investors to drive markets Analysts - The Week",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRlk1Yjlzci10RzBzY0ZWS0xTTEpWUmFKcXg5ZTFOYk1qZmxOYzBqVFl4VEtVM3o3allhemFjNzB2UElqSG9qMWROUl9FY0xNYXNKcVVKVkxSekZ6cTgyNXpHTzNRQ2dvQ2k4X0t3UXZHMTFOOWV0SVQ0c0ZHRlQ2V2ZobUl6UU84NklyUHJlcVdJM0p6c1dlLVRITFBYX2pFektBRncxVktaeG9ZUF85OXRYQlJPRTVGXzZfMV9aMVFRdGdZTVpaMzNZdjVLcE9nT1ZSMmU3UnpLYkJYczc2NTZIVVNBcHFPQlJhQl9mZmFKS3RS0gH0AUFVX3lxTFBGWTViOXNyLXRHMHNjRlZLTFNMSlZSYUpxeDllMU5iTWpmbE5jMGpUWXhUS1UzejdqWWF6YWM3MHZQSWpIb2oxZE5SX0VjTE1hc0pxVUpWTFJ6RnpxODI1ekdPM1FDZ29DaThfS3dRdkcxMU45ZXRJVDRzRkdGVDZXZmhtSXpRTzg2SXJQcmVxV0kzSnpzV2UtVEhMUFhfakV6S0FGdzFWS1p4b1lQXzk5dFhCUk9FNUZfNl8xX1oxUVF0Z1lNWlozM1l2NUtwT2dPVlIyZTdSektiQlhzNzY1NkhVU0FwcU9CUmFCX2ZmYUpLdFI?oc=5",
-   "summary": "US Fed interest rate decision oil trading activity of foreign investors to drive markets Analysts The Week",
-   "published": 1796547480,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796566256,
-   "id": "363ac0eb0e8665f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fdc25b04f9f2c5ca": {
    "title": "Payward wins conditional OCC approval for US national trust bank",
@@ -32773,7 +32680,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "2b12ed32a18f29b1": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -33077,7 +32984,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -40910,7 +40817,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -45162,7 +45069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d3dbed94112f5e2a": {
    "title": "Binance’s Abu Dhabi regulator “quite glad” with exchange’s response after $6.3B hack - Cryptopolitan",
@@ -46064,7 +45971,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -50376,7 +50283,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -51321,7 +51228,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
@@ -52013,7 +51920,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -56755,6 +56662,136 @@
    "crypto": false,
    "big": true,
    "cluster_size": 7
+  },
+  "a43c84c3f5cc5351": {
+   "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
+   "link": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
+   "summary": "The publisher seeks damages and a court order to destroy AI models and training datasets that incorporate the Times works at issue.",
+   "published": 1796719904,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796720486,
+   "id": "a43c84c3f5cc5351",
+   "score": -0.635,
+   "words": [
+    "sues"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bbf7f9da94dd67c": {
+   "title": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzdkcXJzd01mWUJic3JDM3M1NnNJdXBsMHduRHBGckE2anpEV25HdFRDQi1DQXNTUlhHaHV3VmthdGVudGJZckZTSHZzbnhTTzJEb0Myc09wVHZQb1E5bVpvdU53ejdWQlc1UVpHWFdxcDF2dXNpS09xbzZXcUszSEpLcVBuTTZzeVVZYlBZWmxhZTB0SHRXdno1X0U?oc=5",
+   "summary": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table Bitcoin News",
+   "published": 1796719315,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796720486,
+   "id": "1bbf7f9da94dd67c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3c2e09aaf20cbb5": {
+   "title": "Can XRP price recover as bullish momentum starts to build? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWR1Vkh1VWxzM0hrT3cxT2VoNjZTRWhXM1ZLR0ppTFdOUnlHR1hCYnFEbDhhdFFWY3JOd3JqamVpQjVYeEZyVHZJbG92V004UGZqQTNCMkVxaVZXZkVfekFMUjNnYzYtd2VNR3VrbjV2anNMWmI2Q2FRTE9LeTVrRUNuc2U?oc=5",
+   "summary": "Can XRP price recover as bullish momentum starts to build? Crypto News",
+   "published": 1796719122,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796720486,
+   "id": "a3c2e09aaf20cbb5",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb567cc80adc8704": {
+   "title": "Crypto.com Leads Exchange Ranking With 30 Regulatory Qualifications - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCemZRcTM5V1pjR2VQR2MwQ1F4djNjcjAxTUV4c0ktU2trTkltUlFiekFfVmM4dHF5YW93VEdQZVAyZk1hQXcwQkpvZW5mSDBOdFg2ZFA1Uk5hd0E?oc=5",
+   "summary": "Crypto.com Leads Exchange Ranking With 30 Regulatory Qualifications www.tokenpost.com",
+   "published": 1796717213,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796720486,
+   "id": "eb567cc80adc8704",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1c2431ab5ec9607": {
+   "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+   "summary": "Gold steady ahead of Fed rate call, US inflation data Reuters",
+   "published": 1796719210,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796720486,
+   "id": "d1c2431ab5ec9607",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ff9580fe26749801": {
+   "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGZJTmVad0xmd2tIeHFOVGs1cjRVTzd5RnJsZHU0TWNZUG43cG5hMW43R1NYNWROQ2pJUTliQWFoZ3JIOEZDRExNb2M0NFlObW5yWjhnUmozYVRrc3U2dmctTE5ydEhQd2s1LVZLcmlMNWtjUENCdUxabWxnR2lNZGo5YkRKZmhJVEUwMEoyV184Z2xNZWYtQklCQVV0SkU0b21xZkN1Y2ZtRVQ3bFNHUGpDcEoxaHVZWUJ5V295OA?oc=5",
+   "summary": "Gold steady ahead of Fed rate call, US inflation data TradingView",
+   "published": 1796719079,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796720486,
+   "id": "ff9580fe26749801",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3751c0c66f4ab7e8": {
+   "title": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU2hsRXB2Y0gxbkl0WHFlOW5mSmlhcU1wQld0cHE1Q1RLNTBXS0xSVWcwSGVJWGVsemFRakRqLU5CVlhrRlhEYXoyRDI1WkZWUEtzS1FOTjRmOXBjOWl6bXQwZHBOTl9LSUtXRWdsNFE4NTZfUEpjTDVVa0hwY0JjZWVqMFQ1TnI3MnBGMGZHMEJRVFZzeF9YWjliWlNaZkMxR0J2cVZjSFZsTnE2TUpVSTVocVdBVzlqQ01jdVc3MmpSZ3NrVXhvVk15MGk4TFVrVHRBeE1GSUdCYWlDdXdTemRWWjhkZw?oc=5",
+   "summary": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches www.tmgm.com",
+   "published": 1796716266,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796720486,
+   "id": "3751c0c66f4ab7e8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
