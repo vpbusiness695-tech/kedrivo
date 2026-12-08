@@ -1,26 +1,5 @@
 {
  "articles": {
-  "2a208f612f497219": {
-   "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
-   "link": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
-   "summary": "BlackRock’s ETHA accounted for about 79% of the net withdrawals. Ether fell to $1,242 on Coinbase on Saturday before rebounding.",
-   "published": 1796599645,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796599879,
-   "id": "2a208f612f497219",
-   "score": -0.537,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "732998711ad834b6": {
    "title": "Kraken Parent Payward Wins Conditional Approval to Form US National Trust Bank - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03dks4NzJ2MF9DdEN6WDZKZWJ6NzVOTk5FWTMzUGlJeE1GbWV3QkdEQzlWM2Jqb1RTVjhkRXgxdkkxZjRxdDJSYWZJU2tLZ0JuelVvMg?oc=5",
@@ -61,23 +40,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "4e7b6063e1ab5aee": {
-   "title": "U.S. stock futures hold steady as Fed rate decision, Nvidia scrutiny test market sentiment - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVI2UmpJbTJXcFVkaEpLeHU2QmFMM0tfYUtHZ1BCaFJzRHhzbEJobDVMam1kQ0otY1d6WURTMk5xQWlZT0RablF3MnpMWkpvSWVKWTYxaGFVLTJwMVA0MUhZcXVOOEJaa1ZhbmxNLVhfeFhaZ0hLWTBwREJtNmxNdmpjb3g?oc=5",
-   "summary": "U.S. stock futures hold steady as Fed rate decision, Nvidia scrutiny test market sentiment Traders Union",
-   "published": 1796599471,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796600452,
-   "id": "4e7b6063e1ab5aee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d73ae73104ce50ce": {
    "title": "Crypto crisis: Cybersecurity scare has digital currencies reeling - Boston Herald",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczl1RUEyYXdpbTV3ZWs1RXQxb0lTc3A2U2xBbmxUWW5KZWNLcm1oS0dLY1NJTzJtTHBpTjRIMXNuLVFOWnB3RjUyUzhMYmlSR2hHcjVWWW9Ldll1cmRUZ0Iyc2UtOXlsVTB5aml2UlREY3lHSmh2TWRtWnlMMlcxYTZ5WHEwX2ZGaDhmVjJNR3dFMGdRVmdxZ0VtSHJ2eldQUzlWaXd1LWU?oc=5",
@@ -114,23 +76,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4d785e6a1598ec4e": {
-   "title": "Bithumb Holds 'Take-Profit Double-Up' Event, Awarding Points Equal to Trading Profits - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMC01QVA5YUU3ZXpZemRYWEtMcWRhWjRDQVdTaERiMHVrMG1BQV8wSVROV1NpakFsUWlrYkdxNFMxbzVqNTNjZzdkOGVBQ19Ta1haT2JlX0hodVRKUExVaGhuOHZxdXZDQnlqbnRn?oc=5",
-   "summary": "Bithumb Holds 'Take-Profit Double-Up' Event, Awarding Points Equal to Trading Profits 아시아경제",
-   "published": 1796599505,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796601057,
-   "id": "4d785e6a1598ec4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8a1fe2d2df8104a3": {
    "title": "KOSPI Rebound Tested as Fed Rate Decision Looms - 조선일보",
@@ -229,25 +174,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "57b3218d75b679a0": {
-   "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-   "summary": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap Bloomberg",
-   "published": 1796599673,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "57b3218d75b679a0",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dffc6f448b86ede1": {
    "title": "Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQ2VSSW5Ec0RJRHdWdWFLZmlvSjZyUTRSNkNmX0xudGNUemZJU0tWNjBMUG52YUxqc1FhRjBTTjFmbldRcE0wVFRRVW1qWGNfUkFvZ2pnbFhMZGJMeHZrZW1Sd3NQSERVWHoyT2lBRjQ2OGMyZWc?oc=5",
@@ -329,28 +255,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "cb9d0a0ddf39baf1": {
-   "title": "Dogecoin Falls Less Than Bitcoin as DOGE Reaches 106.4 Satoshi - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jT2hXd3JRM25ZVjQ5TkdsNENaZDRPNW4wV2VjN1NHWWdDQ2U1VHpRYjVHaFhrQjkwRXpoR1pHWGliLXRVTVNnUDNEbWpBbndaeTBIRFhQa1djQQ?oc=5",
-   "summary": "Dogecoin Falls Less Than Bitcoin as DOGE Reaches 106.4 Satoshi www.tokenpost.com",
-   "published": 1796599345,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "cb9d0a0ddf39baf1",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e597f74e26a89bce": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - Moomoo",
@@ -39268,7 +39172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "76b6033d185e0e58": {
    "title": "Anthony Scaramucci Bets Bitcoin Is a Store of Value for the ‘Next Generation’ as Quantum Threat Looms - Benzinga",
@@ -48062,7 +47966,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "657d675aea44054a": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -53004,7 +52908,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "5ddcfefb5a3f3660": {
    "title": "Fed will deliver 25bps hike, economic weakness could make December the end of the cycle - Natixis - Kitco",
@@ -57879,7 +57783,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1d7aaf9abdf2745f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Chico Enterprise-Record",
@@ -63061,7 +62965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2890333bb5b3bf7f": {
    "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
@@ -63119,6 +63023,135 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "954a912690d16afe": {
+   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+   "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+   "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written",
+   "published": 1796772238,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796772516,
+   "id": "954a912690d16afe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3fbbeb1c7e528d3": {
+   "title": "Crypto’s quantum security deadlines are piling up and investors need to know what they actually deliver",
+   "link": "https://cryptoslate.com/cryptos-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver/",
+   "summary": "GSR Research counted 13 targets in the first quarter of 2027 or earlier, ranging from proposals to tools users could access on live networks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796772041,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796772516,
+   "id": "a3fbbeb1c7e528d3",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "71495444abf85c17": {
+   "title": "Crypto rout rattles investors as Hong Kong positions itself as digital asset hub - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGItYVUzNy1lTTI0R19nTDFFOWQ1RVhHcnBDQUFHZUhXY280d0l6MUR4V2lnOUFTWW5nT2t2djVYRXpjeXhuTnUtdUROVkY0WVBiYnprU1llZFNPa1d4bDBSaV9HNnloQ3BoZnI4cWpJRmJyMkZzYUZWUWRkdm9RQkRyZnR2VFctaTI3a3hoSXc4cDM4MFV1dVFseFJyclZtRTBYZGxvbjFQVWsxU3N2WEJOS3Fhd3hFeVREejEzN0l0N3pRTllCQ1JZcjdKY2_SAc8BQVVfeXFMUC1UZWJqVktZN1dQeHZpbVVtcDIwOHpqLWlrNVgwNGd5S3licXRtV2NiOTFMcjdFMnVvaW84N29ySEh5ZEM5bDR6am1hY0hhQ2lHdEprVHYtbldZbWdVTDRlc2s1a2ZIU1hMUS1kbF9PSWkxZU1pRmxZMEUtdHAwQlZpLWtIandUQ3JmM1hnLWJWY3VqdHFsd0JPdUw4RWtOMFVOQlN5eFUwME1sM3o5LTVMa21jOEFTQmthMDRrZXJ3RHhobjZCQkFmRXVCbVJB?oc=5",
+   "summary": "Crypto rout rattles investors as Hong Kong positions itself as digital asset hub South China Morning Post",
+   "published": 1796770815,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796772516,
+   "id": "71495444abf85c17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c6237a7058dbc462": {
+   "title": "Crypto's quantum security deadlines are piling up and investors need to know what they actually deliver - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjZydWE4QUlpSFFZY2tVaHV5dGRKUXlsMF8yZVBVamd3dHJYb21kU1FiQThkcjJ5cUZheDdocjBiRU1HQjZwOUEycGxtdW1NZTI4c1N0SkFJQzlvMGdOelk0X1FWWjZBbVB2UGk5cmx5bUljWGRHVVVfU0V2Zmd4bXhWMGRtNHROUjU2UkFZOWdackl3Wl9KaDNiZS04bllEY3hreUV2b3dLekk1amY4TEVBamhIODMzQm1Bc3Mwdm5WeTRjQmc?oc=5",
+   "summary": "Crypto's quantum security deadlines are piling up and investors need to know what they actually deliver CryptoSlate",
+   "published": 1796772041,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796772516,
+   "id": "c6237a7058dbc462",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2f965a3374c897de": {
+   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2J0UjNPM0J5eXd1NFEwOXgzTUUxcnQ2NnVRY05yS3VQMmI5S1JWeU5Ic3VTaXRSTm1nUWpPdk5UVDRpVERRWndPblktX1BDS3dxMFZDZ09PbldwN0d5eUJ1cnBkSHJXTDhZYTFxcXl4amxNTWp4dHdmZjJsVkkwMEQxdmx0blRCVjQ1TTEtZTI3TzlYLWlpZnJn?oc=5",
+   "summary": "1 Metric That Makes Nvidia a Screaming Buy for 2027 The Motley Fool",
+   "published": 1796770802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796772516,
+   "id": "2f965a3374c897de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2772cb8ee88b47c6": {
+   "title": "Gold loses momentum to near $3,750 ahead of Fed rate decision - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXF1WW9rdzE4dC1ZZ1hOWTBrUTBEV1N1c05hUU1JcDFOUnRqSjBHeVNBQng4UDJXZlZLeVc4aXVEWWY4NUstY0NrSlhja2FYa2xBWDg5b1VzY1Fmbmw3LXpEbTRlazc1WEU2cEhKREdtVjdiM09CSmpZQjhKV1Vib2lMMjJCUGFTY0lQNTAtV05IX2paaWVVbWVmdXZwckp5ZVVuU3d3?oc=5",
+   "summary": "Gold loses momentum to near $3,750 ahead of Fed rate decision FXStreet",
+   "published": 1796771993,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796772516,
+   "id": "2772cb8ee88b47c6",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bade378ae7733450": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - San Bernardino Sun",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsRkNibFA4MTBvUGFiclFlQnNMcE5xVXBiZ0o4RUJQMVIxWi1NLVdvSzNvRUpLaXZsVXZoZzJIZ2NUSEhROFhhMHhVWm1hOTVfU0VQOHhyT0E1MW9nd0NmLUt3?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent San Bernardino Sun",
+   "published": 1796736875,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796772516,
+   "id": "bade378ae7733450",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
   }
  }
 }
