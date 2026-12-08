@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 523.21,
    "entry_ts": 1796655696,
-   "checked": 1796737860,
+   "checked": 1796738488,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (31 zpráv za 24 h); trend: cena 0,7873 $ nad 50h průměrem 0,7818 $; RSI 14: 49",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "142",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.21,
-   "last_price": 0.8043,
+   "unrealized": 8.95,
+   "last_price": 0.8009,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9228,14 +9228,14 @@
   ],
   [
    1796737259,
-   2139.42
+   2137.16
   ]
  ],
  "next_id": 136,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796737860,
-  2139.42
+  1796738488,
+  2137.16
  ]
 }
