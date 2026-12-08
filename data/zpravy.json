@@ -1,24 +1,5 @@
 {
  "articles": {
-  "90b248d530ae34a7": {
-   "title": "Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VTlVDajBBdEktMUphM2ZlSW9pbTkzSHFYamR0Q1pqenI2dzh0MVNwc1hDMHBMdnpjYXcxeHlaQkJGZmVmX1BxNU5VdlFubzVTZEg1VHlDRGNDSERWeFdKN0NKMmVUaTFJUlZOT1RIVk5fWjd1eXdZ?oc=5",
-   "summary": "Ethereum staking exits outpace entries for the first time since December 2025 Crypto Briefing",
-   "published": 1796520963,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796521259,
-   "id": "90b248d530ae34a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "634a1cc8a1c6dad7": {
    "title": "Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0h3MVN0Vk1nYVJFakJteUNIRmstaTNlZDJjd3BWNXpnX1RmaXdrdDE5YWNLRGkxOVZsZS1wdHJLYk5pdzVDbDMxOHl1LTljR3VLTmZBTG9jbF9ta21SeDNIMlJUZEJMNXZEUVd1QmJObnVWbGpGQ2dmcERMYlU1QWM4VFRPSmlhaWtha0stbw?oc=5",
@@ -59,44 +40,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "bf8dad670db5cae7": {
-   "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUp3ai1GU3B1Z3JVTXlZd0RaZTJVd1RIR1ZjYkt0MlZXTGU1S1dYZEVlRmJ0dW4zRVdIc3lZbEJBLW9yd2tLTFo1d0lKRnNTcEd1bEcySTI1Y0ZWTjlrWDF5cWF6X0dMQm9ncnVxLWVUdHc0cXpqQ2F3Y19NNU9zZ2lkdnRrekFtUFVoNXo0aE94blluTV8wUmJKMlNTRGRsdXJFbHRONC1zY3Q0Tldhc2R5V2Y0bzBPU0p5Vlh2WGtFSDRDbTJQNnRpcFo3WGlQRWU1VGY2SmNZUGU2d3p5dFNUelBrU2RoSUdTOWRqdk5vOXp0?oc=5",
-   "summary": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? 24/7 Wall St.",
-   "published": 1796520960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796522488,
-   "id": "bf8dad670db5cae7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4a117ff55c54fa05": {
-   "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUdWb09TQkNWQkx4bHctWnNSRU90amNPNTIxb1kzSGpuY19yY281R2lVWmlfN0NZYi1GQ1RYamhYV2M1Q0lscno1SUFhZXBycWdBbUF4ZGszVS1vWGlEZEM2MU5IYXZhX2Qtcms4NnhrdWlmTGt5RDVJeE5hNDVXaWhaNFZfYW40VnE3RHFScXB0SHlmLVNj?oc=5",
-   "summary": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next? Yahoo Finance",
-   "published": 1796520960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796523058,
-   "id": "4a117ff55c54fa05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9457e59d187c7332": {
    "title": "Ethereum’s validator exit queue topped its entr... - Pluang",
@@ -8554,25 +8497,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "82e3854ee75e09ec": {
-   "title": "Ethereum Exit Queue Surpasses Entry Queue for First Time Since Dec. 2025 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFa3lNQUVVUVp4ZzRDVWZfRDlUZU5FSElhYTZfVmtOZDgyb21aUUNvc3V5QmJTRVlvd29raHJzNXIyc0UyVTVhQll6NW1TVXAwMzBLc05icUh5dw?oc=5",
-   "summary": "Ethereum Exit Queue Surpasses Entry Queue for First Time Since Dec. 2025 www.tokenpost.com",
-   "published": 1796521260,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "82e3854ee75e09ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "197dec8224df2371": {
    "title": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4YXo5WkVnY2sxODloeEszZXpzMFFZM2x2ZEUyMzB5aXRsZFlvVG94TTUyRXJVRkx1dWFqcDlFc2EzelVwS05RMW1kT3VqYlVnSk1ONjJBOVZMck0?oc=5",
@@ -15113,25 +15037,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "ab19eac5a33bb070": {
-   "title": "JusToken raises $10M Series A with Ripple and Visa backing - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3cXMtSW05bGVfOThwM1NLNFVrRmh6TENlbl9WVktlVTh2RFRjZDdlS3VTcF9VOFZ6U21WVExBMGZlOUpOSWsyUlN5LWRPTlA5bkEwUlVvLXI?oc=5",
-   "summary": "JusToken raises $10M Series A with Ripple and Visa backing Cryptonews.net",
-   "published": 1796521080,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796581879,
-   "id": "ab19eac5a33bb070",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f1c1c894df9dff55": {
@@ -28433,7 +28338,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "5ab3d47496c9deb4": {
    "title": "Microsoft Open-Sources Freehand, a One-Tool AI Agent",
@@ -52112,7 +52017,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -53109,7 +53014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -56368,6 +56273,97 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51ef6a7aad0edc0c": {
+   "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
+   "link": "https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/",
+   "summary": "The Lean proof that Is It Solved rebuilt takes a separate route to showing that an exotic four-sphere exists. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796693423,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796694066,
+   "id": "51ef6a7aad0edc0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03ae77eeed07d4e2": {
+   "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFBkMHlOazZqUzhyQjN3dlpHclRpZTZsUTZqMUlydTIwM3R4NGgtVmlGcDZUMmFyR2pqT19vbXZZSF9OWTJpSGkxSjNlMS1UWHlNX0FqV3hKeWs3MFpMRW9MdDhxeHpoV1dNWjN4MmFJY1NrTk9GOE5HSGI5T09XVWU5ellzQlJEd3NacHR0emZreHhoTXJiLWIxaWRzNUVsYkFLRHpESGQ2V01NMnV4SFhxQkhaeXN5QmYyRV9aUUtzS3R1QVE?oc=5",
+   "summary": "Bitcoin developers propose new security upgrade as cryptography fears rock markets CoinDesk",
+   "published": 1796693220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796694066,
+   "id": "03ae77eeed07d4e2",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "843fac16a47e36b6": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796647269,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796694066,
+   "id": "843fac16a47e36b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "83f1f839df52cc48": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0tfVkNkeUNDS3lra2ZQRXotQjI4RWxucGtQMjhXRExGOXduOG9nMUI5SEpDN2FXcS1GSWtLZ2R4bXMySGlQV0dRdUpKSzY5UU9kOFBzd0N6NFNxc0E1LVVOQ3RsOXNIQ3l4TWVkTHg0aTdLLWE3dkZlcWVIZzBKaUdKdXdLT3p4ZjBkYmJ4cUZqVjRlZGc?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 7, 2026) Koin Bülteni",
+   "published": 1796624100,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796694066,
+   "id": "83f1f839df52cc48",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f89a71b8d0d87e3b": {
+   "title": "British Pound weakens below 1.3000, Fed rate decision looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR05iUHdSemdzb2V4c3pFVXFrbEhxeFBHaG8ycmNSNXpraVB1Q2ZJTERETGR2SHpldFEtU1hmSGZNVDZpclJqQVBGTkpHUktTX0ttc0xNSTFLY0E1bF9MT1BmbGowdTJxWU1za0tLQnlDMkNnX2tQME5ienVfR2xsdVNZOGZnYnJJenJoaDktMlpCWWxrbGM3c3hQM1JQdVFiR1E?oc=5",
+   "summary": "British Pound weakens below 1.3000, Fed rate decision looms FXStreet",
+   "published": 1796693506,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796694066,
+   "id": "f89a71b8d0d87e3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
