@@ -25,8 +25,10 @@
    "direction": "short",
    "since": 1796727058,
    "until": 1796734258,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -41,12 +43,10 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796721058,
-   "until": 1796728258,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796734894,
+   "until": 1796742094,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
