@@ -1,43 +1,5 @@
 {
  "articles": {
-  "04aab23bd1f78aff": {
-   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
-   "link": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-   "summary": "Bitcoin Magazine ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "published": 1796580000,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796580078,
-   "id": "04aab23bd1f78aff",
-   "score": -0.555,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "658268eca78dfb56": {
-   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZERzNXpFZ3YyTzhBelRBTUk4OC1USl9CbWFWSmotSmRoMDZJT3JIeGR1SjdsaFdpNkhJcmxZa1Y2a0pxeGc4YzRyS3hKdDZJUVVpUjRBYmRBdm4yYTJiVEZHZC1KR1RIdURxallVamVqWUlNdTcyMTgxNmd6eks3TEFCQnVrSEhtWUFGR2xhUXU0MkdITUR3eU1KejBhSXRoVDhrbVVieWsxRVZoYjFCWEM2b0NwZw?oc=5",
-   "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? The Motley Fool",
-   "published": 1796579462,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796580078,
-   "id": "658268eca78dfb56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjFvbTQxU3JNX2hZenpiVHV1TjEzNUpqN1hnWGplYjFQTEpsZkQ1bUZUNmFQbUZjOWRYSWtJc1lwcEpCdVo4VmdlWEJ2MENnNk1kX2Ezakg0b2h5UEU0QjhHLTlSMndTU0JNbng1RkVzc3h1b2xpUGJ3MjhCQkIwZHFmQ1pyc0JQb0J0eThUUUpNUEVjcGFpei1KRm45c1lWUFg0MURlLTRfdFF2OFZLRDkwRQ?oc=5",
@@ -154,27 +116,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c869dd0bbdf67c5": {
-   "title": "Could Strategy Survive a Bitcoin Crash Below $20,000? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczBfZXU4Z3ZGRWh4b2hBTWlzVHRWS3pXdk5IRDN0VF9wZE12Y3FsZGJyelMzc0RaSVhITlU0clNCMDQybmV4YVhRTHZ2d0thdkNuZnZkRkp4RnB4UV9DSUl6c0R5V21mN21nYUoyN3NiVUxLMEdEbnhEX29LWGE1NWRvNUlidw?oc=5",
-   "summary": "Could Strategy Survive a Bitcoin Crash Below $20,000? Coinpaper",
-   "published": 1796580090,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796581257,
-   "id": "3c869dd0bbdf67c5",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "9c9d4a142506f238": {
    "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanRadmZaRE0xRGtMNE8xV000aWNTdWx1YlJWVjlDMFVwRFRrU2dYRTJCSVZXTm1raGRSSXZBRmVBWGh5eWNWRGcyUXEwMHdDZENSc05zaHBNdmRBVlJqclFDR21RRDRtMnZrVDg5c045cWNhYXJjVEtacEVhV2RTZDA1WDVXZzdCNWpZai1iaVhBa0hJWmc?oc=5",
@@ -262,25 +203,6 @@
    "kind": "krypto",
    "first_seen": 1796581879,
    "id": "a430e892276fe09e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ca9438cb6e8502e9": {
-   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTlpYYzN4N2YzYzJ4OTdJX2hOZVdoNG9DdkJkV1hJOUFPcmFEVnY5T0dnX3JSRklvWEdQMnVjckRLZkZtbHM1RGxCaU81TnlvdnFPTFNHc3lXR0pLTW9ydUpBbzFubmJDbHpvOVJSOWFmWGM?oc=5",
-   "summary": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears Bitcoin Magazine",
-   "published": 1796580000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796581879,
-   "id": "ca9438cb6e8502e9",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -730,28 +652,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e262828d05af44a": {
-   "title": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEVTaHhwMmxKT3o1MXpYVjYtNWxsOEdTOWpJM1dSVFNUcDJfbVFndWpzT1J6bzZtZ3gxYndxYlAtbk5VLWxpVDR3TnpIVmFkZHRuXzVLNGhwemVQdl9wcUpNRVBUTkR3MjBWSURVSWNxTHI0Mi1zMlZtMHpIb1hEOFlqZDNBTEpnMlE0Y0dVaUdNUGFfYWdnQWVOOGdZX3M?oc=5",
-   "summary": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% CryptoRank",
-   "published": 1796579954,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796583685,
-   "id": "0e262828d05af44a",
-   "score": 0.751,
-   "words": [
-    "rebounds",
-    "up"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1374,27 +1274,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "c5fab145d416d5ce": {
-   "title": "Bitcoin News: BTC Reclaims $47,000 as Altcoins Stage Double-Digit Recovery - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSU5MeEl2THdsZWI5WFZjUjRua3pSNXdFb191RXZZUTdrRG1OcjdiMG1JcU9PcU8zSXZFUGIyREE5RldndV9pY2o0SE1RY21iRTBEamRJdEx5WUkyLTRDdVR4TjNIOGtoaG5tUVZ5emlZcmthLTFVT2hnaVV3SUQyeEF1QzdaVEJmU0dQR08xN2c5RVMtei1ERWU5OXltQkV3Rmozb2JxckE2QVNZUDU4?oc=5",
-   "summary": "Bitcoin News: BTC Reclaims $47,000 as Altcoins Stage Double-Digit Recovery CryptoRank",
-   "published": 1796579954,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "c5fab145d416d5ce",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c542402dbf5f423f": {
    "title": "Dogecoin gains nearly 13% after aggressive shorts trigger multi-year low and sharp recovery - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblpMR0lhN2x2MVVTcHUyVTc1N2VNUXI5eUtZSmJ4d0pSOGVIUnRGS3I4MTl2NGxJWUhrUzh1UnJnVmNhYTNXTWdYSC1JUURpaVp6by1mNFBFdDBPNE9fdHdkajNIekhzZXA5VVFfVnFyZDlHQ251Wk9mb2dTVlRmSWNlOFZUbkVxUnAxU1RyOVJiYzBDSWM3SmN1ekpIZjYwdG00?oc=5",
@@ -1435,23 +1314,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "af9d2ed6089a8963": {
-   "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTmloaXVua2dvUlY0UFRlMXdIUmlZNnNNeHJIT3ZjNkZudnR4YVM4YnJFaWpia2VOU2dHQUZ4bjloeTR1SkhkLXJCRDB2MmVmZWFWX1FjekU5OG05Si12VEctdWYzYUdYQUU5NXFqTGUwRUxSVmpxdHNiQzR5NDB0LXUwdm94ZnhtZnVsWGwybnBNeTdZdlVTREg2TjVpeFV1?oc=5",
-   "summary": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? Nasdaq",
-   "published": 1796579700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796586055,
-   "id": "af9d2ed6089a8963",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e4a6c3a5902b7131": {
    "title": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes - Benzinga",
@@ -1778,23 +1640,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7fff6639309d1dc0": {
-   "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZ1FYN0FWQlpLV2o2RXV0NV81X3A0WUN3dDNtTThScmgtN2Fjb1JMRDZEVGNnR0pSRjNNWjYyamQyOU9oSDhpZGxsbDBRRE9hdVRHTTBoX1JqSGpQVldKQUd4aFFJLVFIbWQ2OXRaZzViakhLekU2c1FFUzFDeXp0VDJsUVMzZnhfMHN4aGZjeVB4X2JOTjQzanByQ3I1R29ESjY1aC1VLUwtaDRlSE9UTVdDVWVLWWZYR3k1ZTUzVldNRFlUWTlDWWI5V19vZG03UVF3ZXNNVE5kTjZkOU8wQVZVUWZybktoZkVQNWN3eE1IWEEzbVZwcTM4ZFNVTllPWG5pTg?oc=5",
-   "summary": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? The Globe and Mail",
-   "published": 1796580050,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796587859,
-   "id": "7fff6639309d1dc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "19d622113be82812": {
    "title": "Trump Calls for \"Substantial Rate Cut\" Ahead of December FOMC - 아시아경제",
@@ -2192,25 +2037,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "566ab00aa779f734": {
-   "title": "ADA's Biggest One-Day Gain Since September Still Leaves It 96% Below Its Peak - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGFMeE9TanJ3MDVyNGtkN3pTTkVfRnUyZTFuS1lKelBISWV0UEZoZVRjU1pWVnlZclZtblR6ai1VVVpmLVdjaFYwV0lVQmNkRmc2SGNTODVsU0xoVTl0d180VjJWVlBTTHp5QXFCUzZvRTdhdHF3NGQtRWJIR0MxT3pabXhIdzkwRkhYNHpiZUlQQmhyaFNPSEFKQTlYbU5xRmt6Y1JHMWV0NFA0cHc?oc=5",
-   "summary": "ADA's Biggest One-Day Gain Since September Still Leaves It 96% Below Its Peak CryptoDaily",
-   "published": 1796580000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796590254,
-   "id": "566ab00aa779f734",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -7570,23 +7396,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "e98553e30b9c2842": {
-   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORTVjT19tTF94aWNCU3hkUWQ2WjdmSGZaUHVmclhuNDZnMTRrRlk2VWRDUlBQVmdWUXdRSlZ0RHdqaWI4dUlpVWt3LTdCY1d4aWtHSWhBcnF0MS1RRWN2bnllR29BbUtraVRfWXpQMjRLUnVBZWlsTnNwcDFyUTIzQzd3LXRJblhFYjRpd3BONHNNa0hLN3lCMG85WGJ5eVBzeTc2WnVlaWxVaHhUVmdPa21OdmFiMGlvSVViYU5tZDZXVUd1YllVajM5cEpaeHlILS1HMQ?oc=5",
-   "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? The Motley Fool",
-   "published": 1796579462,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796612487,
-   "id": "e98553e30b9c2842",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "ac3f581cb66902e8": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Recover As Investors Grapple ‘Extreme Fear’: Analyst Says a BTC Retest o - Benzinga",
@@ -47659,7 +47468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "baf7fc7a52648143": {
    "title": "BlockchainFX Price Prediction: Can BFX Reclaim Its November Highs? - CoinGabbar",
@@ -52389,7 +52198,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2edbf1839f49ccd6": {
    "title": "Futures edge up on commodity gains; rate hike worries persist - Kitco",
@@ -55011,7 +54820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f4ad09a98827a041": {
    "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
@@ -59379,7 +59188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2cec187a571a8653": {
    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
@@ -60126,6 +59935,292 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "111a0ecb302fadfb": {
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+   "published": 1796752483,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "111a0ecb302fadfb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09d76d60830373c5": {
+   "title": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
+   "link": "https://cryptoslate.com/mathematician-claims-a-claude-assisted-proof-of-the-abc-conjecture/",
+   "summary": "Levent Alpöge says Claude helped with new number theory results, and the public files leave the proofs as placeholders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796752835,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "09d76d60830373c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6da03430cef5e747": {
+   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+   "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+   "published": 1796752560,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796752892,
+   "id": "6da03430cef5e747",
+   "score": -0.173,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f11c6de399607dc0": {
+   "title": "CZ Says He Bought Bitcoin Daily Through the Crash. Here's What the Investment Would Have Returned - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWpZYmxTYTJIdmZ2aV94UDFNZWM4cnViWDBqY0ZnWXVpMUZfbFJreUcwVWdnRF9RSTR0cm9RcWNXRDdzX2JXMzVoemw5a1hlUFFRaFRNcjNvdU1qcHVRZnVSR1NIem4xQlAwbHdDOEszbVU4V2hsOGlLcWY4cFpldDJvZEE0OXNmd2RlNXctVlh5WUdSaURLRXpfZTlVQ1RzNTlPRXUwem5jbEJqSDk2b2ZOMng1YnlrUE1vYTdKWm82RThPajRCd0NaTkhHXzlMU3NWZU9qd0VjZXRjUHJ6WjVmb2FFQU9CSmc?oc=5",
+   "summary": "CZ Says He Bought Bitcoin Daily Through the Crash. Here's What the Investment Would Have Returned 24/7 Wall St.",
+   "published": 1796752020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "f11c6de399607dc0",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e445edc0553a8a3b": {
+   "title": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHNNMGhra1RIWk9lLU1NQ2ZQaDQ3bG9jaHJSZll6cERyV3BfbEt2TlRUaXdRRUVxRWJlZFlHVGFyMDlQd2I4dlc1RGVKM3lQQ2FOOEpLZnBrajAydklMQkxWWjY0V3ZDcXM2VVZiYkNfR0xtdHhWZnFJY3BXTnZ6QWZnMWxWbTRJa05BZTdrX3ItellLRHdTLW1SOE8zRm1ZZG12NGtvcWpCdDAwWE56THJFUTVsNU9HSnNJYXFobHo1OVp6Z3RpZQ?oc=5",
+   "summary": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles 24/7 Wall St.",
+   "published": 1796750520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "e445edc0553a8a3b",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e2a20687cac1779": {
+   "title": "Ethereum Launches Larger Post-Quantum Testnet as Vitalik Pushes for a June Upgrade - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2lnVUc1cDIyYV8zdWVqQm00SVZEaUk3cUxEckRTSzBkX0doeThENTBhTXdnajZDbnpRbmlTUkdYLS1OQnUyMWg1RXVxVXpwMDdOQUtOV3FObHdkdEltTGlmSFhSQ1UybHMxWDZ1Wl81Z2dabkRzVXlCX3lHcnp5UW4yMmw1N3lLR2g1MQ?oc=5",
+   "summary": "Ethereum Launches Larger Post-Quantum Testnet as Vitalik Pushes for a June Upgrade Yahoo Tech",
+   "published": 1796751782,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "9e2a20687cac1779",
+   "score": 0.751,
+   "words": [
+    "launches",
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "652958bbb1b79cb2": {
+   "title": "XRP Price Prediction: New Quantum-Resistant Signatures Could Push XRP Back to 90 Cents - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0lPLWVvQkZoYlNXeWpXRzlPYnRMZGE1ZU01ZkhBODFPMHJJYXJ4QkVqU01NbnBVTHFzQTUwbEtlVmRTUkp1WTlXbzdiZEJiQ2VSYmV3RGFsMUtpaXJXOW8yS0tUcUw2Q2ZrLXNEQ3lrYzRpZ3hLVzVadmRxdG1rREphcDRqRUYwZ3U1MWlpMjVoMGlIdXZlVzhEM2o4ZnI1bHIxdXg3VFhac2twOXEwcE1qMlVuR2pNWEZuX01WWmZYa0dHdlV2SkdMdmtFZG9GZFE?oc=5",
+   "summary": "XRP Price Prediction: New Quantum-Resistant Signatures Could Push XRP Back to 90 Cents FXEmpire",
+   "published": 1796752736,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "652958bbb1b79cb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "151065ef411c14fe": {
+   "title": "Dogecoin Hits Lows Not Seen Since 2022: What Is Going On With DOGE? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVhvOGRNSVhWWkZwa0h3LUZ1WVNvcUVsTjJsS0pUSU1OcVQtYUhlSlpRQW1mNWJaeHJwUXIxdVBMREFqTVNDMXNTY200LVJsMnJTVVo3cVhONVE4MTR3RkNlaG41YW9JcDc0dGM0ZWRPUFdpd1ZmbDFfTHdYTnYtVm1hUlNuQ1gwWmZrLUUxUUplelJFU1VxZWR0V21UWHdLZHZwTFF4UzBPQXdKd283RHYwSG5zX0ZGZGN2TDNDNzVkTGFZOEE?oc=5",
+   "summary": "Dogecoin Hits Lows Not Seen Since 2022: What Is Going On With DOGE? Benzinga",
+   "published": 1796751907,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "151065ef411c14fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5e4da978d590d1b": {
+   "title": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3lXX0JkeV9IYWl6ZEU4ZU1JVlNKN1NkM2RSc1E5TDRjbktMTEd5c3hoOGlpWGlydEtvMnhEN09pLVdyZ2NYS241ZTVSSl9fbG5Dd202NXBZUm82QnM4Z0tmWS1XV1hrb1VKRUltV09jQVEtUkpsd3VRSHc1c0trZHR3NnJEN2ZRWUdHMHg5eUtXT0VKSllaV2tQYkdIWkJBZWJB?oc=5",
+   "summary": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside CryptoRank",
+   "published": 1796752283,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "a5e4da978d590d1b",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ac8fc6eb463b952b": {
+   "title": "Bobo vs Giraldo | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2lYcHZEaWdxQ0dZaF91M1lTbFhOSXg0RTlXM3VVMVlLMXRJYy0wSG5yN0V2LTl3bjExUE5fenRhTHJUSjNpZk91YnREVlczNGtUOHZBQjdMYmNDZkFoLUpUWGpEbWpLRFdJODRYREFHX1ppVkl6Sm0zRHYyeU5XUDlVbmtTSXNBdVZhaS1IY2sxYzZQSjg3ZVlJc194clFpcHZZb0lMYmRuUENMaUJtRHZ1NklkTTA?oc=5",
+   "summary": "Bobo vs Giraldo | Prediction Markets Coinbase",
+   "published": 1796667120,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "ac8fc6eb463b952b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c92312343893f172": {
+   "title": "XRP’s $1 Price Tag Faces Steep Test as Crypto Millionaire Deposits Fall 97% - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xMlFVMDhEZkFITUlpZGZYOWJta3RuQWxyNlI5M1F1MWFhRDhCZzUtSWhTRTcyRFY4SVg3TG9haGNpN0ZxNHpPbkNKWEJDN3RWNkNVTE85eWQyaGNqYXJYaE92OUl1M05VUjBzeWZmdkw4Sy1XQUphdk92RXk?oc=5",
+   "summary": "XRP’s $1 Price Tag Faces Steep Test as Crypto Millionaire Deposits Fall 97% DailyCoin",
+   "published": 1796752620,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796752892,
+   "id": "c92312343893f172",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eefd85e34f417872": {
+   "title": "SEC Moves Broker Crypto Custody From Guidance to Rules - Coindoo",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUN0bVJWWGpJcHYyZkZjVjA5M2dJcFRCUlNnQm9RbGZKeFM2ZHczS2FCWFVvVm84VlJOeFdJYm9BcGdPVWlQTHdOcEx6UFZzQWFxR0s4YlhQRjVHS3NBVU41NUV3RlJPMjgyemhoUVFCNnVENlJUS1RrNy1FczQzag?oc=5",
+   "summary": "SEC Moves Broker Crypto Custody From Guidance to Rules Coindoo",
+   "published": 1796749176,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796752892,
+   "id": "eefd85e34f417872",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56480403073e324b": {
+   "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPelVlSWptRTZodUNqOGd0U1RkYUNrVS1OcGx2WDI0V0ZGTkM0MVFqaEFKcTQtVkNjSUVHUG81TEdkR2FJQ05BUzJqb0lMLVczZEtVSnN0dDVrYWk1eGRZRkdtYkhGSkMyN2NQNi0wVmJDSm1NcVVJVG1Gem5Ha2dpMUpHOEg3MWhLYWFpV3lsNWpEMnRPTTlEa2U0OGI3Y05JUDJDRUVvTDN6bkI3SmtVR0RfY0FUMXVHcENjSnV2U2Nadzg2Mm5neFdXQ2pJT2s3MWVDdThVaUI1azFveldYSg?oc=5",
+   "summary": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. The Motley Fool",
+   "published": 1796750514,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796752892,
+   "id": "56480403073e324b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a151b25e96f6d63": {
+   "title": "What's Going On With Nvidia Stock Tuesday - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzZ4NDVydGFKRXhlaW9oWTEtal9ac0lfZ3BYUnJxazNtX2RrWENYVXZaazY0NkNxR2Uzcm91VHdqc0tzcmV0dmtET1NJWHdWNGp6UUJ0dnlpSUFTUmNLOXZtYjhhNi1BbGlyanlFMWhXaG5TNEFfTEQwekFjOVJEVnFwN3EwUS0xazMyZXJud2FmcnVVSWxDN241TTFSeFJZVXNN?oc=5",
+   "summary": "What's Going On With Nvidia Stock Tuesday TradingView",
+   "published": 1796749353,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796752892,
+   "id": "1a151b25e96f6d63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "79aeb28fb42bce64": {
+   "title": "Brent Falls Below $90 as Demand Worries and Fed Rate Hike Fears Mount - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjlERDQyVVhjY3lOSl9DRzdkc0w5dWZnMHlzRXNkcGFVd01tNzlEWnFzRmNwZVhKYXh4bGZablhXcXNYNnZJRzFTVTl6LVJrSi1hd1plQ2ZUcTYxVU1NejUxeG4xX2xBSDNYQnJtYmZaMlZmWXlWQUptMXZ0T1V6cjNoS0dibVZMX1l0QnVDZ1ltQlBuekxxZURqdw?oc=5",
+   "summary": "Brent Falls Below $90 as Demand Worries and Fed Rate Hike Fears Mount PrimeXBT",
+   "published": 1796749330,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796752892,
+   "id": "79aeb28fb42bce64",
+   "score": -0.947,
+   "words": [
+    "falls",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
