@@ -1,69 +1,5 @@
 {
  "articles": {
-  "c691b39e4054d6c7": {
-   "title": "Ethereum Price Prediction: Could ETH Repeat Its 94% Crash From 2018? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2tHa1ZUdnVISlY0MERmWnJpNmM2NUE4REU3bElyREhpZ1BIVlYtMGdoVVBLMHN1bUZ6b3dfRXkxemd0Z2NUd3dkLTZLMG13T091TXJ0Z2huZFJGTXVHOXN0WHBBT0RlX0J3WUJNRWFEOFJ6QXc1dkVCRXVrdkhJZ25QeUR3eVBScVd5VXhUa0hTMEFULWplUA?oc=5",
-   "summary": "Ethereum Price Prediction: Could ETH Repeat Its 94% Crash From 2018? Coinpaper",
-   "published": 1796560914,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796561466,
-   "id": "c691b39e4054d6c7",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "2aaddc2ef5d0e296": {
-   "title": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnlyNnp3ZW9JVHV0dXNzLW1SVWlnOGtYbmxxWDNsQXM5MFhyNFlmU2tYbXNBTmFvNUdnTm1iM3p4TkFOR1F2MENCc19GUzhGZlIxal9ycGh3VXQ2TlMweGJqZEtQQXB1VnowdWlSOWs0Zl9hcUthNk9hYk1ibTlWeVNfNVNMZmpsODc3LXcyS3Bzdw?oc=5",
-   "summary": "Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% Coinpaper",
-   "published": 1796561181,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796561466,
-   "id": "2aaddc2ef5d0e296",
-   "score": 0.751,
-   "words": [
-    "rebounds",
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7abd0e0e51a797f3": {
-   "title": "Will Cardano break higher as buyers support the price despite overbought technicals? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelFLTVRJRy1QV1JBM1lQUFFMM2p4QmlGSlJsOXV2UjI3Tl9paWRMR25MSmIxdGxRQm5TX0FPcFpfeUNSX3pHT3J4cFFXNnpmbXppdGtUN1JyYUt3b2gzM0tOSmhuTV8yZm5tVTNTNlB1czBHM01jTElPVHdyY1kwRzZfendfQTVmZmpjR2N5N3Jua2FkTmhFZXl3TmhaYlhQNkE?oc=5",
-   "summary": "Will Cardano break higher as buyers support the price despite overbought technicals? Traders Union",
-   "published": 1796560888,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796561466,
-   "id": "7abd0e0e51a797f3",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "045b96ce7e438c1e": {
    "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
    "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
@@ -109,27 +45,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0f38e84e4aff1522": {
-   "title": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lWnFuejF4UW12dEYxemlpSXoxZDQ0SGhuZUQ3S09oWFF1SW1Makd0SFhIeGx3VEZRVXhIWXVyNmlGMHVxLWJYb0Y3el85ZmpDQnM1MGpzcWRhSEk5cnRvYTZrWlF5UmlsWEVzZ19Ya1M3S0FnQlRJTG4zSQ?oc=5",
-   "summary": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out Crypto Briefing",
-   "published": 1796561450,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796562094,
-   "id": "0f38e84e4aff1522",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "521a8f2374b32b90": {
    "title": "Crypto Markets Surge Across the Board on Sunday Morning - Business Upturn",
@@ -352,27 +267,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "5f1a802fa9f2be6d": {
-   "title": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZW4zbF9KNW1zZl9GaVZiUnlkYWttSUNUNm1BZG5Lb3pfTkR5dDA2NFllbmJCUXJVSFU5TWg4MkdPSFprTGtfLVEtcUV3RGl6aXJhNDIxalFHRDNhSHZsblVVaGxOZ0g1dlN4akI0ZWxQTTlKYkFZa00yWW5VbTFDLVVaX1o1UmdUQXI3MWtkWF9oenRUaFR6eHhBcnRZVlJnZXRyNFd3VS04OE5tcTN4czdyeWc1SS1JTUl6Mkt6eXdhanNqWUlr?oc=5",
-   "summary": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out TradingView",
-   "published": 1796561450,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796563265,
-   "id": "5f1a802fa9f2be6d",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "c03845bffa3c8695": {
    "title": "Bitcoin's 67% Slide Tests History: Does a $30,000 Floor Beckon? - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IVGw3czRKcjlFR29sejJrbFQ3aW1XNFQtdWtpcC1FMEtPLVJsd2QtOXIxbUkyOHFXbkFUU0ViNWIxREh6RFZpVDRwcXp5cVVDT01oZUxpUnRQV3FlUFBzSEI3NTdDNWRQNkdyUjhHX2twd19raUE?oc=5",
@@ -382,25 +276,6 @@
    "kind": "krypto",
    "first_seen": 1796563265,
    "id": "c03845bffa3c8695",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce3b9edb8b8c7030": {
-   "title": "New Wallet 0x5d28's 20x Bitcoin Long Earns More Than $6 Million in Under 24 Hours - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTGtyZWRnR2lGajNKZElUNGxheFhPY0VvTEMtdXRwQ085bTRwOEJMVmdsSWJoakk1RU8waUNlQ2RtUktUQmdkcktGNVZIdGtuYzFES2FXUkQ3SENSLThOZ1o0TURvT3ZJdThnVnM0U050RnFjVENwak5UMUE5MWpNTWdRME1zOXdSbUhadEExeGlmbURPOWJCblZfZDhSUVliVy13TEI3T3JsalkyV09yTnRBblFKaHRXSkV2NXNsZ21CbGRrTDlUVjRLSlVBRUNVN3hNcVlMRmhpNlk?oc=5",
-   "summary": "New Wallet 0x5d28's 20x Bitcoin Long Earns More Than $6 Million in Under 24 Hours TradingView",
-   "published": 1796561441,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796563265,
-   "id": "ce3b9edb8b8c7030",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1758,23 +1633,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "238a913809e7f0f3": {
-   "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
-   "summary": "Teller price today, DEBIT to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796560968,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "238a913809e7f0f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "00041c2fe3e5fda2": {
    "title": "Binance Word of the Day 7 December 2026: Rules and Tips - CoinGabbar",
@@ -3989,25 +3847,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39d2cebc79fba268": {
-   "title": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGdJMWwtOGVpYUh6VTJvSEppV0RXWlZxeTVDT0REQzF3bTRPRmt1c1RGX1hpeXcwdXNYb0RPN0ZrbUtJeFpab3MtRHNURVRqODZ1MkNreXBpLTNJcGxfTUZPb1hGYVQ4NlVJS245SEoycUwzVXhsRU9qZWpjUXpVTkk4VXI4ZHhRSTI2S0NKaTR3YnVUMGd6N3Z2UjFRejZrbFlEX3JRd1hHcDJr?oc=5",
-   "summary": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff TIKR.com",
-   "published": 1796561185,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796576487,
-   "id": "39d2cebc79fba268",
-   "score": 0.305,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -30514,7 +30353,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "43d250a7f58abbda": {
    "title": "Bitcoin Just Lost 63 Percent of Its Value. This Time, Investors Are Afraid of Something Different - Inc.com",
@@ -34004,7 +33843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fb8818b06fc6c8de": {
    "title": "UK Tokenization Roadmap Sets Mid-2028 Target for Permanent Framework - The Crypto Times",
@@ -34849,7 +34688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "95a7560a54d0d686": {
    "title": "Buterin questions the cryptography of Ethereum validators - Observatorio Blockchain",
@@ -36987,7 +36826,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -43138,7 +42977,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -47398,7 +47237,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
@@ -48090,7 +47929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -48826,7 +48665,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -49650,7 +49489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -53278,7 +53117,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -53693,7 +53532,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -53729,7 +53568,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a8018811bd56170c": {
    "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap - Binance",
@@ -54995,7 +54834,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8e7928097f9f5662": {
    "title": "1 LM to BNB - LeisureMeta to Binance Coin Live Exchange Rate - Bleap",
@@ -55183,7 +55022,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55200,7 +55039,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aeae4dc6e4b3974e": {
    "title": "DAC8 Explained: 5 Things EU Crypto Users Should Know About the New Tax Reporting Rules - TechBullion",
@@ -55664,7 +55503,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a9716f99ff6bfacb": {
    "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55681,7 +55520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "996bb5bab96a9288": {
    "title": "FIGHT Price Forecast After a 20.19% Daily Gain: What Comes Next? - CoinGabbar",
@@ -55977,7 +55816,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7656503c25306e30": {
    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
@@ -57134,7 +56973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -57562,7 +57401,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ae7853204226bdfb": {
    "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57579,7 +57418,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "bcb0c75e6fcd3fbd": {
    "title": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57596,7 +57435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5124931269abe7af": {
    "title": "Dogecoin price: Core pull request proposes revised time-adjustment warning - ad-hoc-news.de",
@@ -58123,7 +57962,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "74411ad29938bcb8": {
    "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
@@ -58183,7 +58022,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22b466f15994a4f8": {
    "title": "Seeker: Ledger plans to ship Atom Founders Edition with Seeker preinstalled - Q2 2027 - TradingView",
@@ -58316,7 +58155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "340217681276803e": {
    "title": "Pall cast over Nvidia stock as shareholder suit intensifies scrutiny - South China Morning Post",
@@ -58348,6 +58187,272 @@
    "words": [
     "delay"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60731fd3ac2e722f": {
+   "title": "Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
+   "link": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?mod=mw_rss_topstories",
+   "summary": "TD Cowen expects Amazon’s cloud growth to accelerate sharply in 2027 as the company’s AI products take off.",
+   "published": 1796733720,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796734255,
+   "id": "60731fd3ac2e722f",
+   "score": 0.664,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b327991bdf6a205": {
+   "title": "AI Hacks Show Banks Are Way Safer Than Bitcoin and Crypto - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHotQzdQUHhfRnVFMlRMZHcxSTVvRkJsbUlmdENZTXpQTEQ5MFJRelhGeXBnUUpMZ2VQUDVvUWpwQldNQklPbmx1TXpFRWpUVUdDamJ1czRsV2pVZWN2Y2NSaUNOYl9jMmxzWnJibFc4SGoySGNLNUhPOXhfN212QWxoalFodVhJV2Vkd2lrTE85OExQQktWMkZVSlRnaFdZOHdyb09zYzZTTm56VTd0bw?oc=5",
+   "summary": "AI Hacks Show Banks Are Way Safer Than Bitcoin and Crypto Bloomberg.com",
+   "published": 1796733441,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "0b327991bdf6a205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e482a371af841dc8": {
+   "title": "Bitcoin's longest-ever bear market could take years to recover from - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LaUtGTEZPMi1GT3QyUU55cTJTeVRWQkl6dk5XaWxkRmRQeDFoZFd1Nngwb0o5SlNmUVBEb0RxMjFJVjZLQXFNYkZWcTF1STlKSC05aGtxQVByNGNIVzJndlhZdEVEM1FLbEgzeEJhMFlVUQ?oc=5",
+   "summary": "Bitcoin's longest-ever bear market could take years to recover from Quartz",
+   "published": 1796733825,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "e482a371af841dc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "923ca3ce5f3fecc0": {
+   "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzBWa05SQ0xCa0xDRGVIMjl1QjF4bjBBbVdBcFRRVnFjRnAxTDRzMmM0YWttX1huSFJtWDR2Y2h4RDQ2SE9Vc2pITGEyR29VaE1UV3p2eU5MMm05WHV1Z0VWVl9JdkFuQVZiWVZDUzZ3YzNWZHJSVjYwcEhYTmtEcmZGT0lkYXVwRDltaGRtdFRCRXY5QnBUY0t4ZjQxRzlibHA5cFh4aHotel9hajNJQlQ2aWhfV1lBM2NEOWtoeDlKaE1DY082dVBn?oc=5",
+   "summary": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. The Motley Fool",
+   "published": 1796733002,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "923ca3ce5f3fecc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c5061f33b6b6bdcd": {
+   "title": "Bitmine's Tom Lee argues Ethereum is a store of value, faces criticism - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXBXUFhpQm5iZkVGTGd5UXpvODJlaWdob0xTUnB0eVR2NEZoSGE5Ny1xMGNlQTRteGQ4ZE8xay1JejFsVUtReUNEWVZlai1SdTBoZS0wbHNMM0J5MGQzeG5FSWZKenM3T3YyUE1GaXlua3FUUnFvQmg0VjdhUldWSzhXYlMtV1FMbnJXU1pFX0Ztdm9HZmR1RjdmVUpIbTRjS0pUUGx2emVXZ25FQ2UyRzJsS0pOTGUtOFNrM3p3NlluY2pSXzRkRkNBZDNtdXc?oc=5",
+   "summary": "Bitmine's Tom Lee argues Ethereum is a store of value, faces criticism TradingView",
+   "published": 1796733448,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "c5061f33b6b6bdcd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "410d0473325c4ff4": {
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX09JMUUyZWJmQTk3c2hVdkdwSFNnR0FmY1hmdlJUS2VTaGQyTERUUXNoNGwwRlR2UWo5ZkpySkxBNWFSRWhweS1FT3otZ1RDSmt1Q2oyRDNxV1hQdXd2U21LckdwU3hLV1FnZlBpT0xfVzhIQ3FteDZtcm44N0JwN1pFR3djRmNwZkNYS3F2ckpJWXdqamc3N0dXSEFSVmZxOFhlVktnZEY5NFJ4RUhqQ0lLMVBXWWl3cE1CRlVqTmo3WHFtNk5xLXhvQy1RQUJR?oc=5",
+   "summary": "Qivalis begins euro stablecoin rollout on Ethereum with select partners TradingView",
+   "published": 1796733191,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "410d0473325c4ff4",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c8bf18aec8d3f168": {
+   "title": "Qivalis rolls out euro stablecoin EURqi on Ethereum with select partners - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VXFfdlhGWnBubjFTZWVVekJsbzUzNGZuMXVzNjhHNlZ5MVl3THRsd2VNbWVvVi1Pa1ZWLWFwMUN0YzBLQUd6cFNGaGxLSlYxV1pOd0FNQUlfb05BZHBIUy03eThCbjdJalhXRUs3NGVWRVRsNlNndXhvT2VMdEk?oc=5",
+   "summary": "Qivalis rolls out euro stablecoin EURqi on Ethereum with select partners Crypto Briefing",
+   "published": 1796733960,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "c8bf18aec8d3f168",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "53ef99be99b03bc2": {
+   "title": "Bitwise Sells XRP Despite Major Price Rebound - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRDhJRm1EemlUOTJjeXgzRzRfS2pLbFd4Ykg4aW1BaDFHcXVYeWVsNnpqd3dMSTBjQV9OMTFvT0tTMUcweGp2R1BiX1pDNVlpUnZEeFFndHVrR3BkRHdZUWdmSmFSYWg4MUNUclRGY2hmaTBnNUM0WHVybXZaV3hFOG9xRHR4ZFNHbTUxUXU5bkhNaXY4M3dlQlVzVnNzcDlzX2tfQ2tB?oc=5",
+   "summary": "Bitwise Sells XRP Despite Major Price Rebound TradingView",
+   "published": 1796731711,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "53ef99be99b03bc2",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0d6551c2fe1fed0": {
+   "title": "Chainlink advances post-quantum protections amid growing AI security concerns - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVUgtRkY1a281SXFsdHNjNWlJUkpJcW1aSzlrVm1OY21GWGQ1QjRtX1JMOFozWGhrRUMwbm1mMDd2T2FReDhSUC1ZZXdFd2VoZzBWWkFiNEo1dw?oc=5",
+   "summary": "Chainlink advances post-quantum protections amid growing AI security concerns Cryptonews.net",
+   "published": 1796729068,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "e0d6551c2fe1fed0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cfae5c0907eae0f": {
+   "title": "Litecoin Price Today | Live LTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16a3VqRUtSa1I0MWkzam9qUm9JNGdyTTVLUlNVQlRaRy1tbEw3bEw2eTdBUExDZGo0RFdmR1piQnhlbWxxVEtlbjVhTDNzWlduamtQeVpNNA?oc=5",
+   "summary": "Litecoin Price Today | Live LTC Price, Chart & Market Data Binance",
+   "published": 1796650957,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796734255,
+   "id": "6cfae5c0907eae0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2a374a19bc43af2e": {
+   "title": "Is Binance Regulated, and by Whom? Jurisdiction Guide - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3B3ZmQzVnpaazVnV0tkSF85VGREcmFWVUNCUGUxa1EyS29iSnFpYTZ5SVFIalRwTFZUT2NHNENFQlk5c25CdTYzeVhWOWNiYlJpMmFDOFBQN3JfVlE2OG94bU5zSm9TemxDWXJEa2V5TmhQTmFpcW5ISlhMLW9DUk1wV0VGcGFZOGdaeERtVHR2TTBXSTNMSmRDampwWnFUTmp3NXJyd19QV09QZjNHd1FIS1ExdFhMaWhiVGxB?oc=5",
+   "summary": "Is Binance Regulated, and by Whom? Jurisdiction Guide Business Upturn",
+   "published": 1796711001,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796734255,
+   "id": "2a374a19bc43af2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f87081f022b0a293": {
+   "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUJrdS1uZXpKU3pmRWVSZHcwYUFFdXU3MzBzckhHUVd2NzFmWXBsZ1ZuZmNHM0tTVm9qakVuMW04YzJ0QndUejVPVEtpam4yZ3N6SkVQamFIOWh5dXBTN1BKa3lwaFZmLTVqRHB5ZnIyUU4wNGdVcElPdVdOX2RTN0FNdmx0WHoyRGRMZTdpSFZNa29CRkV3dG1teFF6RjZXWlRMVUhlYw?oc=5",
+   "summary": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer. Nasdaq",
+   "published": 1796732760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796734255,
+   "id": "f87081f022b0a293",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e2836ea71ff0f09": {
+   "title": "Nvidia Stock Prediction 2027: Can NVDA Reach $252? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHRTS2FkRE94QWRBckhGaWVxX3BXOXAyQnhoWUNwUFQ5WG9hMVRVTTdXNVZsQ3dGbGVzNXRyaHc3dy00YTVoOXoxVWdyMkdqM3ExZVN5bVVJUl96UTRuTFg4TDduaFhwblpwZnZvUThMaXl4NFhnbTQyYmRTVUlMZl9LWklQUFRCMGZwbzQ5RVrSAZYBQVVfeXFMTUVHTE1Vb3M4V3R4UFB4Y0tVc2VKcEhNSEFVNDFybkd3VHNoWWlfWDVGbXBlV2pkUWJiWTh0RWpfQkk1VG5EczluZjVvUGNNTU9XdHRDa19SR1liZ1l4VE10Y2VXVFF5ZWlEeUtKLVZQcnNUWTNOaVJqWEY4OUFyaFEzZXFjaVByUE9Hd3hycEdrU0Q2MmRB?oc=5",
+   "summary": "Nvidia Stock Prediction 2027: Can NVDA Reach $252? Coinpedia",
+   "published": 1796727799,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796734255,
+   "id": "7e2836ea71ff0f09",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1927cf3505f4015c": {
+   "title": "Nvidia and the Stock Market Are in Dangerous Limbo - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2VMSExZSWxjOGVUaDhQSTVNdW9TSV9XcWVCYWN3aEFtUU82ZWE5NTdoX0wwdmtOWFdhbUlDdmQ1R2kwVjVmZTVGNEJEQTZuLU1pMUthOVhJTzlGN2pRT0ZSNGpheDhEUTIzZ1NXdF95RmFPSlh0QTRyRk8tU2R2UQ?oc=5",
+   "summary": "Nvidia and the Stock Market Are in Dangerous Limbo Barron's",
+   "published": 1796733780,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796734255,
+   "id": "1927cf3505f4015c",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
