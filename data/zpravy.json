@@ -1,46 +1,5 @@
 {
  "articles": {
-  "a02cf4ec79155e63": {
-   "title": "A requiem for Bitcoin - Noahpinion",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSzRFV1pYTDlMT0FDX0ZUaTJNeDlSNlFfNEhsYUFRbHdiNVNnZGVyUk80b2YwV3Q2TE5jUDlhY2F0cW81U2NwSkxQSWlCaHBPTGltZWpWekt4d0NoOXZXUg?oc=5",
-   "summary": "A requiem for Bitcoin Noahpinion",
-   "published": 1796583155,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796583685,
-   "id": "a02cf4ec79155e63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6640aabce84b34e4": {
-   "title": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXZqa2JfelFtU3dZbUdNMlhlOGNja3VHbnQ1bG5fTTgtX0swdGUxQkMwU3UzUzJWUnJQNGlmdFZFWko5c3RkOVZwejFVOVlJWWVEQzJJZmxwS09Yanh0V1V4c25IS2wzRlhYWGhQMDFjZlVaUUZHT18tOE9acllkOEs3WkxidDhkQ3hsVHMzSm95X0hITlJoejBreV9HcXAxMm5VOVo0b09KLVNvOEZ5REJYRFZmRnhVSkV4WjkxLXM?oc=5",
-   "summary": "What Would Signal an End to the Chainlink and Avalanche Sell-Off? 24/7 Wall St.",
-   "published": 1796583180,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796583685,
-   "id": "6640aabce84b34e4",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "AVAX",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93faed90cd43db89": {
    "title": "XRP price at Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUZ2QUVoTVVtNEJZUWlkSjhJc2hLRWkzTTVLSHVFV1hydTc1UWNQMnNPV1hydk9wdFdjMXNvRW5zenpPNU5IQks0YkZQWWVHdC04ZFlpbUFjcExVbWxHY18xTUd1TGNKLU5Dbkp3RTg2NjVUamlFOTBMOEV5Vnd6Uk1VWVBubHpDM2g0SnpHb3dhX3pWeEx4cGloZlVpaXVnMHBtUWdQc0Q5blJF?oc=5",
@@ -59,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "1218324572addffb": {
-   "title": "Bank of America Secures Patent Naming XRP Ledger as Identity Check in AI Resource System - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yUDZJQzBkRDJFdGJReXF2RWhRMDB2NE8yYlBGNVdma0oyeEkyTkY1d09zQ3BrLWNKY1V6VldJVTREVmN2T3JPY0o0MVdDRFhYZE5VWERYM3FKVFRZWXoyRHRmRlpzWnFIVUZ6TFV2Y3ZRQkl5Q2c?oc=5",
-   "summary": "Bank of America Secures Patent Naming XRP Ledger as Identity Check in AI Resource System BigGo Finance",
-   "published": 1796583300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796584260,
-   "id": "1218324572addffb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "51292584c69a102b": {
    "title": "Dogecoin price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -117,40 +57,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c9396e0ed939da75": {
-   "title": "What did Todd Blanche and Margaret Brennan clash over? Nvidia's SEC filing on Face the Nation - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFdkRVdkdmVFcjQ2MFVocmY2MmJWNld1M2pkMnBEaVU3WU9sN3VieUxvRS04YXloSXZTUzREdW82WlRiNDZQMlFHN1NyN1BWSDE0OF9CbUJHNUVkc0x6WkhtdTNaYXRuY2gwZkRVZU81ajNnbmJMejB0YzdXLXpJSHhCOUJ1TkFQQjlhZHpISEZiVzQ4bVBSQ28yY3Y2bUtkcXR2R1RNWDZjRkgwNDVmMmc5YnNUeEVBSUJaTGxB?oc=5",
-   "summary": "What did Todd Blanche and Margaret Brennan clash over? Nvidia's SEC filing on Face the Nation Nacionale",
-   "published": 1796583273,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796584260,
-   "id": "c9396e0ed939da75",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1daad267d11d6599": {
-   "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXR5MTBCM0V1R01QT3NrVFlySWczUmlUT1JNRV9BWG95UmFSMWVjM3dfTnV6WGNsQ1pheDR5SkdIZU5ZYVJXT3kySVp1T3FLWWxiRVB4cGFhSUltaDUyUnpoVkw2ekxqV21tZ2M4TXowVDRDZTdKdWJjaVZsQ25odm10RE5jS1AxeXRkalBsWldNV2VLenhBc1BUT1pDNzY4YXREaTBDXzBQLUlMTmRhSGVnd3plZU9faWc?oc=5",
-   "summary": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week Barron's",
-   "published": 1796583600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796584260,
-   "id": "1daad267d11d6599",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -489,25 +395,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e5211b078e2811a4": {
-   "title": "UK government prioritises AI growth, rejects calls for new AI laws - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tVmVHQTM4ajFjNk9jV0ZLeE9DNW5YbHk1Rkl1R2xKSXpHNjd0cFJEbEhrQ2JxSlRYemMzSm1zMlpiMXZtUkFtYUNGVm43czVxUEhjZnpfRWpHb3ZvYkRlRW5WTEtvZzdaZ0pmR0ZTUWtEUFZLV0E?oc=5",
-   "summary": "UK government prioritises AI growth, rejects calls for new AI laws Crypto Briefing",
-   "published": 1796583366,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796586055,
-   "id": "e5211b078e2811a4",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e4a6c3a5902b7131": {
    "title": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbXM1X3BkYzA3dV8xWFRMYkFQdzl1bWx0V2p5UkdVZjJ3bFNUWUxOR3JsX04xS1RKbVd3ejF1blk5RzVQSkhueGF3SkY4SmdqcVVWd3ZNTXFsTkRsbGQwa184RkFWeWFHR3VtRE9fbzJ0YUZ4OGVfb2RVVmFOZGpla0x2U0VXZE0wYU45cHYzMXVqdUttSklQU29aR0hvOE5Qbk9DQkJhQUxHalVfaG50dlB6SC05NmY4eFM3OS12R2tfYU9P?oc=5",
@@ -737,25 +624,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "f1b422540f1b7ded": {
-   "title": "RLUSD may reduce XRP’s role in some payment cor... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3JOSEpQLXNPN0Z6cldwVU5YYmt6OHNVeTcyeF9ZTFZYVVRzWVYyQldVZmRnaG1KaW5xMURnbzJVb0poak1oS3hxMWRwMXl0eTF3MHgwdjlTcXkwNVpUUTdfdkxNSlAxOVgyNzRUMkxaSDFFQ2NTYmhCbHNsUUpMdFBVVWJTZ1ZRcmZkRmFn?oc=5",
-   "summary": "RLUSD may reduce XRP’s role in some payment cor... Pluang",
-   "published": 1796583487,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796587859,
-   "id": "f1b422540f1b7ded",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d825e079539a1996": {
    "title": "Dogecoin price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDdHLVdZUHlwWHBjWG5BdW9ocWxMNXVPWXotMFBoZnFZdmlMWFp6WE01Tk1UN2lTOXpVRWZGY3ZTLThDeWNFb0ZnZEl6X0ViVWFkTEZoOEVLaDhRaVYxRlM0RWttemZwMWdodklhNVZMaXFaQ2N1TEFQUUU4MzhZQ1V0ZEZZRkFfb0JBVHIwdG5nUEJnQ3NFb1JWZ0dNRHhmalJaMmlqNUJCdnpSRHBvNkVKZw?oc=5",
@@ -786,27 +654,6 @@
    "id": "2c1eb8767ae134b2",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d2d5245432f02a3": {
-   "title": "LTC Down 48% in 90 Days as a 6% Daily Bounce Lifts It Back to $34 - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjMxa19UdDAweGQ0Z3hUOW5EQkdDbGltWDRfRktyaWtLazdmeVEyQUxPcjRDR2twT0IzVTJKNU5ubk02THhIRVlnWVdOZkllY1Q4WlFyZG80cFJlTFZ3ZGJ5T2lycGg4S1VScE4wc1phcTRJZVNFUXhGbElTa3BSaXgxbU13NVJyQWZ5dEF4RjlhTkc1WDRla2RnblI?oc=5",
-   "summary": "LTC Down 48% in 90 Days as a 6% Daily Bounce Lifts It Back to $34 CryptoDaily",
-   "published": 1796583600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796587859,
-   "id": "0d2d5245432f02a3",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [
     "LTC"
    ],
@@ -1628,27 +1475,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "230929cfaf82ba94": {
-   "title": "Does Blockfrost's Closure Signal a Cardano Collapse? #Shorts - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Qdi1QdmZfbUx2ZmVNWU5TamxGR3BCVVVFVW5lYnJJQzVBZzZVTzIwamNTSk1vVmxUS0Vn?oc=5",
-   "summary": "Does Blockfrost's Closure Signal a Cardano Collapse? #Shorts Howl.Link",
-   "published": 1796583626,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796592062,
-   "id": "230929cfaf82ba94",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "c3fcc146b8851c41": {
    "title": "Cardano treasury: four proposals fall short of 67 percent - CryptoTicker.io",
@@ -4959,25 +4785,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f5739fd9b9162de1": {
-   "title": "Solana rose 2.35% in an hour to $57.38 on Binan... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWtydW9WNjNNdjFJY3Y3ckJtWHBzUmpueGNOdHlpenEwY21JYXdGSm5HMEVZUjJwYXZNUE1KeXBJN0ktbWp2dlctVlB0dUdOcHFvM3p3eHlkbERkRHBXLTAySjlBU0IyLXNHY0h0eE1lRnRXOE1qMm5wekIycThiSkVkWHRXLWM?oc=5",
-   "summary": "Solana rose 2.35% in an hour to $57.38 on Binan... Pluang",
-   "published": 1796583324,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796606456,
-   "id": "f5739fd9b9162de1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "85dfd49c02c92096": {
    "title": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? - Traders Union",
@@ -31834,7 +31641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e039d143b8efc481": {
    "title": "Binance, Coinbase move 383,000 BTC from quantum-exposed addresses in security shift - Crypto Briefing",
@@ -33023,7 +32830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "66fb7548dc03606e": {
    "title": "DeFi Development extends Solana buying streak to 13 weeks as shares fall 40% in a month - PrimeXBT",
@@ -41196,7 +41003,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -41349,7 +41156,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
@@ -41515,7 +41322,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b42840265f59699f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
@@ -41597,7 +41404,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -42439,7 +42246,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "5d684d7152fabfcd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Traverse City Record-Eagle",
@@ -43084,7 +42891,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -48004,7 +47811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "833cfb0482292f65": {
    "title": "Is Binance Regulated, and by Whom? Jurisdiction Guide - Business Upturn",
@@ -48227,7 +48034,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ce3072bd428d464d": {
    "title": "Top CD rates today, Dec. 8, 2026: Lock in up to up to 5.15% - Fortune",
@@ -52354,7 +52161,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "657d675aea44054a": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -54664,7 +54471,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5f677eb9ca73ac2e": {
    "title": "MetaMask Adds Paycheck Deposits in the US and Brazil",
@@ -55214,7 +55021,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e2a967d96597bb88": {
    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
@@ -55899,7 +55706,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "fd96ebe6c3bb1fca": {
    "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
@@ -57091,7 +56898,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e28f9ef10773f467": {
    "title": "Trump calls for cuts as Fed rate hike looms - FOX 9 Minneapolis-St. Paul",
@@ -57296,7 +57103,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "5ddcfefb5a3f3660": {
    "title": "Fed will deliver 25bps hike, economic weakness could make December the end of the cycle - Natixis - Kitco",
@@ -59140,7 +58947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a5e4da978d590d1b": {
    "title": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside - CryptoRank",
@@ -60468,7 +60275,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ac775fe656d63d78": {
    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
@@ -60807,6 +60614,334 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a6c949ec4b232a8a": {
+   "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+   "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+   "published": 1796756181,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "a6c949ec4b232a8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "875433e04bd019c0": {
+   "title": "Aave V4’s Locked Value Rises 32% Since September",
+   "link": "https://thedefiant.io/news/defi/aave-v4-s-locked-value-rises-32-since-september",
+   "summary": "Ethereum accounts for about three-quarters of V4’s locked value on DefiLlama, which tracks far more protocol revenue for Aave’s older V3.",
+   "published": 1796755886,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "875433e04bd019c0",
+   "score": 0.336,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6cc6e06e6a3f2c8": {
+   "title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
+   "link": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
+   "summary": "The SEC has proposed new crypto custody and capital requirements that could change how traditional brokers handle Bitcoin and protect investors.",
+   "published": 1796755344,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "e6cc6e06e6a3f2c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64f2f01b308731ff": {
+   "title": "Bitcoin Miners Are Becoming AI Landlords - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmhrTW5pNGs5cUh1Y2ZrZUdwdGpfUkQ1UTROS3NTajktMjZHVU56UVFMVENLdUJna0JKZC0ycVJvN003amFXeTVsNHlhQXg4YzB2SGtmbEZESHhCSkFRdWxrMkFBX1FsUjRJUGJ3aUlqb3FvVG5uSW1CVXROZ1hoNHZZaGtPTVZPSjduNVQzUW5fUVd6cWdKbWI5ZFRHdGs4WVE?oc=5",
+   "summary": "Bitcoin Miners Are Becoming AI Landlords ETF Database",
+   "published": 1796756240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "64f2f01b308731ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb7fee41e96ea287": {
+   "title": "Watch Bitcoin Enters Longest Bear Market on Record, Down About 68% - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeElsM253ME5qQ3VTN2hVaHBjellMMHJPa1p5XzRlQ0I5ZWMxV1pRek83MVBhOWtzZVFxSnFtcGxPdmF1MjZXRzROSXN6SFR4S0tRMER0MDZUZGlGa1ppZ19sTUFmNXNGRmQ1dlhZR0dmMjhoUWZBQTcyYUFZQm1wMnNpWDh6cWFyeWNFT0o0NVEwR0NJZVFRRldtSi0wX3gt?oc=5",
+   "summary": "Watch Bitcoin Enters Longest Bear Market on Record, Down About 68% Bloomberg.com",
+   "published": 1796755496,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "eb7fee41e96ea287",
+   "score": 0.221,
+   "words": [
+    "down",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84ddc37b9492a8ae": {
+   "title": "Bitcoin's 68% Crash Stands Apart From Previous Crypto Meltdowns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm1OVjhMQ29LNlVBZlI3UDBtb0lIYU5VTmVkZ0t5cUpFc1dkeklSekY3WDlZa3pyU1pqS2lYYXltdTgwdnJIZzhFczRGZmV3Ynk0aEg1VEM0Qm5YNXJGT192RjJJZG9lNHZaZHI1Vlc4VVhNZGVSRnlReUYwVHBGaHk2cw?oc=5",
+   "summary": "Bitcoin's 68% Crash Stands Apart From Previous Crypto Meltdowns Yahoo Finance",
+   "published": 1796751315,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "84ddc37b9492a8ae",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "cd79b1343908c9c4": {
+   "title": "Can XRP Be Frozen Like a Stablecoin? Ripple’s Former CTO David Schwartz Answers - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObmZJNXpzVk9JamE5MFBycHFUdDlaQzFOOFFtQXdmTFlPWEZ2Vl9FbWFiVmxxMzJDSGhYZFNaWlJBYXJlOEMwTTJqcm8wa1dQRE9tLVhQdlV1QzRIYzdOdVozVmZDVzJNMWxwRFhaMjAyajlremMyWjlKUklWRVE4RTU2bnhPcWNsbTNXa1pUd3d4ZG5BdTlBTEFUMFFnclZBZ09DREdpRng2WkdUV1ByVkdpbkI1X3ltX0pBSl9mUnZkSlF2VlNSR3IwekxxQzJrMkE?oc=5",
+   "summary": "Can XRP Be Frozen Like a Stablecoin? Ripple’s Former CTO David Schwartz Answers 24/7 Wall St.",
+   "published": 1796756220,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "cd79b1343908c9c4",
+   "score": -0.782,
+   "words": [
+    "frozen"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f68db9c6eaa79bcc": {
+   "title": "Bank of America’s New US Patent Highlights XRP Ledger for Identity Verification - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZZmd3Yk5zY1RUVUlqSUpxdkpKS2VKbFFqR2J6T1Jpek5QRUR6VUx4Sjl5bkZvc0dHT1FTSklYQUxDYXBCeV93MWZxMTNELW1UR0lDdXZwam1IUW83S1FGYU9UN2dXajNySTAyQ0tNYWdNUlJPY3lr?oc=5",
+   "summary": "Bank of America’s New US Patent Highlights XRP Ledger for Identity Verification Kriptofoni",
+   "published": 1796753100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "f68db9c6eaa79bcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7d9aa1005fc5fcc": {
+   "title": "Dogecoin Hits Lows Not Seen Since 2022: What Is Going On With DOGE? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWtNdU1haU1DdjNjUjMxbm5ZQXZja1lMenFHbGpxckV0dEJDTVRiWUNrcm5FX2FWeFl2R195RmY2ZS0xWklNSDBkUHZ2MDVhVnJZUUFLQzJaX0VOZnU5QmlSbG5sR0pfczlJb0owN0EzMTRSYk5wRUJGQ2dKZlZSMmt4WHRfVzNjZTlFM3Bkc0ZfcGZRdHNrMExhYVZQVDRGa1M4Wk9JbHMwZWRaVDluRWdwMnlERlo3b3hPUXpPU1FIUQ?oc=5",
+   "summary": "Dogecoin Hits Lows Not Seen Since 2022: What Is Going On With DOGE? TradingView",
+   "published": 1796751907,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "b7d9aa1005fc5fcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7d1a37ca2f7010b7": {
+   "title": "Dogecoin Whales Shed 130 Million DOGE, Putting Recovery at Risk - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTlodzBOektIZV9qT3RocF9TMHBLMENIUlA3ckpYWmctZGdUWW5rWV80UHVtZ25Xdkhsa0Z0N0JFaGNHUl9DMG5QZk1LRnhJTGhLWkw4VjZPQ0V3YlBrcjAyUWtDcTRLM0l4V2s5R1I5SjR3cHNqUkdSUVE4R1dDTUNFNGthOUU?oc=5",
+   "summary": "Dogecoin Whales Shed 130 Million DOGE, Putting Recovery at Risk Kriptofoni",
+   "published": 1796754900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "7d1a37ca2f7010b7",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38ea868e4be5fbb2": {
+   "title": "Real Finance plans an Avalanche-based Layer 1 a... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcS03dXNDWXFWSkVSWURiSzdINGM4TC1Qb0kwYnN0ZHRqNVhWSnozR0JuZ3owYTBNZklhczlFMzJCaUl6b0pqSlF0Mm1iMFJZR3pnUDhGdE1FTzZyUTdCeWVZU3lpY3JVbUJBeWJGMkZpcmNpZEd2Yi16bHJ1V2dkQkdXMjBsdlJqSWYxMDVqbWFHMnN4eGpfb0dCaTZvTFlCVmJj?oc=5",
+   "summary": "Real Finance plans an Avalanche-based Layer 1 a... Pluang",
+   "published": 1796756151,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796756493,
+   "id": "38ea868e4be5fbb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fa217c60c1879fa": {
+   "title": "SEC Proposes Rules Allowing Broker-Dealers to Offer Crypto Custody - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4azkzYlBDSmJaSE5nT2I1ZG9PVkFIY2ljaEhZUS1lcXMteHp2UmhPWF9MTWZZQ0x0R29ITzJJQk1HR1NiNnA0NlVFTXdPVTYtWnJoVnppdi11azA?oc=5",
+   "summary": "SEC Proposes Rules Allowing Broker-Dealers to Offer Crypto Custody www.tokenpost.com",
+   "published": 1796754622,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796756493,
+   "id": "7fa217c60c1879fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05d8206147d56fa1": {
+   "title": "SEC Proposal Could Apply 100% Capital Charge to Some Crypto Assets - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81NnpwQmZsWGMzR181aHduV3paS3J6ZUJuSDlzdTFhXzJzY0F6YWx0OGw4NmJDa29iMHVvMXI1UElKaU1ZR1RGYzdUOEtBZVItOENMRldMeGJLVDQ?oc=5",
+   "summary": "SEC Proposal Could Apply 100% Capital Charge to Some Crypto Assets www.tokenpost.com",
+   "published": 1796755348,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796756493,
+   "id": "05d8206147d56fa1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "399a7eaedd624050": {
+   "title": "Nvidia’s 10-Q Delay is Another Dark Cloud Hanging Over the Stock - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ad2R3Smhlenp3TGNtZ3FEaFo4clZJSnFCcXg0dTQ1S09UYXlwcXF6eVlTUGxBWlBPTktWUHM2czVtQm9tbzFjeVlUS25VZC1XZmZ3RldCZnpoR0JuTU9sSTQ1YmNITkJOVE1FYnRNU2tudTB0NHZBVnBmLUhBZw?oc=5",
+   "summary": "Nvidia’s 10-Q Delay is Another Dark Cloud Hanging Over the Stock Barron's",
+   "published": 1796755680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796756493,
+   "id": "399a7eaedd624050",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d1da2acd0563c75": {
+   "title": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge — even in 2027 - Inman Real Estate News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb3lXZDZjT0doUTk4bElXSWNuVGFlYzZtZGRMeEFqeFBSbUREbFJpdjJ1TmVCT3FsSFFhdERpR2pwZGlMalIwMEFta1EwRHFkSV9IVHpGOHRwN1cwVzhPckJwVG9kdDJxUWlKd3NrVUF0U1JtM1d3?oc=5",
+   "summary": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge — even in 2027 Inman Real Estate News",
+   "published": 1796755008,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796756493,
+   "id": "6d1da2acd0563c75",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99261a4e0e4f29b7": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Daily Democrat",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldjA4ZlZTc0ctVEZaRU54T0xEZFhQVkJXUzZPeTZJd0VCR0ROQjV3cmhMS3hkNmc5UWdDOGJrSmRoWHZhcHFiaEwxTWREbXJaSGdDcW5CeEFIbmNEWU5NZTlqV081WlVvbnRCZg?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Daily Democrat",
+   "published": 1796736831,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796756493,
+   "id": "99261a4e0e4f29b7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
+  },
+  "eeaec0a2edb84d98": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - thereporteronline",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95aDBhNzVQRHVWbzktUklIcXM1SHhMdzZNaWxZbV9PQVBVcTdLNjdpTURZck5KQUdicExWTHBaS1h4SENkalpwZEVBX1NaN2h2Sl8xUzJSdVhmaHJOUi03MEMzTTdWdi15cDhuTm1mWnNIZw?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent thereporteronline",
+   "published": 1796736852,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796756493,
+   "id": "eeaec0a2edb84d98",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 9
   }
  }
 }
