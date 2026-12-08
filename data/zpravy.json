@@ -1,81 +1,5 @@
 {
  "articles": {
-  "ee2d2bc764cbe86b": {
-   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-   "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-   "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
-   "published": 1796588020,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796588447,
-   "id": "ee2d2bc764cbe86b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "d43487185d9ad3e5": {
-   "title": "What a 5% Bitcoin Allocation Would Have Done to a Retirement Portfolio in 2026 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0M4UEk1UGYwRm9vQndGd08wYk5qYnpDN0tKV09CT2J5NmdfUWVINGlTSWNYMkplTGtYaW1xNm1zM2stQ1pqN2F6SnRWU3BHeVd5SmJzWWtqU0VuVU9oME93OXdCS0hXVnJSd2lOakF3cXdkYjg1alRtNllwbXF6dUtsRl9kbkhqeHp3NXhMVkIwZFN1eWFKZUtzYjZTNG5fQ2EwQzFLY2MwQ0ZzTHpHWHNqRERaTnV0dDRxWDZScDZtcGxOWTFnbm1tRXhxRUx2SlE?oc=5",
-   "summary": "What a 5% Bitcoin Allocation Would Have Done to a Retirement Portfolio in 2026 24/7 Wall St.",
-   "published": 1796588220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796588447,
-   "id": "d43487185d9ad3e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a3175822f2935be": {
-   "title": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
-   "summary": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' The Block",
-   "published": 1796587980,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796588447,
-   "id": "1a3175822f2935be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "c0cf7f5545eba4f7": {
-   "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWlXMU9VZWpJcHhtNzZxS3pMcWRJQVh6R0dLQlZjakI4bF9DQmRZdm5lX1ZQYlZKRGhtUTFvanR0QnlSNHRPbzY0cWtjcUZRVXhKX1VYS2VtZzdUb0JuckhZRm93Tm9UbUNKQnA0MVczYllqR2tFXzJEWkI0UUNsT05rTGt3UmxLZDBscjM2bDZiNy1UNkRvdzB0ajBVUnRkY2pFWnhZX0pKVXZTTkdaeG1TTmRBRVltZkdjbFViZzVHUzl3SlJJblkwc1N5VFpISF9JZ01XVzBnb2s?oc=5",
-   "summary": "Bitcoin Core developers prioritize post-quantum signature proposals by January TradingView",
-   "published": 1796587890,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796589657,
-   "id": "c0cf7f5545eba4f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b854a6af4eb98acb": {
    "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak5URGF4TVBxUE9qQm14SFRsSlBMczFjWDhwSHlyeVhjc1h2S0J5Vm5CRTFSUGY1MjZCdUo1U0dzSmxMaWRaTDdqczZHUUZKZzM5VFdBUGZHb2JiczFYamc5cTg2Z1FHT2J5dEdQaVdKRHdueVJ0RlhtM3laYUhJaU5yMHIwNDRiNzdiV0Fn?oc=5",
@@ -133,23 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "74eb3e054f4fb810": {
-   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2JwaGRxaGg1VXlHV1pCd2RCN0VqV2lNUFd3QXNzcWtoNmtpaEFvaXItLVI3UGMwZGtTOVNXYmwtWUdEWXVIcmxGOUpjUUJ0c3BrVU9Ub1JMMk9iZHFCdDVHQmg4d2YwaXd6Q2VTdWpacWctYjJ4Z0pSMDN0dE4tbjcxUzhNQmJxN2EzRnlxSlI0T1R3?oc=5",
-   "summary": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. Yahoo Finance",
-   "published": 1796588147,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796589657,
-   "id": "74eb3e054f4fb810",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "13fdfd969ffbd19a": {
    "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
    "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
@@ -191,25 +98,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "371de9df6ca14712": {
-   "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTdxSXZyLVFGV2wtanllNW5GUTJQVGtkTFMyWW5lelYxdEpsZjRZOUFFTWtacGFzWGdZR1BmZjdIdTAwbVpoSGh3cUtHSFFTRmZ0X004NFkxTGVWWTZTbF9kM3BYaU9LOUl3Vmp4N1hMcV9rRGZvWlRKSnd3TnN1RA?oc=5",
-   "summary": "Bitcoin Core developers prioritize post-quantum signature proposals by January Crypto Briefing",
-   "published": 1796587890,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796590254,
-   "id": "371de9df6ca14712",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "34b5bc23ec79cbc1": {
    "title": "Quant Network Issues No Quantum Threat Statement as QNT Remains an Ethereum ERC-20 Token - Cryptonews.net",
@@ -284,23 +172,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba44cbb90ca5add8": {
-   "title": "Six Altcoins in the Quantum Security Spotlight: Token Supply and Unlock Schedules Revealed - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIyeWd3YmFLbTNpc0otOFhmcTBGWlB4ak56RW4zQjhEYnhzTjRmbWFCQkdsV3VOVml6VGhIZ1QyVnBsWUJybHViVzBwZFpOQ2lEWjdYN0NsTEZpTnptenJ2U3BINVljb0tjbEtrZjlmRVRRVVpKaUFVMklmclpyb0NVbkhaUDQ?oc=5",
-   "summary": "Six Altcoins in the Quantum Security Spotlight: Token Supply and Unlock Schedules Revealed Kriptofoni",
-   "published": 1796587920,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796590880,
-   "id": "ba44cbb90ca5add8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -43903,7 +43774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "61db0fbbac2602f6": {
    "title": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today - The Motley Fool",
@@ -61631,6 +61502,120 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "1d59a33d1f4839f9": {
+   "title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
+   "link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+   "summary": "▶ Bitcoin Magazine Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground Quantum fear won't stay with Bitcoin. This post Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796757493,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796761258,
+   "id": "1d59a33d1f4839f9",
+   "score": -0.197,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f715d71f35964215": {
+   "title": "Jordi Visser: Bitcoin & Crypto Are The Quantum High Ground - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUZwVGVVQkJKaVZ0YzBlQlE1d2JSQWZfSkhmMlhMX0ZacXFRSURCRkRDWjFhNDVKbjI0MXZGek82VXk1bXRFdUtaY0R0SUUzZUgxYUtuR3R6RThRTTZ2cTlNN0JRbHc2dlc0aWt5eTdBdG9pbUtSY2x1WTlfVlVRdWFvN2luZTRZVTRNQTRoTW1xVFNE?oc=5",
+   "summary": "Jordi Visser: Bitcoin & Crypto Are The Quantum High Ground Bitcoin Magazine",
+   "published": 1796760998,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796761258,
+   "id": "f715d71f35964215",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "22b1bef945880844": {
+   "title": "BN254 Flaw Raises Risks for Ethereum Privacy Tools - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnlibFNKMzlORzlxOHpkVVZWNk9JUzRvQnFmVUQ5eV9QWXRRbk9NZExQa2VYRUgxSUFMQ19uUjhmTTJ0b1dySnVJSkhyd3d0dnlEemZKckxPaWRxbmNqalZTV2JlV3ZGdVU4cThXcS1jcmVUWC14aGp0YVl5Sjd1T2s5VzJ6MG5RcE9VNmZMSQ?oc=5",
+   "summary": "BN254 Flaw Raises Risks for Ethereum Privacy Tools Briefs Finance",
+   "published": 1796760600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796761258,
+   "id": "22b1bef945880844",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4814f39c57dcaebf": {
+   "title": "Ripple Taps Corporate Treasuries, Stablecoins as BNY Weighs XRP Ledger Role - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xTEpXQ0FMU2dWSDhUYktaTzdwTTZHd2VXQkZUX3Y4bHBjT3ZVbjFwYnJsZ0VmUlpSN1dhQkxQdmhib1VmLWJBdmhIX0NHVktqSy1UblNNSVZYWlZOQThja3RoM09FbjZRelFaa2duRDZQeE8zcnc?oc=5",
+   "summary": "Ripple Taps Corporate Treasuries, Stablecoins as BNY Weighs XRP Ledger Role BigGo Finance",
+   "published": 1796760300,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796761258,
+   "id": "4814f39c57dcaebf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44b67857b0a3c69b": {
+   "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZFMGVDVlJLdDJiZWxZNzR4RUpHSnlEbFV2Nm15dzQyMGVtRXZUUWdDZ3VUXy1vdHZOeDhSVVV3b1lUSXk4Q3I1a2RMU0l3cDN5VlNwNVlkZHFoU3F6c040Zl9fVXJqRU5kQnJzdnZnZFJBMERQVWx5UERSTmxqREYza3pyY0tSNzVNZUNNRU56d29Kd2xhejdoSkdhY0hvcnFQNFRMS2FsOXQ2Ui1sbkFrV3BIWW5qQkVyZWlNNWtLN2hyZVE?oc=5",
+   "summary": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws CoinDesk",
+   "published": 1796747422,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796761258,
+   "id": "44b67857b0a3c69b",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9be478cbb44b1a3": {
+   "title": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now? - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tRm5rMk10c3h1dW4zdnZEdlRSU3B0THBBWnJtSWRUZ0lLeUJoV0RuU1RROG9DODBENWMyV2N2QWQ2Q1JLT3ZEaVBOaDJNbGxueFZMSFBTbEJlR1dISzVkY3gwNHd1MVlIdUg1TmxkRy1OZm5rWElz?oc=5",
+   "summary": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now? Investor's Business Daily",
+   "published": 1796760960,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796761258,
+   "id": "a9be478cbb44b1a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
