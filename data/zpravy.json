@@ -1,24 +1,5 @@
 {
  "articles": {
-  "5b8bf1c976b1f015": {
-   "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm1Lc0VPNFI2NG15Y2JiUnZRTFBiR0JwYTlFVERqdFJoYmZjTlYxRG14eFNSN1NiZ3FjTk9EZ2wtWmh1a0tyZzNnRWQzVDhON05LYzJqQ3FYQS1OcDJRZ0k1aGlSeHBSOUJscG9ncUE2aDF4VDVscURkTVUtak5sSnhuMFRxMWtscjc3MmJTQ1piRWlLMzVzVk12eWxScGRodFFrNDFpNEhrbk1FY1hBcnQ4R2R0eUdS?oc=5",
-   "summary": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. The Motley Fool",
-   "published": 1796532780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796533283,
-   "id": "5b8bf1c976b1f015",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "dfe470164bb953f0": {
    "title": "XRP price at Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHEzODhHTUg0Z3NzZUhnV2FxNHJLMG5lNktia0hOaWZmSWoxSEVrVk1GS2kwRkNyZm1JU3J4OUtQWEswWGIwM2t4SFQ1RUwwRC0yWWpDZzF4YU16Wm9TemkzUXY0NU1hRDk4Z2ZZQ1p4YWoycXFsd1NSeWxhcXh4WjNjRk91UzdoemhPR3VWRE9Mb3VQQk1wUGpxVDlLd29wbGotdG55dEV4cVZL?oc=5",
@@ -77,25 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "078fc9f539c4640b": {
-   "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
-   "summary": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness Yahoo Finance",
-   "published": 1796532900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796535067,
-   "id": "078fc9f539c4640b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "29ed8eeda8271deb": {
    "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - Yahoo Finance",
@@ -518,27 +480,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3709e8cd128c6ea3": {
-   "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
-   "summary": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support BeInCrypto",
-   "published": 1796532919,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796539860,
-   "id": "3709e8cd128c6ea3",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb9af342816dffa2": {
    "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDRDR0JhRzNkUzhEd1BaQ1NZbjVYR0p3QXduSVJYTmZFTVczWU1tMndSaTN3aGlrX05YZ05FRnNwV2UzSHJYeUYtNTMxVnVxWFE3bkJSVVNWTFVPTzVxX1dMYlV3V2JYU0d6Y0M4VFVZSTItbC00cVZRN2M1RkFGXzdNdnFXME9FNjh6eGROOVRwM2RNdUZ4OFlQM3ZxODFaRlpwcTdHQmZMNlBOa0tjVHBSbjRCZzlvUkg3b1ZuVjdBU29UVm1mUWYybFFubS1uSFZqS3lWcUxhVEVqeVJycVA0QnM?oc=5",
@@ -817,25 +758,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8290626894697958": {
-   "title": "Nvidia, OpenAI, And The Anatomy Of A Market Panic (SPX) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjU5QkwyWWQtZ3NZR1lGSHd2ODJhOTFLREthU09FT2tjQlM4OURUXzRtRW41QV9kZW5GWl9sY2QzRUhiZXVnRHVaNkhmY3h0MHBpRzFEdkFtbnI0c1JpWmI4RGF6WlVkSzRSWEYwWFItVkhpTmk5ckxYeEctd3ktVURFZXZieWt6c1E2eXlUQi01Zw?oc=5",
-   "summary": "Nvidia, OpenAI, And The Anatomy Of A Market Panic (SPX) Seeking Alpha",
-   "published": 1796533020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796541650,
-   "id": "8290626894697958",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1740,23 +1662,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 59
-  },
-  "8e93b1865e96762e": {
-   "title": "META Stonks: Top Meta Platforms Meme Coins by Market Cap - Coingecko",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5neFRUUGV0aFluTkIyN05VM0hBQmU1bmlCUXdHcFpGQlotZ1czSFNnY2JEdE9ES1Jsd2Iwai1FZUVORG1KN2ZhQkpwTU5KUHpfOENpNzY0YmR6aVB2bG9R?oc=5",
-   "summary": "META Stonks: Top Meta Platforms Meme Coins by Market Cap Coingecko",
-   "published": 1796533027,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "8e93b1865e96762e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "24ca6c0ed1c6efec": {
    "title": "Quantum-Resistant Bitcoin Transaction Demonstrated on Mainnet - The Cryptonomist",
@@ -3035,25 +2940,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5d936b828facbc26": {
-   "title": "Grayscale Ethereum Mini Trust ETF (ETH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTjdSenpOMXIxeWVJc08tR3d4NUU3R1FUekdPY2NNMGRBWjREVThUTUhKdzdaazQ1TWVsNWZjdDRFNHFFQjV6Um0ycDEzUGRm?oc=5",
-   "summary": "Grayscale Ethereum Mini Trust ETF (ETH) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "published": 1796532821,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796555449,
-   "id": "5d936b828facbc26",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "efd4f3016c4f956b": {
    "title": "Solana traded at $60 against Tether, up 4.97% o... - Pluang",
@@ -14460,25 +14346,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be239592a724e6d5": {
-   "title": "Animoca Brands Backs Ava Labs To Grow Avalanche in Asia and Middle East - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnpYcWJYY3UwNFhCLWtWNV9hVl9ZS3FEYmNNXzE5UEpibHNtRDVHQnYzZVltVXMzVnlwSXVSSHRRQWo3emdXUlJKNHFKRmtuUWRidkc4NHJ4SWtwcnQ5aWJqbDd6cjJwQWVzNlFabXFKa0tERmwwOE1NQ2J4WkVGSXdXa1RyRXV6czlpakgyUnUyODc5bUFIU08zeXVYdThrdXd1SkNCZlRpcXo5ZG5QcVFaZw?oc=5",
-   "summary": "Animoca Brands Backs Ava Labs To Grow Avalanche in Asia and Middle East CoinMarketCap",
-   "published": 1796532828,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796589072,
-   "id": "be239592a724e6d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -50178,7 +50045,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -54880,7 +54747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0f98714a65f670ca": {
    "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView",
@@ -55866,7 +55733,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -55939,6 +55806,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "f60810152010656d": {
+   "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2lJdUprT0t2N25PUW9wc3dNbWlEYk1LQTdzWjhkOV91SlBwcklTVHM2N0s0TURuWmdnanI2UU5fNjRXZllwR19ITTN4dTBQSG4wMlVFVnNHZk11Rk9CZWtLWnF3clEtX09PQzExQjdDMWNhc1Yzd3BMeGJDWkd6VU1qbw?oc=5",
+   "summary": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul Yahoo Finance Australia",
+   "published": 1796698560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796705878,
+   "id": "f60810152010656d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc8f065d534919db": {
+   "title": "Institutions Back Bitcoin Quantum-Protection Plan - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRrbXc1bjBfSGUxNHQya21TNy0tN09BdzNpNy1oLU9uY1lOLTZOREpwclY0LTF5RlR6TVNLSE1ZWjZ6d3otTlcxNklmbWxCZFNraEFBTVNicTN1bFMtaVNlMVV4MFBsZ21xRDRvUXFRVDFKTzJwcVRpYlM4UWViNFgzcjl0Ml9hY1NrT1Y2aGU?oc=5",
+   "summary": "Institutions Back Bitcoin Quantum-Protection Plan Briefs Finance",
+   "published": 1796705280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796705878,
+   "id": "cc8f065d534919db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5d9367963ce5b270": {
+   "title": "Moonriver Price Today | Live MOVR Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaTjMwRXVqamNOZnM5eGo0NGloY2tPQmNjU0lueXpRZUJUNmUyaDZwQXp0YXJGZnVaT053TkNJblV2MjJLM3J4Y2JIZVo2UzJ1Q3Jwclh2MHE?oc=5",
+   "summary": "Moonriver Price Today | Live MOVR Price, Chart & Market Data Binance",
+   "published": 1796703613,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796705878,
+   "id": "5d9367963ce5b270",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a3d9ef258527f16a": {
+   "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOME1GWktid1dOWElpQ3hxOHYyeFNRX2RzWGJ2VzZkOC1tS0FjLUNPQXBaYkZnYlpscjE4Zl9uTXh6RkoyZGJFbE5zVGZ1V2VPeDNNdzlFMHRRdVZFV2VOY3lsSWVjRlkwX0hreXJLcl9zaWtZRmNTTDBSNXBrSFJsVjNuaGM0aEVUTUkzT0dLb1BwekZ3LVh1Um5TZWtKQVBBdVZtMVpQOUFBM3BsM3YzYlBLNXZTUmxNc04w?oc=5",
+   "summary": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings CoinDesk",
+   "published": 1796670550,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796705878,
+   "id": "a3d9ef258527f16a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
