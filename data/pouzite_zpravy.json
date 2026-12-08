@@ -1,30 +1,6 @@
 {
  "papir": [
   {
-   "key": "litecoin foundation warns of electrum ltc wallet flaw",
-   "title": "Litecoin Foundation Warns of Electrum-LTC Wallet Flaw - The Defiant",
-   "coin": "LTC",
-   "direction": "short",
-   "ts": 1796166650,
-   "trade_id": 10
-  },
-  {
-   "key": "interview with solana co founders surviving the ftx collapse to bring global stocks on chain",
-   "title": "Interview with Solana Co-Founders: Surviving the FTX Collapse to Bring Global Stocks On-Chain - 深潮TechFlow",
-   "coin": "SOL",
-   "direction": "short",
-   "ts": 1796166650,
-   "trade_id": 11
-  },
-  {
-   "key": "binance targets 23 000 bitcoin wallets with court notices linked to 6 4 billion hack",
-   "title": "Binance Targets 23,000 Bitcoin Wallets With Court Notices Linked to $6.4 Billion Hack - Coin Edition",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796166650,
-   "trade_id": 12
-  },
-  {
    "key": "xrp price prediction is a crash below 0 80 before december 31 2026 imminent",
    "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent? - Coinpedia",
    "coin": "XRP",
