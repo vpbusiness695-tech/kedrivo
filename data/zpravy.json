@@ -1,121 +1,5 @@
 {
  "articles": {
-  "043549a482c6e670": {
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-   "published": 1796570300,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796570457,
-   "id": "043549a482c6e670",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "122e053cb7ba7a11": {
-   "title": "97 Blog Posts To Learn About Ethereum Top Story - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91cEJKM2lHUUN5ZkRFc1R1MEdUVk5wb0N1TmlKTHBlR3RHaERZQzdtYVVpZ3ZLNEN3VFBva19SdnlxOVoycDJ5OXhPRFJVQ1F1bHRORllUeTdfWEJ6YkdJU0lZVHZfSmtRLXBnVFN3WnNlQWhvcmVORTFB?oc=5",
-   "summary": "97 Blog Posts To Learn About Ethereum Top Story HackerNoon",
-   "published": 1796569924,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796570457,
-   "id": "122e053cb7ba7a11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "88ec313663ed8199": {
-   "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXZpZTBQV3ZiZGpIckNib29yUGhGVDFDdERlQVItTVprTkluRlp2V0MwUUc1bklXSzU2UXBZblZ2NGQxVkFyX2J1eUZOcUdQeXE0ZEJRc3FCQU9Cc3VpaWVRR3JPYUxjaGJKSTJBbVNwTzItRHh3Rm5JamhZYkF2YmxtMTk5TGZSTm5nODRYX29VS0dSZjFyRGlR?oc=5",
-   "summary": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits MLQ.ai",
-   "published": 1796570226,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796570457,
-   "id": "88ec313663ed8199",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d8bc9e0ad1af29ab": {
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5",
-   "summary": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw Decrypt",
-   "published": 1796570300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796571075,
-   "id": "d8bc9e0ad1af29ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "061852ddd41eea4b": {
-   "title": "DTCC taps Chainlink to power its Collateral AppChain - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUWhoOXlSc3dFTjg1UzQtXy1MQ1RhLUR5U0l4OV9ISGRIcXBtZ0xCNHVpdGVYNkhNdVpCeHRGM0JjdVhJVzhCbW9feWtqMHR1RHQybzhpUmhwQ0VEN2UtbWVBTEtsN3NCVTJHdTZYZVNJeF9PaTlPWGg2MDBZUWM?oc=5",
-   "summary": "DTCC taps Chainlink to power its Collateral AppChain Crypto Briefing",
-   "published": 1796569902,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796571075,
-   "id": "061852ddd41eea4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c55033de6dd7b34": {
-   "title": "Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcF9DMWhoYlFLR0Rwc29qMGlIa1J1bmt4OG1UWC1TQTB6dC13Zkk5Wm5Qc0MxeDFybWZWSzUwbGtBYW9jMnlmUjdONzZjbVpfVEFLUnJTejQ3OWc5eUFqMHFSWVpHT0xXLVpNdWlYMzBOYkFqbFhJTjl6NTIyN2FsV1kwZzNZVTJyMFQ4QUZteUJjek5rWHhxd3ppQVR3emNCUF9IYURiNi1fdV9iMU11aA?oc=5",
-   "summary": "Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak Around Prague",
-   "published": 1796570011,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796571075,
-   "id": "3c55033de6dd7b34",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1512a6369facd821": {
    "title": "Nvidia Stock Gets a New Space Story with SpaceX - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzZFMnd0WTFLZm84VlRwVDZweklfUUwtSkZITEt5Zm1DT1dYYVQ4TWR0UnYyTkNwVWFfZ1JHaWFvZ0VwRXRjcTJ4QXdLLU54ajZ3ZFVpdGI5ZXJKekM4bWtlQlNpMlFjUE1LcnREa3U5N3JKdW1QUFA0QXhheXpkVzdYeWEwcHdnYlM3NThoV0kwTHdhVnc?oc=5",
@@ -132,25 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "93a1a1501bb76519": {
-   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNUdqM0V6OThpN20xaWZxeXFReTVWRm12QWt2TGlHeFU4aW03LVNWM3EwVlhfbU9KSlZ2MWpvVHlkb0ZOeGtOOWwwNzVuY3VjeDlCT0NPdnZfYVFuNm9ySlE4eXZLU1ZmOVRYTWVWQ2ZLRU56cGtZQVdSbERFbzFOVDNwR2FLS2RvT1VwLU9zZks1ZEFWOE5vYnU2SGhPMG5EYlpzWk13Sld0YmI1eXJtNUNQX3dDMy1KQ0ZHSTI3VTdzZXlQS19JS2RIS0l2N1oyd2xHVWp2azVvZFBOZTJJY3hzTjNJbGlEdjF3UlV1YjRlZ1U?oc=5",
-   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? The Globe and Mail",
-   "published": 1796570154,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796571075,
-   "id": "93a1a1501bb76519",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "e55f2f8ef6f5d9d4": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com",
@@ -290,25 +155,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d0ee4b5e3ba1541b": {
-   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUTdJMWd3U0NhNjFzOGpBZVZwdmtIbERncVN2THpmdGl6M2dPY096ZHBCVFJIUXI0MVFueUk1ejI5S2JmNmdoUi01VEFpVzZaM2toei1reGloN0c2Rm1yRnpZNk9wMEFYWXBYOU5NUUpyNnRSenpTcmNjSkZxWnQ2Ym1EMUNUZ1ZvbW5URVpnbFRvR1JLUG5Wbjgxd0U3RUwwd3pGaXlzeUQxelBCZXJlU0duNUVsX2ItZDN2YkI5NGR3RUxlNzJvdDFPNkVhY211eXRmMS0yaV9YamdoX3lmTVdIY2hvWm5lU2VHS3BKMDV1UQ?oc=5",
-   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? The Globe and Mail",
-   "published": 1796570122,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796571653,
-   "id": "d0ee4b5e3ba1541b",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "ce936bca8f840d50": {
    "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market - Investing.com Canada",
@@ -617,26 +463,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1566b85651f4c5b": {
-   "title": "Tokenized Nvidia Shares Rise More Than 6% as Crypto Markets Rebound - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCQWhXSzl6MnVJZEFSZDVLZnNQSDkyb19lbW1keFpCUDE1QU10Qm5Fd1luR09UQzVzR3REaFduSjFOVld0eGMyVHdHTkJCMXMzNFhnTF9fdzVPQQ?oc=5",
-   "summary": "Tokenized Nvidia Shares Rise More Than 6% as Crypto Markets Rebound www.tokenpost.com",
-   "published": 1796570462,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796572882,
-   "id": "c1566b85651f4c5b",
-   "score": 0.834,
-   "words": [
-    "rebound",
-    "rise"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -992,25 +818,6 @@
    "coins": [
     "BNB"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3a0e552b9e1a8ce": {
-   "title": "Tokenized Nvidia stock rises over 6% as crypto markets bounce - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xNFowM2ZaR0ZPQjh1YnM1dUpmanpmNVRKcjNwb3lfZjRodjJxb2M4eVdDM0ViRjVFZENqeDh1blZsdkkyUDB6NExvVEItVFpNdU5MWW5ZakVaU2phaEpvSm9jOHJ3S29zVzg5ZDVlZml6TVVPSlVHb053?oc=5",
-   "summary": "Tokenized Nvidia stock rises over 6% as crypto markets bounce Crypto Briefing",
-   "published": 1796570143,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796574057,
-   "id": "c3a0e552b9e1a8ce",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1390,25 +1197,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ed11d7f063f06f42": {
-   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0pTOUFXQm1iYzFNNVZsLVdpUnRPQ1dYSVJXRThxUE5ROUJaeUhUa3BJbl9HYmNuVlFLdXlaLWpOcTBMSFZuQWg0Z3YwcER3bFpsczJIQnlOVVJnYjdnc19VUHNoTV9VamZtaXpvSTRLd3JVNGRJV3RTNC1FMnl2U3JsTngtMnpyOUJaQ3k5MkY5cV81aGxJSVBURHV5UTQwcVhhYzJjUVZBa2ZEYUJ2T2dUbE1PT2J5TkkxMkdqTVZaQzlpWUJFelROMk5FTjdUa3NWOHRnZDU2QVR5MWlUSU15WTVIelh6TnlEQTZ0bXB5R0VTTmc?oc=5",
-   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? The Globe and Mail",
-   "published": 1796570297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796575251,
-   "id": "ed11d7f063f06f42",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "3512ecbb1056842e": {
    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -2711,26 +2499,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "06314387c5fe3847": {
-   "title": "Shiba Inu price prediction: SHIB jumps 12 percent as most OKX accounts bet on gains - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3dBc3VYby1DMlB5aW8xZUY1TDFwSkZ6LVZGWXhUZDFCc0tuRlg5VGw1dWk0QUN6OE1Zc2hmbVNJUzE4U0lseDZ1RGJyMnRHZ3RqejJZRGFscFJtYmZHTTRJU1REODZ5U0JHSExRQ3k2Wnh2eWNLVXBBdFNFMEs1Y1FBRURHMGM?oc=5",
-   "summary": "Shiba Inu price prediction: SHIB jumps 12 percent as most OKX accounts bet on gains CryptoTicker.io",
-   "published": 1796570156,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796578680,
-   "id": "06314387c5fe3847",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "jumps"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -6379,25 +6147,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "297c4ac3e39d7012": {
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0pSX21WSVlReU5WbmdMdGxVUko3Y2VPLWRVbjJ6QXNnbEdDQzlSSVE4NldDYXRFTEZOSF8wTVJaMHdYTVg4N016eXlBTGJ5NkdhTU5wM3pBR29kVFRyWDhRNkt1eS1hY3JLUFRLM0d5alhvZ0FhNVJsdVo1b0ZUM3pSTTM0dWN6MngxeXBWVWd5N1M4b0E?oc=5",
-   "summary": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw Yahoo Tech",
-   "published": 1796570300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796593253,
-   "id": "297c4ac3e39d7012",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "54a9ad2f0fc19b36": {
    "title": "American Crypto Reserve (ACR) - $0.7406 - Bleap",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwWlFPaUlhYk9JYVF2R0drdkJOcWxWblQxS0xLdTlyWkNsY3lLWC1mc096NjNxc1FWZFlLendEVlhiMXJ4UUxiMHZTbkpvOVM1dG5pTlZFRV9WOWw3TllOaFd2aEZqZFdjODUwOTAyODItQQ?oc=5",
@@ -7154,27 +6903,6 @@
    "id": "6ba0f0a5512c1c4b",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b69407387c56a793": {
-   "title": "Bitcoin Above $55k Before 2027? Manifold Traders Say 34% After the NSA Cryptography Warning - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FUXd3X0ZTSGJ2Y3NXQUwwY2VWSVdQT0Q4ckFUMlVkTEZReXlhRXU3dXBxeXNtelpUOURQbG50ZU4tNG1sam5oSTBrOWJZNXZwNUY1Q2N4Sy04Vnd3dUZsSjNfN1hmN0I5OFo5MDVMOUNRUlA1TjhWVUREdw?oc=5",
-   "summary": "Bitcoin Above $55k Before 2027? Manifold Traders Say 34% After the NSA Cryptography Warning shattered.io",
-   "published": 1796570057,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796596273,
-   "id": "b69407387c56a793",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
    "coins": [
     "BTC"
    ],
@@ -9298,25 +9026,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "ee86b2fbb63941b3": {
-   "title": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWtBVTJaNVVndEhlVnNYOGFLZnZYdE1fTjduQmhLa2NXZUlZMk5DblVsRWxBVnROMjR6U0hPVUNLdTlsSVhLTEotWG5NMDFBY2J1a3I3VzNCdGFLRnpvMHhBdUZtZThST3R1VllHRWdCUk1uRGFkUjJvNms5SmZuSXhaaW5LNVNNUnJoY2psY0ZPSDB2Tkt4OVFpMDZhc00tSXZ5bTZteVlvQQ?oc=5",
-   "summary": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? Nasdaq",
-   "published": 1796570100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "ee86b2fbb63941b3",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "5350dc5a0b71dd54": {
    "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
@@ -18064,23 +17773,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "3d6554b39264dc71": {
-   "title": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EbUhROHRjMS1HLUd3WHRSRzJUQU9jVHlBNGJWYlh5VlZINVBMMVhiOEFvSTZucmQ4THRrTExId2pSM1EzSWQxdjFpRU41RDJlUEVBV1ptTU85cjNtTHFzMnhyc2pzUTFjRDJuTTJ3YkRoNVA4Y19RNVAtTXpYdw?oc=5",
-   "summary": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796569892,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796632272,
-   "id": "3d6554b39264dc71",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "a68e251a4b491963": {
    "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31836,7 +31528,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "aaeed671b77f93fd": {
    "title": "A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain - Yahoo Finance",
@@ -32386,7 +32078,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "b42ec06b63cc2be7": {
    "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides - Yahoo Finance",
@@ -34158,7 +33850,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -40309,7 +40001,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -45997,7 +45689,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -46124,7 +45816,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -46821,7 +46513,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -50449,7 +50141,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -50864,7 +50556,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -52166,7 +51858,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8e7928097f9f5662": {
    "title": "1 LM to BNB - LeisureMeta to Binance Coin Live Exchange Rate - Bleap",
@@ -52354,7 +52046,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52371,7 +52063,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aeae4dc6e4b3974e": {
    "title": "DAC8 Explained: 5 Things EU Crypto Users Should Know About the New Tax Reporting Rules - TechBullion",
@@ -52835,7 +52527,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a9716f99ff6bfacb": {
    "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52979,7 +52671,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2e146d060634e60": {
    "title": "Raising Interest Rates Demonstrates The Fed’s Ignorance Of Inflation - Forbes",
@@ -54305,7 +53997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -54716,7 +54408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54750,7 +54442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bcb0c75e6fcd3fbd": {
    "title": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57021,7 +56713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "b3b53823002a25ce": {
    "title": "Bybit TR Selects Paribu Custody to Secure Digital Assets in Türkiye - FF News",
@@ -59299,7 +58991,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c7fdcef785cb3b57": {
    "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
@@ -59415,7 +59107,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c0a650541e12c6d": {
    "title": "Ethereum launches three post-quantum devnets with 65,536 validators - Cryptonews.net",
@@ -59783,6 +59475,153 @@
    "kind": "makro",
    "first_seen": 1796742660,
    "id": "edc32c4d3be42ef9",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "5f677eb9ca73ac2e": {
+   "title": "MetaMask Adds Paycheck Deposits in the US and Brazil",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/metamask-adds-paycheck-deposits-in-the-us-and-brazil",
+   "summary": "Employers can pay by ACH or wire in the US and by Pix in Brazil without using crypto themselves.",
+   "published": 1796743107,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796743264,
+   "id": "5f677eb9ca73ac2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7cc4d133c1abaad": {
+   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+   "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+   "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+   "published": 1796743080,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796743264,
+   "id": "e7cc4d133c1abaad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ca3491aaa1b379a": {
+   "title": "Validators Solutions urges password reset after Solana security incident - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1BpV29xSkdoWW5jZkJUTHZfdUE5MVREbHBhUW52bkZrVTl1QmZnOFFYTmJIYVZQMU5QYzBkNFRJeTc2SW9BSUliemNGMzNBUlRFbWZVa1N0emNOTGNmT3liTUpmRWpia19TX2FNZ243WHhOaGllYUdwN1FQNVZYd0xPM2ZieDFNTWJVNmR1XzhhajFTNWw5RzJESFVoWlA0U2c?oc=5",
+   "summary": "Validators Solutions urges password reset after Solana security incident Crypto Briefing",
+   "published": 1796743116,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796743264,
+   "id": "5ca3491aaa1b379a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "655e23aed57a806b": {
+   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
+   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796723496,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796743264,
+   "id": "655e23aed57a806b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5d5da21095672b4": {
+   "title": "UNDP Launches Third Blockchain Accelerator Cohort - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMnJDRDFJZ0pwd05uQ0s3YXZfVG1EcXYzY0lDTHF6Q1RYaE1lRWRLbGUybmtuelVuZ3VuTFY4OGFPSmJNUmt2bXZORUc2Y1Q1SHR4cGR3OEJIQ0tUb25KQXBjdzJPMF9NT3BfV2xic0NKcXRRc0lBQUVWd09SVnRDZDM3RUo0Z2l6R3JB?oc=5",
+   "summary": "UNDP Launches Third Blockchain Accelerator Cohort Wisevoter",
+   "published": 1796742300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796743264,
+   "id": "b5d5da21095672b4",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c79612f1b59fa7b": {
+   "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXNMTU16cENCUGpBZDl1NXd5RHlLYzNnQi1kT0FmWVZlRTlrRGVXbnlyQ0UybFN0dUoxdVVNLWczVTN6RjE1WVJvYnNYTm5ndENXc25iNzdCX0RNbVFsbDI0RVFrZGlLTjdrNkt3Vlcxa21vSFRuQzU1SzBBVHQ2ZjJWTkxiZ0VsSTVqYk5zRHN2Q3FQZ2hGVExfdXJzT1hlc1ktOFlqZWlZWlhCQ053ZkZFV0QzYUdwazhJWUlqSzAzNkZYR0NxcW5GWEVjQy12WWRycHBPcjVxUQ?oc=5",
+   "summary": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? CryptoRank",
+   "published": 1796742914,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796743264,
+   "id": "1c79612f1b59fa7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14a1aa3b8dd8e6d7": {
+   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDFvVGRkcUZPbjdrVEUzMFp4UzVhQXNYUEstQWstWS1WWlVtczVWeUNvM2N3TXJHZktpR01uRGo2TzZkaXdpTUsweFE3TXVBVXhyX1NBdnpJc3Vzai1KU1Nvc1hzX2xuMDhrb3lUdENmREtRYThCT016d2tzMjZBbC1vYzlnYWFabWszczZJdU1hYlV3elU4Y1hMTjdmVFVleWRRYXZKZnhaajFETnoxT0VLbw?oc=5",
+   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow FOREX.com",
+   "published": 1796742750,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796743264,
+   "id": "14a1aa3b8dd8e6d7",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "5304487b13d3ca23": {
+   "title": "FOMC December 2026 trading playbook: Fed rate hike and 2027 dot plot in focus - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm9TbGk4NldYTnNxZU1Td25rNFFNQVpmeWJmTVhUVEdzbFYtcmdyVldsMDQ3QWxfN1BlRTEzLWhKLTQ3cW5CcTh6NS14UWppb3ZVRGlBamk0SWRGY1VIU253Z1lVU2pIbk02bWd2YTRRenQ0WTg0MFdmV0JIQ2ptbXktRTg5eHZZOW5iV21nb1F6VXVFTGfSAZsBQVVfeXFMUERRRm5VVExFbmNiT2h4RzhJdVBmRkx4UC01TnBRbDRldUJiak9DUk1PMFJkc3NaVzZjM0NUU3o5YlF2bHBBbmE0SGwwSERnUlM3OG5yZEhwMWVTZlJZZFB0QXNaX2JQU1lhd0FQeTBjblE5ZjhEUjlzQUlfQkxmdS1WR09ZQzhSeG5uRXZpUU5iQ3lTZGZlazZ3Vlk?oc=5",
+   "summary": "FOMC December 2026 trading playbook: Fed rate hike and 2027 dot plot in focus Forex Factory",
+   "published": 1796738820,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796743264,
+   "id": "5304487b13d3ca23",
    "score": -0.834,
    "words": [
     "rate hike"
