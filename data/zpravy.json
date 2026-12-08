@@ -1,106 +1,5 @@
 {
  "articles": {
-  "11f6042c0746b89f": {
-   "title": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
-   "summary": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs Bitcoin Foundation",
-   "published": 1796546716,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "11f6042c0746b89f",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3eb9c4459aa4b256": {
-   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjRaZm1pa2t4VjZNa2E3NUdFVmk0dFd5Z1p5dWh3NFdfSS1STVJFWkd4SURFdEh6Z2Rab2NqZ3lEM01LVEFISVctc3VCSkZYSE5LWGhlejhiZXJQUEhWM01IcFA5VEttY1Z2ZE9ScFNBX2tTejdySGo1dDQzWWlTYUJuTlNrV2lLcTRsUHZnSW12WDB2UEl1eEstWHFfd0NLTWU5al8wZWtoOXYyV1pJ?oc=5",
-   "summary": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? CryptoRank",
-   "published": 1796546751,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "3eb9c4459aa4b256",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ef3bc55f425e0b6a": {
-   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjN2RHY2MjNvdE5jekFYek91Q05teG1paDl3akRfMzJEdU9PSGpJZWh0R2NVY2d2bmM4TnZJQy1nMW1sOWlFZVRCNzF5VFl3N25pOGhxYWo2Q3UzUE5wc244TnQ0MEZRcS1sdXFYY3g3ZzV0d2x1UFJWTUYtakdQeWpacEd0V3pYbFdNOG5Ebm41NGo4R3NyOC1YcTZjbGRHcFk3QjdLSQ?oc=5",
-   "summary": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? CryptoRank",
-   "published": 1796546750,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "ef3bc55f425e0b6a",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cc87f743740d1fe": {
-   "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeXhvSVhKY2ZLN1l1QTdJSmZWTkdpQzdNVEV1eEZWY2dmbHludy10eEdZSTM4ZlcxR3RsWjZ0dWZMLUxWLVRHNDBrUTBWT2ZDV1ZFR3gwMXNyMGsyMFhtbUJsYjNOcUF1T0JrLVY5YUJBQVJrOVdoUk9BWHBQLVMyelU1anoxN0M5d3B6bm1ZN0JNR1ZDcllBLXRjRUIweXY1QTAwQW1hNVdMWVdLUENRZ1dhSlJ6VW9PaGE1UWhPaXdIWFNlU01Edng1dDMtZzJEZjJJRHlWRHI0bTFDd2h1YVZiVkQ4eHpiZGJ1VFJJZnpUejdpNHVGY2c5c1V2NHZRRGt3?oc=5",
-   "summary": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ TradingView",
-   "published": 1796546676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796547688,
-   "id": "4cc87f743740d1fe",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "118e7bc05424bd26": {
-   "title": "This Week's Key Economic and Crypto Events: Fed FOMC Rate Decision, US CPI - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN3VCV1Voa1dYeUxCX1ZDNlY2R18walUyd1ZHZkhyYndCb2gzZWMybUFHeWxXdHNzSlFEU1dWNEpfMDBuTVYwdmVPWWNMN1BIRVY4TA?oc=5",
-   "summary": "This Week's Key Economic and Crypto Events: Fed FOMC Rate Decision, US CPI bloomingbit",
-   "published": 1796547019,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796547688,
-   "id": "118e7bc05424bd26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2da3f86e0a2bb569": {
    "title": "US Fed Decision, Oil, FIIs to Drive Indian Markets This Week - Rediff MoneyWiz",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW9jOXJmNVhMWUNaRzhtZFhxTDNOdV8tMzlrekZNSWpQekx4Mm9oZ1Vkck0xVFM4U3Y5a1llWkM4dmpPdFJ1Y1J2NTlkSWQ4SjZoNmxMWXFjeGctV3RYd05uRUx3dlBsdUhkZzZZMmhwQnRONFBPS2VEdEl2X3dzbWtwcUZGUjE0NGdUeF9WTGVPNWxIbUVpOEgyejBPbEkyVWdFUDV2SUV1bG9UN0tR0gG0AUFVX3lxTE44T2Nkd0licU5WLXBjRzNWc1N4MU1lUmtHVjk0MEZpdE4wSmdJd0k3RTB2VVVaSGZZSmgxemtCeTI1bWR4bE9XUkZtbGcyd01rYUh3VW5tWWJicHA4cXlRdzZFVVRxb1huS3Fxaml3eFRHZHF3NWFRVFV5MnFUQmYxLWZRSjZBNWFwWE1XZHNZLVhzTkxRZFpYb0NlUWVDN3lzb3lnYmxuX2JsVUc4bzJYbzdzMA?oc=5",
@@ -137,27 +36,6 @@
    "big": false,
    "cluster_size": 52
   },
-  "9d75106edb02c8d1": {
-   "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWpwak4wYlVKTXdxbnB6dkMwYzA0cnh5YzZHS3VTcmk4c1dxSG52VjJ0OVJrajZDdk5ONDZldEp0MHVQelZrWFpGTXhxWXVKczJQaTE5Y3JsbFNUUmhiaGNVZjVncTc1c3VlblNmUVprRkdJYUxGbGRSWDRPUGRKZzNHMXp0dVVUSHI5Z0I0ZHhUc1d3bU55QXVhanZoUQ?oc=5",
-   "summary": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ Yahoo Finance",
-   "published": 1796546676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796548856,
-   "id": "9d75106edb02c8d1",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3da8146686876b05": {
    "title": "Dogecoin price: Billy Markus and the quantum question - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3BEVktKcFE5MEdPYm4yX2cyVzI5MFpDYzlmMEQ0ODQ2NVN2M29fYlcySmhPM1RXVGx6d0N6SURoQzFHN0lTck16RjJ3endQVk9fRENYdkV1aHdkdmF4ckowWlF3d1hoUzZCWmdSNUt3Q3djT0ZuQjIzV3hUS0dqYlFNRmg?oc=5",
@@ -175,25 +53,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "8a73dc654bb49a7d": {
-   "title": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen - Japan Wire by Kyodo News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5",
-   "summary": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen Japan Wire by Kyodo News",
-   "published": 1796547000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796548856,
-   "id": "8a73dc654bb49a7d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "4583bd26c96e05d8": {
@@ -556,25 +415,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "ba245f8160bf61fb": {
-   "title": "Nasdaq Rises as Markets Continue to Stabilize - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5",
-   "summary": "Nasdaq Rises as Markets Continue to Stabilize WSJ",
-   "published": 1796546793,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796551855,
-   "id": "ba245f8160bf61fb",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ca0a38eed1fe9de3": {
    "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
@@ -5017,23 +4857,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "371dd8b91127268c": {
-   "title": "Dollar Hits 2025 High as Markets Brace for Softer US Payrolls and Fed Rate Path - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWJYdWF4RGFHdVl2NjF3YkY5d040akswYmUtamJXcThKbmRzbUhzRERNbFVZUTRPSlhzYklESHNteFVESWtWblNSdUtRNTQ0dlpBaTZpWFk4RTktVWpxMzZqVDlNZXZCbDNwVGRlT0U5WW94d3M4UXBwRmNIa3hmdVh1OTJkb0lEMldjTmlrX3NRMmVldTVtclBmckRMckdRcGNsaWJDQ2FiRDFhc2lSd3psUFdkYklLV29XWXc4dGhTREhFYUE?oc=5",
-   "summary": "Dollar Hits 2025 High as Markets Brace for Softer US Payrolls and Fed Rate Path VT Markets",
-   "published": 1796546684,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796569285,
-   "id": "371dd8b91127268c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ee0d2fea2d9eb163": {
    "title": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally - Coinpedia",
@@ -53590,7 +53413,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -53826,7 +53649,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -53961,7 +53784,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "eb064c44289064fb": {
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -54302,7 +54125,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "82da24a294ca7981": {
    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -54514,7 +54337,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4b1661c17db5acbe": {
    "title": "Bitcoin rebounds after selloff over encryption fears - Hürriyet Daily News",
@@ -54742,7 +54565,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "63be741d12d49ee8": {
    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
@@ -55032,7 +54855,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e0a1c98c1cb021d8": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Durango Herald",
@@ -55051,7 +54874,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "83212ceef15fdd48": {
    "title": "Aussie dollar near one-year low after RBA hold, Fed looms - Yahoo Finance",
@@ -55713,7 +55536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6a90c11cb3c7b74": {
    "title": "Litecoin (LTC) Price Prediction: $35.67 tests $34.66 support as LiteFinance flags $49.96 for 2026 - Blockchain News",
@@ -56372,7 +56195,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "314181fa68f581c9": {
    "title": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
@@ -56756,7 +56579,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "dbc574367d0e4194": {
    "title": "Gold holds steady as markets await Fed decision - CNBC",
@@ -56796,6 +56619,142 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "f30e89b9d67c28d4": {
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+   "published": 1796718717,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796719859,
+   "id": "f30e89b9d67c28d4",
+   "score": -0.38,
+   "words": [
+    "inflows",
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "093203187c5784b0": {
+   "title": "Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted",
+   "link": "https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted",
+   "summary": "The Ethereum wallet holds enough ApeCoin to cover the Dec. 2 bridge loss. Yuga’s CEO is targeting a Tuesday restart, but ApeChain’s NFT staking withdrawals remain blocked.",
+   "published": 1796719610,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796719859,
+   "id": "093203187c5784b0",
+   "score": -0.149,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d23967b013ef62d": {
+   "title": "Bitcoin's SHRINCS and P-521 Design: What Would Change? - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50NnJmQ19mMVNZNktoOC1peTFPV1ZOT2ZqeU1yWU5IZElJdmJVcGNXckZ0eTZEOGdoY0M3SEZaVnVJSkVNNVhWWFFnVlBXbndpLWlwNUI2WFhFa2N3YnlNYkR1VnpWVzQzN1htREFBUHA?oc=5",
+   "summary": "Bitcoin's SHRINCS and P-521 Design: What Would Change? Phemex",
+   "published": 1796713692,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796719859,
+   "id": "3d23967b013ef62d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7320ac1ec038df9": {
+   "title": "Latitude.sh cyberattack puts Solana infrastructure at risk - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGlVc0lfVl84U212cGxJNWN3NUswOUFhZkVDS3pIVW1rYWtsUHMySVN5aWoxRGs1ZDQ1bUE1dkhOWFEtOTNLUFZRb0swcjBxTnRzNjdZVk1DZW9iRHNkb2s5MzdQY1hQN1VteW1WRlVVMWltQm03VVhHTkJhcWUzSlFUUVJrZVVVQ3Q5RGpUSFc?oc=5",
+   "summary": "Latitude.sh cyberattack puts Solana infrastructure at risk Traders Union",
+   "published": 1796719285,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796719859,
+   "id": "e7320ac1ec038df9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0de817ebc598e977": {
+   "title": "Sui Price Prediction: $0.59 tests support as Binance positioning leans long, but trend stays bearish - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDRoaVNtQ1RXVkdPRmU4a09wOWFWdGNveS0tcnlRYnVkWklaN21oNXQ1QUtFSnVIeFpqLVlwX1VrZHZSUDVSbG41azEzdjhfc2NnNlNSS2lrLUtLcmZoRERGaVpUUm9zUUM2VkpQOFFOZGQxZHdoNlFwMUdYMWNaY0JVcDd3b1JVQmM5eU1yR0hPY2w5a1kyZTY4RzV1WlB2?oc=5",
+   "summary": "Sui Price Prediction: $0.59 tests support as Binance positioning leans long, but trend stays bearish Blockchain News",
+   "published": 1796714160,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796719859,
+   "id": "0de817ebc598e977",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "75c5f498c8d0977d": {
+   "title": "Digital Chamber Announces SEC Rulemaking on Custody - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON2Q1M0NsRHVtNDBfekJDQjdHNUM2bkNRc3RoRmNWRTdFUHdiekVWdWwxTDlrc2QwQjFZSFZtd21sYVFxZ3BaNUNJa3dxX290VHdXUExOUUhnNEZGSXBvVU96YVhBTHpXYlAybV9PT3htU2hTSzhnWFhJd1FpQmZkSFd3?oc=5",
+   "summary": "Digital Chamber Announces SEC Rulemaking on Custody Coinfomania",
+   "published": 1796713761,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796719859,
+   "id": "75c5f498c8d0977d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c32b153a8edea06b": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0RBUU9mdmlDUFM4My14LVlhSzBURDc4M2JybFhRRENhQklWNTc0d19SNUVTR0N6M1V5empUWXF4eHFyc2lHX3V1ODlCOXhMeWVMaUxlUkwtSkNCUjItbkUzcS04UjFtVk5CNWE0LTNTOWJweHdQb1pURjJiTTd4UTZjSm5fSmtmRDdIVjE5dFBZeTZsX1cyc3ZpSW5zZ0k3MHI2RnQweXBOUQ?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Audacy",
+   "published": 1796706060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796719859,
+   "id": "c32b153a8edea06b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
   }
  }
 }
