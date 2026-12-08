@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 708.79,
    "entry_ts": 1796751655,
-   "checked": 1796761258,
+   "checked": 1796761779,
    "reason": "„Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView“; sentiment XRP +0,19 (33 zpráv za 24 h); trend: cena 0,7927 $ nad 50h průměrem 0,7914 $; RSI 14: 51",
    "quality": 64,
    "trend_ok": true,
    "suggestion_id": "149",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.34,
-   "last_price": 0.7952,
+   "unrealized": -1.26,
+   "last_price": 0.7934,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9636,14 +9636,14 @@
   ],
   [
    1796760670,
-   2052.06
+   2050.46
   ]
  ],
  "next_id": 142,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796761258,
-  2052.06
+  1796761779,
+  2050.46
  ]
 }
