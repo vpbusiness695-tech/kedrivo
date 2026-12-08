@@ -1,22 +1,5 @@
 {
  "articles": {
-  "2ce5f3aea7c2c025": {
-   "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
-   "summary": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. Vietnam.vn",
-   "published": 1796518584,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796518883,
-   "id": "2ce5f3aea7c2c025",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7b3fbe57331218d9": {
    "title": "XRP price at Dec 5, 2026 at 9pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWtsQ1hHVGd2NktEOGhwaEVDbHBCRVZuMlFDeDVXZXpzS3QxMkNYOE9CcF9KdklyOUpIcF9wb2JaSk9GNWZOUDAzaXJNLTBwakZJUXVjMlpsS24yWkFuaEplLXRNRzNGb1JNOVJnb3ZDQ2RpY1pmSVVEQ3BBWjV1X2t3MHV5NUNDWDFMQTNPWlQtd2FYVjlfQUJ3NWg2bzNKNnhOOTdYbE51Qnpu?oc=5",
@@ -228,26 +211,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4ef7551be78d7c1b": {
-   "title": "Bitcoin and Ethereum are advancing plans to str... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWE5mWlNfWm5iUkxyNnpjMThIWEVoOWxmbjQteUJkTmItbkJKTlhxd1R4cXduR0N2NFlWUFJuMDlWTjVNSXB3eHZqZXN6ZFVYcF93SjJBTEhJaElWWXI3UERoS2dLR19JMlV5eVYxcFpNU0Y4My1MbldJaVlfR0t4UGpabnZQYlpyWnY3OUV3QU9sNm83VE04TA?oc=5",
-   "summary": "Bitcoin and Ethereum are advancing plans to str... Pluang",
-   "published": 1796518696,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796523058,
-   "id": "4ef7551be78d7c1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "94d2e1d7e24d5172": {
    "title": "Uniswap reports over $20B in protocol volume in one week - Crypto Briefing",
@@ -931,25 +894,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09deeada6087058b": {
-   "title": "ASX eyes record as Wall Street whacked by AI jitters - AFR",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlJsclowV3JGbmNRSkNVR3lzQVlCTm9ocHVVczF1M0ZnU1lpdC1jd1V3bHE0WWhwVVVtcGhIMndyNXJRMTUyUm80YVVQd0NDVll1Rm5hWlBvcGdDTEJyNkNhMDNnbFpXdVpMaU5USmsyQ1QwUnNpMmxwbFNUMm12bzJTTHNnZnZ2T001MjhiN2R2UFIzQnZMLVNTbmEteVZoUlFQdFVFTXFjdm1lQ085cg?oc=5",
-   "summary": "ASX eyes record as Wall Street whacked by AI jitters AFR",
-   "published": 1796518380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796527862,
-   "id": "09deeada6087058b",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2693,25 +2637,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "65df7624cc2b971b": {
-   "title": "Litecoin fell 3.01% in one hour to $31.87, exte... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45amVzU1p1bF8yMzFyajMwRkVocGY5ZUVoeVFhYjdDQzhDVXlJSUswTk9iNkdBc2NiSzExNWNyUGVIT05mSnhmS3JLRERadmtCdlYwUDVCcmFvWUgtQjV1TXZlRXlSN284dU54MHc5TmlpcFpPNlRYMmFB?oc=5",
-   "summary": "Litecoin fell 3.01% in one hour to $31.87, exte... Pluang",
-   "published": 1796518798,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796538058,
-   "id": "65df7624cc2b971b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f2a62f3de5876a2c": {
    "title": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports - Digg",
@@ -23612,7 +23537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7c476ed0d69cea13": {
    "title": "On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off - Yahoo Finance Australia",
@@ -31014,7 +30939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3d6554b39264dc71": {
    "title": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43772,7 +43697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0b147dca4190caef": {
    "title": "$100M Anything shuts down AI app builder amid vibe coding shakeout - Cryptopolitan",
@@ -50201,7 +50126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d917a347b0981c40": {
    "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
@@ -52380,7 +52305,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "20f5ef70c021a70d": {
    "title": "SoftBank Group Corp (Derivatives) Price (9984/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56000,7 +55925,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5d862b76c0ec6b82": {
    "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
@@ -56058,7 +55983,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1a06b6c03e04f93": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
@@ -56077,7 +56002,231 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
+  },
+  "78d83ba890bc598e": {
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWlVodWlhemI5eTQ1MmhKaEh1T0JLY3N4Rkg4d1VLU3ZMQl9FeXBLUkxCTmRncURTSnEzSHlGSlJCM3hOdnZLOHIyMmYwVzB4MlZXUlJwNGd6VTVwNDM0d09sa0JvdzNhYWJrYW1ISF9sb1lSX0FVTW01LTU1VS1xSWVKYWliWFVhWDhkdFREekk?oc=5",
+   "summary": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero Decrypt",
+   "published": 1796672023,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "78d83ba890bc598e",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "334d94a8cbea5197": {
+   "title": "Bitcoin to PKR (BTC/PKR) Today | 1 BTC to PKR Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tRDkwM2lMeUZneVN6QzU4bk9IX0FnbGdnX29raVZnRXpKSG9VQWVSSDlMdlhsR1IzUTFMNmlJajhyb3pZSEJRS2t5LU9SVWlqcUcwRldoS3hmLUk?oc=5",
+   "summary": "Bitcoin to PKR (BTC/PKR) Today | 1 BTC to PKR Live Rate & Calculator Binance",
+   "published": 1796687485,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "334d94a8cbea5197",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "674d1977a7844b1a": {
+   "title": "apM Fashion price today, APM to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mZUtSMlhJMlJHdURVYkNBNlRGdmYyLWp0RjdLOTV0RE9ZUElZb0x3WWQxRWZmTXJyaVBtc0VabXpkTUM1dGdFaWlrR2xFOXZXOVlRbUViVWVtNXlnOWc?oc=5",
+   "summary": "apM Fashion price today, APM to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796639569,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "674d1977a7844b1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e136e8187f69a062": {
+   "title": "Charles: \"I'm Gonna Make Cardano Quantum-Immune.\" - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YMDlLeGZpNUg0VUJEb2dYdXFQN2ZHWE8zT0JRdmFvVGZXd2VMaXlleWowZDA0VDhNek8w?oc=5",
+   "summary": "Charles: \"I'm Gonna Make Cardano Quantum-Immune.\" Howl.Link",
+   "published": 1796682193,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "e136e8187f69a062",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de89e1e1a366ae91": {
+   "title": "December 15th for Midnight - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kTFFjSlEwemNwNEI3X1NaMFd3Q3JPWmdzRk9rX2xucVN3dHlfNUFqX2dIUzBWNHpJODRj?oc=5",
+   "summary": "December 15th for Midnight Howl.Link",
+   "published": 1796685239,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "de89e1e1a366ae91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a921b1c88edac6bd": {
+   "title": "Ava Labs Executive Says Fees Are Too Narrow a Measure of Avalanche Value - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kR2JmNWIwUFZvTUQ0RldER1lral9TcHcyRWtIS0hMNkpudUduWFphU1VLbThGVFVBUFNkd2l5S194aVdQdlY5VnJnSmdyN0dRaW9LVVFHVkxGdw?oc=5",
+   "summary": "Ava Labs Executive Says Fees Are Too Narrow a Measure of Avalanche Value Cryptonews.net",
+   "published": 1796687646,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "a921b1c88edac6bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a11cde9bbd70b6f": {
+   "title": "Avalanche continues upward price move as overbought signals suggest possible short-term cooling - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE12bHRWYTliUUZUc3d1OHBTTjhfcDkxQS1YWnk1Rkd5ZU9NOGJ5MVVQTW9TZEF4dml5RU9QSk81cV9fRU1kUFk0N3F6Y2o0eTBOZFl3RWtVLWxuVmpDNGVaZjdDVmRSRHVCY3VNb0RubG5ZRWloVVJuZ0hSUVRvZTZOTDhvMzhTN2xrbnNCa3N0Yk9MWGVvVlJjalc0bS1H?oc=5",
+   "summary": "Avalanche continues upward price move as overbought signals suggest possible short-term cooling Traders Union",
+   "published": 1796630626,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "0a11cde9bbd70b6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c266566d6d77a723": {
+   "title": "Polkadot (DOT) Price Prediction: $0.52 tests support as RSI stays oversold and Binance futures lean net long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUdYM09qdTlCRnB1R2FGN3F5M3hVQjM2Nk1OOUNoMVVEX0R2QXNWUWxpVHhxcDNNMDZFLVZZTkQ4anlzcU9yLUpzdVlHWHJyN3pVdUh0NDFoVzZoNzFEUVpHSU5YQmhLVFhMSzBWUjVxYUxBN2RrSzAxLUlaV1NvblFmMzJJVFNyZUtkNGQ4Y2ZtSDA?oc=5",
+   "summary": "Polkadot (DOT) Price Prediction: $0.52 tests support as RSI stays oversold and Binance futures lean net long Blockchain News",
+   "published": 1796628240,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796691690,
+   "id": "c266566d6d77a723",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17adda06d4270b31": {
+   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM3FHeGhrZHB6VGZhU1JQWGVHMG5mdFJCaGEwNm1Qc0d1Q3dXN3cwOFQzRDVzWkJTSXFOMUUxUTktb2FZTUJaaTFrY0VmRno3SHVQREhaVkVTWW5nR3pkNHozSk5VMDZWNEY0a3JRY3h2Y3RDUE0xR0NkbGV4U215SU1xYVM3RXhGVTRnTkg2ZnFTNlhVdGJmVEpISk51MllCbnViZnVGbXFjdWJxbWZFODNDVzE3dGdfQUQzRlBlcTFxTjRVRHRoX2Q0ZVBkUmRmdWZRYnhDT2JYUmJsUUFRcEpGOG9fS1l0WmNGbi1PNF9ObUEwbUFqNG9CMVhBNENQWmt2eUF5UjdFdw?oc=5",
+   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. The Globe and Mail",
+   "published": 1796690647,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796691690,
+   "id": "17adda06d4270b31",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "56e2d196de9bd184": {
+   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KCRA",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWpyMjl6blh1bHoyOHFpa09vaHJaVVlMb2RwSmZmMGVsUkI1LXJRMlF0c216WHdvc0xoc3lDSjJQZDFaNDJQdDEyQ1FabHRITDI0THpQZkdGbHVNZFAzQ1BRVmNLZ3hENWFWSVU0XzFEbkNQZ0lUdVFZLXdxTjkyMk4xbEx2QXZWLUp1WFRNUTVRQWswZ0NxRTNsYlRxLUxrRlgzN184VVhfdk9SZThtMUxTOThDcXVQVU05MEtEcjlFYkc3aVN5eTZnc3l3QQ?oc=5",
+   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead KCRA",
+   "published": 1796691180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796691690,
+   "id": "56e2d196de9bd184",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c50f9db14ad12fc8": {
+   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+   "summary": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path Bloomberg.com",
+   "published": 1796686212,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796691690,
+   "id": "c50f9db14ad12fc8",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6729c0d95479aeca": {
+   "title": "Gold Ticks Lower As Investors Focus On Fed's Upcoming Interest Rate Decision - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelNyOGE5N0RrakpuQ3JuNjZPeG1tUXM0VThDRENtbEZuTFFWRFNXVS1fbzhfR1duRFdoZ2tfOVgxYktfNHJ5bUk1OE90U3Z6X2xiR3pYT1pvZmF3Ykd6SnRrOTR5X0tJeVAwakJPTmdKWmFfRzdLMU5YWUxNODE1QmJULWZmb0xFaFYwNWZkWXoyYzB4N2J2SmRIRTJwQi1yVENz?oc=5",
+   "summary": "Gold Ticks Lower As Investors Focus On Fed's Upcoming Interest Rate Decision Nasdaq",
+   "published": 1796669100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796691690,
+   "id": "6729c0d95479aeca",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
