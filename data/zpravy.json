@@ -1,64 +1,5 @@
 {
  "articles": {
-  "a313c047560efeef": {
-   "title": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54amwtUDNHT0x2SDNSRk5uSTZrbGRuUWVNZ0VZdlJQUkdMdXZjOWZKemJvam9pSnJRZy1jS2VfXy1rbnlDOGl0RTNjS1Y3OHJSU0tkUTh3ZnpfaHZsUVdHRXNSSXAyQVJseDZTNGNTeXdldw?oc=5",
-   "summary": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says Crypto News",
-   "published": 1796545500,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796545866,
-   "id": "a313c047560efeef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dd059a1ba1a4230a": {
-   "title": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
-   "summary": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss Bitcoin Foundation",
-   "published": 1796545815,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796546457,
-   "id": "dd059a1ba1a4230a",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ad7c7495a928047": {
-   "title": "Kalshi Market Puts Odds Above 70% of 2027 Trump Crypto Ban - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZHlvWDdUaVpFVWl0cTZSQjhBRlk2SExCazA4UU56aEJ6Q0U2MFdfNWhxSHRkc3NhSVVUUk9waVRlSlBSUGZjbjU1aERvVDRtd3dzaUM3MUNXZzA?oc=5",
-   "summary": "Kalshi Market Puts Odds Above 70% of 2027 Trump Crypto Ban www.tokenpost.com",
-   "published": 1796545471,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796546457,
-   "id": "3ad7c7495a928047",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "65d80499a3981014": {
    "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
    "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
@@ -138,25 +79,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "24ca6c0ed1c6efec": {
-   "title": "Quantum-Resistant Bitcoin Transaction Demonstrated on Mainnet - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHNlM21hVGdFY1gwME0xcFFSN3lHLTV3d2tjT2JNVXJOZ2ZMOU9FSGJEY01tMWJsUGRzOC1PRjlBT0ROYlVZSGN4TUp1U1lBa0JVN0p2MTRZSzZMNmF3ZXZYb2FUTXZXUi04U3dmQUs5d0V3QmltaVpuQjZVZE9Ga2laZTg?oc=5",
-   "summary": "Quantum-Resistant Bitcoin Transaction Demonstrated on Mainnet The Cryptonomist",
-   "published": 1796545596,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796547013,
-   "id": "24ca6c0ed1c6efec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -416,25 +338,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "14a36d202dec9685": {
-   "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BNXk3d1d6cTFvMnpQekE4Vmh2YS16bTNkX1k5YnVleHpKNDExNmZtR19ROTJrWXFubVFtbFN2b2R1QjN1bXhxaGZnTU5OM0h3R3d2M3FR?oc=5",
-   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796545326,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796550014,
-   "id": "14a36d202dec9685",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b5ab62077074581c": {
    "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
@@ -544,23 +447,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5620cdfac866f2c": {
-   "title": "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYThoSU80RVhHY200cnUwcDNUQy02eF85cFE4d0tlaUw3ajdMLVFfS2FwNWtwWHFXcXBoMUpMelZLYkVfNnNxTnl6ZmtobS1USUJ6aHBYSWNueW1uV2VuU2JsdXkxcjJJazROT0xZNFF2QUoyTXlIQVUzS1ZMdW5nVFc5Z0lVaTljVm8tRms4VnFmckI2aFdDem9sQkNhTktqX3hxSHJSM3V5ZDNOWnBFMU1vR0F0NzFNQl9JX1ZfbWFLQlpUMHBRaDBrR0I0cVltNUFxWTFwQ1VxN1Y5X2dCRkR0NkJsbUs2QzFmTEpYVmdIX2_SAfgBQVVfeXFMT1dCRlZBNjNCUUpFS0VwMkxteDZIRmI3d1pQUWhXU3dkYzBlc3B0U1A2UFpCQWptWWlHeFUwQjNYbmFtZjY2cHVjZngtR1lHb0pISmcwZ2JlS3VUTHBnSFpfSTFtcy1xSGdWbDFRY3RKSHVJOUtaVkhGRVluN1M4X0RmZ1l0VU9QZVpmaDJyS0xXbVJ2QmxycWc4WDBoLUJaangwWThrQWNBOGN4cE0zb2l4amZuT25VZndUNVdNSm0tdExHQ3RHU2tHVm1aLWxtTHRFTFdUc2lycjZsei1OTjNnWmU4T1lJS3FQNlF5RWVkeXpONXlRNXg?oc=5",
-   "summary": "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss Livemint",
-   "published": 1796545638,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796551280,
-   "id": "c5620cdfac866f2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -885,23 +771,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "db50b2d176302c7c": {
-   "title": "Latvian central bank issues first two crypto licences / Article - Latvian Public Media",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2tFRjJaM3BLVDYyLTBiT0dxYnhMU29wSE5nM3pVZXJoTVlGNzVDeXFLaGtUeDBhclhXa1ZkM1B5enY3dHFXc0NJSHEzMWE0V1FmdE5CUjlpT3Q1MWc3clVyMF8xX1BpMkFXellBRE1Gbl95MVF1TXJNRGhxX21ldDl0cEZqLWNWRFNuN1lGT1Q1ZlVETl9TYjVHRnBUMTFaRHJfOGg4MFpFSDI0VGk3eWZGb00?oc=5",
-   "summary": "Latvian central bank issues first two crypto licences / Article Latvian Public Media",
-   "published": 1796545399,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796553078,
-   "id": "db50b2d176302c7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1754dd51590c41c6": {
    "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees - CryptoPotato",
@@ -2589,23 +2458,6 @@
     "XRP",
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f062758277ca2d14": {
-   "title": "BitGo CEO Finds No Evidence of Cryptographic Briefing - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DcG9jQV9EdG9PSTJlMUdwaVVvQnBIcE1BQzBEa2ZHeHF0a2JMcDRoendTUjJwT2M3OWdSenNUbEVFcGVZNmVzaU9vbEU5eFd6TjU1ZllnbXZwR2ZCT25Vcm9RRUJQTDhGRlptQTN0SGQtQnVIWDlWYXhjUmU?oc=5",
-   "summary": "BitGo CEO Finds No Evidence of Cryptographic Briefing The Cryptonomist",
-   "published": 1796545726,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796560857,
-   "id": "f062758277ca2d14",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -29777,7 +29629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "98e113761b324fc3": {
    "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends - Yahoo Finance",
@@ -30212,7 +30064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "14a65282de57489e": {
    "title": "Bitcoin rebounds nearly 17% from local low after record capitulation - ForkLog",
@@ -36521,7 +36373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "2e7034916004795b": {
    "title": "Bitmine Purchases More Ethereum Despite Volatility - Yahoo Finance",
@@ -53158,7 +53010,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -53285,7 +53137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -55151,7 +55003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4b9e8cfd12e00874": {
    "title": "Five Major Cryptos Enter Historical MVRV Opportunity Zone - Wisevoter",
@@ -56733,6 +56585,165 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "9444cf4687f93cde": {
+   "title": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmNVRE51aHJNRERXaEF4cnpDQVZZOGdsUkZVRG9pYUwzRWJGdl96Y3pQTC1aa1IzZHFra2t3NHhnQ20tOVBkSnNfX1VfazkyRk9LYmlMVzVIZ0RIM3RPMGFLd0JUNkJTZkhlTC0zTVk2MHFXcmgxcGE5UVphalgxSHU0UlZFWUxhbDlrX1dlZ3JxZFdIbm92VmV1UTJGRWhGRlE?oc=5",
+   "summary": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing Yahoo Finance",
+   "published": 1796710200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "9444cf4687f93cde",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f5792c807a1e388": {
+   "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWx6aFJ6UVdMbnQ2OHd2aWxCR0YtaU5lU2d3dTllQXpLNnRHZ0ZvUVUwbTQ3UEFpbzh0bG5MWEExSkhiYkJ3U0hjd0dLeDZvWlktZ1owcHp6SmlHTElxUzZqdW1RX1ZyYXd3MUpoRG9VcXpoaEkwSUNVMTVIUmV4X1h4TmwwZU1YUGN5Wi11Vmc3WjJ0cFNDUnNydGIxQQ?oc=5",
+   "summary": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year Yahoo Finance",
+   "published": 1796673808,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "9f5792c807a1e388",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44d71b6302e7be7a": {
+   "title": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEFTQjBEXzlCVk1BbnFEUVU5anA3VVRpcGRDdlZUUS1MVDcwTTRYd25aYU1WWWRxaUF4VnFETGt0YTBWb2lpQ1pMd1dNME5zWFFZX3RySDNaNjR5LVJ5THhPcXJ4STBXQjJFdmFxbmxSenMtS3hwYlBxTGhyZTJCVTlhRFJXS0FZZV9LQkgyWUJqSjFDZkVBRU9ZaFFaUGlqOWZueUZFbzRJZFNTRU40d0VFaFk0VXVna3dJakRQQ3hNSEZtdGdJc1BIbzZ6amcxcGNWRndBRWxLMzh6RVl3NHNRNE9TWmo2OXJnQU4zVQ?oc=5",
+   "summary": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events TradingView",
+   "published": 1796716620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "44d71b6302e7be7a",
+   "score": -0.966,
+   "words": [
+    "liquidation",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6e72c6e08c77400c": {
+   "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VcGgxTE9TY3hIU1FSYmFzbzl2QW1fa3RGTXVHUENoMmlfWU9rSHUwLVhBMk12aXEydTljNDg4YW9nQ3hIRU1BM3NqYWU4THFDVlBnVFFuaExUS3J5akNIUW9XbVVsMDBnUy1mWE5laHhhT1hZaGEwX3JR?oc=5",
+   "summary": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low CryptoRank",
+   "published": 1796718331,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "6e72c6e08c77400c",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a25a673c4a292ba": {
+   "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXZSZFNSNWxTd1M2M1k4NkZmRVJIZlJiWkgzdzljS3pGdVIxZW15eDRKY3ZVRmhkVlUzb0R0V2hOVGNRVDcwaVFBWHlHZHhsT2tfRXdIM3FIMkpLeGpvSG51Z0hNM0FLaGdUZnlhOWRxbkpTOWxKaFExd1ctdmFlUTV0V3VNTm9neWd6ZWtBS2JJZmxjLUtRMmRrQV91c2NfT2FlUHFsMkk2N0VfS0tmQk9XS1lOQm1vVXc?oc=5",
+   "summary": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play Invezz",
+   "published": 1796713078,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "1a25a673c4a292ba",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27a2e42702be7c6e": {
+   "title": "Coinbase Tokenized Stock (Reality) Price Today | Live rCOIN Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMSUJsclZLbE9KTEdaTnJZZ041ZmVrWU9uVU5wQWhqVFhEazlxVndwbTZLYlZxdEpBZGFzTjVkRll0OE5senVCZTROTE5HS001aE5qNVN5enRQWmpud1Yxa0xaOGJRRHdoYkhuZ3kyRWZMQ04zdTNJ?oc=5",
+   "summary": "Coinbase Tokenized Stock (Reality) Price Today | Live rCOIN Price, Chart & Market Data Binance",
+   "published": 1796674620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796718672,
+   "id": "27a2e42702be7c6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a34d9a504c19fad6": {
+   "title": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3B3XzZCaVdfZEdtcDVEZXNNRzE5Q29mLVFwc1o4NW90Zl94M3RvLUlkUnBvcXkxcWljZXNidlFRWGRMSURDaFZoSTBMeVdyQ3V3VVFGS0ZiVVhtUUpoRmZMOXAwRkppSWlpQ1kxZDVVWmRlQlo4VVdjd1lRSVpoYzlWWWltc3hlYmlzTG5MbENKcUlJMmJuRg?oc=5",
+   "summary": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision TradingPedia",
+   "published": 1796717817,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796718672,
+   "id": "a34d9a504c19fad6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c930e72847246d6f": {
+   "title": "Bond investors fear Fed rate hike could push slowing US economy towards recession - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcnk5eFdqdDdVM05pZWlIQlZNcWtYLXlnVFdLZnI3a0tJQW9YN01DM2hqYWNsUkRmRzI5cE5oQk43aFNzMFc5aFZWQnlmdmtQT2JhVjlwYTFFdUIyY1E4TzFreVpxOUFQU0FDMnp0TUkxMldNT0ZHWkdSWG1KTE4wdGVmYzR5NVY4V2tYU01VbHlHb21EblBOa0N3alYtZV9qSGppSDZRWHk0S0pYQlBFUTlXUHE5amhzN2luZjYtUmZnczR5dmh4MHlJdDVBWVQ4UkFZZUpQRDdrb21UcGJpZjExb1FfZ3d1QTdEdDZITnk2SzRwRXNGS2FNajBIS3Jx0gGGAkFVX3lxTE1zWmRQUWIwMWxBb1FlNHV0Qkh1eDNlcmNuT1Uxcm13MVhkWXI4Y0JmLXdvQzVFRTl5RGY5b2xmYmxWT0V2TmNBNEV4UzBiRmFCdS00N1FnX0xrV3lYYjRfUmVFc0ZQN2k1azhsUFI1cWNCRWVUR0FhMmJ0Z1o2XzRjaGZzb2hZaVgweHFQc1JlQXh6ck1vT0ZlZGVxRnp4Slc5dDE5S3JjWDROcTJlYTNlTjg0SmJHdzBGcTM5dmtqRUlPSDVXZDRLMGpUZFRRVzJSazJDanFlTllCcjFKR2dMcVhSbTYtMEZzcm9tN2JtY2x6MURBMG1IT0NnRW85RWotZ2F0YVE?oc=5",
+   "summary": "Bond investors fear Fed rate hike could push slowing US economy towards recession The Economic Times",
+   "published": 1796713632,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796718672,
+   "id": "c930e72847246d6f",
+   "score": -0.994,
+   "words": [
+    "fear",
+    "rate hike",
+    "recession"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
