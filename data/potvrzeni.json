@@ -90,16 +90,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "LINK-short": {
-   "coin": "LINK",
-   "direction": "short",
-   "since": 1796455873,
-   "until": 1796463073,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
