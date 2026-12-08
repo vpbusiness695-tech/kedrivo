@@ -1,85 +1,5 @@
 {
  "articles": {
-  "4583bd26c96e05d8": {
-   "title": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU9qbWtobjBWclplVlQwS1pfZGdlbmVDTzNDdUMxTThmU3B4WkdpYWdLMkdheGF6aFRBdnBKTV9mN0NfLTdORjZ3MlhaRWRCeVRzdUM3OHVId0Q1OFBZelRhQXRhT1haR19yTjFBM0d6dHFkN1p2cW9JNjBnYUVjZHZaOWl6cnd1c1ZwZVUyejlUNldXYzB3c0twX1V2Y1FZejhVT1RIZUtvTUVD?oc=5",
-   "summary": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity Incrypted",
-   "published": 1796549215,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796549463,
-   "id": "4583bd26c96e05d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7e5549a29953e8a": {
-   "title": "Bank of America Includes XRP Ledger Directly in Identity Verification Patent : Global : JKN - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zWTExTHc4UU83RkNXTTQzU3dNeExwcmtDVXVncFN2WlZQY0c4eDlGVlJTMnFyamVyUlY2Zl9uMlM0WG5XdlN2WWtQcGkwQW1MZWtoWVlJSmozZUJ6ZU5pTkVn?oc=5",
-   "summary": "Bank of America Includes XRP Ledger Directly in Identity Verification Patent : Global : JKN 재경일보",
-   "published": 1796549103,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796549463,
-   "id": "b7e5549a29953e8a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6189ce1d2eb09513": {
-   "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-   "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
-   "summary": "Three addresses received 3,500 BTC from BitGo, according to Lookonchain. Their transaction histories offer a closer look at whether the $152.5 million movement represents fresh buying.",
-   "published": 1796549442,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796550014,
-   "id": "6189ce1d2eb09513",
-   "score": -0.38,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca7d7d575a06497b": {
-   "title": "Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXY2TjZzMWJwTUxSV2hIbUU4d3FmUElybm5mQWp5Mm5hU2VEVzR0TG5LWmF0bk1maHV2N2tPUzBlOUlYb2FpS1o4M2UwUWVJam91ZGlPNnV4aE9WeEJLWW5WVDZBQ0tISE12RThGdWhHeDEzWW9BNUFoS0h6N1lmUUprU2xZejY0UjlYX2d3Y0t6WnlIWkxnUlBRcld3dU5temVJUUl2OV9Ja1VpdTBYczhB?oc=5",
-   "summary": "Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure Bitcoin Foundation",
-   "published": 1796549416,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796550014,
-   "id": "ca7d7d575a06497b",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b5ab62077074581c": {
    "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
@@ -607,23 +527,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d23e0dcdcf343d1a": {
-   "title": "The Fed Will Still Hike Despite Disappointing Nonfarm: 6K Jobs Lost - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0xReEtMYktwNDJwbEFqOUxBdFlUQk5ZZWtwaEJHQnNNaGM5QTc5d19ReURVTjJWYlNZMzBCQ0QzRXRIR1IzSHhTYlc5RnQ2b21wenJrV2dLYkRPWmdLdXZhS2NCTDc1QTBFaDRCSHVpUWRwSGsxRldZUlhWQjBIaXZ1UXE1VURjMVZ0anNFTlJmZnNpUXphSWxiVzB2TzM5Mm1abTBrOElJRlE?oc=5",
-   "summary": "The Fed Will Still Hike Despite Disappointing Nonfarm: 6K Jobs Lost JournalArta",
-   "published": 1796549350,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796554877,
-   "id": "d23e0dcdcf343d1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9f5588ba7afb5302": {
    "title": "At a Michigan dam, a search for profit sparked a Bitcoin mining fight - MLive.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaHRieWUzZXFLdXREVnBCU3oxVkZ2dUl3Y2dibWRUSTU1OEZCRFE5S2FSRjVrX05Xd1BUamxzYy1mb0Y3TUdGNndVVTBjRHF4SVlXQWtMM0dDQ01nUlRSeVJXdS1UanA3bVhuWV90Y1Z1TW1wYzl3QXV6bFVWUDlNelFCZzYzRjRXMzdCVEM4S3B2a1ozcTlVWHVSQVJkUmMySzBJZXN1Tzd5S3RFeXd2ZUFRVE0zQQ?oc=5",
@@ -776,25 +679,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a4cd0369c86aadf8": {
-   "title": "Fed Rate Hike Odds Hit 100% This Month Despite Trump's Calls for Cuts - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qeGlwcmFxMHF3eWVHTUVjRHhicDhRYm1kUzRkR1V1SnBqNDNGd21Sa0JCX090cmthSFZrM0ZRVmlSRUItZ2xTQW9UbTd6dENpYmZOSHJSdlU?oc=5",
-   "summary": "Fed Rate Hike Odds Hit 100% This Month Despite Trump's Calls for Cuts 파이낸셜뉴스",
-   "published": 1796549145,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796555449,
-   "id": "a4cd0369c86aadf8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "db8ad5ea303a723c": {
    "title": "Fed expected to raise rates as US hiring stalls - Antigua News",
@@ -26401,7 +26285,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "7025de684deded1d": {
    "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
@@ -33073,7 +32957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "91f5dbadb8059923": {
    "title": "Bitcoin looks like it's falling off a cliff but it's had worse drawdowns before - Opening Bell Daily",
@@ -45711,7 +45595,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f1c2f0c8921adef1": {
    "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? - Yahoo Finance",
@@ -46332,7 +46216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "dfec1aa840ad0ceb": {
    "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
@@ -46388,7 +46272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9b2e8c4d03fc3cc8": {
    "title": "BitMine's Ethereum Treasury Hits 6.1 Million ETH, Nearly 5% of Supply - BigGo Finance",
@@ -46463,7 +46347,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "28b2c588e4619003": {
    "title": "Wedbush Remains Bullish on Nvidia Stock as Vera Rubin Heads to Orbit With SpaceX - Barchart.com",
@@ -46632,7 +46516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9f3cc7f56898f68a": {
    "title": "Ripple Is in 'Pole Position' on $900M Revenue Run Rate, President Long Says - Benzinga",
@@ -46859,7 +46743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bdcd0c9ad9ced63c": {
    "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% - Los Angeles Times",
@@ -47225,7 +47109,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "923370ade4a92cb6": {
    "title": "Will the Fed Raise Interest Rates This Week? - Investopedia",
@@ -53965,7 +53849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cbcec3b05061de37": {
    "title": "MercadoLibre Tokenized bStocks Price Today | Live MELIB Price, Chart & Market Data - Binance",
@@ -57015,6 +56899,215 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "d87ec5f645fa308e": {
+   "title": "Bitcoin Price (BTC - EUR) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BZ2JWRUY5X3VFT2NBMldVbzljRzdYLUc1SC1uVENFQ1hhOF8tRENwLXVPd05PYVNWRTltYkx0VmtIMFI1d2pwb0VZZ01kdWtVU0NkaG4xOGlQcWIzTENESHN3ank?oc=5",
+   "summary": "Bitcoin Price (BTC - EUR) price chart Business Insider",
+   "published": 1796717316,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "d87ec5f645fa308e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "61db0fbbac2602f6": {
+   "title": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa29kd3Rxb0dkSk5wWVVVWUxqck9ET2pscGVzTG1pTzR3a3NhWlRILVQ5QjRXSklENjJjWjJxNXpaSS0tUUJKZHRveVI3QUlsY2tqV3NRZnRfRHByT3BGUjFoeWhMNWFtUmxZaUF1dGQwZURTSXZZWUtJUW9Zb3VfaGo0cUtTdmhmeW54ZGR1X3FFR2RaOGFGSk03Unl1dWFFekJxWEVPOTFiU3pKLWx2YWVOVQ?oc=5",
+   "summary": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today The Motley Fool",
+   "published": 1796721301,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "61db0fbbac2602f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba0ce702ee731ba9": {
+   "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE - CoinJournal",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWDVrSTZNamJjaEp6RmoxdnRSWmowV29vUkpycXN4TWhMa1pteUY1QzV4UjhoY1VNeWcwckZqRThSSzEybnJrYUJOWVZPLW9aMmhWVTV5WURMRUNscVNQNE1TZHQ0azdiZ1dqMmtVeGluV3VRZHdqblcweVpmMWhQUGNzVk5NNzVnNjVkcjRlNHM4MEp1WVE?oc=5",
+   "summary": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE CoinJournal",
+   "published": 1796720926,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "ba0ce702ee731ba9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2b2d56649c92be2": {
+   "title": "State Department Hack: Global Payment System Still Down, What Is Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTdKZ09WV1packR4NlRhWDZYZFlnUDJsODN0eFBCU1JSUDFpZUgxWndDeHk3SXQweGRqaHFPWmJHVURRcEJHTEF2ZFd5WmxkdDFkcGgtaFFlRERKQ3c0cmxNZEpWdHNucGE1Z0NGNEpxSjhDV2Z1SE83X0VkdWdUZU4xbjJxSHdoTEtPXzZzNGRJQQ?oc=5",
+   "summary": "State Department Hack: Global Payment System Still Down, What Is Next? CoinGabbar",
+   "published": 1796720400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "e2b2d56649c92be2",
+   "score": -0.97,
+   "words": [
+    "down",
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "24b4483ad151adbf": {
+   "title": "Pepeto 700K Giveaway: When Will Winners Actually Get Tokens? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZnAtN3hVX0RmV05rTEktRXNvMnhRT1VQbXpmWVZuZ1k0am9MR0VXUllkanZHWEhlUlJQMldRZUIwclU2aFNmM2tVRDBzTUFSM1VVU0drRzhLa2lreUZhU3h5UXRpYUdSM2lZTkdZZEU3Rk5SZUlxTnpBRzBpelZqUEoxYw?oc=5",
+   "summary": "Pepeto 700K Giveaway: When Will Winners Actually Get Tokens? CoinGabbar",
+   "published": 1796719140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "24b4483ad151adbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "184679ae8fc7abb8": {
+   "title": "Cardano Price Prediction: Can ADA Clear $0.1500 as Hoskinson Lays Out Cardano's Quantum Plan? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGt2N3NWUnp2YlA3aGVDUVowM3FOd0xGR196cldlQnhNTElQdjRFS0ZodUhJVzBqb1RGRTlkeURldmp4S2Vub2dyWTlhenc3VGNMQ3Q4TEsxR05MbTlJSWlDYUFaa0hUTlNrQWlwOGtnUmtaUTlVOXRzekQzWW5ZelZIUmJ0X2taVnZwN0NjU2I1NjZVYUNKYVFwZ0RxRzhMV3htRExWbzRRMnpkVFI1Z2Njcjc?oc=5",
+   "summary": "Cardano Price Prediction: Can ADA Clear $0.1500 as Hoskinson Lays Out Cardano's Quantum Plan? Coin Edition",
+   "published": 1796721300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "184679ae8fc7abb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "669d110c0c4dca14": {
+   "title": "Ava Labs outlines plans to bring quantum resistant security to Avalanche - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRQUNxcHU0bjJxajhTYmlqVW9YRjlTMWZiXzNXcjMzYWJRSG9Ga0VoZ01HM1VRRUxLTjJQMDZUYzUyeEZoQzMyYmdxSmdGam9iaGNRX1V5N1VrOTQ0WmpoOENxMGJma2lycjR2NFljeXJTQQ?oc=5",
+   "summary": "Ava Labs outlines plans to bring quantum resistant security to Avalanche Crypto Briefing",
+   "published": 1796665497,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "669d110c0c4dca14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9443e2fa7f00f850": {
+   "title": "On-Chain Data Shows Mainstream Crypto Traders Lost More Than 30% on Average Over the Past Year; MVRV Falls Into Historical Opportunity Zone - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lQl9uS19rQ0NkNnQydE9nSW15R3lCT1htSHhDaDVWVUtnT25lZDlYNDQ2VXRIR1hFdGM5Vks4eHRDM1VRMEdlcXNmd2w4ZU53LS0xaUF4cVNTdVFRWnNVTXBDUzFMMEpBbkRHNmJPVnVveVNPdXc?oc=5",
+   "summary": "On-Chain Data Shows Mainstream Crypto Traders Lost More Than 30% on Average Over the Past Year; MVRV Falls Into Historical Opportunity Zone BigGo Finance",
+   "published": 1796720100,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796722273,
+   "id": "9443e2fa7f00f850",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43bfbdd369e276a3": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS14TXFMdVdwT2pqOFhFMm51ZmFPTmstaWJlZldOUHBnUkdpVThqSWJHTWtQTWkyYWFIMW0xQUNLVmQzOHVIOUZXVEM3d1hXR29LcjFGNldhMGtiVzVzWE0zaUFlck1aSGxteDNSUmJLcmtORnNEMjE5dUZQeGtxd3NtcXRFclEzSVZmbWdZc1Z5dFk?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) The Motley Fool",
+   "published": 1796721961,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796722273,
+   "id": "43bfbdd369e276a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ec189593e9023c9": {
+   "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNYQnh4QmcyU1pwcldmMDdLQVB4Yk84VVZocnBGeUVPMGZkTGJZZnZyU0V3dGFZcndhek5NVmJhRlpYMDRMdFR3YklMY0ZjRVBOVG5TMHAyRXRzOGNQZkVBZks1U1JEYmY1NTlOWXdFVjdjMzlTNlk0Rk9PU2tOMEl5QUVyOTdPalBuTk54anU3dw?oc=5",
+   "summary": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit Yahoo Finance",
+   "published": 1796707560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796722273,
+   "id": "6ec189593e9023c9",
+   "score": -0.918,
+   "words": [
+    "delay",
+    "lawsuit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2ee25b087e43f070": {
+   "title": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSDhSbVFnc0NEdUJwRjM3Zm82QUtqTklFVWxNMG5uMXRHVjhDamYwcDN2el9GRjFSS2NUcUMxQWdadXIyTmNHZVdvNGpJa1VrcHktWHJqWUZrdWsxWjNZYVdlWXBIYnREUVh2Z3JselJNUFZYb0x5WlpkVFUtOXJXa1dvTmx0T2pXWm1OZkRzM19MVzU0ckxnY3FYaVpnWFRhVVZodmI3LXB6MWtVdklneWEyZmI5X3QydGdPUHpXSWwzejhfTkNtLUtuY19PRk1PaTRXMjJaRE14Zw?oc=5",
+   "summary": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing FXStreet",
+   "published": 1796718497,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796722273,
+   "id": "2ee25b087e43f070",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
