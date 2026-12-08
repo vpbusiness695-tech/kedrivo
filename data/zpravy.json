@@ -19,44 +19,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "fd569634171a143d": {
-   "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTVGTXFYNWczOUdPbDI5bjlWNnc1elNKNk1WejBzdHVhM0FSSnRnZ3JlSG9hMVZrNmNIOTNOZGVaZVl3bGNHWTFNbGs4amQxSDVzLTZrdmhJRHV6NDcxLTZHbkZtQVdZZDFPWkgwdVlMMkV5UWozN0xFMGNaSGpPMklGVzh6S2JJdnV3OGY3TF93QmNKZUN3RDdiRWZiMktKRm9V?oc=5",
-   "summary": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million Bitcoin News",
-   "published": 1796597632,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796598659,
-   "id": "fd569634171a143d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7283583c071518d0": {
-   "title": "Bitcoin and major cryptocurrencies rebounded Su... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWW5leUs0Z19VU05rMEZvRVZWdmZkY3hmUEJkX1FuMHlrWURwRV95X0pOaVgzOENyVHlzcUl4RmRSclJGWUtZal9Zc1hGVEM4QkxQRkFDbXlWSm0zRUxPNFFNUFJCVFp0YUQ0WUlQMlh1YllCY1ZzZUIxSHZsUWNCeHV0MTloXzBUM3VsTTQzZWp2UQ?oc=5",
-   "summary": "Bitcoin and major cryptocurrencies rebounded Su... Pluang",
-   "published": 1796597927,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796598659,
-   "id": "7283583c071518d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bc1f9d65be2a0d63": {
    "title": "XRP price at Dec 6, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXNCWWtraXg0UzB4Mkgzb2RKRDcySHFBYmJSVnVsYVVkTW56UmpYTG0wOTdnRm5laE10dEZmT3dxVWFRNDZzbXFqSjliQ0hkTHV2eEVxMmwxcUE1VGlsSm1CbXViOWZYTGFFZEJnOVJidEhWRUgyWEdYUUQ3MmZRRFRFN3NBRTJjbmVUb3pTWWJCdHg2dGJCOTdPTEpZY1dnMjFkdjdQS1RBMHBH?oc=5",
@@ -130,23 +92,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dfac9b3fd86ba8e2": {
-   "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
-   "summary": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data Fortune",
-   "published": 1796597700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796599259,
-   "id": "dfac9b3fd86ba8e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -560,25 +505,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "b6e34bb682402366": {
-   "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGxFSjlBU2NhVkxzZHVrN2pONmZ0a0tWajF6UEVESzRKNlVXRnNQc0pRc3B6YU90NW5XNFJWcXVjUFhILVQxZDBoY1pfZGtZRnVJem1nU2lhVFMxdjBZS2VrcjJvUWRfcFZDempFX2lKcGJTV2o1dXljalhGdk5jcFpMeVJZOENGWk9fQU9KRGlqeml3cXB1RE4tbGt0d1FobmxQQ0x0bGlaUUtLeWNjMEhsczk?oc=5",
-   "summary": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk Bloomberg",
-   "published": 1796598000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602258,
-   "id": "b6e34bb682402366",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cab3e0d7439029e7": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - The Star",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPem0xSVR6US1kTGlPdFJjc1dKaGhYMjFDaENISVN2Mk5QV1hhUEZUSzFBMl9JTVh3ZVZncWJqYkgzajVuQ1d5c0tDZTJfZGw3TUEwOXZSd0lMOVY3Z1NIbklScTQydDhqcUhxMDJvQm5oVTBWclJnRk1oUjNCUWFYeUFCVjFJdTdaT0F2UDB4dVdmWnJORTBoR3gwNUZmZ1p3ZmJhTnRqVUdBOEJfcHMwbzRSRXphNGRkVnlYeHZ4UmxEUQ?oc=5",
@@ -745,23 +671,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "16779059b8d4e44e": {
-   "title": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTBINnhlQ1VqZlVEQ25nNHBOcEJ1UUc2clBsU3lhT0ZKVFR3dTRfajlGZmJPRjBGZmVaTnh4OE1sNjhvLUZZVXFXZ2IxQzhfcFBoRHhKdk1qU3Z1elpMT0RndEYxRU90WHRWNk9WSVBnaVRXUDN5dTlkemNUa1ZBVWNnYTZKN1lIVXlGV1hTUkZtbWxxc1pqNDRfSjdvUzRmdF95LWg4RWVKcGZrY3VLRg?oc=5",
-   "summary": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount Bloomberg",
-   "published": 1796598000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602857,
-   "id": "16779059b8d4e44e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -3698,25 +3607,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9bbcae94a1800999": {
-   "title": "Saylor Opposes Freezing Bitcoin, Proposes Voluntary Quantum Transition - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGNOdDB5R0NuWGNuMlFkMm1YTEVXOVhCQk1mUmc5ZnU3SXIxall6SkVaaGE1VjdyNjZKalJkNjhyVmVxS1BmR0NnM3ZHZ19nNzJvbXl1YTlwczJDUnk2WlhfVnc0YVlqNHdwczRIU2VPQkVSSW1DeUhOVEVPZnZCd3hmSnNESmhYa080THkxX1FrR1djU0hsR1lKNjRyRm5RRmE1N0RWV2pXM1Mz?oc=5",
-   "summary": "Saylor Opposes Freezing Bitcoin, Proposes Voluntary Quantum Transition Koin Bülteni",
-   "published": 1796597615,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796615902,
-   "id": "9bbcae94a1800999",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c571bc0bcab3c187": {
    "title": "Gold, Silver Prices Fall Ahead of Fed’s Last Rate Action for 2026 - SPDR Gold Shares (ARCA:GLD) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajNmbzJOOHFNbVlqbzBKUlNRZUdCakRTRm1yQUs3dmxnUmM3NlpIY0dTNzJ3U3o2eXFaV2dDVmpwcEsybmZBLUpidnZLQlJQVnBVaERiQUtkMGRHdnMtTmE3bDhPVHc5QXd5S3p2UWlhUWZXem1FMndDUDZrYlg5ank2OVlhbnpCT3Rzc1Rua3FaUmpwS19YWnVjT1JWc0Q4Sk5ncUhqeTFuTlBWeXdrelFoZw?oc=5",
@@ -3795,27 +3685,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7f78e0d4b39f5138": {
-   "title": "Crypto Markets Surge Broadly on Sunday Evening as Bitcoin Tops $45,000 - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXFhcTV0a1FlZHRHemdxSElobVJzUGNwOGJXTWRJdDgyVktmREFPbjZUU19qdjdFYlZEdHlNalRmZ2ZIa054TWg5N01ROHpTaDVvUUlmNjdvMVBhc2VyTXhDcGE4VDF1TEpIOTRRUHBsbUZfY2VKVkxmM3o5ZHVUNVpwUk5IdmN4N0MxalFoN3IxLVRVMXBMdTR3VTM3OTAtNm11enZmTFpTbkZPb0Q0MnhzZW1FeDMyOWxOOXg3TQ?oc=5",
-   "summary": "Crypto Markets Surge Broadly on Sunday Evening as Bitcoin Tops $45,000 Business Upturn",
-   "published": 1796597700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796616665,
-   "id": "7f78e0d4b39f5138",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2fde173cb5e99184": {
    "title": "BTC price on Dec 5, 2026 at 10pm EST? | Prediction Markets - Coinbase",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBocjFiNG5MMkFBUDVFZ1F0aExuVEY0LVd4NVY0bjRadUNfY3F0cDhoMmoxUzJnRUR6S19IOUVGUXlmdnNXZFlGYmxsOHZLMmdyTlJlbk55LU9KTWNyNW1ZRHJ4c1I2eUtVNFB3?oc=5",
@@ -3853,23 +3722,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "6b24555fa96fe49d": {
-   "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZERWZGtkeTlxZTk1dnpFc2w1T0ZxbWRvVS0xTVdhMFowUGpoT2I0MkJMVFlSSHFWdDZ4M1A0MFNtSjNpS3dCbjFEeVhoRGwxZGxOMUE0T2IyR21haDZTRE5pMXllamRHSnVfbTFMLVVzNFdQbm12M29RaXFJTE1KMTVtODY3emZHSHlxbll5WXlPdjlNZ0d4Z05NTQ?oc=5",
-   "summary": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia Yahoo Finance",
-   "published": 1796598000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796616665,
-   "id": "6b24555fa96fe49d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "3be9dc67086ef206": {
@@ -51255,7 +51107,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "574363ff33164938": {
    "title": "Top Cardano Predictions as ADA Plunges 27% in a Month - CryptoPotato",
@@ -58753,7 +58605,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a2b3256dcd99a679": {
    "title": "What to know before buying Dogecoin in 2026 - Dataconomy",
@@ -60095,7 +59947,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -63103,6 +62955,26 @@
    "words": [
     "jump",
     "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d93018110166af78": {
+   "title": "Stripe Lets AI Agents Pay for Tools With Link Balances",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/stripe-lets-ai-agents-pay-for-tools-with-link-balances",
+   "summary": "Tempo Labs’ Mercator charges as little as one cent per job. Customers set how much an agent can spend without asking on each purchase.",
+   "published": 1796770752,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796770898,
+   "id": "d93018110166af78",
+   "score": -0.149,
+   "words": [
+    "charges",
+    "purchase"
    ],
    "coins": [],
    "macro": false,
