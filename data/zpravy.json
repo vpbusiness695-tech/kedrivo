@@ -1,41 +1,5 @@
 {
  "articles": {
-  "ad2cfa88e5eff3b2": {
-   "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
-   "link": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
-   "summary": "The developer backs the substance of all three ballot measures but says independent cryptographers, not coinholders, should judge whether new safeguards are sound.",
-   "published": 1796550811,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796551280,
-   "id": "ad2cfa88e5eff3b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7cf8ef66f6be6304": {
-   "title": "Nearly 39,000 dormant Bitcoin move as CryptoQuant CEO signals possible quantum wallet migration - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1cFJwbGk3Wk00Q2FXZ094Y0h6TmUyRzVSd0p6NjlMV2tpd1gxSnJHNmpUaFRZaW1kUzB2Ulk1RUlyX25hU2RXRGFMWTFnTXk3bi1FdjhzRjl0WUpwZGg1d3lBRDlXQ0NsVnhRSjM5MmlRbmdjN1dmTmZnWDBNc2s?oc=5",
-   "summary": "Nearly 39,000 dormant Bitcoin move as CryptoQuant CEO signals possible quantum wallet migration Crypto News",
-   "published": 1796551200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "7cf8ef66f6be6304",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d38d751bedbaada": {
    "title": "XRP price at Dec 6, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmpEZHdHTU5GQ1l2T2ptMWJMVUk4bnFCRUhtT0tlN2kyMmQyX1Byeno3aW9hSWVFeEotbHc3ZERIYUd6WGFHd0Jua0owT3lIcU42ekV2SUV2VVBfaFVmYVB2Qkk0QWNpN1VSTWhhQWtUNlQ2UjhvWS1JQ0Z6aDRsY0pNZk15R0lLM3h2Q1AtY2VpTXp4WEktOTl6UDFzZ3dGZlJHc1pUeVdMU19h?oc=5",
@@ -54,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "9e6aecf534bf6d1f": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaW9Zckh2NkRFX3F0ZmxOa0pXQV9NYXU0N1RsYkdBdEtHUVlHOFJRcXhvOXRMTFlvMFcyaFNXLXg1ZEpiZjljMXN5d1dkWkduZ3lpSnJUZHdSOUtITlViNDhCLXE1QmsxdkUzOGZxRVE2MlpRbnp4ZzRYQmVmMnI5ek1DX3pLanR5X0VOTDlrQjk2TnFGOGIydHV4dw?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? The Motley Fool",
-   "published": 1796551202,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "9e6aecf534bf6d1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "989d00d9e9e75e67": {
    "title": "Dogecoin price on Dec 6, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -93,42 +38,6 @@
    "big": false,
    "cluster_size": 49
   },
-  "49f0368208ea1a17": {
-   "title": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5",
-   "summary": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here Livemint",
-   "published": 1796551132,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796551855,
-   "id": "49f0368208ea1a17",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "20d2d17735dd4833": {
-   "title": "US Fed may raise interest rates again as inflation persists - Minute Mirror",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2NtYk13NWFJRmRCbUgtNXdwNktfblkxbTRjdXcyaDRzNkMyUnI4akFKYU1vc1ZHYzJzZXdOS1p3eUxGWV9ZYmdVM3ZaYWtHbHRIYVFnNVI1RjhBVURicWNmeW1fSE5la2tnUFhvcTluRzBkcTAxSGRGU0gzSThtbkpJYm14QUtFUllpaERBY0hxcVctNmJmU0hiZw?oc=5",
-   "summary": "US Fed may raise interest rates again as inflation persists Minute Mirror",
-   "published": 1796550549,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796551855,
-   "id": "20d2d17735dd4833",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a949ad222b3f0a7": {
    "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
    "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
@@ -145,27 +54,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c756fc6d246c7d7a": {
-   "title": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFplS1ZnV3JhWThtTTVVZERmSzFiVTFWcEw2b1pFVEtXM2J3N0hSM1pKS293NlhZcGp3REdNWTZvREhLcndiQnpGWFlDTjc1TmJXSU1mdkdfVGNFRWxVUnEzUFJOdWhTdTVjQXQ1QnJsdFZackVycEhHMUFkdFQ0SzhfdnVHMUp3SmVnTTV3dlRaWmFtVHRMcUFEZUJRakdqNUxfdmhjdWdHOU9telZvcUcyQXJpSEM3WjVjVkRUSmktSGZSV3lmYw?oc=5",
-   "summary": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario Bitcoin Foundation",
-   "published": 1796551216,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796552459,
-   "id": "c756fc6d246c7d7a",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -208,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "1754dd51590c41c6": {
-   "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUxpbDVtNTRfclpQdXF2QXdNZXZBeFczNHpkYl91cGd0VVd5OHlBeW1MZm5nN0x0MndpZGhUWXE3WkZ4d2NnY3ZmZzJQeEFSYUpLSlluOHg0a1JDYkluYmgwazMtY19tU1NkTGhJWTgtX1JMeG04RUFPUUI2UjhaV0QxcVRGb1lvdUlWaTgtaEE0czdtZkxmOHNvNjBzRmd6Z1BpdmUtNnZWQQ?oc=5",
-   "summary": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees CryptoPotato",
-   "published": 1796551020,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796553470,
-   "id": "1754dd51590c41c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8877b33e2e165951": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
@@ -317,25 +186,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce8b335bcbc8748c": {
-   "title": "Ripple Prioritizes Quantum Protection for XRP Ledger by 2027, Says CEO Garlinghouse - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTR5V2ZKVXZiMXZRMXFRbkZCN3pqWGpXNXloWnBfSHRFMEhISmJqZEE1cGJKWFVtOTlTQkVWejZPcVNrTDlRRDNGdkkxSnkyZnlONGV1Q29rMGg1SGhMdFRhZWE3YTRsX0ZnaEE1NlZ3SDlOMFZEemRMeTdWcW4tTkRGejFLc0MxWVBYamdBZFdBdGZ1Q0lId1hUUEJrNXpjcmdPSk54NDZidw?oc=5",
-   "summary": "Ripple Prioritizes Quantum Protection for XRP Ledger by 2027, Says CEO Garlinghouse ForkLog",
-   "published": 1796551200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796554252,
-   "id": "ce8b335bcbc8748c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -1004,23 +854,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "15e072ea3760a888": {
-   "title": "Will capital flow to safe havens ahead of the Fed meeting? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNQTZsS19XdHNJbXVaV1dMWnZ5dFIzTGdDem8yWGZHeG15dDYyUS13WVQ4VlBpY2xRUWRVMGZrQ2t0TjdxdC13WlQ2aXVRUzR5NUFJbEt4S2R4UzJSZWR1SHl3OGRFNWl0SXd3aG9IZFVtRWdNdGpF?oc=5",
-   "summary": "Will capital flow to safe havens ahead of the Fed meeting? Vietnam.vn",
-   "published": 1796550703,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796557858,
-   "id": "15e072ea3760a888",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d680f2bb2189a7e4": {
    "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
@@ -2523,28 +2356,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "64c90e161f2680f5": {
-   "title": "Bitcoin Investors Realize Record $4 Billion In Single-Day Losses As Fed Rate-Hike Odds Climb - TalkMarkets - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wOHAtUXN1T1ZQRlpra3o1VmpxV2tNazdPWk1FZmtVdFBqekhtalIxZEJQWElhOHExekY4?oc=5",
-   "summary": "Bitcoin Investors Realize Record $4 Billion In Single-Day Losses As Fed Rate-Hike Odds Climb - TalkMarkets Howl.Link",
-   "published": 1796551200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796562658,
-   "id": "64c90e161f2680f5",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5f5d1efc032d5ac2": {
    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
@@ -9184,27 +8995,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e59dcc66f43e7799": {
-   "title": "Soil Launches First RWA Yield Protocol for RLUSD on XRP Ledger - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3ZZVUhEY2ZnV3FpQ0VlempFMjBzQkVrVjc3eXlUMWZqZGU4QTd2VHdYQ1UxV3U2VUlMNWVmMHpueGZWalZCUnM4LTB4ZEI0NXVTb1JnSFYxdE5KMEJ2cXdEVmdhMmxuTW91b2ZlTVZqODZtY01NUWFCb25CZENzMG5CUFJNdkNSQlRFMWZFUmp3QkRiR2ZqZFREZ3BFX1h4ZWZGWVlmRQ?oc=5",
-   "summary": "Soil Launches First RWA Yield Protocol for RLUSD on XRP Ledger CoinMarketCap",
-   "published": 1796551080,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796582456,
-   "id": "e59dcc66f43e7799",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fd302a6ac1048faa": {
    "title": "Could Ripple's RLUSD Stablecoin Reduce Demand for XRP? - Coinpaper",
@@ -32156,7 +31946,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "b42b4f23b57900b9": {
    "title": "1 STEAKETH to BNB - Steakhouse Prime Instant to Binance Coin Live Exchange Rate - Bleap",
@@ -32496,7 +32286,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -36643,7 +36433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39ef974c9bd8b928": {
    "title": "Cohere Releases Open-Weight Transcribe 2.0 and Nano",
@@ -45483,7 +45273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -49795,7 +49585,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -50740,7 +50530,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
@@ -51432,7 +51222,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -52295,7 +52085,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -52992,7 +52782,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -54736,7 +54526,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "edb83b8fd0268047": {
    "title": "Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold conditions - Blockchain News",
@@ -57036,6 +56826,97 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "f665c18f9951ea39": {
+   "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+   "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+   "summary": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
+   "published": 1796723332,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796724088,
+   "id": "f665c18f9951ea39",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b960e71eed0a006": {
+   "title": "Jimothy The Raccoon Price (JIMOTHY/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xR0JYc2QxYk5aU3otbGU2V1BJMDRYQU5JVktEYjBJZHdQZWxZbEhMV2FSVGRSU0NOdld5RF9TM1p2OGxtdjEtR2dLc3RCbUZlaHdLSnVQQ0FQWDRreklaQmNn?oc=5",
+   "summary": "Jimothy The Raccoon Price (JIMOTHY/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796656740,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796724088,
+   "id": "9b960e71eed0a006",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8018811bd56170c": {
+   "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVThMcHNGSGJUanFHNmQtQUx1MURodEFUQTFYOW51SndzV01mejFaVVh2b3BoOXNJY3JLQUg4TllyWTFjWVByV2JOQkxfTVZHTV9nTnF0RDRJQlBFTWZrRnRFb3QzVWV3OFVmQWl1VzlnVmc4YzVFZTZTLXRJYm84bFhEQ2VScHIwNTN0Qk8wclc?oc=5",
+   "summary": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap Binance",
+   "published": 1796714375,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796724088,
+   "id": "a8018811bd56170c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "76eae00cd5988aa5": {
+   "title": "NYSE Owner to Allow Crypto Futures Margin Deposits in USDC - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS184UHZaOUdBeDdsWUhtWW5YVTBCU0hNMk9wQUZ0LWRQTjhTY0J0dmFVRGlqZTVTYTROTmdWZDdob296ZWVNSDVoZThkNy1BdDZFOW5rbzlBbkhXOExwV2VhRDQzT1hoakd0cjROcVR3blptbm1TVDlOc21ZaF91cXVSeVJBVXBZM3c?oc=5",
+   "summary": "NYSE Owner to Allow Crypto Futures Margin Deposits in USDC ForkLog",
+   "published": 1796720700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796724088,
+   "id": "76eae00cd5988aa5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "63f8599e2f74eaa5": {
+   "title": "Remixpoint opens door to Bitcoin sales, rules out warrant-funded BTC buys - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHR1TVJIOWhPQk9jR1J4VW91LXpiaXV6RXp1OHNGVC14Y2ZMbWlUZGo2T3p1aEM4bV9jdUVwNlE2LVpjVy0xRWNURVRwdGlQbWptLU1WaXloVGJwb1ZObXhaT2RGSEJWVUFoVXpvZDJRV1ctbm1vRTFEMWxfSVVURm9ubGdHZkl6Q09Mc1JQdnJRNmtMZEYycw?oc=5",
+   "summary": "Remixpoint opens door to Bitcoin sales, rules out warrant-funded BTC buys Crypto News",
+   "published": 1796714220,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796724088,
+   "id": "63f8599e2f74eaa5",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
