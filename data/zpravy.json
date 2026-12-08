@@ -1,62 +1,5 @@
 {
  "articles": {
-  "732998711ad834b6": {
-   "title": "Kraken Parent Payward Wins Conditional Approval to Form US National Trust Bank - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03dks4NzJ2MF9DdEN6WDZKZWJ6NzVOTk5FWTMzUGlJeE1GbWV3QkdEQzlWM2Jqb1RTVjhkRXgxdkkxZjRxdDJSYWZJU2tLZ0JuelVvMg?oc=5",
-   "summary": "Kraken Parent Payward Wins Conditional Approval to Form US National Trust Bank bloomingbit",
-   "published": 1796600251,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796600452,
-   "id": "732998711ad834b6",
-   "score": 0.905,
-   "words": [
-    "approval",
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d392f4ae399e65cb": {
-   "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
-   "summary": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting Al Jazeera",
-   "published": 1796599746,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796600452,
-   "id": "d392f4ae399e65cb",
-   "score": 0.947,
-   "words": [
-    "rate cut",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d73ae73104ce50ce": {
-   "title": "Crypto crisis: Cybersecurity scare has digital currencies reeling - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczl1RUEyYXdpbTV3ZWs1RXQxb0lTc3A2U2xBbmxUWW5KZWNLcm1oS0dLY1NJTzJtTHBpTjRIMXNuLVFOWnB3RjUyUzhMYmlSR2hHcjVWWW9Ldll1cmRUZ0Iyc2UtOXlsVTB5aml2UlREY3lHSmh2TWRtWnlMMlcxYTZ5WHEwX2ZGaDhmVjJNR3dFMGdRVmdxZ0VtSHJ2eldQUzlWaXd1LWU?oc=5",
-   "summary": "Crypto crisis: Cybersecurity scare has digital currencies reeling Boston Herald",
-   "published": 1796600410,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796601057,
-   "id": "d73ae73104ce50ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "785280e1e7cc9c07": {
    "title": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZzhwNUo3bjJDWjFxN29KZEI2dGRHSHlvZjVlWU8zNDRoazgzSE9ONW5jdmhqcERUaFY2MDRPNjY5TjgyVUdHZEE5WFFHS3BaSDdaaVpzZXpBRVJZaDVkeVpaell6dmJVaFhEUTVud3Bmc0RQQzRXY2xhZnNldHlSWDdrVzg1dUl2S2Z0TU5OUldfSG1Xbng4WmtlbnJ5b3VtMDY3WGpaNjhWQjdzeTJmS1hHajdLU2w3aW5FdXJlTTRiTkotTWRyOUJXeWFRaFM3Y0RtQmhOQXdVWFR4Z3RMZU9odW1LdUE5OVE?oc=5",
@@ -544,25 +487,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "52e9f6e10d6b487b": {
-   "title": "Dogecoin led five tracked perpetual-futures mar... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0RrY3oyLVZaYXNDUFdMNUR4b1I4SldiVzN1cUxROXJTQWJBMlRXVnY0LXZJbFZYakJvTnBqV2dqclRLMzNYQ3BZR1c5dDZmOVNZXzhTb29yQUpvbnNMMlFqaTdKN2dYX2RST2UxUUtWQk1BLXRsd2FsSnFTNmtGR3k5X200TUJGYWhCWjhlLVJKQQ?oc=5",
-   "summary": "Dogecoin led five tracked perpetual-futures mar... Pluang",
-   "published": 1796600331,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796603477,
-   "id": "52e9f6e10d6b487b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f6837c6f21a49a44": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com",
@@ -1403,25 +1327,6 @@
    "score": -0.809,
    "words": [
     "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2d78519223fb13b": {
-   "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5",
-   "summary": "Nvidia Stock Falls 10% On Prospects of New Market Shock BeInCrypto",
-   "published": 1796600220,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796607655,
-   "id": "e2d78519223fb13b",
-   "score": -0.537,
-   "words": [
-    "falls"
    ],
    "coins": [],
    "macro": false,
@@ -8383,23 +8288,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44e4b8bff4551a0c": {
-   "title": "Tradr 2X Long SNDK ETF Tokenized bStocks to TWD (SNXXB / TWD) Today | 1 SNXXB to TWD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHNOUVFLakhFTnFEWXIzVlBzcUdmOUtIa21kRGRsT0l2VEFHc1J0cndhai1ncUl2SmZrYjR3S3lfenNLQ1QtUGFjck9nVC1ZMzUwNDhVZi11NjROZklZUFN5Zy1pTUoyQWVIamY3X1Z2Rk1FT2ZlNjFEYzB1S0o3eG1VSU5falE?oc=5",
-   "summary": "Tradr 2X Long SNDK ETF Tokenized bStocks to TWD (SNXXB / TWD) Today | 1 SNXXB to TWD Live Rate & Calculator Binance",
-   "published": 1796599965,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796631061,
-   "id": "44e4b8bff4551a0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2466d37ef6ed1362": {
    "title": "Dogecoin price on Dec 7, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -32713,7 +32601,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "4c5b8b7bd1d65241": {
    "title": "Is NVDA stock a buy? - investingLive",
@@ -32862,7 +32750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "784c084759c8733e": {
    "title": "XRP Ledger Logs 17 Million AI Payments, Yet Token Demand Stays Near Zero - BigGo Finance",
@@ -33760,7 +33648,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "b862167e7a281692": {
    "title": "BNB to USD (BNB/USD) Today | 1 BNB to USD Live Rate & Calculator - Binance",
@@ -35456,7 +35344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "c0c321daf3400114": {
    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas - Yahoo Finance",
@@ -35540,7 +35428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "7185c8c84ee2fd99": {
    "title": "ETH price range on Dec 7, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -35846,7 +35734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "e57917889c5468b4": {
    "title": "ETH Could Hit $15K This Year Says Fundstrat Research - CoinMarketCap",
@@ -36047,7 +35935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "0f818980e11d4acc": {
    "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - Cryptonews.net",
@@ -36609,7 +36497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -36766,7 +36654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "41901c802938cac1": {
    "title": "XRP, ADA and SOL Stay Under Pressure as Key Resistance Caps Gains - www.tokenpost.com",
@@ -38454,7 +38342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "456dc6cb7188682c": {
    "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
@@ -39231,7 +39119,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "6de3652aab704eae": {
    "title": "Lauren Belive, Ripple - Investment Reports",
@@ -39385,7 +39273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "5c41f4b760eb88c0": {
    "title": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime - BigGo Finance",
@@ -39442,7 +39330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "0b27fa349abc04ca": {
    "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
@@ -39578,7 +39466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "344d3a153ce9ee28": {
    "title": "Dogecoin Futures Open Interest Rises 5.73% as Momentum Stays Weak - www.tokenpost.com",
@@ -44359,7 +44247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "8409f560d110f79c": {
    "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - TradingView",
@@ -45201,7 +45089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47449,7 +47337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -52345,7 +52233,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "f64f8a53eee72d5d": {
    "title": "Bitcoin Bottom May Depend on Dogecoin and Shiba Inu Hitting Zero: McGlone - Analytics Insight",
@@ -54156,7 +54044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bf7e3e95b0aa2145": {
    "title": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator - Binance",
@@ -58629,7 +58517,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f844d28b786e7ba5": {
    "title": "Bitcoin's AI Problems Means 'Median Altcoin Is Going to 0,' Bitwise Exec Says - Benzinga",
@@ -58968,7 +58856,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "44122de218d2d642": {
    "title": "Ripple & SWIFT: What Treasury Certification Does - DailyCoin",
@@ -59573,7 +59461,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -59707,7 +59595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d4cb00b71aeca4df": {
    "title": "A First for Singapore: DBS Opens Physical Gold Trading Starting at 1 Gram - Koin Bülteni",
@@ -61778,7 +61666,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f5958f1f3aaee2db": {
    "title": "SEC proposes crypto custody rules for broker-dealers - Crypto.news",
@@ -62287,7 +62175,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -63152,6 +63040,156 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "eb9f3d2b331ec74a": {
+   "title": "Fluid’s USDC Lite Vault Runs Short of Withdrawal Funds",
+   "link": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-runs-short-of-withdrawal-funds",
+   "summary": "Fluid’s interface showed just 0.47 USDC available to withdraw from the $29.5 million vault. Founder and CEO Samyak Jain said Fluid would unwind positions over days and weeks.",
+   "published": 1796772996,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "eb9f3d2b331ec74a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45e67819729ec502": {
+   "title": "Canaan Inc. Introduces \"Powered by Avalon\" Initiative to Support Third-Party Bitcoin Mining Products - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFN1MjQwOW9BbkkzRDYtQ3k2OUt1SEpweUlfWlo3b3d2NlNsQUwyTktYc0hudlI4c01TTkpXTlV1aXZCS3duZ19vSDFuc0FZSXNJT2NJYzVxT3NlZG5tZ0EyN01oOXBwdWZLOUNIVi1WN0R1Y2hQQ2FBTFQ2ZXVwaWYtRW1aNG0tbFBUNW4yUDdvbG5BQWlwRHZLRjdRSmRmMGFfblhETlpkaE5OSXZxWk1ZT3Y?oc=5",
+   "summary": "Canaan Inc. Introduces \"Powered by Avalon\" Initiative to Support Third-Party Bitcoin Mining Products Nasdaq",
+   "published": 1796772000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "45e67819729ec502",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66358c34302c9140": {
+   "title": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2daeXhhN3RUb2xNRHRoRTU0ZGFPVGprX3dFS1lGU1VmajJpUm5fc1FxQ0xacnNIRmN4NVI2blJqRVRITmI0YmNnb2EwUWFxVmM1UUJWQlpoZmhpUFFZTVBReXpObk5haG5LTXhjSGJhamF2WURuZUcxREs4V2tXS1AtUkF2Q2NybC0xYVNCMmlfMHlmc3R2eXl3bnp5OEV4MkZHZ0x5V193UExEUEROcDdNNVExM1B5RV9UazdwNTA?oc=5",
+   "summary": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? 24/7 Wall St.",
+   "published": 1796772540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "66358c34302c9140",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ae629040c2ec9507": {
+   "title": "Niche no longer: How Bitcoin became mainstream - Resident™ Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUJiN05iYjZDY09yWXVRV2V2SzNUYXRVS21WeFVZZElFcnd2LW1SN0FZdWJYWlZ6U2tyYjQwaE5tdlF5NzdaWlNhT2w2ZGt0M1lmZ2cxOVNhai13TzFhMHJPQV9MYU1lTWlvRzlwUmpxbzBmTjlOVF9ZSXFIWGZtZVVZSDBzc3NxcGdMUHFtNXJORVFZVEpoeUxNTVE1VDhveFRqNU80UzgzejB5?oc=5",
+   "summary": "Niche no longer: How Bitcoin became mainstream Resident™ Magazine",
+   "published": 1796770702,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "ae629040c2ec9507",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19fba6f29fb4fb68": {
+   "title": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTGhxSXNOdnVXcS1GUE9FSzEtMWhQNS03ZnNjWmNMZFBVR2pySWZndEhTOXQxVHhaNndHbUxFblhuU3RwZ0Y2dTRuVnNhUWdBSm1nMkV6RENlWFdPbThmQW1jY3lUOTJTVHZwV0V6blM4QnM1X3pMU210SFlOS0Q2eS11ZEpHbFcwcEs1eXFod1EtQkdHMGIwY2JhTnJ2MHFWSWlIMVcyUXY0eGhrUTN6ZEJrWWFZTjIwQUpoNTNBdjVCekxXWWcwUUdBeWRrcXdZYXVzWTREVmpUUWZpTzdORTFtVGpibDlvTG16MUxyNA?oc=5",
+   "summary": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? 24/7 Wall St.",
+   "published": 1796772540,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "19fba6f29fb4fb68",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3a475cb004d71f4f": {
+   "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JczB2ZFZCMjFzY3hmNXdxQjVkd2F5dW9mRTY3NUx0amVxbC1Fb3JnMDltMTdwYjJBNXNpWWRwQ24xT3BkY3FtTmJ6RGFEWlFaUGVELTlHbXFXU1ZpNXVJbEdmVDc4cXM?oc=5",
+   "summary": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796692620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "3a475cb004d71f4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2d4054d66c607770": {
+   "title": "Dogecoin price on Dec 8, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDA1bGNfNWRBb0FQSFNDRjhOTW5QV0Y0OHV6dmJ0U1o0UzM4Tm5Uc0RERS1MYUhmS3Q2UzR3cGRsalBGWmVDVUJhQmlKeTEySWdqclZKZ0VlYW5mbzlKSmdWSDZWNWRBZXJESk12N3N0bGtwVk9DUzJ3T2xzd0lHQnZKUnR6RmxZdmxqSXA0a2xtMHp1bVBWaW95TVNVbUJWc2NBR0tYOTM3eEJ5RnV4YkQzcw?oc=5",
+   "summary": "Dogecoin price on Dec 8, 2026 at 3pm EST Crypto Prediction Market Robinhood",
+   "published": 1796756647,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "2d4054d66c607770",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 16
+  },
+  "3c8ff5ea222395ea": {
+   "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SWFjUVBZSFY0bXBjN21kRTM4VmtGMmM3ZU1vX0dSN2FQblFULUw4WXl0WGg2S3NKUFBqZWgwbjU3T3Nid3FNM0dFc1hEQ1haQ3RDZzVRYnl0UWRSSFE?oc=5",
+   "summary": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
+   "published": 1796688000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796773258,
+   "id": "3c8ff5ea222395ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
