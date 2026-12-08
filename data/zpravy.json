@@ -777,25 +777,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d7881c4daabcaa66": {
-   "title": "US Stocks Lose Nearly $1 Trillion as Nvidia, AMD and Broadcom Plunge on OpenAI Revenue Concerns - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZmlaOGJQX096TXJweDk5aVNhYUJoZmp2cENHeE91N0FBYVczaDR1STBrQTI0Z2s2ckJyN2dOUmdfdERUU0htQkJjUGVRU2RvaXhrRTlhNU9aT1RCVnhSdEhIdUJTc1hmTjhmMXF2NHJmRjF3cERnTGpEdWdVM1c2ZlZOV1Q2SnRrWlpHRm84NFNnWndvV3VMMUNXLTltaEdJcTk4SDZDZVhqUWNQaElsbDVLeVI1TTF2Y2d1b3p4MU1UQ0xaZGpLbTE4QmhiUUlRZzdJLVpaMVpvQQ?oc=5",
-   "summary": "US Stocks Lose Nearly $1 Trillion as Nvidia, AMD and Broadcom Plunge on OpenAI Revenue Concerns Crowdfund Insider",
-   "published": 1796593594,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796599259,
-   "id": "d7881c4daabcaa66",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dfac9b3fd86ba8e2": {
    "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
@@ -1107,26 +1088,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "83c5f3682f2d5549": {
-   "title": "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDQ5clM0QnI1NlpNdmZsaWgzYzJPanA1RDhzc0lJVVNLUDRmLTJSS1dCTVczR1NaazJTNzRhQmJLS01xbmVTbGcwcVVfLTJxODVzN0g1bG1zVjBhNDd6NjRSaUJDWXlLUlhxZkxka3dwRFJqaW1xM2I4NmdXa3RoNS1XZ2hRUmpQOVZlblhuMGk?oc=5",
-   "summary": "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike JournalArta",
-   "published": 1796593697,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796601057,
-   "id": "83c5f3682f2d5549",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "5ba3232898abb06b": {
@@ -57156,7 +57117,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "652260f39e5a0f3d": {
    "title": "Gold price slips below $3,800 as Fed's 2027 rate path looms - FXStreet",
@@ -57560,7 +57521,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0950571cd7500027": {
    "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat - Yahoo Finance",
@@ -59246,7 +59207,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "1d7aaf9abdf2745f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Chico Enterprise-Record",
@@ -60539,7 +60500,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0a7848c940389b39": {
    "title": "Judge Rejects US Bid to Halt Utah’s Kalshi Enforcement",
@@ -61676,7 +61637,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "97eb795b96fae636": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Colorado Hometown Weekly",
@@ -62573,6 +62534,286 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "332d4c3468b53823": {
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+   "published": 1796766363,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "332d4c3468b53823",
+   "score": -0.149,
+   "words": [
+    "up",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e650c07b9491cdf": {
+   "title": "0x31ce...D9360a (EVM) - Arkham",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczlWT2NuLVdzeVJHalR2SkRyNW91Y1ZMb040a1hxSzNfM09pWGRDbU93Nk1FeHBaNVVzYjFQWm5Ld1lVNV9veFlJdHhCRGdVN0kxamxGTGxnQ0JiekpEemh1WU1iaWdsRUlKNlBGNWE5MzUyc21td09VRDRrVEtaeHJn?oc=5",
+   "summary": "0x31ce...D9360a (EVM) Arkham",
+   "published": 1796765663,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "0e650c07b9491cdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32f21bd327a74956": {
+   "title": "Top 3 Price Prediction: Bitcoin (BTC), Ethereum (ETH), and XRP (XRP) - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRjg5enpuQndydXp2ZHBuM2pmLWpOdlJ2OFVRc1ZIeGx2ZTgxbHJDNUpHaFlvZVhPal8tZEs2R09TSzlRYXY0NU9weGQ5QVVIcUVjakNVTXVhWjA?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin (BTC), Ethereum (ETH), and XRP (XRP) Cryptonews.net",
+   "published": 1796765396,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "32f21bd327a74956",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a387a674cf19e9ad": {
+   "title": "Ethereum Smart Contract Language Solidity Releases Version 0.9.0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMktyQTRnX1VqaEQzdWJEbFU1VWFxZ0IyN3ZKVlFWWlpNM0o5Qjk4Y1h1dXFDQ0VJSFZJcDlaODlvV1B5UmVLN0kzT1k1MklCTE9xdzNkbEdfMFdYY1RYWEJVZEQ5NHVaZk1heHBYTjFDeWh0S0YydVB5RWk1VC1Ka0dWUy03ejJRTmVUQjV3QVJHSW5IT1dnNk5hYndsMWZKNTc1dzNqRko0R0FjX3pzZFVQNnZIa3dHV1oxTGtZZFk1d2JtTnc?oc=5",
+   "summary": "Ethereum Smart Contract Language Solidity Releases Version 0.9.0 TradingView",
+   "published": 1796740885,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "a387a674cf19e9ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25420c29d5226e69": {
+   "title": "BNB Chain Activates Jenner Hardfork With 3 Major Protocol Upgrades - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3NPR3c5TVFITUhlck5FaFFkX0lPUTZWYTlPRE1HZkxjOXNrTFdaR0hidVFFdFNUd19ST01Xc2wwcXhNeVN0aVRTSl9Odk45N05tWHlNMUl1NzJLOFpVUnltVVpuWUlvS25BS19SUTEyZ2RVdm1QWkdaMzJ1SjBsT2xwZExTWjhyeGM5U192SXUwZw?oc=5",
+   "summary": "BNB Chain Activates Jenner Hardfork With 3 Major Protocol Upgrades CoinGape",
+   "published": 1796729823,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "25420c29d5226e69",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8598d546deb0143e": {
+   "title": "Binance Moved $15 Billion in BTC in Quantum Safety Steps. - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHNGSVBSMDF1ZG1ObkZjOU8zdjZ2RlYwQ3podjZQVzVobTh5dkVpa1M5dWhsek5VRHVrYmNfQXBFXzZZeE1RT05ULXdCeWQ5bExlVzhUUHVmYk1mS1RMWEF4a3l6UFhmN2o5Q3FPNWVxT3JuUTBDbFRMYjNSUE1kZnktY1pzNG5nUG1uN25IQ1Z3a2M5dWl6X3R4ejQwd3p4?oc=5",
+   "summary": "Binance Moved $15 Billion in BTC in Quantum Safety Steps. The Market Periodical",
+   "published": 1796686705,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "8598d546deb0143e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38467d52a3dd8f4d": {
+   "title": "Bitcoin Exchange Binance Delisting 4 Altcoin Trading Pairs on December 22 - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm5EZldHSWVMbW5WZUZJVHAwcXNOOTBKZ3FINUc3eXJ0RzQ3SWFyaURnM3dLSXpBUmJmYjJnZXJIZnJOX1UwNTEyaHJDeno5eGY4UWVJbW9MNEEtMU5oMEJIZnk3ZzFtcW1DNXVWX1pkWWNQSHVwTHdlQnMzVGYybGJWRWFQVndna1RleWkzdjdhdnRKYk80QlNYRU8yclBJREh3emZzOA?oc=5",
+   "summary": "Bitcoin Exchange Binance Delisting 4 Altcoin Trading Pairs on December 22 Bitcoin Sistemi",
+   "published": 1796717287,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796766665,
+   "id": "38467d52a3dd8f4d",
+   "score": -0.874,
+   "words": [
+    "delisting"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f72d91177a68c93": {
+   "title": "SEC Moves to Unlock Crypto Custody - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXpWcVc2Wi1fRURHM2wzTWx3YmlnVC02eEFWY1JRaU5KcWNDNm5jMXNOZ0hLTEtnY2tienRPT3Y3bXMxSHoxWXRHMWZEMGxORVhKTHhtYkRoT093S25QV3hlMGZvbUlOUEJoZERCS2JJWTZzRWdEa3JwV01XSDZDR3RfdEJxUTVDMC1HOGktV3FVbjdlQmd3?oc=5",
+   "summary": "SEC Moves to Unlock Crypto Custody TradingView",
+   "published": 1796753190,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796766665,
+   "id": "1f72d91177a68c93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e804c65a97deb5ed": {
+   "title": "The short-seller who called the Nvidia scandal months ago has a new target - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2tEbVR2QjNOczF2ZkVFblJkTnlxY05CSmsxV0NKTjkyWno4WDlsX2pqWVFoMWFUX1RNekVXVm9OUzdQQWFUWXlsMnJnMkQ1VFhlNlZHM3FvcG15NTVfb3dTUUZHY1R6T1A0NFl0eWRuVHlWd1pkcjViU0pnaFJtc3kzQnFYdTdmeXgwRFExaVFsR3NGSUk1MXRKQQ?oc=5",
+   "summary": "The short-seller who called the Nvidia scandal months ago has a new target Business Insider",
+   "published": 1796765460,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796766665,
+   "id": "e804c65a97deb5ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e18cb55d7519695": {
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
+   "summary": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street MarketWatch",
+   "published": 1796755440,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "5e18cb55d7519695",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2e48dc0d2d922551": {
+   "title": "European markets close weak ahead of Fed rate decision - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXlEX0t5dlBGbmpjZWFQclRIeUhaRFNGeDVQTkh6LVhjOVp6Nm51czFyQjhiaEcwTU0yWWFVLS1DTjB3QWgwV0syVENtNW1Xd0V4aFhsVEdaVS1SYW5WZkxoY19FWUZrLWJWM0N5SEVtelg4dTlibS1Bd3ZPODBWT05hUUVIeEd0NUtzLVB2Y2xEVUFhY3UteWRrcnQ2YlpFSzJSb2RtZDg?oc=5",
+   "summary": "European markets close weak ahead of Fed rate decision Yahoo Finance",
+   "published": 1796755699,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "2e48dc0d2d922551",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d26dadf2e05af927": {
+   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - WGME",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXY4czBTMkdRQUF6TUhZc25URUdIQUEzbC1NSnV4U2Q2Z0JRZFZ5TW9GVnpDcUlrR1NiSkFaNF9Tc1FqUUYwU3Bub0FBOUd1SWJFTzhNbU55WFNiV25fZ3IxWWtfVlc5QkZySkFqUlVjSzU1blpYNVNiNWVLd3dhVnVXMTBxN2JLQUxadjJnWXJSWHdPcXI1ZDU1THNvM3Y4eUpGRFE0TWJRc1NfUmhUTERuSndDblpyMXhUNDc3blNicnJUdUVDa2FKS2NfbVEwMS15M2w4NnlMSnZ5Nmc3SUhmOHBKOGdVUzg1Z2hXRQ?oc=5",
+   "summary": "Fed prepares to raise rates as debate intensifies over how high they need to go WGME",
+   "published": 1796764072,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "d26dadf2e05af927",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54990dc8577ea049": {
+   "title": "Dow Ends 3-Day Slide Ahead of Fed Rate Decision - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1VyQVhVc0gxTlFqRmo2YVRYeTdRbDNNWmtDQ0FocDZUT2hXZG96X3Awa3lJT21SVVhvTHRuM2FFXzNXS3pvaEE1VjY3R3NZM2FsSWUxWlg5eVJzR2lUb0E2QkVtamdScExJX0diWTVpUi1HRUstc0t4R3RfcFF0alpseC1KbW9ka3BRQnE5OVpfOUswaVV0UDJfQVRFSzQ2Tmc?oc=5",
+   "summary": "Dow Ends 3-Day Slide Ahead of Fed Rate Decision marketscreener.com",
+   "published": 1796765335,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "54990dc8577ea049",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "211bc4fbac7f702f": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Citizens' Voice",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oTENkalhHakdRTjM5STNmLXJHRThrbzBQOHVHREw2V2p1R0c4WlpmSzdRS3J4TXBMXzJlOVVZTVRBWXF3LTFFN0wtTFVHWmd5ZWNWU0xYSjUySjZ2YTR5UXJQeVNRckVIMElKNA?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent The Citizens' Voice",
+   "published": 1796736894,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "211bc4fbac7f702f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "6a95a3e9426dd483": {
+   "title": "Copper climbs above $12,000 as traders await Fed rate decision - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTi1RR3dlWU43a3Fad2JPQ3lUMm5qUjNTQnBieGlvN1czcURLM2s3X2NzcndWR0dUcmUyUUNST3lIQTUza2xpaGJvQ045SGtVcVdaZzlTdUg2NGhkV2lDRDJnbzNWQldGQ2tndFAyZzJRY3E5ZEZoSjhTeWMzTEFiNEVBdTZLLWlPVW5WOWZKMlE?oc=5",
+   "summary": "Copper climbs above $12,000 as traders await Fed rate decision PrimeXBT",
+   "published": 1796763725,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796766665,
+   "id": "6a95a3e9426dd483",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
