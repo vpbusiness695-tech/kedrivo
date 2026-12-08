@@ -21,17 +21,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796740863,
-   "until": 1796748063,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     37
-    ]
-   ],
-   "confirm_ts": 1796742000,
-   "confirm_price": 46695.6
+   "since": 1796752261,
+   "until": 1796759461,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",

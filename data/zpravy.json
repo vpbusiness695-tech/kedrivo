@@ -21,28 +21,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "17fb5edd44280d29": {
-   "title": "Could Hedera Beat XRP This December? HBAR Is Up as XRP Falls 22% - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVplZXdELXdWZVpjMS1uQm45MXdZMDV5azVCTWVIbDd5eG1ScDJaS2NSZjB3dGtDYU9IMVRLa3VGUHROdzczNlZ6Y216M1RhYmZOX3JsTHV3UzB6UXRfZW55VGJTSHhzYTVEOGhzazc5NmE0ejJEMjh3NGJibW8yUHIwbXZwZWpNenBpVXByaDNVLWQ0cUFXVW5SMnhZOGtsU1dXcElVaWwycjdTQ3BKdFh5cGdCUmlkSmFNRHR3?oc=5",
-   "summary": "Could Hedera Beat XRP This December? HBAR Is Up as XRP Falls 22% 24/7 Wall St.",
-   "published": 1796579340,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796580078,
-   "id": "17fb5edd44280d29",
-   "score": -0.358,
-   "words": [
-    "falls",
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "658268eca78dfb56": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZERzNXpFZ3YyTzhBelRBTUk4OC1USl9CbWFWSmotSmRoMDZJT3JIeGR1SjdsaFdpNkhJcmxZa1Y2a0pxeGc4YzRyS3hKdDZJUVVpUjRBYmRBdm4yYTJiVEZHZC1KR1RIdURxallVamVqWUlNdTcyMTgxNmd6eks3TEFCQnVrSEhtWUFGR2xhUXU0MkdITUR3eU1KejBhSXRoVDhrbVVieWsxRVZoYjFCWEM2b0NwZw?oc=5",
@@ -59,25 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "356efe2c11e86e7f": {
-   "title": "Trump Demands Massive Rate Cut in All Caps, While Markets Price In 100% Chance of Hike - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05aUFCM0RNblItSlRaRXF2QUo0QjB6YmloQ3JDeExtVTZwMklPQjdHZ2pOdXIxeVkwTlg1ZlZGd2VzWGY0bVNqc2hqT2k3SzZaa09NRG9pTk9EZHN4ZWw5cTZpRDJiTjhySFFRMnl3?oc=5",
-   "summary": "Trump Demands Massive Rate Cut in All Caps, While Markets Price In 100% Chance of Hike news.sbs.co.kr",
-   "published": 1796578922,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796580078,
-   "id": "356efe2c11e86e7f",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -114,25 +73,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "84e216cb7d345c7e": {
-   "title": "Trump Demands ‘Giant’ Fed Rate Cut Days Before Expected Hike to 4.25% - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXpla2ZvQzB6cTNaUGxMZEZpRFhtekg0NUczM1NQM3VQZ2JoNm02WkFSM3AtY3VxRGJCRlg3R0E2emRJUHNfdXBXa1pBWDltWmtUdllnRm5henJncTIxVzFOejNJeVY1WnBfU0JsQWhHUWhBbzVYWGRyWHFfQkJ0SC1YMFpidlpQeVVrUzNYaUJKb1QwUlltTGNKSVA?oc=5",
-   "summary": "Trump Demands ‘Giant’ Fed Rate Cut Days Before Expected Hike to 4.25% Hoodline",
-   "published": 1796579148,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796580656,
-   "id": "84e216cb7d345c7e",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
   },
   "f89a971d7d94a0bd": {
    "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
@@ -1205,23 +1145,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4fa2e69d15617018": {
-   "title": "Critical Week Ahead for Crypto: What Investors Should Watch From December 7 to 13 - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jaXhWdFhlN1c1U2xaVTNFVmZ1cURkYjVpS1FiVk5ldDh1UjFTeUZMeXFJS01GZTNheDRaT3otZENkT2gyYlRrWVgyMlV2MXpEc1lkaWlwNjVZMWhtZjBWYXNKbDA2NmJsUERCYi11WVNMRWd6aW5PSlJFcnplUXM?oc=5",
-   "summary": "Critical Week Ahead for Crypto: What Investors Should Watch From December 7 to 13 Kriptofoni",
-   "published": 1796578860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796584858,
-   "id": "4fa2e69d15617018",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "556f1233b817c244": {
    "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDBIMFlpVVBaV2Z6ZUZjSVNmX1NSSXN0cHJ4QWNHRE94SVpFTGJhc05fVzZveWl3N1BINzhWT1A5aFJsdmVsaU1RWGdsbURsV2tST3E5VjhZVVAxUDkwN0FkY2otejd4ZVh0Ym9hckVSNHQ3aVFxWUVSRHUzblBza3BjNTlfQ3FwRUlmZUhiS2NjbmlGWlpKNnJIS1FSQ2M0ZE4tbV9RaVU?oc=5",
@@ -1316,28 +1239,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bb91bc9a899da027": {
-   "title": "XRP Rebounds to $0.78 After the Crash - YouTube - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BZTZvTUxnU1ZheFM3YXRmZGlPOXlvOVI3VEwwVWVwTkFqRk1Za2N6bUFyU1V6bkdWQWU0?oc=5",
-   "summary": "XRP Rebounds to $0.78 After the Crash - YouTube Howl.Link",
-   "published": 1796579212,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "bb91bc9a899da027",
-   "score": -0.716,
-   "words": [
-    "crash",
-    "rebounds"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "688e9607810a9874": {
    "title": "XRP fell below $0.85 despite eight days of net inflows to U.S.-listed XRP ETFs totaling $2.83 billion. - Pluang",
@@ -31839,7 +31740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "29d983b85a993615": {
    "title": "Chinese filings detail Nvidia’s 2020 deal with Beijing over Mellanox - Crypto Briefing",
@@ -33153,7 +33054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d5026501046befa8": {
    "title": "Cardano rebounded above $0.13, but selling by l... - Pluang",
@@ -36275,7 +36176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8d824a7f639c869f": {
    "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC10 Philadelphia",
@@ -52130,7 +52031,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "10f0ba62e9e499bb": {
    "title": "Chainlink Labs collaborates with leading security and cryptography experts, Sergey Nazarov states - Traders Union",
@@ -56839,7 +56740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ccc5dcc692059e81": {
    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
@@ -57432,7 +57333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58712,7 +58613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c7c410ac81b6999": {
    "title": "SEC Proposes Broker-Dealer Rule Changes to Clarify Custody of Non-Security Crypto Assets - TradingView",
@@ -59650,7 +59551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e26751f35c815117": {
    "title": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' - Benzinga",
@@ -59902,6 +59803,323 @@
    "kind": "makro",
    "first_seen": 1796751655,
    "id": "053f242933d87df6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8338b3a8c1927e7": {
+   "title": "Anthropic Bars Claude Use to Develop New or Improved Attacks on Widely Used Cryptography",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-bars-claude-use-to-develop-new-or-improved-attacks-on-widely-used-cryptography",
+   "summary": "The rule took effect Dec. 8. It still allows users to study published work, implement cryptography and design new schemes, provided they aren’t using Claude for the purposes the rule prohibits.",
+   "published": 1796751908,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "a8338b3a8c1927e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e84b90d088cb6c1": {
+   "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
+   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+   "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+   "published": 1796752080,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796752261,
+   "id": "7e84b90d088cb6c1",
+   "score": -0.537,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c71931bc75d4f35": {
+   "title": "Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3JnQTN6Z3ZKajZOS01zR0E2dEd5QnBjdEJJdG0tWUZfLTl3NWNWaDYtVWMzV0stWm9aV2Z5bDY4UkpRUHp0WFNhcDdRemdkdnpZaDVEV1JrQnktR3lTQ3JYT29jcGRhM2tPX29VRFZURWstaUVqRlFOMTkzd2pHaTJ5Vm5jNXR4WGE3OTItMHE?oc=5",
+   "summary": "Bitcoin treasury companies sell holdings to repay debt and fund data centers Yahoo Finance",
+   "published": 1796751000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "7c71931bc75d4f35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a278cd767e220fdc": {
+   "title": "Kyle Samani says Solana fee demand will drive SOL value - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rVVMtSS1USExWUUpYOVZJWm5EbHFsODEyYXNQVWJUSzdlZFhuWjJUaW5WZzJtYkVLdmFxS3RaeTRBMXBGci10clhUVlY4clFlY0RvNVhJYXdabElnRVBBT3BaZEJnb3VXdW84eFhLamNEdw?oc=5",
+   "summary": "Kyle Samani says Solana fee demand will drive SOL value Crypto Briefing",
+   "published": 1796751255,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "a278cd767e220fdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "048f69e6bffe23f8": {
+   "title": "Tokenized BOXABL stock lists on Solana through Sunrise for eligible non-U.S. investors – Company Announcement - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1FtMmFjVDRDaEUwUW5BREk3cHVCTENNd2lZX3UyNHVxdTQxUzZKTkt5ektXTVZNTVM0OFZCNEtyNThoVm8tZFNDY3loWjlfOEtVZEFZNkV2R1NONng1S2dwaWkyVlR5WTVHV1lQYlEyNFBHSUkyMHBZblBYd2NTUmE1djUyS2ZxaFo3VDhwdVh0S0g4MEtTdw?oc=5",
+   "summary": "Tokenized BOXABL stock lists on Solana through Sunrise for eligible non-U.S. investors – Company Announcement Financial Times",
+   "published": 1796745600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "048f69e6bffe23f8",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7adb2ba2ed5e55b": {
+   "title": "BNB price: Binance backs Fusionist ACE contract swap on BNB Smart Chain - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS29tYTd3bHdhM1Z2dW8xb0tVR0lvdlNWUFFQcUFLYzl0eG5ESVVlMW94NVppSzI5d2dNMUI2ODJEc0pCUENPOGdvMWg5bjNRLU9kWjR6ZEJ3b0FEbUk0RTZoSms0NXZpbjhwUFpUWV9UODNtbV80OEppZWlrUlBTX1gyYk1lZndEMHZ3SWJuYUhlTXExaXlxSDFZbFROblYwWjJKUzZIaDlpMHBhNjNNUkVVQ21jNE43dHhUcmZzNi1Gb2tYbnlOSi1YU1I?oc=5",
+   "summary": "BNB price: Binance backs Fusionist ACE contract swap on BNB Smart Chain ad-hoc-news.de",
+   "published": 1796751330,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "a7adb2ba2ed5e55b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32cf067a69193f88": {
+   "title": "Convert 1000 PLN (Poland Złoty) to DOGE (Dogecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvT2Y1OUVqeng5Q0xpanNUSmQ1cl9CZkV6SEJ6VEtxS0tMOFo0M0NBdURsMkNmRHBSN1prUUt5OWtHalRWVWF5MnpHNS1BekhuSWloZl9GemFiRU5kb25R?oc=5",
+   "summary": "Convert 1000 PLN (Poland Złoty) to DOGE (Dogecoin) Bybit",
+   "published": 1796688000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "32cf067a69193f88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "364997adf0a3a692": {
+   "title": "Dogecoin price: Phase 1 post-quantum security shift goes live on mainnet - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUTZONTZtZnZUTnFqRHZTVW9JZlFrMmJieUhxczV0YkUzeDNTS2VCcVRRQ1RjR3VsTXdseVpwWm40VVRSR3NXaEhHSjZzNk82eDNDUGFySlJkcjhsX3VfcUx5OTk4bjdkYVBXNjlqQzRjTEFRSHViNkFnUUR0RnpqNnlHbkhjSFZrQVVoY3NBenBoNDljeElXdngtTkR1MXJSTFRsZWFkaXB2R2ZYbGhONHRIM3BFUUtpV3ExU3FYbm5ubUJVZTZWcE5fRk9hdw?oc=5",
+   "summary": "Dogecoin price: Phase 1 post-quantum security shift goes live on mainnet ad-hoc-news.de",
+   "published": 1796751586,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "364997adf0a3a692",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9c8b70c8f2c2ecf8": {
+   "title": "DOGE Pays Miners 5.7 Times More Than Litecoin, but There Is a Catch - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEtQT21MR3dWTHNQNnY0SGhCb1NqaXFnWmNtakhsUktTUGw0c2NhMzlmTXBDWTdBR2YySmRYdS0tVV9DQXd5Wk04U3lRRnFUd0xSc1BtOW9qbUM4UThONzE1RWZhWUtuWHJRdGc1V3JMQi1uUjRZaGE2YjlCWnU5QkRNY3BVNFhPeE1WVHpRenFueTIzbDU2azVta3RSZFZ1TXc?oc=5",
+   "summary": "DOGE Pays Miners 5.7 Times More Than Litecoin, but There Is a Catch CryptoDaily",
+   "published": 1796736600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "9c8b70c8f2c2ecf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01eed84503c92a0b": {
+   "title": "Fast Payout Casinos USA – 5 Top Online Casinos With Instant Payouts - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHgtME53TDl5ZXljTXZBcmh6TkxzOTNveWhyeHZ1WU9WU2hod2FqSjc3MkhHaUl3ZFVPTmhoWk9Na2VQLTJXR3U2cGlXS21OVFZPQUpHeG1QSmNkYk50V0VqVU5FVzkyQXZrWU9uU29DSWI2aUNfUVExWEJCTVB0Z2lkU3RaSkhNVzdhb1FYTlZFV3hkRUtzbFE0ay1YeWM1VlhYbnNKcmY?oc=5",
+   "summary": "Fast Payout Casinos USA – 5 Top Online Casinos With Instant Payouts Houston Press",
+   "published": 1796750983,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "01eed84503c92a0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "62d9790d93808a37": {
+   "title": "5 Best Crypto Casinos – Top Bitcoin Casinos Worth Checking in 2026 - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRldXdDhnY2dXMEN2eVItdm5BdFVyLTVNMkpUeW0ybHphcHY3ZGttTHF3XzRXb2E0cGJEd2s5TDhrY1lXZS1DTDlycnM0YjhZTVA2bERKTlg1ZGpFNFU4QTlJUndVanJfeWZweGlBOERsZmpBRDFXVEpJenFJa3NDSXVvSDVoSzBfSFZCWndsNnRaVkVfZjhCZ1hvbzB0RG9ZaUdjck95VQ?oc=5",
+   "summary": "5 Best Crypto Casinos – Top Bitcoin Casinos Worth Checking in 2026 Houston Press",
+   "published": 1796751142,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "62d9790d93808a37",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71276fd84196f276": {
+   "title": "5 Best Offshore Casinos – Top Offshore Online Casinos Accepting US Players - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3VyMkFXRnRQdXc0anNaWlhKUU9oRXBsQ3doX3ItRzVuYUpWNTFlVTdkSG54dE5oN0liNEEyT3U1NzZxOERZOFNnY0RSRHJIcEZmME9icVpqN0NJOFF0ZW5OdTdlWlRjOXdZSXpMTFVHazNDTjVPSHNGSDVkbjBCMjYwdm05Y3lyeXJ2SmpqQ1F3bU56UGlzWnh1a29mdXFocVFXbVc1U2FEV3EyUFNxVDFR?oc=5",
+   "summary": "5 Best Offshore Casinos – Top Offshore Online Casinos Accepting US Players Houston Press",
+   "published": 1796751286,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796752261,
+   "id": "71276fd84196f276",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90d1f543cfc44468": {
+   "title": "Austria's FMA Prohibits KuCoin EU Operations Over “Sanctions Compliance” - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRzUwYlVNaTdHT1F1SDBHU095elhLX24yUHZpbXBNbWNvOFFfLUhKeEZaUVNULXE4SV9CVHdJZjN2VTVzbE9rRWNvZ2dXWDVsVTh6VDBvRTQ0U2F1Z0JiZEFRTGduUHV6cFdvS2U4a1cwdmRRNkZSb1daaUtjWll4QklOLXNWUXJYd1JIaE9wR2ozR0ZscDNNZlFiSzZEc3c1VUtwMWFFZ0Rmb3pwOExsSkNIaXNfdzI3QmEzSGZYbWZWNXNCc1Jnd3UtWGdqcnIwclE?oc=5",
+   "summary": "Austria's FMA Prohibits KuCoin EU Operations Over “Sanctions Compliance” TradingView",
+   "published": 1796739811,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796752261,
+   "id": "90d1f543cfc44468",
+   "score": -0.537,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26d5c2871a64f0cf": {
+   "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5",
+   "summary": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. Barron's",
+   "published": 1796751720,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796752261,
+   "id": "26d5c2871a64f0cf",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef8e30733bcc7faf": {
+   "title": "Mortgage rates hold in mid-7% range ahead of expected Fed hike - HousingWire",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdjE4Y2tZODJOWEdxVUlyb3o2ZVFva3lCWXU5R1hINHRHNkdvSjNGcnBiVldfWnpRRXJ1LUpjS1Z4QjVSTHpHbEwyRF9qZW1FSHp0T29sS1BFNzZWWExsRk1HTVdBV3duaVNxLUJZRWtkWFRwLU40?oc=5",
+   "summary": "Mortgage rates hold in mid-7% range ahead of expected Fed hike HousingWire",
+   "published": 1796751627,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796752261,
+   "id": "ef8e30733bcc7faf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5bd9e465b393754": {
+   "title": "Federal Reserve: Rate volatility could rise if dot plot is dropped - TD Securities - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVjFjSGxCTG5tcWF5aWNmNlRsUVUyWXBFcC0tNjB5b0hEdGtHLTB2aXV5R0NZaTBaZGpCdGlOM0NKZEpfRU1UN2dpX2VHVDRBM05Oc0FhODFudVBPRFlOTHBGQ2M1UG1xZDMyUmEtaGl6TTgzaTY1OXhVUUtWOXNwWHdRZEwyRkFyQ2JBSXA2a0hzOGduZmZTaWRNYVN0bVlvZkNHSjdjMElDX21WdmdDaHNYMW5oejh5cjNSYjFCT0ctdklsSFMyTGhhVzlyWTZ6OElwVEZGbkUxcFE?oc=5",
+   "summary": "Federal Reserve: Rate volatility could rise if dot plot is dropped - TD Securities www.tmgm.com",
+   "published": 1796751631,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796752261,
+   "id": "c5bd9e465b393754",
+   "score": 0.716,
+   "words": [
+    "reserve",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d8472d50cb65f40": {
+   "title": "How Would a Fed Rate Increase Affect Mortgages, Card Balances and Deposits, and SPDR S&P 500 ETF Trust (NYSEARCA:SPY)? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbk9vTVg0TzRrU3VGZGZkUWhFNHNUWlk2WnRvQ29PcFI5ckE4aUtXUVNQZVc3LVVDY1lrdFVxWVB6a1pYWFhHbjEzVmVDLVBNaUk0YjBDanJQenJ4aWlwbHFLbzlvTTd6ZlNpcEM3aHZidTlZTm5lN1QzVU40ZkpfV3kzNG1aTGNZUUtiQVBKX0JNTHN2VGZIUktVME5JMEYwOGdGSGNMcGdyWk9uVUsxX0RQYnFsV1V4ejlSbjJzZE5EajhhcDF1MGE4TXlDdXc4T3dHV2ZnaFROQjM5VVd6d1E1RQ?oc=5",
+   "summary": "How Would a Fed Rate Increase Affect Mortgages, Card Balances and Deposits, and SPDR S&P 500 ETF Trust (NYSEARCA:SPY)? kalkine.ca",
+   "published": 1796748840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796752261,
+   "id": "6d8472d50cb65f40",
    "score": 0.0,
    "words": [],
    "coins": [],
