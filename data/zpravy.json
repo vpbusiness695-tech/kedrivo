@@ -1,26 +1,5 @@
 {
  "articles": {
-  "f034e2d8ff13bcdf": {
-   "title": "Ether Staking Exit Queue Tops 666K ETH, Ending a Year of Net Inflows - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XSzJCWHVQaGtGV01OekNyeWpxQ0xHckU4ODNFQWtBTzRDVllQTHp3cG9aQzB2LWwzZzFQNHEyc0prTDU3dmJxMWRSdnFyM3k3ekZOUmY0dW1aVmVUZGZwTEl6UFAyWHhZNEVmVlMwb0pYMk9UQUE?oc=5",
-   "summary": "Ether Staking Exit Queue Tops 666K ETH, Ending a Year of Net Inflows finance.biggo.com",
-   "published": 1796564100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "f034e2d8ff13bcdf",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8d29c9ec85d4ad1": {
    "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUh0NG5zR0Fkem1JTGJTdnl3VndxQlVNVEh0bjVVZ1lYQVBLUHY1X3hnT1RkejRkTmlZdS1hQy1aMnd5STFsUU1jZ3VBcGh5RU9sNnJ3eFU5ai00cVlUYkNKOFZDWkdQaThfZi1NVXMtUWZUQU1BUXkxcUh1QzFzTDdza0F3Sl93ajgwS3ktQzJNVldOaDdoVFIwdDdrQ2M?oc=5",
@@ -226,25 +205,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "3acd1f83a8aa9886": {
-   "title": "A -23.51% Weekly Return Contrasts With LTC's +5.15% Day in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Z1RGYXM5MVl0ZUp2ZmtpNmFxcllQUWhfa25EVG91QTR4cFF4U0xRM1JiYS10ZVIxLWsyLXlqbEotbnpIbzRmdkxLcXVvLUZVTExTLWFDRDM2Zk1KckxvMVV0b1ZTeFExeWNmYS1XVUk?oc=5",
-   "summary": "A -23.51% Weekly Return Contrasts With LTC's +5.15% Day in CMC Data CoinMarketCap",
-   "published": 1796563980,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796566256,
-   "id": "3acd1f83a8aa9886",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "fdc25b04f9f2c5ca": {
    "title": "Payward wins conditional OCC approval for US national trust bank",
    "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -300,25 +260,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "16415a5c55859ee1": {
-   "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFR0VDNKeHM5cldXRWlPY2VqZGxSVFM0WmJXcEFhd18wQmlJdlRrYkRXY1RnbXktNTV5ODA3VndVNmp0OFprSk0wM2NybW1xUjZLUkVZTUFERzd0bWk3RVlvYldhbzJTOXRFdE90eGx1aUxwaUVYT2J5VEk3RVA5ZXYzNC1BWC13QlJmU3hEUEIweHkxeEoyelJvcnNzLTRtV0E?oc=5",
-   "summary": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender Bitcoin News",
-   "published": 1796564432,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796566857,
-   "id": "16415a5c55859ee1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e716da4480ce4b65": {
    "title": "A security warning about the BN254 curve - ethereum.org",
@@ -786,27 +727,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ee0d2fea2d9eb163": {
-   "title": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObjNYYlo2SXZmM3Q3N1lMcTllRnJIYWxCUHl6NXhPeVVmS0VoZlQ5cEtXSDdjY0lOcUF3TmlJVzhmdkV5NHNwTDdyTnZzWTlWdE0xRkZfQVR3Q0VBY21aekxIQjNOem5oM2FWMmhzczlmQVRER1I1LVM1NUROcnh6THNqdjIydzVOblZ4NXFLVDZ3OTBiZmRlN01naHZtUy1v0gGmAUFVX3lxTE5ramh5UzNBeXcwdG1CUS04OG9nR1g2LXpUemM3NXRidEtwamVPX2lURDBERy10d3prOF81NVIxMTU1VTZCbGV4dS0zaHdJN1JtZzBxeXhqbC1SX2dnX1VVRGxGQnUtbi1qWURZZmhkME1ZcVZ0QThLbGtldG1HM3A4Rkp2cFdxQ2hmZ2ZVakFyNHRiWWtOazhfdEdtSTlnb1JyYkVHWUE?oc=5",
-   "summary": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally Coinpedia",
-   "published": 1796564376,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "ee0d2fea2d9eb163",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "73e7e3fc55fbafb7": {
    "title": "Ethereum Exit Queue Overtakes Entry Queue for First Time in a Year - PrimeXBT",
@@ -6802,25 +6722,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "184fbe5b996a5243": {
-   "title": "LINK: a +6.84% Day and a -19.30% Week Point Different Ways in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4taHBXNlBxcU9KN1ZFWUtXOEVnLUtKUDNPeTVaY2xzOU9aZVlTU0RhQlBkbEhoVVF2WEFmaWd4aXJLOHVxZVVFNEU1T01HUG9zd185eGticlNEdkZvOV9hMVpQdThSUmNPZDBJcklPeko?oc=5",
-   "summary": "LINK: a +6.84% Day and a -19.30% Week Point Different Ways in CMC Data CoinMarketCap",
-   "published": 1796563980,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796589072,
-   "id": "184fbe5b996a5243",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca2c043145d49bdd": {
    "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1KVlBxYU40YmJnRW83Q2xPemVuLTRITkpaN0NLOWpIV2dQS3lWZlc1ZUh1MTBLUDJKMFp5RlJ4SnRQYXY2T1RiZkxtZ2NuRDRpVGZ1aDRmdlJKUUVRNEtXeFk3UWtKQkRienZNQnJWaUgwVnU5Y0E5WHcxYXdDeUo5WjFRVHM3bjBkMXFIZW9fM0hvOFZsM3JGbDdMSWs4RVhmYV9PSkVYb1B6LTBLbVNsV1U4VWt5cUJ5REtuNXdXQ3Fm?oc=5",
@@ -9334,25 +9235,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "9452c9f1176d225d": {
-   "title": "🔥 XRP vs HBAR — Which Coin Could Make the Next Big Move? 🚀 - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlYngyU2k0UUlaeWpQNTdXZEVrcGVBV1ZvTXdWRXNVOEYxU3NsenNjYVZ4aW1fMkYwYTRTWm9FTDlZbUt3UmdJQXRxRVFFVkg0TjJGazdiWEdjdUFHR21EcDZmY1AwYW1V?oc=5",
-   "summary": "🔥 XRP vs HBAR — Which Coin Could Make the Next Big Move? 🚀 Binance",
-   "published": 1796564133,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796598659,
-   "id": "9452c9f1176d225d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "92e3cf1bb94dd273": {
    "title": "Dogecoin price on Dec 6, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -44368,7 +44250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0a8748a4786dce19": {
    "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
@@ -46455,7 +46337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6eee07f2b43613a6": {
    "title": "What Would XRP Be Worth Today at Its Previous Peak Market Cap? - Yahoo Finance",
@@ -51811,7 +51693,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ff9580fe26749801": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -51828,7 +51710,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3751c0c66f4ab7e8": {
    "title": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com",
@@ -54139,7 +54021,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "abbc28a732ae10ca": {
    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
@@ -57009,7 +56891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "74411ad29938bcb8": {
    "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
@@ -57354,7 +57236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c8bf18aec8d3f168": {
    "title": "Qivalis rolls out euro stablecoin EURqi on Ethereum with select partners - Crypto Briefing",
@@ -57375,7 +57257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "53ef99be99b03bc2": {
    "title": "Bitwise Sells XRP Despite Major Price Rebound - TradingView",
@@ -58147,7 +58029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "758e7be80a6b7b8e": {
    "title": "US Spot Bitcoin ETF Paper Losses Top $30B, Glassnode Says",
@@ -58249,7 +58131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "afb10666180317a9": {
    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses - The Block",
@@ -58810,6 +58692,410 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "09aad9f7e715322c": {
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+   "published": 1796736600,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "09aad9f7e715322c",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb77ad48c170078a": {
+   "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
+   "link": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
+   "summary": "Bitcoin Magazine Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027 Microsoft President Brad Smith called for legal limits on private AI that can break encryption and asked Congress to pass frontier-model safety rules by mid-2027, warning that AI may pull the quantum threat to cryptography forward and could one day defeat post-quantum defenses too. ",
+   "published": 1796736741,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "cb77ad48c170078a",
+   "score": -0.149,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e2e565ee3e01912": {
+   "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
+   "link": "https://bitcoinist.com/bitcoin-kimchi-premium-korea-crypto-trading/",
+   "summary": "Crypto trading reportedly more than doubled across four South Korean exchanges after Bitcoin's sell-off. The local price premium was reported at 4.81%, raising the cost of buying the dip.",
+   "published": 1796736505,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "7e2e565ee3e01912",
+   "score": -0.901,
+   "words": [
+    "crash",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b75bee7d6af1ec1f": {
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+   "published": 1796731805,
+   "source": "SEC",
+   "kind": "regulace",
+   "first_seen": 1796737259,
+   "id": "b75bee7d6af1ec1f",
+   "score": -0.885,
+   "words": [
+    "charges",
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "420f92ebcd82ff73": {
+   "title": "Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2NYUWJoWUFhTWRmS2h2YzZwaGwxR1J2ZDZaMUg4eHlmUFNvdWNhb1BDVFc0RXRqWGtna2ZSanNCbzQtS21IVmViSW5rTm1SRnJfR1ZSNU9zaFZBZkVRUnBrUk05dmZLUE42Q24xSEs1QjA1ejJDTzEtVVFHM1hOMmMza1dYcU1aRF8zaVp1V2dsanE1WGhRM0RCOGptcnZo?oc=5",
+   "summary": "Why Has the Market Suddenly Turned So Bearish on Bitcoin? Yahoo Finance",
+   "published": 1796736242,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "420f92ebcd82ff73",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54ab4fedbade63dc": {
+   "title": "Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlFTb0RKTV9XbG93V2llRG1PalVIYjl2MUR3ckh6TU1oNjN5OFdtUE4wWDhRY1JjNEtQMlJ5N3o0T21vS2Vhbkcwcnh3R2tQQ0Fqd2tBS0hxVWRBOEM2VFBnREtFY0cxQ2I3RFFIdEVLVkJXT2M5a0VRSGVKOUxBYkdDRFdwc29PZnZmRzVfMmVXNGM2V3I1R0xjT1RZVDZVdWR3Yg?oc=5",
+   "summary": "Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin Yahoo Finance",
+   "published": 1796735225,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "54ab4fedbade63dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1dd049fae3aeb25c": {
+   "title": "‘Spooky Times’—Bitcoin’s Worst Nightmare Is Coming True As Price Crash Fears Surge - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2V1UVhuRDVDUHNxY1MzVTg4enhwbmtTaEtrSk8wd2R0cXVXYmdLc0ZTUTZTa3U3VWRaZHZwZUpuNXVPRW9QM2UtZE1VRTRCeHNVeGpHekVvZVk4aW9PZVp1X2ZhM2lKcFJNbnJUb0NsZEtDbXRNbC1Ja0ZaTElxVFdWczZWQVZ6eW84T2gzM1JmcEpTM1lBMWFKelZpUmhMeUNveXNsQVFPVW82WDBkTzI1M2U4XzR4aDlybWJQM3hpWHpVMk5DZ0xDWG5MSDl3?oc=5",
+   "summary": "‘Spooky Times’—Bitcoin’s Worst Nightmare Is Coming True As Price Crash Fears Surge Forbes",
+   "published": 1796735703,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "1dd049fae3aeb25c",
+   "score": -0.422,
+   "words": [
+    "crash",
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "395cde6c38402443": {
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTklwdkVTVnRrTzdIWi0xeXFtUFcwWlo2WmstQlJZMkdTWDBoTG1ZSWxnUzIxaHVaQmhSUEx4bnF3d1RoUFIzYnZkS0JESXZWZDhQWFNnMXNLcUotMklBanhEbFJWVExWR1A3VlFQQ3pZVXlCeHZyRFZOemlOQ1J6dUxUUWJrYTVVanJvOHpRVnZwZ1BxYUhJ?oc=5",
+   "summary": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan Decrypt",
+   "published": 1796735880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "395cde6c38402443",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c999bb03226f8f71": {
+   "title": "BitMine Raises $280 Million to Buy More Ethereum; Unwinding Deal Could Cost $385 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbTJMWnhudjNJSVJvU0JOS1Z0a0tUZDNnck9qTWtMS0N5UkxGa1FYV0FpM21JbE9zZmVGQlBQbHZjczJoVS14NXNYX1VFWlNUeHluWkFpeXphZEMzRllpTGh2Xy1HRmtFNXdWdkxPWmVJNFU3SWtFTjFEZ19NVUJxTl9uOEFsQ21zYVJuVngzZzQ3cnJTUFdlcDB0ZnVzQW9DZU1GTGxfQjlhdFpfRHFaMUcwQU02VWM1NWF4T01yWWh6X3JxanpHRFI1WU5sVjZqV1B1RExUSUhpTDdPUkFHaGpB?oc=5",
+   "summary": "BitMine Raises $280 Million to Buy More Ethereum; Unwinding Deal Could Cost $385 Million TradingView",
+   "published": 1796728938,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "c999bb03226f8f71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02ffea93da5e0693": {
+   "title": "Qivalis Begins EURqi Euro Stablecoin Rollout on Ethereum With Select Partners - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSHZ6SU9BOHRXaDU1d085T3F6RWdadURSXzlDaGdvanQycTVBcUdIZEFOSTMwR2NMbFJwNTduNnNXa0pzZmRadTR5aWpreTVLd01WZG4ydmh6SmxRZ3pVQUJKT0ljSmQzUENUWWM0REI1VWpDT2tVVmlJUm4xRm9MUERac0hqSURiRW96anhKX1JyQzJxTW05QWFJS204Y0JJT1NaWXRUcUJlMWpGZDZtaW91NUNTNXY4TldnbUhJRVdOZHRfRHY5NXhEa0ZzaUR0T3d0YWdFMA?oc=5",
+   "summary": "Qivalis Begins EURqi Euro Stablecoin Rollout on Ethereum With Select Partners TradingView",
+   "published": 1796733631,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "02ffea93da5e0693",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "33e9b046fe77c873": {
+   "title": "Bitcoin Slides 21% in a Week as Quantum Fears Hit Wallets, While Ethereum Outperforms - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNWZybW5nM3p3Zkt2NWlQRU1FVUlHWU5zeUE5NWpTdFhxZlpIQ2gyQlItUGNFYU1OWENYbk5ZLWlfbnhsTjUxU0ZWSlN6cGxibDl1T3B5QlJKYmY3UU53NENOMjNCb0w0Rm9FVTBvTjdBRHVBZ0E?oc=5",
+   "summary": "Bitcoin Slides 21% in a Week as Quantum Fears Hit Wallets, While Ethereum Outperforms BigGo Finance",
+   "published": 1796729100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "33e9b046fe77c873",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60fcfbd88c154c07": {
+   "title": "Solana Leads On-Chain Trading Card Market for 40th Straight Week, Volume Reaches $53.8 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNGxKNjdFOWZqRzRlRi0wWjZvUUxGQmdDUURaamREZm80eDFneGtzMjZYbkFmcnBiUWFhQV9waHl1eXBWQkdKNUdNVHI4enFtT2dfTmxvRzVPaWx2Vi0zaWp6QmhtVDBZNUFRcmJnNjJqWl9DckxrR3NhUkdVRlRfbkVuY3ZuTHhKallYSlp3VWhFc2pUS3BPOHJiOFU2RlRwVjJjUFU2YkplekFzNmpoMWp2dmNaWTg3N2N5eklSalozSFFMeTdybXdreW1RbkZQekZ3eFVGTjJJeEVGZ1RQYl9ucC1kQ0RBcm4w?oc=5",
+   "summary": "Solana Leads On-Chain Trading Card Market for 40th Straight Week, Volume Reaches $53.8 Million TradingView",
+   "published": 1796732365,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "60fcfbd88c154c07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9917d14a6ef6e548": {
+   "title": "Latitude server outage hits Solana validators, users report stolen funds - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbkJTQUNLVjJZbHNpXzJrbkxiZDctSmx5U2NZdXVUTFlQQTB0N0lBRTAwSVRka0ZNTXR0VWVhQjlSWDR1UGtHR09lbHpsU1BidDVHUkJET1BycjhYMlIwc25WX1BOTmxOczN2RXIybU9tUlhUQkxaQjFZVU54M2JQM1V5Wkd2U0pSMnhObHBVakhYam94SW9HbG4ySE9OMV9BWVZoTlFZT1N0R1ZYZVE?oc=5",
+   "summary": "Latitude server outage hits Solana validators, users report stolen funds CryptoRank",
+   "published": 1796735468,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "9917d14a6ef6e548",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f3761b45a61e836": {
+   "title": "Wallet moves 3,940 ETH tied to Binance hack 2026 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paUpDS0xwM0ZFYmlZMlZqR01YUkxTamp1aU55bFRKM25adXRmVzZtdGFTSDZqRzFaczlHUUduM1IzNHJsazZIN3pKV3VJTWRkRzhpVTd1WFkta3h4SncwNENVSGVidFhySktMdnYzSkVNWXBEUlE?oc=5",
+   "summary": "Wallet moves 3,940 ETH tied to Binance hack 2026 Crypto Briefing",
+   "published": 1796736086,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "0f3761b45a61e836",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7b05ba0d95d132e7": {
+   "title": "Chainlink Post-Quantum Upgrade Protects $26.8B By 2027 - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbU9Td2xxQnBVd3R4Y28yQ3hneFBvcFhIVklTdEc2bUJkTTJSazZUN3oyNkVnQWM3WjVRUEZDbEE5UU5CMUtDWG5CUEhJNllUTE93TlV4MFU5UDRXWXVpcWZ4WmVNTVJTNm83VHNqMW5adTVVaTU4eGRn?oc=5",
+   "summary": "Chainlink Post-Quantum Upgrade Protects $26.8B By 2027 TronWeekly",
+   "published": 1796736720,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796737259,
+   "id": "7b05ba0d95d132e7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e245f3c6cea3f88": {
+   "title": "Japan’s Remixpoint rules out warrant-funded BTC buys, joins Metaplanet in sale line - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEVKa2FJd2t6TGFITENHaWQtaTdaUU1FcGJpMzJ3M05XbVZsRjl4U0xVZDZSS2dnamlUaE9oS3FNQXNqLVlIUXRTTmxWYkp1Mk1qYzd3YlN5V05QTGZXRU03QnNFYXduTFZvYlJoZDctb2xRT1lsdWZJZ3g0V3Qwcg?oc=5",
+   "summary": "Japan’s Remixpoint rules out warrant-funded BTC buys, joins Metaplanet in sale line Cryptopolitan",
+   "published": 1796737172,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796737259,
+   "id": "1e245f3c6cea3f88",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9980f42f1b65517f": {
+   "title": "Can Microsoft’s push for AI regulation help Bitcoin recover? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkh3WWR2Z09VNENEZXVHT2Nzd1M0S3NjVTl1N0FaRUI5SGJKRU1tUjdHMzB3RnRZSDRWM1lzTTRPbG1NLUtZVzdJZVJSLU9NZ19DalRSS18yTUU5aXRUSVRVaEljMjEzaXhTdWltOFlHNHp3QU13UVliVlQ4N2FFLTYtd2t3UQ?oc=5",
+   "summary": "Can Microsoft’s push for AI regulation help Bitcoin recover? Crypto News",
+   "published": 1796736899,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796737259,
+   "id": "9980f42f1b65517f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83012de8c8723b44": {
+   "title": "EU Proposes Blocking KuCoin Transactions Over Russia Sanctions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlVDVS1KTlQtaW8xWVlLdHRBa0xHZTREVGczeWc3dlBWYmVJZ3htWDFjT0pBMWtXbG5DM0VDOFlCLVpDeGZFNlFxOE8xc3JDWFo3YjRybWlSVGdjREtwNlAtLXF2WDBHcVNPVXZPNzF4Q0NxOG1mN2hRSUczODNpYTRFMzN4aGtKaVRQTU1ILWh0ZHlNNXFRaDdGZG52T1lnekNod0txOTdZMzlGcmVTaHltWGJTemtVSk51ZDJEZw?oc=5",
+   "summary": "EU Proposes Blocking KuCoin Transactions Over Russia Sanctions TradingView",
+   "published": 1796731813,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796737259,
+   "id": "83012de8c8723b44",
+   "score": -0.537,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bf7c66e9e700d76": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Mercury",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTnFhRHdzOG0xdmFQT1pqblgxQTBCNUUxSWlENVUzSVBON0ZLdzNPcU9MTzNydC02T1JuVGd5TWIwcU5LNUxrT2lhalFNcXRxYl9zaUVMU0l0Z2h1RmZJWDRQRm9kOGM?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent The Mercury",
+   "published": 1796737044,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796737259,
+   "id": "2bf7c66e9e700d76",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "657d675aea44054a": {
+   "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01IcDVwRzkyakMzVXdaRVVpUkMwbldKdzJvei1KdGIzRmt0QU1tWVlyTXpvNEtKbXFBZnNaWWZKTGhkdExIMTVjOUswSkxodG93N3VGUm5jRXpUNlhNNWRIM1ktSGZOaXhNZF9LUlpNLURVc1diTGRDNHI1ZjZhb1hnUk93Q3o3WndCRXh2ZUpfcXVnUm9HUDlQUkdrd1JHV0pzV2hRQ2lJRXpiWW0wQWRQb0FYa3BSR1ZjaTdERQ?oc=5",
+   "summary": "Gold steady ahead of Fed rate call, US inflation data TradingView",
+   "published": 1796733303,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796737259,
+   "id": "657d675aea44054a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
