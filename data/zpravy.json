@@ -1,43 +1,5 @@
 {
  "articles": {
-  "6d5d0c6e57215108": {
-   "title": "Solana rose 2.61% in an hour to $58.91, while s... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXdVQm9sZkxGSUpTOXB4dkVJVlFLV2lLWXNEXzZwVFNBMjFBZS1qa3hDbjNjcVJUd2VNMkxlSi12NmtCTDdMVHhSUUQ2MzB2M3VRTnBtRndXbG1jdmFLQ2VmYTBiSnZKdXhPck9KX2RuMFZnQ3ZPaTJIU0hidVVsX0o2V2dsOVdLcmQwSGxvXzR4RWxj?oc=5",
-   "summary": "Solana rose 2.61% in an hour to $58.91, while s... Pluang",
-   "published": 1796524705,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796524856,
-   "id": "6d5d0c6e57215108",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "394a7b79773f7643": {
-   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmg2XzlhazlMOUF2TDFxaVluUzlrZHhRdzlBSkROZEM0dGk4eWkwLXhHS1U1bWk5bGw4T2Z1OHpDQUZHdVVMTF93SklYSk1PM0tHa0hFNnZUUnV2NmROcVh1Y2NFOERNZjJnWjJBRTVNbWhUb2UxYWExS01oMWdZQjF6dDEyRnpTQTRkQkJEUUtZbzZtTWxUZWtFRVVyVmdKZnV6WWE1cXZVWFIzWjFwZnp0S0RPaDhOUV9NSQ?oc=5",
-   "summary": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? The Motley Fool",
-   "published": 1796524740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796525223,
-   "id": "394a7b79773f7643",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "2aea81164c0c9d61": {
    "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
    "link": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
@@ -116,27 +78,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "67e795174aeca50a": {
-   "title": "Ethereum drops 6.1% to $1,328, a new low for 2026 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkVLbGVJSmNkck9zaHQ3dGZmVmhJb0sxcjhfXzQ3V2JuSEF3aUhpeWZtS21ScjFScEpEdHZDZ3hKMkxCMGpJbG9acnZGUFBXeVV1T1pxT3c4dnRfbzhURmV5R2h0V2hVQkphLXFHU1h5R2NVSVJQMXNrZnUzZUFhNEhqemtBMmRjVm1IdHU5aTl6YXA3MmVVVUtLQXNTZFFsLUpidnJUZENoeTFnSkR4QUJKSzBwUm01VHRVVDhQX25pMk1fOTdEYw?oc=5",
-   "summary": "Ethereum drops 6.1% to $1,328, a new low for 2026 24/7 Wall St.",
-   "published": 1796524691,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796526663,
-   "id": "67e795174aeca50a",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d06b378aef8ddd1e": {
    "title": "XRP price at Dec 5, 2026 at 11pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTdvS1VEcTd0NzR2UHVEb1Q5T2FXRGZVYndhSUpycFkteTR0eHNDT2ZrNEdFOWxmWnJWTHJkbWlyb3JZeHVfX0ZfOWhKRUlKRllvQlJOVDBxUHFrRkU0c0c4S2VhMmIwOHByUWxJTVZyY1AtV0dYbzBCXzZNeFVVdDRJZVV5T1NTMGE1UEZNa1JKNVd5QmNZa0FWSTN3Yl9QakZPQXJzWkJFN2Q3MVE?oc=5",
@@ -155,23 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 59
-  },
-  "b15a550b3b839697": {
-   "title": "South Korea’s Digital Asset Basic Act Stalls Over Exchange Major-Shareholder Cap; Extra Hearing Considered - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGZlJpeTRqODJzM0QyRTV3YmlRcG5IbGZYeEdxMW5pR0JCZXNLWFUtZXU5UXZiNUJaMUlwYVh3OThuckVHR3phTTNyd2pTX2otYWxEZw?oc=5",
-   "summary": "South Korea’s Digital Asset Basic Act Stalls Over Exchange Major-Shareholder Cap; Extra Hearing Considered bloomingbit",
-   "published": 1796524658,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796526663,
-   "id": "b15a550b3b839697",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fcd2550c0858f424": {
    "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster - New York Post",
@@ -6428,25 +6352,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "cf82cd4764112130": {
-   "title": "Virtune Staked Ethereum ETP (VIRSETHS.ST) stock major holders - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyMUVhbU1HZFE2MnhLWkE4cE11NzdrRWMzMXRuaUI2cHQzZVFidVZ5ZzlEbFVTZ0dqMllDWmk2MmJGajFCNHFMTjhFRXpPSkRzUTdLUUJCVUFFTjFsVzNRbTFXT2lvQQ?oc=5",
-   "summary": "Virtune Staked Ethereum ETP (VIRSETHS.ST) stock major holders Yahoo Finance Australia",
-   "published": 1796524578,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "cf82cd4764112130",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "87812c04280b33e8": {
@@ -31303,7 +31208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "77f7dc6a0d6df934": {
    "title": "ADA climbs as immediate support holds and overbought conditions build - Traders Union",
@@ -38148,7 +38053,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b42b4f23b57900b9": {
    "title": "1 STEAKETH to BNB - Steakhouse Prime Instant to Binance Coin Live Exchange Rate - Bleap",
@@ -38488,7 +38393,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -50573,7 +50478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d3dbed94112f5e2a": {
    "title": "Binance’s Abu Dhabi regulator “quite glad” with exchange’s response after $6.3B hack - Cryptopolitan",
@@ -56548,7 +56453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "4e767b1b3c5e35d2": {
    "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC 7 San Diego",
@@ -56715,6 +56620,137 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "45300e14aa8aeee9": {
+   "title": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cXMtV3ZybU4xVUtwR29DY19HNFRocHVYUVFfUGJJNE80YjhWUnJmWGRqeVk1aTk4M2lMS05aWDNkVjNhV0dDYlJtUnFiM1I1UkxnWmVyV1VvQjM5a0RjalVUSjNjb0c5MFE?oc=5",
+   "summary": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796653200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796697663,
+   "id": "45300e14aa8aeee9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "0901890dfc51506d": {
+   "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnJtVWhzSEZ4SjZMb2JpNEtMbzZ4Y0hLMHRBYXJFNUs3SF9ITlpNZ0Q1Y3hKWU4wZUc5bTlJNFZTUUxUXzEtSTJHel9HOG11NjhkM21DcTBTWnoyQV9KTXhUN2FjbkVoOTMxVWhZZGV4dDZUTW5qdGx3SUVqTVdrTUk2YVVxNUlkZ0xkRXdJOA?oc=5",
+   "summary": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner CoinMarketCap",
+   "published": 1796659424,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796697663,
+   "id": "0901890dfc51506d",
+   "score": 0.635,
+   "words": [
+    "launch",
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84f50738eb0c44fb": {
+   "title": "$1.5 Billion in Bitcoin Moves: Fastest Outflow From Quantum-Risk-Tracked Addresses Since 2013 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOU9YbE1Fc2JRVGlTS2VOY3NPclZtcHpZbTF0MlhjajdXTlUtTWRYX2U2d3EwM1Z0ZmstN2lSR2JodWpNZUJiUXA2OUdZdFJOQXVtblYtajlXcXR0V1FTQ0lwODc5M3pIdks0cEdyV0h3TXRxOEtBUDRLM0xOSWwtZlI0THVaMXh0NHFKY0xHUldqbXQyNGFsbUJfUnQzdTJLQkpRb2xqc0pSYnR6ZU9iOXdDRmRTSzFWeFB1Y1hOMjM4aTl5NFlvQWFn?oc=5",
+   "summary": "$1.5 Billion in Bitcoin Moves: Fastest Outflow From Quantum-Risk-Tracked Addresses Since 2013 Koin Bülteni",
+   "published": 1796650232,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697663,
+   "id": "84f50738eb0c44fb",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26c384a644f39f93": {
+   "title": "Bithumb to List This Altcoin in South Korea - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1F1M2p5V0lYLUZxYXVGdW1RNnBmVzAtZmozMHhQaGxCcWR2OXlTeTJTQ2hTNjZZaXZ3aWl6QnhhbjJoei1JMEJjWGdWaWw4aEpSZkJkMm8xMG5wbXBheHI2NkhNVkhNMHlUOUcyNmFzZTlFcVJBS2tRZWVNV3Y5d0xORk5VOF9paUE?oc=5",
+   "summary": "Bithumb to List This Altcoin in South Korea Koin Bülteni",
+   "published": 1796632351,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697663,
+   "id": "26c384a644f39f93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bdaa1013b63cf0cf": {
+   "title": "Upbit to List This Altcoin! - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NQXdkUEw3WkZaMDBPM1lRLXlZU1hTd1QwaUUxbW9nLWRsVzdyTFFhUDFMUEIzR1ZuNzZVRi1YY0wzUmpQRG9XUkItV19NNVVOTkI4TU9DaHZYVjhCTUduTUNqTUcyZHc3LUhXTzJfNXNCXzg?oc=5",
+   "summary": "Upbit to List This Altcoin! Koin Bülteni",
+   "published": 1796628492,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697663,
+   "id": "bdaa1013b63cf0cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cb3981edb5399173": {
+   "title": "Korea's digital asset law is being reviewed by Parliament - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEdFVRMG9fdExETWRZRkszNG9SR0RxTS1lSTVFR01pTGdHelJKWm9kZEx3dGxVVWpuNllWdWVqTWNPdzNmQ0R1OWtIbDg1ekVRUU5ZWWxoVHBzTnlHYU9YZXpnQ2NLazZNM1Uwa2lWdUs3RzRPS29n?oc=5",
+   "summary": "Korea's digital asset law is being reviewed by Parliament Bit2Me News",
+   "published": 1796673600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796697663,
+   "id": "cb3981edb5399173",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8244a1ef25585087": {
+   "title": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectations - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGo3MnlwNkE2dXAwbzlKUnotQjYxaFBNazlNOXdtQVhYa0pBc1RDbGN4bU5yMUlLU1VydDluaWZZVGZISXhUTlQ0ZHNXZ3RlQ3Exb1JmWmxFbGpvdUFmTWU2Mi1yRGcwV3pWUEx2d3Bud0NzcWxMWms5LVRMVU5JenFpNG5DemlYZ3dLczdtMG5rOEp0SmlzRzFHbjE2OUtQMUpYbENlT1dINHNLREFXdGRUUzlLWDB1SVNXV0pSSzFMTWRV?oc=5",
+   "summary": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectations FXStreet",
+   "published": 1796697266,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796697663,
+   "id": "8244a1ef25585087",
+   "score": -0.588,
+   "words": [
+    "rate hike",
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
