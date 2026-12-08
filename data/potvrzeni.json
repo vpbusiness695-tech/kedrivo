@@ -149,12 +149,10 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1796680256,
-   "until": 1796687456,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796728257,
+   "until": 1796735457,
+   "status": null,
+   "trades": []
   },
   "ADA-long": {
    "coin": "ADA",
