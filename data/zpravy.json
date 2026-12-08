@@ -1,22 +1,5 @@
 {
  "articles": {
-  "66bbeab3d5519fa2": {
-   "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOWQ1VlRrZ1kyNmwyWUF6aml5Z2hRM2pxcW9LRFktT1dmWWRVTUlqeW1iWlJWcmhPbkw5OFZ2Z29EQWtnbXhoM1FwMXo4OHN0d3pabU1GNERVbWU0bjJ0SnlnUkhsM3JSTk1V?oc=5",
-   "summary": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed Altcoin Buzz",
-   "published": 1796539991,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796540489,
-   "id": "66bbeab3d5519fa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "039b6a40934697d0": {
    "title": "XRP price at Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3g4NmtmZEpjUzhjdGRFdkJwNVczcjNtSlBFV1RtbnRBT3JBbmJKWkdPcG5FN3NwY0xnYkFMNEJpd0dxdGNBbEdFckt0a2liT04tTHAzR3NINWFnVlZWV29scGdwZjk5SVVDdnJHQlh2NlU1Qk5HbVVVX2J0d2NBUFc4ZDJxVG5HY3RlRHFCN1NjSDFNMUk0QXoxWFVTRXpCOWpyOUFTQVEzY2JK?oc=5",
@@ -52,23 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "af52cbf9d473e3c8": {
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3NFdFdseVZTc2sxeVE4c3gyTzZpSXEyOHNYTkVsY290Wkdna2JUaVM1b1FJdzFqdkVwNUdrNlcwUTdQUFlFaWxZMkM1dTFTRUxEWXB4ZzR0ZGV2dlB3QWoyTjZVV201UmZJRG56SUl5elJBbWQ0Y1hNcEUzaGVsVFUza2RWb3AtZEMtWUp3S1NTVlhfRWhXX1I1N3ZLNjdRYl9Vdg?oc=5",
-   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? Yahoo Finance",
-   "published": 1796540280,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796541056,
-   "id": "af52cbf9d473e3c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "9e3c9f9c001f5c3e": {
    "title": "Solana (SOL) Price Prediction: Standard Chartered cuts its end-2026 target to $250 as SOL tests $58.42 support - Blockchain News",
@@ -2395,23 +2361,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "43d6120f7cfc4fb5": {
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2R1bWpOaFdHZEhsRHlDS2tIQTM0QmdvN1hmNWxpdFpScVJMUEdDNklXN3V3WmJLaXMtSmxGbkNYT3NnTGlQV0lsbFJDVVhWVzdjelBKRFlNYkRPUE5DWXBZYV83M19HdjRTZnlfMGRBNGduMWpvSWEwYW0wT0s1bmJ6NTNmdHVtY3E2dmJxdUgzemhnMTVqc0gxWFNZaEUxNHlkbzRQUzFvQ1FsQl9Zdw?oc=5",
-   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? Nasdaq",
-   "published": 1796540280,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796556623,
-   "id": "43d6120f7cfc4fb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "888cce8a8c9d05a7": {
    "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3pJR0oyZDFvTVhKb1ZOUm1ZU01nMjB4bTRWTkdJa3F6VU82VDVTamstY0steTJWc3lpbFEtNEhXNEFkSmI4V0tlaGFOOUtKLU5hYV9uZ1VGSVVMTmNBUjR4M3FGaTVrSHZQU1NHcm1fT2tFaE16WXhXS20xakxkVFhsSUxjM2MzVlQwOGl0Z1MtWWpwbFIwT3NWSDVXSmZENHFhZkJvNHQ5Y3R6d1pWa2ZFb0RyUXlUNDJGWUdzNUo1dE9ueDFLQ1BoalVScDFadGpv?oc=5",
@@ -2772,23 +2721,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "b6223bfe258a9d98": {
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnZ6WGxPR2d0SVFiNUNIV0lfSUF1NDlMb21Ma2ZwYVFWTzhYdmJPbzlZVUJZb01Dczh3S0VfMl82VVg0SGtqeUh1Z0M0eTFDNGllV0o1SF9FUUtsLTVrcjNBMFdXOVV0eGxTUXljRTJlalVTSWs1bUJVMWhTUGQ4ZzR5dWxrR1FP?oc=5",
-   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? AOL.com",
-   "published": 1796540280,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796557858,
-   "id": "b6223bfe258a9d98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "15e072ea3760a888": {
    "title": "Will capital flow to safe havens ahead of the Fed meeting? - Vietnam.vn",
@@ -10094,23 +10026,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "08c3ab809f6fc912": {
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNb1NjTnRRTXdPay12Q0ZMMVhNM1Y0dnYycTFvYk5td2hYc21mT3RObHE1dXBWNTFsT29SVWhCN1ZLRUZFTHlMQlJIbFJTMzJoWXhBNVdqNkc0YnFGNkU2bG90eWtrcFloZnVwcXVVN0syaWhrR3dkaEJqY3hOd2d0ZnRlcEV5ajhkWW9MZVhPaUhURzlnRDYwTlFkaVJtZGhnZTRSeHB6ZVlPVHVoOWhPUUE3bVBBeVlCcll4VUVJdkJhYTJEZl9acmJyM3hYeUlsX0N1a1ZySjZJUEQ5VEI1cmFNTGNFTFgwQU1vNjZxcGhKMlZMc3lnbkJBOTVoZEg2SkxiOVNFd215Zy1hR0VnS21pX2VtVndDSlljZEF6b2c?oc=5",
-   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? The Globe and Mail",
-   "published": 1796540364,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796578268,
-   "id": "08c3ab809f6fc912",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "6460cfb57a0f814d": {
    "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
@@ -34130,7 +34045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f999e75079df9aa3": {
    "title": "Crypto Today: Relief rally continues for Bitcoin, Ethereum, XRP - www.tmgm.com",
@@ -42411,7 +42326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "24c81054ab272f02": {
    "title": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears - The Globe and Mail",
@@ -54958,7 +54873,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -55111,7 +55026,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
@@ -55296,7 +55211,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -55359,7 +55274,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -55532,7 +55447,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -55667,7 +55582,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "eb064c44289064fb": {
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -56008,7 +55923,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "82da24a294ca7981": {
    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -56201,7 +56116,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5d684d7152fabfcd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Traverse City Record-Eagle",
@@ -56220,7 +56135,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4b1661c17db5acbe": {
    "title": "Bitcoin rebounds after selloff over encryption fears - Hürriyet Daily News",
@@ -56448,7 +56363,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "63be741d12d49ee8": {
    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
@@ -56660,6 +56575,136 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe804798e7b776f9": {
+   "title": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom' - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWFMOWFyQnFZVk5YcHg5cWhfNzFwUDV4YUFtcGJrSEQybGJmZU1qU3Q2TFJVcnpPRmpBWi1zMUg1WEpaMWVBV2RMRUEwbGU4bWFadEFSTVc3NDNnamM2LUNVRzJScTdSaHd0eUJtOFlyNHRjUGVqeG9OMUFKUGZDaVJIZHYwdTFCR3k3Z0Q3WTY2NHM0ZmhLbFk0SThlbVhwcHUyeDRpU3dxUy10UElkTXNNcFh0dw?oc=5",
+   "summary": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom' CNBC",
+   "published": 1796712252,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796713293,
+   "id": "fe804798e7b776f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5221f1730b97d85e": {
+   "title": "Korean investors are trading the Kospi and bitcoin for 4% bank deposits - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM00xNHJvNGhybzVLYmlCbXhmaUZLUFg1VmcxODhTMDRicmZKNGFVWTRxM1hUR1FZUmtOSC0wNG1zN2otbmh2TFoxUGdFNEU4N0puM09PY2I3RmhkekZlUVhRQWFlY3ZFWDdvUm45UHhMcGdmaG1xNEdoa25OcHRhLWM4cnRKQ3k0czM0VHhuSUhyZkJFS0o0UGpNR0laUW8?oc=5",
+   "summary": "Korean investors are trading the Kospi and bitcoin for 4% bank deposits Startup Fortune",
+   "published": 1796711766,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796713293,
+   "id": "5221f1730b97d85e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3de34b9f0125de3": {
+   "title": "Cryptocurrencies Price Prediction: Dogecoin, Zcash & Ripple – Asian Wrap 08 December - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUWZsRGU0R2RiakI2NGszdEJNVXV0NkptT3NwRmtoX1lwVmU5ZE1NdndwYUhBM2RucDM5UTFTR1U1c3V5dDYtT2o0TVN6bFNxaVBnWFc5Zzc5UUZJelhxS05wa1E0SUh1YlpMTjN2OWhIUXc0bWlzeWtROFpOeVhuUzdidzVrcDZLRjA5ekNHc2ZUOXRkVFRGZkhEYlc1Y29hYWtBcE5mQ3U5WVhjMnl5dC1hRXFmUmx1ZUNlblJzS3JJTmFTOXQxX0VxbC1kYVRDMElQVQ?oc=5",
+   "summary": "Cryptocurrencies Price Prediction: Dogecoin, Zcash & Ripple – Asian Wrap 08 December FXStreet",
+   "published": 1796711369,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796713293,
+   "id": "f3de34b9f0125de3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3b5d311f0852cfc7": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Oskaloosa Herald",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVkZDQnpSS2dnclNiRVhYdW91akdma0Q4UXY1WHdjUDI4LWxEU1ZER25wYXhRWDBIRU85R0dNMEMzbkEwc2NDOC1Ka044Y1hzWWxDVTkydjRyTTVGb29RQnV6UjJfQ1pBM24xVE9qMERFLWlIc3ByZU51b3dZOS1pSE9la0x0MHNwdFFpWk5mdE16VFdUWUNUZUpJbFdYMnBTQlYzZVFfUVdkRUU3QUFNY0czVU1NbzZxZ2NBM3pRbWl0Wi1ZeW9ZZzc4MkRCMDlkYWNsLXAya1ZjNXlHOFdLODVrTHVnZzdkcGpoS3EtaEk3UlJ4ZTZ0TkdfMmNDR0R4?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Oskaloosa Herald",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796713293,
+   "id": "3b5d311f0852cfc7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "e0a1c98c1cb021d8": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Durango Herald",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3FLODZxUXpLcUNZcTVKOTczYi1ib2p1c2dkV1FQUk51QWlFQ0doazVlVlEtOWxyeHVwTmhERUtHcF8xUWRBeVdITFNuTkpXd19pa1ZuRzNGZ19hTFgxMTN4NkJUMkEzYXJ3VmFMaXFwcUFqbjU0clVhcHFrWVZIU2xWZnIweVB0alZZTHYwY3FpU0pZMnVvV1JtLVBMTUpWeTZQU0UybUZKUTV3OWdJN2trR1BpZ25tcVNnYzV4REhFN0JEeVdYaDJvTUZnWmk0RGtONg?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Durango Herald",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796713293,
+   "id": "e0a1c98c1cb021d8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "83212ceef15fdd48": {
+   "title": "Aussie dollar near one-year low after RBA hold, Fed looms - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT3BhTDdqdjcxYzJ3b0tGbmJYU0x2Q2tqdXRCa1p6aXlXV1FyZ3lrckN5ZHJXM2E3YnhhZ25POW5XRXZ3NjB4NDF4UWc3UWVzTW1SYmhENmtwaDMxdVd4dnhuNHFGNjk2RklTLXp6ZTc0dkJyenAzdGRXM0V2WjhncmgzU0ZzOFoxTHJ1dmFyTkdQaFR0TFJnbFdoOA?oc=5",
+   "summary": "Aussie dollar near one-year low after RBA hold, Fed looms Yahoo Finance",
+   "published": 1796710920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796713293,
+   "id": "83212ceef15fdd48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34499da79ac18cc3": {
+   "title": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLThfeWhMNHBBeFRmMjFhb0dvYUJROHBuWktYV1FDaF9BZmUxbTZsMnpNS0NPTDRCeDdKaFJVc2luYVdROGJmMGQ3S01qU0lvcGJNX21mZVE2MUtNMzBEd3hELUpWZ3daa284WmlXeGJkRjRSZGEtbkVpUHFSM3JNaUJNdEJqaWRqaVlBLXNTWVpzbDR3Z3dRZXIwV3JUcmE3TjlhY2NZdEJ2bGRPMmw3UWdNRUNUNUo3cU1MZGVCdkNERnpEc0o4OTln?oc=5",
+   "summary": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions FXStreet",
+   "published": 1796712508,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796713293,
+   "id": "34499da79ac18cc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
