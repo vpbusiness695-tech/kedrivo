@@ -1,49 +1,5 @@
 {
  "articles": {
-  "9c55a003d9254084": {
-   "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
-   "link": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
-   "summary": "Galaxy’s Alex Thorn found no evidence of Bitcoin sales during the selloff. The main wallet tagged as Tether’s reserve still holds about 96,932 BTC.",
-   "published": 1796541965,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796542274,
-   "id": "9c55a003d9254084",
-   "score": -0.358,
-   "words": [
-    "down",
-    "reserve",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "326c6f37873c1934": {
-   "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-   "link": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/",
-   "summary": "Blockchain.com’s agreement gives the Truth Social parent 12 hours to restore its loan-to-value ratio to 74% or lower after notice. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796542239,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796542854,
-   "id": "326c6f37873c1934",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d520d2dd387aa27a": {
    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
    "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -314,25 +270,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "442fd0146926d7d3": {
-   "title": "StarkNet to leave Ethereum for its own layer1 to prepare for quantum threats - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2VpQU11YXZMUVlISnVWeDZzV2FoUGE1bHBPa3pfS1dQVUo1OGE0Z3hKRFl6a3FZYVREdDNkaGhYOXlrX1R2U2lOQktBbGZIWE5kLWR4UUl3anFWV2NNWUI0VkVBV3ZnZ21ZTlF4OVdRTTFpZ3BxMEQzSFhDUWRpeVhkTWhDclRtQUt3X2hSMUZma19GN3VXQ1FpUExGaEFscUZaa0dINUFEdXNwcWNvOHRET0VTWUZucmc?oc=5",
-   "summary": "StarkNet to leave Ethereum for its own layer1 to prepare for quantum threats 디지털투데이",
-   "published": 1796541939,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796545257,
-   "id": "442fd0146926d7d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a51cec1c0d70b8a5": {
    "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5",
@@ -408,23 +345,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f8073b78de4bd05": {
-   "title": "South Korea Proposes 100% Cold-Wallet Rule for Low-Volume Platforms - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBa2U0RFRaNFd3Wlc0YUdaZ3NWbzdiX2s4QzRaZ2x2SGRLQzNhWkwyMWVwS2liU3U0RFpTOFhGMUJubjVwR3pZcUhBT0JFZk96UU9WZ2J3dWNZOTQ?oc=5",
-   "summary": "South Korea Proposes 100% Cold-Wallet Rule for Low-Volume Platforms www.tokenpost.com",
-   "published": 1796542214,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796545257,
-   "id": "6f8073b78de4bd05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1543,27 +1463,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "aecb9dc1bfa26138": {
-   "title": "Why is Bitcoin falling? How long will the crash last, how low can it go and should you invest now? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTFSbUotbXZWV25XdkFnbEdienNSWG44NTg3MnBSSjlLY2xnX3lUOWg3N3BnQjdSM0QxZmlIQzZjWGtJRU15dEJDSDRVS2VFbmY2ZGtBZXhudTlGOW45LWF2WmdZakJ1QUpIMTJHdHFSRG5hdlpaZ2JpeVZrc2ZkckFlR05JR1ZqWWI5YjJGWF85d09QN0JnMkNkUzluVlVQUGtLMnl2WjVvVmhheldJanU0NE5xRW8zb0pOWDVjdXdrUjNFbU5YTGlrZlE3aGUzQ1BFUmdFSTNvWkhXVk840gHkAUFVX3lxTE1NREJXdkdLTV9sSHpQbzAyWEg2dUNsdi1iQmpjWUx2SEpPYUNoWmN5UlllQklwX2xJYVJQZnh0UnJZZUhxSDJXcm5VUVZVbnFIeVMza0o1MjVKM3EzUE9BYWljZDE3d3F5Q25mckk3RlhYbmw1VW11ekViOXlraE50bWh6X2RVMTFZcVQxWmRNR2YwUWdlNGJoaURLVGl4a3hsVEM4X3BQZUtKN3JlNGxUTG5uN2pqZjVXUWxrV0Fyb2pvVFQyRmVYbUUzRkJyN0E4Y2ZEdmdyVnB4cU84RG1ZNm5NUg?oc=5",
-   "summary": "Why is Bitcoin falling? How long will the crash last, how low can it go and should you invest now? Livemint",
-   "published": 1796542150,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796554252,
-   "id": "aecb9dc1bfa26138",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ba16464efac6dce3": {
@@ -8024,25 +7923,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bd46adb00d76d026": {
-   "title": "The 9 Altcoins and Bitcoin Türkiye Searched for Most Last Week (November 28–December 4) - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFJ3VXhPNWFZam5KUmt6dnRUaDlSbV9LeEM5bW5PVEstLUJlRHNxQVR3RXpXUWxzTzgtM2VXLWdOYVN2MjUtWm5rdWc4N2hqeDBJOWdLTnJtSjhDRHgyaGtIUkxXbm50M0doOXhSVWRtZnFPTEVHbHVZeDNuSVgxYk51Z2VMYlY2SEJMYjN2QXZQektUa3psRlN5M0RsblBGTjd1emZiUWpqMTc1ZHBIMU9SUlMyeWx6RGdwRmxZSmtrZw?oc=5",
-   "summary": "The 9 Altcoins and Bitcoin Türkiye Searched for Most Last Week (November 28–December 4) Koin Bülteni",
-   "published": 1796542200,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796574668,
-   "id": "bd46adb00d76d026",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35220127a31d05b5": {
    "title": "Trump demands a 'giant' Fed rate cut days before an expected hike - MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGV5VEx3YnM2M1M0ZkFKczlsVk9VSGlpWTVZMzhqeHR5eGJXNldxbVNGc2d4d0ZHSUdzcXFDSlV1bUhkN3A3QURCVmlPSFpQc3gzSXpTZjY4bDJPS2pocE1nT2FzdmdIbGRzZ2xueGtaNXA4MmFrem1yMTJETDY5TGJJTGV1aGpHTzIxUg?oc=5",
@@ -10243,23 +10123,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cb307b15ba116cef": {
-   "title": "Chump Coin Price Today | Live CHUMP Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWlNFQjVjcW53RTFudlpDTnlpemt3N1YzOWQyZ1RqRFdFYmdaQl9vcjBoYVZsVWd5aFF1eTM1NWhfSHRKWUJZYzlrb0lKek4wVmJmYTNvamVoQQ?oc=5",
-   "summary": "Chump Coin Price Today | Live CHUMP Price, Chart & Market Data Binance",
-   "published": 1796541720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796580656,
-   "id": "cb307b15ba116cef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "3cb604be6a5d80ec": {
    "title": "Dogecoin price on Dec 6, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -51123,7 +50986,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ea3979084d06c44": {
    "title": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout - Yahoo Finance",
@@ -51366,7 +51229,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c50f9db14ad12fc8": {
    "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
@@ -51654,7 +51517,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e73081e1b3d44d32": {
    "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
@@ -52573,7 +52436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4e767b1b3c5e35d2": {
    "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC 7 San Diego",
@@ -52817,7 +52680,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bdaa1013b63cf0cf": {
    "title": "Upbit to List This Altcoin! - Koin Bülteni",
@@ -54257,7 +54120,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f60810152010656d": {
    "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Australia",
@@ -55735,7 +55598,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1902e0a0cd119c08": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - myMotherLode.com",
@@ -56020,7 +55883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b9cd82f9081cf3d": {
    "title": "Bitcoin Traders Remain on Edge After Rout - Bloomberg.com",
@@ -56493,7 +56356,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "0c12ffc70f2fd032": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak - blockchain.news",
@@ -56642,6 +56505,178 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "635da17e85752d24": {
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "summary": "",
+   "published": 1796715000,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796715072,
+   "id": "635da17e85752d24",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c86529f277faab3": {
+   "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY09hX095czVVLTJla1pXd1BWZFRKTkVSblVvenZSWUJwR3RKalRQZVlrRzN3OXlJcWdNcjhnRXNYdThXRnB1LWFGSVo5S21YRnFUV1pldDY0VFA3OVQ5V2RwYzBOZFZaaHZDczNtcnVNNDVpRElvUkg2X3g4X3FHZ214WGRhOHp4U2lrNXo2dWJaek1LMHgtWnotbjNZVGhtVVA1WF9KYmNsS2ttLWFPNU0xV0VFUWpR?oc=5",
+   "summary": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure CryptoSlate",
+   "published": 1796711400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "4c86529f277faab3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01cd753c768ff9ce": {
+   "title": "Buterin Seeks Ethereum Privacy Overhaul by June 2027 as BN254 Fears Mount - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNFc4ZWs4RFVsR2RSMWdzbDd1RHE2WFJULWx1ZkVoMXRuWTZJanFJdWhEZ0RCN0wxWWZjZG41X0F0TkxDRG5KYndoMnp4OEh4VlBlaGJEcFZvcEgxLTVZMG1SeFBKZkVXVC1Jck45allYZ3Q5ZkE?oc=5",
+   "summary": "Buterin Seeks Ethereum Privacy Overhaul by June 2027 as BN254 Fears Mount finance.biggo.com",
+   "published": 1796714700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "01cd753c768ff9ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39d32be9d218ead5": {
+   "title": "No Need to Wait for a Hard Fork: Ethereum Already Supports Quantum-Resistant Accounts – Detailed Three-Phase Security U… - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYdW8zWHpyV04xUXVxdFpiOHBMQl9xSlgzSm5uN01mQ3lhRjIzRk1YUnNOYXlSdENhUlFFZEpmb2ZhZkZmeS1MdFFDcVFkeThDTTNFMVVqNEMwTkNkdVRZbWRtUFBwRXM?oc=5",
+   "summary": "No Need to Wait for a Hard Fork: Ethereum Already Supports Quantum-Resistant Accounts – Detailed Three-Phase Security U… 深潮TechFlow",
+   "published": 1796715045,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "39d32be9d218ead5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "042ae957a79c709a": {
+   "title": "Solana perp markets log $306 million in weekly liquidations as lenders pull capital - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVy1BVGxrSjhWcXpuQUJmcjJCY3RLZ2MzWUVrV0VCTnVKQmRZdFRseE5teEZVS1loMDM0R2RqeGlTOVVPdzNFYU5QQThWQkZrYUdKNVNKVEFKTWVKdkJhT21TYkZlSmkxeHRVUDJDMTFITzhtMEpneTZGZE9BQ3Z1NUhDVVpiVDFtazNqeEh2WG5uMnlzcDhrank5NkgtUmk5NlgzakVFYXVqOVE?oc=5",
+   "summary": "Solana perp markets log $306 million in weekly liquidations as lenders pull capital PrimeXBT",
+   "published": 1796684520,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "042ae957a79c709a",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ba6adb458185665f": {
+   "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYm0xV0NMQ24wNGxQLTJrN01JRXpxTlVBekp2aWdEQ3c1TFFTTHJrVXFxZy1ZcmNkcHVFVFFldTh5SW81cDBFN2RHN0tjUWUtTl9IVkktdk5tWERoYzdKRlE1bmVzRUE2dzJVTEkwRF9mWWRmc0tCNl95clVSbC1RN09YYnZhUG8?oc=5",
+   "summary": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap Binance",
+   "published": 1796714449,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "ba6adb458185665f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edb83b8fd0268047": {
+   "title": "Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold conditions - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjgzcjRXaGgzekR2eXVxYnpqZVJ3eW5VTXJtU2p5b0VVLUFPMTdMWUw1a0VyUFA0UzJRazRvaXRRZURBYW9HMlU5Yzk2TXgwRm56NUMySWtDTEZXSkpvZmxScGh2bUZqcU1Yb2o5NEdpcWZMdE9vejdwRmxSVUpCcV95RWJlM0pDeUxWa0N3NTNSbGtpVDNZaVFR?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold conditions Blockchain News",
+   "published": 1796714100,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796715072,
+   "id": "edb83b8fd0268047",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1f81ef5eb758a03": {
+   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - WCVB",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjVWR0g2cTJUTjhVcnExVHg2R1lnWjJwbVNqWEtBZ1RNSmswNFhoSk4yQUFRa3haZXZCNjRaeUVZWHFFLU5YNTFPSDNJaGlDQWhTWE9SZGg4dGJPeDBET0stZlVDbGduWmdmUTJBUGhZdXh4VnZNSmdoZ1hXSHA2UllEaTlJaThuRmNZRm9SbHpGRVNTUGRweGotS01kVFI5ZlhMbElzWF8xNGFKQWRBV0w3S3hfTUxQRnFxc2pERE9jakJwRk9jZHUtQUtRZw?oc=5",
+   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead WCVB",
+   "published": 1796691180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796715072,
+   "id": "e1f81ef5eb758a03",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b63a8f7c3d323688": {
+   "title": "Euro retains gains above 1.0850 as likely Fed rate hike approaches - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNThhb1FtRVVabFJDV01LZktxa0xKdGR1QlBiTjE5UDcyWGRrSFdQQUJOeUlQSzdCLUVDQkNiZkdTWXEyNjR5OWdEaDVtWmJrUnUxNzJfNzFzY3doYzBCVkxpdVVBZjkzbTUwcGtaWmctOUw3MXhJc09vZjh6UUsyR2VvWDhMNUN0VUZ2bkJDcFU3VGNJU1BIM043TC1mTVl5R2NocW91dGh3cU81NkNELVJQT0VSNGJiMlRJdlNMa2NpNTFfeGc?oc=5",
+   "summary": "Euro retains gains above 1.0850 as likely Fed rate hike approaches www.tmgm.com",
+   "published": 1796690092,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796715072,
+   "id": "b63a8f7c3d323688",
+   "score": -0.537,
+   "words": [
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
