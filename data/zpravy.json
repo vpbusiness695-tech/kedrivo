@@ -1,105 +1,5 @@
 {
  "articles": {
-  "f7594838e9a3fdbf": {
-   "title": "Bitcoin/Cryptocurrency Business to Invest $400 Million With Data Center in Greene County - Raccoon Valley Radio",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT19HWFMtWERsLU9Yc0I4VV9qTl9MT01lSHFlWE5tOU1PdTczSTR2UG41MXRWOWRnN05lZTh1SjF1M3M3Y18xTlBFVlhVR0RtSVlmRmRNU0ZCV09VNzRvUzEtdE9WNURudzJBeWlwSFNKNFliamlubzViMUUxVWNnaDZfX1p2LUNIQXdDaXZwZHFZMzZOakxxbUFTOFVCV3AzZ3JybHpBRXN6Y1ZQNUc2Y0xMYVdLSXNvWTlZYzkzT1BGWXpWMzl5MExjbnlUVVk?oc=5",
-   "summary": "Bitcoin/Cryptocurrency Business to Invest $400 Million With Data Center in Greene County Raccoon Valley Radio",
-   "published": 1796559829,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "f7594838e9a3fdbf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8dc6ff3a4c75c19": {
-   "title": "Weekly: Quantum Threat, Another Bitcoin Crash, WLFI Issues, and New Challenges for NVIDIA - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTl8xMTczMi03a0lmYng2eWNSZUY2T0JaNDh4cWY4VnhsazEycXFmQV9Tb3ZpT3A5TXFkTUptR2NneFJwTF9ZaE1CS0tWRzdUMnZUVXdFb1JMNllpWDR0b3lZWGFDNGg4S05IQ2JhZDJfdFBGcGVfR3plajdZal9KWWNQN0V4Z180b3J5NG8tR0JGZFVYOHhzZ01sRXAzRm5lanFFVE44MzVvdGdlR09LbQ?oc=5",
-   "summary": "Weekly: Quantum Threat, Another Bitcoin Crash, WLFI Issues, and New Challenges for NVIDIA Incrypted",
-   "published": 1796559788,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "d8dc6ff3a4c75c19",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "24aa775e6c404463": {
-   "title": "Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxSjRYMHN2Ni1Fd0s0aVdyV21kZ3BpX3FULS0tVk1JdFpNZW9tT0duc3V0TXBUWlZaNnFYSjE1eTNkSXhkWE5TaHpRc21Ud181cFBIODQ1S21hNkNucmNaa3JWcnZTa0ZpdEhJcGhZckl3Nk5neUE?oc=5",
-   "summary": "Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week BigGo Finance",
-   "published": 1796559900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "24aa775e6c404463",
-   "score": -0.966,
-   "words": [
-    "outflows",
-    "tumbles"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "25a853c43d10975c": {
-   "title": "Solana handled $13.4 billion in tokenized-stock transactions from January to September 2026. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY215bklfM0EyaWpYWjBwVjk4VDZvUGF0Wl9KSXdldERDM0ZpRlBOT2hRdXBaUk5qUVdMQ3E2SG9qNkgxS09nelZRajJRT0htMVRNdHpJbU5mYm5qUV80NHZrN3NHeWYzTmZiSGlBS2FJdi01VGdNd2hSNGZmeVU0MVA4WVRWOEw2RDgzb1lBVQ?oc=5",
-   "summary": "Solana handled $13.4 billion in tokenized-stock transactions from January to September 2026. Pluang",
-   "published": 1796559875,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "25a853c43d10975c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d757661bf60b9f27": {
-   "title": "XRP long-position shares fell in both futures m... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uV043dXFEQkI4dkJrbnVxZDFELTJyVVNtWllnOU4waUlod0tKLVVSODFpVGpMU25mQzVIREhTbWR5OXFLZUdFUlRnc0dwV0dYVEVfU2s5TUprdllGZ0djd0xTWkxack0xcG9ObFdfa19ZMFhUb20xM3ZzSFg?oc=5",
-   "summary": "XRP long-position shares fell in both futures m... Pluang",
-   "published": 1796559995,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "d757661bf60b9f27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7be6582105919646": {
    "title": "Bitcoin (BTC/USDT) Price Jumps 1.11% in One Minute on Binance - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jMmNYa093TU5hOENxQlplM1hZUUFadkJLT3BjMkYzRUs3WURMZ0pHSUI3R25zcnZ1d01xdXRWejRlNmxKV3RsdVlBSTVWUXBQdExCbA?oc=5",
@@ -263,27 +163,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "602450e57e6c9f0e": {
-   "title": "Bitcoin Climbs 10% In a Green Day",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616",
-   "summary": "",
-   "published": 1796560264,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796561466,
-   "id": "602450e57e6c9f0e",
-   "score": 0.462,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "b493fff27fdbec09": {
    "title": "Bitcoin attempts recovery toward $45,000 after quantum scare selloff - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zajZDc0dQVVNCUUZyanh6TlFQUFdkZFl3TkpYMkJPRjloZGM0WHhEeEhnQnU2NW92OUtwb2ZqNWc1SE5WRlJFMkJrT01kT3h0dW5LSUZmUE9EV3BNVFp3bG16XzkxVUkycjBtVXBLVlRLUQ?oc=5",
@@ -369,25 +248,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bb44f2e24269a15e": {
-   "title": "Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01LXFZNFhRSXFRb0dqdHJBQ2hKR3Z6c0J1UWJZSW9QdWdFb1hBNk1fQVBZaVdaNm44TzBuM05Ia0pXb3E5TVRoS0tTWk1hNEtDaER0cjRRZnVuZFRnWmhEQ2Rza3IyOTBOTkFTUXo5cjF2YWx2dHc?oc=5",
-   "summary": "Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt Crypto News",
-   "published": 1796560200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796561466,
-   "id": "bb44f2e24269a15e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9a14e05876be6e97": {
    "title": "Crypto Liquidations Reach $40.25 Million in One Hour, Shorts Dominate - TOKENPOST",
@@ -7869,23 +7729,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4a69d0f46226488": {
-   "title": "US Unexpectedly Sheds 6,000 Jobs in November. Will the Fed Still Hike Rates Next Week? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTR6YU80UTl3cjBGV1JuZEFPeE5zc0lOZEZaUlVJYzJ6RjFYOS1DLXJkOXotZGtQSmxDMmF0ZXdGYjlkM3g4dTN2T05XbnBNbkREMUJwRk5ZOE9GbkJaSF9rR3R6dmdDSGV5c0I2NWJJaEFrQ19DTVBoVDFnNXhqamVJRnhTN1JVLXVIT1VnZXV3dlV2S2Fr?oc=5",
-   "summary": "US Unexpectedly Sheds 6,000 Jobs in November. Will the Fed Still Hike Rates Next Week? Yahoo Finance",
-   "published": 1796560205,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796586055,
-   "id": "d4a69d0f46226488",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -29503,7 +29346,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f7a51e7f2b3688ca": {
    "title": "Nvidia stock drops 4% as scrutiny of CEO conduct and financial controls builds - Crypto Briefing",
@@ -31748,7 +31591,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c8860bbb7fcc2aee": {
    "title": "FCA and Bank of England set 2028 target for tokenized UK markets - Cryptopolitan",
@@ -33937,7 +33780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea43480465cb95dd": {
    "title": "Bitcoin Attempts to Rebound After Last Week's Slide -- Market Talk - Moomoo",
@@ -47443,7 +47286,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "e31fed0cdb8f8243": {
    "title": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Cryptonews.net",
@@ -55878,7 +55721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bf280899f52e90de": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance UK",
@@ -58410,6 +58253,263 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "6cb50e8706e58f93": {
+   "title": "D-Wave Agrees to Buy Defense Contractor Davidson Technologies",
+   "link": "https://thedefiant.io/frontier/technology/d-wave-agrees-to-buy-defense-contractor-davidson-technologies",
+   "summary": "The quantum computing company expects the deal to close in the first quarter of 2027. It did not disclose the purchase price.",
+   "published": 1796732790,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "6cb50e8706e58f93",
+   "score": -0.105,
+   "words": [
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2eaddaf970797efc": {
+   "title": "Ethereum Launches Larger Post-Quantum Validator Test",
+   "link": "https://thedefiant.io/news/blockchains/ethereum-launches-larger-post-quantum-validator-test",
+   "summary": "The test network’s explorer showed 65,536 active validators on launch day. Developers plan to compare three ways of sharing proofs that bundle the new signatures.",
+   "published": 1796732488,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "2eaddaf970797efc",
+   "score": 0.358,
+   "words": [
+    "launch",
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5a78499fcb571816": {
+   "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+   "link": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories",
+   "summary": "Plus, why one analyst compares Apple’s stock to Walmart’s, and what a government shutdown could mean for your travel plans if Congress misses Friday’s deadline.",
+   "published": 1796732700,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796733072,
+   "id": "5a78499fcb571816",
+   "score": 0.291,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b767bc3a70e8364": {
+   "title": "Ethereum Launches Larger Post-Quantum Validator Test - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUhUQVJQaHRjRGdHYjVjNkhMLWxpRm5VaGE1bXFrRUJHTDl4REF5MFBkazhwR3BFV0xNVWE1Q2RUT3ZDWFl3VnZDS3FBOUlzUWNfUjFFbnhhd1lpUEV3b2hxcjduRzdIMFZ5SHlHamJ6X0s3czJZOVVSa19uc1RGb1l3RnB0RVZpZkQ2MHVKb0VIcE1ncmc?oc=5",
+   "summary": "Ethereum Launches Larger Post-Quantum Validator Test The Defiant",
+   "published": 1796732601,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "0b767bc3a70e8364",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a1e4d1692b41027f": {
+   "title": "Bitcoin holds $47,100 as the Fed meeting begins: crypto market on December 8, 2026 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwczNiS1lFazlqLTA1RTJsang1SlcySk4zY3pzbm1YTlRwRFpQbmlVQmNUVk9GWnVUQWpsanpmZDVrR2RNMU0yRkJRMEFxMmpScXFfTE95Tk9JSExZeWV2TV9HODFsODMz?oc=5",
+   "summary": "Bitcoin holds $47,100 as the Fed meeting begins: crypto market on December 8, 2026 CryptoTicker.io",
+   "published": 1796714143,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "a1e4d1692b41027f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d376f9e9f0f5782": {
+   "title": "Samani-Linked Wallets Sent $53.1M in Solana to FalconX in 10 Days - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTjdheEQzYVAyNGJZWVpFN2kyclFXUENSVk1JNFJYWU01NFFGc2xES3FGS3BBQjRXUGZqZEZXUEVEd2lSQVhrcHQtQTliSEtFSmtyTjBHbG1qU2JnRFQtWVdWUUtCZ0t3SzROTzlGSFBkTS1BMkE?oc=5",
+   "summary": "Samani-Linked Wallets Sent $53.1M in Solana to FalconX in 10 Days Altcoin Buzz",
+   "published": 1796703914,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "5d376f9e9f0f5782",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac3989ad26ae56bc": {
+   "title": "Solana perpetual markets logged $306 million in... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkpzQnFocGJsdERuZzI0UlVtNlhsZGZVejl0ZGc2MXpsUktONF90d0xGcE5wcUZzSG5Ed29DSF9VZkJGYlNCdF8yb0hueE41M2hTbmQ3UUd6SWdKNUl2SUZtaV9RLVBPWExyNmRhcXhaQ3FSWFRoSUh6akpyWjVQd2VoTjZPSVk?oc=5",
+   "summary": "Solana perpetual markets logged $306 million in... Pluang",
+   "published": 1796691428,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "ac3989ad26ae56bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bdf41809a2b07cd": {
+   "title": "Hyperliquid Record Revenue Reaches $32.8M in Week to Dec 6 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFZOX2NEeUFHeXBiOVZ2bVk0YzZvZC1iVnZjc3BXOVZfXzB6c29YVm5aU01UYmdfTjhPTUxxc1dsbml3RktEeTlGNHl4aDRDSWE4RGFkS192NUpfVlNORGlqUEFOa3lqXzdwbG9wUy1hdGgtcG0zQUwya0g4MEtTWTh3N2tuQ3dMblNN?oc=5",
+   "summary": "Hyperliquid Record Revenue Reaches $32.8M in Week to Dec 6 CoinGabbar",
+   "published": 1796732400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "0bdf41809a2b07cd",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0142d6d903d3d0f7": {
+   "title": "Cardano Quantum Resistance: Hoskinson Targets 2027 for Upgrade - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sNXYzeEFjWDNvaDY4M0RTQlFGNVp3MWQ1ek5GYWhoU0o2QlJRSXBhYjdHcDhzVUFkR2I0RW5KbnRpNjAwM1ZzRlB2RjQwR3h2Tml5ekNrVVhJVnNDOHZtcThmMmRMQjRJZ25OYzZpdWZrZDFoX19KV24tbw?oc=5",
+   "summary": "Cardano Quantum Resistance: Hoskinson Targets 2027 for Upgrade CoinGabbar",
+   "published": 1796732220,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "0142d6d903d3d0f7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9876aeda55bd7a9": {
+   "title": "One Year of NIGHT: From Token Launch to Live Network - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4yYUZUQlVieG1SdE1ueERrYUkzNW42M2xHV29xRDQxVkFNZTJaQWRWZTdZYzhtT2YwQ2ZN?oc=5",
+   "summary": "One Year of NIGHT: From Token Launch to Live Network Howl.Link",
+   "published": 1796726245,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "c9876aeda55bd7a9",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9378c33971109cd": {
+   "title": "How Bitcoin Liquidity Could Earn Yield on Cardano #Shorts - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzci1uU1JlV19ncmhwaDJYRjZaemF2ODdsSHJIaWdOZ2pGMllWMWR5ZUNRRDJZbHZkRUlN?oc=5",
+   "summary": "How Bitcoin Liquidity Could Earn Yield on Cardano #Shorts Howl.Link",
+   "published": 1796727610,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "c9378c33971109cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bec7a6578e0ae0eb": {
+   "title": "Cardano DeFi Needs an Engine, Not Just Apps - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41bTY5TmFCX1ExUldmcVduaml5elFBSHVJZXlPSVdtUUlvSlc0a2xVSkVVcEs4djVlSXg4?oc=5",
+   "summary": "Cardano DeFi Needs an Engine, Not Just Apps Howl.Link",
+   "published": 1796727636,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "bec7a6578e0ae0eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14563f28d1acba01": {
+   "title": "XRP’s $7–$8 Forecast Hinges On a Big Cycle Rebound - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZWw5ZDUybnlIdjZmRjZOeERvaWc3VndJVkxiQXAtLXhMWmNZNWIwOF8wYUxNQ0JNWHZlcWRQaVZfOW5lWFNoaVZKR3dHUmRhV3drcV9RVnhZZFlkTl9SYUhIUzFCejFJQ0RSQURwUUxpSEoyR3hJbnNB?oc=5",
+   "summary": "XRP’s $7–$8 Forecast Hinges On a Big Cycle Rebound DailyCoin",
+   "published": 1796732400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796733072,
+   "id": "14563f28d1acba01",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
