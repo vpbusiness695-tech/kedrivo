@@ -62,44 +62,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a7d284d789fd92c8": {
-   "title": "Solana Rises 2.35% in One Hour to $57.38 on Binance Spot - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85cF9VaDdNdEpILXh3YU1BdlRZT3Jydy1NeVowcW1LRFBYUUhFVTBtVGlBbndyc0xSMHVYTkRDbHFHaHYyS1F6MXBKdWFZc0oyMkpyRWdTdFdkQQ?oc=5",
-   "summary": "Solana Rises 2.35% in One Hour to $57.38 on Binance Spot www.tokenpost.com",
-   "published": 1796517420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796518883,
-   "id": "a7d284d789fd92c8",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d53b981c61ce2453": {
-   "title": "House Panel Sets Dec. 10 Hearing on Crypto Risks and AI Threats - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdWR2V2p3aFFNSm1oRnBkN0hVSEcxTFJqWXFMemdJdVZiVzdST3B6YXdkcmlpTlZzczU4SENEYXI5N3lKdFY5SUFzQjRxZWtuTUQwS1Z5OHVzNms?oc=5",
-   "summary": "House Panel Sets Dec. 10 Hearing on Crypto Risks and AI Threats www.tokenpost.com",
-   "published": 1796517480,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796518883,
-   "id": "d53b981c61ce2453",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ce5f3aea7c2c025": {
    "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
@@ -3684,25 +3646,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d2c51efdbbfb1400": {
-   "title": "Solana rose 2.46% in one hour to $57.05 but rem... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjZ5TGhCZG0xVmhEdnhFS1Q5S1RKVFFrRjFtWXZfU1BhcVRJclViaU1nNlVZMlhuM1FadjFsTUJTSnNEVlFONVNGMjZ1VmNEcjlxNkU2VU5pNzRzMm5uRE9QaC1ldlpDQ0hWSDE2c29RaU0wUnRYWVlYbXNoeTB6ejZVSUd0dw?oc=5",
-   "summary": "Solana rose 2.46% in one hour to $57.05 but rem... Pluang",
-   "published": 1796517395,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796542854,
-   "id": "d2c51efdbbfb1400",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f29712d7cbd4e716": {
    "title": "Convert 1 RROK to USD ‒ Real-Time Rockwell Automation Tokenized Stock (Reality) Conversion (Rank: #11781) - Holder.io",
@@ -9051,25 +8994,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05c270d4fd84eebd": {
-   "title": "Researcher Proposes Ethereum Accounts Migrate to Quantum-Resistant Signatures Without New Addresses - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTDVlM2JzRE8xeDl0UWlIMjFscXJGd2FEOW9ZREFTc3kzZFNmR1NuTXJSLVlxZ2tOVmxoOHdTSEJNcl9RN1NReFlTUE54LXZRX3pMTXBoWE5oSEU?oc=5",
-   "summary": "Researcher Proposes Ethereum Accounts Migrate to Quantum-Resistant Signatures Without New Addresses www.tokenpost.com",
-   "published": 1796517240,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "05c270d4fd84eebd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a50d4709373b9520": {
    "title": "Ethereum to INR (ETH/INR) Today | 1 ETH to INR Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ONEg0czdGaFNVSWlPXzNFbUw2WVBnbW15OWZHMUxEOGlkQ3RSQW51TEVzR3VPbHRReTVSdWt6ZDd3Y3ZISS1IRzNrZk1XWEsxUHhlT0l2UHVxbW1H?oc=5",
@@ -10246,25 +10170,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "22452ff1f4cec117": {
-   "title": "Ethereum Foundation Urges Tornado Cash Withdrawals - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc21BbnEyQWJBUlViWXNDcFVSZHZrSnRRRFhLQy1Scmg3R0trSWRuMXZMNHI3NUZjWS1tLVhpVmplX2dsMTZWZHA3aE9OSnBIdFlkSkdJV2pTWVlyTkdUZ0dzTW9zNDEtSXAzYjhkTE1EbXBHallYaGZpeDZTeDIxQzBNTnNmSHBMaU1aRFhqZw?oc=5",
-   "summary": "Ethereum Foundation Urges Tornado Cash Withdrawals The Defiant",
-   "published": 1796517395,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796568060,
-   "id": "22452ff1f4cec117",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "5ab1c3b08930097d": {
    "title": "Bitcoin Breaks Above $46,000 as Altcoins Post Double-Digit Gains - Kriptofoni",
@@ -23349,7 +23254,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2cee834b427323f1": {
    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
@@ -24284,7 +24189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "72be3b4e245e4450": {
    "title": "Does AI dream of dismantling the crypto industry? - Observatorio Blockchain",
@@ -27458,7 +27363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6ce94823e61024e6": {
    "title": "Ethereum to conduct 65,536-validator test for quantum-resistant security - Crypto Briefing",
@@ -27983,7 +27888,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "93eb967109ddda3c": {
    "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
@@ -40087,7 +39992,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "486ff6b4adfdbaf5": {
    "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
@@ -41856,7 +41761,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dee13a70ad9e5b3f": {
    "title": "Tesla SpaceX Merger Called Off: One Stock Bleeds, the Other Holds - CoinGabbar",
@@ -41928,7 +41833,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bf6af4196c4e58bf": {
    "title": "Trump demands 'giant' Fed rate cut three days before central bank's expected hike - CEO Economy",
@@ -43345,7 +43250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cf21647fe73e5599": {
    "title": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -44766,7 +44671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b198c6729f39268e": {
    "title": "Abu Dhabi regulator reviews Binance after $6.3B crypto theft - Crypto Briefing",
@@ -56139,6 +56044,118 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "38ba0c7556442a56": {
+   "title": "Vitalik Buterin Details Why BN254 Is No Longer Safe - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXJhMGpzNjczdXllcDFOT21VUEJoM2ZzUU5oaVZZanZmTmlpQmRsd0EyUnkxdXFnZ3FjZ256VnpfT0NoeHNBWWFwMVRhWnN1VXhjXzlCeDZxN09UWGIyVmtQX0xoTk95NHpPQnA4MzFNX2c2aDZ3cUZwVlBhZzRJZ1ZDMmZ0MXRHbnlteEVnaGZNM2s?oc=5",
+   "summary": "Vitalik Buterin Details Why BN254 Is No Longer Safe CryptoRank",
+   "published": 1796690271,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796690472,
+   "id": "38ba0c7556442a56",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "276e87bdbb43ed98": {
+   "title": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NQnRpNmp4eFhCN01nb0N4c2ZKRWpOZ3RPQUhlNjZiTGpadFZGLVZRMW5pTnNWQURvWDRYVkdHNUNoZ0FfR0o5QXZrYzlQWmRwdjE1T0ZaV1NmQXc?oc=5",
+   "summary": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says Cryptonews.net",
+   "published": 1796685321,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796690472,
+   "id": "276e87bdbb43ed98",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "154af75ef1b4af74": {
+   "title": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats - Chainlink",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zYWlXNklKT2FKLS16b0RGNUVqT0xhMGc2ekt4dXdJa3ZaM0I0NUQwbUYzVVBOODMyY3ZMY0NpOW5veVVXMUN2T2RGeDI3UG41RTlYOTJ2T2o?oc=5",
+   "summary": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats Chainlink",
+   "published": 1796688674,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796690472,
+   "id": "154af75ef1b4af74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82d387323479e2e": {
+   "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmJ1Slk1bFNqb294dnpzNGNaU2ZOR0ltWm0yU09LSVdNMmgxam1XSXc4cXlRR19IUi1zUE1sWmlnZm9tZm1zLW1EOXJiYWhkOEhpR1oxbXIyNFBnVURURFNtd29aYVNTRE00RXNTQUJUc1RkV05vWFhBYV95bEtnVkdxdkpfUGxEOG1uWnVVUVUtblNPb0J3VUgzbm96YkRfZkpSTXAwVzJTOHNmRjQ4cURCZTdYalViNHFrZkl3emdrR1kyNjNjVHRhRFFCWENGVkE?oc=5",
+   "summary": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? The Motley Fool",
+   "published": 1796688780,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796690472,
+   "id": "b82d387323479e2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ad770be4d055851": {
+   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3FSeWVva0pxX0tUeGN4blhKeUJmWTZnMmxqTWsybi1ybjl3YVVTU3NyM2xqZF82TnRqRTBlUE15S1MwdUduZjNmUEhTcmVVSURoaTVCQXFKV3REUmUzajlHMTduY1gtTlV0NU1Ta2EwWXZuZjZQd3dFQzBKc0RJTE11ZXFZbHNLVFJvMGkwQy1YUVJCQmFZYWZibW5QOUQ0N3BqWHhxd3RXQUJwS2FJWkxNUXU3eWF4Uk1lVEEwWVpNM29XV016Q0NNZTZVbVh2Y3NlTA?oc=5",
+   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. The Motley Fool",
+   "published": 1796689080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796690472,
+   "id": "6ad770be4d055851",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d862b76c0ec6b82": {
+   "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlkyZjRpUkI4N0tZRUJxaE5PY09yZ2dmSHRuS1ZDNlhnN0xWWU1MTi1Ma1NoRmRMRTgzRXQzVkhOMlQ3Q0gyaXRpRHU5aF9kWFlIVUZzeFB4WnRSUXFZZW1IS2dEQXhTSDNfZUVmdnR0ckRpbUo5R3BHbDdxNzVfdUR3blQ5Q01SZVV0eFI4Sm1wclBEWlBHdWVMaTVSYU1lbmlZ?oc=5",
+   "summary": "Euro holds gains above 1.0850 ahead of likely Fed rate hike FXStreet",
+   "published": 1796689856,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796690472,
+   "id": "5d862b76c0ec6b82",
+   "score": -0.537,
+   "words": [
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
