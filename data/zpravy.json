@@ -1,43 +1,5 @@
 {
  "articles": {
-  "e94d656240abdc33": {
-   "title": "An analyst says XRP’s chart suggests a possible Ripple catalyst this month but identifies no specific announcement. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREJnYW5sUnZ2ck9sVGZvV3R6MjRqNWZLOHBWX3E5TVdRYkpEUGtORmJVMk5Wd0g5SjVjM0xUeS1EcjZreGd4TzN0NVlNNTlsaFFKTE51RHl2M3V0a0RKUG5xN19zVW5zbDItbDVWeEktMmJJVlUwYzV0UHdhVUNPWjZndjV0Ym5JTUMw?oc=5",
-   "summary": "An analyst says XRP’s chart suggests a possible Ripple catalyst this month but identifies no specific announcement. Pluang",
-   "published": 1796582885,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796583053,
-   "id": "e94d656240abdc33",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2858e4523a1c8337": {
-   "title": "Trump calls for significant interest rate cuts in US - Trend News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZ0VweTNrY0pLcVlIZ3JCSWdEOWxCbXZINFdtcXVjSUhJTHNtb05Tdndfa1djaGMtTWljTVVWeVN2XzF2bTBTODhiYk5rNVVlbjdGWA?oc=5",
-   "summary": "Trump calls for significant interest rate cuts in US Trend News Agency",
-   "published": 1796582580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796583053,
-   "id": "2858e4523a1c8337",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a02cf4ec79155e63": {
    "title": "A requiem for Bitcoin - Noahpinion",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSzRFV1pYTDlMT0FDX0ZUaTJNeDlSNlFfNEhsYUFRbHdiNVNnZGVyUk80b2YwV3Q2TE5jUDlhY2F0cW81U2NwSkxQSWlCaHBPTGltZWpWekt4d0NoOXZXUg?oc=5",
@@ -190,26 +152,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "89267d1ad397a9a3": {
-   "title": "Trump calls for a “giant” Fed rate cut, saying lower rates would ease Americans’ debt burden. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYVYzeFVkdjdnWTIxWjhKbElhYmZHYkJZRFB4MTlFSWNTVG43eHVuUEFPVTRhQmltTlFYazNrOGdTOEdMdS1Ka3RHbzlQbW9FNHNtYmp5MHVMcDBxRUQ3UzRmNVJhVzB5V0NRTkpjMHVnUURaUklfa0ZiQ2pTX1dkbV8xZldiaGs?oc=5",
-   "summary": "Trump calls for a “giant” Fed rate cut, saying lower rates would ease Americans’ debt burden. Pluang",
-   "published": 1796582805,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796584260,
-   "id": "89267d1ad397a9a3",
-   "score": 0.809,
-   "words": [
-    "lower",
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "0718d46b4df1a137": {
@@ -443,23 +385,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e9737963acaa7b43": {
-   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
-   "summary": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony WSJ",
-   "published": 1796582471,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796585273,
-   "id": "e9737963acaa7b43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -33119,7 +33044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "53f966d99e90e3b5": {
    "title": "Dogecoin price on Dec 7, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -35257,7 +35182,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -37601,7 +37526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a8748a4786dce19": {
    "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
@@ -39688,7 +39613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6eee07f2b43613a6": {
    "title": "What Would XRP Be Worth Today at Its Previous Peak Market Cap? - Yahoo Finance",
@@ -41769,7 +41694,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -47114,7 +47039,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8e7928097f9f5662": {
    "title": "1 LM to BNB - LeisureMeta to Binance Coin Live Exchange Rate - Bleap",
@@ -47783,7 +47708,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a9716f99ff6bfacb": {
    "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49253,7 +49178,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -49664,7 +49589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49681,7 +49606,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ae7853204226bdfb": {
    "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49698,7 +49623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "bcb0c75e6fcd3fbd": {
    "title": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56281,7 +56206,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -56789,7 +56714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "984e49607e878ce2": {
    "title": "Dogecoin price on Dec 8, 2026 at 8am EST Prediction Market - Robinhood",
@@ -59306,7 +59231,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a151b25e96f6d63": {
    "title": "What's Going On With Nvidia Stock Tuesday - TradingView",
@@ -60059,7 +59984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c20bf71b253358b7": {
    "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses - Yahoo Finance Singapore",
@@ -60544,6 +60469,344 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "ac775fe656d63d78": {
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+   "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+   "published": 1796755440,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796755855,
+   "id": "ac775fe656d63d78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0950571cd7500027": {
+   "title": "Avengers of bitcoin assemble to tackle Quantum and AI Threat - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHFBV1N1RzdScG5pRVA1dnptd25LU0x4V0sybXRTT2NXcndHWjVKQVdUMnRPUThaWkNPUGdTZ2F0Xy1RcXVWTU1KRGFNRmhzaWRZX01MYUFkRGZ5Xy0xM0otYkRDVmFSRDUtRnVOYTRwaHU3ejg5LWxXWjB3MTFuVERWYmRmQjg4YWQ2UzhIb1RscTJzdV8zWlh0MnNNVzdXdFQtRDAtc2NvaEk?oc=5",
+   "summary": "Avengers of bitcoin assemble to tackle Quantum and AI Threat Yahoo Finance",
+   "published": 1796748196,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "0950571cd7500027",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dbc34b7acdb366e": {
+   "title": "Market Brief: Bitcoin's Ecosystem Responds To The Quantum Threat (BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWDk0R2hlbVJFN1o2ZzhLXzRvd0Ita21DRm96WmhDVHMxVmdmeWpfMWVCdm1fTjRTaWxjSDQwYy0zRFpBZG9sWUNWckQ4aEFsY0t1Wl9TZjNmY1JKSEQxRW81ZU9meGNmN1pKZklndTRmcTBWYkpJemRYa1IzR0N6Z2RBMjFvT2E5eFJsbjM2QmVjYS16RjgxMjVyWQ?oc=5",
+   "summary": "Market Brief: Bitcoin's Ecosystem Responds To The Quantum Threat (BTC-USD) Seeking Alpha",
+   "published": 1796751180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "5dbc34b7acdb366e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "416b8e176a462a2f": {
+   "title": "Aave V4 reaches $1.9 billion in total value locked across five blockchains - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEcDBVSUY4UXZqWVRuMGFDeDNLZHpmNDREbHAxVjdqY1JRb2ZsbHV2c0NERkVyOW9MZTVVVW1KR0RUZGFIZFZRVHc0NmdqZXVCNHZCSVRxX09BbG02aXlyb3M2VllpN1E2NTFtUXB1M1BFTXlvMmg0?oc=5",
+   "summary": "Aave V4 reaches $1.9 billion in total value locked across five blockchains Crypto Briefing",
+   "published": 1796755393,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "416b8e176a462a2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74d32e660c823e53": {
+   "title": "ARKIE Price (ARKIE/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZUk52Zmx6WEZtUTVpRmY4bTd4OEpCVXpVa3gxeFpwbUFTUl8xY21PMzBrelJ4anRKUmRmWTF1bllSUzJsaGhRd0ZqcmJUNms?oc=5",
+   "summary": "ARKIE Price (ARKIE/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796709300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "74d32e660c823e53",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a414907fe9f4ffc6": {
+   "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
+   "summary": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796679480,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "a414907fe9f4ffc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "81cd179f3ab998b3": {
+   "title": "Jerry The Turtle By Matt Furie Price Today | Live JYAI Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NGhBRGZxLXpSZ0dUZEtuZG9sZXJmSk9HVzJxMWlXV0JDRFFlVmVOT1ZkNGNJSVB0T1dWOWhEX3RwRHkyb19uN3Y1V2RsalZ3U1NNYlBTUGNZSHBTUjAtODB2M1VjY3F4QlJZMy1OQ2ozTmZz?oc=5",
+   "summary": "Jerry The Turtle By Matt Furie Price Today | Live JYAI Price, Chart & Market Data Binance",
+   "published": 1796686440,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "81cd179f3ab998b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "55a0cca68c23d8ee": {
+   "title": "Polkadot (DOT) Price Prediction: Oversold at $0.53, but Binance flow data still leans defensive - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUk2MzFmdmRWTlNCZjJjdkx6SW4tUklFdC1CQk1oZjBfdEhJRUs2X1M5Ym04M01XanEzUWJqX1hyZzRhVEdpRFF2YzVMN3ppUzg4bFUtbHJNY1l5SFgyU3BnelQtQmZoNDNfWWQxNWFjQVdGVXh4dWlwQjctb3NiNVlNWDI1SFBOd3dHUUdkWVhTX29EVUE?oc=5",
+   "summary": "Polkadot (DOT) Price Prediction: Oversold at $0.53, but Binance flow data still leans defensive Blockchain News",
+   "published": 1796714700,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "55a0cca68c23d8ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e1399a1a5fa1523": {
+   "title": "Avalanche Tests Quantum-Resistant Signatures for EVM Networks - CoinTrust",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEhnbFpWSGQ3cTNPc1k1VXRfMnFVcF95NVBXQ2k0WTVtSHM1eE1wWWpFMEVpTjNxb3puYzlsNHZnV3pIV2ZBWDJuQzlJS1RSVmxHMDRZLU1LWmhTRUd5b2kxRTBjanlabUZ4bFJXeGN0b3R1d3BLekpreVcxaTN6UktRQjZ2VkMyOXRqby1RYnZ4X3BsMVhjbWtMeG8xWUxY0gGmAUFVX3lxTE5ONkVkeHhBWThqejdfa0xMQl9Pby1qOXlNVHlkWE50M0J5OU96Rmpjd18tY1B2OHhmU0VpeFhwak1KSE1SUXFPR3hWLUVGRHVYUXJwMjhkb0ZIUjM2V1E0bmg0cloydGwwMllzOGdHR1l0cXlfbWhpY2lrMTRIeHNHZE4wWk9nNnByN0pvXzBSWERkeTBmNGR0NVlTeGZEWVJoZ09oQ1E?oc=5",
+   "summary": "Avalanche Tests Quantum-Resistant Signatures for EVM Networks CoinTrust",
+   "published": 1796713625,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "8e1399a1a5fa1523",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2483dca7a6322f81": {
+   "title": "Al Ahli Saudi vs Shabab Al-Ahli - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1ZTZm11b2VTNC1VcDA4Sk50Q1RDejBSZTQ5Vkx0XzJpcVVlcjRvM0JtTkZyb0l5OHAwcm5QZUdmaC0wOHIySGVHaVA0QnJLUGNfUTNxMEdULTRxTGx2LU1KUndtWTRmUHhkbDFqWFNIdGo4aTNzR3ZlQ3gyUE1GdkExUWdrcUQteUw5U2hsMVVTbUFfUXNNWkxuZ0VweDFReFEyV0dtSTRGQzlscmxtQUZDbVAwLVFzOWc?oc=5",
+   "summary": "Al Ahli Saudi vs Shabab Al-Ahli Coinbase",
+   "published": 1796755354,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "2483dca7a6322f81",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "154c74e6ead1a437": {
+   "title": "Villarreal vs Sabah Masazir: Score or Assist - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzRxY1c0T3ZZOGlVYVRNMzZPeWtZcTdzcGlyTU5WMHdNdWZORU5GOFRLWU93dDlpT0pLZGFIVXRRTEF4Vk1yYVE1TFRld05PSzVaSTF2VEVlR29hc1dmT2J1djR1NTd3QnNqRTNZUS1IdHBqcDFFbGozbW5QS0RVaTFPdW5vdy12eHhIX2RlRUdQdlVqVmtEOUhyOHNqQ2ZFNUJOTUM3YmVpeXZ4R1B2LXhkQUotTXhqQXRveA?oc=5",
+   "summary": "Villarreal vs Sabah Masazir: Score or Assist Coinbase",
+   "published": 1796748060,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796755855,
+   "id": "154c74e6ead1a437",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "134b27dd29368d41": {
+   "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGRuTE4zRndmYXBpdDBEVVJfbGV3RVBhdWdiOE9qQUhsNjIza2owUEk0R0RrSzA0dUwwbTBmb1VRcnRwbHBaMFVFaGFiOUhTal9MTExmQklZVmlxbTR2UVdRdGp5eVJEN1VyeUlGQVY3aldCTUFiTUNSWkc5LXhGQ3FRQnJWQkJqUzNISlBmeTR4MXAwWHBnbHhZclFBV3hFaGc?oc=5",
+   "summary": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets Yahoo Finance",
+   "published": 1796752374,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796755855,
+   "id": "134b27dd29368d41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6502ba668843f0d": {
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTNOQXptMGstMDBNX3h2Y2dYSGVtazJnLUdKZ2ltZzlsZlRrYVBwdkJlM1FqcEY5TFA0NG9DTS1LMjkwbFZfVFFxRFg2OEw2dlpYT2hyNFZaVFh2RmtLX3hONTlRSDVMVEduek5VUlZMQ1BMZ3E1TjZEeGpoVlBubWlQb0FDSFlzQWF4VzdqTWZ4dGxLYnpQbkhqR3FpRFk1ZHFUMGpVT2t0YllaZDR2aGh4ek94eld4dnloOHpIS1BkckxyOVlj?oc=5",
+   "summary": "Crypto in 401(k)s gets new ground rules from US Labor Department TradingView",
+   "published": 1796753665,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796755855,
+   "id": "a6502ba668843f0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "86e3459da0ffe180": {
+   "title": "Microsoft president asks Congress to pass AI safety regulation in first half of 2027 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFcyN1FyNEc2RG5pTi1rRUlRSHBZZ1dmd0RIMU5lZWJGa0M5S0hnaWxPWUdfelZUZG9meVQ4RHpaUlh1dUdvN0ZiSUppUGlRazF3TUlIS0FxTE01OUExYWFCeTVHQllOV3k3RWFLSldEQTY3UU5rWnIweVJhRGJ0NzZuVlNNVXZTanZuekdLLVpkVHRGRWdQSmpZWmJmWGlVQmVydFJvdHZzdw?oc=5",
+   "summary": "Microsoft president asks Congress to pass AI safety regulation in first half of 2027 PrimeXBT",
+   "published": 1796752918,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796755855,
+   "id": "86e3459da0ffe180",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "251b028f47135e8a": {
+   "title": "Zcash price rises amid uncertainty over upcoming European Union policy on privacy tokens - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0FnUFo0NzNJWGJyMWZBRUp1enhXWkZwZTQzVG8wZE9YSmxKal95X2xDbXZZTVN2OVQzWVR1T2ZaYk16eTMzRzFNNFN0NFF5X01hd0RvU0ZGTVoyaFZRRHdiVUtxOFRPUmxqV296dlQ2QXc2NVgzWk5FVTZpalh3REh6X0ZUMEkyVlZwMDFwb1ZzRERs?oc=5",
+   "summary": "Zcash price rises amid uncertainty over upcoming European Union policy on privacy tokens Traders Union",
+   "published": 1796755241,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796755855,
+   "id": "251b028f47135e8a",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8b2153d81371516": {
+   "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMm94LXNUNm1LS0QtQjZQbm8yZUpMb2dVeGFZV2M4NE00R19uNThaNFNUcmQ4a0lRT2oyZkdQam16ZlY2SWhCVE9RRnNUb1lkSFIzYnJPLW8tUDIzNlMyVUVLeDdJU3hETWEzZzF2bmk2MXN2eUZCVkxFYmVEbVRMQjlhaVJmemFwS0RMRTZqY2YwWnRzM0hR?oc=5",
+   "summary": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. Yahoo Finance",
+   "published": 1796751714,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796755855,
+   "id": "c8b2153d81371516",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3a5596c2e9318456": {
+   "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2JmUXA3SHB6YVF4QldGTjBhRkVMeElZZktDWlpEU0gxcERCV0ZLaGFfTFZvR1dSYV9idHdHZEw1UmtTYy1QTDdTeUhmbkgtc183OXBfSHZIeGphRV93VU80LWVEQ19JYkg1ZEpUOVVmZEdMWXBSRWE0dEo0SXBZMmZR0gGHAUFVX3lxTE5CbnI5WjRfeF9BOS1DdDlWa1h2SzF5Y1VOUUEyTHZsSlFwdUtVRWFIOF9FQ0R2WDhDQXNRSzNRNUtCa1d5RWIweGVmQWNkQTVMWmhuZ01uQndHc0lseEdDd0FXNW1sdUJvYm0xMzZsNmV4dE5pdzd4clhoZDJ2YkRXLVIzVWtBVQ?oc=5",
+   "summary": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike CNBC",
+   "published": 1796747157,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796755855,
+   "id": "3a5596c2e9318456",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f81f1e8e24b8c57d": {
+   "title": "Allspring Global Investments Forecasts Fed Rate Hike and Continued Volatility Through 2027 - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEhQNklFYjNtU1FOVGJtZ2ptOUpZd21BVEhFVzRlWkF2Q0pCcEJyUG5rRzd3WFd0OUEySE1yVzFFUEdfWEhsTk5oWkFnelg4SnFtRG1MbXBOekQ5V3YyY09pWTJZQVJQamtodGhzWHpUWUJhb3pxSGhlalhaU05SNDhLSUNXWWItVkszUU1MUTNTcnotMXNtMmdkQlhhaHp5a1Q5M2Nyd3pmRVpKMHFFd0doRQ?oc=5",
+   "summary": "Allspring Global Investments Forecasts Fed Rate Hike and Continued Volatility Through 2027 FF News",
+   "published": 1796755483,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796755855,
+   "id": "f81f1e8e24b8c57d",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ce853ebf7d0d4b66": {
+   "title": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFNIZWxLQ3p1WHAyTXE5NmRHRldHNGRsYXNqNHdlNzg2eVJsSk5OSWk2YnIwTS1jNnJMdmFUVnZ1TG5GaGpiOTl0N3h0eklIajA4bTZqVFBYYUZPUzdDMkpXcE1UTnlmZE1uWV9SLUdpa3d5ZmtpS2ZHUGpzOWN2azJueks1bkc1aHBmYzdrNXNBbHpHcmdOTUY0UWxOaWlmTWc2ZQ?oc=5",
+   "summary": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls Yahoo Finance",
+   "published": 1796753948,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796755855,
+   "id": "ce853ebf7d0d4b66",
+   "score": -0.678,
+   "words": [
+    "falls",
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
