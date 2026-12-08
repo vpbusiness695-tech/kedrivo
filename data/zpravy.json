@@ -1,41 +1,5 @@
 {
  "articles": {
-  "1f1d957692adc3a3": {
-   "title": "Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHBfdUx0TkFQLVVkQ2RXZF9Tc0pOd25UaEI2U19EN2FBWGhOU3dvRVFsaktLQ2liaV9ualBnUzZTYmx2bGFpbEVnTDhiTEU0SEJCQWhpcEMwc2FpZHFjUWFGQnloTEtnMThHRTZpNlZtdVFvd2hXNkZubzFIRlVSRXBfUW81UzZvUVR0Xw?oc=5",
-   "summary": "Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps shattered.io",
-   "published": 1796523542,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796523656,
-   "id": "1f1d957692adc3a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6d45790e0374d85": {
-   "title": "Credit Unions Get Stablecoin Rules Through PPSI Subsidiaries - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUF9LaWNlSEFEaWFPX3VaUHRlclh5Z2h5XzlOU2xua21td2xEeC1yVC1rX2JaNk43X3dpOXFENVhwX0NZaGR3Ym00d1lRSjFTeFlEZy1fQmk5UkZjWkEyMWhxNFlJOE16VEFOTTNtbC05aTZ4MU92ejU2OW5sUkNfU2FfakVDQQ?oc=5",
-   "summary": "Credit Unions Get Stablecoin Rules Through PPSI Subsidiaries Wisevoter",
-   "published": 1796523240,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796523656,
-   "id": "d6d45790e0374d85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ed28a213c15c2b3c": {
    "title": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOU05ZlJHOFVCa2JURXd5Nk9XYXVCZTI3eWh2T2lfVjF1eTdmdWJ6TXRGMjJsdERxY3JGUWgtd1Bad0RpYTFyamd6ZEJiRUlFWnFFZEM1UEFxUTFjWFFPT0w3aGlUazltSi1Mb1pyVGpmdkZhNkJzaldsZw?oc=5",
@@ -47,28 +11,6 @@
    "id": "ed28a213c15c2b3c",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9e036b24857072a": {
-   "title": "AI Encryption Threat: Bitcoin Down 14%, Cyber Up 17% - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi1CVm5iWmlyekN1dGpKQ2VfQ1o0UUpMQWUxeHVqNDBVREpKMTJmcUJDRkZnZVdDaWFYVEpDNnJyd1dRb1l4SjNtVFFiLVgxdnkyS1JPMlliVlpuT0NjbWxUYnpwRlYwYXBBUzdJTGloZ2JIWXZ0U1M1Z252TmdiRF83V0ZUaFJNd2RPNjNMb1lwUTVEcEM4OVg5Qlo0YUU?oc=5",
-   "summary": "AI Encryption Threat: Bitcoin Down 14%, Cyber Up 17% shattered.io",
-   "published": 1796523537,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796524282,
-   "id": "f9e036b24857072a",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
    "coins": [
     "BTC"
    ],
@@ -4120,25 +4062,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "c8ab4957c8c9bbf1": {
-   "title": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key - Business Today",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQmhFeXZSQVdmMVZ5TGpyMzBOYlM3SUM1SENHdWF5OVNVVmFqVXZFY05IWExwaUhid01JMFB6VHFiT1U4NkZ2UnRHQjY3M0xqZWNnYUdCdXo0MllMOTFDQUNWX2hqeWtIYjFRYlVoUUNBM2pDUEFLQ3ZGZWVRUEd3RENOUWZKTFpRdTNmeEZLdGtaRG9qeWc3Mm9BVWxtSG1kMkFLZEFkTHd6bGhNbi1Dbk15Z0pTSV91R3UxNEFDYTk0YmRSbVpLLTZhNW9rMFpGS1dsc3BtVzZ4WFFENWxQRmVpcDNIMHotUVZrZlQtVkdsZTJoSzhZT0pidUJiMHZxSEs5bdIBigJBVV95cUxPZnY3VEdKUmdjdUMtU3QtQ0JUQlU0NE5zaUJCZEJCOHMtM2lMOFRPNDVIUzZ5bkY4U1V4MGVac2dlbGVGTUxsOVFWdTN5NWNsbVNvMndyZ0RGVVhNaFViMU1ldEZtZktUU0xsZVRKUjUtT3RuZ0ZYWUpjWUdBY2w4ZTdSa3hkREk0XzliRTZuX05yWTlvaTdRMjNCMFBOZXpaengwY29qYzNKYllkWVpYWFM4ckw3MHBSVjdyMnJ4dXNTVG1SUU9SVmJUQUNUNFhqanB2SGFuLUgyWC1XR0xKZy0tc1Y0OHVNTVRxbGE5RGlHZ1BYTjM4N0s3VXM3elZaQmtoSU5nV2t6UQ?oc=5",
-   "summary": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key Business Today",
-   "published": 1796523097,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796548856,
-   "id": "c8ab4957c8c9bbf1",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "4583bd26c96e05d8": {
@@ -17526,23 +17449,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4f3b3d6c7d5cc6e4": {
-   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZbnlWeTRqeE8tc2VsbUlzS29JRlVkYjJkZUw0cHFWUWptNFpFelpWQWhpR2hRb0FJWTdESjFfY1NnSmpwaFBLSC16WHRHQktEX2RleA?oc=5",
-   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796523360,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796591451,
-   "id": "4f3b3d6c7d5cc6e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "de03eec684af6e8e": {
    "title": "Dogecoin price on Dec 7, 2026 at 5pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVhmSGI2alJaWU5LbEFxOGhzR3ZSTEMtY2xhSXB3WGtOaFdvLXpuZ21Icm5uNUFUcllaMnpXTG5JVi1qZXdOc2U2cGpCT0M4SmdwWHZjRmNIX0txU0FxRjFDdEFyaFV1UE9LaXZmNmRuWjJxdGNWQk43Y3JvX0w0VldIOG5Mem1CSUFLR1pkbUdTMTVxMlVTV3JzVzYzWnY4MVdGOFJna0sxTVI2SjNkOGhfcw?oc=5",
@@ -25596,7 +25502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6697c3540bd7c3be": {
    "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
@@ -26765,7 +26671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7e0d4f3be746918b": {
    "title": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum - Kriptofoni",
@@ -50683,7 +50589,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "21431172d6839992": {
    "title": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News - U.S. News & World Report",
@@ -50892,7 +50798,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "566c38f620a0ed7e": {
    "title": "3 US Cyclical Stocks That Could Benefit If Fed Rate Cuts Slip Further - Yahoo Finance",
@@ -51044,7 +50950,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "630f0b7f2b3e9144": {
    "title": "XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire",
@@ -52527,7 +52433,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9f7d9dddf4983fa2": {
    "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike - HousingWire",
@@ -52736,7 +52642,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6dfd25e83080cfac": {
    "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed - StoneX",
@@ -56621,7 +56527,139 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
+  },
+  "0c7f69a46aa648f8": {
+   "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWWZzR2RJYmJEWWtCdVBjU194S2lpZU5GV09oWU1JbW4xTTlKSE1QNmU4c3dBMjRtLXR4aGRSNE5RQk11a2ZwdnhROXBQczVTczF3Qmh6X3Y3VjN2LVdaVThfV3V4ZGRqUUstM0k1akRRXzF6Y21QbGY2ZkJDNGlHMVhOdHk3UTFBQnNEemhHWF9raEFPeFc0MGtHZHBTemZlTkZ0dGJMd29QSEc3V1pjcENraDFwVmpWLVA0d19aWGtuVkFHbmROX2pKVXptb3IyOVdnaFRvOXNadFdOdm1FcjlFbGVQTk1heERHbkRQbG42c2llLVRSTUFnbzFNdUhjMWdCX2pYQ0ttWHBHeDhUQw?oc=5",
+   "summary": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography The Motley Fool",
+   "published": 1796666145,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "0c7f69a46aa648f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "741d5c3860c43bbd": {
+   "title": "👍 Price, 👍 Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSElpZVlidUtrVGd1YmE5UlF1NVFqRm5kN3Y0bHVXRmF0ak5KUVMtSnFJQmItcE1yWF9MOVJ3LVNVZTlUMXZQZEtwZGtIV3pjTkU3WjhSbTJCOUxNNWVaem9pMkdUdExFdE9QTWg5N1JDdHBJR2Rza1BHUC1FdWhfaVVaMzNscHRvWjEtbUlUaFNIVzQ?oc=5",
+   "summary": "👍 Price, 👍 Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796696383,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "741d5c3860c43bbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aa3ce01f5fe1a201": {
+   "title": "Large Bitcoin Wallets Shed 220,000 BTC: Accumulation in Focus for a Recovery - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEoxUC0wSERRa2tXNWQyWkFUREY1SjNtYWt2dTdhd19YVHlaZmNSalBRZV81ZXIxSFNSejllYk1yYXcxWWs0ajRQVlVUYnhlVVYyYUpDcXNnbEtKNXBfdVRDdlpfak13d1lDdTVxRWZXaHJPdGVZQU1Pck91WXlXbEw5Z1U0YVJrbWsxZUwtc25vNV9HRHUyZnZHa0Ntc1QzUGQ2ZHdTYy1laUdlc0QxVFlLdw?oc=5",
+   "summary": "Large Bitcoin Wallets Shed 220,000 BTC: Accumulation in Focus for a Recovery Koin Bülteni",
+   "published": 1796658902,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "aa3ce01f5fe1a201",
+   "score": 0.834,
+   "words": [
+    "accumulation",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1fd6938c8eaa70a": {
+   "title": "Binance Futures to List 4 New Contracts: Trading Begins Tomorrow - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXplTGxiRERvY2E3WlJ2Y0JpR1l6WXJxbWlvcGptN0lsMGFQTjRjbEUtZWxXbGxfZDJvdF9hb3N3UWw1V2JRNHdXeVZSQTNOOVB3N0RDaWFEeEw3UmpNM2RzSXFYTHFHblRWd09TZXFSTnVET0VjZjFJaXhnR3NXWVhheUZVTEVLVFM3WENRckVuRmJMQzFtcjY4eGNTSFA1dmxzcw?oc=5",
+   "summary": "Binance Futures to List 4 New Contracts: Trading Begins Tomorrow Koin Bülteni",
+   "published": 1796637007,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "f1fd6938c8eaa70a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70cf55de39355636": {
+   "title": "Coinbase Sold 805 Bitcoin to Repay Debt: Treasury Shrinks 28% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVRoZll5UFZIallLQXZfLVZKTUxmcURHSEVZY1pqWm9jT3JweFZVdHZLRU1tWUg4aHV6UXBfQmQtaHo0Zk5sN2w2OUh6RkRoRk90X1NKUlN0Mm8tOXo3SUJMT0JwVUE1cnJQd2dMRDVSUGNjVTRnY2VHNnVoVC1PX1dvckdCdlJxY3ZLYW5oa3RsLV9PRlZMdjBsQU5UTjg?oc=5",
+   "summary": "Coinbase Sold 805 Bitcoin to Repay Debt: Treasury Shrinks 28% Koin Bülteni",
+   "published": 1796642943,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "70cf55de39355636",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "774a1830b42f16c4": {
+   "title": "Upbit to List This Altcoin, Sending Its Price Up 35%! - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk84OGhDOW1ydWlGSTl4M2FKWHREZDBpX1RIeVF4N08zam0xRE1jTmg4VVBTS0dRNTJ3YkluMHl5WWlFUF9Hbmp0em1JTG93aTZZWmFGanktNk13eDJCTlRoVnBQN3B5S2FlT1hCQm1nOUZ6cmRtVUFiVkpjWUZNLWZaeXVqN0Y4aXV3ZFZCdUVpTEU?oc=5",
+   "summary": "Upbit to List This Altcoin, Sending Its Price Up 35%! Koin Bülteni",
+   "published": 1796630925,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796696455,
+   "id": "774a1830b42f16c4",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e767b1b3c5e35d2": {
+   "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC 7 San Diego",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWlZzNERpcDQxNU5ic3AzZW5WZ0p2bG90VjdwOUh5ZGJBTERLaF9fMWtRTld3ZEpqc29kTlhOZVNkNzR4ekxvXzRfWW9nYm5mQ1luZlVObGhEX3Nva05hN2hMdmVrYUdHU045OWNULU9DX1V6b3EwTFZvclVsd0hUMXZGUVljWkhrWFN6UmNFUEhNeS1wOWdVZWJzZDdrYjJnQndJNFIwRWJ3aGlvQ0VCVWpB0gG6AUFVX3lxTFAxYXAxS1prdlo0dUVwaTdvMnEyQ3I0SnRneHYyaHhhaGhfMTQ3WGVBa05BTW9oUGl5WmE2SjdPZWh6dXpNalFGTmFwSkh4Qk1oN0d2T01sRGI1c3B1TkpwN01HVDlRLWpuU05ZWVRrTUhVcDluR0Y1RXo5N0tZWFE1RWhxZzA1a2J6WHJqRHoyUWprVUM2bnhfMXZCQnR5VlpXZlJEWDczb1hoVFNrQmZkb0tnSjRaaUZ5QQ?oc=5",
+   "summary": "Trump demands ‘giant' Fed rate cut, days before an expected hike NBC 7 San Diego",
+   "published": 1796648187,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796696455,
+   "id": "4e767b1b3c5e35d2",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
   }
  }
 }
