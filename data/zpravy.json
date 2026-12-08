@@ -1,46 +1,5 @@
 {
  "articles": {
-  "4ebacbac14ea5822": {
-   "title": "Bitcoin Drops Below $50,000 Amid Panic - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVBfX05vb0lsaHN5UkdJRGZSMThvLW9Va3JNYlhTN19laUxWUE9BalVIUFFUaWRVNFNUVFJaa1FYbmw2OTNDeVVydkw5WjJCS1VKQThnOHhUalFNOE9WUGI1RmZ5RXk0STVrUkxBQ0dvX0dUT1ZycC1id0JSYmhHbUhtQkxKMUZoUFRXd0RuQ2lkQQ?oc=5",
-   "summary": "Bitcoin Drops Below $50,000 Amid Panic Briefs Finance",
-   "published": 1796528280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "4ebacbac14ea5822",
-   "score": -0.938,
-   "words": [
-    "drops",
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7bf083fae9a503c1": {
-   "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3XzFXckxBa3FsS1p4SkRhUU9YYU5CdTdaRHlWTFRpNnlMRGM0dVgwWEh6TzFXNlJOdW00Y0cyT2tBWm8wWlJwa3pxb25vUWRkdkc2eWRLOUM0d1dVNHZ2QWFXZG9LUVpiR2NRVkVwOWlqNEpyZHc?oc=5",
-   "summary": "Ethereum leads the blockchain push toward quantum-safe cryptography Crypto Briefing",
-   "published": 1796527908,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "7bf083fae9a503c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7256883ede60bd04": {
    "title": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5",
@@ -59,46 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "77c7473381a94eba": {
-   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazVPT3RNQ0JvaGpHQXpPemwwQ0Yyb2lGOW9SVmtCN3hKdXFxMUNOajNjbEVEeVcxOWFVNlNpbUNNN3JBZ3psVWpQZHZkTUNFOHRzdUhuTjBVclE4ZlFyd2VJREx4WkxoN3o4cmxXYWIzbGJBaXBlN19UclNZWTFtY0ZMWjlRWTM2ZXBJQUh3T1Q4aTFxNnJEWExDT2NtYUJBNHhpM3dXNmxLTFB4Y2UyUnNid19hNWZCTVprVy10LVU?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
-   "published": 1796527955,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796529058,
-   "id": "77c7473381a94eba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8cb4780ce4079348": {
-   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wb1hKZC1EbVhjcEVicE5pOVliTFpFQWFjLVdBOFEzSThOQkVIWGQ4YkxuSUppa2FxUWdOR3B0VFFVOWd4QU1MbF9COEFkamlmbFl6RGlRb19ZVUt5eHVETS00TEpWM0loaWp2eFdYREdQMDdrNVc2Mlhqc1ZBNkE?oc=5",
-   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? AOL.com",
-   "published": 1796528100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796529058,
-   "id": "8cb4780ce4079348",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "2f1d8000c4fd5d72": {
    "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
@@ -156,46 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "173ec87fc2bb7f04": {
-   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm9lLXBqUmx2OG9HamtfTTJkeEdXcmUtU0Z2U0Y4MjF0RzM4aEN2VlVUZ2RteE0yME5ZTDlHQm5ic19GQ09BMURVQjhPamYzVmpHaFd0THE3YUNieXpLNEVrRElvRzFybUZiWVBXLUZwdEQ0QWNJaEFuTDBZMktDVkZYeVdlSERhdFF6NkUyOU1uTlZTUFhlU0lPZ1prME15QU44Z0hrcTM3MlJDUTM3c1h3aHcyZ05vSExMblU5S0dXNVd2Y2ltVkdVNUFCbTV3RVdISGpPQQ?oc=5",
-   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? The Globe and Mail",
-   "published": 1796528180,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796529683,
-   "id": "173ec87fc2bb7f04",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "ebc192006b27847a": {
-   "title": "FinCEN Delays MEXC Transfer Restrictions to Jan. 9, 2027 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03UDRTemhPMUNWWXlJXzZqRFk3ZUtVZHNtSVJfMXZIeEpTVVBVYjJtMlktNVdTVEZIM25sSl9zZEV0NzRMcGVtQW94U1lHekc0dm9lYXZXUGEtaDg?oc=5",
-   "summary": "FinCEN Delays MEXC Transfer Restrictions to Jan. 9, 2027 www.tokenpost.com",
-   "published": 1796528220,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796529683,
-   "id": "ebc192006b27847a",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5b6b51114e26ab29": {
    "title": "Metaplanet May Sell 15% of Bitcoin Holdings - Briefs Finance",
@@ -336,27 +215,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "40f7aa42921f7754": {
-   "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTBmYWhzVjNOb293cl9hSUV0RU1ZdWx0OFFpckZPRFdpa3F1bXBXOGJkY0JfYmhwMUR6SXhXZWxqLU83QlFXQkluY3d6QTRHalpVVnNoMGwtUHlMaWpEaEdoa1JhdjFJUmdnemk2VGFPSWVlRF9DZFhKNVhpQkE1OVVhWUdmS09LNzBrMU5Fbk9JRnJsU3BUV3VWM200SUcxM3Y1bFpIUGMyNzZIeVptazQ0OEQzREHSAbwBQVVfeXFMTVItWWg3ZzA1NHVucldFZzF0akVIQTNNYnZDS2k5eFFDZE5SWFB0MzBxb1UyYUhnRm1OYlJCbDRILWN1WDdXdmRXM2E1eThtbE1NQzVGdnVkbVNfTEQ5V3VXUGpSNkFrcnlWQmNxeEx0MTVxUmZSbTlpRHVUeFFCYy1QS2FQVWgxcGNmcEVRZ0VCbGNsOFE4NHRqN0pXYWNmMXYyaWRxaThKS19BOHNBTHlaM18yMFgwajgyLXE?oc=5",
-   "summary": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 Coinpedia",
-   "published": 1796527883,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796530262,
-   "id": "40f7aa42921f7754",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "23b0c5d5666b8202": {
    "title": "Nvidia Plunge Sparks AI Stock Selloff - Briefs Finance",
@@ -3416,23 +3274,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ffc4a4d76d96b493": {
-   "title": "New challenges: From AI to cryptocurrencies - Macau Business",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lNmlwZ0lhVjAzQUVubVo1bWY4ZThoZVY5Q3g5WjRmSGxKNWRKNFBsTkh4Z0FNN2I4NTFKZ3lZT0I5WU1rWTNyaGxpUFZTdnVhR29DWDhWOXNibUxyZnVyTWxCOThzZWQwaGxZNGhCZ2V4Um9TNWlHYQ?oc=5",
-   "summary": "New challenges: From AI to cryptocurrencies Macau Business",
-   "published": 1796527990,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796550014,
-   "id": "ffc4a4d76d96b493",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b5ab62077074581c": {
    "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD - Bitcoin News",
@@ -7244,25 +7085,6 @@
    "kind": "krypto",
    "first_seen": 1796564456,
    "id": "d5171ed5e055cc9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fcad14d3c5ad649d": {
-   "title": "Ethereum Sets December 2029 Target for Quantum-Resistant Infrastructure - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51SjJZQm81NTV0bU4xQ2drcEhIZE5PMnNZLU5tMTNZcjR0NWhiSVN0ZXNJNDRzNUpZTUhENEJxWWpSaEstc2V5NGdnV0NGZ2I2ZUFmLVU5N2w0U1E?oc=5",
-   "summary": "Ethereum Sets December 2029 Target for Quantum-Resistant Infrastructure www.tokenpost.com",
-   "published": 1796528220,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "fcad14d3c5ad649d",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -12990,27 +12812,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "39aab3bccadb4f89": {
-   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0pTTDVyd0haOFZNUkl2MjM4aV9jVmFoMW0xdzlnRzJqbUFHc2l0XzBZVzRWb2RKaXFoSFZQdGxOdktJSUczYTNSdDRKT0ZrY0xyVXFHc3VXNmxBc0hleVJzdkRmVnMzaWhFZ0xwLVcxVVFObkdMU2xGclFQMFI3a3hJeGNfeXI4WHlCWExGSmV2NnBNYlhteGpWdw?oc=5",
-   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? Yahoo Finance",
-   "published": 1796528100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796580078,
-   "id": "39aab3bccadb4f89",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "658268eca78dfb56": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Motley Fool",
@@ -30517,7 +30318,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c25e5857b7cdbb86": {
    "title": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth - ChartMill",
@@ -56153,7 +55954,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5fff30a8856783b2": {
    "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
@@ -56488,6 +56289,59 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "6f8e1a554fa29027": {
+   "title": "Tokenized Securities Regime: UK Sets Out 18 Steps to Transform Markets - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZF9YOWl5OTlEQjdWR3Z1ZGtzVUtFWm1ZM3QtejJseE5XcF9Hc0plNV9FY0k1MElITGJybFR4b3FtSFd3SnUzS0lzLXBBa3QtX0dxTmhwelpUalVnZWNlR28xVEttSGU3bWVmak9wbHROa0pWdkZUSDRuSnJBYlp4eEFERQ?oc=5",
+   "summary": "Tokenized Securities Regime: UK Sets Out 18 Steps to Transform Markets CoinGabbar",
+   "published": 1796652000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796701258,
+   "id": "6f8e1a554fa29027",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69eec55c5a5aa633": {
+   "title": "VASPA seeks end to overlapping crypto regulations - The Guardian Nigeria News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm9UZFFJcndjbTJueC1hNV82bGxNRGNhRC1OZVptV3VlOFdZOWY3aFF4V1J5R3lDUVN6T25ZdUtxM2N5Vkk0OUV1RkVoRC04MWw0TkJGRm1YUzdDVkNSek10aFNEMkdtLUhjOEtaRzVFRmVWanc4cmRmeXpQUVhUVGo5cUNZdGhnakVjenc3MkdKUQ?oc=5",
+   "summary": "VASPA seeks end to overlapping crypto regulations The Guardian Nigeria News",
+   "published": 1796700149,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796701258,
+   "id": "69eec55c5a5aa633",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23e8de1e25a1da17": {
+   "title": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+   "summary": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports Reuters",
+   "published": 1796697471,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796701258,
+   "id": "23e8de1e25a1da17",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
