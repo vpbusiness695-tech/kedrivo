@@ -43,8 +43,10 @@
    "direction": "short",
    "since": 1796721058,
    "until": 1796728258,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-short": {
    "coin": "XRP",
