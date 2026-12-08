@@ -1,27 +1,5 @@
 {
  "articles": {
-  "65d80499a3981014": {
-   "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-   "summary": "Both Bitcoin and gold experienced selloffs throughout November, leaving investors in two of Wall Street's flagship commodity funds nursing pretty painful paper losses. By the final trading session of the month, each share of BlackRock's iShares Bitcoin Trust ETF (IBIT) traded for 24% less than four weeks earlier, while shares of its iShares Gold Trust,… Read the full story on CryptoSlate Understan",
-   "published": 1796546452,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "65d80499a3981014",
-   "score": -0.728,
-   "words": [
-    "losses",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "11f6042c0746b89f": {
    "title": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
@@ -105,27 +83,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "54f719b8740686a5": {
-   "title": "Miner Weekly: Congress Wants AI Data Centers and Bitcoin Miners to Pay Up - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjBUY3ExSy1uMEVCaU1TTERFS2dDZ3d6Rjd4UTJ5RDUwTVZMMFpFNHlHY0RmUnFLOUNlbW1kUDlERWYycnVKeXdLd1JmblZtRXZFMlpfSWx3aGlpT004aVVIWm9jU0dudlk3NHZITWRxTGNJajlMM1B5c09wcWpISVJOb1o5UzBoX2lZaDI1QUh0TmdQYVN0Z3dZNF8tVExmb2twVjZ5ZXA?oc=5",
-   "summary": "Miner Weekly: Congress Wants AI Data Centers and Bitcoin Miners to Pay Up Bitcoin News",
-   "published": 1796546396,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796547688,
-   "id": "54f719b8740686a5",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "118e7bc05424bd26": {
    "title": "This Week's Key Economic and Crypto Events: Fed FOMC Rate Decision, US CPI - bloomingbit",
@@ -2320,25 +2277,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c3ed21042f26e48a": {
-   "title": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1BGa1IwWHdlSzFOTFhDdVA1ZkVYbWw4c25UTHRaYTdMZFdoWFlyb19NZ2NNMVk1cFVCX1dxVHRINTNKTS1fckEyemJHLUVZd1ZqamZURjBubzdOWkhxS25GMWVMS21WbWlpQURrNE04bDlOYVJtcUFiTURmNXp0OFROWXY2eXVvajZ1S2JPcHdNaW1h?oc=5",
-   "summary": "Not Good: Nvidia Delays Its 10-Q and Rushes Out Two-Year Stock Grants to Keep Staff Yahoo Finance",
-   "published": 1796546372,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796560271,
-   "id": "c3ed21042f26e48a",
-   "score": 0.305,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f6c2e20413386a8b": {
    "title": "Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then - TIKR.com",
@@ -7409,28 +7347,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "61c7016abd8eda2e": {
-   "title": "XRP Recovery Meets Resistance Near $0.77 as Lower Support Emerges - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vdFlXOC1hR0tNa2hMTjhSUDJaMllfdmVGeTZvZW9wUXpTLVJqUndZVjNiVUw2cFB6dEk4dXRhV18zaHlBckZmaUJYYzNwY19vN1Rhc0h5aUlrUQ?oc=5",
-   "summary": "XRP Recovery Meets Resistance Near $0.77 as Lower Support Emerges www.tokenpost.com",
-   "published": 1796546227,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796575859,
-   "id": "61c7016abd8eda2e",
-   "score": 0.358,
-   "words": [
-    "lower",
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e24e42cf07e96b05": {
    "title": "Binance Coin Rises 3.61% in Four Hours to Reach $462 - www.tokenpost.com",
@@ -25579,7 +25495,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d53e3a0c252387d1": {
    "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -25769,7 +25685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fa3bf43b8930d55d": {
    "title": "Solana Company reports $3.4M Q3 revenue, 5.9% staking yield - Crypto Briefing",
@@ -54598,7 +54514,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4b1661c17db5acbe": {
    "title": "Bitcoin rebounds after selloff over encryption fears - Hürriyet Daily News",
@@ -54826,7 +54742,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "63be741d12d49ee8": {
    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
@@ -55116,7 +55032,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e0a1c98c1cb021d8": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Durango Herald",
@@ -55135,7 +55051,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "83212ceef15fdd48": {
    "title": "Aussie dollar near one-year low after RBA hold, Fed looms - Yahoo Finance",
@@ -56456,7 +56372,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "314181fa68f581c9": {
    "title": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
@@ -56743,6 +56659,141 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3eebf1d2f5d26749": {
+   "title": "Bitcoin Edges Lower as Investors Weigh Risks of Further Selling - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGtkU01uMEczWlhIV2I2M3g2ZW5RbUV6SFlZX1hQVTNFQV8xY2ROQ1I1V2dJb1Qxd1A5VXg0aFItRlpwVXZZTkQ1RFBWdHNQczU5X2RZeGh1YUZuNkl3UzdNRzJ5YXVUdEUwRFBwdVc2MnhDWUExT3hDS0tNYlhnWEM3Y1FJRlBIVzFDV0steFJhaEdHRWZMZzEyT2NnVjgtcC1nSDF5V2JOYWs?oc=5",
+   "summary": "Bitcoin Edges Lower as Investors Weigh Risks of Further Selling Moomoo",
+   "published": 1796718850,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796719255,
+   "id": "3eebf1d2f5d26749",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66c38fc4db09d348": {
+   "title": "Could Pepeto Launch at Christmas and Trigger a Surprise Price Rally? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3EyQWF2clVBdTFSVjBIZE9YSFNWZWlzaUgzRS1mNUtWQ0lEdElGU0RLcmxmRC1XNkdPZXhDSS12ZVZPREtTTGc3QzFJQm9weXVTOFRqRUg0MnFjdEdiM0NWdzVpSVo5MXVBM001N2RocXE3Wko0SnQyVDFMMENJRDEzNlpYdw?oc=5",
+   "summary": "Could Pepeto Launch at Christmas and Trigger a Surprise Price Rally? CoinGabbar",
+   "published": 1796718600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796719255,
+   "id": "66c38fc4db09d348",
+   "score": 0.891,
+   "words": [
+    "launch",
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfd82c20fd964618": {
+   "title": "Institutional Intelligence Summit & Demo Day to Connect AI x Web3 and Real-World Asset Founders with Institutional Investors During Consensus Hong Kong 2027 Week - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdi1OSXJ0Ri1uODdvMUJwQ1YxakFqb2tjZDV2cUFONnZqZERBdkdWSVd0eEM5REltSk5Pd01zN3d3Tnd6bjFheDdiRVNJTVdtTTJ3Y0QzRG5NSzdWMGp5TXlBaW5FRmh5VWVFZG43S3pyUEdiVlBuTGFicW03bk9xWEJCZjZybEkxMVNwSjYtcmljcmhVWTRwNHFEaw?oc=5",
+   "summary": "Institutional Intelligence Summit & Demo Day to Connect AI x Web3 and Real-World Asset Founders with Institutional Investors During Consensus Hong Kong 2027 Week DailyCoin",
+   "published": 1796718638,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796719255,
+   "id": "dfd82c20fd964618",
+   "score": 0.635,
+   "words": [
+    "institutional"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42ce617fb8a691ff": {
+   "title": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTA4b2NCY1g3QURPRHh2Uy1xamtteExZMV96TC1Db2pQdlF6a1BJTDdNREFmT1dmaEwxNGVHMzlNaExUZGZaYUtWcUExeDRSWmlOWkJGU2dpaFdlSWdmR3NqZlJzLVFYd3NaTUdsRHJ3cEhHMl8xQXFwN0l2SG5mOHN3?oc=5",
+   "summary": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions Crypto News",
+   "published": 1796718600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796719255,
+   "id": "42ce617fb8a691ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86e0e433e2297334": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - KX News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckdOVUdza3ZGa2RXcFU3WTNqSWo2UG1BN0RGQVFOdVprYzV5RTNlMkloLWdRbWRQZzRQTFZrRURmV1lJcHBQMlVZbWRjUElxN0ZBekNqNGhvQ005QURtRW94RDYtMmxtUkFHUDdCSUtRWTI0dmVnU0dzVWVUdm5jUzFXZXllLWxheHY3NVFUWS1KUG5Ka3hESnpXdmhWZXBGOEJoSUJ0LXJSbTJPNk5BRDlnZUxYQVV2cTJoS0RpV2VaSFYx0gHKAUFVX3lxTE1PczNaa0RndUFQaGNRVlJVYnpsWWl1RVc4SlJoUkFPMU4zcWVDTlJHVW5jYVFzNGlsYVlOQmU5amh2RTdla1NSRW1YOFVlbmZhNFU3akk4bVpZTVBvbEJjbEFlVE9XZ1JZMUV1YnVNaVJrSnFtakh6anVScTdkTGtEYVFSOEZkS2VkQ3pyU28zZWFrWXBUSTBCN1hJeGtqMkZiMlNJN1IwTjJPTVZPTXRzQ3I2dXdrWkxUcDM5Wm5iRndwRXV3dXR5NEE?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent KX News",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796719255,
+   "id": "86e0e433e2297334",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "dbc574367d0e4194": {
+   "title": "Gold holds steady as markets await Fed decision - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRVFSUW9kTjBHVEEzV3Vjc0NJX1pzUmhkOVpCdVk3aW1Rblp3ZGZxTTVkUlh5eFZ5T19fS2JEY3Utb0w0M0VocWJ4MU1QSEFkdUMwNDdXUWUzNV85bURFcVdmVnFoRmpfel9waHczbWxKV3A5OHZMU3ZvWmlYd2M3OFQ4UVHSAYoBQVVfeXFMTUN6dVY3TkNLSGRPTTFvMEVtM0Y2ZzlibVlVTHB6TnhrMTNUOTJQc0hfLWVNR3NzNHZqWl93VTJyQ2ltZ1M5T0ozblAxXzhmVkYtcDV5NGkxcmE4UGhwdjlCdU9tWlc3X1RBUy1YV3hnMTdyNFEteFJ6RXFvMzJzR1MxNThJd0x0NjJn?oc=5",
+   "summary": "Gold holds steady as markets await Fed decision CNBC",
+   "published": 1796708813,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796719255,
+   "id": "dbc574367d0e4194",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f36bb097ad227fbc": {
+   "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmpPX0o2enhwQVNDT29QZ2RhZWhZQnN3SFZyTTNfWThtMzctZklaWVBabFVrc1hIQ1hQZHNGMHA2RUVUWlNpT3hhOWpiU2tMVkVKV1NaeEtkTmkxSXgyT1ZaTVZEREVvOTJYbGF3YXNwSUpQb1Q5Rnp2WkV1N1hHeUNCTFhxME40d1ptOXdMbnhBTElqRWRtMkozT050NTdJNHlhV0l1cDQ?oc=5",
+   "summary": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike CryptoPotato",
+   "published": 1796718120,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796719255,
+   "id": "f36bb097ad227fbc",
+   "score": -0.981,
+   "words": [
+    "rate hike",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
    "big": true,
    "cluster_size": 1
   }
