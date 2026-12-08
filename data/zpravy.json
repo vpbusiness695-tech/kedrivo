@@ -1,78 +1,5 @@
 {
  "articles": {
-  "6129de75a8c86122": {
-   "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS2UxNHhBbVVZUjlKVEU0UjZoMVNkb1djc3lXcDZMOUJ3MWw5Wmc0RVJ5UTBZOGJPRFJpWWdqR2xrWjk3aGk1MVdKdG91cUFJeEVkejNrNm5nYVhLMXFCUFMweUs4UFQ0OV94R0JoQXl5QWowMms4MkF0eHFqR1hHU2JzN0Qzc3RmTko3cklBMEhfYWNWYWlZOEhUTkZTelVHTnNVYThBN0RBdkIyVzRSR1EzOTV6bVloM3gtdkoyQ0FJUHhJZVRZbnVTUFhJM2M?oc=5",
-   "summary": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? Investing.com",
-   "published": 1796543300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796543457,
-   "id": "6129de75a8c86122",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "971030e9aca0c326": {
-   "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0dKNkZXOXVrY2xsN3oyN1B1YVAtZzRDNFQwSVZHVndULTZkaHdEcXhVLVBMaXRxcFpWek42RDE1ZVU4UlVmcV9DeXNxem1DOFpLZGdMWm41ZmlSeUNXZWVCb3BsbkZyZEdVU1pvc0NBN0JwWWRBWHRLWklfaV96bjc2Yw?oc=5",
-   "summary": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House CryptoRank",
-   "published": 1796543254,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796543457,
-   "id": "971030e9aca0c326",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27f40e26f8c341cb": {
-   "title": "2026 in crypto: What changed, what held up, and the road ahead for India - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcDdXQVNObGJGdU1xMDIwRDNzRnJydTRmMWtRaTZnSV9ILVppTnVjMnlIODBVWDFhYl9BdGpwWDNpMXNlb2RSRUJZNEJzOWN0SWdEandtXzdLdFpaU2d1dWYwMnZsSnhGWWgtQ3pDUXY3emZ1T0NWSzhiV012UTcyR0VhamdoVHo4RHl1bHl3LXdqeFVSVnZPV0NfOXFnTnBCYmFUeUNWRVI3a001QlFMNmRVMGFNdkVnUXFocHhLOWN4Sm9wZzd5SWxaMVdXelR5Qm5LX1FaZV91ekE3NlEwOEdlQzBFdlMyWjA0MjNNVdIB9AFBVV95cUxNd0RRSnVTMXlLR1hKRGxMS3RZUGhOdk9GZC11RDBfSjh2MXV0SkZuSDVVbXltTk5kRnV3TFdmVHZfRWJjNnNvRk1EZWRmMUE1SE1JelNhMjRwQ1RUZklwZ1RJVkRtZS13SzBLX2ZoUktEN3FJTWoxbGRYamZBU2I1ekRQVjVzbkhNNGY2eVN6b0ZwN3lneDBvSzVrLTF4VHpUVVRhejZNNE9SWUR0UkxFTm1hZ2JELUlHQ1ktUk5rU3N4ZUZDYU5uaW5tcGhFdl9Qby1lX3czMXQ5eW9CQU1KcXZCQllDUEpHSXNHQ2Y4Qk50YUpM?oc=5",
-   "summary": "2026 in crypto: What changed, what held up, and the road ahead for India The Economic Times",
-   "published": 1796542984,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796543457,
-   "id": "27f40e26f8c341cb",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "10823d5b44b465c9": {
-   "title": "Gold prices recovered more than 6% in the week, Fed's decision will orient the market - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVDV3Y2dMYTdydjJ0OHVBMldiMno1NFExTDFqcFhuWWViUGM3dG1JeU5RQTZMUF93Z201YVY1ZTIzRlhJTlVpbVZhNU9fYktpXzV4c2NPT1pnM3Zab01FdU9Qa0xmLTBNQmgyV2l1MDROMHV1X3ZYX09PSzFfVG14clBwXzZqWWJJcy1PMkhvZTFpX3ZMMHl5eFJ1V3ZKcEVjRVhMWEVNTU52WC10cmpXczVIeUh0RTVCTk91T0JvRGxKNkVJWjN3aA?oc=5",
-   "summary": "Gold prices recovered more than 6% in the week, Fed's decision will orient the market Laodong.vn",
-   "published": 1796543167,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796543995,
-   "id": "10823d5b44b465c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1729659993d1c4f7": {
    "title": "Trump humiliated as Federal Reserve expected to raise interest rates - TAG24 NEWS USA INC",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUEZra3V6M1pPbnBsQlc3TWJyMC1yYWFMLWYwejZXMnVDLUxmQ2R2ZG9NMXliM2NEa3dsbUtDS0ZTS2M0ekhjZ2g4b2xnZWhXcW1tNVFuTGg5RGFmNnVMNTJ2OE9PQzlzdUUwNXByYzg2RU1wRllsNnhzQTFNQkJTb0hHeE1USDkzc2xRNzAzb0hETVdwOFlTVGVIb1ZNSk9QMTdpcUNpSWZXdVRFRnV0U3hHeHg1bUVzcjBhNElEb2tWalVMcDU5dlJ3NERKQdIB0wFBVV95cUxQYl9vcjdsX3psR2xtTkxtYTN2OEJNRG16ajlHTjRYU3o5ZFF4bjh0YWtiTEJBMm1LYktCN0F5dklMSTROdkFxay1MbWg3Z2V1TjZ2STdJaHhEZU5KcDlLbWRiMXhjdEl2bUhueERSRTZNMVQ0c0NYQk5fSEZDd0VYR2NaSUY4dmRqZDFNUTd1bzJRYWM3cW1aeU5hZVpxc0hMQVJ2VVJUelhxdXd6X0JtMlUtMWp6bjZ0M0dOY1U4cEhmdnU1LUczbE5SR1RBSi15UHdr?oc=5",
@@ -91,26 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "734433ad4839fc0a": {
-   "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
-   "link": "https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528",
-   "summary": "",
-   "published": 1796543155,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796544662,
-   "id": "734433ad4839fc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b123c25495fecbfd": {
    "title": "XRP price at Dec 6, 2026 at 4am EST Prediction Market - Robinhood",
@@ -328,28 +235,6 @@
    "score": -0.422,
    "words": [
     "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "998fb8e94895527e": {
-   "title": "Binance Retail Bitcoin Inflows Surge to 32,367 BTC Across Two Days as Daily Deposits Hit Their Hi... - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXdyc3RLVTlCQXhGaFNsSWtiSGNWUndDaEVHSWxzcU10MVFoNnNaZlBUaG9DeThXQ2NmbTYweHZOc2tBTmwtbmNhckgxdk9EUmhUZEtQWXF3d2x1aWlYT0ZzYVEyazRqenkyOWpZNGRLeGt4T0xJRFJ1WFdGQTdGdWFWdjE5RW1nRlVCVzVpNjgyTnNnQ3VUTUMyRGZwTnVJTFNVZEtVdjBHN0hZcXA1RGE3eHc1WU5aVGxVV1ZzT3pwS1EtdWhLend3UDlGMnpNcmZTU2xvRUdOV09IbDVQNTRR?oc=5",
-   "summary": "Binance Retail Bitcoin Inflows Surge to 32,367 BTC Across Two Days as Daily Deposits Hit Their Hi... CryptoQuant",
-   "published": 1796542885,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796546457,
-   "id": "998fb8e94895527e",
-   "score": 0.97,
-   "words": [
-    "inflows",
-    "surge"
    ],
    "coins": [
     "BTC"
@@ -49796,7 +49681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "44caade96c01580f": {
    "title": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? - 24/7 Wall St.",
@@ -53483,7 +53368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 27
+   "cluster_size": 3
   },
   "0f818980e11d4acc": {
    "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - Cryptonews.net",
@@ -54202,7 +54087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "41901c802938cac1": {
    "title": "XRP, ADA and SOL Stay Under Pressure as Key Resistance Caps Gains - www.tokenpost.com",
@@ -54244,7 +54129,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -54397,7 +54282,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
@@ -54563,7 +54448,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "b42840265f59699f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
@@ -54582,7 +54467,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -54645,7 +54530,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -54818,7 +54703,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -54953,7 +54838,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "eb064c44289064fb": {
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -55031,7 +54916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "04b23e2d186a9083": {
    "title": "Solana: Post-quantum upgrade changes how the network secures consensus - Q4 2027 - TradingView",
@@ -55294,7 +55179,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "82da24a294ca7981": {
    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -55411,7 +55296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9ff42575f19deb67": {
    "title": "Chainlink begins post-quantum upgrades, plans AI risk fixes by 2027 - Crypto Briefing",
@@ -55487,7 +55372,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5d684d7152fabfcd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Traverse City Record-Eagle",
@@ -55506,7 +55391,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4b1661c17db5acbe": {
    "title": "Bitcoin rebounds after selloff over encryption fears - Hürriyet Daily News",
@@ -55734,7 +55619,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "63be741d12d49ee8": {
    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
@@ -55890,7 +55775,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 27
+   "cluster_size": 3
   },
   "456dc6cb7188682c": {
    "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
@@ -56024,7 +55909,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e0a1c98c1cb021d8": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Durango Herald",
@@ -56043,7 +55928,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "83212ceef15fdd48": {
    "title": "Aussie dollar near one-year low after RBA hold, Fed looms - Yahoo Finance",
@@ -56132,7 +56017,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -56742,6 +56627,217 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7209b4e3257df254": {
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+   "published": 1796715829,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "7209b4e3257df254",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54bd9d1a9951624f": {
+   "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFJ5djhtM25WOWR6bThpMzA0aUhINl9OYllGSDJOSWdFdFU0akdPaGduQlBYbFFlTmZZTmppY1RIVXh3Q2hON0duV1hpbGxsM0pKWU1JTnd1YUtLSElJc0pDa1pNNDI2SWRKazVPRGdPT194RHhhOUJ6UmFGTVk?oc=5",
+   "summary": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch CNBC",
+   "published": 1796709601,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "54bd9d1a9951624f",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3f663a54baa406d": {
+   "title": "Bitcoin price outlook: Bulls are making a comeback, but the bears haven't gone away - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmgwaGk1bWFYSzhxa3I3blJ5RzVsTXpuVE1RUENZRFNsVW1wOTEzWkN5QjFvbGFPaDNGVEFNcjdGVjRKSXIySWhQdnBxMWlNUWRTYlpzUkVVVFBfVmd5bFZaZ25Jd2pxUk8zQlg5WHg2b0d4QkN6WjVqRi16RlNKRjI4SXhDc1JJaDlMU01FM3ZfeXVnalFoUElBNDNLaGtzQnNUQnQ4MUFBMmVaT2hIa2hNbVBid1hHSVRTRg?oc=5",
+   "summary": "Bitcoin price outlook: Bulls are making a comeback, but the bears haven't gone away investingLive",
+   "published": 1796714706,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "a3f663a54baa406d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77a02ae49646adfd": {
+   "title": "XRP price at Dec 7, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmg1eEdzaVZxQXkxdHYtcnVBcHB4UjR1cGh6VnFlU1pBWWVPOTFSeFNMenZLcmc5WjFMUkZsa0UzQXAtaDY5WXlQWDZrbjdSRndIVTlWRG9Tb200TnBzZXRPdzlQWVJXaV93S2lPaUhHRUZDNWY4ZGYwR1VCVGF0RzBRNEI3YlliYU44c0h3clVjaV85MTN5ZWdycHhYQi16Y0syLUNGMks2eHpSekE?oc=5",
+   "summary": "XRP price at Dec 7, 2026 at 10pm EST Crypto Prediction Market Robinhood",
+   "published": 1796695418,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "77a02ae49646adfd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 27
+  },
+  "5c41f4b760eb88c0": {
+   "title": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wcnRBV2dyR05MaDREdklBZWtUdElfcEtOWjIyQkF1Z2hWU1Rrb0RxckVBX1BhcWZoUlk5dGVyMDZYTWVvel9DZUVEcHdTWFVhdlpEMDB6OER6QWNBRnZFSEdRMHRKWkdycExQUnUxSEp1X3B5WEE?oc=5",
+   "summary": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime BigGo Finance",
+   "published": 1796694300,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "5c41f4b760eb88c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb21d3d9848d57e4": {
+   "title": "Binance Coin Holds Near $451 as Jenner Hardfork Approaches - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45X1BuZVBfZVhPaTVXUk1ZN1Z0R1E5azVjNllOd3YyQVM5UkMyTEdaN1NfcHRMMGpJTDgwd1lfQzVGQVNsSGEwVHR5NG1OM3Vib0Z5aWZFMTJFUQ?oc=5",
+   "summary": "Binance Coin Holds Near $451 as Jenner Hardfork Approaches www.tokenpost.com",
+   "published": 1796713807,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "cb21d3d9848d57e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8de116585b5761d": {
+   "title": "Dogecoin price on Dec 7, 2026 at 11pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVQ4UGlGYldmZEtDZ0k0MTlCMEppSThXRXZMY25FbmpfSUQ5R3FGUjlQQVNYbUljRzQ4ZHFyZk94aDhYWGdTUGNFQkRaeXp4X3JrUGwzQUxuby1VSllsZTU1Nklmc1o2bGJrOXN2c2lUNDk1Q2NsN25za01wZXJnb1JFS3ZCU0xMeGdiLURsUDk3eEotMjdCbzdmMjFUMTJoWnpndmhMSnFzWk5xUDNFbVhIY3M?oc=5",
+   "summary": "Dogecoin price on Dec 7, 2026 at 11pm EST Prediction Market Robinhood",
+   "published": 1796699149,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "a8de116585b5761d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 27
+  },
+  "0b27fa349abc04ca": {
+   "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTzB6aXNJZUlhaGZrODBiZEhuYXhzZ0tVODlmTjI2WEQ2S2s0b2w5WEY1bjM5eURETU5sUUdRXzlfSy1Ia1cwN1FqUFdNWU1HQXYxNzV1bUdlY3dVTF9Wem1BMnpIZEZuYWFfb0hlMVF0TGdQbnBuTEZkbmI3c05GajdVeEpGd2x1NXE1QjlPakNtY0VVcDl2ZG5zX0tuaXlweER3MjlCTUNwQWI2ZUpTU1lFb2o1Vjg4MWRxWGdMOEQtS1B5cl9kNFdQbU1CVXVxMzM5NmRmVDBsNU5SY1VTUVVtZFZBUkVyY0RrbXA3MFFiQjI0bUlJM0ZUVm1fY1BKMVAtZU4zbUJsQ1lPWS1VV3lUQTNBOFI3ZnJBdEM4ZDRIaXZkZ2FGcnUyRVNHNnc?oc=5",
+   "summary": "Avalanche (AVAX) Price Today | Quotes & News Moomoo",
+   "published": 1796711056,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796716253,
+   "id": "0b27fa349abc04ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "308a3499ee5a6297": {
+   "title": "Treasury yields little changed ahead of Fed’s December meeting - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlB6UDRYRHZMQS0ySGhNZGFBXzlhcHlIbTR3ZUJTRkw4T1FTOEJyWEo0Z0tac2RhTW42c0drbjJuaHJyMHFFdEQtdU5KQnk3U1U1ZmVISVEwQ0pjZGZSb0xDSlh5eTk5ZV8zeGJuc1FXNU9rbVZqMU9PNFloYkNUQUhoM3NGZ9IBiwFBVV95cUxPaHpiTlhnUlVna1poU2lzeERRcGJ0OTZZeTYzQXgybFd4bWJNWFNrM2FLTk94ZFdRS1gycmxSMlJULWFzTEZQcFlkaGM4Nm8xRGRxWk83b1luWUk4ZzhmU1VaRHp4MElCYnRoSFJJaThVV0hnNXlfQndobW9EYVVFM2h1UnhsNDZudkRJ?oc=5",
+   "summary": "Treasury yields little changed ahead of Fed’s December meeting CNBC",
+   "published": 1796714267,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796716253,
+   "id": "308a3499ee5a6297",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a19ed6eeb266cd2": {
+   "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkY1V0tyMlpHZVRIbjhNY0hGSWxubXBRcTV3eEhSUU40TzdveldmdlplRlNMZkctdlYySjdpbUtIM1ZNUVpFZUhyT2VIaGZFbVZvbkFNMkdZNnFSUFJSeENRSGMtVGg3T1RpQy0wLUQ3UlFvY0lKZHluV05FTkU4cVVnT0VpeFo4Q1lNZnpEdUQ5S0pwN1o4UzVfazg2RUtDUEtEa2dHRkQxTmFkVUVRN2Z0TGtqUDNCQkRMQnJfNmpvbkE?oc=5",
+   "summary": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike FXStreet",
+   "published": 1796715603,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796716253,
+   "id": "6a19ed6eeb266cd2",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3cfdcf681dfd3745": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent | Associated Press | syndication news - Enidnews.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV29BWGZnTjZwRG1uN3dlQVl4QmUtZ3M4NHNpa29PeWI3OVM3eENIbDIweXRYU0V3YTVqOTdPMmgxX3YxRXBKYV9CVHdJUnN1Z2JZNEhEZVJJNE5oMnBkN2Nfa1RCSHZvRTBZdEYyQllKLUNBcXJ5TlNKZkpZbEJkVWZSZ2trUXppR1Mwb3k4X3pWdHFOWmdTVTRMbHlFbmRyUVZBX2lwLTJCdGxYNkI4X2I0S1lvajZNTEtrczU5YWFVdi1laDB4ZDBldUx5dHd3ck9NTTA5OGd1LVNreXdMd1lzcndweTJYWWNETXg5U2M0M0pFakE?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent | Associated Press | syndication news Enidnews.com",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796716253,
+   "id": "3cfdcf681dfd3745",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
   }
  }
 }
