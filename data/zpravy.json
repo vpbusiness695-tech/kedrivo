@@ -1,98 +1,5 @@
 {
  "articles": {
-  "0b8f4848f3fd0908": {
-   "title": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG4wWGFCNS1pXzRBSHNCT1RsUmtjMDBza05BRGN5LXdNSmRnblA4ejU1NENkZ2RFUG1fOVRpRlZycHJGVmZkXzV4NlVGZ3VpVDYtODV4VV9nTWloX3M4aGtRektQRDYyYlVKcEVGNldYWHptT2Nield5RkN5dmlxQmJWWENSOWVoZ3NSM0V3?oc=5",
-   "summary": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk Barron's",
-   "published": 1796584500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796584858,
-   "id": "0b8f4848f3fd0908",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d91c2eecfdc8f876": {
-   "title": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWF1N3M3S0xCYVd3SEszUk1SWWVRWHJSS3JHbDZjRVBlVlMyUlVJRDd6NE0wUmdDdHZkLXF2NERZdmdRalJFTVhzdTVNel9BMl9XRTJfZzFEbFJFY0l0Vm5JeXZ6dWg2MGVjTFhabDFWMkgxR3dCX2habUFIS2wySkk4SWFUeWpQQ3dubHlPZEEyRklDU01TTDhaQkxfaWVQQ0dtcG5yby1FOUZiX3Z2QTZlSUdOeWdZOV8tTGJtdDFDdFBoQmtvQXM0RE9uem5tSnd4V3I4LVlNQXhxVmFIWl9hTXVjX3BrdXAteTludFpYdWxORDktOGUwWEs3ejdXdm9wSQ?oc=5",
-   "summary": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk TIKR.com",
-   "published": 1796584488,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796584858,
-   "id": "d91c2eecfdc8f876",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "abc67a213249f8c4": {
-   "title": "Halfcut Price, HALF Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUl9QNDRvc1FCeWMyZlhyU0ZOZkZFd19nZ19lN3lEbGdpazVQU09YV2tHNmMtTEJfYjB6VUZuOEdoS042OU5wV2QtVnVXTTJ1YVpUSll3S2tUQTYwbERtdmFOa0dDV1RtTWtWZkpvY2VNTW54VmpxaEtfOGJJMWg1a1BmaFl4c0RQQTd6Wm80NUFFNm9pN2N6MmlvZEE?oc=5",
-   "summary": "Halfcut Price, HALF Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796584543,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796584858,
-   "id": "abc67a213249f8c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "d1c731e3ad438ce9": {
-   "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’ - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU0tQ1YxWDZsaXE1RUlCLXZ4MEpHUXhCbFJGYlpURmZSMFF3Uk5FUEs2YXN6RjZMLXFlWnJVNFN2R2Z0TXVYeDZnQjRCM2Rud0N1dEZFd3JvWmhBQWZzRm44QjVObVNjRWZYVG9VSi1DOE5aQXJ2Y1laaVZyN0JnaTV5YzVnMjVQWE5WczNFakw4T1Nqd3hSeVZKVjhyQQ?oc=5",
-   "summary": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’ CryptoRank",
-   "published": 1796584609,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "d1c731e3ad438ce9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad39ff6b1dd07098": {
-   "title": "Why the DNS root key rollover affected ENS — r3al1ty - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlJhbEd5TDN0Z1lQazZhX1F4d2t6SDJOYURhNS1STkhVRnJsY0F4VXlMeUlDSWlEdHYwWXB0UFRVNlp3bnExM29xemVlcjU4aGZDNDEtRHhJRFJ6S2xnNGd4U0tjZ0V1azR5Um9KYlozNDhhbDlULTdTcVJicWJiRWtwUQ?oc=5",
-   "summary": "Why the DNS root key rollover affected ENS — r3al1ty ForkLog",
-   "published": 1796584567,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "ad39ff6b1dd07098",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3e908e99a2e36219": {
    "title": "Superstate launches a tokenized fund for Apollo structured credit — r3al1ty - ForkLog",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG12bDdMbENsN0FLYnFZaVJ3MWtWMENvenVyRmRSVy1YRk9pbWVXSGVjZDRTd0l0RnlxY3ZZd2tuV084d0FwRUw5Y3VmRUlEWkFrTEtBRTg2cHNIM0pBYXVZTVd0LXBzVG54TnViNGk3MWdiV0dCY3FwdXZGZ2dOM016YW1jZWNCdUpGWjdlZmdIcTBqbG12SDk0VF9tM3d4Rmc?oc=5",
@@ -182,28 +89,6 @@
    "id": "51b57e1ba3abe69d",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ccdd959c1a1b7ec": {
-   "title": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc1Nxb0NtblhNUFk3TjMxSVpVbDZCY2VmY3ViS0FBcExNcUF4azMyZ1pMSUNzNWdfN0ppTlRTeUJDRm9ITGRjV1FwNXk0LW10dTlYelYtblA0SWF0NGJsZkVXajJvZnZXNDBNTGxDdXFvZDB6dWtmY0tjd0dGOGZ6OW56MF9yejBzQWw4dk5nYkNiNjZ4clQyNjRDOGZ2SGVfY0d3REtKX0RrdUQ1OXRnZUZXOEhHaVZJdHdwVURQZ2Z5VDduMldobDJDLW52bkxlUml2X0F0Y0I?oc=5",
-   "summary": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms TradingView",
-   "published": 1796584848,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "2ccdd959c1a1b7ec",
-   "score": 0.291,
-   "words": [
-    "climbs",
-    "loss"
-   ],
    "coins": [
     "BTC"
    ],
@@ -1233,25 +1118,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4ffcfc3e30ea1b42": {
-   "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGV0R1R2eGJyZExLQjJneEF5dnlKeXd4SUU2aXRTZUNuZkUwbi12SjJ1a1NzQjcyNjUwbWlISmxFdEQyVmh0MEVzLVRXb3NVamVfMTlZTWRfV3hlN1hGWGozS0RCX2xnZlhQbm1FRGRwYVA2cWYtS1c2T2NaYnJUTG1ZRVJGMGlJM1ZuSzc1MWpZOXRI?oc=5",
-   "summary": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate Yahoo Finance",
-   "published": 1796584679,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796592062,
-   "id": "4ffcfc3e30ea1b42",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "3538b12178f3cc8d": {
    "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - The Motley Fool",
@@ -3407,27 +3273,6 @@
    "coins": [
     "BTC",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c8045f9f9db3cdb": {
-   "title": "Cardano rose 10% on Dec. 6, its strongest daily gain since Sept. 18, but remained about 96% below its record. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVlBPNVAtRThaa2hySmVyRkdvM3lIODNaN1lfQUIwbWlXdVp6SUdmNE55NHJaVGZTdWNkOGxja2c4RkRGRXk2T3dEVDBVUmdJTEMwRWVHYVhvU3BMdjlVenFDUENYSl9ZNzZUREFhUjBxWHV6WmppZEhQbTA3djRYakxEbUZzdWVzX0EzaFBPQy1KbmFGNnZUY2J6QjU?oc=5",
-   "summary": "Cardano rose 10% on Dec. 6, its strongest daily gain since Sept. 18, but remained about 96% below its record. Pluang",
-   "published": 1796584456,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "8c8045f9f9db3cdb",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -7875,30 +7720,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4262db3bb7c41ba2": {
-   "title": "Ethereum price rebounds to $1,440 after the sell-off, ether holds up better than Bitcoin - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHgydWxXV2s2b2swT05HMXBtTHBTTVktaDFqZ3FfUmg3NHdKX3JiNFpsN2hMVU9lQnB1MmxuY2pwUzZIdlkzWUtFRDhVTnREZXlKcjVjNVdXVTlNNmFheW81a1BDMktOLWFENWR6Q1l1MnJsbmpUX0hWZC12NUxPSVhR?oc=5",
-   "summary": "Ethereum price rebounds to $1,440 after the sell-off, ether holds up better than Bitcoin CryptoTicker.io",
-   "published": 1796584437,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "4262db3bb7c41ba2",
-   "score": -0.149,
-   "words": [
-    "rebounds",
-    "sell-off",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ab08bb516b83e383": {
    "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonews.net",
@@ -13381,23 +13202,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4be9c0d8a30b61cb": {
-   "title": "OpenGradient Price (OPG/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SZTZhZ3VyNFF6dmlZNFJ1cW9BNUgzNEw2VHMtTFVxdDNDdFRkRnJtbWdMZExkNVViRkx5UEtaTHc5TnY4aE9NZzMweGw2WGt1SlhrZlhJeU0?oc=5",
-   "summary": "OpenGradient Price (OPG/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796584737,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "4be9c0d8a30b61cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "f5836056697e1ba1": {
    "title": "XRP Price Prediction Dec 7, 2026 as Rebound Meets Fading Volume - CoinGabbar",
@@ -34551,7 +34355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4c683231a1181205": {
    "title": "Ripple Price (XRP - USD) price chart - Business Insider",
@@ -47580,7 +47384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "833cfb0482292f65": {
    "title": "Is Binance Regulated, and by Whom? Jurisdiction Guide - Business Upturn",
@@ -53638,7 +53442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "35ab773f597aff6b": {
    "title": "CARDANO ADA - Bullish Divergence Again?! Last Ran 100%+! Big Change is Happening! - Howl.Link",
@@ -59988,7 +59792,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e0fafaef9f323f64": {
    "title": "US accuses Chinese CEO of funneling Nvidia tech to China 'on behalf of' Megaspeed - Business Insider",
@@ -60990,7 +60794,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3fb11f31706f6080": {
    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
@@ -61130,6 +60934,265 @@
    "macro": true,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "caf91500b3428a9d": {
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+   "published": 1796757241,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "caf91500b3428a9d",
+   "score": -0.905,
+   "words": [
+    "banned",
+    "bans"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "26d1f1b1cef8d402": {
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+   "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+   "published": 1796757120,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796757658,
+   "id": "26d1f1b1cef8d402",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a60c3c48cec3f414": {
+   "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeEtDZzUzaUVJckVZVkpXWUVudU5zdm1YTlIybjZJUWhzUnpRWGloOVQtOFdQMVFJclBFT01FdlNOZ0UwWTdCZlV2dEkyYUl1WVo1VUxrREw0TDFOR2xoQU82cmtFb0dlVXBjMnZLVjdjejRrOFk1ZUQ0S014YTNpbngxZUp1MDh2ZGVFbFdYc1dDM0o4bm5rbng5ZTFjamlfZFBaS0hCTkpzOTRvOXkzdkl2bTI2QU9aSGtDbnhVb0pFdkUySVRUdC05cVJCMEt6aG1R?oc=5",
+   "summary": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids Bloomberg.com",
+   "published": 1796756925,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "a60c3c48cec3f414",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5486cbb5b85e5d7": {
+   "title": "Solana targets faster post-quantum security rollout amid crypto market pressure - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXdIWlhPM3JraWVIb0FmanJpUjQ2amotQzg5MDljX2ltYXpDaHdlbmswSUtpOWtmWG9pa2VhZUtIR2hJOXlQM045bWx4MkZvSlBhM0FJM3F4Z3h5YjJnXzFScnl6VWtjV080QVZqMTZwUEZCRWc5ZTRUdFlmdThGNm1WLWd2WWZuSEJDNGdod0tHYjdDWnh2SkhYc05FVUhXbHc?oc=5",
+   "summary": "Solana targets faster post-quantum security rollout amid crypto market pressure Traders Union",
+   "published": 1796757101,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "e5486cbb5b85e5d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95ba15e4de5ff1a6": {
+   "title": "More than 1 in 4 stablecoin transfers now happen on Solana. 27% in November, up from 16% a year ago. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWFLWFljMjRIZGRNVkJMdVNtM3pWZ2dHTFFjdjRSRWd5dmRNMVRCb3dMQkJucm5qVENIZjh2Wm5WcGZJaHNaUUVmT3Q5ajZGbWRNSy1ENUt2Nmc1eGZiZzNkWDBNenNCOWpkQ2dvN1FfTmwydWFTMkgyWUpmNTMyaEFpbTNtS1BhbkFFNGtNblhUZTlnOWtxUlZTWHRyakE2ZGZqVk1xdlk?oc=5",
+   "summary": "More than 1 in 4 stablecoin transfers now happen on Solana. 27% in November, up from 16% a year ago. Moomoo",
+   "published": 1796682720,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "95ba15e4de5ff1a6",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f79e43790e549b95": {
+   "title": "XRP Price Forecast — XRP-USD ($0.8024) $0.90 Upside Target on ETF Inflows and 2027 Quantum Plan - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWdNU2hGdmVjRV9FYlY5WlZrci1NUkx6WGRNMFc1N09NUWdhUFZybGZqUndxOXRqTWV1MVNwWTFPMEMyTFJxeGxPeFRkSGkybnU2NU5na043ZC1pcVRGdkZnTEp1MTA0RUlaNXZVVVVCTktHdXAwbzFneEpMZGRVMUFmUkN0NjZKTURDS0dValdmMm5jWV92dVBLVmZickJ3YjE4bXpBR2hZanhNYWFqVTBR?oc=5",
+   "summary": "XRP Price Forecast — XRP-USD ($0.8024) $0.90 Upside Target on ETF Inflows and 2027 Quantum Plan TradingNEWS",
+   "published": 1796753645,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "f79e43790e549b95",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a2e1e676a2706caa": {
+   "title": "Ripple and Stellar Accelerate Security Plans as XRP Recovers to $0.790 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbzlKUXhaVjZIY0NEVVAwQmpWcGtxOTBvcl9nVVByTUN0V01oMF9hT2lNMjU3UG1EZnVxV0xSU3gxM2o5OGxOVENELWhhRTV6dnhFVU80UTBNaTR2MkQwcDNZY3pNeHhiTG9Id1lxSmhOei1CNnMyaE55TXYyeDkzWkpURk9NN2l1NU9DeDdFbTRyTnRxLWZEcHFUQmxoa1RzYng3TVVJa3ExUUJs?oc=5",
+   "summary": "Ripple and Stellar Accelerate Security Plans as XRP Recovers to $0.790 JournalArta",
+   "published": 1796708525,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "a2e1e676a2706caa",
+   "score": 0.635,
+   "words": [
+    "recovers"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bc011c903643b3a": {
+   "title": "Cardano vs Dogecoin: Which Has the Stronger Case for 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHltMU1ib2IxZlVtYjVWLWJEbm5fUTQwbHZZY040TkZEUXhkZHYzajhMYWd2MEl4QW5pZ0twcTVsaG45YjRUYkF3TTZJY3EweUJDYTJtek9WeTZrR1FTYksyc0x6eVNhXzR2Q1psZkhWLWxKWHF4LVV3SXBjZWZWMm5PQlpCVk54TEotR0FIV0pGZlczVEdDbGZQTDhxemVkVXVINXl0LTVpMXBIckhmTmxabGVkQQ?oc=5",
+   "summary": "Cardano vs Dogecoin: Which Has the Stronger Case for 2027? 24/7 Wall St.",
+   "published": 1796757420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "9bc011c903643b3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bc8db8cc016c579": {
+   "title": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX1M3ZnBtUFN0UmZYVFIwUFU3bWQ1Z1R3OFJBREZjQmptaHVtOGpwazFROVNJUUpQX2Vqc3VVY1RLbmg4R0tDejF2TlAyLXVsRGVBMmlncERGcVFXMElXdUdPQXNZT1ZxcjBjOEtRbXdFN1drNEJlZDB1eDBLYy1hNmdUdUNBQXVlcFA5TDBaVnB6UE03dG1COVZiQ2hBOW5MdERaNXhOdENtczZpRHFWMEdzLTQxN2o0MU84Y25oY19hckI4WGV0X1Z6YVVQUXZOdFd2X0NjbldnZlJQa0RJdkI0N25QZFU?oc=5",
+   "summary": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning CryptoRank",
+   "published": 1796672766,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "2bc8db8cc016c579",
+   "score": -0.991,
+   "words": [
+    "crash",
+    "drops",
+    "warning"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "81a32aa6f6f98e3c": {
+   "title": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT2JLRUc0eFpQUjF1blNfaGQxbnYzZXVZMnpjVHA1TTZYMjdaZnZOVXc4VEZQNmYyVEdBQWVFOXF5Q29wQVFxOXRpRGVEdFdVX2wzOXYzLVBQbmFmV0czZjNCYm53M2k2UlltUXFLV1lxNEJ5eDFqVktvYTFXdkN1b0F0T0Z1dWhFdEcwUkdDd1Fnb2dEd1k3N3JZa3FPWUIyM0UxTk5NWHRvanZHUEJXUmIzZGRNclZSS0hqNUVNMHpVRkxPM0RjWnZ0NzJXdWVma0gw?oc=5",
+   "summary": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says NewsBreak: Local News & Alerts",
+   "published": 1796673987,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "81a32aa6f6f98e3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6575d4870eb7deb9": {
+   "title": "Cardano Foundation Funds Dedicated Track in UNDP’s Third Blockchain Accelerator Cohort - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mUHFZMjExU0EyQ21wNnZFeURUNnp1SV9ubXJuZW0xRFg3NkU5OVE3RHZpeHphMWNjemdJR1dqcmpzajJYSzBDRm5zYU9DbzBLWW84VGJ3cW94TUNUVHN2elZGQloxNVBGUXd5ZDhsdTRWMm1VSzhabExhaXo?oc=5",
+   "summary": "Cardano Foundation Funds Dedicated Track in UNDP’s Third Blockchain Accelerator Cohort Hokanews",
+   "published": 1796757000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796757658,
+   "id": "6575d4870eb7deb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5390ba0af24a48c2": {
+   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXcwMXR6UGFZeXA3bDMwWkk4Z2xyeHNBWHE2aDRZdlR2REFCRnVsbmd1T2tvVkk2SVFvNWNteXJpcjJtR2lzODduS0dTNmtvNEl1NVB2X0RvVWdHRXZIb05KazcxSkxTSE1pdW41LTZFcUJZaWZkOHlIU3pGS2FXTVJibWduV0ZNYnprSDNIVnVpSU4yZUtOT3lIX0tLaXJtdXVFdFNvcHN0aFlTZkdnTG9DbHdUMGFJc3I2bg?oc=5",
+   "summary": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade Nasdaq",
+   "published": 1796754900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796757658,
+   "id": "5390ba0af24a48c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9174047728f52dcb": {
+   "title": "Fed's final interest rate hike of year may be last we see for a while: Morgan Stanley's Lisa Shalett - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmtsb2hWMzZOd3pDcldDalRMTmp3aTRKRjZaWWo0Slo3R2VMMFVDbC1ObktUR2dSN25BMG5GWG84OTdQQWxEZkF4TDM5eUcwZ2JpUnlpTHJZSHV2X0E2Ym9EWmFPU3YxVC1TUTJGaWtYS0lObnRLVXRuSWMyczA5TlFiZEJ6Y0dhODBlSTA0cHZWejNETmc0WFBObDlraWxFS3ZoR2I4MDc1UzhpQTN4dm9kc2JjSzRGZG5PVG1zWFM4UFZmQ2kzMTlhbFZOa21taXFJNmV4Yw?oc=5",
+   "summary": "Fed's final interest rate hike of year may be last we see for a while: Morgan Stanley's Lisa Shalett CNBC",
+   "published": 1796757125,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796757658,
+   "id": "9174047728f52dcb",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
