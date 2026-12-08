@@ -1,65 +1,5 @@
 {
  "articles": {
-  "b269f5ba4a35c2f4": {
-   "title": "Dogecoin fell to $0.0430 and was down about 16% in 24 hours as broad crypto liquidations swept the market. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXl3aUZQN2JiMmJHdm1keW9zeDY1VkhRZDdSOVF5SlRCakpYcFd1R24xVjB0Tk5rQnUxdGctQ080NmRzSXJXQ3B6YlNabkIxb1pmVEZXNWY4VzBucnVtM2c2Y1FfRGEzc1B5SFdVSlFmbGYxa0xWc0RncmVaZmxGeQ?oc=5",
-   "summary": "Dogecoin fell to $0.0430 and was down about 16% in 24 hours as broad crypto liquidations swept the market. Pluang",
-   "published": 1796516911,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796517073,
-   "id": "b269f5ba4a35c2f4",
-   "score": -0.855,
-   "words": [
-    "down",
-    "liquidations"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8da4fa70dfe54226": {
-   "title": "Bitcoin’s Existential Risk: When AI Comes for the Encryption - The Dark Side Of The Boom",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2N4ckxPX0Ytcm5oRUZTbWhFckRvMV9fSHNQRjdRZk16ZFY3QWlUb2tiTTcxNkMyd1pNTHl3WkwzYlN5dl9HZ0pLTnF1eVBhdXo1ei05ZjJxZC1kLWdhcXpDQkI3RXlDUHFTbEVLamdtRFZoTHlDeDQyQ3BJMzI1RTEwYw?oc=5",
-   "summary": "Bitcoin’s Existential Risk: When AI Comes for the Encryption The Dark Side Of The Boom",
-   "published": 1796517030,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796517661,
-   "id": "8da4fa70dfe54226",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9be5e8638fef91cb": {
-   "title": "Ripple CEO Says 2028 Too Late for Quantum-Resistant XRP, Sets 2027 as Top Priority - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0Uk0zMThBM24zd0ZZc1lwc0xaTERYUU93VklTU2ZHamFiN1NHbmxON3VJa3M3S2dmNEU0eXk0dWR1NXZfempEUGQxNlNKLXk5cTljZA?oc=5",
-   "summary": "Ripple CEO Says 2028 Too Late for Quantum-Resistant XRP, Sets 2027 as Top Priority bloomingbit",
-   "published": 1796516622,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796517661,
-   "id": "9be5e8638fef91cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f795eba227114841": {
    "title": "eToro CEO Yoni Assia Launches Quantum-Resistant Bitcoin Testnet as 6.9M BTC Sit Exposed - HackerNoon",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25zeWQ1b21ubHlxU0U3d2xEcnVCR2VucGRlR3BIQ0dCZDgyT3o2SlppZ21WOWUwcHhkMnZGNnUxazZFX3FjeV9NQ19tVmNobFg2NWh1SVIwX2RPS25pQkt1NzctcGxzWmVzQ21FeGpzaGJkS3Zua2pveGNUZ2pmc3phUnBjNEhGeVdFLWI5Ti1OU3F5N0ZITjVSR2ktWHRJSnZUdjZubnVTZjlxMnc?oc=5",
@@ -515,23 +455,6 @@
    "words": [
     "rise"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d688874d6d198b53": {
-   "title": "The Fed’s U-turn: tightening returns as inflation broadens - Qatar Tribune",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnVlY3NvZVBWYWxiSERQNEt1R2o3QXhTekRidjF1R1lmQVpvOUN3S1dNU05qdnZOdWFMcDJSQ2d3XzNDemstSEVFOUNIQUxxV0trekVfd0cwZVB0T0xNWE9LYldnU21fWTgwNGRRNUM5MmtoS0lxSGxheUhncmhidkZtU0FvVWVvZmhuNF9rQ0JvZENWclM2LUZ3bk1Za29kSG5uZDdnRXRySW5rMUpz?oc=5",
-   "summary": "The Fed’s U-turn: tightening returns as inflation broadens Qatar Tribune",
-   "published": 1796516595,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796523058,
-   "id": "d688874d6d198b53",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -1345,25 +1268,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "407179c0378ca3de": {
-   "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDJYV19hQnV0RjVaQ1NvWW1zWThtdW9yZ2VGM3hPM3pkTG1NcjNleDBtc2hFTzFHeUFBaWhwSnQyQi13TVVFVWZ2ZXRoZVI2ZWpVRVgxYVVFb3AwSTRKZ2w2WUtiY2Z0aU92LWV0cEJuMDVZbVJfRTRwQ3hhdmlKSmRNQXJmdmdPa2dwMGlhc29KMElzQlU3Qmg0TkJLMzVPZ2d6V2hMakk?oc=5",
-   "summary": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule Bitcoin News",
-   "published": 1796517000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796528457,
-   "id": "407179c0378ca3de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "91b4ac2f0ee04b9d": {
    "title": "US Federal Reserve Expected To Raise Rates As Inflation Bites - Barron's",
@@ -4361,28 +4265,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "c5ec55ea639dc21a": {
-   "title": "Bitcoin tumbles 5.16% to $43,018.34, down 27.48% over 7 days and 50.33% below 90-day high - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwd2hmYlJzYnpnd3Mzdk5ySzN5ZXExa05HeUduZEU2bVlyZFRCMExpQmM3elh5cjJtZ2JiY09uQ3ZnRU16NXIySUExckhlZno5dUh1YnlaWE5QQ1NFSkF2RG9ZMFE0Zw?oc=5",
-   "summary": "Bitcoin tumbles 5.16% to $43,018.34, down 27.48% over 7 days and 50.33% below 90-day high CEO Economy",
-   "published": 1796517000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796545866,
-   "id": "c5ec55ea639dc21a",
-   "score": -0.874,
-   "words": [
-    "down",
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "b736583a20cabe49": {
@@ -9149,26 +9031,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1fd356e9f18b8f4f": {
-   "title": "Cathie Wood Says Bitcoin, Ethereum Are Advancing Quantum Resistance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZTB4Y2ZSejNXQXJrZzk0d3JNdnVSUVhSUkVrNzFBTS10LTVEOHFwdUQ3MC1QY3BwMWJCV3BUT1Jqd0kxdlJzVExRTUp3VjFrcmo5aDJpUEVIa0E?oc=5",
-   "summary": "Cathie Wood Says Bitcoin, Ethereum Are Advancing Quantum Resistance www.tokenpost.com",
-   "published": 1796517060,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "1fd356e9f18b8f4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "197dec8224df2371": {
    "title": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration - TOKENPOST",
@@ -22369,7 +22231,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "513ecd4ac7df2e2d": {
    "title": "Kairos Traces 9.7% of Reactivated BTC to Exchanges",
@@ -22430,7 +22292,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c19c2152fa933a88": {
    "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - AOL.com",
@@ -23145,7 +23007,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "292e2ea1f254ca24": {
    "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate - TIKR.com",
@@ -23487,7 +23349,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2cee834b427323f1": {
    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
@@ -42085,7 +41947,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -46638,7 +46500,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dde7701a087f4d58": {
    "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer - Yahoo Finance",
@@ -49552,7 +49414,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -50046,7 +49908,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d407daaa776a3eb2": {
    "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
@@ -56203,6 +56065,78 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69c7f1604f0797a6": {
+   "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
+   "summary": "Levent Alpöge says he and a colleague used Claude to tackle the abc conjecture and other problems. AlphaXiv says the linked files contain theorem statements, not full proofs.",
+   "published": 1796689603,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796689867,
+   "id": "69c7f1604f0797a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c1bb91459f851a4": {
+   "title": "Rapper Lil Pump Keeps Bitcoin’s $200K Target Alive - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yWkF4OE1YZnE5MjZTM1V0SWZIbTJuQnZ5YVB0d3NENXd0WTVfTTdkSXZFWGtZNURGbG5PZjRIVVN0bUk1Q3diTzFKZnZuTmF4aVJJWVVuUEJMd1U0cXNmRVljVUduek9RNjZiQzJlZ21CTThFSGhsNjlwWQ?oc=5",
+   "summary": "Rapper Lil Pump Keeps Bitcoin’s $200K Target Alive DailyCoin",
+   "published": 1796689560,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796689867,
+   "id": "7c1bb91459f851a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "addac915d42fb942": {
+   "title": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VamJZREx5dGp1NnNuZGRGbnBkbVpXU2hkNlQtT1FqN1h3b0FFay1zUHU5VVJKeDFVZ3p2b0lHV25XZXNYMmRvOTZFX0RTeVM3WkhxV3N2R1dnTDI0RlplMmRHVHZNX2lrS2p5SGFEQVh0MXVES2xR?oc=5",
+   "summary": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure Crypto Briefing",
+   "published": 1796688959,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796689867,
+   "id": "addac915d42fb942",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cf9216ca02b0e91": {
+   "title": "ESMA's oversight of major CASPs to be voted on in Brussels - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EQzVMQXZGUmVKZWo5SmN0NXhveXZORUVheWVmNW0wRE1KWXNSZVZ1SS1kb0hjdFA4YTdzSFkwMnFhQ3MwRmc4Q3NTYmFYWjU1dlR1MGIzN3JaRldva011VDk0bGlFTGFjaU9WN1pSS1Ewbk0?oc=5",
+   "summary": "ESMA's oversight of major CASPs to be voted on in Brussels Bit2Me News",
+   "published": 1796635200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796689867,
+   "id": "0cf9216ca02b0e91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
