@@ -1,45 +1,5 @@
 {
  "articles": {
-  "f4d2aa940eab8a55": {
-   "title": "Dogecoin Slides to Lowest Level Since 2021 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXMwamRFOVZXdDkxTG5pZVpGZDhLdEJOdE1oNHkzZ2VLbjB5NHRNMF9VU01UTXNuczJqajV2UHdURDNNUi1NNHlEMmNLSWJhMUgzdS1qQ3RhdGNWamJrRXJLa01SY0ZQdkhWcDNOdzY2ejNrb0ZmMDYxOFYwakNOMWlfUQ?oc=5",
-   "summary": "Dogecoin Slides to Lowest Level Since 2021 Wisevoter",
-   "published": 1796514840,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796515283,
-   "id": "f4d2aa940eab8a55",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a66f43b16ea558f7": {
-   "title": "Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjZDb2RGSGVKVmVXZVlwazM3SnplMHc0SF9yaFp3N1VTaEtKU212OUl2VG1jd3hRYk1KTXJ2OEhKMmRRSGhLTTA2WTBVRmNzWnBXUkc4N0dGWUpEU3hMRmVacmI2R29OdkdnVjZHclQ4Z2ZnNlN0TGk1U1RWTGZzU0REdUpKWFpxLWtmNkNicWJibWozcEcxSFN6cjNPaHQzZ25IMVpKQnBoblVGOEJXNVRaeWdJRmxwakVlalJneVBGNWdmM2VjMnRsMGdTQkdNWEZqSGMzX3NPaVV3NDJ3emFxdFdndw?oc=5",
-   "summary": "Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop TradingView",
-   "published": 1796514994,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796515850,
-   "id": "a66f43b16ea558f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2bc4813c5de66408": {
    "title": "Bitcoin Falls 25% in a Week as Developers Set Quantum Plans - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWS1HTldLNGNjUENwcnhmcmJ0MF9rZUxYemNsTVRYV282TWdvUlVTT19DTlM3blp4WVJXbWRoTVZabzd2Mzgyb2YyRUJ6dGFLa0VMX0VEUkVlUQ?oc=5",
@@ -158,25 +118,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "d7c74987188cc276": {
-   "title": "Sam Price Analyzes the Possibility of Fed Rate Hike and Employment Data - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORXlSNWwtUDhCWFVmSUlibUhwdG9mZDJRLXloWVliT1dHVGJ3Q0pUMXUxck1YV3p6ejNQa01NR3ZPYi0wenlpY1hWNVozTzFmMUkzR3lWa1hoVjdJc0tSZVlaUXY1T0VyRUJzbGNHaU9zSGV5REZPNFFoTXhUS2tfc2t0anp4dlJib2NiNmc0ckQ4blBERWx2N1VuLWZsdW4zQjNfVlJJWXF2ZC1Ea1ZZLVlxVmVxVlAyMTN6WXphdjl2VWswV3BzUw?oc=5",
-   "summary": "Sam Price Analyzes the Possibility of Fed Rate Hike and Employment Data WEEX",
-   "published": 1796514767,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796517661,
-   "id": "d7c74987188cc276",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "f795eba227114841": {
@@ -999,23 +940,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "18f3fe748bbdeb2b": {
-   "title": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase Italy - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnBKYW1BbWJ5ZmZmUlVVYmdRaFNlRmx5N0pCcE1haDJ5X1hGb0Z3NnJnQXhab0RtMndBU3FEWU9jNVpHN1VqNjZoU19ZYmdBWmg0eFZMV2RKWUdTMnluQ3Ftaml6WE5pWFk4aGpzZ0JfZ1ZlclVyRXBBek9xREJlaGtHUV9NQVJzOXFCVlh1dHdYZmFtQkktM3BHTktnWVBhd2c?oc=5",
-   "summary": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase Italy Coinbase",
-   "published": 1796515120,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796526663,
-   "id": "18f3fe748bbdeb2b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "33793aefe67943b1": {
    "title": "ETH price range on Dec 5, 2026 at 10pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlUtMndRcGZQcE1JV0VjWEI2UDRVeDRaM3JLVm1udDY5d1lwWFgwd3dVbU1lZV9pZy1WYW00eDE0Rmg3enM0YkNvYnNiVjhLWGVBY2szZ1ZqLTBaQ0FNSFhQeXEzWjFQZUpWWV9rZkNDRVBtRXI3V3NUTk54SktyYkdIeUlidV9URVJNYmctUFluRURwSlZwb0JjS2VaZWZtRmlWd3JObVpNci04Mk1uRGhXMElsQQ?oc=5",
@@ -1500,26 +1424,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "1fb7f464ebaaa82f": {
-   "title": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHp2b3kwbC13UmRROGRVU0dTWmsxOF9DZXFkWWc1c1VwSDVocVQ4U0x5Zk1JaFlJdkZDRHVhUjJUUGwydmJiQ25rNDEzTGNCRHlGZDA4SGRMNlgyVTJrVW1BbDZYbzhLRE5XVDhhOEpHUjlLNXRvcFQtd3Y1ZWF4Nk9xbGNueWtiUW5EU2VRdkpCMTg2dXVfY0xNeUctUFBEdUZHV1ZPUXRJNng4UTF6NkhMQmRPUDM3?oc=5",
-   "summary": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash TradingView",
-   "published": 1796515260,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "1fb7f464ebaaa82f",
-   "score": -0.978,
-   "words": [
-    "crash",
-    "loses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "407179c0378ca3de": {
    "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule - Bitcoin News",
@@ -5959,25 +5863,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5315af334e8ccd50": {
-   "title": "Convert 0.01 SOL (Solana) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lMGJqVHpvcmRvdnBWM3NPQkhNZTgxM3hJVF94ZmNvSTdsUG1hcFRReXBCNGtUTHV4TGNpQlYzSDc4a051X0tJWGw0V283Yy04aDVzUGNZbjFFbllwZ3c?oc=5",
-   "summary": "Convert 0.01 SOL (Solana) to USD (United States Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796553470,
-   "id": "5315af334e8ccd50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "8877b33e2e165951": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRUxLU1VGS3RwdHRvdDVuSWQ4R2tRMlJoVVR3WmV1Y21UVVpNOWVlLWttbUE5UVQ3ejFzV0s5dWZkNnEyX2xKUHpuSS1SR09UbmpjUDJmQWlUNlpGekZ5dU01U1hzakRaTXI5VFl2a1diUHQtMWJF?oc=5",
@@ -6165,25 +6050,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b827d63d58bf490": {
-   "title": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50LUNPTEFtSm1BVV8zTEw0NXZBWkJvTFlWb2ZYdlJmSVdOb3ZLUTRCdmtmS3lWeXBSNFRVUGwzcmNHRTJzQ0FsX2M4SVlzT3czX0dhS01LOU44MnM?oc=5",
-   "summary": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) Bybit",
-   "published": 1796515200,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796554877,
-   "id": "5b827d63d58bf490",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -7308,25 +7174,6 @@
    "big": false,
    "cluster_size": 15
   },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1796515117,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796559055,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "abe3d21a7e96d80b": {
    "title": "Ethereum to launch second quantum-resistant development network on Dec 8 - 디지털투데이",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWZTVjFmQldPeFdobjczYmZ3YllWMk05ZW8zbkZMdGU1LXJqZjF1NF81Z2tIS3V1TUtzbnRlQnItVV9UZkk0TVhXa2JmSjhEd1JhNkJmbkJSclZnbTJVUWhwSU1QaGdCN1QwUVBMSXZncnozUko5Zmx5R21NT1JSQXZiTEw2eTNRS0ZndnlveGJUYVllU1ZBenBDOGx5a1pLOC16UXpuQTZDTnRMQ2ZsTzVCRHpDY2gxYXc?oc=5",
@@ -7786,25 +7633,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bffdf31a07c96f91": {
-   "title": "Convert 1 SOL (Solana) to ILS (Israeli New Shekel) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1a29UcHJKOXlsRFhnbFE0Mk5kdUVfWW9DdG1kbERNakNsTUtBVTIzUmFjQ3hZcENNX1RXNGVPMlJMckVwRkJkR29fUnRZaFpuR1J2bXZnUWw5UQ?oc=5",
-   "summary": "Convert 1 SOL (Solana) to ILS (Israeli New Shekel) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "bffdf31a07c96f91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c159e3686093983d": {
    "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Globe and Mail",
@@ -9736,63 +9564,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "394e3d767b354474": {
-   "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZdGx5eW1vWTA3OTRRWVZwaHFhczY5SEdJRjF1YUdWLUxuSG5WWExZSVVjeFNIa1VZUmVUMWlwbzB6WkpCcW9JcW9GZU50akh4UVd6UVNoY0ZZMWJ3YkVZ?oc=5",
-   "summary": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) Bybit",
-   "published": 1796515200,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "394e3d767b354474",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "e9500d78824ff4d4": {
-   "title": "Convert 1 ADA (Cardano) to HUF (Hungarian Forint) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XY0xjUGZweU50QVlJLUJFNl9RZ0ptaDJzbjZJVjY5LWp6ZVdnSW5wcFJkc09qdnBkSWdxQ3lMRmpIVnQ0d0xVMkpQZTQ4NHRDdkhpRmRTd1VoQQ?oc=5",
-   "summary": "Convert 1 ADA (Cardano) to HUF (Hungarian Forint) Bybit",
-   "published": 1796515200,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "e9500d78824ff4d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03e22f52c12e322e": {
-   "title": "Convert 1 ADA (Cardano) to KES (Kenyan Shilling) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OOWhrWWhSaFVxdjFadHp2Zk5VSmtHeTRrMi1DeWRJSnJ6QlpSMmxWaTNGQ0E1Mm51UFhVOXZIaVhOZDBZbnJNMC1vblNHSE9kZ3YtQU94dzUtQQ?oc=5",
-   "summary": "Convert 1 ADA (Cardano) to KES (Kenyan Shilling) Bybit",
-   "published": 1796515200,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "03e22f52c12e322e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1338fe829574dc12": {
    "title": "Did Tether Sell Bitcoin? Galaxy-Tracked Reserves Still Hold 96,932 BTC - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEZxWlZXRHdyQ1Y2LTMxTVc1eHNCazZMLWpMSWFXUFpEamFxVk9SSWVoVWI1MEVtU1VlbzRvazhrWGF3TmpDZjdIZGpNM2VuVDQwdlJ3dWIwQnpPWlU2aVAwVU14MFlyZ0tJa2p5OW9DSVpZemNmSFFXZmM2T3VFT0hpS2tTUGd0QXBsQTYzX2JWTlc3NkhzZXNrQkZYSUVZMlUtbnhwQWd5ZTA?oc=5",
@@ -9997,25 +9768,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a57941aecc00672e": {
-   "title": "Convert 0.001 SOL (Solana) to TRY (Turkish Lira) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Hbzg5UlBuZkI2QnR4RGxrUi1jRmVKODJlcXZiZ0paMnE4RUc5Z2pjaXZWeXBxUDNXRlZjUHU3ZGU1VXhRVjRDNkNTR1ZvbEVra0tvOFo2Y0gzWU5UNmpV?oc=5",
-   "summary": "Convert 0.001 SOL (Solana) to TRY (Turkish Lira) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796565686,
-   "id": "a57941aecc00672e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c1ec6cfae599ec86": {
    "title": "Dogecoin rose 11.77% in 24 hours to $0.04882, w... - Pluang",
@@ -10553,44 +10305,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2745a55fe3348131": {
-   "title": "Convert 0.1 SOL (Solana) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UdlJSTi0zMGVyTk1hOWtCZHdTcEE0NlFKb2RqcDFIMWI2NjJoR0t3NHRHZjZKOVp5TFo3OVJHQ2xTWUZwWElCTDF3VXhxQW9EZjRxdlZ2QW5FaVI4?oc=5",
-   "summary": "Convert 0.1 SOL (Solana) to USD (United States Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796567468,
-   "id": "2745a55fe3348131",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "03f79d1f4a4d76aa": {
-   "title": "Convert 1000 GBP (GBP) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaUkRYVXdzOXRjNllhS3lSa0tlOHlSRzJSVkN2UFFibHhFUUxjYnJ1THA5LUVkaVk4TWRzanJlTEtmM3djTDNSWVl2N04tMU56Z05ud1R1eUszUVRSTmc?oc=5",
-   "summary": "Convert 1000 GBP (GBP) to SOL (Solana) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796567468,
-   "id": "03f79d1f4a4d76aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d6bac31411c454f1": {
    "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVkw0Q1VqQ0JsWUxsTmlFN3dYdWpLYk9mSDBWVjhobkdXTk9Yc1ZNc3kyRUVXTnAyN3d6MlRST25WeUR1azg?oc=5",
@@ -10609,26 +10323,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1ded2072aa57b708": {
-   "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEFXR1p0VGtrQS1wcFRzRXctU0hYY2R5TDZ4WUV4VTQyajQtTTM0QzVDTEh6T0p3S0V1WG1VRjlHVFAzR09UdFBmcGNHM2VNTXZtQWk1bGhaRUl3cHBOenE5RUxnS0hsVHBIV0Uyb1JhdVZfV2xFZjd0S2VHYlFpUTdGdHMydTZLRVEyS1hxSkIyYnoyRTlHdkNONXFHWjVrb1d3VDZ0aUpDYU1BRHVHcVU4VmlaeWp6NDI0OFh3?oc=5",
-   "summary": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike Bloomberg",
-   "published": 1796515200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796567468,
-   "id": "1ded2072aa57b708",
-   "score": -0.929,
-   "words": [
-    "rate hike",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "6a9b5510701e7c0c": {
    "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
@@ -10901,26 +10595,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e596c5ded63870fb": {
-   "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWt6NktzUlNoeXhlM0R2czI4RVV3WThjemNvbEs5VDZ3a0JvcmhFamtlNUFfd29xOFZBUHZXZm9IQ1p2V2pqQTk4dUJwaEo3VS0tdVRuZzAwOWpSd05MSWJSWXVhVUhlcGY5bGFucjNJZzZlbnAyajdYdXpuZ1ZPZUIyNEpxU1NJdFFZakY3VVB5a2cwZ3hxTGd4b0VjT0tBTnBKQjNuR2JuTXROa0NtSnY4WE5icHBjWGc?oc=5",
-   "summary": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike Bloomberg",
-   "published": 1796515200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796568060,
-   "id": "e596c5ded63870fb",
-   "score": -0.929,
-   "words": [
-    "rate hike",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "ecec4fa9b4d31c04": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - Free Malaysia Today",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjVISDBNOXBidVI4Y3VIN3NNcXFnQ1dIX1k1M1dtZkJYaXE0dll1d2NPQWppSk9MVFptZDNQVmZQS085NDZWNmxGRU02WVRna3ZoVjZWbEUyOTBObWFSeUxTOUozZVpKVXJxRFFMblZ3WVFuYkQwWnBWMzBUT0IxVmxoWFo4YWtkRWU1UXdGVi1oYzZwSWFrck0wSVpvOUprSHVMaTl1bURCZ2hWejV2Ni04NkRROHV6NVI1RHQ0bWZBNXRE?oc=5",
@@ -10999,45 +10673,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e9dc46cf31828569": {
-   "title": "Convert 1 SOL (Solana) to PKR (Pakistani Rupee) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tRTFTa3FtamlxMVV2NHdJb1FFdlc1WXc1MzRlaWxBRF9HMjJzVDdXZ1h1LV9DVlh5MV9DZVNCSzJrRjhHYjExWlhpNXhQaFBINm1zUHB1RDJXZw?oc=5",
-   "summary": "Convert 1 SOL (Solana) to PKR (Pakistani Rupee) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796568656,
-   "id": "e9dc46cf31828569",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "da9610b36735b9e3": {
-   "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkc2bWFuR013cEgtYjAzUTh0RnlJUDlLdjU1bDJvSUxTN3BjOXV4THNfVE85cGtDZlVYMHNwZ0JhU0xnbG5wanB5cXpDOEVzb0lIdFJLNkE1YWU1NngtbFhYZF9FYTU1QmdidVdIOXFubnBZV0MwUDBQNGZ5RkJDczZPMGhCemZWZFF6X0tyb3JGSHk4X2Rtd2JJTElyVVJrVFRN?oc=5",
-   "summary": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike Bloomberg",
-   "published": 1796515200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796568656,
-   "id": "da9610b36735b9e3",
-   "score": -0.929,
-   "words": [
-    "rate hike",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "06feb543e2d92ef6": {
    "title": "ETH price range on Dec 6, 2026 at 10am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlBhenNlYi1PM0lORGQyZ2Q1RUtBY3JldzVaX1FfN1pRWloxejhCUHh0UXdlb0JDaTdmRGVsYWZFVzhvQ2o0UTdDbzcxLWRtblpoZ1ZXaEVTeE5PRklibWF2T1kySHI2WHMtTVZNa2MtWGxWQXV2UUpYcU90U0J1S0l0OWltTnBDMHZkekU1WHctN2hFSlpncEpfNERXU21hVGVmcG9UanplX1RGcEhLdHVrSjBVZw?oc=5",
@@ -11056,25 +10691,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 38
-  },
-  "3b59f15746993502": {
-   "title": "Convert 100 AVAX (Avalanche) to AUD (AUD) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2QUNMUml3NHB1TllUc3Rqb0lHSXlzVXBad2FZSWtVSUNkel9yNGszUk9PQ2tXMU45MHU4TDkxbjVwUUVUd1BPOFpmdU82TW4tZk16UUhwbTFKdm5nNHc?oc=5",
-   "summary": "Convert 100 AVAX (Avalanche) to AUD (AUD) Bybit",
-   "published": 1796515200,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796569285,
-   "id": "3b59f15746993502",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "e57a84a571c120a6": {
    "title": "Vasilenko Warns France’s DeFi Rules Could Push Users Directly Onchain - www.tokenpost.com",
@@ -11734,23 +11350,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "13474eec1030d57b": {
-   "title": "Hyperliquid HYPE - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWU8tQjd5X1lFR0d4N1pwYTk5MUVMUFFNYmdxbTlyZVN6UWZ6NTgxNTN3U20zRUh2VkhoYVNtdzJUc0JKU0lfQXJPM3FvcDJWdGYzbWNNNko1Rll3THJBcXJtTFlmekE?oc=5",
-   "summary": "Hyperliquid HYPE Blockworks",
-   "published": 1796514726,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796571075,
-   "id": "13474eec1030d57b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a2e95d2f6e122221": {
    "title": "Binance Announces Major Crypto Wallet Migration - Cointribune",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3NQc1RSZDNCcGNvNlhVUU5ncU90OGVJWFJseTFvNlhqN3NzR3dvcE53ZjlqOHA0azJCd1c5b3k4QmR0U3AwWmtyclctUjRIYUNaV1NIQl9MeGdkTlpsQmVVNnVxTEVTT0dFNU9rQTRpbFFRbEtmcEhUY1Jmb0RObXlEY0x5Zw?oc=5",
@@ -11993,25 +11592,6 @@
    "words": [],
    "coins": [
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81497428254ebc1f": {
-   "title": "Convert 1 PLN (Poland Złoty) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcEN4SWwyTGpmVlBPdnJDNEFqdm14aVhxTG5UX01jT3I4VXBSdmpqUWJ3ZkpnUG03UnNEWFpaWF9nbVVib0t3d1Q5dm43aF9PM0c0Tlptbzhudw?oc=5",
-   "summary": "Convert 1 PLN (Poland Złoty) to LTC (Litecoin) Bybit",
-   "published": 1796515200,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796571653,
-   "id": "81497428254ebc1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -12841,26 +12421,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b4b12456edaae95d": {
-   "title": "Convert 0.001 ETH (Ethereum) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSU1vRnpBd3Qydm05MjFPbjZDUG80eWYtZ0I0ai1aSklxcDVERzMxVGFOUXZDcjl3alVJTFQ3ekJIUGFraVlvUjBWVEM2bVJrSHFfN3VRZVlmck9nSjI0?oc=5",
-   "summary": "Convert 0.001 ETH (Ethereum) to SOL (Solana) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796573453,
-   "id": "b4b12456edaae95d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "4f2924abfc1e2356": {
    "title": "XRP price at Dec 6, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -13704,25 +13264,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b04ed7618dc86fbe": {
-   "title": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QngtQmRYdEFETGQtVXhldXZkZzFERUJLTFBwMmNBZmM0VG1wWHBkNzBEWTRJdGpaWnNDa2ZldzdmUHhnZFg2TndFbEg1UklvMXBveHVod2NTZWptVmc?oc=5",
-   "summary": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) Bybit",
-   "published": 1796515200,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796575859,
-   "id": "b04ed7618dc86fbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "318ee13f98224cdf": {
    "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX1RZYm9WMzdUSTd5V29FU2Z0SEJkYzRaVXRmRTdEVWlHa1VIS3RQQVFveUR5MlFKWU1ic1haMzY0eDg2Zk1LYmhPNlpncnNWdUs0TExFQWVscVY1X25kOW1jTlJ3dl82OVR5RFZUdGZ4X2s5emlEWDE5UXVRSl9uMzd5THBVd0xkR3pIWDZSbDhpbGpwVFhMUkFKb290TTZvb2VnUm1RVkhCN1dzc01zRWZDOVBOMWRyTXhKUlF5S0FFa1M0NVVZeE10TTdZUEZnZk42ODRxazdlVnRHaURXU3dBeGpPanNZWHBiQU8yWFlvUQ?oc=5",
@@ -13883,25 +13424,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "62c8b67eead6e1c4": {
-   "title": "Convert 0.01 SOL (Solana) to NZD (New Zealand Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82UDEwX01VOEZBcnZxM0tTd2UxWUl3MWQwOUQzYzVjQjl5RDg2ZUtVa3djWFY1ZEdjRVFsTGpZQUVvQkFoX2E2aXY2ckhvcXpkLV84aDFUQjhvZkFOREE?oc=5",
-   "summary": "Convert 0.01 SOL (Solana) to NZD (New Zealand Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796576487,
-   "id": "62c8b67eead6e1c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -15262,25 +14784,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "dc07acb3dc9bbc5a": {
-   "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMXRaOE82bmJtWHJ5bUd6Njk2ZHRaNGQ3WlZkMjd5bFJyRklVT08yYkR6NEt0VTdBd1U3OW5ac0Z1UU9EaTlIWW83ZFNBRkwwcGVfbnhSX1NaSFJjNng4?oc=5",
-   "summary": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) Bybit",
-   "published": 1796515200,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796578680,
-   "id": "dc07acb3dc9bbc5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -17614,25 +17117,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f4b1ba054d7cc63": {
-   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "8f4b1ba054d7cc63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e9737963acaa7b43": {
    "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
@@ -17787,25 +17271,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3537e3680a610d2d": {
-   "title": "Convert 1 AED (UAE Dirham) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KX0ZBcVJrRDl3NGktT2pCZjJ6Q2w1NHpYVFVFSm5XMmhwM2cxalpUUGpfZVg4RnV4dkpWTnpoMW9RcDlVZENzZFdWb20weTVEN1BINF96cnBiZw?oc=5",
-   "summary": "Convert 1 AED (UAE Dirham) to SOL (Solana) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "3537e3680a610d2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c542402dbf5f423f": {
    "title": "Dogecoin gains nearly 13% after aggressive shorts trigger multi-year low and sharp recovery - Traders Union",
@@ -19453,26 +18918,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8c80850a753a8f35": {
-   "title": "Convert 0.1 SOL (Solana) to ETH (Ethereum) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ob2s4T1EzbUxMdEJGMmF5OWNmUkdId2sza05OeDlHbDJCOTJBWEktUHUzRW50NGhpdmZYbTJfOUFTc3NzbVVoaVJMMG00YUVHSW1HUVNFT0xDSDMw?oc=5",
-   "summary": "Convert 0.1 SOL (Solana) to ETH (Ethereum) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796592062,
-   "id": "8c80850a753a8f35",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1289637dad2caf6d": {
    "title": "XRP price at Dec 7, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y2RlMyQkEteU1BeDdSV1Y4QVRxNWZyVjZ1a0VZblpVWENLT0h3Wm11MUZGR0h4dHlhNjBzaGtDLWxuU243MTVHT1lCMGtLR19qYjZnalRkY3lsanBWVE8wc09wcnc0LVdUY0JWN2dYN20wZTlZS1AtZU5qWnZxQ01ObDhYUkRqSlBhakU1RFNVNnh4VW5RaEpZdndqd0xKb2FvOW93RndqWmlu?oc=5",
@@ -20179,63 +19624,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "1c256cbdb10958e2": {
-   "title": "Convert 50 EUR (EUR) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQVB5UWRWYTlmVUI0VkpreU1pRnRUNWg5UldtZXNEX3htVmR4ZjFRNXZ0NlNxVW9KZXY5S2l2MFNtQUQ4T1dEZmlRYzdLdVZaZkxzV0Q1aGtGUnc?oc=5",
-   "summary": "Convert 50 EUR (EUR) to SOL (Solana) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796594485,
-   "id": "1c256cbdb10958e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "b7a913e4c0837478": {
-   "title": "Convert 1 SOL (Solana) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5La2Iya2hydXVsZzlRaElkZzJCNHBBX0FyVGRKMjRITk1oNE95V2JzU3dBWVRPRVBnekdrQzRtdlE1a0tsX3JwZjB4WEZ6MF9UcThnRUZlTDA2dw?oc=5",
-   "summary": "Convert 1 SOL (Solana) to USD (United States Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796594485,
-   "id": "b7a913e4c0837478",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9ca9061f5f1a87d3": {
-   "title": "Convert 10000 INR (Indian Rupee) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNDZvR1RWaGlHd21zTmY3NVI1Q2p3MjlFM19jWWJJcmQyeTJxTEtLRnllT3BIVTFDOW5XY0g1VU4tMGZ6RFk1OW9QM0VEa1pwM3k1b1F2VVNGVk9sSGhZ?oc=5",
-   "summary": "Convert 10000 INR (Indian Rupee) to SOL (Solana) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796594485,
-   "id": "9ca9061f5f1a87d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "510b85dbbc5889ea": {
    "title": "CRDD (CRDD) Stock Price, News & Analysis - 24/7 Wall St.",
@@ -20993,25 +20381,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1e8f590a8f1dd566": {
-   "title": "Convert 0.1 SOL (Solana) to TWD (New Taiwan Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sdnZtUjRXanQ4QW1sRTF3VHZVQjh5MDhlV2tRNV96ZVE5Ym1CU3VkS1k2Wi1MMXg0REhFNGZVOGRXbFhuUUtTTGhxeS1KTGdUby1sY3pqT2o3Z3o3?oc=5",
-   "summary": "Convert 0.1 SOL (Solana) to TWD (New Taiwan Dollar) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796597455,
-   "id": "1e8f590a8f1dd566",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "b1b26023483a001b": {
    "title": "Ripple Moves To Shield XRP From Quantum Hackers by 2028 - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRkJ4MHZyaUswbk56WV94NW5IN1BMS1pMNkVMeGpRbjhjNnAyd2I3UWZNeUFqN3lZRWZFSWtvaXpEQWNjMEJaczRmalVJR2YtRjhOYlVUWDJRY3ViSVAyWGRud3gtZXVwZjNwNG9faXFHbHNfdEtZZ21nREdObmh6VHlBV1F4NEhLcUd4R084aDRVRl92Z3ZmZ3lCNUhyZw?oc=5",
@@ -21552,44 +20921,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "4be3faae5a65b652": {
-   "title": "Convert 1 SOL (Solana) to CLP (Chilean Peso) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEbVNjWTRlY1F5UW9fa2RhSnVaUU9MaGV4ZVZfbWk2b1hQRGxDWDFJZEdkbHdrM0FiTGxnenpMUjIwVFZkOVFXWENqamdKNFRrYVdLTFNNQVduQQ?oc=5",
-   "summary": "Convert 1 SOL (Solana) to CLP (Chilean Peso) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796599879,
-   "id": "4be3faae5a65b652",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "792859f33a1a48ec": {
-   "title": "Convert 0.01 SOL (Solana) to EUR (EUR) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jaHJVQTFGYWluWElDdG1hU0VLOTFsckFpNklENlNwVXVXaWI5S1hGY3g0Q1oyZDJzU3VlLW9Nd3VHb2lQRW9tbXJJem5Pd3hiTFdFcWw2UjVhWWJsbGc?oc=5",
-   "summary": "Convert 0.01 SOL (Solana) to EUR (EUR) Bybit",
-   "published": 1796515200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796599879,
-   "id": "792859f33a1a48ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "cbcec3b05061de37": {
    "title": "MercadoLibre Tokenized bStocks Price Today | Live MELIB Price, Chart & Market Data - Binance",
@@ -22331,7 +21662,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d295baf7ce241f51": {
    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
@@ -22350,7 +21681,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f9673f2562b90241": {
    "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort - The Defiant",
@@ -22502,7 +21833,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "4c92a6b5360068bb": {
    "title": "Global investors await key Federal Reserve decision - Ticker News",
@@ -22577,7 +21908,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d9ca764177c4d08b": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
@@ -22598,7 +21929,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "24109c7c2f8ba148": {
    "title": "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes - PYMNTS.com",
@@ -23711,7 +23042,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "4fc272f0e81155ca": {
    "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
@@ -25966,7 +25297,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8dac2bdafa8068f5": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Macon Telegraph",
@@ -27074,7 +26405,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ef7c9ca740b4fdd3": {
    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings - CoinDesk",
@@ -56387,6 +55718,98 @@
    "score": -0.422,
    "words": [
     "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08d1e4e28dfe7e77": {
+   "title": "AI Found an Elliptic-Curve Weakness, NYT Reports",
+   "link": "https://thedefiant.io/frontier/ai/ai-found-an-elliptic-curve-weakness-nyt-reports",
+   "summary": "Anthropic made the discovery in October and OpenAI largely replicated it in November, the Times reported. The labs say their findings pose no immediate threat to the public.",
+   "published": 1796687738,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796688090,
+   "id": "08d1e4e28dfe7e77",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d7f56d3fdc5c700": {
+   "title": "What Could $3,000 Each in XRP, Chainlink, and Avalanche Be Worth by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORDA3eXVwNWstM1VrTHc2ai1TYUhHbVA0d2o0T3ZFUDZUdW1XaHphaDNhX294V2huOGM3dUVVZUR0OHJKTGlmNVR1NVlzSjd2QjVLbVVFUnF3eEtsU0dxRzU4bnV5SGsxX0MyOWdnZVJGQVdtYlNYUXVkMW1IVmtaaWZfbEd6LWdFUm9hUkIxUVRGekpFa25ibnVsLWRoV1hwRXhMY3U3NFJlT3V2bGVGcXoySlF2N1ZiZjVncWFQb0RQN2lua1E?oc=5",
+   "summary": "What Could $3,000 Each in XRP, Chainlink, and Avalanche Be Worth by 2028? 24/7 Wall St.",
+   "published": 1796687340,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796688090,
+   "id": "0d7f56d3fdc5c700",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "AVAX",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c5b8b7bd1d65241": {
+   "title": "Is NVDA stock a buy? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5",
+   "summary": "Is NVDA stock a buy? investingLive",
+   "published": 1796686284,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796688090,
+   "id": "4c5b8b7bd1d65241",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5c4040dbc116fe3": {
+   "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
+   "summary": "NVIDIA stock slide worsens even as Vice President Vance supports Huang NBC News",
+   "published": 1796687783,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796688090,
+   "id": "d5c4040dbc116fe3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33bd93eda28f4226": {
+   "title": "‘The AI bubble topped’: A Toronto trader warns the Fed could be hiking rates right into a recession - MoneyWise.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHVGeElGcEtBVjZUcWxaZlVkUGlBNmxRVUdsWVlvbDBCbExjb3BTRDZhSHdlUW8xNXg2TGwzU2NCcHBYWGhycWFuM3BaT1RPekozcFhxaHdhUi1mUW9xTFNCMTUwR3I0V0Vndjl6eW96UVlnYUFkVHplV3ZCWmE4Ump0ZXFkeG1SM1F0cm9YdkM2U003QVpOV01iNlFUWkRZc1E?oc=5",
+   "summary": "‘The AI bubble topped’: A Toronto trader warns the Fed could be hiking rates right into a recession MoneyWise.com",
+   "published": 1796678105,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796688090,
+   "id": "33bd93eda28f4226",
+   "score": -0.929,
+   "words": [
+    "recession",
+    "warns"
    ],
    "coins": [],
    "macro": true,
