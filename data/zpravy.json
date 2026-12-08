@@ -1,24 +1,5 @@
 {
  "articles": {
-  "3da8146686876b05": {
-   "title": "Dogecoin price: Billy Markus and the quantum question - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3BEVktKcFE5MEdPYm4yX2cyVzI5MFpDYzlmMEQ0ODQ2NVN2M29fYlcySmhPM1RXVGx6d0N6SURoQzFHN0lTck16RjJ3endQVk9fRENYdkV1aHdkdmF4ckowWlF3d1hoUzZCWmdSNUt3Q3djT0ZuQjIzV3hUS0dqYlFNRmg?oc=5",
-   "summary": "Dogecoin price: Billy Markus and the quantum question CryptoTicker.io",
-   "published": 1796548509,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796548856,
-   "id": "3da8146686876b05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4583bd26c96e05d8": {
    "title": "Bitcoin Miner Moved 4,650 BTC Worth $241 Million after Nearly 17 Years of Inactivity - Incrypted",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU9qbWtobjBWclplVlQwS1pfZGdlbmVDTzNDdUMxTThmU3B4WkdpYWdLMkdheGF6aFRBdnBKTV9mN0NfLTdORjZ3MlhaRWRCeVRzdUM3OHVId0Q1OFBZelRhQXRhT1haR19yTjFBM0d6dHFkN1p2cW9JNjBnYUVjZHZaOWl6cnd1c1ZwZVUyejlUNldXYzB3c0twX1V2Y1FZejhVT1RIZUtvTUVD?oc=5",
@@ -248,44 +229,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "baeae19dd1c55294": {
-   "title": "Thorchain resumed ethereum trading during Bybit hack as node linked to co-founder voted in favor - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXlwelFZYzk2N0tYUDNzZ1FqcFBXZ2QtVklEbXQ2Y3AtcFlESU5FSzFDcC1OTEdzdlhTOEFPUFVJWGpSVlJyVzNva2d5NE9mMU9kTjdWMHpUTE92SzY3RFJhSndVbjVwVWZlRktHZVhHRlRWMy01LVNmM0hzcFZFZ3cyRGJNNFBtRy1JbkFKaWZwRmlWOHB0NGtrczZ5VTRYemNUQzVrTkh3WmEtNXBiX0V2QkVYREd6TEFXa3poU0dqRTRaYktjb21CRC1reHBoZlQzTUxwUTA4Zw?oc=5",
-   "summary": "Thorchain resumed ethereum trading during Bybit hack as node linked to co-founder voted in favor 디지털투데이",
-   "published": 1796548650,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "baeae19dd1c55294",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b1978727d52ccd91": {
-   "title": "GOLDGR price today, GOLDGR to USD live price, marketcap and chart - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EeDlDSGNwU20xNVNvME1RcklEVThYSC1xOV9oMVZLYi16MzRyVktzR09ocGhKVEJqdFBhblZuN29sQ3lkblM3Z1htRy1IUHc?oc=5",
-   "summary": "GOLDGR price today, GOLDGR to USD live price, marketcap and chart CoinDesk",
-   "published": 1796548785,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "b1978727d52ccd91",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "03536dc3aad6777e": {
    "title": "Crypto Networks Set Staggered Post-Quantum Security Timelines - www.tokenpost.com",
@@ -3412,40 +3355,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 13
-  },
-  "b0154df81bf6d2ff": {
-   "title": "Minerva Mainnet Goes Live With Post-Quantum Proof of Work - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuVUFQMmY1SkVSdUJWUzdCb0hMYkNyanFqQV9GVVRsOWpWVHhwejk0c3JJc1l5MHRZQWtWNFFaUWFWekZrWmJZeE9peE1OZl9aa05GdlRsYnNwdlE?oc=5",
-   "summary": "Minerva Mainnet Goes Live With Post-Quantum Proof of Work www.tokenpost.com",
-   "published": 1796548669,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "b0154df81bf6d2ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15e83d09c575823a": {
-   "title": "Four Issuers Control 73% of Expanding Tokenized Treasury Market - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKYmNkQ3dCekg2aUMyb3RBMy05anAxamV3S0UxU3FLTnZRWDgyVlM4OV82eXA3N0VfSWdhSnYtazhNazg5ZDJqalBWWEpxTXFpaUEwMmVQcXppUQ?oc=5",
-   "summary": "Four Issuers Control 73% of Expanding Tokenized Treasury Market www.tokenpost.com",
-   "published": 1796548686,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "15e83d09c575823a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3c80168e2d253b4b": {
    "title": "Solana processed $13.4 billion in tokenized-sto... - Pluang",
@@ -32587,7 +32496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b42b4f23b57900b9": {
    "title": "1 STEAKETH to BNB - Steakhouse Prime Instant to Binance Coin Live Exchange Rate - Bleap",
@@ -32927,7 +32836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -36849,7 +36758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ecbec65a7c744bf0": {
    "title": "Binance's chief regulator says it is reviewing exchange's governance and outsourcing after hack - marketscreener.com",
@@ -43194,7 +43103,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d407daaa776a3eb2": {
    "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
@@ -45914,7 +45823,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -46911,7 +46820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -50226,7 +50135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -51171,7 +51080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
@@ -51863,7 +51772,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -52726,7 +52635,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -53423,7 +53332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -54552,7 +54461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "273d4538daa42914": {
    "title": "ETH price range on Dec 8, 2026 at 1am EST Prediction Market - Robinhood",
@@ -56295,7 +56204,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a34d9a504c19fad6": {
    "title": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
@@ -57016,6 +56925,95 @@
    ],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84e0a8398d8a951f": {
+   "title": "Taurus Integrates Crystal Intelligence To Add Real-time Crypto Risk Monitoring",
+   "link": "https://www.investing.com/news/cryptocurrency-news/taurus-integrates-crystal-intelligence-to-add-realtime-crypto-risk-monitoring-5072868",
+   "summary": "",
+   "published": 1796720652,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796721664,
+   "id": "84e0a8398d8a951f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5b25b08fe93991f": {
+   "title": "Extended Price (XTEN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00MlMzcFBOTWRyM2diMlRwVzlDWk5nSVRidURpU1duZGdLYmNKVGE0NHFuUDhnNndOWVhBLTNDT095cGJ3MFI0dDFSZHZGWUpnTGNB?oc=5",
+   "summary": "Extended Price (XTEN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796658000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796721664,
+   "id": "d5b25b08fe93991f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a9fa274cc190bd70": {
+   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+   "summary": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "published": 1796682723,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796721664,
+   "id": "a9fa274cc190bd70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c9427753890a64af": {
+   "title": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXhCSUF0MjV2NzgxeHpLZ0pDRm51a1VhRWNJN3NGa1ZVdUNrenhxRDFYeFdQaHZqLVlUN3BUQ1VOVThVN19YQTE2VTBoZmRXQ3lVNmZfZHBRNTg1WXQ3YnhqdTRhNERMdHVLb2lodzFTcnd6bEZfSlpBY1V0Z0JXb2NWTG9OWGRrR2k2V25xUjBaR216WlZzZDd0LW0yM04zNm9BSUl5RS1WYWhoZjZTQ1hiZmxZam9kRkYw?oc=5",
+   "summary": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month? Investing.com",
+   "published": 1796718267,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796721664,
+   "id": "c9427753890a64af",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4fc9623593f1d858": {
+   "title": "Silver outlook 2027: Fed rate signals and a $55 breakout could open the door to a $70 price target for investors broadly - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQT2R1a3ZzVDhYQ1pTZURYZG83WUdNckRmZ3pObnR5UmpwTnFSbUdmaWtjU0ZzVFdLOVB5RzN5Vnh4RUJ2cWNwSXBpc0JfSTlJTnhEdHZlQUtzb3pQVmlkSUhqODZOMlRUQWtrenhZcjBHVXlESlo1a2lzT1k5d2JLTHRCNE5KcGk4Z1pWV0prYTBqa19ZQ0tmQ3YwN3hpb2NPUEpINHdLd1RYRUZfQTN4X2V5MnV1eENPZU1CWG96eEFBTWdabWpqbFNYbFdaSE9oVVRGZTFhazZ2TFRTdDRSUUQwenFVNUFXSXY2UUpiWHNsX0Q4OE1aMUxkaDZnMUJ3aVNIalU4di1RcjdxSmM5VWpZSdIBmAJBVV95cUxPS3lhQkcwT29wc0Vka0hLN3pRZERwQ1o2WFBNYjRwSjczNnlzZEtadXltYTZMZjNlWUF3SlkyYnhfOGdrQjhnNk9FVmVUSnpodkRIUjhQTFdkbW9TSEhZY0hZbHBrNEdHMkg1MHk4UzZhWTlHZkZWZFo4Q1dZczlIWEMzblhyUFpvc0lKRW1NZFA1WkIyelRiYl9Ec0FKQ2x5RHA0cDg3ZEF3cVptaGZhRllaUGpoNDQwczVYUEFaTmlrbEhGeTJmZGdnODMwd1laRVJvTHFmX1N0WGZtbnhLRFMza29vY3FTS05ENVhTbUxBREhHSGZWbVpQYjBJZUVkYkhka1YwSTRYTU1qR1Z4clMxMS1aaUJS?oc=5",
+   "summary": "Silver outlook 2027: Fed rate signals and a $55 breakout could open the door to a $70 price target for investors broadly Livemint",
+   "published": 1796720903,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796721664,
+   "id": "4fc9623593f1d858",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
