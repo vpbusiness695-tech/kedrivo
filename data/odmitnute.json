@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1284.28,
    "entry_ts": 1796745059,
-   "checked": 1796746856,
+   "checked": 1796747474,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "145",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.39,
-   "last_price": 58.93,
+   "unrealized": -1.7,
+   "last_price": 58.99,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "RSI 29 je přeprodané"
+  },
+  {
+   "id": 137,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.94,
+   "sl": 59.685566441047996,
+   "sl_initial": 59.685566441047996,
+   "tp1": 57.82165033842801,
+   "tp2": 57.44886711790401,
+   "tp": 57.44886711790401,
+   "qty": 11.646994304249878,
+   "qty_open": 11.646994304249878,
+   "risk_usd": 9.65,
+   "notional": 686.47,
+   "entry_ts": 1796746856,
+   "checked": 1796746856,
+   "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,12 (27 zpráv za 24 h); trend: cena 58,94 $ pod 50h průměrem 59,75 $; RSI 14: 31",
+   "quality": 69,
+   "trend_ok": true,
+   "suggestion_id": "147",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.48,
+   "last_price": 58.94,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
+   "fees": 0.343237,
+   "slippage": 0.137295,
+   "funding": 0.0,
+   "funding_ts": 1796746856,
+   "trailing": false,
+   "atr": 0.4970442940319969,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment −0,12), skóre kvality 42 < 60"
   }
  ],
  "closed": [
@@ -9300,14 +9358,14 @@
   ],
   [
    1796745059,
-   2128.46
+   2127.15
   ]
  ],
- "next_id": 137,
+ "next_id": 138,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796746856,
-  2128.46
+  1796747474,
+  2127.15
  ]
 }

@@ -1,43 +1,5 @@
 {
  "articles": {
-  "386289f21c40056e": {
-   "title": "Quantum-safe Bitcoin transactions introduced and tested on mainnet - Digital Watch Observatory",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81b2dnZGMtdVN0QXZGWlJ2ZXVnRG91VmZSWHdsX1VmWHNpY0lYeGs2eEFCV3QtSktCNUZNVzJ5cFZZd1JkaDMycEJVMmtDX01fSW9YYVdRbnFxYnZ5b0VmRExTLXlvNHpOLTR1QjBPejdWUFFFNlE?oc=5",
-   "summary": "Quantum-safe Bitcoin transactions introduced and tested on mainnet Digital Watch Observatory",
-   "published": 1796574082,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796574668,
-   "id": "386289f21c40056e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "35220127a31d05b5": {
-   "title": "Trump demands a 'giant' Fed rate cut days before an expected hike - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGV5VEx3YnM2M1M0ZkFKczlsVk9VSGlpWTVZMzhqeHR5eGJXNldxbVNGc2d4d0ZHSUdzcXFDSlV1bUhkN3A3QURCVmlPSFpQc3gzSXpTZjY4bDJPS2pocE1nT2FzdmdIbGRzZ2xueGtaNXA4MmFrem1yMTJETDY5TGJJTGV1aGpHTzIxUg?oc=5",
-   "summary": "Trump demands a 'giant' Fed rate cut days before an expected hike MLQ.ai",
-   "published": 1796574130,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796574668,
-   "id": "35220127a31d05b5",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
   "b0041342ebcbecee": {
    "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
@@ -98,23 +60,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6a409bd1e6e575af": {
-   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeUo3UjlZcWNqR3RGY2RqMG1ISE9WWDRibVdaSThPUV9feHdqOTBweXhCcG5KQjB0bVljLWpmSk9VZ1F3V054bkUtc29WSXZsZGozV3lvM2tvbjZtNlJvQTY3RVJVWElBalJ6MEdqNFlGN2VjWU9IaGxub0lRc3ZrQkhmQ0RTVV9iSC11bWJ3eDhTNmZ6WDZaRTJ2RVFVN192OWdDNFNKaWthMTFVOG14V0FCWVpDZWZib1lOMHIxZ1FWQ295aHpTMW0ydFUzcmhLTWhUcmRMSzdzWC00VGVRaHNrSHZ5aVZaTmNuZ3dWM3hCN1p3ZUE?oc=5",
-   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock The Globe and Mail",
-   "published": 1796574629,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796575251,
-   "id": "6a409bd1e6e575af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "b720ebd48f051ea9": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaGJLSXJiWE5lY2dPTHZLbnZsV2h5S3IxOUdoYXRBcHNpSUpzalFZSU94ZmJ6RDZWTFhYSUJxWndqTmJWQTYtUzhHMTVobDJmaFRYbFdQNkpvamwxcU1aSTdQT0ZaYnRpQ1NCSk80X0J0WjBJbk5jNHBjVGlBNWU2ckVGSGVId2F3TjZwS01vZDVITTdxcGlWRHp6WDBZbHlYQ3BPSElKMkxBdjQ5WktRVTg4a0Q0NnVp?oc=5",
@@ -130,25 +75,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
-  },
-  "893e1d14abf9c0aa": {
-   "title": "Trump calls for a 'giant' Fed rate cut this week (DXY:) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZlpMQzl1UVhqODNsVzdOTTR6VmhOZk5pSzBZZHF6X1lwOVNBTGhwbjVjeGJFdnJPZmw3c2ZBSWduSWpCempCRFlqX0lQUDJ5U3ZncGV4VzY1M1RwbmhQVE10ZUo1V1lRZ0hDNE83S1FYal9qTFlLQnpQUm5ucmhxWlVNWHBIby1nLW03M1dySlNGZzN4VHNOZl9YTDFvWXRTN3d5d181UEgzZXYyMXEweE91MkNvMXVwd3M4TFZ3V3hMY0Ixc3VHaktxUkF2dnlEbzRaMG9tUnQ4WkNEWXZvNFV1NA?oc=5",
-   "summary": "Trump calls for a 'giant' Fed rate cut this week (DXY:) Seeking Alpha",
-   "published": 1796574554,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796575251,
-   "id": "893e1d14abf9c0aa",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 3
   },
   "11c7f4631841b75c": {
@@ -208,48 +134,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "41b1b013772e78e0": {
-   "title": "Solana Rises 3.75% in Four Hours to Reach $62.60 in Spot Trading - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aemxSei1nZnpQUTVHLXhnZ3hZUWMyTVNweDJEcDZPVW43OVJjU2hLZHFIY0EtLTUzRlJqdFV1WDhlbDZ1YU1yRzU1eHcyVUlFZHdvdXNNWC1Kdw?oc=5",
-   "summary": "Solana Rises 3.75% in Four Hours to Reach $62.60 in Spot Trading www.tokenpost.com",
-   "published": 1796574178,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796575859,
-   "id": "41b1b013772e78e0",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e24e42cf07e96b05": {
-   "title": "Binance Coin Rises 3.61% in Four Hours to Reach $462 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSFZLclZ3ZzJmNXhBOFFHMjNEQldvV2k2MWtkSEJybTh2QmRaSGJidnNGNEYzWmxzU1lPc203XzA1b3JUenlkZHRPU3hIeWZoeGwxenBjaV9jUQ?oc=5",
-   "summary": "Binance Coin Rises 3.61% in Four Hours to Reach $462 www.tokenpost.com",
-   "published": 1796574183,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796575859,
-   "id": "e24e42cf07e96b05",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "318ee13f98224cdf": {
    "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX1RZYm9WMzdUSTd5V29FU2Z0SEJkYzRaVXRmRTdEVWlHa1VIS3RQQVFveUR5MlFKWU1ic1haMzY0eDg2Zk1LYmhPNlpncnNWdUs0TExFQWVscVY1X25kOW1jTlJ3dl82OVR5RFZUdGZ4X2s5emlEWDE5UXVRSl9uMzd5THBVd0xkR3pIWDZSbDhpbGpwVFhMUkFKb290TTZvb2VnUm1RVkhCN1dzc01zRWZDOVBOMWRyTXhKUlF5S0FFa1M0NVVZeE10TTdZUEZnZk42ODRxazdlVnRHaURXU3dBeGpPanNZWHBiQU8yWFlvUQ?oc=5",
@@ -286,23 +170,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "e0d503fc6342b551": {
-   "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain - Citation Needed by Molly White",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5",
-   "summary": "Trump Media’s week-old loans from the president’s crypto allies are already under strain Citation Needed by Molly White",
-   "published": 1796574653,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796576487,
-   "id": "e0d503fc6342b551",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc3716039bf7b236": {
    "title": "BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGR0T3BCVmxyMVNUbXhaV2Exd0ZHcTdFcWJGenE0QVB0eUw4bFlCSjdUX2pPUHRlaWRVaTA2LUUtSkpxX0pOSzlEZHJQa1d5Q2ItVzNHd2R0Ujh1UVFYU01OWlU2UGVRaTZHU1VUT0U0Vm03MnlraGhyYTdfdGdpNDExXy1qNlJoS3I2d2FXTHlDRGdYZlQxX2dwLTZoM2ZLTmc?oc=5",
@@ -322,23 +189,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "307e9821f8808dda": {
-   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUFxcmJXTlRlaUV1VkQ2UEl3R3FfemNoYm5fSVVuZ3BWbGlhZHNpRFRfcTdyX2RkeXVTQjZRZExUeHZka2dzSXlUM3BqaEhkNEVqQ1NpNVg4dHd6X0dKRW1UWkRtYWgzdXJ5ZFhIN1pkNTZaY0REY0hZWlNyOG9wTTZXbkFjcndJaUs3QWtSd08wR2I2amJLMk5aSzJqWGNFNVBHaDExOUxVSXpfYjFUdnJMS3pRNWktU0FfaF82THNESFY5ODlBU0VDNXNkSmxHY3FoMU5kMnVkTWlpNV9MNWIzWkdQTmFUWWF2UUhTYm1rWVRY?oc=5",
-   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock The Globe and Mail",
-   "published": 1796574431,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796576487,
-   "id": "307e9821f8808dda",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "b8d864754cf64000": {
    "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTZnSU00WkV0WVNsMUYwSExvcDVyYU9rMS1Wa0tzNThkNHBfUlR2RXRiYW1ZYVp6d1JJZTdTVURwQlVVVzFtZk9TUTFNZ0hOelJNX1NJb1pJXzhzN1p2LXY0Qm9xdU5lWGoyb1BYRjZlRVZfRXpXbC1UNDY5QURNR0JHZ1pqRXdoM2ExZ0RiUUJWX0RGMG1PTm1qZjNlbWdGR2EyQXVTTG5TWVZ0b0R5MFJHdmp3QnAzZlplbFRmcWxKX2JvS1Ita3dnZFhWTVlhYXI5eklsaU9XUQ?oc=5",
@@ -354,25 +204,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
-  },
-  "75c63fc084ff7431": {
-   "title": "Trump calls for a 'giant' Fed rate cut this week (DXY:) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUNDMzRlN25jdkRqOVNfQXdVeDhOMTM3azhFLVoxUm5yaEFLal81UmJLV0tkYWZjTTRVWVhVVldaSnJKLWZaOHhDY3JaLTVGSXZWR01lWnRpNVE3MDYzT1FIQTV5MzZ4MGVMNEhKaWpuYWdqZWFkZzctYnM1YlZoWlFBbEtCdXFQaGJ2NA?oc=5",
-   "summary": "Trump calls for a 'giant' Fed rate cut this week (DXY:) Seeking Alpha",
-   "published": 1796574554,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796576487,
-   "id": "75c63fc084ff7431",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 3
   },
   "dbcea11b917f9092": {
@@ -1158,27 +989,6 @@
    "score": -0.635,
    "words": [
     "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48cad410ab49995b": {
-   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yTUpITndNSGF2SkRiMzFRS0FQQXRqYzYwejlGbTFTYVpiQ1VuSHdfQ24xdUdCVUtnYmlwSnNjZ1ItWExQc190dEdtdm9BcFNaU2p0QkdWNUN4NEZyQURWMG5CSEpEMXlmZWRkMEpCYzRuWVNr?oc=5",
-   "summary": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 CryptoRank",
-   "published": 1796574123,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796578680,
-   "id": "48cad410ab49995b",
-   "score": 0.635,
-   "words": [
-    "rebounds"
    ],
    "coins": [
     "BTC"
@@ -3190,23 +3000,6 @@
    "kind": "trhy",
    "first_seen": 1796586055,
    "id": "e4a6c3a5902b7131",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c5ca1c06f1cc1e4": {
-   "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows (NVDA:NASDAQ) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQalQteGI1bnRhSDZCcW10NjczMTZyRlU2YXJoNDBiRm5KVkJWbzVMTkVyaHFnblFZWTFoQ2RUSmtpcXdxc3Nmdmc4VE5IZEdkLUZyLVVQd1Vnd0dObWtFQmZpNlB6SmRDc2dZNTNLNVR0Y3BtS21JYnVMMml6bTRLZ1RYel9WUGQzUndjQ3BuTEF3RkJLM3F6azNDbHVESjlHaERFMnFMY0lTMWFQZmg5dnZEU2J3eldQX0FkMF93?oc=5",
-   "summary": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows (NVDA:NASDAQ) Seeking Alpha",
-   "published": 1796574574,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796586055,
-   "id": "7c5ca1c06f1cc1e4",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5499,23 +5292,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "77da151bdfdb6d5c": {
-   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPczU5Z01JRGx1c1hBYUZ3MlA0MU1rQWNzT1FxS3Z0bm1JMWhxNHkwZWlBajhBWTNmRDI3OGQzbGl3b0FKZlZPekV5dzB2M2xrMWtDdG1hSHRDaEZUUm5raXhLTjdNbjlib1NnLU1rSzBLRmY4cWNOTHRaS2VJRDJzcHJJbzBmUkVmREFUdmxjMHZkYmV4SDd5djZjcFg?oc=5",
-   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock Yahoo Finance",
-   "published": 1796574362,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796596273,
-   "id": "77da151bdfdb6d5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "8084aca26dcd42ed": {
    "title": "Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week - investingLive",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVlTTFNyV3VaNndER2lEU0xjLWJzTnhmQXNzcUJZS1huX1BuM2dCX0E5TXdfSFFrOWNnd0ZabEczSFE4N0VTSVlaS19ZbTdQMFBPV1pEMi1nWElyektLbWt6S0xsV3BPcGw2MHNRVzhycHZVdFBZdERmak9KMVJoWTdmODAwQi1Ua053b3VfaGU2dFhhd0VMVnBtand4b1Q2TGJWamE5b2o0OENvLTFEMFlLckhGT3pnS2l3MWZOcw?oc=5",
@@ -5767,23 +5543,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "65994db8fbe8d7c6": {
-   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmlycEhUT29kbHBvcWFRbFIwTDREeDhyNWNzUlk1Z2sySzh4cmdVRldjQWVCZFgtYUpBUVV6TENfWmhTRmVLbXk2OTllZzdPMncwYXFZZWIyZWVQQ0wzLW1xbXQxWXkwNlcyNERJNWo3RThYQ0thME5maEVHbGRHZVE3VE1ScXV3OW5HckY0aFFNdDVWeUJwbktfWmpHYkhmODg2N2lUQQ?oc=5",
-   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock Nasdaq",
-   "published": 1796574360,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796597455,
-   "id": "65994db8fbe8d7c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "1b1c0260dbdf4617": {
    "title": "Bitcoin Quantum Resistance: Saylor Lays Out Three-Stage Approach, Opposes Coin Freezing - BigGo Finance",
@@ -8850,23 +8609,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f90e0d0033c64e4e": {
-   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLWwzMnRDbkU2TVdVbGZtRGRvRU9ZYkRnTGRMN1lCVTg1UmdWZkVOWlE3NEZ0LXlBRHJuZC1SMVVFOEtIaUQxcXFRNmdiRGhiV1hTcWVva29wUGRNQVNSME14WXNzTUdyVm0yMHlhNXlXOEdlRmtHb2Zhamd1Y1R6b1U4NWUzSXdTbjZEU0szSHAzVU9xZzhHTi1sdkJ2YV82enh2ZWtqZkRTX0E2ZU8tV1QxZE5GNTQtMVY3ZUQ4QmR6NTlCQzZYUFpHc1JBQzNITy1QWW8tZ1FZQTFxZlh2QUpLaVIwZ2haNmI2ajB3ZEE0UE9HRUEw?oc=5",
-   "summary": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock The Globe and Mail",
-   "published": 1796574473,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796609466,
-   "id": "f90e0d0033c64e4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "d034af533127c124": {
    "title": "Asia shares edge down, with wary eye on Nvidia - Yahoo! Finance Canada",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkZkc3dGMkhIdDZFS1pxaDE3RVREZUVxaEVHQkJ4bElrOE50Nk1uQlYxZWdNVGJGbHdmd25pdTdzTkxlOWtfT0FuYnhFZEdTQXpKd2pveGVEaWU2NXBLVmV2WFV0eEFfSXljeFA0cUV5SWJxUDhfWC00RWlFVGlUSQ?oc=5",
@@ -9078,25 +8820,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "7b67ba13f6f9c3ab": {
-   "title": "Trump calls for a 'giant' Fed rate cut this week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWl2cXEzZWY1V3RCTFVianNFZUNOVVRBb0FHZ0owOEJObkFTX2UyMWZxWjFadGphYjRmcHZpR2FfeWpqdmxuWDFtb2tLbGNLRE41WXJlY1EwSnFyYlN1RkY5VnNiVUl6aE5rQm5xTFVqbTY5Q2t4SzZyMnRzLVc3VDlHUGgtMW9ydGhaRHVnM0txYks1NkFJa1ZSbUxRVGFfcEVUYU12Q1JNUG1wdDJIeHZUWVh2WFRucnlDS3pycW1xcjQwWEtr?oc=5",
-   "summary": "Trump calls for a 'giant' Fed rate cut this week TradingView",
-   "published": 1796574554,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796610054,
-   "id": "7b67ba13f6f9c3ab",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "e6c6d2a12393c817": {
    "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance",
@@ -31866,7 +31589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "24c81054ab272f02": {
    "title": "Crypto Market Today, Dec. 6: Crypto Rallies as OpenAI and Anthropic Calm Security Fears - The Globe and Mail",
@@ -35898,7 +35621,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4118adb560760b6e": {
    "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - 24/7 Wall St.",
@@ -36785,7 +36508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "630f0b7f2b3e9144": {
    "title": "XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire",
@@ -42398,7 +42121,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "aa3ce01f5fe1a201": {
    "title": "Large Bitcoin Wallets Shed 220,000 BTC: Accumulation in Focus for a Recovery - Koin Bülteni",
@@ -44732,7 +44455,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b42840265f59699f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
@@ -45773,7 +45496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8b6e1109f0efc0b0": {
    "title": "Five-Year Low: Dogecoin Price Forecast Highlights Whale Distribution Threat to DOGE’s Rebound - www.tmgm.com",
@@ -46174,7 +45897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3b5d311f0852cfc7": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Oskaloosa Herald",
@@ -46301,7 +46024,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -46395,7 +46118,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0c12ffc70f2fd032": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak - blockchain.news",
@@ -54889,7 +54612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ce5de466daa16325": {
    "title": "Pakistan's FIA Launches Crypto Unit To Combat Money Laundering - CoinMarketCap",
@@ -55571,7 +55294,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "657d675aea44054a": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -57845,7 +57568,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c94dcedc921a9df8": {
    "title": "Gold Retreats Below $3,800 As Traders Await Fed Rate Decision - InsuranceNewsNet",
@@ -57881,7 +57604,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5f677eb9ca73ac2e": {
    "title": "MetaMask Adds Paycheck Deposits in the US and Brazil",
@@ -58507,7 +58230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "79a860d58ae96bec": {
    "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027 - CoinDesk",
@@ -58775,7 +58498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "28e4b332fd36c66a": {
    "title": "Labor Department Finalizes 401(k) Rule Clearing Path For Bitcoin, Crypto And Private Assets - Bitcoin Magazine",
@@ -58868,7 +58591,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a73adcc3fd775795": {
    "title": "TokenLogic Proposes Higher Rates on Volatile Aave Loans",
@@ -59633,7 +59356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3dea4b9628057344": {
    "title": "SEC Proposes New Rules for Broker-Dealer Crypto Asset Custody - Blockchain News",
@@ -59703,7 +59426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "230b1d1a8219bc46": {
    "title": "Kimi and Claude Fail AISI’s Toughest Cyber Test",
@@ -60079,6 +59802,255 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "54a8a6710432169a": {
+   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
+   "published": 1796746739,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "54a8a6710432169a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bbeede9d507966e": {
+   "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade",
+   "link": "https://thedefiant.io/news/security/ethereum-foundation-pushes-for-q1-2027-hegot-upgrade",
+   "summary": "Hegotá would give users a way to adopt quantum-resistant signatures. A plan to secure validator signatures in the same quarter is still being worked out.",
+   "published": 1796747200,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "7bbeede9d507966e",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "85b446722fbad766": {
+   "title": "Meta’s Muse Ember 1.1 Drops the Long-Prompt Surcharge",
+   "link": "https://thedefiant.io/frontier/ai/meta-s-muse-ember-1-1-drops-the-long-prompt-surcharge",
+   "summary": "After the free API period, Ember 1.1’s uncached input and output list rates will be 30% below Ember 1.0’s base rates. Meta says the new model costs roughly half as much per task on a benchmark.",
+   "published": 1796747129,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "85b446722fbad766",
+   "score": -0.38,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d7f1b00a804ba45": {
+   "title": "Bitcoin's defences hold 'for now' | Inside ETFs - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HckRFZE5OdHVVZFNKdHcxRmY2TzM3bkdxQTl0ejh1YnMzMmk0NGJqMS1hUFRZMERZbUxfRTBWVVZBenJtRUd0R2tJY2tHRUlhQ1FMSjZkd2p5YXZsX3JCajBpY3VfV2c?oc=5",
+   "summary": "Bitcoin's defences hold 'for now' | Inside ETFs Reuters",
+   "published": 1796746905,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "2d7f1b00a804ba45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e0834d9aa5467f4": {
+   "title": "UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN29ucGpWd0JhWWozSVJFOWhBU0hJcGVWY1RidFN4OXJyVVFVUVN5ZXlYRmJjcmxqYjNCZC1VUnY0M0Z0ZUxGUEVFM3RxS2duRjZ2Y0IxUjRmVzRLcDNuVWhFUG1LVzlKTDREM2YtQWdDcnFVVWtFRG45YktHMlBRalVHU0hYQy1sNXBtVmQwbVE3czRmUXJ0bA?oc=5",
+   "summary": "UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs Yahoo Finance",
+   "published": 1796745480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "7e0834d9aa5467f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90a9274274eaa283": {
+   "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3AwYnZpQjJRLUdGLUszM3d4OTRRMUY3eDZIaDBVVE9fMmFqYUxRZzdSbzdIWkJnTDdqWm5lLVpPaGJGbUhfYklkYkpPdzhpSzRpd2FTaDBfbkFjaDdmeDhkcFAxamZHejZZT1cyRWFsY3BXcXNoY0R2UV9jR2xyeFVGbjYtSE1TbjZYNVEzZG10QQ?oc=5",
+   "summary": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade The Defiant",
+   "published": 1796747334,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "90a9274274eaa283",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "25ed7b63608af51f": {
+   "title": "Whale 0x70c5 has accumulated 9,355 $Ethereum (ETH.CC)$ ($13.63M) over the past 2 days. [Share Link: arkm.com/explorer/addre…] - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQSmw3V1h3RjZmUjVoN1IzdVRadXZsbUg4VkVzcHhzT05DZ2NfeVZ6dmNsTG1OV3N4eURVbTIyd09ZaVlESXNsQkRzZUI5Zlk1VHBUdDdieWs2OXlmMERGNV95SFJKY19qOHphdmJ4RG5zZk0td0tfck5GeEFZcjdnWUtWNHlyVEJObkNYX01mYy0zY0FKeTM5YVBVUnZaNkNKOVpjOXZzTHdUakIwTnFiU21BZHZoQnJxODFMNHQ4cHQycThQeVBUeW5xR3kyNTVsMXBvU2lLb0EyOU52NkxvdlpkdjNMVDk5bmVzSjJhSzBBZjFqbTY3V2VOZWVqVktZSHo4eGY0YUpRSW5BUjA3dElyUlg5QU82SDVQTVYyQjZxREpDYTdQeTQtc083Y3lta09vN1M0QjBYY3VBdW5uMnRNZlhTV1pHNkpNRVVsT3JsVUU3X3lmbXNzT3B6SVZPRUtRYUJqYUxWQTQ4dEtQZ0VCcG5lNC1HandFb3drUUVUUExLa2JfZTFZOFhKUQ?oc=5",
+   "summary": "Whale 0x70c5 has accumulated 9,355 $Ethereum (ETH.CC)$ ($13.63M) over the past 2 days. [Share Link: arkm.com/explorer/addre…] Moomoo",
+   "published": 1796739113,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "25ed7b63608af51f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04da9dd40e6986de": {
+   "title": "Cryptocurrencies Price Prediction: Cardano, Ripple & Bitcoin – American Wrap 8 December - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2NoYmVMNGtnMmoxQVoxSFBHMFFSYk9YMjU2YzZaOWNvQndneXNlbDhqYjJ5bWJhMXBqNzBWM0UzRzd6bWlSbTJDd29Vc3hOSTFIdEhlMWxDQlYzbXRhMS1Mc25tY2Jxa2lOT3hRbWNWSVdNOW16dm1RN1V5eVBITHRpMUF6NnZkdWQ0T2hvWUZjekJYVk81cFppYW1OU0tCQzVydW9iVE9wQlZXS1RMSHkzaF9POTJqN29OUTVtZUdzQUZXc1JodXB5Y2FnenYwbmQyaGFPWms?oc=5",
+   "summary": "Cryptocurrencies Price Prediction: Cardano, Ripple & Bitcoin – American Wrap 8 December FXStreet",
+   "published": 1796746464,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "04da9dd40e6986de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "269cca7c39a87fb7": {
+   "title": "XRP Ledger Agentic Transactions Could Hit 100M, RippleX Says - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3puRThISGgtSkl5a0t0SGkwWVlCVmpZSXNFbzZmblp5MmV6TkJPWXJ5THlRS0M4X211bkdCTXdJc2NxZmNTVURCTnd1NFgzTTluT2FFN0lLcjdmbldPbkdwSFVwMlZ4MmF2Q3cwaDNOM1FpNlA2SU5DQ3VUUVZCRTdoMHRUc1A3Tm96S1RqX3dxLXRTUmtqMFdtaHFkQW13MEdJ?oc=5",
+   "summary": "XRP Ledger Agentic Transactions Could Hit 100M, RippleX Says CoinMarketCap",
+   "published": 1796690378,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796747474,
+   "id": "269cca7c39a87fb7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25d8a498317c7af3": {
+   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut - The Block",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzY5MnIxUnhzTFpiYzZWcEp5bXJxUmJoc3Z2X19ud3Z5OWU2Z09IWDVITXlreE8zSFFOMWRpZ2psSHJIa0w4VjEzT3NLaUhuTXVCd0xfQWVDYkVLYWRDeFB3eVktc2ZZUEloRmxHNElDdjFUb0ZpSDBJUUxpbkpycm13am9GRktjRUF6UFUxNlg0dmgxZC12azF0anIyV29zRnkzbUFuU2pIOFRvN2U2SGtXVzVYcy11MmpyTGhxdTVoaV9V?oc=5",
+   "summary": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut The Block",
+   "published": 1796746680,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796747474,
+   "id": "25d8a498317c7af3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "312ffe79e47a4b37": {
+   "title": "‘The Market Is Pretty Extreme Today,’ Says Michael Burry. His Model Values NVIDIA Near $52 After a 29% One-Month Plunge. Here’s What It Means for a 65-Year-Old With $100,000 in NVIDIA - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM21TLU5GRnNaNlQ3dDFiQTJORzdXLXZqUFU4OTZLa2wxUUgyTURCbm9WRkVxZXdRSDNVQ3JaanFMMmdqa2tRUnpYQTBRMFhpZWVMbDN3bzZfdDNNSk0yRTVmcDh3Y2VPRzF1RUtfS2drdzRnenF6ZmlKRF85bWN3c25hb3RwZndjaFRJRDRGS1VoMmwzQTFGeU1jWkFOQQ?oc=5",
+   "summary": "‘The Market Is Pretty Extreme Today,’ Says Michael Burry. His Model Values NVIDIA Near $52 After a 29% One-Month Plunge. Here’s What It Means for a 65-Year-Old With $100,000 in NVIDIA Yahoo Finance",
+   "published": 1796739199,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796747474,
+   "id": "312ffe79e47a4b37",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f392c15101810b42": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Denver Post",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JSHc5TnlZMTA1OTRfS2tiUFhXWkxQQ1RHVk1jLTBldEd6WmctcFNWaFh3X0kySFhabVotMnRGVFo0cmNlNW9UUEpPYkk1dk5TMDFGQ1ZQZ214UFNZbTFWbFhob0xNbGZy?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent The Denver Post",
+   "published": 1796736572,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796747474,
+   "id": "f392c15101810b42",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "e28f9ef10773f467": {
+   "title": "Trump calls for cuts as Fed rate hike looms - FOX 9 Minneapolis-St. Paul",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cXJtZVlDS0dwZmxDUXVORW1yOC1PaG9aLVE4Q3lFMlpQR0t6NHJjazFCeHh3TlM4MnhhQ1BZZDJwOGlKbTJOSE5kU19PZXJrZm5heGZVX1ZQME3SAWBBVV95cUxNOTVHdzQwOGhpaVFFVVpYb2o5THlKbHB1bklReDZnUEMwU2V6bTY1VHdWLXZLV2lybk5ZODNITFg2RTdVWUktQ29LTExMZnJOMHdWdURVd3RUMVAyVUo1bEw?oc=5",
+   "summary": "Trump calls for cuts as Fed rate hike looms FOX 9 Minneapolis-St. Paul",
+   "published": 1796741071,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796747474,
+   "id": "e28f9ef10773f467",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
