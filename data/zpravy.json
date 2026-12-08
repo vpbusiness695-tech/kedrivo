@@ -19,25 +19,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "18f1de79f27cf4ad": {
-   "title": "Ethereum’s validator exit queue surpassed its e... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlFlZEhUT0FFUG1Ed0RuYVdkVVNYcVRDaXljbkJ3YXJwLTctRnM0SmtCMEJQVmM5NjdYeHVUUGRmWWRoaERYTGdRWG4xdmE2V2xVR2ZvY2hKWTdMYU1uR2lxMHJwbnNNc2JMQ0d6Z0RjZ2lldlBSR2t1SXRJTk9RTDlybw?oc=5",
-   "summary": "Ethereum’s validator exit queue surpassed its e... Pluang",
-   "published": 1796521949,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796523058,
-   "id": "18f1de79f27cf4ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "94d2e1d7e24d5172": {
    "title": "Uniswap reports over $20B in protocol volume in one week - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14emRSUGJWbUxTbTB0UHQ2cXZKUnZTc0lxRGNfeEUyR2JSVklDSnV0X0QtRzJGRXMzSy1pbjJzX3V6cWpHTUNMMENGOGpGbzVEQjNLY2VMb2pYckl4TGxkSFIzcldJaTJxU0dnZw?oc=5",
@@ -166,25 +147,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "70a7dccd6579360d": {
-   "title": "US Federal Reserve expected to raise rates as inflation bites - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORndHWFdIUXEtb3lueTRxZDNIZDRBTGJwbmRPSG5IcDMybWZqekFUMkplU1owRmtveEJvYXV1LXZ3b1BaODdOc0MyMGt3cGFJbG5aU0Nsd2RxYUJVdkVaYzJpd1RuSkwwckZyWlVUcklUSFkwUnc3bkJTSDVrOXJ3ZU1HRFdGYW5CQ3h0LTdiVmdIaURmTVctTGQ2NVhuS0Y2?oc=5",
-   "summary": "US Federal Reserve expected to raise rates as inflation bites The Straits Times",
-   "published": 1796521980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796523656,
-   "id": "70a7dccd6579360d",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "ed28a213c15c2b3c": {
    "title": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
@@ -2154,23 +2116,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3a6d381a9b7e5e0e": {
-   "title": "NCUA sends final GENIUS Act stablecoin rule to the White House - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wWDJYWkViWmJBSm5oZmVHV2R4UzhPbU81czBRa3FnRzBNMi1KTE9GRTN6b2FEOFB4eDZOTUh0WlNQMUxMTTdtWHhkWVcwb2EtYmIzMi1BSzgtMS03aWZELVc3TFFhRFRFWFNzMDdYZ0pJeElCUTl2LUVRSQ?oc=5",
-   "summary": "NCUA sends final GENIUS Act stablecoin rule to the White House Crypto Briefing",
-   "published": 1796522265,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796535067,
-   "id": "3a6d381a9b7e5e0e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -18595,25 +18540,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "038edb3821cb9a6f": {
-   "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rWGdaaUIwUXhrYV9ST01GQ1R4TDlITGYwVFpaaVpYMS1yUkhfQXE2UmtkVHV3OEpoVk1Ndm8wd2RmR2JlaUsyNDE3R05tVjlWcUJzSjJvSTRabWlxT1hwSkZn?oc=5",
-   "summary": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003546 Bleap",
-   "published": 1796522280,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796593855,
-   "id": "038edb3821cb9a6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdGlReC1rWEtGWm1lYjdGODYzb0xoQ2J2ZE12eW1XZE1PWGxuT21aRkZNZG9ubkk0QWpVcE1WQVdlXzJia3hSTTFPMVN1eUNINlptZURWWmhxRzBu?oc=5",
@@ -22905,7 +22831,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4d5fd4ee7a19242e": {
    "title": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision - FXEmpire",
@@ -23955,7 +23881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "aa00dd1c3e509e33": {
    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing",
@@ -24447,7 +24373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9d1508a734011ba4": {
    "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million - Cryptonews.net",
@@ -25574,7 +25500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "97ea0ed6853f6d51": {
    "title": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides - Startup Fortune",
@@ -27044,7 +26970,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d4922fbb00e67d8c": {
    "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Traverse City Record-Eagle",
@@ -37470,7 +37396,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c7daade27a0939fd": {
    "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters",
@@ -39100,7 +39026,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b9e4aa71da822bf0": {
    "title": "Nvidia stock extends slide as internal control weaknesses cloud Jensen Huang's future - Quartz",
@@ -41458,7 +41384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "8538c31e6d29d160": {
    "title": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash - Bloomberg.com",
@@ -42096,7 +42022,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a495834e53102f1a": {
    "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - Financial News London",
@@ -46060,7 +45986,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "10c0a6c594e7486e": {
    "title": "Nvidia shares plunge 6% after disclosing 'material weaknesses' in wake of Jensen Huang affairs - New York Post",
@@ -47331,7 +47257,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e9d4a217f3333869": {
    "title": "Cardano Climbs 17% Off Crash Low to $0.13 as Futures Buyers Lean Long - BigGo Finance",
@@ -48628,7 +48554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c29cc32ccfde5e0f": {
    "title": "Ethereum rebounds about 20% to near $1,500 as US spot ETFs post outflows - PrimeXBT",
@@ -56092,7 +56018,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fe2422f591678239": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
@@ -56546,6 +56472,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "734ad0a22b50bf66": {
+   "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWxteHJTM19Fam1Kb1FlWWJSTmR3RXNDc3oxX0NjaUhoUW5aWVRVbW1RTEkzSThmVXY2RkR5bFdRaEl0Z0oxTWEtM0s0TVdsUkVJUlIxNUJmM2hDNHVwQXdoUTFvbEZ0aWVBTlEySDJrXzVad0kwY0pXSEVRTjJ5Zi1PN2xaMmtaUlZyV2dPejdSS2FieHctNk0wUzdIblRQaUFTS0tnckJpcTg?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O Benzinga",
+   "published": 1796694892,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "734ad0a22b50bf66",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93d8b8d9a50bbb50": {
+   "title": "Bitmine Nears 5% of Ethereum Supply and Projects $259 Million in Annual Staking Revenue - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdDFSdXZDV1Y4RjAzOW56bFczel93VGdNMmpMZkFhd1NPaU10Vlk0WFBrVkdSWDVadjZINmdBN09ROThmSjJYWDRwNF9pa1hVUUl3alktSkI1QTQyeFV5OENHeGFkU2Q4TnF5dGNnM1RKaVVialVqTzdmaktMZDBsTlRwZnd0dTNHM3IwUUJORkV1bDROZ1NRU3VWblpJeXdXUHhFQWF3VGZvd3M?oc=5",
+   "summary": "Bitmine Nears 5% of Ethereum Supply and Projects $259 Million in Annual Staking Revenue PrimeXBT",
+   "published": 1796673749,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "93d8b8d9a50bbb50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea52224019485433": {
+   "title": "Tornado Cash loses $44 million after Ethereum warning - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczdKQno1a1ZRS1ZYTVQydXVWc2o2M0t0UzVPWGNFZVVGS1pHRGlsRW5Mc0hVazRtRWpwTlRMUE82OFF0S0JVNGxFSnpHVUhraXY1WmhQMEE3Y2dSSEkxWmhnRkJrdndXMldFRnQyTWN5Nmp4d3EwZnVXaFhqVGx6bXNac3ZZSlFMNGc?oc=5",
+   "summary": "Tornado Cash loses $44 million after Ethereum warning grafa.com",
+   "published": 1796693974,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "ea52224019485433",
+   "score": -0.782,
+   "words": [
+    "loses",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be71a8b4219e6e2d": {
+   "title": "49 Year Old Gamer - The Future of GTA6 - Is It Really That Bad?! - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vemx5VmdlOVBmWG5QcUktSTB2M0k3Y1NoamZ0OHl0QlRuUW1BN3EwWWFKMTFISjd4MnNR?oc=5",
+   "summary": "49 Year Old Gamer - The Future of GTA6 - Is It Really That Bad?! Howl.Link",
+   "published": 1796689165,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "be71a8b4219e6e2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a097e5379affb52e": {
+   "title": "Wall Street and Crypto Exchanges May Chase the Same Companies: Payments Infrastructure in Focus for 2027 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaWNtbG1ESTd0cmtlNGdERUhMWnBoNmEyQzVYNHpYbkhhall6ZGVsOFNxbDBlZFVJSTJMU3JQc0Y5Z25WNWV6LTZkTVRIZlk2Zno3WXZ4SHNhRWJvdXk2QnQzbWRKZTduVW1LVzZaZWh1anhMT3NEeU54X19vVXVxWmpKaHN4U2MtWVZfMnJBWGpmeU1zNGI4Wmhjb1FRYlpLMmJLQVljb1Awa29KUTdzSFVER2N6ck9tUVg5eEtvVjd6QThhVEhmNjRjSW1BQ3R2X05UVWd5WGxpQQ?oc=5",
+   "summary": "Wall Street and Crypto Exchanges May Chase the Same Companies: Payments Infrastructure in Focus for 2027 Koin Bülteni",
+   "published": 1796691309,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "a097e5379affb52e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d7d3505462ad357": {
+   "title": "After Joining the UK Crypto Register, Lloyds Announces New Wallet for Deposits and Funds - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNemZzdjgxRHNJS0Y3OTE4N3JGdmFxZzJrTUIxdm4yblVkQThHV1pKNXVwR2gtRHhMcG4yUm1BQk5pemE5eHJyNE11eldRUjMzRnpKQmZYSVRQQmRqb21IdjlrQkVMb2xtS04wY0ZTRTYzN1RYeE9jNGFlV3pTaXpJVFNYRDBtekwtV1FHTENhNHlKZWQtbWJSdk45VHA5S2xGMGZBOHVrTHlTN01BZUVNdWRRdW43aGdnRXdjcUdEdHRoMHg3?oc=5",
+   "summary": "After Joining the UK Crypto Register, Lloyds Announces New Wallet for Deposits and Funds Koin Bülteni",
+   "published": 1796640243,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796695106,
+   "id": "1d7d3505462ad357",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cb5e4c311a2f215": {
+   "title": "Hyperliquid Seeks US Market Entry Before January 2029 Through Local Partnership - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56M1dHS0pHSmNFbnJHbGV2UURMNkRZZEVHdTBJWkg1NjNKUUx2bkQxRWNDUEdidEZ2bEZTUEp3RE9zLUVvMWxCU0lZS3RVWFVMZ01GQw?oc=5",
+   "summary": "Hyperliquid Seeks US Market Entry Before January 2029 Through Local Partnership bloomingbit",
+   "published": 1796684939,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796695106,
+   "id": "2cb5e4c311a2f215",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf57fc304923bb05": {
+   "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnBUUlMydVR4UkNqWWp2d1IwdTJZcFVqekRFSVEzMkFBbjkyc19PN0M2RFhPOHhuczMyOEJPakxOOGVOSkFrMnZrb212Q3ljRDhtZDFhX293Q1dWTzNkYXB3UVExc3BSdE5pVEdGelh2d3l1Skk3TGZCYVVBeFB1R24yUFBtTHpQbXRid0RRR2xVNkpfNi1FWVZqeGJFenRhY04tMGlUcXVmZzVOWU1nbkQ2d25pYXc?oc=5",
+   "summary": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst Nasdaq",
+   "published": 1796692800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796695106,
+   "id": "cf57fc304923bb05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1f20e2ada23177d9": {
+   "title": "Nvidia stock is historically cheap, but it has a problem that neither AI nor Jensen Huang can easily fix - MSN",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3VUeDRTRUZQa0dmQ0pJVGdyTnNTRWFvMTBTMm96d20tWmZQN3ItZW5ERnBIaHV0dkNIZEo4Q1F5R1dKRThMaGZDcnBWZmh5VWNSeUM3aTZBeU1BSmJLUEozcU5QcWlUSlBBS0dLOWEtQXpaRFpZdjNEc3NoWElGbjBtaG9OSmZ6emJSSC1ucTg0VzRGVDZlOTVVV294NGxhblhXODllRXBoMW53c252Y0s1bmxUdlJvMkNPYy1uSEE4ZjBLWEJhRUhTLVlHSGJpcU5GSlF4QTU0WWJmRlpDQlFPWmgwcEI0MEVsX0NZMmdZRGMwN2xlbVRYdG1LU0JfT2xkMXZvNjVGX01JMWc?oc=5",
+   "summary": "Nvidia stock is historically cheap, but it has a problem that neither AI nor Jensen Huang can easily fix MSN",
+   "published": 1796650265,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796695106,
+   "id": "1f20e2ada23177d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
