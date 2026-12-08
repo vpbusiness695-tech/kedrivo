@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.8,
-   "unrealized": 17.16,
-   "last_price": 35.21,
+   "unrealized": 14.85,
+   "last_price": 35.05,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
    "fees": 0.76935,
    "slippage": 0.30774,
-   "funding": 0.191088,
-   "funding_ts": 1796716800,
+   "funding": 0.177247,
+   "funding_ts": 1796745600,
    "trailing": false,
    "atr": 0.4526116247567306,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 10.52,
    "notional": 593.7,
    "entry_ts": 1796655696,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.27,
-   "unrealized": 8.68,
-   "last_price": 0.7868,
+   "unrealized": 7.48,
+   "last_price": 0.7836,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
    "fees": 0.448909,
    "slippage": 0.179564,
-   "funding": -0.076385,
-   "funding_ts": 1796716800,
+   "funding": -0.087476,
+   "funding_ts": 1796745600,
    "trailing": false,
    "atr": 0.008506262550280553,
    "shadow_rules": {
@@ -130,15 +130,15 @@
    "risk_usd": 20.82,
    "notional": 1416.55,
    "entry_ts": 1796744461,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.99,
-   "last_price": 46593.8,
+   "unrealized": 6.33,
+   "last_price": 46352.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -151,8 +151,8 @@
    "news_title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
    "fees": 0.708274,
    "slippage": 0.283309,
-   "funding": 0.0,
-   "funding_ts": 1796744461,
+   "funding": 0.014908,
+   "funding_ts": 1796745600,
    "trailing": false,
    "atr": 412.79097180291046,
    "shadow_rules": {
@@ -186,15 +186,15 @@
    "risk_usd": 10.41,
    "notional": 692.68,
    "entry_ts": 1796745059,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.48,
-   "last_price": 58.95,
+   "unrealized": 1.79,
+   "last_price": 58.76,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -207,8 +207,8 @@
    "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
    "fees": 0.346342,
    "slippage": 0.138537,
-   "funding": 0.0,
-   "funding_ts": 1796745059,
+   "funding": -0.044364,
+   "funding_ts": 1796745600,
    "trailing": false,
    "atr": 0.5352480986121466,
    "shadow_rules": {
@@ -221,8 +221,8 @@
      "why": "BTC za 4 h -3.1 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.41
@@ -2981,14 +2981,14 @@
   ],
   [
    1796745059,
-   2106.45
+   2112.53
   ]
  ],
  "next_id": 39,
  "streak_reset": 1796657940,
  "pause_until": 1796744340,
  "equity_last": [
-  1796744461,
-  2104.97
+  1796745689,
+  2112.53
  ]
 }

@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 136,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.95,
+   "sl": 59.752872147918225,
+   "sl_initial": 59.752872147918225,
+   "tp1": 57.745691778122676,
+   "tp2": 57.344255704163565,
+   "tp": 57.344255704163565,
+   "qty": 21.785870022533665,
+   "qty_open": 21.785870022533665,
+   "risk_usd": 19.3,
+   "notional": 1284.28,
+   "entry_ts": 1796745059,
+   "checked": 1796745059,
+   "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "145",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.9,
+   "last_price": 58.95,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
+   "fees": 0.642139,
+   "slippage": 0.256855,
+   "funding": 0.0,
+   "funding_ts": 1796745059,
+   "trailing": false,
+   "atr": 0.5352480986121466,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -9244,11 +9303,11 @@
    2128.85
   ]
  ],
- "next_id": 136,
+ "next_id": 137,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796744461,
+  1796745689,
   2128.85
  ]
 }

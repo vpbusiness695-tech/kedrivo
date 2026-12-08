@@ -16,15 +16,15 @@
    "risk_usd": 20.82,
    "notional": 1416.55,
    "entry_ts": 1796744461,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.99,
-   "last_price": 46593.8,
+   "unrealized": 6.33,
+   "last_price": 46352.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
    "fees": 0.708274,
    "slippage": 0.283309,
-   "funding": 0.0,
-   "funding_ts": 1796744461,
+   "funding": 0.014908,
+   "funding_ts": 1796745600,
    "trailing": true,
    "atr": 412.79097180291046,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 10.41,
    "notional": 692.68,
    "entry_ts": 1796745059,
-   "checked": 1796745059,
+   "checked": 1796745689,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.48,
-   "last_price": 58.95,
+   "unrealized": 1.79,
+   "last_price": 58.76,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
    "fees": 0.346342,
    "slippage": 0.138537,
-   "funding": 0.0,
-   "funding_ts": 1796745059,
+   "funding": -0.044364,
+   "funding_ts": 1796745600,
    "trailing": true,
    "atr": 0.5352480986121466,
    "shadow_rules": {
@@ -5086,14 +5086,14 @@
   ],
   [
    1796745059,
-   2459.83
+   2469.42
   ]
  ],
  "next_id": 72,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796744461,
-  2460.31
+  1796745689,
+  2469.42
  ]
 }
