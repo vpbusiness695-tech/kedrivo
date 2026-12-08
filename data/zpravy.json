@@ -1,24 +1,5 @@
 {
  "articles": {
-  "87bdb8c920c0a4fa": {
-   "title": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZXBTdDZwOHQ0SnhaMzdaeGo0eXpONnJiZXAxUm5TeWFDM3prbDNtN0lLUS1rMzM4VW1Cd2hGVldhU1lzUUdrR3VQMXBBTUhpRlVnbg?oc=5",
-   "summary": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges bloomingbit",
-   "published": 1796525592,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796526084,
-   "id": "87bdb8c920c0a4fa",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d06b378aef8ddd1e": {
    "title": "XRP price at Dec 5, 2026 at 11pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTdvS1VEcTd0NzR2UHVEb1Q5T2FXRGZVYndhSUpycFkteTR0eHNDT2ZrNEdFOWxmWnJWTHJkbWlyb3JZeHVfX0ZfOWhKRUlKRllvQlJOVDBxUHFrRkU0c0c4S2VhMmIwOHByUWxJTVZyY1AtV0dYbzBCXzZNeFVVdDRJZVV5T1NTMGE1UEZNa1JKNVd5QmNZa0FWSTN3Yl9QakZPQXJzWkJFN2Q3MVE?oc=5",
@@ -268,25 +249,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "39298ca8d2f07302": {
-   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVVwQldnaGR4RjRhSWZTSnFrV0J4cEk3TkdLNWJaZG5KcW56V0IzeTJGWEhtZ2p6djBDbXdUVmlhVnowMzg0OHU4ZE9femRJbjdEUk1HRWdvMTVvc3VwWVZjVHY5R3V0V2xfYVZWRF9qTjQxazhZeG0wU19Ua0VCOFFWbHZYa1lodHduMnBIdVk4aEE?oc=5",
-   "summary": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? Nasdaq",
-   "published": 1796525940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "39298ca8d2f07302",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "c7c930eff40723e5": {
    "title": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily",
@@ -1430,25 +1392,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "94219b9c902b728c": {
-   "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSFpacVhkUEFNazFneEZIOVREdmE2OXFpblJmNUJnMFh0dGhBQzNqcE1SVmg2SGtXRlR0cE1UamdSMVAwRm5XUkpZT3oyS0JNS1lmaGFMWW5GX1paNHdzRGJnb2pfMUYyVmpmc0F1QWZkWFJodFBFdE5uX1lSS2E1WU8zM29ZZk9oTEU3OHNwQmN6em4ybTgw?oc=5",
-   "summary": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? Yahoo Finance",
-   "published": 1796525940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796533849,
-   "id": "94219b9c902b728c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "739b12b6f2905a5b": {
    "title": "Zilliqa migration: ZIL moves to Ethereum, hard fork Dec 18 - CryptoTicker.io",
@@ -3176,25 +3119,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "76c2cbeddccdf783": {
-   "title": "US Federal Reserve expected to raise rates by 25 basis points to combat inflation - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82elB0NldxaDFkY0Y4N2h5WXBLS3RVdkxSNm1wUDRVdGFMWm5qWm5kaU1JWEtTTjRnTDlHajVWT0FTc252eUdRd0VMdC1rZGlqY3B4RE1jZlE?oc=5",
-   "summary": "US Federal Reserve expected to raise rates by 25 basis points to combat inflation TRT World",
-   "published": 1796525572,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796545257,
-   "id": "76c2cbeddccdf783",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "48523f79e778ba26": {
    "title": "Bitcoin Crashes Below $44,000; Fears of Cascade Liquidations, Margin Calls for Corporate Holders - BigGo Finance",
@@ -16475,23 +16399,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b3661323e5844cb6": {
-   "title": "b-money Price (B-MONEY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GR25jMkVYZmFBbUlJWkdvR1Z3UjBLS0Y3RGcxdFdweWEyYS10SDV6X2ZFeUl3YXZiRkt2cVFlRG1sc2MtM3Y1ZThLNFZkb1k0SXlWUg?oc=5",
-   "summary": "b-money Price (B-MONEY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796526060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796589072,
-   "id": "b3661323e5844cb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "d7110d9ba43290b4": {
    "title": "ROUTER to USD Price today: Live rate ArcRouter in US Dollar (Rank: #11710) - Holder.io",
@@ -40901,7 +40808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2879666ff2b246d4": {
    "title": "Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000? - CCN.com",
@@ -44031,7 +43938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8c89c520f6bf6a16": {
    "title": "Litecoin price Today at 6:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -45439,7 +45346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "41acb1447e5ca0e5": {
    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
@@ -53974,7 +53881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3622009327951fe3": {
    "title": "US Senate Confirms 4 New SEC, CFTC Commissioners, Opening Deeper Digital-Asset Regulatory Debate - bloomingbit",
@@ -56782,6 +56689,142 @@
    "score": -0.422,
    "words": [
     "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5fff30a8856783b2": {
+   "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
+   "link": "https://thedefiant.io/news/markets/forward-industries-says-it-isn-t-selling-deposited-sol",
+   "summary": "About 636,000 SOL moved between wallets Arkham labels as Forward custody and a FalconX deposit address. The transfer was equivalent to roughly 7.3% of Forward’s Nov. 9 holdings.",
+   "published": 1796698782,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796698894,
+   "id": "5fff30a8856783b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8d57f4891cfa330": {
+   "title": "OpenZeppelin, now a part of S&P Global, and Bitmine to launch open source solutions for tokenized deposits and funds on Ethereum - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNjItb1ZpSktPRml3VjVMSUZMWUZ6VnpvZjAyVEhVVTlkMkZuWUp2VV82NFNuU0JSY2ZWUThGWDFtQktkZHNHMHB4a3M3MHNuMUwwMGtNWVhoaUpsVEZlOGg1WXVWLUpPTzNjT2xTRm0yYUNCY180c2xBaDNWY3M5Y1pCSEhMWDhxOUFCdXJUVkpCOVdUdnNwV3BjeHliYVh2dDRTUVhTVkktTy1CNmtZREVNQTBUTE5INUE5c3prZEJ0R0cxWHdsQ1pOTUpKWWlRVjY0MkdqVmlvNll5Tm9oemVaTVdwSXVQUFphQ0JQMjRIcm1oNnp5NGNwX1ZITHNZdTdJcllDTFZZM3FKVk1oRm8tTlA?oc=5",
+   "summary": "OpenZeppelin, now a part of S&P Global, and Bitmine to launch open source solutions for tokenized deposits and funds on Ethereum Morningstar",
+   "published": 1796652000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796698894,
+   "id": "d8d57f4891cfa330",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "06307421063a2ec4": {
+   "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGhnZjh6djVrVE5KV01yZmVXY3pMdlh0ajhvODFRRXdvSU5tV2NPT1dFQmJVeEhfZ1FUTGtPeWZmZjk0SW91Qm9yMWVaY1daWl9xU1pyY011ajBnUjd6RWc1TTVmaWlNV29NY0ZPQ1pnMVVtZDdTSlJ4aUx4Q3MzQUVHM3hKREl0NC1CNEtFcjkxNHM5Y3E0?oc=5",
+   "summary": "Bank of America explores XRPL settlements & THESE tests quantum defense AMBCrypto",
+   "published": 1796680834,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796698894,
+   "id": "06307421063a2ec4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdf34d826034eed3": {
+   "title": "Long-Term Bitcoin Holders Send $5 Billion to Exchanges: Record Transfers in Three Days - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZTJuNmM3dTZ6TDlzaXk2eHp3YzlHMWdyN1RuQUdkYmdFVkU5WEFEbkN5dDRMSU5JY1V1dHkzQ19BSnRlY1prUDV0YWJUQTM5OE9aWl9OZWNHUDlYcTFhYTU1X00wWEdNNGNVS1ZBZGtvbVJycWJKTnozMDZjMXpfS3VibUJMTmtIS1lCQ01TVFppT1pZdFR3QmxOVGdwX05nOUNOOENMQmxOTl9JSkxQLVY5WnNXc2hlTHJVUDEwSHk?oc=5",
+   "summary": "Long-Term Bitcoin Holders Send $5 Billion to Exchanges: Record Transfers in Three Days Koin Bülteni",
+   "published": 1796661103,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796698894,
+   "id": "bdf34d826034eed3",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6bf23b3f42a4b0d": {
+   "title": "Key Developments This Week for Bitcoin and Crypto Investors - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObl9palFHck9KNnpnZDJSS09wcWlFNnlYU1BqeV9CaXFIbHlmeGdUaXh6cm5Gd3UwaGxqdnV0UV9CbXQxUEFad0h2RGV2RFFSaFpPZXBkazVqc2dIdEVYcDhGemZCa0Vrd2ZIZDZ0OEVZYlp6V3ZFXzBVV1Q3cDlaVnFfVHVtVzhRRzlfQkdrMjdSeFBIMlN0aUJPd1N4RFpCODZZ?oc=5",
+   "summary": "Key Developments This Week for Bitcoin and Crypto Investors Koin Bülteni",
+   "published": 1796638003,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796698894,
+   "id": "b6bf23b3f42a4b0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b3dd0b8764acd17": {
+   "title": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkNVSTlxUTVrVjVMSGJISGRDTVd5bE5IbFh2VHlmM0J6UFhJc01JZnl3Mm9fSllTZ3NvTnZJM0VoZTVKQU5pTmNITHBIdEpGenFqQTh4UFdjZTV4blE3WVZuZkRPNjQ3OW56VEYydXZzYy1FVlhlVjlhd2dpeWRWQlV4Xzl6TnlsWkVuUEpoUnpuXzFJVmc?oc=5",
+   "summary": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral Bitcoin News",
+   "published": 1796687100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796698894,
+   "id": "6b3dd0b8764acd17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e4f70d8379c7190": {
+   "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
+   "summary": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers Investor's Business Daily",
+   "published": 1796691420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796698894,
+   "id": "7e4f70d8379c7190",
+   "score": -0.874,
+   "words": [
+    "bearish",
+    "fall"
    ],
    "coins": [],
    "macro": false,
