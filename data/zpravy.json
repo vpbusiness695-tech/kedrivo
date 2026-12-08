@@ -1,24 +1,5 @@
 {
  "articles": {
-  "cb788519e5a35a07": {
-   "title": "NVIDIA Delays Quarterly Report for First Time in 20 Years - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0trbi13U3lCcUwxY1dhWGc3a0pnLUJMT2Z0Zk5MRUtwaFNHUDBBRV8zaHg5dFJxc21HTUdVMXhJTVMwMU82aWVKZlZGTkJCa3k0YjVNdmZUX2I2RmpHdXV2ZktpajQ3NG5qdTVTbXY4NVY5cXl5eU90YnVfX0J0R19JaXI2ZEI3?oc=5",
-   "summary": "NVIDIA Delays Quarterly Report for First Time in 20 Years 조선일보",
-   "published": 1796531890,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796532067,
-   "id": "cb788519e5a35a07",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5b8bf1c976b1f015": {
    "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm1Lc0VPNFI2NG15Y2JiUnZRTFBiR0JwYTlFVERqdFJoYmZjTlYxRG14eFNSN1NiZ3FjTk9EZ2wtWmh1a0tyZzNnRWQzVDhON05LYzJqQ3FYQS1OcDJRZ0k1aGlSeHBSOUJscG9ncUE2aDF4VDVscURkTVUtak5sSnhuMFRxMWtscjc3MmJTQ1piRWlLMzVzVk12eWxScGRodFFrNDFpNEhrbk1FY1hBcnQ4R2R0eUdS?oc=5",
@@ -74,26 +55,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "c3b2e55aafa267ec": {
-   "title": "US suffers surprise job losses in November, unemployment rate falls to 4% - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMG9qS3BZYWR6RlVDWXVmb0g3alFabFpJcmJScldqU2x1RDktZm9hdklUemlBek9OQkZ0bzRrWUJVTnBBbEdFcmhxQjBUNTE0REZBazNUNGpNQ3V5bUZ0YWYyWHByWDBkU0pZVTFCZndRcHRvMlNweHQwTkFONHlUXy1NQlJhUWc5cFZFQU92NElCaGxXTjRmb2tBTGlGZ0F6ZUtXanhSaWZkN0RwQ3RDS1c0RjhOV0dlU18tN1FDdW40RnNuQWtKUlNhLXh5dk1uV1HSAdcBQVVfeXFMTUQ3bFhvRVZHaWx2RnQxaEZnbWZsTGNWNEVFVzBqWVA4ZndIeXBtY0J3czlfNjhsZzBwVml3WldwR0VpV2pORXdxWjdxSmRVUFhCOUg4NnRHamRMQS1JamZ4dnRFOEd0T2xQRW9kc2w1NnNSalcwbVVSLW40azZmY2RxTkxJZndVdk1XekhONXNWbUZRMXFLNGpKNE9kNENOcHhSdjNQVzNsODItcWlyRGkyZXJiM0RvZzBmbHNqUWRUZTBNNWlpOHJjTXhFN1Rrc19VNHRTdW8?oc=5",
-   "summary": "US suffers surprise job losses in November, unemployment rate falls to 4% Business Standard",
-   "published": 1796531965,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796533283,
-   "id": "c3b2e55aafa267ec",
-   "score": -0.809,
-   "words": [
-    "falls",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "c2ce55f8dd206610": {
@@ -250,23 +211,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "655e23aed57a806b": {
-   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
-   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796532035,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796535663,
-   "id": "655e23aed57a806b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "ba5681115ac76715": {
    "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
@@ -14387,23 +14331,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bdea89bbc13778a0": {
-   "title": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DV0dlQjhtbHVYVUVWemJ4VExlZ0FXOWdHMXNfNVExY1FDTy1JWGtXdVpDUE10Yk5VSUtYYlI3ZGJlTzc5NUFIQ01KSzJhYXhycVRr?oc=5",
-   "summary": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796531520,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796587859,
-   "id": "bdea89bbc13778a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6ead338451474891": {
    "title": "Bitcoin and Altcoins: Market Overview (December 6, 2026) - Koin Bülteni",
@@ -31885,7 +31812,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "665aa5ed0cfcbcab": {
    "title": "Trump urges Fed to make sharp interest rate cut - VOV World",
@@ -39446,7 +39373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "c0122d0d18fc5168": {
    "title": "Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion - Yahoo Finance",
@@ -48708,7 +48635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7127ed91388e3f23": {
    "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
@@ -49089,7 +49016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "40efab9f52b6e67a": {
    "title": "Solana Price Faces $62.29 Test amid Bearish Daily Trend - The Cryptonomist",
@@ -49384,7 +49311,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b0e79796fc0d6678": {
    "title": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap? - 24/7 Wall St.",
@@ -55918,6 +55845,89 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "bdd9d7a5b2bac964": {
+   "title": "DeFi’s Total Value Locked Falls Below $60 Billion",
+   "link": "https://thedefiant.io/news/defi/defi-s-total-value-locked-falls-below-60-billion",
+   "summary": "DefiLlama’s daily data show a nearly 65% drop from the October 2025 high. That’s a decline in dollar value, not a measure of withdrawals.",
+   "published": 1796704614,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796704859,
+   "id": "bdd9d7a5b2bac964",
+   "score": -0.65,
+   "words": [
+    "decline",
+    "drop",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b5b0221dc12f4fb": {
+   "title": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQY3VSSnFQN29FZjdzVnQ5c1NWbThZYTMxUkJfNGtpX0cwWkpoTm9kSFFGdHRoV2czMTIwUWVOeExDZTVxV3VwMWMxV0VTdDdGTDJ6ZWVHVk1uTjA?oc=5",
+   "summary": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC Cryptonews.net",
+   "published": 1796704474,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796704859,
+   "id": "8b5b0221dc12f4fb",
+   "score": 0.678,
+   "words": [
+    "gains",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86f81ea73b31051e": {
+   "title": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3ZJSVdKYnd1dDN0WTJiVkJLcTkwbTFramNybTc3aXBNcEx2ZjZMNUZtV1F1ME9SZjhKTmxNR3lZSFc4WGlKRjlKOEFQSjhwZ2REMGNjOEhRVWluemFRdTlZRDlYMWdnMk93dDJucGJWZk4zWEVhZjNRV3BJNzBkb2JpWE5pSExxSkhHUkVVLU1VQ05Hbjg5WEpxR2xiZ0NDT190U29WVUdJb2Z6dDlXbEJENWNnZnc?oc=5",
+   "summary": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch CryptoRank",
+   "published": 1796704305,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796704859,
+   "id": "86f81ea73b31051e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89e4f180b9d56a54": {
+   "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5",
+   "summary": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus Yahoo Finance",
+   "published": 1796702340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796704859,
+   "id": "89e4f180b9d56a54",
+   "score": -0.422,
+   "words": [
+    "rate hike",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
