@@ -1,111 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 41,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1413.94,
-   "sl": 1431.7010697220878,
-   "sl_initial": 1431.7010697220878,
-   "tp1": 1387.2983954168683,
-   "tp2": 1378.4178605558245,
-   "tp": 1378.4178605558245,
-   "qty": 1.210969353126835,
-   "qty_open": 1.210969353126835,
-   "risk_usd": 23.92,
-   "notional": 1712.24,
-   "entry_ts": 1796748659,
-   "checked": 1796752892,
-   "reason": "„Tornado Cash Sees $44 Million Net Outflow After Warning - The Defiant“; sentiment ETH +0,09 (50 zpráv za 24 h); trend: cena 1 414 $ pod 50h průměrem 1 445 $; RSI 14: 31",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -18.99,
-   "last_price": 1428.63,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Tornado Cash Sees $44 Million Net Outflow After Warning - The Defiant",
-   "fees": 0.856119,
-   "slippage": 0.342448,
-   "funding": 0.0,
-   "funding_ts": 1796748659,
-   "trailing": false,
-   "atr": 11.84071314805853,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -3.3 ATR"
-    }
-   },
-   "base_risk_usd": 23.92
-  },
-  {
-   "id": 42,
-   "coin": "LINK",
-   "direction": "short",
-   "entry": 7.3,
-   "sl": 7.38507966128732,
-   "sl_initial": 7.38507966128732,
-   "tp1": 7.172380508069019,
-   "tp2": 7.12984067742536,
-   "tp": 7.12984067742536,
-   "qty": 125.42206584709182,
-   "qty_open": 125.42206584709182,
-   "risk_usd": 11.96,
-   "notional": 915.58,
-   "entry_ts": 1796751069,
-   "checked": 1796752892,
-   "reason": "„Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold con“; sentiment LINK +0,08 (8 zpráv za 24 h); trend: cena 7,300 $ pod 50h průměrem 7,436 $; RSI 14: 31",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.04,
-   "last_price": 7.359,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold conditions - Blockchain News",
-   "fees": 0.457791,
-   "slippage": 0.183116,
-   "funding": 0.0,
-   "funding_ts": 1796751069,
-   "trailing": false,
-   "atr": 0.05671977419154673,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.5 ATR"
-    }
-   },
-   "base_risk_usd": 11.96
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -2426,6 +2321,122 @@
    "gross_pnl": -22.34,
    "pnl": -24.41,
    "r": -1.0
+  },
+  {
+   "id": 41,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1413.94,
+   "sl": 1431.7010697220878,
+   "sl_initial": 1431.7010697220878,
+   "tp1": 1387.2983954168683,
+   "tp2": 1378.4178605558245,
+   "tp": 1378.4178605558245,
+   "qty": 1.210969353126835,
+   "qty_open": 0.0,
+   "risk_usd": 23.92,
+   "notional": 1712.24,
+   "entry_ts": 1796748659,
+   "checked": 1796752892,
+   "reason": "„Tornado Cash Sees $44 Million Net Outflow After Warning - The Defiant“; sentiment ETH +0,09 (50 zpráv za 24 h); trend: cena 1 414 $ pod 50h průměrem 1 445 $; RSI 14: 31",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1428.63,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Tornado Cash Sees $44 Million Net Outflow After Warning - The Defiant",
+   "fees": 1.722992,
+   "slippage": 0.689197,
+   "funding": 0.0,
+   "funding_ts": 1796748659,
+   "trailing": false,
+   "atr": 11.84071314805853,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.3 ATR"
+    }
+   },
+   "base_risk_usd": 23.92,
+   "exit": 1431.7010697220878,
+   "exit_ts": 1796753040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -21.51,
+   "pnl": -23.92,
+   "r": -1.0
+  },
+  {
+   "id": 42,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.3,
+   "sl": 7.38507966128732,
+   "sl_initial": 7.38507966128732,
+   "tp1": 7.172380508069019,
+   "tp2": 7.12984067742536,
+   "tp": 7.12984067742536,
+   "qty": 125.42206584709182,
+   "qty_open": 0.0,
+   "risk_usd": 11.96,
+   "notional": 915.58,
+   "entry_ts": 1796751069,
+   "checked": 1796752892,
+   "reason": "„Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold con“; sentiment LINK +0,08 (8 zpráv za 24 h); trend: cena 7,300 $ pod 50h průměrem 7,436 $; RSI 14: 31",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 7.359,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink (LINK) Price Prediction: $7.41 tests support as bearish trend meets oversold conditions - Blockchain News",
+   "fees": 0.920917,
+   "slippage": 0.368366,
+   "funding": 0.0,
+   "funding_ts": 1796751069,
+   "trailing": false,
+   "atr": 0.05671977419154673,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.5 ATR"
+    }
+   },
+   "base_risk_usd": 11.96,
+   "exit": 7.38507966128732,
+   "exit_ts": 1796753040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.67,
+   "pnl": -11.96,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -3139,14 +3150,14 @@
   ],
   [
    1796752261,
-   2365.0
+   2356.15
   ]
  ],
  "next_id": 43,
- "streak_reset": 1796662140,
- "pause_until": 1796748540,
+ "streak_reset": 1796753040,
+ "pause_until": 1796839440,
  "equity_last": [
-  1796752892,
-  2365.0
+  1796753464,
+  2356.15
  ]
 }
