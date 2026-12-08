@@ -1,64 +1,5 @@
 {
  "articles": {
-  "3e908e99a2e36219": {
-   "title": "Superstate launches a tokenized fund for Apollo structured credit — r3al1ty - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG12bDdMbENsN0FLYnFZaVJ3MWtWMENvenVyRmRSVy1YRk9pbWVXSGVjZDRTd0l0RnlxY3ZZd2tuV084d0FwRUw5Y3VmRUlEWkFrTEtBRTg2cHNIM0pBYXVZTVd0LXBzVG54TnViNGk3MWdiV0dCY3FwdXZGZ2dOM016YW1jZWNCdUpGWjdlZmdIcTBqbG12SDk0VF9tM3d4Rmc?oc=5",
-   "summary": "Superstate launches a tokenized fund for Apollo structured credit — r3al1ty ForkLog",
-   "published": 1796585060,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "3e908e99a2e36219",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "932fc64fc06e3ec7": {
-   "title": "Can Ripple’s XRP Still End the Year on a High? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXFuQk5XQW5MNVQtSjFKVlFHZU05aU9CS1d0eTRJZGNjMHVKb2FJNElaZVVTNTV0YjJ5RkF0WmdRWGhHVzdTODFKR285Z0tWbWU5N180cG44YkM3dEE4UnJzNmhRNm5pZDBGbUt1c2FIUXYxeGVBZWkwNzFxSnQ0SmhIWmsxWTBGaGphUWZfTUFGcXRTZlU4T29wZlZVdHUzeVY5bUZB?oc=5",
-   "summary": "Can Ripple’s XRP Still End the Year on a High? 24/7 Wall St.",
-   "published": 1796584980,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "932fc64fc06e3ec7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "688e9607810a9874": {
-   "title": "XRP fell below $0.85 despite eight days of net inflows to U.S.-listed XRP ETFs totaling $2.83 billion. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzdZM25CeGNEb3RweEpwbUYwRnZ1cWRnWWtCc3gzeHBvNVZGTEtmMEpLcEJFa2x3OGNhd19YcVlrbVJmSWxFTTk0RDE5bURCX01nT1lVdzJuOU82OXRfRUIwS3BSenk1cDM0RWVIRUFsWlFmM1lMWGp0eXhkVUpFc3lPcXJtajBWRG5Ea25GUVRVbzU3N001bUg0VWptZw?oc=5",
-   "summary": "XRP fell below $0.85 despite eight days of net inflows to U.S.-listed XRP ETFs totaling $2.83 billion. Pluang",
-   "published": 1796585057,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796585273,
-   "id": "688e9607810a9874",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6305f13e5a3fa0a1": {
    "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa013dTBzZW9yVXNIaE1qTm5HbERLX0FUeUJGdVJyeVlSVER6YS03aTBZZEdQc0NpZUtjVlFMR192OE1iaU8xNi03Wk1IbFlhMl95bHJkeXllcWVDQnZTY1IzVTRLYnhDVm5tM0JsSmdUN01ibDVQQmxOT2ZzdVdtZzAySEpNT0dKMWx6TjdqaHV4RVFBaFppSFFEdzFLSEVYNzdsZ1g1UElnVmxJVktVUVVNMk9tWGlmMGh3Wg?oc=5",
@@ -77,44 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "51b57e1ba3abe69d": {
-   "title": "Old Bitcoin Shifts After NSA Quantum Advisory - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXlJS2lMeFBrT1ZOelgxYUZFYTBFSkxzcmUwTURvT001ZE9mNk15NTJqNGxma25tTWpFNGlpbkdsb0swaC1UZTRZX0d5R3ItRFB4NmEyczRUT0xTM09YVFB4dFZoSXk5LUJ2bVZaNGt0TndqbHRLOTl3VFRQcmt4elJnTFp1UHdYRUloQW5mX1hkdw?oc=5",
-   "summary": "Old Bitcoin Shifts After NSA Quantum Advisory Briefs Finance",
-   "published": 1796585400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "51b57e1ba3abe69d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a595c2134791d9c4": {
-   "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNd2lHR0VQc0hjLW5xd0hEaXh6dXA0T1NtRVlISW91dnFMcTlfRnIzN0d1Q3FjTHo3V3htdVQzQmFOdWk1bWFhNDBydjJXeDdpZnFOQ2dpZWRZaHJwWGFyb3R4Q3NqZTZ2QVUyMjVtT0w5ek91NDNYeGxRMTk0Zmd0cDVqN0gxZFY4YWdSZ0pjTk5YQWNaaS03VjlnOXZPQzNuWmV3WGQ1aWppZFhEeWx3dlRXSFIwWmdVMHI1MlJyRmphTlp0aTBjQTVhYmtkS3VpTVJfTm1KdWt5RFREY1FWRVpCOElBM04tbTFld0g3M1J1ZkE?oc=5",
-   "summary": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate TIKR.com",
-   "published": 1796585336,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "a595c2134791d9c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "c542402dbf5f423f": {
    "title": "Dogecoin gains nearly 13% after aggressive shorts trigger multi-year low and sharp recovery - Traders Union",
@@ -173,25 +76,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "cb8729f13c6b065a": {
-   "title": "Can Ripple’s XRP Still End the Year on a High? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnowdXJRQ2NYcVBQRGNBa21VWS1RMEtoc25jbzBXOG1LRHczUUtWM0kwa084QVZQTDVxaHBvMnQ0a2RWdjNNVkxId3V1XzVaZVhNRVFhcUZ0Ry1jeGMwOFlwWkVhWjN4N24xc3VNVzYzQ3Q1THpxbVJWbXBjRnlqRUdYdFkxVDJpa0gtRmplMU1MYzJY?oc=5",
-   "summary": "Can Ripple’s XRP Still End the Year on a High? Yahoo Finance",
-   "published": 1796585002,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796586651,
-   "id": "cb8729f13c6b065a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f05f73b85378e388": {
    "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
@@ -403,25 +287,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "19d622113be82812": {
-   "title": "Trump Calls for \"Substantial Rate Cut\" Ahead of December FOMC - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWWZOQWRCc3hTQnU0VWx1eFlycXlUM3ZPLWdhVElOQ3BUUlZnbVRHNUFPWTNBZElnVS12ZkFBeGNwRnl0d3lkbVR0ODFFOU1GV0M1ZjVDMHJBX1dmZFM0MUlORzE?oc=5",
-   "summary": "Trump Calls for \"Substantial Rate Cut\" Ahead of December FOMC 아시아경제",
-   "published": 1796585172,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796587859,
-   "id": "19d622113be82812",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "ee2d2bc764cbe86b": {
@@ -1381,25 +1246,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "54a9ad2f0fc19b36": {
-   "title": "American Crypto Reserve (ACR) - $0.7406 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwWlFPaUlhYk9JYVF2R0drdkJOcWxWblQxS0xLdTlyWkNsY3lLWC1mc096NjNxc1FWZFlLendEVlhiMXJ4UUxiMHZTbkpvOVM1dG5pTlZFRV9WOWw3TllOaFd2aEZqZFdjODUwOTAyODItQQ?oc=5",
-   "summary": "American Crypto Reserve (ACR) - $0.7406 Bleap",
-   "published": 1796585400,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796593253,
-   "id": "54a9ad2f0fc19b36",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e00b6d8a7e05897": {
    "title": "Four Cardano Treasury Proposals Fall Short of 67% DRep Threshold - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVVRmUXVVbjdWeVJNZW1fTTBiaVZ3TjlZejU4SXc0dEJBcFh3eVJTMUtUWURvTmgzbm1haklCel9JdUl2UWprblk1QzF0cXBuNWI5R2t3UDg?oc=5",
@@ -1565,25 +1411,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13eb83854b81e169": {
-   "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdGlReC1rWEtGWm1lYjdGODYzb0xoQ2J2ZE12eW1XZE1PWGxuT21aRkZNZG9ubkk0QWpVcE1WQVdlXzJia3hSTTFPMVN1eUNINlptZURWWmhxRzBu?oc=5",
-   "summary": "Ripple Price Today, Historical Data & Market Cap Bleap",
-   "published": 1796585400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796593855,
-   "id": "13eb83854b81e169",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -2126,25 +1953,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "9c18bc0cd743ecb4": {
-   "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEREbEV6N2w2Mm1ZYldqLU9jTzduNTlLSnpBNTlNV2taMUt1X3pFbzBWdUQ2eWl2MlVNV2s2bWpHdmROaFhqVGZSLTRIcUhQdzZvWnk3bEE4RkFFM2Y4eFlma25veWJ3aXZQZjdYUU01M05GM3pMOGVaTnFRS1MydE9ONzBIWmFQMGExNE9UV3dxVm5iOThuRDl3?oc=5",
-   "summary": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says Yahoo Finance",
-   "published": 1796585400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796596273,
-   "id": "9c18bc0cd743ecb4",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "400d20e94308a07c": {
@@ -38561,7 +38369,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "aa3ce01f5fe1a201": {
    "title": "Large Bitcoin Wallets Shed 220,000 BTC: Accumulation in Focus for a Recovery - Koin Bülteni",
@@ -42558,7 +42366,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0c12ffc70f2fd032": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak - blockchain.news",
@@ -46022,7 +45830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "06dfe7376e994f07": {
    "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying - FXStreet",
@@ -46419,7 +46227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8e7928097f9f5662": {
    "title": "1 LM to BNB - LeisureMeta to Binance Coin Live Exchange Rate - Bleap",
@@ -46491,7 +46299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6fdc309680973ef2": {
    "title": "Bitcoin Has More Than Halved in Value Over Past Year, Could Fall Further -- Market Talk - Moomoo",
@@ -47088,7 +46896,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a9716f99ff6bfacb": {
    "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48048,7 +47856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2e1f808a89f780ba": {
    "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision - CoinDesk",
@@ -49003,7 +48811,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bcb0c75e6fcd3fbd": {
    "title": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52169,7 +51977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca1120304840e374": {
    "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer - Bitcoin Magazine",
@@ -59442,7 +59250,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "e63675ab3349f341": {
    "title": "European Markets Close Weak Ahead Of Fed Rate Decision - Nasdaq",
@@ -59792,7 +59600,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e0fafaef9f323f64": {
    "title": "US accuses Chinese CEO of funneling Nvidia tech to China 'on behalf of' Megaspeed - Business Insider",
@@ -60794,7 +60602,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3fb11f31706f6080": {
    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
@@ -60992,7 +60800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e5486cbb5b85e5d7": {
    "title": "Solana targets faster post-quantum security rollout amid crypto market pressure - Traders Union",
@@ -61174,7 +60982,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9174047728f52dcb": {
    "title": "Fed's final interest rate hike of year may be last we see for a while: Morgan Stanley's Lisa Shalett - CNBC",
@@ -61194,6 +61002,194 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "1994415d139c3c93": {
+   "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+   "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+   "summary": "Bitcoin Magazine Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements Anthropic has restricted Claude’s cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns. This post Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements first appeared on Bitcoin Magazine and is ",
+   "published": 1796757916,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "1994415d139c3c93",
+   "score": -0.964,
+   "words": [
+    "bans"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5d253dbedae19061": {
+   "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSS0wZjlobEtqQkxZTkhSR1N1dE1ETzlCWWQ4Uy1HdlZsM042N3lOWnl6RDlDRlk1ZzhUb3Y1NkhFRmRJSUJHUTY2dndvVXNLaGNLajM5Z3FBSTlmbGk1RnpQWHlxUWFDQ3ZJNFNWSW1aaTNXWW5janZOeUhIUjhmZUtPSXBib2RVZFp2WV9TVVM5RzRyUFRGbVd0bGNsYmdndmcwU0Y4TXVmOVhjNGlqQnNoY3A?oc=5",
+   "summary": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids Bloomberg.com",
+   "published": 1796756925,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "5d253dbedae19061",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a72a1989e56a03d9": {
+   "title": "Encryption fears: Is bitcoin facing an existential threat? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWdjUnd2MzNOWFlBTEdYYU5DNUt2dldVX3BzYUMxX3dRTGJyMW1WeU9DeHQwM1M1M19IV1FHMG5JSjBjYnJSdDQtWEEtaVVacjAyYXBIUkR6OWRYOHYzN18wdC0yam50eXk3cUc5S3RBUW1HdjIxR0I2RHFSNk1KNTRzbVItMDV6LXhEa0FoVVBPem5vUHBiZkxiY3NEZzdPTlA2OFEtWG1fNzZE?oc=5",
+   "summary": "Encryption fears: Is bitcoin facing an existential threat? Yahoo Finance",
+   "published": 1796724231,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "a72a1989e56a03d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "62632f932ec66b08": {
+   "title": "Is Cardano, Solana, SUI, XRP Really Quantum Proof? | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWZU55MVpIUGpkdnNsb1FhaVZUaXR6bXd4U2EwdjNYRzR1bW9JbXpFYnVReGVvWDZyNF9J?oc=5",
+   "summary": "Is Cardano, Solana, SUI, XRP Really Quantum Proof? | Cardano Feed Howl.Link",
+   "published": 1796756987,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "62632f932ec66b08",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4770835b0a8d31fe": {
+   "title": "Cardano as the Tool for Solving LP Needs #Shorts - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYZzBPY0F1Y0hONHVwdl9hcC1NT0k2dml1ZEctQWpJVTlncl9Jdlp1a2hVTEtQMWdUd1Zn?oc=5",
+   "summary": "Cardano as the Tool for Solving LP Needs #Shorts Howl.Link",
+   "published": 1796752817,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "4770835b0a8d31fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4b8c9735c197752": {
+   "title": "Convert 10 ISK (Icelandic Króna) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KNDFoRGVqeEhjcDFkYjB6eGc1UDgxV2JkYkRrcGdvR195MnFTSnZvclZuMUUyLVdqQXREY2tnSVdvRWZOMFdJcEJOVklnRlJkelFlV3IwRlMtUDRW?oc=5",
+   "summary": "Convert 10 ISK (Icelandic Króna) to AVAX (Avalanche) Bybit",
+   "published": 1796688000,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796758268,
+   "id": "a4b8c9735c197752",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ff64a8f7b692a72": {
+   "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5",
+   "summary": "Nvidia put stocks on shaky ground. The Fed could add to the pressure CNN",
+   "published": 1796756700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796758268,
+   "id": "4ff64a8f7b692a72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dc2ca34ae1f1631": {
+   "title": "Nvidia admits SEC filings on Jensen Huang’s $26B stock were wrong - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOG5xVTBkemhEdVUtUXdmTU4wS05CcmpJb3E5YVpYM1ZMTnFYRkFkT1g0N3AybW1xYnczTE1Mc1JxbVh1R0ZrdFMtZzhrVDA1U0x6RHpiYjNYem1odHIyazZXcVh2WExiblBELW5YVGMzODd1TERYRXVISTJmeFk?oc=5",
+   "summary": "Nvidia admits SEC filings on Jensen Huang’s $26B stock were wrong Crypto Briefing",
+   "published": 1796751785,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796758268,
+   "id": "4dc2ca34ae1f1631",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac0f7cad2a715bb5": {
+   "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMm93NVZNTl9XUU1SNVBfLXNoVmNzcGs4MnpTSkFSR3dfU1J1UWQybUlXOHJJUEVwM0ZURGVKUm1SNjRGVzNkaG1hbUljaUNJU3d2Z2NKYkc2cFNSeFhqcnJnZHpScUpxYnVWQTkzWmVkZXdzNDdQLXdKaDVtbUZ3RVN2a1ZYNDR1c3NmSlBDdWdyeU1HbTAybFpIdmRFUEgxcTFBb1RBZGFaV3UxN0NTSGJ0ZTItRGI0b0dwMUZIZ1dfWXhYUkswdzFkX1VUSDNqb2xKZll1MjZrQlpLdTF2OUt5WG1MZTk5QUt6aXdMdVA?oc=5",
+   "summary": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments The Motley Fool",
+   "published": 1796757661,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796758268,
+   "id": "ac0f7cad2a715bb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c21cc6cdf3f313cc": {
+   "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+   "summary": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO Yahoo Finance",
+   "published": 1796756761,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796758268,
+   "id": "c21cc6cdf3f313cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
