@@ -1,65 +1,5 @@
 {
  "articles": {
-  "d38af7bfe0ed6880": {
-   "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
-   "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
-   "summary": "The foundation says BN254 should no longer be treated as secure against non-quantum attackers. Ethereum’s base layer and ordinary wallets are unaffected.",
-   "published": 1796566935,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796567468,
-   "id": "d38af7bfe0ed6880",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "6eb30ff37029cc43": {
-   "title": "Ethereum Classic price forecast: Upside favoured if $4.97 resistance breaks - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGVKdTBLOGgyWHViVk9iaVpxcXByWHZEUWk3Mm4xV0UzaEFLMHZIUWNZdjBFOWp3UUtNcXNiaDc2RjYtdnkzeGZ4blFvX3g5WkRBVnlSTVFSbWthOU5Fa3FPUjl4d0thc0dTanlSNW9yRnhMVWlrdkZJbDZKSW4tWFQ4N2pnQTdHYmpTT3U1a1hBNmtVbTRpYmpQN0hUUHZkMjcw?oc=5",
-   "summary": "Ethereum Classic price forecast: Upside favoured if $4.97 resistance breaks Traders Union",
-   "published": 1796566948,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796567468,
-   "id": "6eb30ff37029cc43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b000aa357975ff7": {
-   "title": "Ethereum warns BN254 vulnerability raises risks for SNARK-based applications - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzhCbXhOM0pMd1RfdXhxZTNSbXozenBnR0RxaXpoQ0VJWXpPLVJvWlZmc0dhX1pZQTBkdTJsSDJrYWozYlFlenRfS1pLa2FFNldnS0Vud1doTHcwSlNpREJKSWdnV1hpbU1QcnAwa19VVFFsU2loOWU4b3UwVjZETURzZEFJUWxvSEhVdjhTTHFmX1hMclhQYV9mSm51YzlrVGc?oc=5",
-   "summary": "Ethereum warns BN254 vulnerability raises risks for SNARK-based applications Traders Union",
-   "published": 1796566935,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796567468,
-   "id": "8b000aa357975ff7",
-   "score": -0.905,
-   "words": [
-    "vulnerability",
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a9b5510701e7c0c": {
    "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
    "link": "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
@@ -74,82 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e77015c41c26fc66": {
-   "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
-   "summary": "Bitcoin Steadies After Reassurances Over AI Encryption Threats Bloomberg",
-   "published": 1796567048,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796568060,
-   "id": "e77015c41c26fc66",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "5311e8f0585368b2": {
-   "title": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBucVl2SEVRUm5ETnFDVE96RmpqNFpSMnZsLXVOQ3VVZHQzVEp6Q0JnUlZhbDFPdnhQZ0NWLXhhdFh1a2NzbW8tdkUyZElTYW1WUlhCeFZ5c1Q?oc=5",
-   "summary": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out Cryptonews.net",
-   "published": 1796567015,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796568060,
-   "id": "5311e8f0585368b2",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47cec910dc61022c": {
-   "title": "French Regulators Propose DeFi Liability Rules for MiCA - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOXNySXRUTmZLTkIxWVFYSWZxaEVSYnBfWkFRUGI5UGEzRkl4TEUyUDd1V2hCU01JNGlnQVEtUlE2MTVGZEpobU9UMFZ6Z0ljOE12QWFEWHlzVVpYUVhPMFpCSFp6R1JGSFNzZkd5OFhBeFJwdUdibWt2bThFYUpucG9sc2xJd1pNRmpfWHRR?oc=5",
-   "summary": "French Regulators Propose DeFi Liability Rules for MiCA Wisevoter",
-   "published": 1796567220,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796568060,
-   "id": "47cec910dc61022c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30f7219991baaec0": {
-   "title": "Nvidia jumps more than 5.5% after DOJ says it found no evidence of a crime - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJaUlMZzVqV1FRUkhIcHJyQ2pEY3ZVdHN4NW50Sm5ucEhrR0YyUXRTVnlvOGVySzV0eUthU2N6aHdIWmFxaGZ6RVUxYnpHbVlYc0kxWEtiYWo1bUpjT1ZfWHhjaDIzbGpyMWRCUDl3ZFJHZnowLVlMbg?oc=5",
-   "summary": "Nvidia jumps more than 5.5% after DOJ says it found no evidence of a crime Crypto Briefing",
-   "published": 1796567396,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796568060,
-   "id": "30f7219991baaec0",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -228,23 +92,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86090488a7422b22": {
-   "title": "Dropee Question of the Day 7 December 2026: Quiz Tips & Rules - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDNKblNZREh5WG1fOEZzNEpod3Rqb0I3dndLRkcyclhjMWZKdS01cGJBRlZqQ3liVXBMTGJ3WnNJNXlsYjBkT2paV3o0V3d0bjVQSGZtLTFSbGcwRUEwMTRadGJVZGFtanV2V1g0NVZaWGNjOHphcG15WFBSTWpFQkZtRG5odUZESC0wSkVn?oc=5",
-   "summary": "Dropee Question of the Day 7 December 2026: Quiz Tips & Rules CoinGabbar",
-   "published": 1796567400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "86090488a7422b22",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -909,27 +756,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "311f87fcc980c3f5": {
-   "title": "The Ethereum Foundation warns that the BN254 curve is insecure and advises Tornado Cash users to withdraw their funds. - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjRXTHJ0TkQ5bVZKbC03S0hZWmR0ZWZocXVlcUluZ2NzdndxUmFYSjBXR0JQY0xrVHpJeDVobmcyMUUzTG4tREtuX0J6QkxSYXlIVGZHSWJFVnZhWDI5Vzl6NDBJSmFfZkwwQkdRcTZwWm1kZzhBM18yZ3NOQnctWU5hdURqLS1uX0xGOE9KSEtaR1J1NHVHemN3TFVCb2E1d1REZTZhMWFJbE5WTm10Qkh6c2FDcm9XR0pPUEl5QWhpcm8?oc=5",
-   "summary": "The Ethereum Foundation warns that the BN254 curve is insecure and advises Tornado Cash users to withdraw their funds. KuCoin",
-   "published": 1796567177,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796572250,
-   "id": "311f87fcc980c3f5",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "3d68955ecd20faaa": {
    "title": "Shiba Inu Sheds Nearly 5,000 Wallets as SHIB Drops 16% Below $0.000003 - finance.biggo.com",
@@ -1721,25 +1547,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "7a464061de504549": {
-   "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFJmaUFqcHNFazhucHlMamlieVE3bktjU1A2TnFaME5Md1FxUDJ6WmtSUVhuQ2pua3haSXB4cWZGcU5WZjZybGREN1c3SXBpbkRsbjVfN00zeUQ2MmE0MFp6Q0hHeHNTSHV0RHFwb0dfRGZmWXp4N3pYQTlKV0lBRml3YlRCN3VVRTljU1BDQQ?oc=5",
-   "summary": "Bitcoin Steadies After Reassurances Over AI Encryption Threats Yahoo! Finance Canada",
-   "published": 1796567048,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796574668,
-   "id": "7a464061de504549",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "f9fe23b44b6fef09": {
    "title": "$Bitcoin (BTC.CC)$ all i know is this is the overall retest when one of these fair value gaps finally acts as support😁 - Moomoo",
@@ -3333,25 +3140,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "8eb009b1894e3877": {
-   "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5",
-   "summary": "Bitcoin Steadies After Reassurances Over AI Encryption Threats Yahoo Finance",
-   "published": 1796567048,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796579459,
-   "id": "8eb009b1894e3877",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "aaa7787987831c00": {
    "title": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance",
@@ -6328,27 +6116,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "694bded69a9b17b8": {
-   "title": "Satoshi's Bitcoin (BTC) Back Near $50 Billion After 2009 Wallet Panic - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZExzQmtJUXZPQWZiVW1TT1hPSkd2dE8tQUZYeFZJTzFOSC1TVDQ4ZnBzRUNYUUtoRjVjZHFSaE1yQ3JpaXl1b1REelpsNl9HR281Zk5lazhfRHVxUUd5Vi1WRm9nSzNfbTVnOFpRSGR2RnhVdk9nbGlYYTRGdXoyZTFGekg3QUVYcHNZX2tpWW1oM201X2NCQkxHR3g2RlpYNkcyWm1Cc1h1cGRrM3hQRzNFWEFpYm95cXhDX2tiai0wQQ?oc=5",
-   "summary": "Satoshi's Bitcoin (BTC) Back Near $50 Billion After 2009 Wallet Panic TradingView",
-   "published": 1796567265,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796590880,
-   "id": "694bded69a9b17b8",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "792f3b4e26996e41": {
    "title": "Solana price forecast as network prepares for quantum security upgrade - CoinGape",
@@ -34707,7 +34474,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "67cce7d482454498": {
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Trentonian",
@@ -38351,7 +38118,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fd212825df10812a": {
    "title": "Aave Launches Gated GHO Stability Module on Avalanche",
@@ -56128,7 +55895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "22b466f15994a4f8": {
    "title": "Seeker: Ledger plans to ship Atom Founders Edition with Seeker preinstalled - Q2 2027 - TradingView",
@@ -56373,7 +56140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c5061f33b6b6bdcd": {
    "title": "Bitmine's Tom Lee argues Ethereum is a store of value, faces criticism - TradingView",
@@ -56962,7 +56729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "34eb53fdeb70ba29": {
    "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - Yahoo Finance",
@@ -56981,7 +56748,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6a9e5bbcd44f7b03": {
    "title": "Bitmine’s Tom Lee argues Ethereum is a store of value, faces criticism - Crypto Briefing",
@@ -59121,7 +58888,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e9084a2afcfa5806": {
    "title": "US stock futures inch up after AI selloff; Nvidia gains - Reuters",
@@ -59383,7 +59150,173 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
+  },
+  "3769e5d26176b1e8": {
+   "title": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
+   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later 2028.",
+   "published": 1796739601,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796740277,
+   "id": "3769e5d26176b1e8",
+   "score": 0.537,
+   "words": [
+    "settlement",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c67a38930d6230d4": {
+   "title": "SEC Charges Sangrix, Ex-CEO Over Crypto Mining Deals",
+   "link": "https://thedefiant.io/converge/regulation/sec-charges-sangrix-ex-ceo-over-crypto-mining-deals",
+   "summary": "The SEC says the company, formerly Bit Origin, failed to disclose executives’ ties to mining deals worth about $24.5 million.",
+   "published": 1796739986,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796740277,
+   "id": "c67a38930d6230d4",
+   "score": -0.537,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e3c3bec33ac6cb66": {
+   "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdkprMDJ5emxfb0FWT1Z6aHdJazhiYUNzczZoOVBkWjNseFlPTmx2UlhiUG9PTGwwclRLSmhXcGFLT2lTN3l1RTZhWWhoQUtTLWIyMGUtbU1tYzYtZTJYdjh4TjBCV3BVZzhrSVlQRVQtWVNXTEtadFdvZkR1VndzM3U2OUkwVGRZRmZkQkpOV3BRdkcxWU5Sa2FINzZNa09UcVpobVFYT1NhaVQ2Uy1QYTJnV0RPcmxnejY1UmUtTXpVc3lyN283aE9tcE1LRW14LXpQbzlRMXhUZDV2MnhMV1FuTHhhb1hYVmRkV3RhZXJQMWpqSnRpaXlkR2NnZw?oc=5",
+   "summary": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. The Globe and Mail",
+   "published": 1796735118,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796740277,
+   "id": "e3c3bec33ac6cb66",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ad839b38a9afa152": {
+   "title": "Solana Price Prediction: Losing This Key Support Could Push SOL to $25 - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYW1OM3RtVHJNRlFuYzh0WlBKUjNLbThvWV93VGdydEkzTXd1SjM5ODNkQy1fbXBicnJwYkFCNUtMZVRMaVBvODlwVi0wYjZzX1F2ejBtVWUxOHh2Sk8zRG5tM0RpOF9KakNvaGlnaTFuZFlVWTZ4R1czZzRIelhnOS1fYjQ2dEYzTTNobGZSV3g3SkVqeDVpU0JaUVZQYW9WVFhjelVtY2xKVG9kak9pbmRvUVBqSzVuM0NZ?oc=5",
+   "summary": "Solana Price Prediction: Losing This Key Support Could Push SOL to $25 FXEmpire",
+   "published": 1796739783,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796740277,
+   "id": "ad839b38a9afa152",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db08a13eb05d319c": {
+   "title": "SpaceX Super Intelligence (SPACEXSI) - $0.00004484 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZVi1lRlJYRHF1RG14YWhKZWY0T3JLUGF2d0ZMQWhPc0Y3em53dFZuTmlhaFFLeW5BVXZhUklMTmdBaE5lbm9idDcwYUQ2Q0tnd0lGVVlIYWRXOVZfV29GWS1HOVZTUWhqVjRJRXVWMkFHNGduUldYSA?oc=5",
+   "summary": "SpaceX Super Intelligence (SPACEXSI) - $0.00004484 Bleap",
+   "published": 1796730840,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796740277,
+   "id": "db08a13eb05d319c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07d9eeb204a6b0d7": {
+   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5",
+   "summary": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. The Motley Fool",
+   "published": 1796737321,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796740277,
+   "id": "07d9eeb204a6b0d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "362f06cdfa7aa5a6": {
+   "title": "Buying Nvidia At $131? Size It For Another Drop - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2h6N29QTXhSMFpEMWNTWFJjd0R1b3hLdEpoc0lVMG82cEp2R0FBMkhIeWcxRENwR3hLb0ItOXBESGo2TlMxY3ZVMDIyQVp0d2FXVWN3Z3lqRFl4RmtydEdMeXJHS25FR3puVDJIeV9kQ1BlSl8wTzM3aGFNSVZPMEJSRW1Ubkc4S0tIQnp4cFd4eTNlWWlIUVpRSQ?oc=5",
+   "summary": "Buying Nvidia At $131? Size It For Another Drop Yahoo Finance",
+   "published": 1796736142,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796740277,
+   "id": "362f06cdfa7aa5a6",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1da5885a9b0e03f6": {
+   "title": "Explained: Will US Fed rate hike decision impact gold prices in India? What does history suggest about outcome affect - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSHpYMEpKXzE3LTR2a3dmSjJLODhMeVQ1UTBycGw3ekt1bFpBMVhsTnROQ3RsYXA5X0JTd3N5ZFhaTnJ5QlRYdFZNVjJxUGJ6YkExX3Nzem1rYlJMZ2gtVlNCbHdQMzc0VTlFcE56bWtEaU1DYUlhNVI3V2hRamFDVDNJMHBUX0x1eHl4R2dseDJPYzRmRzVBT210ZjVwSkhjcVZLTGVKT0V1MzliYkVyWDFCSHQ4bjVkeDJ4QURPQVBlSDhGQUwwR1ZxbXUzYXhDSm8zOFdyZzljeXRrX2pEcExiWlJqeU1TczhoakdaeW5JVmZtajl1X1N1SVJsZUhLMlRwXzNNN3NWNU3SAZACQVVfeXFMUHltSVZMMHdzOENMLW1teGhYZ2g2bnpWdWlIbnQ4RzAwbDV4eE5SV2lmZ0hhRFZWMTViMDQ1dHVCcktLLURLTW1udS1NTTlCNHItZVFBRkx5aUhteW1tZzRwZkhLLVg1dlJOc0RwUjFYV2dQTFljSkpxa05Ucl9EblVCd1RGZkFkOVFILWJ1SXNJOVZXdTNGOWZFalQ2X2FseU5RMmU4ZkxHMk5VV3Y0MEpoUDhPRzhlemZTd3pCeWtTMDBjSTJnT3N4YjJaMG1xWERPX3JET3lvTjZaRDlYSFpTV1RrdmRJYU1OTVB3N1hDeXNoVDE1dHg0VVJIanhfY0E1SXBhUFlkSzFVNlhXWFE?oc=5",
+   "summary": "Explained: Will US Fed rate hike decision impact gold prices in India? What does history suggest about outcome affect Livemint",
+   "published": 1796728383,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796740277,
+   "id": "1da5885a9b0e03f6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b13a7ebe32cb1bed": {
+   "title": "Blue-Chip Stocks Offer Both Growth and Income Amid Fed Rate Hikes - NAI500",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEM2azVNbUhqOVl2QkVhSmZZOFJFSGhUWGpBdmF1TTRkalMyTlUxRFM4bDZhek5XNmxsMDBva3FIRTFpNnJpWENsVG96bGNwUGo2QTJ1YTk5UEtZV2pMQTREdXFoUFRkSjlfQ0VwcmU4R24tRHRwMWtDcnJsNlh4OHh3M2YzckxsV2JJRjIzajJVRWl5VlFRZ1FxU0owd0E?oc=5",
+   "summary": "Blue-Chip Stocks Offer Both Growth and Income Amid Fed Rate Hikes NAI500",
+   "published": 1796739520,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796740277,
+   "id": "b13a7ebe32cb1bed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
