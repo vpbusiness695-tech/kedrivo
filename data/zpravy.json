@@ -8568,25 +8568,6 @@
    "big": false,
    "cluster_size": 13
   },
-  "481e5d1bf1d7b9eb": {
-   "title": "Crypto loan margin call: top up, repay or sell? - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pNDlCTmZyX0tVelZTYnpBSTR6MUoyYUxrVDVaRTFDd21oQW94RGxtQWZUeFRPVlUzckljMFBsY0cwNkl3NFFYMi1UX2hkZEdjLXdKQkszYmwxQlZJS3JLc282VFlxTEt0NXgxMlBvLXBsbUNLaGdFTmktOA?oc=5",
-   "summary": "Crypto loan margin call: top up, repay or sell? CryptoTicker.io",
-   "published": 1796519753,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796563874,
-   "id": "481e5d1bf1d7b9eb",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d238f8a14f30942": {
    "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
@@ -48936,7 +48917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c29cc32ccfde5e0f": {
    "title": "Ethereum rebounds about 20% to near $1,500 as US spot ETFs post outflows - PrimeXBT",
@@ -55887,7 +55868,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5d862b76c0ec6b82": {
    "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
@@ -55945,7 +55926,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f1a06b6c03e04f93": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
@@ -55964,7 +55945,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "78d83ba890bc598e": {
    "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero - Decrypt",
@@ -56131,7 +56112,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "56e2d196de9bd184": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KCRA",
@@ -56150,7 +56131,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c50f9db14ad12fc8": {
    "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
@@ -56324,6 +56305,121 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "70381af399f2e052": {
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+   "published": 1796691461,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796692859,
+   "id": "70381af399f2e052",
+   "score": -0.537,
+   "words": [
+    "outflows",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce14d9a2fc479ea3": {
+   "title": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWlBU1VKLUdnMG5pNHNZMHFtQ3UtVmNhTThNWXg3WE5Hcnp1QVg5Q09WMUtaY2ZfdWVCWk43Z01WcTgxRTBSaWFPRV9hQ1gyeUd0TFJ0cjJkaTV4VThmOFZCcHVrcWhjNWFNZ2NHemctYzRJemQ3Q1RIRHBqbEItQzJ2S3hyUHFNZHVVb0hlZDVQbG1CNC1UcGNTQmhTcXZGMTBldk13?oc=5",
+   "summary": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto Bitcoin News",
+   "published": 1796686751,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796692859,
+   "id": "ce14d9a2fc479ea3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d26ef6609751c8ee": {
+   "title": "Forward Industries-linked wallets transfer 811,719 SOL worth $53 million to FalconX, Wintermute - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbVUtSjROcm9xd0R2dmlFX3NST1dyc0pac1B2cVhJcG9zY2dFazhvZVZ3a2gwQ2dHZ0R5WGsyUzJEMUtEZldpdEZaTVYxV1NmaWxWazRncU1ZQQ?oc=5",
+   "summary": "Forward Industries-linked wallets transfer 811,719 SOL worth $53 million to FalconX, Wintermute Cryptonews.net",
+   "published": 1796686443,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796692859,
+   "id": "d26ef6609751c8ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b06dbed1d192fc71": {
+   "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdGpWWXdMaEpjUkVRd2J6em5BUmpxNEZqTVp1eXBjejRKQUdNbU54ZTQzXzdPX2lFYzAxRDl3b1V6SEEwMm1fSnZ6bWo1UkFZSUNIVXlaeGplUTQ4QlNfUVlGYXVLbGJ0TkEySXpYLVRDZS1IbnJQb2xBV2pWbzhLSWtvQ0lPQzF1TDE1b1I4TG5kTVpaOVAxLVFBVnd3V05yenVvZmFMUC1jMm1GMGJfRmVDOV9FWFpnYXNwWUtpR0VZaThWRnE2dzVyaWR3ZXRCQW5lMDV6b3dBNU1DMGpKaG9DTkktdDFxTnI5U1ZDLWwtX3AzMkZn?oc=5",
+   "summary": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst The Motley Fool",
+   "published": 1796691600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796692859,
+   "id": "b06dbed1d192fc71",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe2422f591678239": {
+   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMlpjWGliVUxOYW11OXY5dW9TNzlwWktybHI4c1RENEtqNEhZTXR4Z2xRVXFZWTVLVHVXaG1iZUpHNFBGcVVLN3Z2bl85dXhnV0VOOHhVUFZCbEp3VXNWel9lLU9PMWIxZVVqbm9VLVZqTXk0T0VPTkVJaTE0LWRDbjB2OVNIVGtJcVRCYWdfVVpWZW44X2dYQ2tyUHZRZEQyLWdQdWhRSC1FbXlCS01qamMtaXdUcHUwZlRhMC1MSlJkUVp4dHlvaWh4TkQ3T0ZyVFdqVGxmYjkxSjdXdUc0X3A1a1pxZ1hzRmtrUmw3bE9WRnFRbzY3LUkyQmdGb0VCaGZrZQ?oc=5",
+   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. The Globe and Mail",
+   "published": 1796690616,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796692859,
+   "id": "fe2422f591678239",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "989a321ce9251caa": {
+   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KOCO",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzZ2TlJNSmN6Y29iWkladFZXcmNGMVBCLWJzaDV2YmpZNUZqUlFLSzg1allqVzNCcnlybUo4Yjg5dURCOUk3ZjNETENrNUJQX3ZkZkVlMjlLamRLQ3huOW5mWElEanNBVGdHQk82RFZ0dmdram9OM2NibnBBUW0wSlNqaGM4OHJzdUtiT2h2UnNnY0pYN0U4M2UtaDJ1OUcyQUtaaEFtMzIyUXVGZWpRcjNQSG1jdGx6X2xlVlltN3M5bk5zeU43RUF3Wm5Rdw?oc=5",
+   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead KOCO",
+   "published": 1796691180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796692859,
+   "id": "989a321ce9251caa",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
