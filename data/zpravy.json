@@ -1,43 +1,5 @@
 {
  "articles": {
-  "f69f8cedd91eb96a": {
-   "title": "Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal",
-   "link": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
-   "summary": "Galaxy reported 73 matches between spent mining rewards and keys used in the 2020 message. A broader watchlist tally reached about 12,750 BTC early Sunday.",
-   "published": 1796550416,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796550657,
-   "id": "f69f8cedd91eb96a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0be9a5f0c6ba348": {
-   "title": "Nvidia Shares Plunge as SEC Filing Reveals Material Weaknesses in Financial Controls - Share Talk",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjFlV0djNDJwdVVNZVI4RXVaNTRtZHJvQWhzbm5oRndwMjhMXzhEcEVqQjkyTzNBMlR2Z1ZpeU5GQXVEdTdfU3FucU5ET3duTjE2dkJCVmpwUkJtQ2NoU2xtX3hSMGN0T1pXTGNMRU5PVnB3Wm0xUXlIWDhNam9CMWdjQV9TVUZYdzFUT3d2enFIaGlTZ1A3MllocFFnSzNaM0FXblIwNFIyaDM5TUEtM0VR?oc=5",
-   "summary": "Nvidia Shares Plunge as SEC Filing Reveals Material Weaknesses in Financial Controls Share Talk",
-   "published": 1796550439,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796550657,
-   "id": "f0be9a5f0c6ba348",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ad2cfa88e5eff3b2": {
    "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
    "link": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
@@ -69,23 +31,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03536dc3aad6777e": {
-   "title": "Crypto Networks Set Staggered Post-Quantum Security Timelines - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ibWQzTEhXUnMxbl8ydVF6eURPNTVrazgtY0N6cGVlSVhhQjBycEJaamp3UjVDUS1QVDEySlVYcFJDb1hDSTNPbnpYcjlvRmp4QnBaUW5FT2ZmcUU?oc=5",
-   "summary": "Crypto Networks Set Staggered Post-Quantum Security Timelines www.tokenpost.com",
-   "published": 1796550144,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "03536dc3aad6777e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -147,23 +92,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "ca0a38eed1fe9de3": {
-   "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPd3dHUnFTc2tFTGg5d1Y2ZjhUVEdZMklpYkJSVXlHUUVBUXBDdnRlWnhERERYVFJpb29fdUVwYVR2ck5Vb1JheFc1MWtxNWJoNmZEM2hueTZ6dU5lRk9LZXRjbU9rVV9yY0FDcDNVQzc4UWlUU3lLbmdrUXpPMGdKd0hwMjZiWXdkX0VaWVhabll4VWo1MVFhVXNwU2tuQVhmU3RfYjdHZVNKdTd5d0NXMDEwamI1WDZZaUdhcTRQUFZxSHR4ejFJNVlpYm1oMlRsMTZuZFdVNDBzdG56X0NCUUVkM3FIWGhWOEFLSVJHWGZRdDN2MmxLdEVpbXBfS1AtSEJ5dnczcXBLX0d3SDNvcWhWaWI0SkXSAZwCQVVfeXFMTWJsaEk2Tjk2eElvLVlDbVNhTUhnVURIQmx5LTdqelJJSlVQVjRwN056U1hGUURSYlRlOV9oc1djRGw2b1psSC12eUhMRVdlQi1KSG5hZTdXOHJ3N0p3SjZKeENTRW5tVDd3d2ZlNVVKcjZGUXl6RDFXY0JFbklmN25ONURabC1MaVBEaXdLUHpSdTNWbDdZYVMtS25QOVRORjlIYk9LTkl1MzBZMzZvVVQzWGlZQXU4ZWhFZnMxaWZXcUpwN0JqbkJWMWszSmY1aUJCWnZQOHZuU1Frb2VhS1VuUlEtUGRTSlEtbzlHQjZGTVBneVBlMnUwSHZIYVJ4MTlvRVhHQ2xIQnNHVEhUQ0pkSjV5ZlpFbUppQ0o?oc=5",
-   "summary": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week The Times of India",
-   "published": 1796550180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796551855,
-   "id": "ca0a38eed1fe9de3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "49f0368208ea1a17": {
    "title": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint",
@@ -239,26 +167,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "27896d497f3e40fd": {
-   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "summary": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects WSJ",
-   "published": 1796550502,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796552459,
-   "id": "27896d497f3e40fd",
-   "score": 0.782,
-   "words": [
-    "gains",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "3d7bbfd06f4a0c55": {
@@ -12266,25 +12174,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "893d3ccd8e000e69": {
-   "title": "Cardano Price Today, Historical Data & Market Cap - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0NVgtU0UwZjBla2VIVHVuYUNYRWtyc29NZUM0cWxYY3BsN1kzVjllMkZRUjFoNTEzd1JqWnlnSEJYc01lY2xHZnV0bzhyRVpkTjVHLWdzZjNmNnpj?oc=5",
-   "summary": "Cardano Price Today, Historical Data & Market Cap Bleap",
-   "published": 1796550480,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796593253,
-   "id": "893d3ccd8e000e69",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2e00b6d8a7e05897": {
    "title": "Four Cardano Treasury Proposals Fall Short of 67% DRep Threshold - www.tokenpost.com",
@@ -27578,7 +27467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f0c8c0e95a118762": {
    "title": "The evolution of commercial banks’ approach to crypto assets - Moonstone Information Refinery",
@@ -52406,7 +52295,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -53103,7 +52992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "054c3719a46752f1": {
    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events - CoinGabbar",
@@ -57111,6 +57000,42 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "4062baf000a92c20": {
+   "title": "XRP Rich List December 2026 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMnc5eVhfdXpaZjBPTWlCWkdUWnF3VW8wdk1uNlJFM1ZTRjhWU1UwTmlmM0kteUdSRVJWU0RLdDFxTWw0cFVGelFLUm9fZVlUZUcyUE5MOWJoUU52RmhzX2dnRDE5Ny1Ua1k4bkh0a1NxNW5yQWNDVlZ1b9IBe0FVX3lxTE1sMnc5eVhfdXpaZjBPTWlCWkdUWnF3VW8wdk1uNlJFM1ZTRjhWU1UwTmlmM0kteUdSRVJWU0RLdDFxTWw0cFVGelFLUm9fZVlUZUcyUE5MOWJoUU52RmhzX2dnRDE5Ny1Ua1k4bkh0a1NxNW5yQWNDVlZ1bw?oc=5",
+   "summary": "XRP Rich List December 2026 Coinpedia",
+   "published": 1796712179,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796723327,
+   "id": "4062baf000a92c20",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63bbef5058e94b80": {
+   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM0tSTFRqcVdMZHk0Qmk5M3o0RUVqbFlZYUhBQkRoakhRNVo2SFNHZnB5TTRKUm9tdGlGclBaVGNqblVWSjh4OGlhYkEwUU1RRWtUc0lGWG4?oc=5",
+   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796663520,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796723327,
+   "id": "63bbef5058e94b80",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
