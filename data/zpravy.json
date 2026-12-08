@@ -1,64 +1,5 @@
 {
  "articles": {
-  "a51cec1c0d70b8a5": {
-   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXkwRXBodzF6emhOSVpMVlczT2htV0NNQ0pzOEJHb3AtTld3S2hpaS1OQlZoR3JMTmRiNF9TMFRuRjc2QkdWMXlTbzl5UDhEb2xyRmxRWnVEaGJhbXhPbzZPbWFObFJ2LVhkQXNHZmhzQVdLZkVpWEh3R0NHZ0ppZjRBUGFMRFVuWVZ1TmotdXRjOGZ2cDVn?oc=5",
-   "summary": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next? CryptoPotato",
-   "published": 1796544720,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796545257,
-   "id": "a51cec1c0d70b8a5",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1ab18bf324f75e73": {
-   "title": "Dogecoin traded near $0.05, down 1.34% in 24 ho... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU3pRbnlvX2RpaDBWMVlMVXF5dDlnNmlYdUhwb0JLRXI3QjZWMjRXbDF3eEhMOEdWYXJIWEF5Q0YzN1NHRmUzei15U1BxLXNpbmxLa2Q1X29TTFE4X3haVWdoXzYyQkVuZUlVWmNmODNCVmp5cGNUSVZQVW5ISGxBZUlZbklsWnZCc05j?oc=5",
-   "summary": "Dogecoin traded near $0.05, down 1.34% in 24 ho... Pluang",
-   "published": 1796545050,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796545257,
-   "id": "1ab18bf324f75e73",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "53a9d9c664f673bd": {
-   "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haUVWNndQLWM3aWtXQ2dkWVI4NTl2QlNtV3l2QlIzU24tcWR4MFhoajhRX291YjllSG02MUpsalZQd3hTWjlvRTgtZlBzUmhVV0x0YTYzdlhUWVBwWTlEWXpNdE1QNEJsMkV2c3FR?oc=5",
-   "summary": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals Cryptonews",
-   "published": 1796544849,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796545257,
-   "id": "53a9d9c664f673bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a313c047560efeef": {
    "title": "AI cryptography breakthroughs could make blockchain more valuable, former Chainlink CPO says - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54amwtUDNHT0x2SDNSRk5uSTZrbGRuUWVNZ0VZdlJQUkdMdXZjOWZKemJvam9pSnJRZy1jS2VfXy1rbnlDOGl0RTNjS1Y3OHJSU0tkUTh3ZnpfaHZsUVdHRXNSSXAyQVJseDZTNGNTeXdldw?oc=5",
@@ -91,25 +32,6 @@
    "words": [
     "loss"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6cd1078dbbe56d21": {
-   "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnh0VVQ5cEdubXFoTWM2MWIwTmxvOFdxSHRhMWF4T0VhTXJrTHN1VFlmSVl2a2d1OWJBOGlUZTZ1aUlUaml2Zlo1eXVEMHphSVB3VHhKVlpzV3VaLVRsTWhXWURyT0JfRXduNVRlTk52alBWQlltVzk0aFdSckZpVlZYckh4VFdMcUE?oc=5",
-   "summary": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027 Cryptonews",
-   "published": 1796544834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796546457,
-   "id": "6cd1078dbbe56d21",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -335,28 +257,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 52
-  },
-  "bef3dadaf184a134": {
-   "title": "Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5",
-   "summary": "Bitcoin holders lock in a record $4 billion in single-day losses Yahoo Finance",
-   "published": 1796544861,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796548856,
-   "id": "bef3dadaf184a134",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9d75106edb02c8d1": {
    "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance",
@@ -1077,25 +977,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b6d514176678bd58": {
-   "title": "The mathematics behind Bitcoin makes it virtually impossible to crack. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOdTVtMkEzcDljMUZ1MnhWeDhXUDNzRFUwUXhXczF3b3FMdUo4VF9nY0pSMVlYZDcwOFJjMVIxSU5SdnJRdzdGendHaUdVUlBNQmZiYnpkRC0yZ2tjQnBicl9LZWQtellSYV9mSnNmZmdaMmRYa0JCTTVrWEJxYWlxVjJrRG5MSzhRVFFxb0xUeU50WlJlbloxOTBZQ2I3aGtGMkFvdzRidEhPMUtHV0FaUmtXRXBGclUyV3I4S0tlZXl4X1BuMzctMnF4cWd3clIxM0pHdkdPNEU0VUNTZFJyY1NSOWtIRzhjTS1leHZoWWk0RlB0RXNCdHFRcEo1WXpVWDQtSWNGSU5yUk40MDREclVobUVHcVlUSzltc3RKVGNGbThFTTlKbHpMTEx3MU5STFE1VW9tYk11SmZNYWVZT3Q0Ri1WQnB6Q0VkTG9CblhDdW1DMG1GYjc4aGNDUzJPLTlTQkttSjNzRFRIeThSVDMwQ3lrd3IyNDFRcThVX0VId2F4RWtQWURwMGFzckU?oc=5",
-   "summary": "The mathematics behind Bitcoin makes it virtually impossible to crack. Moomoo",
-   "published": 1796544803,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796554252,
-   "id": "b6d514176678bd58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba16464efac6dce3": {
    "title": "ETH price range on Dec 6, 2026 at 4am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzQtN296eDJWZ3hIT2ZXTWVCLXFZeHh2Vm1yTkNJRVI0OWJkVXk0MzlOQmxvRWx3N1luUy1OR2RxWkhURWFkMVhuaTByU1NmbjJzSGtpUHNQbUdjSVhoYXFUYlVQeVlTRkdRMUFlV1ZubC10TkhwQTFxeVZodjZUOWxRd3g5c0lmZ0M5VElzTTMxYUxJYnoyQm5lMjVxZ0N1Vmx6MDNmQTMyNWVxajY3NHV0dTM?oc=5",
@@ -1771,23 +1652,6 @@
    "kind": "trhy",
    "first_seen": 1796557258,
    "id": "ddeea679a3597b97",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a8c6a5a95b8435a": {
-   "title": "Fed rate decision October 27 28 - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FeTRKSENRaUg4QlVXMjM4MWFJLWpHOHZJNGxuZTdYZmE1cTNjQVFZRklVM3M5d2RrR3JGTDF5cG9lNEdqU2RyS19uMmJ4Q3FsWGptSWtNQ2dLQkFNTUc1eURFdk9KNGRsYmhQQUtNeno?oc=5",
-   "summary": "Fed rate decision October 27 28 Startup Fortune",
-   "published": 1796544823,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796557258,
-   "id": "6a8c6a5a95b8435a",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5830,23 +5694,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "e8643bda9b71ea3f": {
-   "title": "What to Expect in the Week Ahead (All Eyes on Fed Rate Decision; Earnings from AVGO) - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYU9JMlo0TE5nNDltT2M5YXFJekdJb3N1OXJjdU01RWthVXAzbk0zUUx3d1RrNngtUlZHSVlJWld4c1RwZ25GX0hHbXptYVpTbmZ6WVRUWlBJLUJrY2lpblI4Rkx1bjh4NnNoNmRJUFVWX3NlOWtMNGNDdGhVdGw2dHozczVuOGxFZ0t3bUVJbHpfZ2ltQTBmZk82MGlwSXM?oc=5",
-   "summary": "What to Expect in the Week Ahead (All Eyes on Fed Rate Decision; Earnings from AVGO) Moomoo",
-   "published": 1796544739,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796570457,
-   "id": "e8643bda9b71ea3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8bc9e0ad1af29ab": {
    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw - Decrypt",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5",
@@ -9383,26 +9230,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "11b31ef483a9c9f4": {
-   "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzFvRWpQbUx0SG1GLTZKc2xEUkgycXFNem5aQXRYQkZDSHk1cmFQUG9kWVFEZzFKOXFSSFFUNDI3ekk5U3RWNGtKVzdUYmF0dFBJaUlOaVZ0c2JpQmN0bThjR3lEdjJiS3piMFRfNXZsdzdyaUt4R05EdDZwNVJTcE9Yd2ZFc2ZIc2tHWFhqMkZ2bkt5MnFfNkY0NEo?oc=5",
-   "summary": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? Yahoo Finance",
-   "published": 1796544955,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796580078,
-   "id": "11b31ef483a9c9f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bf768d6d25270598": {
    "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSGQ3YXNtNmpUdFpfcERXZ0YydzRRN1JJbUUtWHpxd0R4eUtCbmhzb0JPRTlxWFZkVE1vb1h4RjJzc19Zdk5PUnhGdGl5RDJ3MGs2NnZxOVZqejR1a0VZS0ktWjRzVmVmaVNIWFMxVXVBYm5NVkF5SA?oc=5",
@@ -10173,23 +10000,6 @@
     "BTC",
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cba41acd41e4833d": {
-   "title": "South Korea's FSC Tells Low-Volume Crypto Exchanges to Consider Full Cold Storage of User Assets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQU1daa0M0cGlhSzNhUlhwblpzSGFkQ0VCX0VCX3dITVlIN3kzZHZUc3gyM0dfXzdidXNNNGxkWnptSXYwNFJmX05pcjdKaWJCRk5nYmdhT1NVdlI4NVA2YkRPQ0RuSk5IY09kMXhxSDhxR2U2Y05SWHhrclBnT09VcThMaDVCR3BWZ09kNWZwczVhSVVKMUpEUWRVT3NlcGVIdkptUlQ3Wm1lelBRM3Z5amVOUHl0QVNxVDB2MDR0ZGstQ25VQWZBVkV2dUxRQmQ0Y09zQ0VrdVZyREIwTUZQWHliY29KaFlHOGMyTWtCUHE?oc=5",
-   "summary": "South Korea's FSC Tells Low-Volume Crypto Exchanges to Consider Full Cold Storage of User Assets TradingView",
-   "published": 1796544932,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796581879,
-   "id": "cba41acd41e4833d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -13547,23 +13357,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4043fdf9f6f580c7": {
-   "title": "MarsCoin Price Today, Historical Data & Market Cap - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QeDViRXhfN1BwVjBSZUMyMnRvSFVPZFREV1FPVDhJZlZsUExjSkJBSEZZTEZ3UzRiM0ltSXJLcWF2OHV1b3llX1NNTjNxVnd6TlU5RUVmWFRWb0hJeWlWSHNkNA?oc=5",
-   "summary": "MarsCoin Price Today, Historical Data & Market Cap Bleap",
-   "published": 1796545080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796593855,
-   "id": "4043fdf9f6f580c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "b9d5e10caf74a2f9": {
    "title": "Can Cardano and Stellar End the Year on a High? How ADA and XLM Have Traded Every December Since 2017 - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONl92UEhSb0ZlUlhPemdvb0ZCM0h0bjlSRFZ2ODFPZDFvcE1DOWI5NmZyWm5ydE91djQtUlhrY083X2NQVUFfQ0gwbHQtam5aSzRXVTlhdEVIWjVZMkV6NlZNY00xbjFuTTNrcWJrWkVPUVNodThQYjJjVC1QWWowTFJMN2NNS3VnOTJ6RzFxZU1aelZMVE03LTJjUFhvYXZPMkhnR0dreWpNbjhVRGloQXpRSHp5eHRncEJJOVRsQ0I1YkZRSmdJeERHc1RUYnVpUk84R01uOU5KQmRjRll4ZGF4UHYtWGtwbGdzTmRvV3c?oc=5",
@@ -15998,25 +15791,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1796544720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796603477,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "52e9f6e10d6b487b": {
    "title": "Dogecoin led five tracked perpetual-futures mar... - Pluang",
@@ -24987,23 +24761,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "b56d24034c83474a": {
-   "title": "AVA Price Today | Live AVA Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCeDI1RUE0b1BYNVJiQ1VneUZUMGtMZTkzdXVXQTlPek02akYyT1dlclotN0N0VS1vR0FXWHQ0WEVNNEdhUmNJQlItbWEtNTN0MXl4eFp3?oc=5",
-   "summary": "AVA Price Today | Live AVA Price, Chart & Market Data Binance",
-   "published": 1796544720,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796631061,
-   "id": "b56d24034c83474a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "44e4b8bff4551a0c": {
    "title": "Tradr 2X Long SNDK ETF Tokenized bStocks to TWD (SNXXB / TWD) Today | 1 SNXXB to TWD Live Rate & Calculator - Binance",
@@ -56862,6 +56619,118 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4051a7f61bbaa4f5": {
+   "title": "DBS launches tokenized physical gold from as little as 1 gram",
+   "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+   "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+   "published": 1796717756,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796718063,
+   "id": "4051a7f61bbaa4f5",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84277baec3c09567": {
+   "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
+   "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
+   "summary": "Forward Industries reportedly transferred $38.65 million in SOL to FalconX ahead of its December 17 earnings call. The company says it is not selling SOL involved in its treasury-management deposits.",
+   "published": 1796717543,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796718063,
+   "id": "84277baec3c09567",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebd77dc13aec2366": {
+   "title": "Ethereum's Proposed Validator Key Migration: What If You Miss Registration? - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mVk1yV2NWVmtaRjlRdXNUREk3Qkczc3VBX0dGeWlHZXg2dGtkVWJfWG5WUmZNcHRaYllFV0pKVXoyNUZVdm5vODRjSmZ1SDBoYkZYUFZROTNHRXFhTTl6TUhCc1Nzdm9tREJFOVRycmI3VVozM2p4Rw?oc=5",
+   "summary": "Ethereum's Proposed Validator Key Migration: What If You Miss Registration? Phemex",
+   "published": 1796713667,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796718063,
+   "id": "ebd77dc13aec2366",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bd598b999060e05": {
+   "title": "LINK Team Bets on a 2027 Quantum Shield as Chainlink Falls 19% With the Market - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHB4am5SeF9raTJfbHV5aWw3bmtacVI1YzRFWXQzd1hDSkhVR1VOdXVEOGJQUHZuZVUzVmFDcTREQVZYR1l0eFhpOWprSWp3VlRIN0ZoMmRnNDA0eUk2Sk5PWmRodndlbUk1Mk14WXNGRUlqeVUxeVpCU0pFd1ViU2V4MDN0VmJhNVhvTTFsVF9uTEdIZFcwWkU3c2pUbDN6OXkwU1ZzandzT0ZjN09ZSw?oc=5",
+   "summary": "LINK Team Bets on a 2027 Quantum Shield as Chainlink Falls 19% With the Market CryptoDaily",
+   "published": 1796715000,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796718063,
+   "id": "3bd598b999060e05",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "051a06d1f5b04214": {
+   "title": "BoE and FCA unveil 18-initiative tokenisation roadmap - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sSVo3a0x3eUxTeWtSWjFDNVB5RUVOem5fVDhKMndXYmQ2QmFKNzE2RmVxSkFrckVWdUJBOUcxb096SlVLWUtuWENIN3J0T29tQVFhbjFQWEViLVlpNEdzTmo1d1NMWnh6bFlTYWdQOA?oc=5",
+   "summary": "BoE and FCA unveil 18-initiative tokenisation roadmap Cryptonews",
+   "published": 1796717714,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796718063,
+   "id": "051a06d1f5b04214",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "474fa7e27b8bc474": {
+   "title": "Regulatory Update: Hyperliquid Addresses Cybersecurity - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNFBwY3RYVzkybldCR1ZCUTM3a1FZR2ZqeWI1RkxVblNtRE9fUnZiVEhjM3ZERGtVSUVLSXFJbEdXWUJCc2NHRUszSzlFWERDVjRzTVRaWEVEeTlycVBuNnZDWGpCSHlsX2kxMDk3N3NDd1NBVm1FN1dpOG5tSEpuWk1NVGg?oc=5",
+   "summary": "Regulatory Update: Hyperliquid Addresses Cybersecurity Coinfomania",
+   "published": 1796713581,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796718063,
+   "id": "474fa7e27b8bc474",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

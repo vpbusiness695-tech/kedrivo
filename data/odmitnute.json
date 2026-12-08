@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1205.33,
    "entry_ts": 1796646679,
-   "checked": 1796717464,
+   "checked": 1796718063,
    "reason": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1294 $ nad 50h průměrem 0,1293 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": "131",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.55,
-   "last_price": 0.129,
+   "unrealized": -2.69,
+   "last_price": 0.1292,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 523.21,
    "entry_ts": 1796655696,
-   "checked": 1796717464,
+   "checked": 1796718063,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (31 zpráv za 24 h); trend: cena 0,7873 $ nad 50h průměrem 0,7818 $; RSI 14: 49",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "142",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.9,
-   "last_price": 0.7903,
+   "unrealized": 1.57,
+   "last_price": 0.7898,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9198,14 +9198,14 @@
   ],
   [
    1796714468,
-   2113.26
+   2114.79
   ]
  ],
  "next_id": 136,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796717464,
-  2113.26
+  1796718063,
+  2114.79
  ]
 }
