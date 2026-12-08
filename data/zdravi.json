@@ -1,15 +1,10 @@
 {
- "last_run": 1796767859,
- "last_ok": 1796767859,
+ "last_run": 1796768458,
+ "last_ok": 1796768458,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1796587859,
-   "ok",
-   ""
-  ],
   [
    1796588447,
    "ok",
@@ -1504,6 +1499,11 @@
    1796767859,
    "ok",
    ""
+  ],
+  [
+   1796768458,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
@@ -1511,7 +1511,7 @@
   "LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1796767859,
+  1796768458,
   "LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }

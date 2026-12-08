@@ -1,77 +1,5 @@
 {
  "articles": {
-  "327a64e421de3c1c": {
-   "title": "Self Labs' Rene Reinsberg on the DeleteMe partnership and crypto's privacy crisis - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU5pSlVlVHJ6QUY1eFJOaUFCeFFmYlpYbzNXcEZzdlhjak81TWkybUZTX2NfUDNCLTVqbUdpQlc3QUwwYWVkM0FVaXB5eFdiaUdkR3NrZjVDMW5ZeXdLQUtXUmRaMGhuazEwSGtnZUpVaDJyQ0xLdWdDT0dkTmZTVDV0ODM5dWxUZHVSSUEzWmo5QmtwZTIyOUVXMGd1VWkwSGZLNnBRQkVnaG9jMmx4dw?oc=5",
-   "summary": "Self Labs' Rene Reinsberg on the DeleteMe partnership and crypto's privacy crisis CoinDesk",
-   "published": 1796595096,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796595656,
-   "id": "327a64e421de3c1c",
-   "score": 0.537,
-   "words": [
-    "partnership"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acb1995a86fabde3": {
-   "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDlIbWxITnFZcS1GSC1vRm9EbjZBbXVFdEdyM0s2Qk5YZVN5M0hGNENnU29EWHd6WlJybmFTSzFJbUgxSE5sQjhaOFVoZTJxVEhOVFg5MWhLcFA5a1NqeDVNQmhfOTVzTlY0R3JmbERiaFB5VGV0UWVSTEJ3dlpJWlJCNkl6U3B6WWtHa1ZfQVRNcl80ZndITVlmblBZWHotV3gzeTNhc2lwVjJIM1M0dE4yY1k3MTVoeDRWUUEwQWk5UWZJblNMRlAzRHZtNTVWbm1wRWF5eXNLMzFW?oc=5",
-   "summary": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October TIKR.com",
-   "published": 1796595327,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796595656,
-   "id": "acb1995a86fabde3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "55665b709aa1c0c1": {
-   "title": "Ticker: Fed rate decision looms - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMjNxdmZVdFJLbm5RLTVVNGEzTkFyUV9wd214dGZVOHhlS0oxN2NhZEtVbnBLZFZHdXV2X0ItN0hzanMyQUxHZXBBb2kyNlN6RkpCdk9NUTdhc0dRUk1PTlFlWFRCX3VyVHVfcWZaWXc1SlFGbW9SNkJKbw?oc=5",
-   "summary": "Ticker: Fed rate decision looms Boston Herald",
-   "published": 1796595091,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796595656,
-   "id": "55665b709aa1c0c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b550b1343fb63298": {
-   "title": "Trump Says Fed Needs Big Rate Cuts, Not Small Ones, and Must Move Quickly - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQ2VaTXQ2YjBHd3k0dUpMNnpVMFktZEtNTkdtMnNZRUpQVHBXUFR1bTBCVmcweFdzUlJxbzRubUE4OXVGLUpOZmVKRmtuZWwwdWx6eA?oc=5",
-   "summary": "Trump Says Fed Needs Big Rate Cuts, Not Small Ones, and Must Move Quickly bloomingbit",
-   "published": 1796595312,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796595656,
-   "id": "b550b1343fb63298",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "400d20e94308a07c": {
    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
@@ -467,25 +395,6 @@
    "coins": [
     "BTC",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "852c99ac4d4c4ee2": {
-   "title": "Cardano (ADA): Made for this Threat | Cardano Rumor Rundown #834 - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3aG9pS2FyREJhdm1DWklpSl8zUHE2TjhSejFBQXJhSTM2LVQwVGh4N1o2b3RPTHN2SW9F?oc=5",
-   "summary": "Cardano (ADA): Made for this Threat | Cardano Rumor Rundown #834 Howl.Link",
-   "published": 1796595489,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796600452,
-   "id": "852c99ac4d4c4ee2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -43774,7 +43683,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52033,7 +51942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "199ee9398a361515": {
    "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57104,7 +57013,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -62845,6 +62754,221 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "70378e80ebdf709a": {
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+   "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+   "published": 1796768213,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "70378e80ebdf709a",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c952fc62808d1c81": {
+   "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
+   "link": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
+   "summary": "▶ Bitcoin Magazine TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urgency around it. This post TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796765419,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "c952fc62808d1c81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89c85fcabf5be883": {
+   "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
+   "link": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists/",
+   "summary": "The XRP Ledger Foundation reported a payment from a new AlphaNet wallet. Existing accounts still face a separate test of key rotation and recovery. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796767814,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "89c85fcabf5be883",
+   "score": 0.197,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6ec1e6acc60d0ee": {
+   "title": "GameStop Reports No Bitcoin at End of Third Quarter",
+   "link": "https://thedefiant.io/converge/cefi/gamestop-reports-no-bitcoin-at-end-of-third-quarter",
+   "summary": "The retailer sold about 3,858 bitcoin for $328.7 million and delivered another 864 to settle options. Its investment policy still allows it to buy bitcoin.",
+   "published": 1796768449,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "b6ec1e6acc60d0ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2500c01c1828ec30": {
+   "title": "Bitcoin Brief Surge Above $48K, Volatility Looms - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2NxOHNfaWFMcmhVNVhva3hVUGxrcFNuVTRaa3FPdnRuRXJidWlyazdNY1Fxb3hPMW5GcUZhY3BaeDFtT0F2NXU5V3ZYd2NJeERKdzZNRmRZVExDUXBfTmQ3ZjhOeG1oRTdFeWdkc3JOX1hHV1pVNl9nRzVrSEFYdER1ZXdZLVRSMGh2dUt4WkpBZw?oc=5",
+   "summary": "Bitcoin Brief Surge Above $48K, Volatility Looms Briefs Finance",
+   "published": 1796767800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "2500c01c1828ec30",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f55c38f936726ac1": {
+   "title": "Ambire Adds Private Transfers to Ethereum (ETH) Wallet Across 3 Assets - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9peThFUTlXaTJxem5ORUR3dlBKWjI4UkRjQTRDcHQwODhRRDk1TUtrMDRIS3Zwc2lIbU5MejY5bEFfQWQ3ZkNwVHlHTXR0QlpCdDU3WnBaLTBqUQ?oc=5",
+   "summary": "Ambire Adds Private Transfers to Ethereum (ETH) Wallet Across 3 Assets Cryptonews.net",
+   "published": 1796768068,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "f55c38f936726ac1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfc6e1ded9e56004": {
+   "title": "Solana perp markets see $306M in weekly liquidations as lending outflows climb - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QMEt6NUdQcnR3ZTRaN25nai01b1ZOR1J3MjFhX0ZzYldUV01SVF9EVkpSLUVZU200Snd4TkRxSnRrTW1QRG84eGU3S1FaYXlzTW10ZzROSDY?oc=5",
+   "summary": "Solana perp markets see $306M in weekly liquidations as lending outflows climb Cryptonews.net",
+   "published": 1796685873,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "cfc6e1ded9e56004",
+   "score": -0.96,
+   "words": [
+    "liquidations",
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "58186894431f7076": {
+   "title": "XRP’s quantum defense could hinge on a wallet feature that already exists - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTElPRDc0bVgzb28zRlNyOUhnMDk4QzZlZ0liSVhJY1RTN1hNYmo1Wi03b2taV0J0Wk5pMUpRV2lXREY3Z29xTDBmd0R0X1ZuLWkzM2VESkdFd2kwZ1hfbEdLak80ajVvdDRuOFd4SWgxbUtWZVl2YWJlZnpwcG8zVlJ2ejdtOFJYSnpINnNzX0NUX3RQd2dxb0RwNW1SZw?oc=5",
+   "summary": "XRP’s quantum defense could hinge on a wallet feature that already exists CryptoSlate",
+   "published": 1796767814,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "58186894431f7076",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a6dcd4487a76130c": {
+   "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veVNJWkFXZlYtNzVkbmEwN1FGbHhfeTNaWjdSaFJDeHhGLVRid2JjZ1VFZFQ1UFVvN2NUWURHWndyLXdtNkFFU3IxX3UxTzNLT2pQNlFn?oc=5",
+   "summary": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796743200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796768458,
+   "id": "a6dcd4487a76130c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c5098541b1eec847": {
+   "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHBBZVY4RHdxbFFBcUw0Znl4dWM4ZW9hRGNBdHZ1TTNzNkc3X2luQVJJOE9aUW05aFBEaDBzQWNaLU5RR1pKVG14Yjd6MURkYnVCS3RSbk1mYWhFbUFXTW1YSC04TEFnQUVGRjEtckgyQmxTYVBHQTdwRUl6cEowNmFfTnRJVFdkNm43UjVIUE1BelVEM0ZudThYUGU1X2VEQnZ6R2Zn?oc=5",
+   "summary": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market FinanceFeeds",
+   "published": 1796765997,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796768458,
+   "id": "c5098541b1eec847",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3282722333a618d6": {
+   "title": "US stocks rebound ahead of Federal Reserve rate decision - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnpqdVRtTUhYRnU4OFVuZWY1SnZPODQ3YjB6TGRQMy1fQjhWak9oOWRwVWVVaHJsMmh4Nm5ONE90aDROc2xTYnNwZnZHR0M1SUU5OWtIbFhZbkw1MWxCenJCVGpGV2JCd2UzZ2NwYmV1Y2pqOWs3Vnh3UFNpWkdndVMteFcyWWxyTkw2SnpoWXJEWFdxbUtRTFdPcVowdw?oc=5",
+   "summary": "US stocks rebound ahead of Federal Reserve rate decision Anadolu Ajansı",
+   "published": 1796768263,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796768458,
+   "id": "3282722333a618d6",
+   "score": 0.834,
+   "words": [
+    "rebound",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
