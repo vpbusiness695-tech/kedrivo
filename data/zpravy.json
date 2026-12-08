@@ -1,43 +1,5 @@
 {
  "articles": {
-  "b5ab62077074581c": {
-   "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
-   "summary": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD Bitcoin News",
-   "published": 1796549680,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796550014,
-   "id": "b5ab62077074581c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b527f67d0ad075ef": {
-   "title": "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
-   "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
-   "summary": "The labs said they found longstanding weaknesses separately. Their disclosure leaves the NSA’s earlier knowledge and Bitcoin’s exposure unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796550043,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796550657,
-   "id": "b527f67d0ad075ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f69f8cedd91eb96a": {
    "title": "Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal",
    "link": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
@@ -51,25 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d36176fc8220a658": {
-   "title": "Dogecoin’s quantum-protection plan remains a dr... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQS1SeWVvUk1zYkFQbUZZRFJkdXdseFhiS09UWFZoeDgzX3BQTTZZZGM5cTRRSWpReDRIXzg0dFlETlZyWHYwNUprVWhKYU9wOXFkR1FKTXFaNFI3U3lLNVZvcEhFU2RXMWZHNEktQmY5NlRoRG1ESXZaV1k4NzRaYnhpTWVHcUQ3OUVZRlA3WkZEUQ?oc=5",
-   "summary": "Dogecoin’s quantum-protection plan remains a dr... Pluang",
-   "published": 1796549988,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796550657,
-   "id": "d36176fc8220a658",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -107,25 +50,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d3427f67e3b10405": {
-   "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcW92ZTY3cGo0eWhKcHFBNVNvSHNVZGZ6ckxpcWFackxRNzR0cXBJTE5XN0RrUG9McE5qb25ZbHZRWFozLWJ4Zk1vMzc4TC1XV2NadkNJSDAtcGF0Um9TUWlwdlphcVlORW5TQW9WYm0xUnEtOXlBSkc1QnpWeUZIM0laOG1wMkttM2tMeW5jTGFiSUVCX1BTbXltWjZ1NndoejQ1SjdkWmJ0QTRQSEc2SDhCSTRxSXQ3QUxyVGdqc0tZVlhU?oc=5",
-   "summary": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years TradingView",
-   "published": 1796549709,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "d3427f67e3b10405",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -11130,26 +11054,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "6c5fe93b38f2e6c2": {
-   "title": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlVGM3l1dXlOdEh0aU5ZbFVaRm10Q1dhU1c0RGpzY05RTF9VZUxqUmpic0RPQ2piclVkOTIzSlZZWnBhX2ltdGFndlllalJnNHB6VHoyWXB4NVZDTjlNOGJBR3dQUk5HSFJNWWFKOXhsVmhmWkhaNUJHMmp1WURTRUU5R0R0cUZ5Zk9lTmUwUl9vMlJGWmZPRTFNMVU5MHNGbHJmX1htWm1EWkxHcHpJYmJMejdoMjhZdUhaU1VBRlJBbG5BUHRWNVBKWHFKTktmM2U5TG5sMDdwUEg2UE5zVHRtMGdDSEk?oc=5",
-   "summary": "【US Pre-Market】Memory Chip Stocks Surge as AWS and Nvidia GTC Kick Off; Anthropic Gains Over 3% on MSCI Inclusion TradingKey",
-   "published": 1796549815,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796588447,
-   "id": "6c5fe93b38f2e6c2",
-   "score": 0.947,
-   "words": [
-    "gains",
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e7e84ceb38354bc7": {
    "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGhLMVhaaGxuU3VYRmJrc2xCYllESjlsTU5fOC1rU3ptQ1VEZTQxVERQMUVGMjljYzVVS0lkbGMxV01OS1VFM3ZGZS0tWXRMN192T0stMmtsSkE1VFFzN2g4MnhIN2RZTzVJZ2wtNUlPVV9rWGhiMjNOcXA2dkRfZm9jRkJqcVRF?oc=5",
@@ -20646,23 +20550,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08bd97142ff1a32f": {
-   "title": "Leaders of Cryptocurrency Market Downturn – Analysis by Fixygen - Fixygen",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRndVX2JXMXFFT29GTjh3ajlwa25oSHVaRWE5ZjVkRkpWWXZ2aUhTSjc5eGlPTmRkNmZEc0J0TmtGTjRhLTJDQ1REdlVrMTJFbFQ4Yzh1UVJLczgyU3RqMGRhTmd1dUgyaGpRUlF0YTZ0TEpJakFmdUVRQmZ5c1NrSl9jRTZqMElQWVJ1SWNWSFFDeWV3TGhYYy1ocXBxQU5xRDc0UDVR?oc=5",
-   "summary": "Leaders of Cryptocurrency Market Downturn – Analysis by Fixygen Fixygen",
-   "published": 1796550000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "08bd97142ff1a32f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -33584,7 +33471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "56a79197f69e4ce1": {
    "title": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount - CCN.com",
@@ -56585,7 +56472,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a33c6da9bc111b1b": {
    "title": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet - Yahoo Finance",
@@ -57108,6 +56995,121 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "94cb5051cf95cea8": {
+   "title": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WLU1GNzNTYkI2UER5aS1IODM1R2Q4LUpqalFiOGpzdlA4ZjQxWXE3NGxZZkFCSmJyMlJMY2dWXzZqQlB6MHRDbmlVVTZ1Z1pUSHBkbQ?oc=5",
+   "summary": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC bloomingbit",
+   "published": 1796722491,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796722853,
+   "id": "94cb5051cf95cea8",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "208c378f55446d37": {
+   "title": "Why is ZetaChain price up today? ZETA surges 139% ahead of Solana migration - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DUkV0OGZrbEROSHp4LUxQdnAxaTVhMTZ2TjdzQUZ2R1lqaVhrRHpVTEMzNThyNDgxR0FxbWhkLWUwUDVMelV0V3hvYWJtbGZiRkE4LVhtX1AtT2tuampEaEhZMktJSjY4NlhiVlJTNjNwUjVtQWtxZg?oc=5",
+   "summary": "Why is ZetaChain price up today? ZETA surges 139% ahead of Solana migration Crypto News",
+   "published": 1796722200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796722853,
+   "id": "208c378f55446d37",
+   "score": 0.891,
+   "words": [
+    "surges",
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a759c9f4b2efca14": {
+   "title": "Pi Network Transaction Fees Show New Changes as Users Spot 0.02 Pi - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYWVuZlFKVm1LQVVzVmhKUFJTMlQwOWhLNHBhd0R0MkNWNlVHa2dZbTIyRFF6Z3lfMmtjbExoWTEyX2RJUVJPU3FnYjRUWUQydDhycm5lWXRwdTBuTl9zOXJZZUp0bTFi?oc=5",
+   "summary": "Pi Network Transaction Fees Show New Changes as Users Spot 0.02 Pi CoinGabbar",
+   "published": 1796722080,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796722853,
+   "id": "a759c9f4b2efca14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d01aaa214a1e7a59": {
+   "title": "MemeCore Price Forecast: Can M Keep Its Sharp Recovery Going? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb25VTG1zQm9yWm0xeHUyV1p6a2k1RmZvV1BXX2FWQjVHT1VMWUV3XzZNeFhTVEtjcnphNzBVLTlIRXlWeXVNd3IxRWxCbUxvYUpLT2lmY1hPMjFQMjRqUmN0R1ZwUnVnZFFBS2FybW1uZDgweFpwak5sU2tJa19Jdkx6dUtZMkU?oc=5",
+   "summary": "MemeCore Price Forecast: Can M Keep Its Sharp Recovery Going? CoinGabbar",
+   "published": 1796721240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796722853,
+   "id": "d01aaa214a1e7a59",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a876893364d4e33a": {
+   "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSi1yeDlRYjhHRkMwSUJvay1sOUdaT0U1dWF6X3hMU1d3ck43UFhweURCeDd0b0dhNEFFTmJxMUJXSlNfQ18xMmFqQ0tOVTlqRnZleFl5ZTJBRnpRZFQxVW1NM1pMX195U1J4ZVB4YlpWRXdpbkdlZEVYRzYwRjdSdFhJTUEzUDRJNWNKN2pDMGl3bmxNSksyellsaWN6c1pCZDhqY09fQXBQMms2OEg0R2xReWxKNXZ0RUNFRUc0VGhobTE0Yld5cUdRR29hNTVVTmtKSExKdGFGYUFDenc?oc=5",
+   "summary": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle. MarketWatch",
+   "published": 1796720760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796722853,
+   "id": "a876893364d4e33a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1b5386f70349f382": {
+   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYlR4aG50UXBEYWc4QUJWclBnY0I2YXNRT0RHX2N1MG5raDZobEw2RWxiVWRDY3RscVhWQl9hU1lIMjBPNERON0VQYTNpZU94VXJkVnZXaUhndjZzakRuMjR6YmdXT1R5V0lMWDFabWhjcXZJNWxGNmI1bzI3MmhqcVFaZTBiekpCUzBidTJUOTdKT2xoazFjbFhteGJWVDN3SFhLX2ZKMjZOMEdKSnA4THRsRmhhRVd3M2Ewc2I2WDFFSzQyS0R6TjJfMU8wZjNoMFhwTEVwamVmNFVhczc5QWU4TkhlQ3I0RDhKTlBxQ1d5Nmh5VDdpdU9hcFV6UGJlVEs1cjdwN2lSWU9nTnNxNWpYRUY1a0tNV2NRal96TFNpNHN4SWgwV3ZoOHE?oc=5",
+   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus TradingView",
+   "published": 1796720097,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796722853,
+   "id": "1b5386f70349f382",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
