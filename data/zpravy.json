@@ -1,46 +1,5 @@
 {
  "articles": {
-  "634a1cc8a1c6dad7": {
-   "title": "Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0h3MVN0Vk1nYVJFakJteUNIRmstaTNlZDJjd3BWNXpnX1RmaXdrdDE5YWNLRGkxOVZsZS1wdHJLYk5pdzVDbDMxOHl1LTljR3VLTmZBTG9jbF9ta21SeDNIMlJUZEJMNXZEUVd1QmJObnVWbGpGQ2dmcERMYlU1QWM4VFRPSmlhaWtha0stbw?oc=5",
-   "summary": "Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit shattered.io",
-   "published": 1796521340,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796521857,
-   "id": "634a1cc8a1c6dad7",
-   "score": -0.929,
-   "words": [
-    "falls",
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b0313e49db704fcb": {
-   "title": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1JUYVViNXdfTWlJX2FzQ2VXVGJyZ1ZxbGNXSjNCeHh3U2MwUkhWZnZiUUpGN1VmTW1zcE9XQ0tJR0liVDlTMnNHM2JYSEdWTlZ0UUhSUDdjbGk4SWFaWlFZdEJoNll1NkwwQ0YyZUwwMlR2enRzRkJ1SkRGbjBCSndtZXp1b1ZPNXczajVjeVZiWkZ1N2tOZGtjejJtcGc1RmdScm8zdE9uS0dCTXYtN21QQ3hsUWgyVXdLeHA1NE4?oc=5",
-   "summary": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets www.equiti.com",
-   "published": 1796521599,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796521857,
-   "id": "b0313e49db704fcb",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9457e59d187c7332": {
    "title": "Ethereum’s validator exit queue topped its entr... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZld3SXk2TnNBcTBHWktFQWRVbDdyQ0dXN2Q0bE1XRXlsOGZGQVEyLUd1Nm1EZGV4UXZjZmtkNF9RSTd3Ykl3NWxsWWhUY1VPRHZIQWZIYVJkLU5EZjhQc2FQQ0Y3TTFuUWpPbDVoS21jTzA0QnU4d0U5dWpQUURQTnJxcDZIeGcwN0g1TTJn?oc=5",
@@ -22814,7 +22773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "035aa80f8ae67ccf": {
    "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
@@ -23996,7 +23955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "aa00dd1c3e509e33": {
    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing",
@@ -24488,7 +24447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d1508a734011ba4": {
    "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million - Cryptonews.net",
@@ -25557,7 +25516,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d9a767ed4a2d091c": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Australia",
@@ -25615,7 +25574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "97ea0ed6853f6d51": {
    "title": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides - Startup Fortune",
@@ -26743,7 +26702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b1c8afd0a85fcdaf": {
    "title": "Litecoin Climbs 10% In Rally",
@@ -36455,7 +36414,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "082ef281e9d139f0": {
    "title": "Ethereum News Today: BN254 Now Insecure, Is ETH Safe Below $1,500? - CoinGabbar",
@@ -42952,7 +42911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ecbec65a7c744bf0": {
    "title": "Binance's chief regulator says it is reviewing exchange's governance and outsourcing after hack - marketscreener.com",
@@ -48669,7 +48628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c29cc32ccfde5e0f": {
    "title": "Ethereum rebounds about 20% to near $1,500 as US spot ETFs post outflows - PrimeXBT",
@@ -50798,7 +50757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8a7e9ccbbf3ad016": {
    "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -55601,7 +55560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6ad770be4d055851": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Motley Fool",
@@ -55659,7 +55618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "76e95a114a5a2b90": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - Yahoo Finance",
@@ -56232,7 +56191,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f891e5da455e4ec8": {
    "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? - CryptoRank",
@@ -56366,6 +56325,227 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a73ac5ee03ad7d4f": {
+   "title": "Chainlink Targets 2027 for Post-Quantum Security Rollout",
+   "link": "https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout",
+   "summary": "The oracle network plans to pair existing cryptography with quantum-resistant algorithms. It has started implementation but has not announced a production launch.",
+   "published": 1796694302,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "a73ac5ee03ad7d4f",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1234e292683a3237": {
+   "title": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamRBWGQ2ZFU3Q0JwbTJWTDBlRkZKclhmQnRpUFpaaVF2elZDTWZhRHdxVGJ6Yno3QWM1QmlCRF9wY3FhZ0hIcFV0cm12NlZKX21wWW5EcTJzR0VWck84MXdNUUdaNzRVVTdSU3RLMmFwV3dRUzAzWktnX1Z5TklQQ3NOZ29jbUo2RHhDZldNQ3dPcF94TE1QVmNQR1IyZ2Z0SFdiQUNma3V1RmFGdVpJeUFVV2ozVmM?oc=5",
+   "summary": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom PYMNTS.com",
+   "published": 1796694158,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "1234e292683a3237",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3de2cdfd07d2bc57": {
+   "title": "BlackRock puts HYPE ahead of Ethereum, TRON and SOL with $748M revenue - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUlwWmtReTZMbHJKS2RhUHV2M1FpTnVJaERyRG1tOFpJcFQxeGxybnM2ekQtbi1fOXlwZUlQTGpPSFl6YlpVT05lQ18wa0lfOU1PZ2p1aEhaNlhSZlBLbHo1SlBQcmNXc1NudDdyRDZFTkZjUmg2TDhYZll0QlpQZmVpUjBRanEwRF8xMXRNNHYxeTNvQmc?oc=5",
+   "summary": "BlackRock puts HYPE ahead of Ethereum, TRON and SOL with $748M revenue AMBCrypto",
+   "published": 1796688049,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "3de2cdfd07d2bc57",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01b3b4fe0aa7a6bc": {
+   "title": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3gtOFhpY25QTGpMcEdNOXFWdndjMzhtNHpBZ092NVZCZjlhMU1DNVVFbU5neWVKVFhPQ25CS3d4NXJwVzZleW82Rks2WFFRUVM3aEcwUmphekIxOXM5UHNwNzJtQm92OGZMcjFwTi1ldWhXVFdWVXJUY01IajJtdUp5M3NBTkNmRFFyZkVZcDQ5ZGJvNUJUc2t4STRKTy02T0tPUG5MOXhJWmJqWGszSndWWHNhX28?oc=5",
+   "summary": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers Bitcoin News",
+   "published": 1796682600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "01b3b4fe0aa7a6bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aeb71889c8434abc": {
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3VhN1U2MWNraDFPMUdrRHZYeVRnWUlPR2h2WS1tcUF4YXp3VDY1YVlRT2lUcmRtRmVYZXJCTmp0OUppYzU4Sjd3Z0h0U3ZrcF9uNDJtS2FzZDVvNm5XMnZBMzJQTkIzS29fQXU2SUpGOFV2b3NwZ0ViZEtmRnZDVDhGd01mRnFjazFneWM1aGk1UmVkaXdNNm5JNzNZMFBsa3h5MzFJVXRNRVFTVzlWRWdJdjIyOW9CRnlCLW1zZ2N3ck0?oc=5",
+   "summary": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning TradingView",
+   "published": 1796691420,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "aeb71889c8434abc",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5e7298c213c2946b": {
+   "title": "Tornado Cash Sees $44 Million in Net Outflows as Ethereum Security Warning Threatens Service - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vaHJmWUZhdTdkYkxscm1VdGljakh4Vnkwak9HTFU1U21LeUxkYmdLOWdpdUZHc3FFVUcxbFhpUFBHbl9ObDRHNXMzZHByM3IwaUUyQg?oc=5",
+   "summary": "Tornado Cash Sees $44 Million in Net Outflows as Ethereum Security Warning Threatens Service bloomingbit",
+   "published": 1796693423,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "5e7298c213c2946b",
+   "score": -0.874,
+   "words": [
+    "outflows",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "54680a33137739b6": {
+   "title": "Chainlink is adding post-quantum cryptography, but has not published a migration roadmap for its signing systems. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUnNOWnNCcGFBTEJKZWp6dkFTRHZnbkZ1ck5qbk9DRnJVZk5NbExoMDBTTUFIcFExRS1FeTRyQksybFlYVld1b29BRlRyQlgxcmplV0trNlJpRUxJdHZoY3VOQk9Pa2xESzJ4eFQtSnJGUWZrdDRBcEZCTlZyZTJYNF9SejF5bnZoMkgyOEF1UVo?oc=5",
+   "summary": "Chainlink is adding post-quantum cryptography, but has not published a migration roadmap for its signing systems. Pluang",
+   "published": 1796690149,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "54680a33137739b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c13c901e3a13c0a4": {
+   "title": "Bitcoin Falls Below $41,000 as Futures Liquidations Hit $5.6 Billion - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUo2ZWZ5MW1WUXIzcG5DN2QwbzYwQWdCcWtsaGRIajFLZGdhNjNMOGlNNEd0a1lRTWZuQ0dJUWR0Q0EyTXp3R2Q5c0ptVWxBV1RSbDUyQzJpT1BVOXV5c1htUXNrSkI0TjItSzdsckpmX3BWUmFTWXBuNG5WNk5qNnlYenVOMThNbldmcldWVktEdlN2YzZmN1BFVV9fTXM2dnZ1UXVzWQ?oc=5",
+   "summary": "Bitcoin Falls Below $41,000 as Futures Liquidations Hit $5.6 Billion Koin Bülteni",
+   "published": 1796663154,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "c13c901e3a13c0a4",
+   "score": -0.929,
+   "words": [
+    "falls",
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "defc086be3c68839": {
+   "title": "Strategy Buys 500 More Bitcoin in a Downturn: Most Stock Sale Proceeds Didn’t Go to BTC - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2VJRkhzMmlhMWFidjR2cVJEQkxEdEQ4MlhxTGcxYmk2OFh2QmU0LTJTc1JncDR1eFZkR2RpR0hmckh6Um9pMTdMRjc2eGlhUmJJcHVmNlAyMXR2WGVYVzZIbk0xejJFaWRMRjlFUnRTTXRBU0FsRE1jSGMzZWxtY0NsX3g2djhPNWEzb005TTVJam5saFpSLXBubFpwTTFLLTYwSVNKbmdCZDVadlpWbnp0TVpXVXA4VGRJZmR1elpTUQ?oc=5",
+   "summary": "Strategy Buys 500 More Bitcoin in a Downturn: Most Stock Sale Proceeds Didn’t Go to BTC Koin Bülteni",
+   "published": 1796649332,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "defc086be3c68839",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29cf7558957a0f1f": {
+   "title": "23 Altcoins Have $128 Million in Token Unlocks This Week - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVdpdjFIQWhMUVdZazdxXy1SZ0VHNWM1MGhsWmVVRm5oczlJaGVhXzFhbkl5d3pnbTJPMlpvWkNVTjNlbDRsTEEtR2wwd2dnZUxaLVdQRlJoVW1uYTJURVNPZ1R1bnJLeWhGRDJSVF9pWGphb2pKZDZrZkM1S0lUdGc0clgyUzBSaXJpLUxUMVFvTlkzc18yRXhR?oc=5",
+   "summary": "23 Altcoins Have $128 Million in Token Unlocks This Week Koin Bülteni",
+   "published": 1796626800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796694650,
+   "id": "29cf7558957a0f1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be704660e7ec22b3": {
+   "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekwzZGgzNEJSQkZNS21CNkdiZG5hS1BXWHVuWG1UWUIwWlgxeXpzdUVrb2dFTXVYTEZWRkhLaUszTlV4eUQtQjRYV0hHN1V5a1BXbnVIX2Nub2pJRTFiTC02NG00aGY1eXNLQ1ZUMVM3WGxTbk1FaFFaTXhac0kxYTc2Q1lFejEtV1BrSVNpM0JMNUcxaVNoVGQtekdHdw?oc=5",
+   "summary": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? Yahoo Finance",
+   "published": 1796689980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796694650,
+   "id": "be704660e7ec22b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
