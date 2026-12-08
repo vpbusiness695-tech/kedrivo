@@ -1,5 +1,5 @@
 {
- "next_id": 149,
+ "next_id": 150,
  "items": {
   "1": {
    "coin": "SOL",
@@ -15851,43 +15851,43 @@
   "144": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 73,
+   "quality": 68,
    "components": {
-    "shoda zpráv a trendu": 27.5,
-    "síla sentimentu": 15.7,
+    "shoda zpráv a trendu": 21.0,
+    "síla sentimentu": 16.6,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 28, síla sentimentu 16",
+   "why": "shoda zpráv a trendu 21, síla sentimentu 17",
    "entry": 46810,
    "sl": 47440.66686787363,
    "tp1": 45863.99969818955,
    "tp2": 45548.66626425274,
    "tp": 45548.66626425274,
    "sl_dist": 630.666867873633,
-   "qty": 0.027706470076692084,
-   "notional": 1296.9398642899564,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 0.013853235038346042,
+   "notional": 648.4699321449782,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,10 (139 zpráv za 24 h)",
-    "trend: cena 46 810 $ pod 50h průměrem 47 362 $ (−1,17 %)",
-    "RSI 14: 43",
-    "ATR 14 h: 420,44 $ (0,90 %)",
-    "riziko trhu: 🟡 Střední (38/100)"
+    "sentiment BTC −0,11 (140 zpráv za 24 h)",
+    "trend: cena 47 008 $ pod 50h průměrem 47 366 $ (−0,76 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 434,59 $ (0,92 %)",
+    "riziko trhu: 🟡 Střední (39/100)"
    ],
-   "reason_short": "„Bitcoin’s 2026 Crash: What Caused the $1.5T Meltdown? - Economist Writing Every Day“; sentiment BTC −0,10 (139 zpráv za 24 h); trend: cena 46 810 $ pod 50h průměrem 47 362 $; RSI 14: 43",
+   "reason_short": "„Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' - Benzinga“; sentiment BTC −0,11 (140 zpráv za 24 h); trend: cena 47 008 $ pod 50h průměrem 47 366 $; RSI 14: 47",
    "news": [
     {
-     "title": "Bitcoin’s 2026 Crash: What Caused the $1.5T Meltdown? - Economist Writing Every Day",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXVOZk1mc3QzTVNWLXo0VDRJaHlmc0NVTndLSG0tT2t1amI4Ym5oaFl4Z0NEOGtUMmswc042dVV6bUVQZ3ZIYmhJUGk3eWRpQXF5ZmJUNTZicThWNUt5UkFhUGpuMHNJck1ydWxHNXZqRDdxSkpFdW9MRmUySDBHS2hZZjlDeWl0RVdOem8xdlFsRW9vRjQ5azZ3MEJfSXEzbGJMOGV1cG96eXRpQ2RqSmY4OUFsdw?oc=5",
+     "title": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTdtNmRNbHpBRzZIQVk4d1JoelM1WlFINVZLYk9tVG5aalF4cUZsZ2dRdE94a25nQmdjbnpzaDdBQVZIMWwyWTBrUENDSnlZS3pUS3FOOEFYN01walQweWFnaFRFYnhVODZuZnJWbFRiMkhFb1AwRmg2Qm9HZVFOSFdUcWdqeW9Ra3F0ODlxN0RnUWJnYVpVWEN0NEl2b1k3d3AyeWV3QU1lRjhiTDJ6ZFVWYWRTSzdleUFZTDRhLXo2S2s?oc=5",
      "source": "Google News: bitcoin",
-     "score": -0.929,
+     "score": -0.975,
      "count": 1
     },
     {
@@ -15900,7 +15900,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 441 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 362 $.",
    "ts": 1796744461,
-   "valid_until": 1796758269,
+   "valid_until": 1796758855,
    "paper": true,
    "trend_ok": true,
    "sma50": 47361.865999999995,
@@ -15910,16 +15910,16 @@
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 16,
-    "winrate": 43.8,
-    "winrate_low": 25.8,
+    "bucket": "60–69",
+    "n": 9,
+    "winrate": 44.4,
+    "winrate_low": 21.8,
     "kelly": null,
-    "why": "zatím neověřeno – 16/50 obchodů",
+    "why": "zatím neověřeno – 9/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -15944,11 +15944,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 0.25,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1296.94
+    "notional_after": 631.71
    },
    "id": "144",
    "status": "novy",
@@ -15956,7 +15956,7 @@
    "messages": [
     2205
    ],
-   "checked_ts": 1796751069,
+   "checked_ts": 1796751655,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>46 594 $</b>\nStop-loss: <b>47 213 $</b> (1,5 × ATR)\nCíl 1: <b>45 665 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 356 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02818 BTC ≈ 1 313,18 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVA3N1ZMLU4xQ3JCUUpBdm8zNUtOckNhQllVTUtVMW0ycVlGY0FPVkVQT29tRnZnRDFaNk1md3FLS0hJNmhObGItNW5CbjFPd0NkZWJqVHVZOGE2TnVqdmFVSTYtVEVXaW0zYVR6OUtTRHBZdTJUeDRqUjkwR3RJT3pHSzV3Q0lUenV6Mi1fWkNVMFlZSjlIWkt4czdaOXR6VXJna0sxZnhjUQ?oc=5\">Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing</a> (Google News: solana, −0,98)\n📰 <a href=\"https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero\">Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero</a> (Decrypt, −0,89, 2× zdroje)\n• sentiment BTC −0,16 (144 zpráv za 24 h)\n• trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)\n• RSI 14: 35\n• ATR 14 h: 412,79 $ (0,89 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.\n⏳ Platí do 18:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 9×, úspěšnost 44 %, průměr +0,18R\n🥈 Druhý nejlepší: DOGE short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796751069
   },
@@ -16078,16 +16078,16 @@
   "146": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 83,
+   "quality": 75,
    "components": {
-    "shoda zpráv a trendu": 24.0,
+    "shoda zpráv a trendu": 16.2,
     "síla sentimentu": 28.7,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 29, shoda zpráv a trendu 24",
+   "why": "síla sentimentu 29, shoda zpráv a trendu 16",
    "entry": 0.04837345,
    "sl": 0.04891752312741677,
    "tp1": 0.047557340308874846,
@@ -16103,12 +16103,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment DOGE −0,32 (14 zpráv za 24 h)",
-    "trend: cena 0,0484 $ pod 50h průměrem 0,0488 $ (−0,78 %)",
-    "RSI 14: 44",
-    "ATR 14 h: 0,0004 $ (0,75 %)",
-    "riziko trhu: 🟡 Střední (38/100)"
+    "trend: cena 0,0486 $ pod 50h průměrem 0,0487 $ (−0,36 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 0,0004 $ (0,77 %)",
+    "riziko trhu: 🟡 Střední (39/100)"
    ],
-   "reason_short": "„Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategis“; sentiment DOGE −0,32 (14 zpráv za 24 h); trend: cena 0,0484 $ pod 50h průměrem 0,0488 $; RSI 14: 44",
+   "reason_short": "„Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategis“; sentiment DOGE −0,32 (14 zpráv za 24 h); trend: cena 0,0486 $ pod 50h průměrem 0,0487 $; RSI 14: 48",
    "news": [
     {
      "title": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - ZyCrypto",
@@ -16127,7 +16127,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0489 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0488 $.",
    "ts": 1796746259,
-   "valid_until": 1796758269,
+   "valid_until": 1796758855,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.048755149,
@@ -16141,12 +16141,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "80+",
-    "n": 9,
-    "winrate": 55.6,
-    "winrate_low": 30.3,
+    "bucket": "70–79",
+    "n": 17,
+    "winrate": 41.2,
+    "winrate_low": 24.1,
     "kelly": null,
-    "why": "zatím neověřeno – 9/50 obchodů",
+    "why": "zatím neověřeno – 17/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -16175,7 +16175,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1525.18
+    "notional_after": 1485.51
    },
    "id": "146",
    "status": "novy",
@@ -16183,7 +16183,7 @@
    "messages": [
     2214
    ],
-   "checked_ts": 1796751069,
+   "checked_ts": 1796751655,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>84</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 27\n\nVstup: <b>0,0480 $</b>\nStop-loss: <b>0,0486 $</b> (1,5 × ATR)\nCíl 1: <b>0,0471 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0469 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 30 672,84533 DOGE ≈ 1 471,95 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcDEzOEx0ZERYc0taVGR5THJOdUVyVzllUnRSNTZKc2tPTEN2OTREd1c1OEtFMld0VFNJZi00cjlsb0RqaUpkQ25iajk1S09mMElNSGpLN3dvSk93LXEwRXNFenExeU9pVkpMdF9QYTI0b3Z4ZVlSRHMxdHRKM0N1NEs3WHN4bDRpXzV6ZHJLcTJJTDhmOUNVV2xDekRLN3F5cWV1N214WXdVQzR5NklyTFdTMzFla0QtZGJDcTlUeU4yeUZ4a3gzYjkzcHdXV19sR0HSAdcBQVVfeXFMTlJCcXRxYjJXOEh1bTlIOVVGWTdzWmN6YmNLSlJZNzRlWWV2eFUxbG1WTmYyeHVsTHNmNmt1RW1HN21aS0N4ajF5WmIyVGRvQXRhb3dVNjNwVHpJbVpyTW9IS192Rmp6c1pPVjY2ZUYyYzFQY3NvZENBaEVxdFVHUXRnV0RrazJPYjBBU2Jnb2ptYUlBekRTVHRsc2FFeEJLa2l2a0VtMHJSVG9yTVFaY18zMWd6TmF6dEQtR3hlbzRJVUJKUjNieVJzeWZBYklpWTRhTEVSVmc?oc=5\">Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - Zy</a> (Google News: dogecoin, −0,99)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU1FKbkFyWmlFYjhZNS1GNnEzSGZ6bnNrRlJFOWYzYUJsQ0JGNjhEZEpfaXkyNnRmRUVmX3E5a0ZoZ295WG5lNGVnZmh5c3hpWC1qLWViV01fZk1IMkJuSFpBYkVZSHdUTF9pR0xRMTVsUEJwcF9qb3dwS3Vsa0xLc3VoYkhveFg4aWdBSXR6VmMyR0FYNV9NWDBfWGZGS0xxZl9UbkZIWkxXQ3NQZU9CU0NEMm9qY0x3a2hnMm1kUmg3cEQ1TWF6V1NKNzl4QV9tYWg3dDBjWllNY0VXdUptNGNWWQ?oc=5\">The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transactio</a> (Google News: dogecoin, −0,81)\n• sentiment DOGE −0,30 (13 zpráv za 24 h)\n• trend: cena 0,0480 $ pod 50h průměrem 0,0488 $ (−1,67 %)\n• RSI 14: 35\n• ATR 14 h: 0,0004 $ (0,78 %)\n• riziko trhu: 🟡 Střední (39/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0486 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0488 $.\n⏳ Platí do 19:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 27×, úspěšnost 44 %, průměr +0,12R\n🥈 Druhý nejlepší: LINK short se skóre 75\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796751069
   },
@@ -16406,6 +16406,117 @@
    "closed_ts": 1796750459,
    "tracked": true,
    "trade_id": 138
+  },
+  "149": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 67,
+   "components": {
+    "shoda zpráv a trendu": 15.8,
+    "síla sentimentu": 21.3,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 21, shoda zpráv a trendu 16",
+   "entry": 0.794259,
+   "sl": 0.7845496479922178,
+   "tp1": 0.8088230280116733,
+   "tp2": 0.8136777040155644,
+   "tp": 0.8136777040155644,
+   "sl_dist": 0.009709352007782172,
+   "qty": 892.3883565803008,
+   "notional": 708.7874837091132,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment XRP +0,19 (34 zpráv za 24 h)",
+    "trend: cena 0,7943 $ nad 50h průměrem 0,7914 $ (+0,36 %)",
+    "RSI 14: 53",
+    "ATR 14 h: 0,0065 $ (0,81 %)",
+    "riziko trhu: 🟡 Střední (39/100)"
+   ],
+   "reason_short": "„Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView“; sentiment XRP +0,19 (34 zpráv za 24 h); trend: cena 0,7943 $ nad 50h průměrem 0,7914 $; RSI 14: 53",
+   "news": [
+    {
+     "title": "Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5VSWRhTm1EUzNmaElwaFI2cWIzZE13LVRkV0RiSzNuMFZVbFNjdVQxOVNUQzJxREVQbzRJWWNtemtqQnhkUnBMTkxvbEI5ZUUwVV9kVHVnU081NXd0djBGX1VXN3dBa1BQMnFtWmFSZXZQeF9VTm9NaXRPV19SbHlOTlF0WFJqUk54U1I0d1l2SG91YkJCeFBhU3pWZ2pDZkNNV2xfWk4wOWZKekZpYnpVR0JJbzh2bDdyenBLMHJ6X1U?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "XRP Below $1: Can Quantum Security Provide the Narrative for a Rally? - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0NFbHAxRUZyOTdibW9UazZSUlVxdHhsM0lCVk5LNEUyWWp3TGVJTE9SMXBGTUxtUGFraV9qOWctZWVIMHgtVFNrXzNDV20yTi1SRGFjR1Rqd2VZZjBhUDcxZjVvVkR1Y2tuWUZZVU43b2w3N1o3ZnB3ckQ0RXhkekZXVWF5UmhMdHZjUWdqWnp4RjRaNlhPaXJ2clZkMVZrdElZekYxR1NaN05MWHBpWG5KQVo1a0hzWTNiUkg5UHFfams4V3pJ?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.782,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7845 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7914 $.",
+   "ts": 1796751655,
+   "valid_until": 1796758855,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7914274,
+   "rsi": 53.28500925533283,
+   "signal_type": "zpravy",
+   "atr": 0.006472901338521448,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 9,
+    "winrate": 44.4,
+    "winrate_low": 21.8,
+    "kelly": null,
+    "why": "zatím neověřeno – 9/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 708.79
+   },
+   "id": "149",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    2233
+   ],
+   "checked_ts": 1796751655,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 21, shoda zpráv a trendu 16\n\nVstup: <b>0,7943 $</b>\nStop-loss: <b>0,7845 $</b> (1,5 × ATR)\nCíl 1: <b>0,8088 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8137 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 892,38836 XRP ≈ 708,79 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5VSWRhTm1EUzNmaElwaFI2cWIzZE13LVRkV0RiSzNuMFZVbFNjdVQxOVNUQzJxREVQbzRJWWNtemtqQnhkUnBMTkxvbEI5ZUUwVV9kVHVnU081NXd0djBGX1VXN3dBa1BQMnFtWmFSZXZQeF9VTm9NaXRPV19SbHlOTlF0WFJqUk54U1I0d1l2SG91YkJCeFBhU3pWZ2pDZkNNV2xfWk4wOWZKekZpYnpVR0JJbzh2bDdyenBLMHJ6X1U?oc=5\">Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView</a> (Google News: XRP, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0NFbHAxRUZyOTdibW9UazZSUlVxdHhsM0lCVk5LNEUyWWp3TGVJTE9SMXBGTUxtUGFraV9qOWctZWVIMHgtVFNrXzNDV20yTi1SRGFjR1Rqd2VZZjBhUDcxZjVvVkR1Y2tuWUZZVU43b2w3N1o3ZnB3ckQ0RXhkekZXVWF5UmhMdHZjUWdqWnp4RjRaNlhPaXJ2clZkMVZrdElZekYxR1NaN05MWHBpWG5KQVo1a0hzWTNiUkg5UHFfams4V3pJ?oc=5\">XRP Below $1: Can Quantum Security Provide the Narrative for a Rally? - Benzinga</a> (Google News: XRP, +0,78)\n• sentiment XRP +0,19 (34 zpráv za 24 h)\n• trend: cena 0,7943 $ nad 50h průměrem 0,7914 $ (+0,36 %)\n• RSI 14: 53\n• ATR 14 h: 0,0065 $ (0,81 %)\n• riziko trhu: 🟡 Střední (39/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7845 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7914 $.\n⏳ Platí do 20:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 7×, úspěšnost 57 %, průměr +0,27R\n🥈 Druhý nejlepší: LINK short se skóre 85\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
