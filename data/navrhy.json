@@ -15851,11 +15851,11 @@
   "144": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 71,
+   "quality": 69,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 16.6,
-    "RSI": 4.7,
+    "síla sentimentu": 17.4,
+    "RSI": 2.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -15867,21 +15867,21 @@
    "tp2": 45144.51086426332,
    "tp": 45144.51086426332,
    "sl_dist": 604.7445678683396,
-   "qty": 0.02880547935376812,
-   "notional": 1335.2491899645674,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 0.01440273967688406,
+   "notional": 667.6245949822837,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,11 (140 zpráv za 24 h)",
-    "trend: cena 46 490 $ pod 50h průměrem 47 427 $ (−1,97 %)",
-    "RSI 14: 33",
-    "ATR 14 h: 409,69 $ (0,88 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
+    "sentiment BTC −0,13 (142 zpráv za 24 h)",
+    "trend: cena 46 277 $ pod 50h průměrem 47 407 $ (−2,38 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 395,64 $ (0,85 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
    ],
-   "reason_short": "„Bitcoin’s 2026 Crash: What Caused the $1.5T Meltdown? - Economist Writing Every Day“; sentiment BTC −0,11 (140 zpráv za 24 h); trend: cena 46 490 $ pod 50h průměrem 47 427 $; RSI 14: 33",
+   "reason_short": "„Bitcoin’s 2026 Crash: What Caused the $1.5T Meltdown? - Economist Writing Every Day“; sentiment BTC −0,13 (142 zpráv za 24 h); trend: cena 46 277 $ pod 50h průměrem 47 407 $; RSI 14: 31",
    "news": [
     {
      "title": "Bitcoin’s 2026 Crash: What Caused the $1.5T Meltdown? - Economist Writing Every Day",
@@ -15900,7 +15900,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 959 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 420 $.",
    "ts": 1796744461,
-   "valid_until": 1796755859,
+   "valid_until": 1796756485,
    "paper": true,
    "trend_ok": true,
    "sma50": 47419.73,
@@ -15910,16 +15910,16 @@
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 16,
-    "winrate": 43.8,
-    "winrate_low": 25.8,
+    "bucket": "60–69",
+    "n": 9,
+    "winrate": 44.4,
+    "winrate_low": 21.8,
     "kelly": null,
-    "why": "zatím neověřeno – 16/50 obchodů",
+    "why": "zatím neověřeno – 9/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -15944,11 +15944,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 0.25,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1319.51
+    "notional_after": 678.06
    },
    "id": "144",
    "status": "novy",
@@ -15956,7 +15956,7 @@
    "messages": [
     2205
    ],
-   "checked_ts": 1796748659,
+   "checked_ts": 1796749285,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>46 594 $</b>\nStop-loss: <b>47 213 $</b> (1,5 × ATR)\nCíl 1: <b>45 665 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 356 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02818 BTC ≈ 1 313,18 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVA3N1ZMLU4xQ3JCUUpBdm8zNUtOckNhQllVTUtVMW0ycVlGY0FPVkVQT29tRnZnRDFaNk1md3FLS0hJNmhObGItNW5CbjFPd0NkZWJqVHVZOGE2TnVqdmFVSTYtVEVXaW0zYVR6OUtTRHBZdTJUeDRqUjkwR3RJT3pHSzV3Q0lUenV6Mi1fWkNVMFlZSjlIWkt4czdaOXR6VXJna0sxZnhjUQ?oc=5\">Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing</a> (Google News: solana, −0,98)\n📰 <a href=\"https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero\">Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero</a> (Decrypt, −0,89, 2× zdroje)\n• sentiment BTC −0,16 (144 zpráv za 24 h)\n• trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)\n• RSI 14: 35\n• ATR 14 h: 412,79 $ (0,89 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.\n⏳ Platí do 18:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 9×, úspěšnost 44 %, průměr +0,18R\n🥈 Druhý nejlepší: DOGE short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796746259
   },
@@ -16078,16 +16078,16 @@
   "146": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 87,
+   "quality": 88,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 27.3,
-    "RSI": 10.0,
+    "síla sentimentu": 28.7,
+    "RSI": 9.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 27",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 29",
    "entry": 0.0479888,
    "sl": 0.04855049245033754,
    "tp1": 0.047146261324493684,
@@ -16102,13 +16102,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment DOGE −0,30 (13 zpráv za 24 h)",
-    "trend: cena 0,0481 $ pod 50h průměrem 0,0488 $ (−1,34 %)",
-    "RSI 14: 38",
-    "ATR 14 h: 0,0004 $ (0,76 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
+    "sentiment DOGE −0,32 (14 zpráv za 24 h)",
+    "trend: cena 0,0481 $ pod 50h průměrem 0,0488 $ (−1,40 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,0003 $ (0,71 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
    ],
-   "reason_short": "„Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategis“; sentiment DOGE −0,30 (13 zpráv za 24 h); trend: cena 0,0481 $ pod 50h průměrem 0,0488 $; RSI 14: 38",
+   "reason_short": "„Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategis“; sentiment DOGE −0,32 (14 zpráv za 24 h); trend: cena 0,0481 $ pod 50h průměrem 0,0488 $; RSI 14: 37",
    "news": [
     {
      "title": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - ZyCrypto",
@@ -16127,7 +16127,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0486 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0488 $.",
    "ts": 1796746259,
-   "valid_until": 1796755859,
+   "valid_until": 1796756485,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.048801828,
@@ -16175,7 +16175,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1506.53
+    "notional_after": 1599.14
    },
    "id": "146",
    "status": "novy",
@@ -16183,7 +16183,7 @@
    "messages": [
     2214
    ],
-   "checked_ts": 1796748659,
+   "checked_ts": 1796749285,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>84</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 27\n\nVstup: <b>0,0480 $</b>\nStop-loss: <b>0,0486 $</b> (1,5 × ATR)\nCíl 1: <b>0,0471 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0469 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 9/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 30 672,84533 DOGE ≈ 1 471,95 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcDEzOEx0ZERYc0taVGR5THJOdUVyVzllUnRSNTZKc2tPTEN2OTREd1c1OEtFMld0VFNJZi00cjlsb0RqaUpkQ25iajk1S09mMElNSGpLN3dvSk93LXEwRXNFenExeU9pVkpMdF9QYTI0b3Z4ZVlSRHMxdHRKM0N1NEs3WHN4bDRpXzV6ZHJLcTJJTDhmOUNVV2xDekRLN3F5cWV1N214WXdVQzR5NklyTFdTMzFla0QtZGJDcTlUeU4yeUZ4a3gzYjkzcHdXV19sR0HSAdcBQVVfeXFMTlJCcXRxYjJXOEh1bTlIOVVGWTdzWmN6YmNLSlJZNzRlWWV2eFUxbG1WTmYyeHVsTHNmNmt1RW1HN21aS0N4ajF5WmIyVGRvQXRhb3dVNjNwVHpJbVpyTW9IS192Rmp6c1pPVjY2ZUYyYzFQY3NvZENBaEVxdFVHUXRnV0RrazJPYjBBU2Jnb2ptYUlBekRTVHRsc2FFeEJLa2l2a0VtMHJSVG9yTVFaY18zMWd6TmF6dEQtR3hlbzRJVUJKUjNieVJzeWZBYklpWTRhTEVSVmc?oc=5\">Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - Zy</a> (Google News: dogecoin, −0,99)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU1FKbkFyWmlFYjhZNS1GNnEzSGZ6bnNrRlJFOWYzYUJsQ0JGNjhEZEpfaXkyNnRmRUVmX3E5a0ZoZ295WG5lNGVnZmh5c3hpWC1qLWViV01fZk1IMkJuSFpBYkVZSHdUTF9pR0xRMTVsUEJwcF9qb3dwS3Vsa0xLc3VoYkhveFg4aWdBSXR6VmMyR0FYNV9NWDBfWGZGS0xxZl9UbkZIWkxXQ3NQZU9CU0NEMm9qY0x3a2hnMm1kUmg3cEQ1TWF6V1NKNzl4QV9tYWg3dDBjWllNY0VXdUptNGNWWQ?oc=5\">The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transactio</a> (Google News: dogecoin, −0,81)\n• sentiment DOGE −0,30 (13 zpráv za 24 h)\n• trend: cena 0,0480 $ pod 50h průměrem 0,0488 $ (−1,67 %)\n• RSI 14: 35\n• ATR 14 h: 0,0004 $ (0,78 %)\n• riziko trhu: 🟡 Střední (39/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0486 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0488 $.\n⏳ Platí do 19:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 27×, úspěšnost 44 %, průměr +0,12R\n🥈 Druhý nejlepší: LINK short se skóre 75\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "147": {

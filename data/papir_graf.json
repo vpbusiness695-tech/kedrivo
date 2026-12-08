@@ -16,15 +16,15 @@
    "risk_usd": 23.92,
    "notional": 1712.24,
    "entry_ts": 1796748659,
-   "checked": 1796748659,
+   "checked": 1796749285,
    "reason": "„Tornado Cash Sees $44 Million Net Outflow After Warning - The Defiant“; sentiment ETH +0,09 (50 zpráv za 24 h); trend: cena 1 414 $ pod 50h průměrem 1 445 $; RSI 14: 31",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.2,
-   "last_price": 1413.94,
+   "unrealized": -0.05,
+   "last_price": 1412.99,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -3083,14 +3083,14 @@
   ],
   [
    1796748659,
-   2390.83
+   2391.98
   ]
  ],
  "next_id": 42,
  "streak_reset": 1796662140,
  "pause_until": 1796748540,
  "equity_last": [
-  1796748058,
-  2392.03
+  1796749285,
+  2391.98
  ]
 }
