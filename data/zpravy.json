@@ -1,26 +1,5 @@
 {
  "articles": {
-  "41fca614616be0ef": {
-   "title": "Binance Coin price prediction: Bullish momentum continues but overbought risks remain - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXA2T1hsb041QVpoRFkzQ0NhQjRjeFA3SnM4N0VpaW1WQy16RHRCenQ2QXZmSVF1NkJkWm5iOEQ5NW4zekFWS3RFeGxxVjJNTURxX01aa1FKdk80c20zS2ZhMFNQS21IbHVOTzhaQ0N5NlpiVE93UjBaWWhQeXhCWElhQXpTSlNQNVVST3dSSkV2dEJYMVlmTFdlTlJRNFE?oc=5",
-   "summary": "Binance Coin price prediction: Bullish momentum continues but overbought risks remain Traders Union",
-   "published": 1796568844,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "41fca614616be0ef",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e2d8f78568dadd9e": {
    "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenpXUFpOMjM4S0F0T2VUWlMzYk50OGNHMVBsZncwMGhHN2wya0VxV3dWSF9DYVduTkZLTnVZYk84bHN5VmY2ZnVrbncwLUJYdnk1WXl0NFNSbjI4Q3dnLTFucnoxNVZUSGZKbWFvdjdId2VrOV9zMnN0clNaalNJc2lIcEZXdWJQUXFWYWRYUmJkdWh1UG91V2NrS0VCN0FEelE?oc=5",
@@ -37,42 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "9edb86bcab422b78": {
-   "title": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNano4RW5mWWdnTXJncG9yUmtqamx3d3lDWVV6S1c0dEdZQkdzMTh2eElOZmdlb2s0QmhwMHJ0aFluclBHNS13bmx2aC1ac2hHZVlXbU1BN05uRGowOXpqVG9WRXFiSG83cThhQmdfaVZ4OE9od1JhbFZTN1V5SnpTZktPUDliNWRLMEpvTkE5Z2QxclF6X1Nsdm1oYV8xVHZxbjJnNFRIVEZyenJOQkxjQ3o3ajVQNUpUdzFBek5ldEpLenlJSjVqVml1SU5pZ1d4Sm9LOUlCYTlTaDdnWXJnYXpJOFVvZ2dEZUxoNlVUNm04WnlRLW1JTm43QS1lMUQtVThMZFBDbFFYZGdhOGc?oc=5",
-   "summary": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial TIKR.com",
-   "published": 1796569175,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796569853,
-   "id": "9edb86bcab422b78",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f71c22d9e3a0838": {
-   "title": "Nvidia Drama And A Hawkish Fed May Hit Stocks Hard This Week - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc084X09XUG8tVzNKTGRSVFcwN19SZEU5SWJKVnRpbXlxemxPQmVnZjFzTWF0anB5ZFJfWFpBZnV6NlVlbk80R2ZqZVhXLUVpUDRTei1NNVRwMXFLYmV4UkRpWlh0M1pndVRPN2NsZjQ5RzZkaWM2TnpJVk5HWnl3cWZnbDNydFJ3NElVeGFrRmV3VTBVNzRZa2VQekEySmdM?oc=5",
-   "summary": "Nvidia Drama And A Hawkish Fed May Hit Stocks Hard This Week Seeking Alpha",
-   "published": 1796569200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796569853,
-   "id": "2f71c22d9e3a0838",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cbf934be1aeb1930": {
    "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump - The Detroit News",
@@ -583,25 +526,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9a55c0209076d507": {
-   "title": "NEW: Elon Musk agrees that Bitcoin is \"EXTREMELY safe.\" 👏 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3dMUEJJV0xiRkNkVmJtRjFkdDROc2FoRFpOSmFST1RRWDRQMXl3MWhQUHlIYktnVlFHUFFHcFZ2SGJRTUVaWFo4d19SOVZ0OHVwS0d2Q2ZWWHBwMDA1UzY2SXBaak5VV3k3ejBIWTBGLVlJWm5sbTJwTlVHYkJCZFZmbVJyamlHYW82MTl5Vld5M29tWUhtUk9BZnpBazNURlhmVFEtaGk?oc=5",
-   "summary": "NEW: Elon Musk agrees that Bitcoin is \"EXTREMELY safe.\" 👏 Moomoo",
-   "published": 1796568971,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796572250,
-   "id": "9a55c0209076d507",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d91a03fab798a447": {
    "title": "Bitcoin Plunges Nearly 50% Amid Quantum Computing Fears - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdS1Day10UzZJRHdTYnlIYWhhXzcwVl9ldFdJY0pfam92c0RTY0w1YUp2alVrZWtXZldHZm01VlhmbWpzV0pKMXRiUVl6SkRlS2t1NTYwN1NFNDVXVmY4SHlSVzlCR2MwSVpTV0xYU201ZmpPODBKVkVadFF0OWljc2YwdzJvX0YwNWJOOUVB?oc=5",
@@ -914,25 +838,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "88a4224f3e00da98": {
-   "title": "December FOMC Meeting 2026: Dec. 8-9 Rate Hike, 25 or 50 Bps? - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTi1KRFhkdjYzQmNxTjhWMjkxMzVLaW54RURuTUtGSWlfbll0eUZyMXVsdXg4d1NVWmRLOFFlbDZBWXRkWnNLT1VhMVh0aW8xTmVQcVdmakpTTkdhR0IzQjJjc3U3S0dxSDNEbEtROEhueDM2aXpFellYbzBtNDNKM3Y5bDltNFRSdzdXZGNiWUR4cDh5Vlk4OTk0endvcTNfbV9xaU5RWXNkNXZTa2VRVnhNdl92NHdWeXc?oc=5",
-   "summary": "December FOMC Meeting 2026: Dec. 8-9 Rate Hike, 25 or 50 Bps? WEEX",
-   "published": 1796569026,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796572882,
-   "id": "88a4224f3e00da98",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "88adc2faa20477ca": {
@@ -19023,27 +18928,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "645811cd6e7d28b3": {
-   "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
-   "link": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
-   "summary": "▶ Bitcoin Magazine “We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography Who benefits from the fear? This post “We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography first appeared on Bitcoin Magazine and is written by Mark Mason .",
-   "published": 1796569211,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "645811cd6e7d28b3",
-   "score": -0.197,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6440d89981eb911c": {
    "title": "Upbit Opens Korean Won Trading for Starknet’s STRK",
    "link": "https://thedefiant.io/news/cefi/upbit-opens-korean-won-trading-for-starknet-s-strk",
@@ -29419,28 +29303,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f7af2c43bb451ec4": {
-   "title": "Gold gains 5% as Bitcoin drops 26% after NSA’s quantum directive - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sVE1LSnNpcklGckM1SlBQWGFzbmFKSFp2TVBHc3hiUnlXeC1sWmdieXRzMldkTFFUUF9sMmhNT1BvMXhrcEZlUHpiekdVeGNCZW96eXpwVms5QQ?oc=5",
-   "summary": "Gold gains 5% as Bitcoin drops 26% after NSA’s quantum directive Cryptonews.net",
-   "published": 1796569163,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796653262,
-   "id": "f7af2c43bb451ec4",
-   "score": -0.0,
-   "words": [
-    "drops",
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b14a16b50f576b99": {
    "title": "Bitmine Ethereum Holdings Near 5% Target with Major Staking - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OLTNtdFIwdkl4Vm5FT1p5Y2FFWXdxcFNraE4yUzMwVXlQNzktVDBSZU53ckN0Um91MnBhbGNhYWcxQ2h3VzJna1p4ajFFaEo1cFBiMjc0OG14U2kxLWdzeUt3dl9NZFA2RTdtSnZEbElsdlUy?oc=5",
@@ -31306,7 +31168,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "104d3fb20c8aed80": {
    "title": "Markets brace for Fed rate hike, LG Energy Solution resumes production after cyberattack, Capital One invests $1B in dealership - CBT News",
@@ -32112,7 +31974,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "ad7551cf2e094ed3": {
    "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors - MarketWatch",
@@ -32168,7 +32030,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "aaeed671b77f93fd": {
    "title": "A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain - Yahoo Finance",
@@ -32466,7 +32328,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "0b12e573b48e0c6b": {
    "title": "Why Is NVIDIA Stock Sinking Monday? - TradingView",
@@ -32678,7 +32540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "523d6b11fd880f4c": {
    "title": "Nvidia Stock Drops in Premarket as FBI Reportedly Launches Criminal Probe Into Alice Huang - Yahoo Finance",
@@ -32718,7 +32580,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "b42ec06b63cc2be7": {
    "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides - Yahoo Finance",
@@ -32949,7 +32811,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a299be782e2f62d1": {
    "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
@@ -37192,7 +37054,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "713238fcf2772cdb": {
    "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
@@ -53239,7 +53101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "07595d04a803534e": {
    "title": "Nevada Gaming Regulators Push for SCOTUS Review in Kalshi v. Assad - DeFi Rate",
@@ -59222,7 +59084,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0fe2e2238ba84a55": {
    "title": "ICE Moves to Allow USDC Collateral: Terms Signal Confidence - DailyCoin",
@@ -59631,6 +59493,215 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "c7fdcef785cb3b57": {
+   "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
+   "link": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/",
+   "summary": "Smarter Web kept 2,100 BTC after repaying Coinbase, while Empery sold its remaining coins to pay off debt and free up cash for data centers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796741439,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "c7fdcef785cb3b57",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "707e6d708aa92d7c": {
+   "title": "How Claude Traced the Seed Behind NIST’s P-521 Curve",
+   "link": "https://thedefiant.io/frontier/ai/how-claude-traced-the-seed-behind-nist-s-p-521-curve",
+   "summary": "Bitcoin developers cited the October research in an upgrade design. The study did not assess the curve Bitcoin uses today.",
+   "published": 1796742052,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "707e6d708aa92d7c",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96320b2a268e1feb": {
+   "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+   "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+   "summary": "Here are your options when you’re already in retirement and money is tight",
+   "published": 1796742000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796742096,
+   "id": "96320b2a268e1feb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "264e15d5b038f63e": {
+   "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+   "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+   "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
+   "published": 1796741940,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796742096,
+   "id": "264e15d5b038f63e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf5892238f6ee5dc": {
+   "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+   "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+   "summary": "It might be easier than you think to get your money back on impulse buys.",
+   "published": 1796741580,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796742096,
+   "id": "bf5892238f6ee5dc",
+   "score": -0.124,
+   "words": [
+    "buys",
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8de2c6f0acf9b8c4": {
+   "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSVJjUWZQalZ5alVRYWRzRjhMc2JTdElIU0lHSi1SV3o5UzNJWmZrUENkekt4eXhEYmtJbXJ0dU5XLUxrdFpZcUlWYnk3SlRsdDVlN0lMVnlCZHA5Nkc5aUJ1VzR1QUJqbF9BcXZ6c3lqdDEtdTVKU1J0dzFyeUxUYmJxY19PMHlTd1pOZnB2UlNNMDFPbHEtLVVMdElrRm9UbXB1b1ZfMW5YTUktNnFheUJ6VzE2YWhHUEhNMjBsRFFqNlZ2SDF4NXlIRXZZeUsya25EZ0dFZnB3QdIB3wFBVV95cUxNcDlrRGN0c203QUpzbWdXSFB0YXZuRF9wZnJ6dE93X3dfRW1BRU44ZzJhd3NWbFoteVYzVWJQeGw1NEtoYzNOMEw0aDVSM1poaE4yNGFDTmF3STBLd09ZcWotUGJZWk5zMVdKZ0xyQ3E3ZVNrWWhFdW50bXNEVjF1Ry00TU92SVlpT2xFOTdCQ2hKN1RYOWU4SmtzeU04T3BqVDBfaWFOUUVIY0FuR2hseTNUc0JWS1FLRjJXbVJVeHRXTFRKZmE0WHNORXVsZTc2c1dXejNlTWNodWVPUkUw?oc=5",
+   "summary": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? Coinpedia",
+   "published": 1796737510,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "8de2c6f0acf9b8c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c0a650541e12c6d": {
+   "title": "Ethereum launches three post-quantum devnets with 65,536 validators - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMRDZOSENDbFRKZnB1YUNjR3dUaF91Zm9xSXg5RVNwUXFUYkY3OVVTZEwtUmZSVEd4aHBmNy1XcHl6TE9iRVkwQmdPanN0Ti13T3IxRHFtWDV0UQ?oc=5",
+   "summary": "Ethereum launches three post-quantum devnets with 65,536 validators Cryptonews.net",
+   "published": 1796741953,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "9c0a650541e12c6d",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bf5f940762dfe0f": {
+   "title": "Goldfish Connects GGBR to Chainlink CCIP, Starting With Base - markets.businessinsider.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHI3VnVjRVhfU0QwYUhXMURRUTU5Y1lsNzh0VkMxQndDMkJ6TWhKTm1FNDI1UW90dUJMZUpob0hNTXcydGNKWFZua3pNbWE2TGpTbXhTU2U5MXZOMEt0Y0lkX2ZFZlV6MjBPUnBTTEdSTFR4WVpBY2ZydFdqSmQ2bkNYNXM2ZC03OUZNdG9yY2ltTC1yN2poblhZczRfM21wUGxDMm1QZU94Y2taWmF0U2VsSEFGc3pKdWhMMzJtYnMwNWtqbUotYUtWekxNazBGMzROU2d3?oc=5",
+   "summary": "Goldfish Connects GGBR to Chainlink CCIP, Starting With Base markets.businessinsider.com",
+   "published": 1796727600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "0bf5f940762dfe0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c4f36680729f56a": {
+   "title": "Dogecoin Whales Sell 130M Tokens as Price Stalls Near $0.049 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVM2RnljSHpvZHpUWWk2WlZHUEs2c3phOEN4QU53ZmttSFpjUC1rRjRaT2N4V0tNXzZzQ2Fqa1ozX1hRNGNtMXpPaElXeDJETDFiNkZCOERqZ2ZkMnJFdkdqSGtRUnh3Rkx3R1pwUU16SktDREd3VHBqSFVoLTJ2TWFVVGUwNVlvQkNaeFVDRVVUbFdKOVlCVA?oc=5",
+   "summary": "Dogecoin Whales Sell 130M Tokens as Price Stalls Near $0.049 KuCoin",
+   "published": 1796734101,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796742096,
+   "id": "2c4f36680729f56a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c6c78540421f413": {
+   "title": "DOL finalizes 401(k) safe harbor for private equity, credit and crypto - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRLQ1JBLVY3R05GTVJKVm9kajZWcVd0eUp4LVlZeVMyNC14SFRnODlPOXRTWTBENXIyb3ZQMTZDc1NHVnU1VUtBV1FWQW8wZ2xWLVFncW84SlZsYUtTR2NFMGRicEVibjQtMm1IVkxoZHJubURJUVl4SzVRWGVlNXhHTWJ2NDdKQXZ6eEFKN0p5UQ?oc=5",
+   "summary": "DOL finalizes 401(k) safe harbor for private equity, credit and crypto MLQ.ai",
+   "published": 1796741633,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796742096,
+   "id": "5c6c78540421f413",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00e57b98f1899fa5": {
+   "title": "Own Nvidia Stock? Watch How Fast Customers Pay - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWJIb1R4TmtDZllKOU1iSUZuOVlEd280WGlPSl9VQkRuMHJJR1ljVHVDZEU3NTZOQmYybl9nMjdrdHFkRS1wZWZHVlJleVVZVkNubGRvV0JWcFNtMS1zTFE4SW5NVGRsbzdnVTNQTUpSc1hvNk5nNWZvOHZHWmhseVlPUEJMNWJCSGtFUHllNENQVTh4YkNseFhleld5dG80WWdyVUx1a2NTUQ?oc=5",
+   "summary": "Own Nvidia Stock? Watch How Fast Customers Pay Trefis",
+   "published": 1796737569,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796742096,
+   "id": "00e57b98f1899fa5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
