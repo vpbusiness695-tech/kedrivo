@@ -1,24 +1,5 @@
 {
  "articles": {
-  "3a949ad222b3f0a7": {
-   "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
-   "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
-   "summary": "TAO holders can opt into three signing schemes for native transactions. OpenTensor’s Dec. 5 post gave no date for the network-wide migration.",
-   "published": 1796552166,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796552459,
-   "id": "3a949ad222b3f0a7",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3d7bbfd06f4a0c55": {
    "title": "Bitcoin falls below $42,000 for 1st time since 2024 - Qazinform",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2doTmMyNXAtb3BPekNVMUhyamtnUzBFR21mblpJSVBhZnQ4dEE3R2pJd0ZpSjJkbzYxUTVZckdOQlRtdDV3QTFESmtfemNzREV4U2l2Zm1VdERTNXhhMVA5LXdWNTZsQjNxU1YtcmxnYWNZdW9MV0N3QjBSWmYzOWJIbnBpNUM2N0RN0gGLAUFVX3lxTFBUR2RBVFlJdTI4eHJxcGI5bE1qWXY2ZzdOTG5zanozejFMRzNqM2RPX2sxSlQxZEwwVV9vQzdBWVlGbTVIbUFzb09mOGpCZHd1YWtUR0FEZGpldjMxaDU3OTFvUXhxMEZveFJLNkxtbk0yX3JPc0dib2gxaTNlUFB2akdUQ1BHLUVSWlk?oc=5",
@@ -39,25 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "8877b33e2e165951": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRUxLU1VGS3RwdHRvdDVuSWQ4R2tRMlJoVVR3WmV1Y21UVVpNOWVlLWttbUE5UVQ3ejFzV0s5dWZkNnEyX2xKUHpuSS1SR09UbmpjUDJmQWlUNlpGekZ5dU01U1hzakRaTXI5VFl2a1diUHQtMWJF?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? AOL.com",
-   "published": 1796552402,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796553470,
-   "id": "8877b33e2e165951",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "4360c90ddce12d05": {
    "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Motley Fool",
@@ -1383,25 +1345,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c159e3686093983d": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3VwdExQUmhYZzZ3QVk1eERKZjJfN2FkTUc1NHRyeWhNQXRaZmhYVEpzR0NZNThrUTFEQ1diVEZlQ1l4ekNGbTZCNVY0azdsTndseV9zN0Fyb2RIdEdubC13OUdLaGFablFNQnF0VHlWSGVCd0FqRmx1ZnJJQmhKcVVhbzE2cW1DLTlBbWNKcEdINVhWWDlsRElLWk5jTGEwQVdyY18wN2I5U2RLdHlrOEtPV0s5T3B0WUxYRlprcnVMMDVmWjNF?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? The Globe and Mail",
-   "published": 1796552403,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "c159e3686093983d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d757661bf60b9f27": {
    "title": "XRP long-position shares fell in both futures m... - Pluang",
@@ -4419,25 +4362,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 46
-  },
-  "d575375b9e0e75d7": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15S2FrQTRxT0NCM1NiZktmbjBJT0luZWthQ0cyWGowVDU5ZWNib1lQRVVpTy1OVzJ1TkhieEpfZGUzRWhGa1lDWkhFQnJ1Zjg5a1BGME8zX1JqNVhlb1l3QnUtdTZEWHJuNWFjSnFFdEI5S3BDNjZ3dw?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? Nasdaq",
-   "published": 1796552400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796570457,
-   "id": "d575375b9e0e75d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d4274051a5f1da03": {
    "title": "XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance",
@@ -7781,25 +7705,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "a8fa2c964f580e0a": {
-   "title": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3RKV1BGYTlRTU5CZUJOaE5NTWRWTk9GZDBaR0RmV1MyUHZPTFBqdEZEQVBsaHlHMWhiZUFXZldMbjFrRk5HaUpiYmNjbDJNWU9GUEVSR3dxNi02NkROQ1ozMHBOQms2WUUtTzR5MEw1ZjRCR1Nua21kVHEtd3NXeGJQMF9KZ0x0Z2lacXdFX1BYeUU?oc=5",
-   "summary": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? Yahoo Finance",
-   "published": 1796552402,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796578680,
-   "id": "a8fa2c964f580e0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "df906453cee8e0a3": {
    "title": "How Low Could XRP Go Before Institutional Loans Face a Margin Call? - 24/7 Wall St.",
@@ -30549,7 +30454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "742815d0267ca3e0": {
    "title": "Alpha Treader(@Square-Creator-d5cfc5b723232)'s insights - Binance",
@@ -38156,7 +38061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b86c68f969b41fa4": {
    "title": "Nvidia stock key levels to watch as DOJ probe extends the selloff - Yahoo Finance",
@@ -51863,7 +51768,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "80a39b9e4c4b908b": {
    "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - The Motley Fool",
@@ -56159,7 +56064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb8936e75ff7f3e7": {
    "title": "Binance migrates $15B in Bitcoin amid quantum security concerns - Crypto Briefing",
@@ -57311,6 +57216,254 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e73901e7ec50d79d": {
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+   "published": 1796724777,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "e73901e7ec50d79d",
+   "score": -0.555,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64825c0e6905366c": {
+   "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+   "published": 1796725080,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796725258,
+   "id": "64825c0e6905366c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "072333dd06e2b51f": {
+   "title": "Crypto Today: Bitcoin, Ethereum and XRP stabilize as networks speed up post-quantum transition - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGtTUktTZ1dGaXJWemR1alJZbFYzUWZnU1dCZTFOMUpmVkRwWFYyMWRWcnJTYTA1Zko3aDhhUDVhc2laNl9NdWxrMzZQdXhqNU5yYnh2ZEVFbkVYRFhfSGFlV1hkM2NwZHMxbTJKdlFndmpBY3AyWmNzTldDWFJDaHM2MmVUWlVCV3p0aXJpUjYwUUJ1aExlMTJ3c29OYWtiNVk3bWZlRGd0ZTdOemtrdExsdTVZQjN2dGFOMDQ4aDlnRWEwV3VWak9TYUMtX2NJTWluZmNXQ3V2eDlTQmdwZ3YyRjM0Q0RWMjBsel9tQ014NWM?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum and XRP stabilize as networks speed up post-quantum transition www.tmgm.com",
+   "published": 1796725186,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "072333dd06e2b51f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7a57b53e594c3e4f": {
+   "title": "Crypto Today: Networks accelerate post-quantum transition as Bitcoin, Ethereum and XRP stabilise - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWmRiaktDNzF4MFpiYVJma29FYnBFb2dQc0hBbU1nR3BwaVA2YnktQVE0NUtXQk1XVmtfT2pwWVlXVHI2d0lBZnhLUWlWTFZlU3NEczgwT3dITkhUZHNoTllpeDBfYkpHMGhtNWY1VUthV3A3YmlTVWU3bXBLVTBnWXAxX3FUMVJfUkJIWGV6c21kT0FLdXNObUtxckQtcTEtLUE2THZvTGdhWGJpR3JNV3RtSkpyc2VfdnVvdEd3RUNaQmVGcjdfRHNpQ1F3NHhOOTVkVlJqN0RHaHNyazA3TzJieHEzUU83RkRnZmFTZnc?oc=5",
+   "summary": "Crypto Today: Networks accelerate post-quantum transition as Bitcoin, Ethereum and XRP stabilise www.tmgm.com",
+   "published": 1796725180,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "7a57b53e594c3e4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1fcae74006e7e654": {
+   "title": "USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZXpPaUNfQ00ySU14RWdnZDl6dWp6VGNXVnV4X2UyNUJ3dEQzUnFMbzBjWHZWajlEdGxnV05vTDZEaU5tLXRaZzRsYWRienJxWjVpWjlhS2l3QTdJNWxhVmhEYl9yakZDZG9zR0xCNFEtVF9rZW8xaTVfNXZxcGM?oc=5",
+   "summary": "USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC CryptoRank",
+   "published": 1796721254,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "1fcae74006e7e654",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "826d3f82a445f5ec": {
+   "title": "Solana Infrastructure Provider Latitude Reported a Security Incident - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmZDcW16N0tsbWJ0aktZMEFFSDdDUmN5R3VMdHFmSUllQVZrTVdlRnRycnl3OG5kcEt4NmR5Zy0wRlBzQ2RCalRLNEJrTkZQeVRuQk9uRXBqTTBQNWF4RGowaGZ6eTBmemt0Z0JNank1aXA2Y3IwbGhkTENlLVZFTk9VMjhud3JRNVdwbjNzQVJIcUdvbHRSSHhR?oc=5",
+   "summary": "Solana Infrastructure Provider Latitude Reported a Security Incident Incrypted",
+   "published": 1796724192,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "826d3f82a445f5ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "271ad506db71d311": {
+   "title": "XRP Price Holds Near $0.79 as Whale Inflows to Binance Plunge 97%: Is Selling Pressure Fading? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmhmOXc5N1BGQ0RwalRDNy13TjNfZGpRVFNxZEhYU3hCYXpsZGFLeUNOWUtFenpkNGRVbTBiVTFVeUp5R0VWdlY5Zkd4SDZ6aXFVREVva1Q0S0tPQkZxOEhxdUdkdlNwOGVOWDhIdlR0ZU5xYTAzdS1BcFh6LVN3Z2cxRW41QzAyWnN3ZzREUFZiWVYyVElOeGpKOGpGX3J2dzdRQXRHd0xuZEFudFJ6TWk4dmxXSUZmbFBXRFdwMnI1UDBMcVZtV2hMcVbSAcwBQVVfeXFMT1ZoZjl3OTdQRkNEcGpUQzctd04zX2RqUVRTcWRIWFN4QmF6bGRhS3lDTllLRXp6ZDRkVW0wYlUxVXlKeUdFVnZWOWZHeEg2emlxVURFb2tUNEtLT0JGcThIcXVHZHZTcDhlTlg4SHZUdGVOcWEwM3UtQXBYei1Td2dnMUVuNUMwMlpzd2c0RFBWYllWMlRJTnhqSjhqRl9ydnc3UUF0R3dMbmRBbnRSek1pOHZsV0lGZmxQV0RXcDJyNVAwTHFWbVdoTHFW?oc=5",
+   "summary": "XRP Price Holds Near $0.79 as Whale Inflows to Binance Plunge 97%: Is Selling Pressure Fading? Coinpedia",
+   "published": 1796720990,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "271ad506db71d311",
+   "score": -0.422,
+   "words": [
+    "inflows",
+    "plunge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c74d533b38048d53": {
+   "title": "XRP 15 min · $0.7908 target | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVGVZQlM4SUdVeG5ZaUFVUDhrRkdDTTExNzh2N1dBWUs1NE1vNTZFUVE2eVZGemp2clRBaEhIeWMzd0RfQ2xWamtrM3Rlajhwb0VvUkRNZkRoWS1QZHVEUVZLUVFON05weTRLTTNaS3U?oc=5",
+   "summary": "XRP 15 min · $0.7908 target | Prediction Markets Coinbase",
+   "published": 1796678100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "c74d533b38048d53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "baf7fc7a52648143": {
+   "title": "BlockchainFX Price Prediction: Can BFX Reclaim Its November Highs? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2lMdDd4MURONDZtYkZFOE5IVnJwSE45d2ZGMlNqZDQwT0FkWWs2ajM1VDB1a05BOFM4aVhkS1NpRXE3ZWhnckMyWG9UNmR5RUYwbkdUbjZ2TDh0X2QwcjFRY3M3SVdza3VfekV2VW4ydHM4REVVS1Iyak53YnlqRVJtNDNudkNIaml1dWxqZWNqV1Vh?oc=5",
+   "summary": "BlockchainFX Price Prediction: Can BFX Reclaim Its November Highs? CoinGabbar",
+   "published": 1796724900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "baf7fc7a52648143",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d5c371c465d75b5": {
+   "title": "Outcome adopts Chainlink to verify price markets on Hyperliquid - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHpZd2o2RzgwVnNfX2VTWldndm9NWndWNElGbTR0SlUxYkFrX2F6Z2lPcUhPVWhERGxvVEp5UkdETF8wemplQmpjWnJfWTNaRnV1bEZMUmJTTGJGaEVjVGRmOUtzNnpzd2ljMmliUXJzNHBBaV9fc20wNGJRRnpSR296Zmg?oc=5",
+   "summary": "Outcome adopts Chainlink to verify price markets on Hyperliquid Crypto Briefing",
+   "published": 1796654412,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796725258,
+   "id": "4d5c371c465d75b5",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04ca35c6651719e5": {
+   "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zRVRYQUlQWlRhZi1CQ0pWallTbHhXalp1eEpVYVJ0RnU5dDgwbVVrS1R0YWthaXM0N1hhc3RpTEstNFljZUZPSQ?oc=5",
+   "summary": "Digital Assets News – Crypto, Stablecoins & Tokenisation FF News",
+   "published": 1796722685,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796725258,
+   "id": "04ca35c6651719e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eefb05a46f00c673": {
+   "title": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
+   "summary": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut Realtor.com",
+   "published": 1796724000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796725258,
+   "id": "eefb05a46f00c673",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "566ab3009ff62548": {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "published": 1796724001,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796725258,
+   "id": "566ab3009ff62548",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
