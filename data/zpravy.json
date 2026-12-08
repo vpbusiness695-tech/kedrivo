@@ -1,184 +1,5 @@
 {
  "articles": {
-  "f77555209f555542": {
-   "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
-   "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
-   "summary": "The plan calls for a separate change to USDC and USDT0 collateral settings after a borrowing safeguard goes live. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796531435,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "f77555209f555542",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "165a79ab27da57ec": {
-   "title": "Bitcoin Drops Below $50K as Crypto Fear Surges - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0lzbU1MOVlYako5SVowbU9GVHNSdXVHemV0elR5ckVlOXZ6eWJrMGY2VllJMjNzdjlhVnA3UE80SGZFaVhsUGd6X1pqUE1WaEw4eHd2Rjh5eDNqcmM2dThMSWt3Ri1hdGNXWEhzWGxGNUE1VHlGRTRxZDIwUC02ekhFN1NmVnpOMmZBU2dR?oc=5",
-   "summary": "Bitcoin Drops Below $50K as Crypto Fear Surges Briefs Finance",
-   "published": 1796531040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "165a79ab27da57ec",
-   "score": 0.0,
-   "words": [
-    "drops",
-    "fear",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "11ea4e324b0814a0": {
-   "title": "Trump Media Bitcoin Loan Near Liquidation - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWGg1aHlxcmMySHp5MDl2cVV5eVBUbjhEb0ZveEN6RVpXT1puZWZqWV9mdmlfRFpoUFc3NGowb3liNld3T2ZIM2tQQnl1UW1TdkpxVWpkT0tXd1hObXRkaF9sajdoY3c2eFhaYW15bEQ5M0xETzlkcTJqZUNqQTdIcVJScmpEeUdIR0IwdjZjY0FfQQ?oc=5",
-   "summary": "Trump Media Bitcoin Loan Near Liquidation Briefs Finance",
-   "published": 1796531160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "11ea4e324b0814a0",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d5ac567a4557dbbc": {
-   "title": "Zilliqa plans to move ZIL to Ethereum as an ERC-20 token, with a one-to-one migration starting around January 2027. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2ZMMVFxSHRrdnU0eFZvUVdudG85YmxheWd1MG5tRUFUSHVqMzFwQXdfN1h3TnAyRGJQM01haGhua0ZNV3FIZk5Pc1NSSDExZ0dtOE1lVnNGYmpaUkg5ei1BZzFjR2lBM0JaWkNiRGVha1Z4RVExVldqSlZqeTZ4ZnFmQ0xkUQ?oc=5",
-   "summary": "Zilliqa plans to move ZIL to Ethereum as an ERC-20 token, with a one-to-one migration starting around January 2027. Pluang",
-   "published": 1796531079,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "d5ac567a4557dbbc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7e92beba05165ed": {
-   "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JRTlOWEtuNm5RMERCNk5IZ2FIeU41NTVZMDBRd1RuaW5oTHNzNnhOQzV1MnRMMFA4eVZmZ3hJa2VSUWxLQ1BOLU12VjRobU4zVFQ3c2FyNVBpOExwcWtIaUJtQXlOZDhsaE5HYXh2VzVRcHpRUC1OdGVYSjJKQQ?oc=5",
-   "summary": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales Crypto Briefing",
-   "published": 1796531017,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "f7e92beba05165ed",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8dc7bd55fbcfe18d": {
-   "title": "Ripple moves its XRP Ledger quantum-security ta... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXE0SEFmazdEcXZUS0tsVkw2NFBSa3c3UFJ0TUk2MnZjd09XMEpBWVZLRG5QTC1ueXlfUzZrV05rNXhvS3JKckRCMUwwYlJ2ckZHQ1hPUlZrTHNyZm0zTEpsbGlXTG5Nc1RPT2hhckNhZC05SEZwWlNUS1U1QnZualBJZ1lYVWhQc0xERDM0NnBMUQ?oc=5",
-   "summary": "Ripple moves its XRP Ledger quantum-security ta... Pluang",
-   "published": 1796531079,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "8dc7bd55fbcfe18d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03588dd59fb218fc": {
-   "title": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNcXl3RHAwZ2VJY3RuRGQ4dVZ0eHh1QjUyODFFcktyV0FUdWw4d1N1UXNHejZ1MGFHY1RTNGhYZFgtdEh3RmtITHMyZlF0ZGZON01VQWRScXA0angtRFBsVmExdzhGTTV1SzRQeDRvWDZpNENLTHFLTQ?oc=5",
-   "summary": "BNB rose 4.15% in four hours to $441 on Binance’s spot market as of 10:16 p.m. ET on Dec. 5. Pluang",
-   "published": 1796531078,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "03588dd59fb218fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee5a79c370d0189d": {
-   "title": "Nvidia's Delayed Quarterly Report and Imminent Fed Rate Hike Put Taiwan Stock Market's 40,000-Point Defense to the Test - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMFYzN0xucDljWS14U1dUOXdybWIxNW1fd19mUjljdE5xQzEycTRYeXJfQTc2SWhrbmJYTkxVTVlEdzNEaXJnR01pTFkyNGI1VFlTYmZ3bm82MGtSSEwwRFNNRG1GZDJxTTRqTHliNzlQSUtvWFE?oc=5",
-   "summary": "Nvidia's Delayed Quarterly Report and Imminent Fed Rate Hike Put Taiwan Stock Market's 40,000-Point Defense to the Test finance.biggo.com",
-   "published": 1796531100,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796531480,
-   "id": "ee5a79c370d0189d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "bbf6585e5eb03fb1": {
-   "title": "234 Blog Posts To Learn About Ethereum Blockchain - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUFVQ2NJRjZlZmt1YURhUDF2OE5GRjN0bjZLODdMMVRieGxtZHpYMUJFald4RFB1dHNlSTkzSEhtc29WOUdiU0xuQU5WT0xDWWpORG5ySlp5dmprMlZxNmRUcTg0ZzBKamNicGs5b2ltZE54WnJ3c1ZZWDM?oc=5",
-   "summary": "234 Blog Posts To Learn About Ethereum Blockchain HackerNoon",
-   "published": 1796531162,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796532067,
-   "id": "bbf6585e5eb03fb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "cb788519e5a35a07": {
    "title": "NVIDIA Delays Quarterly Report for First Time in 20 Years - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0trbi13U3lCcUwxY1dhWGc3a0pnLUJMT2Z0Zk5MRUtwaFNHUDBBRV8zaHg5dFJxc21HTUdVMXhJTVMwMU82aWVKZlZGTkJCa3k0YjVNdmZUX2I2RmpHdXV2ZktpajQ3NG5qdTVTbXY4NVY5cXl5eU90YnVfX0J0R19JaXI2ZEI3?oc=5",
@@ -197,25 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ccff9642b2e959bd": {
-   "title": "Ethereum Staking Balance Shifts as Exit Queue Surpasses 764,000 ETH - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVEFyV3lSMVc1STRFT3lCMDdEUUVUdG81SG1qLVFZd3JHM2xhbXh4RUZZTUFudERKOWNhd1FqcU9nQ3lBNTdYYkoxd1NfRjlBVEhaelZ3cnhqTl9jNXMtNGFyQ3RVUTdVVGttaXBrQjFoMmdFMmttQWh0ZFk0UDRMY2pQTGwwbWc?oc=5",
-   "summary": "Ethereum Staking Balance Shifts as Exit Queue Surpasses 764,000 ETH Kriptofoni",
-   "published": 1796530932,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796532567,
-   "id": "ccff9642b2e959bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5b8bf1c976b1f015": {
    "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
@@ -429,44 +231,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9ba8b8baeed4a492": {
-   "title": "Tether's reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFlNd1Jtd1U3TmF0WUcyc0daZ2s1YTZhZzNhY3Y0Z1NySXFBLXdaQU9oZS1zcE14YTIxZjFTenIzcmM1cnBaSXlIbWlQd3JoRDMxZ044YjU5Y242Qjg0dDNNWTIyU3Q0a2xVcXYzLURHdE4wMVNzS1hYSmxFWHAxNk1uemFqdTdVZHFvckw5LVM0YjlTSTBKZEFtWFU0YTNmT245VHZab1EwV1BEdTJEc3Jra2NzcElXdEFOQ2w5UVZHcXA0SjY5bW00UEpZa3haX3ZOcDAyckhSR2I2dGRsZjdURUYtMkpP?oc=5",
-   "summary": "Tether's reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales TradingView",
-   "published": 1796530980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796535067,
-   "id": "9ba8b8baeed4a492",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ed9d4beeec9b86f0": {
-   "title": "What the Fed’s December interest rate decision could mean for investors in 2027 - Al-Bawaba",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMnh0X21CdFNuQ1JjVzdPSW5TdG9mbWVYRmczWk8tV195amxuSDNMVmJsSGRnTUJEU1dRbHlTcklSTlFOdXVFQUdVMWVmQjQ3NW5tcDRvMlZKMUEwRnREMVh0RkJHQVYwWmhnMkM4VERUTDNKR3NUTTJYaTZzN0VuNTNrZHowTWd2SWpCYjFEZw?oc=5",
-   "summary": "What the Fed’s December interest rate decision could mean for investors in 2027 Al-Bawaba",
-   "published": 1796531392,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796535067,
-   "id": "ed9d4beeec9b86f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "27592ca4b9ea1128": {
    "title": "Trump Media Bitcoin Loan Is $450M, Not $2B, at 74% LTV - shattered.io",
@@ -1395,25 +1159,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bc758de0bcd88ea": {
-   "title": "Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEFkdGpQdFhHcERXcldBOHozUEplTUh2aFlIRzgxQTNJRDh1X2tfLU0xMVlTcmJaeWd6eUZ1akhDXzl6SVNYa3Q3VGJvblBMWExmUlRBRXFMUFZNRGlyNTZXemJ3elp3SGtRN1lBa1JlbDFpNm8zUzBEQzlhdGxxeWZITmpqUGllbkRvYm1Jblh3MW9xMGtjdkRaVVVsQ0t0cWp5Q1VQRW1WTGhIVGp1a1VDaFhEUm9MaGFF?oc=5",
-   "summary": "Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens Bitcoin News",
-   "published": 1796531400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796542854,
-   "id": "2bc758de0bcd88ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2981,27 +2726,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "853bec006f45893c": {
-   "title": "BlockchainFX Price Today: BFX Prediction as BTC Slides, Will It Hold? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWSEtsai1DLXp1RWh2YUhXVTA2amhMdW1RTzJEZmtiMUs3c3JNYzk1dVhRTG9pTmZGekNydENFZG9tWi1LRmdGcDV4cVlhNEljSlFpX0xsX3RPSzBhWWdESWViV05ET2xlTVYwNU5jc0xzZ1JCSkxOMndDTQ?oc=5",
-   "summary": "BlockchainFX Price Today: BFX Prediction as BTC Slides, Will It Hold? CoinGabbar",
-   "published": 1796531031,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "853bec006f45893c",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "56d60e213c08667b": {
    "title": "Sui Price Prediction: $0.56 tests the lower Bollinger band as ETF inclusion collides with a weak trend - blockchain.news",
@@ -6728,25 +6452,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1338fe829574dc12": {
-   "title": "Did Tether Sell Bitcoin? Galaxy-Tracked Reserves Still Hold 96,932 BTC - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEZxWlZXRHdyQ1Y2LTMxTVc1eHNCazZMLWpMSWFXUFpEamFxVk9SSWVoVWI1MEVtU1VlbzRvazhrWGF3TmpDZjdIZGpNM2VuVDQwdlJ3dWIwQnpPWlU2aVAwVU14MFlyZ0tJa2p5OW9DSVpZemNmSFFXZmM2T3VFT0hpS2tTUGd0QXBsQTYzX2JWTlc3NkhzZXNrQkZYSUVZMlUtbnhwQWd5ZTA?oc=5",
-   "summary": "Did Tether Sell Bitcoin? Galaxy-Tracked Reserves Still Hold 96,932 BTC Koin Bülteni",
-   "published": 1796531231,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796565056,
-   "id": "1338fe829574dc12",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8d29c9ec85d4ad1": {
    "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUh0NG5zR0Fkem1JTGJTdnl3VndxQlVNVEh0bjVVZ1lYQVBLUHY1X3hnT1RkejRkTmlZdS1hQy1aMnd5STFsUU1jZ3VBcGh5RU9sNnJ3eFU5ai00cVlUYkNKOFZDWkdQaThfZi1NVXMtUWZUQU1BUXkxcUh1QzFzTDdza0F3Sl93ajgwS3ktQzJNVldOaDdoVFIwdDdrQ2M?oc=5",
@@ -8485,23 +8190,6 @@
    "kind": "krypto",
    "first_seen": 1796571075,
    "id": "a2e95d2f6e122221",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d30162951169223c": {
-   "title": "Today's Cryptocurrency Prices by Market Cap - MSN",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jMUd5RmZJRFJUVmo5MTFGOUU4eUtFcHRaR0JoWFZ3dlFzaVUxZXRSWmNfYWxYaGFCdWdiYjFhLVk1ZnluME10b2VDS0RRUEhadVM3aUlOejh6NS1vLXZRdzhfZm5STXlXYmlDd0lIdmdSRXphRXc?oc=5",
-   "summary": "Today's Cryptocurrency Prices by Market Cap MSN",
-   "published": 1796531220,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796571075,
-   "id": "d30162951169223c",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -27636,7 +27324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6ab67774d1d93e3d": {
    "title": "REGULATION | One of the Leading Banks in the U.K Joins Crypto Register, Eyes Tokenised Funds and Yield Products - BitKE",
@@ -39233,7 +38921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8538c31e6d29d160": {
    "title": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash - Bloomberg.com",
@@ -43369,7 +43057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f94df264e2db8faa": {
    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory “Normalization” - TIKR.com",
@@ -48247,7 +47935,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4118adb560760b6e": {
    "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - 24/7 Wall St.",
@@ -49134,7 +48822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "630f0b7f2b3e9144": {
    "title": "XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire",
@@ -54747,7 +54435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "aa3ce01f5fe1a201": {
    "title": "Large Bitcoin Wallets Shed 220,000 BTC: Accumulation in Focus for a Recovery - Koin Bülteni",
@@ -55863,7 +55551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc28b1681b96b860": {
    "title": "Santiment Places Five Major Crypto Assets in Historical MVRV Zone - www.tokenpost.com",
@@ -56128,6 +55816,109 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "d22bbbed1893bd67": {
+   "title": "Bitcoin Rebounds Sharply After Four-Day, 30% Rout as Musk's One-Word \"Yep\" Backs the Compute Narrative - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zb3A5NlNCeXBSTzB3VnU1b180OFZfdEtFMkFydlZwRm02NnRQN0JMMktkX2pDN3ROaGF3am50QVFMWTZmZERiYnRUaGxyOVhpQ202eEpkM0loZm9tYnhWUExtcm1KVWdidWVvR0J6RmZIMUlBNFE?oc=5",
+   "summary": "Bitcoin Rebounds Sharply After Four-Day, 30% Rout as Musk's One-Word \"Yep\" Backs the Compute Narrative BigGo Finance",
+   "published": 1796694960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796704273,
+   "id": "d22bbbed1893bd67",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf12d89d75370a07": {
+   "title": "Strategy Buys $24M of Bitcoin, Repurchases $292.7M of STRC and Sells MSTR to Fund Both - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1lHWGoyeGN1YjJjMnhBYmlnWURHZDlLLTNBNk5NS0dOQ0ZsQ0IxV0l3b0RxOFk2ZDRSS3AzLXhvOWtjMUNROWVGcWFLRXROLV9sWG91ZFVGaGFuSXhtdUlrSkUtalc3bWVwQ09LYldNVW1MMlo1X3pjTTVPLXIxZlN5aV9Ec0hIR2lDZTgzOW4?oc=5",
+   "summary": "Strategy Buys $24M of Bitcoin, Repurchases $292.7M of STRC and Sells MSTR to Fund Both Briefs Finance",
+   "published": 1796702280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796704273,
+   "id": "bf12d89d75370a07",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1eec8a3cdf649da": {
+   "title": "Top Altcoins Price Forecast: Seller dominance puts Ripple, Cardano, and Solana at risk of deeper losses - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbmdoRExwdlUzckRWTTNRVEFqSG1PRVpWaDNCMXNDdXhaNHlPYjlSNFNZNl9aX3UySHFEdmRGdXpUeTB3T2dwRXM3VHdMcXZfdEJBTW1Zd1ExTmk3RVJuZGltM1hnQ0ZXaHZ6RkhMaEFzMWgwUkFpdEpha0o5OUFuTFZ0aTNxUmV2OVVrbmxfd1JLbFRvLTJ5Si1rUE5VR1BZaGVFb2tualJ4SUg0Q1NrUHo2TktSY2lzLVhCZElxc3NJQnN4dUtfRU5RdWFYOEJ3OXdNRW1EOFNKNDE5Z2ktd1ZsV1gwUDhrNXMwNXpGMGgtMUxqSjJEMEM0OA?oc=5",
+   "summary": "Top Altcoins Price Forecast: Seller dominance puts Ripple, Cardano, and Solana at risk of deeper losses www.tmgm.com",
+   "published": 1796704102,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796704273,
+   "id": "f1eec8a3cdf649da",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f157980928e36c40": {
+   "title": "XRP and XLM recovery: Ripple and Stellar outlook as firms fast-track post-quantum security plans - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQl9TdjJvcXFMODVtM2FrNi16X0RILV9TckNPZTIzQ0x4aFM2bExwaHllbzVxelV4RVMtdXlWV2NYWnhudWlfX3MwZzZWcnh2b29QX0ZiU2w0eGZaN05zalJpN00tYVVjT1VYWkRRWDNxczNaWDRzZmhZWkhiUUpyeE12UzlHVHE5UVVrdkptblRJVTU3RzFrOG9FdkJLVno4Vi1saWRIbDRPck41NmROUFVYSHhudEZ0S1o2dFJjQlpIcXRxY2NEbUpiLWlZT1JVOEVDeEgtM1U4MUxVbmFvXzVYZEM1UFQtSXFudExhQkwwTUU?oc=5",
+   "summary": "XRP and XLM recovery: Ripple and Stellar outlook as firms fast-track post-quantum security plans www.tmgm.com",
+   "published": 1796704105,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796704273,
+   "id": "f157980928e36c40",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "59ddf889969c768e": {
+   "title": "Nvidia CEO Jensen Huang moves $26 billion in stock into 6 companies - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jelpjSnAzZGNncTNITVFIMTZLdjhiQk03Ynd2WEt4YW1oTGl4dndwS1FRWDlUZlUtTWE3MkhnZ3pmTnFsZWpVOXBGd3pwdFBtQjRwakdkbXRELWRxckZzcEJqWTdzNE1iR3NWSWhGQ3lrQlQzbUttVjRSWkw?oc=5",
+   "summary": "Nvidia CEO Jensen Huang moves $26 billion in stock into 6 companies qz.com",
+   "published": 1796702626,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796704273,
+   "id": "59ddf889969c768e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
