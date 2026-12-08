@@ -1,86 +1,5 @@
 {
  "articles": {
-  "004dccc4ed2d7053": {
-   "title": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGtUY2pJNElIcjBqc19zaXJKU2diVzRuSFZ6U1J1OE9RNUNlOGdwZlB2cUxib1pUR2EtUDFON2doQ3BkZkxHWHNIaGUwTHkxenlVX1UyWnFiWlZDOEFzbHp1dVcyTmt1QnlJX1U1WmxMOFdCZl9UNmFjY2JrLTVEdjNraXNidVRmR1lHa3RJS2pWNUZMVEVVSlNIcHZaZC1Jemc?oc=5",
-   "summary": "Solana price forecast: Bullish interest meets resistance as overbought signals emerge Traders Union",
-   "published": 1796538933,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796539260,
-   "id": "004dccc4ed2d7053",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6dea1076426973d0": {
-   "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-   "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-   "summary": "Michael Saylor’s Strategy is sitting on roughly $27.5 billion in unrealized Bitcoin losses. Its latest disclosures show how it is managing cash and preferred stock payments.",
-   "published": 1796539175,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796539860,
-   "id": "6dea1076426973d0",
-   "score": -0.442,
-   "words": [
-    "loss",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82ea88185a71de48": {
-   "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmFORVRKV1BsTHJIZG1EWW1xWUoxbk5zalJiTG5ybEVaOHVoamJCSTdwejZlNEJkUkdrTkVoNnEyV2RWWlJIam43eDRpWFJqb01vU1BvUXBwNlh5b2c0NUt3YUhGTDlDR085R0QzYzNxaWJmNDNtMEhzX09Ndy0tWS03elhCeVJYcVdsTmFzV3RCVFUtTnRPM0xBT0Y2ZmlObXA4WnZHcG1lWWM1OGs2SkJHd25ibHg2bXFhTWw2X2FDLVNBYW4zXy1fWEMwQkstYUR1Y2RrdUhybmJhN2NyRDFGNEUxUQ?oc=5",
-   "summary": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity? The Motley Fool",
-   "published": 1796539082,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796539860,
-   "id": "82ea88185a71de48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "cb9400d1d257a682": {
-   "title": "Bitcoin Miners Face Record Pressure With Hashprice Below $20 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjJXWFJyM2ZTVlZBdTdHUmVRMGl6RXljekt2V1E0YlMwUzVfZFQ5ZnhyRzdsUVZpQ3NSaDQxdFZSODhmWWdQVnZ2ZXB0d0NBdzkxZldLMy1YSy05N1FHTUJ2ZEVyZXF5eDNRWlJPRHhKbTVGNmtqXzhsek9ZNThxSW9DSnZnS2xRRkVIWU9rS0YtT1Iyb2RXeWRkRHV1VTFiVUZsVUdHT0plN2lWTDVZYnBaZ0s0dHZo?oc=5",
-   "summary": "Bitcoin Miners Face Record Pressure With Hashprice Below $20 TradingView",
-   "published": 1796538900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796540489,
-   "id": "cb9400d1d257a682",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "66bbeab3d5519fa2": {
    "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOWQ1VlRrZ1kyNmwyWUF6aml5Z2hRM2pxcW9LRFktT1dmWWRVTUlqeW1iWlJWcmhPbkw5OFZ2Z29EQWtnbXhoM1FwMXo4OHN0d3pabU1GNERVbWU0bjJ0SnlnUkhsM3JSTk1V?oc=5",
@@ -866,23 +785,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08892ff8cb2fedc1": {
-   "title": "[Weekly Market Outlook] Market Ahead of the December FOMC …Attention on next year's interest rate path - 뉴스웍스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rUnN4YjlGSnFDTjhXSU5LVkQ2SW5vTmlvdElXN3NGNjN4SF9Fd1J6VDl6bDNaVVRLNHNObW5DalFTaUhFcGpUWnU1WHZRSFVhdkFZY1F6cEhDdmxXUk8yU2NpTlVyYVpXNjU5Zw?oc=5",
-   "summary": "[Weekly Market Outlook] Market Ahead of the December FOMC …Attention on next year's interest rate path 뉴스웍스",
-   "published": 1796538695,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796545866,
-   "id": "08892ff8cb2fedc1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -19720,23 +19622,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a5dfd008eaf80257": {
-   "title": "Exxon Mobil Tokenized Stock (Robinhood) Price (XOM/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PTEM4c3Uzc1dfXzlqbFl2ZXBFMkd2YXI3aG8zOExBaXVPd1RhenkxaGtfNFA5SFpabUVmbW1GRzhCVGE4a1B3clFYRWZHMk1WdldfMUpyQjNQSXdOcTk2RDhsUFp0TURHV2E0NXpVRUF2eXktbndWNFJR?oc=5",
-   "summary": "Exxon Mobil Tokenized Stock (Robinhood) Price (XOM/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796539200,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796612487,
-   "id": "a5dfd008eaf80257",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "b1a7855f03eef5c7": {
    "title": "Concrete Price (CT/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XaGNhNERzU2Q2bmlZTkRJRDJwYTJKeUFpaURSYzBma1BMTVFOVW5vR0x1ejF0NFZGbVVhZWF6ZVVtVlRnd3Vnb0hzUTJ3V2FjTklF?oc=5",
@@ -27401,7 +27286,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "645811cd6e7d28b3": {
    "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
@@ -38955,7 +38840,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e3d60d0a809cdf21": {
    "title": "Tom Lee calls crypto selloff over AI and quantum fears a 'fire, ready, aim' reaction as Bitmine adds 8,623 ETH - The Block",
@@ -56102,7 +55987,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cd73b752a51f189f": {
    "title": "Bitcoin Trades Fed Rate Path, Faces $80K Ceiling: CoinShares - CoinMarketCap",
@@ -56581,6 +56466,82 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
+  },
+  "63be741d12d49ee8": {
+   "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+   "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+   "summary": "Nine firms offered to work with vendors and help roll out changes that win consensus as developers target January for draft proposals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796711454,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796712058,
+   "id": "63be741d12d49ee8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b9cd82f9081cf3d": {
+   "title": "Bitcoin Traders Remain on Edge After Rout - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkJBaHJoZzlaTW5aSFRTMkpQaThNTDFSWEstMl9yYlQ5SUpkRktxSldmRnBwYlczUVVRU1pmdnFFc05SVGdPc3k0dDlHb29YakxJaWxxbnYtNF9LcWVFaHpvSmR2SnU4S0RCeG9TdlNvcmxfX0R0c3A4Vkc0Q25KRjNnd3lLZWwzNFFhOFFyUENseDdJSU1UUlc2UQ?oc=5",
+   "summary": "Bitcoin Traders Remain on Edge After Rout Bloomberg.com",
+   "published": 1796711580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796712058,
+   "id": "6b9cd82f9081cf3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6bffd6c89c7c4e8": {
+   "title": "Will Solana avoid deeper losses amid prevailing seller pressure? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazRwNTRmUzNNb0NBT2RwcUtsb2daMkVOYzJqUVlsNnJHOWJNellfY3ZCSEtQc0NVWDR0ZXpuVGl1MWRRVU9wOUlaVGJHWmVLd28wd1FKaHdjekVFNkJxWGZaeUlxbEgtU0h0MTM2YTRiWFJQMXNUTnpGZThPbG1fZWwzMmNvVXpCZF9mZzlfTlNQUWRGXzdWTFhlNGZocmF1WGJz?oc=5",
+   "summary": "Will Solana avoid deeper losses amid prevailing seller pressure? Traders Union",
+   "published": 1796711373,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796712058,
+   "id": "a6bffd6c89c7c4e8",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "beefed5fb8bdc9f7": {
+   "title": "Where Will Nvidia Stock Be in 5 Years? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW5IbGNDNklpa192QndNT3UtNmlTTU9aei15UlJrUzhkczJhNFJBbFIzWkZlS0J2bnJXVDNjZ2lJV1o4WC11UFhnVm9HQnhYOHNRRXJHdXRMZXloZGlWS1hHSHF3bElpd04xOHoyUlgxdTNiU0pDb1RDM0lEX3MzUWJGeTBfbWxTZkFNQ2ZQSmtnZWdhbmc?oc=5",
+   "summary": "Where Will Nvidia Stock Be in 5 Years? Yahoo Finance",
+   "published": 1796710800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796712058,
+   "id": "beefed5fb8bdc9f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
