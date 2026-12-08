@@ -1,46 +1,5 @@
 {
  "articles": {
-  "0185053146a64a46": {
-   "title": "Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5td3hMQTdDWXFkeWN5VlFoZDlxbFlQc2JNeG9NSUJtTzdYSWYyelBwRE5jQUhkcFVsTjd0LWREUXROSmVtYktqMUYyYjU4TENDVXFFVHdzRW1yTDJuX3BUZzdNWHNrSlBJT1UxYkxUaWRXd0RrM2cwQUdKeUo?oc=5",
-   "summary": "Why Would Banks Choose XRP Over USDT or USDC? Coinpaper",
-   "published": 1796556129,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796556623,
-   "id": "0185053146a64a46",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78760309ea24fcb8": {
-   "title": "Cardano Holders Have a New Reason to Be Bullish Despite the Crypto Crash - CaptainAltcoin",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVBjSHZkVzZuUWxheFFPWmhKZmExQmR0UWNEcC1ROEd5WjBhYV9GSjNpQ3NkOVAzWWNhUkNydE9zM25QYU9TWmZQN1R2QXNsRnZCTktEQzQ2dDVZMlFNZDhORmFwVGdBQ19NNFlKdV9laU9GS1dfSjIycXphYXdXSFNOcUI1NmNMX2tvdG1BWU96d1R5UC1IUlZScnFrSllmRVE?oc=5",
-   "summary": "Cardano Holders Have a New Reason to Be Bullish Despite the Crypto Crash CaptainAltcoin",
-   "published": 1796556364,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796556623,
-   "id": "78760309ea24fcb8",
-   "score": -0.635,
-   "words": [
-    "bullish",
-    "crash"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "c76f82cf29ba145d": {
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
@@ -62,28 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "666f36c0ba840969": {
-   "title": "Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hTGhBS3lYM3E4Zjk0OWpHbm1QZWpJRGpnd1BUdzg0SElmdk9YbUI2cmZvNERpSEJNdEljQWRXb1gzTV9kalBuTG4za2lkbUFYc0tGUk5ORFpDYUNVaVg4SjNMR1dYVm5TWXYwT3RrSFVDRlhfLVh0ZHVQanRBUQ?oc=5",
-   "summary": "Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns Crypto News",
-   "published": 1796556600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796557258,
-   "id": "666f36c0ba840969",
-   "score": -0.975,
-   "words": [
-    "crash",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "cd00e6419219dc41": {
    "title": "The article says XRP could bridge currency pair... - Pluang",
@@ -119,26 +56,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "bfcce7b66b00164d": {
-   "title": "Bond yields up on price concerns, rate hike bets - BusinessWorld",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkE1cE9QSElTb1Y1bHd6TzhqMW1vdEl5R3FhSXdFNTN0QVhrSzR3WnUtMUFNYjFpYUo0Ykxhdy1zakcxMktRSWdyMzVRVGNwZEc5N2xyMnlSOTJCYjFkNFplMGhvR01NQWoxeWhjSEtwV2I3TXZRdkx1MDJyUG9zamtyWjBSbnladlM1Vkx0cnZ1aUpmWmFfdTdkemxJdXhXMXR1ZllwcGItQU0?oc=5",
-   "summary": "Bond yields up on price concerns, rate hike bets BusinessWorld",
-   "published": 1796556154,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796557258,
-   "id": "bfcce7b66b00164d",
-   "score": -0.751,
-   "words": [
-    "rate hike",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "c216fa44569be99d": {
@@ -6349,25 +6266,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "cf49884434540a3c": {
-   "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGY4dnBmcTlBRHRUb29NQUhEd214d1FvcUdST2xPM3BHb2RjQm53ODFsTmo4UmZ1aFMxM2ZydFZncS1UMlhUbE83cTFoZXA4OVFFODFJTWRubzFoWFBKVU5HcjRHZkNXOVh1TkFGWlRZU0dnbWsySHl0WVJRS0VmYXZaS1NpVEhHekw5aXRDQThNZFRwQVJzSVQ4OUJOcjdJRHF4QUxn?oc=5",
-   "summary": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility? CryptoRank",
-   "published": 1796556636,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796577657,
-   "id": "cf49884434540a3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "211a18ea1f25ba70": {
    "title": "XRP price jumps to $0.78, 20 percent above the $0.65 low - CryptoTicker.io",
@@ -12625,23 +12523,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fba0115dfe5e42ef": {
-   "title": "4 AI Stocks I'd Be Buying Headed Into 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOG1Xci16Wkt2d0M1aENlcHNIdVZIcld3aG9MYTZLZmtoX3JOQWNZM0JTRXpKQ0JnOFhwZU9TSlhWZzJELXptbXFkeE1ORmRieXhlc016VDVoWVlReVBOVlJ6RGxaWUVmUGZPR1hDOHByVkJaX25EUXgxQ29vZHBmMTRuLVdramVCT3hjNGRR?oc=5",
-   "summary": "4 AI Stocks I'd Be Buying Headed Into 2027 The Motley Fool",
-   "published": 1796556182,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796601057,
-   "id": "fba0115dfe5e42ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "8a1fe2d2df8104a3": {
    "title": "KOSPI Rebound Tested as Fed Rate Decision Looms - 조선일보",
@@ -36774,7 +36655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e9243254906e7f88": {
    "title": "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal - BitKE",
@@ -37062,7 +36943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8d69c14631177df0": {
    "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - The Globe and Mail",
@@ -38853,7 +38734,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -45004,7 +44885,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -48319,7 +48200,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -49956,7 +49837,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -50692,7 +50573,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -50819,7 +50700,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -51018,7 +50899,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -51171,7 +51052,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
@@ -51337,7 +51218,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b42840265f59699f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
@@ -51356,7 +51237,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -51419,7 +51300,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -51592,7 +51473,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -51727,7 +51608,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "eb064c44289064fb": {
    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -52068,7 +51949,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "82da24a294ca7981": {
    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -52261,7 +52142,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5d684d7152fabfcd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Traverse City Record-Eagle",
@@ -52906,7 +52787,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -54138,7 +54019,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "314181fa68f581c9": {
    "title": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
@@ -54522,7 +54403,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "dbc574367d0e4194": {
    "title": "Gold holds steady as markets await Fed decision - CNBC",
@@ -54697,7 +54578,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a43c84c3f5cc5351": {
    "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
@@ -55144,7 +55025,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a9fa274cc190bd70": {
    "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -55559,7 +55440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -56144,7 +56025,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "069eed3674b5c171": {
    "title": "NZD/USD Outlook: Double Trouble as RBNZ and Fed Loom - StoneX",
@@ -56541,7 +56422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fb34d3bec1ee48f7": {
    "title": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card - Changelly",
@@ -57530,7 +57411,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a9716f99ff6bfacb": {
    "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57878,6 +57759,194 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34450eddbad306c9": {
+   "title": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers' Post-Quantum Signature Plan - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWVxR3RjSS13aTk5a0tfN0lGN1pYNW9TdVZaS284NUluZzlPN0tWX2dQMTZlSkZNUHNJbzl3ejlrdW1vZ2NjMGlydF83ZlRJNVZVanJLbG9udk1vUDdHc1RnTXVMZWhqeUFsWmV2Ri1hR1hLQXZRVXl1YnV0NTAxWHotb1FuMDNweUV1c0I4ODRsbHY4eXJOOEZ2UWtrd3o4d3FGUmUxVHZGRVJRTzRPbC1SXzUwWXZVWF8zTy1B?oc=5",
+   "summary": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers' Post-Quantum Signature Plan unchainedcrypto.com",
+   "published": 1796728500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796729465,
+   "id": "34450eddbad306c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c7553249dc0177f": {
+   "title": "Bitcoin Rebounds Amid Quantum Fears, Fed Watch - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2VCcWdieldZSml0RWhUREcwTFd6NkJscE1CRUZzM3ZmalBDNkItQXFTS0laQWlud2ExckJvLWtFTnVRNVJVdkdWQ2o0SUwzVzRWbG1wTlBlVzRGSENCc1JOWktjYzllVWUweHFBRGpsZzRLMThON1doUkZfZEZWaDE4OTdaUTJjaHJ6SkxNcmZydw?oc=5",
+   "summary": "Bitcoin Rebounds Amid Quantum Fears, Fed Watch Briefs Finance",
+   "published": 1796728800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796729465,
+   "id": "2c7553249dc0177f",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0cff9b1d26c8547": {
+   "title": "Ava Labs has built an EVM prototype for quantum... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0dfNHRncm1kVHBuUS1kNFdGMU1hOUF4dFY2NXdGS1lKQWlRbjZOOVg0ZUFac1pkOW5paUoyWlZDTW5kdm1DQkJGTVNCcnhVcGFOa3ctNlZmS1ZyREJvRjVPcG5ObjQwRW9tcVQzbmVVWUpDN0U0ZlktSlRBZ2ZTNjNLcTZQQ3Y2dzRuOFp5ZmpQbGR1?oc=5",
+   "summary": "Ava Labs has built an EVM prototype for quantum... Pluang",
+   "published": 1796714482,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796729465,
+   "id": "f0cff9b1d26c8547",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d0ff9ce1fe46ee6": {
+   "title": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96Ym9jSUhDSUtqdjZwT0c5VmhEd1E0UmVGVFppYzV5UFZLR2g0Q2h2ajdIbXgxdkx6ckdQLXVnaGlqVlYwM2ptQ0Z2NndYTmpRWGpCaDYxZWNsbzlqWHk2SGxSNWZTOGhfSU00YTYtOGh2My1yTTIwMzl3WU0?oc=5",
+   "summary": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research Cryptonews",
+   "published": 1796717695,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796729465,
+   "id": "5d0ff9ce1fe46ee6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a7953a6fd731a8a": {
+   "title": "South Africa’s treasury rates its money laundering prosecutions as weak, 14 months after grey list exit - Condia",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OSFczYm1vNFdqZk1vQ1pzMVNMbm5SRVhMdzk5cGIzeXJaWkkwWHJ4N25vMlg5bTBUWHRSR0xYQnlOMHVGSXRJbk8taGs0a1ZOVjZDeGxVdThWX0tmUnE2NkZmeFVpODh0T3hQRlZWeFN3LW10Y3pLZ2dn?oc=5",
+   "summary": "South Africa’s treasury rates its money laundering prosecutions as weak, 14 months after grey list exit Condia",
+   "published": 1796729375,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796729465,
+   "id": "4a7953a6fd731a8a",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "899f47305f7eadcf": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent AP News",
+   "published": 1796706060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796729465,
+   "id": "899f47305f7eadcf",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 9
+  },
+  "e9bb53ac02ee6da7": {
+   "title": "The Fed is poised to raise rates again. What comes next could be key. - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0E3RFpOSVZrbWNuLWlJYU9Hank0VG1RYlNHWUV2dE0tM3Y1WGNia3hvZFlhR3lsd3BxYVJnLW1FRDlaTUwtdjVndnZLMHpsQ29XMklnc2JxbFBFRGpJZk5fS1ZfLTdtTlMxaXRVNjU1NXdqbDBId0dOUFRsajloT1l6TjRYMTk1Qk1MeU9PYjBWMHBE0gGaAUFVX3lxTE5nY3A3M1B6V2JDckFLY3RqanF3dEhzeG9XbnhCN2FhbVJZT0s1Y0tSWXItTVpkbHkzd0VSVTRlQXBJR3pmdVVwVDY0SU0wYVppNTVka3VINkxXX0RkeG5FWHVMbFlDYUltRVVLSG5LenMxTGdTTWF6ZV85S2JDMmR4WTZSSFFWYjVQZkZOdHBBT3FKOHhqZXprNXc?oc=5",
+   "summary": "The Fed is poised to raise rates again. What comes next could be key. Fox Business",
+   "published": 1796727600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796729465,
+   "id": "e9bb53ac02ee6da7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90613e280ac6164a": {
+   "title": "Futures edge up on commodity gains; rate hike worries persist - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVM2Ym9CbHl0WUpseVBRSHpUSTBtMzdhU0Z5TmhZeldLQXd6TkJ6M0RYY1RuMjlMV3g5cTVOUDhCLW02QWlfU2ZTX3cwN1poOTRpTjJXSUxDTXlvN05wU0drUk9QZmRlTDdmRUtwTWV3SFZKR2dNekFPTXdONTZMTi0ycUx1ejdMMlJ0MUExX0M1eXRMOS1LczNhUnpsVVgwX254SXlKWFlzMUpQ?oc=5",
+   "summary": "Futures edge up on commodity gains; rate hike worries persist Reuters",
+   "published": 1796728544,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796729465,
+   "id": "90613e280ac6164a",
+   "score": -0.358,
+   "words": [
+    "gains",
+    "rate hike",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b82381389c55d8f1": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - seMissourian",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVU9ReFVIaTZ6M3J5Z085ZEdoajhvSjNaWDdlTEJZZHNKM2pTWjc3ZU5JWHpFRUtRRDNUUnpiYlVXdngxeUtSNV9Sb2NmeDJZU1BFMlh4WkhaMGEyVURWTEVpUEFtUGFUbTBCd0cydWZIaktNV3U3dW5paGNlU0t5UE5Jem13TXFsNW1YamdyWkpaWnJtRXhfUk1zWHFoUndmSGRHNFB0WVdMeFdzNTJTWHluTGNIQVdaVjlIY1l5cnhXUTREWEpPWg?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent seMissourian",
+   "published": 1796706174,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796729465,
+   "id": "b82381389c55d8f1",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
+  },
+  "ce3072bd428d464d": {
+   "title": "Top CD rates today, Dec. 8, 2026: Lock in up to up to 5.15% - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPaldodVBIOTJRaU4wdC1qQ2h2V1JRVWxfWGNxNENiRUpzdzMybHVXY0dIajl4dFpfT05WeDBGa3U3MmVwMFA2ZDBnOVZFRG9fVHlTMHNEOV8?oc=5",
+   "summary": "Top CD rates today, Dec. 8, 2026: Lock in up to up to 5.15% Fortune",
+   "published": 1796727660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796729465,
+   "id": "ce3072bd428d464d",
+   "score": 0.422,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
