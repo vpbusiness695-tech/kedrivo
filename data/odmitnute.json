@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1284.28,
    "entry_ts": 1796745059,
-   "checked": 1796749285,
+   "checked": 1796749849,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "145",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.22,
-   "last_price": 59.06,
+   "unrealized": -5.18,
+   "last_price": 59.15,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 686.47,
    "entry_ts": 1796746856,
-   "checked": 1796749285,
+   "checked": 1796749849,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,12 (27 zpráv za 24 h); trend: cena 58,94 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 69,
    "trend_ok": true,
    "suggestion_id": "147",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.88,
-   "last_price": 59.06,
+   "unrealized": -2.93,
+   "last_price": 59.15,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9362,14 +9362,14 @@
   ],
   [
    1796748659,
-   2123.75
+   2120.74
   ]
  ],
  "next_id": 138,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796749285,
-  2123.75
+  1796749849,
+  2120.74
  ]
 }
