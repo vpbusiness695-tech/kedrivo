@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7256883ede60bd04": {
-   "title": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5",
-   "summary": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan Briefs Finance",
-   "published": 1796528580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796529058,
-   "id": "7256883ede60bd04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f1d8000c4fd5d72": {
    "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
    "link": "https://bitcoinist.com/algorand-price-quantum-security/",
@@ -37,44 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "edd73d117d18bdb9": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? Yahoo Finance",
-   "published": 1796528760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796529683,
-   "id": "edd73d117d18bdb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "08c7e6e0957c6894": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RdWdTc2x3a1dpazdzQ1pKdXdLNjNHS2pfdzQzdWlEeERaQk5VVGJpamFzSUpUSTI2NUZWWXc3M1dlSk9Yc1d4OFNNTFltTVNhS2tKMDNBNTNTQU5fOS1TR05UdXd6M2p0MWZheVdmSTRRNXZfYkpEWUZLaU5jY1E?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? AOL.com",
-   "published": 1796528760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796529683,
-   "id": "08c7e6e0957c6894",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "5b6b51114e26ab29": {
    "title": "Metaplanet May Sell 15% of Bitcoin Holdings - Briefs Finance",
@@ -157,44 +100,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "a5d685f67e221289": {
-   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlZMSFJpNzlpZkRQdjA1c2M3cHBpWlpYU25ETTllamJHWXluTlpGeHBLcUh1Yk0yR09oMjhDUHl3WWJzakNFTVFwNnZaWmpiZnAyMVJrRkdLNVRrM3FIUzlqUzFFY3Rmc2JWQ2E1dThTUUdOZ2RianZtTG5nMjY5SV9hWFIxZ3Z6QkY4WE50QmpqRURGMGhKZ3V5XzdmMmxqeFJwMC1rcXBHVm5GSHJ1LWJkQmtRc2p1cFpfb21aUQ?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
-   "published": 1796528666,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796530262,
-   "id": "a5d685f67e221289",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7d751a6ca3790d77": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWlhxTXQ3bW5JLUd3M3RmZk0wNGRjb254enNxNG9CZE1mQUxFYWJaUklOdnA2VkdzM1ZkX1pMR3k5V3ZLb2haOWFDaTJDYkpjZUxnQjFYTGxZUGl4RnFaWWRTRXlGYm9NR1VUVEtQNktpQU0tWU5HWTkxT2VXamtuWUlTRjdyejZwaU9pN2trdm5aUUlfaEpCcmhiVkFKNzZMaGdhc3pzci15SmQzWGt5UkNZX1RpVHcxbnZJOEZaOFdmWkNadjdSSjJhdVpYRHpFTkc2dUE0cHd1ZGxIcnZnR3NKU25yakhu?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Globe and Mail",
-   "published": 1796528823,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796530262,
-   "id": "7d751a6ca3790d77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "ed69be3e2109fc1f": {
    "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWVhFRldpb1lIMGUzREFfMm9UdEVVS2NBZ2hmdFdGcGFnS1RJMllFOFZNM3BYSGt2NEI0REZ2cW16MktNLXFiZlRRT1N0UTlBT2Q5UmdZTmFvUWZ5S0RwT05pclBjY2kzWUJhMmhpa0daYmp0dmpEZFNPcjZ4a0Q1bnJPaVQ5ODdyWS1IblBfV0tpWnZuS1BWMzRxMGxaWU8xSTRZVTg0cTVQMWlPZkpYZmhtckdSbVp3QWdyRFJxSkJ2QUFVbE5YLTljSi1FcWxNVDBHdE9B?oc=5",
@@ -276,25 +181,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d9ecf52de06d3346": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRC1EUWktMmtOZWYtUEZpcVA1ektvSDVRYlhST1ZmSEJ1UGFmYjNUVGFBb1RHc0hrQzBrVGsxU01BeGZoUEZRVEpPNGxWUU1OQ3pFR0RHbGVDclQ2R05CV0h4M2VlR21LOVY2bFgwT1BNZWlHWFFlc3hITVFIY25PSzgtWDFSVlIxVFhFUHM3SFE0Zy1RUUhNOTRna1B1R01UWHduLTVILUd1QUM5SkdkTXI1SEstNV82QVhzdHNKUDlJTVhkTmEtQ2lPUEdkVkZjbklxZ3NjNzNKUHE3Z04tcGxJbDd0NGM?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Globe and Mail",
-   "published": 1796528775,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796530852,
-   "id": "d9ecf52de06d3346",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "d8efeeb8d7b7aaad": {
    "title": "Solana handled 42% of tracked tokenized stock t... - Pluang",
@@ -454,25 +340,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "10013211ed4f9cda": {
-   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmZSbWE3aEcwenFMc1Y5Mk8zblZOc09PSVdaTi0zY1VubU9WbExrZzJKYkRONy1VMHBzcy1CQTBTb0k3UF9aV3FCMllVXzEteVRTNU1OQWFfVWQxVHVzNVJwNURuUmE3M0VnS05XdEJfZFdhYThDSWhjUmtEcEpSUzl3bElmaEVBcG1NNWZldEFORTdpbUhXZlpzZlBYYy0xZkxvZ0U2ZjVSN2hRSEgtLXAxbTJmZw?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
-   "published": 1796528716,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "10013211ed4f9cda",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f7e92beba05165ed": {
    "title": "Tether’s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JRTlOWEtuNm5RMERCNk5IZ2FIeU41NTVZMDBRd1RuaW5oTHNzNnhOQzV1MnRMMFA4eVZmZ3hJa2VSUWxLQ1BOLU12VjRobU4zVFQ3c2FyNVBpOExwcWtIaUJtQXlOZDhsaE5HYXh2VzVRcHpRUC1OdGVYSjJKQQ?oc=5",
@@ -488,27 +355,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1fc1df70fc26a68e": {
-   "title": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0dpMUlmcmtWTlFfSlZCUW9xUnRqbXdtbkVHU1ZvS1RKaEVFTjBacWJ6LTk2bWZHOG9CZlEwZG5HZHhUWWlCUFpIXzBjdXFkYmZiTGp3NjdfSEJhUUF0ZkQwZjlVcWZSRUhvNGt5V3N0dV8yMVphRkNoYlFkbjU0UGFDbU5hR0hXeFhHT3FWV05HYXh1dFljU1RBbWtQU2xFUVd0eGI0NGMyYlV3dHZVVWVKeWZDdE1DRGI3bjlXX2I2bFBCSWd1Y1Y4Ujg?oc=5",
-   "summary": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It? The Globe and Mail",
-   "published": 1796528596,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "1fc1df70fc26a68e",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -589,25 +435,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "93acdb8637ff02d7": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDVuMTFiT3RKSmNVV2ZUaEl3ZlVCdVNqem45MzVkY0JFcFVmMllZLUdCMThIYnJwa0JTZE5qZ1BhRThHWGxWNk1nb1puNk44OXU1QTRRWkdOci1hOGVWeXo2enEyZ19kSWNQbmlGbkVXWEtmYVhWalRkU09KbE9ncnZHcFFZZWFsZE5FWXhmMU0tUQ?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? Nasdaq",
-   "published": 1796528760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796532067,
-   "id": "93acdb8637ff02d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "bbf6585e5eb03fb1": {
    "title": "234 Blog Posts To Learn About Ethereum Blockchain - HackerNoon",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUFVQ2NJRjZlZmt1YURhUDF2OE5GRjN0bjZLODdMMVRieGxtZHpYMUJFald4RFB1dHNlSTkzSEhtc29WOUdiU0xuQU5WT0xDWWpORG5ySlp5dmprMlZxNmRUcTg0ZzBKamNicGs5b2ltZE54WnJ3c1ZZWDM?oc=5",
@@ -645,27 +472,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 62
-  },
-  "58082f618183e9f0": {
-   "title": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUi1ZaDdnMDU0dW5yV0VnMXRqRUhBM01idkNLaTl4UUNkTlJYUHQzMHFvVTJhSGdGbU5iUkJsNEgtY3VYN1d2ZFczYTV5OG1sTU1DNUZ2dWRtU19MRDlXdVdQalI2QWtyeVZCY3F4THQxNXFSZlJtOWlEdVR4UUJjLVBLYVBVaDFwY2ZwRVFnRUJsY2w4UTg0dGo3SldhY2YxdjJpZHFpOEpLX0E4c0FMeVozXzIwWDBqODItcdIBvAFBVV95cUxNUi1ZaDdnMDU0dW5yV0VnMXRqRUhBM01idkNLaTl4UUNkTlJYUHQzMHFvVTJhSGdGbU5iUkJsNEgtY3VYN1d2ZFczYTV5OG1sTU1DNUZ2dWRtU19MRDlXdVdQalI2QWtyeVZCY3F4THQxNXFSZlJtOWlEdVR4UUJjLVBLYVBVaDFwY2ZwRVFnRUJsY2w4UTg0dGo3SldhY2YxdjJpZHFpOEpLX0E4c0FMeVozXzIwWDBqODItcQ?oc=5",
-   "summary": "XRP News Today: Analyst Still Sees Triple-Digit XRP After Brutal Drop To $0.65 Coinpedia",
-   "published": 1796528937,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796532067,
-   "id": "58082f618183e9f0",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cb788519e5a35a07": {
    "title": "NVIDIA Delays Quarterly Report for First Time in 20 Years - 조선일보",
@@ -1356,27 +1162,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "54947d641cbeb04a": {
-   "title": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWtDMFF5SnU4Y3NsQ2p5MTN1NXNiaS1WalJIXzQ1Vy1yX2I5WGNmdEhPX21XdFBXTG5rYnVmU3c5T2R6TWlLZkhqSmliVndyWFFWY0ZYSEQtNzlYeWhpLXAxaGZFMWpEMnhlT2ZvS0UzdXdZRkJUcld4dTZCLUxEa2s2Ym9xRjdqMGFTbFM1RjdmN05aYUVUOVJqU256SHVuSml1MEZ0VUxsQ1FRQ3lJLWpablRfc1JCWlk5VXhLUUlMWXQxYkE?oc=5",
-   "summary": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover? TradingView",
-   "published": 1796528760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796539260,
-   "id": "54947d641cbeb04a",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "87e0104b573edd8a": {
    "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Investing.com",
@@ -25554,7 +25339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7e0d4f3be746918b": {
    "title": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum - Kriptofoni",
@@ -50450,7 +50235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -54762,7 +54547,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -56342,6 +56127,64 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "d953fb2294661959": {
+   "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWV9hWjFuME51Tlpjc0ZueXRxVlFDT3cwV0diZVBnNWZlUmFHbjhxenJBOW5sUlNWdU42SExfUVBBRW1ZdDFDcEExUU5sZDFfeDhpNjNvZXBzLWJTNy16Y0piQmdrLXB0QXRYQ00tdi1ON0VaZ1JHaXBuUW9lOXpYWU1OWklnSTVjaWwyZC1sTlByRm83bWpqWQ?oc=5",
+   "summary": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? Yahoo Finance",
+   "published": 1796698800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796701859,
+   "id": "d953fb2294661959",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e7f37b0469a374c": {
+   "title": "Bitcoin Bounces Above $47K Amid Fear Index Crash - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYTRzUk1DdUw3Wk1Wcklzc25ZUlpELU1HcTkxY3RVNWZpSmhHeEtiVHczWVBxRzVrSW9oVFg0NTNRUkxDdlg5eGl4UUhGSnZOdDRZZFA0WVJyNGxiRVkzUEJ0cTZrdmQ2czQzanRLbHV0MVpOLWhEV2N4al9lc2s?oc=5",
+   "summary": "Bitcoin Bounces Above $47K Amid Fear Index Crash Briefs Finance",
+   "published": 1796700720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796701859,
+   "id": "5e7f37b0469a374c",
+   "score": -0.978,
+   "words": [
+    "crash",
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a7a080a001d04522": {
+   "title": "Anthropic (antcoin.fun) Price (ANT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QZkFEaUJFanNrNzlzWHByRFZGMkxTcV9rZEJZVnoyRGFFd2NpYUhuR1lKU0FrQTV4RUtFdHpOd2NSSWdtWm4xZUJwX3ljbS1wOE1iZkhMaTBUUTlQVDVTYmMwNUQ?oc=5",
+   "summary": "Anthropic (antcoin.fun) Price (ANT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796651880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796701859,
+   "id": "a7a080a001d04522",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
