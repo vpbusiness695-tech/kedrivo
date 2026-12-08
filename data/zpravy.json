@@ -1,41 +1,5 @@
 {
  "articles": {
-  "3512ecbb1056842e": {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-   "published": 1796575500,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796575859,
-   "id": "3512ecbb1056842e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3aaa7273475f7074": {
-   "title": "Trump urges Fed to deliver 'giant' rate cut - Breakingthenews.net",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZZRXFwS0xZTTAySW80ZXVtbnB3OGYwQk1wV0RreTRpQTY5SXhNNGs5OEkyX0ZSUjRfdUJqVDNrRDR4MTJiVVVGOHRYY292WDZ6b0VFVDJuMGM3YWJxRmdZU084Z01Nazhyb2tocFBuSTRxSUU4SWdGWGRFMm9MYXJ4THY4RWZYcXJvWUJiQVhrdw?oc=5",
-   "summary": "Trump urges Fed to deliver 'giant' rate cut Breakingthenews.net",
-   "published": 1796575500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796575859,
-   "id": "3aaa7273475f7074",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "fc3716039bf7b236": {
    "title": "BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGR0T3BCVmxyMVNUbXhaV2Exd0ZHcTdFcWJGenE0QVB0eUw4bFlCSjdUX2pPUHRlaWRVaTA2LUUtSkpxX0pOSzlEZHJQa1d5Q2ItVzNHd2R0Ujh1UVFYU01OWlU2UGVRaTZHU1VUT0U0Vm03MnlraGhyYTdfdGdpNDExXy1qNlJoS3I2d2FXTHlDRGdYZlQxX2dwLTZoM2ZLTmc?oc=5",
@@ -310,23 +274,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "2321f000a2ae9274": {
-   "title": "Jacksonville vs Chicago: Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nR0VDRTNnSzAxWml5OW9TTXZFckJLX1VEa1BacFRGME1mME1HR3NhTHRXSko5dUhaXzNESk5idm5ZZkkxQ25WRGNKUUJqNUV2MDNaS2ZON0VCME1TMGlWSVdJbnRJX3FmVENQY0FnMnNkNzF5YTRj?oc=5",
-   "summary": "Jacksonville vs Chicago: Spread Coinbase",
-   "published": 1796575338,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796577062,
-   "id": "2321f000a2ae9274",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "683804f8014e1944": {
    "title": "Zcash climbs amid developer push for quantum-resilient security as privacy regulation and risk concerns persist - Traders Union",
@@ -2243,25 +2190,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "34b9d7bf154385b9": {
-   "title": "Trump urges Fed to deliver 'giant' rate cut - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRNFNrRzB3aHpjZjJKQ2tkY0pzTDctUkZwOFctQV91eVh1dkRIWXRfOEdZeWg1WHRzV3pZ?oc=5",
-   "summary": "Trump urges Fed to deliver 'giant' rate cut Howl.Link",
-   "published": 1796575500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796584260,
-   "id": "34b9d7bf154385b9",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "0718d46b4df1a137": {
    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
@@ -60035,6 +59963,194 @@
    "coins": [],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "920e00e753118bef": {
+   "title": "NSA Pushes Back on Reports It Is Slowing AI Development",
+   "link": "https://thedefiant.io/frontier/ai/nsa-pushes-back-on-reports-it-is-slowing-ai-development",
+   "summary": "The agency says it is helping labs fend off foreign intelligence threats. The excerpt Axios published did not address a reported request to pause encryption-related research.",
+   "published": 1796748164,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "920e00e753118bef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "932f4712fbae68d7": {
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTdNei1WbF9NUzVjeEZEdTV2X3R2TnVuTjdacE9oQkpTU2p1a2VvYWtaTjJ4WWZROUxybFJPR3FSYTZ6SmF6RTJZZUp3SkpXejRVZEpfRmw3UHBCYk5Lc0M5cG5sa213OFRWYkdfdUVuTFk0V1hWejdqaUU3Mjc4cGVXM0dTdUhRUU8yaQ?oc=5",
+   "summary": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History Decrypt",
+   "published": 1796746639,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "932f4712fbae68d7",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d189bda8d689236": {
+   "title": "Polymarket Prices 16% Odds Bitcoin Dips to $35,000 by December 31 After Cryptography Scare - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjh1cVNsQ241eGxsRHVpM3IwN2IxZFhsOC1tbEt5WUZudEJ1QWYzbEZJWTUxNWJjdGtfWVUwbTY2aG44TnhucXdhY0xkQTVFS0w2eXdjUjNCZEN1V1F2LTZxdnhfU1JSMk9QV0ZZbjU2bDBaekgzWXlvTTZzWE1SQWEtbXJrNW9SYjRQZA?oc=5",
+   "summary": "Polymarket Prices 16% Odds Bitcoin Dips to $35,000 by December 31 After Cryptography Scare shattered.io",
+   "published": 1796743124,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "0d189bda8d689236",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7718347170fb2600": {
+   "title": "Ethereum Foundation Declares 'War Mode,' Makes Post-Quantum and Post-AI Security Top Priority - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMi15UlFzOUZ1LWVQNFNVeThxdGR5QUIySU9TTnpSOTByaWVtM1RBVDY5VFpHZkQyTVdWbWJmVGJpSFJuYi1nSDRjQ2N4Rzk2d1RRVmQ1dkhjS2VzMnRMeFB1cnBCMTZuZWEzTVlqaTBGWm9GbXBxdTVNeU5RRlk4US1TeFl1TG50cnFGb2dNNTNyc1p0aUxGQ0VmR3dhdU45NVdxdmlIdW90dS1jZnhvMFBtdm1UR1hKNzJkYzA2Q0YxQ0o4V0d6Y0lUUWI0bTRmT2ZtY2JiWGFMM3lYQ3NLSjFQNE15QU5E?oc=5",
+   "summary": "Ethereum Foundation Declares 'War Mode,' Makes Post-Quantum and Post-AI Security Top Priority TradingView",
+   "published": 1796745036,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "7718347170fb2600",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32ed59886a943d32": {
+   "title": "The Quantum Threat and Solana - The Block",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S1pZclMxUzhzNjFlakRVei14UlFVZ015M2FZSnhKUFJNZVZ2a2EtblkxRmswRDA4Z19vM2pxXzhTdEVsZEdCczYyd0ZzOXdjb1puNmNWc3d2Q3pWam53WV9WOWZnd2RHNkVZ?oc=5",
+   "summary": "The Quantum Threat and Solana The Block",
+   "published": 1796739465,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "32ed59886a943d32",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33951d41e44cc2d2": {
+   "title": "How GMX plans to repay Solana pools after a $420K loss - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMlNublRGeVdLUmJ0SUVUSXdZUlVuWjJVMHEzYjMtLTVfd3FHUHRsMlBQZHVoQjQyRzBRejFiY0l3SnQyTjVGQU1OLW5PdTFwX2xaZVFrZWdSM3dvajJQUQ?oc=5",
+   "summary": "How GMX plans to repay Solana pools after a $420K loss Crypto News",
+   "published": 1796748303,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "33951d41e44cc2d2",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a737f0a8d983a699": {
+   "title": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSUN1ZXItZWl6U0N5ZktOLWlrMThFSl9TakZiLVJmWGUxOEJuRjdCMW4tTDVpbWtXUzRzU2lIS1lSdnBZSDJDZ3VGTzkwci1zSi1TbGVFUi1DTkE?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) Bybit",
+   "published": 1796688000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796748659,
+   "id": "a737f0a8d983a699",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c7c410ac81b6999": {
+   "title": "SEC Proposes Broker-Dealer Rule Changes to Clarify Custody of Non-Security Crypto Assets - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWFMVDl6RWpMdFl1QVNJNkd2cFE3QmEyYTZ1ZFpYWmdYaHRiaGhmam9JeEhycjBxQy0zMFEwcVBpVlk1U2MxTHRrVXVlbzNNZTJMV3VGWlpzZXRVU29MQ0h2VTduWGxBR0NoUkNLZHFJb1pJRlFVQ3FNbVpSMTFDWkl2OUI3ZjB3ZmctVEVFVDZTelJkS3dITDUxMHZWWWtwLUxua0RhOVlRcGdic0RCVlBDc1Z3VHZvalRpNnZVa2drdWV3bVBVWjYwU1EwYnQwNU1QaEdORGY4RDQwZ1RKaHYxR3VZQQ?oc=5",
+   "summary": "SEC Proposes Broker-Dealer Rule Changes to Clarify Custody of Non-Security Crypto Assets TradingView",
+   "published": 1796743596,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796748659,
+   "id": "9c7c410ac81b6999",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c21572cef852e5f1": {
+   "title": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGdINkR0bWEzNDVZcjFfbFFRZkVsejgxZWtndW5CRTZpV2RaYW56RmlVS3R6RnRUVm0tVUthc3pOQUhRRXJuamJKVHJwQ1JIUktTWDNSc0JJMllnUnh1QXNOQVM4WUdXSWVwUXhlZ0pLTG4teGRxbHhkSHI1R2RHME9ZQUw3MTFUWGZzd2pIcnNQeVpsb0JvOVhR?oc=5",
+   "summary": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route Yahoo Finance",
+   "published": 1796747025,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796748659,
+   "id": "c21572cef852e5f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49f1e16fb382fa22": {
+   "title": "U.S. stocks are mixed as investors turn cautious before Fed's decision (SP500:) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0hscTMyWGRhQU5GUUhxQ29OXzFtZWxMa0xBenNVWEFIdjZOWWczbUNLQjBLanhETGR4R2VFc2k3eWR1M3k1QjV6T2hOYkFMUEV6VnhfQVYtMlQxcnhHUV84b3Y5Vkc3dThmc1R2NmpVN0k2ZFBCV1JFRTdabDU2Y0NKUmJXVnN4RzM3OVFQX3g?oc=5",
+   "summary": "U.S. stocks are mixed as investors turn cautious before Fed's decision (SP500:) Seeking Alpha",
+   "published": 1796745199,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796748659,
+   "id": "49f1e16fb382fa22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
