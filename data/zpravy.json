@@ -1,67 +1,5 @@
 {
  "articles": {
-  "f795eba227114841": {
-   "title": "eToro CEO Yoni Assia Launches Quantum-Resistant Bitcoin Testnet as 6.9M BTC Sit Exposed - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25zeWQ1b21ubHlxU0U3d2xEcnVCR2VucGRlR3BIQ0dCZDgyT3o2SlppZ21WOWUwcHhkMnZGNnUxazZFX3FjeV9NQ19tVmNobFg2NWh1SVIwX2RPS25pQkt1NzctcGxzWmVzQ21FeGpzaGJkS3Zua2pveGNUZ2pmc3phUnBjNEhGeVdFLWI5Ti1OU3F5N0ZITjVSR2ktWHRJSnZUdjZubnVTZjlxMnc?oc=5",
-   "summary": "eToro CEO Yoni Assia Launches Quantum-Resistant Bitcoin Testnet as 6.9M BTC Sit Exposed HackerNoon",
-   "published": 1796518047,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796518258,
-   "id": "f795eba227114841",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f4f0f7b7840775a": {
-   "title": "87 Blog Posts To Learn About Eth - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wU25JSEdqSmtITnZ3NUxpQzNWV0s0ZXJSUzFUdjNnRlJTaWJmdW1hSGZGbWpNa2gwWnlXb2E1UGJ1aXVkR3NyNC1rOTZMRkxDMDJuOXJNSkQwZFpHc0FOOFhSbHNSdw?oc=5",
-   "summary": "87 Blog Posts To Learn About Eth HackerNoon",
-   "published": 1796518048,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796518258,
-   "id": "2f4f0f7b7840775a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ee3659fac1270fd5": {
-   "title": "Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHX0oxQ0hNcTUweUZoN3hyZTh3bVBKTE9sVG81WS04RHNBd3pPS1dyQkRvc3YySzNfTWxMMTlza3BTV2tnNG1QSDZQeTBnRU1xSy1OQ3VB?oc=5",
-   "summary": "Bitcoin plunges 66% from record high as quantum computing fears shake crypto market Ynetnews",
-   "published": 1796518084,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796518883,
-   "id": "ee3659fac1270fd5",
-   "score": 0.0,
-   "words": [
-    "plunges",
-    "record high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ce5f3aea7c2c025": {
    "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
@@ -97,42 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "674d1977a7844b1a": {
-   "title": "apM Fashion price today, APM to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mZUtSMlhJMlJHdURVYkNBNlRGdmYyLWp0RjdLOTV0RE9ZUElZb0x3WWQxRWZmTXJyaVBtc0VabXpkTUM1dGdFaWlrR2xFOXZXOVlRbUViVWVtNXlnOWc?oc=5",
-   "summary": "apM Fashion price today, APM to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796518089,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796520675,
-   "id": "674d1977a7844b1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "d0966980f03b3384": {
-   "title": "Litecoin Indicators - CoinGlass",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VNno1ck5vZ2lzM0NtdWtYT1BVUEJnaC1zNjlNM2s5YmYtSUVoenJWS2RtQURMMlFkazVPNlB6Q0JNRExkOG5Eb09XU2hVX1BocFl1TXNEcTNfRzZ0dXpCYw?oc=5",
-   "summary": "Litecoin Indicators CoinGlass",
-   "published": 1796517786,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796520675,
-   "id": "d0966980f03b3384",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "14071f76fd85278d": {
    "title": "US Federal Reserve expected to raise rates as inflation bites - Yahoo Finance UK",
@@ -967,25 +869,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5bb18c852387444": {
-   "title": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oZUU4TVpScFRsQlA1U1pld0tDYlpXdWx4Q2xrT2c2TU0tNWliT0o3MTdEVHBvdFdsNUlKSDJnNUs1YTkxR2lzNlFsSXNWdWFiZm1QQnBWTVpLZw?oc=5",
-   "summary": "Solana’s Post-Quantum Plan Fits in 4,096 Bytes. One NIST Scheme Does Not Fit at All Cryptonews.net",
-   "published": 1796518020,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796527862,
-   "id": "a5bb18c852387444",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -15770,25 +15653,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8e77f534bed50427": {
-   "title": "Dogecoin fell 3.21% in one hour to $0.04366, ex... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGJFNzFjME1VYXBOcDRXV19icS1uTWNRdC1XcU5uVml1Qk1EVTNxRXpPRFVKVjhXTGd2cjNFVFF4V2Z3bG9tYWZjTm5fLTVsUlB2QjhQaFFCNEdrdDRseGxiMEU5SDlySnpkdDdnOEhWQTc1V2VvYm43RVRHSlA1anpCVjZpdEV5Vm54LW45T05WeGF3SjBB?oc=5",
-   "summary": "Dogecoin fell 3.21% in one hour to $0.04366, ex... Pluang",
-   "published": 1796518037,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796582456,
-   "id": "8e77f534bed50427",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c67af9372bcb640a": {
    "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
@@ -22912,7 +22776,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "292e2ea1f254ca24": {
    "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate - TIKR.com",
@@ -52516,7 +52380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "20f5ef70c021a70d": {
    "title": "SoftBank Group Corp (Derivatives) Price (9984/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56136,7 +56000,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "5d862b76c0ec6b82": {
    "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
@@ -56157,6 +56021,63 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "7ea3979084d06c44": {
+   "title": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQejJ3MGk2RUZDdDNKWUxldkhQU21TSEkyNFVHY2pIWFlFMVpGUEpLU3RIemVmNkQxeWE0LXlhSG5qWTdIRDE3NnF0TldlRzhsV196cm8xbUZKX0pzd0tRN096U09HelpCZnRER2NIX0F6OENxTGcwLU9xOGhyZzl2UnVQZlFaQmI5VC0xWmwzc2Jyd1pWM0J5TWVSRTBpQjAzZW5rVg?oc=5",
+   "summary": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout Yahoo Finance",
+   "published": 1796689320,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796691061,
+   "id": "7ea3979084d06c44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76e95a114a5a2b90": {
+   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2EtVWdjdkdJUllHN05fTXMwR3RUcVJkNE03YTYtTEZFRkpqbWo2b3oxVGEwazBtRThJcUlVbUU0NDdCWVVtaW1CMnktU0JGOEpwc1A1bHJMX3FUdGFoLXNOLUxLaFF3SGRaRm9UajVzaUJkRVRhQmRETHV5djdrSHBYNG1fbm5sbnd3MDk5U1JhNTdHWGc?oc=5",
+   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. Yahoo Finance",
+   "published": 1796690280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796691061,
+   "id": "76e95a114a5a2b90",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f1a06b6c03e04f93": {
+   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWEFackRlSG5USXg5dXBtbzNpQmRiYU5fMWs1LWgwb0hlLUs0M2lZZkVQeF9vVGlLbXQ1WXRwckZ2WDhfRXhmV1haYU5TaUNyWHBIaEJpaURFRm1qTVFaVHBJeFpvemhadVliaEtPXzV6VDF4bmU4TzRuYjBhNnFzZnhYZ3VBNTNJQ0xSLV85NVlYWGtPTUdEcWdXdWVzemNQd0dJd0NFZFYyb3B2NFdxSTdBR1U2c1hXWjVWSWpSMURtVFdZdzZhMzJCTnBBYW96Wkxqd05FYVhDS1ZkTHhXUG5KamppYTVNX2E3b1VDZnkxWXBwQjlzSkR0cUVENzA2VDN0b2pONWJ2OHlSVFdveg?oc=5",
+   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. The Globe and Mail",
+   "published": 1796690431,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796691061,
+   "id": "f1a06b6c03e04f93",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
