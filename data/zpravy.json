@@ -365,27 +365,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9e79d2772adc46c7": {
-   "title": "Week in review: Bitcoin drops to $41,000 as U.S. authorities urge move to post-quantum cryptography - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkx2MnI1c1E1TGJDaFVGTFFNVElwd1RHSWJZcWpvNWVjX0VqTUFIMHZJVEJ0VWZZb2dnYmpRaWpzbHptdVNKZHRhR0pPRHJTb21zQmJjcDJnbEppc0RITjV1SjlOWFItOTRZaWJGWXBtRkFoTkpTRjZTWWdiS1ROUWJhNndEWlpsR0FBZWxtMWhBSGwtR3JjaV9hdS15X0E2WUx5Q0dPSmFieE1DNlY4dWtBV1RlcWZFWGcw?oc=5",
-   "summary": "Week in review: Bitcoin drops to $41,000 as U.S. authorities urge move to post-quantum cryptography ForkLog",
-   "published": 1796568527,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796571653,
-   "id": "9e79d2772adc46c7",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ebdcecfc876f200": {
    "title": "Blip launches zero-fee white-label API for Solana crypto cards - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95bTc5MVBnSGtnR3l0bF9WTkRYTVgtNV84Qy02X2NSeXNxeEdDclJZZGk3aXBMS0xEUGVnTzZDaVRYUXJlVmxYMG13amJlQzQ4RmZheUtLQXRzMlY4UDBkbkpPc00xTU92azNiR01aR2tseTlPOEFLNktKMlNSZw?oc=5",
@@ -1036,25 +1015,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3224ffa46f7b5131": {
-   "title": "Ethereum Classic (ETC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMkpvcDhFbWVkcmxObzFLU3B3cDhKXzFsRlN5MUIwM3B5MTk2ZDQ2UlFUcllFUlYzYVlMci15ekhDUU4zY29VeFltQmNGak5qdGxqZWJkQTVabDFPYlY3aHNPUkxMMmVIcGF4dlVncDE3Mmw5bTRFU0dpUjZlXzN6b2FmQWlsS2llb21WNGZRekZtTTNidUhoZmZJZzhqOGRPM0tKWUdQWWpGWjdSZ1VDaTRKV3FDOVJYWk0wMjd3eTFkR0lMZ1A1Tno1eTljMGpWZmNZTjNiY1l2OUNCYThSOVdXdzdEemZrcVZOc3N0eTl3T2gzc3lPcWJLY3luZzRCZ3RHOFFadG10dy1LdTBKN2h4MGxSU1NsTGIxYg?oc=5",
-   "summary": "Ethereum Classic (ETC) Price Today | Quotes & News Moomoo",
-   "published": 1796568660,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796573453,
-   "id": "3224ffa46f7b5131",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "08d02523f9a28f14": {
    "title": "Ethereum Foundation Cryptography Warning Puts Tornado Cash and RAILGUN in Focus - Kriptofoni",
@@ -4498,23 +4458,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "78f3319cca4760b6": {
-   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1hkakpRbzZ0YUdLaXh3aDdNVjBGYWpxc0drX3BIWWliNTN0YTVERENOVHdOX1VQUHJLWExSLTJ1aTcxb2NJS25QbDg0a3d1bk5SQnpMSzJybHR3RmozWkdzNU54RUxoMUE3QVZ0blZ4RjhQY1lBMERLNHNwVXB4aENlaXpscEtyeWJtajVySUF2LUJGbnNVTWYtNFlFRHlpYTZ3SDR5eG9EYUkyM21YWEJjZG45UVFFMy11RVc0R0ZUU21JUC1NZGsxUXZITUlGYXItVC1xZHdob3RaZDJodEh0cEwyV21mRXc?oc=5",
-   "summary": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies The Globe and Mail",
-   "published": 1796568186,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796584260,
-   "id": "78f3319cca4760b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c9396e0ed939da75": {
    "title": "What did Todd Blanche and Margaret Brennan clash over? Nvidia's SEC filing on Face the Nation - Nacionale",
@@ -43249,7 +43192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "154af75ef1b4af74": {
    "title": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats - Chainlink",
@@ -56902,7 +56845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d4181d1837f34a21": {
    "title": "Why Has the Market Suddenly Turned So Bearish on Bitcoin? - The Motley Fool",
@@ -59037,7 +58980,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e3c3bec33ac6cb66": {
    "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Globe and Mail",
@@ -59420,6 +59363,275 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "16fa77879ac8014f": {
+   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+   "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+   "published": 1796740996,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "16fa77879ac8014f",
+   "score": 0.124,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "228db44871c89574": {
+   "title": "Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamtjSmpBYmNxTHZnaTBjOGFtM1prbnhKV3gzdW9UUzJwQ2tSa1FNcW41MllTeFZOTU9FVU1YX3JsZE9QVkVvZGExU3FvMHd3WFBjQWFtRXljWXk1STc5N2IwUFdBN1NwdjJKVk1ldzYzemJJNHZRdkx2Z0M4OW40djl6eHRlVjMtUzRtVHl2YXRzQQ?oc=5",
+   "summary": "Connecting Excellence’s Scott Ellam on Bitcoin volatility and acquisition-led growth Yahoo Finance",
+   "published": 1796739649,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "228db44871c89574",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "136f52e7cf3f19a5": {
+   "title": "YieldMax Bitcoin Option Income Strategy ETF (YBIT) ETF Price and Holdings - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWVBUTZEWk1SN2ZSOEEtSVpGb2JFNG82U29WSnVLcWdYVGstWWRneVZnR1FoaUlfVmd6cXBKa0ZYUmM3SUtNTEQxOTgxdXpjLUZlZVVnTkE0eXFlSkdKUlRvOVBVY3VjUG9QZ0J2WFpyOFFEUzhUZV8zZkRxeDBCbWZCcldaanpsYURDY2F5NjFPbG1SdzAzbjRxX3pQM29pV2pF?oc=5",
+   "summary": "YieldMax Bitcoin Option Income Strategy ETF (YBIT) ETF Price and Holdings Business Insider",
+   "published": 1796734857,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "136f52e7cf3f19a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19d07895a6a46004": {
+   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment - The Block",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUlHWEd1M1YxWF9pUWc4dXJaMkhrV1o4ZnJyVjhoRF9QcVE3U1U4Z2k4M2prZTVaUEp4NWlCblVJM1ZoMmFwVXpSaE1QbGh2TDVIdTZxR0E4bW5VM3BiS1JoY2tSME9jQ0g4WGl0MUd3SHlZbDlydU8xMDgwNGtabGU1VWFVN2lFdzNxd2JPamlzOS1kbVRlYWZiVjVXT2E4S2loUkJjMk9jNkhodmZweGc4MkdJNUdzZUExX1BVZ20xcXQ4Nm1mUE9QMDEtUQ?oc=5",
+   "summary": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment The Block",
+   "published": 1796740980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "19d07895a6a46004",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "acb170c5bfb09d99": {
+   "title": "Bitrue Launches Up to 12% APR Flexible Staking as Bitcoin Volatility Spikes By Chainwire - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm10SWNwblpyc1l5eGNNZVZOT1FFNFczTnpDaXM4RVM0bjJ5YlRGQUdHN29ZWXF3eFc4MFQ3WUEwaGFIaHB6N3BmVkNVa3NKc0JOVFBsVGNIajY0RHl1SW1hMHdRUk1vS3lnM3c4MXA0ekRjMDBWV3ZpRVNSM1hoMEx0cmlROWpvWE5uVkh4NHZvM0ZwSkR0YVRDcExKeldjT0o5MkNuWDJXa0lxS3JYU1UyNEtBSUJKZ0dXZ1FldjdLbGlHOTNtQWY1cGtTdw?oc=5",
+   "summary": "Bitrue Launches Up to 12% APR Flexible Staking as Bitcoin Volatility Spikes By Chainwire Investing.com",
+   "published": 1796735964,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "acb170c5bfb09d99",
+   "score": 0.537,
+   "words": [
+    "launches",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ed26ae31c4053f5": {
+   "title": "Solana (SOL) Price Prediction: $59.83 price stalls below key averages as Standard Chartered trims its 2026 target to $250 - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGtFUUNPVXZZNzIya2NaSEpTOE9GTFZ0NGp4S1JSaUtzSXhicHRBdnpOcTcxNnhhWmVHX1lpQWVZSl8xT0V5STYtMW1XaUdtUUhDWjFLTmZaYVNzbFh2VXU3WW9KOVh4RW1lWmRkU0RnME9CSmhpQzNPZFRwUmdad1ljM3A2TmFwaEZaTkQ4S09Ka3k1RXkyTHdpeVJ0Z2pmd05UcW5KQWo?oc=5",
+   "summary": "Solana (SOL) Price Prediction: $59.83 price stalls below key averages as Standard Chartered trims its 2026 target to $250 Blockchain News",
+   "published": 1796713560,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "9ed26ae31c4053f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d88a812ca03da9a4": {
+   "title": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price? - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclhLUl9aMVRVby1DZG5RYWlQcG55c1NwWGJMM1BrT0tqLUlTVENSNThiOTRLLTB0ZGF1YnZaZC00TGFWYnJ1VzJXSzhodEZKa1NKQVhtOXRYVGJzWXRiQUhqbTNxOXVuWDJtZ0hDb1BUa2JBLWdGei1tbWppU3k4WnQzWXh0M3k3VXlzQ0ZDQnN4UXFiVkd0SzlwcVZVdw?oc=5",
+   "summary": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price? AMBCrypto",
+   "published": 1796673644,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "d88a812ca03da9a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb2a84be4f419d93": {
+   "title": "Cardano Foundation funds dedicated track in UNDP’s third blockchain accelerator cohort - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMHFBbXhMc1BiRGFjeWtmWFlsVXl1cjE3TUU1VjBrVDIxaW5rVU1McEhhUXJZVkx0TnI1c18zcFpBaWpLam55Z0FMb0xsRk91QW1jNGN1V21vQ0E1ZFZYN1VwbTZiRERMRU9rcnJqdnNidTYwa09ZZWNTZi1mWGtCVG16SzNicFAzNlRj?oc=5",
+   "summary": "Cardano Foundation funds dedicated track in UNDP’s third blockchain accelerator cohort Crypto Briefing",
+   "published": 1796741229,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "bb2a84be4f419d93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35ab773f597aff6b": {
+   "title": "CARDANO ADA - Bullish Divergence Again?! Last Ran 100%+! Big Change is Happening! - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTNXh0WXpQMVNKajh1aEg4al9ZUUhaaWxQOGM1Vjc5cUpPSjdqSEo0UHBXU1dwX3JJbGFZ?oc=5",
+   "summary": "CARDANO ADA - Bullish Divergence Again?! Last Ran 100%+! Big Change is Happening! Howl.Link",
+   "published": 1796734812,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "35ab773f597aff6b",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "986757f5970d7d5a": {
+   "title": "Live Intel Tokenized Stock (Robinhood) Price Today: INTC to USD, Market Cap & Charts - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwMmUxRHJoZG5tMS16LV96SDJRSHJjN1I5M1ZyWWtIY3Bya1BmWmx5VE1TcFF0Qm9TV3E2WktpclJRckQ0N19DTzYycFdsaE50OXFLVUJwMHp1WFR4NS1wejAzTFZPNzlVTzlESUFXczE?oc=5",
+   "summary": "Live Intel Tokenized Stock (Robinhood) Price Today: INTC to USD, Market Cap & Charts CryptoDaily",
+   "published": 1796726616,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796741466,
+   "id": "986757f5970d7d5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33b55b1a7208ade3": {
+   "title": "SEC Charges Sangrix, Ex-CEO Over Crypto Mining Deals - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFh3YUFPNHMxQVRfY1dlVjd3UlZZdUtRTmhyYlNTZWJsZlRscGVxY0FyQ0JYaGFmSi04NFFoLXMxMS1SVHlVVWc3RU5hbVRnOG1raVZyQkdIMGVrQlFmOVRYS0hGTkQ5VWpEbUgwdXJjUFU3eG9SYnhIdDJnMWFrXzVQcmlUMXJRQnhaQTd4ejV1UWJxWHllRw?oc=5",
+   "summary": "SEC Charges Sangrix, Ex-CEO Over Crypto Mining Deals The Defiant",
+   "published": 1796741382,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796741466,
+   "id": "33b55b1a7208ade3",
+   "score": -0.716,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "bc24288333eb0f29": {
+   "title": "Microsoft’s Brad Smith asks Congress for AI law by mid-2027 as tech slips out of control - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50TzZ5eFc0Z2hGNXhkRTJXSlhHQzVyNENhUEd1ekNlQ3JDc1Rfcm1HY1Z0bDllNjU5SGY4UEJUbW1CVGFnblExNXhSVVotNnQtQ0lkU1JKSU50a1hjTjAtd1BHbE5qUGhCSGVrREwwajQydWd1U3Q3cVdPTXk?oc=5",
+   "summary": "Microsoft’s Brad Smith asks Congress for AI law by mid-2027 as tech slips out of control Cryptopolitan",
+   "published": 1796740905,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796741466,
+   "id": "bc24288333eb0f29",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74da13da74149eff": {
+   "title": "Fed rate decision: What to expect in the bond market - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHdXVGtLMG1JbTFuVTlDNmNsV2JjUnVDbFh3TmJ4czZWS21BY1FOTEhQd2tJWjRNa1hjSGhOa3NrV25DZnNKSWVkbW5VNDVGRVFObkg2RGZPOFduVkhkZW55MVQ2MWNJUXc1cmJPS21UV2ZjZ2NjZmo1cjZoRUstOWFYSUhQcEo0XzRaaER4NU43bVdCVC1wOGNR?oc=5",
+   "summary": "Fed rate decision: What to expect in the bond market CNBC",
+   "published": 1796740959,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796741466,
+   "id": "74da13da74149eff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64eba8e2935a1efa": {
+   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2lfVWJhSXk1dEwzOTVLOTFjeWsxNVhqQmE4T3Etc2xad1Q0WXM5MWJWNzJzRG9SYnBHR2VZcWhaal9MMTBBWlowTFphVWFybHNGWGVaWThRWkpRSE5ZTUE0OFlkaXhPYm9IOGYtQjVfSUtmNmd2SGhLUnJqRUR6VHNUR2xQYmExeFBTZmJfQkdUM0RYdmt2OVlTYVZNVzRlalN0Yk5rdWUzYS13aFdRV19DRHQ2UDNo?oc=5",
+   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow StoneX",
+   "published": 1796741238,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796741466,
+   "id": "64eba8e2935a1efa",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
