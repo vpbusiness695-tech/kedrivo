@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1205.33,
    "entry_ts": 1796646679,
-   "checked": 1796716253,
+   "checked": 1796716889,
    "reason": "„Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter“; sentiment ADA +0,43 (13 zpráv za 24 h); trend: cena 0,1294 $ nad 50h průměrem 0,1293 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": "131",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.57,
-   "last_price": 0.1292,
+   "unrealized": -4.55,
+   "last_price": 0.129,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter",
    "fees": 0.602664,
    "slippage": 0.241065,
-   "funding": 0.204407,
-   "funding_ts": 1796688000,
+   "funding": 0.324601,
+   "funding_ts": 1796716800,
    "trailing": false,
    "atr": 0.0012611799956240978,
    "shadow_rules": {
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 523.21,
    "entry_ts": 1796655696,
-   "checked": 1796716253,
+   "checked": 1796716889,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (31 zpráv za 24 h); trend: cena 0,7873 $ nad 50h průměrem 0,7818 $; RSI 14: 49",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "142",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.33,
-   "last_price": 0.7925,
+   "unrealized": 1.97,
+   "last_price": 0.7904,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -95,8 +95,8 @@
    "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
    "fees": 0.261605,
    "slippage": 0.104642,
-   "funding": -0.096322,
-   "funding_ts": 1796688000,
+   "funding": -0.133699,
+   "funding_ts": 1796716800,
    "trailing": false,
    "atr": 0.00895033721851606,
    "shadow_rules": {
@@ -9198,14 +9198,14 @@
   ],
   [
    1796714468,
-   2116.67
+   2113.33
   ]
  ],
  "next_id": 136,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796716253,
-  2116.67
+  1796716889,
+  2113.33
  ]
 }
