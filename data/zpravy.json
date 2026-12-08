@@ -1,45 +1,5 @@
 {
  "articles": {
-  "f211f1d94d339b62": {
-   "title": "Dogecoin Holds Near $0.05 as Oversold RSI Meets Weak Trend - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Zm44eGFpSHE2ZXkxS2c4cDlDUEZZSVllTVZmSm5Ja0xZcEFuZDEwV1ZWTExXdnRadDJYaWsxR21RcWRlS2wySXRpUHhUWjl6QWd1RkpqMXEwUQ?oc=5",
-   "summary": "Dogecoin Holds Near $0.05 as Oversold RSI Meets Weak Trend www.tokenpost.com",
-   "published": 1796541127,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796541650,
-   "id": "f211f1d94d339b62",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6766d89009522a77": {
-   "title": "Chainlink (LINK) Price Prediction: Bears still control the trend as LINK trades at $7.35, but oversold momentum is building - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFVnLThQRS04cFR4TlN6YXk4OHR6bnF6WWw4bjRkZ0RlMEhzTkxhUWk3c3lFb0M0a1dkNEJYb3ZDaEdjOVpMVFZHMUdVZXlpcHR3UHNOWUNDSmpzYUdWenlpaS1KTmlkOVJKVEtUTWJobV9vX01lUnJoNFNqNEl3NWYweUxoZXlRMEpOVklnZjBsZ0QtaE5N?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: Bears still control the trend as LINK trades at $7.35, but oversold momentum is building blockchain.news",
-   "published": 1796541148,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796541650,
-   "id": "6766d89009522a77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9c55a003d9254084": {
    "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
    "link": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
@@ -62,63 +22,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eaff2550ce2ad3bb": {
-   "title": "BNB Trades at $435.55 as Futures Selling Outpaces Buying - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNkRzQ2Z1MHZjSlBBQktEbTJsM0I1bERzTldMQTVqbHl5amRBRWdBVEFyWk1RbjNyUHRnOTNMZC1UeDdjQWJ6WkxYX1puS3o2TjFTcjB5OEZDUQ?oc=5",
-   "summary": "BNB Trades at $435.55 as Futures Selling Outpaces Buying www.tokenpost.com",
-   "published": 1796541272,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796542274,
-   "id": "eaff2550ce2ad3bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9165d01c26cbaf1a": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.41 price sits below key moving averages as Binance positioning firms up - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckQwUXNadUxISWtaa0xWNGYzUHprbnFTVTh2VTVTY3A5cnhBV1F1Y1dJTk1qS0Y5R2pzZUk0UzRqZi1HRXRiMnZZMkNzdlM2bmp5bjltZzZPVzVLM0xfZ0dSUzIxdVRuR19qbXR3VUMxMnUxNDNIQkFXTS1nbmZFVkphbC13OEhlSU1VeW51QVZSU3YxR2FJZWpxVjZzOXBZN0E?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.41 price sits below key moving averages as Binance positioning firms up blockchain.news",
-   "published": 1796541120,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796542274,
-   "id": "9165d01c26cbaf1a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eec25b03747b2dd0": {
-   "title": "Fed, Bank of Canada to kick off year-end round of rate hikes - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQkdIeWdXQjdMTEk4RWNlYlJhaFRUVDV6bGJvdm52dmlJTHIzZnN4cFlCTkxBdUYtaWpSM1FaWG5EdXVfYnpzT0NfVTFCYmJ5SzNHeWRHZ3NJa1drTS1pY0JnZVgyNHQtVUh6UTdxbEFjNGxFR3NMVlJpY183STRfSml1dWVGQUtwa2p3RGtiU2dsbDZKOHdsSS1zbzloTWozbEtqMjdB0gGrAUFVX3lxTE1adXNveU9WbnF6MHNzbE5pY1lNQmxVdlZpMlg4cVBBTzFqQTlwWnFUYTR5NGpoS25teTVmc0Vkc1F4TUUwSU9raTZQVGo5b1pBeGxaNDhnRURWNHZRaFZ5cThubEZIMmV1ZXR1bGhJanQ1LURYaklTbTZOdnJNb0tqSFFOdXZjdzlFdlpPdkRkMU1JazV0OEhsV3hJTFZLSFVOZ1VUNWxwT2hUbw?oc=5",
-   "summary": "Fed, Bank of Canada to kick off year-end round of rate hikes CNBC TV18",
-   "published": 1796541533,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796542274,
-   "id": "eec25b03747b2dd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "326c6f37873c1934": {
    "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
@@ -467,25 +370,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12c0e5cdaaa35c0f": {
-   "title": "Shiba Inu (SHIB) Price Prediction: Oversold at $0.0000034 as December catalysts stack up - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTIwQXIwVWJBT2tqcGxOc1YtMXpySVhEVmF3QXY1QjRILVZ4eFFGeWVvMGIzMkxtNmJYSl9yUEh5MW55d0drY3BiMGRfQzh0UUM4OGw2NmlPSTlHbUVGMzg0cHROVFA4UFhISmxjdXpjdXI3S0o3bF8yRENJYk9jTno5UzhMV0VBSGp1OEpDNExjT0hfa3VfcVM0aHg3TXJNS1BJeQ?oc=5",
-   "summary": "Shiba Inu (SHIB) Price Prediction: Oversold at $0.0000034 as December catalysts stack up Blockchain News",
-   "published": 1796541240,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796545257,
-   "id": "12c0e5cdaaa35c0f",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1378,26 +1262,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "56d60e213c08667b": {
-   "title": "Sui Price Prediction: $0.56 tests the lower Bollinger band as ETF inclusion collides with a weak trend - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkM3NUxLUVk0TEpwTGZzdlY2TmFTR29Va2R2aEpNWG5sMnlQc0dyMTVZWHFyeHFJVjBBOVc3dUxaTXh2bTRuekY4cmtFa3JpT1pTRnptd1FPVzd2NDBmVHNYbmNRbS1IOEZWOTZhYlRMNlJ6bGVHR2FRMmVTZmY4YjgyeGJUV1hRRkx0QjZHSlotZmpaSGV5Rw?oc=5",
-   "summary": "Sui Price Prediction: $0.56 tests the lower Bollinger band as ETF inclusion collides with a weak trend blockchain.news",
-   "published": 1796541079,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796551855,
-   "id": "56d60e213c08667b",
-   "score": -0.588,
-   "words": [
-    "lower",
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "ba245f8160bf61fb": {
    "title": "Nasdaq Rises as Markets Continue to Stabilize - WSJ",
@@ -25352,7 +25216,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ff04ab16ebb48ea": {
    "title": "Litecoin (LTC) Price Prediction: $35.15 spot price tests $33.21 support as sellers lean on rebounds - blockchain.news",
@@ -26348,7 +26212,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "54242e3a9e09f9a4": {
    "title": "Litecoin Rebound Faces Resistance Below $36.51 as Volume Stays Low - www.tokenpost.com",
@@ -52802,7 +52666,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f12a716c6f0c53ad": {
    "title": "Nasdaq Leads, Japanese Financial Giant Joins: Blockchain Push for Securities Settlement in Europe - Koin Bülteni",
@@ -56536,6 +56400,248 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "b7595b4aace51646": {
+   "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
+   "link": "https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets",
+   "summary": "For qualifying loans, fair value would reflect the risk that borrowers won’t meet their obligations. The draft would also extend fair-value accounting to certain wrapped and receipt tokens.",
+   "published": 1796714087,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "b7595b4aace51646",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8770bebfe11f88ed": {
+   "title": "Coinbase donates $1M to help Bitcoin developers prepare for AI, quantum computing threats - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HWHh3cXYzSms3cWdhWGUzVjM5N1l6d29MY0o5ektvZWdvbDkwQnhxUUJVODhTb3BaQXNCb3JFNXIxckdyODVrdVZWcVZGZWF6LUx6N0dlem1jbXlaUnJ6Sk9sSzhxZnpvWjVDa2xfZVY0N1Rad19Pc3RaalYyTlk?oc=5",
+   "summary": "Coinbase donates $1M to help Bitcoin developers prepare for AI, quantum computing threats Crypto News",
+   "published": 1796710980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "8770bebfe11f88ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe95bf8e1309b50a": {
+   "title": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0d9IBwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0dw?oc=5",
+   "summary": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? Coinpedia",
+   "published": 1796710752,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "fe95bf8e1309b50a",
+   "score": -0.992,
+   "words": [
+    "crashes",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11106c54068b2231": {
+   "title": "Ethereum tests key technical support after a period of elevated volatility - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMDN1c1k2TTlZcG80ZktMV240RmhSbVMxUVEyM0V0MTRHanRPWUVPanJSZ0FMMnhXd2xjVVZmSmh2eE5SV0cybDBRbGNHYVhYNEpTcExJTXRCMWRHRTdMU092d1NoSUJqV2tEVHRXektVWVBLT1BRNW5PV3QyTWphOWV3ay1peFBWLUE3a0UwWklLbzh1N2l3dUpuQVZPYklXTUlIaUctM1NWUDB4aHd6aVJWT1R4cHBsdHNXUGxR?oc=5",
+   "summary": "Ethereum tests key technical support after a period of elevated volatility www.equiti.com",
+   "published": 1796714271,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "11106c54068b2231",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7df3e6ece8acaa6": {
+   "title": "pactr.fun Price, PACTR Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVEFtMmUtZnV0b0Etc2FkZWFTVU1sQnBveDhldTVOSGgwSXlOQWE1RUh0SmNzMk1ZN3FXNkJqRUZMSE1ta1NVNVZyVmhWc0pGalNPWF9PelV6ZjRfYUVjQUVKZFQzMS1yekFqckZqQlpDbXI2OVY1ZWhmLVdtcFk0ei1RcEdQaGFSRmJ5WlJGTTR0ajdxMnpaa2FHVzRwZw?oc=5",
+   "summary": "pactr.fun Price, PACTR Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796714050,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "b7df3e6ece8acaa6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c12ffc70f2fd032": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWtTVDgtdWNkc3dHbG85Vmh1bGFVb3Z5R0Z6NU4zQ0lIektsMXhYQWRqamhMVURSOEpNWExOaHpzX1NWOUloQTA2Vm93Unl0V3JBQk1IMnFRdzNCQnpBa0xmeGRCLWJiSVNheFAtcmtsQjhVd2dmWjVRS1JOX25MS1paVy14UlRody16NEFqNnJLeWZuTU5XNlJTYkNSSVJJd2RvX05FTQ?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak blockchain.news",
+   "published": 1796713620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "0c12ffc70f2fd032",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c58331f07aed7ff7": {
+   "title": "Santiment: Top Crypto Assets Sit in MVRV Opportunity Zone - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNUVhN2RQQndMSG41SW5Ja0ttU19aY1lnYjdWNmJjaFk4ZTBfWnk1c0NoQldaVE9jYk5wVXB1MW1pWUtJRW43YkhVU3JScERGMVhxREFZb2dtZEZiN1FEVUVWRUxxUnl4THFfSElKbFRCemhCeTFUTzFPX2tWM21lbk1uYUppUQ?oc=5",
+   "summary": "Santiment: Top Crypto Assets Sit in MVRV Opportunity Zone CoinGabbar",
+   "published": 1796713500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "c58331f07aed7ff7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c95d57095a119afb": {
+   "title": "Abu Dhabi FSRA Binance Review: Wallet Controls Under Scrutiny - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aV243d2oxYWZMZVVHR1ctNG9XV3FLMFdqLXg2REZuLWtXRjBfMkdCZ0RzRFk3czlBcGZ1Nk9yaGl5M0V3M1hYSmIyWjhWaTEwREM2TWZhNjhzUXFTY1F2TkhyaUljQVM1RFBv?oc=5",
+   "summary": "Abu Dhabi FSRA Binance Review: Wallet Controls Under Scrutiny CoinGabbar",
+   "published": 1796713620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "c95d57095a119afb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e55d7c9d501034c3": {
+   "title": "Cardano (ADA) Price Prediction: ADA hovers at $0.13 as shorts pay longs and momentum stays weak - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb25rMDFyWllacjcwZWlrcjc4NHBrZnRQWV9lci1tcVluQUwyYkNBeE1UMlVtcjVVT2Utc1FCdE9iQUV5M3Q3RTJaVXJUdHhNR1Y1eHl2dGE1Sm1IT1Fhc2xneDA2dEpSYmlfVTlUZnc5R01sdXIzR1F4R0dPR2N6Vk9fWDIyT2NCcFU0WEdpSQ?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: ADA hovers at $0.13 as shorts pay longs and momentum stays weak blockchain.news",
+   "published": 1796713740,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "e55d7c9d501034c3",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b55b340b27ac6ae4": {
+   "title": "TRON (TRX) Price Prediction: $0.27 tests support as oversold signals clash with bearish moving-average structure - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQklQVHhIT2RlUlFKSFFRTm54cnQySlh6SldYWWVJSHNQXzdPMm5jWjZXdjlZZjlsajdIX0FIODZFaUxfdWtBSkdXcF82TThXT0pudncwTlQ0MGtVeWN0dWFjYmM5Y3JmcWxoVk1nUWZsYk50cTdsWERndjVKanFNMFhxRGJkOGhCSlBneGVtVl9FdmV6YlhqZDljX0c?oc=5",
+   "summary": "TRON (TRX) Price Prediction: $0.27 tests support as oversold signals clash with bearish moving-average structure blockchain.news",
+   "published": 1796713800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "b55b340b27ac6ae4",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d60a3b9556394015": {
+   "title": "Buy Ethereum in Pakistan | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQWUFHZHpSYjhuS1JhSWdkY2xrbklHQUJUaUdWdkVjNEtPc0xBem5EZnRuNVZvMjBtVFJDS2dSQ2IwSy1NcjRn?oc=5",
+   "summary": "Buy Ethereum in Pakistan | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1796697015,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796714468,
+   "id": "d60a3b9556394015",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23f5de9503064cbe": {
+   "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9DdnlFZFhQMi1wMEhNamNPWWhmVHF0V2dBajhWbWRoeFNKSGRCb1ZFSVZGanlUTXB0aVVVb0FKZTZ1WUhHTkNzNW94cUY0bjg2MlZ1d2V3eWVzNktJaUNsdzNaVWpOc1hYdE1lVzhDZzdXaXRaWi1oR0hmdVQ1R2ZBNFdNaWxYYjRWZWN5OTh3Wmlrb2E2S1FsRnJZMGhfMnc?oc=5",
+   "summary": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets The Defiant",
+   "published": 1796714334,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796714468,
+   "id": "23f5de9503064cbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b5f72db57eb41a4d": {
+   "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
+   "summary": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike WSJ",
+   "published": 1796713740,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796714468,
+   "id": "b5f72db57eb41a4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
