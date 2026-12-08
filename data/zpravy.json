@@ -1,24 +1,5 @@
 {
  "articles": {
-  "a430e892276fe09e": {
-   "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDlWSF9Ha0c1QmlrZXVkaDZNdXBDd25vU21yTVlPeHZkbU1JS0RHM3dIYlVtMkJNNlJSRjhrNi0xMnJ3WE84V1JucUNSbklXendXN2oybVB2RHExemFwZURuMkt3RmVnUmpUeS1yRVBqU2FOS19VeHNXcHVmZ1YtNG9BSURRaGlpdlFCN2p2TWVoOGxzN3JzZEMyNklUdWFiQWI2QnNzSGhQUGhOZWMySkxjS1ZSaXJZb19xMTAtZjhSVDBLbm9oQndXUFpKdzdJanpN?oc=5",
-   "summary": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks TIKR.com",
-   "published": 1796581341,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796581879,
-   "id": "a430e892276fe09e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "496d73ddf7b63b05": {
    "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vaXVfNXBMVjdKSDMyMUd3cDZ5MDNrNnYzdEZ0QjZrbHgzb3IxNU9KZ1R6WVVHbUE4bF9hUXV5TDd3Wm8yZjNUQi1FYmVHd2w1T1RKTUFRenkwZ0ZSWDJ2MGRKRVh1M09GRGJJSVF3VTQ4cVph?oc=5",
@@ -38,29 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "cbdecaf336de4977": {
-   "title": "Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNlQ1UC1IaVJqZjM5akZwUnFrQ1Y4c3MybWc3X0t3SXFLZVQ1UGRoQlViN1ZMUXk2RHJPd3loZ3N4U0VXOWRmb2FHRVU0eDlWMTNfd0FrWWRnSVNkLW5KaVdubmdGb0FYX0JvUWdzbjlEMU1wSEpEajUwZFp6dw?oc=5",
-   "summary": "Cardano Jumps 10% as Bitcoin Gains 12% Wisevoter",
-   "published": 1796581440,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796581879,
-   "id": "cbdecaf336de4977",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "jumps"
-   ],
-   "coins": [
-    "BTC",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f0634c8fd9fa77bf": {
@@ -212,44 +170,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "0a9de7ee0a12cb0c": {
-   "title": "Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSXpNSjA3ZW5MUHV2WWtKeFRFaE16ZWpVVHZSOVJGMmJxcF9UVVkyb3JNOXhrLTA4ckNYVHJ5YlAtaUJkRlBkM3lNUVlDZUxuNF90aWtRZDY3OU1kNGFKag?oc=5",
-   "summary": "Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike Bitbo",
-   "published": 1796581500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796582456,
-   "id": "0a9de7ee0a12cb0c",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
-  "7434b6296ed4a8a0": {
-   "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmSHV1bFNVVWlfOW1ZbVEwZWZpel9hXzMybFVIdHZadG5xZldNb2lSa2FHVndFOUlqbl91Z2hXSXIyNF9CNGxTbEJYNlNzTFhnaGNsaXlMNGtyZkhwSjd3azFIenZPSW1rUkoyRTQxMTBKcFJtZEt5cWs3WQ?oc=5",
-   "summary": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says MoneyWise.com",
-   "published": 1796581635,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796582456,
-   "id": "7434b6296ed4a8a0",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "11b8b8da0072b066": {
    "title": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP? - Yahoo Finance",
@@ -681,23 +601,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "0f924ac7bb887da2": {
-   "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUlfd1ZUTTVmV3Z0amJ1bDl4Y3BESTR5bXVPaC1wRlEwU1hoRU1STEhhTXNUSUtVSGVKVjMwYkhtdUVVVTBDOWJZSmtJTTdLNG5hRWppbUZHTm81ZkVock9vYU9wbEVVckZKOERfZDd6cmJtbXhtcVZYQWRIUWxfWjFldEw2UHJvVVMyRnd5VzlvbnJaX1VxZQ?oc=5",
-   "summary": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost Yahoo Finance",
-   "published": 1796581283,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796584858,
-   "id": "0f924ac7bb887da2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "556f1233b817c244": {
    "title": "Ethereum Foundation sends urgent warning to Tornado Cash users - Yahoo Finance",
@@ -2484,25 +2387,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d3e1c8366ff38d2d": {
-   "title": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXp1SVBXSGVmcXJyakVIazNBUEVHRFRpaElPb195ZXAxSTRneWI5MDhVdXNoakVEQThGYUx1OW1hbWUwYXJUbVZoMjVyZDA1MzBTWEowbUF0UzBPMzdmLVFVZXdmaWxMYW9MWTVZajhlUTRjaGVobXlXX0R6cF9ydHpET2t3SkF5YlHSAY8BQVVfeXFMTVV4aW5sYnRraEVIZzE0cnBBU01Xb25GcXVoRzZCU1MyUzBXRmw0dFE5WjdQT2pfVGUtTlU1UWlnd1ctNkw0dXVaZG1Mb2ViVlI2b0JxTmhMWVU2TzFhUkZucERzaGV3QzVFMUMxeklOVW10UjhHWVpGdElJTVlIYnpobW1JbXRHdERQUzlicXc?oc=5",
-   "summary": "Top Ethereum Researcher Urges Tornado Cash Users to Withdraw Funds U.Today",
-   "published": 1796581580,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796593855,
-   "id": "d3e1c8366ff38d2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdGlReC1rWEtGWm1lYjdGODYzb0xoQ2J2ZE12eW1XZE1PWGxuT21aRkZNZG9ubkk0QWpVcE1WQVdlXzJia3hSTTFPMVN1eUNINlptZURWWmhxRzBu?oc=5",
@@ -3630,23 +3514,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f02995f4f389fa8": {
-   "title": "French DeFi Liability Plan Risks Pushing Users Off Licensed Platforms - Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3NZNlpsNGE1cngwZENmeTRmTmJSVU9OYkcxMm9aVjFNUHlmQnRlTHNyMHpndlJSQ2Z6b2pMeW5IZ3l6N2xOdnoxYVpVVTUzQkFDa3RyRDVMVmROWDR0TVN4aXdOaTRFU2czV0h2RF9NSGhNeXBmcG5GWV9mWnB3RXBWTXJTT2ZPTVpiLUNMY2w2TWd1R21zanMzYmVQTTJSeUdETWhLTU9oR3dtdlRnX2ZB?oc=5",
-   "summary": "French DeFi Liability Plan Risks Pushing Users Off Licensed Platforms Dosya Haber",
-   "published": 1796581688,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796599259,
-   "id": "0f02995f4f389fa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -33465,7 +33332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8a7e9ccbbf3ad016": {
    "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -38899,7 +38766,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f891e5da455e4ec8": {
    "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? - CryptoRank",
@@ -39318,7 +39185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "be71a8b4219e6e2d": {
    "title": "49 Year Old Gamer - The Future of GTA6 - Is It Really That Bad?! - Howl.Link",
@@ -41933,7 +41800,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4d6270a7af6a856c": {
    "title": "ZKsync to Double Up on Proofs by Year-End as Ethereum Flags BN254 as Insecure - BigGo Finance",
@@ -50707,7 +50574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1adc17c722509653": {
    "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Motley Fool",
@@ -50726,7 +50593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "22b466f15994a4f8": {
    "title": "Seeker: Ledger plans to ship Atom Founders Edition with Seeker preinstalled - Q2 2027 - TradingView",
@@ -50971,7 +50838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c5061f33b6b6bdcd": {
    "title": "Bitmine's Tom Lee argues Ethereum is a store of value, faces criticism - TradingView",
@@ -51560,7 +51427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "34eb53fdeb70ba29": {
    "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - Yahoo Finance",
@@ -51579,7 +51446,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6a9e5bbcd44f7b03": {
    "title": "Bitmine’s Tom Lee argues Ethereum is a store of value, faces criticism - Crypto Briefing",
@@ -53554,7 +53421,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9ca6537e81dbdf8d": {
    "title": "Solana accounts for 80% of November’s crypto payment volume - Crypto Briefing",
@@ -54039,7 +53906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ad839b38a9afa152": {
    "title": "Solana Price Prediction: Losing This Key Support Could Push SOL to $25 - FXEmpire",
@@ -60462,6 +60329,137 @@
    "words": [
     "reserve"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a2dc0a60395e98e": {
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+   "published": 1796753665,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796754491,
+   "id": "8a2dc0a60395e98e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c20bf71b253358b7": {
+   "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2tPTUNDSVEtaDFmeUtnRndrb1VQUjBDOXQ3VjJuN1BEczdTc1NfN3hVNWNSaW05X2c4RnIzdXBSTXNEUnlTRG8yR29hcGV4Wmp4Y0Y1UkVwOXk0M05EU2xLeDZQcU1SVzN3YUxMczQwTnVQcC1ZSjBCQW9UaEh6SlFJbktTQUVKTzhfUDlfd3JWX2ttZ0RZS2tXYU1DekJQZVNXMEV3SEdQQjhKNHZVNmRjWnoyaUpzZENtVWcwX3RsU19CMThhRDczbU1KaW54?oc=5",
+   "summary": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses Yahoo Finance Singapore",
+   "published": 1796753972,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796754491,
+   "id": "c20bf71b253358b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cf60d83f003aa3f": {
+   "title": "Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3BoQXBWOWtzOThGRUh5VmljQkMzXzduNEVxNGV0SG9YYk1yQkowU1ZMejZ0QTBSUV9iY0NBcllUVW5YSVE4cmVORVpKbGY3NXQ3ZVJNcUpRaHZfdXc2dGRnLXJDTGJhMDhOeFp6OV9Ic1l5QUtZZmJyMHkxN3ZoaURsR2IxXzBJdnZPRGFtZ08zdXRCQTNVNFhzN2NCMHNWY0pTMWRSN1NWVGV5QzYxeDJDM0twY25SM080?oc=5",
+   "summary": "Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? 24/7 Wall St.",
+   "published": 1796753940,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796754491,
+   "id": "5cf60d83f003aa3f",
+   "score": 0.537,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30cd6b8f07b4cf94": {
+   "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTXUtYmYwOXAzU1FqLW5iaDUxN1lnSFktMTVfazhoWWF1OXp6OS1hOUFERXcxQ2dwamxhRzViV2ZhTkg4YzNOalNHSTJTbjkyNXZJNjJnN2FWdzV4aGxoV0xIamU4MlJtendmRnl4LU8zZVRKV2pkeFVTVkRyOWZPQ1dsQU1qU25ZUnhid291aGt6LTY2anFmaUVpRUs4LWFzSEZlTjZGbzlVT1BKV0FvODhxS21BOUZ4cEZGeFpGUnZBVk9lZE9KclI3THB6Uk9DcmlmLVVvalBXYnJSRl9ZRndfdGZISmJBb1lTQ1ZoZDktaEVoNEkwS0Ztc2lTeFkwbHJXOA?oc=5",
+   "summary": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. The Globe and Mail",
+   "published": 1796734675,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796754491,
+   "id": "30cd6b8f07b4cf94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "85ecdfef1512c231": {
+   "title": "United States Asset Reserve Price, USAR Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXBybGg1XzR1LUFId2w5OFJLaHlCMkFtekFPQnJxWlNqd0Nxck1Udkd1el9YR2lEMmNveEZqZ1BDeUxXSmVZeXFoeUtaVHRwVHctY0FOYmVBYnV6OTJuZzlGVTJTUWhMa0puR2sxU2ROVjBsVWlUR0ZZcDljaV9yV1JlYmI3cDhVX1dveTVJR1p5a0hvNUhoalJMak1uQkF0RmtueFdYUk5LOUVzdkQzY1MxZGk2dw?oc=5",
+   "summary": "United States Asset Reserve Price, USAR Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796754276,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796754491,
+   "id": "85ecdfef1512c231",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e63675ab3349f341": {
+   "title": "European Markets Close Weak Ahead Of Fed Rate Decision - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkUyYW5sbkNoVGRCdU5YTFJlMHNvRUg5S05pYkpPampDR1Y4Ymd0SENtZGpHZGV6NkRyZTUwTHZDMlV3eUVRdGRQZU5fdVpwZlBFdi1MSHZObDNFY1hGdmo5WjRndGdKT0pKam5VNG5acHJlQXZ6SC1MQndPcU1fZlRCWUVpN3E0ekJr?oc=5",
+   "summary": "European Markets Close Weak Ahead Of Fed Rate Decision Nasdaq",
+   "published": 1796753400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796754491,
+   "id": "e63675ab3349f341",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "652260f39e5a0f3d": {
+   "title": "Gold price slips below $3,800 as Fed's 2027 rate path looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWdVWTl4RmxJSnowZXZTRkZONE4zSlVCTEhXZWdKMjE2YkRWRzBqYmVOVHRMQVdvdzI3TEs1Q2JBY0NIa0h0UDFTM1FUOXFfcE51ZkNCVjJHLUVRMjlrQm9sYS1odHlEdXpORGUyTVlFSDQ4WHYzTGxjMHpsTEFNckZ6ZXNtMS12N2llRXRJcllIZjkwLVEwMTR3bjVSemNVQ1E?oc=5",
+   "summary": "Gold price slips below $3,800 as Fed's 2027 rate path looms FXStreet",
+   "published": 1796753578,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796754491,
+   "id": "652260f39e5a0f3d",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
