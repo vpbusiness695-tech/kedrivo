@@ -1,120 +1,5 @@
 {
  "articles": {
-  "6305f13e5a3fa0a1": {
-   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa013dTBzZW9yVXNIaE1qTm5HbERLX0FUeUJGdVJyeVlSVER6YS03aTBZZEdQc0NpZUtjVlFMR192OE1iaU8xNi03Wk1IbFlhMl95bHJkeXllcWVDQnZTY1IzVTRLYnhDVm5tM0JsSmdUN01ibDVQQmxOT2ZzdVdtZzAySEpNT0dKMWx6TjdqaHV4RVFBaFppSFFEdzFLSEVYNzdsZ1g1UElnVmxJVktVUVVNMk9tWGlmMGh3Wg?oc=5",
-   "summary": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff 24/7 Wall St.",
-   "published": 1796585820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "6305f13e5a3fa0a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c542402dbf5f423f": {
-   "title": "Dogecoin gains nearly 13% after aggressive shorts trigger multi-year low and sharp recovery - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblpMR0lhN2x2MVVTcHUyVTc1N2VNUXI5eUtZSmJ4d0pSOGVIUnRGS3I4MTl2NGxJWUhrUzh1UnJnVmNhYTNXTWdYSC1JUURpaVp6by1mNFBFdDBPNE9fdHdkajNIekhzZXA5VVFfVnFyZDlHQ251Wk9mb2dTVlRmSWNlOFZUbkVxUnAxU1RyOVJiYzBDSWM3SmN1ekpIZjYwdG00?oc=5",
-   "summary": "Dogecoin gains nearly 13% after aggressive shorts trigger multi-year low and sharp recovery Traders Union",
-   "published": 1796585489,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796586055,
-   "id": "c542402dbf5f423f",
-   "score": 0.834,
-   "words": [
-    "gains",
-    "recovery"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4a6c3a5902b7131": {
-   "title": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbXM1X3BkYzA3dV8xWFRMYkFQdzl1bWx0V2p5UkdVZjJ3bFNUWUxOR3JsX04xS1RKbVd3ejF1blk5RzVQSkhueGF3SkY4SmdqcVVWd3ZNTXFsTkRsbGQwa184RkFWeWFHR3VtRE9fbzJ0YUZ4OGVfb2RVVmFOZGpla0x2U0VXZE0wYU45cHYzMXVqdUttSklQU29aR0hvOE5Qbk9DQkJhQUxHalVfaG50dlB6SC05NmY4eFM3OS12R2tfYU9P?oc=5",
-   "summary": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes Benzinga",
-   "published": 1796585522,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796586055,
-   "id": "e4a6c3a5902b7131",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09100269eafa9f38": {
-   "title": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXFGXzRlQUc2U1J5SENydkxOa1JSV0ROVEs4X0d1TEU4MzNwNXVmN28wXzg5b1JNNC1zdHZuaFhZQTk5S0hPdG1RdTVRLVBYYmhOZFVHcGI5YkhBWU8xcDN2cjBINThQeWhUV01SamhDdnFsM0t3NTRqakJrNnJBRDdkVFo4NzB6SDU3ZmZGRGZtaWNrQzh4OHBTaWg0ZkZpOEZleTdXbDltNXNTUjhkNmZPdG5ZVEdHWFBCUUY0TjIyWmhaczZRbTl1blpOZw?oc=5",
-   "summary": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. The Motley Fool",
-   "published": 1796585833,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796586651,
-   "id": "09100269eafa9f38",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f05f73b85378e388": {
-   "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3VVR0ZidF9BaWZ5VzJJZWRmaUxHOUVreHE0cE9IWndhRE11MVRqeXA4LXZGUzRQY3dUWlVSODFUQVZhNHNVVnFKMDJ1cWVBRmRBT3NMdGxZa29Bbmh2M1g5TVBSMWlOUnJpWE85S0d4SjE1OWNMZ1NLQ0p6RVBOVHh3VDJad3huNDA0UV90ay1HcEtuM0gtdkpuSDk1ZzB5WG1IZVhQeFdHSko2RXJlbEd4RVV3Y1E2WUsxLTJ3?oc=5",
-   "summary": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound FXEmpire",
-   "published": 1796586052,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796586651,
-   "id": "f05f73b85378e388",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "888f69bbad106f44": {
-   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVVyWGJZVXl5WU1EeWVvbXpRSnZ3eHBEUkp5bHZIeXZhSlBVcmxtZWpsQjJiREpaSHFMR0hRcWQ2ZFpUOUVfV2k4Q2l4emRiaURhRE15bUtYN1duQjVKWGtOUmNPUTlCS3ZhcmF1Y0o3MXlkYUxjOEhGTDV3bERXYWhXckdUdUV5ZVQ1WlZZSkV4aURYMHFPLXA1cw?oc=5",
-   "summary": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff Yahoo Finance",
-   "published": 1796585840,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796587279,
-   "id": "888f69bbad106f44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ba566d7fb2215e3d": {
    "title": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000 - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSC1yeS1TdHFEYW5rZ2NYaWthMmJHZmR0T3FfaGNBckF4MmpTMjFDcFZxRlFGR0ZobmY5NFFTb3dMdEQ2Zy1wbGt5UVNOTG56YU9kX2lZVXNBVFhJei1TOWhzS3NlaFNiMjJJaHRxbmVQSVBwU1E4?oc=5",
@@ -135,27 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "de24e4daac8f5aa7": {
-   "title": "Bitcoin Eyes $47K After A Sharp Recovery - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HQm1GUnp2ZG1BM0ZTZzFvZ19vT2EyX0lwWjNvVlZGMlRnU05FQ01oSUJRd1RLZlp6d2ZTTlRMNDhjbllFd0xaV1prOHF6TllKd3M3RzExN2pJN2g0djl3eWR3enJjeEktcnA4VVd2UGVjRkIzaldFQXRzOA?oc=5",
-   "summary": "Bitcoin Eyes $47K After A Sharp Recovery Cointribune",
-   "published": 1796585700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796587279,
-   "id": "de24e4daac8f5aa7",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "563afb412e1b95b1": {
    "title": "Litecoin rebounded about 6% to near $34 after l... - Pluang",
@@ -767,25 +631,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4731168c91e81ed5": {
-   "title": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOWhIUF9FRU1fUTF1aGRvN0QwNXRHbHlnckl2R0ZBZ2NQMFp6Y1FnbXhsSDVKTGZLQlRLYlg4UXhiaGlvRUcyN1hBZmZsS0g0Nmd2M3MydV9OaWFjSThzT3huY0hzZEhRek5xampWa192N3dud3I2V0pvNEMzWFg2d0ZSTm15ZTF0Unp5bktCbW5UNTJocmY2TEF3UFpqR1ZKdzdTRG9KbGd4bW5SN3pveVViaFNyQkNCQXZEckhGR2RVNUZiN2cwbDAzLXpaZw?oc=5",
-   "summary": "Joe Weisenthal Says Bitcoin’s Decentralization Is Now Its “Biggest Perceived Liability.” Strategy Owns the Risk TIKR.com",
-   "published": 1796585609,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796591451,
-   "id": "4731168c91e81ed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1733,25 +1578,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2ec1b74250ec08e2": {
-   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeFF2UzRxWkMyVUNmSjFyUkNrTkJvOUZkRFRyYzhRRG9acjRNLUFyWHpjUlFYZFZ4RTYyWGJnWXRhQ1lWdThfMnZ2SUI1SXJROTJZTHZCWVV0aUdvRHZ4YnVCaFFBNDk1SWI0RTJyajF0ZVdFVU5DaVo5YmhDaTJVajAzRnhOQ1dDNXE1R0tNSm83a1hRbFU2ZVI2dlNEUTFYMnJhTlRlQnlBa08yNjVhbTZRaDcxbUdQNXRKdXN3Zmg1YmZoU3N2VzhsUXd6Q3VsRnp2ZnM5aWhETzlQbk8zVGw1UVRfcXZ6NFNr?oc=5",
-   "summary": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff 24/7 Wall St.",
-   "published": 1796585820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796595656,
-   "id": "2ec1b74250ec08e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2e399e229b7df949": {
    "title": "ETH price range on Dec 7, 2026 at 5pm EST Prediction Market - Robinhood",
@@ -3216,27 +3042,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9673f2562b90241": {
-   "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWk9vTG9JcmRLZmZuekJDRHVKczctZ3hSQlVxcFo0X3doa25QZkdybmJlOTgxaHJHb3N2SE03U2NIMFEyWjdsYzkzem5aWHdKN2VwNWtuQ1F5V2ZhbTc2ZFgzUEo5SXZhcUlIX3hBeXpCSTlKRVJnQzk3Z2plandsalhIcGI0eUMwXzNWSzNOTkZNTG9zZEJHNXhHRHFEQWY2eEc4a3ZUMTZQTW5jdnhyZUUtdXdiUy1ySnpVbmhxOGY0bDdHTnExLWw3dw?oc=5",
-   "summary": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort The Defiant",
-   "published": 1796585624,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796602857,
-   "id": "f9673f2562b90241",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -40501,7 +40306,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e6f6eef6d7ffc09a": {
    "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - Yahoo Finance",
@@ -40703,7 +40508,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b42840265f59699f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
@@ -42272,7 +42077,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -46565,7 +46370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ecec605d9bd8a6ab": {
    "title": "Bron Wallet Review 2026: MPC Security, Cross-Chain Swaps and Tokenised US Stocks - DailyCoin",
@@ -48716,7 +48521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1ee4c4205e9e05b0": {
    "title": "XRP Price Falls as Whale Inflows to Binance Drop 97% Year Over Year - Coinpedia",
@@ -51044,7 +50849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c822a5fdb22991a0": {
    "title": "XRP Below $1: Can Quantum Security Provide the Narrative for a Rally? - Benzinga",
@@ -51542,7 +51347,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "657d675aea44054a": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -52202,7 +52007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "229ea5e5c2dcadf3": {
    "title": "Qivalis begins euro stablecoin EURqi rollout on Ethereum with select partners - PrimeXBT",
@@ -53852,7 +53657,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5f677eb9ca73ac2e": {
    "title": "MetaMask Adds Paycheck Deposits in the US and Brazil",
@@ -54638,7 +54443,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "92ada4f941486049": {
    "title": "XRP to $1 in December? 27% Odds Emerge on Prediction Markets - TradingView",
@@ -55885,7 +55690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d3b7c82130e6b60f": {
    "title": "A Meme Coin Price (MEME/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56279,7 +56084,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e28f9ef10773f467": {
    "title": "Trump calls for cuts as Fed rate hike looms - FOX 9 Minneapolis-St. Paul",
@@ -56484,7 +56289,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5ddcfefb5a3f3660": {
    "title": "Fed will deliver 25bps hike, economic weakness could make December the end of the cycle - Natixis - Kitco",
@@ -57677,7 +57482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e4644adf99238acf": {
    "title": "Ripple, Ondo, Mastercard and JPMorgan Settle Tokenized Treasury Payment Across Borders in Under Five Seconds - BigGo Finance",
@@ -58716,7 +58521,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5da2a9077bff1a6e": {
    "title": "S&P 500 Forecast: AI Stock Selling Caps Rebound Ahead of Fed Decision - FXEmpire",
@@ -58992,7 +58797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -59656,7 +59461,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ac775fe656d63d78": {
    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
@@ -60303,7 +60108,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "eeaec0a2edb84d98": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - thereporteronline",
@@ -60451,7 +60256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5445e28606b5529b": {
    "title": "Monero Price Prediction: XMR Outperforms Bitcoin and Ethereum - CryptoRank",
@@ -60706,7 +60511,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f39ed6079e61a4e4": {
    "title": "Pimco suggests inflation may have peaked, influencing Fed rate expectations - Crypto Briefing",
@@ -61190,6 +60995,233 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "b986d3491dba2173": {
+   "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+   "summary": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+   "published": 1796758692,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "b986d3491dba2173",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1eee96c1fc845a14": {
+   "title": "Bitcoin Devs Propose P2MR, P-521 and SHRINCS - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGVSbkFqbTVHWWxzaWhGS0k1WW44MS1lbDVlVjZLX016Q2tJcHBMQ1I3MER4MGxwckpJMFdQbGlvU0x3S0ViWm0yRDBSM1kzaWVLc0s0N200RmZjRnpuOEVFYnlkdDVRc3pyZDJqZ2RGa3dhZVZZY3hpZmhYck9nUlhfdUk4cWREUkZnQ19GR0o0QQ?oc=5",
+   "summary": "Bitcoin Devs Propose P2MR, P-521 and SHRINCS Briefs Finance",
+   "published": 1796757600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "1eee96c1fc845a14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6bb647891ff4eae": {
+   "title": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWFOVU5ZbWpsbEFEdmJMSFllS2xwTnpZaVU2TFQyY0paSjNfa095NUQxZHZXVGNvN0lXclZpb0NKNHBrdjFsaDFyc05ONG1aV1V1VnIzR3dicm5xT3FqajJaR0prRXZHNlJIcU8yMmk2TXN6eFR0SzlCcEM2cHhqVE9valZRbjZnQk9NYjB6b3M5N2JHSUlCU0JLX2VRcXV1VEVDRkdzYU56QnJVTS1CNWcxM0h4TVN2NVFic2h3SnRackc2dWFvNC1sZnF4bzEybDZ0RjZ1UllGN1JOTG1Dbm1pWktNQnBVcVNWOUROLTU?oc=5",
+   "summary": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee TradingView",
+   "published": 1796755878,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "b6bb647891ff4eae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "306076b85c7ef05c": {
+   "title": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU050NXBCT2d4ajc4X2xaVTBpNDhoZE5NVWZGbXlXV1JSYklpVW8xTUVOUmFyS3pLZGduaWduU2dSNUhsS3NZQUdDMFp6dnF3OXI2MS0tRXdKSlRNNjdEd3pQYXgyWXVPTkZpajh1T2o4UXVEdlZxbjVUVzZ0Y1A1VF9HbUlSQnhqYWJpSTZTWlFWVko2OXZRRURfUDY1ekZHMGRvdA?oc=5",
+   "summary": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal Yahoo Finance",
+   "published": 1796738536,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "306076b85c7ef05c",
+   "score": -0.635,
+   "words": [
+    "risk-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0d631c4a06b9a51": {
+   "title": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSjEyeG81UllDRklZODdPT05FVlRVVUVtTnBiN2NCOU9nd3JqTFhOVzFrZ0JTMi1JX3VwT01ZRnpaVG9hcUx5eUlHcDg0emh0ZWVoeVpTdHc0NnhMZnRJMDV5Z2I4V3F0YU5TMG9Qc2FvSXBCYXJhQnBDdDZUeHF6dFRiYzFZbHJyUzBBb0sxQ0EtcXBrTjkwYmpUdC1DTW9fRnZrcFJqWEUtU29abDZmenhiWVh1aW1KckZWZndIamRRcTJjQ1ZLT2IyaFNQSUFPUUxzdFZfUXp3Y1pjUnZ3Z3FISFJNWVE3Y2VwMVRkRXRCbm93REdEblJkUy0?oc=5",
+   "summary": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger? 24/7 Wall St.",
+   "published": 1796758620,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "c0d631c4a06b9a51",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41b1eceee4264297": {
+   "title": "XRP price at Dec 8, 2026 at 3pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmwzcU5IYS1QWE1KV1VEaTFEV0NaMEhRVEZvaTdJNjhfQmItY2NoUGNkZlp3OFFsMWExZ1J5c2RZaU9BQks3d2QtMW93dGFnZWUwU2pwNVJtcWhJZTdIYTJrMFVmVnlqa2tpZDlYcFBjUUJoTVlHNnNUTjk1MlVWMXJGRU1IWXdpRjRGbC1mbm1HSXJiSU0ySVMwMS1lWFZhckdybjFHTzJIajNO?oc=5",
+   "summary": "XRP price at Dec 8, 2026 at 3pm EST Prediction Market Robinhood",
+   "published": 1796757732,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "41b1eceee4264297",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e2066bb4d1a53ecb": {
+   "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmZVRLVERZTlZuQlJidkRTYk9oU3VzMzlVWEI5NG90ZTRSdFlkOHZMRnpOS3ByRTJ6TnVPRXVxY2dENktnTnpYSUQ4Y2pqVDVCUEtTUHJn?oc=5",
+   "summary": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796676782,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796758858,
+   "id": "e2066bb4d1a53ecb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "56bde14230cab61e": {
+   "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHk0VFNOdEhYaWxHMWxQUHNFYnVtblRXTm1kdXRfY1EzSlFsOHhuOExGRHIzcUYtTFVhN1hmUlM3NFNDcDJYTTNfbXczeGMtZ2N0YXlRNHlrTHY3NjFJSHFyZTZ6bmZUczJJVDh6cXF2eEJ2ajRXdzh3cDV3NldqY1Yyd3JwWWc?oc=5",
+   "summary": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? Nasdaq",
+   "published": 1796754000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796758858,
+   "id": "56bde14230cab61e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2dad2987179a594b": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QUEFVVFItOXNVYWRzaXN0ZER2QzZaMWJUVHl1eVNTSU1IeU9yR3VmTTZ5LXFIaU9DN2ZDaUtWZ25fWDhqYndRVjlxeW5GcEhyMGpyd0lhcnc2ZXRyYkpaSU5jVFFLMV92YVV0Yy1wVWt5Zw?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Mainline Media News",
+   "published": 1796747036,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796758858,
+   "id": "2dad2987179a594b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "1d7aaf9abdf2745f": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Chico Enterprise-Record",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TMkFrSHFuWVBkTUNEX2hPMzA2em9aQ1o0Tk1lS3FiY0M3YWtsZ1p3SC01Y3NMUjMxbTJjWWhwLXZJeG5GcENMVmgwdGdNS2duVGdaSnk2UmhhQkg0OWVtSENaWXE?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Chico Enterprise-Record",
+   "published": 1796736857,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796758858,
+   "id": "1d7aaf9abdf2745f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "7ab18233f3b0db89": {
+   "title": "Markets Are Ready for a Rate Hike. The Fed May Still Surprise Them - tastylive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWdmanBBOEtKcDdiVmY2SlEzTkR1UTc4SDhFSTBPRmpkQWZLLW1GaXdCVjRGWlNJZmRrdDh2bXRranFCWVJqWFhIVkRxX0NaNW5OOFBjVmpQZmEtMVNaQk9mZ3JFeEgtdlBnUkpzWjhBSGpubkhQX2NWcGpoVmdqam1LTWdDaHBKSlFuNGl4ajVGbnpyMENpWThKTXBuMzdkY0V6bVRabzc?oc=5",
+   "summary": "Markets Are Ready for a Rate Hike. The Fed May Still Surprise Them tastylive",
+   "published": 1796722345,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796758858,
+   "id": "7ab18233f3b0db89",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e83e26d66875345d": {
+   "title": "Gold price rises ahead of Fed rate decision - Mining.com.au",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0N25zUVpDc2FLMVJxeGJSOUNuRlBfS0c3NjlFR1lBRUw0QWZ0N2NILUZzX2hscWhWSnNGU2FxV3F0ZE03a0VyaEhoZzBEZDlicm5Hem9Ca243bzF6OEVndW83NkIyWUt0Y2dZdG56WmkwQQ?oc=5",
+   "summary": "Gold price rises ahead of Fed rate decision Mining.com.au",
+   "published": 1796757309,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796758858,
+   "id": "e83e26d66875345d",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
