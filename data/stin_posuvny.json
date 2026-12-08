@@ -16,7 +16,7 @@
    "risk_usd": 20.82,
    "notional": 1416.55,
    "entry_ts": 1796744461,
-   "checked": 1796744461,
+   "checked": 1796745059,
    "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
    "quality": 76,
    "trend_ok": true,
@@ -24,7 +24,7 @@
    "tp1_hit": false,
    "partial_pnl": 0.0,
    "unrealized": -0.99,
-   "last_price": 46594,
+   "last_price": 46593.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,63 @@
    },
    "base_risk_usd": 20.82,
    "orig": "papir:37"
+  },
+  {
+   "id": 71,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.95,
+   "sl": 59.752872147918225,
+   "sl_initial": 59.752872147918225,
+   "tp1": 57.745691778122676,
+   "tp2": 57.344255704163565,
+   "tp": 57.344255704163565,
+   "qty": 11.750362473516796,
+   "qty_open": 11.750362473516796,
+   "risk_usd": 10.41,
+   "notional": 692.68,
+   "entry_ts": 1796745059,
+   "checked": 1796745059,
+   "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.48,
+   "last_price": 58.95,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
+   "fees": 0.346342,
+   "slippage": 0.138537,
+   "funding": 0.0,
+   "funding_ts": 1796745059,
+   "trailing": true,
+   "atr": 0.5352480986121466,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.41,
+   "orig": "papir:38"
   }
  ],
  "closed": [
@@ -5026,9 +5083,13 @@
   [
    1796740863,
    2460.31
+  ],
+  [
+   1796745059,
+   2459.83
   ]
  ],
- "next_id": 71,
+ "next_id": 72,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

@@ -1,5 +1,5 @@
 {
- "next_id": 145,
+ "next_id": 146,
  "items": {
   "1": {
    "coin": "SOL",
@@ -15854,8 +15854,8 @@
    "quality": 76,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 19.2,
-    "RSI": 6.3,
+    "síla sentimentu": 18.7,
+    "RSI": 6.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -15875,13 +15875,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,16 (144 zpráv za 24 h)",
-    "trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)",
+    "sentiment BTC −0,15 (144 zpráv za 24 h)",
+    "trend: cena 46 632 $ pod 50h průměrem 47 424 $ (−1,67 %)",
     "RSI 14: 35",
     "ATR 14 h: 412,79 $ (0,89 %)",
-    "riziko trhu: 🟡 Střední (43/100)"
+    "riziko trhu: 🟡 Střední (37/100)"
    ],
-   "reason_short": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
+   "reason_short": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,15 (144 zpráv za 24 h); trend: cena 46 632 $ pod 50h průměrem 47 424 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
@@ -15900,7 +15900,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.",
    "ts": 1796744461,
-   "valid_until": 1796751661,
+   "valid_until": 1796752259,
    "paper": true,
    "trend_ok": true,
    "sma50": 47422.81,
@@ -15948,7 +15948,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1313.18
+    "notional_after": 1314.15
    },
    "id": "144",
    "status": "novy",
@@ -15956,8 +15956,119 @@
    "messages": [
     2205
    ],
-   "checked_ts": 1796744461,
+   "checked_ts": 1796745059,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>46 594 $</b>\nStop-loss: <b>47 213 $</b> (1,5 × ATR)\nCíl 1: <b>45 665 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 356 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02818 BTC ≈ 1 313,18 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVA3N1ZMLU4xQ3JCUUpBdm8zNUtOckNhQllVTUtVMW0ycVlGY0FPVkVQT29tRnZnRDFaNk1md3FLS0hJNmhObGItNW5CbjFPd0NkZWJqVHVZOGE2TnVqdmFVSTYtVEVXaW0zYVR6OUtTRHBZdTJUeDRqUjkwR3RJT3pHSzV3Q0lUenV6Mi1fWkNVMFlZSjlIWkt4czdaOXR6VXJna0sxZnhjUQ?oc=5\">Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing</a> (Google News: solana, −0,98)\n📰 <a href=\"https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero\">Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero</a> (Decrypt, −0,89, 2× zdroje)\n• sentiment BTC −0,16 (144 zpráv za 24 h)\n• trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)\n• RSI 14: 35\n• ATR 14 h: 412,79 $ (0,89 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.\n⏳ Platí do 18:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 9×, úspěšnost 44 %, průměr +0,18R\n🥈 Druhý nejlepší: DOGE short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "145": {
+   "coin": "SOL",
+   "direction": "short",
+   "quality": 74,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 21.0,
+    "RSI": 2.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 21",
+   "entry": 58.95,
+   "sl": 59.752872147918225,
+   "tp1": 57.745691778122676,
+   "tp2": 57.344255704163565,
+   "tp": 57.344255704163565,
+   "sl_dist": 0.8028721479182199,
+   "qty": 21.785870022533665,
+   "notional": 1284.2770378283597,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment SOL −0,19 (26 zpráv za 24 h)",
+    "trend: cena 58,95 $ pod 50h průměrem 59,75 $ (−1,34 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 0,5352 $ (0,91 %)",
+    "riziko trhu: 🟡 Střední (37/100)"
+   ],
+   "reason_short": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
+   "news": [
+    {
+     "title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYR0VDV3QtbXJpdzRneGRESUxCODlLUm1qMU9pOUZUd2RFR1ZVblQ4REVGRE9tWVliT0pvS0FyNnF3UlQyOEEwdTI4OEhZOVYyVS10dEpVYnZTM0E?oc=5",
+     "source": "Google News: solana",
+     "score": -0.929,
+     "count": 1
+    },
+    {
+     "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
+     "link": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave/",
+     "source": "CryptoSlate",
+     "score": -0.728,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 59,75 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59,75 $.",
+   "ts": 1796745059,
+   "valid_until": 1796752259,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 59.752958,
+   "rsi": 31.152287762020677,
+   "signal_type": "zpravy",
+   "atr": 0.5352480986121466,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 16,
+    "winrate": 43.8,
+    "winrate_low": 25.8,
+    "kelly": null,
+    "why": "zatím neověřeno – 16/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1284.28
+   },
+   "id": "145",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    2208
+   ],
+   "checked_ts": 1796745059,
+   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>58,95 $</b>\nStop-loss: <b>59,75 $</b> (1,5 × ATR)\nCíl 1: <b>57,75 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>57,34 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 21,78587 SOL ≈ 1 284,28 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYR0VDV3QtbXJpdzRneGRESUxCODlLUm1qMU9pOUZUd2RFR1ZVblQ4REVGRE9tWVliT0pvS0FyNnF3UlQyOEEwdTI4OEhZOVYyVS10dEpVYnZTM0E?oc=5\">Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net</a> (Google News: solana, −0,93)\n📰 <a href=\"https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave/\">Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave</a> (CryptoSlate, −0,73, 3× zdroje)\n• sentiment SOL −0,19 (26 zpráv za 24 h)\n• trend: cena 58,95 $ pod 50h průměrem 59,75 $ (−1,34 %)\n• RSI 14: 31\n• ATR 14 h: 0,5352 $ (0,91 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59,75 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59,75 $.\n⏳ Platí do 18:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 27×, úspěšnost 44 %, průměr +0,12R\n🥈 Druhý nejlepší: DOGE short se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
